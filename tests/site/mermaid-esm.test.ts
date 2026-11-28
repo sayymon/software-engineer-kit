@@ -13,12 +13,12 @@ afterAll(() => rmSync(out, { recursive: true, force: true }));
 describe('copiarMermaidEsm', () => {
   it('pins mermaid at the exact version in package.json', () => {
     const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
-    expect(pkg.devDependencies.mermaid).toBe('11.17.2');
+    expect(pkg.devDependencies.mermaid).toBe('12.4.0');
   });
 
   it('copies the entry and every chunk it imports, with no source maps', () => {
     const r = copiarMermaidEsm(root, out);
-    expect(r.versao).toBe('11.17.2');
+    expect(r.versao).toBe('12.4.0');
     const dir = join(out, MERMAID_ESM_DIR);
     const entry = readFileSync(join(dir, MERMAID_ESM_ENTRY), 'utf8');
     const importados = [...entry.matchAll(/from"(\.\/chunks\/mermaid\.esm\.min\/[^"]+)"/g)].map((m) => m[1]);
