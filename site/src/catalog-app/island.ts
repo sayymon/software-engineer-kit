@@ -363,9 +363,21 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     const usosTitulo = el(doc, 'summary', undefined, t('catalog.usecases'));
     const usosLista = el(doc, 'ul', 'catalog-usos');
     usos.append(usosTitulo, usosLista);
+    const dobraComLista = (marca: string): { dobra: HTMLDetailsElement; titulo: HTMLElement; ul: HTMLUListElement } => {
+      const dobra = doc.createElement('details');
+      dobra.className = 'catalog-dobra';
+      dobra.dataset[marca] = '';
+      dobra.hidden = true;
+      const titulo = el(doc, 'summary');
+      const ul = el(doc, 'ul', 'catalog-lista');
+      dobra.append(titulo, ul);
+      return { dobra, titulo, ul };
+    };
+    const guias = dobraComLista('catalogGuias');
+    const outros = dobraComLista('catalogOutros');
     const resultados = el(doc, 'div', 'catalog-results');
     resultados.append(lista, sentinela);
-    principal.append(detalheCategoria, tituloResultados, resultados, demais, usos, vazio);
+    principal.append(detalheCategoria, tituloResultados, resultados, demais, guias.dobra, outros.dobra, usos, vazio);
     layout.append(sidebar, principal);
 
     raiz.classList.add('catalog-app');
@@ -698,13 +710,22 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       // What already appears in a tier is not repeated under "Demais".
       const nasFaixas = new Set(categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : []);
       const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
-      if (categoria) desenharLista(ids);
-      demais.hidden = !categoria || ids.length === 0;
-      tituloResultados.hidden = !!categoria;
+      const tipoDe = (id: string): string => engine.itens.get(id)?.tipo ?? '';
+      const ferramentas = ids.filter((id) => tipoDe(id) === 'ferramenta');
       if (categoria) {
+        desenharLista(ferramentas);
         demais.append(resultados);
-        demaisTitulo.textContent = `${t('catalog.others')} (${ids.length})`;
+        demaisTitulo.textContent = `${t('catalog.others')} (${ferramentas.length})`;
       } else principal.insertBefore(resultados, demais);
+      demais.hidden = !categoria || ferramentas.length === 0;
+      tituloResultados.hidden = !!categoria;
+      const preencher = (alvo: ReturnType<typeof dobraComLista>, chave: string, lista_: string[]): void => {
+        alvo.dobra.hidden = !categoria || lista_.length === 0;
+        alvo.titulo.textContent = `${t(chave)} (${lista_.length})`;
+        alvo.ul.replaceChildren(...(categoria ? lista_ : []).map((id) => itemLi(engine.itens.get(id)!)));
+      };
+      preencher(guias, 'catalog.guides', ids.filter((id) => tipoDe(id) === 'guia-pratico'));
+      preencher(outros, 'catalog.otherContent', ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))));
       const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
       if (categoria)
         for (const id of todos) {

@@ -436,6 +436,17 @@ describe('visão de categoria e modal', () => {
     expect(raiz.querySelector('.catalog-recommendation-card__text')?.textContent).toBe('Resumo de Git');
   });
 
+  it('separa os guias das ferramentas e não repete o que está nas faixas', async () => {
+    const guia = { ...item('guia_x', 'guia-pratico', 'Guia X', 'x', { categorias: ['cat'] }) };
+    comCategoria.items.push(guia);
+    const raiz = await montarCategoria();
+    comCategoria.items.pop();
+    const ids = (sel: string) => [...raiz.querySelectorAll<HTMLElement>(`${sel} li[data-item-id]`)].map((l) => l.dataset.itemId);
+    expect(ids('[data-catalog-guias]')).toEqual(['guia_x']);
+    expect(ids('[data-catalog-demais]')).not.toContain('guia_x');
+    expect(ids('[data-catalog-demais]')).not.toContain('git');
+  });
+
   it('o clique no card abre o modal com o link da página, sem navegar', async () => {
     const raiz = await montarCategoria();
     raiz.querySelector<HTMLButtonElement>('.catalog-recommendation-card')!.click();

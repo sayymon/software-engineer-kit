@@ -214,6 +214,9 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       const companyPage = row.empresa
         ? ctx.index.ofTipo('empresa').find((page) => normalizarNome(page.nome) === normalizarNome(row.empresa!))
         : undefined;
+      // A row that has its own note is the same tool: the option takes the note's id and page, so it is never listed twice.
+      const nota = [ctx.index.resolve(row.id), ctx.index.resolve(row.id.replace(/-/g, '_'))].find((p) => p?.tipo === 'ferramenta')
+        ?? ctx.index.ofTipo('ferramenta').find((p) => normalizarNome(p.nome) === normalizarNome(row.nome));
       const facetas = Object.fromEntries(
         (['categorias', 'plataformas', 'linguagens', 'porte', 'segmentos'] as const)
           .map((campo) => [campo, row[campo]])
@@ -221,10 +224,10 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       ) as Record<string, string[]>;
       facetas.faixaPreco = [faixaDePreco({ precoUSD: row.preco.status === 'verificado' ? row.preco.usd : 'não verificado' })];
       return {
-        id: `tabela:${id}`,
+        id: nota ? nota.id : `tabela:${id}`,
         nome: row.nome,
         tipo: 'ferramenta',
-        ...(row.url ? { urlExterna: row.url } : {}),
+        ...(nota ? { url: ctx.href(nota.route) } : row.url ? { urlExterna: row.url } : {}),
         ...(row.empresa ? { empresa: row.empresa } : {}),
         ...((row as { nota?: string }).nota ? { resumo: (row as { nota?: string }).nota } : {}),
         ...(typeof row.preco.usd === 'number' ? { preco: row.preco.usd } : { preco: 'não verificado' }),
@@ -275,10 +278,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     }
     if (item.tipo === 'categoria') {
       const faixa = (key: string): OpcaoDeFaixa[] => refsDe(dados[key]).map(opcaoDe).filter((x): x is OpcaoDeFaixa => !!x);
-      const essenciais = refsDe(dados.essenciais).map((raw) => {
-        const id = idDeReferencia(raw);
-        return raw.startsWith('tabela:') ? `tabela:${id}` : id;
-      });
+      const essenciais = refsDe(dados.essenciais).map((raw) => opcaoDe(raw)?.id ?? idDeReferencia(raw));
       item.faixas = { maisBarata: faixa('maisBarata'), custoBeneficio: faixa('custoBeneficio'), qualidadeMaxima: faixa('qualidadeMaxima'), essenciais };
       item.atalhos = refsDe(dados.guia)
         .map((raw) => {
