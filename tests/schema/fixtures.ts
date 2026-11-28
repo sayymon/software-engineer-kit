@@ -159,6 +159,11 @@ export const valid: Record<Tipo, Record<string, unknown>> = {
   abordagem: { id: 'iterativa', tipo: 'abordagem', nome: 'Abordagem iterativa', ...conceitual },
   estrategia: { id: 'strangler', tipo: 'estrategia', nome: 'Strangler fig', ...conceitual },
   requisito: { id: 'latencia_p95', tipo: 'requisito', nome: 'Latencia p95', categoria: 'nao-funcional', ...conceitual },
+  skill: {
+    id: 'tdd', tipo: 'skill', nome: 'TDD', colecao: '[[mattpocock_skills]]', agentes: ['[[claude_code]]'], papeis: ['[[dev]]'], tarefas: ['[[com_val_t1]]'],
+    tecnicas: ['[[tec_tdd]]'], invocacao: 'ambas', acoesExternas: false, repositorio: 'https://github.com/mattpocock/skills', caminho: 'skills/tdd/SKILL.md',
+    licenca: ['MIT'], dataVerificacao: '2026-11-28',
+  },
   // Derived from the guide YAML (lib/guide).
   raia: { id: 'bug_orq', tipo: 'raia', nome: 'Orquestracao do bug', demanda: 'bug', responsabilidade: 'Coordena o fluxo', cor: '#0072B2', orquestradora: true, relacoes: ['[[bug]]'] },
   tarefa: { id: 'bug_orq_t1', tipo: 'tarefa', nome: 'Reproduzir o defeito', raia: 'bug_orq', rotulo: 'Reproduzir o defeito', condicao: '', proximo: [{ para: 'bug_orq_e1', condicao: '' }], estado: {}, papel: 'qa', subtarefas: ['bug_orq_t1_st1'] },
@@ -204,6 +209,7 @@ export const invalidMutations: Record<Tipo, { reason: string; mutate: Mutation }
   abordagem: { reason: 'status outside the enum', mutate: (v) => ({ ...v, status: 'pronto' }) },
   estrategia: { reason: 'quando_usar with a single item', mutate: (v) => ({ ...v, quando_usar: ['so um'] }) },
   requisito: { reason: 'tipo changed to an unknown value', mutate: (v) => ({ ...v, tipo: 'requisitos' }) },
+  skill: { reason: 'invocacao outside the enum', mutate: (v) => ({ ...v, invocacao: 'sempre' }) },
   raia: { reason: 'missing demanda', mutate: ({ demanda: _d, ...rest }) => rest },
   tarefa: { reason: 'proximo is not a list', mutate: (v) => ({ ...v, proximo: 'bug_orq_e1' }) },
   decisao: { reason: 'unknown extra key', mutate: (v) => ({ ...v, chave_inventada: 1 }) },

@@ -8,14 +8,23 @@ export const VIEW_GERAL = 'geral';
 export const VIEW_COMPLETO = 'completo';
 const PREFIXO_RAIA = 'raia:';
 
+/**
+ * View the page opens with: the lane of the orquestradora (each Demanda has exactly one), or the Visão geral when the graph has
+ * none. The owner asked the flow to always start by the orchestration, never by the Visão geral.
+ */
+export function viewInicial(grafo: ModeloDeGrafo): string {
+  const orq = grafo.raias.find((r) => r.orquestradora === true);
+  return orq ? `${PREFIXO_RAIA}${orq.id}` : VIEW_GERAL;
+}
+
 /** Perspective ids the page can render. Must list exactly the keys of `PERSPECTIVAS` (renderer.ts; a test enforces it) and is kept
  *  apart so the state module does not pull any renderer code. Any other `persp` falls back to the default (absent). */
-export const PERSPECTIVAS_CONHECIDAS: readonly string[] = ['mermaid'];
+export const PERSPECTIVAS_CONHECIDAS: readonly string[] = ['mermaid', 'texto'];
 
 export interface EstadoDoFragmento {
   /** Selected node / open playbook (`no`). */
   no?: string;
-  /** `geral` | `completo` | `raia:<id>`. Absent means `geral`. */
+  /** `geral` | `completo` | `raia:<id>`. Absent means the View of `viewInicial` (the orchestration lane). */
   view?: string;
   /** Expanded lanes and tasks; `todasSubtarefas` is the `sub` key. */
   exp: ConjuntoExpandido;
@@ -45,7 +54,8 @@ const todasAsRaias = (grafo: ModeloDeGrafo): Set<string> => new Set(grafo.raias.
 /**
  * Normalizes a state against the graph: `visao` becomes `geral`, unknown lanes/tasks/views are dropped, all lanes
  * expanded means `completo`, a `no` that is neither a node id nor a Subtarefa id is ignored, and a `persp` outside `PERSPECTIVAS_CONHECIDAS`
- * falls back to the default (absent).
+ * falls back to the default (absent). An explicit `geral` stays in the fragment: the absent View means `viewInicial` (the
+ * orchestration lane), so the Visão geral is a state of its own that Back must be able to return to.
  */
 export function normalizarEstado(estado: EstadoDoFragmento, grafo: ModeloDeGrafo): EstadoDoFragmento {
   const raias = todasAsRaias(grafo);
@@ -60,7 +70,6 @@ export function normalizarEstado(estado: EstadoDoFragmento, grafo: ModeloDeGrafo
     view = VIEW_COMPLETO;
     exp = { ...exp, raias };
   }
-  if (view === VIEW_GERAL) view = undefined;
   const saida: EstadoDoFragmento = { exp };
   if (estado.no && grafo.nos.some((n) => n.id === estado.no || n.subtarefas.some((s) => s.id === estado.no))) saida.no = estado.no;
   if (view) saida.view = view;
@@ -95,11 +104,12 @@ export function lerEstado(hash: string, grafo: ModeloDeGrafo): EstadoDoFragmento
   return normalizarEstado(bruto, grafo);
 }
 
-/** Serializes to the compact fragment (without `#`). Lanes are implicit in `completo`; empty state gives ''. */
+/** Serializes to the compact fragment (without `#`). `geral` is explicit (`view=geral`); absent View means `viewInicial`.
+ *  Lanes are implicit in `completo`; empty state gives ''. */
 export function serializarEstado(estado: EstadoDoFragmento): string {
   const partes: string[] = [];
   if (estado.no) partes.push(`no=${seguro(estado.no)}`);
-  if (estado.view && estado.view !== VIEW_GERAL) partes.push(`view=${seguro(estado.view)}`);
+  if (estado.view) partes.push(`view=${seguro(estado.view)}`);
   const completo = estado.view === VIEW_COMPLETO;
   const chave = chaveDoConjunto({
     raias: completo ? new Set() : estado.exp.raias,

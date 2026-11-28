@@ -2,7 +2,7 @@
 // Browser tests against the static build (site/dist). Not part of `npm test` (vitest); run with `npm run test:browser`.
 import { defineConfig } from '@playwright/test';
 
-const port = 4321;
+const port = 4413;
 export default defineConfig({
   testDir: 'tests/browser',
   testMatch: '**/*.spec.ts',

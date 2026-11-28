@@ -72,7 +72,7 @@ const aba = (v: string) => `[role="tab"][data-view="${v}"]`;
 const esperarVoltar = (): Promise<void> => tick(20);
 
 beforeEach(async () => {
-  window.history.replaceState(null, '', '/pt-BR/flows/d/');
+  window.history.replaceState(null, '', '/pt-BR/flows/d/#view=geral');
   estados = [];
   PERSPECTIVAS.mermaid = {
     perspectiva: 'mermaid',
@@ -122,7 +122,7 @@ describe('botão Voltar', () => {
     expect(voltar().getAttribute('aria-disabled')).toBe('false');
     voltar().click();
     await esperarVoltar();
-    expect(window.location.hash).toBe('');
+    expect(window.location.hash).toBe('#view=geral');
     expect(estados.at(-1)?.view).toBe('geral');
     expect(palco().scrollTop).toBe(150);
     expect(palco().scrollLeft).toBe(30);
@@ -158,7 +158,7 @@ describe('botão Voltar', () => {
     expect(voltar().disabled).toBe(false);
     voltar().click();
     await esperarVoltar();
-    expect(window.location.hash).toBe('');
+    expect(window.location.hash).toBe('#view=geral');
     expect([...(estados.at(-1)?.expandidas.raias ?? [])]).toEqual([]);
   });
 

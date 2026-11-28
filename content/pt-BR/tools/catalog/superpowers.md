@@ -50,6 +50,7 @@ tags:
 - **Fonte do preço:** https://github.com/obra/superpowers
 ## 📝 Descrição
 Biblioteca de skills de processo para agentes de código (TDD, planejamento, revisão).
+Cobre o processo de trabalho do agente: desenhar, planejar, executar, depurar, verificar e revisar. As skills já catalogadas aparecem na seção Skills desta página.
 ## ⏰ Quando Utilizar
 - Referência da faixa mais barata em [[skills_codigo_revisao|Skills de código e revisão]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

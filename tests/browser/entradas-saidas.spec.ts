@@ -56,13 +56,13 @@ async function empilhar(page: Page, botao: Locator) {
 
 /** Opens the variable "Tipo de feature" (input of feat_cls_t1), whose producers include Nós of another lane. */
 async function abrirVariavelDoTipo(page: Page) {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_cls`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_cls`);
   await clicarNo(page, 'feat_cls_t1');
   await empilhar(page, secao(page, 'entradas').locator('button[data-flow-item="variavel"]', { hasText: 'Tipo de feature' }));
 }
 
 test('[8.1] entradas e saídas são botões clicáveis que distinguem artefato de variável', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t2');
   for (const chave of ['entradas', 'saidas']) {
     const linhas = secao(page, chave).locator('[data-tipo-dado]');
@@ -79,7 +79,7 @@ test('[8.1] entradas e saídas são botões clicáveis que distinguem artefato d
 });
 
 test('[8.6] perguntas-chave em lista ordenada, na ordem do guia', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t1');
   const lista = secao(page, 'perguntas').locator('ol');
   await expect(lista).toHaveCount(1);
@@ -91,7 +91,7 @@ test('[8.6] perguntas-chave em lista ordenada, na ordem do guia', async ({ page 
 });
 
 test('[8.2/8.7] artefato: tipo, subtipo, descrição e exemplo da página canônica, produtores, consumidores e link para a página', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t2');
   const linha = secao(page, 'entradas').locator('[data-tipo-dado="artefato"]', { hasText: 'Registro da necessidade' });
   await expect(linha).toContainText('documento · especificacao'); // 8.7 on the row: tipo and subtipo
@@ -126,7 +126,7 @@ test('[8.2] variável: tipo, descrição, produtores e consumidores', async ({ p
 });
 
 test('[8.3/8.4] destacar um produtor de outra raia: fecha o modal, expande a raia, destaca, rola e foca o Nó; Voltar retorna ao estado anterior', async ({ page }) => {
-  const erros = await abrirPagina(page, `${URL_BASE}#exp=feat_cls`);
+  const erros = await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_cls`);
   const antes = page.url();
   await clicarNo(page, 'feat_cls_t1');
   await empilhar(page, secao(page, 'entradas').locator('button[data-flow-item="variavel"]', { hasText: 'Tipo de feature' }));
@@ -175,7 +175,7 @@ test('[8.4] destacar uma Subtarefa produtora liga as subtarefas da tarefa dela e
 });
 
 test('[8.4] destacar o Nó que já está desenhado: destaca no lugar e deixa a URL como estava antes de abrir o modal', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_cls`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_cls`);
   const antes = page.url();
   await clicarNo(page, 'feat_cls_t1');
   expect(hash(page)).toContain('no=feat_cls_t1');
@@ -189,7 +189,7 @@ test('[8.4] destacar o Nó que já está desenhado: destaca no lugar e deixa a U
 
 test('[8.4] destacar a partir de outra View ativa a View que contém o Nó', async ({ page }) => {
   // Opened from the View of one lane; the producer lives in another lane, so the View must change to one that draws it.
-  await abrirPagina(page, `${URL_BASE}#exp=feat_cls&view=raia:feat_cls`);
+  await abrirPagina(page, `${URL_BASE}#view=raia:feat_cls`);
   await clicarNo(page, 'feat_cls_t1');
   await empilhar(page, secao(page, 'entradas').locator('button[data-flow-item="variavel"]', { hasText: 'Tipo de feature' }));
   await secao(page, 'produtores').locator('button[data-flow-destacar="feat_ent_t1"]').click();
@@ -202,7 +202,7 @@ test('[8.4] destacar a partir de outra View ativa a View que contém o Nó', asy
 });
 
 test('[8.3] produtor de outra Demanda: nome e link para a página, sem ação de destacar', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#exp=feat_lev`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_lev`);
   await clicarNo(page, 'feat_lev_t3');
   await empilhar(page, secao(page, 'entradas').locator('button[data-flow-item="artefato"]', { hasText: 'Critérios de aceite' }));
   const externo = secao(page, 'produtores').locator('[data-externo]', { hasText: 'Refinar o requisito e os critérios de aceitação' }).first();
@@ -222,7 +222,7 @@ test('[8.5] aviso "sem produtor" (fixture: a resposta da API é alterada, porque
     d.semProdutor = true;
     await route.fulfill({ response: resposta, json });
   });
-  await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t2');
   const linha = secao(page, 'entradas').locator('li', { hasText: 'Registro da necessidade' });
   await expect(linha.locator('[data-sem-produtor]')).toHaveText('sem produtor');
@@ -235,7 +235,7 @@ test('[8.5] aviso "sem produtor" (fixture: a resposta da API é alterada, porque
 });
 
 test('[8.7] em en os textos do detalhe vêm em inglês e a descrição vem da página canônica em en', async ({ page }) => {
-  await abrirPagina(page, '/en/flows/feature/#exp=feat_ent');
+  await abrirPagina(page, '/en/flows/feature/#view=geral&exp=feat_ent');
   await clicarNo(page, 'feat_ent_t2');
   await empilhar(page, secao(page, 'entradas').locator('button[data-flow-item="artefato"]').first());
   await expect(secao(page, 'produtores').locator('h3')).toHaveText('Produced by');

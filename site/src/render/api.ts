@@ -14,7 +14,7 @@ export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
 export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };
 /** Technique cited by a node or Subtarefa: reference plus the name shown in the Modal_de_Playbook (text stays on the entity page). */
 export type RefTecnica = { id: string; nome: string; url: string | null; uso?: string };
-export type SubtarefaApi = { id: string; raci: LetrasRaci; entradas: RefDado[]; saidas: RefDado[]; tecnicas: RefTecnica[] };
+export type SubtarefaApi = { id: string; raci: LetrasRaci; entradas: RefDado[]; saidas: RefDado[]; tecnicas: RefTecnica[]; categorias?: DestinoApi[]; guias?: DestinoApi[] };
 export type NoApi = {
   id: string;
   tipo: string;
@@ -24,6 +24,9 @@ export type NoApi = {
   saidas: RefDado[];
   /** Techniques of the node and of its Subtarefas, deduplicated, in guide order. */
   tecnicas: RefTecnica[];
+  /** Tool categories and practical guides of the Nó (subtasks carry their own). */
+  categorias?: DestinoApi[];
+  guias?: DestinoApi[];
   subtarefas: SubtarefaApi[];
 };
 export type DadoApi = {
@@ -41,8 +44,13 @@ export type PapelApi = { id: string; nome: string; url: string | null };
 export type RitoApi = { nome: string; url: string | null; nos: string[] };
 /** Producer or consumer outside this demand (a Nó of another Demanda): never drawn here, so only name, page and kind. */
 export type ExternoApi = { nome: string; url: string | null; tipo: string };
-/** Key question of a playbook: the API carries the text once, keyed by id. */
-export type PerguntaApi = { texto: string };
+/** Link to the page of a technique, an artifact or a skill. */
+export type DestinoApi = { id: string; nome: string; url: string | null };
+/**
+ * Key question of a playbook: the API carries the text once, keyed by id, plus the techniques that answer it and the artifacts
+ * where the answer is recorded (present only when the guide declares them).
+ */
+export type PerguntaApi = { texto: string; respondeCom?: DestinoApi[]; registraEm?: DestinoApi[] };
 
 const strs = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []);
 const uniq = (xs: string[]): string[] => [...new Set(xs)];
@@ -90,6 +98,11 @@ function dadosDoFluxo(
       }
     return [...vistas.values()];
   };
+  const destinos = (v: unknown): DestinoApi[] => strs(v).map((id) => ({ id, nome: nome(id), url: url(id) }));
+  const ligacoes = (item: Record<string, unknown>): { categorias?: DestinoApi[]; guias?: DestinoApi[] } => ({
+    ...(strs(item.categorias_ferramenta).length ? { categorias: destinos(item.categorias_ferramenta) } : {}),
+    ...(strs(item.guias_praticos).length ? { guias: destinos(item.guias_praticos) } : {}),
+  });
   const usados = new Set<string>();
   const refs = (v: unknown): RefDado[] =>
     strs(v).flatMap((id) => {
@@ -101,7 +114,7 @@ function dadosDoFluxo(
   const nos: NoApi[] = c.ordemNos.map((id) => {
     const no = c.nos.get(id) as Record<string, unknown>;
     const subs = (Array.isArray(no.subtarefas) ? no.subtarefas : []).filter(isMap).filter((s) => typeof s.id === 'string');
-    const subtarefas: SubtarefaApi[] = subs.map((s) => ({ id: String(s.id), raci: raciDe(s), entradas: refs(s.entradas), saidas: refs(s.saidas), tecnicas: tecnicasDe(s.tecnicas) }));
+    const subtarefas: SubtarefaApi[] = subs.map((s) => ({ id: String(s.id), raci: raciDe(s), entradas: refs(s.entradas), saidas: refs(s.saidas), tecnicas: tecnicasDe(s.tecnicas), ...ligacoes(s) }));
     return {
       id,
       tipo: String(no.tipo),
@@ -110,6 +123,7 @@ function dadosDoFluxo(
       entradas: refs(no.entradas),
       saidas: refs(no.saidas),
       tecnicas: tecnicasDe(no.tecnicas, ...subs.map((s) => s.tecnicas)),
+      ...ligacoes(no),
       subtarefas,
     };
   });
@@ -180,14 +194,23 @@ function ritosEExternos(
  * is read from the guide and stored once here, keyed by id; the playbook keeps the ids and their order.
  */
 function perguntasDoFluxo(ctx: Ctx, playbooks: unknown): Record<string, PerguntaApi> {
-  const textos = new Map<string, string>();
+  const doGuia = new Map<string, Record<string, unknown>>();
   for (const q of Array.isArray(ctx.doc().perguntas) ? (ctx.doc().perguntas as unknown[]) : [])
-    if (isMap(q) && typeof q.id === 'string' && typeof q.texto === 'string') textos.set(q.id, q.texto);
+    if (isMap(q) && typeof q.id === 'string' && typeof q.texto === 'string') doGuia.set(q.id, q);
+  const destinos = (ids: string[]): DestinoApi[] =>
+    ids.map((id) => {
+      const page = ctx.index.resolve(id);
+      return { id, nome: page?.nome ?? id, url: page ? ctx.href(page.route) : null };
+    });
   const saida: Record<string, PerguntaApi> = {};
   for (const pb of Array.isArray(playbooks) ? playbooks : [])
     for (const id of isMap(pb) ? strs(pb.perguntas_chave) : []) {
-      const texto = textos.get(id);
-      if (texto !== undefined) saida[id] = { texto };
+      const q = doGuia.get(id);
+      if (q === undefined) continue;
+      const pergunta: PerguntaApi = { texto: String(q.texto) };
+      if (strs(q.responde_com).length) pergunta.respondeCom = destinos(strs(q.responde_com));
+      if (strs(q.registra_em).length) pergunta.registraEm = destinos(strs(q.registra_em));
+      saida[id] = pergunta;
     }
   return saida;
 }
@@ -226,6 +249,7 @@ export function flowJson(ctx: Ctx, page: Page) {
     for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view).texto;
   }
   const extra = !library && raias.length ? dadosDoFluxo(ctx, page.id) : { papeis: [], nos: [], dados: {}, ritos: {}, externos: {} };
+  const comuns = !library && raias.length ? playbooksComuns(ctx, extra.nos) : { decisoes: [], playbooks: [] };
   return {
     id: page.id,
     tipo: page.tipo,
@@ -238,14 +262,42 @@ export function flowJson(ctx: Ctx, page: Page) {
     playbooks: d.playbooks ?? [],
     /** True when this locale has no translation of the guide content and the pt-BR text is served (Requirements 6.12, 15.5). */
     fallback: page.entity.fallback,
-    perguntas: !library && raias.length ? perguntasDoFluxo(ctx, d.playbooks) : {},
+    perguntas: !library && raias.length ? perguntasDoFluxo(ctx, [...(Array.isArray(d.playbooks) ? d.playbooks : []), ...comuns.playbooks]) : {},
+    /** Decisions and playbooks of the common lanes this demand calls (kept apart from the demand's own). */
+    comuns,
     diagrams,
     papeis: extra.papeis,
     nos: extra.nos,
     dados: extra.dados,
     ritos: extra.ritos,
     externos: extra.externos,
+    skills: skillsPorItem(ctx, extra.nos),
   };
+}
+
+/** Playbooks of the Nós that belong to the common library, with the decision-to-playbook link the Modal needs. */
+function playbooksComuns(ctx: Ctx, nos: NoApi[]): { decisoes: Array<{ id: string; playbook: string }>; playbooks: Array<Record<string, unknown>> } {
+  const dados = ctx.index.byId.get('comum')?.entity.data;
+  const ids = new Set(nos.map((n) => n.id));
+  const lista = (v: unknown): Array<Record<string, unknown>> => (Array.isArray(v) ? v.filter(isMap) : []);
+  const decisoes = lista(dados?.decisoes)
+    .filter((d) => ids.has(String(d.id)) && typeof d.playbook === 'string')
+    .map((d) => ({ id: String(d.id), playbook: String(d.playbook) }));
+  const usados = new Set(decisoes.map((d) => d.playbook));
+  return { decisoes, playbooks: lista(dados?.playbooks).filter((p) => usados.has(String(p.id))) };
+}
+
+/** Skills that point to each Nó and Subtarefa of the demand, derived from the inverse index; items without skills are left out. */
+function skillsPorItem(ctx: Ctx, nos: NoApi[]): Record<string, DestinoApi[]> {
+  const saida: Record<string, DestinoApi[]> = {};
+  for (const id of nos.flatMap((n) => [n.id, ...n.subtarefas.map((s) => s.id)])) {
+    const lista = ctx.index
+      .inbound(id)
+      .filter((i) => i.page.tipo === 'skill')
+      .map((i) => ({ id: i.page.id, nome: i.page.nome, url: ctx.href(i.page.route) }));
+    if (lista.length) saida[id] = [...new Map(lista.map((s) => [s.id, s])).values()].sort((a, b) => a.id.localeCompare(b.id));
+  }
+  return saida;
 }
 
 /** Ecossistema 3D: columnar payload of the nucleo and fluxo layers (see lib/ecossistema/payload.ts). */

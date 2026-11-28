@@ -2,13 +2,14 @@
 // Detail of the items a Nó cites, shown inside the Modal_de_Playbook on top of the Historico_do_Modal (Requirements 6.5, 6.8, 8.1 to 8.5, 8.7, 13.2):
 //  - papel: where the role acts, with the RACI letters;      - tecnica: the Nós that use it;
 //  - artefato / variavel: type, subtype, description, example, producers and consumers, the "sem produtor" warning and, on each
-//    Nó, the "Destacar no Diagrama" action;                  - rito: where it happens;      - pergunta: where it is asked.
+//    Nó, the "Destacar no Diagrama" action;                  - rito: where it happens;
+//  - pergunta: the techniques that answer it, the artifacts where the answer is recorded and where it is asked.
 // Every item that is an Entidade ends with a link to its Pagina_Canonica (a plain anchor). The text of the Entidade is not copied
 // into the API: the API carries names and references, and the description and the example of an artefact or variable are read from
 // its canonical page when the item opens (loader.ts `carregarFatos`).
 import type { LetrasRaci } from '../render/api';
 import type { FatosDaPagina, FluxoJson } from './loader';
-import { botaoItem, el, juntar, limpar, linkCanonico, lista, meta, secao } from './modal-dom';
+import { botaoItem, el, juntar, limpar, linkCanonico, lista, meta, secao, secaoDeDestinos } from './modal-dom';
 import { resolverNo, TIPO_NO, type ContextoDoModal, type ItemDoModal } from './modal';
 
 export interface FontesDoItem {
@@ -143,14 +144,21 @@ function detalheDoRito(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item: 
 
 /** Ids of the Nós whose playbook cites the key question, in the order of the Demanda. */
 function nosQueCitam(f: FluxoJson, id: string): string[] {
-  const playbooks = new Set(f.playbooks.filter((p) => (p.perguntas_chave ?? []).includes(id)).map((p) => p.id));
-  return f.decisoes.filter((d) => d.playbook && playbooks.has(d.playbook)).map((d) => d.id);
+  const todos = [...f.playbooks, ...(f.comuns?.playbooks ?? [])];
+  const playbooks = new Set(todos.filter((p) => (p.perguntas_chave ?? []).includes(id)).map((p) => p.id));
+  return [...f.decisoes, ...(f.comuns?.decisoes ?? [])].filter((d) => d.playbook && playbooks.has(d.playbook)).map((d) => d.id);
 }
 
 function detalheDaPergunta(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item: ItemDoModal): Node[] {
   // A key question is an anchor of the guide with no page of its own: there is no canonical link to offer.
-  ctx.titular(limpar(f.perguntas?.[item.id]?.texto ?? item.id));
-  return juntar(meta(doc, [[ctx.t('flow.modal.tipo'), ctx.t('flow.modal.pergunta')]]), secaoDeNos(doc, ctx, ctx.t('flow.modal.citada_em'), 'citada-em', nosQueCitam(f, item.id)));
+  const pergunta = f.perguntas?.[item.id];
+  ctx.titular(limpar(pergunta?.texto ?? item.id));
+  return juntar(
+    meta(doc, [[ctx.t('flow.modal.tipo'), ctx.t('flow.modal.pergunta')]]),
+    secaoDeDestinos(doc, ctx.t('flow.modal.como_responder'), 'como-responder', pergunta?.respondeCom),
+    secaoDeDestinos(doc, ctx.t('flow.modal.onde_registrar'), 'onde-registrar', pergunta?.registraEm),
+    secaoDeNos(doc, ctx, ctx.t('flow.modal.citada_em'), 'citada-em', nosQueCitam(f, item.id)),
+  );
 }
 
 function listaDeReferencias(doc: Document, ctx: ContextoDoModal, f: FluxoJson, ids: string[]): Node {

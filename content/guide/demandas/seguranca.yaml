@@ -351,6 +351,18 @@ decisoes:
     - tecnica: tec_devsecops
       uso: obrigatoria
       porque: "o pipeline confirma que a dependência e o código estão limpos"
+    - tecnica: tec_rbac
+      uso: obrigatoria
+      porque: "a autorização por papéis precisa preservar o menor privilégio quando a correção altera acesso"
+    - tecnica: tec_abac
+      uso: recomendada
+      porque: "usar quando a correção altera autorização baseada em atributos ou contexto"
+    - tecnica: tec_access_control_list
+      uso: recomendada
+      porque: "usar quando a correção altera permissões específicas por recurso, sujeito ou grupo"
+    - tecnica: tec_middleware
+      uso: recomendada
+      porque: "usar quando a correção altera o ponto do pipeline que aplica a decisão de autorização"
     playbook: pb_sec_cor_t2
     status: rascunho
     publico: false

@@ -10,6 +10,7 @@ import {
   lerDaUrl,
   lerEstado,
   serializarEstado,
+  viewInicial,
 } from '../../site/src/flow-app/state';
 import type { ModeloDeGrafo } from '../../lib/schema/grafo';
 
@@ -30,10 +31,23 @@ beforeEach(() => {
 });
 
 describe('Fragmento_de_Estado', () => {
-  it('trata visao como alias de geral', () => {
+  it('trata visao como alias de geral, agora explícito no fragmento', () => {
     const e = lerEstado('#view=visao', grafo);
-    expect(e.view).toBeUndefined();
-    expect(serializarEstado(e)).toBe('');
+    expect(e.view).toBe('geral');
+    expect(serializarEstado(e)).toBe('view=geral');
+  });
+
+  it('a View ausente significa a raia orquestradora; sem orquestradora, a Visão geral', () => {
+    const orq = {
+      ...grafo,
+      raias: [
+        { id: 'a', rotulo: 'A', cor: '#000', ordem: 0 },
+        { id: 'b', rotulo: 'B', cor: '#000', ordem: 1, orquestradora: true },
+      ],
+    } as unknown as ModeloDeGrafo;
+    expect(viewInicial(orq)).toBe('raia:b');
+    expect(viewInicial(grafo)).toBe('geral'); // nenhuma raia orquestradora
+    expect(serializarEstado(lerEstado('', orq))).toBe(''); // o padrão não ocupa o fragmento
   });
 
   it('ignora Raias inexistentes e mantém o resto', () => {
@@ -53,8 +67,10 @@ describe('Fragmento_de_Estado', () => {
 
   it('usa o padrão quando persp não é uma perspectiva conhecida', () => {
     expect(PERSPECTIVAS_CONHECIDAS).toContain('mermaid');
+    expect(PERSPECTIVAS_CONHECIDAS).toContain('texto');
     expect(lerEstado('#persp=desconhecida', grafo).persp).toBeUndefined();
     expect(lerEstado('#persp=mermaid', grafo).persp).toBe('mermaid');
+    expect(lerEstado('#persp=texto', grafo).persp).toBe('texto');
     expect(serializarEstado(lerEstado('#persp=desconhecida&no=a1', grafo))).toBe('no=a1');
   });
 

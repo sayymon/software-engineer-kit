@@ -58,6 +58,15 @@ Leitura das colunas:
 | `PLAYBOOK_SEM_NO` | aviso | 1037 | portado | lib/guide/validate | tests/guide/oracle-defects-perguntas.test.ts | Playbook que nenhum nó usa |
 | `LACUNA_DE_DADOS` | aviso | 1045 | portado | lib/guide/validate | tests/guide/oracle-defects-avisos.test.ts | Artefato ou variável sem produtor ou sem consumidor |
 
+## Regras próprias do kit
+
+Estas regras não existem no oráculo Python. Nascem nas specs do kit, e cada uma tem um teste próprio em vez de uma saída gravada.
+
+| Código | Nível | Spec | Teste | Regra |
+|---|---|---|---|---|
+| `REF_QUEBRADA` (perguntas) | erro | nucleo-do-engenheiro | tests/guide/defeitos/destino-perguntas.test.ts | Id inexistente em `responde_com` (técnicas) ou `registra_em` (artefatos) |
+| `PERGUNTA_SEM_DESTINO` | aviso | nucleo-do-engenheiro | tests/guide/defeitos/destino-perguntas.test.ts | Pergunta de playbook de uma demanda de `DEMANDAS_COM_DESTINO_OBRIGATORIO` sem `responde_com` nem `registra_em`. Roda com `avisos` e `completude`. A lista começa vazia, e cada demanda entra quando os dados dela forem preenchidos |
+
 ## Como o kit é verificado
 
 A toolchain é única (Node e TypeScript). A prova de paridade com o validador Python original é feita por testes de regressão contra saídas gravadas em `tests/guide/expected/`, registradas uma vez a partir do oráculo no commit `7abed1c` do repositório do guia. O oráculo (`tools/guide-oracle/`) e o job `guide-oracle` foram removidos.

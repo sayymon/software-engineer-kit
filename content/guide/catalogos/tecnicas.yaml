@@ -771,6 +771,75 @@ tecnicas:
     status: rascunho
     publico: false
     exemplo: "Regra no WAF bloqueia o JSON malicioso no checkout em 40 minutos."
+  - id: tec_rbac
+    nome: RBAC (controle de acesso baseado em papéis)
+    descricao: Modelo de autorização que agrupa permissões em papéis e atribui esses papéis a identidades, com revisão pelo princípio do menor privilégio.
+    quando_usar:
+    - Sistemas com papéis estáveis e responsabilidades bem definidas
+    - Revisões periódicas de permissões por função
+    - Correções que alteram autenticação, autorização ou segregação de funções
+    quando_evitar:
+    - Regras dependentes de atributos dinâmicos do usuário, recurso ou contexto
+    - Cenários em que a quantidade de papéis torna a política difícil de revisar
+    como_aplicar:
+    - Identificar os recursos e ações que precisam de proteção
+    - Definir papéis mínimos, atribuir permissões e separar funções incompatíveis
+    - Testar acesso permitido e negado e revisar atribuições antes da entrega
+    resultado_esperado: Permissões atribuídas por função, com menor privilégio, testes de autorização e revisão rastreável.
+    status: rascunho
+    publico: false
+    exemplo: "Uma API separa os papéis leitor, operador e administrador e testa que cada rota aceita somente as ações do papel correspondente. Fundamento: [[rbac|RBAC]]."
+  - id: tec_abac
+    nome: ABAC (controle de acesso baseado em atributos)
+    descricao: Modelo de autorização que avalia atributos do sujeito, recurso, ação e contexto contra uma política.
+    quando_usar:
+    - Regras que dependem de atributos dinâmicos ou contexto
+    - Ambientes em que muitos papéis tornariam a política difícil de revisar
+    quando_evitar:
+    - Papéis estáveis e regras simples que o RBAC expressa com clareza
+    - Atributos sem fonte confiável, validade ou proprietário
+    como_aplicar:
+    - Identificar sujeito, recurso, ação e contexto da decisão
+    - Definir atributos confiáveis e políticas de permitir ou negar
+    - Testar combinações permitidas e negadas e revisar o menor privilégio
+    resultado_esperado: Política de autorização contextual, auditável e testada.
+    status: rascunho
+    publico: false
+    exemplo: "Permitir a aprovação apenas quando o sujeito pertence ao financeiro, o recurso é da sua região e o valor está dentro do limite. Fundamento: [[abac|ABAC]]."
+  - id: tec_access_control_list
+    nome: Access Control List (ACL)
+    descricao: Modelo de autorização que associa permissões ou negações a sujeitos ou grupos para recursos específicos.
+    quando_usar:
+    - Recursos com regras de acesso específicas e estáveis
+    - Sistemas que precisam auditar a permissão por recurso e sujeito
+    quando_evitar:
+    - Grande volume de entradas repetidas ou difíceis de revisar em conjunto
+    - Decisões que dependem principalmente de atributos e contexto
+    como_aplicar:
+    - Identificar recursos, sujeitos, grupos e ações
+    - Definir o comportamento para ausência de entrada e conflitos entre permitir e negar
+    - Revisar expiração, menor privilégio e testes de acesso permitido e negado
+    resultado_esperado: Lista de permissões por recurso com comportamento padrão e revisão rastreável.
+    status: rascunho
+    publico: false
+    exemplo: "A ACL do documento permite leitura ao grupo contabilidade e edição ao gerente. Fundamento: [[access_control_list|Access Control List]]."
+  - id: tec_middleware
+    nome: Middleware (enforcement de autorização)
+    descricao: Mecanismo de pipeline que intercepta requisições e aplica decisões de autenticação, autorização ou outras preocupações transversais; não é um modelo de autorização.
+    quando_usar:
+    - Aplicar uma política RBAC, ABAC ou ACL em um ponto consistente do pipeline
+    - Compor autenticação, autorização, validação e observabilidade
+    quando_evitar:
+    - Esconder a política de autorização em código transversal sem testes e observabilidade
+    - Colocar regra de negócio específica no pipeline
+    como_aplicar:
+    - Definir a ordem dos handlers e o contrato de permitir, negar ou encaminhar
+    - Consultar o modelo de autorização escolhido e aplicar sua decisão
+    - Testar a cadeia, os acessos negados e as falhas de cada etapa
+    resultado_esperado: Decisão de autorização aplicada de forma consistente, observável e testável.
+    status: rascunho
+    publico: false
+    exemplo: "O middleware autentica o sujeito, consulta a política ABAC e retorna 403 quando a decisão nega. Fundamento: [[middleware|Middleware]]."
   - id: tec_modelagem_er
     nome: Modelagem entidade e relacionamento
     descricao: "Desenho das entidades, atributos, chaves e relacionamentos para decidir o modelo de dados antes de implementar."

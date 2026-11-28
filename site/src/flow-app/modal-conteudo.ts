@@ -12,7 +12,7 @@ import type { NoDoGrafo, SubtarefaGrafo } from '../../../lib/schema/grafo';
 import type { LetrasRaci, NoApi, RefDado, RefTecnica, SubtarefaApi } from '../render/api';
 import type { DecisaoJson, FatosDaPagina, FluxoJson, PlaybookJson } from './loader';
 import { resolverNo, TIPO_NO, type ContextoDoModal, type RenderizarConteudo } from './modal';
-import { botaoItem, el, juntar, limpar, lista, meta, secao, semWikilinks } from './modal-dom';
+import { botaoItem, el, juntar, limpar, lista, meta, secao, secaoDeDestinos, semWikilinks } from './modal-dom';
 import { botaoDestacar, detalheDoItem, secaoDeRitos } from './modal-itens';
 
 export { semWikilinks };
@@ -58,7 +58,14 @@ function dados(doc: Document, ctx: ContextoDoModal, f: FluxoJson, refs: RefDado[
     const d = f.dados[r.id];
     const linha = el(doc, 'span', 'flow-modal__dado');
     linha.dataset.tipoDado = r.tipo;
-    linha.appendChild(botaoItem(doc, ctx, r.tipo, r.id, d?.nome ?? r.id));
+    if (d?.tipoArtefato) linha.dataset.artefatoTipo = d.tipoArtefato; // the chip color follows the artifact type
+    // The name is a chip: the colored dot says the type at a glance and the button look says it opens the detail.
+    const botao = botaoItem(doc, ctx, r.tipo, r.id, d?.nome ?? r.id);
+    botao.classList.add('flow-modal__dado-btn');
+    const ponto = el(doc, 'span', 'flow-modal__dado-dot');
+    ponto.setAttribute('aria-hidden', 'true');
+    botao.prepend(ponto);
+    linha.appendChild(botao);
     const detalhe = [ctx.t(`flow.modal.${r.tipo}`), d?.tipoArtefato, d?.subtipo].filter((x): x is string => !!x).join(' · ');
     linha.append(' ', el(doc, 'span', 'muted', `(${detalhe})`));
     if (avisarSemProdutor && d?.semProdutor) {
@@ -89,10 +96,26 @@ function perguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb: Playbo
   return secao(doc, ctx.t('flow.modal.perguntas'), 'perguntas', lista(doc, itens, true)); // guide order
 }
 
+/** Tool categories and practical guides declared by the items, once each. */
+function ligacoes(doc: Document, ctx: ContextoDoModal, itens: Array<NoApi | SubtarefaApi | undefined>): Array<HTMLElement | undefined> {
+  const unicos = (chave: 'categorias' | 'guias') => [...new Map(itens.flatMap((i) => i?.[chave] ?? []).map((d) => [d.id, d])).values()];
+  return [
+    secaoDeDestinos(doc, ctx.t('flow.modal.categorias'), 'categorias', unicos('categorias')),
+    secaoDeDestinos(doc, ctx.t('flow.modal.guias'), 'guias', unicos('guias')),
+  ];
+}
+
+/** Skills of the given items, once each. */
+function skills(doc: Document, ctx: ContextoDoModal, f: FluxoJson, ids: string[]): HTMLElement | undefined {
+  const unicas = new Map(ids.flatMap((id) => f.skills?.[id] ?? []).map((s) => [s.id, s]));
+  return secaoDeDestinos(doc, ctx.t('flow.modal.skills'), 'skills', [...unicas.values()]);
+}
+
 function nomeDaRaia(ctx: ContextoDoModal, id: string): string {
   return ctx.grafo.raias.find((r) => r.id === id)?.nome ?? id;
 }
 
+/** "Raia chamada" of a chamada Nó: the called lane and the button that opens its View (Requirement 4.2). */
 function conteudoDaChamada(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): HTMLElement | undefined {
   if (no.tipo !== 'chamada' || !no.raiaChamada) return undefined;
   const alvo = no.raiaChamada;
@@ -105,11 +128,16 @@ function conteudoDaChamada(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): 
     b.addEventListener('click', () => ctx.abrirRaia?.(alvo));
     corpo.push(b);
   }
-  const retornos = ctx.grafo.nos.filter((n) => n.raia === alvo && n.tipo === 'fim').map((n) => limpar(n.retorno ?? n.rotulo));
+  return secao(doc, ctx.t('flow.modal.raia_chamada'), 'raia-chamada', ...corpo);
+}
+
+/** "Retornos possíveis" of a chamada Nó: what the called lane gives back. Rendered beside the "Saídas" (both are what leaves the Nó). */
+function retornosDaChamada(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): HTMLElement | undefined {
+  if (no.tipo !== 'chamada' || !no.raiaChamada) return undefined;
+  const retornos = ctx.grafo.nos.filter((n) => n.raia === no.raiaChamada && n.tipo === 'fim').map((n) => limpar(n.retorno ?? n.rotulo));
   const unicos = [...new Set(retornos)];
-  const s = secao(doc, ctx.t('flow.modal.raia_chamada'), 'raia-chamada', ...corpo);
-  if (unicos.length) s.appendChild(secao(doc, ctx.t('flow.modal.retornos'), 'retornos', lista(doc, unicos.map((r) => doc.createTextNode(r)))));
-  return s;
+  if (!unicos.length) return undefined;
+  return secao(doc, ctx.t('flow.modal.retornos'), 'retornos', lista(doc, unicos.map((r) => doc.createTextNode(r))));
 }
 
 function conteudoDoGateway(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoDoGrafo, decisao: DecisaoJson | undefined): Node[] {
@@ -139,7 +167,8 @@ function acaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: str
 
 function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoDoGrafo): Node[] {
   const decisao = f.decisoes.find((d) => d.id === no.id);
-  const pb = decisao?.playbook ? f.playbooks.find((p) => p.id === decisao.playbook) : undefined;
+  const idDoPlaybook = decisao?.playbook ?? f.comuns?.decisoes.find((d) => d.id === no.id)?.playbook;
+  const pb = idDoPlaybook ? [...f.playbooks, ...(f.comuns?.playbooks ?? [])].find((p) => p.id === idDoPlaybook) : undefined;
   const api: NoApi | undefined = f.nos.find((n) => n.id === no.id);
   const gateway = no.tipo === 'bifurcacao';
   return juntar(
@@ -156,7 +185,10 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     perguntas(doc, ctx, f, pb),
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
+    retornosDaChamada(doc, ctx, no), // beside the Saídas: both are what leaves the Nó
     tecnicas(doc, ctx, api?.tecnicas ?? []),
+    ...ligacoes(doc, ctx, [api, ...(api?.subtarefas ?? [])]),
+    skills(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     secaoDeRitos(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     gateway ? undefined : api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
   );
@@ -178,6 +210,8 @@ function conteudoDaSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, 
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
     tecnicas(doc, ctx, api?.tecnicas ?? []),
+    ...ligacoes(doc, ctx, [api]),
+    skills(doc, ctx, f, [sub.id]),
     secaoDeRitos(doc, ctx, f, [sub.id]),
     api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
   );

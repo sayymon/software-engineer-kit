@@ -51,6 +51,7 @@ tags:
 - **Fonte do preço:** https://github.com/github/awesome-copilot
 ## 📝 Descrição
 Instruções, prompts e agentes da comunidade para GitHub Copilot.
+Vale como fonte de instruções e agentes para adaptar ao seu repositório. Leia cada item antes de instalar. Nenhuma skill desta coleção foi catalogada ainda.
 ## ⏰ Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_codigo_revisao|Skills de código e revisão]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

@@ -47,6 +47,7 @@ import {
   Variavel,
 } from './guide';
 import { LICENCA_TRANSLATABLE, Licenca } from './licenca';
+import { SKILL_TRANSLATABLE, Skill } from './skills';
 import { STACK_TRANSLATABLE, Stack } from './stacks';
 import {
   BENCHMARK_TRANSLATABLE,
@@ -91,6 +92,7 @@ export const TYPES = {
   abordagem: { schema: Abordagem, translatable: CONCEITUAL_ONLY_TRANSLATABLE },
   estrategia: { schema: Estrategia, translatable: CONCEITUAL_ONLY_TRANSLATABLE },
   requisito: { schema: Requisito, translatable: CONCEITUAL_ONLY_TRANSLATABLE },
+  skill: { schema: Skill, translatable: SKILL_TRANSLATABLE },
   // Derived from the guide YAML (lib/guide), never authored as files.
   raia: { schema: Raia, translatable: GUIDE_TRANSLATABLE },
   tarefa: { schema: Tarefa, translatable: GUIDE_TRANSLATABLE },
@@ -154,6 +156,7 @@ export const Entity = z.discriminatedUnion('tipo', [
   Abordagem,
   Estrategia,
   Requisito,
+  Skill,
   Raia,
   Tarefa,
   Decisao,

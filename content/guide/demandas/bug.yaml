@@ -26,7 +26,6 @@ raias:
     demanda: bug
     responsabilidade: Classificar o relato e priorizar a correção
     cor: '#E69F00'
-    entradas: [relato_do_bug, passos_de_reproducao]
     status: rascunho
     publico: false
     entradas:

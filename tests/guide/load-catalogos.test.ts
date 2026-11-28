@@ -105,6 +105,12 @@ describe('layout com catalogos/', () => {
     expect(() => loadGuideDoc(dir)).toThrow(/extra\.yaml: unexpected catalog file/);
   });
 
+  it('fails on a key repeated inside one item, instead of keeping the last value', () => {
+    const dir = guiaComCatalogos();
+    escrever(dir, 'catalogos/papeis.yaml', 'papeis:\n  - id: pm\n    nome: PM\n    nome: Produto\n');
+    expect(() => loadGuideDoc(dir)).toThrow(/papeis\.yaml: .*unique/i);
+  });
+
   it('reports a non-mapping catalog file with its path', () => {
     const dir = guiaComCatalogos();
     escrever(dir, 'catalogos/decisor.yaml', '- a\n- b\n');

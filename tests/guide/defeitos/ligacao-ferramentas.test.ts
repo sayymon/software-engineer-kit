@@ -27,8 +27,8 @@ function completude(doc: D, demandas: readonly string[]): Problema[] {
 }
 
 describe('DEMANDAS_COM_LIGACAO_OBRIGATORIA', () => {
-  it('lists only feature', () => {
-    expect(DEMANDAS_COM_LIGACAO_OBRIGATORIA).toEqual(['feature']);
+  it('lists the demands of the linked slice', () => {
+    expect(DEMANDAS_COM_LIGACAO_OBRIGATORIA).toEqual(['comum', 'feature']);
   });
 
   it('the real feature tasks pass the completeness rule, with the default list', () => {
@@ -84,8 +84,15 @@ describe('duplicate warnings', () => {
 });
 
 describe('SEM_FERRAMENTA_OU_GUIA (completeness)', () => {
-  it('flags every task of a listed demand that has no category, guide or marker', () => {
+  /** The real guide is linked, so the cases start from a copy without the links. */
+  const semLigacao = (): D => {
     const doc = realDoc();
+    for (const d of doc.decisoes) for (const c of ['categorias_ferramenta', 'guias_praticos', 'sem_ferramenta']) delete d[c];
+    return doc;
+  };
+
+  it('flags every task of a listed demand that has no category, guide or marker', () => {
+    const doc = semLigacao();
     const { tarefa } = tarefaComSub(doc);
     const dem = demandaDa(doc, tarefa);
     const achados = completude(doc, [dem]).filter((p) => p.code === 'SEM_FERRAMENTA_OU_GUIA');
@@ -95,7 +102,7 @@ describe('SEM_FERRAMENTA_OU_GUIA (completeness)', () => {
   });
 
   it('is satisfied by a category, a guide or the sem_ferramenta marker', () => {
-    const doc = realDoc();
+    const doc = semLigacao();
     const { i, tarefa } = tarefaComSub(doc);
     const dem = demandaDa(doc, tarefa);
     const antes = completude(doc, [dem]).filter((p) => p.itemId === tarefa.id);
@@ -108,7 +115,7 @@ describe('SEM_FERRAMENTA_OU_GUIA (completeness)', () => {
   });
 
   it('an empty list or sem_ferramenta: false does not satisfy it', () => {
-    const doc = realDoc();
+    const doc = semLigacao();
     const { i, tarefa } = tarefaComSub(doc);
     const dem = demandaDa(doc, tarefa);
     Object.assign(doc.decisoes[i], { categorias_ferramenta: [], guias_praticos: [], sem_ferramenta: false });
@@ -116,7 +123,7 @@ describe('SEM_FERRAMENTA_OU_GUIA (completeness)', () => {
   });
 
   it('ignores gateways and demands outside the list', () => {
-    const doc = realDoc();
+    const doc = semLigacao();
     expect(completude(doc, [])).toEqual([]);
     expect(completude(doc, ['demanda_inexistente'])).toEqual([]);
     const dem = demandaDa(doc, tarefaComSub(doc).tarefa);

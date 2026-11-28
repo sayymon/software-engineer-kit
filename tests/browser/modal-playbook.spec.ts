@@ -21,7 +21,7 @@ import { existsSync } from 'node:fs';
 if (!existsSync('site/dist/pt-BR/flows/feature/index.html')) throw new Error('site/dist ausente: rode npm run build');
 
 const URL_BASE = '/pt-BR/flows/feature/';
-const URL_NOS = `${URL_BASE}#exp=feat_orq`; // the Visão geral draws clusters only: expanding one lane draws Nós
+const URL_NOS = `${URL_BASE}#exp=feat_orq`; // a URL sem View abre a raia orquestradora (feat_orq): os Nós dela ficam desenhados
 const NO = 'svg g.node[data-id][role="button"]:not([data-id^="cluster:"])';
 const palco = (page: Page) => page.locator('[data-flow-stage]');
 const pronto = (page: Page) => expect(palco(page)).toHaveAttribute('data-rendered', 'true', { timeout: 90_000 });
@@ -66,7 +66,7 @@ async function empilhar(page: Page, botao: Locator) {
 
 test.describe('conteúdo por tipo de Nó', () => {
   test('[6.1] tarefa: nome, tipo, Raia, resumo, Fazer, Evitar, perguntas-chave na ordem do guia, saídas, técnicas e papéis com a letra RACI', async ({ page }) => {
-    const erros = await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+    const erros = await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
     expect(hash(page)).toContain('no=feat_ent_t1');
     await expect(titulo(page)).toHaveText('Registrar a necessidade ou oportunidade');
@@ -90,7 +90,7 @@ test.describe('conteúdo por tipo de Nó', () => {
   });
 
   test('[6.2] gateway: pergunta de decisão, saídas com a condição e o papel que decide', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_g1');
     expect(hash(page)).toContain('no=feat_ent_g1');
     await expect(titulo(page)).toHaveText('Já existe solução que atende?');
@@ -104,7 +104,7 @@ test.describe('conteúdo por tipo de Nó', () => {
   });
 
   test('[6.3] Subtarefa condicional mostra "Executar quando"; a comum não', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_ent&sub=1`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent&sub=1`);
     await clicarNo(page, 'feat_ent_t3_st2');
     expect(hash(page)).toContain('no=feat_ent_t3_st2');
     await expect(dialogo(page).locator('.flow-modal__meta')).toContainText('subtarefa condicional');
@@ -139,7 +139,7 @@ test.describe('conteúdo por tipo de Nó', () => {
 
 test.describe('histórico, voltar e links canônicos', () => {
   test('[6.5/6.6/6.7] empilha variável e produtor, mostra o botão voltar e desempilha item a item, com a URL seguindo o Nó do topo', async ({ page }) => {
-    const erros = await abrirPagina(page, `${URL_BASE}#exp=feat_cls`);
+    const erros = await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_cls`);
     await clicarNo(page, 'feat_cls_t1');
     expect(hash(page)).toContain('no=feat_cls_t1');
     const tituloDoNo = (await titulo(page).textContent()) ?? '';
@@ -164,7 +164,7 @@ test.describe('histórico, voltar e links canônicos', () => {
   });
 
   test('[6.5/6.6] técnica e pergunta-chave também empilham o item anterior e o voltar devolve o Nó', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
     const tituloDoNo = (await titulo(page).textContent()) ?? '';
     const voltar = dialogo(page).locator('[data-flow-modal-voltar]');
@@ -186,7 +186,7 @@ test.describe('histórico, voltar e links canônicos', () => {
   });
 
   test('[6.5/6.8] rito citado pelo Nó: abre o detalhe com onde acontece e o link canônico', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_lev`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_lev`);
     await clicarNo(page, 'feat_lev_g1');
     await empilhar(page, secao(page, 'ritos').locator('button[data-flow-item="rito"]').first());
     await expect(titulo(page)).toHaveText('Refinement (refinamento do backlog)');
@@ -199,7 +199,7 @@ test.describe('histórico, voltar e links canônicos', () => {
   });
 
   test('[6.5/6.8] papel: onde atua com a letra RACI e o link canônico', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
     await empilhar(page, secao(page, 'papeis').locator('button[data-flow-item="papel"]', { hasText: 'PM' }).first());
     await expect(titulo(page)).toHaveText('PM');
@@ -209,7 +209,7 @@ test.describe('histórico, voltar e links canônicos', () => {
   });
 
   test('[6.8] técnica: link para a Pagina_Canonica da técnica', async ({ page }) => {
-    await abrirPagina(page, `${URL_BASE}#exp=feat_ent`);
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
     await empilhar(page, secao(page, 'tecnicas').locator('button[data-flow-item="tecnica"]').first());
     await expect(dialogo(page).locator('[data-flow-conteudo] > a.flow-modal__pagina')).toHaveAttribute('href', /^\/pt-BR\/fundamentals\/techniques\/[^/]+\/$/);
@@ -334,11 +334,11 @@ test.describe('casca: foco, Esc e fragmento da URL', () => {
 });
 
 test('[6.12] em en o conteúdo do guia cai para pt-BR com o marcador visível; em pt-BR não há marcador', async ({ page }) => {
-  await abrirPagina(page, `${URL_BASE}#no=feat_ent_t1&exp=feat_ent`);
+  await abrirPagina(page, `${URL_BASE}#view=geral&no=feat_ent_t1&exp=feat_ent`);
   await expect(dialogo(page)).toBeVisible();
   await expect(secao(page, 'resumo')).toBeVisible();
   await expect(dialogo(page).locator('[data-fallback="true"]')).toHaveCount(0);
-  await page.goto('/en/flows/feature/#no=feat_ent_t1&exp=feat_ent');
+  await page.goto('/en/flows/feature/#view=geral&no=feat_ent_t1&exp=feat_ent');
   await page.reload();
   await pronto(page);
   await expect(dialogo(page)).toBeVisible();

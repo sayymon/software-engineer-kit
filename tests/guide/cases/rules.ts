@@ -6,7 +6,7 @@ import type { Flags } from '../support/expected';
 // compared by the key only (see oracle-defects tests) and the cases below stay schema-valid on purpose.
 type D = any; // eslint-disable-line @typescript-eslint/no-explicit-any
 export const plantedCases: Array<[string, (d: D) => void]> = [
-  ['ID_DUPLICADO in a collection', (d) => { d.tecnicas.push({ ...d.tecnicas[0] }); }],
+  ['ID_DUPLICADO in a collection', (d) => { d.tecnicas.splice(1, 0, { ...d.tecnicas[0] }); }],
   ['ID_DUPLICADO of a subtask against a node', (d) => { const n = d.decisoes.find((x: D) => x.subtarefas?.length); n.subtarefas[0].id = d.decisoes[0].id; }],
   ['TRANSICAO_INVALIDA', (d) => { d.decisoes[0].proximo[0].para = 'no_inexistente'; }],
   ['BIFURCACAO_SAIDAS', (d) => { const g = d.decisoes.find((x: D) => x.tipo === 'bifurcacao'); g.proximo = g.proximo.slice(0, 1); }],

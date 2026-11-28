@@ -1185,6 +1185,14 @@
           "$ref": "#/$defs/IdLista",
           "description": "Itens que respondem a pergunta: nós, subtarefas, técnicas ou ritos."
         },
+        "responde_com": {
+          "$ref": "#/$defs/IdLista",
+          "description": "Técnicas que respondem a pergunta (ids de tecnicas)."
+        },
+        "registra_em": {
+          "$ref": "#/$defs/IdLista",
+          "description": "Artefatos onde a resposta fica registrada (ids de artefatos)."
+        },
         "quando": {
           "$ref": "#/$defs/Condicao",
           "description": "Tailoring: a pergunta só se aplica nesta condição."

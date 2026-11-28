@@ -27,7 +27,6 @@ raias:
     demanda: incidente
     responsabilidade: Classificar a severidade do incidente, considerando janelas críticas
     cor: '#E69F00'
-    entradas: [alerta_triado, impacto_confirmado, tem_slo]
     status: rascunho
     publico: false
     entradas:

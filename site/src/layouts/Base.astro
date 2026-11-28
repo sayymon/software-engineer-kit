@@ -7,6 +7,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Diagram from '../components/Diagram.astro';
 import FlowIsland from '../components/FlowIsland.astro';
+import CatalogIsland from '../components/CatalogIsland.astro';
+import JourneysIsland from '../components/JourneysIsland.astro';
 import { makeT } from '../i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -21,8 +23,10 @@ interface Props {
   hasFlow?: boolean;
   searchPage?: boolean;
   immersive?: boolean;
+  /** Navigation Area of the page, marked aria-current in the header (undefined outside any Area). */
+  area?: 'flows' | 'journeys' | 'catalog';
 }
-const { locale, title, slug, base, description = '', layer = 'site', tipo = 'page', fallback = false, hasDiagram = false, hasFlow = false, immersive = false } = Astro.props;
+const { locale, title, slug, base, description = '', layer = 'site', tipo = 'page', fallback = false, hasDiagram = false, hasFlow = false, immersive = false, area } = Astro.props;
 const t = makeT(locale);
 const home = layer === 'home';
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
@@ -40,7 +44,7 @@ const site = t('site.title');
     <link rel="alternate" hreflang="en" href={`${base}/en/${slug ? `${slug}/` : ''}`} />
   </head>
   <body>
-    {!immersive && !home && <Header locale={locale} base={base} slug={slug} t={t} />}
+    {!immersive && !home && <Header locale={locale} base={base} slug={slug} area={area} t={t} />}
 
     {immersive && <a class="skip-link" href="#eco-stage">{t('a11y.skip')}</a>}
     <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} data-layer={layer} data-tipo={tipo}>
@@ -68,5 +72,7 @@ const site = t('site.title');
       })();
     </script>
     {hasFlow && <FlowIsland />}
+    {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
+    {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
   </body>
 </html>

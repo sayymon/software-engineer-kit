@@ -96,12 +96,14 @@ test('id inexistente abre a visão completa e avisa', async ({ page }) => {
   await expect(page.locator('#eco-panel')).toBeHidden();
 });
 
-test('filtro por tipo isola empresas e entra no hash', async ({ page }) => {
+test('filtro por tipo isola empresas e entra no hash', async ({ page, request }) => {
+  const p = await (await request.get('/pt-BR/api/ecossistema/index.json')).json();
+  const empresas = p.nos.filter((n: unknown[]) => n[1] === p.tipos.indexOf('empresa')).length;
   await abrir(page);
   const total = await page.locator('#eco-count').textContent();
   await page.locator('#eco-legend-list button[data-tipo="empresa"]').click();
   await expect(page.locator('#eco-count')).not.toHaveText(total ?? '');
-  await expect(page.locator('#eco-count')).toContainText(/^301 de /);
+  await expect(page.locator('#eco-count')).toContainText(new RegExp(`^${empresas} de `));
   expect(await page.evaluate(() => location.hash)).toContain('tipo=empresa');
   await page.locator('#eco-legend-list button[data-tipo="empresa"]').click();
   await expect(page.locator('#eco-count')).toHaveText(total ?? '');
@@ -170,6 +172,6 @@ test('a home não tem o menu de cima, tem o título em WebGL e o atalho para o e
 
 test('nas páginas internas o menu aparece com o atalho do ecossistema', async ({ page }) => {
   await page.goto('/pt-BR/tools/');
-  await expect(page.locator('header.site-header .site-nav a')).toHaveCount(8);
+  await expect(page.locator('header.site-header .site-nav a')).toHaveCount(3);
   await expect(page.locator('header.site-header a.nav-eco')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
 });

@@ -1,0 +1,771 @@
+// SPDX-License-Identifier: MIT
+// Island `data-island="catalog"` of the Catalogo Area (Requirements 11.1 to 11.11, 11.13). The page server-renders the
+// static groups (render/areas.ts) as the no-JavaScript fallback; this module takes over when it runs: it fetches the two
+// published files once (loader.ts), rebuilds the engine context (contexto.ts) and renders one filterable list.
+// Every node comes from `createElement`/`textContent` (never `innerHTML` with data). The state lives in the
+// Fragmento_de_Estado (state.ts): each applied Filtro pushes to `history` (Back undoes it), the fragment is
+// canonicalized on mount and `popstate` re-renders, so copying the URL reproduces the same result.
+// Facetas whose campo the selected tipo does not have are disabled (Requirement 11.10) and the engine ignores their
+// Filtros (an invisible Filtro cannot hide items).
+import { filtrar, type ResultadoDoFiltro } from '@lib/facets/filtrar';
+// Type-only: render/catalog-api.ts is build-side; only its types cross into the client bundle.
+import type { CatalogoApi, FacetasApi, ItemDoCatalogo } from '../render/catalog-api';
+import { el } from './dom';
+import { montarEngine, type EngineDoCatalogo, type FacetaDoCatalogo } from './contexto';
+import { carregarCatalogo, carregarFacetas } from './loader';
+import { atualizarEstado, escreverEstado, lerDaUrl, type EstadoDoCatalogo } from './state';
+
+export type Traduzir = (chave: string, vars?: Record<string, string | number>) => string;
+
+export interface ConfigDaIlha {
+  /** Site base path without trailing slash, as the layout renders it. */
+  base?: string;
+  locale?: string;
+  /** UI strings read from the `#catalog-i18n` JSON (CatalogIsland.astro). A missing key falls back to the key itself. */
+  textos?: Record<string, string>;
+  /** Debounce of the busca input, in ms. Default 200. */
+  atrasoDaBusca?: number;
+}
+
+export interface DependenciasDaIlha {
+  carregarCatalogo?(base: string, locale: string): Promise<CatalogoApi>;
+  carregarFacetas?(base: string, locale: string): Promise<FacetasApi>;
+}
+
+export interface ControladorDoCatalogo {
+  montar(raiz: HTMLElement, config?: ConfigDaIlha): Promise<void>;
+  destruir(): void;
+}
+
+/** `t('catalog.count')` etc. with `{n}` interpolation; unknown keys return the key (the i18n task fills the strings). */
+export function tradutor(textos: Record<string, string> = {}): Traduzir & { has(chave: string): boolean } {
+  const t = (chave: string, vars: Record<string, string | number> = {}): string =>
+    (textos[chave] ?? chave).replace(/\{(\w+)\}/g, (_m, nome: string) => String(vars[nome] ?? `{${nome}}`));
+  return Object.assign(t, { has: (chave: string) => chave in textos });
+}
+
+/** How many list items each render window draws (the IntersectionObserver extends it; without one, everything renders). */
+export const JANELA = 120;
+const ATRASO_PADRAO = 200;
+const CLASSE_INATIVA = 'catalog-facet--inativa';
+const ORDEM_DAS_FACETAS = [
+  'grupo',
+  'categorias',
+  'plataformas',
+  'linguagens',
+  'porte',
+  'segmentos',
+  'modeloContratacao',
+  'precoUSD',
+  'faixaPreco',
+  'empresa',
+  'essenciais',
+];
+
+const textoDoCampo = (campo: string): string =>
+  campo
+    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\b\w/g, (x) => x.toLocaleUpperCase());
+
+/** A Filtro the user applied (in apply order): the "nenhum item" state suggests undoing the last one still active. */
+interface FiltroAplicado {
+  campo?: string;
+  valor?: string;
+  busca?: string;
+}
+
+const chaveDo = (a: FiltroAplicado): string => (a.busca !== undefined ? `q:${a.busca}` : `${a.campo}:${a.valor}`);
+
+export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = window): ControladorDoCatalogo {
+  const doc = win.document;
+  let montada: { destruir(): void } | undefined;
+
+  async function montar(raiz: HTMLElement, config: ConfigDaIlha = {}): Promise<void> {
+    montada?.destruir();
+    montada = undefined;
+    const t = tradutor(config.textos);
+    const base = config.base ?? '';
+    const locale = config.locale ?? (doc.documentElement.lang || 'pt-BR');
+    let engine: EngineDoCatalogo;
+    try {
+      const [catalogo, facetas] = await Promise.all([
+        (deps.carregarCatalogo ?? carregarCatalogo)(base, locale),
+        (deps.carregarFacetas ?? carregarFacetas)(base, locale),
+      ]);
+      engine = montarEngine(catalogo, facetas);
+    } catch {
+      // Load failed: the static groups stay as the fallback, and the alert explains what did not load.
+      const alerta = el(doc, 'div', 'flow-erro', t('catalog.error'));
+      alerta.setAttribute('role', 'alert');
+      raiz.hidden = false;
+      raiz.replaceChildren(alerta);
+      return;
+    }
+
+    let vivo = true;
+    const M = engine.ids.length;
+    const modelo = engine.modelo;
+    const campoDeTipo = modelo.campoDeTipo;
+    const aplicados: FiltroAplicado[] = [];
+
+    // Fragmento_de_Estado: canonicalize what the URL opened with (unknown keys/valores fall out, the form normalizes).
+    const inicial = lerDaUrl(modelo, win);
+    escreverEstado(modelo, inicial, 'replace', win);
+
+    // Busca em primeiro plano; o seletor de dimensões abre um multiselect e só então mostra valores da Faceta.
+    const buscaEl = doc.createElement('input');
+    buscaEl.type = 'search';
+    buscaEl.className = 'catalog-busca';
+    buscaEl.id = 'catalog-busca';
+    buscaEl.autocomplete = 'off';
+    buscaEl.placeholder = t('catalog.search.placeholder');
+    buscaEl.setAttribute('aria-label', t('catalog.search.label'));
+    buscaEl.dataset.catalogSearch = '';
+    buscaEl.value = inicial.busca ?? '';
+
+    const camposAtivos = new Set(Object.keys(inicial.facetas));
+    const botaoFiltros = el(doc, 'button', 'catalog-filter-toggle', t('catalog.filters'));
+    botaoFiltros.type = 'button';
+    botaoFiltros.dataset.catalogFilterToggle = '';
+    botaoFiltros.setAttribute('aria-expanded', 'false');
+    const menuFiltros = el(doc, 'div', 'catalog-filter-menu');
+    menuFiltros.dataset.catalogFilterMenu = '';
+    menuFiltros.setAttribute('aria-label', t('catalog.filters.choose'));
+    menuFiltros.hidden = true;
+    const buscaCampo = doc.createElement('input');
+    buscaCampo.type = 'search';
+    buscaCampo.className = 'catalog-filter-menu__search';
+    buscaCampo.placeholder = t('catalog.filters.search');
+    buscaCampo.setAttribute('aria-label', t('catalog.filters.search'));
+    const listaCampos = el(doc, 'div', 'catalog-filter-menu__fields');
+    listaCampos.dataset.catalogFilterFields = '';
+    menuFiltros.append(buscaCampo, listaCampos);
+
+    const limpar = el(doc, 'button', 'catalog-limpar', t('catalog.clear'));
+    limpar.type = 'button';
+    limpar.dataset.catalogClear = '';
+
+    const contagem = el(doc, 'p', 'count', t('catalog.count', { n: 0, m: M }));
+    contagem.dataset.catalogCount = '';
+    contagem.setAttribute('role', 'status');
+
+    const botaoSidebar = el(doc, 'button', 'catalog-sidebar-toggle', t('catalog.sidebar.collapse'));
+    botaoSidebar.type = 'button';
+    botaoSidebar.dataset.catalogSidebarToggle = '';
+    botaoSidebar.setAttribute('aria-expanded', 'true');
+
+    const controles = el(doc, 'div', 'catalog-controls');
+    controles.append(buscaEl, botaoFiltros, menuFiltros, botaoSidebar, limpar, contagem);
+
+    // Facetas: one <details> per Faceta, values rendered lazily on the first open (some Facetas have 400+ values).
+    const painel = el(doc, 'div', 'catalog-active-filters');
+    painel.dataset.catalogFacets = '';
+    painel.setAttribute('aria-label', t('catalog.facets.label'));
+    const detalhes = new Map<string, HTMLDetailsElement>();
+    const badges = new Map<string, HTMLElement>();
+    const abertos = new Map<string, Array<{ input: HTMLInputElement; contagem: HTMLElement; valor: string }>>();
+    let ultimo: { estado: EstadoDoCatalogo; resultado: ResultadoDoFiltro } | undefined;
+
+    const facetasOrdenadas = [...modelo.facetas].sort((a, b) => {
+      const ai = ORDEM_DAS_FACETAS.indexOf(a.campo);
+      const bi = ORDEM_DAS_FACETAS.indexOf(b.campo);
+      return (ai < 0 ? ORDEM_DAS_FACETAS.length : ai) - (bi < 0 ? ORDEM_DAS_FACETAS.length : bi) || a.campo.localeCompare(b.campo);
+    });
+    const rotuloFaceta = (f: FacetaDoCatalogo): string => {
+      if (t.has(f.rotuloChaveI18n)) return t(f.rotuloChaveI18n);
+      if (t.has(`f.${f.campo}`)) return t(`f.${f.campo}`);
+      return textoDoCampo(f.campo);
+    };
+    const rotuloValor = (campo: string, valor: string): string => {
+      if (campo === campoDeTipo && t.has(`tipo.${valor}`)) return t(`tipo.${valor}`);
+      const chavePreco = `catalog.price.${valor}`;
+      if (campo === 'faixaPreco' && t.has(chavePreco)) return t(chavePreco);
+      return valor.replace(/[_-]+/g, ' ');
+    };
+    const caixasDeCampo = new Map<string, HTMLInputElement>();
+    const atualizarMenuDeCampos = (): void => {
+      const query = buscaCampo.value.trim().toLocaleLowerCase();
+      for (const f of facetasOrdenadas) {
+        const label = caixasDeCampo.get(f.campo)?.closest<HTMLElement>('label');
+        if (label) label.hidden = !!query && !`${rotuloFaceta(f)} ${f.campo}`.toLocaleLowerCase().includes(query);
+      }
+    };
+    for (const f of facetasOrdenadas) {
+      const label = el(doc, 'label', 'catalog-filter-menu__option');
+      const input = doc.createElement('input');
+      input.type = 'checkbox';
+      input.dataset.catalogFilterField = f.campo;
+      input.checked = camposAtivos.has(f.campo);
+      label.append(input, el(doc, 'span', undefined, rotuloFaceta(f)));
+      listaCampos.append(label);
+      caixasDeCampo.set(f.campo, input);
+    }
+
+    function criarDetalheFaceta(f: FacetaDoCatalogo): HTMLDetailsElement {
+      const det = doc.createElement('details');
+      det.className = 'catalog-facet';
+      det.dataset.campo = f.campo;
+      const sum = el(doc, 'summary', 'catalog-facet__summary');
+      sum.append(el(doc, 'span', 'catalog-facet__rotulo', rotuloFaceta(f)));
+      sum.append(' ', el(doc, 'span', 'count', t('catalog.facet.valores', { n: f.valores.length })));
+      const badge = el(doc, 'span', 'count badge-strong', t('catalog.facet.selecionados', { n: 0 }));
+      badge.hidden = true;
+      sum.append(' ', badge);
+      badges.set(f.campo, badge);
+      det.append(sum);
+      det.addEventListener('toggle', () => {
+        if (det.open && !abertos.has(f.campo)) montarValores(f, det);
+      });
+      detalhes.set(f.campo, det);
+      return det;
+    }
+
+    function sincronizarCamposAtivos(estado: EstadoDoCatalogo, incluirEstado = false): void {
+      if (incluirEstado) for (const campo of Object.keys(estado.facetas)) camposAtivos.add(campo);
+      for (const f of facetasOrdenadas) {
+        const ativo = camposAtivos.has(f.campo);
+        const checkbox = caixasDeCampo.get(f.campo);
+        if (checkbox) checkbox.checked = ativo;
+        const existente = detalhes.get(f.campo);
+        if (ativo && !existente) {
+          const det = criarDetalheFaceta(f);
+          painel.append(det);
+          if (ultimo) atualizarFaceta(f, ultimo.estado, ultimo.resultado);
+          if ((estado.facetas[f.campo]?.length ?? 0) > 0) {
+            det.open = true;
+            montarValores(f, det);
+          }
+        } else if (!ativo && existente) {
+          existente.remove();
+          detalhes.delete(f.campo);
+          badges.delete(f.campo);
+          abertos.delete(f.campo);
+        }
+      }
+    }
+
+    function alterarCampoAtivo(campo: string, ativo: boolean): void {
+      if (ativo) {
+        camposAtivos.add(campo);
+        sincronizarCamposAtivos(lerDaUrl(modelo, win));
+        return;
+      }
+      camposAtivos.delete(campo);
+      const atual = lerDaUrl(modelo, win);
+      if (atual.facetas[campo]?.length) {
+        const facetas = { ...atual.facetas };
+        delete facetas[campo];
+        for (const valor of atual.facetas[campo] ?? []) retirarDaPilha({ campo, valor });
+        desenhar(atualizarEstado(modelo, { facetas }, 'push', win));
+      }
+      sincronizarCamposAtivos(lerDaUrl(modelo, win));
+    }
+
+    function montarValores(f: FacetaDoCatalogo, det: HTMLDetailsElement): void {
+      if (abertos.has(f.campo)) return;
+      const ul = el(doc, 'ul', 'catalog-facet__valores');
+      const entradas: Array<{ input: HTMLInputElement; contagem: HTMLElement; valor: string }> = [];
+      for (const v of f.valores) {
+        const label = el(doc, 'label', 'catalog-facet__opcao');
+        const input = doc.createElement('input');
+        input.type = 'checkbox';
+        input.dataset.catalogValor = '';
+        input.dataset.campo = f.campo;
+        input.dataset.valor = v;
+        const rotulo = rotuloValor(f.campo, v);
+        const contagem = el(doc, 'span', 'count', String(f.contagens.get(v) ?? 0));
+        contagem.dataset.contagem = '';
+        label.append(input, el(doc, 'span', undefined, rotulo), contagem);
+        const li = el(doc, 'li');
+        li.append(label);
+        ul.append(li);
+        entradas.push({ input, contagem, valor: v });
+        input.addEventListener('change', () => alternarValor(f.campo, v, input.checked));
+      }
+      det.append(ul);
+      abertos.set(f.campo, entradas);
+      if (ultimo) atualizarFaceta(f, ultimo.estado, ultimo.resultado);
+    }
+
+    // The list, the "nenhum item" state and the sentinel of the incremental window.
+    const lista = el(doc, 'ul', 'cards catalog-lista');
+    lista.dataset.catalogList = '';
+
+    const vazio = el(doc, 'p', 'catalog-vazio');
+    vazio.dataset.catalogEmpty = '';
+    vazio.hidden = true;
+    vazio.append(el(doc, 'span', undefined, t('catalog.empty')));
+    const desfazer = el(doc, 'button', 'catalog-desfazer', t('catalog.empty.undo'));
+    desfazer.type = 'button';
+    desfazer.dataset.catalogUndo = '';
+    desfazer.hidden = true;
+    vazio.append(desfazer);
+
+    const sentinela = el(doc, 'div', 'catalog-sentinela');
+    sentinela.dataset.catalogSentinel = '';
+    sentinela.hidden = true;
+
+    const sidebar = el(doc, 'aside', 'catalog-sidebar');
+    sidebar.dataset.catalogSidebar = '';
+    sidebar.setAttribute('aria-label', t('catalog.categories.label'));
+    sidebar.append(el(doc, 'h2', 'catalog-sidebar__heading', t('catalog.categories.title')));
+    const gruposSidebar = el(doc, 'nav', 'catalog-sidebar__groups');
+    gruposSidebar.dataset.catalogCategoryGroups = '';
+    sidebar.append(gruposSidebar);
+    const categorias = [...engine.itens.values()].filter((item) => item.tipo === 'categoria');
+    const categoriasPorGrupo = new Map<string, ItemDoCatalogo[]>();
+    for (const categoria of categorias) {
+      const grupo = categoria.grupo || t('catalog.categories.other');
+      (categoriasPorGrupo.get(grupo) ?? categoriasPorGrupo.set(grupo, []).get(grupo)!).push(categoria);
+    }
+    for (const [grupo, itens] of categoriasPorGrupo) {
+      const details = doc.createElement('details');
+      details.className = 'catalog-sidebar__group';
+      const summary = el(doc, 'summary', undefined, grupo);
+      summary.append(' ', el(doc, 'span', 'catalog-sidebar__group-count', String(itens.length)));
+      const ul = el(doc, 'ul', 'catalog-sidebar__category-list');
+      for (const categoria of itens) {
+        const li = el(doc, 'li');
+        const b = el(doc, 'button', 'catalog-sidebar__category', categoria.nome);
+        b.type = 'button';
+        b.dataset.catalogCategory = categoria.id;
+        b.setAttribute('aria-pressed', String((inicial.facetas.categorias ?? []).includes(categoria.id)));
+        const count = engine.contexto.indice.valores.get('categorias')?.get(categoria.id)?.size ?? 0;
+        b.append(' ', el(doc, 'span', 'catalog-sidebar__category-count', String(count)));
+        li.append(b);
+        ul.append(li);
+      }
+      details.append(summary, ul);
+      if (gruposSidebar.childElementCount === 0 || itens.some((x) => (inicial.facetas.categorias ?? []).includes(x.id))) details.open = true;
+      gruposSidebar.append(details);
+    }
+
+    const layout = el(doc, 'div', 'catalog-layout');
+    layout.dataset.catalogLayout = '';
+    const principal = el(doc, 'section', 'catalog-main');
+    principal.dataset.catalogMain = '';
+    const detalheCategoria = el(doc, 'section', 'catalog-category-detail');
+    detalheCategoria.dataset.catalogCategoryDetail = '';
+    detalheCategoria.hidden = true;
+    const tituloResultados = el(doc, 'h2', 'catalog-results-heading', t('catalog.results.title'));
+    tituloResultados.dataset.catalogResultsHeading = '';
+    principal.append(detalheCategoria, tituloResultados, lista, vazio, sentinela);
+    layout.append(sidebar, principal);
+
+    raiz.classList.add('catalog-app');
+    raiz.dataset.catalogTotal = String(M);
+    raiz.replaceChildren(controles, painel, layout);
+
+    // With the island running, the static groups are redundant: hide them (destruir restores them, and a failed load
+    // never reaches this point, so the no-JavaScript fallback keeps working).
+    const escondidos: HTMLElement[] = [];
+    const artigo = raiz.parentElement;
+    if (artigo) {
+      for (const g of artigo.querySelectorAll<HTMLElement>('section.area-group')) {
+        if (g.hidden) continue;
+        g.hidden = true;
+        escondidos.push(g);
+      }
+    }
+
+    let janela = JANELA;
+    let observador: IntersectionObserver | undefined;
+    if (typeof win.IntersectionObserver === 'function') {
+      observador = new win.IntersectionObserver(
+        (entradas) => {
+          if (!vivo || !ultimo || !entradas.some((e) => e.isIntersecting)) return;
+          janela += JANELA;
+          desenharLista(ultimo.resultado.ids);
+        },
+        { rootMargin: '600px' },
+      );
+      observador.observe(sentinela);
+    }
+
+    function itemLi(item: ItemDoCatalogo): HTMLLIElement {
+      const li = el(doc, 'li');
+      li.dataset.itemId = item.id;
+      const a = el(doc, 'a', undefined, item.nome);
+      a.href = item.url;
+      li.append(a, ' ', el(doc, 'span', 'badge', t.has(`tipo.${item.tipo}`) ? t(`tipo.${item.tipo}`) : item.tipo));
+      if (item.descricao) {
+        const curto = item.descricao.length > 160 ? `${item.descricao.slice(0, 157)}...` : item.descricao;
+        li.append(el(doc, 'span', 'muted', curto));
+      }
+      return li;
+    }
+
+    const atalhosDo = (host: HTMLElement, atalhos: ItemDoCatalogo['atalhos']): void => {
+      if (!atalhos?.length) return;
+      const nav = el(doc, 'nav', 'catalog-shortcuts');
+      nav.setAttribute('aria-label', t('catalog.shortcuts.label'));
+      for (const shortcut of atalhos) {
+        const a = el(doc, 'a', `catalog-shortcut catalog-shortcut--${shortcut.tipo}`, shortcut.nome);
+        a.href = shortcut.url;
+        a.dataset.catalogShortcut = shortcut.tipo;
+        nav.append(a);
+      }
+      host.append(nav);
+    };
+
+    const valorPill = (host: HTMLElement, campo: string, valor: string): void => {
+      const label = rotuloValor(campo, valor);
+      const b = el(doc, 'button', 'catalog-chip catalog-chip--filter', label);
+      b.type = 'button';
+      b.dataset.catalogQuickFilter = campo;
+      b.dataset.valor = valor;
+      const definicao = modelo.facetas.find((f) => f.campo === campo);
+      b.setAttribute('aria-label', t('catalog.filter.add', { field: definicao ? rotuloFaceta(definicao) : textoDoCampo(campo), value: label }));
+      host.append(b);
+    };
+
+    const opcoesDeFacetas = (facetas: Record<string, string[]>): HTMLElement => {
+      const chips = el(doc, 'div', 'catalog-card__chips');
+      for (const campo of ['plataformas', 'linguagens', 'porte', 'segmentos', 'modeloContratacao']) {
+        for (const valor of facetas[campo] ?? []) valorPill(chips, campo, valor);
+      }
+      return chips;
+    };
+
+    const cardDeRecomendacao = (opcao: NonNullable<ItemDoCatalogo['faixas']>['maisBarata'][number], essenciais: Set<string>): HTMLElement => {
+      const card = el(doc, 'a', 'catalog-recommendation-card');
+      card.href = opcao.url ?? '#';
+      if (!opcao.url && opcao.urlExterna) card.setAttribute('target', '_blank');
+      if (!opcao.url && !opcao.urlExterna) card.style.cursor = 'default';
+      card.dataset.recommendationId = opcao.id;
+      const linhaTopo = el(doc, 'div', 'catalog-recommendation-card__top');
+      if (opcao.url) {
+        const a = el(doc, 'a', 'catalog-recommendation-card__name', opcao.nome);
+        a.href = opcao.url;
+        linhaTopo.append(a);
+      } else if (opcao.urlExterna) {
+        const a = el(doc, 'a', 'catalog-recommendation-card__name', opcao.nome);
+        a.href = opcao.urlExterna;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        linhaTopo.append(a);
+      } else linhaTopo.append(el(doc, 'strong', 'catalog-recommendation-card__name', opcao.nome));
+      if (essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
+      const contratos = opcao.facetas.modeloContratacao ?? [];
+      const preco = contratos.some((x) => ['free', 'open-source', 'gratuito'].includes(x))
+        ? t('catalog.free')
+        : typeof opcao.preco === 'number'
+          ? `US$ ${opcao.preco.toLocaleString(locale, { maximumFractionDigits: 4 })}`
+          : typeof opcao.preco === 'string'
+            ? t('unverified')
+            : '';
+      if (preco) linhaTopo.append(el(doc, 'span', 'catalog-price', preco));
+      card.append(linhaTopo);
+      if (opcao.empresa) card.append(el(doc, 'p', 'catalog-recommendation-card__company', opcao.empresa));
+      card.append(opcoesDeFacetas(opcao.facetas));
+      atalhosDo(card, opcao.atalhos);
+      return card;
+    };
+
+    function renderizarCategoria(estado: EstadoDoCatalogo): ItemDoCatalogo | undefined {
+      const selecionadas = estado.facetas.categorias ?? [];
+      const categoria = selecionadas.length === 1 ? engine.itens.get(selecionadas[0] as string) : undefined;
+      const valida = categoria?.tipo === 'categoria' ? categoria : undefined;
+      detalheCategoria.hidden = !valida;
+      for (const b of sidebar.querySelectorAll<HTMLButtonElement>('[data-catalog-category]')) {
+        const ativa = !!valida && b.dataset.catalogCategory === valida.id;
+        b.setAttribute('aria-pressed', String(ativa));
+        if (ativa) b.closest('details')?.setAttribute('open', '');
+      }
+      if (!valida) return undefined;
+
+      detalheCategoria.replaceChildren();
+      const cabecalho = el(doc, 'header', 'catalog-category-head');
+      const grupo = valida.grupo ? el(doc, 'p', 'catalog-category-head__group', valida.grupo) : undefined;
+      if (grupo) cabecalho.append(grupo);
+      cabecalho.append(el(doc, 'h2', undefined, valida.nome));
+      if (valida.descricao) cabecalho.append(el(doc, 'p', 'catalog-category-head__description', valida.descricao));
+      atalhosDo(cabecalho, valida.atalhos);
+      detalheCategoria.append(cabecalho);
+
+      const faixas = valida.faixas;
+      const lanes = el(doc, 'div', 'catalog-tiers');
+      lanes.dataset.catalogTiers = '';
+      const essenciais = new Set(faixas?.essenciais ?? []);
+      const definicoes = [
+        ['maisBarata', 'catalog.tier.cheapest'],
+        ['custoBeneficio', 'catalog.tier.value'],
+        ['qualidadeMaxima', 'catalog.tier.quality'],
+      ] as const;
+      for (const [campo, chave] of definicoes) {
+        const coluna = el(doc, 'section', `catalog-tier catalog-tier--${campo}`);
+        coluna.dataset.catalogTier = campo;
+        coluna.append(el(doc, 'h3', undefined, t(chave)));
+        const cards = faixas?.[campo] ?? [];
+        if (cards.length) {
+          for (const opcao of cards) coluna.append(cardDeRecomendacao(opcao, essenciais));
+        } else coluna.append(el(doc, 'p', 'catalog-tier__empty', t('catalog.tier.empty')));
+        lanes.append(coluna);
+      }
+      detalheCategoria.append(lanes);
+      return valida;
+    }
+
+    function selecionarCategoria(id: string): void {
+      camposAtivos.add('categorias');
+      sincronizarCamposAtivos(lerDaUrl(modelo, win));
+      const atual = lerDaUrl(modelo, win);
+      const facetas = { ...atual.facetas, categorias: [id] };
+      aplicados.push({ campo: 'categorias', valor: id });
+      desenhar(atualizarEstado(modelo, { facetas }, 'push', win));
+    }
+
+    const aoClicarSidebar = (ev: Event): void => {
+      const b = (ev.target as Element).closest<HTMLButtonElement>('[data-catalog-category]');
+      if (b?.dataset.catalogCategory) selecionarCategoria(b.dataset.catalogCategory);
+    };
+    sidebar.addEventListener('click', aoClicarSidebar);
+
+    const aoClicarChip = (ev: Event): void => {
+      const b = (ev.target as Element).closest<HTMLButtonElement>('[data-catalog-quick-filter]');
+      const campo = b?.dataset.catalogQuickFilter;
+      const valor = b?.dataset.valor;
+      if (!campo || !valor) return;
+      if (!camposAtivos.has(campo)) {
+        camposAtivos.add(campo);
+        sincronizarCamposAtivos(lerDaUrl(modelo, win));
+      }
+      const ativos = new Set(lerDaUrl(modelo, win).facetas[campo] ?? []);
+      alternarValor(campo, valor, !ativos.has(valor));
+    };
+    detalheCategoria.addEventListener('click', aoClicarChip);
+
+    const aoClicarCampo = (ev: Event): void => {
+      const input = (ev.target as Element).closest<HTMLInputElement>('[data-catalog-filter-field]');
+      if (input?.dataset.catalogFilterField) alterarCampoAtivo(input.dataset.catalogFilterField, input.checked);
+    };
+    listaCampos.addEventListener('change', aoClicarCampo);
+    const aoBuscarCampo = (): void => atualizarMenuDeCampos();
+    buscaCampo.addEventListener('input', aoBuscarCampo);
+
+    const aoToggleFiltros = (): void => {
+      menuFiltros.hidden = !menuFiltros.hidden;
+      botaoFiltros.setAttribute('aria-expanded', String(!menuFiltros.hidden));
+      if (!menuFiltros.hidden) buscaCampo.focus();
+    };
+    botaoFiltros.addEventListener('click', aoToggleFiltros);
+    const aoToggleSidebar = (): void => {
+      const expandida = raiz.classList.toggle('catalog-sidebar-collapsed');
+      botaoSidebar.setAttribute('aria-expanded', String(!expandida));
+      botaoSidebar.textContent = t(expandida ? 'catalog.sidebar.expand' : 'catalog.sidebar.collapse');
+    };
+    botaoSidebar.addEventListener('click', aoToggleSidebar);
+
+    function desenharLista(ids: readonly string[]): void {
+      const mostrar = observador ? ids.slice(0, janela) : ids;
+      const fragmento = doc.createDocumentFragment();
+      for (const id of mostrar) {
+        const item = engine.itens.get(id);
+        if (item) fragmento.append(itemLi(item));
+      }
+      lista.replaceChildren(fragmento);
+      sentinela.hidden = !observador || ids.length <= janela;
+    }
+
+    function atualizarFaceta(f: FacetaDoCatalogo, estado: EstadoDoCatalogo, resultado: ResultadoDoFiltro): void {
+      const det = detalhes.get(f.campo);
+      if (!det) return;
+      // Requirement 11.10: a Faceta the selected tipo does not have is disabled (and the engine ignores its Filtro).
+      const aplicavel = resultado.facetas.find((e) => e.campo === f.campo)?.aplicavel !== false;
+      det.classList.toggle(CLASSE_INATIVA, !aplicavel);
+      det.setAttribute('aria-disabled', String(!aplicavel));
+      const n = estado.facetas[f.campo]?.length ?? 0;
+      const badge = badges.get(f.campo)!;
+      badge.hidden = n === 0;
+      if (n) badge.textContent = t('catalog.facet.selecionados', { n });
+      const entradas = abertos.get(f.campo);
+      if (!entradas) return;
+      const marcados = new Set(aplicavel ? (estado.facetas[f.campo] ?? []) : []);
+      for (const { input, contagem, valor } of entradas) {
+        input.disabled = !aplicavel;
+        input.checked = marcados.has(valor);
+        contagem.textContent = aplicavel ? String(resultado.contagens.get(f.campo)?.get(valor) ?? 0) : '—';
+      }
+    }
+
+    /** The last applied Filtro that is still active (Requirement 11.11): the "nenhum item" state offers to remove it. */
+    function ajustarDesfazer(estado: EstadoDoCatalogo): void {
+      for (let i = aplicados.length - 1; i >= 0; i--) {
+        const a = aplicados[i];
+        const ativo = a.busca !== undefined ? !!estado.busca : (estado.facetas[a.campo ?? ''] ?? []).includes(a.valor ?? '');
+        if (!ativo) {
+          aplicados.splice(i, 1); // self-healing: Back/Forward can leave stale entries behind
+          continue;
+        }
+        desfazer.dataset.undoBusca = a.busca !== undefined ? '1' : '';
+        desfazer.dataset.undoCampo = a.campo ?? '';
+        desfazer.dataset.undoValor = a.busca ?? a.valor ?? '';
+        desfazer.hidden = false;
+        return;
+      }
+      desfazer.hidden = true;
+    }
+
+    function desenhar(estado: EstadoDoCatalogo): void {
+      const resultado = filtrar(engine.contexto, { facetas: estado.facetas, busca: estado.busca });
+      ultimo = { estado, resultado };
+      sincronizarCamposAtivos(estado, true);
+      raiz.dataset.catalogResultado = String(resultado.ids.length);
+      // "N de M": the Filters change N, never M (Requirement 11.7).
+      contagem.textContent = t('catalog.count', { n: resultado.ids.length, m: M });
+      limpar.hidden = !estado.busca && Object.keys(estado.facetas).length === 0;
+      const categoria = renderizarCategoria(estado);
+      // Tela inicial (sem busca nem Filtro): só os essenciais. Quem busca ou filtra vê todo o resultado.
+      const inicio = !estado.busca && Object.keys(estado.facetas).length === 0;
+      const idsParaMostrar = inicio ? filtrarEssenciais(resultado.ids) : resultado.ids;
+      tituloResultados.textContent = categoria ? t('catalog.results.inCategory', { name: categoria.nome }) : t('catalog.results.title');
+      janela = JANELA;
+      desenharLista(idsParaMostrar);
+      for (const f of modelo.facetas) atualizarFaceta(f, estado, resultado);
+      vazio.hidden = idsParaMostrar.length > 0;
+      if (idsParaMostrar.length === 0) ajustarDesfazer(estado);
+      raiz.dispatchEvent(new CustomEvent('catalog:estado', { detail: { resultado: idsParaMostrar.length, total: M } }));
+    }
+
+    /** Itens marcados como essenciais em alguma categoria. Sem nenhum essencial declarado, devolve a lista inteira. */
+    function filtrarEssenciais(ids: string[]): string[] {
+      const essenciais = new Set<string>();
+      for (const item of engine.itens.values()) {
+        if (item.tipo === 'categoria' && item.faixas) {
+          for (const id of item.faixas.essenciais ?? []) essenciais.add(id);
+        }
+      }
+      return essenciais.size ? ids.filter((id) => essenciais.has(id)) : [...ids];
+    }
+
+    function retirarDaPilha(alvo: FiltroAplicado): void {
+      const i = aplicados.map(chaveDo).lastIndexOf(chaveDo(alvo));
+      if (i >= 0) aplicados.splice(i, 1);
+    }
+
+    /** Toggling a valor: OU inside the Faceta, a push to `history`, and the undo stack mirrors add/remove. */
+    function alternarValor(campo: string, valor: string, marcado: boolean): void {
+      if (!vivo) return;
+      if (marcado && !camposAtivos.has(campo)) {
+        camposAtivos.add(campo);
+        sincronizarCamposAtivos(lerDaUrl(modelo, win));
+      }
+      const atual = lerDaUrl(modelo, win);
+      const atuais = new Set(atual.facetas[campo] ?? []);
+      const mudou = marcado ? !atuais.has(valor) && atuais.add(valor) : atuais.delete(valor);
+      if (!mudou) return;
+      if (marcado) aplicados.push({ campo, valor });
+      else retirarDaPilha({ campo, valor });
+      const facetas: Record<string, string[]> = { ...atual.facetas };
+      if (atuais.size) facetas[campo] = [...atuais];
+      else delete facetas[campo];
+      desenhar(atualizarEstado(modelo, { facetas }, 'push', win));
+    }
+
+    // Busca (Decisão B1: substring over id, nome, descricao and exemplo, case- and accent-insensitive). The first
+    // keystroke and the clearing push (Back steps over them); refining a busca replaces the current entry, so Back
+    // returns to before the busca started instead of walking through every keystroke.
+    let tempo: ReturnType<typeof win.setTimeout> = 0;
+    const atraso = config.atrasoDaBusca ?? ATRASO_PADRAO;
+    const aoBuscar = (): void => {
+      clearTimeout(tempo);
+      tempo = win.setTimeout(() => {
+        if (!vivo) return;
+        const q = buscaEl.value.trim();
+        const atual = lerDaUrl(modelo, win);
+        if ((atual.busca ?? '') === q) return;
+        if (q && !atual.busca) aplicados.push({ busca: q });
+        else if (!q && atual.busca) retirarDaPilha({ busca: atual.busca });
+        const modo = q && atual.busca ? 'replace' : 'push';
+        desenhar(atualizarEstado(modelo, { busca: q || undefined }, modo, win));
+      }, atraso);
+    };
+    buscaEl.addEventListener('input', aoBuscar);
+
+      const aoLimpar = (): void => {
+      if (!vivo) return;
+      buscaEl.value = '';
+      aplicados.length = 0;
+      desenhar(atualizarEstado(modelo, { busca: undefined, facetas: {} }, 'push', win));
+    };
+    limpar.addEventListener('click', aoLimpar);
+
+    const aoDesfazer = (): void => {
+      if (!vivo) return;
+      if (desfazer.dataset.undoBusca === '1') {
+        const busca = desfazer.dataset.undoValor;
+        buscaEl.value = '';
+        if (busca) retirarDaPilha({ busca });
+        desenhar(atualizarEstado(modelo, { busca: undefined }, 'push', win));
+        return;
+      }
+      const campo = desfazer.dataset.undoCampo;
+      const valor = desfazer.dataset.undoValor;
+      if (campo && valor) alternarValor(campo, valor, false);
+    };
+    desfazer.addEventListener('click', aoDesfazer);
+
+    // Back/Forward: the URL state changed without a navigation; re-render from the fragment.
+    const aoMudarEstado = (): void => {
+      if (!vivo) return;
+      const estado = lerDaUrl(modelo, win);
+      buscaEl.value = estado.busca ?? '';
+      desenhar(estado);
+    };
+    win.addEventListener('popstate', aoMudarEstado);
+
+    montada = {
+      destruir() {
+        vivo = false;
+        clearTimeout(tempo);
+        observador?.disconnect();
+        buscaEl.removeEventListener('input', aoBuscar);
+        buscaCampo.removeEventListener('input', aoBuscarCampo);
+        listaCampos.removeEventListener('change', aoClicarCampo);
+        botaoFiltros.removeEventListener('click', aoToggleFiltros);
+        botaoSidebar.removeEventListener('click', aoToggleSidebar);
+        sidebar.removeEventListener('click', aoClicarSidebar);
+        detalheCategoria.removeEventListener('click', aoClicarChip);
+        limpar.removeEventListener('click', aoLimpar);
+        desfazer.removeEventListener('click', aoDesfazer);
+        win.removeEventListener('popstate', aoMudarEstado);
+        // The page returns to what the server rendered: the island hides, the static groups come back.
+        raiz.hidden = true;
+        raiz.classList.remove('catalog-app', 'catalog-sidebar-collapsed');
+        delete raiz.dataset.catalogTotal;
+        delete raiz.dataset.catalogResultado;
+        for (const g of escondidos) g.hidden = false;
+      },
+    };
+
+    raiz.hidden = false;
+    desenhar(inicial);
+  }
+
+  return {
+    montar,
+    destruir() {
+      montada?.destruir();
+      montada = undefined;
+    },
+  };
+}
+
+/** Entry point of the page script: mounts the island when the page has one. */
+export function iniciarIlhaDoCatalogo(): ControladorDoCatalogo | undefined {
+  const raiz = document.querySelector<HTMLElement>('[data-island="catalog"], [data-catalog-root]');
+  if (!raiz) return undefined;
+  // Page config rendered by CatalogIsland.astro (site base, locale, UI strings). Defaults keep the module usable
+  // outside that page (tests, embeddings); on the real page the JSON always exists.
+  let config: ConfigDaIlha = { base: '', locale: document.documentElement.lang || 'pt-BR' };
+  try {
+    const fonte = document.getElementById('catalog-i18n')?.textContent;
+    if (fonte) config = { ...config, ...(JSON.parse(fonte) as ConfigDaIlha) };
+  } catch {
+    /* a broken config script falls back to the defaults */
+  }
+  const controlador = criarControlador();
+  void controlador.montar(raiz, config);
+  return controlador;
+}

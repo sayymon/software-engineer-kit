@@ -48,7 +48,7 @@ function carregarGuia(caminho: string): GuideDoc {
   if (!existsSync(caminho)) throw new InputError(`YAML_Fonte não encontrado: ${caminho}`);
   if (statSync(caminho).isFile()) {
     try {
-      const data = YAML.parse(readFileSync(caminho, 'utf8'), { schema: 'core', uniqueKeys: false });
+      const data = YAML.parse(readFileSync(caminho, 'utf8'), { schema: 'core' });
       if (data === null || typeof data !== 'object' || Array.isArray(data)) throw new InputError(`${caminho}: o topo do documento deve ser um mapa`);
       return data as GuideDoc;
     } catch (e) {
@@ -105,6 +105,22 @@ function cmdValidar(v: Valores): number {
   return EXIT_OK;
 }
 
+/** Tasks per Raia without tool category, without practical guide, and with neither of those nor `sem_ferramenta`. */
+function imprimirLigacoes(doc: ReturnType<typeof carregarGuia>): void {
+  const porRaia = new Map<string, [number, number, number]>();
+  for (const d of (Array.isArray(doc.decisoes) ? doc.decisoes : []) as Array<Record<string, unknown>>) {
+    if (d.tipo !== 'tarefa') continue;
+    const c = porRaia.get(String(d.raia)) ?? porRaia.set(String(d.raia), [0, 0, 0]).get(String(d.raia))!;
+    const semCategoria = !(Array.isArray(d.categorias_ferramenta) && d.categorias_ferramenta.length);
+    const semGuia = !(Array.isArray(d.guias_praticos) && d.guias_praticos.length);
+    if (semCategoria) c[0]++;
+    if (semGuia) c[1]++;
+    if (semCategoria && semGuia && d.sem_ferramenta !== true) c[2]++;
+  }
+  console.log('  ligações por raia (tarefas sem categoria / sem guia / sem nenhuma ligação nem sem_ferramenta):');
+  for (const [raia, c] of porRaia) console.log(`    ${raia}: ${c.join(' / ')}`);
+}
+
 function cmdRastrear(v: Valores, posicionais: string[]): number {
   if (posicionais.length > 1) throw new InputError('rastrear aceita no máximo um <id>');
   const doc = carregarGuia(v.yaml ?? yamlPadrao());
@@ -130,6 +146,7 @@ function cmdRastrear(v: Valores, posicionais: string[]): number {
       for (const u of f.usos_em_condicoes) console.log(`  condição em ${u.origem} (${u.dono}${u.tecnica ? `, ${u.tecnica}` : ''}): ${u.quando}`);
       if (f.lacunas.length) console.log(`  lacunas: ${f.lacunas.join(', ')}`);
     }
+    if (alvo === undefined) imprimirLigacoes(doc);
   }
   // Gaps are problems found: the tracing of one id or of the whole catalog exits 1 when any listed id has a gap.
   return fichas.some((f) => f.lacunas.length > 0) ? EXIT_VALIDACAO : EXIT_OK;

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-// Island of the Pagina_de_Demanda (Requirements 2.1, 2.2, 2.3, 2.5, 2.8, 2.9): opens in the Visão geral with the real Mermaid
-// (svg with data-id), changes View and Demanda without reloading the page, and the old `visao` URLs are aliases of `geral`.
+// Island of the Pagina_de_Demanda (Requirements 2.1, 2.2, 2.3, 2.5, 2.8, 2.9): opens on the orchestration lane with the real
+// Mermaid (svg with data-id), changes View and Demanda without reloading the page, and the old `visao` URLs are aliases of `geral`.
 // Requires a built site: npm run build.
 import { expect, test, type Page } from '@playwright/test';
 import { existsSync } from 'node:fs';
@@ -15,13 +15,16 @@ const palco = (page: Page) => page.locator('[data-flow-stage]');
 const pronto = (page: Page) => expect(palco(page)).toHaveAttribute('data-rendered', 'true', { timeout: 90_000 });
 const aba = (page: Page, view: string) => page.locator(`[role="tab"][data-view="${view}"]`);
 
-test('abre a feature na Visão geral, troca de aba e de demanda sem recarregar', async ({ page }) => {
+test('abre a feature na raia orquestradora, troca de aba e de demanda sem recarregar', async ({ page }) => {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
   await page.goto('/pt-BR/flows/feature/');
   await pronto(page);
   await expect(page.locator('[data-island="flow"]')).toHaveAttribute('data-flow-id', 'feature');
-  await expect(aba(page, 'geral')).toHaveAttribute('aria-selected', 'true');
+  // The flow always starts by the orchestration lane (the owner's rule): the first raia tab, without a hash in the URL.
+  const orq = (await page.locator('[role="tab"]').evaluateAll((bs) => bs.map((b) => (b as HTMLElement).dataset.view))).find((v) => v?.startsWith('raia:')) as string;
+  await expect(aba(page, orq)).toHaveAttribute('aria-selected', 'true');
+  await expect(palco(page)).toHaveAttribute('data-view', orq);
   expect(await palco(page).locator('svg [data-id]').count()).toBeGreaterThan(0);
   expect(page.url()).not.toContain('#');
 
@@ -39,7 +42,7 @@ test('abre a feature na Visão geral, troca de aba e de demanda sem recarregar',
 
   // Troca de aba: sem recarga (marca no window sobrevive), URL com o estado, Diagrama redesenhado.
   await page.evaluate(() => ((window as unknown as { __marca: number }).__marca = 1));
-  const raia = views[1] as string;
+  const raia = views[2] as string; // a lane other than the orchestration one the page opened in
   await aba(page, raia).click();
   await pronto(page);
   await expect(aba(page, raia)).toHaveAttribute('aria-selected', 'true');
@@ -48,10 +51,10 @@ test('abre a feature na Visão geral, troca de aba e de demanda sem recarregar',
   expect(await palco(page).locator('svg [data-id]').count()).toBeGreaterThan(0);
   expect(await page.evaluate(() => (window as unknown as { __marca?: number }).__marca)).toBe(1);
 
-  // Voltar restaura a Visão geral.
+  // Voltar restaura a View inicial (a raia orquestradora).
   await page.goBack();
   await pronto(page);
-  await expect(aba(page, 'geral')).toHaveAttribute('aria-selected', 'true');
+  await expect(aba(page, orq)).toHaveAttribute('aria-selected', 'true');
 
   // Teclado: seta move o foco e não abre a aba.
   await aba(page, 'geral').focus();
@@ -64,7 +67,8 @@ test('abre a feature na Visão geral, troca de aba e de demanda sem recarregar',
   await expect(page.locator('[data-island="flow"]')).toHaveAttribute('data-flow-id', ordem[1] as string);
   await pronto(page);
   expect(new URL(page.url()).pathname).toBe(`/pt-BR/flows/${ordem[1]}/`);
-  await expect(aba(page, 'geral')).toHaveAttribute('aria-selected', 'true');
+  // The new Demanda also opens on its own orchestration lane.
+  await expect(palco(page)).toHaveAttribute('data-view', /^raia:/);
   expect(await palco(page).locator('svg [data-id]').count()).toBeGreaterThan(0);
   expect(await page.evaluate(() => (window as unknown as { __marca?: number }).__marca)).toBe(1);
   expect(erros).toEqual([]);
@@ -89,7 +93,7 @@ test('URLs antigas com visao viram alias da Visão geral', async ({ page }) => {
 test('clique no cluster expande só aquela raia, atualiza exp= e o Recolher volta ao cluster', async ({ page }) => {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
-  await page.goto('/pt-BR/flows/feature/');
+  await page.goto('/pt-BR/flows/feature/#view=geral');
   await pronto(page);
   const clusters = palco(page).locator('svg g.node[data-id^="cluster:"]');
   const total = await clusters.count();
@@ -108,7 +112,7 @@ test('clique no cluster expande só aquela raia, atualiza exp= e o Recolher volt
   await alvo.click();
   await pronto(page);
   await expect.poll(() => page.url()).toContain(`exp=${raia}`);
-  expect(new URL(page.url()).hash).toBe(`#exp=${raia}`);
+  expect(new URL(page.url()).hash).toBe(`#view=geral&exp=${raia}`);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
   expect(await palco(page).locator('svg g.node[data-id^="cluster:"]').count()).toBe(total - 1);
   await expect(palco(page).locator(`svg g.cluster[data-id="${raia}"]`)).toHaveCount(1);
@@ -137,7 +141,7 @@ test('clique no cluster expande só aquela raia, atualiza exp= e o Recolher volt
 });
 
 test('Expandir tudo vira completo e Recolher tudo volta à Visão geral, sem abrir o completo sozinho', async ({ page }) => {
-  await page.goto('/pt-BR/flows/feature/');
+  await page.goto('/pt-BR/flows/feature/#view=geral');
   await pronto(page);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
   await page.locator('[data-flow-raias-tudo="expandir"]').click();
@@ -148,7 +152,7 @@ test('Expandir tudo vira completo e Recolher tudo volta à Visão geral, sem abr
   await page.locator('[data-flow-raias-tudo="recolher"]').click();
   await pronto(page);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
-  expect(page.url()).not.toContain('#');
+  expect(new URL(page.url()).hash).toBe('#view=geral'); // the chosen Visão geral is explicit
 });
 
 test('Voltar restaura View e rolagem (desabilitado sem histórico) e o alternador Raias oculta os agrupamentos do completo', async ({ page }) => {
@@ -156,7 +160,7 @@ test('Voltar restaura View e rolagem (desabilitado sem histórico) e o alternado
   page.on('pageerror', (e) => erros.push(e.message));
   const voltar = page.locator('[data-flow-voltar]');
   const alternador = page.locator('[data-flow-raias-agrupar]');
-  await page.goto('/pt-BR/flows/feature/');
+  await page.goto('/pt-BR/flows/feature/#view=geral');
   await pronto(page);
   await expect(voltar).toBeDisabled();
   await expect(voltar).toHaveAttribute('aria-disabled', 'true');
@@ -179,7 +183,7 @@ test('Voltar restaura View e rolagem (desabilitado sem histórico) e o alternado
   await pronto(page);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
   await expect(aba(page, 'geral')).toHaveAttribute('aria-selected', 'true');
-  expect(page.url()).not.toContain('#');
+  expect(new URL(page.url()).hash).toBe('#view=geral');
   await expect(voltar).toBeDisabled();
   expect(await palco(page).evaluate((e) => ({ esq: e.scrollLeft, topo: e.scrollTop }))).toEqual(antes);
 

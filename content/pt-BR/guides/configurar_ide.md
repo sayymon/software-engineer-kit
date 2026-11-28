@@ -15,6 +15,11 @@ fonte_ids:
   - kiro_installation
   - kiro_steering
   - kiro_mcp
+  - vscode_keybindings
+  - vscode_ai_features
+  - cursor_shortcuts
+  - kiro_ide_shortcuts
+  - kiro_permissions
 fontes:
   - id: vscode_setup_overview
     tipo: artigo
@@ -40,8 +45,38 @@ fontes:
     link: https://kiro.dev/docs/mcp/
     status_revisao: revisada
     proxima_revisao: 2027-11-23
+  - id: vscode_keybindings
+    tipo: artigo
+    titulo: Default keyboard shortcuts (VS Code Docs)
+    link: https://code.visualstudio.com/docs/reference/default-keybindings
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: vscode_ai_features
+    tipo: artigo
+    titulo: AI features cheat sheet (VS Code Docs)
+    link: https://code.visualstudio.com/docs/copilot/reference/copilot-vscode-features
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: cursor_shortcuts
+    tipo: artigo
+    titulo: Keyboard shortcuts (Cursor Docs)
+    link: https://cursor.com/docs/reference/keyboard-shortcuts
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_ide_shortcuts
+    tipo: artigo
+    titulo: Keyboard shortcuts (Kiro Docs)
+    link: https://kiro.dev/docs/ide/editor/keyboard-shortcuts/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_permissions
+    tipo: artigo
+    titulo: Permissions (Kiro Docs)
+    link: https://kiro.dev/docs/permissions/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
 status: rascunho
-publico: false
+publico: true
 raias:
   - id: ide_orq
     nome: Orquestração da IDE
@@ -592,5 +627,47 @@ Grupo: `= this.grupo`
 ## 🎯 Casos de uso e variações
 
 Variações: `= this.variacoes`
+## ⌨️ Como fazer hoje: setup, atalhos e comandos
+Verificado em 2026-11-28 nas páginas oficiais listadas nas fontes. Formato: macOS / Windows e Linux. Conecte só os servidores MCP necessários, mantenha credenciais em variáveis de ambiente ou em um gerenciador de segredos e valide o setup com uma mudança pequena revisada por uma pessoa. Como configurar o agente de terminal está em [[configurar_code_agents|Como configurar code agents]].
+
+### VS Code
+Versão: não informada na página (atualizada em 2026-11-25).
+
+| Intenção | Atalhos |
+|---|---|
+| Navegar | `⌘P` / `Ctrl+P` abrir arquivo; `⇧⌘O` / `Ctrl+Shift+O` ir ao símbolo; `F12` ir à definição |
+| Editar | `F2` renomear; `⌘.` / `Ctrl+.` correção rápida; `⌘/` / `Ctrl+/` comentar |
+| Planejar e IA | `⌃⌘I` / `Ctrl+Alt+I` abrir o chat; `⌘I` / `Ctrl+I` chat no editor; `/plan` no chat |
+| Revisar | sem atalho documentado: use Keep ou Undo em cada edição |
+| Desfazer | `⌘Z` / `Ctrl+Z`; no chat, Restore Checkpoint |
+| Trocar contexto | `⇧⌘P` / `Ctrl+Shift+P` paleta; `` ⌃` `` / `` Ctrl+` `` terminal |
+
+### Cursor
+Versão: não informada. A página oficial só lista os atalhos de macOS. Instalação, arquivo de regras, local do MCP e permissões: **não verificado** (as páginas consultadas não abriram).
+
+| Intenção | Atalhos (macOS) |
+|---|---|
+| Navegar | `Cmd+Shift+P` paleta de comandos |
+| Editar | `Tab` aceita a sugestão; `Cmd+→` aceita a próxima palavra |
+| Planejar e IA | `Cmd+I` painel; `Shift+Tab` alterna os modos do agente |
+| Revisar | `Cmd+Enter` aceita todas as mudanças; `Cmd+Shift+Backspace` rejeita |
+| Desfazer | não verificado |
+| Trocar contexto | `Cmd+N` novo chat; `Cmd+Shift+L` leva a seleção ao chat |
+
+### Kiro IDE
+Versão: IDE 1.x.
+
+- **Instruções:** `.kiro/steering/` no projeto, `~/.kiro/steering/` global, ou `AGENTS.md` na raiz.
+- **Permissões:** o menu do chat tem **Supervised** (pausa para você aceitar ou rejeitar cada mudança), **Accept file changes** e **Approve for me**. Comece em Supervised.
+- **MCP:** paleta de comandos, "Kiro: Open workspace MCP config (JSON)".
+
+| Intenção | Atalhos |
+|---|---|
+| Navegar | `Cmd+P` / `Ctrl+P` abrir arquivo; `Cmd+Shift+F` / `Ctrl+Shift+F` buscar nos arquivos |
+| Editar | `Option+↑/↓` / `Alt+↑/↓` mover linha; `Cmd+/` / `Ctrl+/` comentar |
+| Planejar e IA | `Cmd+L` / `Ctrl+L` chat com a seleção; escolha Spec ou Plan ao abrir a sessão |
+| Revisar | `Ctrl+Shift+G` controle de código-fonte |
+| Desfazer | `Cmd+Z` / `Ctrl+Z`; checkpoints do chat para voltar a um ponto anterior |
+| Trocar contexto | `Cmd+Shift+P` / `Ctrl+Shift+P` paleta; `` Ctrl+` `` terminal; `#` adiciona contexto no chat |
 ## 🔗 Relacionamentos
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]], [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

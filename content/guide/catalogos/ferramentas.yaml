@@ -110,3 +110,48 @@ categorias_ferramenta:
     dependencia_fornecedor: medio
     status: rascunho
     publico: false
+  # equivale a: ide_ia
+  - id: cf_ide_e_editor
+    nome: IDE e editor
+    descricao: "Onde se lê, escreve, navega e depura o código, com extensões e integração com assistentes."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: true
+  # equivale a: agente_codigo
+  - id: cf_agente_de_codigo
+    nome: Agente de código
+    descricao: "Executa tarefas no repositório a partir de instruções: lê, edita, roda comandos e propõe mudanças para revisão."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: true
+  # equivale a: prompts_agentes_repos
+  - id: cf_instrucoes_de_agente
+    nome: Instruções e contexto de agente
+    descricao: "Arquivos versionados que dizem ao agente como o projeto funciona: comandos, regras e limites."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: true
+  # equivale a: mcp_integracoes
+  - id: cf_mcp_e_integracoes
+    nome: Servidores MCP e integrações
+    descricao: "Ligam o agente a sistemas externos por um protocolo de ferramentas, com escopo e permissão definidos."
+    custo: medio
+    beneficio: medio
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: true
+  # equivale a: colecoes_registros_skills
+  - id: cf_skills_de_agente
+    nome: Skills e extensões de agente
+    descricao: "Procedimentos reutilizáveis que o agente carrega para fazer um tipo de tarefa de um jeito combinado."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: true

@@ -5,11 +5,74 @@ import type { SiteIndex, SiteLayer } from '@lib/content/site';
 export type SiteRoute =
   | { slug: string; kind: 'entity'; id: string }
   | { slug: string; kind: 'layer'; layer: SiteLayer }
+  | { slug: string; kind: 'area'; area: Area }
   | { slug: string; kind: 'section'; layer: SiteLayer; dir: string }
-  | { slug: string; kind: 'licenses' }
-  | { slug: string; kind: 'journeys' };
+  | { slug: string; kind: 'licenses' };
 
 export const LAYER_PAGES: SiteLayer[] = ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys'];
+/** The three navigation Areas (Requirement 1.1), in menu order. */
+export const AREAS = ['flows', 'journeys', 'catalog'] as const;
+export type Area = (typeof AREAS)[number];
+
+/**
+ * Entity tipo -> Area (Requirement 1.3: one Area per tipo). Fluxos de demandas holds demanda, raia, tarefa,
+ * decisao, papel and rito; Jornadas e competencias holds jornada, competencia and certificacao; every other
+ * tipo (artefato, tipo-de-artefato, variavel, requisito, categoria-ferramenta, guia-pratico, stack, ...)
+ * belongs to Catalogo. The Area follows the tipo and not the route folder: `artefato` pages stay at
+ * `flows/artefatos/...` (Requirement 1.5, routes unchanged) but are listed and marked under Catalogo.
+ */
+export const AREA_DE_TIPO: Record<string, Area> = {
+  demanda: 'flows',
+  raia: 'flows',
+  tarefa: 'flows',
+  decisao: 'flows',
+  papel: 'flows',
+  rito: 'flows',
+  jornada: 'journeys',
+  competencia: 'journeys',
+  certificacao: 'journeys',
+};
+
+/** Area of an entity page, by tipo (default Catalogo). */
+export function areaDePagina(page: { tipo: string }): Area {
+  return Object.prototype.hasOwnProperty.call(AREA_DE_TIPO, page.tipo) ? AREA_DE_TIPO[page.tipo] : 'catalog';
+}
+
+/**
+ * Layer (top folder of a route) -> Area, used only for listing pages that hold no single tipo (layer hubs).
+ * Entity pages and sections take their Area from the tipo (`areaDePagina`).
+ */
+export const AREA_DE_CAMADA: Record<SiteLayer, Area> = {
+  flows: 'flows',
+  journeys: 'journeys',
+  certifications: 'journeys',
+  tools: 'catalog',
+  ai: 'catalog',
+  fundamentals: 'catalog',
+  stacks: 'catalog',
+  guides: 'catalog',
+  hubs: 'catalog',
+};
+
+/**
+ * Area home route, as linked from the header. `flows` and `journeys` keep their current slug (the page now
+ * is the Area home); `catalog` is new.
+ */
+export const AREA_ENTRADA: Record<Area, string> = { flows: 'flows', journeys: 'journeys', catalog: 'catalog' };
+
+/**
+ * Area of a page slug: an Area home, an entity page (by tipo), a section (Area of its pages) or a layer
+ * listing. Undefined for pages outside any Area (home, search).
+ */
+export function areaDeRota(index: SiteIndex, slug: string): Area | undefined {
+  const page = index.byRoute.get(slug);
+  if (page) return areaDePagina(page);
+  for (const a of AREAS) if (AREA_ENTRADA[a] === slug) return a;
+  const inDir = index.pages.find((p) => p.route.split('/').slice(0, -1).join('/') === slug);
+  if (inDir) return areaDePagina(inDir);
+  return Object.prototype.hasOwnProperty.call(AREA_DE_CAMADA, slug) ? AREA_DE_CAMADA[slug as SiteLayer] : undefined;
+}
+
 export const LICENSES_SLUG = 'fundamentals/licenses';
 
 export function siteRoutes(index: SiteIndex): SiteRoute[] {
@@ -20,7 +83,10 @@ export function siteRoutes(index: SiteIndex): SiteRoute[] {
     taken.add(r.slug);
     routes.push(r);
   };
-  for (const layer of LAYER_PAGES) add(layer === 'journeys' ? { slug: 'journeys', kind: 'journeys' } : { slug: layer, kind: 'layer', layer });
+  // Area homes: `flows` and `journeys` keep their slug (the page is now the Area home); `catalog` is new.
+  const areaHomes = new Map<string, Area>(AREAS.map((a) => [AREA_ENTRADA[a], a]));
+  for (const layer of LAYER_PAGES) add(areaHomes.has(layer) ? { slug: layer, kind: 'area', area: areaHomes.get(layer)! } : { slug: layer, kind: 'layer', layer });
+  add({ slug: AREA_ENTRADA.catalog, kind: 'area', area: 'catalog' });
   const dirs = new Set<string>();
   for (const p of index.pages) {
     const parts = p.route.split('/');

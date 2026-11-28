@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Port of the former Python oracle (Properties 1 to 5), task 10.2 part 1.
 // One `it` per Python property. dump_yaml/load_yaml map to YAML.stringify/YAML.parse with the loader options of
-// lib/guide/load.ts (core schema, uniqueKeys false); the CLI runs in-process through tools/guide/cli.ts `main`.
+// lib/guide/load.ts (core schema, duplicate keys rejected); the CLI runs in-process through tools/guide/cli.ts `main`.
 // Determinism: fixed seed, bounded numRuns, shrinking capped (endOnFailure) because documents are large.
 // Python's `.filter(...)` on valid_docs becomes `fc.pre(...)`: validDocs() is built on fc.gen(), and `.filter` on it
 // redraws the same document on every rejection (it never advances the random source), which loops until out of memory.
@@ -35,7 +35,7 @@ beforeAll(() => {
 afterAll(() => rmSync(tmp, { recursive: true, force: true }));
 
 const dumpYaml = (doc: D) => YAML.stringify(doc);
-const loadYaml = (text: string) => YAML.parse(text, { schema: 'core', uniqueKeys: false });
+const loadYaml = (text: string) => YAML.parse(text, { schema: 'core' });
 
 /** Writes `doc` to a temp file and runs `guide validar` in-process; returns the exit code. */
 function rodarCli(doc: D): number {

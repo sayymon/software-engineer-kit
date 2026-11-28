@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Visão geral e expansão progressiva (Requirements 20.1 to 20.11, 15.8) on the built site, with `mermaid.render` counted by the shim of
-// helpers/mermaid.ts (product code untouched): opens in `geral` with one render, expanding a lane draws only the new Conjunto_Expandido
+// helpers/mermaid.ts (product code untouched): opens in the Visão geral with one render, expanding a lane draws only the new Conjunto_Expandido
 // (one render, no node of a collapsed lane in the text), collapsing is a cache hit, Expandir tudo shows the indicator within 100 ms
 // and ends equal to the golden, a request made obsolete is never applied, the cluster works by keyboard and `exp=` reopens the state.
 // The overlap (20.12) and the order of the Views (20.x criteria 6 and 7 of stage 3) live in label-overlap.spec.ts and ordem-views.spec.ts.
@@ -13,6 +13,8 @@ import { ajustarMermaid, chamadas, configDoMermaid, instrumentarMermaid, totalDe
 
 const DEMANDA = 'feature';
 const URL_FEATURE = `/pt-BR/flows/${DEMANDA}/`;
+/** The Visão geral by URL: the bare URL opens the orchestration lane now. */
+const URL_GERAL = `${URL_FEATURE}#view=geral`;
 const grafo = grafoDe(DEMANDA);
 const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8');
 /** The raias of the tests: small, with subtasks, and not the orchestrator. */
@@ -32,9 +34,9 @@ async function abrirInstrumentado(page: Page, url: string) {
 }
 
 test('abre na Visão geral: um render, só Clusters_de_Raia, legenda e totais (20.1, 20.2)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
-  expect(hash(page)).toBe('');
+  expect(hash(page)).toBe('#view=geral');
 
   const render = await chamadas(page);
   expect(render, 'a abertura desenha uma vez').toHaveLength(1);
@@ -68,14 +70,14 @@ test('abre na Visão geral: um render, só Clusters_de_Raia, legenda e totais (2
 });
 
 test('expandir uma Raia desenha só o conjunto novo; recolher volta ao cluster sem novo render (20.3, 20.4, 20.7)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   const total = await clusters(page).count();
   const antes = await idsDosNos(page);
   expect(await totalDeChamadas(page)).toBe(1);
 
   await palco(page).locator(`svg g.node[data-id="cluster:${A}"]`).click();
   await pronto(page);
-  await expect.poll(() => hash(page)).toBe(`#exp=${A}`);
+  await expect.poll(() => hash(page)).toBe(`#view=geral&exp=${A}`);
   let render = await chamadas(page);
   expect(render, 'um render para o conjunto novo').toHaveLength(2);
   const texto = render[1].texto;
@@ -95,7 +97,7 @@ test('expandir uma Raia desenha só o conjunto novo; recolher volta ao cluster s
   // Expanding a second lane adds its Nós and removes only its cluster.
   await palco(page).locator(`svg g.node[data-id="cluster:${B}"]`).click();
   await pronto(page);
-  await expect.poll(() => hash(page)).toBe(`#exp=${[A, B].sort().join(',')}`);
+  await expect.poll(() => hash(page)).toBe(`#view=geral&exp=${[A, B].sort().join(',')}`);
   render = await chamadas(page);
   expect(render).toHaveLength(3);
   const apos = await idsDosNos(page);
@@ -106,10 +108,10 @@ test('expandir uma Raia desenha só o conjunto novo; recolher volta ao cluster s
   await page.locator('[data-flow-raias] summary').click();
   await page.locator(`[data-flow-raia-alternar="${B}"]`).click();
   await pronto(page);
-  await expect.poll(() => hash(page)).toBe(`#exp=${A}`);
+  await expect.poll(() => hash(page)).toBe(`#view=geral&exp=${A}`);
   await page.locator(`[data-flow-raia-alternar="${A}"]`).click();
   await pronto(page);
-  await expect.poll(() => hash(page)).toBe('');
+  await expect.poll(() => hash(page)).toBe('#view=geral');
   await expect(clusters(page)).toHaveCount(total);
   expect(await idsDosNos(page)).toEqual(antes);
   expect(await totalDeChamadas(page), 'recolher usa o cache').toBe(3);
@@ -120,7 +122,7 @@ test('Subtarefas de uma tarefa e o alternador Subtarefas só mexem no que devem 
   const tarefa = grafo.nos.find((n) => n.raia === A && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as { id: string; subtarefas: { id: string }[] };
   const outra = grafo.nos.find((n) => n.raia === A && n.id !== tarefa.id && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as { id: string; subtarefas: { id: string }[] };
   expect(tarefa && outra, 'a raia de teste tem duas tarefas com subtarefas').toBeTruthy();
-  const erros = await abrirInstrumentado(page, `${URL_FEATURE}#exp=r=${A};s=${tarefa.id}`);
+  const erros = await abrirInstrumentado(page, `${URL_GERAL}&exp=r=${A};s=${tarefa.id}`);
 
   const ids = await idsDosNos(page);
   for (const s of tarefa.subtarefas) expect(ids, `subtarefa ${s.id} da tarefa expandida`).toContain(s.id);
@@ -128,7 +130,7 @@ test('Subtarefas de uma tarefa e o alternador Subtarefas só mexem no que devem 
   expect(await totalDeChamadas(page)).toBe(1);
 
   // The "Subtarefas" toggle (sub=1) expands the Subtarefas of every expanded lane.
-  await abrir(page, `${URL_FEATURE}#exp=${A}&sub=1`);
+  await abrir(page, `${URL_GERAL}&exp=${A}&sub=1`);
   const todas = await idsDosNos(page);
   for (const n of grafo.nos.filter((x) => x.raia === A)) for (const s of (n as unknown as { subtarefas: { id: string }[] }).subtarefas) expect(todas).toContain(s.id);
   const outraRaia = grafo.nos.filter((x) => x.raia !== A).flatMap((x) => (x as unknown as { subtarefas: { id: string }[] }).subtarefas.map((s) => s.id));
@@ -138,7 +140,7 @@ test('Subtarefas de uma tarefa e o alternador Subtarefas só mexem no que devem 
 
 test('Expandir tudo: indicador em até 100 ms, diagrama anterior visível, resultado igual ao golden (20.6, 20.9)', async ({ page }) => {
   test.setTimeout(240_000);
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   const total = await clusters(page).count();
 
   // Probe in the page: click time, first frame painted with the indicator on, and what was on screen at that moment.
@@ -194,7 +196,7 @@ test('completo com Subtarefas é igual ao golden com Subtarefas (20.6)', async (
 });
 
 test('pedido obsoleto é descartado: só o último estado vai à tela (20.9)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   const total = await clusters(page).count();
   await ajustarMermaid(page, { atrasoMs: 1500 });
   // Every state that reaches the screen is recorded as the number of clusters it shows.
@@ -216,7 +218,7 @@ test('pedido obsoleto é descartado: só o último estado vai à tela (20.9)', a
   // The previous drawing stays on screen and interactive while the first request is in flight.
   await expect(clusters(page)).toHaveCount(total);
   await palco(page).locator(`svg g.node[data-id="cluster:${B}"]`).click();
-  await expect.poll(() => hash(page)).toBe(`#exp=${[A, B].sort().join(',')}`);
+  await expect.poll(() => hash(page)).toBe(`#view=geral&exp=${[A, B].sort().join(',')}`);
   await pronto(page);
 
   // Three renders (initial, A, A+B), but the screen went from `total` clusters straight to `total - 2`: A alone never showed.
@@ -229,7 +231,7 @@ test('pedido obsoleto é descartado: só o último estado vai à tela (20.9)', a
 });
 
 test('render acima do alvo termina sem erro e informa o tempo decorrido (20.9, 15.8)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   await ajustarMermaid(page, { atrasoMs: 1300 });
   await palco(page).locator(`svg g.node[data-id="cluster:${A}"]`).click();
   await pronto(page);
@@ -242,7 +244,7 @@ test('render acima do alvo termina sem erro e informa o tempo decorrido (20.9, 1
 });
 
 test('limites do Mermaid cobrem as Demandas; ao recusar por limite, mostra a mensagem e a alternativa textual (20.10)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   const config = (await configDoMermaid(page)) as { maxTextSize: number; maxEdges: number };
   expect(config.maxTextSize).toBeGreaterThanOrEqual(50_000);
   expect(config.maxEdges).toBeGreaterThanOrEqual(500);
@@ -262,7 +264,7 @@ test('limites do Mermaid cobrem as Demandas; ao recusar por limite, mostra a men
 });
 
 test('Cluster_de_Raia por teclado: Enter expande, Abrir raia é uma ação separada, data-id é o da Raia (20.11)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, URL_FEATURE);
+  const erros = await abrirInstrumentado(page, URL_GERAL);
   const cluster = palco(page).locator(`svg g.node[data-id="cluster:${A}"]`);
   await expect(cluster).toHaveAttribute('role', 'button');
   await expect(cluster).toHaveAttribute('tabindex', '0');
@@ -271,7 +273,7 @@ test('Cluster_de_Raia por teclado: Enter expande, Abrir raia é uma ação separ
   // The collapsed cluster is `cluster:<raia>`; once expanded, the lane group exposes the bare id of the lane.
   await page.keyboard.press('Enter');
   await pronto(page);
-  await expect.poll(() => hash(page)).toBe(`#exp=${A}`);
+  await expect.poll(() => hash(page)).toBe(`#view=geral&exp=${A}`);
   const grupo = palco(page).locator(`svg g.cluster[data-id="${A}"]`);
   await expect(grupo).toHaveCount(1);
   await expect(grupo).toBeFocused(); // the focus follows the expansion
@@ -293,9 +295,9 @@ test('Cluster_de_Raia por teclado: Enter expande, Abrir raia é uma ação separ
 });
 
 test('a URL com exp= reabre o mesmo estado; todas as Raias viram completo (20.8)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, `${URL_FEATURE}#exp=${B},${A}`);
+  const erros = await abrirInstrumentado(page, `${URL_GERAL}&exp=${B},${A}`);
   await expect(palco(page)).toHaveAttribute('data-view', 'geral');
-  expect(hash(page), 'fragmento canônico, ordenado').toBe(`#exp=${A},${B}`);
+  expect(hash(page), 'fragmento canônico, ordenado').toBe(`#view=geral&exp=${A},${B}`);
   const ids = await idsDosNos(page);
   for (const id of [...nosDa(A), ...nosDa(B)]) expect(ids).toContain(id);
   expect(ids).not.toContain(`cluster:${A}`);
@@ -316,8 +318,8 @@ test('a URL com exp= reabre o mesmo estado; todas as Raias viram completo (20.8)
   await outra.close();
 
   // Unknown lanes are ignored; with every lane the state is `completo`.
-  await abrir(page, `${URL_FEATURE}#exp=${A},nao_existe`);
-  expect(hash(page)).toBe(`#exp=${A}`);
+  await abrir(page, `${URL_GERAL}&exp=${A},nao_existe`);
+  expect(hash(page)).toBe(`#view=geral&exp=${A}`);
   await abrir(page, `${URL_FEATURE}#exp=${grafo.raias.map((r) => r.id).join(',')}`);
   await expect(palco(page)).toHaveAttribute('data-view', 'completo');
   expect(hash(page)).toBe('#view=completo');

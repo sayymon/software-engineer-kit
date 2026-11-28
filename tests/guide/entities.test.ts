@@ -9,20 +9,33 @@ const root = new URL('../../', import.meta.url).pathname;
 const { entities, problems } = loadContent(`${root}content`, 'pt-BR');
 const derived = entities.filter((e) => e.derived);
 const count = (tipo: string) => derived.filter((e) => e.tipo === tipo).length;
+/** Guide techniques merged into a kit note through `guia_ids`: they have no derived entity. */
+const techniqueAliases = (doc: { tecnicas: Array<{ id: string }> }) => {
+  const aliased = new Set(entities.filter((e) => !e.derived).flatMap((e) => (e.data.guia_ids as string[] | undefined) ?? []));
+  return doc.tecnicas.filter((t) => aliased.has(t.id)).length;
+};
 describe('entities derived from the guide YAML', () => {
   it('loads without problems', () => {
     expect(problems).toEqual([]);
   });
-  it('has one entity per guide item, with the counts of the guide at 7abed1c', () => {
-    // `celula` is 48 (12 demands times 4 requirements). `tecnica` is 127 minus the 3 guide techniques merged into kit notes.
-    const expected = { demanda: 13, raia: 71, tarefa: 151, decisao: 70, no: 323, subtarefa: 293, playbook: 544, pergunta: 451, celula: 48, artefato: 201, variavel: 83, papel: 16, rito: 16, tecnica: 124, requisito: 4, 'tipo-de-artefato': 21, 'categoria-ferramenta': 12 };
+  it('has one entity per guide item, counted from the merged guide document', () => {
+    // Counts come from the YAML, so adding content never breaks this test. `tipo-de-artefato` comes from code (taxonomia).
+    const doc = loadGuideDoc(guideDir(`${root}content`));
+    const nodes = (tipos: string[]) => doc.decisoes.filter((d: { tipo: string }) => tipos.includes(d.tipo)).length;
+    const len = (list: unknown) => (Array.isArray(list) ? list.length : 0);
+    const expected = {
+      demanda: len(doc.demandas), raia: len(doc.raias), tarefa: nodes(['tarefa']), decisao: nodes(['bifurcacao']), no: nodes(['inicio', 'fim', 'chamada']),
+      subtarefa: doc.decisoes.flatMap((d: { subtarefas?: unknown[] }) => d.subtarefas ?? []).length, playbook: len(doc.playbooks), pergunta: len(doc.perguntas),
+      celula: len(doc.celulas), artefato: len(doc.artefatos), variavel: len(doc.variaveis), papel: len(doc.papeis), rito: len(doc.ritos),
+      tecnica: len(doc.tecnicas) - techniqueAliases(doc), requisito: len(doc.requisitos), 'tipo-de-artefato': 21, 'categoria-ferramenta': len(doc.categorias_ferramenta),
+    };
     for (const [tipo, n] of Object.entries(expected)) expect(count(tipo), tipo).toBe(n);
     for (const tipo of ['abordagem', 'estrategia', 'fonte-guia', 'padrao-guia']) expect(count(tipo), tipo).toBe(0);
   });
   it('agrees with the merged guide document', () => {
     const doc = loadGuideDoc(guideDir(`${root}content`));
     expect(doc.decisoes).toHaveLength(count('tarefa') + count('decisao') + count('no'));
-    expect(doc.tecnicas).toHaveLength(count('tecnica') + 3);
+    expect(doc.tecnicas).toHaveLength(count('tecnica') + techniqueAliases(doc));
     expect(doc.perguntas).toHaveLength(count('pergunta'));
     expect(doc.playbooks).toHaveLength(count('playbook'));
     expect(doc.decisoes.flatMap((d: { subtarefas?: unknown[] }) => d.subtarefas ?? [])).toHaveLength(count('subtarefa'));
@@ -71,5 +84,15 @@ describe('entities derived from the guide YAML', () => {
     for (const id of lock.entities) expect(ids.has(id), id).toBe(true);
     const locked = new Set(lock.entities);
     for (const e of derived) expect(locked.has(e.id), e.id).toBe(true);
+  });
+});
+
+describe('public flag of subtasks', () => {
+  it('follows the task', () => {
+    const entidades = loadContent(`${root}content`, 'pt-BR').entities;
+    const porId = new Map(entidades.map((e) => [e.id, e]));
+    const subs = entidades.filter((e) => e.tipo === 'subtarefa');
+    for (const s of subs) expect(s.data.publico, s.id).toBe(porId.get(String(s.data.tarefa))?.data.publico ?? false);
+    expect(porId.get('com_set_t1_st1')?.data.publico).toBe(true);
   });
 });

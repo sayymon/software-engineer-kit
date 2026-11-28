@@ -7,7 +7,7 @@
 // functions are ported in their own modules (phases 5 to 7).
 import type { GuideDoc } from '../index';
 import { lacunasDeDados } from '../rastreio';
-import { checarPlaybooksSemNo, regrasDePergunta } from './perguntas';
+import { checarDestinoDasPerguntas, checarPlaybooksSemNo, regrasDePergunta } from './perguntas';
 import { checarLigacaoDuplicada, checarLigacaoObrigatoria } from './ferramentas';
 import { checarPapeis } from './raci';
 import { checarTaxonomia } from './taxonomia';
@@ -179,6 +179,7 @@ export function checarCompletude(doc: Doc): Problema[] {
   checarTaxonomia(doc, aviso);
   checarPlaybooksSemNo(doc, aviso);
   checarLigacaoObrigatoria(doc, aviso);
+  checarDestinoDasPerguntas(doc, aviso);
   const lacunas = lacunasDeDados(doc);
   for (const colecao of ['artefatos', 'variaveis'] as const) {
     list(doc[colecao]).forEach((item, i) => {

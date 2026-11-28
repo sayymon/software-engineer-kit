@@ -80,6 +80,8 @@ const REF_FIELDS: Record<string, string[]> = {
   saidas: ARTEFATO_OU_VARIAVEL,
   perguntas: ['pergunta'],
   depende_de: [...NODE, 'rito'],
+  responde_com: ['tecnica'],
+  registra_em: ['artefato'],
   acontece_em: NODE,
   seguinte: ['rito'],
   playbook: ['playbook'],
@@ -147,7 +149,7 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
   for (const n of nodes) if (nodeTipo(n.item) === 'tarefa') add('tarefa', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
   for (const n of nodes) if (nodeTipo(n.item) === 'decisao') add('decisao', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
   for (const n of nodes) if (nodeTipo(n.item) === 'no') add('no', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
-  for (const n of nodes) for (const s of (n.item.subtarefas as Obj[] | undefined) ?? []) add('subtarefa', s.id, fileOf(n.file), s, { tarefa: n.item.id });
+  for (const n of nodes) for (const s of (n.item.subtarefas as Obj[] | undefined) ?? []) add('subtarefa', s.id, fileOf(n.file), s, { tarefa: n.item.id, publico: n.item.publico });
   for (const d of demandSources) for (const part of d.parts) for (const p of (part.data.playbooks as Obj[] | undefined) ?? []) add('playbook', p.id, fileOf(part), p);
   for (const f of files) for (const q of (f.data.perguntas as Obj[] | undefined) ?? []) add('pergunta', q.id, fileOf(f), q);
   for (const d of demandSources) for (const part of d.parts) for (const c of (part.data.celulas as Obj[] | undefined) ?? []) add('celula', `celula_${c.demanda}_${c.requisito}`, fileOf(part), c);
@@ -342,7 +344,8 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
         data = { ...base, no_tipo: i.tipo, ...strip(i, ['id', 'tipo']) };
         break;
       case 'subtarefa':
-        data = { ...base, tarefa: resolve(p.ctx.tarefa, ['tarefa']), ...strip(i, ['id']) };
+        // A subtask has no flag of its own: it is public when its task is.
+        data = { ...base, tarefa: resolve(p.ctx.tarefa, ['tarefa']), ...strip(i, ['id']), publico: p.ctx.publico ?? false };
         break;
       case 'playbook':
         data = { ...base, no: resolve(playbookOwner.get(i.id), NODE), ...strip(i, ['id']) };
