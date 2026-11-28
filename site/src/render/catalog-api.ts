@@ -21,6 +21,8 @@ export type OpcaoDeFaixa = {
   urlExterna?: string;
   empresa?: string;
   preco?: number | string;
+  /** `nota` da linha `tabela:`; notas com página usam o `resumo` do item. */
+  resumo?: string;
   facetas: Record<string, string[]>;
   atalhos?: AtalhoDoCatalogo[];
 };
@@ -31,6 +33,9 @@ export type FaixasDoCatalogo = {
   essenciais: string[];
 };
 
+export type RefDoCatalogo = { nome: string; url?: string };
+export type DetalheDoCatalogo = { empresa?: string; casosDeUso?: RefDoCatalogo[]; funcionalidades?: RefDoCatalogo[]; alternativas?: RefDoCatalogo[] };
+
 export type ItemDoCatalogo = {
   id: string;
   tipo: string;
@@ -40,6 +45,10 @@ export type ItemDoCatalogo = {
   url: string;
   /** campo da Faceta -> valores normalizados da Entidade. Só campos com valor. */
   facetas: Record<string, string[]>;
+  /** Resumo para o card: o campo `descricao` ou o primeiro parágrafo da seção Descrição da nota. */
+  resumo?: string;
+  /** Conteúdo do modal de ferramentas. */
+  detalhe?: DetalheDoCatalogo;
   /** Texto adicional para busca: empresa, grupo e categorias relacionadas, além de id/nome/descrição. */
   termosBusca?: string[];
   /** Grupo editorial usado na navegação lateral das categorias. */
@@ -87,6 +96,28 @@ export function faixaDePreco(data: Record<string, unknown>): FaixaDePreco {
   const contratacao = Array.isArray(data.modeloContratacao) ? data.modeloContratacao.map(String) : [];
   if (contratacao.some((x) => ['free', 'open-source', 'gratuito'].includes(x))) return 'gratuito';
   return 'nao_verificado';
+}
+
+const semMarcacao = (t: string): string =>
+  t.replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g, (_m, id: string, r?: string) => r ?? id)
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`]/g, '')
+    .trim();
+
+/** Lines of the first `##` section whose heading contains `titulo`. */
+export function secaoDaNota(corpo: string, titulo: string): string[] {
+  const linhas = corpo.split('\n');
+  const i = linhas.findIndex((l) => l.startsWith('## ') && l.includes(titulo));
+  if (i < 0) return [];
+  const resto = linhas.slice(i + 1);
+  const fim = resto.findIndex((l) => l.startsWith('## '));
+  return fim < 0 ? resto : resto.slice(0, fim);
+}
+
+export function resumoDaNota(data: Record<string, unknown>, corpo: string): string {
+  if (typeof data.descricao === 'string' && data.descricao) return semMarcacao(data.descricao);
+  const texto = secaoDaNota(corpo, 'Descrição').map((l) => l.trim()).find((l) => l && !/^[#|>\-`!]/.test(l) && !l.startsWith('**'));
+  return texto ? semMarcacao(texto) : '';
 }
 
 type Base = { entidades: EntidadeFacetavel[]; definicoes: DefinicaoDeFaceta[]; indice: IndiceDeFacetas };
@@ -195,6 +226,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
         tipo: 'ferramenta',
         ...(row.url ? { urlExterna: row.url } : {}),
         ...(row.empresa ? { empresa: row.empresa } : {}),
+        ...((row as { nota?: string }).nota ? { resumo: (row as { nota?: string }).nota } : {}),
         ...(typeof row.preco.usd === 'number' ? { preco: row.preco.usd } : { preco: 'não verificado' }),
         facetas,
         ...(companyPage ? { atalhos: [{ tipo: 'empresa' as const, id: companyPage.id, nome: companyPage.nome, url: ctx.href(companyPage.route) }] } : {}),
@@ -219,9 +251,28 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     };
   };
 
+  const referencia = (raw: string): RefDoCatalogo => {
+    const alvo = ctx.index.resolve(idDeReferencia(raw));
+    return alvo ? { nome: alvo.nome, url: ctx.href(alvo.route) } : { nome: semMarcacao(raw) };
+  };
   for (const item of items) {
     const page = ctx.index.byId.get(item.id)!;
     const dados = page.entity.data as Record<string, unknown>;
+    const corpo = String((page.entity as { body?: unknown }).body ?? '');
+    const resumo = resumoDaNota(dados, corpo);
+    if (resumo) item.resumo = resumo.length > 400 ? `${resumo.slice(0, 397)}...` : resumo;
+    if (item.tipo === 'ferramenta') {
+      const empresa = typeof dados.empresa === 'string' ? referencia(dados.empresa).nome : undefined;
+      const alternativas = secaoDaNota(corpo, 'Alternativas').filter((l) => /^- \[\[[^\]]+\]\]\s*$/.test(l)).map((l) => referencia(l.slice(2).trim()));
+      const casosDeUso = refsDe(dados.casosDeUso).map(referencia);
+      const funcionalidades = refsDe(dados.funcionalidades).map(referencia);
+      item.detalhe = {
+        ...(empresa ? { empresa } : {}),
+        ...(casosDeUso.length ? { casosDeUso } : {}),
+        ...(funcionalidades.length ? { funcionalidades } : {}),
+        ...(alternativas.length ? { alternativas } : {}),
+      };
+    }
     if (item.tipo === 'categoria') {
       const faixa = (key: string): OpcaoDeFaixa[] => refsDe(dados[key]).map(opcaoDe).filter((x): x is OpcaoDeFaixa => !!x);
       const essenciais = refsDe(dados.essenciais).map((raw) => {

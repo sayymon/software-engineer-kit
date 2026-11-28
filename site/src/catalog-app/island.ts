@@ -129,7 +129,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     botaoFiltros.type = 'button';
     botaoFiltros.dataset.catalogFilterToggle = '';
     botaoFiltros.setAttribute('aria-expanded', 'false');
-    const menuFiltros = el(doc, 'div', 'catalog-filter-menu');
+    const menuFiltros = el(doc, 'aside', 'catalog-filter-menu');
     menuFiltros.dataset.catalogFilterMenu = '';
     menuFiltros.setAttribute('aria-label', t('catalog.filters.choose'));
     menuFiltros.hidden = true;
@@ -156,12 +156,13 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     botaoSidebar.setAttribute('aria-expanded', 'true');
 
     const controles = el(doc, 'div', 'catalog-controls');
-    controles.append(buscaEl, botaoFiltros, menuFiltros, botaoSidebar, limpar, contagem);
+    controles.append(botaoSidebar, buscaEl, limpar, contagem, botaoFiltros);
 
     // Facetas: one <details> per Faceta, values rendered lazily on the first open (some Facetas have 400+ values).
     const painel = el(doc, 'div', 'catalog-active-filters');
     painel.dataset.catalogFacets = '';
     painel.setAttribute('aria-label', t('catalog.facets.label'));
+    menuFiltros.insertBefore(painel, listaCampos);
     const detalhes = new Map<string, HTMLDetailsElement>();
     const badges = new Map<string, HTMLElement>();
     const abertos = new Map<string, Array<{ input: HTMLInputElement; contagem: HTMLElement; valor: string }>>();
@@ -289,7 +290,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     }
 
     // The list, the "nenhum item" state and the sentinel of the incremental window.
-    const lista = el(doc, 'ul', 'cards catalog-lista');
+    const lista = el(doc, 'ul', 'catalog-lista');
     lista.dataset.catalogList = '';
 
     const vazio = el(doc, 'p', 'catalog-vazio');
@@ -350,12 +351,34 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     detalheCategoria.hidden = true;
     const tituloResultados = el(doc, 'h2', 'catalog-results-heading', t('catalog.results.title'));
     tituloResultados.dataset.catalogResultsHeading = '';
-    principal.append(detalheCategoria, tituloResultados, lista, vazio, sentinela);
+    // With a category selected the full list is folded under "Demais ferramentas"; use cases get their own fold.
+    const demais = doc.createElement('details');
+    demais.className = 'catalog-dobra';
+    demais.dataset.catalogDemais = '';
+    const demaisTitulo = el(doc, 'summary', undefined, t('catalog.others'));
+    demais.append(demaisTitulo);
+    const usos = doc.createElement('details');
+    usos.className = 'catalog-dobra';
+    usos.dataset.catalogUsos = '';
+    const usosTitulo = el(doc, 'summary', undefined, t('catalog.usecases'));
+    const usosLista = el(doc, 'ul', 'catalog-usos');
+    usos.append(usosTitulo, usosLista);
+    const resultados = el(doc, 'div', 'catalog-results');
+    resultados.append(lista, sentinela);
+    principal.append(detalheCategoria, tituloResultados, resultados, demais, usos, vazio);
     layout.append(sidebar, principal);
 
     raiz.classList.add('catalog-app');
     raiz.dataset.catalogTotal = String(M);
-    raiz.replaceChildren(controles, painel, layout);
+    const modal = doc.createElement('dialog');
+    modal.className = 'catalog-modal';
+    modal.dataset.catalogModal = '';
+    raiz.replaceChildren(controles, layout, menuFiltros, modal);
+    if (win.matchMedia?.('(max-width: 80rem)').matches) {
+      raiz.classList.add('catalog-sidebar-collapsed');
+      botaoSidebar.setAttribute('aria-expanded', 'false');
+      botaoSidebar.textContent = t('catalog.sidebar.expand');
+    }
 
     // With the island running, the static groups are redundant: hide them (destruir restores them, and a failed load
     // never reaches this point, so the no-JavaScript fallback keeps working).
@@ -383,18 +406,97 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       observador.observe(sentinela);
     }
 
+    const precoDe = (preco: number | string | undefined, contratos: string[]): string => {
+      if (contratos.some((x) => ['free', 'open-source', 'gratuito'].includes(x))) return t('catalog.free');
+      if (typeof preco === 'number') return `US$ ${preco.toLocaleString(locale, { maximumFractionDigits: 4 })}`;
+      return typeof preco === 'string' ? t('unverified') : '';
+    };
+
     function itemLi(item: ItemDoCatalogo): HTMLLIElement {
       const li = el(doc, 'li');
       li.dataset.itemId = item.id;
       const a = el(doc, 'a', undefined, item.nome);
       a.href = item.url;
+      a.dataset.catalogOpen = item.id;
       li.append(a, ' ', el(doc, 'span', 'badge', t.has(`tipo.${item.tipo}`) ? t(`tipo.${item.tipo}`) : item.tipo));
-      if (item.descricao) {
-        const curto = item.descricao.length > 160 ? `${item.descricao.slice(0, 157)}...` : item.descricao;
-        li.append(el(doc, 'span', 'muted', curto));
-      }
+      const texto = item.resumo || item.descricao;
+      if (texto) li.append(el(doc, 'span', 'muted', texto.length > 160 ? `${texto.slice(0, 157)}...` : texto));
       return li;
     }
+
+    const secaoDoModal = (titulo: string, refs: Array<{ nome: string; url?: string }> | undefined): HTMLElement | undefined => {
+      if (!refs?.length) return undefined;
+      const secao = el(doc, 'section');
+      const ul = el(doc, 'ul', 'catalog-modal__lista');
+      for (const r of refs) {
+        const li = el(doc, 'li');
+        if (r.url) {
+          const a = el(doc, 'a', undefined, r.nome);
+          a.href = r.url;
+          li.append(a);
+        } else li.textContent = r.nome;
+        ul.append(li);
+      }
+      secao.append(el(doc, 'h3', undefined, titulo), ul);
+      return secao;
+    };
+
+    function abrirModal(id: string, opcao?: NonNullable<ItemDoCatalogo['faixas']>['maisBarata'][number]): void {
+      const item = engine.itens.get(id);
+      const nome = item?.nome ?? opcao?.nome;
+      if (!nome) return;
+      const fechar = el(doc, 'button', 'catalog-modal__fechar', t('catalog.modal.close'));
+      fechar.type = 'button';
+      fechar.addEventListener('click', () => modal.close?.());
+      const titulo = el(doc, 'h2', undefined, nome);
+      titulo.id = 'catalog-modal-titulo';
+      modal.setAttribute('aria-labelledby', titulo.id);
+      const partes: Node[] = [fechar, titulo];
+      const empresa = item?.detalhe?.empresa ?? opcao?.empresa;
+      if (empresa) partes.push(el(doc, 'p', 'catalog-modal__empresa', empresa));
+      const texto = opcao?.resumo || item?.resumo || item?.descricao;
+      partes.push(el(doc, 'p', undefined, texto || t('catalog.modal.nodescription')));
+      for (const s of [
+        secaoDoModal(t('catalog.usecases'), item?.detalhe?.casosDeUso),
+        secaoDoModal(t('catalog.features'), item?.detalhe?.funcionalidades),
+        secaoDoModal(t('catalog.alternatives'), item?.detalhe?.alternativas),
+        secaoDoModal(t('catalog.shortcuts.label'), (item?.atalhos ?? opcao?.atalhos)?.filter((x) => x.tipo !== 'empresa')),
+      ])
+        if (s) partes.push(s);
+      const facetas = opcao?.facetas ?? item?.facetas;
+      if (facetas) partes.push(opcoesDeFacetas(facetas));
+      const url = item?.url ?? opcao?.url ?? opcao?.urlExterna;
+      if (url) {
+        const a = el(doc, 'a', 'catalog-modal__abrir', t(item?.url || opcao?.url ? 'catalog.modal.open' : 'catalog.modal.external'));
+        a.href = url;
+        if (!item?.url && !opcao?.url) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+        partes.push(a);
+      }
+      modal.replaceChildren(...partes);
+      if (!modal.open) modal.showModal?.();
+    }
+
+    const opcoesPorId = new Map<string, NonNullable<ItemDoCatalogo['faixas']>['maisBarata'][number]>();
+
+    // Plain click opens the summary modal; modified clicks keep the browser behaviour (new tab).
+    const aoAbrir = (ev: MouseEvent): void => {
+      const alvo = (ev.target as Element).closest<HTMLElement>('[data-catalog-open]');
+      if (!alvo || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      ev.preventDefault();
+      const id = alvo.dataset.catalogOpen!;
+      abrirModal(id, opcoesPorId.get(id));
+    };
+    principal.addEventListener('click', aoAbrir);
+    modal.addEventListener('click', (ev) => {
+      if (ev.target === modal) modal.close?.();
+      else if ((ev.target as Element).closest('[data-catalog-quick-filter]')) {
+        modal.close?.();
+        aoClicarChip(ev);
+      }
+    });
 
     const atalhosDo = (host: HTMLElement, atalhos: ItemDoCatalogo['atalhos']): void => {
       if (!atalhos?.length) return;
@@ -429,37 +531,21 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     };
 
     const cardDeRecomendacao = (opcao: NonNullable<ItemDoCatalogo['faixas']>['maisBarata'][number], essenciais: Set<string>): HTMLElement => {
-      const card = el(doc, 'a', 'catalog-recommendation-card');
-      card.href = opcao.url ?? '#';
-      if (!opcao.url && opcao.urlExterna) card.setAttribute('target', '_blank');
-      if (!opcao.url && !opcao.urlExterna) card.style.cursor = 'default';
+      opcoesPorId.set(opcao.id, opcao);
+      const item = engine.itens.get(opcao.id);
+      const card = el(doc, 'button', 'catalog-recommendation-card');
+      card.type = 'button';
       card.dataset.recommendationId = opcao.id;
-      const linhaTopo = el(doc, 'div', 'catalog-recommendation-card__top');
-      if (opcao.url) {
-        const a = el(doc, 'a', 'catalog-recommendation-card__name', opcao.nome);
-        a.href = opcao.url;
-        linhaTopo.append(a);
-      } else if (opcao.urlExterna) {
-        const a = el(doc, 'a', 'catalog-recommendation-card__name', opcao.nome);
-        a.href = opcao.urlExterna;
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        linhaTopo.append(a);
-      } else linhaTopo.append(el(doc, 'strong', 'catalog-recommendation-card__name', opcao.nome));
+      card.dataset.catalogOpen = opcao.id;
+      const linhaTopo = el(doc, 'span', 'catalog-recommendation-card__top');
+      linhaTopo.append(el(doc, 'strong', 'catalog-recommendation-card__name', opcao.nome));
       if (essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
-      const contratos = opcao.facetas.modeloContratacao ?? [];
-      const preco = contratos.some((x) => ['free', 'open-source', 'gratuito'].includes(x))
-        ? t('catalog.free')
-        : typeof opcao.preco === 'number'
-          ? `US$ ${opcao.preco.toLocaleString(locale, { maximumFractionDigits: 4 })}`
-          : typeof opcao.preco === 'string'
-            ? t('unverified')
-            : '';
+      const preco = precoDe(opcao.preco, opcao.facetas.modeloContratacao ?? []);
       if (preco) linhaTopo.append(el(doc, 'span', 'catalog-price', preco));
       card.append(linhaTopo);
-      if (opcao.empresa) card.append(el(doc, 'p', 'catalog-recommendation-card__company', opcao.empresa));
-      card.append(opcoesDeFacetas(opcao.facetas));
-      atalhosDo(card, opcao.atalhos);
+      if (opcao.empresa) card.append(el(doc, 'span', 'catalog-recommendation-card__company', opcao.empresa));
+      const texto = opcao.resumo || item?.resumo || item?.descricao;
+      if (texto) card.append(el(doc, 'span', 'catalog-recommendation-card__text', texto));
       return card;
     };
 
@@ -607,6 +693,42 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       desfazer.hidden = true;
     }
 
+    /** Category view: the list goes inside "Demais ferramentas" and the use cases of its items get a fold of their own. */
+    function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
+      // What already appears in a tier is not repeated under "Demais".
+      const nasFaixas = new Set(categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : []);
+      const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
+      if (categoria) desenharLista(ids);
+      demais.hidden = !categoria || ids.length === 0;
+      tituloResultados.hidden = !!categoria;
+      if (categoria) {
+        demais.append(resultados);
+        demaisTitulo.textContent = `${t('catalog.others')} (${ids.length})`;
+      } else principal.insertBefore(resultados, demais);
+      const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
+      if (categoria)
+        for (const id of todos) {
+          const item = engine.itens.get(id);
+          for (const c of item?.detalhe?.casosDeUso ?? []) {
+            const atual = casos.get(c.nome) ?? casos.set(c.nome, { ...c, ferramentas: [] }).get(c.nome)!;
+            atual.ferramentas.push(item!.nome);
+          }
+        }
+      usos.hidden = casos.size === 0;
+      usosTitulo.textContent = `${t('catalog.usecases')} (${casos.size})`;
+      usosLista.replaceChildren(
+        ...[...casos.values()]
+          .sort((a, b) => a.nome.localeCompare(b.nome))
+          .map((c) => {
+            const li = el(doc, 'li');
+            const nome = c.url ? el(doc, 'a', undefined, c.nome) : el(doc, 'strong', undefined, c.nome);
+            if (c.url) (nome as HTMLAnchorElement).href = c.url;
+            li.append(nome, el(doc, 'span', 'muted', c.ferramentas.join(', ')));
+            return li;
+          }),
+      );
+    }
+
     function desenhar(estado: EstadoDoCatalogo): void {
       const resultado = filtrar(engine.contexto, { facetas: estado.facetas, busca: estado.busca });
       ultimo = { estado, resultado };
@@ -622,6 +744,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       tituloResultados.textContent = categoria ? t('catalog.results.inCategory', { name: categoria.nome }) : t('catalog.results.title');
       janela = JANELA;
       desenharLista(idsParaMostrar);
+      organizar(categoria, idsParaMostrar);
       for (const f of modelo.facetas) atualizarFaceta(f, estado, resultado);
       vazio.hidden = idsParaMostrar.length > 0;
       if (idsParaMostrar.length === 0) ajustarDesfazer(estado);
@@ -727,6 +850,8 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
         botaoSidebar.removeEventListener('click', aoToggleSidebar);
         sidebar.removeEventListener('click', aoClicarSidebar);
         detalheCategoria.removeEventListener('click', aoClicarChip);
+        principal.removeEventListener('click', aoAbrir);
+        if (modal.open) modal.close?.();
         limpar.removeEventListener('click', aoLimpar);
         desfazer.removeEventListener('click', aoDesfazer);
         win.removeEventListener('popstate', aoMudarEstado);

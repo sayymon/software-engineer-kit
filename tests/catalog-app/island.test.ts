@@ -407,3 +407,41 @@ describe('tela inicial com essenciais', () => {
     expect(idsDaLista(raiz)).toEqual(['docker']);
   });
 });
+
+describe('visão de categoria e modal', () => {
+  const opcao = { id: 'git', nome: 'Git', tipo: 'ferramenta', url: '/pt-BR/x/git/', facetas: {} };
+  const comCategoria: CatalogoApi = {
+    ...catalogo,
+    items: [
+      ...catalogo.items.map((i) => ({ ...i, facetas: { ...i.facetas, categorias: ['cat'] }, resumo: `Resumo de ${i.nome}`, detalhe: { casosDeUso: [{ nome: 'Versionar' }] } })),
+      { ...item('cat', 'categoria', 'Categoria', 'x', {}), faixas: { maisBarata: [opcao], custoBeneficio: [], qualidadeMaxima: [], essenciais: [] } },
+    ],
+  };
+  const montarCategoria = async (): Promise<HTMLElement> => {
+    window.history.replaceState(null, '', '/pt-BR/catalog/#categorias=cat');
+    const raiz = document.querySelector<HTMLElement>('[data-island="catalog"]')!;
+    const facetasComCategoria = { ...facetas, facetas: [...facetas.facetas, { campo: 'categorias', tipoValor: 'lista-de-ids' as const, aplicavelA: ['ferramenta', 'licenca', 'padrao'], rotuloChaveI18n: 'facet.categorias', universo: 5, valores: [{ valor: 'cat', contagem: 5 }] }] };
+    controlador = criarControlador({ carregarCatalogo: async () => comCategoria, carregarFacetas: async () => facetasComCategoria });
+    await controlador.montar(raiz, { locale: 'pt-BR', base: '', textos, atrasoDaBusca: 0 });
+    return raiz;
+  };
+
+  it('recolhe o que não está nas faixas e lista os casos de uso', async () => {
+    const raiz = await montarCategoria();
+    const demais = raiz.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!;
+    expect(demais.hidden).toBe(false);
+    expect(demais.open).toBe(false);
+    expect(idsDaLista(raiz)).not.toContain('git');
+    expect(raiz.querySelector('[data-catalog-usos] li')?.textContent).toContain('Versionar');
+    expect(raiz.querySelector('.catalog-recommendation-card__text')?.textContent).toBe('Resumo de Git');
+  });
+
+  it('o clique no card abre o modal com o link da página, sem navegar', async () => {
+    const raiz = await montarCategoria();
+    raiz.querySelector<HTMLButtonElement>('.catalog-recommendation-card')!.click();
+    const modal = raiz.querySelector('[data-catalog-modal]')!;
+    expect(modal.querySelector('h2')?.textContent).toBe('Git');
+    expect(modal.querySelector('.catalog-modal__abrir')?.getAttribute('href')).toBe('/pt-BR/x/git/');
+    expect(window.location.hash).toBe('#categorias=cat');
+  });
+});
