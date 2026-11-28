@@ -48,6 +48,7 @@ tags:
 - **Fonte do preço:** https://github.com/anthropics/claude-plugins-official
 ## 📝 Descrição
 Diretório oficial, mantido pela Anthropic, de plugins de qualidade para o Claude Code.
+Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, hooks e MCPs, então revise o que ele executa. Nenhuma skill desta coleção foi catalogada ainda.
 ## ⏰ Quando Utilizar
 - Referência da faixa qualidade máxima em [[colecoes_registros_skills|Coleções e registros de skills]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

@@ -265,23 +265,23 @@ Convenções:
 - [x] 7.7 Escrever `tests/browser/subtarefas.spec.ts`
   - alternador, contagem real "N subtarefas", marcador ◆, alternador oculto sem Subtarefas, estado preservado
   - _Requisitos: 5.1 a 5.6, 5.8_
-- [-] 7.8 Commit `feat(site): modal de playbook, subtarefas e rastreio de entradas e saidas`
+- [x] 7.8 Commit `feat(site): modal de playbook, subtarefas e rastreio de entradas e saidas`
   - _Requisitos: 6.1, 5.1_
 
 ### Fase 8: motor de facetas e as três Areas
 
-- [ ] 8.1 Criar `lib/facets/index.ts` com `derivarFacetas(schemas)` e `construirIndice(facetas, entidades)`, a partir de `schema/json/*.json`, sem nome de campo fixo
+- [x] 8.1 Criar `lib/facets/index.ts` com `derivarFacetas(schemas)` e `construirIndice(facetas, entidades)`, a partir de `schema/json/*.json`, sem nome de campo fixo
   - testes unitários e de propriedade em `tests/facets/indice.props.test.ts`
   - **Property 6: Facetas aplicam-se só aos tipos que têm o atributo**
   - **Validates: Requirements 11.3, 11.10, 11.13**
-- [ ] 8.2 Implementar `lib/facets/filtrar.ts` (E entre Facetas, OU dentro da Faceta, contagens por valor, independência da ordem) e os testes `tests/facets/filtrar.props.test.ts`
+- [x] 8.2 Implementar `lib/facets/filtrar.ts` (E entre Facetas, OU dentro da Faceta, contagens por valor, independência da ordem) e os testes `tests/facets/filtrar.props.test.ts`
   - **Property 7: Filtro combinado é E entre Facetas, OU dentro da Faceta, e independente de ordem**
   - **Property 8: Contagem de Faceta é consistente com o resultado filtrado**
   - **Validates: Requirements 11.4, 11.5, 11.6, 11.12**
 - [ ] 8.3 Publicar `api/catalog.json` e `api/facets.json` no build, com os valores de Faceta já extraídos
   - verificação: resultado do filtro direto sobre `api/index.json` igual ao do motor (teste de exemplo) e `npm run smoke`
   - _Requisitos: 11.1, 11.12, 11.14, 15.1_
-- [ ] 8.4 Criar o mapeamento `AREA_DE_CAMADA` em `site/src/render/routes.ts` e reescrever `site/src/components/Header.astro` com as três entradas (Fluxos de demandas, Jornadas e competências, Catálogo) e `aria-current="page"` pela Area da Entidade
+- [x] 8.4 Criar o mapeamento `AREA_DE_CAMADA` em `site/src/render/routes.ts` e reescrever `site/src/components/Header.astro` com as três entradas (Fluxos de demandas, Jornadas e competências, Catálogo) e `aria-current="page"` pela Area da Entidade
   - busca e seletor de idioma permanecem no cabeçalho
   - chaves de i18n em pt-BR e en
   - _Requisitos: 1.1, 1.2, 1.3, 1.6_

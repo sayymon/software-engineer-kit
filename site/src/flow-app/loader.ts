@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Loads the Modelo_de_Grafo of a flow once per page load (Requirements 15.10, 2.7). State changes never call this again.
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
-import type { DadoApi, ExternoApi, NoApi, PapelApi, PerguntaApi, RitoApi } from '../render/api';
+import type { DadoApi, DestinoApi, ExternoApi, NoApi, PapelApi, PerguntaApi, RitoApi } from '../render/api';
 
 export type Buscador = (url: string) => Promise<Pick<Response, 'ok' | 'status' | 'json'>>;
 
@@ -65,6 +65,8 @@ export interface FluxoJson {
   fallback?: boolean;
   decisoes: DecisaoJson[];
   playbooks: PlaybookJson[];
+  /** Common-lane playbooks called by this demand (absent in older payloads). */
+  comuns?: { decisoes: Array<{ id: string; playbook: string }>; playbooks: PlaybookJson[] };
   papeis: PapelApi[];
   nos: NoApi[];
   dados: Record<string, DadoApi>;
@@ -73,6 +75,8 @@ export interface FluxoJson {
   ritos?: Record<string, RitoApi>;
   /** Producers and consumers that are not part of this Demanda (Nós of another Demanda): name and page, so they are never drawn. */
   externos?: Record<string, ExternoApi>;
+  /** Skills per Nó or Subtarefa id (absent in older payloads). */
+  skills?: Record<string, DestinoApi[]>;
 }
 
 const cacheFluxo = new Map<string, Promise<FluxoJson>>();

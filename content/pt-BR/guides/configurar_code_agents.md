@@ -22,6 +22,19 @@ fonte_ids:
   - kiro_installation
   - kiro_steering
   - kiro_mcp
+  - claude_code_interactive
+  - claude_code_permission_modes
+  - claude_code_skills
+  - kiro_cli_terminal_ui
+  - kiro_permissions
+  - kiro_skills
+  - kiro_authentication
+  - opencode_intro
+  - opencode_keybinds
+  - opencode_permissions
+  - opencode_rules
+  - opencode_mcp
+  - opencode_skills
 fontes:
   - id: claude_code_quickstart
     tipo: artigo
@@ -89,8 +102,86 @@ fontes:
     link: https://kiro.dev/docs/mcp/
     status_revisao: revisada
     proxima_revisao: 2027-11-23
+  - id: claude_code_interactive
+    tipo: artigo
+    titulo: Interactive mode (Claude Code Docs)
+    link: https://code.claude.com/docs/en/interactive-mode
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: claude_code_permission_modes
+    tipo: artigo
+    titulo: Permission modes (Claude Code Docs)
+    link: https://code.claude.com/docs/en/permission-modes
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: claude_code_skills
+    tipo: artigo
+    titulo: Skills (Claude Code Docs)
+    link: https://code.claude.com/docs/en/skills
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_cli_terminal_ui
+    tipo: artigo
+    titulo: Terminal UI (Kiro Docs)
+    link: https://kiro.dev/docs/cli/terminal-ui/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_permissions
+    tipo: artigo
+    titulo: Permissions (Kiro Docs)
+    link: https://kiro.dev/docs/permissions/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_skills
+    tipo: artigo
+    titulo: Skills (Kiro Docs)
+    link: https://kiro.dev/docs/skills/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: kiro_authentication
+    tipo: artigo
+    titulo: Authentication (Kiro Docs)
+    link: https://kiro.dev/docs/getting-started/authentication/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_intro
+    tipo: artigo
+    titulo: Intro (OpenCode Docs)
+    link: https://opencode.ai/docs/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_keybinds
+    tipo: artigo
+    titulo: Keybinds (OpenCode Docs)
+    link: https://opencode.ai/docs/keybinds/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_permissions
+    tipo: artigo
+    titulo: Permissions (OpenCode Docs)
+    link: https://opencode.ai/docs/permissions/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_rules
+    tipo: artigo
+    titulo: Rules (OpenCode Docs)
+    link: https://opencode.ai/docs/rules/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_mcp
+    tipo: artigo
+    titulo: MCP servers (OpenCode Docs)
+    link: https://opencode.ai/docs/mcp-servers/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
+  - id: opencode_skills
+    tipo: artigo
+    titulo: Skills (OpenCode Docs)
+    link: https://opencode.ai/docs/skills/
+    status_revisao: revisada
+    proxima_revisao: 2027-05-28
 status: rascunho
-publico: false
+publico: true
 raias:
   - id: cag_orq
     nome: Orquestração de code agents
@@ -624,6 +715,7 @@ comoFazerHoje:
     comandos:
       - curl -fsSL https://cli.kiro.dev/install | bash
       - kiro-cli --version
+      - kiro-cli login
     versaoTestada: Kiro CLI 3.0.0 ou superior, segundo a documentação de instalação
     dataVerificacao: 2026-11-23
     fonteUrl: https://kiro.dev/docs/getting-started/installation/
@@ -665,7 +757,7 @@ comoFazerHoje:
     variante: claude-code
     comandos:
       - claude mcp add --transport http <NOME_DO_SERVIDOR> <URL_DO_SERVIDOR>
-      - claude mcp add --env <NOME_DA_VARIAVEL>=<VALOR_SECRETO> --transport stdio <NOME_DO_SERVIDOR> -- <COMANDO> <ARGUMENTOS>
+      - claude mcp add --env <NOME_DA_VARIAVEL>="$<NOME_DA_VARIAVEL>" --transport stdio <NOME_DO_SERVIDOR> -- <COMANDO> <ARGUMENTOS>
     versaoTestada: não verificado
     dataVerificacao: 2026-11-23
     fonteUrl: https://code.claude.com/docs/en/mcp
@@ -685,6 +777,46 @@ comoFazerHoje:
     versaoTestada: não verificado
     dataVerificacao: 2026-11-23
     fonteUrl: https://code.claude.com/docs/en/permissions
+  - passo: exec.instalar_e_autenticar
+    variante: opencode
+    comandos:
+      - 'npm install -g @opencode/cli'
+      - 'opencode'
+      - '/connect'
+    versaoTestada: OpenCode 2, segundo a documentação
+    dataVerificacao: 2026-11-28
+    fonteUrl: https://opencode.ai/docs/
+  - passo: exec.instrucoes_de_projeto
+    variante: opencode
+    comandos:
+      - 'touch AGENTS.md'
+      - 'opencode'
+    versaoTestada: não verificado
+    dataVerificacao: 2026-11-28
+    fonteUrl: https://opencode.ai/docs/rules/
+  - passo: exec.conectar_ferramentas_mcp
+    variante: opencode
+    comandos:
+      - 'opencode mcp add <NOME_DO_SERVIDOR> --url <URL_DO_SERVIDOR>'
+      - 'opencode mcp list'
+    versaoTestada: não verificado
+    dataVerificacao: 2026-11-28
+    fonteUrl: https://opencode.ai/docs/mcp-servers/
+  - passo: exec.definir_permissoes
+    variante: kiro-cli
+    comandos:
+      - 'kiro-cli'
+      - '/permissions'
+    versaoTestada: Kiro CLI 3.0.0 ou superior
+    dataVerificacao: 2026-11-28
+    fonteUrl: https://kiro.dev/docs/permissions/
+  - passo: exec.definir_permissoes
+    variante: opencode
+    comandos:
+      - 'Editar a lista permissions em opencode.jsonc'
+    versaoTestada: não verificado
+    dataVerificacao: 2026-11-28
+    fonteUrl: https://opencode.ai/docs/permissions/
 checklistRefs:
   exec.instalar_e_autenticar: amb.ambiente_reproduzivel
   exec.instrucoes_de_projeto: doc.readme_operacional
@@ -751,5 +883,91 @@ Grupo: `= this.grupo`
 ## 🎯 Casos de uso e variações
 
 Variações: `= this.variacoes`
+## 🧠 Práticas que melhoram o resultado do agente
+Valem para qualquer agente. Cada prática aponta para a técnica que a explica.
+
+| Prática | Técnica |
+|---|---|
+| Planejar antes de editar | [[tec_agente_de_codigo]] |
+| Escrever a spec antes do código | [[tec_spec_driven_development]] |
+| Definir um critério de pronto que dê para verificar | [[tec_criterios_aceitacao]] |
+| Começar pelos testes e deixar o agente rodá-los | [[tec_tdd]] |
+| Dar só o contexto relevante e abrir uma sessão por tarefa | [[tec_prompt_engineering]] |
+| Liberar ferramentas com escopo mínimo | [[tec_protocolo_de_ferramentas_para_agentes]], [[tec_menor_privilegio]] |
+| Revisar o diff antes de aceitar | [[tec_revisao_de_pr]] |
+| Trabalhar em fatias pequenas | [[tec_slicing_vertical]] |
+
+## 🗺️ Skills, agentes e MCPs por raia comum
+Os agentes por papel vivem em `.agents/roles/` do repositório do kit e os MCPs em `.agents/mcp.servers.json`. É um ponto de partida: libere só o que a tarefa pede.
+
+| Raia | Skills | Agentes por papel | MCPs |
+|---|---|---|---|
+| Preparação (`com_set`) | [[writing_for_agents]], [[skill_creator]], [[mcp_builder]], [[wayfinder]] | engenheiro-de-ia, tech-lead, devops | context7, github |
+| Execução (`com_exe`, `com_dea`, `com_exp`) | [[implement]], [[pr]], [[superpowers_executing_plans]], [[superpowers_verification_before_completion]] | dev, tech-lead | context7, github |
+| Melhoria dos agentes (`com_mel`) | [[skill_creator]], [[writing_for_agents]] | engenheiro-de-ia, qa | context7 |
+| Testes (`com_val`, `com_e2e`) | [[tdd]], [[webapp_testing]] | qa, dev | playwright, context7 |
+| Evals e performance (`com_evl`, `com_prf`) | não catalogada | engenheiro-de-ia, qa, sre | context7 |
+| Segurança e review (`com_seg`, `com_rev`) | [[code_review]], [[superpowers_requesting_code_review]] | seguranca, arquiteto, tech-lead | github |
+| Entrega (`com_hml`, `com_pub`, `com_etg`) | não catalogada | devops, sre | github |
+| Liberação e monitoramento (`com_lib`, `com_mon`) | [[internal_comms]] | pm, sre, suporte | github |
+| Prontidão e decisão (`com_pro`, `com_dcs`, `com_frn`) | [[to_tickets]], [[research]], [[grilling]] | pm, tech-lead, arquiteto | github |
+
+## ⌨️ Como fazer hoje: setup, atalhos e comandos
+Verificado em 2026-11-28 nas páginas oficiais listadas nas fontes. Atalhos mudam entre versões: confirme com a ajuda do próprio agente. Em todos, valide o setup com uma mudança pequena, revisada por uma pessoa, e mantenha credenciais só em variáveis de ambiente ou em um gerenciador de segredos. O arquivo de instruções deve ter os comandos de build e teste, as regras do repositório e os limites do agente.
+
+### Claude Code
+Versão: as páginas citam a linha 2.1.x. Instalação e autenticação estão nos comandos deste guia.
+
+- **Instruções:** `CLAUDE.md` do projeto.
+- **Permissões:** comece no modo padrão (pede aprovação) ou `plan`; regras `deny` valem em todos os modos. Não use `bypassPermissions`.
+- **MCP:** conecte só o necessário, com escopo mínimo.
+- **Skills:** `.claude/skills/<nome>/SKILL.md` no projeto; chame com `/<nome>`.
+
+| Intenção | Atalhos e comandos |
+|---|---|
+| Navegar | `Ctrl+R` busca no histórico; `Ctrl+O` abre a transcrição; `@` cita um arquivo |
+| Editar | `Ctrl+G` abre o prompt no editor; `Ctrl+J` quebra linha; `Ctrl+_` desfaz a edição do prompt |
+| Planejar | `Shift+Tab` alterna os modos; `/plan` |
+| Revisar | `/diff`; `/code-review` |
+| Desfazer | `Esc` duas vezes com o prompt vazio abre o rewind de código e conversa |
+| Trocar contexto | `Option+P` (macOS) ou `Alt+P` troca o modelo; `/resume`; `Esc` interrompe |
+
+Use `arquivo:linha` para apontar linhas e padrões glob para vários arquivos. `/loop` repete um comando em intervalo. No macOS, atalhos com Option pedem a tecla Option configurada como Meta no terminal.
+
+### Kiro CLI
+Versão: 3.0.0 ou superior.
+
+- **Autenticação:** `kiro-cli login`.
+- **Instruções:** `.kiro/steering/` (ou `AGENTS.md`).
+- **Permissões:** arquivo `~/.kiro/settings/permissions.yaml` ou `/permissions`; `deny` prevalece. Não use `/tools trust-all`.
+- **MCP:** `/mcp` lista os servidores.
+- **Skills:** `.kiro/skills/<nome>/SKILL.md`; chame com `/<nome>`.
+
+| Intenção | Atalhos e comandos |
+|---|---|
+| Navegar | `Ctrl+R` busca no histórico; `Ctrl+T` abre a transcrição no paginador |
+| Editar | `Shift+Enter` ou `Ctrl+J` quebra linha; `/editor` abre o editor |
+| Planejar | `Shift+Tab` ou `/plan`; `/spec` |
+| Revisar | `Ctrl+O` expande a saída das ferramentas; `/tools` |
+| Desfazer | `/rewind` bifurca a conversa (não desfaz arquivos); `/checkpoint restore` (experimental) |
+| Trocar contexto | `/model`; `/agent swap <nome>`; `/chat new`; `Esc` cancela o agente |
+
+### OpenCode
+Versão: OpenCode 2. A tecla líder padrão é `Ctrl+X`.
+
+- **Autenticação:** `/connect` na interface.
+- **Instruções:** `AGENTS.md` (global em `~/.config/opencode/AGENTS.md`).
+- **Permissões:** lista `permissions` em `opencode.jsonc`, e a última regra que casa vence. A documentação é ambígua sobre o padrão quando nada casa, então declare a primeira regra como `ask`. O shell roda com os poderes do seu usuário.
+- **MCP:** `mcp.servers` em `opencode.jsonc`; segredos por `{env:NOME_DA_VARIAVEL}`.
+- **Skills:** `.opencode/skills/<id>/SKILL.md` (também lê `.claude/skills` e `.agents/skills`); chame com `@<id>`.
+
+| Intenção | Atalhos e comandos |
+|---|---|
+| Navegar | `Ctrl+P` paleta de comandos; `Ctrl+X L` sessões |
+| Editar | `Shift+Enter` quebra linha; `Ctrl+X E` abre o editor |
+| Planejar | `Shift+Tab` alterna entre os agentes (há o agente `plan`) |
+| Revisar | `Ctrl+X G` linha do tempo da sessão; `Ctrl+X Y` copia mensagens |
+| Desfazer | `Ctrl+X U` ou `/undo`; `Ctrl+X R` ou `/redo` |
+| Trocar contexto | `Ctrl+X M` modelos; `Ctrl+X N` nova sessão; `Esc` interrompe |
 ## 🔗 Relacionamentos
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]], [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

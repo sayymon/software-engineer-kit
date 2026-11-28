@@ -93,9 +93,9 @@ for (const demanda of demandas) {
     const casos = [
       { nome: 'completo', url: `/pt-BR/flows/${demanda}/#view=completo`, view: 'completo' },
       ...grafo.raias.map((r) => ({ nome: `raia:${r.id}`, url: `/pt-BR/flows/${demanda}/#view=raia:${r.id}`, view: `raia:${r.id}` })),
-      { nome: 'geral', url: `/pt-BR/flows/${demanda}/`, view: 'geral' },
-      { nome: `geral+exp(${orq.id},${maiores[0].id})`, url: `/pt-BR/flows/${demanda}/#exp=${orq.id},${maiores[0].id}`, view: 'geral', expandidas: [orq.id, maiores[0].id] },
-      { nome: `geral+exp(${maiores[0].id},${maiores[1].id})`, url: `/pt-BR/flows/${demanda}/#exp=${maiores[0].id},${maiores[1].id}`, view: 'geral', expandidas: [maiores[0].id, maiores[1].id] },
+      { nome: 'geral', url: `/pt-BR/flows/${demanda}/#view=geral`, view: 'geral' },
+      { nome: `geral+exp(${orq.id},${maiores[0].id})`, url: `/pt-BR/flows/${demanda}/#view=geral&exp=${orq.id},${maiores[0].id}`, view: 'geral', expandidas: [orq.id, maiores[0].id] },
+      { nome: `geral+exp(${maiores[0].id},${maiores[1].id})`, url: `/pt-BR/flows/${demanda}/#view=geral&exp=${maiores[0].id},${maiores[1].id}`, view: 'geral', expandidas: [maiores[0].id, maiores[1].id] },
     ];
 
     let completo: string[] = [];

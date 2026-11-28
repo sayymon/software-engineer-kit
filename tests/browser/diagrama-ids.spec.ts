@@ -55,7 +55,7 @@ for (const demand of demands) {
     expect(idsDeNo.size).toBeGreaterThan(0);
 
     for (const v of [
-      { nome: 'geral', url: `/pt-BR/flows/${demand}/` },
+      { nome: 'geral', url: `/pt-BR/flows/${demand}/#view=geral` }, // a URL sem View abre a raia orquestradora
       { nome: 'completo', url: `/pt-BR/flows/${demand}/#view=completo` },
     ]) {
       await page.goto(v.url);

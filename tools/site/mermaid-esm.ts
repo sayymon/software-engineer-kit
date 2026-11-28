@@ -23,7 +23,7 @@ export function copiarMermaidEsm(root: string, outDir: string): CopiaMermaidEsm 
   const pacote = join(root, 'node_modules', 'mermaid');
   const dist = join(pacote, 'dist');
   if (!existsSync(join(dist, MERMAID_ESM_ENTRY)) || !existsSync(join(dist, CHUNKS))) {
-    throw new Error('mermaid ESM build not found in node_modules: run `npm ci` (package.json pins mermaid 11.17.2)');
+    throw new Error('mermaid ESM build not found in node_modules: run `npm ci` (package.json pins mermaid 12.4.0)');
   }
   const versao = (JSON.parse(readFileSync(join(pacote, 'package.json'), 'utf8')) as { version: string }).version;
   const destino = join(outDir, MERMAID_ESM_DIR);

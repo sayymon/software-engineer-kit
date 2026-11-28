@@ -87,15 +87,16 @@ describe('contagem e tarefas visíveis', () => {
   });
   it('lists only tasks with Subtarefas that the View draws as nodes', () => {
     const ids = (e: Parameters<typeof tarefasComSubtarefas>[1]) => tarefasComSubtarefas(grafo, e).map((n) => n.id);
-    expect(ids(estadoVazio())).toEqual([]);
-    expect(ids({ exp: { raias: new Set(['a', 'b']), subtarefas: new Set(), todasSubtarefas: false } })).toEqual(['a1', 'a2']);
+    expect(ids(estadoVazio())).toEqual(['a1', 'a2']); // sem View vale a raia orquestradora (a)
+    expect(ids({ view: 'geral', exp: estadoVazio().exp })).toEqual([]); // na Visão geral, só clusters
+    expect(ids({ view: 'geral', exp: { raias: new Set(['a', 'b']), subtarefas: new Set(), todasSubtarefas: false } })).toEqual(['a1', 'a2']);
     expect(ids({ view: 'raia:c', exp: estadoVazio().exp })).toEqual(['c1']);
     expect(ids({ view: 'completo', exp: estadoVazio().exp })).toEqual(['a1', 'a2', 'c1']);
   });
 });
 
 describe('alternador Subtarefas', () => {
-  beforeEach(async () => montar('/pt-BR/flows/d/'));
+  beforeEach(async () => montar('/pt-BR/flows/d/#view=geral'));
 
   it('stays hidden in the Visão geral (only clusters) and in a View without Subtarefas', async () => {
     expect(barra().hidden).toBe(true);
@@ -113,11 +114,11 @@ describe('alternador Subtarefas', () => {
     expect(ultimo().subtarefas).toBe(true);
     expect(ultimo().view).toBe('geral');
     expect([...ultimo().expandidas.raias]).toEqual(['a']);
-    expect(hash()).toBe('#exp=a&sub=1');
+    expect(hash()).toBe('#view=geral&exp=a&sub=1');
     expect(alternador().getAttribute('aria-pressed')).toBe('true');
     await clicar(alternador());
     expect(ultimo().subtarefas).toBe(false);
-    expect(hash()).toBe('#exp=a');
+    expect(hash()).toBe('#view=geral&exp=a');
     expect(alternador().getAttribute('aria-pressed')).toBe('false');
   });
 
@@ -162,13 +163,13 @@ describe('alternador Subtarefas', () => {
     await clicar(alternador());
     window.history.back();
     await new Promise((r) => setTimeout(r, 50));
-    expect(hash()).toBe('#exp=a');
+    expect(hash()).toBe('#view=geral&exp=a');
     expect(alternador().getAttribute('aria-pressed')).toBe('false');
   });
 });
 
 describe('expansão por tarefa', () => {
-  beforeEach(async () => montar('/pt-BR/flows/d/#exp=a'));
+  beforeEach(async () => montar('/pt-BR/flows/d/#view=geral&exp=a'));
 
   it('lists the tasks of the expanded lanes that have Subtarefas, with the real N in the accessible name', () => {
     expect(['a1', 'a2'].map((id) => tarefa(id).getAttribute('aria-expanded'))).toEqual(['false', 'false']);
@@ -181,29 +182,29 @@ describe('expansão por tarefa', () => {
     await clicar(tarefa('a2'));
     expect([...ultimo().expandidas.subtarefas]).toEqual(['a2']);
     expect(ultimo().subtarefas).toBe(false);
-    expect(hash()).toBe('#exp=r=a;s=a2');
+    expect(hash()).toBe('#view=geral&exp=r=a;s=a2');
     expect(tarefa('a2').getAttribute('aria-expanded')).toBe('true');
     expect(tarefa('a1').getAttribute('aria-expanded')).toBe('false');
     await clicar(tarefa('a2'));
-    expect(hash()).toBe('#exp=a');
+    expect(hash()).toBe('#view=geral&exp=a');
   });
 
   it('the global toggle takes over every task and turning it off clears the per-task set', async () => {
     await clicar(tarefa('a1'));
     await clicar(alternador());
-    expect(hash()).toBe('#exp=a&sub=1');
+    expect(hash()).toBe('#view=geral&exp=a&sub=1');
     expect(tarefa('a1').disabled).toBe(true);
     expect(tarefa('a2').getAttribute('aria-expanded')).toBe('true');
     await clicar(alternador());
-    expect(hash()).toBe('#exp=a');
+    expect(hash()).toBe('#view=geral&exp=a');
     expect([...ultimo().expandidas.subtarefas]).toEqual([]);
   });
 
   it('the URL reproduces the state', async () => {
     controlador.destruir();
     document.querySelector('[data-flow-subtarefas]')?.remove();
-    await montar('/pt-BR/flows/d/#exp=r=a;s=a1&sub=0');
+    await montar('/pt-BR/flows/d/#view=geral&exp=r=a;s=a1&sub=0');
     expect(tarefa('a1').getAttribute('aria-expanded')).toBe('true');
-    expect(hash()).toBe('#exp=r=a;s=a1');
+    expect(hash()).toBe('#view=geral&exp=r=a;s=a1');
   });
 });

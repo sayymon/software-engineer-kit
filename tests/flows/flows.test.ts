@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
-import { readFileSync } from 'node:fs';
+import { globSync, readFileSync } from 'node:fs';
+import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
 import { checkDoc, validateAgainstSchema, type Doc } from '../../lib/flows';
 import { guideDir, loadGuideDoc } from '../../lib/guide';
@@ -7,6 +8,11 @@ import { guideProblems } from '../../tools/validate/checks/flows';
 const root = new URL('../../', import.meta.url).pathname;
 const schema = JSON.parse(readFileSync(`${root}schema/flows.schema.json`, 'utf8')) as object;
 const doc = () => structuredClone(loadGuideDoc(guideDir(`${root}content`))) as Doc;
+/** Items of a list summed over every guide file as written on disk, so the merge is checked without fixed counts. */
+const rawCount = (list: string) =>
+  globSync('**/*.yaml', { cwd: guideDir(`${root}content`) })
+    .map((f) => parse(readFileSync(`${guideDir(`${root}content`)}/${f}`, 'utf8')) as Record<string, unknown>)
+    .reduce((n, data) => n + (Array.isArray(data?.[list]) ? (data[list] as unknown[]).length : 0), 0);
 describe('guide flows', () => {
   it('has the common library plus the 12 demands, in the declared order', () => {
     const d = doc();
@@ -16,16 +22,16 @@ describe('guide flows', () => {
     const d = doc();
     expect(validateAgainstSchema(d, schema)).toEqual([]);
     expect(checkDoc(d)).toEqual([]);
-    expect(d.raias.length).toBe(71);
-    expect(d.decisoes.length).toBe(544);
+    expect(d.raias.length).toBe(rawCount('raias'));
+    expect(d.decisoes.length).toBe(rawCount('decisoes'));
   });
-  it('carries the guide catalog: 127 techniques and 4 requirements, plus rituals and questions', () => {
+  it('carries the guide catalog: techniques, requirements, rituals and questions of every file', () => {
     const d = doc();
-    expect(d.tecnicas.length).toBe(127);
+    expect(d.tecnicas.length).toBe(rawCount('tecnicas'));
     expect(d.tecnicas.map((t: Doc) => t.id)).toContain('tec_circuit_breaker');
-    expect(d.requisitos.length).toBe(4);
-    expect(d.ritos.length).toBe(16);
-    expect(d.perguntas.length).toBe(451);
+    expect(d.requisitos.length).toBe(rawCount('requisitos'));
+    expect(d.ritos.length).toBe(rawCount('ritos'));
+    expect(d.perguntas.length).toBe(rawCount('perguntas'));
   });
   it('detects a transition to a missing node', () => {
     const d = doc();

@@ -3,9 +3,10 @@
 // One route for every page of a locale: entity pages and the generated listings (see render/routes.ts).
 import Base from '../../layouts/Base.astro';
 import { buildLocales, ctxFor, siteIndex } from '../../kit';
-import { siteRoutes } from '../../render/routes';
+import { areaDeRota, siteRoutes } from '../../render/routes';
 import { renderEntity } from '../../render/entity';
 import { renderLayer, renderLicenses, renderJourneys, renderSection } from '../../render/layers';
+import { renderArea } from '../../render/areas';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) =>
     siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })),
@@ -22,6 +23,7 @@ let tipo = 'page';
 let fallback = false;
 let diagrams = 0;
 let flow = false;
+const area = areaDeRota(ctx.index, route.slug);
 switch (route.kind) {
   case 'entity': {
     const page = ctx.index.byId.get(route.id)!;
@@ -56,16 +58,16 @@ switch (route.kind) {
     layer = 'fundamentals';
     tipo = 'licenses';
     break;
-  case 'journeys':
-    html = renderJourneys(ctx);
-    title = ctx.t('layer.journeys');
-    description = ctx.t('layerdesc.journeys');
-    layer = 'journeys';
-    tipo = 'journeys';
+  case 'area':
+    html = route.area === 'journeys' ? renderJourneys(ctx) : renderArea(ctx, route.area);
+    title = ctx.t(`nav.area.${route.area}`);
+    description = ctx.t(`areadesc.${route.area}`);
+    layer = route.area;
+    tipo = 'area';
     break;
 }
 ---
-<Base locale={locale} title={title} slug={route.slug} base={ctx.base} description={description} layer={layer} tipo={tipo} fallback={fallback} hasDiagram={diagrams > 0} hasFlow={flow}>
+<Base locale={locale} title={title} slug={route.slug} base={ctx.base} description={description} layer={layer} tipo={tipo} fallback={fallback} hasDiagram={diagrams > 0} hasFlow={flow} area={area}>
   <article>
     <Fragment set:html={html} />
   </article>

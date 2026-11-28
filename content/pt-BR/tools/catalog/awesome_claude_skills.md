@@ -49,6 +49,7 @@ tags:
 - **Fonte do preço:** não verificado
 ## 📝 Descrição
 Lista curada de skills para Claude.
+Vale como índice para descobrir skills. A qualidade e a licença variam por item, então confira a origem antes de instalar. Nenhuma skill desta coleção foi catalogada ainda.
 ## ⏰ Quando Utilizar
 - Referência da faixa mais barata em [[colecoes_registros_skills|Coleções e registros de skills]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

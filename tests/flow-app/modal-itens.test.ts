@@ -273,6 +273,32 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
     expect(dialogo().querySelector('h2')?.textContent).toBe('Qual a pergunta?');
     expect([...(secao('citada-em')?.querySelectorAll<HTMLElement>('button[data-flow-item]') ?? [])].map((b) => b.dataset.id)).toEqual(['a_t1']);
     expect(dialogo().querySelector('a.flow-modal__pagina')).toBeNull();
+    expect(secao('como-responder')).toBeNull(); // the question declares no technique and no artifact
+    expect(secao('onde-registrar')).toBeNull();
+  });
+
+  it('pergunta: how to answer (techniques) and where to record (artifacts) link to their pages, before where it is asked', async () => {
+    modal.destruir();
+    await montar({
+      f: fluxo({
+        perguntas: {
+          pq1: {
+            texto: 'Qual a pergunta?',
+            respondeCom: [{ id: 'tec_okrs', nome: 'OKRs', url: '/t/okrs/' }],
+            registraEm: [{ id: 'metricas_de_sucesso', nome: 'Métricas de sucesso', url: '/a/metricas/' }, { id: 'sem_pagina', nome: 'Sem página', url: null }],
+          },
+        },
+      }),
+    });
+    await abrir('a_t1');
+    dialogo().querySelector<HTMLButtonElement>('button[data-flow-item="pergunta"]')?.click();
+    await tick();
+    expect(secao('como-responder')?.textContent).toContain(t('flow.modal.como_responder'));
+    expect([...(secao('como-responder')?.querySelectorAll('a') ?? [])].map((a) => `${a.textContent}:${a.getAttribute('href')}`)).toEqual(['OKRs:/t/okrs/']);
+    expect([...(secao('onde-registrar')?.querySelectorAll('a') ?? [])].map((a) => a.getAttribute('href'))).toEqual(['/a/metricas/']);
+    expect(secao('onde-registrar')?.textContent).toContain('Sem página'); // no page: plain text, no link
+    const ordem = [...dialogo().querySelectorAll<HTMLElement>('[data-flow-secao]')].map((s) => s.dataset.flowSecao);
+    expect(ordem.indexOf('como-responder')).toBeLessThan(ordem.indexOf('citada-em'));
   });
 
   it('a late answer does not rename the item the user has moved on from', async () => {
@@ -318,12 +344,12 @@ describe('planejarDestaque (Requirement 8.4)', () => {
 
   it('changes nothing when the View already draws the Nó', () => {
     expect(planejarDestaque(grafo, estado('#view=completo'), 'b_t1')).toEqual({ alvo: 'b_t1' });
-    expect(planejarDestaque(grafo, estado('#exp=b'), 'b_t1')).toEqual({ alvo: 'b_t1' });
+    expect(planejarDestaque(grafo, estado('#view=geral&exp=b'), 'b_t1')).toEqual({ alvo: 'b_t1' });
     expect(planejarDestaque(grafo, estado('#view=raia:b'), 'b_t1')).toEqual({ alvo: 'b_t1' });
   });
 
   it('expands the collapsed lane of the Nó in the Visão geral and keeps the others', () => {
-    const plano = planejarDestaque(grafo, estado('#exp=a'), 'b_t1');
+    const plano = planejarDestaque(grafo, estado('#view=geral&exp=a'), 'b_t1');
     expect(plano?.alvo).toBe('b_t1');
     expect([...(plano?.mudanca?.exp?.raias ?? [])].sort()).toEqual(['a', 'b']);
     expect(plano?.mudanca?.view).toBeUndefined();
@@ -336,11 +362,11 @@ describe('planejarDestaque (Requirement 8.4)', () => {
   });
 
   it('turns on the subtasks of the task for a Subtarefa, and falls back to the task in a lane View', () => {
-    const geral = planejarDestaque(grafo, estadoVazio(), 'b_t1_s1');
+    const geral = planejarDestaque(grafo, estado('#view=geral'), 'b_t1_s1');
     expect([...(geral?.mudanca?.exp?.raias ?? [])]).toEqual(['b']);
     expect([...(geral?.mudanca?.exp?.subtarefas ?? [])]).toEqual(['b_t1']);
     expect(geral?.alvo).toBe('b_t1_s1');
-    expect(planejarDestaque(grafo, estado('#exp=b&sub=1'), 'b_t1_s1')).toEqual({ alvo: 'b_t1_s1' });
+    expect(planejarDestaque(grafo, estado('#view=geral&exp=b&sub=1'), 'b_t1_s1')).toEqual({ alvo: 'b_t1_s1' });
     const raia = planejarDestaque(grafo, estado('#view=raia:b'), 'b_t1_s1');
     expect(raia).toEqual({ alvo: 'b_t1' }); // a lane View has only the global subtasks toggle
   });
@@ -407,7 +433,7 @@ describe('ilha: destacar no Diagrama (Requirements 8.3, 8.4)', () => {
   };
 
   it('closes the modal, expands the lane of a producer in another lane, highlights, scrolls and focuses it, with one history step', async () => {
-    await montarIlha('#exp=a');
+    await montarIlha('#view=geral&exp=a');
     const entradas = window.history.length;
     await abrirNo('a_t1');
     botao('Documento').click();

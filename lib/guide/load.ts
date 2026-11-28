@@ -32,7 +32,7 @@ export class GuideLoadError extends Error {
 function readOne(file: string): GuideDoc {
   let data: unknown;
   try {
-    data = YAML.parse(readFileSync(file, 'utf8'), { schema: 'core', uniqueKeys: false });
+    data = YAML.parse(readFileSync(file, 'utf8'), { schema: 'core' });
   } catch (error) {
     throw new GuideLoadError(file, (error as Error).message);
   }

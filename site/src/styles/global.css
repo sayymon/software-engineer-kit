@@ -149,3 +149,69 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 .flow-stage { cursor: grab; }
 .flow-stage--grabbing, .flow-stage--grabbing * { cursor: grabbing; user-select: none; }
 .flow-stage [data-id][role="button"]:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+/* O nó pede clique, não arraste: cursor de clique sobre nós, clusters e rótulos de raia (o resto do palco segue "arrastar"). */
+.flow-stage [data-id][role="button"], .flow-diagrama .cluster-label, .flow-diagrama .cluster-label * { cursor: pointer; }
+.flow-stage[data-perspectiva="texto"] { cursor: auto; }
+.flow-stage[data-perspectiva="texto"] [data-id][role="button"] { cursor: pointer; }
+
+/* Tela expandida do diagrama: o palco cobre a viewport e os controles flutuam sobre ele. */
+.flow-stage--expandido { position: fixed; inset: 0; z-index: 80; margin: 0; border: 0; border-radius: 0; min-height: 0; width: 100vw; height: 100vh; height: 100dvh; max-height: none; background: var(--color-bg); }
+.flow-zoom { gap: var(--space-1); }
+.flow-zoom__botoes { display: inline-flex; gap: var(--space-1); }
+.flow-zoom__botoes[hidden] { display: none; }
+.flow-zoom--flutuante { position: fixed; z-index: 81; right: var(--space-3); bottom: var(--space-3); margin: 0; padding: 0.25rem; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-bg); box-shadow: 0 8px 24px -12px rgb(0 0 0 / 0.5); }
+.flow-ajuda--flutuante { position: fixed; z-index: 81; left: var(--space-3); bottom: var(--space-3); max-width: min(40rem, 55vw); margin: 0; padding: var(--space-1) var(--space-2); border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-bg); font-size: 0.85rem; }
+@media (max-width: 47.9rem) { .flow-ajuda--flutuante { display: none; } }
+
+/* Artefatos e variáveis do playbook: chip clicável com ponto colorido pelo tipo (paleta Okabe-Ito, amigável a daltonismo).
+   `--flow-tipo` é a cor do tipo; o texto do tipo segue ao lado do nome, o ponto é só o toque visual. */
+.flow-modal__dado { --flow-tipo: var(--color-muted); }
+.flow-modal__dado[data-artefato-tipo="acao"] { --flow-tipo: #e69f00; }
+.flow-modal__dado[data-artefato-tipo="adr"] { --flow-tipo: #7b5ea7; }
+.flow-modal__dado[data-artefato-tipo="agente"] { --flow-tipo: #b8860b; }
+.flow-modal__dado[data-artefato-tipo="ambiente"] { --flow-tipo: #8c6d31; }
+.flow-modal__dado[data-artefato-tipo="codigo"] { --flow-tipo: #56b4e9; }
+.flow-modal__dado[data-artefato-tipo="commit"] { --flow-tipo: #525252; }
+.flow-modal__dado[data-artefato-tipo="dashboard"] { --flow-tipo: #17a398; }
+.flow-modal__dado[data-artefato-tipo="diagrama"] { --flow-tipo: #999999; }
+.flow-modal__dado[data-artefato-tipo="documento"] { --flow-tipo: #0072b2; }
+.flow-modal__dado[data-artefato-tipo="evidencia"] { --flow-tipo: #009e73; }
+.flow-modal__dado[data-artefato-tipo="pull_request"] { --flow-tipo: #a63603; }
+.flow-modal__dado[data-artefato-tipo="sinal"] { --flow-tipo: #d55e00; }
+.flow-modal__dado[data-artefato-tipo="skill"] { --flow-tipo: #b15928; }
+.flow-modal__dado[data-artefato-tipo="teste"] { --flow-tipo: #cc79a7; }
+.flow-modal__dado[data-tipo-dado="variavel"] { --flow-tipo: var(--color-accent); }
+.flow-modal__dado-btn { display: inline-flex; align-items: center; gap: 0.35rem; font: inherit; cursor: pointer; text-align: left; border: 1px solid color-mix(in srgb, var(--flow-tipo) 55%, var(--color-border)); background: color-mix(in srgb, var(--flow-tipo) 12%, var(--color-bg)); color: var(--color-text); text-decoration: none; border-radius: 999px; padding: 0.05rem 0.55rem; }
+.flow-modal__dado-btn:hover { background: color-mix(in srgb, var(--flow-tipo) 24%, var(--color-bg)); }
+.flow-modal__dado-dot { flex: none; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--flow-tipo); }
+.flow-modal__dado[data-tipo-dado="variavel"] .flow-modal__dado-dot { background: transparent; border: 2px solid var(--flow-tipo); }
+.flow-modal__dado-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* Perspectiva "Fluxo em texto": raias em seções, nós clicáveis e transições embaixo de cada nó. */
+.flow-texto { max-width: var(--prose-width); font-size: 0.95rem; }
+.flow-texto__raias { display: grid; gap: var(--space-3); }
+.flow-texto__raia h3 { margin: 0 0 var(--space-1); padding-left: 0.5rem; border-left: 0.4rem solid var(--raia-cor, #888888); }
+.flow-texto__nos { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.2rem; }
+.flow-texto__item { margin: 0; }
+.flow-texto__no { font: inherit; cursor: pointer; text-align: left; background: none; border: 0; padding: 0; color: var(--color-text); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--raia-cor, #888888) 70%, transparent); }
+.flow-texto__no:hover { color: var(--color-accent); }
+.flow-texto__no[data-selecionado="true"] { font-weight: 600; }
+.flow-texto__no[data-destacado="true"] { outline: 2px solid var(--color-focus); outline-offset: 2px; font-weight: 600; }
+.flow-texto__lista { margin: 0.15rem 0 0.3rem; padding-left: 1.1rem; display: grid; gap: 0.15rem; }
+.flow-texto__subtarefa .flow-texto__no { text-decoration-style: dashed; }
+.flow-texto__cond { color: var(--color-accent); }
+.flow-texto__raia--colapsada { padding: var(--space-2); border: 1px solid var(--color-border); border-radius: var(--radius); }
+.flow-texto__raia--colapsada > .muted { margin: 0 0 var(--space-1); }
+.flow-texto__expandir { font: inherit; cursor: pointer; }
+
+/* Jornadas Area island (data-island="jornadas"): busca, emissor, área, "Limpar filtros" and "N de M" */
+.jornadas-controls { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin-block: var(--space-2); }
+.jornadas-controls input[type="search"] { flex: 1; min-width: 12rem; padding: var(--space-2); border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-bg); color: var(--color-text); }
+.jornadas-controls select { font: inherit; padding: var(--space-2); border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-bg); color: var(--color-text); max-width: 16rem; }
+.jornadas-controls button { font: inherit; padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-bg); color: var(--color-text); cursor: pointer; }
+.jornadas-controls [hidden] { display: none; }
+.jornadas-controls .count { padding-block: var(--space-2); }
+/* The filterable items set `display: flex/grid` themselves, so the hidden attribute needs reinforcement. */
+[data-jornadas-item][hidden] { display: none; }
+.jornadas-vazia { color: var(--color-muted); }

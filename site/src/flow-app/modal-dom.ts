@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // DOM helpers shared by the content of the Modal_de_Playbook (modal-conteudo.ts: Nós) and the item details (modal-itens.ts).
 // Everything reaches the DOM through `textContent` and `createElement`, never `innerHTML`.
+import type { DestinoApi } from '../render/api';
 import type { ContextoDoModal } from './modal';
 
 /** `[[id]]`, `[[id|label]]` and `[[id#anchor|label]]` of the guide text: the label, or the id. */
@@ -63,4 +64,16 @@ export function linkCanonico(doc: Document, ctx: ContextoDoModal, url: string | 
   const a = el(doc, 'a', 'flow-modal__pagina', ctx.t('flow.modal.abrir_pagina'));
   a.href = url;
   return a;
+}
+
+/** Links to canonical pages (techniques, artifacts, skills); plain text when the item has no page. */
+export function secaoDeDestinos(doc: Document, titulo: string, chave: string, destinos: DestinoApi[] | undefined): HTMLElement | undefined {
+  if (!destinos?.length) return undefined;
+  const itens = destinos.map((d) => {
+    if (!d.url) return el(doc, 'span', '', d.nome);
+    const a = el(doc, 'a', 'flow-modal__destino', d.nome);
+    a.href = d.url;
+    return a;
+  });
+  return secao(doc, titulo, chave, lista(doc, itens));
 }

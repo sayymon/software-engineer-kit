@@ -24,12 +24,36 @@ Prover um kit navegável e interativo que guia o engenheiro em todos os tipos de
 - as perguntas-chave que precisam ser respondidas;
 - quem faz o quê em cada etapa.
 
+## Estratégia de sustentabilidade e monetização futura
+
+O núcleo do kit permanece aberto, bilíngue, utilizável offline e sem exigir conta. A receita futura financia a manutenção e a evolução do conteúdo, sem vender uma cópia do catálogo público nem condicionar o acesso ao conhecimento essencial.
+
+A evolução comercial segue a evidência de uso e começa por ofertas que adicionam execução, contexto e suporte:
+
+- **Parcerias e afiliação editorial:** links de afiliação para ferramentas SaaS e outras ferramentas podem existir quando forem úteis à decisão. Cada vínculo comercial deve ser identificado de forma visível, trazer fonte e data de verificação, e jamais alterar a recomendação, a ordem ou os critérios editoriais do catálogo.
+- **Publicidade preservando a experiência:** publicidade só entra depois de validar que financia valor real ao leitor. Ela fica fora do fluxo de leitura, de diagramas, de busca e de decisões. O site não usa intersticiais, reprodução automática, bloqueio de conteúdo, dark patterns ou rastreamento desnecessário. O formato, a frequência, a segmentação e os limites de desempenho exigem uma decisão documentada e métricas de impacto antes de adoção.
+- **Ofertas educacionais e de distribuição:** cursos, templates, workshops, cohorts e outros infoprodutos podem ser vendidos em plataformas adequadas, incluindo marketplaces de infoprodutos. YouTube e outros canais servem para ensinar, demonstrar casos de uso e levar pessoas ao kit e às ofertas, sem transformar o conteúdo editorial em publicidade disfarçada.
+- **Ofertas para times:** diagnóstico, adaptação de fluxos, playbooks executáveis, templates e agentes especializados podem transformar o conhecimento aberto em implementação assistida para equipes.
+- **Módulo pago para equipes, posterior:** uma oferta privada pode acompanhar projetos e demandas dentro de ferramentas de trabalho, como Jira, e em clientes de IA, como Claude e ChatGPT. Ela pode expor o conhecimento por MCP, registrar evidências e artefatos, orientar fluxos e medir adoção. A forma de distribuição, os marketplaces disponíveis e as regras de monetização dependem das políticas vigentes de cada plataforma e serão avaliadas antes de qualquer compromisso comercial.
+
+A hipótese principal é serviço e produto para times primeiro, seguido de software quando padrões pagos se repetirem. Publicidade e afiliação são receitas complementares e nunca orientam o modelo de domínio, a navegação ou a escolha de ferramenta.
+
 ## Métricas de sucesso
+
+### Utilidade e alcance
 
 - Estrelas no GitHub.
 - Comentários nos posts de divulgação.
 - Cobertura do catálogo: ferramentas, conceitos e técnicas registrados.
 - Qualidade do kit quando aplicado em diferentes tipos de projeto.
+
+### Validação de sustentabilidade
+
+- Pessoas que retornam ao kit para decidir ou executar trabalho real.
+- Cliques qualificados em parcerias identificadas, sem queda em confiança, desempenho ou sucesso de navegação.
+- Conversas, diagnósticos e implementações contratadas por times.
+- Receita recorrente e renovação de ofertas para equipes.
+- Padrões de dor repetidos que justifiquem transformar serviço em módulo pago.
 
 ### Como medir a qualidade (pós-entrega)
 
@@ -54,7 +78,8 @@ Site visual, navegável, interativo e imersivo, com:
 - Casos de uso e funcionalidades: `docs/use-cases.md`.
 - Decisões: ADRs em `docs/adr/`.
 
-## Fora do escopo
+## Fora do escopo por enquanto
 
-- Agente que executa os fluxos e emula projetos, features e bugs a partir dos fluxos de demanda. Ele é a entrega posterior que mede a qualidade do kit. O conteúdo já nasce estruturado para que agentes possam consumi-lo.
-- Contas de usuário, progresso salvo e backend.
+- Um módulo pago para equipes, agentes que acompanham projetos, integrações com Jira, MCP e clientes ou marketplaces de IA. Essas capacidades dependem de evidência de uso, definição de permissões, segurança, privacidade, contratos de plataforma e uma entrega futura própria. O conteúdo já nasce estruturado para que agentes possam consumi-lo.
+- Contas de usuário, progresso salvo, cobrança, dados privados e backend. O site público continua estático até uma necessidade concreta de colaboração, personalização ou integração justificar esses componentes.
+- Publicidade ou afiliação sem uma política editorial, identificação explícita, critérios de qualidade e métricas que comprovem que a experiência do leitor permanece protegida.

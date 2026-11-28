@@ -11,9 +11,9 @@ const strs = (v: unknown): string[] => (Array.isArray(v) ? (v as string[]) : [])
 
 /**
  * Demands whose tasks must declare a tool category, a practical guide or the explicit `sem_ferramenta` marker.
- * Only `feature` is listed (its data is linked). Other demands stay valid without the fields.
+ * `comum` and `feature` are listed (their data is linked). Other demands stay valid without the fields.
  */
-export const DEMANDAS_COM_LIGACAO_OBRIGATORIA: readonly string[] = ['feature'];
+export const DEMANDAS_COM_LIGACAO_OBRIGATORIA: readonly string[] = ['comum', 'feature'];
 
 const CAMPOS_REPETIDOS = [
   ['categorias_ferramenta', 'CATEGORIA_FERRAMENTA_DUPLICADA', 'a categoria de ferramenta'],

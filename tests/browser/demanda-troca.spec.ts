@@ -35,23 +35,26 @@ test('percorre as Demandas pelo seletor e as Views de cada uma, sem recarregar n
     await pronto(page);
     expect(new URL(page.url()).pathname, `${demanda}: rota`).toBe(`/pt-BR/flows/${demanda}/`);
     expect(await page.title(), `${demanda}: título`).toBe(tituloEstatico(demanda));
-    await expect(aba(page, 'geral')).toHaveAttribute('aria-selected', 'true');
-    expect(hash(page), `${demanda}: a Demanda abre na Visão geral`).toBe('');
+    // 2.5: a Demanda abre na raia orquestradora (a primeira raia do guia), sem ocupar o fragmento.
+    const raias = abasDeRaia(demanda);
+    await expect(aba(page, raias[0] as string)).toHaveAttribute('aria-selected', 'true');
+    await expect(palco(page)).toHaveAttribute('data-view', raias[0] as string);
+    expect(hash(page), `${demanda}: a Demanda abre na raia orquestradora`).toBe('');
     expect(await nosDesenhados(page), `${demanda}: Diagrama vazio`).toBeGreaterThan(0);
 
     // 2.5: tabs in the order geral, lanes as the guide declares them, completo.
     const abas = await page.locator('[role="tab"]').evaluateAll((bs) => bs.map((b) => (b as HTMLElement).dataset.view));
-    expect(abas, `${demanda}: abas`).toEqual(['geral', ...abasDeRaia(demanda), 'completo']);
+    expect(abas, `${demanda}: abas`).toEqual(['geral', ...raias, 'completo']);
 
     // Every View of a lane (the first lane after the orchestrator, then the last one), the full flow, and back to the Visão geral.
-    const raias = abasDeRaia(demanda);
     const alvos = [...new Set([raias[1] ?? raias[0], raias.at(-1) as string, 'completo', 'geral'])];
     for (const view of alvos) {
       await aba(page, view).click();
       await expect(palco(page)).toHaveAttribute('data-view', view);
       await pronto(page);
       await expect(aba(page, view)).toHaveAttribute('aria-selected', 'true');
-      expect(hash(page), `${demanda}/${view}: URL`).toBe(view === 'geral' ? '' : `#view=${view}`);
+      // A Visão geral escolhida é explícita no fragmento: a ausência de View significa a raia orquestradora.
+      expect(hash(page), `${demanda}/${view}: URL`).toBe(view === 'geral' ? '#view=geral' : `#view=${view}`);
       expect(await nosDesenhados(page), `${demanda}/${view}: Diagrama vazio`).toBeGreaterThan(0);
       expect(await marca(page), `${demanda}/${view}: a página recarregou`).toBe(1);
     }
@@ -60,24 +63,28 @@ test('percorre as Demandas pelo seletor e as Views de cada uma, sem recarregar n
   }
 });
 
-// 2.7: the URL carries the View. `?visao=completo` is the old alias of `#view=completo`. A hash-only goto keeps the page, so `abrir` reloads.
+// 2.7: the URL carries the View. The bare URL opens the orchestration lane; an explicit `#view=geral` opens the Visão geral.
+// `?visao=completo` is the old alias of `#view=completo`. A hash-only goto keeps the page, so `abrir` reloads.
 for (const demanda of demandas) {
   test(`abre por URL já posicionada na View: ${demanda}`, async ({ page }) => {
     test.setTimeout(240_000);
     const erros = coletarErros(page);
-    const raia = abasDeRaia(demanda).at(1) as string;
+    const raias = abasDeRaia(demanda);
+    const orquestradora = raias[0] as string;
+    const raia = raias.at(1) as string;
     const casos = [
-      { url: `/pt-BR/flows/${demanda}/`, view: 'geral' },
-      { url: `/pt-BR/flows/${demanda}/#view=${raia}`, view: raia },
-      { url: `/pt-BR/flows/${demanda}/#view=completo`, view: 'completo' },
-      { url: `/pt-BR/flows/${demanda}/?visao=completo`, view: 'completo' },
+      { url: `/pt-BR/flows/${demanda}/`, view: orquestradora, hash: '' },
+      { url: `/pt-BR/flows/${demanda}/#view=geral`, view: 'geral', hash: '#view=geral' },
+      { url: `/pt-BR/flows/${demanda}/#view=${raia}`, view: raia, hash: `#view=${raia}` },
+      { url: `/pt-BR/flows/${demanda}/#view=completo`, view: 'completo', hash: '#view=completo' },
+      { url: `/pt-BR/flows/${demanda}/?visao=completo`, view: 'completo', hash: '#view=completo' },
     ];
     for (const c of casos) {
       await abrir(page, c.url);
       await expect(palco(page)).toHaveAttribute('data-view', c.view);
       await expect(aba(page, c.view)).toHaveAttribute('aria-selected', 'true');
       expect(new URL(page.url()).pathname).toBe(`/pt-BR/flows/${demanda}/`);
-      expect(hash(page), `${c.url}: URL canônica`).toBe(c.view === 'geral' ? '' : `#view=${c.view}`);
+      expect(hash(page), `${c.url}: URL canônica`).toBe(c.hash);
       expect(await nosDesenhados(page), `${c.url}: Diagrama vazio`).toBeGreaterThan(0);
     }
     expect(erros).toEqual([]);

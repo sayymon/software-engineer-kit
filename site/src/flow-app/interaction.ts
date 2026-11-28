@@ -1,11 +1,14 @@
 // SPDX-License-Identifier: MIT
 // Interaction of the Diagrama (Requirements 3.2 to 3.11): click (up to 3 px of movement) opens the Nó, a longer drag pans the area
 // with the `grabbing` cursor and opens nothing, arrows scroll the area (or move focus between Nós), Ctrl/Cmd + wheel zooms (a plain
-// wheel keeps scrolling the page), zoom buttons, a gesture help text tied by `aria-describedby`, Enter/Space on a focused Nó.
+// wheel keeps scrolling the page), zoom buttons, the expanded-screen toggle (a fixed overlay over the viewport, Esc leaves it),
+// a gesture help text tied by `aria-describedby`, Enter/Space on a focused Nó.
 // Independent of the island: it receives the scroll container (the stage), a translator and, optionally, a callback. Opening a Nó
 // emits `CustomEvent('flow:abrir-no', { detail: { id }, bubbles: true })` on the container (the modal listens to it, phase 7).
 // Zoom is kept in this module and re-applied to every svg the Renderizador draws, so it survives a redraw. It only changes the
 // svg width: `data-id`, focus and selection are untouched.
+// `aplicarPerspectiva` follows the Perspectiva in force: `texto` hides the zoom buttons (there is no svg to scale) and swaps the
+// gesture help; the expanded-screen toggle stays for every Perspectiva.
 
 export const LIMITE_DE_CLIQUE_PX = 3;
 export const ZOOM_MIN = 0.25;
@@ -18,6 +21,8 @@ export const EVENTO_EXPANDIR_RAIA = 'flow:expandir-raia';
 /** The label of an expanded lane was clicked: open the View `raia:<id>` (Requirement 4.3). */
 export const EVENTO_ABRIR_RAIA = 'flow:abrir-raia';
 const PREFIXO_CLUSTER = 'cluster:';
+/** Perspectives the help text knows: `texto` swaps it. Anything else keeps the diagram help. */
+export const PERSPECTIVA_TEXTO = 'texto';
 
 const SELETOR_NO = '[data-id][role="button"]';
 
@@ -32,6 +37,12 @@ export interface OpcoesDeInteracao {
 export interface InteracaoMontada {
   zoom(): number;
   definirZoom(valor: number): void;
+  /** True while the stage covers the viewport (the "tela expandida" mode). */
+  expandido(): boolean;
+  /** Covers the viewport with the stage (`true`) or returns it to its place in the page (`false`). */
+  definirExpandido(valor: boolean): void;
+  /** Adapts the controls to the Perspectiva in force (`texto` hides the zoom buttons and swaps the help). */
+  aplicarPerspectiva(perspectiva: string): void;
   destruir(): void;
 }
 
@@ -65,6 +76,7 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   const { t } = opcoes;
   const doc = palco.ownerDocument;
   let zoom = 1;
+  let emTelaExpandida = false;
 
   // --- help text and zoom buttons (outside the stage: a redraw replaces the stage children) ---
   const ajuda = doc.createElement('p');
@@ -73,8 +85,10 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   ajuda.textContent = t('flow.gestures.help');
   const barra = doc.createElement('div');
   barra.className = 'flow-zoom';
-  barra.setAttribute('role', 'group');
-  barra.setAttribute('aria-label', t('flow.zoom.group'));
+  const grupoZoom = doc.createElement('span');
+  grupoZoom.className = 'flow-zoom__botoes';
+  grupoZoom.setAttribute('role', 'group');
+  grupoZoom.setAttribute('aria-label', t('flow.zoom.group'));
   const botao = (acao: string, texto: string, rotulo: string): HTMLButtonElement => {
     const b = doc.createElement('button');
     b.type = 'button';
@@ -86,7 +100,16 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   const menos = botao('menos', '−', t('flow.zoom.out'));
   const reset = botao('reset', '100%', t('flow.zoom.reset'));
   const mais = botao('mais', '+', t('flow.zoom.in'));
-  barra.append(menos, reset, mais);
+  grupoZoom.append(menos, reset, mais);
+  // "Tela expandida": the stage covers the viewport (a fixed overlay, so it also works where the Fullscreen API is not
+  // available), Esc and the button itself leave it, and the controls float over the stage.
+  const expandir = doc.createElement('button');
+  expandir.type = 'button';
+  expandir.dataset.flowExpandir = '';
+  expandir.textContent = t('flow.expandir');
+  expandir.setAttribute('aria-label', t('flow.expandir.rotulo'));
+  expandir.setAttribute('aria-pressed', 'false');
+  barra.append(grupoZoom, expandir);
   palco.before(barra, ajuda);
   const descrevia = palco.getAttribute('aria-describedby');
   palco.setAttribute('aria-describedby', [descrevia, ajuda.id].filter(Boolean).join(' '));
@@ -125,6 +148,30 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
     else definirZoom(1);
   };
   barra.addEventListener('click', aoZoomClicar);
+
+  // --- tela expandida: the stage covers the viewport, the controls float over it ---
+  const definirExpandido = (valor: boolean): void => {
+    if (valor === emTelaExpandida) return;
+    emTelaExpandida = valor;
+    palco.classList.toggle('flow-stage--expandido', valor);
+    barra.classList.toggle('flow-zoom--flutuante', valor);
+    ajuda.classList.toggle('flow-ajuda--flutuante', valor);
+    expandir.textContent = t(valor ? 'flow.expandir.sair' : 'flow.expandir');
+    expandir.setAttribute('aria-label', t(valor ? 'flow.expandir.sair.rotulo' : 'flow.expandir.rotulo'));
+    expandir.setAttribute('aria-pressed', String(valor));
+    if (valor) palco.focus(); // the stage owns the keyboard: Esc leaves the mode
+    else expandir.focus();
+  };
+  const aoExpandirClicar = (): void => definirExpandido(!emTelaExpandida);
+  expandir.addEventListener('click', aoExpandirClicar);
+  // Esc leaves the expanded screen. Only when the focus is inside the stage: the modal (a dialog outside it) keeps its own Esc.
+  const aoTeclarDoc = (ev: KeyboardEvent): void => {
+    if (ev.key !== 'Escape' || !emTelaExpandida) return;
+    if (!palco.contains(doc.activeElement)) return;
+    ev.preventDefault();
+    definirExpandido(false);
+  };
+  doc.addEventListener('keydown', aoTeclarDoc);
 
   // A redraw replaces the svg (inside the Perspectiva container, not as a direct child of the stage): apply the current zoom to the new one.
   // `aplicarZoom` only writes `style`, which a `childList` observer does not see, so it cannot loop.
@@ -250,6 +297,13 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   return {
     zoom: () => zoom,
     definirZoom,
+    expandido: () => emTelaExpandida,
+    definirExpandido,
+    aplicarPerspectiva(perspectiva: string) {
+      const texto = perspectiva === PERSPECTIVA_TEXTO;
+      grupoZoom.hidden = texto; // a text flow has no svg to scale
+      ajuda.textContent = t(texto ? 'flow.gestures.help.texto' : 'flow.gestures.help');
+    },
     destruir() {
       palco.removeEventListener('pointerdown', aoApertar);
       palco.removeEventListener('pointermove', aoMover);
@@ -258,8 +312,11 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
       palco.removeEventListener('click', aoClicarNativo, true);
       palco.removeEventListener('wheel', aoRoda);
       palco.removeEventListener('keydown', aoTeclar);
+      doc.removeEventListener('keydown', aoTeclarDoc);
+      expandir.removeEventListener('click', aoExpandirClicar);
       barra.removeEventListener('click', aoZoomClicar);
       observador.disconnect();
+      definirExpandido(false);
       barra.remove();
       ajuda.remove();
       palco.classList.remove('flow-stage--grabbing');

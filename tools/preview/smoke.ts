@@ -150,6 +150,49 @@ async function searchPagefind(origin: string, locale: Locale, query: string): Pr
   await pf.destroy?.();
   return urls;
 }
+/**
+ * Requirements 1.3 to 1.5: Area homes (groups and totals), the Area marked for an artefato page (route under
+ * flows/, Area Catalogo) and every route of the build before the Areas still resolves (index.html on disk).
+ */
+async function checkAreasAndLegacyRoutes(origin: string, repo: FsContentRepository) {
+  for (const locale of locales) {
+    const index = new SiteIndex(locale as Locale, repo.list(locale as Locale));
+    const legacy = new Set<string>(['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys', 'fundamentals/licenses']);
+    for (const p of index.pages) {
+      legacy.add(p.route);
+      const parts = p.route.split('/');
+      if (parts.length > 2 && p.layer !== 'hubs') legacy.add(parts.slice(0, -1).join('/'));
+    }
+    const gone = [...legacy].filter((r) => !existsSync(join(outDir, locale, r, 'index.html')));
+    if (gone.length) fail(`${locale} legacy routes no longer resolve (${gone.length}): ${gone.slice(0, 10).join(', ')}`);
+    else pass(`${locale} legacy routes: ${legacy.size} routes of the previous build still resolve`);
+
+    const currentHref = (html: string) => {
+      const nav = /<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1] ?? '';
+      return [...nav.matchAll(/<a ([^>]*)>/g)].filter((m) => m[1].includes('aria-current="page"')).map((m) => /href="([^"]+)"/.exec(m[1])?.[1] ?? '');
+    };
+    for (const [area, expectIsland] of [['flows', false], ['journeys', false], ['catalog', true]] as const) {
+      const path = `${base}/${locale}/${area}/`;
+      const { status, text } = await get(origin, path);
+      if (status !== 200) {
+        fail(`${locale} area ${area}: ${path} returned ${status}`);
+        continue;
+      }
+      const totals = [...text.matchAll(/data-total="(\d+)"/g)].map((m) => Number(m[1]));
+      const declared = Number(/data-area-total="(\d+)"/.exec(text)?.[1] ?? NaN);
+      const hasIsland = /data-island="catalog"[^>]*\bhidden\b/.test(text);
+      if (!totals.length || totals.reduce((a, b) => a + b, 0) !== declared) fail(`${locale} area ${area}: group totals ${totals.join('+')} do not add up to ${declared}`);
+      else if (hasIsland !== expectIsland) fail(`${locale} area ${area}: catalog island mount point ${hasIsland ? 'present' : 'missing'}`);
+      else if (currentHref(text).join() !== path) fail(`${locale} area ${area}: header marks ${currentHref(text).join() || 'nothing'} as current`);
+      else pass(`${locale} area ${area}: ${totals.length} groups, ${declared} items`);
+    }
+    const artefato = index.ofTipo('artefato').sort((a, b) => a.id.localeCompare(b.id))[0];
+    const art = await get(origin, `${base}/${locale}/${artefato.route}/`);
+    if (art.status !== 200 || currentHref(art.text).join() !== `${base}/${locale}/catalog/`) fail(`${locale} artefato ${artefato.route}: expected Catalogo as the current Area, got ${currentHref(art.text).join() || 'nothing'}`);
+    else pass(`${locale} artefato page (${artefato.route}) is marked under Catalogo`);
+  }
+}
+
 async function main() {
   if (!existsSync(join(outDir, 'index.html'))) {
     console.error(`no build at ${outDir}. Run npm run build first.`);
@@ -203,6 +246,17 @@ async function main() {
         const missing = p.expect.filter((e) => !text.includes(e));
         if (missing.length) fail(`${locale} ${p.kind}: ${path} lacks ${missing.map((m) => JSON.stringify(m)).join(', ')}`);
         else pass(`${locale} ${p.kind}: ${path}`);
+        // The Home is immersive: it has no header, only the layer cards at the end.
+        if (p.route !== '') {
+          // Requirement 1.1/1.2: three Area entries; the page's Area is marked aria-current="page".
+          const nav = /<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/.exec(text)?.[1] ?? '';
+          const links = [...nav.matchAll(/<a [^>]*>/g)].map((m) => m[0]);
+          const current = links.filter((l) => l.includes('aria-current="page"')).length;
+          const first = p.route.split('/')[0];
+          const area = first === 'flows' ? 1 : first === 'journeys' || first === 'certifications' ? 1 : ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'hubs'].includes(first) ? 1 : 0;
+          if (links.length !== 3) fail(`${locale} ${p.kind}: header has ${links.length} Area entries, expected 3`);
+          else if (current !== area) fail(`${locale} ${p.kind}: header has ${current} aria-current entries, expected ${area}`);
+        }
         if (locale === 'en' && text.includes('data-fallback="true"') && text.includes('class="banner"')) fallbackSeen = true;
         if (p.kind === 'licenses hub') {
           const phrase = locale === 'en' ? 'not legal advice' : 'aconselhamento jurídico';
@@ -243,6 +297,20 @@ async function main() {
           fail(`${locale} ${api}: not JSON (status ${status})`);
         }
       }
+      // Catalogo API (Requirements 11.1, 11.14, 15.1): list with Facet values per item, and Facet definitions with base counts.
+      {
+        const [cat, fac] = await Promise.all(['api/catalog.json', 'api/facets.json'].map((a) => get(origin, `${base}/${locale}/${a}`)));
+        try {
+          const c = JSON.parse(cat.text);
+          const f = JSON.parse(fac.text);
+          const ids = new Set<string>((c.items ?? []).map((i: { id: string }) => i.id));
+          const consistente = (f.facetas ?? []).every((x: { valores: Array<{ valor: string; contagem: number }> }) => x.valores.length > 0 && x.valores.every((v) => v.contagem >= 0 && v.contagem <= c.count));
+          if (cat.status === 200 && fac.status === 200 && c.items?.length > 0 && c.count === ids.size && f.total === c.count && f.facetas?.some((x: { campo: string }) => x.campo === 'tipo') && consistente) pass(`${locale} api/catalog.json (${c.count} items) and api/facets.json (${f.facetas.length} facets)`);
+          else fail(`${locale} api/catalog.json or api/facets.json: unexpected payload`);
+        } catch {
+          fail(`${locale} api/catalog.json or api/facets.json: not JSON (status ${cat.status}/${fac.status})`);
+        }
+      }
       const rito = index.ofTipo('rito').sort((a, b) => a.id.localeCompare(b.id))[0];
       const found = await searchPagefind(origin, locale as Locale, rito.nome);
       if (found.some((u) => u.includes(`/${rito.route}/`))) pass(`${locale} pagefind finds rito "${rito.nome}"`);
@@ -262,6 +330,7 @@ async function main() {
     for (const f of ['pagefind.js', 'pagefind-entry.json']) {
       if (!existsSync(join(outDir, 'pagefind', f))) fail(`pagefind file missing: pagefind/${f}`);
     }
+    await checkAreasAndLegacyRoutes(origin, repo);
     checkInternalLinks();
   } finally {
     stop();

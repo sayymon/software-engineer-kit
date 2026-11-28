@@ -53,6 +53,7 @@ tags:
 - **Fonte do preço:** não verificado
 ## 📝 Descrição
 Repositório oficial de Agent Skills da Anthropic.
+Referência para skills de documento, de interface e de construção de outras skills. As skills já catalogadas aparecem na seção Skills desta página, com papéis, tarefas e licença de cada uma.
 ## ⏰ Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_codigo_revisao|Skills de código e revisão]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

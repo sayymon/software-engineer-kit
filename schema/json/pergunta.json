@@ -137,6 +137,20 @@
         "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
       }
     },
+    "responde_com": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+      }
+    },
+    "registra_em": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+      }
+    },
     "quando": {},
     "papel": {
       "type": "string",

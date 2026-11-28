@@ -430,17 +430,7 @@ claude --clear-memory .
 - Uso de skills com /nome
 - Comandos de controle (exit, clear, etc.)
 
-### Atalhos e Convenções
-
-**Referências**:
-- Caminhos de arquivo são detectados automaticamente
-- Use `file_path:line_number` para linhas específicas
-- Padrões glob para múltiplos arquivos
-
-**Skills**:
-- `/commit`: Commit automático
-- `/simplify`: Revisar código
-- `/loop 5m /test`: Executar teste a cada 5 minutos
+Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como configurar code agents]].
 
 ### Integração com Editores
 

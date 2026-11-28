@@ -9,7 +9,7 @@
 //    (the toggle is global there) the highlight falls on the task that owns it, which is always drawn.
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import { resolverNo } from './modal';
-import { VIEW_GERAL, type EstadoDoFragmento } from './state';
+import { viewInicial, type EstadoDoFragmento } from './state';
 
 export interface PlanoDeDestaque {
   /** Id of the element to highlight, scroll to and focus: the Nó, or the task of a Subtarefa the View cannot draw. */
@@ -23,7 +23,7 @@ export function planejarDestaque(grafo: ModeloDeGrafo, estado: EstadoDoFragmento
   const achado = resolverNo(grafo, id);
   if (!achado) return undefined;
   const { no, subtarefa } = achado;
-  const view = estado.view ?? VIEW_GERAL;
+  const view = estado.view ?? viewInicial(grafo);
   const naRaia = view.startsWith('raia:');
   let exp = estado.exp;
   let novaView: string | undefined;

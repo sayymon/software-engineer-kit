@@ -6,6 +6,7 @@ import type { ConjuntoExpandido } from '../../../lib/flow-graph/expansao';
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import type { CacheDeSvg } from './expansao';
 import { renderizadorMermaid } from './perspectives/mermaid';
+import { renderizadorTexto } from './perspectives/texto';
 
 /** What the Diagrama shows. `view` is `geral` | `raia:<id>` | `completo`; `expandidas` is empty in `geral` and every lane in `completo`. */
 export type EstadoDiagrama = {
@@ -56,3 +57,4 @@ export function perspectivaDe(id: string | undefined): Renderizador {
 }
 
 registrarPerspectiva(renderizadorMermaid);
+registrarPerspectiva(renderizadorTexto);

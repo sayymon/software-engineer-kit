@@ -71,6 +71,10 @@ export const SPEC: Record<string, Spec> = {
   abordagem: { facts: [], rels: [] },
   estrategia: { facts: [], rels: [] },
   requisito: { facts: ['categoria'], rels: ['relacoes'] },
+  skill: {
+    facts: ['invocacao', 'acoesExternas', 'repositorio', 'caminho', 'commit', 'licenca', 'dataVerificacao'],
+    rels: ['colecao', 'agentes', 'papeis', 'tarefas', 'tecnicas', 'artefatos'],
+  },
   raia: { facts: ['responsabilidade', 'orquestradora'], rels: ['relacoes'] },
   tarefa: { facts: ['rotulo', 'condicao'], rels: ['relacoes'] },
   decisao: { facts: ['rotulo', 'condicao'], rels: ['relacoes'] },
@@ -163,8 +167,22 @@ function anchored(ctx: Ctx, page: Page): string {
     .join('');
   return section(ctx.t('s.anchored'), inner, 'anchored');
 }
+/** Skills that link to the page or to an item anchored on it (a subtask on its task page). Listed apart from the inbound relations. */
+function skillsOf(ctx: Ctx, page: Page): Page[] {
+  const ids = [page.id, ...ctx.index.anchorsOf(page.id).map((e) => e.id)];
+  const byId = new Map<string, Page>();
+  for (const id of ids) for (const i of ctx.index.inbound(id)) if (i.page.tipo === 'skill') byId.set(i.page.id, i.page);
+  return [...byId.values()];
+}
+
+function skills(ctx: Ctx, page: Page): string {
+  if (page.tipo === 'skill') return '';
+  const list = skillsOf(ctx, page);
+  return list.length ? section(ctx.t('s.skills'), `<p class="muted">${esc(ctx.t('s.skills.hint'))}</p>${cardList(ctx, list)}`, 'skills') : '';
+}
+
 function inbound(ctx: Ctx, page: Page): string {
-  const items = ctx.index.inbound(page.id);
+  const items = ctx.index.inbound(page.id).filter((i) => i.page.tipo !== 'skill');
   if (items.length === 0) return '';
   const groups = groupBy(items, (i) => ctx.t(`tipo.${i.page.tipo}`), ctx.locale);
   const inner = groups
@@ -563,6 +581,9 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
       flow = f.flow;
       break;
     }
+    case 'skill':
+      middle = facts(ctx, page.entity.data, SPEC.skill.facts) + relations(ctx, page.entity.data, SPEC.skill.rels) + conceitual(ctx, page.entity.data);
+      break;
     case 'tecnica':
     case 'abordagem':
     case 'estrategia':
@@ -579,6 +600,7 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
     anchored(ctx, page) +
     body(ctx, page) +
     fontes(ctx, page.entity.data) +
+    skills(ctx, page) +
     inbound(ctx, page) +
     `</div>`;
   return { html, diagrams, flow };

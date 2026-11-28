@@ -74,7 +74,15 @@ export const CHAVES_DO_CLIENTE = [
   'flow.error.graph',
   'flow.persp.label',
   'flow.persp.mermaid',
+  'flow.persp.texto',
+  'flow.text.to',
+  'flow.text.cross',
   'flow.gestures.help',
+  'flow.gestures.help.texto',
+  'flow.expandir',
+  'flow.expandir.rotulo',
+  'flow.expandir.sair',
+  'flow.expandir.sair.rotulo',
   'flow.zoom.group',
   'flow.zoom.in',
   'flow.zoom.out',
@@ -129,6 +137,9 @@ export const CHAVES_DO_CLIENTE = [
   'flow.modal.entradas',
   'flow.modal.saidas',
   'flow.modal.tecnicas',
+  'flow.modal.categorias',
+  'flow.modal.guias',
+  'flow.modal.skills',
   'flow.modal.papeis',
   'flow.modal.pergunta_decisao',
   'flow.modal.saidas_condicao',
@@ -154,6 +165,8 @@ export const CHAVES_DO_CLIENTE = [
   'flow.modal.usada_em',
   'flow.modal.acontece_em',
   'flow.modal.citada_em',
+  'flow.modal.como_responder',
+  'flow.modal.onde_registrar',
   'flow.modal.produtores',
   'flow.modal.consumidores',
   'flow.modal.nenhum',
@@ -188,21 +201,30 @@ export function demandasDoSeletor(ctx: Ctx): Page[] {
 }
 
 /** Island of the Diagrama. Server HTML only: the controls start `hidden` and the island shows them once it runs, so without
- *  JavaScript the page keeps the textual alternative and the playbooks (Requirement 2.10). */
+ *  JavaScript the page keeps the textual alternative and the playbooks (Requirement 2.10). The initially selected tab follows
+ *  `viewInicial`: the orchestration lane when the Demanda has one (the owner asked the flow to always start there), the Visão
+ *  geral otherwise. */
 function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
   const demandas = demandasDoSeletor(ctx);
   const opcoes = demandas
     .map((p) => `<option value="${esc(ctx.href(p.route))}"${p.id === page.id ? ' selected' : ''}>${esc(p.nome)}</option>`)
     .join('');
-  const aba = (view: string, texto: string, n: number, cor?: string): string =>
-    `<button type="button" role="tab" id="flow-tab-${n}" class="flow-tab${cor ? ' flow-tab--raia' : ''}" data-view="${esc(view)}" aria-selected="${view === 'geral'}" aria-controls="flow-panel" tabindex="${view === 'geral' ? 0 : -1}"${cor ? ` style="--raia-cor:${esc(cor)}"` : ''}>` +
-    (cor ? `<span class="swatch" aria-hidden="true"></span> ` : '') +
-    `${esc(texto)}</button>`;
+  const orquestradora = raias.find((r) => r.orquestradora === true);
+  const viewInicial = orquestradora ? `raia:${String(orquestradora.id)}` : 'geral';
+  const aba = (view: string, texto: string, n: number, cor?: string): string => {
+    const ativa = view === viewInicial;
+    return (
+      `<button type="button" role="tab" id="flow-tab-${n}" class="flow-tab${cor ? ' flow-tab--raia' : ''}" data-view="${esc(view)}" aria-selected="${ativa}" aria-controls="flow-panel" tabindex="${ativa ? 0 : -1}"${cor ? ` style="--raia-cor:${esc(cor)}"` : ''}>` +
+      (cor ? `<span class="swatch" aria-hidden="true"></span> ` : '') +
+      `${esc(texto)}</button>`
+    );
+  };
   const abas = [
     aba('geral', ctx.t('flow.tab.geral'), 0),
     ...raias.map((r, i) => aba(`raia:${r.id}`, String(r.nome), i + 1, String(r.cor ?? '#888888'))),
     aba('completo', ctx.t('flow.tab.completo'), raias.length + 1),
   ].join('');
+  const abaInicial = viewInicial === 'geral' ? 0 : 1 + raias.findIndex((r) => r.id === orquestradora?.id);
   const legenda = LEGENDA.map(
     (k) => `<li><span class="flow-legend__icon flow-legend__icon--${k.replace('.', '-')}" aria-hidden="true"></span>${esc(ctx.t(`flow.legend.${k}`))}</li>`,
   ).join('');
@@ -214,7 +236,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
     `<div class="flow-toolbar"><label for="flow-demanda">${esc(ctx.t('flow.demand.label'))}</label>` +
     `<select id="flow-demanda" data-flow-select>${opcoes}</select></div>` +
     `<div class="flow-tabs" role="tablist" aria-label="${esc(ctx.t('flow.tabs.label'))}" data-flow-tabs>${abas}</div>` +
-    `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-0" data-flow-stage></div>` +
+    `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div>` +
     `<div class="flow-legend"><h3>${esc(ctx.t('flow.legend.title'))}</h3><ul>${legenda}</ul></div>` +
     `</div></div>`
   );

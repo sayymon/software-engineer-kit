@@ -9,3 +9,11 @@ condition = "AND"
 regexTarget = "line"
 regexes = ['''idModeloApi: [A-Za-z0-9._:/-]+''']
 paths = ['''^content/[^/]+/ai/models/[^/]+\.md$''']
+
+[[allowlists]]
+description = "Bundle minificado do Mermaid: a variavel keyCount parece uma chave. A integridade do arquivo e conferida por sha256 em tests/vendor/mermaid.test.ts"
+condition = "AND"
+targetRules = ["generic-api-key"]
+regexTarget = "line"
+regexes = ['''keyCount''']
+paths = ['''^site/public/vendor/mermaid/mermaid\.min\.js$''']

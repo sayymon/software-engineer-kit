@@ -229,6 +229,15 @@ export function checkDoc(doc: Doc): FlowIssue[] {
       });
     }
   });
+  const artefatos = new Set(((doc.artefatos as Doc[] | undefined) ?? []).map((a) => a.id));
+  ((doc.perguntas as Doc[] | undefined) ?? []).forEach((q, i) => {
+    ((q.responde_com as string[] | undefined) ?? []).forEach((t, j) => {
+      if (!ids.tecnicas.has(t)) broken(`perguntas[${i}].responde_com[${j}]`, t, 'tecnicas', q.id);
+    });
+    ((q.registra_em as string[] | undefined) ?? []).forEach((t, j) => {
+      if (!artefatos.has(t)) broken(`perguntas[${i}].registra_em[${j}]`, t, 'artefatos', q.id);
+    });
+  });
   checarFontes(doc, ids, broken);
   checarLigacoes(doc, ids, broken, add);
   checarDados(doc, add);

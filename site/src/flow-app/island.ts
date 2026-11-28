@@ -4,7 +4,8 @@
 // module makes them work: tab and selector events, the Fragmento_de_Estado in the URL (no reload, no second graph fetch), and the
 // Diagrama drawn by the Perspectiva through the redraw queue. Changing the Demanda swaps the page content in place (the new page
 // HTML comes from the static site) and pushes the Demanda route to `history`.
-// The View opens in `geral`. `completo` opens only when the URL asks for it. `visao` (old name of the Visão geral) is an alias.
+// The View opens on the orchestration lane (`viewInicial`); an explicit `geral` (the Visão geral) only comes from the URL, from a
+// tab or from Back. `visao` (old name of the Visão geral) is an alias.
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
@@ -16,7 +17,7 @@ import { criarSeletorDePerspectiva, fragmentoTemPersp, guardarPerspectiva, persp
 import { criarBarraDeSubtarefas } from './subtarefas';
 import { HistoricoDeViews, criarBotaoVoltar, type Rolagem } from './voltar';
 import { perspectivaDe, type EstadoDiagrama, type InstanciaRenderizador } from './renderer';
-import { VIEW_COMPLETO, VIEW_GERAL, atualizarEstado, escreverEstado, lerDaUrl, type EstadoDoFragmento } from './state';
+import { VIEW_COMPLETO, VIEW_GERAL, atualizarEstado, escreverEstado, lerDaUrl, viewInicial, type EstadoDoFragmento } from './state';
 
 const VIEWS_BARE = /^(visao|geral|completo|raia:[^&=]+)$/;
 /** Values of an old `?visao=` that mean "the Visão geral". */
@@ -78,10 +79,10 @@ export function aliasDaUrl(win: Pick<Window, 'location' | 'history'> = window): 
   return true;
 }
 
-/** EstadoDiagrama of a Fragmento_de_Estado. `geral` draws the clusters (plus the lanes of `exp`), `completo` every lane. */
-export function paraDiagrama(estado: EstadoDoFragmento): EstadoDiagrama {
+/** EstadoDiagrama of a Fragmento_de_Estado. An absent View draws `viewInicial` (the orchestration lane), `completo` every lane. */
+export function paraDiagrama(estado: EstadoDoFragmento, grafo: ModeloDeGrafo): EstadoDiagrama {
   return {
-    view: estado.view ?? VIEW_GERAL,
+    view: estado.view ?? viewInicial(grafo),
     expandidas: estado.exp,
     subtarefas: estado.exp.todasSubtarefas,
     semRaias: estado.semRaias === true,
@@ -89,7 +90,8 @@ export function paraDiagrama(estado: EstadoDoFragmento): EstadoDiagrama {
   };
 }
 
-const viewDe = (estado: EstadoDoFragmento): string => estado.view ?? VIEW_GERAL;
+/** View in force: the one the fragment names, or the orchestration lane when it names none. */
+const viewDe = (grafo: ModeloDeGrafo, estado: EstadoDoFragmento): string => estado.view ?? viewInicial(grafo);
 
 /** Moves the selection (and the roving tabindex) to the tab of `view`. */
 export function marcarAba(raiz: ParentNode, view: string): void {
@@ -204,7 +206,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       recolherTudo: () => mudarExpansao({ view: VIEW_GERAL, raias: new Set() }),
       alternarAgrupamento: () => {
         const corrente = lerDaUrl(grafo, win);
-        if (viewDe(corrente) !== VIEW_COMPLETO) return;
+        if (viewDe(grafo, corrente) !== VIEW_COMPLETO) return;
         // Same View, only how it is drawn: it rewrites the entry (no new Back step) and keeps the scroll.
         const proximo = atualizarEstado(grafo, { semRaias: !corrente.semRaias }, 'replace', win);
         historico.substituir(win.location.hash);
@@ -224,7 +226,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       },
       alternarTarefa: (tarefa) => {
         const corrente = lerDaUrl(grafo, win);
-        if (corrente.exp.todasSubtarefas || viewDe(corrente).startsWith('raia:')) return;
+        if (corrente.exp.todasSubtarefas || viewDe(grafo, corrente).startsWith('raia:')) return;
         const subtarefas = new Set(corrente.exp.subtarefas);
         if (!subtarefas.delete(tarefa)) subtarefas.add(tarefa);
         void desenhar(empurrar({ exp: { ...corrente.exp, subtarefas } }));
@@ -257,7 +259,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       }
       destaqueAgendado = undefined;
       const meu = ++desenho;
-      const view = viewDe(estado);
+      const view = viewDe(grafo, estado);
       // Same View (expanding, collapsing, Back inside the View): the user keeps the scroll of the stage, and the zoom lives in `interacao`.
       const esq = palco.scrollLeft;
       const topo = palco.scrollTop;
@@ -270,9 +272,12 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       voltar.atualizar(historico.podeVoltar);
       palco.dataset.view = view;
       palco.dataset.rendered = 'false';
-      const diagrama = { ...paraDiagrama(estado), noDestacado: destacado };
+      const diagrama = { ...paraDiagrama(estado, grafo), noDestacado: destacado };
       const escolhida = perspectivaEfetiva(estado.persp, perspDesconhecida || fragmentoTemPersp(win.location.hash), win);
       seletorPersp.atualizar(escolhida);
+      // The stage says which Perspectiva draws it (CSS and the gesture help follow), and the zoom buttons hide in `texto`.
+      palco.dataset.perspectiva = escolhida;
+      interacao.aplicarPerspectiva(escolhida);
       if (!instancia || perspectiva !== escolhida) {
         instancia?.destruir();
         perspectiva = escolhida;
@@ -364,7 +369,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     const irParaRaia = (id: string): void => {
       const view = `raia:${id}`;
       const corrente = lerDaUrl(grafo, win);
-      if (view === viewDe(corrente)) return modal.fechar(); // already there: the normal close undoes the `no=` push
+      if (view === viewDe(grafo, corrente)) return modal.fechar(); // already there: the normal close undoes the `no=` push
       const nosso = modal.fecharParaNavegar();
       const exp = { raias: new Set<string>(), subtarefas: new Set<string>(), todasSubtarefas: corrente.exp.todasSubtarefas };
       let proximo: EstadoDoFragmento;
@@ -383,7 +388,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
 
     const ativarView = (view: string): void => {
       const corrente = lerDaUrl(grafo, win);
-      if (view === viewDe(corrente)) return;
+      if (view === viewDe(grafo, corrente)) return;
       // Leaving a View clears the expansion: `completo` and `exp` are the same thing, so a stale `exp` would reopen `completo`.
       const exp = { raias: new Set<string>(), subtarefas: new Set<string>(), todasSubtarefas: corrente.exp.todasSubtarefas };
       const proximo = empurrar({ view, exp });
@@ -393,7 +398,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     /** Writes a new Conjunto_Expandido to the URL (push: Back undoes it) and draws only that set. */
     const mudarExpansao = (m: { view: string; raias: Set<string> }, focar?: string): void => {
       const corrente = lerDaUrl(grafo, win);
-      if (viewDe(corrente).startsWith('raia:')) return; // a lane View has no clusters to expand
+      if (viewDe(grafo, corrente).startsWith('raia:')) return; // a lane View has no clusters to expand
       const exp = { ...corrente.exp, raias: m.raias, subtarefas: m.raias.size ? corrente.exp.subtarefas : new Set<string>() };
       const proximo = empurrar({ view: m.view, exp });
       void desenhar(proximo, focar);

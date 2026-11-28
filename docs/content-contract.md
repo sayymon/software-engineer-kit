@@ -10,7 +10,7 @@
 
 ## Entity
 
-Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `categoria`, `caso-de-uso`, `empresa`, `modelo`, `benchmark`, `funcionalidade`, `padrao`, `algoritmo`, `estrutura-de-dados`, `stack`, `guia-pratico`, `certificacao`, `licenca`, `hub`, `demanda`, `jornada`, `competencia`, `tecnica`, `abordagem`, `estrategia`, `requisito`, plus the tipos derived from the guide listed under Guide source.
+Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `categoria`, `caso-de-uso`, `empresa`, `modelo`, `benchmark`, `funcionalidade`, `padrao`, `algoritmo`, `estrutura-de-dados`, `stack`, `guia-pratico`, `certificacao`, `licenca`, `hub`, `demanda`, `jornada`, `competencia`, `tecnica`, `abordagem`, `estrategia`, `requisito`, `skill`, plus the tipos derived from the guide listed under Guide source.
 
 - `id`: lowercase ascii snake_case, regex `^[a-z][a-z0-9]*(_[a-z0-9]+)*$`, unique across all types.
 - `publico`: boolean. Kept as in the source (all `false` in Wave A).
@@ -20,6 +20,29 @@ Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `cate
 - Dates are ISO strings (`2026-11-22`). A fact that no official source confirmed is written `não verificado`.
 
 The Zod schemas in `lib/schema/` are the single source. `npm run schema:gen` writes JSON Schemas to `schema/json/<tipo>.json` for editors and other consumers, each with an `x-translatable` list.
+
+## Skills
+
+A `skill` is one agent skill per note, in `content/pt-BR/ai/skills/<id>.md` (schema `lib/schema/skills.ts`). The links live only in the skill:
+
+- `colecao`: the tool note of the collection or repository that publishes it.
+- `agentes`: the coding agents where it runs.
+- `papeis`, `tarefas`, `tecnicas`, `artefatos`: guide roles, tasks or subtasks, techniques and artifacts.
+
+The pages of those items, including the collection, list the skill through the inverse relations, so no list of skills is kept by hand.
+
+Each note also carries:
+
+- `repositorio` and `caminho`: the repository and the path of the `SKILL.md`;
+- `commit`: when the project pins one in `skills-lock.json`;
+- `licenca`: SPDX ids, empty when not verified;
+- `dataVerificacao`.
+
+`acoesExternas: true` marks a skill that acts outside the repository (opens a PR, writes to a tracker, sends a message). The body of such a note must have a "Riscos e permissões" section.
+
+The id is the skill name in snake_case. When two collections publish the same name, the later one takes the collection prefix (`superpowers_test_driven_development`).
+
+`npm run validate` checks the tipo of every link target.
 
 ## Wikilinks
 

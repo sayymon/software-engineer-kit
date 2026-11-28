@@ -21,9 +21,9 @@
   {
    "code": "ID_DUPLICADO",
    "item_id": "tec_adrs",
-   "message": "id 'tec_adrs' duplicado em tecnicas: itens tecnicas[0] e tecnicas[127]",
+   "message": "id 'tec_adrs' duplicado em tecnicas: itens tecnicas[0] e tecnicas[1]",
    "nivel": "erro",
-   "path": "tecnicas[127].id"
+   "path": "tecnicas[1].id"
   }
  ],
  "ID_DUPLICADO of a subtask against a node": [

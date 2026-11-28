@@ -98,6 +98,10 @@ export const Pergunta = z.strictObject({
   tipo: z.literal('pergunta'),
   texto: text,
   depende_de: ids.optional(),
+  /** Techniques that answer the question. */
+  responde_com: ids.optional(),
+  /** Artifacts where the answer is recorded. */
+  registra_em: ids.optional(),
   quando: z.unknown().optional(),
   ...raci,
 });

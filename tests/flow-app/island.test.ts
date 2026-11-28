@@ -2,8 +2,12 @@
 // @vitest-environment jsdom
 // Island helpers of the Pagina_de_Demanda (Requirements 2.5, 2.7): old `visao` URLs are aliases and the tab selection follows the View.
 import { describe, expect, it } from 'vitest';
+import type { ModeloDeGrafo } from '../../lib/schema/grafo';
 import { aliasDaUrl, marcarAba, paraDiagrama } from '../../site/src/flow-app/island';
 import { estadoVazio } from '../../site/src/flow-app/state';
+
+const grafoSemOrquestradora = { raias: [] } as unknown as ModeloDeGrafo;
+const grafoComOrquestradora = { raias: [{ id: 'feat_orq', orquestradora: true }] } as unknown as ModeloDeGrafo;
 
 const ir = (url: string) => {
   window.history.replaceState(null, '', url);
@@ -37,7 +41,9 @@ describe('marcarAba / paraDiagrama', () => {
     marcarAba(document.body, 'inexistente');
     expect(abas[0]?.getAttribute('aria-selected')).toBe('true');
   });
-  it('an empty state is the Visão geral', () => {
-    expect(paraDiagrama(estadoVazio()).view).toBe('geral');
+  it('an empty state opens on the orchestration lane, or on the Visão geral without an orchestrator', () => {
+    expect(paraDiagrama(estadoVazio(), grafoComOrquestradora).view).toBe('raia:feat_orq');
+    expect(paraDiagrama(estadoVazio(), grafoSemOrquestradora).view).toBe('geral');
+    expect(paraDiagrama({ ...estadoVazio(), view: 'geral' }, grafoComOrquestradora).view).toBe('geral');
   });
 });

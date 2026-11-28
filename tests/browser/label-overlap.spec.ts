@@ -24,7 +24,7 @@ for (const demand of demands) {
     page.on('pageerror', (e) => errors.push(e.message));
     await page.goto(`/pt-BR/flows/${demand}/`);
     const views = [
-      { nome: 'Visão geral', url: `/pt-BR/flows/${demand}/` },
+      { nome: 'Visão geral', url: `/pt-BR/flows/${demand}/#view=geral` },
       { nome: 'Fluxo completo', url: `/pt-BR/flows/${demand}/#view=completo` },
     ];
     const results: Array<{ caption: string; clusters: number; nodes: number; overlaps: string[] }> = [];

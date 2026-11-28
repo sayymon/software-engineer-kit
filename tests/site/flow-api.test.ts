@@ -70,4 +70,43 @@ describe('api/flows/feature.json', () => {
     const pb = (json.playbooks as Array<{ id: string; perguntas_chave?: string[] }>).find((p) => p.id === 'pb_feat_ent_t1')!;
     for (const q of pb.perguntas_chave ?? []) expect(json.perguntas[q]?.texto, q).toBeTruthy();
   });
+
+  it('carries how a key question is answered and where it is recorded, with names and pages, only when the guide declares it', () => {
+    const plantado = structuredClone(doc) as typeof doc;
+    const pb = (plantado.playbooks as Array<{ id: string; perguntas_chave?: string[] }>).find((p) => p.id === 'pb_feat_ent_t1')!;
+    const [com, sem] = pb.perguntas_chave ?? [];
+    const pq = (plantado.perguntas as Array<Record<string, unknown>>).find((q) => q.id === com)!;
+    const outra = (plantado.perguntas as Array<Record<string, unknown>>).find((q) => q.id === sem)!;
+    delete outra.responde_com;
+    delete outra.registra_em;
+    pq.responde_com = ['tec_okrs'];
+    pq.registra_em = ['metricas_de_sucesso', 'id_sem_pagina'];
+    const j = flowJson({ ...ctx, doc: () => plantado } as Ctx, index.byId.get('feature')!);
+    expect(j.perguntas[com].respondeCom).toEqual([{ id: 'tec_okrs', nome: index.byId.get('tec_okrs')!.nome, url: `/${index.byId.get('tec_okrs')!.route}/` }]);
+    expect(j.perguntas[com].registraEm?.map((d) => [d.id, d.url === null])).toEqual([['metricas_de_sucesso', false], ['id_sem_pagina', true]]);
+    expect(j.perguntas[sem]).toEqual({ texto: expect.any(String) });
+  });
+
+  it('lists the skills of each node and subtask with name and page, only where a skill points', () => {
+    const skills = json.skills;
+    const nosLocais = new Set(json.nos.flatMap((n) => [n.id, ...n.subtarefas.map((s) => s.id)]));
+    expect(skills.feat_spc_t2.map((s) => s.id)).toEqual(expect.arrayContaining(['doc_coauthoring', 'to_spec']));
+    expect(skills.feat_spc_t2.find((s) => s.id === 'to_spec')).toMatchObject({ nome: index.byId.get('to_spec')!.nome, url: `/${index.byId.get('to_spec')!.route}/` });
+    for (const [id, lista] of Object.entries(skills)) {
+      expect(nosLocais.has(id), id).toBe(true);
+      expect(lista.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('carries the tool categories and practical guides of a node, with name and page', () => {
+    const exe = flowJson(ctx, index.byId.get('feature')!).nos.find((n) => n.id === 'feat_alo_t1')!;
+    expect(exe.guias?.map((g) => g.id)).toEqual(['escrever_testes', 'avaliar_modelo_ou_prompt', 'controlar_custo_de_llm']);
+    expect(exe.categorias?.every((c) => c.nome && c.url !== null)).toBe(true);
+  });
+
+  it('carries the playbooks and key questions of the common lanes the demand calls, apart from its own', () => {
+    expect(json.comuns.decisoes).toContainEqual({ id: 'com_set_t1', playbook: 'pb_com_set_t1' });
+    expect(json.comuns.playbooks.map((p) => p.id)).toContain('pb_com_set_t1');
+    expect(json.perguntas.pq_com_set_t1_2.respondeCom?.map((d) => d.id)).toEqual(['tec_menor_privilegio']);
+  });
 });

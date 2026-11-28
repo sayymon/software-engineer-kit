@@ -972,6 +972,11 @@
         "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
         "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
         "timestamp": 1795745650496
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795745724963
       }
     ],
     "8.1 Criar `lib/facets/index.ts` com `derivarFacetas(schemas)` e `construirIndice(facetas, entidades)`, a partir de `schema/json/*.json`, sem nome de campo fixo": [
@@ -979,6 +984,16 @@
         "executionId": "7d08495c-8cdb-4f31-b4d7-48a11a3df6c7",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
         "timestamp": 1795654258352
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795745730279
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746037899
       }
     ],
     "8.2 Implementar `lib/facets/filtrar.ts` (E entre Facetas, OU dentro da Faceta, contagens por valor, independência da ordem) e os testes `tests/facets/filtrar.props.test.ts`": [
@@ -986,6 +1001,16 @@
         "executionId": "7d08495c-8cdb-4f31-b4d7-48a11a3df6c7",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
         "timestamp": 1795654258380
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746041685
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746293559
       }
     ],
     "8.3 Publicar `api/catalog.json` e `api/facets.json` no build, com os valores de Faceta já extraídos": [
@@ -993,6 +1018,11 @@
         "executionId": "7d08495c-8cdb-4f31-b4d7-48a11a3df6c7",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
         "timestamp": 1795654258408
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746293583
       }
     ],
     "8.4 Criar o mapeamento `AREA_DE_CAMADA` em `site/src/render/routes.ts` e reescrever `site/src/components/Header.astro` com as três entradas (Fluxos de demandas, Jornadas e competências, Catálogo) e `aria-current=\"page\"` pela Area da Entidade": [
@@ -1000,6 +1030,16 @@
         "executionId": "7d08495c-8cdb-4f31-b4d7-48a11a3df6c7",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
         "timestamp": 1795654258436
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795745730290
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746037928
       }
     ],
     "8.5 Criar as páginas iniciais das três Areas com os grupos e os totais, e manter todas as rotas atuais por redirecionamento ou alias para a Pagina_Canonica": [
@@ -1007,6 +1047,11 @@
         "executionId": "7d08495c-8cdb-4f31-b4d7-48a11a3df6c7",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
         "timestamp": 1795654258465
+      },
+      {
+        "executionId": "54716066-4039-4acd-8578-d3dbbc6beb56",
+        "chatSessionId": "sess_d4c193d1-854b-4911-9c0b-c2c2bcdbaea8",
+        "timestamp": 1795746293596
       }
     ],
     "8.6 Implementar a ilha do Catalogo (`site/src/flow-app/` ou `site/src/catalog-app/`): lista única, busca por substring sobre id, nome, descrição e exemplo, Facetas geradas, contagem ao lado de cada valor, \"N de M\", \"Limpar filtros\", \"nenhum item\" com sugestão de remover o último Filtro e estado no hash": [

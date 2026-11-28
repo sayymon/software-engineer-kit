@@ -3,11 +3,14 @@
 // expanded lane, `sub=1`), the per-task expansion (`exp=...;s=<tarefa>`) and the rule that hides both when the View shows no task
 // with Subtarefas. Buttons stay in the DOM across redraws, so focus survives. Pure DOM: the island wires the callbacks and the state.
 import type { ModeloDeGrafo, NoDoGrafo } from '../../../lib/schema/grafo';
-import type { EstadoDoFragmento } from './state';
+import { viewInicial, type EstadoDoFragmento } from './state';
 
 export type TraduzirSubtarefas = (chave: string, vars?: Record<string, string | number>) => string;
 
 const PREFIXO_RAIA = 'raia:';
+
+/** View in force: the one the fragment names, or the orchestration lane when it names none. */
+const viewDe = (grafo: ModeloDeGrafo, estado: EstadoDoFragmento): string => estado.view ?? viewInicial(grafo);
 
 export interface AcoesDasSubtarefas {
   /** The global toggle: shows the Subtarefas of every task of the expanded lanes, or hides them all. */
@@ -33,7 +36,7 @@ export function contagemDeSubtarefas(t: TraduzirSubtarefas, n: number): string {
  * and the tasks of the expanded lanes in `geral` (a collapsed lane is a cluster: it has no task to expand).
  */
 export function tarefasComSubtarefas(grafo: ModeloDeGrafo, estado: EstadoDoFragmento): NoDoGrafo[] {
-  const view = estado.view ?? 'geral';
+  const view = estado.view ?? viewInicial(grafo);
   const mostra = (n: NoDoGrafo): boolean =>
     view === 'completo' ? true : view.startsWith(PREFIXO_RAIA) ? n.raia === view.slice(PREFIXO_RAIA.length) : estado.exp.raias.has(n.raia);
   return grafo.nos.filter((n) => n.subtarefas.length > 0 && mostra(n));
@@ -87,7 +90,7 @@ export function criarBarraDeSubtarefas(doc: Document, grafo: ModeloDeGrafo, t: T
       alternador.setAttribute('aria-pressed', String(todas));
       aviso.hidden = todas || estado.view !== 'completo';
       // Per-task expansion lives where the drawing is made from a Conjunto_Expandido (a lane View only has the global toggle).
-      const porTarefa = !(estado.view ?? '').startsWith(PREFIXO_RAIA);
+      const porTarefa = !viewDe(grafo, estado).startsWith(PREFIXO_RAIA);
       detalhes.hidden = !porTarefa || tarefas.length === 0;
       if (!porTarefa) return;
       // Rebuild the rows only when the set of tasks changed (the focused button survives a plain toggle).

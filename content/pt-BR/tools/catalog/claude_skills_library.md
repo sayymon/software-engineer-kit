@@ -49,6 +49,7 @@ tags:
 - **Fonte do preço:** https://github.com/alirezarezvani/claude-skills
 ## 📝 Descrição
 Biblioteca com mais de quatrocentas skills, agentes e plugins, incluindo marketing e produto.
+Biblioteca grande, em que o trabalho é selecionar: instale só o que uma tarefa pede e revise o conteúdo antes. Nenhuma skill desta coleção foi catalogada ainda.
 ## ⏰ Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_marketing_conteudo|Skills de marketing e conteúdo]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

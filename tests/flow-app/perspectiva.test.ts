@@ -79,9 +79,9 @@ afterEach(() => {
 });
 
 describe('seletor de Perspectiva', () => {
-  it('lists every registered Perspectiva, has an associated label and starts on mermaid', async () => {
+  it('lists every registered Perspectiva (mermaid e texto), has an associated label and starts on mermaid', async () => {
     await montar();
-    expect([...seletor().options].map((o) => o.value)).toEqual(['mermaid', 'alt']);
+    expect([...seletor().options].map((o) => o.value)).toEqual(['mermaid', 'texto', 'alt']);
     expect(seletor().value).toBe('mermaid');
     const rotulo = document.querySelector(`label[for="${seletor().id}"]`);
     expect(rotulo?.textContent).toBe('flow.persp.label');
@@ -91,10 +91,16 @@ describe('seletor de Perspectiva', () => {
 
   it('stays visible with a single registered Perspectiva', async () => {
     delete PERSPECTIVAS.alt;
-    await montar();
-    expect(seletor().options).toHaveLength(1);
-    expect(seletor().closest('[hidden]')).toBeNull();
-    expect(seletor().disabled).toBe(false);
+    const textoOriginal = PERSPECTIVAS.texto as Renderizador;
+    delete PERSPECTIVAS.texto;
+    try {
+      await montar();
+      expect(seletor().options).toHaveLength(1);
+      expect(seletor().closest('[hidden]')).toBeNull();
+      expect(seletor().disabled).toBe(false);
+    } finally {
+      PERSPECTIVAS.texto = textoOriginal;
+    }
   });
 
   it('choosing keeps View, Conjunto_Expandido, Subtarefas and Nó, writes the fragment and localStorage', async () => {
@@ -103,7 +109,7 @@ describe('seletor de Perspectiva', () => {
     await escolher('alt');
     expect(montagens).toEqual(['mermaid', 'alt']);
     const estado = ultimos.alt as { view: string; expandidas: { raias: Set<string> }; subtarefas: boolean; noSelecionado: string };
-    expect(estado.view).toBe('geral');
+    expect(estado.view).toBe('raia:a'); // a URL não nomeia View: vale a inicial (a raia orquestradora do grafo)
     expect([...estado.expandidas.raias].sort()).toEqual(['a', 'b']);
     expect(estado.subtarefas).toBe(true);
     expect(estado.noSelecionado).toBe('b1');

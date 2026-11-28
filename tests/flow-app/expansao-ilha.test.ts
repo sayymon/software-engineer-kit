@@ -36,7 +36,7 @@ const hash = (): string => window.location.hash;
 const expandidas = (): string[] => [...(estados.at(-1)?.expandidas.raias ?? [])].sort();
 
 beforeEach(async () => {
-  window.history.replaceState(null, '', '/pt-BR/flows/d/');
+  window.history.replaceState(null, '', '/pt-BR/flows/d/#view=geral');
   estados = [];
   PERSPECTIVAS.mermaid = {
     perspectiva: 'mermaid',
@@ -71,10 +71,31 @@ afterEach(() => {
 });
 
 describe('Cluster_de_Raia: expandir no lugar', () => {
-  it('opens in the Visão geral with nothing expanded and `completo` never opens by itself', () => {
+  it('opens in the Visão geral (URL com view=geral) with nothing expanded and `completo` never opens by itself', () => {
     expect(estados[0]?.view).toBe('geral');
     expect(expandidas()).toEqual([]);
-    expect(hash()).toBe('');
+    expect(hash()).toBe('#view=geral');
+  });
+
+  it('a URL sem View abre na raia orquestradora, e a aba Visão geral empilha view=geral', async () => {
+    controlador.destruir();
+    window.history.replaceState(null, '', '/pt-BR/flows/d/');
+    estados.length = 0;
+    controlador = criarControlador({ carregarGrafo: async () => grafo, buscarPagina: async () => '', navegar: () => {} }, window);
+    await controlador.montar(document.querySelector('[data-island="flow"]') as HTMLElement);
+    expect(estados[0]?.view).toBe('raia:a'); // raia 'a' é a orquestradora do grafo
+    expect(hash()).toBe(''); // o padrão não ocupa o fragmento
+    const geral = document.querySelector('[role="tab"][data-view="geral"]') as HTMLElement;
+    const orq = document.querySelector('[role="tab"][data-view="raia:a"]') as HTMLElement;
+    expect(geral.getAttribute('aria-selected')).toBe('false');
+    expect(orq.getAttribute('aria-selected')).toBe('true');
+    geral.click();
+    await tick();
+    expect(estados.at(-1)?.view).toBe('geral');
+    expect(hash()).toBe('#view=geral');
+    window.history.back(); // o Voltar do navegador desfaz a aba
+    await new Promise((r) => setTimeout(r, 50));
+    expect(estados.at(-1)?.view).toBe('raia:a');
   });
 
   it('expands only the clicked lane, writes exp= and keeps zoom and scroll', async () => {
@@ -89,7 +110,7 @@ describe('Cluster_de_Raia: expandir no lugar', () => {
     expect(estados.length).toBe(antes + 1);
     expect(estados.at(-1)?.view).toBe('geral');
     expect(expandidas()).toEqual(['b']);
-    expect(hash()).toBe('#exp=b');
+    expect(hash()).toBe('#view=geral&exp=b');
     expect(palco().scrollTop).toBe(120);
     expect(palco().scrollLeft).toBe(40);
     expect((document.querySelector('[data-flow-zoom="reset"]') as HTMLElement).textContent).toBe(zoom);
@@ -102,7 +123,7 @@ describe('Cluster_de_Raia: expandir no lugar', () => {
     // The second lane joins the set; the URL key does not depend on the order.
     emitir(EVENTO_EXPANDIR_RAIA, 'a');
     await tick();
-    expect(hash()).toBe('#exp=a,b');
+    expect(hash()).toBe('#view=geral&exp=a,b');
   });
 
   it('Recolher goes back to the cluster, and Back restores the previous set', async () => {
@@ -110,10 +131,10 @@ describe('Cluster_de_Raia: expandir no lugar', () => {
     await tick();
     await clicar('[data-flow-raia-alternar="b"]');
     expect(expandidas()).toEqual([]);
-    expect(hash()).toBe('');
+    expect(hash()).toBe('#view=geral');
     window.history.back();
     await new Promise((r) => setTimeout(r, 50));
-    expect(hash()).toBe('#exp=b');
+    expect(hash()).toBe('#view=geral&exp=b');
     expect(expandidas()).toEqual(['b']);
   });
 
@@ -138,7 +159,7 @@ describe('barra Raias (teclado)', () => {
     expect(alternar('b').getAttribute('aria-expanded')).toBe('true');
     expect(alternar('b').textContent).toBe('flow.raias.recolher');
     expect(alternar('a').getAttribute('aria-expanded')).toBe('false');
-    expect(hash()).toBe('#exp=b');
+    expect(hash()).toBe('#view=geral&exp=b');
     expect(barra.querySelector('summary')?.textContent).toBe('flow.raias.resumo');
     await clicar('[data-flow-raia-abrir="c"]');
     expect(estados.at(-1)?.view).toBe('raia:c');
@@ -154,7 +175,7 @@ describe('barra Raias (teclado)', () => {
     await clicar('[data-flow-raias-tudo="recolher"]');
     expect(estados.at(-1)?.view).toBe('geral');
     expect(expandidas()).toEqual([]);
-    expect(hash()).toBe('');
+    expect(hash()).toBe('#view=geral');
     expect((document.querySelector('[data-flow-raias-tudo="recolher"]') as HTMLButtonElement).disabled).toBe(true);
   });
 
@@ -163,7 +184,7 @@ describe('barra Raias (teclado)', () => {
     await clicar('[data-flow-raia-alternar="c"]');
     expect(estados.at(-1)?.view).toBe('geral');
     expect(expandidas()).toEqual(['a', 'b']);
-    expect(hash()).toBe('#exp=a,b');
+    expect(hash()).toBe('#view=geral&exp=a,b');
   });
 
   it('expanding every lane one by one normalizes to `completo`', async () => {

@@ -117,6 +117,52 @@ describe('ajuda', () => {
   });
 });
 
+describe('tela expandida', () => {
+  it('o botão expande: classe no palco, rótulo e aria-pressed do botão, foco no palco, e volta ao botão', () => {
+    const b = document.querySelector('[data-flow-expandir]') as HTMLButtonElement;
+    expect(b.textContent).toBe('flow.expandir');
+    expect(b.getAttribute('aria-pressed')).toBe('false');
+    b.click();
+    expect(montada.expandido()).toBe(true);
+    expect(palco.classList.contains('flow-stage--expandido')).toBe(true);
+    expect(document.querySelector('.flow-zoom')?.classList.contains('flow-zoom--flutuante')).toBe(true);
+    expect(b.textContent).toBe('flow.expandir.sair');
+    expect(b.getAttribute('aria-pressed')).toBe('true');
+    expect(document.activeElement).toBe(palco);
+    b.click();
+    expect(montada.expandido()).toBe(false);
+    expect(palco.classList.contains('flow-stage--expandido')).toBe(false);
+    expect(document.activeElement).toBe(b);
+  });
+  it('Esc sai da tela expandida quando o foco está no palco', () => {
+    (document.querySelector('[data-flow-expandir]') as HTMLButtonElement).click();
+    const ev = new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true });
+    palco.dispatchEvent(ev);
+    expect(ev.defaultPrevented).toBe(true);
+    expect(montada.expandido()).toBe(false);
+  });
+  it('Esc fora da tela expandida não faz nada, e o destroy devolve o palco', () => {
+    const ev = new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true });
+    palco.dispatchEvent(ev);
+    expect(ev.defaultPrevented).toBe(false);
+    montada.definirExpandido(true);
+    montada.destruir();
+    expect(palco.classList.contains('flow-stage--expandido')).toBe(false);
+  });
+});
+
+describe('aplicarPerspectiva', () => {
+  it('`texto` esconde os botões de zoom e troca a ajuda; qualquer outra devolve os dois', () => {
+    montada.aplicarPerspectiva('texto');
+    expect(document.querySelector('.flow-zoom__botoes')?.hasAttribute('hidden')).toBe(true);
+    expect(document.querySelector('.flow-ajuda')?.textContent).toBe('flow.gestures.help.texto');
+    expect((document.querySelector('[data-flow-expandir]') as HTMLButtonElement).hidden).toBe(false); // expandir segue disponível
+    montada.aplicarPerspectiva('mermaid');
+    expect(document.querySelector('.flow-zoom__botoes')?.hasAttribute('hidden')).toBe(false);
+    expect(document.querySelector('.flow-ajuda')?.textContent).toBe('flow.gestures.help');
+  });
+});
+
 describe('Cluster_de_Raia recolhido e rótulo de raia expandida (Requirements 20.3, 20.11, 4.3)', () => {
   let expandidas: string[];
   let abertas: string[];

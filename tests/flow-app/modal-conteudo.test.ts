@@ -143,6 +143,16 @@ describe('tarefa (Requirement 6.1)', () => {
     expect(secao('saidas')?.querySelector('[data-sem-produtor]')).toBeNull();
   });
 
+  it('turns each artefact and variable into a chip: a data-id button with the colored dot of the type', async () => {
+    await abrir('a_t1');
+    const [registro, nivel] = [...(secao('entradas') as HTMLElement).querySelectorAll('li')];
+    expect(registro?.querySelector('.flow-modal__dado')?.getAttribute('data-artefato-tipo')).toBe('documento');
+    expect(registro?.querySelector('button.flow-modal__item[data-flow-item="artefato"]')?.textContent).toContain('Registro da necessidade');
+    expect(registro?.querySelector('.flow-modal__dado-dot')?.getAttribute('aria-hidden')).toBe('true');
+    expect(nivel?.querySelector('.flow-modal__dado')?.getAttribute('data-artefato-tipo')).toBeNull(); // variável: sem tipo de artefato
+    expect(nivel?.querySelector('button.flow-modal__item[data-flow-item="variavel"]')?.textContent).toContain('Nível de incerteza');
+  });
+
   it('puts guide text in the DOM as text, never as markup', async () => {
     await montar(fluxo({ playbooks: [{ id: 'pb_t1', resumo: '<img src=x onerror="window.__x=1">', fazer: ['<script>1</script>'] }] as never }));
     await abrir('a_t1');
@@ -209,6 +219,18 @@ describe('chamada de Raia (Requirements 6.4, 4.1)', () => {
     expect(b.getAttribute('aria-label')).toBe('Abrir a raia Raia B e fechar o playbook');
     b.click();
     expect(abrirRaias).toEqual(['b']);
+  });
+
+  it('"Retornos possíveis" fica ao lado das "Saídas", não no topo do conteúdo', async () => {
+    const comSaidas = fluxo();
+    (comSaidas.nos.find((n) => n.id === 'a_c1') as { saidas: unknown[] }).saidas = [{ id: 'mapa', tipo: 'artefato', url: null }];
+    await montar(comSaidas);
+    await abrir('a_c1');
+    const ordem = [...dialogo().querySelectorAll('.flow-modal__secao')].map((s) => s.getAttribute('data-flow-secao'));
+    const posRetornos = ordem.indexOf('retornos');
+    expect(posRetornos).toBeGreaterThan(-1);
+    expect(ordem[posRetornos - 1]).toBe('saidas'); // juntos: o que sai do nó e o que volta da raia chamada
+    expect(ordem.indexOf('raia-chamada')).toBeLessThan(ordem.indexOf('resumo')); // a raia chamada segue no topo
   });
 
   it('shows no button when the host gave no way to open a View', async () => {
@@ -328,5 +350,16 @@ describe('ilha: botão de abrir a raia chamada (Requirement 4.2)', () => {
     expect(window.history.length).toBe(entradas + 1); // the push of `no=` is the only entry added: no duplicate step
     expect(document.getElementById('t2')?.getAttribute('aria-selected')).toBe('true');
     expect(document.querySelector('main')?.hasAttribute('inert')).toBe(false);
+  });
+});
+
+describe('skills in the playbook', () => {
+  const skills = { a_t1: [{ id: 'tdd', nome: 'TDD', url: '/s/tdd/' }], a_t1_s1: [{ id: 'tdd', nome: 'TDD', url: '/s/tdd/' }, { id: 'sem_pagina', nome: 'Sem página', url: null }] };
+
+  it('shows each skill of the node and its subtasks once, linking to its page', async () => {
+    await montar(fluxo({ skills }));
+    await abrir('a_t1');
+    expect(itens('skills')).toEqual(['TDD', 'Sem página']);
+    expect(secao('skills')?.querySelectorAll('a[href="/s/tdd/"]')).toHaveLength(1);
   });
 });
