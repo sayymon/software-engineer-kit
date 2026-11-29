@@ -811,6 +811,5 @@
   "lista.abrirNoCatalogo": "Abrir no Catálogo",
   "erro.titulo": "Página não encontrada",
   "erro.texto": "Este endereço não existe ou mudou de lugar.",
-  "erro.voltar": "Ir para o índice",
-  "fluxos.cena.dica": "Passe o mouse numa demanda para ver o fluxo dela; clique para abrir."
+  "erro.voltar": "Ir para o índice"
 }

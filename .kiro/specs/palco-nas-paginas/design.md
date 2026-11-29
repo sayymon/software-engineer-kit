@@ -48,7 +48,8 @@ Trocar a condição em `Base.astro` por um mapa explícito:
 - `renderFluxos` em `render/areas.ts`: a cena (título, lede, dica, chips e legenda) e depois `renderArea(ctx, 'flows', { cabecalho: false })`. Os chips saem de `chipsDeDemanda(ctx)`, a mesma função que a home passa a usar.
 - `amostrarIcone`, `COR_DEMANDA` e `ICONE_PADRAO` saem de `home/palco.ts` para `home/icones.ts`, usados pela home e por `fluxos/palco.ts`.
 - `fluxos/palco.ts`: circuito, partículas e termos. A troca de ícone usa dois layouts e `definirMorph(0, mistura)` animado em 650 ms.
-- `criarTermos` ganha o parâmetro `tipos`. Na Área Fluxos: `decisao`, `raia`, `tarefa`, `papel`, `rito`.
+- `criarTermos` ganha o parâmetro `tipos` (na Área Fluxos: `decisao`, `raia`, `tarefa`, `papel`, `rito`) e troca o booleano `lados` por `disposicao`: `faixas` (home), `lados` (nota) e `livre` (Fluxos), uma grade sobre a tela abaixo de `topo` sem as células em volta do texto.
+- Os termos ficam numa camada fixa abaixo do `main`. Na Área Fluxos o `main` e a cena têm `pointer-events: none`, devolvido ao texto, à legenda e aos grupos, para o clique chegar aos termos.
 
 ## Riscos
 

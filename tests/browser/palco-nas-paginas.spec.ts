@@ -102,6 +102,22 @@ test('Fluxos com a cena da home: menu do palco, ícone no foco do chip e termos 
   await expect(termos.first()).toBeAttached({ timeout: 10_000 });
   const tipos = await termos.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''));
   for (const href of tipos) expect(href).toMatch(/\/pt-BR\/flows\//);
+  await expect(page.locator('.flow-dica')).toHaveCount(0);
+  // The flying links spread over the screen and take the click (main lets the pointer through outside its content).
+  await page.mouse.move(5, 995);
+  await page.waitForTimeout(1200);
+  const estado = await page.evaluate(() => {
+    const vis = [...document.querySelectorAll<HTMLAnchorElement>('#termos a')].filter((a) => parseFloat(getComputedStyle(a).opacity) > 0.05);
+    const clicaveis = vis.filter((a) => {
+      const q = a.getBoundingClientRect();
+      return document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2) === a;
+    });
+    const lados = new Set(vis.map((a) => (a.getBoundingClientRect().left > innerWidth / 2 ? 'direita' : 'esquerda')));
+    return { visiveis: vis.length, clicaveis: clicaveis.length, lados: lados.size };
+  });
+  expect(estado.visiveis).toBeGreaterThan(10);
+  expect(estado.clicaveis).toBeGreaterThanOrEqual(estado.visiveis - 2);
+  expect(estado.lados).toBe(2);
   // Checked before navigating: an aborted cross-document view transition is logged by Chromium, not by the page.
   expect(erros).toEqual([]);
   await chip.click();

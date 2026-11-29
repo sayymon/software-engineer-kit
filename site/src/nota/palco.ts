@@ -28,7 +28,7 @@ export async function iniciarPalcoDaNota(): Promise<void> {
   addEventListener('resize', redimensionar, { passive: true });
 
   let termos: Termos | null = null;
-  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', TERMOS, config.rotulos ?? {}, true).then((t) => (termos = t));
+  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', TERMOS, config.rotulos ?? {}, 'lados').then((t) => (termos = t));
   const nota = document.getElementById('main');
   const t0 = performance.now();
   let ultimo = t0;

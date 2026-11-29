@@ -36,7 +36,8 @@ Página: `/pt-BR/journeys/`.
 Página: `/pt-BR/flows/`.
 - THE Área Fluxos SHALL abrir com a cena de fluxos da home: circuito, partículas e os chips das demandas, sob o menu superior do Catálogo (título vivo e Áreas que orbitam, sem o satélite da própria Área).
 - WHEN o ponteiro ou o foco do teclado está num chip THE partículas SHALL formar o ícone dessa demanda, na cor dela, e a legenda SHALL mostrar nome e descrição. O clique abre o fluxo.
-- THE termos que flutuam SHALL ser sorteados entre os itens de "Estrutura das demandas" (decisões, raias, tarefas) e de "Papéis e ritos", cada um um link para a sua página, renovados enquanto a página fica aberta.
+- THE termos que flutuam SHALL ser sorteados entre os itens de "Estrutura das demandas" (decisões, raias, tarefas) e de "Papéis e ritos", cada um um link para a sua página, renovados enquanto a página fica aberta. Eles SHALL se espalhar pela tela abaixo do menu, fora do texto, e receber o clique. Em telas estreitas, sem espaço livre, ficam desligados.
+- THE cena SHALL não ter frase de instrução sobre os chips.
 - THE grupos atuais (Demandas, Estrutura das demandas, Papéis e ritos) SHALL continuar abaixo da cena, com os cartões do palco.
 - WHEN movimento reduzido está ativo ou não há WebGL THE página SHALL mostrar a cena sem animação, com os chips como links.
 

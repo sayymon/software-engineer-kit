@@ -811,6 +811,5 @@
   "lista.abrirNoCatalogo": "Open in the Catalog",
   "erro.titulo": "Page not found",
   "erro.texto": "This address does not exist or has moved.",
-  "erro.voltar": "Go to the index",
-  "fluxos.cena.dica": "Hover a demand to preview its flow; click to open it."
+  "erro.voltar": "Go to the index"
 }

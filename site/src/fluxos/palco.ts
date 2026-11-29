@@ -110,7 +110,7 @@ export function iniciarPalcoDosFluxos(): void {
   document.addEventListener('pointerleave', () => (ponteiro.f = 0));
 
   let termos: Termos | null = null;
-  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', CONFIG[nivel].termos, config.rotulos ?? {}, false, TIPOS_DOS_FLUXOS).then((t) => (termos = t));
+  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', CONFIG[nivel].termos, config.rotulos ?? {}, 'livre', TIPOS_DOS_FLUXOS).then((t) => (termos = t));
   const texto = cena.querySelector<HTMLElement>('.fluxos-texto');
   const cabecalho = document.querySelector<HTMLElement>('.site-header');
 
@@ -150,8 +150,9 @@ export function iniciarPalcoDosFluxos(): void {
       caixaTexto = texto?.getBoundingClientRect() ?? null;
       fimDoCabecalho = cabecalho?.getBoundingClientRect().bottom ?? 0;
     }
-    // The terms live around the scene; once it scrolls away they fade with it.
-    const visivel = Math.max(0, Math.min(1, 1 - scrollY / Math.max(1, cena.offsetHeight)));
+    // The terms live around the scene and fade as it scrolls away. On narrow screens the text takes the whole width and
+    // leaves no free space, so they stay off.
+    const visivel = innerWidth < 768 ? 0 : Math.max(0, Math.min(1, 1 - scrollY / Math.max(1, cena.offsetHeight)));
     termos?.atualizar(t, camera, visivel, caixaTexto, fimDoCabecalho);
     renderer.render(scene, camera);
   };

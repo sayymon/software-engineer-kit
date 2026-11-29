@@ -177,7 +177,6 @@ export function renderFluxos(ctx: Ctx): string {
     `<section class="fluxos-cena" data-fluxos-cena aria-labelledby="titulo-fluxos"><div class="fluxos-texto">` +
     `<p class="eyebrow">${esc(t('areas.eyebrow'))}</p><h1 id="titulo-fluxos">${esc(t('nav.area.flows'))}</h1>` +
     `<p class="lede">${esc(t('areadesc.flows'))} <span class="count" data-area-total="${total}">${esc(t('count.items', { n: total }))}</span></p>` +
-    `<p class="flow-dica">${esc(t('fluxos.cena.dica'))}</p>` +
     `<ul class="home-chips fluxos-chips" role="list" aria-label="${esc(t('home.flows.select'))}">${chipsDeDemanda(ctx)}</ul>` +
     `</div><div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div></section>` +
     renderArea(ctx, 'flows', { cabecalho: false })

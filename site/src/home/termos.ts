@@ -55,10 +55,13 @@ function embaralhar<T>(lista: T[], r: () => number): T[] {
 const frac = (v: number) => v - Math.floor(v);
 
 /**
- * `lados`: the free space is the two gutters beside `texto` (full note pages) instead of the bands above and below it.
- * `tipos`: the types drawn (the Fluxos Area draws only its structure, roles and rites).
+ * Where the terms float: `faixas`, the bands above and below `texto` (Home); `lados`, the two gutters beside it (full
+ * notes); `livre`, the whole screen below `topo` except around `texto` (Fluxos Area, whose text sits on one side).
  */
-export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, lados = false, tipos: readonly string[] = TIPOS): Promise<Termos | null> {
+export type Disposicao = 'faixas' | 'lados' | 'livre';
+
+/** `tipos`: the types drawn (the Fluxos Area draws only its structure, roles and rites). */
+export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, disposicao: Disposicao = 'faixas', tipos: readonly string[] = TIPOS): Promise<Termos | null> {
   let itens: Item[];
   try {
     const r = await fetch(`${base}/${locale}/api/index.json`);
@@ -136,7 +139,43 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
     atualizar(tempo, camera, opacidadeCena0, texto, topo = 0) {
       const w = innerWidth;
       const h = innerHeight;
-      if (lados) {
+      if (disposicao === 'livre') {
+        // A jittered grid over the free screen: cells around the text are left out and the terms take the others evenly,
+        // so they spread instead of piling in two bands.
+        const ini = Math.max(h * 0.065, topo + MARGEM / 2);
+        const fim = h * 0.955;
+        const filas = Math.max(1, Math.floor((fim - ini) / 46));
+        const colunas = Math.max(1, Math.floor(w / 190));
+        const livres: Array<[number, number]> = [];
+        for (let f = 0; f < filas; f++)
+          for (let c = 0; c < colunas; c++) {
+            const cx = ((c + 0.5) / colunas) * w;
+            const cy = ini + ((f + 0.5) / filas) * (fim - ini);
+            const dentro = texto && cx > texto.left - MARGEM * 3 && cx < texto.right + MARGEM && cy > texto.top - MARGEM && cy < texto.bottom + MARGEM;
+            if (!dentro) livres.push([c, f]);
+          }
+        for (let k = 0; k < termos.length; k++) {
+          const t = termos[k];
+          const celula = livres.length ? livres[Math.floor(((t.banda === 0 ? t.j * 2 : t.j * 2 + 1) * livres.length) / termos.length) % livres.length] : null;
+          if (!celula) {
+            t.el.style.setProperty('--o', '0');
+            t.el.style.pointerEvents = 'none';
+            continue;
+          }
+          const [c, f] = celula;
+          // The whole label stays on screen.
+          const meio = (t.el.offsetWidth * t.prof) / 2 + 8;
+          const xLivre = ((c + 0.5 + (t.fx - 0.5) * 0.5) / colunas) * w + Math.cos(tempo * 0.16 + t.fase) * 10 - camera.position.x * 14;
+          const x = Math.min(w - meio, Math.max(meio, xLivre));
+          const y = ini + ((f + 0.5 + (t.fy - 0.5) * 0.4) / filas) * (fim - ini) + Math.sin(tempo * 0.22 + t.fase * 1.3) * 6 - camera.position.y * 10;
+          const op = opacidadeCena0 * (0.42 + (0.4 * (t.prof - 0.55)) / 0.6);
+          t.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${t.prof.toFixed(3)})`;
+          t.el.style.setProperty('--o', op.toFixed(3));
+          t.el.style.pointerEvents = op < 0.05 ? 'none' : 'auto';
+        }
+        return;
+      }
+      if (disposicao === 'lados') {
         const calha = texto ? Math.min(texto.left, w - texto.right) : 0;
         const porLado = Math.ceil(termos.length / 2);
         // Below the header while it is on screen; the full height once the note is scrolled.
