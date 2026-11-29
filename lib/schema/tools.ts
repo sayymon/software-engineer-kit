@@ -20,6 +20,8 @@ export const Ferramenta = z.strictObject({
   tipo: z.literal('ferramenta'),
   formasDeEntrega: vocab.optional(),
   empresa: wikilink.or(text).optional(),
+  /** Official address of the tool. */
+  website: httpsUrl.optional(),
   categorias: wikilinks.optional(),
   funcionalidades: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),

@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[vitest_comunidade|Vitest (comunidade)]]"
 aliases:
   - Vitest
+website: https://vitest.dev
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []

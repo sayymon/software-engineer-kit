@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[tokio_empresa|Tokio (empresa)]]"
 aliases:
   - tracing
+website: https://github.com/tokio-rs/tracing
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []

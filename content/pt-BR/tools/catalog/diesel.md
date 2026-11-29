@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[diesel_comunidade|Diesel (comunidade)]]"
 aliases:
   - Diesel
+website: https://diesel.rs/
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
 funcionalidades: []

@@ -39,7 +39,7 @@ eixo: tarefa
 macro: "[[ia_aplicada_e_agentes|IA aplicada e agentes]]"
 faixasPadrao:
   maisBarata:
-    - tabela:opencode
+    - "[[opencode|OpenCode]]"
     - tabela:aider
     - tabela:cline
   custoBeneficio:

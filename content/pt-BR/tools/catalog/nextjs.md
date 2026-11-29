@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[vercel_inc|Vercel Inc]]"
 aliases:
   - Next.js
+website: https://nextjs.org
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
 funcionalidades: []

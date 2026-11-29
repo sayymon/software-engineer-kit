@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[aqua_security_software_ltd|Aqua Security Software Ltd]]"
 aliases:
   - Trivy
+website: https://trivy.dev
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 funcionalidades: []

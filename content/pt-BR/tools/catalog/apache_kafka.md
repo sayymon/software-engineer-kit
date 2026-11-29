@@ -9,6 +9,7 @@ empresa: "[[apache_software_foundation|Apache Software Foundation]]"
 aliases:
   - Apache Kafka
   - Kafka
+website: https://kafka.apache.org
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
 funcionalidades: []

@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
   - Istio
+website: https://istio.io
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
 funcionalidades: []

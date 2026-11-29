@@ -1,6 +1,6 @@
 # Linhas de tabela que duplicam notas
 
-Gerado em 2026-11-28. Nada foi alterado. 61 linhas de `content/data/tabela` têm nota de ferramenta equivalente (59 pelo id, 2 pelo nome).
+Gerado em 2026-11-28 e aplicado no mesmo dia, conforme a proposta abaixo. Preços conferidos nas fontes: SonarQube mantém US$ 34 (plano Team, há plano gratuito) e OpenCode passou a 0 (agente gratuito; Go e Console à parte). 61 linhas de `content/data/tabela` têm nota de ferramenta equivalente (59 pelo id, 2 pelo nome).
 
 ## Divergências para decidir
 

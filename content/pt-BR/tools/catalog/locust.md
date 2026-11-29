@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[locust_comunidade|Locust (comunidade)]]"
 aliases:
   - Locust
+website: https://locust.io
 categorias:
   - "[[testes_carga_desempenho|Testes de carga e desempenho]]"
   - "[[testes_qa|Testes e QA]]"

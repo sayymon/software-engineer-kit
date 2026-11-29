@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[launchbadge|LaunchBadge]]"
 aliases:
   - sqlx
+website: https://github.com/launchbadge/sqlx
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
 funcionalidades: []

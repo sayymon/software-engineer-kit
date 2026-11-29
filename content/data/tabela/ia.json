@@ -1,42 +1,5 @@
 [
   {
-    "id": "opencode",
-    "nome": "OpenCode",
-    "categorias": [
-      "Agente de código"
-    ],
-    "empresa": "SST (comunidade)",
-    "url": "https://github.com/sst/opencode",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sst/opencode",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "cli",
-      "desktop"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Agente de código open source de terminal que aceita vários provedores de modelo."
-  },
-  {
     "id": "aider",
     "nome": "Aider",
     "categorias": [

@@ -8,8 +8,10 @@ formasDeEntrega:
 empresa: "[[apple|Apple]]"
 aliases:
   - Swift
+website: https://www.swift.org
 categorias:
   - "[[linguagens_programacao|Linguagens de programação]]"
+  - "[[frameworks_mobile|Frameworks de mobile]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

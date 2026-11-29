@@ -9,6 +9,7 @@ empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]
 aliases:
   - NATS
   - NATS Server
+website: https://nats.io
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
 funcionalidades: []

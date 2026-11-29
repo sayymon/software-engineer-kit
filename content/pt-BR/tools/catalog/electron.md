@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
 aliases:
   - Electron
+website: https://www.electronjs.org
 categorias:
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []

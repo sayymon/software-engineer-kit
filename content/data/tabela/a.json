@@ -291,43 +291,6 @@
     "nota": "Hospedagem Git gratuita e sem fins lucrativos para projetos open source."
   },
   {
-    "id": "gitlab",
-    "nome": "GitLab",
-    "categorias": [
-      "Controle de versão e colaboração"
-    ],
-    "empresa": "GitLab Inc",
-    "url": "https://about.gitlab.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 29,
-      "unidade": "usuário/mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://about.gitlab.com/pricing/",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "self-hosted",
-      "cli"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Plataforma DevSecOps completa com CI/CD, registry e gestão de projeto."
-  },
-  {
     "id": "bitbucket",
     "nome": "Bitbucket",
     "categorias": [
@@ -432,43 +395,6 @@
     "nota": "Controle de versão para grandes monorepos e arquivos binários, comum em jogos."
   },
   {
-    "id": "jenkins",
-    "nome": "Jenkins",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "Continuous Delivery Foundation",
-    "url": "https://www.jenkins.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jenkinsci/jenkins",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Servidor de automação CI/CD open source com milhares de plugins."
-  },
-  {
     "id": "drone",
     "nome": "Drone CI",
     "categorias": [
@@ -540,43 +466,6 @@
       "geral"
     ],
     "nota": "CI/CD hospedado com execução rápida e paralelismo."
-  },
-  {
-    "id": "argo-cd",
-    "nome": "Argo CD",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "Cloud Native Computing Foundation",
-    "url": "https://argo-cd.readthedocs.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/argoproj/argo-cd",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Entrega contínua declarativa (GitOps) para Kubernetes."
   },
   {
     "id": "buildkite",
@@ -1055,44 +944,6 @@
     "nota": "Plataforma Kubernetes corporativa com ferramentas de desenvolvimento e segurança."
   },
   {
-    "id": "prometheus",
-    "nome": "Prometheus",
-    "categorias": [
-      "Observabilidade e APM"
-    ],
-    "empresa": "Cloud Native Computing Foundation",
-    "url": "https://prometheus.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/prometheus/prometheus",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "self-hosted",
-      "cloud"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Banco de séries temporais e alertas para métricas."
-  },
-  {
     "id": "signoz",
     "nome": "SigNoz",
     "categorias": [
@@ -1129,43 +980,6 @@
       "geral"
     ],
     "nota": "APM open source com logs, métricas e traces em um só lugar."
-  },
-  {
-    "id": "sentry",
-    "nome": "Sentry",
-    "categorias": [
-      "Observabilidade e APM"
-    ],
-    "empresa": "Functional Software",
-    "url": "https://sentry.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 26,
-      "unidade": "mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://sentry.io/pricing/",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "self-hosted",
-      "cloud"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Rastreamento de erros e performance de aplicações."
   },
   {
     "id": "better-stack",
@@ -1280,129 +1094,6 @@
       "geral"
     ],
     "nota": "Automação de navegador mais antiga e com maior suporte de linguagens."
-  },
-  {
-    "id": "k6",
-    "nome": "Grafana k6",
-    "categorias": [
-      "Testes e QA",
-      "Testes de carga e desempenho"
-    ],
-    "empresa": "Grafana Labs",
-    "url": "https://k6.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/k6",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "javascript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Testes de carga com scripts em JavaScript."
-  },
-  {
-    "id": "testcontainers",
-    "nome": "Testcontainers",
-    "categorias": [
-      "Testes e QA"
-    ],
-    "empresa": "AtomicJar",
-    "url": "https://testcontainers.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/testcontainers/testcontainers-java",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "java",
-      "python",
-      "go",
-      "csharp",
-      "javascript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Bancos e serviços reais em containers descartáveis nos testes."
-  },
-  {
-    "id": "locust",
-    "nome": "Locust",
-    "categorias": [
-      "Testes e QA",
-      "Testes de carga e desempenho"
-    ],
-    "empresa": "Locust (comunidade)",
-    "url": "https://locust.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/locustio/locust",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Testes de carga com cenários escritos em Python."
   },
   {
     "id": "applitools",
@@ -1667,43 +1358,6 @@
     "nota": "Design e documentação de APIs OpenAPI em equipe."
   },
   {
-    "id": "trivy",
-    "nome": "Trivy",
-    "categorias": [
-      "Segurança de código"
-    ],
-    "empresa": "Aqua Security",
-    "url": "https://trivy.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/aquasecurity/trivy",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "cli",
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Scanner de vulnerabilidades em imagens, código e IaC."
-  },
-  {
     "id": "semgrep-oss",
     "nome": "Semgrep OSS",
     "categorias": [
@@ -1739,79 +1393,6 @@
       "geral"
     ],
     "nota": "Análise estática com regras legíveis, rápida e open source."
-  },
-  {
-    "id": "snyk",
-    "nome": "Snyk",
-    "categorias": [
-      "Segurança de código"
-    ],
-    "empresa": "Snyk Ltd",
-    "url": "https://snyk.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 25,
-      "unidade": "mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://snyk.io/plans/",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "cli",
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Segurança de código, dependências, containers e IaC."
-  },
-  {
-    "id": "sonarqube",
-    "nome": "SonarQube",
-    "categorias": [
-      "Segurança de código"
-    ],
-    "empresa": "Sonar",
-    "url": "https://www.sonarsource.com/products/sonarqube/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/SonarSource/sonarqube",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "cli",
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Qualidade e segurança de código com edição comunitária gratuita."
   },
   {
     "id": "checkmarx",
@@ -2755,82 +2336,6 @@
     "nota": "Sites orientados a conteúdo com pouco JavaScript no cliente."
   },
   {
-    "id": "vue",
-    "nome": "Vue.js",
-    "categorias": [
-      "Frameworks de frontend web"
-    ],
-    "empresa": "Vue.js (comunidade)",
-    "url": "https://vuejs.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vuejs/core",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "cli"
-    ],
-    "linguagens": [
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework progressivo de interfaces com curva de aprendizado suave."
-  },
-  {
-    "id": "nextjs",
-    "nome": "Next.js",
-    "categorias": [
-      "Frameworks de frontend web"
-    ],
-    "empresa": "Vercel Inc",
-    "url": "https://nextjs.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vercel/next.js",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "web",
-      "cli"
-    ],
-    "linguagens": [
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework full-stack sobre React com roteamento e renderização no servidor."
-  },
-  {
     "id": "nuxt",
     "nome": "Nuxt",
     "categorias": [
@@ -3417,46 +2922,6 @@
     "nota": "Framework assíncrono em Kotlin para servidores e clientes."
   },
   {
-    "id": "vertx",
-    "nome": "Eclipse Vert.x",
-    "categorias": [
-      "Frameworks de backend"
-    ],
-    "empresa": "Eclipse Foundation",
-    "url": "https://vertx.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/eclipse-vertx/vert.x",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "java",
-      "kotlin"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Toolkit reativo e poliglota para a JVM."
-  },
-  {
     "id": "spring-framework",
     "nome": "Spring Framework",
     "categorias": [
@@ -3849,45 +3314,6 @@
     "nota": "Framework web Rust completo e fácil de usar."
   },
   {
-    "id": "actix-web",
-    "nome": "Actix Web",
-    "categorias": [
-      "Frameworks de backend"
-    ],
-    "empresa": "Actix Web (comunidade)",
-    "url": "https://actix.rs",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/actix/actix-web",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "rust"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework web Rust de altíssimo desempenho."
-  },
-  {
     "id": "loco",
     "nome": "Loco",
     "categorias": [
@@ -4080,45 +3506,6 @@
       "geral"
     ],
     "nota": "Framework .NET de serviços com licença comercial."
-  },
-  {
-    "id": "entity-framework-core",
-    "nome": "Entity Framework Core",
-    "categorias": [
-      "Frameworks de backend"
-    ],
-    "empresa": "Microsoft",
-    "url": "https://learn.microsoft.com/ef/core/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dotnet/efcore",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "csharp"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "ORM oficial do .NET."
   },
   {
     "id": "signalr",
@@ -4861,45 +4248,6 @@
     "nota": "Plataforma e ferramentas sobre React Native com serviços de build."
   },
   {
-    "id": "dotnet-maui",
-    "nome": "dotNET MAUI",
-    "categorias": [
-      "Frameworks de mobile",
-      "Frameworks de desktop"
-    ],
-    "empresa": "Microsoft",
-    "url": "https://dotnet.microsoft.com/apps/maui",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dotnet/maui",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "android",
-      "ios",
-      "cli"
-    ],
-    "linguagens": [
-      "csharp"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Apps multiplataforma em C# e XAML."
-  },
-  {
     "id": "compose-multiplatform",
     "nome": "Compose Multiplatform",
     "categorias": [
@@ -4937,45 +4285,6 @@
       "geral"
     ],
     "nota": "UI declarativa em Kotlin para Android, iOS, desktop e web."
-  },
-  {
-    "id": "swift",
-    "nome": "Swift",
-    "categorias": [
-      "Frameworks de mobile"
-    ],
-    "empresa": "Apple",
-    "url": "https://www.swift.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/swiftlang/swift",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "android",
-      "ios",
-      "macos",
-      "cli"
-    ],
-    "linguagens": [
-      "swift"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Linguagem oficial para iOS, macOS e servidores."
   },
   {
     "id": "jetpack-compose",
@@ -5169,203 +4478,6 @@
       "geral"
     ],
     "nota": "Camada SQLite oficial do Android."
-  },
-  {
-    "id": "vitest",
-    "nome": "Vitest",
-    "categorias": [
-      "Frameworks de testes"
-    ],
-    "empresa": "Vitest (comunidade)",
-    "url": "https://vitest.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vitest-dev/vitest",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Runner de testes rápido compatível com Jest, sobre Vite."
-  },
-  {
-    "id": "junit5",
-    "nome": "JUnit 5",
-    "categorias": [
-      "Frameworks de testes"
-    ],
-    "empresa": "JUnit 5 (comunidade)",
-    "url": "https://junit.org/junit5/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/junit-team/junit5",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "java",
-      "kotlin"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Padrão de testes unitários na JVM."
-  },
-  {
-    "id": "rspec",
-    "nome": "RSpec",
-    "categorias": [
-      "Frameworks de testes"
-    ],
-    "empresa": "RSpec (comunidade)",
-    "url": "https://rspec.info",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rspec/rspec",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "ruby"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework de testes comportamentais para Ruby."
-  },
-  {
-    "id": "phpunit",
-    "nome": "PHPUnit",
-    "categorias": [
-      "Frameworks de testes"
-    ],
-    "empresa": "PHPUnit (comunidade)",
-    "url": "https://phpunit.de",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sebastianbergmann/phpunit",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "php"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework de testes padrão em PHP."
-  },
-  {
-    "id": "kotest",
-    "nome": "Kotest",
-    "categorias": [
-      "Frameworks de testes"
-    ],
-    "empresa": "Kotest (comunidade)",
-    "url": "https://kotest.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kotest/kotest",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "kotlin"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework de testes para Kotlin com propriedades e matchers."
   },
   {
     "id": "hypothesis",
@@ -6680,45 +5792,6 @@
     "nota": "Cliente HTTP clássico para Python."
   },
   {
-    "id": "httpx",
-    "nome": "HTTPX",
-    "categorias": [
-      "Clientes HTTP e API"
-    ],
-    "empresa": "HTTPX (comunidade)",
-    "url": "https://www.python-httpx.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/encode/httpx",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Cliente HTTP Python com async e HTTP/2."
-  },
-  {
     "id": "retrofit",
     "nome": "Retrofit",
     "categorias": [
@@ -6757,45 +5830,6 @@
       "geral"
     ],
     "nota": "Cliente REST tipado para Android e JVM."
-  },
-  {
-    "id": "reqwest",
-    "nome": "reqwest",
-    "categorias": [
-      "Clientes HTTP e API"
-    ],
-    "empresa": "reqwest (comunidade)",
-    "url": "https://github.com/seanmonstar/reqwest",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/seanmonstar/reqwest",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "rust"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Cliente HTTP ergonômico para Rust."
   },
   {
     "id": "kysely",
@@ -6878,45 +5912,6 @@
     "nota": "Query builder SQL para Node.js."
   },
   {
-    "id": "sqlalchemy",
-    "nome": "SQLAlchemy",
-    "categorias": [
-      "ORM e acesso a dados"
-    ],
-    "empresa": "SQLAlchemy (comunidade)",
-    "url": "https://www.sqlalchemy.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sqlalchemy/sqlalchemy",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "ORM e toolkit SQL padrão em Python."
-  },
-  {
     "id": "typeorm",
     "nome": "TypeORM",
     "categorias": [
@@ -6955,45 +5950,6 @@
       "geral"
     ],
     "nota": "ORM TypeScript com decoradores."
-  },
-  {
-    "id": "gorm",
-    "nome": "GORM",
-    "categorias": [
-      "ORM e acesso a dados"
-    ],
-    "empresa": "GORM (comunidade)",
-    "url": "https://gorm.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/go-gorm/gorm",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "go"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "ORM mais usado em Go."
   },
   {
     "id": "sequelize",
@@ -12567,89 +11523,6 @@
     "nota": "Mostra as stacks usadas por empresas e equipes."
   },
   {
-    "id": "tauri",
-    "nome": "Tauri",
-    "categorias": [
-      "Frameworks de desktop"
-    ],
-    "empresa": "Tauri Programme (Commons Conservancy)",
-    "url": "https://tauri.app",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/tauri-apps/tauri",
-      "data": "2026-11-22"
-    },
-    "plataformas": [
-      "windows",
-      "macos",
-      "linux",
-      "android",
-      "ios",
-      "desktop"
-    ],
-    "linguagens": [
-      "rust",
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Apps desktop leves com backend em Rust e interface web, licença MIT ou Apache 2.0."
-  },
-  {
-    "id": "electron",
-    "nome": "Electron",
-    "categorias": [
-      "Frameworks de desktop"
-    ],
-    "empresa": "OpenJS Foundation",
-    "url": "https://www.electronjs.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/electron/electron",
-      "data": "2026-11-22"
-    },
-    "plataformas": [
-      "windows",
-      "macos",
-      "linux",
-      "desktop"
-    ],
-    "linguagens": [
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Apps desktop com Chromium e Node.js, licença MIT."
-  },
-  {
     "id": "avalonia-ui",
     "nome": "Avalonia UI",
     "categorias": [
@@ -12689,87 +11562,6 @@
       "geral"
     ],
     "nota": "Interface XAML multiplataforma para .NET, sucessora espiritual do WPF. Licença e preços de produtos comerciais não verificados nesta rodada."
-  },
-  {
-    "id": "javafx",
-    "nome": "JavaFX (OpenJFX)",
-    "categorias": [
-      "Frameworks de desktop"
-    ],
-    "empresa": "OpenJDK (OpenJFX)",
-    "url": "https://openjfx.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openjdk/jfx",
-      "data": "2026-11-22"
-    },
-    "plataformas": [
-      "windows",
-      "macos",
-      "linux",
-      "desktop"
-    ],
-    "linguagens": [
-      "java",
-      "kotlin"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Toolkit de interface rica para JavaSE, licença GPL v2 com Classpath exception."
-  },
-  {
-    "id": "qt",
-    "nome": "Qt",
-    "categorias": [
-      "Frameworks de desktop"
-    ],
-    "empresa": "Qt Group",
-    "url": "https://www.qt.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
-    "plataformas": [
-      "windows",
-      "macos",
-      "linux",
-      "android",
-      "ios",
-      "desktop"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework C++ para interfaces desktop, embarcadas e móveis. Preço da licença comercial não verificado em 2026-11-22."
   },
   {
     "id": "wxwidgets",

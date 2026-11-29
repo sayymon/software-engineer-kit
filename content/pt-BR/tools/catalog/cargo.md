@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[rust_foundation|Rust Foundation]]"
 aliases:
   - Cargo
+website: https://github.com/rust-lang/cargo
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

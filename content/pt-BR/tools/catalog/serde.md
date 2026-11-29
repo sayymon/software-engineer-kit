@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[serde_comunidade|serde (comunidade)]]"
 aliases:
   - Serde
+website: https://serde.rs/
 categorias:
   - "[[validacao_schemas|Validação e schemas]]"
 funcionalidades: []

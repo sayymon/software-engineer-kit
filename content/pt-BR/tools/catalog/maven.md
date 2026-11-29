@@ -8,6 +8,7 @@ empresa: "[[apache_software_foundation|Apache Software Foundation]]"
 aliases:
   - Maven
   - Apache Maven
+website: https://maven.apache.org/
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

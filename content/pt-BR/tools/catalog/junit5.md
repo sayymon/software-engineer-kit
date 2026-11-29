@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[junit5_comunidade|JUnit 5 (comunidade)]]"
 aliases:
   - JUnit 5
+website: https://junit.org/junit5/
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []

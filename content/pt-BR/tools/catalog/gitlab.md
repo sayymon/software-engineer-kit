@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[gitlab_inc|GitLab Inc]]"
 aliases:
   - GitLab
+website: https://about.gitlab.com
 categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"

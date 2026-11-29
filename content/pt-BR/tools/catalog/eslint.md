@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
 aliases:
   - ESLint
+website: https://eslint.org/
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

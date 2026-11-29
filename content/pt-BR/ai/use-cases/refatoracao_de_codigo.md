@@ -37,7 +37,7 @@ eixo: tarefa
 macro: "[[desenvolvimento_de_software|Desenvolvimento de software]]"
 faixasPadrao:
   maisBarata:
-    - tabela:opencode
+    - "[[opencode|OpenCode]]"
     - tabela:aider
     - tabela:cline
   custoBeneficio:
@@ -107,7 +107,7 @@ variacoes:
     herdaFerramentas: false
     maisBarata:
       - tabela:aider
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:gemini-cli
     custoBeneficio:
       - "[[cursor|Cursor]]"

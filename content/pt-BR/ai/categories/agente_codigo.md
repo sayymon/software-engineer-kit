@@ -8,7 +8,7 @@ descricao: Agentes que leem o repositório, editam arquivos, rodam comandos e en
 slug: agente-codigo
 grupo: Desenvolvimento e entrega
 maisBarata:
-  - tabela:opencode
+  - "[[opencode|OpenCode]]"
   - tabela:aider
   - tabela:cline
 custoBeneficio:

@@ -7,6 +7,7 @@ formasDeEntrega:
 aliases:
   - OpenCode
   - opencode
+website: https://github.com/sst/opencode
 categorias:
   - "[[agente_codigo|Agente de código]]"
 funcionalidades:
@@ -21,7 +22,9 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: não verificado
+  - subscription
+  - api-pay-per-token
+precoUSD: 0
 plataformas:
   - cli
 linguagens:
@@ -35,11 +38,11 @@ segmentos:
   - desenvolvimento-software
 restricoes:
   - o agente é gratuito, mas o custo dos modelos depende do provedor e da conta configurados
-  - preço de planos pagos não verificado nas páginas oficiais
+  - o agente é gratuito; o plano Go (assinatura) e o Console (por uso) são cobrados à parte
 licenca:
   - MIT
 dataVerificacao: 2026-11-28
-fontePreco: não verificado
+fontePreco: https://opencode.ai/docs/go/
 tags:
   - ferramenta
   - ia
@@ -52,7 +55,7 @@ tags:
 - **Website:** https://opencode.ai
 - **Repositório:** https://github.com/anomalyco/opencode
 - **Categorias:** [[agente_codigo|Agente de código]]
-- **Modelo de contratação:** open-source, free
+- **Modelo de contratação:** open-source, free, subscription, api-pay-per-token
 - **Licença:** MIT
 - **Data de verificação:** 2026-11-28
 ## 📝 Descrição
@@ -64,7 +67,14 @@ Agente de código aberto que roda no terminal e funciona com modelos de vários 
 - Quando o time precisa de suporte comercial e de SLA do fornecedor do agente.
 ## 🔒 Restrições e Especificações
 - o agente é gratuito, mas o custo dos modelos depende do provedor e da conta configurados
-- preço de planos pagos não verificado nas páginas oficiais
+- o agente é gratuito; o plano Go (assinatura) e o Console (por uso) são cobrados à parte
+## 💰 Custo e Contratação
+Verificado nas páginas oficiais em 2026-11-28. Os valores mudam: confira antes de contratar.
+
+- **Agente:** gratuito, código aberto (licença MIT).
+- **Go:** assinatura mensal para modelos de pesos abertos: US$ 10 (Go), US$ 40 (Go Plus) e US$ 20 por pessoa (Go Teams, mínimo de 2), com limites de uso.
+- **Console:** créditos pré-pagos, cobrados por uso conforme o modelo.
+- **Fontes:** https://opencode.ai/docs/go/ e https://opencode.ai/docs/zen/
 ## 🆚 Alternativas
 - [[claude_code|Claude Code]]
 - [[kiro_cli|Kiro CLI]]

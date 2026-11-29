@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[reqwest_comunidade|reqwest (comunidade)]]"
 aliases:
   - reqwest
+website: https://github.com/seanmonstar/reqwest
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []

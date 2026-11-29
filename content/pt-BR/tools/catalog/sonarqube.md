@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[sonar_source_sarl|SonarSource Sàrl]]"
 aliases:
   - SonarQube
+website: https://www.sonarsource.com/products/sonarqube/
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 funcionalidades: []

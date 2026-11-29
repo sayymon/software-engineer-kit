@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[biome_comunidade|Biome (comunidade)]]"
 aliases:
   - Biome
+website: https://biomejs.dev/
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

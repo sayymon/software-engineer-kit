@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[encode_oss_ltd|Encode OSS Ltd]]"
 aliases:
   - HTTPX
+website: https://www.python-httpx.org
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []

@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[prettier_comunidade|Prettier (comunidade)]]"
 aliases:
   - Prettier
+website: https://prettier.io/
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[kotest_comunidade|Kotest (comunidade)]]"
 aliases:
   - Kotest
+website: https://kotest.io
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []

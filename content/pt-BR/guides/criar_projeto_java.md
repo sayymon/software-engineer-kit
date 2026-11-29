@@ -202,7 +202,7 @@ nos:
       categoria: "[[frameworks_backend|Frameworks de backend]]"
       ferramentas:
         - "[[quarkus|Quarkus]]"
-        - tabela:apache-maven
+        - "[[maven|Apache Maven]]"
   - id: jav_orq_e2
     raia: jav_orq
     tipo: fim
@@ -276,7 +276,7 @@ nos:
       categoria: "[[frameworks_backend|Frameworks de backend]]"
       ferramentas:
         - "[[micronaut|Micronaut]]"
-        - tabela:apache-maven
+        - "[[maven|Apache Maven]]"
   - id: jav_orq_e4
     raia: jav_orq
     tipo: fim
@@ -781,7 +781,7 @@ stacks:
   - "[[api_serverless_edge|API serverless e edge]]"
 ferramentas:
   - "[[quarkus|Quarkus]]"
-  - tabela:apache-maven
+  - "[[maven|Apache Maven]]"
   - "[[gradle|Gradle]]"
   - "[[micronaut|Micronaut]]"
   - "[[spring_boot|Spring Boot]]"

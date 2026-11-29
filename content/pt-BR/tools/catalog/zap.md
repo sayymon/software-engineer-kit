@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[uber|Uber]]"
 aliases:
   - zap
+website: https://github.com/uber-go/zap
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []
