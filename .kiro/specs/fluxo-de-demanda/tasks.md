@@ -1,0 +1,28 @@
+# Implementation Plan
+
+## Tasks
+
+### Fase 1: palco e raias
+- [ ] 1.1 Palco e tema escuro na página de demanda, controles da ilha. _Requirement 1_
+- [ ] 1.2 Rótulo do nó sem id. _Requirement 2.1_
+- [ ] 1.3 Resumo da raia na API e acima do diagrama. _Requirement 2.2_
+
+### Fase 2: mapa da tarefa
+- [ ] 2.1 API: subtarefas completas e ferramentas por categoria. _Requirement 3_
+- [ ] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
+
+### Fase 3: diagramas dos dados
+- [ ] 3.1 Por papel (`swimlane-beta`). _Requirement 2.3, 4_
+- [ ] 3.2 Linha da demanda (`timeline`). _Requirement 4_
+
+### Fase 4: diagramas de conteúdo novo
+- [ ] 4.1 Esquemas: `estrategia_de_branch` e `diagrama` da tarefa. _Requirement 4_
+- [ ] 4.2 Estratégia de branch das 12 demandas e `gitGraph`. _Requirement 4_
+- [ ] 4.3 Ishikawa, Cynefin e agentflow nas tarefas e no modal. _Requirement 4_
+
+### Fase 5: elos
+- [ ] 5.1 Check `elos-da-tarefa`. _Requirement 5.1_
+- [ ] 5.2 Revisão das 12 demandas até zerar o aviso. _Requirement 5.2_
+
+### Verificação
+- [ ] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_
