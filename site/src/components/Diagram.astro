@@ -15,7 +15,7 @@ const src = `${base}/vendor/mermaid/mermaid.min.js`;
     tag.async = true;
     tag.onload = function () {
       var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      window.mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: dark ? 'dark' : 'default', flowchart: { useMaxWidth: false } });
+      window.mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: dark ? 'dark' : 'default', layout: 'dagre', look: 'classic', flowchart: { useMaxWidth: false, look: 'classic', theme: dark ? 'dark' : 'default' } });
       figures.forEach(function (fig, i) {
         var pre = fig.querySelector('pre.mermaid-source');
         if (!pre) return;

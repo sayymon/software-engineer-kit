@@ -38,7 +38,11 @@ export function configMermaid(tema: Tema = 'default'): Record<string, unknown> {
     maxTextSize: MERMAID_MAX_TEXT_SIZE,
     maxEdges: MERMAID_MAX_EDGES,
     handDrawnSeed: MERMAID_HAND_DRAWN_SEED,
-    flowchart: { useMaxWidth: false },
+    // Mermaid 12 changed the flowchart defaults to the ELK layout, the "neo" look and its own theme. The diagrams
+    // depend on the dagre order of the Nós and on the page theme, so both are pinned here.
+    layout: 'dagre',
+    look: 'classic',
+    flowchart: { useMaxWidth: false, look: 'classic', theme: tema },
   };
 }
 
