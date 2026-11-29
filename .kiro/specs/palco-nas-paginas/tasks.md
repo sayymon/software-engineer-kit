@@ -13,7 +13,7 @@ Começar só depois da revisão de requirements e design.
 - [x] 2.1 Rota `hubs` e listagem agrupada por camada. _Requirement 2_
 
 ### Fase 3: 404
-- [x] 3.1 Extrair `criarTituloEmParticulas` de `home/palco.ts` e usar na home. _Requirement 3.1_
+- [x] 3.1 Extrair `layoutDoTitulo` de `home/palco.ts` e usar na home. _Requirement 3.1_
 - [x] 3.2 `404.astro` com idioma pelo endereço e versão estática. _Requirement 3_
 - [x] 3.3 Servidor de testes responde `404.html`. _Requirement 3.4_
 
