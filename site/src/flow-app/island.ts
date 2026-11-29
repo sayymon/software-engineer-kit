@@ -104,6 +104,9 @@ export function marcarAba(raiz: ParentNode, view: string): void {
   }
   const painel = raiz.querySelector<HTMLElement>('[role="tabpanel"]');
   if (painel && alvo?.id) painel.setAttribute('aria-labelledby', alvo.id);
+  // The summary of the selected lane (spec fluxo-de-demanda, 2.2); none on the overview and the full flow.
+  const raia = alvo?.dataset.view?.startsWith('raia:') ? alvo.dataset.view.slice('raia:'.length) : '';
+  for (const r of raiz.querySelectorAll<HTMLElement>('[data-raia-resumo]')) r.hidden = r.dataset.raiaResumo !== raia;
 }
 
 function traduzirDe(raiz: HTMLElement): Traduzir {

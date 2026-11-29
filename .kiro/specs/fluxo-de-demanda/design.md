@@ -9,7 +9,7 @@
 
 ## Fase 1: palco e raias
 
-- `Base.astro`: a demanda passa a usar o palco `fluxos` (cabeçalho `palco-topo`, circuito de `PalcoDeFundo`) e o tema `dark` do Mermaid, com as cores das raias preservadas.
+- `Base.astro`: a demanda passa a usar o palco `demanda` (cabeçalho `palco-topo`, circuito de `PalcoDeFundo`). O diagrama fica num quadro claro dentro do palco: as faixas das raias têm fundo claro e texto preto definidos no gerador (e fixados pelos goldens de `tests/mermaid-parity`), e o tema escuro do Mermaid apagaria as setas.
 - Controles da ilha (seletor de demanda, abas, zoom, tela expandida) recebem os estilos do Catálogo em `stage.css`, no escopo `body.palco-demanda`.
 - `lib/flow-mermaid`: o rótulo do nó deixa de levar o id. O id continua em `data-id` (os testes de navegador o usam).
 - Resumo da raia: acima do diagrama de cada aba, a responsabilidade da raia, os papéis (R, A, C) somados dos nós e as entradas e saídas que cruzam a fronteira da raia. Calculado em `lib/flow-graph` e publicado na API (`raias[].resumo`).

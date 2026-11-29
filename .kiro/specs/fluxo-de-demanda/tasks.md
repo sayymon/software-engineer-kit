@@ -3,12 +3,12 @@
 ## Tasks
 
 ### Fase 1: palco e raias
-- [ ] 1.1 Palco e tema escuro na página de demanda, controles da ilha. _Requirement 1_
-- [ ] 1.2 Rótulo do nó sem id. _Requirement 2.1_
-- [ ] 1.3 Resumo da raia na API e acima do diagrama. _Requirement 2.2_
+- [x] 1.1 Palco e tema escuro na página de demanda, controles da ilha. _Requirement 1_
+- [x] 1.2 Rótulo do nó sem id. _Requirement 2.1_
+- [x] 1.3 Resumo da raia na API e acima do diagrama. _Requirement 2.2_
 
 ### Fase 2: mapa da tarefa
-- [ ] 2.1 API: subtarefas completas e ferramentas por categoria. _Requirement 3_
+- [x] 2.1 API: subtarefas completas e ferramentas por categoria. _Requirement 3_
 - [ ] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
 
 ### Fase 3: diagramas dos dados

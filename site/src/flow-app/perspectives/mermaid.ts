@@ -3,12 +3,15 @@
 // client (`gerarDiagramaExpandido` / `gerarDiagramaDoGrafo`), renders it with the loader of task 6.2 (kit limits, ESM first) and
 // stamps the real guide id on every `g.node` and `g.cluster` of the SVG, so clicks, focus and highlights never parse Mermaid ids.
 import { projetar, type ConjuntoExpandido } from '../../../../lib/flow-graph/expansao';
-import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, PREFIXO_RAIA } from '../../../../lib/flow-mermaid';
+import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, mostrarIdNoRotulo, PREFIXO_RAIA } from '../../../../lib/flow-mermaid';
 import type { ModeloDeGrafo } from '../../../../lib/schema/grafo';
 import { chaveDoEstado, criarExpansao } from '../expansao';
 import { carregarMermaid, renderizarDiagrama, type MermaidApi } from '../mermaid-loader';
 import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../renderer';
 import { contagemDeSubtarefas } from '../subtarefas';
+
+// The id of a Nó stays in `data-id` and in the task panel; the drawn label shows only its name (spec fluxo-de-demanda, 2.1).
+mostrarIdNoRotulo(false);
 
 export const PERSPECTIVA_MERMAID = 'mermaid';
 const PREFIXO_CLUSTER = 'cluster:';

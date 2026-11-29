@@ -2,19 +2,37 @@
 // Static JSON API payloads. A backend can replace these endpoints later; ids stay the keys.
 import type { Page } from '@lib/content/site';
 import { gerarGrafo } from '@lib/flow-graph';
-import { gerarDiagramaDoGrafo } from '@lib/flow-mermaid';
+import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flow-mermaid';
 import { construirFatos } from '@lib/ecossistema/fatos';
 import { construirJornadas } from '@lib/home/jornadas';
 import { construirPayload, construirShards } from '@lib/ecossistema/payload';
 import { contexto, isMap } from '@lib/flow-graph/contexto';
-import { lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
+import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
+import { parseWikilinks } from '@lib/wikilinks';
 import type { Ctx } from './util';
 
 export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
 export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };
 /** Technique cited by a node or Subtarefa: reference plus the name shown in the Modal_de_Playbook (text stays on the entity page). */
 export type RefTecnica = { id: string; nome: string; url: string | null; uso?: string };
-export type SubtarefaApi = { id: string; raci: LetrasRaci; entradas: RefDado[]; saidas: RefDado[]; tecnicas: RefTecnica[]; categorias?: DestinoApi[]; guias?: DestinoApi[] };
+/** Subtarefa as the task map shows it (spec fluxo-de-demanda, 3): label, when it applies and why, besides the links. */
+export type SubtarefaApi = {
+  id: string;
+  rotulo?: string;
+  porque?: string;
+  /** Readable condition (`quando` of the guide), empty when the Subtarefa always applies. */
+  quando?: string;
+  /** The guide states that no tool helps this step. */
+  semFerramenta?: boolean;
+  raci: LetrasRaci;
+  entradas: RefDado[];
+  saidas: RefDado[];
+  tecnicas: RefTecnica[];
+  categorias?: CategoriaApi[];
+  guias?: DestinoApi[];
+};
+/** Guide tool category with its kit catalog category and up to three of its editorial picks (never invented). */
+export type CategoriaApi = DestinoApi & { catalogo?: DestinoApi; ferramentas?: DestinoApi[] };
 export type NoApi = {
   id: string;
   tipo: string;
@@ -25,7 +43,7 @@ export type NoApi = {
   /** Techniques of the node and of its Subtarefas, deduplicated, in guide order. */
   tecnicas: RefTecnica[];
   /** Tool categories and practical guides of the Nó (subtasks carry their own). */
-  categorias?: DestinoApi[];
+  categorias?: CategoriaApi[];
   guias?: DestinoApi[];
   subtarefas: SubtarefaApi[];
 };
@@ -99,8 +117,30 @@ function dadosDoFluxo(
     return [...vistas.values()];
   };
   const destinos = (v: unknown): DestinoApi[] => strs(v).map((id) => ({ id, nome: nome(id), url: url(id) }));
-  const ligacoes = (item: Record<string, unknown>): { categorias?: DestinoApi[]; guias?: DestinoApi[] } => ({
-    ...(strs(item.categorias_ferramenta).length ? { categorias: destinos(item.categorias_ferramenta) } : {}),
+  const categoriasDoGuia = new Map<string, Record<string, unknown>>();
+  for (const cf of Array.isArray(doc.categorias_ferramenta) ? doc.categorias_ferramenta : []) if (isMap(cf) && typeof cf.id === 'string') categoriasDoGuia.set(cf.id, cf);
+  /** Editorial picks of a catalog category, in this order: essential, best value, cheapest, top quality. Only notes that exist. */
+  const escolhasDoCatalogo = (catId: string): DestinoApi[] => {
+    const dados = ctx.index.byId.get(catId)?.entity.data ?? {};
+    const vistos = new Set<string>();
+    const saida: DestinoApi[] = [];
+    for (const campo of ['essenciais', 'custoBeneficio', 'maisBarata', 'qualidadeMaxima'])
+      for (const raw of Array.isArray(dados[campo]) ? (dados[campo] as unknown[]) : []) {
+        const alvo = typeof raw === 'string' ? parseWikilinks(raw)[0]?.id : undefined;
+        if (!alvo || vistos.has(alvo) || saida.length >= 3 || ctx.index.byId.get(alvo)?.tipo !== 'ferramenta') continue;
+        vistos.add(alvo);
+        saida.push({ id: alvo, nome: nome(alvo), url: url(alvo) });
+      }
+    return saida;
+  };
+  const categorias = (v: unknown): CategoriaApi[] =>
+    destinos(v).map((d) => {
+      const catId = categoriasDoGuia.get(d.id)?.categoria_catalogo;
+      if (typeof catId !== 'string' || !ctx.index.byId.has(catId)) return d;
+      return { ...d, catalogo: { id: catId, nome: nome(catId), url: url(catId) }, ferramentas: escolhasDoCatalogo(catId) };
+    });
+  const ligacoes = (item: Record<string, unknown>): { categorias?: CategoriaApi[]; guias?: DestinoApi[] } => ({
+    ...(strs(item.categorias_ferramenta).length ? { categorias: categorias(item.categorias_ferramenta) } : {}),
     ...(strs(item.guias_praticos).length ? { guias: destinos(item.guias_praticos) } : {}),
   });
   const usados = new Set<string>();
@@ -114,7 +154,21 @@ function dadosDoFluxo(
   const nos: NoApi[] = c.ordemNos.map((id) => {
     const no = c.nos.get(id) as Record<string, unknown>;
     const subs = (Array.isArray(no.subtarefas) ? no.subtarefas : []).filter(isMap).filter((s) => typeof s.id === 'string');
-    const subtarefas: SubtarefaApi[] = subs.map((s) => ({ id: String(s.id), raci: raciDe(s), entradas: refs(s.entradas), saidas: refs(s.saidas), tecnicas: tecnicasDe(s.tecnicas), ...ligacoes(s) }));
+    const subtarefas: SubtarefaApi[] = subs.map((s) => {
+      const quando = descreverCondicao(s.quando);
+      return {
+        id: String(s.id),
+        ...(typeof s.rotulo === 'string' ? { rotulo: s.rotulo } : {}),
+        ...(typeof s.porque === 'string' ? { porque: s.porque } : {}),
+        ...(quando ? { quando } : {}),
+        ...(s.sem_ferramenta === true ? { semFerramenta: true } : {}),
+        raci: raciDe(s),
+        entradas: refs(s.entradas),
+        saidas: refs(s.saidas),
+        tecnicas: tecnicasDe(s.tecnicas),
+        ...ligacoes(s),
+      };
+    });
     return {
       id,
       tipo: String(no.tipo),
@@ -144,6 +198,41 @@ function dadosDoFluxo(
     dados[id] = dado;
   }
   return { papeis, nos, dados, ...ritosEExternos(ctx, doc, c, nos, dados, url, nome) };
+}
+
+/** Summary of a lane shown above its diagram (spec fluxo-de-demanda, 2.2). */
+export type ResumoDaRaia = {
+  responsabilidade: string;
+  /** Roles of the lane Nós: who does (R), who approves (A), who is consulted (C). */
+  papeis: { R: DestinoApi[]; A: DestinoApi[]; C: DestinoApi[] };
+  /** Artifacts the lane needs from outside it, and the artifacts it produces. */
+  entradas: DestinoApi[];
+  saidas: DestinoApi[];
+};
+
+export function resumoDasRaias(ctx: Ctx, demandaId: string): Record<string, ResumoDaRaia> {
+  const { nos } = dadosDoFluxo(ctx, demandaId);
+  const raias = (ctx.doc().raias as unknown[] | undefined ?? []).filter(isMap).filter((r) => r.demanda === demandaId);
+  const destino = (id: string): DestinoApi => {
+    const page = ctx.index.byId.get(id);
+    return { id, nome: page?.nome ?? id, url: page ? ctx.href(page.route) : null };
+  };
+  const saida: Record<string, ResumoDaRaia> = {};
+  for (const r of raias) {
+    const daRaia = nos.filter((n) => n.raia === r.id);
+    const itens = daRaia.flatMap((n) => [n, ...n.subtarefas]);
+    const artefatos = (lista: RefDado[]) => lista.filter((d) => d.tipo === 'artefato').map((d) => d.id);
+    const produz = uniq(itens.flatMap((i) => artefatos(i.saidas)));
+    const precisa = uniq(itens.flatMap((i) => artefatos(i.entradas))).filter((id) => !produz.includes(id));
+    const papel = (letra: 'R' | 'A' | 'C') => uniq(daRaia.flatMap((n) => n.raci[letra])).map(destino);
+    saida[String(r.id)] = {
+      responsabilidade: typeof r.responsabilidade === 'string' ? r.responsabilidade : '',
+      papeis: { R: papel('R'), A: papel('A'), C: papel('C') },
+      entradas: precisa.map(destino),
+      saidas: produz.map(destino),
+    };
+  }
+  return saida;
 }
 
 /**
@@ -246,7 +335,13 @@ export function flowJson(ctx: Ctx, page: Page) {
   const diagrams: Record<string, string> = {};
   if (!library && raias.length) {
     const grafo = gerarGrafo(ctx.doc(), page.id);
-    for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view).texto;
+    // Same labels as the island (no id); the guide notes built in the same run keep the default.
+    mostrarIdNoRotulo(false);
+    try {
+      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view).texto;
+    } finally {
+      mostrarIdNoRotulo(true);
+    }
   }
   const extra = !library && raias.length ? dadosDoFluxo(ctx, page.id) : { papeis: [], nos: [], dados: {}, ritos: {}, externos: {} };
   const comuns = !library && raias.length ? playbooksComuns(ctx, extra.nos) : { decisoes: [], playbooks: [] };

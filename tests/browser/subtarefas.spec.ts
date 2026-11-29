@@ -23,7 +23,8 @@ interface NoComSub {
 }
 const grafo = grafoDe('feature');
 const nos = grafo.nos as unknown as NoComSub[];
-const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8');
+// The site draws a Nó without its id in the label (spec fluxo-de-demanda, 2.1); everything else equals the golden byte for byte.
+const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8').replace(/<small><b>[^<]*<\/b><\/small><br\/>/g, '');
 
 /** The lane of the tests: four tasks with Subtarefas, one of them (feat_ent_t3) with conditional ones. */
 const RAIA = 'feat_ent';

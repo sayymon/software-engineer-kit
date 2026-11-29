@@ -63,7 +63,7 @@ html body .palco-busca input, html body .palco-busca button { padding: 0.55rem 1
 
 /* Full note: circuit behind, the note on a calm panel narrow enough to leave gutters for the flying links */
 #palco-nota { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos) main, body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos) .site-footer { position: relative; z-index: 2; }
+body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos, .palco-demanda) main, body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos, .palco-demanda) .site-footer { position: relative; z-index: 2; }
 html body.palco-nota main[data-layer] { width: min(calc(100% - 1.2rem), 62rem); max-width: 62rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
 html body.palco-escuro .site-footer { background: rgba(10, 13, 26, 0.72); color: #d3daf2; border: 1px solid var(--color-border); box-shadow: none; }
 html body.palco-escuro .visual-switch { display: none; }
@@ -156,6 +156,36 @@ html body.palco-fluxos .area-group h2 { margin-top: 0; }
   html.fluxos-imersiva .palco-fluxos .flow-legenda:not([hidden]) { position: static; width: auto; margin-top: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .palco-fluxos .flow-legenda.entra { animation: none; } }
+
+/* Demand flow (spec fluxo-de-demanda): the dark panel, controls as the Catalogo pills, the diagram on a light board */
+html body.palco-demanda main[data-layer] { width: min(calc(100% - 1.2rem), 92rem); max-width: 92rem; background: rgba(8, 11, 23, 0.9); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-demanda :is(.flow-toolbar, .flow-persp) select,
+html body.palco-demanda :is(.flow-app, .flow-modal) button:not(.flow-tab):not(.flow-modal__item) { padding: 0.4rem 0.9rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; cursor: pointer; }
+html body.palco-demanda :is(.flow-app, .flow-modal) button:not(.flow-tab):not(.flow-modal__item):is(:hover, :focus-visible) { border-color: var(--color-accent); background: rgba(255, 255, 255, 0.14); }
+html body.palco-demanda .flow-app button:disabled { opacity: 0.45; cursor: default; }
+html body.palco-demanda :is(.flow-toolbar, .flow-persp) option { color: #eef1ff; background: #0c1022; }
+html body.palco-demanda .flow-tab { padding: 0.35rem 0.85rem; color: #d3daf2; border: 1px solid transparent; border-radius: 999px; }
+html body.palco-demanda .flow-tab:hover { background: rgba(255, 255, 255, 0.08); }
+html body.palco-demanda .flow-tab[aria-selected='true'] { color: #fff; background: rgba(255, 255, 255, 0.1); border-color: var(--color-accent); }
+html body.palco-demanda .flow-tab--raia[aria-selected='true'] { border-color: var(--raia-cor); background: color-mix(in srgb, var(--raia-cor) 30%, transparent); }
+html body.palco-demanda .flow-stage { background: #eef1f7; color: #10131c; border-color: rgba(160, 180, 255, 0.35); border-radius: 18px; }
+html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.flow-raia-resumo { margin: 0.6rem 0 0.8rem; padding: 0.9rem 1.1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.6), rgba(12, 16, 34, 0.85)); border: 1px solid var(--color-border); border-radius: 18px; }
+.flow-raia-resumo[hidden] { display: none; }
+.flow-raia-resumo__missao { margin: 0 0 0.6rem; font-weight: 600; color: #fff; }
+.flow-raia-resumo dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; margin: 0; font-size: 0.93rem; }
+.flow-raia-resumo dt { color: var(--color-muted); }
+.flow-raia-resumo dd { margin: 0; color: #d3daf2; }
+.flow-raia-resumo a { color: #9ec5ff; }
+@media (max-width: 47.9rem) { .flow-raia-resumo dl { grid-template-columns: 1fr; } .flow-raia-resumo dd { margin-bottom: 0.4rem; } }
+/* The task panel: dark like the Catalogo panels */
+html body.palco-demanda .flow-modal, html[data-visual='glass'] body.palco-demanda .flow-modal { color: var(--color-text); background: #0c1022; border: 1px solid var(--color-border); border-radius: 22px; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.8); }
+html body.palco-demanda .flow-modal::backdrop { background: rgb(2 4 12 / 0.7); }
+html body.palco-demanda .flow-modal__cabecalho, html[data-visual='glass'] body.palco-demanda .flow-modal__cabecalho { position: sticky; top: 0; z-index: 1; background: #0c1022; border-bottom-color: var(--color-border); }
+html body.palco-demanda .flow-modal__titulo { color: #fff; }
+html body.palco-demanda .flow-modal__item { color: #9ec5ff; }
+html body.palco-demanda .flow-modal__secao h3 { color: #9ec5ff; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; }
+html body.palco-demanda .flow-modal a { color: #9ec5ff; }
 
 /* Flying terms (Home and full notes) */
 #termos { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }

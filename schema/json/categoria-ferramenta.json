@@ -122,6 +122,10 @@
       "type": "string",
       "const": "categoria-ferramenta"
     },
+    "categoria_catalogo": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+    },
     "custo": {
       "type": "string",
       "enum": [

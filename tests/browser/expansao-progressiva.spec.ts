@@ -16,7 +16,8 @@ const URL_FEATURE = `/pt-BR/flows/${DEMANDA}/`;
 /** The Visão geral by URL: the bare URL opens the orchestration lane now. */
 const URL_GERAL = `${URL_FEATURE}#view=geral`;
 const grafo = grafoDe(DEMANDA);
-const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8');
+// The site draws a Nó without its id in the label (spec fluxo-de-demanda, 2.1); everything else equals the golden byte for byte.
+const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8').replace(/<small><b>[^<]*<\/b><\/small><br\/>/g, '');
 /** The raias of the tests: small, with subtasks, and not the orchestrator. */
 const [A, B] = ['feat_ent', 'feat_lev'];
 const nosDa = (raia: string) => grafo.nos.filter((n) => n.raia === raia).map((n) => n.id);
@@ -180,7 +181,9 @@ test('Expandir tudo: indicador em até 100 ms, diagrama anterior visível, resul
   expect(render).toHaveLength(2);
   const gold = golden('feature.completo.mmd');
   expect(render[1].texto).toBe(gold);
-  const idsDoGolden = [...gold.matchAll(/<small><b>([A-Za-z0-9_]+)<\/b><\/small>/g)].map((m) => m[1]).sort();
+  // The ids come from the original golden, where each label still starts with its id.
+  const bruto = readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', 'feature.completo.mmd'), 'utf8');
+  const idsDoGolden = [...bruto.matchAll(/<small><b>([A-Za-z0-9_]+)<\/b><\/small>/g)].map((m) => m[1]).sort();
   expect(idsDoGolden.length).toBe(grafo.nos.length);
   expect((await idsDosNos(page)).sort()).toEqual(idsDoGolden);
   expect(erros).toEqual([]);

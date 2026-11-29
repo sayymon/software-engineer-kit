@@ -840,5 +840,10 @@
   "home.maps.certificacoes": "Certificações",
   "home.maps.cap.certificacoes": "Certificações por área, com emissor, custo e validade.",
   "home.maps.algoritmos": "Algoritmos e estruturas de dados",
-  "home.maps.cap.algoritmos": "Fundamentos de computação com exemplos."
+  "home.maps.cap.algoritmos": "Fundamentos de computação com exemplos.",
+  "flow.resumo.faz": "Quem faz",
+  "flow.resumo.aprova": "Quem aprova",
+  "flow.resumo.consulta": "Quem é consultado",
+  "flow.resumo.recebe": "Recebe de fora",
+  "flow.resumo.entrega": "Entrega"
 }

@@ -171,6 +171,8 @@ export const Rito = z.strictObject({
 export const CategoriaFerramentaGuia = z.strictObject({
   ...derived,
   tipo: z.literal('categoria-ferramenta'),
+  /** Equivalent category of the kit catalog (content/pt-BR/tools/categories), where its tools live. */
+  categoria_catalogo: id.optional(),
   custo: nivel,
   beneficio: nivel,
   dependencia_fornecedor: nivel,

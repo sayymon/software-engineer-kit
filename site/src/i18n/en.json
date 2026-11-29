@@ -840,5 +840,10 @@
   "home.maps.certificacoes": "Certifications",
   "home.maps.cap.certificacoes": "Certifications by area, with issuer, cost and validity.",
   "home.maps.algoritmos": "Algorithms and data structures",
-  "home.maps.cap.algoritmos": "Computing fundamentals with examples."
+  "home.maps.cap.algoritmos": "Computing fundamentals with examples.",
+  "flow.resumo.faz": "Who does it",
+  "flow.resumo.aprova": "Who approves",
+  "flow.resumo.consulta": "Who is consulted",
+  "flow.resumo.recebe": "Comes in from outside",
+  "flow.resumo.entrega": "Delivers"
 }

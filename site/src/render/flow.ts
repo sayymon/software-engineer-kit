@@ -5,6 +5,7 @@ import type { Page } from '@lib/content/site';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
 import { type Ctx, esc, inline, label, section, table, dl, val } from './util';
+import { resumoDasRaias, type DestinoApi } from './api';
 
 type Item = Record<string, any>;
 
@@ -204,6 +205,31 @@ export function demandasDoSeletor(ctx: Ctx): Page[] {
  *  JavaScript the page keeps the textual alternative and the playbooks (Requirement 2.10). The initially selected tab follows
  *  `viewInicial`: the orchestration lane when the Demanda has one (the owner asked the flow to always start there), the Visão
  *  geral otherwise. */
+/**
+ * Summary of each lane above its diagram (spec fluxo-de-demanda, 2.2): responsibility, roles (R, A, C) and the artifacts that
+ * come in from outside and go out. One block per lane, all hidden but the one of the initial view; the island shows the one of
+ * the selected tab.
+ */
+function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): string {
+  const links = (lista: DestinoApi[]) => lista.map((d) => (d.url ? `<a href="${esc(d.url)}">${esc(d.nome)}</a>` : esc(d.nome))).join(', ');
+  return Object.entries(resumoDasRaias(ctx, demandaId))
+    .map(([id, r]) => {
+      const linhas: Array<[string, string]> = [
+        [ctx.t('flow.resumo.faz'), links(r.papeis.R)],
+        [ctx.t('flow.resumo.aprova'), links(r.papeis.A)],
+        [ctx.t('flow.resumo.consulta'), links(r.papeis.C)],
+        [ctx.t('flow.resumo.recebe'), links(r.entradas)],
+        [ctx.t('flow.resumo.entrega'), links(r.saidas)],
+      ].filter(([, v]) => v) as Array<[string, string]>;
+      return (
+        `<section class="flow-raia-resumo" data-raia-resumo="${esc(id)}"${viewInicial === `raia:${id}` ? '' : ' hidden'}>` +
+        (r.responsabilidade ? `<p class="flow-raia-resumo__missao">${esc(r.responsabilidade)}</p>` : '') +
+        `<dl>${linhas.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')}</dl></section>`
+      );
+    })
+    .join('');
+}
+
 function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
   const demandas = demandasDoSeletor(ctx);
   const opcoes = demandas
@@ -236,6 +262,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
     `<div class="flow-toolbar"><label for="flow-demanda">${esc(ctx.t('flow.demand.label'))}</label>` +
     `<select id="flow-demanda" data-flow-select>${opcoes}</select></div>` +
     `<div class="flow-tabs" role="tablist" aria-label="${esc(ctx.t('flow.tabs.label'))}" data-flow-tabs>${abas}</div>` +
+    resumosDasRaias(ctx, page.id, viewInicial) +
     `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div>` +
     `<div class="flow-legend"><h3>${esc(ctx.t('flow.legend.title'))}</h3><ul>${legenda}</ul></div>` +
     `</div></div>`

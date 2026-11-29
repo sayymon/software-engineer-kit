@@ -17,7 +17,7 @@ Estado: aprovado em 2026-11-29 com todos os diagramas do Requisito 4 e a revisã
 ## Requisitos
 
 ### 1. Palco na página de demanda
-- THE página de demanda SHALL usar o palco escuro (cabeçalho `palco-topo`, circuito ao fundo) com o tema escuro do Mermaid.
+- THE página de demanda SHALL usar o palco escuro (cabeçalho `palco-topo`, circuito ao fundo), com o diagrama num quadro claro que preserva as cores das raias.
 - THE seletor de demanda, as abas de raia, o zoom e a tela expandida SHALL manter o comportamento e ganhar o visual dos controles do Catálogo.
 
 ### 2. Raias
