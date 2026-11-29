@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[fasterxml_empresa|FasterXML (empresa)]]"
 aliases:
   - Jackson
+website: https://github.com/FasterXML/jackson
 categorias:
   - "[[validacao_schemas|Validação e schemas]]"
 funcionalidades: []

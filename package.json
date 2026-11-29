@@ -21,6 +21,7 @@
     "guide": "tsx tools/guide/cli.ts",
     "smoke": "tsx tools/preview/smoke.ts",
     "test:browser": "playwright test",
+    "test:area": "tsx tools/test-area/index.ts",
     "agents:sync": "tsx tools/agents/sync.ts",
     "skills:update": "npx skills update --project --yes",
     "skills:restore": "npx skills experimental_install --frozen-lockfile --agent claude-code kiro-cli opencode"

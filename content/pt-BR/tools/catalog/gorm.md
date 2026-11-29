@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[gorm_comunidade|GORM (comunidade)]]"
 aliases:
   - GORM
+website: https://gorm.io
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
 funcionalidades: []

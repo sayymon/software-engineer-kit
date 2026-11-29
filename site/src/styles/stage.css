@@ -1,0 +1,177 @@
+/* SPDX-License-Identifier: MIT */
+/* Dark stage shared by the Catalogo and by the full notes: living title, orbiting Areas, quiet language icon, and the
+   cards of the Home "Camadas do kit". The flying terms (#termos) are shared with the Home. */
+html:has(body.palco-escuro), html[data-visual]:has(body.palco-escuro) {
+  --color-bg: #04050b; --color-surface: #0c1022; --color-text: #eef1ff; --color-muted: #9aa5c8;
+  --color-accent: #7aa8ff; --color-accent-contrast: #04050b; --color-border: rgba(160, 180, 255, 0.22);
+  --color-code-bg: #11162b; --color-notice-bg: #2a2410; --color-notice-border: #b98a1b;
+  --g-base: #04050b; --g-fill: rgba(10, 13, 26, 0.72); --g-fill-strong: rgba(10, 13, 26, 0.86);
+  --g-field: rgba(255, 255, 255, 0.07); --g-border: rgba(160, 180, 255, 0.22); --g-edge: rgba(160, 180, 255, 0.18);
+  --g-shine: rgba(255, 255, 255, 0.14); --g-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.75);
+  color-scheme: dark; background: #04050b;
+}
+body.palco-escuro, html[data-visual='glass'] body.palco-escuro { background: transparent; color: var(--color-text); }
+html[data-visual='glass'] body.palco-escuro::before { display: none; }
+
+/* Header: no bar, the title floats on the stage */
+html body .site-header.palco-topo, html[data-visual='glass'] body .site-header.palco-topo {
+  position: relative; top: 0; z-index: 20; overflow: visible; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.6rem 1.5rem;
+  width: min(calc(100% - 1.2rem), 112rem); margin: 0 auto; padding: 1rem 3.2rem 0.4rem 0.2rem;
+  background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+html[data-visual='glass'] .site-header.palco-topo::before { display: none; }
+/* The glass header names grid areas; this grid places its children in source order. */
+html body .site-header.palco-topo > .site-nav { grid-area: auto; min-width: 0; }
+.marca-grupo { flex: none; width: max-content; max-width: 100%; display: flex; align-items: center; gap: 1.2rem; min-width: 0; }
+html body .hero-title.marca-viva { display: block; margin: 0; width: max-content; max-width: 100%; padding-right: 0.15em; letter-spacing: normal; font-size: clamp(1.5rem, 3.4vw, 3rem); text-decoration: none; }
+html body .palco-topo a.selo-3d { position: relative; z-index: 2; margin: 0; padding: 0.3rem 0.7rem; font-size: 0.85rem; font-weight: 700; border-radius: 999px; text-decoration: none; color: #fff; background: linear-gradient(135deg, #5b8def, #b078c9); }
+
+/* The Areas drift around like the terms of the Home; they stop under the pointer or the keyboard focus. */
+html body .palco-topo .site-nav ul { display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 0.5rem 2rem; min-height: 5rem; width: 100%; max-width: none; margin: 0; padding: 0; background: none; box-shadow: none; overflow: visible; }
+.palco-topo .site-nav li { list-style: none; animation: orbitar 14s linear infinite; }
+.palco-topo .site-nav li:nth-child(2) { animation-duration: 18s; animation-delay: -7s; }
+.palco-topo .site-nav li:nth-child(3) { animation-duration: 22s; animation-delay: -3s; }
+.palco-topo .site-nav li:hover, .palco-topo .site-nav li:focus-within { animation-play-state: paused; }
+html body .palco-topo .site-nav li a { display: inline-block; padding: 0.2rem 0.6rem; font: 600 0.98rem/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #9ec5ff; background: none; box-shadow: none; border: 1px solid transparent; border-radius: 6px; text-decoration: none; }
+html body .palco-topo .site-nav li[data-satelite='journeys'] a { color: #e3a6cb; }
+html body .palco-topo .site-nav li[data-satelite='catalog'] a { color: #6fd6b4; }
+html body .palco-topo .site-nav li a:hover, html body .palco-topo .site-nav li a[aria-current='page'] { border-color: currentColor; background: rgba(10, 13, 26, 0.7); text-shadow: 0 0 12px currentColor; }
+@keyframes orbitar { 0%, 100% { transform: translate(0, -1.1rem); } 25% { transform: translate(1.8rem, 0); } 50% { transform: translate(0, 1.1rem); } 75% { transform: translate(-1.8rem, 0); } }
+
+/* On an Area home the page heading already says where we are, so only the other two Areas orbit. */
+body.palco-catalogo .palco-topo .site-nav li[data-satelite='catalog'], body.palco-jornadas .palco-topo .site-nav li[data-satelite='journeys'], body.palco-fluxos .palco-topo .site-nav li[data-satelite='flows'] { display: none; }
+
+/* Language: one quiet icon in the top right corner */
+.idioma { position: absolute; right: 0.2rem; top: 0.9rem; margin: 0; }
+.idioma summary { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; list-style: none; cursor: pointer; color: var(--color-muted); }
+.idioma summary::-webkit-details-marker { display: none; }
+.idioma summary:hover, .idioma[open] summary { color: #fff; background: rgba(255, 255, 255, 0.09); }
+.idioma .lang-switch { position: absolute; right: 0; top: 2.5rem; display: flex; gap: 0.25rem; padding: 0.35rem; background: #0c1022; border: 1px solid var(--color-border); border-radius: 999px; }
+html body .idioma .lang-switch a { padding: 0.2rem 0.6rem; font-size: 0.8rem; text-decoration: none; }
+
+.palco-busca { grid-column: 1 / -1; justify-self: center; width: min(100%, 40rem); }
+.palco-busca input { flex: 1; min-width: 0; }
+html body .palco-busca input, html body .palco-busca button { padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+
+@media (max-width: 60rem) {
+  html body .site-header.palco-topo, html[data-visual='glass'] body .site-header.palco-topo { grid-template-columns: minmax(0, 1fr); }
+  html body .palco-topo .site-nav ul { justify-content: flex-start; min-height: 0; }
+  .palco-topo .site-nav li { animation-name: flutuar; }
+}
+@keyframes flutuar { 0%, 100% { transform: translateY(-0.15rem); } 50% { transform: translateY(0.15rem); } }
+@media (prefers-reduced-motion: reduce) { .palco-topo .site-nav li { animation: none; } }
+
+/* Full note: circuit behind, the note on a calm panel narrow enough to leave gutters for the flying links */
+#palco-nota { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos) main, body:is(.palco-nota, .palco-lista, .palco-jornadas, .palco-fluxos) .site-footer { position: relative; z-index: 2; }
+html body.palco-nota main[data-layer] { width: min(calc(100% - 1.2rem), 62rem); max-width: 62rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-escuro .site-footer { background: rgba(10, 13, 26, 0.72); color: #d3daf2; border: 1px solid var(--color-border); box-shadow: none; }
+html body.palco-escuro .visual-switch { display: none; }
+
+/* Links of a note as the cards of the Home "Camadas do kit" */
+html body.palco-nota .entity-body .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1rem; padding: 0; }
+html body.palco-nota .entity-body .cards li { position: relative; margin: 0; padding: 0.85rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
+html body.palco-nota .entity-body .cards li a { color: #fff; font-weight: 700; font-size: 1.02rem; text-decoration: none; overflow-wrap: anywhere; }
+html body.palco-nota .entity-body .cards li.card-link a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+html body.palco-nota .entity-body .cards li.card-solto a { text-decoration: underline; }
+html body.palco-nota .entity-body .cards li.card-solto a::after { content: none; }
+html body.palco-nota .entity-body .cards li:hover { border-color: var(--color-accent); }
+html body.palco-nota .entity-body .cards li .muted { color: #d3daf2; font-size: 0.9rem; line-height: 1.5; }
+html body.palco-nota .entity-body .facts dd a { display: inline-block; padding: 0.1rem 0.65rem; border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 10px; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+html body.palco-nota .entity-body .facts dd a:hover { border-color: var(--color-accent); }
+.entity-body .mais > summary { cursor: pointer; color: var(--color-accent); }
+
+/* Listings (layers, sections, maps, licenses): the note panel, wider, with the cards of the Catalogo */
+html body.palco-lista main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
+html body:is(.palco-lista, .palco-fluxos) .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1.2rem; padding: 0; }
+html body:is(.palco-lista, .palco-fluxos) .cards li { position: relative; display: grid; align-content: start; gap: 0.35rem; margin: 0; padding: 0.9rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
+html body.palco-lista .cards li[hidden], html body.palco-lista .cards[hidden], html body.palco-lista h3[hidden] { display: none; }
+html body:is(.palco-lista, .palco-fluxos) .cards li a { color: #fff; font-weight: 700; font-size: 1.05rem; text-decoration: none; overflow-wrap: anywhere; }
+html body:is(.palco-lista, .palco-fluxos) .cards li.card-link a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+html body:is(.palco-lista, .palco-fluxos) .cards li:hover, html body:is(.palco-lista, .palco-fluxos) .cards li:focus-within { border-color: var(--color-accent); }
+html body:is(.palco-lista, .palco-fluxos) .cards li:focus-within { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+html body:is(.palco-lista, .palco-fluxos) .cards li .muted { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: #d3daf2; font-size: 0.92rem; line-height: 1.5; }
+html body:is(.palco-lista, .palco-fluxos) main h3 { margin: 1.4rem 0 0.4rem; color: #9ec5ff; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
+html body:is(.palco-lista, .palco-fluxos) main h3 .count { color: var(--color-muted); }
+.lista-busca { display: block; margin: 0.4rem 0 1rem; }
+.lista-busca[hidden] { display: none; }
+html body .lista-busca input { width: min(100%, 32rem); padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+html body .lista-busca input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+/* Jornadas Area: the listing panel, journeys and competencies as cards, certifications as Catalogo cards */
+html body.palco-jornadas main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-jornadas .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1.2rem; padding: 0; }
+html body.palco-jornadas :is(.cards li, .jornada-card) { position: relative; display: grid; align-content: start; gap: 0.4rem; margin: 0; padding: 0.9rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); -webkit-backdrop-filter: none; backdrop-filter: none; }
+html body.palco-jornadas :is(.cards li, .jornada-card)::before { display: none; }
+html body.palco-jornadas :is(.cards li, .jornada-card)[hidden] { display: none; }
+html body.palco-jornadas :is(.cards li, .jornada-card):is(:hover, :focus-within) { border-color: var(--color-accent); }
+html body.palco-jornadas :is(.cards li, .jornada-card) a { color: #fff; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+html body.palco-jornadas :is(.cards li, .jornada-card) a:hover { text-decoration: underline; }
+html body.palco-jornadas :is(.cards li, .jornada-card) :is(.muted, p) { margin: 0; color: #d3daf2; font-size: 0.92rem; line-height: 1.5; }
+html body.palco-jornadas .cards li .badge, html body.palco-jornadas .jornada-card .badge { justify-self: start; color: #c9d3f5; background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); }
+html body:is(.palco-jornadas, .palco-lista, .palco-fluxos) .cards li .count { justify-self: start; }
+html body.palco-jornadas .cards li .badge-strong { color: #ffd38a; border-color: #b98a1b; }
+.jornadas-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0.8rem; margin: 0.5rem 0 1.2rem; }
+html body.palco-jornadas .jornada-card h3 { margin: 0; font-size: 1.12rem; }
+html body.palco-jornadas .jornada-card .facts { margin: 0.2rem 0; font-size: 0.9rem; }
+.jornada-mais > summary { cursor: pointer; color: #9ec5ff; font-weight: 600; }
+.jornada-mais[open] > summary { margin-bottom: 0.4rem; }
+html body.palco-jornadas .jornada-mais :is(ol, ul) { margin: 0; padding-left: 1.2rem; color: #d3daf2; font-size: 0.9rem; }
+html body.palco-jornadas .jornada-mais li { margin-block: 0.3rem; }
+html body.palco-jornadas .jornada-mais li a { font-weight: 600; }
+html body.palco-jornadas main h2 { margin-top: 1.8rem; }
+html body.palco-jornadas .jornadas-controls { position: sticky; top: 0.5rem; z-index: 3; padding: 0.6rem; background: rgba(10, 13, 26, 0.94); border: 1px solid var(--color-border); border-radius: 999px; }
+html body.palco-jornadas .jornadas-controls :is(input[type='search'], select, button) { padding: 0.5rem 1rem; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+html body.palco-jornadas .jornadas-controls :is(input, select, button):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+html body.palco-jornadas .jornadas-controls option { color: #eef1ff; background: #0c1022; }
+html body.palco-jornadas .checklist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 0.3rem 1rem; }
+@media (max-width: 47.9rem) { html body.palco-jornadas .jornadas-controls { position: static; border-radius: 18px; } }
+
+/* Fluxos Area: the flows scene of the Home on top, the Area groups below on calm panels */
+#palco-fluxos { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+html body.palco-fluxos main[data-layer], html[data-visual='glass'] body.palco-fluxos main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html body.palco-fluxos main[data-layer]::before { display: none; }
+/* The flying links live under main: main lets the pointer through except on its own content. */
+html body.palco-fluxos main[data-layer], html body.palco-fluxos .fluxos-cena { pointer-events: none; }
+html body.palco-fluxos :is(.fluxos-texto, .flow-legenda, .area-group, .banner) { pointer-events: auto; }
+.fluxos-cena { position: relative; display: flex; align-items: center; min-height: calc(100svh - 9rem); padding: 1rem 0 3rem; }
+.fluxos-texto { position: relative; z-index: 2; width: min(100%, 36rem); text-shadow: 0 2px 24px rgba(0, 0, 0, 0.6); }
+.fluxos-texto h1 { margin: 0.2rem 0 0.6rem; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; }
+.fluxos-texto .lede { color: #d3daf2; }
+.fluxos-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 1.2rem 0 0; padding: 0; }
+html body .fluxos-chips a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.8rem; font-size: 0.88rem; color: #eef1ff; text-decoration: none; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(160, 180, 255, 0.3); border-radius: 999px; }
+html body .fluxos-chips a:is(:hover, :focus-visible, .em-foco) { background: rgba(255, 255, 255, 0.16); border-color: var(--color-accent); }
+.fluxos-chips a.em-foco .chip-icon { color: #7fd0ff; filter: drop-shadow(0 0 6px #56b4e9); }
+.fluxos-chips .chip-icon { flex: none; opacity: 0.9; }
+.palco-fluxos .flow-legenda { display: none; }
+html.fluxos-imersiva .palco-fluxos .flow-legenda:not([hidden]) { display: block; position: absolute; z-index: 2; right: 0; bottom: 3rem; width: min(19rem, 40vw); padding: 0.9rem 1.1rem; background: rgba(10, 13, 26, 0.96); border-left: 2px solid var(--cor, #56b4e9); border-radius: 0 12px 12px 0; }
+.palco-fluxos .flow-nome { margin: 0 0 0.3rem; font-weight: 700; color: var(--cor, #56b4e9); }
+.palco-fluxos .flow-desc { margin: 0; color: #d3daf2; font-size: 0.92rem; line-height: 1.5; }
+.palco-fluxos .flow-legenda.entra { animation: fluxos-legenda 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes fluxos-legenda { from { opacity: 0; transform: translateX(1rem); } to { opacity: 1; transform: none; } }
+html body.palco-fluxos .area-group { margin: 0 0 1.2rem; padding: 1.2rem 1.4rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-fluxos .area-group h2 { margin-top: 0; }
+@media (max-width: 47.9rem) {
+  .fluxos-cena { min-height: auto; padding-top: 0.5rem; }
+  html.fluxos-imersiva .palco-fluxos .flow-legenda:not([hidden]) { position: static; width: auto; margin-top: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .palco-fluxos .flow-legenda.entra { animation: none; } }
+
+/* Flying terms (Home and full notes) */
+#termos { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.termo { position: absolute; left: 0; top: 0; display: inline-block; padding: 0.15rem 0.5rem; font: 600 0.95rem/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; color: var(--cor, #9ec5ff); text-decoration: none; border: 1px solid transparent; border-radius: 6px; opacity: var(--o, 0); pointer-events: auto; transition: opacity 0.6s, border-color 0.2s, background 0.2s; will-change: transform, opacity; }
+.termo.trocando { opacity: 0 !important; }
+.termo:hover { opacity: 1 !important; background: rgba(10, 13, 26, 0.7); border-color: var(--cor, #9ec5ff); text-shadow: 0 0 12px var(--cor, #9ec5ff); }
+.termo:hover::after { content: attr(data-tipo); position: absolute; left: 0; top: calc(100% + 0.2rem); padding: 0.1rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: #04050b; background: var(--cor, #9ec5ff); border-radius: 4px; }
+@media (max-width: 47.9rem) { .termo { font-size: 0.8rem; } }
+@media (prefers-reduced-motion: reduce) { .termo { transition: none; } }
+
+/* 404: the Home title over the circuit and the particles, with the way back to the index */
+#palco-erro { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+body.palco-erro { margin: 0; min-height: 100svh; }
+body.palco-erro .erro { position: relative; z-index: 1; display: grid; place-content: center; justify-items: center; gap: 0.4rem; min-height: 100svh; width: min(calc(100% - 2rem), 60rem); margin: 0 auto; padding: 2rem 0; text-align: center; background: none; border: 0; box-shadow: none; }
+body.palco-erro .erro .hero-title { margin: 0; text-align: center; }
+body.palco-erro .erro-codigo { margin: 0; font: 700 clamp(1rem, 2.4vw, 1.4rem)/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.3em; color: #9ec5ff; }
+body.palco-erro .erro h2 { margin: 0.6rem 0 0; font-size: clamp(1.3rem, 3vw, 2rem); }
+body.palco-erro .erro .lede { margin: 0 0 0.8rem; color: var(--color-muted); }
+html body.palco-erro .erro .glass-btn { color: #fff; }

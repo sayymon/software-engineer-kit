@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[openjdk_openjfx|OpenJDK (OpenJFX)]]"
 aliases:
   - JavaFX (OpenJFX)
+website: https://openjfx.io
 categorias:
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []

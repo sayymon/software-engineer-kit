@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[pino_comunidade|pino (comunidade)]]"
 aliases:
   - pino
+website: https://github.com/pinojs/pino
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []

@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[qos_ch|QOS.ch]]"
 aliases:
   - Logback
+website: https://logback.qos.ch/
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []

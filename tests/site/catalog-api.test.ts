@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Task 8.3: api/catalog.json and api/facets.json (Requirements 11.1, 11.12, 11.14, 15.1). Example test: the engine over the
 // published data returns what a direct filter over api/index.json returns (tipo, categoria, busca).
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '../../lib/content';
@@ -104,15 +104,15 @@ describe('skills in the catalog', () => {
   });
 });
 
-describe('tier options that duplicate a note', () => {
-  it('take the id and page of the note, so the same tool is not listed twice', () => {
-    const linhas = JSON.parse(readFileSync(join(root, 'content/data/tabela/ia.json'), 'utf8')) as Array<{ id: string }>;
-    const comLinhas = catalogJson({ ...ctx, rowById: new Map(linhas.map((r) => [r.id, r])) } as unknown as Ctx);
-    const categoria = comLinhas.items.find((i) => i.id === 'agente_codigo')!;
-    const opcoes = [...categoria.faixas!.maisBarata, ...categoria.faixas!.custoBeneficio, ...categoria.faixas!.qualidadeMaxima];
-    expect(opcoes.find((o) => o.nome === 'OpenCode')).toMatchObject({ id: 'opencode', url: expect.stringContaining('opencode') });
-    const nomes = new Map(catalogo.items.filter((i) => i.tipo === 'ferramenta').map((i) => [i.nome, i.id]));
-    for (const o of opcoes) if (nomes.has(o.nome)) expect(o.id, o.nome).toBe(nomes.get(o.nome));
+describe('one tool, one source', () => {
+  it('no table row repeats a tool note, by id or by name', () => {
+    const norm = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const notas = entities.filter((e) => e.tipo === 'ferramenta');
+    const ids = new Set(notas.map((e) => e.id));
+    const nomes = new Set(notas.map((e) => norm(String(e.data.nome))));
+    const dir = join(root, 'content/data/tabela');
+    const linhas = readdirSync(dir).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Array<{ id: string; nome: string }>);
+    expect(linhas.filter((r) => ids.has(r.id) || ids.has(r.id.replace(/-/g, '_')) || nomes.has(norm(r.nome))).map((r) => r.id)).toEqual([]);
   });
 });
 

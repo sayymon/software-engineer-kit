@@ -216,9 +216,6 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       const companyPage = row.empresa
         ? ctx.index.ofTipo('empresa').find((page) => normalizarNome(page.nome) === normalizarNome(row.empresa!))
         : undefined;
-      // A row that has its own note is the same tool: the option takes the note's id and page, so it is never listed twice.
-      const nota = [ctx.index.resolve(row.id), ctx.index.resolve(row.id.replace(/-/g, '_'))].find((p) => p?.tipo === 'ferramenta')
-        ?? ctx.index.ofTipo('ferramenta').find((p) => normalizarNome(p.nome) === normalizarNome(row.nome));
       const facetas = Object.fromEntries(
         (['categorias', 'plataformas', 'linguagens', 'porte', 'segmentos'] as const)
           .map((campo) => [campo, row[campo]])
@@ -226,10 +223,10 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       ) as Record<string, string[]>;
       facetas.faixaPreco = [faixaDePreco({ precoUSD: row.preco.status === 'verificado' ? row.preco.usd : 'não verificado' })];
       return {
-        id: nota ? nota.id : `tabela:${id}`,
+        id: `tabela:${id}`,
         nome: row.nome,
         tipo: 'ferramenta',
-        ...(nota ? { url: ctx.href(nota.route) } : row.url ? { urlExterna: row.url } : {}),
+        ...(row.url ? { urlExterna: row.url } : {}),
         ...(row.empresa ? { empresa: row.empresa } : {}),
         ...((row as { nota?: string }).nota ? { resumo: (row as { nota?: string }).nota } : {}),
         ...(typeof row.preco.usd === 'number' ? { preco: row.preco.usd } : { preco: 'não verificado' }),

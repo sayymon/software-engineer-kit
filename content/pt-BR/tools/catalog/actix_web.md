@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[actix_web_comunidade|Actix Web (comunidade)]]"
 aliases:
   - Actix Web
+website: https://actix.rs
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []

@@ -125,6 +125,10 @@
         }
       ]
     },
+    "website": {
+      "type": "string",
+      "pattern": "^https:\\/\\/\\S+$"
+    },
     "categorias": {
       "type": "array",
       "items": {

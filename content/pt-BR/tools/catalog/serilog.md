@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[serilog_comunidade|Serilog (comunidade)]]"
 aliases:
   - Serilog
+website: https://serilog.net/
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []

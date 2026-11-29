@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[tauri_programme|Tauri Programme (Commons Conservancy)]]"
 aliases:
   - Tauri
+website: https://tauri.app
 categorias:
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []

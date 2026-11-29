@@ -38,7 +38,7 @@ eixo: tarefa
 macro: "[[desenvolvimento_de_software|Desenvolvimento de software]]"
 faixasPadrao:
   maisBarata:
-    - tabela:opencode
+    - "[[opencode|OpenCode]]"
     - tabela:aider
     - tabela:cline
   custoBeneficio:
@@ -108,7 +108,7 @@ variacoes:
       - "[[contexto_longo|Contexto longo]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:aider
       - tabela:continue-dev
     custoBeneficio:

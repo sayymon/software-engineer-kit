@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[eclipse_foundation|Eclipse Foundation]]"
 aliases:
   - Eclipse Vert.x
+website: https://vertx.io
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []

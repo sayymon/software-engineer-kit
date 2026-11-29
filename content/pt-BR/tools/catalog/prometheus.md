@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
   - Prometheus
+website: https://prometheus.io
 categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
 funcionalidades: []

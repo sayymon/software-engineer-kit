@@ -2,15 +2,15 @@
 // The single WebGL stage of the Home: one renderer, one camera, one particle system, one animation loop.
 // The loop pauses when the tab is hidden. Quality steps down when frames get slow (never up).
 import * as THREE from 'three';
-import { hexParaRgb, layoutCatalogo, layoutTitulo, layoutVazio, preencherPoeira, type Area, type Layout, type NoCatalogo } from '@lib/home/layouts';
-import { layoutIcone, layoutJornadas, type DadosJornadas, type FocoJornadas } from '@lib/home/layouts-cena';
+import { hexParaRgb, layoutVazio, preencherPoeira, type Area, type Layout } from '@lib/home/layouts';
+import { layoutIcone } from '@lib/home/layouts-cena';
 import { CENAS, janelaDeMorph } from '@lib/home/progresso';
 import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel } from '@lib/home/qualidade';
-import { carregarCatalogo, carregarJornadas } from './dados';
 import { criarCircuito, type Circuito } from './circuito';
 import { criarTermos, type Termos } from './termos';
 import { criarParticulas } from './particulas';
-import { amostrarTitulo } from './titulo';
+import { layoutDoTitulo } from './titulo';
+import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from './icones';
 
 export interface EstadoDeScroll {
   progressos: number[];
@@ -23,39 +23,8 @@ export interface Palco {
 }
 
 const COR_FUNDO = 0x04050b;
-const GANHO = [1, 1, 0.42, 0.75];
-/** Color of each demand icon (Okabe-Ito based). */
-const COR_DEMANDA: Record<string, string> = {
-  feature: '#56B4E9', bug: '#D55E00', incidente: '#E69F00', chore: '#9fb2d9', seguranca: '#009E73', spike: '#CC79A7',
-  divida_tecnica: '#F0E442', infraestrutura: '#56B4E9', teste_qa: '#009E73', documentacao: '#7aa8ff', migracao: '#E69F00', descontinuacao: '#aab3c5',
-};
-/** Neutral branching icon shown before a demand is chosen. */
-const ICONE_PADRAO = 'M6 3v12 M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 9a9 9 0 0 1-9 9';
-const cacheIcones = new Map<string, Array<[number, number]>>();
-/** Rasterizes a 24x24 stroke icon and returns its points (0..1) for the particles. */
-function amostrarIcone(caminho: string, maximo = 900): Array<[number, number]> {
-  const memo = cacheIcones.get(caminho);
-  if (memo) return memo;
-  const T = 240;
-  const c = document.createElement('canvas');
-  c.width = c.height = T;
-  const g = c.getContext('2d', { willReadFrequently: true })!;
-  g.scale(T / 24, T / 24);
-  g.strokeStyle = '#fff';
-  g.lineWidth = 2.1;
-  g.lineCap = 'round';
-  g.lineJoin = 'round';
-  g.stroke(new Path2D(caminho));
-  const dados = g.getImageData(0, 0, T, T).data;
-  const todos: Array<[number, number]> = [];
-  for (let y = 0; y < T; y += 2) for (let x = 0; x < T; x += 2) if (dados[(y * T + x) * 4 + 3] > 120) todos.push([x / T, y / T]);
-  const passo = Math.max(1, todos.length / maximo);
-  const saida: Array<[number, number]> = [];
-  for (let i = 0; i < todos.length && saida.length < maximo; i += passo) saida.push(todos[Math.floor(i)]);
-  cacheIcones.set(caminho, saida);
-  return saida;
-}
-
+/** Light of each layout: every scene draws one icon now, so they share the same gain. */
+const GANHO = [1, 1, 1, 1];
 export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Promise<Palco> {
   const coarse = matchMedia('(pointer: coarse)').matches;
   const nav = navigator as Navigator & { deviceMemory?: number };
@@ -82,9 +51,13 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
 
   const base = home.dataset.base ?? document.documentElement.dataset.base ?? '';
   const locale = document.documentElement.lang || 'pt-BR';
-  const dados: { demanda: string; catalogo?: NoCatalogo[]; jornadas?: DadosJornadas; grupo: string | null; foco: FocoJornadas | null } = { demanda: '', grupo: null, foco: null };
-  const demandas = [...home.querySelectorAll<HTMLAnchorElement>('[data-demanda]')];
-  const carregados = new Set<string>();
+  // Chip in focus of each scene with particles (1 fluxos, 2 catálogo, 3 jornadas). The maps at the end of the page share
+  // layout 3: while the page is there, layout 3 shows the map in focus (spec home-cenas-e-mapas).
+  const raizes: Array<HTMLElement | null> = [null, ...['fluxos', 'catalogo', 'jornadas'].map((c) => home.querySelector<HTMLElement>(`[data-cena="${c}"]`))];
+  const fim = home.querySelector<HTMLElement>('#fim');
+  const foco: Array<HTMLAnchorElement | null> = [null, null, null, null];
+  let focoDoFim: HTMLAnchorElement | null = null;
+  let noFim = false;
   let layouts: Layout[] = [];
   /** Visible world size at z = 0 for the current window. */
   function areaDoMundo(): Area {
@@ -107,28 +80,15 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
       preencherPoeira(l, 0, seed, [0.55, 0.65, 0.95]);
       return l;
     };
-    let titulo = poeira(11);
     const h1 = home.querySelector<HTMLElement>('[data-hero-title]');
-    if (h1) {
-      const amostra = amostrarTitulo(h1);
-      if (amostra) {
-        const r = h1.getBoundingClientRect();
-        const [cx, cy] = paraMundo(r.left + r.width / 2, r.top + r.height / 2);
-        const [x2] = paraMundo(r.right, 0);
-        const [, y2] = paraMundo(0, r.bottom);
-        titulo = layoutTitulo(amostra, { x: cx, y: cy, w: Math.abs(x2 - cx) * 2, h: Math.abs(cy - y2) * 2 }, n, 11);
-      }
-    }
-    const escolhida = demandas.find((a) => a.dataset.demanda === dados.demanda);
-    const caminho = escolhida?.querySelector('path')?.getAttribute('d') ?? ICONE_PADRAO;
-    const corIcone = hexParaRgb(escolhida ? COR_DEMANDA[dados.demanda] ?? '#56B4E9' : '#7aa8ff');
-    const icone = layoutIcone(amostrarIcone(caminho, Math.floor(n * 0.4)), [area.largura * (area.desloc - 0.06), 0], Math.min(area.altura * 0.46, area.largura * 0.3), n, corIcone, 21);
-    return [
-      titulo,
-      icone,
-      dados.catalogo ? layoutCatalogo(dados.catalogo, area, n, 31, dados.grupo) : poeira(31),
-      dados.jornadas ? layoutJornadas(dados.jornadas, area, n, 41, dados.foco) : poeira(41),
-    ];
+    const titulo = (h1 && layoutDoTitulo(h1, paraMundo, n, 11)) || poeira(11);
+    /** The icon of the chip in focus, or the first icon of the scene, on the right of the text. */
+    const iconeDe = (raiz: HTMLElement | null, chip: HTMLAnchorElement | null, semente: number): Layout => {
+      const caminho = chip?.querySelector('path')?.getAttribute('d') ?? raiz?.dataset.iconeInicial ?? ICONE_PADRAO;
+      const cor = chip ? chip.dataset.cor ?? COR_DEMANDA[chip.dataset.demanda ?? ''] ?? '#56B4E9' : raiz?.dataset.corInicial ?? '#7aa8ff';
+      return layoutIcone(amostrarIcone(caminho, Math.floor(n * 0.4)), [area.largura * (area.desloc - 0.06), 0], Math.min(area.altura * 0.46, area.largura * 0.3), n, hexParaRgb(cor), semente);
+    };
+    return [titulo, iconeDe(raizes[1], foco[1], 21), iconeDe(raizes[2], foco[2], 31), noFim ? iconeDe(fim, focoDoFim, 41) : iconeDe(raizes[3], foco[3], 41)];
   }
   function aplicarLayouts(): void {
     layouts = construirLayouts();
@@ -166,36 +126,7 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
   addEventListener('pointermove', onPonteiro, { passive: true });
   document.addEventListener('pointerleave', onSaiu);
 
-  // ----- data loading: each scene's file is fetched when the scene before it becomes active -----
-  const buscar: Array<() => Promise<void>> = [
-    async () => {},
-    async () => {},
-    async () => {
-      try {
-        dados.catalogo = (await carregarCatalogo(base, locale)).nos;
-        aplicarLayouts();
-      } catch (e) {
-        console.warn('home: catálogo indisponível', e);
-      }
-    },
-    async () => {
-      try {
-        dados.jornadas = (await carregarJornadas(base, locale)).dados;
-        aplicarLayouts();
-      } catch (e) {
-        console.warn('home: jornadas indisponíveis', e);
-      }
-    },
-  ];
-  function garantir(ate: number): void {
-    for (let i = 1; i <= Math.min(ate + 1, 3); i++) {
-      const chave = `cena${i}`;
-      if (carregados.has(chave)) continue;
-      carregados.add(chave);
-      void buscar[i]();
-    }
-  }
-  // Choosing a demand in scene 2: the particles glide from the current icon to the new one.
+  // Focus on a chip: the particles glide from the current icon to the new one.
   let transicao: { de: Float32Array; deCores: Float32Array; para: Layout; inicio: number; indice: number } | null = null;
   function aplicarLayoutsSuave(indice: 1 | 2 | 3): void {
     const novo = construirLayouts();
@@ -209,57 +140,38 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     transicao = { de: atual.posicoes.slice(), deCores: atual.cores.slice(), para: novo[indice], inicio: performance.now(), indice };
     layouts[indice] = { posicoes: atual.posicoes.slice(), cores: atual.cores.slice() };
   }
-  const cenaFluxos = home.querySelector<HTMLElement>('[data-cena="fluxos"]');
-  const legenda = cenaFluxos?.querySelector<HTMLElement>('.flow-legenda') ?? null;
-  const abrirFluxo = cenaFluxos?.querySelector<HTMLAnchorElement>('.cena-acao a') ?? null;
-  demandas.forEach((a) => {
-    a.setAttribute('aria-pressed', 'false');
-    a.addEventListener('click', (e) => {
-      if (!document.documentElement.classList.contains('home-imersiva')) return;
-      e.preventDefault();
-      dados.demanda = a.dataset.demanda ?? dados.demanda;
-      demandas.forEach((x) => x.setAttribute('aria-pressed', String(x === a)));
-      if (cenaFluxos) cenaFluxos.dataset.escolhida = 'sim';
-      if (abrirFluxo) abrirFluxo.href = a.href;
-      if (legenda) {
-        legenda.hidden = false;
-        // Restart the entrance animation of the caption for every choice.
-        legenda.classList.remove('entra');
-        void legenda.offsetWidth;
-        legenda.classList.add('entra');
-        legenda.style.setProperty('--cor', COR_DEMANDA[dados.demanda] ?? '#56B4E9');
-        legenda.querySelector('.flow-nome')!.textContent = a.dataset.nome ?? '';
-        legenda.querySelector('.flow-desc')!.textContent = a.dataset.legenda ?? '';
-      }
-      aplicarLayoutsSuave(1);
-    });
-  });
-  // Chips of scenes 3 and 4 change the animation (the chosen part shines, the rest fades) and the two actions below them.
-  function ligarChips(cena: string, seletor: string, valor: (a: HTMLAnchorElement) => string | null, aplicar: (v: string | null) => void, indice: 2 | 3): void {
-    const raiz = home.querySelector<HTMLElement>(`[data-cena="${cena}"]`);
+  // The pointer or the keyboard focus on a chip draws its icon and shows its caption; the click follows the link.
+  function ligarChips(raiz: HTMLElement | null, indice: 1 | 2 | 3, doFim = false): void {
     if (!raiz) return;
-    const chips = [...raiz.querySelectorAll<HTMLAnchorElement>(seletor)];
-    const lista = raiz.querySelector<HTMLAnchorElement>('[data-acao="lista"]');
-    const tres = raiz.querySelector<HTMLAnchorElement>('[data-acao="3d"]');
-    const padraoLista = lista?.getAttribute('href') ?? '';
-    const padrao3d = tres?.getAttribute('href') ?? '';
-    chips.forEach((a) => {
-      a.setAttribute('aria-pressed', 'false');
-      a.addEventListener('click', (e) => {
-        if (!document.documentElement.classList.contains('home-imersiva')) return;
-        e.preventDefault();
-        const ligar = a.getAttribute('aria-pressed') !== 'true';
-        chips.forEach((x) => x.setAttribute('aria-pressed', String(ligar && x === a)));
-        aplicar(ligar ? valor(a) : null);
-        if (lista) lista.href = ligar ? a.dataset.lista ?? padraoLista : padraoLista;
-        if (tres) tres.href = ligar ? a.dataset['3d'] ?? padrao3d : padrao3d;
-        aplicarLayoutsSuave(indice);
-      });
-    });
+    const chips = [...raiz.querySelectorAll<HTMLAnchorElement>('[data-demanda], [data-chip]')];
+    const legenda = raiz.querySelector<HTMLElement>('.flow-legenda');
+    const mostrar = (a: HTMLAnchorElement): void => {
+      if (!document.documentElement.classList.contains('home-imersiva')) return;
+      chips.forEach((x) => x.classList.toggle('em-foco', x === a));
+      if (doFim) {
+        focoDoFim = a;
+        noFim = true;
+      } else foco[indice] = a;
+      aplicarLayoutsSuave(indice);
+      if (!legenda) return;
+      legenda.hidden = false;
+      // Restart the entrance animation of the caption for every chip.
+      legenda.classList.remove('entra');
+      void legenda.offsetWidth;
+      legenda.classList.add('entra');
+      legenda.style.setProperty('--cor', a.dataset.cor ?? COR_DEMANDA[a.dataset.demanda ?? ''] ?? '#56B4E9');
+      legenda.querySelector('.flow-nome')!.textContent = a.dataset.nome ?? '';
+      legenda.querySelector('.flow-desc')!.textContent = a.dataset.legenda ?? '';
+    };
+    for (const a of chips) {
+      a.addEventListener('pointerenter', () => mostrar(a));
+      a.addEventListener('focus', () => mostrar(a));
+    }
   }
-  ligarChips('catalogo', '[data-grupo]', (a) => a.dataset.grupo ?? null, (v) => (dados.grupo = v), 2);
-  ligarChips('jornadas', '[data-tipo-home]', (a) => a.dataset.tipoHome ?? null, (v) => (dados.foco = v as FocoJornadas | null), 3);
-  garantir(0);
+  ligarChips(raizes[1], 1);
+  ligarChips(raizes[2], 2);
+  ligarChips(raizes[3], 3);
+  ligarChips(fim, 3, true);
   // Floating catalog terms: fetched after the stage is up, so they never delay the first scene.
   const rotulos = JSON.parse(document.getElementById('home-i18n')?.textContent ?? '{}') as Record<string, string>;
   void criarTermos(base, locale, CONFIG[nivel].termos, rotulos).then((t) => (termos = t));
@@ -342,9 +254,8 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     camera.position.x = Math.sin(t * 0.13) * 0.5 + alvoPonteiro.atualX * 0.3 * (alvoPonteiro.atualF);
     camera.position.y = Math.cos(t * 0.1) * 0.3 + alvoPonteiro.atualY * 0.2 * (alvoPonteiro.atualF);
     camera.lookAt(0, 0, 0);
-    // Scene 2 sways the icon a little, scene 3 turns the cloud slowly, the others settle back.
-    if (ativa === 2) particulas.pontos.rotation.y += 0.0014;
-    else if (ativa === 1) particulas.pontos.rotation.y += (Math.sin(t * 0.8) * 0.5 - particulas.pontos.rotation.y) * 0.06;
+    // The icons of the scenes sway a little; the title settles back.
+    if (ativa >= 1) particulas.pontos.rotation.y += (Math.sin(t * 0.8) * 0.5 - particulas.pontos.rotation.y) * 0.06;
     else particulas.pontos.rotation.y *= 0.96;
     if (transicao) {
       const k = Math.min(1, (agora - transicao.inicio) / 650);
@@ -376,7 +287,12 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     aoProgredir(p, a) {
       progressos = p;
       ativa = a;
-      garantir(a);
+      // Layout 3 follows the maps at the end of the page and the journeys scene above them.
+      const agoraNoFim = (p[3] ?? 0) > 0.97;
+      if (agoraNoFim !== noFim) {
+        noFim = agoraNoFim;
+        aplicarLayoutsSuave(3);
+      }
     },
     destruir() {
       rodando = false;

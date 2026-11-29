@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[sqlalchemy_comunidade|SQLAlchemy (comunidade)]]"
 aliases:
   - SQLAlchemy
+website: https://www.sqlalchemy.org
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
 funcionalidades: []

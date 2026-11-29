@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
   - Argo CD
+website: https://argo-cd.readthedocs.io
 categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
 funcionalidades: []

@@ -80,7 +80,7 @@ variacoes:
       - "[[raciocinio|Raciocínio]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:aider
       - tabela:cline
     custoBeneficio:

@@ -49,7 +49,7 @@ slots:
     categoria: "[[agente_codigo|Agente de código]]"
     obrigatorio: true
     maisBarata:
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:aider
     custoBeneficio:
       - "[[github_copilot|GitHub Copilot]]"
@@ -468,7 +468,7 @@ ferramentas:
   - "[[github_copilot|GitHub Copilot]]"
   - "[[kiro_ide|Kiro-IDE]]"
   - tabela:jetbrains-junie
-  - tabela:opencode
+  - "[[opencode|OpenCode]]"
   - tabela:aider
   - "[[claude_code|Claude-Code]]"
   - tabela:openai-codex

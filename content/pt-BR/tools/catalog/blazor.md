@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[microsoft|Microsoft]]"
 aliases:
   - Blazor
+website: https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
 funcionalidades: []

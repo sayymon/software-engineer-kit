@@ -1,0 +1,17 @@
+---
+// SPDX-License-Identifier: MIT
+// Backdrop of a full note or a listing: loads the circuit and the flying links after the page is readable.
+import { messages } from '../i18n';
+
+interface Props { locale: 'pt-BR' | 'en'; base: string }
+const { locale, base } = Astro.props;
+const rotulos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) => k.startsWith('tipo.')));
+---
+<script type="application/json" id="nota-i18n" set:html={JSON.stringify({ base, locale, rotulos }).replace(/</g, '\\u003c')}></script>
+<script>
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const iniciar = () => void import('../nota/palco').then((m) => m.iniciarPalcoDaNota()).catch((e) => console.warn('nota: palco indisponível', e));
+    if ('requestIdleCallback' in window) requestIdleCallback(iniciar, { timeout: 1500 });
+    else setTimeout(iniciar, 300);
+  }
+</script>

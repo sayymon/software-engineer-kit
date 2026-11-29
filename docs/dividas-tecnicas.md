@@ -1,0 +1,77 @@
+# Dívidas técnicas
+
+Registro do que ficou para depois, com onde aparece, o efeito e uma proposta. Cada item tem a data em que foi observado e a evidência. Ao pagar uma dívida, mova o item para "Pagas" com a data e o commit ou PR.
+
+Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **média** custa tempo de vez em quando; **baixa** é arrumação.
+
+## Abertas
+
+### DT-01 · CI roda só as áreas afetadas pelo PR
+- **Prioridade:** média
+- **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
+- **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
+- **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
+
+### DT-02 · O smoke deixa um `astro preview` rodando
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `tools/preview/smoke.ts` encerra com `server.kill('SIGTERM')`, mas o Astro 7 deixa o servidor de preview rodando em segundo plano, numa porta aleatória e com um arquivo de trava. O próximo `astro preview` ou `npm run smoke` falha com "Preview server already running".
+- **Proposta:** chamar `astro preview stop --root site` no fim do smoke, ou passar `--ignore-lock` e encerrar o processo que o Astro informa.
+
+### DT-03 · `npm run preview` encerra antes de ficar pronto
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `npm run preview` responde "Preview server process exited before becoming ready". Funciona com `KIT_ROOT=$PWD node node_modules/astro/bin/astro.mjs preview --root $PWD/site --host 127.0.0.1 --port <porta>`, que é como o smoke chama. Não foi isolado qual dos três (`KIT_ROOT`, `--root` absoluto ou `--host`) falta.
+- **Proposta:** isolar a causa e corrigir o script `preview` em `package.json`.
+
+### DT-04 · Erros de tipo no `tsc` do site
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `npx tsc --noEmit -p site` acusa, entre outros: falta de tipos de `d3-force-3d` (`lib/ecossistema/layout.ts`), `ids` ausente em `EngineDoCatalogo` (`site/src/catalog-app/contexto.ts` e `island.ts`) e `IntersectionObserver` em `Window` (`site/src/catalog-app/island.ts`). O build não roda o `tsc`, então nada falha.
+- **Proposta:** corrigir os tipos e incluir `tsc --noEmit -p site` no `validate` ou no CI.
+
+### DT-05 · Teste instável: "clicar em um termo abre a página dele"
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
+- **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
+
+### DT-06 · Medição de desempenho regrava um arquivo versionado
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29
+- **Evidência:** `tests/browser/performance.spec.ts` grava `docs/spike-fluxos/baseline.json` a cada execução. Desde a spec `testes-por-area` ele só roda com `KIT_MEDIR=1`.
+- **Proposta:** gravar a medição fora do repositório (ou em `private/`) e só atualizar o baseline com um comando explícito.
+
+### DT-07 · Specs de spike dependem de pacotes fora do repositório
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29
+- **Evidência:** `tests/browser/spike/s5.spec.ts` e `s6.spec.ts` exigem `@dagrejs/dagre` e `mermaid@11.17.2` instalados numa pasta temporária. Fora da execução padrão desde a spec `testes-por-area`.
+- **Proposta:** decidir se os spikes ainda servem. Se sim, documentar a preparação num script. Se não, arquivá-los.
+
+### DT-08 · Skills sem técnicas
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29
+- **Evidência:** `npm run validate` avisa `no tecnicas` em `content/pt-BR/ai/skills/ask_matt.md`, `docx.md`, `pdf.md`, `pptx.md` e `xlsx.md`.
+- **Proposta:** ligar cada skill às técnicas que ela aplica, ou registrar por que não há.
+
+### DT-09 · A área de testes Fluxos concentra o tempo do navegador
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29
+- **Evidência:** `npm run test:area -- fluxos` levou 146 s, com 128 dos 180 testes de navegador (2,3 min). As outras áreas levaram de 7 s a 44 s.
+- **Proposta:** dividir a área em subáreas (diagrama, ilha e modal, cena) em `tests/areas.ts`, ou paralelizar mais os specs que medem ordem e sobreposição em todas as demandas.
+
+### DT-10 · Código da home antiga sem uso
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
+- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/home/layouts.ts`), `layoutJornadas` (`lib/home/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
+- **Proposta:** confirmar que o Ecossistema 3D não precisa deles e remover funções, testes e endpoint juntos.
+
+### DT-11 · Critério de modelo "flagship"
+- **Prioridade:** média
+- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
+- **Evidência:** o mapa "Modelos de IA" da home leva a `ai/models/`, agrupado por família. As notas de modelo não têm campo que marque o principal de cada família, então um "mapa de modelos flagship" não tem como ser montado só com o conteúdo.
+- **Proposta:** decidir o critério (campo editorial `flagship: true` com fonte e data, ou regra derivada como o mais recente ativo de cada família) e montar o mapa.
+
+## Pagas
+
+Nenhuma ainda.

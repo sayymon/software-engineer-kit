@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[qt_group|Qt Group]]"
 aliases:
   - Qt
+website: https://www.qt.io
 categorias:
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []

@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
   - Envoy
+website: https://www.envoyproxy.io
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
 funcionalidades: []

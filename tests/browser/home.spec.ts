@@ -50,44 +50,63 @@ test('a rolagem continua do navegador e a faixa de cada cena vira progresso de 0
   expect(p).toBeLessThanOrEqual(1);
 });
 
-test('na cena de fluxos o "abrir fluxo" só aparece depois de escolher uma demanda, com ícone e legenda', async ({ page }) => {
+// spec home-cenas-e-mapas: the pointer or the focus on a chip draws its icon and shows its caption; the click follows the link.
+test('na cena de fluxos o foco num chip mostra a legenda e o clique abre o fluxo, sem dica nem botão', async ({ page }) => {
   await abrir(page);
+  await expect(page.locator('[data-cena="apresentacao"] .lede')).toContainText('consultar e decidir, durante as demandas');
   await page.locator('[data-cena-link="fluxos"]').click();
-  const acao = page.locator('[data-cena="fluxos"] .cena-acao a');
-  await expect(acao).toBeHidden();
+  await expect(page.locator('[data-cena="fluxos"] .eyebrow')).toHaveText('Software & AI');
+  await expect(page.locator('[data-cena="fluxos"] .flow-dica, [data-cena="fluxos"] .cena-acao')).toHaveCount(0);
   await expect(page.locator('[data-cena="fluxos"] .flow-legenda')).toBeHidden();
-  const icones = await page.locator('[data-cena="fluxos"] .home-chips a svg').count();
-  expect(icones).toBe(12);
+  expect(await page.locator('[data-cena="fluxos"] .home-chips a svg').count()).toBe(12);
   const bug = page.locator('[data-demanda="bug"]');
-  await bug.click();
-  await expect(bug).toHaveAttribute('aria-pressed', 'true');
-  await expect(page).toHaveURL(/\/pt-BR\/(#.*)?$/);
+  await bug.hover();
+  await expect(bug).toHaveClass(/em-foco/);
   await expect(page.locator('[data-cena="fluxos"] .flow-nome')).toHaveText('Bug');
   await expect(page.locator('[data-cena="fluxos"] .flow-desc')).toContainText('defeito');
-  await expect(acao).toBeVisible();
-  await expect(acao).toHaveAttribute('href', /\/flows\/bug\/$/);
+  await page.locator('[data-demanda="feature"]').focus();
+  await expect(page.locator('[data-cena="fluxos"] .flow-nome')).toHaveText('Feature');
+  await bug.click();
+  await expect(page).toHaveURL(/\/pt-BR\/flows\/bug\/$/);
 });
 
-test('catálogo e jornadas não mostram números e os botões mudam a animação e os links de lista e 3D', async ({ page }) => {
+test('catálogo: chips levam às listas, sem "Ver em lista", e o 3D explica a perspectiva', async ({ page }) => {
   await abrir(page);
   await expect(page.locator('.home-count')).toHaveCount(0);
   await page.locator('[data-cena-link="catalogo"]').click();
-  const lista = page.locator('[data-cena="catalogo"] [data-acao="lista"]');
+  await expect(page.locator('[data-cena="catalogo"] [data-acao="lista"]')).toHaveCount(0);
+  await page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]').hover();
+  await expect(page.locator('[data-cena="catalogo"] .flow-nome')).toHaveText('Fundamentos');
   const tres = page.locator('[data-cena="catalogo"] [data-acao="3d"]');
-  await expect(lista).toHaveText('Ver em lista');
-  await expect(tres).toHaveText('Ver em 3D');
-  const antes = await page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]').getAttribute('aria-pressed');
-  expect(antes).toBe('false');
+  await expect(tres).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
+  await tres.hover();
+  await expect(page.locator('[data-cena="catalogo"] .flow-desc')).toContainText('perspectiva em 3D do Kit');
   await page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]').click();
-  await expect(page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]')).toHaveAttribute('aria-pressed', 'true');
-  await expect(lista).toHaveAttribute('href', /\/pt-BR\/fundamentals\/$/);
-  await expect(tres).toHaveAttribute('href', /\/pt-BR\/ecossistema\/#grupo=fundamentos$/);
-  await page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]').click();
-  await expect(lista).toHaveAttribute('href', /\/pt-BR\/tools\/$/);
+  await expect(page).toHaveURL(/\/pt-BR\/fundamentals\/$/);
+});
+
+test('jornadas: rótulo de carreira, sem botões, foco muda a legenda e o clique abre a página', async ({ page }) => {
+  await abrir(page);
   await page.locator('[data-cena-link="jornadas"]').click();
+  await expect(page.locator('[data-cena="jornadas"] .eyebrow')).toHaveText('Carreira e Aprendizado');
+  await expect(page.locator('[data-cena="jornadas"] [data-acao]')).toHaveCount(0);
+  await page.locator('[data-cena="jornadas"] [data-tipo-home="certificacao"]').hover();
+  await expect(page.locator('[data-cena="jornadas"] .flow-nome')).toHaveText('Certificações');
   await page.locator('[data-cena="jornadas"] [data-tipo-home="certificacao"]').click();
-  await expect(page.locator('[data-cena="jornadas"] [data-acao="lista"]')).toHaveAttribute('href', /\/pt-BR\/certifications\/$/);
-  await expect(page.locator('[data-cena="jornadas"] [data-acao="3d"]')).toHaveAttribute('href', /#tipo=certificacao$/);
+  await expect(page).toHaveURL(/\/pt-BR\/certifications\/$/);
+});
+
+test('mapas do kit: um chip por mapa, legenda no foco e destinos que existem', async ({ page, request }) => {
+  await abrir(page);
+  await expect(page.locator('#titulo-fim')).toHaveText('Mapas do kit');
+  const mapas = page.locator('#fim [data-mapa]');
+  await expect(mapas).toHaveCount(10);
+  for (const href of await mapas.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''))) expect((await request.get(href)).status()).toBe(200);
+  await expect(page.locator('#fim a', { hasText: 'Todos os mapas' })).toHaveAttribute('href', '/pt-BR/hubs/');
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  await page.locator('[data-mapa="skills"]').hover();
+  await expect(page.locator('#fim .flow-nome')).toHaveText('Skills de agentes');
+  await expect(page.locator('[data-cena="jornadas"] .flow-legenda')).toBeHidden();
 });
 
 test('termos aleatórios do catálogo flutuam na primeira cena, são links e mudam a cada visita', async ({ page, browser }) => {
@@ -187,8 +206,8 @@ test('com movimento reduzido a home vira seções estáticas com os mesmos links
   await expect(page.locator('canvas#palco')).toHaveCount(0);
   for (const id of CENAS) await expect(page.locator(`[data-cena="${id}"]`)).toBeVisible();
   const links = await page.locator('main a[href]').evaluateAll((as) => [...new Set(as.map((a) => (a as HTMLAnchorElement).getAttribute('href')))]);
-  for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/']) expect(links).toContain(l);
-  await expect(page.locator('[data-cena="fluxos"] .cena-acao a')).toBeVisible();
+  for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/', '/pt-BR/hubs/']) expect(links).toContain(l);
+  await expect(page.locator('#fim [data-mapa]')).toHaveCount(10);
   await ctx.close();
 });
 

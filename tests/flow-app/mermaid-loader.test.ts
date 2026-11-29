@@ -26,6 +26,10 @@ function api(svg = '<svg>ok</svg>'): MermaidApi & { configs: Record<string, unkn
 beforeEach(() => reiniciarCarga());
 
 describe('configMermaid', () => {
+  it('pins the dagre layout and the classic look, which Mermaid 12 no longer uses by default', () => {
+    expect(configMermaid('dark')).toMatchObject({ layout: 'dagre', look: 'classic', flowchart: { look: 'classic', theme: 'dark' } });
+  });
+
   it('passes the kit limits, the fixed seed and strict security', () => {
     const c = configMermaid('dark');
     expect(c).toMatchObject({ startOnLoad: false, securityLevel: 'strict', theme: 'dark', maxTextSize: MERMAID_MAX_TEXT_SIZE, maxEdges: MERMAID_MAX_EDGES, handDrawnSeed: MERMAID_HAND_DRAWN_SEED });

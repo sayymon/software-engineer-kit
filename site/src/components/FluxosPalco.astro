@@ -1,0 +1,18 @@
+---
+// SPDX-License-Identifier: MIT
+// Stage of the Fluxos Area (spec palco-nas-paginas, Requirement 6): the flows scene of the Home, loaded after the page is
+// readable and only when motion is allowed. Without it the scene is plain text and the chips are plain links.
+import { messages } from '../i18n';
+
+interface Props { locale: 'pt-BR' | 'en'; base: string }
+const { locale, base } = Astro.props;
+const rotulos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) => k.startsWith('tipo.')));
+---
+<script type="application/json" id="fluxos-i18n" set:html={JSON.stringify({ base, locale, rotulos }).replace(/</g, '\\u003c')}></script>
+<script>
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const iniciar = () => void import('../fluxos/palco').then((m) => m.iniciarPalcoDosFluxos()).catch((e) => console.warn('fluxos: palco indisponível', e));
+    if ('requestIdleCallback' in window) requestIdleCallback(iniciar, { timeout: 1500 });
+    else setTimeout(iniciar, 300);
+  }
+</script>

@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[astral|Astral]]"
 aliases:
   - Ruff
+website: https://docs.astral.sh/ruff/
 categorias:
   - "[[build_lint_formatacao|Build, lint e formatação]]"
 funcionalidades: []

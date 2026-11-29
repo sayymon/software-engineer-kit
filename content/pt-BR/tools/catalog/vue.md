@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[vue_comunidade|Vue.js (comunidade)]]"
 aliases:
   - Vue.js
+website: https://vuejs.org
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
 funcionalidades: []

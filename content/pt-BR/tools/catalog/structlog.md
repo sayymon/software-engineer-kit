@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[structlog_comunidade|structlog (comunidade)]]"
 aliases:
   - structlog
+website: https://www.structlog.org/
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
 funcionalidades: []

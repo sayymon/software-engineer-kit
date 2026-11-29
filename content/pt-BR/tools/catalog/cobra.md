@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[cobra_comunidade|Cobra (comunidade)]]"
 aliases:
   - Cobra
+website: https://github.com/spf13/cobra
 categorias:
   - "[[bibliotecas_cli|Bibliotecas de CLI]]"
 funcionalidades: []

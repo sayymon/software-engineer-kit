@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[snyk_ltd|Snyk Ltd]]"
 aliases:
   - Snyk
+website: https://snyk.io
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 funcionalidades: []

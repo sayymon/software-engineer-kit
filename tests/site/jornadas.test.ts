@@ -117,3 +117,18 @@ describe('jornadas layers helpers', () => {
     expect(SITE_LAYERS).toContain('certifications');
   });
 });
+
+describe('Jornadas cards (spec palco-nas-paginas, Requirement 4)', () => {
+  const ctx = ctxOf('pt-BR');
+  const html = renderJourneys(ctx);
+
+  it('keeps the island hooks on every item', () => {
+    const total = ctx.index.ofTipo('jornada').length + ctx.index.ofTipo('competencia').length + ctx.index.ofTipo('certificacao').length;
+    expect(html.match(/data-jornadas-item/g)).toHaveLength(total);
+  });
+
+  it('shows journeys and competencies as cards with the steps folded', () => {
+    expect(html.match(/class="variant jornada-card"/g)).toHaveLength(ctx.index.ofTipo('jornada').length + ctx.index.ofTipo('competencia').length);
+    expect(html).toContain('<details class="jornada-mais"><summary>');
+  });
+});

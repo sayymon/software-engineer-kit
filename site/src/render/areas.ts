@@ -139,7 +139,52 @@ function listaDePaginas(ctx: Ctx, area: Area, row: AreaRow): string {
  * pages of rows that have no listing page of their own as cards; a group whose single row is one of those
  * collapses into the group heading (no duplicated row title, no empty cards list).
  */
-export function renderArea(ctx: Ctx, area: Area, opts: { extra?: string; inline?: boolean } = {}): string {
+/** 24x24 stroke icons by demand id, for the flow chips of the Home. Decorative: the name next to each carries the meaning. */
+const ICONE_DEMANDA: Record<string, string> = {
+  feature: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z',
+  bug: 'M8 9h8v7a4 4 0 0 1-8 0z M12 5v4 M4.5 10l3 1 M19.5 10l-3 1 M4.5 16l3-1 M19.5 16l-3-1 M9 4.5l1.5 2 M15 4.5l-1.5 2',
+  incidente: 'M12 3l9.5 17h-19z M12 10v4 M12 17v.5',
+  chore: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z',
+  seguranca: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4',
+  spike: 'M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3 M8 15h8',
+  divida_tecnica: 'M12 3l9 5-9 5-9-5z M3 13l9 5 9-5 M3 17.5l9 5 9-5',
+  infraestrutura: 'M4 4h16v6H4z M4 14h16v6H4z M8 7h.01 M8 17h.01 M12 7h4 M12 17h4',
+  teste_qa: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M8 12l3 3 5-6',
+  documentacao: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z M4 19V5 M9 8h6 M9 12h6',
+  migracao: 'M4 8h14 M14 4l4 4-4 4 M20 16H6 M10 12l-4 4 4 4',
+  descontinuacao: 'M12 3v8 M7 6.5a8 8 0 1 0 10 0',
+};
+const svgIcone = (id: string) => `<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${ICONE_DEMANDA[id] ?? ICONE_DEMANDA.feature}"/></svg>`;
+
+/**
+ * Demand chips of the Home flows scene and of the Fluxos Area scene: a link to each flow with its icon, name and caption.
+ * Without JavaScript they are plain links.
+ */
+export function chipsDeDemanda(ctx: Ctx): string {
+  const t = ctx.t;
+  const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
+  return demandas.map((p) => `<li><a href="${esc(ctx.href(p.route))}" data-demanda="${esc(p.id)}" data-nome="${esc(p.nome)}" data-legenda="${esc(t.has(`home.flows.cap.${p.id}`) ? t(`home.flows.cap.${p.id}`) : '')}">${svgIcone(p.id)}<span>${esc(p.nome)}</span></a></li>`).join('');
+}
+
+/**
+ * Fluxos Area home (spec palco-nas-paginas, Requirement 6): the flows scene of the Home on top (the stage script draws the
+ * particles and the flying structure items), then the Area groups.
+ */
+export function renderFluxos(ctx: Ctx): string {
+  const t = ctx.t;
+  const total = areaGroups(ctx, 'flows').reduce((n, g) => n + g.total, 0);
+  return (
+    `<section class="fluxos-cena" data-fluxos-cena aria-labelledby="titulo-fluxos"><div class="fluxos-texto">` +
+    `<p class="eyebrow">${esc(t('areas.eyebrow'))}</p><h1 id="titulo-fluxos">${esc(t('nav.area.flows'))}</h1>` +
+    `<p class="lede">${esc(t('areadesc.flows'))} <span class="count" data-area-total="${total}">${esc(t('count.items', { n: total }))}</span></p>` +
+    `<ul class="home-chips fluxos-chips" role="list" aria-label="${esc(t('home.flows.select'))}">${chipsDeDemanda(ctx)}</ul>` +
+    `</div><div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div></section>` +
+    renderArea(ctx, 'flows', { cabecalho: false })
+  );
+}
+
+
+export function renderArea(ctx: Ctx, area: Area, opts: { extra?: string; inline?: boolean; cabecalho?: boolean } = {}): string {
   const groups = areaGroups(ctx, area);
   const total = groups.reduce((n, g) => n + g.total, 0);
   const inline = opts.inline !== false;
@@ -172,9 +217,13 @@ export function renderArea(ctx: Ctx, area: Area, opts: { extra?: string; inline?
     .join('');
   // Mount point of the faceted Catalogo (task 8.6). Hidden and empty without JavaScript: the static groups below are the fallback.
   const island = area === 'catalog' ? `<div data-island="catalog" data-area="catalog" hidden></div>` : '';
+  const cabecalho =
+    opts.cabecalho === false
+      ? ''
+      : `<header class="entity-head"><p class="eyebrow">${esc(ctx.t('areas.eyebrow'))}</p><h1>${esc(ctx.t(`nav.area.${area}`))}</h1>` +
+        `<p class="lede">${esc(ctx.t(`areadesc.${area}`))} <span class="count" data-area-total="${total}">${esc(ctx.t('count.items', { n: total }))}</span></p></header>`;
   return (
-    `<header class="entity-head"><p class="eyebrow">${esc(ctx.t('areas.eyebrow'))}</p><h1>${esc(ctx.t(`nav.area.${area}`))}</h1>` +
-    `<p class="lede">${esc(ctx.t(`areadesc.${area}`))} <span class="count" data-area-total="${total}">${esc(ctx.t('count.items', { n: total }))}</span></p></header>` +
+    cabecalho +
     island +
     body +
     (opts.extra ?? '')

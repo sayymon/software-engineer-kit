@@ -24,6 +24,9 @@ createServer(async (req, res) => {
     res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' });
     res.end(await readFile(file));
   } catch {
-    res.writeHead(404).end('not found');
+    // Like GitHub Pages: a missing route gets the site's 404.html (spec palco-nas-paginas, Requirement 3.4).
+    const pagina = await readFile(join(root, '404.html')).catch(() => null);
+    if (pagina) res.writeHead(404, { 'content-type': types['.html'] }).end(pagina);
+    else res.writeHead(404).end('not found');
   }
 }).listen(port, '127.0.0.1');

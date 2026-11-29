@@ -140,7 +140,7 @@ variacoes:
       - "[[contexto_longo|Contexto longo]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:aider
       - tabela:cline
     custoBeneficio:

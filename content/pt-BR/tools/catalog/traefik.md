@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[traefik_labs|Traefik Labs]]"
 aliases:
   - Traefik
+website: https://traefik.io/traefik
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
 funcionalidades: []

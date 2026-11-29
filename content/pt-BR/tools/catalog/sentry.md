@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[functional_software_inc|Functional Software, Inc.]]"
 aliases:
   - Sentry
+website: https://sentry.io
 categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
 funcionalidades: []

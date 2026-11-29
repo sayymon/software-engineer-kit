@@ -1,19 +1,8 @@
 /* SPDX-License-Identifier: MIT */
 /* Catalogo Area (data-island="catalog"). Same stage as the Home (home.css): always dark, deep-blue cards, one blue accent.
    Categories float on the left and filters on the right, so the results keep the width of the page. */
-html:has([data-island="catalog"]), html[data-visual]:has([data-island="catalog"]) {
-  --color-bg: #04050b; --color-surface: #0c1022; --color-text: #eef1ff; --color-muted: #9aa5c8;
-  --color-accent: #7aa8ff; --color-accent-contrast: #04050b; --color-border: rgba(160, 180, 255, 0.22);
-  --g-base: #04050b; --g-fill: rgba(10, 13, 26, 0.72); --g-fill-strong: rgba(10, 13, 26, 0.86);
-  --g-card: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9));
-  --g-field: rgba(255, 255, 255, 0.07); --g-border: rgba(160, 180, 255, 0.22); --g-edge: rgba(160, 180, 255, 0.18);
-  --g-shine: rgba(255, 255, 255, 0.14); --g-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.75);
-  --cat-card: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9));
-  --cat-panel: rgba(10, 13, 26, 0.94);
-  color-scheme: dark; background: #04050b;
-}
-body:has([data-island="catalog"]) { background: #04050b; color: var(--color-text); }
-html[data-visual='glass'] body:has([data-island="catalog"])::before { display: none; }
+/* The dark stage tokens and the header live in stage.css. */
+html:has([data-island="catalog"]) { --cat-card: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); --cat-panel: rgba(10, 13, 26, 0.94); }
 html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2rem), 112rem); max-width: none; background: transparent; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding: 1rem 0 3rem; }
 
 .catalog-app { width: 100%; color: var(--color-text); }
@@ -25,17 +14,24 @@ html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2r
 
 .catalog-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding-bottom: 1rem; }
 .catalog-app .catalog-busca { flex: 1 1 16rem; padding: 0.65rem 1.1rem; border: 1px solid var(--color-border); border-radius: 999px; background: rgba(255, 255, 255, 0.07); }
-.catalog-app .catalog-limpar, .catalog-app .catalog-filter-toggle, .catalog-app .catalog-sidebar-toggle, .catalog-app .catalog-modal__fechar { padding: 0.55rem 1.05rem; border: 1px solid var(--color-border); border-radius: 999px; background: rgba(255, 255, 255, 0.09); cursor: pointer; }
+.catalog-app .catalog-limpar, .catalog-app .catalog-filter-toggle, .catalog-app .catalog-modal__fechar { padding: 0.55rem 1.05rem; border: 1px solid var(--color-border); border-radius: 999px; background: rgba(255, 255, 255, 0.09); cursor: pointer; }
 .catalog-app button:hover { border-color: var(--color-accent); }
 .catalog-controls > .count { margin: 0; border: 0; background: none; white-space: nowrap; }
 /* Floating filter button, always at hand on the right edge */
 .catalog-app .catalog-filter-toggle { position: fixed; right: 1rem; bottom: 1.2rem; z-index: 31; color: #fff; font-weight: 600; background: linear-gradient(135deg, #5b8def, #b078c9); box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8); }
 
 .catalog-layout { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.2rem; align-items: start; min-height: 65vh; }
-.catalog-sidebar-collapsed .catalog-layout { grid-template-columns: minmax(0, 1fr); }
+.catalog-sidebar-collapsed .catalog-layout { grid-template-columns: 2.2rem minmax(0, 1fr); }
+.catalog-lateral { position: sticky; top: 0.8rem; min-width: 0; min-height: 2rem; }
+.catalog-app .catalog-sidebar-toggle { position: absolute; z-index: 2; top: 0.85rem; right: 0.7rem; display: grid; place-items: center; width: 2rem; height: 2rem; padding: 0; border: 1px solid var(--color-border); border-radius: 50%; background: #141a33; cursor: pointer; }
+.catalog-sidebar-toggle::before { content: ''; width: 0.45rem; height: 0.45rem; border: solid currentColor; border-width: 0 0 2px 2px; transform: translateX(1px) rotate(45deg); }
+.catalog-app.catalog-sidebar-collapsed .catalog-sidebar-toggle { right: auto; left: 0; }
+.catalog-sidebar-collapsed .catalog-sidebar-toggle::before { transform: translateX(-1px) rotate(225deg); }
+.catalog-coluna { min-width: 0; }
+.catalog-coluna > .entity-head h1 { margin-top: 0; line-height: 1.1; }
 .catalog-sidebar-collapsed .catalog-sidebar { display: none; }
 .catalog-sidebar, .catalog-filter-menu { background: var(--cat-panel); border: 1px solid var(--color-border); border-radius: 18px; box-shadow: 0 18px 50px -20px rgba(0, 0, 0, 0.9); overflow: auto; overscroll-behavior: contain; }
-.catalog-sidebar { position: sticky; top: 8rem; max-height: calc(100vh - 9rem); padding: 0.9rem; }
+.catalog-sidebar { max-height: calc(100vh - 1.6rem); padding: 0.9rem; }
 .catalog-filter-menu { position: fixed; z-index: 30; right: 1rem; bottom: 4.6rem; width: min(22rem, calc(100vw - 2rem)); max-height: min(36rem, calc(100vh - 8rem)); padding: 0.9rem; }
 .catalog-filter-menu__search { width: 100%; margin-bottom: 0.6rem; padding: 0.5rem 0.9rem; border: 1px solid var(--color-border); border-radius: 999px; background: rgba(255, 255, 255, 0.07); }
 .catalog-filter-menu__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.2rem 0.7rem; }
@@ -51,7 +47,7 @@ html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2r
 .catalog-facet__valores { max-height: 13rem; margin: 0.3rem 0 0; padding: 0; overflow: auto; list-style: none; }
 .catalog-facet__opcao { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.5rem; padding: 0.15rem 0; cursor: pointer; }
 
-.catalog-sidebar__heading { margin: 0 0 0.6rem; font-size: 0.95rem; }
+.catalog-sidebar__heading { margin: 0 2.4rem 0.8rem 0; font-size: 0.95rem; line-height: 2rem; }
 .catalog-sidebar__groups { display: grid; gap: 0.15rem; }
 .catalog-sidebar__group > summary { padding: 0.35rem 0; font-weight: 600; cursor: pointer; }
 .catalog-sidebar__group-count, .catalog-sidebar__category-count { color: var(--color-muted); font-size: 0.78rem; font-weight: 400; }
@@ -110,7 +106,9 @@ html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2r
 .catalog-sentinela { height: 1px; }
 
 @media (max-width: 80rem) {
-  .catalog-layout { grid-template-columns: minmax(0, 1fr); }
+  .catalog-layout, .catalog-sidebar-collapsed .catalog-layout { grid-template-columns: minmax(0, 1fr); }
+  .catalog-lateral { position: static; }
+  .catalog-app .catalog-sidebar-toggle { position: static; }
   .catalog-sidebar { position: fixed; z-index: 30; top: auto; left: 1rem; bottom: 1.2rem; width: min(19rem, calc(100vw - 2rem)); max-height: calc(100vh - 8rem); }
 }
 @media (max-width: 48rem) {

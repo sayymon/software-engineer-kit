@@ -1,0 +1,45 @@
+// SPDX-License-Identifier: MIT
+// npm run test:area [-- <área> [--unit | --browser]]
+// Runs the unit tests (Vitest) and the browser specs (Playwright) of one area of tests/areas.ts. Without an area, lists the
+// areas. The browser specs test site/dist: build it first (`npm run build`).
+import { spawnSync } from 'node:child_process';
+import { AREAS_DE_TESTE, type NomeDaArea } from '../../tests/areas';
+
+const argv = process.argv.slice(2);
+const nome = argv.find((a) => !a.startsWith('--'));
+const soUnit = argv.includes('--unit');
+const soBrowser = argv.includes('--browser');
+
+function listar(): void {
+  console.log('Áreas de teste (npm run test:area -- <área> [--unit | --browser]):\n');
+  for (const [n, a] of Object.entries(AREAS_DE_TESTE)) {
+    console.log(`  ${n.padEnd(10)} ${a.descricao}`);
+    console.log(`  ${''.padEnd(10)} unit: ${a.unit.length} filtro(s), navegador: ${a.browser.length} spec(s)`);
+  }
+}
+
+function rodar(comando: string, args: string[]): number {
+  console.log(`\n> ${comando} ${args.join(' ')}`);
+  return spawnSync(comando, args, { stdio: 'inherit' }).status ?? 1;
+}
+
+function main(): number {
+  if (!nome) {
+    listar();
+    return 0;
+  }
+  if (!Object.prototype.hasOwnProperty.call(AREAS_DE_TESTE, nome)) {
+    console.error(`Área desconhecida: ${nome}\n`);
+    listar();
+    return 2;
+  }
+  const area = AREAS_DE_TESTE[nome as NomeDaArea];
+  if (!soBrowser && area.unit.length) {
+    const status = rodar('npx', ['vitest', 'run', ...area.unit]);
+    if (status !== 0) return status;
+  }
+  if (!soUnit && area.browser.length) return rodar('npx', ['playwright', 'test', `--project=${nome}`]);
+  return 0;
+}
+
+process.exit(main());

@@ -77,7 +77,7 @@ variacoes:
       - "[[edicao_de_codebase|Edição de codebase]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:opencode
+      - "[[opencode|OpenCode]]"
       - tabela:aider
       - tabela:cline
     custoBeneficio:

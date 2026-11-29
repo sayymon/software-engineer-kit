@@ -8,6 +8,7 @@ formasDeEntrega:
 empresa: "[[rspec_comunidade|RSpec (comunidade)]]"
 aliases:
   - RSpec
+website: https://rspec.info
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []

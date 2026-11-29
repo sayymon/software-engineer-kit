@@ -7,8 +7,10 @@ formasDeEntrega:
 empresa: "[[microsoft|Microsoft]]"
 aliases:
   - Entity Framework Core
+website: https://learn.microsoft.com/ef/core/
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
+  - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

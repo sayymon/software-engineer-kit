@@ -7,6 +7,7 @@ formasDeEntrega:
 empresa: "[[jenkins_comunidade|Jenkins (comunidade)]]"
 aliases:
   - Jenkins
+website: https://www.jenkins.io
 categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
 funcionalidades: []

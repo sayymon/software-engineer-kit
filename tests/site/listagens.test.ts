@@ -1,0 +1,83 @@
+// SPDX-License-Identifier: MIT
+// spec palco-nas-paginas, Requirements 1 to 3: listings without letter groups, with the local filter and the link to the
+// Catalogo; the maps index route; and the 404 page built at the root of dist.
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { loadContent } from '../../lib/content';
+import { SiteIndex, readData } from '../../lib/content/site';
+import { siteRoutes } from '../../site/src/render/routes';
+import { renderLayer, renderSection } from '../../site/src/render/layers';
+import type { Ctx } from '../../site/src/render/util';
+import { makeT } from '../../site/src/i18n';
+
+const root = new URL('../../', import.meta.url).pathname;
+const content = `${root}content`;
+const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
+  const index = new SiteIndex(locale, loadContent(content, locale).entities);
+  return {
+    locale,
+    index,
+    t: makeT(locale),
+    href: (r: string) => `/${locale}/${r}/`,
+    data: <T>(name: string) => readData<T>(content, name),
+  } as unknown as Ctx;
+};
+const ctx = ctxOf('pt-BR');
+
+describe('listings (Requirement 1)', () => {
+  const skills = renderSection(ctx, 'ai', 'ai/skills');
+
+  it('has no heading per initial letter', () => {
+    expect(skills).not.toMatch(/<h3 id="g-[a-z]">/);
+    expect(skills).not.toContain('<h3');
+  });
+
+  it('lists the cards sorted by name, as stretched links', () => {
+    const nomes = [...skills.matchAll(/<li class="card-link"><a [^>]*>([^<]*)<\/a>/g)].map((m) => m[1]);
+    expect(nomes.length).toBe(ctx.index.ofTipo('skill').length);
+    expect(nomes).toEqual([...nomes].sort((a, b) => a.localeCompare(b, 'pt-BR')));
+  });
+
+  it('offers the local filter, hidden until the script runs, and the count', () => {
+    expect(skills).toContain('<search class="lista-busca" data-lista-busca hidden>');
+    expect(skills).toContain(`${ctx.index.ofTipo('skill').length} itens`);
+  });
+
+  it('links to the Catalogo filtered by the single tipo of the listing', () => {
+    expect(skills).toContain('href="/pt-BR/catalog/#tipo=skill"');
+  });
+
+  it('keeps meaningful groups that are not letters (model families)', () => {
+    expect(renderSection(ctx, 'ai', 'ai/models')).toMatch(/<h3 id="g-claude">/);
+  });
+
+  it('has no link to the Catalogo when the listing mixes tipos', () => {
+    expect(renderLayer(ctx, 'fundamentals')).not.toContain('#tipo=');
+  });
+});
+
+describe('maps index (Requirement 2)', () => {
+  it('is a route of every locale', () => {
+    expect(siteRoutes(ctx.index).find((r) => r.slug === 'hubs')).toEqual({ slug: 'hubs', kind: 'layer', layer: 'hubs' });
+  });
+
+  it('lists every hub once, grouped by the layer it maps', () => {
+    const html = renderLayer(ctx, 'hubs');
+    for (const h of ctx.index.ofTipo('hub')) expect(html.split(`href="/pt-BR/${h.route}/"`).length - 1).toBe(1);
+    expect(html).toContain('<h1>Mapas</h1>');
+    expect(html).toMatch(/<h3>Inteligência artificial <span class="count">/);
+  });
+});
+
+describe('404 page (Requirement 3)', () => {
+  const fonte = readFileSync(`${root}site/src/pages/404.astro`, 'utf8');
+
+  it('links to the index and switches to English by the address', () => {
+    expect(fonte).toContain("href: `${base}/${l}/`");
+    expect(fonte).toContain("c.base + '/en/'");
+  });
+
+  it('only starts the particles without reduced motion', () => {
+    expect(fonte).toContain("!matchMedia('(prefers-reduced-motion: reduce)').matches");
+  });
+});
