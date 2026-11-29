@@ -2,35 +2,66 @@
 // SPDX-License-Identifier: MIT
 import { AREAS, AREA_ENTRADA, type Area } from '../render/routes';
 import type { T } from '../i18n';
-interface Props { locale: 'pt-BR' | 'en'; base: string; slug: string; area?: Area; t: T }
-const { locale, base, slug, area: current, t } = Astro.props;
+interface Props { locale: 'pt-BR' | 'en'; base: string; slug: string; area?: Area; t: T; palco?: 'catalogo' | 'nota' }
+const { locale, base, slug, area: current, t, palco } = Astro.props;
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const home = `${base}/${locale}/`;
 const ICON_ECO = 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18';
 const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
 ---
 <a class="skip-link" href="#main">{t('a11y.skip')}</a>
-<header class="site-header">
-  <div class="inner">
-    <a class="brand" href={home}>{t('site.title')}</a>
+{palco ? (
+  <header class="site-header palco-topo">
+    <div class="marca-grupo">
+      <a class="hero-title marca-viva" href={home} data-hero-title><span class="hero-title-text">{t('site.title')}</span></a>
+      <a class="nav-eco selo-3d" href={`${home}ecossistema/`} aria-label={t('nav.ecosystem')} title={t('nav.ecosystem')}>3D</a>
+    </div>
     <nav class="site-nav" aria-label={t('nav.label')}>
       <ul>
         {AREAS.map((a) => (
-          <li><a href={`${home}${AREA_ENTRADA[a]}/`} aria-current={current === a ? 'page' : undefined}>{t(`nav.area.${a}`)}</a></li>
+          <li data-satelite={a}><a href={`${home}${AREA_ENTRADA[a]}/`} aria-current={current === a ? 'page' : undefined}>{t(`nav.area.${a}`)}</a></li>
         ))}
       </ul>
     </nav>
-    <div class="header-tools">
-      <a class="nav-eco" href={`${home}ecossistema/`} aria-current={slug.split('/')[0] === 'ecossistema' ? 'page' : undefined}><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={ICON_ECO} /></svg><span>{t('nav.ecosystem')}</span></a>
-      <form class="search-box" role="search" action={`${home}search/`} method="get">
-        <label class="sr-only" for="header-q">{t('search.label')}</label>
-        <input id="header-q" type="search" name="q" placeholder={t('search.placeholder')} autocomplete="off" />
-        <button type="submit">{t('search.button')}</button>
-      </form>
+    <details class="idioma">
+      <summary aria-label={t('lang.label')} title={t('lang.label')}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={ICON_ECO} /></svg></summary>
       <nav class="lang-switch" aria-label={t('lang.label')}>
         <a href={here(locale)} lang={locale} hreflang={locale} aria-current="true">{locale === 'pt-BR' ? 'PT' : 'EN'}</a>
         <a href={here(other)} lang={other} hreflang={other} aria-label={t(`lang.switchTo.${other}`)}>{other === 'pt-BR' ? 'PT' : 'EN'}</a>
       </nav>
+    </details>
+    {palco === 'nota' && (
+      <form class="search-box palco-busca" role="search" action={`${home}search/`} method="get">
+        <label class="sr-only" for="header-q">{t('search.label')}</label>
+        <input id="header-q" type="search" name="q" placeholder={t('search.placeholder')} autocomplete="off" />
+        <button type="submit">{t('search.button')}</button>
+      </form>
+    )}
+  </header>
+) : (
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href={home}>{t('site.title')}</a>
+      <nav class="site-nav" aria-label={t('nav.label')}>
+        <ul>
+          {AREAS.map((a) => (
+            <li><a href={`${home}${AREA_ENTRADA[a]}/`} aria-current={current === a ? 'page' : undefined}>{t(`nav.area.${a}`)}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <a class="nav-eco" href={`${home}ecossistema/`} aria-current={slug.split('/')[0] === 'ecossistema' ? 'page' : undefined}><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={ICON_ECO} /></svg><span>{t('nav.ecosystem')}</span></a>
+        <form class="search-box" role="search" action={`${home}search/`} method="get">
+          <label class="sr-only" for="header-q">{t('search.label')}</label>
+          <input id="header-q" type="search" name="q" placeholder={t('search.placeholder')} autocomplete="off" />
+          <button type="submit">{t('search.button')}</button>
+        </form>
+        <nav class="lang-switch" aria-label={t('lang.label')}>
+          <a href={here(locale)} lang={locale} hreflang={locale} aria-current="true">{locale === 'pt-BR' ? 'PT' : 'EN'}</a>
+          <a href={here(other)} lang={other} hreflang={other} aria-label={t(`lang.switchTo.${other}`)}>{other === 'pt-BR' ? 'PT' : 'EN'}</a>
+        </nav>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
+)}
+{palco && <script>import '../scripts/hero-title';</script>}

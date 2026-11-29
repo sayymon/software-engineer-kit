@@ -51,7 +51,8 @@ function embaralhar<T>(lista: T[], r: () => number): T[] {
 
 const frac = (v: number) => v - Math.floor(v);
 
-export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>): Promise<Termos | null> {
+/** `lados`: the free space is the two gutters beside `texto` (full note pages) instead of the bands above and below it. */
+export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, lados = false): Promise<Termos | null> {
   let itens: Item[];
   try {
     const r = await fetch(`${base}/${locale}/api/index.json`);
@@ -129,6 +130,25 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
     atualizar(tempo, camera, opacidadeCena0, texto) {
       const w = innerWidth;
       const h = innerHeight;
+      if (lados) {
+        const calha = texto ? Math.min(texto.left, w - texto.right) : 0;
+        const porLado = Math.ceil(termos.length / 2);
+        // Below the header while it is on screen; the full height once the note is scrolled.
+        const ini = Math.max(h * 0.06, Math.min(texto?.top ?? 0, h * 0.4));
+        for (const t of termos) {
+          // The whole label stays inside the gutter, so a term never covers the note.
+          const meio = (t.el.offsetWidth * t.prof) / 2 + 8;
+          const folga = calha - meio * 2 - 12;
+          const recuo = meio + t.fx * Math.max(0, folga);
+          const x = (t.banda === 0 ? recuo : w - recuo) + Math.cos(tempo * 0.16 + t.fase) * 8;
+          const y = ini + ((t.j + 0.5 + (t.fy - 0.5) * 0.5) / porLado) * (h * 0.94 - ini) + Math.sin(tempo * 0.22 + t.fase * 1.3) * 10;
+          const op = folga >= 0 ? 0.42 + (0.4 * (t.prof - 0.55)) / 0.6 : 0;
+          t.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${t.prof.toFixed(3)})`;
+          t.el.style.setProperty('--o', op.toFixed(3));
+          t.el.style.pointerEvents = op < 0.05 ? 'none' : 'auto';
+        }
+        return;
+      }
       // Free bands: above and below the text of the active scene, with a margin; the lang switch and the "skip" link are avoided.
       const topoFim = Math.min(texto ? texto.top - MARGEM : h * 0.3, h * 0.34);
       const baseIni = Math.max(texto ? texto.bottom + MARGEM : h * 0.7, h * 0.66);

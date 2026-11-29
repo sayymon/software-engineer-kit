@@ -525,6 +525,7 @@
   "s.diagrams.hint": "Escolha a demanda e a visão. Sem JavaScript, o fluxo em texto abaixo traz a mesma informação.",
   "s.inbound": "Referenciado por",
   "s.inbound.hint": "Relações inversas, calculadas a partir dos links e dos campos de relação.",
+  "s.inbound.more": "Mostrar mais {n}",
   "s.investmentRule": "Regra de investimento por camada",
   "s.journeys": "Jornadas",
   "s.textflow": "Fluxo em texto",

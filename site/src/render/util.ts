@@ -102,10 +102,31 @@ export function section(title: string, inner: string, cls = ''): string {
 }
 
 /** List of links to pages, or text for values that are not links. */
-export function linkList(ctx: Ctx, values: unknown): string {
+export function linkList(ctx: Ctx, values: unknown, cards = false): string {
   const list = Array.isArray(values) ? values : values ? [values] : [];
+  if (cards) {
+    const lis = list.map((v) => (typeof v === 'string' ? linkCard(ctx, v) : '')).join('');
+    return lis ? `<ul class="cards link-cards">${lis}</ul>` : '';
+  }
   const items = list.map((v) => (typeof v === 'string' ? inline(ctx, v) : '')).filter(Boolean);
   return items.length ? `<ul class="links">${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : '';
+}
+
+/** Short description of a page for a card, left out of the search index (it belongs to the target page). */
+export function cardText(page: Page): string {
+  const d = String(page.entity.data.descricao ?? '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1');
+  const short = d.length > 120 ? `${d.slice(0, 117)}...` : d;
+  return short ? `<span class="muted" data-pagefind-ignore>${esc(short)}</span>` : '';
+}
+
+/** One value as a card. Only a value that is exactly one link makes the whole card clickable. */
+function linkCard(ctx: Ctx, value: string): string {
+  const html = inline(ctx, value);
+  if (!html) return '';
+  const links = parseWikilinks(value);
+  const only = links.length === 1 && links[0].start === 0 && links[0].end === value.length;
+  const page = only ? ctx.index.resolve(links[0].id) : undefined;
+  return page ? `<li class="card-link">${html}${cardText(page)}</li>` : `<li class="card-solto">${html}</li>`;
 }
 
 export function table(headers: string[], rows: string[][], cls = ''): string {
