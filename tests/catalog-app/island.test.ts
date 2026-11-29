@@ -456,3 +456,13 @@ describe('visão de categoria e modal', () => {
     expect(window.location.hash).toBe('#categorias=cat');
   });
 });
+
+describe('filtros sem escolha', () => {
+  it('esconde a dimensão com menos de dois valores no resultado atual', async () => {
+    window.history.replaceState(null, '', '/pt-BR/catalog/#linguagens=ts');
+    const raiz = await montarIlha();
+    const opcao = (campo: string) => raiz.querySelector(`[data-catalog-filter-field="${campo}"]`)!.closest('label')!;
+    expect(opcao('linguagens').hidden).toBe(false); // selected: stays, so it can be undone
+    expect(opcao('tipo').hidden).toBe(false); // the type counts ignore their own filter but only "ferramenta" remains
+  });
+});

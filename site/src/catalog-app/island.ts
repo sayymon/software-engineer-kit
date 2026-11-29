@@ -48,19 +48,6 @@ export function tradutor(textos: Record<string, string> = {}): Traduzir & { has(
 export const JANELA = 120;
 const ATRASO_PADRAO = 200;
 const CLASSE_INATIVA = 'catalog-facet--inativa';
-const ORDEM_DAS_FACETAS = [
-  'grupo',
-  'categorias',
-  'plataformas',
-  'linguagens',
-  'porte',
-  'segmentos',
-  'modeloContratacao',
-  'precoUSD',
-  'faixaPreco',
-  'empresa',
-  'essenciais',
-];
 
 const textoDoCampo = (campo: string): string =>
   campo
@@ -168,28 +155,32 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     const abertos = new Map<string, Array<{ input: HTMLInputElement; contagem: HTMLElement; valor: string }>>();
     let ultimo: { estado: EstadoDoCatalogo; resultado: ResultadoDoFiltro } | undefined;
 
-    const facetasOrdenadas = [...modelo.facetas].sort((a, b) => {
-      const ai = ORDEM_DAS_FACETAS.indexOf(a.campo);
-      const bi = ORDEM_DAS_FACETAS.indexOf(b.campo);
-      return (ai < 0 ? ORDEM_DAS_FACETAS.length : ai) - (bi < 0 ? ORDEM_DAS_FACETAS.length : bi) || a.campo.localeCompare(b.campo);
-    });
+    // The published order is the declared one (lib/facets/declaradas.ts).
+    const facetasOrdenadas = modelo.facetas;
     const rotuloFaceta = (f: FacetaDoCatalogo): string => {
       if (t.has(f.rotuloChaveI18n)) return t(f.rotuloChaveI18n);
       if (t.has(`f.${f.campo}`)) return t(`f.${f.campo}`);
       return textoDoCampo(f.campo);
     };
+    // Names of id values (categories, roles, collections...) come with the published facets.
+    const nomes = engine.nomesDeValores;
     const rotuloValor = (campo: string, valor: string): string => {
+      const nome = nomes.get(`${campo}:${valor}`);
+      if (nome) return nome;
+      if (t.has(`facet.valor.${valor}`)) return t(`facet.valor.${valor}`);
       if (campo === campoDeTipo && t.has(`tipo.${valor}`)) return t(`tipo.${valor}`);
       const chavePreco = `catalog.price.${valor}`;
       if (campo === 'faixaPreco' && t.has(chavePreco)) return t(chavePreco);
       return valor.replace(/[_-]+/g, ' ');
     };
     const caixasDeCampo = new Map<string, HTMLInputElement>();
+    /** Dimensions with fewer than two values in the current result, and nothing selected: they offer no choice. */
+    const semEscolha = new Set<string>();
     const atualizarMenuDeCampos = (): void => {
       const query = buscaCampo.value.trim().toLocaleLowerCase();
       for (const f of facetasOrdenadas) {
         const label = caixasDeCampo.get(f.campo)?.closest<HTMLElement>('label');
-        if (label) label.hidden = !!query && !`${rotuloFaceta(f)} ${f.campo}`.toLocaleLowerCase().includes(query);
+        if (label) label.hidden = semEscolha.has(f.campo) || (!!query && !`${rotuloFaceta(f)} ${f.campo}`.toLocaleLowerCase().includes(query));
       }
     };
     for (const f of facetasOrdenadas) {
@@ -766,7 +757,15 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       janela = JANELA;
       desenharLista(idsParaMostrar);
       organizar(categoria, idsParaMostrar);
-      for (const f of modelo.facetas) atualizarFaceta(f, estado, resultado);
+      semEscolha.clear();
+      for (const f of modelo.facetas) {
+        const comItens = f.valores.filter((v) => (resultado.contagens.get(f.campo)?.get(v) ?? 0) > 0).length;
+        if (comItens < 2 && !estado.facetas[f.campo]?.length) semEscolha.add(f.campo);
+        atualizarFaceta(f, estado, resultado);
+        const det = detalhes.get(f.campo);
+        if (det) det.hidden = semEscolha.has(f.campo);
+      }
+      atualizarMenuDeCampos();
       vazio.hidden = idsParaMostrar.length > 0;
       if (idsParaMostrar.length === 0) ajustarDesfazer(estado);
       raiz.dispatchEvent(new CustomEvent('catalog:estado', { detail: { resultado: idsParaMostrar.length, total: M } }));
