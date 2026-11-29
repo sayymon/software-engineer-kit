@@ -2,7 +2,7 @@
 id: javalin
 tipo: ferramenta
 nome: Javalin
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[javalin_comunidade|Javalin (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/javalin/javalin
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

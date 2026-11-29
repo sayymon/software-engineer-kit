@@ -8,12 +8,12 @@
     "quando_usar",
     "quando_evitar",
     "subarea",
-    "categoria",
+    "classeDoAlgoritmo",
     "entrada",
     "saida",
     "preCondicoes",
     "limitacoes",
-    "casosDeUso"
+    "exemplosDeUso"
   ],
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
@@ -160,7 +160,7 @@
     "subarea": {
       "type": "string"
     },
-    "categoria": {
+    "classeDoAlgoritmo": {
       "type": "string"
     },
     "entrada": {
@@ -231,19 +231,12 @@
         "minLength": 1
       }
     },
-    "casosDeUso": {
+    "exemplosDeUso": {
       "minItems": 2,
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
-      }
-    },
-    "casosDeUsoKit": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
     "estruturasDeDados": {
@@ -312,7 +305,7 @@
     "complexidade",
     "preCondicoes",
     "limitacoes",
-    "casosDeUso"
+    "exemplosDeUso"
   ],
   "additionalProperties": false
 }

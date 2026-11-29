@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Habilidades de diálogo em conversas de alto risco
 paraQuem: Líderes, engenheiros e qualquer pessoa em conversas difíceis
-urlOficial: https://cruciallearning.com/
+website: https://cruciallearning.com/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: O site oficial lista o treinamento e a certificação, sem preço nem validade no trecho lido.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

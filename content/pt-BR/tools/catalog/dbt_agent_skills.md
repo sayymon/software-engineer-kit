@@ -2,7 +2,7 @@
 id: dbt_agent_skills
 tipo: ferramenta
 nome: dbt Agent Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[dbt_labs|dbt Labs]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/dbt-labs/dbt-agent-skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-dados-analytics

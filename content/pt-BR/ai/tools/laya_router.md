@@ -2,7 +2,7 @@
 id: laya_router
 tipo: ferramenta
 nome: Laya Router
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - FRAMEWORK
 empresa: "[[laya_comunidade|Laya (comunidade)]]"
@@ -48,7 +48,6 @@ restricoes:
   - qualidade baixa em tarefas de agente
 dataVerificacao: 2026-11-21
 fontePreco: https://laya-ai.com/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

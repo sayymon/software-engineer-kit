@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[contexto_longo|Contexto longo]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[pesquisa_busca|Pesquisa e busca]]"
 ferramentasRecomendadas:

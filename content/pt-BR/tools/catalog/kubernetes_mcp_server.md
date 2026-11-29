@@ -2,7 +2,7 @@
 id: kubernetes_mcp_server
 tipo: ferramenta
 nome: Kubernetes MCP Server
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[kubernetes_mcp_server_comunidade|Kubernetes MCP Server (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - restrinja permissões das credenciais de nuvem ao mínimo
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/containers/kubernetes-mcp-server
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

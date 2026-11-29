@@ -2,7 +2,7 @@
 id: statsig
 tipo: ferramenta
 nome: Statsig
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[statsig_inc|Statsig Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.statsig.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - feature-flags-experimentacao

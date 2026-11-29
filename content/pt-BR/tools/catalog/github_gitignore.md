@@ -2,7 +2,7 @@
 id: github_gitignore
 tipo: ferramenta
 nome: github-gitignore
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[github_inc|GitHub Inc]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/github/gitignore
-precoMedio: 0
 tags:
   - ferramenta
   - templates-boilerplates

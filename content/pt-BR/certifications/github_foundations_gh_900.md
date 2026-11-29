@@ -16,13 +16,13 @@ renovacao: Não exige renovação; segue a política de certificações fundamen
 preRequisitos: Nenhum listado na página lida
 oQueComprova: Fundamentos de colaboração, fluxo de trabalho e plataforma GitHub
 paraQuem: Desenvolvedores e perfis que usam GitHub no dia a dia
-urlOficial: https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/
+website: https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço por país, valor em USD não verificado.
-ferramentasRelacionadas:
+ferramentas:
   - "[[github|GitHub (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
 habilidadesRelacionadas: []
 tags:
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -8,7 +8,7 @@ descricao: Criar textos de marketing, posts, roteiros e documentos com o tom des
 funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[saida_estruturada|Saída estruturada]]"
-categoriasRelacionadas:
+categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
 ferramentasRecomendadas:

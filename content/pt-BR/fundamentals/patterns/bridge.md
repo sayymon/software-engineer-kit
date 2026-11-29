@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Em geral, o desenho com interfaces e composição já produz um Bridge naturalmente
   - Drivers de banco e de renderização são exemplos clássicos
-padroesRelacionados:
+padroes:
   - "[[abstract_factory|Abstract Factory (GoF)]]"
   - "[[adapter|Adapter (GoF)]]"
   - "[[strategy|Strategy (GoF)]]"

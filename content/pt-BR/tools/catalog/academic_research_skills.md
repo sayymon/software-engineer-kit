@@ -2,7 +2,7 @@
 id: academic_research_skills
 tipo: ferramenta
 nome: Academic Research Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[academic_research_skills_comunidade|Academic Research Skills (comunidade)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/Imbad0202/academic-research-skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento

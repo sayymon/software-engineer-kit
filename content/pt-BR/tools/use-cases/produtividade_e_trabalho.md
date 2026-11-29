@@ -5,7 +5,7 @@ nome: Produtividade e trabalho
 aliases: []
 descricao: Organizar reuniões, e-mail, agenda, planilhas e projetos no trabalho diário e remoto.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

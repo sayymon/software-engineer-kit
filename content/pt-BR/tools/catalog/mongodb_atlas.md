@@ -2,7 +2,7 @@
 id: mongodb_atlas
 tipo: ferramenta
 nome: MongoDB Atlas
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[mongodb_inc|MongoDB Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de hora (plano Flex, teto de US$ 30 por mês), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://www.mongodb.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - banco-documentos

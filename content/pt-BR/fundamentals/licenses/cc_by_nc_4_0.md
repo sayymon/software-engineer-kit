@@ -24,15 +24,15 @@ clausulaPatentes: Direitos de patente e de marca não são licenciados (texto le
 compatibilidade:
 - 'Combina mal com licenças abertas que permitem uso comercial: a restrição NC passa para a obra combinada'
 - O limite do que conta como uso comercial gera dúvida e deve ser avaliado com apoio jurídico
-quandoUsar:
+quando_usar:
 - Material de curso ou pesquisa que o titular quer manter fora de produtos pagos
 - Quando a venda do conteúdo por terceiros precisa de autorização
-quandoEvitar:
+quando_evitar:
 - Conteúdo que deseja máximo alcance e reuso
 - Projetos abertos que precisam ser redistribuídos por empresas
 aprovacaoOSI: false
 aprovacaoFSF: false
-urlOficial: https://creativecommons.org/licenses/by-nc/4.0/
+website: https://creativecommons.org/licenses/by-nc/4.0/
 fonte_ids:
 - spdx_cc_by_nc_4_0
 - cc_by_nc_deed

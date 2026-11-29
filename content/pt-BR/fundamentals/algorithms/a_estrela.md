@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: caminho mínimo com heurística
-categoria: grafos / caminho mínimo com heurística
+classeDoAlgoritmo: grafos / caminho mínimo com heurística
 entrada: Grafo ponderado, origem, destino e função heurística
 saida: Caminho de menor custo da origem ao destino
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - "memória elevada: guarda a fronteira inteira"
   - heurística ruim reduz A* a Dijkstra
-casosDeUso:
+exemplosDeUso:
   - Pathfinding em jogos, robótica e mapas
   - Busca de soluções em espaços de estados com heurística
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

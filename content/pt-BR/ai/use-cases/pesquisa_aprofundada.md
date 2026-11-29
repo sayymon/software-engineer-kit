@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[busca_na_web|Busca na web]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[pesquisa_busca|Pesquisa e busca]]"
   - "[[assistente_chat|Assistente de chat]]"
 ferramentasRecomendadas:

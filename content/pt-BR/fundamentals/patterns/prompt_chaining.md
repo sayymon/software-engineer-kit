@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Cada etapa deve ter entrada e saída tipadas (Structured Output)
   - Falhas em uma etapa precisam de tratamento explícito
-padroesRelacionados:
+padroes:
   - "[[evaluator_optimizer|Evaluator-Optimizer]]"
   - "[[parallelization_llm|Parallelization]]"
   - "[[routing_llm|Routing]]"

@@ -2,7 +2,7 @@
 id: gatling
 tipo: ferramenta
 nome: Gatling
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[gatling_corp|Gatling Corp]]"
 aliases:
@@ -38,7 +38,6 @@ restricoes:
   - execução distribuída e relatórios compartilhados ficam na edição Gatling Enterprise (preço não verificado)
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/gatling/gatling
-precoMedio: 0
 tags:
   - ferramenta
   - testes-carga

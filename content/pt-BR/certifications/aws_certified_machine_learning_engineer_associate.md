@@ -17,13 +17,13 @@ renovacao: Nova versão do exame, conforme a AWS
 preRequisitos: "Recomendado: pelo menos 1 ano de experiência com Amazon SageMaker AI, Amazon Bedrock e outros serviços de ML da AWS"
 oQueComprova: Capacidade de implantar e operar soluções de ML na AWS
 paraQuem: Engenheiros de ML e de MLOps
-urlOficial: https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/
+website: https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/
 status: em transição
 dataVerificacao: 2026-11-22
 observacoes: A AWS informa que a última data do MLA-C01 em inglês foi 2026-09-28 e que o MLA-C02 abre em 2026-09-01. A página cita 150 USD e preço beta de 75 USD.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -43,7 +43,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

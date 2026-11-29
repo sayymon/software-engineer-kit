@@ -2,7 +2,7 @@
 id: mise
 tipo: ferramenta
 nome: mise
-tipos:
+formasDeEntrega:
   - UTILITARIO
 empresa: "[[mise_comunidade|mise (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/jdx/mise
-precoMedio: 0
 licenca:
   - MIT
 tags:

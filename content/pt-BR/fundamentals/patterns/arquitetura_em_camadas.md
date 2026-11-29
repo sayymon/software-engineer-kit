@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - A regra de dependência para baixo precisa ser verificada
   - Camadas anêmicas indicam que o padrão deixou de ajudar
-padroesRelacionados:
+padroes:
   - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
   - "[[clean_architecture|Clean Architecture]]"
   - "[[facade|Facade (GoF)]]"

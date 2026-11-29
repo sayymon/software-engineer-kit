@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Regras de dependência entre módulos precisam de testes automatizados
   - Evite compartilhar tabelas entre módulos
-padroesRelacionados:
+padroes:
   - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
   - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
   - "[[clean_architecture|Clean Architecture]]"

@@ -2,7 +2,7 @@
 id: nocodb
 tipo: ferramenta
 nome: NocoDB
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[nocodb_inc|NocoDB Inc]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - "licença Sustainable Use License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/nocodb/nocodb
-precoMedio: 0
 tags:
   - ferramenta
   - formularios-bancos-no-code

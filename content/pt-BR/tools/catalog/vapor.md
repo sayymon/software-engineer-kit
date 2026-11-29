@@ -2,7 +2,7 @@
 id: vapor
 tipo: ferramenta
 nome: Vapor
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[vapor_comunidade|Vapor (comunidade)]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/vapor/vapor
-precoMedio: 0
 licenca:
   - MIT
 tags:

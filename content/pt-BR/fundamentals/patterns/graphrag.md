@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - O custo de indexação cresce com o volume do corpus
   - Qualidade depende da extração de entidades
-padroesRelacionados:
+padroes:
   - "[[agentic_rag|Agentic RAG]]"
   - "[[busca_hibrida_reranking|Busca Híbrida e Reranking]]"
   - "[[rag|RAG (padrão)]]"

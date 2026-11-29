@@ -2,7 +2,7 @@
 id: react
 tipo: ferramenta
 nome: React
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[meta_ai|Meta AI]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/facebook/react
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"
   - "[[cms|CMS]]"

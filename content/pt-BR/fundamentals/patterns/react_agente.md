@@ -45,7 +45,7 @@ tradeoffs:
 consequencias:
   - Limite de iterações e critério de parada são obrigatórios
   - Cada ferramenta precisa de descrição clara e erros informativos
-padroesRelacionados:
+padroes:
   - "[[agentic_rag|Agentic RAG]]"
   - "[[plan_and_execute|Plan-and-Execute]]"
   - "[[reflection|Reflection]]"

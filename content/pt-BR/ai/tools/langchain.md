@@ -2,7 +2,7 @@
 id: langchain
 tipo: ferramenta
 nome: LangChain
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[langchain_inc|LangChain Inc]]"
@@ -49,7 +49,6 @@ restricoes:
   - stack trace longo em erros
 dataVerificacao: 2026-11-20
 fontePreco: https://www.langchain.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

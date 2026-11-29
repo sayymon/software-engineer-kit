@@ -14,13 +14,13 @@ limitacoes: Cobre apenas instruções verificáveis por regra. O estilo e a util
 saturacao: não verificado
 contaminacao: Conjunto público desde 2023. Vazamento não verificado.
 mantenedor: Google Research
-urlOficial: https://arxiv.org/abs/2311.07911
+website: https://arxiv.org/abs/2311.07911
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"

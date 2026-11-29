@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[contexto_longo|Contexto longo]]"
   - "[[geracao_de_codigo|Geração de código]]"
-categoriasRelacionadas:
+categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[ide_ia|IDE com IA]]"
 ferramentasRecomendadas:

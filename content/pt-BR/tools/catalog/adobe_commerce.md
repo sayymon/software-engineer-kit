@@ -2,7 +2,7 @@
 id: adobe_commerce
 tipo: ferramenta
 nome: Adobe Commerce
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[adobe|Adobe]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ecommerce-lojas

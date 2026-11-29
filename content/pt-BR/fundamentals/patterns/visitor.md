@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Pattern matching e sealed types substituem o Visitor em linguagens modernas
   - Ferramentas de AST (ESLint, compiladores) usam visitors
-padroesRelacionados:
+padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[interpreter|Interpreter (GoF)]]"
   - "[[iterator|Iterator (GoF)]]"

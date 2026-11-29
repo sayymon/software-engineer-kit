@@ -5,7 +5,7 @@ nome: Desenvolvimento de software
 aliases: []
 descricao: Programar, revisar, testar, depurar, documentar e modernizar código com agentes e IDEs.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

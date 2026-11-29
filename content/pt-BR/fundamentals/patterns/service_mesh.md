@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - A malha vira dependência crítica e precisa de upgrades planejados
   - Custos de CPU e memória dos proxies entram no capacity planning
-padroesRelacionados:
+padroes:
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[microservices|Microservices]]"

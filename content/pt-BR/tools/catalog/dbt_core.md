@@ -2,7 +2,7 @@
 id: dbt_core
 tipo: ferramenta
 nome: dbt Core
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[dbt_labs|dbt Labs]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - dbt Cloud é produto pago separado (preço não verificado)
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/dbt-labs/dbt
-precoMedio: 0
 tags:
   - ferramenta
   - dados

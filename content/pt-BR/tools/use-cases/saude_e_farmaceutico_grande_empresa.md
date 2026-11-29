@@ -6,7 +6,7 @@ aliases:
   - saude-e-farmaceutico-grande-empresa
 descricao: Analisar dados clínicos e de pesquisa em nuvem com aprendizado de máquina, segredos protegidos e documentos assinados com rastreabilidade.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"

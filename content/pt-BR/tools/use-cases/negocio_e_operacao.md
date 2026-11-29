@@ -5,7 +5,7 @@ nome: Negócio e operação
 aliases: []
 descricao: Operar vendas, atendimento, marketing, finanças, RH, loja virtual e cobrança.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

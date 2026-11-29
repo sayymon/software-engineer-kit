@@ -28,15 +28,15 @@ compatibilidade:
 - Combina com licenças permissivas (MIT, Apache-2.0) em obras derivadas
 - Permite GPL 2.0 ou posterior como Secondary License quando o aviso do Exhibit A é anexado pelo contribuidor inicial (seção 3.2)
 - A combinação exige o aviso formal do Exhibit A; só incluir o texto da licença não basta
-quandoUsar:
+quando_usar:
 - Plataformas e ferramentas de ecossistema (JUnit 5, Eclipse Vert.x, Jetty) que querem copyleft suave com patentes explícitas
 - Projetos que precisam interoperar com GPL via licenças secundárias
-quandoEvitar:
+quando_evitar:
 - Projetos que exigem máxima permissividade sem obrigação de fonte (MIT, Apache-2.0)
 - Projetos que não querem concessão de patentes nem terminação defensiva
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.eclipse.org/legal/epl-2.0/
+website: https://www.eclipse.org/legal/epl-2.0/
 fonte_ids:
 - spdx_epl_2_0
 - eclipse_epl_2_0

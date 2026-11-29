@@ -2,7 +2,7 @@
 id: neon
 tipo: ferramenta
 nome: Neon
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[neon_inc|Neon Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito; excedente cobrado por uso)
 dataVerificacao: 2026-11-21
 fontePreco: https://neon.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - banco-relacional

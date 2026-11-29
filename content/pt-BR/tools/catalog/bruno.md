@@ -2,7 +2,7 @@
 id: bruno
 tipo: ferramenta
 nome: Bruno
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[bruno_software|Bruno Software]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/usebruno/bruno
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: laravel
 tipo: ferramenta
 nome: Laravel
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[laravel_llc|Laravel LLC]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/laravel/framework
-precoMedio: 0
 licenca:
   - MIT
 tags:

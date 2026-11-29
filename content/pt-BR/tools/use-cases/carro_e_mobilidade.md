@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[busca_na_web|Busca na web]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[android_utilitarios|Android utilitários]]"
   - "[[carro|Carro conectado]]"
   - "[[apps_ia_celular|Apps de IA no celular]]"

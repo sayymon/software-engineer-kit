@@ -2,7 +2,7 @@
 id: mermaid
 tipo: ferramenta
 nome: Mermaid
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[mermaid_comunidade|Mermaid (comunidade)]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/mermaid-js/mermaid
-precoMedio: 0
 licenca:
   - MIT
 tags:

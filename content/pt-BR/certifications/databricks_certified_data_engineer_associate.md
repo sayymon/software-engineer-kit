@@ -15,12 +15,12 @@ renovacao: Refazer a versão vigente do exame, com aviso prévio de expiração
 preRequisitos: Nenhum, mas treinamento relacionado é recomendado
 oQueComprova: Capacidade de realizar tarefas de engenharia de dados na plataforma Databricks Lakehouse
 paraQuem: Engenheiros de dados
-urlOficial: https://www.databricks.com/learn/certification/data-engineer-associate
+website: https://www.databricks.com/learn/certification/data-engineer-associate
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 200 USD por tentativa, validade de 2 anos lidos na página oficial.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -2,7 +2,7 @@
 id: frontend_masters
 tipo: ferramenta
 nome: Frontend Masters
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[frontend_masters_empresa|Frontend Masters (empresa)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://master.dev/join/
-precoMedio: 0
 tags:
   - ferramenta
   - aprendizado-cursos

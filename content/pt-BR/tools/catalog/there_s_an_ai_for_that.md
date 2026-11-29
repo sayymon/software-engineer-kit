@@ -2,7 +2,7 @@
 id: there_s_an_ai_for_that
 tipo: ferramenta
 nome: There's An AI For That
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[there_s_an_ai_for_that_comunidade|There's An AI For That (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://theresanaiforthat.com
-precoMedio: 0
 tags:
   - ferramenta
   - descoberta-ferramentas

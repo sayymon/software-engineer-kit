@@ -2,7 +2,7 @@
 id: temporal
 tipo: ferramenta
 nome: Temporal
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - PLATAFORMA
 empresa: "[[temporal_technologies|Temporal Technologies]]"
@@ -48,7 +48,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/temporalio/temporal
-precoMedio: 0
 licenca:
   - MIT
 tags:

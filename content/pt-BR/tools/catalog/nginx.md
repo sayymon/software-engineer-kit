@@ -2,7 +2,7 @@
 id: nginx
 tipo: ferramenta
 nome: NGINX
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[f5|F5]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - implementação para Windows em estágio de prova de conceito, recomendada apenas para desenvolvimento e testes
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/nginx/nginx
-precoMedio: 0
 licenca:
   - BSD-2-Clause
 tags:

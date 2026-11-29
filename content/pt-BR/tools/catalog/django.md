@@ -2,7 +2,7 @@
 id: django
 tipo: ferramenta
 nome: Django
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[django_software_foundation|Django Software Foundation]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/django/django
-precoMedio: 0
 tags:
   - ferramenta
   - web-python

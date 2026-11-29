@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Regras de dependência devem ser verificadas automaticamente (ArchUnit)
   - Mapear objetos entre camadas é custo recorrente
-padroesRelacionados:
+padroes:
   - "[[adapter|Adapter (GoF)]]"
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
   - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"

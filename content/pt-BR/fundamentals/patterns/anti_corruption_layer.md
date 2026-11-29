@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - A ACL precisa de testes de contrato com o sistema externo
   - Combina com Strangler Fig em migrações
-padroesRelacionados:
+padroes:
   - "[[adapter|Adapter (GoF)]]"
   - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
   - "[[backend_for_frontend|Backend for Frontend]]"

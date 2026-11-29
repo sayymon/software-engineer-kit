@@ -26,16 +26,16 @@ compatibilidade:
 - 'Pode ser combinada em obras sob GPL-3.0 (afirmação da FSF, página não relida nesta verificação: não verificado)'
 - A FSF considera a combinação com GPL-2.0 incompatível (não verificado nesta leitura)
 - Combina com MIT e BSD sem atrito
-quandoUsar:
+quando_usar:
 - Projetos que querem alcance e proteção de patentes para usuários e contribuidores
 - Frameworks e bibliotecas com contribuição de empresas
 - Quando o time jurídico das empresas adotantes exige cláusula de patentes
-quandoEvitar:
+quando_evitar:
 - Quando o menor texto possível importa mais que a proteção de patentes (MIT)
 - Quando a obra derivada precisa permanecer aberta (licença copyleft)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.apache.org/licenses/LICENSE-2.0
+website: https://www.apache.org/licenses/LICENSE-2.0
 fonte_ids:
 - spdx_apache_2_0
 - choosealicense_apache

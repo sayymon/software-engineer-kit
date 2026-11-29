@@ -165,7 +165,7 @@
     "paraQuem": {
       "type": "string"
     },
-    "urlOficial": {
+    "website": {
       "type": "string",
       "pattern": "^https:\\/\\/\\S+$"
     },
@@ -180,14 +180,14 @@
     "observacoes": {
       "type": "string"
     },
-    "ferramentasRelacionadas": {
+    "ferramentas": {
       "type": "array",
       "items": {
         "type": "string",
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
-    "categoriasRelacionadas": {
+    "categorias": {
       "type": "array",
       "items": {
         "type": "string",
@@ -209,7 +209,7 @@
     "emissor",
     "area",
     "nivel",
-    "urlOficial",
+    "website",
     "status"
   ],
   "additionalProperties": false

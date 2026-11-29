@@ -2,7 +2,7 @@
 id: gitleaks
 tipo: ferramenta
 nome: Gitleaks
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SAAS
 empresa: "[[gitleaks_comunidade|Gitleaks (comunidade)]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/gitleaks/gitleaks
-precoMedio: 0
 licenca:
   - MIT
 tags:

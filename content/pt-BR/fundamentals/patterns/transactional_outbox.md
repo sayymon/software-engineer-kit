@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Os consumidores recebem eventos duplicados em falhas e precisam de Idempotent Consumer
   - A tabela outbox exige limpeza e monitoramento de atraso do relay
-padroesRelacionados:
+padroes:
   - "[[change_data_capture|Change Data Capture]]"
   - "[[inbox_idempotent_consumer|Idempotência]]"
   - "[[publish_subscribe|Publish-Subscribe]]"

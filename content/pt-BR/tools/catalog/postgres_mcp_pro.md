@@ -2,7 +2,7 @@
 id: postgres_mcp_pro
 tipo: ferramenta
 nome: Postgres MCP Pro
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[crystal_dba|Crystal DBA]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - use credenciais somente leitura em bases reais
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/crystaldba/postgres-mcp
-precoMedio: 0
 licenca:
   - MIT
 tags:

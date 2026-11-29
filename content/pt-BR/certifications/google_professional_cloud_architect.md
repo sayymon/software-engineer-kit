@@ -16,13 +16,13 @@ renovacao: Exame padrão, exame de renovação mais curto ou cursos designados n
 preRequisitos: Nenhum obrigatório na página lida
 oQueComprova: Capacidade de desenhar e gerenciar arquiteturas Google Cloud seguras e escaláveis
 paraQuem: Arquitetos de nuvem e engenheiros sêniores
-urlOficial: https://cloud.google.com/learn/certification/cloud-architect
+website: https://cloud.google.com/learn/certification/cloud-architect
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 200 USD mais impostos aplicáveis, validade de 2 anos lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[google_cloud|Google Cloud (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -2,7 +2,7 @@
 id: project_based_learning
 tipo: ferramenta
 nome: Project Based Learning
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[project_based_learning_comunidade|Project Based Learning (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/practical-tutorials/project-based-learning
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: sourcegraph_mcp
 tipo: ferramenta
 nome: Sourcegraph MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[sourcegraph_inc|Sourcegraph Inc]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - precoUSD é a tarifa de ano (contrato mínimo), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://sourcegraph.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - mcp-codigo-repositorio

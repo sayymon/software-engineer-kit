@@ -21,15 +21,15 @@ clausulaPatentes: 'O texto não cita patentes: não há concessão explícita de
 compatibilidade:
 - Compatível com licenças permissivas e copyleft na direção de uso em obras maiores
 - Em jurisdições que não reconhecem a dedicação ao domínio público o texto funciona como licença permissiva
-quandoUsar:
+quando_usar:
 - Exemplos, scripts e utilitários pequenos que ninguém precisa citar
 - Quando o titular quer abrir mão de qualquer exigência
-quandoEvitar:
+quando_evitar:
 - Organizações cuja política exige licenças com texto consolidado e cláusula de patentes
 - Quando a atribuição ao autor importa
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://unlicense.org/
+website: https://unlicense.org/
 fonte_ids:
 - spdx_unlicense
 - choosealicense_unlicense

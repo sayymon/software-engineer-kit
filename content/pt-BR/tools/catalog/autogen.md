@@ -2,7 +2,7 @@
 id: autogen
 tipo: ferramenta
 nome: AutoGen
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/autogen
-precoMedio: 0
 tags:
   - ferramenta
   - prompts-agentes-repos

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[fine_tuning|Fine-tuning]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_decisao|Modelo de decisão]]"
   - "[[ml_framework|Framework de ML]]"
   - "[[evals_observabilidade|Evals e observabilidade]]"

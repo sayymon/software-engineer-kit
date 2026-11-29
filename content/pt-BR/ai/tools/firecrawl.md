@@ -2,7 +2,7 @@
 id: firecrawl
 tipo: ferramenta
 nome: Firecrawl
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[firecrawl_inc|Firecrawl Inc]]"
@@ -49,7 +49,6 @@ restricoes:
   - creditos nao acumulam nos planos menores
 dataVerificacao: 2026-11-20
 fontePreco: https://firecrawl.dev/pricing
-precoMedio: 19
 tags:
   - ferramenta
   - ia

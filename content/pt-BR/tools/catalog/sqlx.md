@@ -2,7 +2,7 @@
 id: sqlx
 tipo: ferramenta
 nome: sqlx
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[launchbadge|LaunchBadge]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/launchbadge/sqlx
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

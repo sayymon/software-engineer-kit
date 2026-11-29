@@ -2,7 +2,7 @@
 id: runway
 tipo: ferramenta
 nome: Runway
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[runway_ai|Runway AI]]"
@@ -48,7 +48,6 @@ restricoes:
   - uso comercial regido pelo ToS
 dataVerificacao: 2026-11-20
 fontePreco: https://runwayml.com/pricing
-precoMedio: 15
 tags:
   - ferramenta
   - ia

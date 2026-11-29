@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Actions do Redux e comandos do CQRS são Commands
   - Job queues serializam comandos para execução assíncrona
-padroesRelacionados:
+padroes:
   - "[[chain_of_responsibility|Chain of Responsibility (GoF)]]"
   - "[[cqrs|CQRS]]"
   - "[[mediator|Mediator (GoF)]]"

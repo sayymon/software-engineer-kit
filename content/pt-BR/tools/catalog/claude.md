@@ -2,7 +2,7 @@
 id: claude
 tipo: ferramenta
 nome: Claude
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[anthropic|Anthropic]]"
@@ -81,7 +81,6 @@ restricoes:
   - precos de API por token mudam com frequencia
 dataVerificacao: 2026-11-20
 fontePreco: https://claude.com/pricing
-precoMedio: 20
 tags:
   - ferramenta
   - ia

@@ -2,7 +2,7 @@
 id: prisma
 tipo: ferramenta
 nome: Prisma
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[prisma_data|Prisma Data]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/prisma/prisma
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

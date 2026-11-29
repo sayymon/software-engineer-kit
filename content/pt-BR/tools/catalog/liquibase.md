@@ -2,7 +2,7 @@
 id: liquibase
 tipo: ferramenta
 nome: Liquibase
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[liquibase_inc|Liquibase Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - "licença Functional Source License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/liquibase/liquibase
-precoMedio: 0
 tags:
   - ferramenta
   - migracao-administracao-banco

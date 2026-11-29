@@ -2,7 +2,7 @@
 id: blazor
 tipo: ferramenta
 nome: Blazor
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/dotnet/aspnetcore
-precoMedio: 0
 licenca:
   - MIT
 tags:

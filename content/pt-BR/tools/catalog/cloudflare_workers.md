@@ -2,7 +2,7 @@
 id: cloudflare_workers
 tipo: ferramenta
 nome: Cloudflare Workers
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[cloudflare|Cloudflare]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://developers.cloudflare.com/workers/platform/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - serverless-edge

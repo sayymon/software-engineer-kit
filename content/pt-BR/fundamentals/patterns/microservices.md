@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Exige DevOps, tracing distribuído e contratos de API versionados
   - Dados e transações entre serviços pedem Saga, Outbox e Database per Service
-padroesRelacionados:
+padroes:
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
   - "[[backend_for_frontend|Backend for Frontend]]"

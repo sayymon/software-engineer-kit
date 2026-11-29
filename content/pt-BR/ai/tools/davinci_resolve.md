@@ -2,7 +2,7 @@
 id: davinci_resolve
 tipo: ferramenta
 nome: DaVinci Resolve
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[blackmagic_design|Blackmagic Design]]"
@@ -36,7 +36,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (versão gratuita; Studio é licença de US$ 236 (pagamento único))
 dataVerificacao: 2026-11-21
 fontePreco: https://www.blackmagicdesign.com/products/davinciresolve
-precoMedio: 0
 tags:
   - ferramenta
   - ia

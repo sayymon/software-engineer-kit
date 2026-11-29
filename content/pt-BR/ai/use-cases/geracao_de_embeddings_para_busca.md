@@ -8,7 +8,7 @@ descricao: Gerar vetores para indexar e recuperar conteúdo em motores de busca 
 funcionalidadesNecessarias:
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[vector_store|Vector store]]"
 ferramentasRecomendadas:

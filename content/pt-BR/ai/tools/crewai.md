@@ -2,7 +2,7 @@
 id: crewai
 tipo: ferramenta
 nome: CrewAI
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[crewai_inc|CrewAI Inc]]"
@@ -49,7 +49,6 @@ restricoes:
   - debug limitado na versao open source
 dataVerificacao: 2026-11-20
 fontePreco: https://crewai.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

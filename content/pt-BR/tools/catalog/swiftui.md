@@ -2,7 +2,7 @@
 id: swiftui
 tipo: ferramenta
 nome: SwiftUI
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SOFTWARE
 empresa: "[[apple|Apple]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://developer.apple.com/xcode/
-precoMedio: 0
 tags:
   - ferramenta
   - mobile-nativo

@@ -2,7 +2,7 @@
 id: umami
 tipo: ferramenta
 nome: Umami
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[umami_software|Umami Software]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/umami-software/umami
-precoMedio: 0
 licenca:
   - MIT
 tags:

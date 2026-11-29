@@ -2,7 +2,7 @@
 id: aws_agent_toolkit
 tipo: ferramenta
 nome: AWS Agent Toolkit
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[amazon_web_services|Amazon Web Services]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/aws/agent-toolkit-for-aws
-precoMedio: 0
 tags:
   - ferramenta
   - skills-devops-infraestrutura

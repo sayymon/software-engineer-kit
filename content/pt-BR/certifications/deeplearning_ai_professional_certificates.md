@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Varia por programa
 oQueComprova: Conclusão de programas de aprendizado de máquina, deep learning e IA generativa
 paraQuem: Engenheiros e cientistas que estudam IA em profundidade
-urlOficial: https://www.deeplearning.ai/courses/
+website: https://www.deeplearning.ai/courses/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página lista os cursos e os rótulos Professional Certificate. Preço e validade variam por programa e por plataforma, valores não verificados.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -2,7 +2,7 @@
 id: system_design_primer
 tipo: ferramenta
 nome: System Design Primer
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[system_design_primer_comunidade|System Design Primer (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/donnemartin/system-design-primer
-precoMedio: 0
 tags:
   - ferramenta
   - system-design-arquitetura

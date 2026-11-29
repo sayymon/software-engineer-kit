@@ -24,15 +24,15 @@ clausulaPatentes: 'O texto oficial lido não menciona patentes: não há cláusu
 compatibilidade:
 - Cada versão converte para a Change License na Change Date, ou no quarto aniversário da primeira distribuição pública, o que ocorrer primeiro
 - Obras sob BUSL não são consideradas código aberto até a conversão
-quandoUsar:
+quando_usar:
 - Empresas que querem abrir o código de leitura e proteger a receita contra concorrentes por alguns anos
 - Projetos que prometem conversão futura para licença aberta
-quandoEvitar:
+quando_evitar:
 - Projetos que desejam ser aceitos como código aberto pela comunidade e por distribuições
 - Adotantes que precisam de previsibilidade total de uso em produção sem contrato
 aprovacaoOSI: false
 aprovacaoFSF: não verificado
-urlOficial: https://mariadb.com/bsl11/
+website: https://mariadb.com/bsl11/
 fonte_ids:
 - spdx_busl_1_1
 - mariadb_bsl11

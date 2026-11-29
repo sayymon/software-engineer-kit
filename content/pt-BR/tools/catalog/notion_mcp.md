@@ -2,7 +2,7 @@
 id: notion_mcp
 tipo: ferramenta
 nome: Notion MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[notion_labs|Notion Labs]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - exige autenticação OAuth ou token da ferramenta de destino
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/makenotion/notion-mcp-server
-precoMedio: 0
 licenca:
   - MIT
 tags:

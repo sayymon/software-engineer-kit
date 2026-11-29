@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[vector_store|Vector store]]"
   - "[[banco_grafos|Banco de grafos]]"

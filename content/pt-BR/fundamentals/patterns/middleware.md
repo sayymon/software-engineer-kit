@@ -37,7 +37,7 @@ tradeoffs:
 consequencias:
   - A ordem dos middlewares faz parte do contrato e deve ser testada
   - Middleware aplica uma decisão de política, mas não define sozinho RBAC, ABAC ou ACL
-padroesRelacionados:
+padroes:
   - "[[chain_of_responsibility|Chain of Responsibility]]"
   - "[[rbac|RBAC]]"
   - "[[abac|ABAC]]"

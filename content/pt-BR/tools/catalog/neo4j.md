@@ -2,7 +2,7 @@
 id: neo4j
 tipo: ferramenta
 nome: Neo4j
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[neo4j_inc|Neo4j Inc]]"
@@ -40,7 +40,6 @@ restricoes:
   - a edição Community é GPLv3; recursos de cluster e segurança avançada ficam na edição Enterprise (preço não verificado)
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/neo4j/neo4j
-precoMedio: 0
 tags:
   - ferramenta
   - banco-grafos

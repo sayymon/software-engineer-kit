@@ -2,7 +2,7 @@
 id: cargo
 tipo: ferramenta
 nome: Cargo
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[rust_foundation|Rust Foundation]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - Ferramenta embutida no toolchain padrão do Rust, instalada junto com o compilador; não é uma decisão de adoção separada
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/rust-lang/cargo
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

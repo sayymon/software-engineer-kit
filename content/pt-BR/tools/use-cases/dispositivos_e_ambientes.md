@@ -5,7 +5,7 @@ nome: Dispositivos e ambientes
 aliases: []
 descricao: Escolher ferramentas para celular, casa inteligente, carro, wearables e computador pessoal.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

@@ -2,7 +2,7 @@
 id: gitlab
 tipo: ferramenta
 nome: GitLab
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[gitlab_inc|GitLab Inc]]"
@@ -40,7 +40,6 @@ restricoes:
   - funcionalidades de IA do GitLab Duo cobradas à parte via add-on GitLab Credits
 dataVerificacao: 2026-11-27
 fontePreco: https://about.gitlab.com/pricing/
-precoMedio: 29
 licenca:
   - MIT
 tags:

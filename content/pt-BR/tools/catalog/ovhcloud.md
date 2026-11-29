@@ -2,7 +2,7 @@
 id: ovhcloud
 tipo: ferramenta
 nome: OVHcloud
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[ovh_groupe|OVH Groupe]]"
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - nuvem-publica-generalista

@@ -2,7 +2,7 @@
 id: chatwoot
 tipo: ferramenta
 nome: Chatwoot
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[chatwoot_inc|Chatwoot Inc]]"
 aliases:
@@ -38,7 +38,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/chatwoot/chatwoot
-precoMedio: 0
 licenca:
   - MIT
 tags:

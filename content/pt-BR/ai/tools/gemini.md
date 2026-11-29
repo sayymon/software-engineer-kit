@@ -2,7 +2,7 @@
 id: gemini
 tipo: ferramenta
 nome: Gemini
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -79,7 +79,6 @@ restricoes:
   - integracao profunda com o ecossistema Google
 dataVerificacao: 2026-11-20
 fontePreco: https://gemini.google/subscriptions/
-precoMedio: 4.99
 tags:
   - ferramenta
   - ia

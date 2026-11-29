@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Precisa de um roteador ou proxy na frente do legado
   - Sem data para desligar o legado, a migração nunca termina
-padroesRelacionados:
+padroes:
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[change_data_capture|Change Data Capture]]"

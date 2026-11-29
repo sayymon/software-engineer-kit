@@ -6,7 +6,7 @@ aliases:
   - viagem-pessoa-fisica
 descricao: Planejar roteiros, traduzir idiomas, navegar de carro e manter documentos seguros durante viagens.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[apps_ia_celular|Apps de IA no celular]]"
   - "[[traducao_idiomas|Tradução e idiomas]]"
   - "[[android_utilitarios|Android utilitários]]"

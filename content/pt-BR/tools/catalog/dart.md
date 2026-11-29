@@ -2,7 +2,7 @@
 id: dart
 tipo: ferramenta
 nome: Dart
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[google|Google]]"
@@ -38,7 +38,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/dart-lang/sdk/blob/main/LICENSE
-precoMedio: 0
 licenca:
   - BSD-3-Clause
 tags:

@@ -2,7 +2,7 @@
 id: bookstack
 tipo: ferramenta
 nome: BookStack
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[bookstack_comunidade|BookStack (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/BookStackApp/BookStack
-precoMedio: 0
 licenca:
   - MIT
 tags:

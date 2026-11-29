@@ -2,7 +2,7 @@
 id: excalidraw
 tipo: ferramenta
 nome: Excalidraw
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[excalidraw_empresa|Excalidraw (empresa)]]"
@@ -40,7 +40,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/excalidraw/excalidraw
-precoMedio: 0
 licenca:
   - MIT
 tags:

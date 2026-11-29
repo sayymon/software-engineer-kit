@@ -6,7 +6,7 @@ aliases:
   - logistica-media-empresa
 descricao: Rastrear entregas e frotas em tempo real com eventos, séries temporais, jobs agendados e aplicativo para motoristas.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[serie_temporal|Série temporal]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"

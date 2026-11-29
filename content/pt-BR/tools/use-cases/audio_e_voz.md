@@ -5,7 +5,7 @@ nome: Áudio e voz
 aliases: []
 descricao: Narrar, transcrever, dublar, compor e conversar por voz com modelos de áudio.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

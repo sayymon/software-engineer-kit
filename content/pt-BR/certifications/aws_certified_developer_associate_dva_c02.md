@@ -16,14 +16,14 @@ renovacao: Nova versão do exame ou AWS Certified DevOps Engineer Professional, 
 preRequisitos: "Recomendado: 1 ou mais anos de experiência desenvolvendo e mantendo aplicações com serviços AWS"
 oQueComprova: Capacidade de desenvolver, implantar e depurar aplicações na AWS
 paraQuem: Desenvolvedores que constroem aplicações em nuvem AWS
-urlOficial: https://aws.amazon.com/certification/certified-developer-associate/
+website: https://aws.amazon.com/certification/certified-developer-associate/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 150 USD, duração e validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
   - "[[aws_lambda|AWS Lambda (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[serverless_edge|Serverless e edge]]"
 habilidadesRelacionadas: []
@@ -43,7 +43,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

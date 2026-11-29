@@ -2,7 +2,7 @@
 id: docuseal
 tipo: ferramenta
 nome: DocuSeal
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[docuseal_llc|DocuSeal LLC]]"
 aliases:
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/docusealco/docuseal
-precoMedio: 0
 tags:
   - ferramenta
   - assinatura-eletronica

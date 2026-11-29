@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: caminho mínimo entre todos os pares
-categoria: grafos / caminho mínimo entre todos os pares
+classeDoAlgoritmo: grafos / caminho mínimo entre todos os pares
 entrada: Matriz de pesos de um grafo com V vértices
 saida: Matriz com as menores distâncias entre todos os pares
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - "cúbico: inviável para V muito grande"
   - ciclos negativos corrompem os resultados
-casosDeUso:
+exemplosDeUso:
   - Grafos pequenos e densos em que todos os pares importam
   - Fecho transitivo (alcançabilidade entre todos os pares)
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[grafo|Grafo]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

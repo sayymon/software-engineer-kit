@@ -19,7 +19,7 @@ dataVerificacao: 2026-11-28
 tags:
   - categoria:ataque
   - seguranca
-padroesRelacionados:
+padroes:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
   - "[[owasp_mobile_top_10_2024|OWASP Mobile Top 10]]"
 notaCompleta:

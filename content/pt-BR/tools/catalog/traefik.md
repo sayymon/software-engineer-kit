@@ -2,7 +2,7 @@
 id: traefik
 tipo: ferramenta
 nome: Traefik
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[traefik_labs|Traefik Labs]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/traefik/traefik
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: sqlalchemy
 tipo: ferramenta
 nome: SQLAlchemy
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[sqlalchemy_comunidade|SQLAlchemy (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/sqlalchemy/sqlalchemy
-precoMedio: 0
 licenca:
   - MIT
 tags:

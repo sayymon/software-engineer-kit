@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[execucao_local|Execução local]]"
   - "[[quantizacao_de_modelos|Quantização de modelos]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[inferencia_local|Inferência local]]"
   - "[[repositorio_modelos|Repositório de modelos]]"
 ferramentasRecomendadas:

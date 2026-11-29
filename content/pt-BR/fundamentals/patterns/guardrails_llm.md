@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Guardrails entram em camadas (entrada, saída e ações), sem depender de uma só barreira
   - Registre e revise os bloqueios para ajustar as regras
-padroesRelacionados:
+padroes:
   - "[[human_in_the_loop|Human-in-the-Loop]]"
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[structured_output|Structured Output]]"

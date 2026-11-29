@@ -2,7 +2,7 @@
 id: markitdown
 tipo: ferramenta
 nome: MarkItDown
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SAAS
 empresa: "[[microsoft|Microsoft]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/markitdown
-precoMedio: 0
 licenca:
   - MIT
 tags:

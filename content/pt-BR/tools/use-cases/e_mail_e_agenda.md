@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[assistente_chat|Assistente de chat]]"
   - "[[comunicacao_equipe|Comunicação de equipe]]"

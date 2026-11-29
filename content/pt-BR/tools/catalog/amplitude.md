@@ -2,7 +2,7 @@
 id: amplitude
 tipo: ferramenta
 nome: Amplitude
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[amplitude_inc|Amplitude Inc]]"
@@ -31,7 +31,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 2 milhões de eventos por mês)
 dataVerificacao: 2026-11-21
 fontePreco: https://amplitude.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - analytics-produto-web

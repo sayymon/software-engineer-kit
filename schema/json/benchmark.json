@@ -145,7 +145,7 @@
     "mantenedor": {
       "type": "string"
     },
-    "urlOficial": {
+    "website": {
       "type": "string"
     },
     "funcionalidadesMedidas": {
@@ -155,7 +155,7 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
-    "casosDeUsoRelacionados": {
+    "casosDeUso": {
       "type": "array",
       "items": {
         "type": "string",

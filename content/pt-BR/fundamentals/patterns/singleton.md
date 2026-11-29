@@ -42,7 +42,7 @@ tradeoffs:
 consequencias:
   - Prefira o escopo singleton do contêiner de DI ao Singleton clássico
   - Em ambientes distribuídos, singleton vale por processo, não por cluster
-padroesRelacionados:
+padroes:
   - "[[abstract_factory|Abstract Factory (GoF)]]"
   - "[[facade|Facade (GoF)]]"
   - "[[flyweight|Flyweight (GoF)]]"

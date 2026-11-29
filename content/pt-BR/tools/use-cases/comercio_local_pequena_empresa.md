@@ -6,7 +6,7 @@ aliases:
   - comercio-local-pequena-empresa
 descricao: Organizar vendas, estoque, nota fiscal e indicadores de uma loja de bairro ou MEI com ferramentas acessíveis.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[erp|ERP]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[pagamentos|Pagamentos]]"

@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[vector_store|Vector store]]"
 ferramentasRecomendadas:

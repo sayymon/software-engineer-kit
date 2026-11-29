@@ -2,7 +2,7 @@
 id: chromadb
 tipo: ferramenta
 nome: ChromaDB
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SOFTWARE
 empresa: "[[chroma|Chroma]]"
@@ -44,7 +44,6 @@ restricoes:
   - performance limitada com milhoes de vetores
 dataVerificacao: 2026-11-20
 fontePreco: https://www.trychroma.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

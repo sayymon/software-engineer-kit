@@ -15,13 +15,13 @@ renovacao: Exame padrão, exame de renovação mais curto ou cursos designados n
 preRequisitos: Nenhum
 oQueComprova: Visão estratégica sobre IA generativa e produtos Google
 paraQuem: Líderes e perfis de negócio que decidem sobre IA generativa
-urlOficial: https://cloud.google.com/learn/certification/generative-ai-leader
+website: https://cloud.google.com/learn/certification/generative-ai-leader
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 99 USD mais impostos aplicáveis, validade de 3 anos lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[google_cloud|Google Cloud (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
 habilidadesRelacionadas: []
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

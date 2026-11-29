@@ -2,7 +2,7 @@
 id: helm
 tipo: ferramenta
 nome: Helm
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/helm/helm
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -2,7 +2,7 @@
 id: snyk
 tipo: ferramenta
 nome: Snyk
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SAAS
 empresa: "[[snyk_ltd|Snyk Ltd]]"
@@ -36,7 +36,6 @@ restricoes:
   - plano Enterprise cobrado por créditos pré-pagos (1 crédito = $1) com consumo por capacidade
 dataVerificacao: 2026-11-27
 fontePreco: https://snyk.io/plans/
-precoMedio: 25
 licenca:
   - Apache-2.0
 tags:

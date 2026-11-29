@@ -2,7 +2,7 @@
 id: drizzle_orm
 tipo: ferramenta
 nome: Drizzle ORM
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[drizzle_team|Drizzle Team]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/drizzle-team/drizzle-orm
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

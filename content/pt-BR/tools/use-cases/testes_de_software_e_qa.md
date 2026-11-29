@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[uso_de_computador|Uso de computador]]"
   - "[[tracing|Tracing]]"
   - "[[edicao_de_codebase|Edição de codebase]]"
-categoriasRelacionadas:
+categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
   - "[[testes_qa|Testes e QA]]"
   - "[[agente_codigo|Agente de código]]"

@@ -15,13 +15,13 @@ renovacao: Não exige renovação
 preRequisitos: Nenhum obrigatório
 oQueComprova: Conhecimento sólido de Scrum e do papel de Scrum Master
 paraQuem: Scrum Masters, líderes técnicos e times que adotam Scrum
-urlOficial: https://www.scrum.org/assessments/professional-scrum-master-i-certification
+website: https://www.scrum.org/assessments/professional-scrum-master-i-certification
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 200 USD por tentativa e ausência de expiração vieram de páginas do domínio scrum.org (busca em 2026-11-22). A página direta respondeu 403 ao acesso automático.
-ferramentasRelacionadas:
+ferramentas:
   - "[[jira|Jira (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

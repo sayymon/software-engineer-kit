@@ -2,7 +2,7 @@
 id: midjourney
 tipo: ferramenta
 nome: Midjourney
-tipos:
+formasDeEntrega:
   - SERVICO
 empresa: "[[midjourney_inc|Midjourney Inc]]"
 aliases:
@@ -43,7 +43,6 @@ restricoes:
   - uso comercial regido pelo ToS
 dataVerificacao: 2026-11-20
 fontePreco: https://www.midjourney.com/pricing
-precoMedio: 10
 tags:
   - ferramenta
   - ia

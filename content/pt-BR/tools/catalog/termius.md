@@ -2,7 +2,7 @@
 id: termius
 tipo: ferramenta
 nome: Termius
-tipos:
+formasDeEntrega:
   - APLICATIVO
 empresa: "[[termius_corporation|Termius Corporation]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - Disponível somente no Android, confira a versão mínima do sistema na loja
 dataVerificacao: 2026-11-21
 fontePreco: https://termius.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - android-dev-produtividade

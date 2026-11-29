@@ -2,7 +2,7 @@
 id: hibernate_orm
 tipo: ferramenta
 nome: Hibernate ORM
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[red_hat|Red Hat]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/hibernate/hibernate-orm
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

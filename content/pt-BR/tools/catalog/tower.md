@@ -2,7 +2,7 @@
 id: tower
 tipo: ferramenta
 nome: Tower
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[fournova|Fournova]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - precoUSD é a tarifa de usuário/ano, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://www.git-tower.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - macos-dev-produtividade

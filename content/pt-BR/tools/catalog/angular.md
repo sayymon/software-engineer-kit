@@ -2,7 +2,7 @@
 id: angular
 tipo: ferramenta
 nome: Angular
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[google|Google]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/angular/angular
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: composio
 tipo: ferramenta
 nome: Composio
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[composio_inc|Composio Inc]]"
@@ -46,7 +46,6 @@ restricoes:
   - servico gerenciado com OAuth gerenciado, sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://composio.dev/pricing
-precoMedio: 29
 tags:
   - ferramenta
   - ia

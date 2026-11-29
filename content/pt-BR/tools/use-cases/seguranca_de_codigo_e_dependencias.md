@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[geracao_de_codigo|Geração de código]]"
-categoriasRelacionadas:
+categorias:
   - "[[seguranca_codigo|Segurança de código]]"
   - "[[skills_seguranca|Skills de segurança]]"
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"

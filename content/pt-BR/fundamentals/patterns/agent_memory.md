@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Política de retenção, correção e exclusão precisa existir (LGPD)
   - Memória recuperada usa os mesmos cuidados do RAG (relevância e permissão)
-padroesRelacionados:
+padroes:
   - "[[multi_agent|Multi-Agent]]"
   - "[[rag|RAG (padrão)]]"
   - "[[reflection|Reflection]]"

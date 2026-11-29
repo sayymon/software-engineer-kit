@@ -6,7 +6,7 @@ aliases:
   - agencia-e-freelancer-pequena-empresa
 descricao: Entregar projetos de design e sites para clientes com gestão de tarefas, contratos e produção visual eficientes.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[design_para_codigo|Design para código]]"
   - "[[cms|CMS]]"

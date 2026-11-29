@@ -2,7 +2,7 @@
 id: pgvector
 tipo: ferramenta
 nome: pgvector
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[pgvector_comunidade|pgvector (comunidade)]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - menos features especializadas (sem hybrid search nativo robusto)
 dataVerificacao: 2026-11-20
 fontePreco: https://github.com/pgvector/pgvector
-precoMedio: 0
 tags:
   - ferramenta
   - ia

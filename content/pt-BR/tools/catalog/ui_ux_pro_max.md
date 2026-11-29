@@ -2,7 +2,7 @@
 id: ui_ux_pro_max
 tipo: ferramenta
 nome: UI UX Pro Max
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[ui_ux_pro_max_comunidade|UI UX Pro Max (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-precoMedio: 0
 tags:
   - ferramenta
   - skills-design-criatividade

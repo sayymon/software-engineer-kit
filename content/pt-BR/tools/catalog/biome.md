@@ -2,7 +2,7 @@
 id: biome
 tipo: ferramenta
 nome: Biome
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[biome_comunidade|Biome (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - Compatibilidade de formatação com Prettier declarada em 97% pela documentação oficial, com limitações conhecidas documentadas
 dataVerificacao: 2026-11-27
 fontePreco: https://biomejs.dev/
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

@@ -2,7 +2,7 @@
 id: twenty
 tipo: ferramenta
 nome: Twenty
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[twenty_empresa|Twenty (empresa)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/twentyhq/twenty
-precoMedio: 0
 tags:
   - ferramenta
   - crm

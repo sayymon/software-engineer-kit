@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Habilidades práticas de engenharia de IA, ML e deep learning
 paraQuem: Engenheiros que migram para IA
-urlOficial: https://www.coursera.org/professional-certificates/ai-engineer
+website: https://www.coursera.org/professional-certificates/ai-engineer
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A cobrança é por assinatura Coursera, valor do programa não verificado. A página destaca o Coursera Plus a 143 USD por ano.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

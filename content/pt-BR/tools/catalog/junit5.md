@@ -2,7 +2,7 @@
 id: junit5
 tipo: ferramenta
 nome: JUnit 5
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[junit5_comunidade|JUnit 5 (comunidade)]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/junit-team/junit5
-precoMedio: 0
 licenca:
   - EPL-2.0
 tags:

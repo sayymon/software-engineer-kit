@@ -2,7 +2,7 @@
 id: posthog
 tipo: ferramenta
 nome: PostHog
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[posthog_inc|PostHog Inc]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/PostHog/posthog
-precoMedio: 0
 licenca:
   - MIT
 tags:

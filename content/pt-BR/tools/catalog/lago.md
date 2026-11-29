@@ -2,7 +2,7 @@
 id: lago
 tipo: ferramenta
 nome: Lago
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[lago_inc|Lago Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/getlago/lago
-precoMedio: 0
 tags:
   - ferramenta
   - cobranca-assinaturas-billing

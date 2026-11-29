@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Os limites de cada compartimento precisam de métricas de saturação
   - Combina com Circuit Breaker e Timeout
-padroesRelacionados:
+padroes:
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[load_shedding|Load Shedding]]"
   - "[[rate_limiting|Rate Limiting (padrão)]]"

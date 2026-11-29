@@ -15,13 +15,13 @@ renovacao: Renovação a cada 2 anos com unidades de educação em Scrum (SEUs)
 preRequisitos: Curso de Scrum Master credenciado
 oQueComprova: Conhecimento de Scrum e da prática de facilitação
 paraQuem: Scrum Masters e líderes de times ágeis
-urlOficial: https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
+website: https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: O custo vem embutido no curso e varia por provedor, valor não verificado.
-ferramentasRelacionadas:
+ferramentas:
   - "[[jira|Jira (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

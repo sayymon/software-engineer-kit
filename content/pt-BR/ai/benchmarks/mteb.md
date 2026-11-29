@@ -14,12 +14,12 @@ limitacoes: A média esconde diferenças por tarefa e idioma. Os modelos podem t
 saturacao: não verificado
 contaminacao: Conjuntos de tarefas públicos. A flag de zero-shot do leaderboard indica a sobreposição. Não verificado.
 mantenedor: Hugging Face e comunidade MTEB
-urlOficial: https://huggingface.co/spaces/mteb/leaderboard
+website: https://huggingface.co/spaces/mteb/leaderboard
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[geracao_de_embeddings_para_busca|Geração de embeddings para busca]]"
   - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"

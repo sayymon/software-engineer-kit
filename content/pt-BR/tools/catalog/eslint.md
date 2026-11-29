@@ -2,7 +2,7 @@
 id: eslint
 tipo: ferramenta
 nome: ESLint
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://eslint.org/
-precoMedio: 0
 licenca:
   - MIT
 tags:

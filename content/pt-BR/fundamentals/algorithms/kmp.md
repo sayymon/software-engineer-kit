@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: strings
 subarea: busca de padrão
-categoria: strings / busca de padrão
+classeDoAlgoritmo: strings / busca de padrão
 entrada: Texto de tamanho n e padrão de tamanho m
 saida: Posições das ocorrências do padrão no texto
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - foco em um único padrão por execução
   - na prática, Boyer-Moore costuma ser mais rápido em textos naturais
-casosDeUso:
+exemplosDeUso:
   - Busca de um padrão em fluxos lidos uma só vez
   - Garantia de pior caso linear
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -80,7 +79,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

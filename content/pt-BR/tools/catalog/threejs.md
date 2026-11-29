@@ -2,7 +2,7 @@
 id: threejs
 tipo: ferramenta
 nome: three.js
-tipos:
+formasDeEntrega:
 - BIBLIOTECA
 empresa: three.js authors
 aliases:
@@ -32,7 +32,6 @@ restricoes:
 - sem restrições relevantes registradas
 dataVerificacao: '2026-11-24'
 fontePreco: https://github.com/mrdoob/three.js
-precoMedio: 0
 licenca:
 - MIT
 publico: false

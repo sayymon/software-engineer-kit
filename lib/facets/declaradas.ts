@@ -4,7 +4,7 @@
 export const FACETAS_DECLARADAS = [
   'tipo',
   'categorias',
-  'tipos', // forma de entrega; renamed to formasDeEntrega in Phase 3 of the spec
+  'formasDeEntrega',
   'plataformas',
   'linguagens',
   'porte',

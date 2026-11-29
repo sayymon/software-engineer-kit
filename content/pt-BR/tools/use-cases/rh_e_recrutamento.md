@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[human_in_the_loop_funcionalidade|Human in the loop]]"
   - "[[transcricao_de_audio|Transcrição de áudio]]"
-categoriasRelacionadas:
+categorias:
   - "[[rh_folha|RH e folha]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"

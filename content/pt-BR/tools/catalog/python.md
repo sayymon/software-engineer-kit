@@ -2,7 +2,7 @@
 id: python
 tipo: ferramenta
 nome: Python
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[python_software_foundation|Python Software Foundation]]"
@@ -39,7 +39,6 @@ restricoes:
   - "distribuição de aplicações como binário standalone continua sendo atrito (ambientes, dependências e empacotamento)"
 dataVerificacao: 2026-11-27
 fontePreco: https://www.python.org/
-precoMedio: 0
 licenca:
   - Python-2.0
 tags:

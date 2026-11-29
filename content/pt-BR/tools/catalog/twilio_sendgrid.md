@@ -2,7 +2,7 @@
 id: twilio_sendgrid
 tipo: ferramenta
 nome: Twilio SendGrid
-tipos:
+formasDeEntrega:
   - SAAS
   - SERVICO
 empresa: "[[twilio|Twilio]]"
@@ -31,7 +31,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - email-transacional-marketing

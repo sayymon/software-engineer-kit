@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Um caminho de fallback para entradas ambíguas evita falhas silenciosas
   - Um modelo de decisão tipado devolve a escolha com confiança calibrada
-padroesRelacionados:
+padroes:
   - "[[model_cascade|Model Cascade]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
   - "[[prompt_chaining|Prompt Chaining]]"

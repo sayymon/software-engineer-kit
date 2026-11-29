@@ -2,7 +2,7 @@
 id: jest
 tipo: ferramenta
 nome: Jest
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/jestjs/jest
-precoMedio: 0
 licenca:
   - MIT
 tags:

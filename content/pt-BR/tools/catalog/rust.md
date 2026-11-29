@@ -2,7 +2,7 @@
 id: rust
 tipo: ferramenta
 nome: Rust
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[rust_foundation|Rust Foundation]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://www.rust-lang.org/
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

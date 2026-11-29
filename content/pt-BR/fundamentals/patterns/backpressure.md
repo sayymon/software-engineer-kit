@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Filas e buffers precisam de limite explícito
   - O contrato de streaming (pull ou demanda) deve ser definido de ponta a ponta
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[cache_aside|Cache-aside]]"
   - "[[competing_consumers|Competing Consumers]]"

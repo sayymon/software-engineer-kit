@@ -2,7 +2,7 @@
 id: keila
 tipo: ferramenta
 nome: Keila
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[keila_comunidade|Keila (comunidade)]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pentacent/keila
-precoMedio: 0
 tags:
   - ferramenta
   - automacao-marketing

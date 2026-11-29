@@ -2,7 +2,7 @@
 id: snowflake
 tipo: ferramenta
 nome: Snowflake
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[snowflake_inc|Snowflake Inc]]"
@@ -33,7 +33,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - warehouse-lakehouse

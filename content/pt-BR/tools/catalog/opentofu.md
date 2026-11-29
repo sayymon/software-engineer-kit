@@ -2,7 +2,7 @@
 id: opentofu
 tipo: ferramenta
 nome: OpenTofu
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - PLATAFORMA
 empresa: "[[linux_foundation|Linux Foundation]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/opentofu/opentofu
-precoMedio: 0
 licenca:
   - MPL-2.0
 tags:

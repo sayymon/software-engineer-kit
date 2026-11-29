@@ -2,7 +2,7 @@
 id: tmux
 tipo: ferramenta
 nome: tmux
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[tmux_comunidade|tmux (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/tmux/tmux
-precoMedio: 0
 tags:
   - ferramenta
   - terminal-produtividade-local

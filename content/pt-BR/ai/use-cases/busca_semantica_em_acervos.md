@@ -8,7 +8,7 @@ descricao: Encontrar documentos e trechos por significado em acervos grandes.
 funcionalidadesNecessarias:
   - "[[busca_semantica|Busca semântica]]"
   - "[[geracao_de_embeddings|Geração de embeddings]]"
-categoriasRelacionadas:
+categorias:
   - "[[vector_store|Vector store]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
 ferramentasRecomendadas:

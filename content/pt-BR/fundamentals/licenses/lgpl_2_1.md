@@ -28,16 +28,16 @@ compatibilidade:
 - Programas ligados à biblioteca podem ter licença própria, inclusive proprietária, se os termos da seção 6 forem cumpridos
 - Uma cópia pode ser convertida irreversivelmente para GPL 2.0 ou superior (seção 3)
 - Bibliotecas combinadas devem acompanhar a cópia não combinada da parte LGPL (seção 7)
-quandoUsar:
+quando_usar:
 - Bibliotecas que precisam ser ligadas a produtos de licença arbitrária, inclusive fechada
 - Projetos da era GPL 2 que exigem continuidade de licenciamento, como o Logback, que mantém a LGPL 2.1 como uma das licenças da dupla
-quandoEvitar:
+quando_evitar:
 - Projetos novos que querem concessão explícita de patentes e terminação defensiva, que a LGPL-3.0 resolve
 - Ambientes em que o usuário final não pode trocar a biblioteca do produto, como firmware travado
 - Quando a permissividade total é o objetivo (MIT, Apache-2.0)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+website: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
 fonte_ids:
 - spdx_lgpl_2_1_only
 - gnu_lgpl_2_1

@@ -29,7 +29,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: otimização com capacidade
-categoria: programação dinâmica / otimização com capacidade
+classeDoAlgoritmo: programação dinâmica / otimização com capacidade
 entrada: Lista de denominações e valor alvo V
 saida: Menor número de moedas (ou impossível) e as moedas usadas
 complexidade:
@@ -43,10 +43,9 @@ preCondicoes:
 limitacoes:
   - tempo pseudo-polinomial em V
   - valores muito grandes pedem outras abordagens
-casosDeUso:
+exemplosDeUso:
   - Sistemas de moedas arbitrários, em que o guloso pode falhar
   - Pagamentos e preços com troco mínimo
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -71,7 +70,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

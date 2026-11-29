@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"
   - "[[memoria_persistente|Memória persistente]]"
   - "[[saida_estruturada|Saída estruturada]]"
-categoriasRelacionadas:
+categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"

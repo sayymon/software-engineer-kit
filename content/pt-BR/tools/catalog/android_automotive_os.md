@@ -2,7 +2,7 @@
 id: android_automotive_os
 tipo: ferramenta
 nome: Android Automotive OS
-tipos:
+formasDeEntrega:
   - APLICATIVO
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -33,7 +33,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - carro

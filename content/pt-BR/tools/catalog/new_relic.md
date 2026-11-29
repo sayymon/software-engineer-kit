@@ -2,7 +2,7 @@
 id: new_relic
 tipo: ferramenta
 nome: New Relic
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[new_relic_inc|New Relic Inc]]"
@@ -33,7 +33,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 100 GB de ingestão/mês; excedente US$ 0,40 por GB)
 dataVerificacao: 2026-11-21
 fontePreco: https://newrelic.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - observabilidade-apm

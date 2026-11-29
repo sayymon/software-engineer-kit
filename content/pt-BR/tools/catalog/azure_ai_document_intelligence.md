@@ -2,7 +2,7 @@
 id: azure_ai_document_intelligence
 tipo: ferramenta
 nome: Azure AI Document Intelligence
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SAAS
 empresa: "[[microsoft|Microsoft]]"
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - extracao-conversao-documentos

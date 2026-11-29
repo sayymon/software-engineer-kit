@@ -2,7 +2,7 @@
 id: instances_vantage
 tipo: ferramenta
 nome: Instances (Vantage)
-tipos:
+formasDeEntrega:
   - SITE
   - UTILITARIO
 empresa: "[[vantage|Vantage]]"
@@ -33,7 +33,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - precos-custos-nuvem-ia

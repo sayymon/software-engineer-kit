@@ -5,7 +5,7 @@ nome: Vida pessoal
 aliases: []
 descricao: "Cenários de pessoa física: finanças, estudos, saúde, casa, viagem e privacidade."
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

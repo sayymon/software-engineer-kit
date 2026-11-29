@@ -2,7 +2,7 @@
 id: figma_context_mcp
 tipo: ferramenta
 nome: Figma Context MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[figma_context_mcp_comunidade|Figma Context MCP (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - exige conta ou token da ferramenta de design
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/GLips/Figma-Context-MCP
-precoMedio: 0
 licenca:
   - MIT
 tags:

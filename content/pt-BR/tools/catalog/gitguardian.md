@@ -2,7 +2,7 @@
 id: gitguardian
 tipo: ferramenta
 nome: GitGuardian
-tipos:
+formasDeEntrega:
   - PLATAFORMA
 empresa: "[[gitguardian_sas|GitGuardian SAS]]"
 aliases:
@@ -40,7 +40,6 @@ restricoes:
   - Growth e Enterprise sem preço público
 dataVerificacao: 2026-11-23
 fontePreco: https://www.gitguardian.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - seguranca

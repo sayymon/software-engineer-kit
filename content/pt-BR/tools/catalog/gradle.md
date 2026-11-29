@@ -2,7 +2,7 @@
 id: gradle
 tipo: ferramenta
 nome: Gradle
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[gradle_inc|Gradle Inc]]"
 aliases:
@@ -37,7 +37,6 @@ restricoes:
   - Develocity (cache remoto e scans) é produto pago separado (preço não verificado)
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/gradle/gradle
-precoMedio: 0
 tags:
   - ferramenta
   - build

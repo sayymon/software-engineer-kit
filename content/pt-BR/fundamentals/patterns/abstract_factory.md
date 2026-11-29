@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Em frameworks, a fábrica costuma ser configurada por injeção de dependência
   - Muitas vezes é substituída por funções fábrica em linguagens com funções de primeira classe
-padroesRelacionados:
+padroes:
   - "[[bridge|Bridge (GoF)]]"
   - "[[builder|Builder (GoF)]]"
   - "[[factory_method|Factory Method (GoF)]]"

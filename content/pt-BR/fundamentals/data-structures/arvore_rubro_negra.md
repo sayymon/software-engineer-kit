@@ -83,7 +83,7 @@ estruturasRelacionadas:
 padroes:
   - "[[iterator|Iterator (GoF)]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Mapas ordenados de uso geral em bibliotecas padrão
   - Agendamento por chave de tempo em memória
 aliases: []

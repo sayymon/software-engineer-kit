@@ -2,7 +2,7 @@
 id: vue
 tipo: ferramenta
 nome: Vue.js
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[vue_comunidade|Vue.js (comunidade)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/vuejs/core
-precoMedio: 0
 licenca:
   - MIT
 tags:

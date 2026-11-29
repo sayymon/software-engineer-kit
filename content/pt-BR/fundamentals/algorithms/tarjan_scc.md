@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: conectividade
-categoria: grafos / conectividade
+classeDoAlgoritmo: grafos / conectividade
 entrada: Grafo dirigido
 saida: Partição dos vértices em componentes fortemente conexos
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - a recursão pode ficar profunda (use versão iterativa em grafos enormes)
   - resultado em ordem topológica reversa dos componentes
-casosDeUso:
+exemplosDeUso:
   - Detecção de dependências circulares entre módulos ou serviços
   - Condensar o grafo em um DAG para ordenação topológica
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[pilha|Pilha]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

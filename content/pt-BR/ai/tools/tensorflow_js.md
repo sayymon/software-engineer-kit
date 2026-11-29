@@ -2,7 +2,7 @@
 id: tensorflow_js
 tipo: ferramenta
 nome: TensorFlow.js
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - FRAMEWORK
 empresa: "[[google|Google]]"
@@ -43,7 +43,6 @@ restricoes:
   - gerenciamento manual de memoria de tensores (dispose)
 dataVerificacao: 2026-11-20
 fontePreco: https://www.tensorflow.org/js
-precoMedio: 0
 tags:
   - ferramenta
   - ia

@@ -2,7 +2,7 @@
 id: entity_framework_core
 tipo: ferramenta
 nome: Entity Framework Core
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/dotnet/efcore
-precoMedio: 0
 licenca:
   - MIT
 tags:

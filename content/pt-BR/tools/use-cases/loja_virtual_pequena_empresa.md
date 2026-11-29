@@ -6,7 +6,7 @@ aliases:
   - loja-virtual-pequena-empresa
 descricao: Abrir e operar uma loja online com catálogo, pagamentos, e-mails de relacionamento e atendimento ao cliente.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[automacao_marketing|Automação de marketing]]"

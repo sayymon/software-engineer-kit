@@ -2,7 +2,7 @@
 id: logback
 tipo: ferramenta
 nome: Logback
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[qos_ch|QOS.ch]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://logback.qos.ch/
-precoMedio: 0
 licenca:
   - EPL-2.0
   - LGPL-2.1-only

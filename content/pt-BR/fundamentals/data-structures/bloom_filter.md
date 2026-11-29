@@ -77,7 +77,7 @@ padroes:
   - "[[inbox_idempotent_consumer|Idempotência]]"
 ferramentas:
   - "[[redis|Redis (ferramenta)]]"
-casosDeUso:
+exemplosDeUso:
   - Filtro de chaves ausentes antes de consultas em disco
   - Deduplicação aproximada de eventos
 aliases: []

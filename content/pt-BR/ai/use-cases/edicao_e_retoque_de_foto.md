@@ -8,7 +8,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[multimodal|Multimodal]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
-categoriasRelacionadas:
+categorias:
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[automacao_nocode|Automação e no-code]]"

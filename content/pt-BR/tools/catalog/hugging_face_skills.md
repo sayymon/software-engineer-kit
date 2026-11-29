@@ -2,7 +2,7 @@
 id: hugging_face_skills
 tipo: ferramenta
 nome: Hugging Face Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[hugging_face_inc|Hugging Face Inc]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/huggingface/skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-dados-analytics

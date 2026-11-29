@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-categoriasRelacionadas:
+categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"

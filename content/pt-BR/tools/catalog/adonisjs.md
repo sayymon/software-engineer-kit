@@ -2,7 +2,7 @@
 id: adonisjs
 tipo: ferramenta
 nome: AdonisJS
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[adonisjs_comunidade|AdonisJS (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/adonisjs/core
-precoMedio: 0
 licenca:
   - MIT
 tags:

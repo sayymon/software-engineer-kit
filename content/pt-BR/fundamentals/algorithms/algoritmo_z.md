@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: strings
 subarea: busca de padrão
-categoria: strings / busca de padrão
+classeDoAlgoritmo: strings / busca de padrão
 entrada: String (ou padrão + separador + texto)
 saida: Vetor Z com o comprimento do prefixo comum em cada posição
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - usa memória O(n) para o vetor Z
   - foco em um padrão por vez
-casosDeUso:
+exemplosDeUso:
   - Busca de padrão e detecção de períodos e bordas
   - Problemas de strings em programação competitiva e análise de sequências
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

@@ -2,7 +2,7 @@
 id: axios
 tipo: ferramenta
 nome: Axios
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[axios_comunidade|Axios (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/axios/axios
-precoMedio: 0
 licenca:
   - MIT
 tags:

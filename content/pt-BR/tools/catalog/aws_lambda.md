@@ -2,7 +2,7 @@
 id: aws_lambda
 tipo: ferramenta
 nome: AWS Lambda
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -39,7 +39,6 @@ restricoes:
   - precoUSD é a tarifa de milhão de requisições, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/lambda/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - serverless-edge

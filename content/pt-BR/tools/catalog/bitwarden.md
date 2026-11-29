@@ -2,7 +2,7 @@
 id: bitwarden
 tipo: ferramenta
 nome: Bitwarden
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[bitwarden_inc|Bitwarden Inc]]"
@@ -56,7 +56,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/bitwarden/server
-precoMedio: 0
 tags:
   - ferramenta
   - senhas-segredos

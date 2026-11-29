@@ -15,12 +15,12 @@ limitacoes: Apenas 198 questões no Diamond, então a diferença de um ponto fic
 saturacao: alta
 contaminacao: Os autores pedem que o conjunto não apareça em corpora de treino, e a proteção depende do respeito a esse pedido. Vazamento não verificado.
 mantenedor: Rein et al. (NYU e Cohere)
-urlOficial: https://arxiv.org/abs/2311.12022
+website: https://arxiv.org/abs/2311.12022
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"

@@ -2,7 +2,7 @@
 id: openai_decisions_api
 tipo: ferramenta
 nome: OpenAI Decisions API
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[openai|OpenAI]]"
@@ -45,7 +45,6 @@ restricoes:
   - sem geração de texto
 dataVerificacao: 2026-11-21
 fontePreco: https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877
-precoMedio: 0
 tags:
   - ferramenta
   - ia

@@ -16,13 +16,13 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum
 oQueComprova: Fluência em IA e uso de Claude, com cursos como AI Fluency e AI Capabilities and Limitations
 paraQuem: Qualquer pessoa que usa IA e engenheiros que constroem com Claude
-urlOficial: https://www.anthropic.com/learn
+website: https://www.anthropic.com/learn
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página oficial informa cursos gratuitos. A emissão de certificado de conclusão não consta no trecho lido, então a validade fica não verificada.
-ferramentasRelacionadas:
+ferramentas:
   - "[[anthropic_skills|Anthropic Skills]]"
-categoriasRelacionadas:
+categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

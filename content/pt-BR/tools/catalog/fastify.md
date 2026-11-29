@@ -2,7 +2,7 @@
 id: fastify
 tipo: ferramenta
 nome: Fastify
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/fastify/fastify
-precoMedio: 0
 licenca:
   - MIT
 tags:

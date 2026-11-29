@@ -25,16 +25,16 @@ clausulaPatentes: Patentes e marcas não são licenciadas por esta licença.
 compatibilidade:
 - As condições da CC BY valem para quem reutiliza a obra; o texto legal oficial detalha o licenciamento de adaptações (não verificado nesta leitura)
 - Compatível com a combinação de código MIT e conteúdo CC BY neste kit, cada um no seu escopo
-quandoUsar:
+quando_usar:
 - Textos, guias, diagramas e documentação que buscam alcance com crédito garantido
 - Conteúdo educacional aberto
 - Este kit usa CC BY 4.0 para o conteúdo
-quandoEvitar:
+quando_evitar:
 - 'Código-fonte: licenças criadas para software tratam melhor de patentes e de código (orientação do Creative Commons: não verificado nesta leitura)'
 - Quando o titular exige que derivados permaneçam abertos (CC BY-SA 4.0)
 aprovacaoOSI: false
 aprovacaoFSF: true
-urlOficial: https://creativecommons.org/licenses/by/4.0/
+website: https://creativecommons.org/licenses/by/4.0/
 fonte_ids:
 - spdx_cc_by_4_0
 - choosealicense_ccby

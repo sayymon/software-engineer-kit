@@ -6,7 +6,7 @@ aliases:
   - educacao-e-edtech-media-empresa
 descricao: Construir produto educacional com aplicativo móvel, backend pronto, métricas de aprendizagem e atendimento a alunos.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
   - "[[analytics_produto_web|Analytics de produto e web]]"

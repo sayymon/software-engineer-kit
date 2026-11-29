@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Calibre o juiz com um conjunto dourado rotulado por pessoas
   - Use rubricas curtas e saída estruturada com justificativa
-padroesRelacionados:
+padroes:
   - "[[evaluator_optimizer|Evaluator-Optimizer]]"
   - "[[guardrails_llm|Guardrails]]"
   - "[[human_in_the_loop|Human-in-the-Loop]]"

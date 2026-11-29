@@ -29,7 +29,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: guloso
 subarea: otimização com capacidade
-categoria: algoritmos gulosos / otimização com capacidade
+classeDoAlgoritmo: algoritmos gulosos / otimização com capacidade
 entrada: Denominações em ordem decrescente e valor V
 saida: Quantidade de moedas de cada denominação
 complexidade:
@@ -43,10 +43,9 @@ preCondicoes:
 limitacoes:
   - em sistemas não canônicos (por exemplo 1, 3, 4) pode não dar o mínimo
   - exige verificar a propriedade canônica das moedas
-casosDeUso:
+exemplosDeUso:
   - Sistemas monetários reais com troco imediato
   - Introdução a algoritmos gulosos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -71,7 +70,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

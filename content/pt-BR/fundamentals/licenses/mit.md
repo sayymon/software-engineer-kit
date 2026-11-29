@@ -22,16 +22,16 @@ clausulaPatentes: 'O texto não cita patentes: não há concessão explícita de
 compatibilidade:
 - Combina com praticamente qualquer outra licença, inclusive GPL, Apache-2.0 e licenças proprietárias
 - A obra derivada pode ser relicenciada sob termos diferentes, desde que o aviso original permaneça
-quandoUsar:
+quando_usar:
 - Bibliotecas e ferramentas em que o alcance e a adoção importam mais que o controle
 - Código de exemplo, templates e projetos pessoais
 - Este kit usa MIT para o código
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de concessão explícita de patentes (prefira Apache-2.0)
 - Quando o objetivo é impedir que terceiros fechem o código derivado (prefira uma licença copyleft)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://opensource.org/license/mit
+website: https://opensource.org/license/mit
 fonte_ids:
 - spdx_mit
 - choosealicense_mit

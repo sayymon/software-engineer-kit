@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: guloso
 subarea: compressão
-categoria: algoritmos gulosos / compressão
+classeDoAlgoritmo: algoritmos gulosos / compressão
 entrada: Símbolos com suas frequências
 saida: Árvore de Huffman e tabela de códigos binários
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - ótimo entre códigos de prefixo por símbolo, mas não capta padrões entre símbolos (LZ e outros)
   - a tabela de códigos precisa acompanhar os dados
-casosDeUso:
+exemplosDeUso:
   - Compressão de dados sem perda (arquivos, imagens)
   - Codificações de comprimento variável
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

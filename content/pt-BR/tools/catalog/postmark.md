@@ -2,7 +2,7 @@
 id: postmark
 tipo: ferramenta
 nome: Postmark
-tipos:
+formasDeEntrega:
   - SAAS
   - SERVICO
 empresa: "[[activecampaign|ActiveCampaign]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://postmarkapp.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - email-transacional-marketing

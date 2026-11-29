@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[web_scraping_funcionalidade|Web scraping]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[web_scraping|Ferramentas de web scraping]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"

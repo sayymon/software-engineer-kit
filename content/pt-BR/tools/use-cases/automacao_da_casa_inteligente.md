@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[voz_em_tempo_real|Voz em tempo real]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[quantizacao_de_modelos|Quantização de modelos]]"
-categoriasRelacionadas:
+categorias:
   - "[[casa_inteligente|Casa inteligente]]"
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"

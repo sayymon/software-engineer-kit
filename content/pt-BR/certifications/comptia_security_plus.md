@@ -16,12 +16,12 @@ renovacao: Educação continuada, com taxa de renovação de 150 USD por ciclo d
 preRequisitos: Não verificado na página oficial
 oQueComprova: "Habilidades essenciais de segurança: redes, aplicações, dispositivos e integridade de dados"
 paraQuem: Profissionais de segurança, infraestrutura e desenvolvimento seguro
-urlOficial: https://www.comptia.org/certifications/security
+website: https://www.comptia.org/certifications/security
 status: em transição
 dataVerificacao: 2026-11-22
 observacoes: O preço do exame só apareceu em fontes de terceiros, por isso fica não verificado. A CompTIA indica a versão v7 como em aposentadoria, versão vigente não verificada. Taxa de renovação lida em help.comptia.org.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

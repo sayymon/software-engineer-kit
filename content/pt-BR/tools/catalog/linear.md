@@ -2,7 +2,7 @@
 id: linear
 tipo: ferramenta
 nome: Linear
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[linear_orbit|Linear Orbit]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://linear.app/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - gestao-projetos

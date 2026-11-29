@@ -2,7 +2,7 @@
 id: qodo_pr_agent
 tipo: ferramenta
 nome: Qodo PR-Agent
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[qodo|Qodo]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/qodo-ai/pr-agent
-precoMedio: 0
 licenca:
   - MIT
 tags:

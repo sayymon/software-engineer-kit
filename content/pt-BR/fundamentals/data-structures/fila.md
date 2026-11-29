@@ -81,7 +81,7 @@ padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[backpressure|Backpressure]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Filas de mensagens e jobs
   - Varredura em largura de grafos e árvores
 aliases: []

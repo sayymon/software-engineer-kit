@@ -2,7 +2,7 @@
 id: postman
 tipo: ferramenta
 nome: Postman
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[postman_inc|Postman Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.postman.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - testes-documentacao-apis

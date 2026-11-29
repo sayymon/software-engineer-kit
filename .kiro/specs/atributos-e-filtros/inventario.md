@@ -22,7 +22,7 @@ Gerado em 2026-11-28 sobre `content/pt-BR`. "Decisão" vazia significa manter. T
 | `modeloContratacao` | 500 | ferramenta |  |
 | `modelos` | 500 | ferramenta |  |
 | `plataformas` | 500 | ferramenta |  |
-| `precoMedio` | 500 | ferramenta | a comparar com precoUSD |
+| `precoMedio` | 500 | ferramenta | remover (ver design) |
 | `precoUSD` | 500 | ferramenta |  |
 | `restricoes` | 500 | ferramenta |  |
 | `tipos` | 500 | ferramenta | renomear: formasDeEntrega |

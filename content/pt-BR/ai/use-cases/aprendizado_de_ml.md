@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[execucao_local|Execução local]]"
-categoriasRelacionadas:
+categorias:
   - "[[ml_framework|Framework de ML]]"
   - "[[repositorio_modelos|Repositório de modelos]]"
 ferramentasRecomendadas:

@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Rate limits e orçamento de tokens definem o grau de paralelismo
   - Agregue por regra determinística sempre que possível
-padroesRelacionados:
+padroes:
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
   - "[[prompt_chaining|Prompt Chaining]]"

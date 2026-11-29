@@ -2,7 +2,7 @@
 id: hacker_news
 tipo: ferramenta
 nome: Hacker News
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[y_combinator|Y Combinator]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - comunidade-perguntas-respostas

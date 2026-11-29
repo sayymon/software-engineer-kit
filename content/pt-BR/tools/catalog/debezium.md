@@ -2,7 +2,7 @@
 id: debezium
 tipo: ferramenta
 nome: Debezium
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - PLATAFORMA
 empresa: "[[red_hat|Red Hat]]"
@@ -40,7 +40,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/debezium/debezium
-precoMedio: 0
 tags:
   - ferramenta
   - gateway

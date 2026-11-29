@@ -2,7 +2,7 @@
 id: jsfiddle
 tipo: ferramenta
 nome: JSFiddle
-tipos:
+formasDeEntrega:
   - SITE
   - SAAS
 empresa: "[[oracle|Oracle]]"
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://jsfiddle.net
-precoMedio: 0
 tags:
   - ferramenta
   - playgrounds-utilitarios-online

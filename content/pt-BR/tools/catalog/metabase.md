@@ -2,7 +2,7 @@
 id: metabase
 tipo: ferramenta
 nome: Metabase
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[metabase_inc|Metabase Inc]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/metabase/metabase
-precoMedio: 0
 tags:
   - ferramenta
   - bi-dashboards

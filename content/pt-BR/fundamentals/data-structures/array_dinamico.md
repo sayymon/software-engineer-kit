@@ -83,7 +83,7 @@ estruturasRelacionadas:
   - "[[tabela_hash|Tabela hash]]"
 padroes: []
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Acúmulo de resultados de consultas
   - Buffers de leitura de tamanho desconhecido
 aliases: []

@@ -2,7 +2,7 @@
 id: testcontainers
 tipo: ferramenta
 nome: Testcontainers
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[atomicjar|AtomicJar]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - "exige um runtime de containers (ex.: Docker) em execução na máquina que roda os testes"
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/testcontainers/testcontainers-java
-precoMedio: 0
 licenca:
   - MIT
 tags:

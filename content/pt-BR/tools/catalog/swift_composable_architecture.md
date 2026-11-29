@@ -2,7 +2,7 @@
 id: swift_composable_architecture
 tipo: ferramenta
 nome: Swift Composable Architecture
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SOFTWARE
 empresa: "[[point_free|Point-Free]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pointfreeco/swift-composable-architecture
-precoMedio: 0
 licenca:
   - MIT
 tags:

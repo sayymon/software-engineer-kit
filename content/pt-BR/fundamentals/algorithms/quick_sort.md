@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: divisão e conquista
-categoria: ordenação / divisão e conquista
+classeDoAlgoritmo: ordenação / divisão e conquista
 entrada: Array de n elementos comparáveis
 saida: O mesmo array em ordem crescente (in-place, instável)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - pior caso O(n^2) com pivô mal escolhido
   - instável
-casosDeUso:
+exemplosDeUso:
   - Ordenação in-place de uso geral com excelente desempenho prático
   - Dados de tipos primitivos em que a estabilidade é irrelevante
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[array_dinamico|Array dinâmico]]"
@@ -84,7 +83,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

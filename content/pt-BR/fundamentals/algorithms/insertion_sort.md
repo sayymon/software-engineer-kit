@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: comparação simples
-categoria: ordenação / comparação simples
+classeDoAlgoritmo: ordenação / comparação simples
 entrada: Array de n elementos comparáveis
 saida: O mesmo array em ordem crescente (ordenação in-place)
 complexidade:
@@ -49,10 +49,9 @@ preCondicoes:
   - nenhuma
 limitacoes:
   - custo quadrático em entradas grandes e desordenadas
-casosDeUso:
+exemplosDeUso:
   - Ordenar partes pequenas dentro de Quick Sort e Timsort
   - Dados quase ordenados com inserções ocasionais
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[lista_ligada|Lista ligada]]"
@@ -80,7 +79,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

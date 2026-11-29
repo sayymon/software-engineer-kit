@@ -5,7 +5,7 @@ nome: Pesquisa e conhecimento
 aliases: []
 descricao: Pesquisar, estudar e organizar conhecimento com busca, resumo, RAG e bases pessoais.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

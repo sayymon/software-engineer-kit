@@ -2,7 +2,7 @@
 id: fastendpoints
 tipo: ferramenta
 nome: FastEndpoints
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[fastendpoints_comunidade|FastEndpoints (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/FastEndpoints/FastEndpoints
-precoMedio: 0
 licenca:
   - MIT
 tags:

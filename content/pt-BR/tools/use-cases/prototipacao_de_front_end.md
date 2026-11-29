@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[deploy_gerenciado|Deploy gerenciado]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[design_para_codigo|Design para código]]"
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
   - "[[ui_componentes_web|UI e componentes web]]"

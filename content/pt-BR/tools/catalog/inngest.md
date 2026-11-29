@@ -2,7 +2,7 @@
 id: inngest
 tipo: ferramenta
 nome: Inngest
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - PLATAFORMA
 empresa: "[[inngest_inc|Inngest Inc]]"
@@ -41,7 +41,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/inngest/inngest
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

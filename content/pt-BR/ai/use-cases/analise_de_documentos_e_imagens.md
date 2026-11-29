@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[multimodal|Multimodal]]"
   - "[[contexto_longo|Contexto longo]]"
   - "[[saida_estruturada|Saída estruturada]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[assistente_chat|Assistente de chat]]"
 ferramentasRecomendadas:

@@ -2,7 +2,7 @@
 id: kotlin_multiplatform
 tipo: ferramenta
 nome: Kotlin Multiplatform
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[jetbrains|JetBrains]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/JetBrains/kotlin
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

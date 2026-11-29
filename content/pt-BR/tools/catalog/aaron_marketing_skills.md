@@ -2,7 +2,7 @@
 id: aaron_marketing_skills
 tipo: ferramenta
 nome: Aaron Marketing Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[aaron_marketing_skills_comunidade|Aaron Marketing Skills (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/aaron-he-zhu/aaron-marketing-skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-marketing-conteudo

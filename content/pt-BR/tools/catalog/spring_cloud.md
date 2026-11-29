@@ -2,7 +2,7 @@
 id: spring_cloud
 tipo: ferramenta
 nome: Spring Cloud
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[broadcom|Broadcom]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/spring-cloud/spring-cloud-release
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

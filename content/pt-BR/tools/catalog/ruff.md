@@ -2,7 +2,7 @@
 id: ruff
 tipo: ferramenta
 nome: Ruff
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[astral|Astral]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://docs.astral.sh/ruff/
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: termux
 tipo: ferramenta
 nome: Termux
-tipos:
+formasDeEntrega:
   - APLICATIVO
 empresa: "[[termux_comunidade|Termux (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - Disponível somente no Android, confira a versão mínima do sistema na loja
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/termux/termux-app
-precoMedio: 0
 tags:
   - ferramenta
   - android-dev-produtividade

@@ -18,7 +18,7 @@ const kebab = z.string().regex(/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/);
 export const Ferramenta = z.strictObject({
   ...baseShape,
   tipo: z.literal('ferramenta'),
-  tipos: vocab.optional(),
+  formasDeEntrega: vocab.optional(),
   empresa: wikilink.or(text).optional(),
   categorias: wikilinks.optional(),
   funcionalidades: wikilinks.optional(),
@@ -26,7 +26,6 @@ export const Ferramenta = z.strictObject({
   modelos: wikilinks.optional(),
   modeloContratacao: vocab.optional(),
   precoUSD: numberOrUnverified.optional(),
-  precoMedio: z.number().optional(),
   plataformas: vocab.optional(),
   linguagens: vocab.optional(),
   porte: vocab.optional(),
@@ -81,7 +80,7 @@ export const CasoDeUso = z.strictObject({
   /** Empty string for macro level use cases (no parent). */
   macro: wikilink.or(z.literal('')).optional(),
   funcionalidadesNecessarias: wikilinks.optional(),
-  categoriasRelacionadas: wikilinks.optional(),
+  categorias: wikilinks.optional(),
   ferramentasRecomendadas: wikilinks.optional(),
   modelosRecomendados: wikilinks.optional(),
   criteriosDesempate: vocab.optional(),
@@ -166,9 +165,9 @@ export const Benchmark = z.strictObject({
   saturacao: z.enum(['baixa', 'media', 'alta', 'não verificado']).optional(),
   contaminacao: z.string().optional(),
   mantenedor: z.string().optional(),
-  urlOficial: z.string().optional(),
+  website: z.string().optional(),
   funcionalidadesMedidas: wikilinks.optional(),
-  casosDeUsoRelacionados: wikilinks.optional(),
+  casosDeUso: wikilinks.optional(),
   modelosAvaliados: wikilinks.optional(),
   resultados: z.array(resultado).optional(),
 });

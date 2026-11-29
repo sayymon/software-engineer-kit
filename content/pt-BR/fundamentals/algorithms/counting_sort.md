@@ -37,7 +37,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: sem comparação
-categoria: ordenação / sem comparação
+classeDoAlgoritmo: ordenação / sem comparação
 entrada: Array de n inteiros em um intervalo [0, k]
 saida: Array ordenado (estável quando a contagem é percorrida de trás para frente)
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - memória e tempo crescem com k
   - restrito a chaves discretas
-casosDeUso:
+exemplosDeUso:
   - Chaves inteiras com intervalo pequeno em relação a n
   - Passo interno do Radix Sort
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

@@ -27,13 +27,13 @@ type Spec = { facts: string[]; rels: string[] };
 /** Fields shown in the fact table and relation lists, per tipo. Every key needs a `f.<key>` UI string. */
 export const SPEC: Record<string, Spec> = {
   ferramenta: {
-    facts: ['empresa', 'tipos', 'modeloContratacao', 'precoUSD', 'precoMedio', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
+    facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'precoUSD', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
     rels: ['categorias', 'funcionalidades', 'casosDeUso', 'modelos'],
   },
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'] },
   'caso-de-uso': {
     facts: ['nivel', 'eixo', 'macro', 'nicho', 'criterioPadrao', 'criteriosDesempate', 'porte', 'segmentos'],
-    rels: ['funcionalidadesNecessarias', 'categoriasRelacionadas', 'ferramentasRecomendadas', 'modelosRecomendados'],
+    rels: ['funcionalidadesNecessarias', 'categorias', 'ferramentasRecomendadas', 'modelosRecomendados'],
   },
   empresa: { facts: ['setor', 'website', 'sede'], rels: ['ferramentas', 'modelos'] },
   modelo: {
@@ -41,14 +41,14 @@ export const SPEC: Record<string, Spec> = {
     rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'benchmarks'],
   },
   benchmark: {
-    facts: ['area', 'avalia', 'metodo', 'metrica', 'escala', 'limitacoes', 'saturacao', 'contaminacao', 'mantenedor', 'urlOficial'],
-    rels: ['funcionalidadesMedidas', 'casosDeUsoRelacionados', 'modelosAvaliados'],
+    facts: ['area', 'avalia', 'metodo', 'metrica', 'escala', 'limitacoes', 'saturacao', 'contaminacao', 'mantenedor', 'website'],
+    rels: ['funcionalidadesMedidas', 'casosDeUso', 'modelosAvaliados'],
   },
   funcionalidade: { facts: [], rels: [] },
-  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroesRelacionados', 'casosDeUso', 'ferramentas', 'notaCompleta'] },
+  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroes', 'casosDeUso', 'ferramentas', 'notaCompleta'] },
   algoritmo: {
-    facts: ['area', 'subarea', 'categoria', 'entrada', 'saida'],
-    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes', 'casosDeUsoKit', 'ferramentas'],
+    facts: ['area', 'subarea', 'classeDoAlgoritmo', 'entrada', 'saida'],
+    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes', 'ferramentas'],
   },
   'estrutura-de-dados': {
     facts: ['familia', 'memoria'],
@@ -60,10 +60,10 @@ export const SPEC: Record<string, Spec> = {
     rels: ['stacks', 'padroes', 'categorias', 'ferramentas', 'casosDeUso', 'certificacoes'],
   },
   certificacao: {
-    facts: ['emissor', 'emissorEmpresa', 'area', 'nivel', 'formato', 'custoUSD', 'validade', 'renovacao', 'preRequisitos', 'oQueComprova', 'paraQuem', 'urlOficial', 'status', 'observacoes'],
-    rels: ['ferramentasRelacionadas', 'categoriasRelacionadas', 'habilidadesRelacionadas'],
+    facts: ['emissor', 'emissorEmpresa', 'area', 'nivel', 'formato', 'custoUSD', 'validade', 'renovacao', 'preRequisitos', 'oQueComprova', 'paraQuem', 'website', 'status', 'observacoes'],
+    rels: ['ferramentas', 'categorias', 'habilidadesRelacionadas'],
   },
-  licenca: { facts: ['spdx', 'tipoLicenca', 'aprovacaoOSI', 'aprovacaoFSF', 'clausulaPatentes', 'urlOficial', 'dataVerificacao'], rels: ['ferramentasRelacionadas'] },
+  licenca: { facts: ['spdx', 'tipoLicenca', 'aprovacaoOSI', 'aprovacaoFSF', 'clausulaPatentes', 'website', 'dataVerificacao'], rels: ['ferramentas'] },
   hub: { facts: [], rels: [] },
   jornada: { facts: ['perfil'], rels: ['certificacoes', 'competencias'] },
   competencia: { facts: ['area', 'meiaVida', 'estudo'], rels: ['habilidades', 'certificacoes'] },
@@ -95,13 +95,13 @@ export const SPEC: Record<string, Spec> = {
 
 /** Extra keys rendered by dedicated blocks. Listed so the UI string test covers them. */
 export const EXTRA_FIELD_KEYS = [
-  'exemplo', 'quando_usar', 'quando_evitar', 'tradeoffs', 'consequencias', 'variacoes', 'preCondicoes', 'limitacoes', 'casosDeUso',
+  'exemplo', 'quando_usar', 'quando_evitar', 'tradeoffs', 'consequencias', 'variacoes', 'preCondicoes', 'limitacoes', 'casosDeUso', 'exemplosDeUso',
   'tempoMelhor', 'tempoMedio', 'tempoPior', 'observacao', 'memoria', 'operacoes', 'propriedades', 'casosDeBorda', 'implementacao',
   'linguagemReferencia', 'versao', 'bibliotecaPadrao', 'papel', 'categoria', 'obrigatorio', 'lacuna', 'instancias', 'nome', 'descricao',
   'ferramentas', 'linguagens', 'favorece', 'contra', 'preferir', 'semAlternativa', 'outrosArquetipos', 'quando', 'perguntasDecisao',
   'passos', 'comoFazerHoje', 'armadilhas', 'validacao', 'preRequisitos', 'verificacao', 'depende', 'comandos', 'versaoTestada',
   'fonteUrl', 'como_aplicar', 'resultado_esperado', 'etapas', 'itens', 'niveis', 'faixasPadrao', 'resultados', 'valor', 'origem', 'fonte',
-  'data', 'modelo', 'unidade', 'nota', 'permissoes', 'quandoUsar', 'quandoEvitar', 'compatibilidade', 'fontes', 'tags', 'aliases',
+  'data', 'modelo', 'unidade', 'nota', 'permissoes', 'compatibilidade', 'fontes', 'tags', 'aliases',
   'slots', 'condicoes', 'checklist', 'titulo', 'dominio', 'nivelItem', 'maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais',
   'evidencias', 'detalhe', 'raias', 'responsabilidade', 'orquestradora', 'playbooks', 'perguntas_chave', 'resumo',
 ];
@@ -329,7 +329,7 @@ function algoritmo(ctx: Ctx, page: Page): string {
     section(ctx.t('s.complexity'), cx + (c.observacao ? `<p class="muted">${inline(ctx, c.observacao)}</p>` : '')) +
     section(label(ctx, 'preCondicoes'), val(ctx, d.preCondicoes)) +
     section(label(ctx, 'limitacoes'), val(ctx, d.limitacoes)) +
-    section(label(ctx, 'casosDeUso'), val(ctx, d.casosDeUso)) +
+    section(label(ctx, 'exemplosDeUso'), val(ctx, d.exemplosDeUso)) +
     conceitual(ctx, d) +
     implementacao(ctx, d) +
     relations(ctx, d, SPEC.algoritmo.rels)
@@ -351,7 +351,7 @@ function estrutura(ctx: Ctx, page: Page): string {
     section(label(ctx, 'propriedades'), val(ctx, d.propriedades)) +
     section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs)) +
     section(label(ctx, 'casosDeBorda'), val(ctx, d.casosDeBorda)) +
-    section(label(ctx, 'casosDeUso'), val(ctx, d.casosDeUso)) +
+    section(label(ctx, 'exemplosDeUso'), val(ctx, d.exemplosDeUso)) +
     conceitual(ctx, d) +
     implementacao(ctx, d) +
     relations(ctx, d, SPEC['estrutura-de-dados'].rels)
@@ -482,8 +482,8 @@ function licenca(ctx: Ctx, page: Page): string {
     list('condicoes') +
     list('limitacoes') +
     list('compatibilidade') +
-    list('quandoUsar') +
-    list('quandoEvitar') +
+    list('quando_usar') +
+    list('quando_evitar') +
     (tools.length ? section(label(ctx, 'ferramentas'), `<ul class="links">${tools.map((p) => `<li>${anchor(ctx, p)}</li>`).join('')}</ul>`, 'rel') : '') +
     relations(ctx, d, SPEC.licenca.rels)
   );

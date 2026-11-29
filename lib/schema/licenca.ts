@@ -26,13 +26,13 @@ export const Licenca = z.strictObject({
   limitacoes: z.array(text).min(1),
   clausulaPatentes: text,
   compatibilidade: z.array(text).min(1),
-  quandoUsar: z.array(text).min(1),
-  quandoEvitar: z.array(text).min(1),
+  quando_usar: z.array(text).min(1),
+  quando_evitar: z.array(text).min(1),
   aprovacaoOSI: aprovacao,
   aprovacaoFSF: aprovacao,
-  urlOficial: httpsUrl,
+  website: httpsUrl,
   /** Tools listed by hand. The tools that declare this license in `ferramenta.licenca` are listed by the site automatically. */
-  ferramentasRelacionadas: wikilinks.optional(),
+  ferramentas: wikilinks.optional(),
 });
 export const LICENCA_TRANSLATABLE = [
   ...BASE_TRANSLATABLE,
@@ -41,6 +41,6 @@ export const LICENCA_TRANSLATABLE = [
   'limitacoes',
   'clausulaPatentes',
   'compatibilidade',
-  'quandoUsar',
-  'quandoEvitar',
+  'quando_usar',
+  'quando_evitar',
 ] as const;

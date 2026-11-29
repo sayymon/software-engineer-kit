@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Cache stampede exige locks ou expiração com jitter
   - TTL e política de invalidação são decisões de negócio
-padroesRelacionados:
+padroes:
   - "[[backpressure|Backpressure]]"
   - "[[database_per_service|Database per Service]]"
   - "[[rate_limiting|Rate Limiting (padrão)]]"

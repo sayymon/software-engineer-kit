@@ -2,7 +2,7 @@
 id: dask
 tipo: ferramenta
 nome: Dask
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[numfocus|NumFOCUS]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/dask/dask
-precoMedio: 0
 tags:
   - ferramenta
   - dados-analise-python

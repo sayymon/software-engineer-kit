@@ -2,7 +2,7 @@
 id: webflow
 tipo: ferramenta
 nome: Webflow
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[webflow_inc|Webflow Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://webflow.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - cms

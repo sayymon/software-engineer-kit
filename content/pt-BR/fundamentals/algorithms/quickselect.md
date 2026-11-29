@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: divisao-e-conquista
 subarea: seleção
-categoria: divisão e conquista / seleção
+classeDoAlgoritmo: divisão e conquista / seleção
 entrada: Array de n elementos e um índice k
 saida: O k-ésimo menor elemento
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - pior caso quadrático com pivôs ruins
   - reordena o array de entrada
-casosDeUso:
+exemplosDeUso:
   - Medianas, percentis e top-k sem ordenação completa
   - Estatísticas rápidas em grandes volumes
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

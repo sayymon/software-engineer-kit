@@ -85,7 +85,7 @@ padroes:
 ferramentas:
   - "[[redis|Redis (ferramenta)]]"
   - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
-casosDeUso:
+exemplosDeUso:
   - Caches e armazenamento chave-valor
   - Deduplicação e contagem de eventos
 aliases: []

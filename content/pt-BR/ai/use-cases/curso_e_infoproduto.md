@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_video|Geração de vídeo]]"
   - "[[transcricao_de_audio|Transcrição de áudio]]"
   - "[[geracao_de_imagem|Geração de imagem]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[edicao_video|Edição de vídeo]]"
   - "[[apresentacoes_slides|Apresentações e slides]]"

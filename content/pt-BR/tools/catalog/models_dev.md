@@ -2,7 +2,7 @@
 id: models_dev
 tipo: ferramenta
 nome: models.dev
-tipos:
+formasDeEntrega:
   - SITE
   - UTILITARIO
 empresa: "[[models_dev_comunidade|models.dev (comunidade)]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sst/models.dev
-precoMedio: 0
 licenca:
   - MIT
 tags:

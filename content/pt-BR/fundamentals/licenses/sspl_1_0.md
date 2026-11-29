@@ -24,15 +24,15 @@ clausulaPatentes: 'Concessão explícita herdada da estrutura da GPL-3.0: cada c
 compatibilidade:
 - Mesma estrutura da GPL-3.0 com a seção 13 ampliada
 - A lista SPDX registra a SSPL-1.0 como não aprovada pela OSI
-quandoUsar:
+quando_usar:
 - Empresas que querem impedir provedores de nuvem de vender o produto como serviço sem retorno
 - Uso interno e produtos que consomem o software sem oferecê-lo como serviço
-quandoEvitar:
+quando_evitar:
 - Projetos que desejam estatuto de código aberto
 - Adotantes que operam o software como serviço para terceiros e não podem abrir a pilha
 aprovacaoOSI: false
 aprovacaoFSF: não verificado
-urlOficial: https://www.mongodb.com/legal/licensing/server-side-public-license
+website: https://www.mongodb.com/legal/licensing/server-side-public-license
 fonte_ids:
 - spdx_sspl_1_0
 - mongodb_sspl

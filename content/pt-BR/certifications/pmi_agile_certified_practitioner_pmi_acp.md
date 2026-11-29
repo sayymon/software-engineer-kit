@@ -15,13 +15,13 @@ renovacao: 30 PDUs por ciclo de 3 anos
 preRequisitos: 2 anos de experiência ágil nos últimos 5 anos (ou diploma acreditado com 1 ano, ou certificação ágil de terceiro com 1 ano) e 21 horas de formação ágil
 oQueComprova: Domínio de abordagens ágeis e de entrega adaptativa
 paraQuem: Líderes de times ágeis e gerentes de projeto
-urlOficial: https://www.pmi.org/certifications/agile-acp
+website: https://www.pmi.org/certifications/agile-acp
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Taxa do exame só apareceu em fontes de terceiros, não verificado.
-ferramentasRelacionadas:
+ferramentas:
   - "[[jira|Jira (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -2,7 +2,7 @@
 id: postgresql
 tipo: ferramenta
 nome: PostgreSQL
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[postgresql_global_development_group|PostgreSQL Global Development Group]]"
@@ -39,7 +39,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/postgres/postgres
-precoMedio: 0
 tags:
   - ferramenta
   - banco-relacional

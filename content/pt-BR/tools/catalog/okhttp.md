@@ -2,7 +2,7 @@
 id: okhttp
 tipo: ferramenta
 nome: OkHttp
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[block_inc|Block Inc]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/square/okhttp
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

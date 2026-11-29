@@ -45,7 +45,7 @@ tradeoffs:
 consequencias:
   - Sempre cancele a assinatura para evitar vazamento de memória
   - É a versão em processo do Publish-Subscribe
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[chain_of_responsibility|Chain of Responsibility (GoF)]]"
   - "[[command|Command (GoF)]]"

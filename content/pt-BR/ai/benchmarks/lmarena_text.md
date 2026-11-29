@@ -15,12 +15,12 @@ limitacoes: Mede preferência, e acerto factual ou segurança ficam fora. Estilo
 saturacao: não verificado
 contaminacao: Prompts vêm de usuários reais e mudam continuamente. Risco de vazamento baixo, não verificado.
 mantenedor: LMArena (UC Berkeley)
-urlOficial: https://lmarena.ai/
+website: https://lmarena.ai/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"
 modelosAvaliados:

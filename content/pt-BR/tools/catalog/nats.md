@@ -2,7 +2,7 @@
 id: nats
 tipo: ferramenta
 nome: NATS
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/nats-io/nats-server
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

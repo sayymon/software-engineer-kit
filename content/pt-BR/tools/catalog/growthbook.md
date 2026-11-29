@@ -2,7 +2,7 @@
 id: growthbook
 tipo: ferramenta
 nome: GrowthBook
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[growthbook_inc|GrowthBook Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/growthbook/growthbook
-precoMedio: 0
 licenca:
   - MIT
 tags:

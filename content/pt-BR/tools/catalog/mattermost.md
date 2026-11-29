@@ -2,7 +2,7 @@
 id: mattermost
 tipo: ferramenta
 nome: Mattermost
-tipos:
+formasDeEntrega:
   - SAAS
   - APLICATIVO
 empresa: "[[mattermost_inc|Mattermost Inc]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/mattermost/mattermost
-precoMedio: 0
 licenca:
   - MIT
 tags:

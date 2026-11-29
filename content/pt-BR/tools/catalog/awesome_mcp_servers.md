@@ -2,7 +2,7 @@
 id: awesome_mcp_servers
 tipo: ferramenta
 nome: Awesome MCP Servers
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[awesome_mcp_servers_comunidade|Awesome MCP Servers (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/punkpeye/awesome-mcp-servers
-precoMedio: 0
 licenca:
   - MIT
 tags:

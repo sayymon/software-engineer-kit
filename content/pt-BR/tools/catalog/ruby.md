@@ -2,7 +2,7 @@
 id: ruby
 tipo: ferramenta
 nome: Ruby
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[ruby_lang_comunidade|Ruby lang (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://www.ruby-lang.org/en/about/license.txt
-precoMedio: 0
 licenca:
   - BSD-2-Clause
 tags:

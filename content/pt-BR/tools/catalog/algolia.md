@@ -2,7 +2,7 @@
 id: algolia
 tipo: ferramenta
 nome: Algolia
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[algolia_inc|Algolia Inc]]"
@@ -38,7 +38,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 10 mil buscas por mês; excedente cobrado)
 dataVerificacao: 2026-11-21
 fontePreco: https://www.algolia.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - busca-analitico

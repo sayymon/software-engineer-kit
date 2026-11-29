@@ -29,7 +29,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: memoização
-categoria: programação dinâmica / memoização
+classeDoAlgoritmo: programação dinâmica / memoização
 entrada: Inteiro n
 saida: F(n)
 complexidade:
@@ -43,10 +43,9 @@ preCondicoes:
 limitacoes:
   - recursão profunda para n grande (prefira a versão iterativa)
   - números crescem rápido e exigem inteiros grandes
-casosDeUso:
+exemplosDeUso:
   - Introdução à programação dinâmica e à memoização
   - Qualquer recursão com subproblemas repetidos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[tabela_hash|Tabela hash]]"
@@ -72,7 +71,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

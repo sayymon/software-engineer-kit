@@ -2,7 +2,7 @@
 id: ollama
 tipo: ferramenta
 nome: Ollama
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[ollama_inc|Ollama Inc]]"
@@ -56,7 +56,6 @@ restricoes:
   - performance depende do hardware local
 dataVerificacao: 2026-11-20
 fontePreco: https://ollama.com
-precoMedio: 0
 tags:
   - ferramenta
   - ia

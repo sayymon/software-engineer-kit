@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: backtracking
 subarea: enumeração
-categoria: backtracking / enumeração
+classeDoAlgoritmo: backtracking / enumeração
 entrada: Conjunto de n elementos
 saida: Todas as permutações ou todos os subconjuntos
 complexidade:
@@ -49,10 +49,9 @@ preCondicoes:
   - n pequeno (a saída cresce exponencialmente ou fatorialmente)
 limitacoes:
   - inviável para n acima de cerca de 20 em subconjuntos e 10 em permutações
-casosDeUso:
+exemplosDeUso:
   - Testes combinatórios e enumeração de configurações
   - Base de soluções de busca exaustiva com poda
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[pilha|Pilha]]"
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

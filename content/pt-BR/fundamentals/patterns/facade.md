@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Serviços de aplicação em camadas e SDKs de alto nível são fachadas
   - Facades do Laravel dão acesso estático a serviços do contêiner
-padroesRelacionados:
+padroes:
   - "[[adapter|Adapter (GoF)]]"
   - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
   - "[[mediator|Mediator (GoF)]]"

@@ -30,10 +30,10 @@ describe('license notes', () => {
     expect(checkLicenses(withNote('mit', { condicoes: [] })).join('\n')).toMatch(/mit: condicoes/);
   });
   it('flags an official url that is not https', () => {
-    expect(checkLicenses(withNote('mit', { urlOficial: 'http://opensource.org/license/mit' })).join('\n')).toMatch(/urlOficial/);
+    expect(checkLicenses(withNote('mit', { website: 'http://opensource.org/license/mit' })).join('\n')).toMatch(/website/);
   });
   it('flags a host that is not an official license host', () => {
-    expect(checkLicenses(withNote('mit', { urlOficial: 'https://example.org/mit' })).join('\n')).toMatch(/not an official license host/);
+    expect(checkLicenses(withNote('mit', { website: 'https://example.org/mit' })).join('\n')).toMatch(/not an official license host/);
   });
   it('flags a guess without the unverified marker and accepts it with the marker', () => {
     expect(checkLicenses(withNote('mit', { clausulaPatentes: 'Provavelmente cobre patentes.' })).join('\n')).toMatch(/guess/);

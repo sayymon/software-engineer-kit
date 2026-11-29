@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: árvore geradora mínima
-categoria: grafos / árvore geradora mínima
+classeDoAlgoritmo: grafos / árvore geradora mínima
 entrada: Grafo não dirigido, conexo e ponderado
 saida: Árvore geradora de menor peso total
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - somente grafos não dirigidos
   - em grafos esparsos Kruskal costuma ser mais simples
-casosDeUso:
+exemplosDeUso:
   - Grafos densos representados por lista de adjacência
   - Construção incremental de uma rede a partir de um nó
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

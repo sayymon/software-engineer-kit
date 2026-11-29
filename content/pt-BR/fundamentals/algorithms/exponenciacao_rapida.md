@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: divisao-e-conquista
 subarea: aritmética
-categoria: divisão e conquista / aritmética
+classeDoAlgoritmo: divisão e conquista / aritmética
 entrada: Base a, expoente inteiro n e, opcionalmente, módulo m
 saida: a^n (ou a^n mod m)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - o tamanho dos números pode crescer sem módulo
   - overflow em inteiros de largura fixa
-casosDeUso:
+exemplosDeUso:
   - Criptografia e potências modulares
   - Fibonacci por matrizes e recorrências lineares
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

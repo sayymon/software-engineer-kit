@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[ide_ia|IDE com IA]]"
 ferramentasRecomendadas:

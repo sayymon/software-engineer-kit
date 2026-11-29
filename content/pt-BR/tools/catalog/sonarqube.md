@@ -2,7 +2,7 @@
 id: sonarqube
 tipo: ferramenta
 nome: SonarQube
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[sonar_source_sarl|SonarSource Sàrl]]"
@@ -37,7 +37,6 @@ restricoes:
   - análise de branch e de pull request só nas edições comerciais; a Community Build não inclui
 dataVerificacao: 2026-11-27
 fontePreco: https://www.sonarsource.com/plans-and-pricing/
-precoMedio: 34
 licenca:
   - LGPL-3.0-only
 tags:

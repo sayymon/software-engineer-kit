@@ -2,7 +2,7 @@
 id: apache_kafka
 tipo: ferramenta
 nome: Apache Kafka
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[apache_software_foundation|Apache Software Foundation]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/apache/kafka
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

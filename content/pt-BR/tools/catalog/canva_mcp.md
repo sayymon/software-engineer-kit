@@ -2,7 +2,7 @@
 id: canva_mcp
 tipo: ferramenta
 nome: Canva MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[canva_pty_ltd|Canva Pty Ltd]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - mcp-design

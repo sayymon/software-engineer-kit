@@ -23,15 +23,15 @@ clausulaPatentes: Concessão explícita nos limites da licença, que termina par
 compatibilidade:
 - Uso interno e produtos embutidos que não oferecem o software como serviço seguem permitidos
 - Não é compatível com a definição de código aberto da OSI
-quandoUsar:
+quando_usar:
 - Empresas que querem código visível e proteção contra revenda como serviço gerenciado
 - Quem adota o software como componente interno ou embutido em produto próprio
-quandoEvitar:
+quando_evitar:
 - Provedores que pretendem oferecer o software como serviço gerenciado
 - Projetos que exigem estatuto de código aberto
 aprovacaoOSI: false
 aprovacaoFSF: não verificado
-urlOficial: https://www.elastic.co/licensing/elastic-license
+website: https://www.elastic.co/licensing/elastic-license
 fonte_ids:
 - spdx_elastic_2_0
 - elastic_texto_oficial

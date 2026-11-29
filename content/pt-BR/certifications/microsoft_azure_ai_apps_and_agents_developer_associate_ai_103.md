@@ -16,12 +16,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Capacidade de desenvolver aplicações e agentes de IA no Azure
 paraQuem: Desenvolvedores de aplicações e agentes de IA no Azure
-urlOficial: https://learn.microsoft.com/en-us/credentials/browse/?roles=ai-engineer&credential_types=certification
+website: https://learn.microsoft.com/en-us/credentials/browse/?roles=ai-engineer&credential_types=certification
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Substitui o AI-102 (Azure AI Engineer Associate), cuja página oficial informa certificação aposentada. A substituição foi confirmada em respostas oficiais no Microsoft Q&A. A página própria do AI-103 retornou 404 em 2026-11-22.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
 habilidadesRelacionadas: []
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

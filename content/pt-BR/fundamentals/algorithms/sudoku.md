@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: backtracking
 subarea: satisfação de restrições
-categoria: backtracking / satisfação de restrições
+classeDoAlgoritmo: backtracking / satisfação de restrições
 entrada: Grade 9 x 9 parcialmente preenchida
 saida: Grade completa válida ou indicação de que não há solução
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - pior caso exponencial
   - grades inválidas exigem validação prévia
-casosDeUso:
+exemplosDeUso:
   - Quebra-cabeças e alocações com restrições
   - Introdução a solvers de satisfação de restrições
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

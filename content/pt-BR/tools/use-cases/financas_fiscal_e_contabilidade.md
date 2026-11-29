@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[geracao_de_infografico|Geração de infográfico]]"
-categoriasRelacionadas:
+categorias:
   - "[[erp|ERP]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"

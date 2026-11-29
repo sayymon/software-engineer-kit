@@ -2,7 +2,7 @@
 id: mcp_filesystem
 tipo: ferramenta
 nome: MCP Filesystem
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[model_context_protocol|Model Context Protocol]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - confirme o transporte (stdio ou HTTP) na documentação do servidor
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/modelcontextprotocol/servers
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - O limiar de similaridade precisa ser medido com exemplos reais
   - Escopo do cache por tenant e por versão de prompt evita vazamentos
-padroesRelacionados:
+padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[model_cascade|Model Cascade]]"
   - "[[rag|RAG (padrão)]]"

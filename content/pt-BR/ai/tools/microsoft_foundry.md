@@ -2,7 +2,7 @@
 id: microsoft_foundry
 tipo: ferramenta
 nome: Microsoft Foundry
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[microsoft|Microsoft]]"
@@ -47,7 +47,6 @@ restricoes:
   - juiz de avaliação em preview, sem SLA
 dataVerificacao: 2026-11-21
 fontePreco: https://commandline.microsoft.com/microsoft-decision-model-ga/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

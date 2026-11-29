@@ -2,7 +2,7 @@
 id: flutter
 tipo: ferramenta
 nome: Flutter
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[google|Google]]"
 aliases:
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/flutter/flutter
-precoMedio: 0
 tags:
   - ferramenta
   - mobile-multiplataforma

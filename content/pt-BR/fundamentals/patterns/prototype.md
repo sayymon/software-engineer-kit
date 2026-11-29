@@ -42,7 +42,7 @@ tradeoffs:
 consequencias:
   - Linguagens como JavaScript têm o mecanismo de protótipo nativo
   - Copy-on-write e structuredClone cobrem casos comuns
-padroesRelacionados:
+padroes:
   - "[[abstract_factory|Abstract Factory (GoF)]]"
   - "[[builder|Builder (GoF)]]"
   - "[[factory_method|Factory Method (GoF)]]"

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: sequências
-categoria: programação dinâmica / sequências
+classeDoAlgoritmo: programação dinâmica / sequências
 entrada: Sequência de n números
 saida: Comprimento da LIS e uma subsequência que a realiza
 complexidade:
@@ -49,10 +49,9 @@ preCondicoes:
   - elementos comparáveis
 limitacoes:
   - a versão O(n log n) exige reconstrução adicional para recuperar a subsequência
-casosDeUso:
+exemplosDeUso:
   - Empilhamento de caixas, envelopes e tarefas ordenadas
   - Análise de tendências em séries
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -77,7 +76,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

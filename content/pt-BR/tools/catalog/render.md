@@ -2,7 +2,7 @@
 id: render
 tipo: ferramenta
 nome: Render
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[render_services|Render Services]]"
@@ -36,7 +36,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Hobby gratuito mais computação)
 dataVerificacao: 2026-11-21
 fontePreco: https://render.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - paas-aplicacoes

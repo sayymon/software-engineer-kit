@@ -5,7 +5,7 @@ nome: Dados e analytics
 aliases: []
 descricao: Ingerir, transformar, analisar e visualizar dados, de ETL a painéis e classificação em volume.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

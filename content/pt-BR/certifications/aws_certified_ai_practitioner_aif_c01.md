@@ -16,13 +16,13 @@ renovacao: Nova versão do exame ou AWS Certified Machine Learning Engineer Asso
 preRequisitos: Nenhum obrigatório
 oQueComprova: Conhecimento de conceitos de IA, ML e IA generativa e dos serviços AWS relacionados
 paraQuem: Perfis técnicos e de negócio que adotam IA na AWS
-urlOficial: https://aws.amazon.com/certification/certified-ai-practitioner/
+website: https://aws.amazon.com/certification/certified-ai-practitioner/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 100 USD, duração e validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

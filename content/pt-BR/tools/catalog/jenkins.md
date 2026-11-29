@@ -2,7 +2,7 @@
 id: jenkins
 tipo: ferramenta
 nome: Jenkins
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[jenkins_comunidade|Jenkins (comunidade)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - servidor self-hosted gerenciado pela própria equipe, com instalação, upgrades e manutenção de plugins sob responsabilidade do time
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/jenkinsci/jenkins
-precoMedio: 0
 licenca:
   - MIT
 tags:

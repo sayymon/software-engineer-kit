@@ -16,13 +16,13 @@ limitacoes: O harness, o esforço de raciocínio e o número de tentativas mudam
 saturacao: media
 contaminacao: Tarefas públicas. Vazamento não verificado.
 mantenedor: Terminal-Bench (Laude Institute e Stanford)
-urlOficial: https://www.tbench.ai/
+website: https://www.tbench.ai/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[edicao_de_codebase|Edição de codebase]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
   - "[[programacao_em_par|Programação em par]]"

@@ -6,7 +6,7 @@ aliases:
   - industria-e-supply-chain-grande-empresa
 descricao: Conectar planta, fornecedores e finanças com ERP corporativo, dados de sensores, data warehouse e RH global.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[erp|ERP]]"
   - "[[serie_temporal|Série temporal]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"

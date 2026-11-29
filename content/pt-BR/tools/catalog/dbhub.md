@@ -2,7 +2,7 @@
 id: dbhub
 tipo: ferramenta
 nome: DBHub
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[bytebase|Bytebase]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - use credenciais somente leitura em bases reais
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/bytebase/dbhub
-precoMedio: 0
 licenca:
   - MIT
 tags:

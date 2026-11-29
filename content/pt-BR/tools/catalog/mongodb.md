@@ -2,7 +2,7 @@
 id: mongodb
 tipo: ferramenta
 nome: MongoDB
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[mongodb_inc|MongoDB Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - "licença Server Side Public License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/mongodb/mongo
-precoMedio: 0
 tags:
   - ferramenta
   - banco-documentos

@@ -2,7 +2,7 @@
 id: testify
 tipo: ferramenta
 nome: Testify
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[testify_comunidade|Testify (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/stretchr/testify
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: opensearch
 tipo: ferramenta
 nome: OpenSearch
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[opensearch_software_foundation|OpenSearch Software Foundation]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/opensearch-project/OpenSearch
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -6,7 +6,7 @@ aliases:
   - fintech-media-empresa
 descricao: Operar produto financeiro com consistência de dados, identidade segura, observabilidade e infraestrutura reproduzível.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[banco_relacional|Banco relacional]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"

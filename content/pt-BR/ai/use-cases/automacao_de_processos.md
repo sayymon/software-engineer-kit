@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[tool_use_funcionalidade|Tool use]]"
-categoriasRelacionadas:
+categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"

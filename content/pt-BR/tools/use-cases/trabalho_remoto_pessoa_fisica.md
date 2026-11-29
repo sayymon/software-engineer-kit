@@ -6,7 +6,7 @@ aliases:
   - trabalho-remoto-pessoa-fisica
 descricao: Organizar tarefas, reuniões e conhecimento de quem trabalha de casa, com comunicação assíncrona e registro das decisões.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[gestao_projetos|Gestão de projetos]]"

@@ -14,12 +14,12 @@ limitacoes: Os fornecedores reportam a variante MMMU-Pro, e a escolha entre com 
 saturacao: media
 contaminacao: Conjunto público. Vazamento não verificado.
 mantenedor: MMMU (Yue et al.)
-urlOficial: https://mmmu-benchmark.github.io/
+website: https://mmmu-benchmark.github.io/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[multimodal|Multimodal]]"
   - "[[raciocinio|Raciocínio]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
 modelosAvaliados:

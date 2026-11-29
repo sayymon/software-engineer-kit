@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: busca
 subarea: em sequência ordenada
-categoria: busca / em sequência ordenada
+classeDoAlgoritmo: busca / em sequência ordenada
 entrada: Vetor ordenado de números distribuídos de forma aproximadamente uniforme e um alvo
 saida: Posição do valor ou ausente
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - degrada para O(n) em distribuições enviesadas
   - restrita a chaves numéricas
-casosDeUso:
+exemplosDeUso:
   - Grandes tabelas ordenadas de números uniformes
   - Índices de séries temporais regulares
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

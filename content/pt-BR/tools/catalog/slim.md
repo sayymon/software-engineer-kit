@@ -2,7 +2,7 @@
 id: slim
 tipo: ferramenta
 nome: Slim
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[slim_comunidade|Slim (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/slimphp/Slim
-precoMedio: 0
 licenca:
   - MIT
 tags:

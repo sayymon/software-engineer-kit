@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Valide sempre com Pydantic ou Zod mesmo com decodificação restrita
   - Versione os schemas junto do código
-padroesRelacionados:
+padroes:
   - "[[guardrails_llm|Guardrails]]"
   - "[[prompt_chaining|Prompt Chaining]]"
   - "[[tool_use|Tool Use (padrão)]]"

@@ -2,7 +2,7 @@
 id: obsidian
 tipo: ferramenta
 nome: Obsidian
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[obsidian_empresa|Obsidian (empresa)]]"
@@ -46,7 +46,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://obsidian.md/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - documentacao-diagramas

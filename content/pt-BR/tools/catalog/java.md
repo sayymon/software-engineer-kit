@@ -2,7 +2,7 @@
 id: java
 tipo: ferramenta
 nome: Java
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[oracle|Oracle]]"
@@ -38,7 +38,6 @@ restricoes:
   - "heap da JVM consome mais memória que runtimes nativos como Go e Rust"
 dataVerificacao: 2026-11-27
 fontePreco: https://openjdk.org/
-precoMedio: 0
 licenca:
   - GPL-2.0-only
 tags:

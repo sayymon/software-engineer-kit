@@ -37,7 +37,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: comparação simples
-categoria: ordenação / comparação simples
+classeDoAlgoritmo: ordenação / comparação simples
 entrada: Array de n elementos comparáveis
 saida: O mesmo array em ordem crescente (in-place)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
   - nenhuma
 limitacoes:
   - sempre quadrático, mesmo com a entrada ordenada
-casosDeUso:
+exemplosDeUso:
   - Escrita em memória é muito cara e o número de trocas precisa ser mínimo (no máximo n-1)
   - Ensino de ordenação e conjuntos muito pequenos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

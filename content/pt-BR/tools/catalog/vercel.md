@@ -2,7 +2,7 @@
 id: vercel
 tipo: ferramenta
 nome: Vercel
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[vercel_inc|Vercel Inc]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://vercel.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - paas-aplicacoes

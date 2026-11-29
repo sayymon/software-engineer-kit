@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[contexto_longo|Contexto longo]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"

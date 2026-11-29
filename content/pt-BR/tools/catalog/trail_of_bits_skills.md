@@ -2,7 +2,7 @@
 id: trail_of_bits_skills
 tipo: ferramenta
 nome: Trail of Bits Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[trail_of_bits|Trail of Bits]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/trailofbits/skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-seguranca

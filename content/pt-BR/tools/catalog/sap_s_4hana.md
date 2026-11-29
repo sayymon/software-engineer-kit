@@ -2,7 +2,7 @@
 id: sap_s_4hana
 tipo: ferramenta
 nome: SAP S/4HANA
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[sap_se|SAP SE]]"
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - erp

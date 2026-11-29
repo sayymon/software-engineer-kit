@@ -8,7 +8,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[geracao_de_audio|Geração de áudio]]"
   - "[[transcricao_de_audio|Transcrição de áudio]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[musica_audio|Música e áudio]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"

@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Orquestradores de workflow aplicam máquinas de estado em escala de serviços
   - Sagas são máquinas de estado distribuídas
-padroesRelacionados:
+padroes:
   - "[[memento|Memento (GoF)]]"
   - "[[saga_orquestrada|SAGA Orquestrada]]"
   - "[[strategy|Strategy (GoF)]]"

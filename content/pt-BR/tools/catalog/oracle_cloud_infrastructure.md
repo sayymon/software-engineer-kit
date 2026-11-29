@@ -2,7 +2,7 @@
 id: oracle_cloud_infrastructure
 tipo: ferramenta
 nome: Oracle Cloud Infrastructure
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[oracle|Oracle]]"
@@ -34,7 +34,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (camada Always Free; excedente cobrado por uso)
 dataVerificacao: 2026-11-21
 fontePreco: https://www.oracle.com/cloud/free/
-precoMedio: 0
 tags:
   - ferramenta
   - nuvem-publica-generalista

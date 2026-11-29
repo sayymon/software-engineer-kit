@@ -42,7 +42,7 @@ tradeoffs:
 consequencias:
   - Em injeção de dependência, o contêiner assume o papel da fábrica
   - A variação com parâmetro (simple factory) é comum e mais enxuta
-padroesRelacionados:
+padroes:
   - "[[abstract_factory|Abstract Factory (GoF)]]"
   - "[[builder|Builder (GoF)]]"
   - "[[prototype|Prototype (GoF)]]"

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[multimodal|Multimodal]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[transcricao_de_audio|Transcrição de áudio]]"
-categoriasRelacionadas:
+categorias:
   - "[[design_para_codigo|Design para código]]"
   - "[[ui_componentes_web|UI e componentes web]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"

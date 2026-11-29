@@ -177,7 +177,7 @@
         "minLength": 1
       }
     },
-    "padroesRelacionados": {
+    "padroes": {
       "type": "array",
       "items": {
         "type": "string",

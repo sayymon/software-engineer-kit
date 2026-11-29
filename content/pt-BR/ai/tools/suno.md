@@ -2,7 +2,7 @@
 id: suno
 tipo: ferramenta
 nome: Suno
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[suno_inc|Suno Inc]]"
@@ -37,7 +37,6 @@ restricoes:
   - Uso comercial de faixas geradas por IA depende do plano e dos termos de cada serviço
 dataVerificacao: 2026-11-21
 fontePreco: https://suno.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: guloso
 subarea: escalonamento
-categoria: algoritmos gulosos / escalonamento
+classeDoAlgoritmo: algoritmos gulosos / escalonamento
 entrada: Lista de n atividades com início e fim
 saida: Maior conjunto de atividades mutuamente compatíveis
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - maximiza a quantidade de atividades, e não o valor ou a duração total
   - pesos nas atividades exigem programação dinâmica
-casosDeUso:
+exemplosDeUso:
   - Agendamento de salas, janelas de manutenção e tarefas
   - Escalonamento de intervalos sem sobreposição
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

@@ -2,7 +2,7 @@
 id: aws_amplify
 tipo: ferramenta
 nome: AWS Amplify
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -35,7 +35,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - baas-backend-pronto

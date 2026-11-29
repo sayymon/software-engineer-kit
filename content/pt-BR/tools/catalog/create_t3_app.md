@@ -2,7 +2,7 @@
 id: create_t3_app
 tipo: ferramenta
 nome: create-t3-app
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[create_t3_app_comunidade|create-t3-app (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/t3-oss/create-t3-app
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: divisão e conquista
-categoria: ordenação / divisão e conquista
+classeDoAlgoritmo: ordenação / divisão e conquista
 entrada: Array de n elementos comparáveis
 saida: Array ordenado (estável)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - memória auxiliar O(n) em arrays
   - constante maior que a do Quick Sort em memória
-casosDeUso:
+exemplosDeUso:
   - Ordenação estável com pior caso garantido
   - Ordenação externa e listas ligadas (a intercalação é O(1) de espaço em listas)
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[lista_ligada|Lista ligada]]"
@@ -83,7 +82,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

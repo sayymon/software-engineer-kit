@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Middlewares do Express, filtros do Spring Security e pipelines do ASP.NET Core implementam o padrão
   - A ordem dos elos faz parte do contrato
-padroesRelacionados:
+padroes:
   - "[[command|Command (GoF)]]"
   - "[[decorator|Decorator (GoF)]]"
   - "[[mediator|Mediator (GoF)]]"

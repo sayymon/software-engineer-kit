@@ -14,12 +14,12 @@ limitacoes: Frases curtas e sintéticas, em inglês. A variante com OOS pune mod
 saturacao: alta
 contaminacao: Conjunto público desde 2019 (Larson et al.). Vazamento não verificado.
 mantenedor: Larson et al. (Universidade de Michigan)
-urlOficial: https://arxiv.org/abs/1909.02027
+website: https://arxiv.org/abs/1909.02027
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[decisao_tipada_com_confianca|Decisão tipada com confiança]]"
   - "[[saida_estruturada|Saída estruturada]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
   - "[[automacao_de_processos|Automação de processos]]"

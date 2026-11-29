@@ -16,12 +16,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado na página oficial
 oQueComprova: Conceitos de nuvem, arquitetura e serviços Azure, gestão e governança
 paraQuem: Iniciantes em nuvem e perfis de negócio que trabalham com Azure
-urlOficial: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
+website: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Microsoft informa que o preço depende do país de aplicação e a página não traz o valor em USD. Validade e renovação não constam no trecho lido.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

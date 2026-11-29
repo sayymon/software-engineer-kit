@@ -6,7 +6,7 @@ aliases:
   - casa-e-familia-pessoa-fisica
 descricao: Automatizar a casa, guardar fotos e documentos da família e proteger as contas de todos com ferramentas de uso doméstico.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[casa_inteligente|Casa inteligente]]"
   - "[[carro|Carro conectado]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"

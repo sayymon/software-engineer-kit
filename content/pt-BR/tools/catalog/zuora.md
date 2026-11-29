@@ -2,7 +2,7 @@
 id: zuora
 tipo: ferramenta
 nome: Zuora
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[zuora_inc|Zuora Inc]]"
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - cobranca-assinaturas-billing

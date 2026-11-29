@@ -37,7 +37,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: caminho mínimo
-categoria: grafos / caminho mínimo
+classeDoAlgoritmo: grafos / caminho mínimo
 entrada: Grafo ponderado com pesos não negativos e vértice de origem
 saida: Menor distância da origem a cada vértice e o pai de cada vértice no caminho
 complexidade:
@@ -52,10 +52,9 @@ preCondicoes:
 limitacoes:
   - não aceita arestas de peso negativo (use Bellman-Ford)
   - calcula a partir de uma única origem (para todos os pares use Floyd-Warshall)
-casosDeUso:
+exemplosDeUso:
   - Roteamento em mapas, logística e redes (OSPF)
   - Menor custo em grafos de tarefas ou estados com custos positivos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -86,7 +85,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

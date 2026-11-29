@@ -2,7 +2,7 @@
 id: n8n
 tipo: ferramenta
 nome: n8n
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: n8n GmbH
@@ -57,7 +57,6 @@ restricoes:
   - precos de Cloud exibidos em EUR em algumas paginas
 dataVerificacao: 2026-11-20
 fontePreco: https://n8n.io/pricing/
-precoMedio: 20
 tags:
   - ferramenta
   - ia

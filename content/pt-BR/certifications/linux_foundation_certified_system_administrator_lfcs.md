@@ -15,12 +15,12 @@ renovacao: Nova aprovação no exame vigente
 preRequisitos: Nenhum
 oQueComprova: Capacidade de administrar sistemas Linux na prática
 paraQuem: Administradores de sistemas e engenheiros de infraestrutura
-urlOficial: https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/
+website: https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 445 USD só do exame, 2 anos de validade lidos na página oficial.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

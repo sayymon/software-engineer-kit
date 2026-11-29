@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Expressões regulares e motores de regras são variantes do padrão
   - Composite costuma representar a árvore sintática
-padroesRelacionados:
+padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[strategy|Strategy (GoF)]]"
   - "[[visitor|Visitor (GoF)]]"

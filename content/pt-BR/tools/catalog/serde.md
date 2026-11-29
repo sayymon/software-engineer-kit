@@ -2,7 +2,7 @@
 id: serde
 tipo: ferramenta
 nome: Serde
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[serde_comunidade|serde (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/serde-rs/serde
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

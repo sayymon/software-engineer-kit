@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[web_scraping_funcionalidade|Web scraping]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[web_scraping|Ferramentas de web scraping]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
 ferramentasRecomendadas:

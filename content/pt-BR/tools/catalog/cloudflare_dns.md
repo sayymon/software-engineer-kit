@@ -2,7 +2,7 @@
 id: cloudflare_dns
 tipo: ferramenta
 nome: Cloudflare DNS
-tipos:
+formasDeEntrega:
   - SERVICO
   - SAAS
 empresa: "[[cloudflare|Cloudflare]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.cloudflare.com/plans/
-precoMedio: 0
 tags:
   - ferramenta
   - dns-dominios

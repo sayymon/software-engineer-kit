@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: travessia
-categoria: grafos / travessia
+classeDoAlgoritmo: grafos / travessia
 entrada: Grafo (lista de adjacência) e vértice de origem
 saida: Distância em arestas e pai de cada vértice alcançável
 complexidade:
@@ -49,10 +49,9 @@ preCondicoes:
   - grafo representado por lista de adjacência
 limitacoes:
   - entrega o menor caminho apenas em grafos sem pesos (ou com pesos iguais)
-casosDeUso:
+exemplosDeUso:
   - Menor caminho em número de arestas, como no jogo dos graus de separação
   - Rastreadores web e propagação em camadas
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[deque|Deque]]"
   - "[[fila|Fila]]"
@@ -82,7 +81,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

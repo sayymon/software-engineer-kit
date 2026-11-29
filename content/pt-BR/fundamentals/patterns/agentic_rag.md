@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Limite de passos e orçamento de tokens evita loops
   - Avaliação precisa medir o caminho do agente, não só a resposta final
-padroesRelacionados:
+padroes:
   - "[[busca_hibrida_reranking|Busca Híbrida e Reranking]]"
   - "[[graphrag|GraphRAG]]"
   - "[[rag|RAG (padrão)]]"

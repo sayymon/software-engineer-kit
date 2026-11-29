@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - O estado do fluxo precisa ser persistido enquanto aguarda a decisão
   - Aprovações devem mostrar contexto suficiente para decidir rápido
-padroesRelacionados:
+padroes:
   - "[[guardrails_llm|Guardrails]]"
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[multi_agent|Multi-Agent]]"

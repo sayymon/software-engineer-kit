@@ -15,6 +15,9 @@
 // which of the others stay applicable.
 import type { FacetaDoCatalogo, ModeloDoCatalogo } from './contexto';
 
+/** Filter names of saved links that were renamed (spec atributos-e-filtros, Requirement 3.5). */
+const NOMES_ANTIGOS: Record<string, string> = { tipos: 'formasDeEntrega' };
+
 export type ModeloDoEstado = Pick<ModeloDoCatalogo, 'campoDeTipo' | 'facetas'> & { facetas: readonly Pick<FacetaDoCatalogo, 'campo' | 'valores'>[] };
 export type FacetaParaEstado = Pick<FacetaDoCatalogo, 'campo' | 'valores'>;
 
@@ -66,8 +69,9 @@ export function lerEstado(hash: string, modelo: ModeloDoEstado): EstadoDoCatalog
   for (const parte of texto.split('&')) {
     const i = parte.indexOf('=');
     if (i <= 0) continue;
-    const chave = parte.slice(0, i);
+    let chave = parte.slice(0, i);
     const valores = parte.slice(i + 1);
+    chave = NOMES_ANTIGOS[chave] ?? chave;
     if (chave === 'q') {
       const q = desfaz(valores).trim();
       if (q) busca = q;

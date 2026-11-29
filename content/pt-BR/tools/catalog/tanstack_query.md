@@ -2,7 +2,7 @@
 id: tanstack_query
 tipo: ferramenta
 nome: TanStack Query
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[tanstack|TanStack]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/TanStack/query
-precoMedio: 0
 licenca:
   - MIT
 tags:

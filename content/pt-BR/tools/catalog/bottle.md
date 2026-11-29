@@ -2,7 +2,7 @@
 id: bottle
 tipo: ferramenta
 nome: Bottle
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[bottle_comunidade|Bottle (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/bottlepy/bottle
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[mcp|MCP]]"
-categoriasRelacionadas:
+categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
   - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"

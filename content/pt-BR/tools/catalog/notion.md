@@ -2,7 +2,7 @@
 id: notion
 tipo: ferramenta
 nome: Notion
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[notion_labs|Notion Labs]]"
 aliases:
@@ -52,7 +52,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.notion.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - wiki-base-conhecimento

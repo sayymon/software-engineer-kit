@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[voz_em_tempo_real|Voz em tempo real]]"
   - "[[memoria_persistente|Memória persistente]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[wearables_oculos|Wearables e óculos]]"
   - "[[android_utilitarios|Android utilitários]]"
   - "[[apps_ia_celular|Apps de IA no celular]]"

@@ -2,7 +2,7 @@
 id: chatgpt
 tipo: ferramenta
 nome: ChatGPT
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[openai|OpenAI]]"
@@ -83,7 +83,6 @@ restricoes:
   - preco de API por token muda com frequencia
 dataVerificacao: 2026-11-20
 fontePreco: https://openai.com/chatgpt/pricing
-precoMedio: 20
 tags:
   - ferramenta
   - ia

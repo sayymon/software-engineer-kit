@@ -2,7 +2,7 @@
 id: phpunit
 tipo: ferramenta
 nome: PHPUnit
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[phpunit_comunidade|PHPUnit (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/sebastianbergmann/phpunit
-precoMedio: 0
 licenca:
   - BSD-3-Clause
 tags:

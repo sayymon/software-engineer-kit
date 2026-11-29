@@ -2,7 +2,7 @@
 id: browserstack
 tipo: ferramenta
 nome: BrowserStack
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SAAS
 empresa: "[[browserstack_inc|BrowserStack Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.browserstack.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - testes-qa

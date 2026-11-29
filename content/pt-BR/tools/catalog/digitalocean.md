@@ -2,7 +2,7 @@
 id: digitalocean
 tipo: ferramenta
 nome: DigitalOcean
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[digitalocean_empresa|DigitalOcean (empresa)]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.digitalocean.com/pricing/droplets
-precoMedio: 0
 tags:
   - ferramenta
   - vps-nuvem-baixo-custo

@@ -2,7 +2,7 @@
 id: manus
 tipo: ferramenta
 nome: Manus
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[manus_ai|Manus AI]]"
@@ -35,7 +35,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

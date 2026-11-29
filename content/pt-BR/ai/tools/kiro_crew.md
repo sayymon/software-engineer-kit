@@ -2,7 +2,7 @@
 id: kiro_crew
 tipo: ferramenta
 nome: Kiro Crew
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[aws|AWS]]"
@@ -48,7 +48,6 @@ restricoes:
   - informação pública limitada sobre planos específicos do Crew
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/kirodotdev/KiroCrew
-precoMedio: 0
 tags:
   - ferramenta
   - ia

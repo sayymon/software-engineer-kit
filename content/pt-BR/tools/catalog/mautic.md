@@ -2,7 +2,7 @@
 id: mautic
 tipo: ferramenta
 nome: Mautic
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[acquia|Acquia]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/mautic/mautic
-precoMedio: 0
 tags:
   - ferramenta
   - automacao-marketing

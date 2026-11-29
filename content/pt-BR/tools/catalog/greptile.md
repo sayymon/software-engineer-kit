@@ -2,7 +2,7 @@
 id: greptile
 tipo: ferramenta
 nome: Greptile
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[greptile_inc|Greptile Inc]]"
@@ -32,7 +32,6 @@ restricoes:
   - precoUSD é a tarifa de crédito (sem taxa por usuário), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://www.greptile.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - revisao-codigo-pr

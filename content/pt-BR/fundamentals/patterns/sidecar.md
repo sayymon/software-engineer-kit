@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - O ciclo de vida do sidecar precisa acompanhar o do serviço
   - Atualizar o sidecar significa reiniciar os pods
-padroesRelacionados:
+padroes:
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[microservices|Microservices]]"

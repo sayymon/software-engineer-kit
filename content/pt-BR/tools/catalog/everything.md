@@ -2,7 +2,7 @@
 id: everything
 tipo: ferramenta
 nome: Everything
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[voidtools|voidtools]]"
@@ -31,7 +31,6 @@ restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
 fontePreco: https://www.voidtools.com/faq/
-precoMedio: 0
 tags:
   - ferramenta
   - windows-utilitarios

@@ -5,7 +5,7 @@ nome: Automação e integrações
 aliases: []
 descricao: Automatizar processos, integrar APIs e webhooks e delegar tarefas a robôs de navegador e de computador.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: divisao-e-conquista
 subarea: geometria computacional
-categoria: divisão e conquista / geometria computacional
+classeDoAlgoritmo: divisão e conquista / geometria computacional
 entrada: n pontos no plano
 saida: Par de pontos com a menor distância euclidiana
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - a faixa central exige cuidado com a ordenação por y
   - força bruta O(n^2) vence em poucos pontos
-casosDeUso:
+exemplosDeUso:
   - Geometria computacional, GIS e detecção de colisões
   - Agrupamento de pontos próximos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

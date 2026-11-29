@@ -5,7 +5,7 @@ nome: Infraestrutura, DevOps e segurança
 aliases: []
 descricao: "Entregar, operar e proteger sistemas: pipelines, infraestrutura como código, incidentes e segredos."
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

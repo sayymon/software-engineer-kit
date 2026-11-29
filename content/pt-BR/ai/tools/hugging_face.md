@@ -2,7 +2,7 @@
 id: hugging_face
 tipo: ferramenta
 nome: Hugging Face
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[hugging_face_inc|Hugging Face Inc]]"
@@ -74,7 +74,6 @@ restricoes:
   - fine-tuning exige conhecimento de ML
 dataVerificacao: 2026-11-20
 fontePreco: https://huggingface.co/pricing
-precoMedio: 9
 tags:
   - ferramenta
   - ia

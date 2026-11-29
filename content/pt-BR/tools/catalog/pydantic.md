@@ -2,7 +2,7 @@
 id: pydantic
 tipo: ferramenta
 nome: Pydantic
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[pydantic_services|Pydantic Services]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pydantic/pydantic
-precoMedio: 0
 licenca:
   - MIT
 tags:

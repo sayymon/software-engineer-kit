@@ -2,7 +2,7 @@
 id: ublock_origin
 tipo: ferramenta
 nome: uBlock Origin
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[ublock_origin_comunidade|uBlock Origin (comunidade)]]"
@@ -33,7 +33,6 @@ restricoes:
   - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/gorhill/uBlock
-precoMedio: 0
 tags:
   - ferramenta
   - extensoes-navegador

@@ -2,7 +2,7 @@
 id: asdf
 tipo: ferramenta
 nome: asdf
-tipos:
+formasDeEntrega:
   - UTILITARIO
 empresa: "[[asdf_comunidade|asdf (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/asdf-vm/asdf
-precoMedio: 0
 licenca:
   - MIT
 tags:

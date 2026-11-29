@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Os clientes precisam tratar 503 e 429 com retry com jitter
   - Métricas de descarte entram nos SLOs
-padroesRelacionados:
+padroes:
   - "[[backpressure|Backpressure]]"
   - "[[bulkhead|Bulkhead]]"
   - "[[rate_limiting|Rate Limiting (padrão)]]"

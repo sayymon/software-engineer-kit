@@ -2,7 +2,7 @@
 id: capacitor
 tipo: ferramenta
 nome: Capacitor
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[ionic|Ionic]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ionic-team/capacitor
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: mcp_registry
 tipo: ferramenta
 nome: MCP Registry
-tipos:
+formasDeEntrega:
   - SITE
   - REPOSITORIO
 empresa: "[[model_context_protocol|Model Context Protocol]]"
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/modelcontextprotocol/registry
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

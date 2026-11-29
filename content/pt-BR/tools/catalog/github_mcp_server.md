@@ -2,7 +2,7 @@
 id: github_mcp_server
 tipo: ferramenta
 nome: GitHub MCP Server
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[github_inc|GitHub Inc]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - confirme o transporte (stdio ou HTTP) na documentação do servidor
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/github/github-mcp-server
-precoMedio: 0
 licenca:
   - MIT
 tags:

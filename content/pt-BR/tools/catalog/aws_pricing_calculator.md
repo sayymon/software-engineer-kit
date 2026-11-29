@@ -2,7 +2,7 @@
 id: aws_pricing_calculator
 tipo: ferramenta
 nome: AWS Pricing Calculator
-tipos:
+formasDeEntrega:
   - SITE
   - UTILITARIO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - precos-custos-nuvem-ia

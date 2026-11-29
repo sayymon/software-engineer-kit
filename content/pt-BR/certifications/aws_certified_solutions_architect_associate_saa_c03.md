@@ -16,13 +16,13 @@ renovacao: Nova versão do exame ou AWS Certified Solutions Architect Profession
 preRequisitos: "Recomendado: pelo menos 1 ano de experiência prática desenhando soluções na AWS"
 oQueComprova: Capacidade de desenhar soluções otimizadas em custo e desempenho na AWS
 paraQuem: Engenheiros e arquitetos com experiência em nuvem ou em TI local
-urlOficial: https://aws.amazon.com/certification/certified-solutions-architect-associate/
+website: https://aws.amazon.com/certification/certified-solutions-architect-associate/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 150 USD, duração e validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

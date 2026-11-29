@@ -25,15 +25,15 @@ clausulaPatentes: Patentes e marcas não são licenciadas por esta licença.
 compatibilidade:
 - Derivados precisam sair sob CC BY-SA 4.0 ou licença listada como compatível pelo Creative Commons
 - 'A lista de licenças compatíveis do Creative Commons define as combinações aceitas (consulte a página oficial: não verificado nesta leitura)'
-quandoUsar:
+quando_usar:
 - Conteúdo colaborativo em que melhorias devem voltar abertas, no estilo de enciclopédias
 - Materiais educacionais que o titular quer manter livres
-quandoEvitar:
+quando_evitar:
 - 'Software: a choosealicense.com não recomenda a licença para código'
 - Quando o conteúdo será misturado a material com licença incompatível
 aprovacaoOSI: false
 aprovacaoFSF: true
-urlOficial: https://creativecommons.org/licenses/by-sa/4.0/
+website: https://creativecommons.org/licenses/by-sa/4.0/
 fonte_ids:
 - spdx_cc_by_sa_4_0
 - choosealicense_ccbysa

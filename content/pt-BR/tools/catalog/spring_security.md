@@ -2,7 +2,7 @@
 id: spring_security
 tipo: ferramenta
 nome: Spring Security
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SOFTWARE
 empresa: "[[broadcom|Broadcom]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/spring-projects/spring-security
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

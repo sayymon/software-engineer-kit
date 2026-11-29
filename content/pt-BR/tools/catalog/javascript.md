@@ -2,7 +2,7 @@
 id: javascript
 tipo: ferramenta
 nome: JavaScript
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[javascript_comunidade|JavaScript (comunidade)]]"
@@ -39,7 +39,6 @@ restricoes:
   - "sem runtime único oficial: Node.js, Deno e Bun divergem em APIs, recursos e ciclos de release"
 dataVerificacao: 2026-11-27
 fontePreco: https://www.ecma-international.org/publications-and-standards/standards/ecma-262/
-precoMedio: 0
 licenca: []
 tags:
   - ferramenta

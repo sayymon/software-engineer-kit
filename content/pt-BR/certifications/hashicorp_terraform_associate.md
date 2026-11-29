@@ -15,13 +15,13 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado na página lida
 oQueComprova: Conhecimento básico de Terraform e fluxo de infraestrutura como código
 paraQuem: Engenheiros de DevOps e plataforma que usam Terraform
-urlOficial: https://developer.hashicorp.com/certifications/infrastructure-automation
+website: https://developer.hashicorp.com/certifications/infrastructure-automation
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página da HashiCorp descreve os três níveis, sem preço nem validade no trecho lido.
-ferramentasRelacionadas:
+ferramentas:
   - "[[terraform|Terraform]]"
-categoriasRelacionadas:
+categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

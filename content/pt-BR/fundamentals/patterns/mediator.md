@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Bibliotecas de mediator em CQRS despacham comandos a handlers
   - Controladores e barramentos de eventos têm esse papel
-padroesRelacionados:
+padroes:
   - "[[chain_of_responsibility|Chain of Responsibility (GoF)]]"
   - "[[command|Command (GoF)]]"
   - "[[facade|Facade (GoF)]]"

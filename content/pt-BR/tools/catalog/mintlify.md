@@ -2,7 +2,7 @@
 id: mintlify
 tipo: ferramenta
 nome: Mintlify
-tipos:
+formasDeEntrega:
   - PLATAFORMA
 empresa: "[[mintlify_inc|Mintlify Inc]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - recursos de IA medidos em créditos
 dataVerificacao: 2026-11-23
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - documentacao

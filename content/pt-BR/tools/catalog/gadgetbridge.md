@@ -2,7 +2,7 @@
 id: gadgetbridge
 tipo: ferramenta
 nome: Gadgetbridge
-tipos:
+formasDeEntrega:
   - HARDWARE
   - APLICATIVO
 empresa: "[[gadgetbridge_comunidade|Gadgetbridge (comunidade)]]"
@@ -34,7 +34,6 @@ restricoes:
   - Preço do aparelho e assinaturas de serviço são cobrados à parte, compatibilidade varia por celular
 dataVerificacao: 2026-11-21
 fontePreco: https://codeberg.org/Freeyourgadget/Gadgetbridge
-precoMedio: 0
 tags:
   - ferramenta
   - wearables-oculos

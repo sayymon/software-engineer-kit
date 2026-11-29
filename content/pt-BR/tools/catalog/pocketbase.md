@@ -2,7 +2,7 @@
 id: pocketbase
 tipo: ferramenta
 nome: PocketBase
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[pocketbase_comunidade|PocketBase (comunidade)]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pocketbase/pocketbase
-precoMedio: 0
 licenca:
   - MIT
 tags:

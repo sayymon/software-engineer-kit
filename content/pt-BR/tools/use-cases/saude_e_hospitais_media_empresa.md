@@ -6,7 +6,7 @@ aliases:
   - saude-e-hospitais-media-empresa
 descricao: Hospedar sistemas de saúde com segurança, identidade centralizada, segredos protegidos e indicadores para a gestão.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"

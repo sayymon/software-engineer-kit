@@ -5,7 +5,7 @@ nome: Negócios por porte e segmento
 aliases: []
 descricao: Pilhas de ferramentas por porte (pequena, média, grande) e por segmento de mercado.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

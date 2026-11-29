@@ -15,13 +15,13 @@ limitacoes: Os números publicados são autodeclarados pelos fornecedores, que e
 saturacao: media
 contaminacao: "Divisão pública: dados abertos podem ter vazado para o treino de modelos novos. Não verificado nas fontes consultadas."
 mantenedor: Jev Decision Index (Hugging Face Space, comunidade e TypeSafe AI)
-urlOficial: https://huggingface.co/spaces/multimodalart/jev-decision-index
+website: https://huggingface.co/spaces/multimodalart/jev-decision-index
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[decisao_tipada_com_confianca|Decisão tipada com confiança]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
   - "[[construcao_de_agentes|Construção de agentes]]"

@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[busca_na_web|Busca na web]]"
-categoriasRelacionadas:
+categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
 ferramentasRecomendadas:

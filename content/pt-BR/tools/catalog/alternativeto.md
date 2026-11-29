@@ -2,7 +2,7 @@
 id: alternativeto
 tipo: ferramenta
 nome: AlternativeTo
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[alternativeto_as|AlternativeTo AS]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://alternativeto.net
-precoMedio: 0
 tags:
   - ferramenta
   - descoberta-ferramentas

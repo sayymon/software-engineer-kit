@@ -2,7 +2,7 @@
 id: superpowers
 tipo: ferramenta
 nome: Superpowers
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[superpowers_comunidade|Superpowers (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/obra/superpowers
-precoMedio: 0
 licenca:
   - MIT
 tags:

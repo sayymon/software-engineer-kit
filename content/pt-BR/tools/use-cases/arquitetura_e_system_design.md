@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[contexto_longo|Contexto longo]]"
   - "[[geracao_de_infografico|Geração de infográfico]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
   - "[[documentacao_diagramas|Documentação e diagramas]]"
   - "[[banco_relacional|Banco relacional]]"

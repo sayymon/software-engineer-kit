@@ -2,7 +2,7 @@
 id: llama
 tipo: ferramenta
 nome: Llama
-tipos:
+formasDeEntrega:
   - SERVICO
   - BIBLIOTECA
 empresa: "[[meta_ai|Meta AI]]"
@@ -60,7 +60,6 @@ restricoes:
   - pesos abertos; qualidade de resposta depende da variante e do tamanho
 dataVerificacao: 2026-11-20
 fontePreco: https://www.llama.com/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

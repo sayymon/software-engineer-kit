@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[geracao_de_imagem|Geração de imagem]]"
-categoriasRelacionadas:
+categorias:
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
   - "[[documentacao_diagramas|Documentação e diagramas]]"
   - "[[visualizacao_ia|Visualização com IA]]"

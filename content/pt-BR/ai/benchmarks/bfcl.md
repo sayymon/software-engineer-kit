@@ -14,13 +14,13 @@ limitacoes: Mede a forma da chamada, não o efeito da execução. A tabela da Cl
 saturacao: alta
 contaminacao: Dados públicos desde 2024. Vazamento para o treino não verificado.
 mantenedor: Gorilla, UC Berkeley
-urlOficial: https://gorilla.cs.berkeley.edu/leaderboard.html
+website: https://gorilla.cs.berkeley.edu/leaderboard.html
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[saida_estruturada|Saída estruturada]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"

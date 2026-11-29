@@ -53,7 +53,7 @@ tradeoffs:
 consequencias:
   - Qualidade de chunking, embeddings e reranking domina o resultado
   - Permissões por documento precisam ser respeitadas na recuperação
-padroesRelacionados:
+padroes:
   - "[[agent_memory|Agent Memory]]"
   - "[[agentic_rag|Agentic RAG]]"
   - "[[busca_hibrida_reranking|Busca Híbrida e Reranking]]"

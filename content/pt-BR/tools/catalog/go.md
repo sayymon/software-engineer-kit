@@ -2,7 +2,7 @@
 id: go
 tipo: ferramenta
 nome: Go
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[google|Google]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://go.dev/
-precoMedio: 0
 licenca:
   - BSD-3-Clause
 tags:

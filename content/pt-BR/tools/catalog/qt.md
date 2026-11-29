@@ -2,7 +2,7 @@
 id: qt
 tipo: ferramenta
 nome: Qt
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[qt_group|Qt Group]]"
 aliases:
@@ -37,7 +37,6 @@ restricoes:
   - na via open source a licença primária é LGPL-3.0 e algumas partes são GPL-3.0 apenas
 dataVerificacao: 2026-11-27
 fontePreco: não verificado
-precoMedio: 0
 licenca:
   - GPL-3.0-only
   - LGPL-3.0-only

@@ -2,7 +2,7 @@
 id: nextjs
 tipo: ferramenta
 nome: Next.js
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[vercel_inc|Vercel Inc]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/vercel/next.js
-precoMedio: 0
 licenca:
   - MIT
 tags:

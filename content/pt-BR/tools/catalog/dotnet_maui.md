@@ -2,7 +2,7 @@
 id: dotnet_maui
 tipo: ferramenta
 nome: dotNET MAUI
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - "sem suporte a Linux desktop: alvos oficiais são Android, iOS, macOS e Windows"
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/dotnet/maui
-precoMedio: 0
 licenca:
   - MIT
 tags:

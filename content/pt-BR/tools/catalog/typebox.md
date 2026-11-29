@@ -2,7 +2,7 @@
 id: typebox
 tipo: ferramenta
 nome: TypeBox
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[typebox_comunidade|TypeBox (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sinclairzx81/typebox
-precoMedio: 0
 licenca:
   - MIT
 tags:

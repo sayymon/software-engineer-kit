@@ -2,7 +2,7 @@
 id: audacity
 tipo: ferramenta
 nome: Audacity
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[muse_group|Muse Group]]"
@@ -36,7 +36,6 @@ restricoes:
   - Uso comercial de faixas geradas por IA depende do plano e dos termos de cada serviço
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/audacity/audacity
-precoMedio: 0
 tags:
   - ferramenta
   - ia

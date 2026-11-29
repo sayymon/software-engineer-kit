@@ -2,7 +2,7 @@
 id: awesome_system_design_resources
 tipo: ferramenta
 nome: Awesome System Design Resources
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[awesome_system_design_resources_comunidade|Awesome System Design Resources (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ashishps1/awesome-system-design-resources
-precoMedio: 0
 tags:
   - ferramenta
   - system-design-arquitetura

@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Snapshots são necessários para streams longos
   - Corrigir erros significa gravar eventos compensatórios, sem editar o passado
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[change_data_capture|Change Data Capture]]"
   - "[[cqrs|CQRS]]"

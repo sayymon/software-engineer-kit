@@ -2,7 +2,7 @@
 id: warp_rust
 tipo: ferramenta
 nome: Warp (Rust)
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[warp_rust_comunidade|Warp (Rust) (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/seanmonstar/warp
-precoMedio: 0
 licenca:
   - MIT
 tags:

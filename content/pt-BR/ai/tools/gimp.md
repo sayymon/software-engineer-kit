@@ -2,7 +2,7 @@
 id: gimp
 tipo: ferramenta
 nome: GIMP
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[gimp_comunidade|GIMP (comunidade)]]"
@@ -36,7 +36,6 @@ restricoes:
   - Recursos de IA generativa usam créditos ou limites mensais em vários planos
 dataVerificacao: 2026-11-21
 fontePreco: https://gitlab.gnome.org/GNOME/gimp
-precoMedio: 0
 tags:
   - ferramenta
   - ia

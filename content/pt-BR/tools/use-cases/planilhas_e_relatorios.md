@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
   - "[[bi_dashboards|BI e dashboards]]"

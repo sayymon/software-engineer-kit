@@ -2,7 +2,7 @@
 id: polars
 tipo: ferramenta
 nome: Polars
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[polars_empresa|Polars (empresa)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pola-rs/polars
-precoMedio: 0
 licenca:
   - MIT
 tags:

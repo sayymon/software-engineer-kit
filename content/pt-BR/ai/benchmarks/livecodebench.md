@@ -14,12 +14,12 @@ limitacoes: Mede programação competitiva, que difere de engenharia de software
 saturacao: não verificado
 contaminacao: Mitigada por janelas de data posteriores ao treino, e cada fornecedor escolhe a janela. Não verificado.
 mantenedor: UC Berkeley, MIT e Cornell
-urlOficial: https://livecodebench.github.io/
+website: https://livecodebench.github.io/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[raciocinio|Raciocínio]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[revisao_de_codigo|Revisão de código]]"
 modelosAvaliados:

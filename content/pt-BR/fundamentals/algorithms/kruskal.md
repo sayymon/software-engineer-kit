@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: árvore geradora mínima
-categoria: grafos / árvore geradora mínima
+classeDoAlgoritmo: grafos / árvore geradora mínima
 entrada: Grafo não dirigido, conexo e ponderado
 saida: Conjunto de V-1 arestas de menor peso total que conecta todos os vértices
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - não se aplica a grafos dirigidos (árvore geradora mínima é conceito não dirigido)
   - ordenar todas as arestas pesa em grafos densos
-casosDeUso:
+exemplosDeUso:
   - Projeto de redes (energia, fibra, dutos)
   - Agrupamento hierárquico (clustering de linkage simples)
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[union_find|Union-Find]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

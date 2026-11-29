@@ -2,7 +2,7 @@
 id: csharp
 tipo: ferramenta
 nome: C#
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[microsoft|Microsoft]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://dotnet.microsoft.com/en-us/languages/csharp
-precoMedio: 0
 licenca:
   - MIT
 tags:

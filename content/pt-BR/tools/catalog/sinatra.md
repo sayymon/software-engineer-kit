@@ -2,7 +2,7 @@
 id: sinatra
 tipo: ferramenta
 nome: Sinatra
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[sinatra_comunidade|Sinatra (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sinatra/sinatra
-precoMedio: 0
 licenca:
   - MIT
 tags:

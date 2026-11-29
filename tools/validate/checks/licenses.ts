@@ -49,8 +49,8 @@ export const OFFICIAL_HOSTS = [
 ];
 /** Words that signal a guess. A text that guesses must also carry the "não verificado" marker. */
 const HEDGES = /\b(provavelmente|talvez|possivelmente|aparentemente|acredito|parece que)\b/i;
-const REQUIRED_LISTS = ['permissoes', 'condicoes', 'limitacoes', 'compatibilidade', 'quandoUsar', 'quandoEvitar'] as const;
-const REQUIRED_TEXT = ['nome', 'descricao', 'spdx', 'tipoLicenca', 'clausulaPatentes', 'urlOficial', 'dataVerificacao'] as const;
+const REQUIRED_LISTS = ['permissoes', 'condicoes', 'limitacoes', 'compatibilidade', 'quando_usar', 'quando_evitar'] as const;
+const REQUIRED_TEXT = ['nome', 'descricao', 'spdx', 'tipoLicenca', 'clausulaPatentes', 'website', 'dataVerificacao'] as const;
 
 const isFilled = (v: unknown): boolean => typeof v === 'string' && v.trim().length > 0;
 
@@ -86,13 +86,13 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
       const v = note.data[k];
       if (typeof v !== 'boolean' && v !== UNVERIFIED) problems.push(`${where}: ${k} must be true, false or "${UNVERIFIED}"`);
     }
-    const url = String(note.data.urlOficial ?? '');
+    const url = String(note.data.website ?? '');
     try {
       const u = new URL(url);
-      if (u.protocol !== 'https:') problems.push(`${where}: urlOficial must use https`);
-      else if (!OFFICIAL_HOSTS.includes(u.hostname)) problems.push(`${where}: urlOficial host ${u.hostname} is not an official license host`);
+      if (u.protocol !== 'https:') problems.push(`${where}: website must use https`);
+      else if (!OFFICIAL_HOSTS.includes(u.hostname)) problems.push(`${where}: website host ${u.hostname} is not an official license host`);
     } catch {
-      problems.push(`${where}: urlOficial is not a valid url`);
+      problems.push(`${where}: website is not a valid url`);
     }
     const fontes = (note.data.fontes as Array<{ id: string; link: string }> | undefined) ?? [];
     if (fontes.length === 0) problems.push(`${where}: at least one source (fontes) is required`);

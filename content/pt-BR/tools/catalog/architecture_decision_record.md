@@ -2,7 +2,7 @@
 id: architecture_decision_record
 tipo: ferramenta
 nome: Architecture Decision Record
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[architecture_decision_record_comunidade|Architecture Decision Record (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/joelparkerhenderson/architecture-decision-record
-precoMedio: 0
 tags:
   - ferramenta
   - system-design-arquitetura

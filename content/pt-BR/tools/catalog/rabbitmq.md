@@ -2,7 +2,7 @@
 id: rabbitmq
 tipo: ferramenta
 nome: RabbitMQ
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[broadcom|Broadcom]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/rabbitmq/rabbitmq-server
-precoMedio: 0
 tags:
   - ferramenta
   - mensageria-streaming

@@ -53,7 +53,7 @@ tradeoffs:
 consequencias:
   - Detecção de falha precisa evitar flapping entre primário e secundário
   - O caminho de failover deve ser exercitado em game days
-padroesRelacionados:
+padroes:
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[dead_letter_queue|DLQ]]"
   - "[[leader_election|Leader Election]]"

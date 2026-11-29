@@ -2,7 +2,7 @@
 id: libretranslate
 tipo: ferramenta
 nome: LibreTranslate
-tipos:
+formasDeEntrega:
   - SERVICO
   - APLICATIVO
 empresa: "[[libretranslate_comunidade|LibreTranslate (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - Qualidade varia por par de idiomas, revise traduções de contratos e textos técnicos
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/LibreTranslate/LibreTranslate
-precoMedio: 0
 tags:
   - ferramenta
   - ia

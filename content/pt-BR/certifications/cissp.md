@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: 5 anos de experiência profissional remunerada em segurança, conforme a página oficial
 oQueComprova: Conhecimento amplo em gestão e engenharia de segurança da informação
 paraQuem: Profissionais, gestores e executivos de segurança
-urlOficial: https://www.isc2.org/certifications/cissp
+website: https://www.isc2.org/certifications/cissp
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A partir de 2027-04-15 o exame segue um novo outline, segundo a página oficial. Preço não apareceu no trecho lido.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

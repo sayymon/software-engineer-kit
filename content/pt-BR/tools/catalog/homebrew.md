@@ -2,7 +2,7 @@
 id: homebrew
 tipo: ferramenta
 nome: Homebrew
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[homebrew_comunidade|Homebrew (comunidade)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - Requer macOS, confira a versão mínima de cada aplicativo
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/Homebrew/brew
-precoMedio: 0
 tags:
   - ferramenta
   - macos-dev-produtividade

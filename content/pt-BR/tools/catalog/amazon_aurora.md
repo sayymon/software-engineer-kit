@@ -2,7 +2,7 @@
 id: amazon_aurora
 tipo: ferramenta
 nome: Amazon Aurora
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -33,7 +33,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - banco-relacional

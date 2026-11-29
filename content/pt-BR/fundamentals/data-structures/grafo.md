@@ -94,7 +94,7 @@ padroes:
   - "[[graphrag|GraphRAG]]"
 ferramentas:
   - "[[neo4j|Neo4j]]"
-casosDeUso:
+exemplosDeUso:
   - Redes sociais e recomendação
   - Roteamento e logística
 aliases: []

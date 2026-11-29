@@ -2,7 +2,7 @@
 id: zap
 tipo: ferramenta
 nome: zap
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[uber|Uber]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/uber-go/zap
-precoMedio: 0
 licenca:
   - MIT
 tags:

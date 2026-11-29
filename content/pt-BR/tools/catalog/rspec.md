@@ -2,7 +2,7 @@
 id: rspec
 tipo: ferramenta
 nome: RSpec
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[rspec_comunidade|RSpec (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/rspec/rspec
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -14,12 +14,12 @@ limitacoes: APIs sintéticas de domínio restrito. A tabela da Cloudflare usa re
 saturacao: media
 contaminacao: Conjunto público desde 2023. Vazamento não verificado.
 mantenedor: Li et al. (artigo API-Bank)
-urlOficial: https://arxiv.org/abs/2304.08244
+website: https://arxiv.org/abs/2304.08244
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"

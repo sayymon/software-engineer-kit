@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[memoria_persistente|Memória persistente]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[windows_dev_produtividade|Windows para dev e produtividade]]"
   - "[[macos_dev_produtividade|macOS para dev e produtividade]]"
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"

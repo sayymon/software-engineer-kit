@@ -2,7 +2,7 @@
 id: micronaut
 tipo: ferramenta
 nome: Micronaut
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[object_computing|Object Computing]]"
 aliases:
@@ -37,7 +37,6 @@ restricoes:
   - foco em Java, Kotlin e Groovy
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/micronaut-projects/micronaut-core
-precoMedio: 0
 tags:
   - ferramenta
   - backend-java-kotlin

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: strings
 subarea: busca de múltiplos padrões
-categoria: strings / busca de múltiplos padrões
+classeDoAlgoritmo: strings / busca de múltiplos padrões
 entrada: Conjunto de padrões e um texto de tamanho n
 saida: Todas as ocorrências de todos os padrões
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - memória proporcional ao tamanho total dos padrões
   - reconstruir o autômato ao mudar o conjunto
-casosDeUso:
+exemplosDeUso:
   - Muitos padrões ao mesmo tempo (listas de bloqueio, detecção de assinaturas)
   - Busca de dicionários em textos grandes
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[trie|Trie]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

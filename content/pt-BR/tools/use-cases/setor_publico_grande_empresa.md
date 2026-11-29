@@ -6,7 +6,7 @@ aliases:
   - setor-publico-grande-empresa
 descricao: Prover serviços digitais com software aberto, identidade centralizada, repositórios próprios e infraestrutura declarada em código.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"

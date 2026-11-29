@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - "Isolamento ausente: leituras intermediárias exigem contramedidas semânticas"
   - Passos e compensações precisam ser idempotentes
-padroesRelacionados:
+padroes:
   - "[[database_per_service|Database per Service]]"
   - "[[inbox_idempotent_consumer|Idempotência]]"
   - "[[microservices|Microservices]]"

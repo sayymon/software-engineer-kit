@@ -2,7 +2,7 @@
 id: locust
 tipo: ferramenta
 nome: Locust
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[locust_comunidade|Locust (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/locustio/locust
-precoMedio: 0
 licenca:
   - MIT
 tags:

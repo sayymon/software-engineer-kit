@@ -2,7 +2,7 @@
 id: trufflehog
 tipo: ferramenta
 nome: TruffleHog
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[truffle_security|Truffle Security]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - a edição enterprise tem preço sob consulta (não verificado)
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/trufflesecurity/trufflehog
-precoMedio: 0
 tags:
   - ferramenta
   - seguranca

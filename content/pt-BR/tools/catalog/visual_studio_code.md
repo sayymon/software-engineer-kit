@@ -2,7 +2,7 @@
 id: visual_studio_code
 tipo: ferramenta
 nome: Visual Studio Code
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
 fontePreco: https://code.visualstudio.com/license
-precoMedio: 0
 tags:
   - ferramenta
   - linux-dev-produtividade

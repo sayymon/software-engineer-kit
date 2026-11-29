@@ -2,7 +2,7 @@
 id: medusa
 tipo: ferramenta
 nome: Medusa
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[medusa_commerce|Medusa Commerce]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/medusajs/medusa
-precoMedio: 0
 licenca:
   - MIT
 tags:

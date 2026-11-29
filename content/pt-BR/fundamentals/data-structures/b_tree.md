@@ -82,7 +82,7 @@ padroes:
   - "[[sharding|Sharding]]"
 ferramentas:
   - "[[postgresql|PostgreSQL]]"
-casosDeUso:
+exemplosDeUso:
   - Índices de bancos de dados relacionais
   - Metadados de sistemas de arquivos
 aliases: []

@@ -6,7 +6,7 @@ aliases:
   - saude-e-rotina-pessoa-fisica
 descricao: Acompanhar sono, atividade e hábitos com wearables e automações no celular, escolhendo o ecossistema pelo controle dos dados.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[wearables_oculos|Wearables e óculos]]"
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
   - "[[android_dev_produtividade|Android para dev e produtividade]]"

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[transcricao_de_audio|Transcrição de áudio]]"
   - "[[geracao_de_video|Geração de vídeo]]"
   - "[[saida_estruturada|Saída estruturada]]"
-categoriasRelacionadas:
+categorias:
   - "[[musica_audio|Música e áudio]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[edicao_video|Edição de vídeo]]"

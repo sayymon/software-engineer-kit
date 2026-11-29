@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Os DTOs de fronteira entre círculos adicionam código de conversão
   - O limite entre caso de uso e adaptador precisa de disciplina da equipe
-padroesRelacionados:
+padroes:
   - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
   - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
   - "[[monolito_modular|Monolito Modular]]"

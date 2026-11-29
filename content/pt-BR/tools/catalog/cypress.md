@@ -2,7 +2,7 @@
 id: cypress
 tipo: ferramenta
 nome: Cypress
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SAAS
 empresa: "[[cypress_io|Cypress.io]]"
@@ -38,7 +38,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/cypress-io/cypress
-precoMedio: 0
 licenca:
   - MIT
 tags:

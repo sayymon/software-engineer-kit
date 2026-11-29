@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[deploy_gerenciado|Deploy gerenciado]]"
-categoriasRelacionadas:
+categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
   - "[[revisao_codigo_pr|Revisão de código e PR]]"
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"

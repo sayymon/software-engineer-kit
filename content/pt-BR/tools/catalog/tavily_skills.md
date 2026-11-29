@@ -2,7 +2,7 @@
 id: tavily_skills
 tipo: ferramenta
 nome: Tavily Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[tavily_inc|Tavily Inc]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - "a skill é gratuita; o serviço que ela chama cobra à parte (preço do serviço: não verificado em 2026-11-22)"
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/tavily-ai/skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento
