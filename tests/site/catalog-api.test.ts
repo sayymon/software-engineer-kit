@@ -9,6 +9,9 @@ import { SiteIndex } from '../../lib/content/site';
 import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '../../lib/facets';
 import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '../../lib/facets/filtrar';
 import { indexJson } from '../../site/src/render/api';
+import { FACETAS_DECLARADAS } from '../../lib/facets/declaradas';
+import pt from '../../site/src/i18n/pt-BR.json';
+import en from '../../site/src/i18n/en.json';
 import { catalogJson, facetsJson } from '../../site/src/render/catalog-api';
 import { AREA_DE_CAMADA } from '../../site/src/render/routes';
 import type { Ctx } from '../../site/src/render/util';
@@ -110,5 +113,20 @@ describe('tier options that duplicate a note', () => {
     expect(opcoes.find((o) => o.nome === 'OpenCode')).toMatchObject({ id: 'opencode', url: expect.stringContaining('opencode') });
     const nomes = new Map(catalogo.items.filter((i) => i.tipo === 'ferramenta').map((i) => [i.nome, i.id]));
     for (const o of opcoes) if (nomes.has(o.nome)) expect(o.id, o.nome).toBe(nomes.get(o.nome));
+  });
+});
+
+describe('declared filter dimensions', () => {
+  it('publishes only the declared fields, in the declared order', () => {
+    const campos = facetas.facetas.map((f) => f.campo);
+    expect(campos).toEqual(FACETAS_DECLARADAS.filter((c) => campos.includes(c)));
+    for (const interno of ['status', 'publico', 'fonte_ids', 'essenciais', 'maisBarata', 'precoUSD']) expect(campos).not.toContain(interno);
+  });
+
+  it('has a readable label in both languages for every enumerated value, and a name for id values', () => {
+    for (const campo of ['tipos', 'plataformas', 'linguagens', 'porte', 'segmentos', 'modeloContratacao'])
+      for (const { valor } of facetas.facetas.find((f) => f.campo === campo)!.valores)
+        for (const textos of [pt, en]) expect((textos as Record<string, string>)[`facet.valor.${valor}`], `${campo}:${valor}`).toBeTruthy();
+    expect(facetas.facetas.find((f) => f.campo === 'categorias')!.valores.every((v) => v.rotulo)).toBe(true);
   });
 });

@@ -5,6 +5,7 @@
 // Facets come from the shape of `schema/json/*.json` (`derivarFacetas`); no field name is fixed here.
 import { join } from 'node:path';
 import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas, type TipoValor } from '@lib/facets';
+import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
 import { lerSchemasJson } from '@lib/facets/load';
 import { parseWikilinks } from '@lib/wikilinks';
 import type { Ctx } from './util';
@@ -69,7 +70,7 @@ export type FacetaApi = {
   /** Entidades dos tipos aplicáveis, com ou sem valor (universo filtrável da Faceta). */
   universo: number;
   /** Valores e contagem base (sem Filtros ativos), do maior para o menor, depois por valor. */
-  valores: Array<{ valor: string; contagem: number }>;
+  valores: Array<{ valor: string; contagem: number; /** Name of the referenced entity, when the value is an id. */ rotulo?: string }>;
 };
 export type FacetasApi = {
   locale: string;
@@ -131,7 +132,8 @@ export function baseDoCatalogo(ctx: Ctx, schemaDir = join(process.env.KIT_ROOT ?
     const entidades: EntidadeFacetavel[] = ctx.index.pages
       .filter((p) => AREA_DE_CAMADA[p.layer] === 'catalog')
       .map((p) => ({ id: p.id, tipo: p.tipo, data: p.entity.data as Record<string, unknown> }));
-    const definicoes = derivarFacetas(lerSchemasJson(schemaDir));
+    const declaradas = new Set<string>(FACETAS_DECLARADAS);
+    const definicoes = derivarFacetas(lerSchemasJson(schemaDir)).filter((d) => declaradas.has(d.campo));
     base = { entidades, definicoes, indice: construirIndice(definicoes, entidades) };
     cache.set(chave, base);
   }
@@ -306,7 +308,11 @@ export function facetsJson(ctx: Ctx): FacetasApi {
   for (const d of definicoes) {
     const mapa = indice.valores.get(d.campo);
     if (!mapa) continue;
-    const valores = [...mapa].map(([valor, ids]) => ({ valor, contagem: ids.size })).sort((a, b) => b.contagem - a.contagem || (a.valor < b.valor ? -1 : a.valor > b.valor ? 1 : 0));
+    const valores: FacetaApi['valores'] = [...mapa]
+      .map(([valor, ids]) => {
+        const nome = ctx.index.resolve(valor)?.nome;
+        return { valor, contagem: ids.size, ...(nome && d.campo !== 'tipo' ? { rotulo: nome } : {}) };
+      }).sort((a, b) => b.contagem - a.contagem || (a.valor < b.valor ? -1 : a.valor > b.valor ? 1 : 0));
     facetas.push({ campo: d.campo, tipoValor: d.tipoValor, aplicavelA: d.aplicavelA, rotuloChaveI18n: d.rotuloChaveI18n, universo: indice.universo.get(d.campo)?.size ?? 0, valores });
   }
   const ferramentas = entidades.filter((e) => e.tipo === 'ferramenta');
@@ -323,5 +329,7 @@ export function facetsJson(ctx: Ctx): FacetasApi {
     universo: ferramentas.length,
     valores: FAIXAS_DE_PRECO.filter((faixa) => (contagemPreco.get(faixa) ?? 0) > 0).map((valor) => ({ valor, contagem: contagemPreco.get(valor) ?? 0 })),
   });
+  const ordem = (campo: string): number => (FACETAS_DECLARADAS as readonly string[]).indexOf(campo);
+  facetas.sort((a, b) => ordem(a.campo) - ordem(b.campo));
   return { locale: ctx.locale, total: entidades.length, campoDeTipo: 'tipo', facetas, descartadas: Object.fromEntries([...indice.descartadas].sort(([a], [b]) => (a < b ? -1 : 1))) };
 }

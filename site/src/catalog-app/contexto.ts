@@ -32,6 +32,8 @@ export interface ModeloDoCatalogo {
 }
 
 export interface EngineDoCatalogo {
+  /** `campo:valor` -> name of the referenced entity. */
+  nomesDeValores: Map<string, string>;
   /** Everything `filtrar` needs: definitions, inverted index, ids in published order and the searchable texts. */
   contexto: ContextoDeFiltro;
   /** id -> item of api/catalog.json. */
@@ -85,6 +87,7 @@ export function montarEngine(catalogo: CatalogoApi, facetas: FacetasApi): Engine
     campoDeTipo: facetas.campoDeTipo,
   };
   return {
+    nomesDeValores: new Map(facetas.facetas.flatMap((f) => f.valores.filter((v) => v.rotulo).map((v) => [`${f.campo}:${v.valor}`, v.rotulo!] as const))),
     contexto,
     /** Published order of every Entidade of the Area (the filter engine returns its subsets in this order). */
     ids: catalogo.items.map((i) => i.id),
