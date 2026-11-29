@@ -20,5 +20,10 @@ Começar só depois da revisão de requirements e design.
 ### Fase 4: Jornadas
 - [x] 4.1 Palco e classes do Catálogo em `renderJourneys`, ilha por `data-*`. _Requirement 4_
 
+### Fase 6: Fluxos
+- [x] 6.1 `home/icones.ts`, `chipsDeDemanda` e parâmetro `tipos` em `criarTermos`. _Requirement 6.2, 6.3_
+- [x] 6.2 `renderFluxos`, palco `fluxos` e `fluxos/palco.ts`. _Requirement 6.1, 6.2, 6.4, 6.5_
+- [x] 6.3 Testes unitários e de navegador. _Requirement 6_
+
 ### Fase 5: Verificação
 - [x] 5.1 Vitest e Playwright novos e atualizados; `validate`, `test`, `build`, `smoke`, navegador. _Requirement 5_

@@ -32,6 +32,14 @@ Página: `/pt-BR/journeys/`.
 - THE filtros atuais da ilha de jornadas (tipo, área, nível) SHALL continuar funcionando, com o visual dos filtros do Catálogo.
 - THE conteúdo e os links das jornadas, competências e certificações SHALL continuar os mesmos.
 
+### 6. Área Fluxos com a cena da home
+Página: `/pt-BR/flows/`.
+- THE Área Fluxos SHALL abrir com a cena de fluxos da home: circuito, partículas e os chips das demandas, sob o menu superior do Catálogo (título vivo e Áreas que orbitam, sem o satélite da própria Área).
+- WHEN o ponteiro ou o foco do teclado está num chip THE partículas SHALL formar o ícone dessa demanda, na cor dela, e a legenda SHALL mostrar nome e descrição. O clique abre o fluxo.
+- THE termos que flutuam SHALL ser sorteados entre os itens de "Estrutura das demandas" (decisões, raias, tarefas) e de "Papéis e ritos", cada um um link para a sua página, renovados enquanto a página fica aberta.
+- THE grupos atuais (Demandas, Estrutura das demandas, Papéis e ritos) SHALL continuar abaixo da cena, com os cartões do palco.
+- WHEN movimento reduzido está ativo ou não há WebGL THE página SHALL mostrar a cena sem animação, com os chips como links.
+
 ### 5. Comum
 - WHEN movimento reduzido está ativo THE circuito e os termos que flutuam SHALL ficar desligados, como já acontece na nota completa.
 - THE páginas SHALL manter contraste AA, foco visível e layout sem rolagem horizontal em 360 px.

@@ -7,6 +7,7 @@ import '../styles/catalog.css';
 import '../styles/stage.css';
 import PalcoDeFundo from '../components/PalcoDeFundo.astro';
 import ListaBusca from '../components/ListaBusca.astro';
+import FluxosPalco from '../components/FluxosPalco.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Diagram from '../components/Diagram.astro';
@@ -39,7 +40,7 @@ const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const site = t('site.title');
 /** Stage of the page (spec palco-nas-paginas): full note, Area home with an island, or a listing. */
 const PALCO_DE_LISTAGEM = new Set(['layer', 'section', 'licenses']);
-const palco = nota ? 'nota' : tipo === 'area' && area === 'catalog' ? 'catalogo' : tipo === 'area' && area === 'journeys' ? 'jornadas' : PALCO_DE_LISTAGEM.has(tipo) ? 'lista' : undefined;
+const palco = nota ? 'nota' : tipo === 'area' && area === 'catalog' ? 'catalogo' : tipo === 'area' && area === 'journeys' ? 'jornadas' : tipo === 'area' && area === 'flows' ? 'fluxos' : PALCO_DE_LISTAGEM.has(tipo) ? 'lista' : undefined;
 ---
 <!doctype html>
 <html lang={locale}>
@@ -83,6 +84,7 @@ const palco = nota ? 'nota' : tipo === 'area' && area === 'catalog' ? 'catalogo'
     {hasFlow && <FlowIsland />}
     {(palco === 'nota' || palco === 'lista' || palco === 'jornadas') && <PalcoDeFundo locale={locale} base={base} />}
     {palco === 'lista' && <ListaBusca />}
+    {palco === 'fluxos' && <FluxosPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
   </body>

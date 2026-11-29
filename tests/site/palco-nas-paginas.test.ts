@@ -7,6 +7,7 @@ import { loadContent } from '../../lib/content';
 import { SiteIndex, readData } from '../../lib/content/site';
 import { siteRoutes } from '../../site/src/render/routes';
 import { renderJourneys, renderLayer, renderSection } from '../../site/src/render/layers';
+import { chipsDeDemanda, renderFluxos } from '../../site/src/render/areas';
 import type { Ctx } from '../../site/src/render/util';
 import { makeT } from '../../site/src/i18n';
 
@@ -93,5 +94,26 @@ describe('404 page (Requirement 3)', () => {
 
   it('only starts the particles without reduced motion', () => {
     expect(fonte).toContain("!matchMedia('(prefers-reduced-motion: reduce)').matches");
+  });
+});
+
+describe('Fluxos Area scene (Requirement 6)', () => {
+  const html = renderFluxos(ctx);
+  const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
+
+  it('opens with the scene: one h1, the hint, a chip per demand and the caption', () => {
+    expect(html.startsWith('<section class="fluxos-cena" data-fluxos-cena')).toBe(true);
+    expect(html.match(/<h1/g)).toHaveLength(1);
+    expect(html.match(/data-demanda="/g)).toHaveLength(demandas.length);
+    expect(html).toContain('<div class="flow-legenda" aria-live="polite" hidden>');
+  });
+
+  it('chips are links to the flows, the same chips of the Home', () => {
+    for (const d of demandas) expect(chipsDeDemanda(ctx)).toContain(`href="/pt-BR/${d.route}/" data-demanda="${d.id}"`);
+    expect(html).toContain(chipsDeDemanda(ctx));
+  });
+
+  it('keeps the three Area groups below the scene', () => {
+    for (const g of ['demands', 'structure', 'people']) expect(html).toContain(`data-group="${g}"`);
   });
 });

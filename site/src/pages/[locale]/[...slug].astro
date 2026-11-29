@@ -6,7 +6,7 @@ import { buildLocales, ctxFor, siteIndex } from '../../kit';
 import { areaDeRota, siteRoutes } from '../../render/routes';
 import { renderEntity } from '../../render/entity';
 import { renderLayer, renderLicenses, renderJourneys, renderSection } from '../../render/layers';
-import { renderArea } from '../../render/areas';
+import { renderArea, renderFluxos } from '../../render/areas';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) =>
     siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })),
@@ -59,7 +59,7 @@ switch (route.kind) {
     tipo = 'licenses';
     break;
   case 'area':
-    html = route.area === 'journeys' ? renderJourneys(ctx) : renderArea(ctx, route.area);
+    html = route.area === 'journeys' ? renderJourneys(ctx) : route.area === 'flows' ? renderFluxos(ctx) : renderArea(ctx, route.area);
     title = ctx.t(`nav.area.${route.area}`);
     description = ctx.t(`areadesc.${route.area}`);
     layer = route.area;

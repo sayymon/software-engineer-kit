@@ -35,8 +35,11 @@ interface Termo {
 }
 
 export interface Termos {
-  /** `opacidadeCena0`: 1 on the first scene, falling to 0 as the story moves on. `texto`: box of the active scene text. */
-  atualizar(tempo: number, camera: THREE.PerspectiveCamera, opacidadeCena0: number, texto: DOMRect | null): void;
+  /**
+   * `opacidadeCena0`: 1 on the first scene, falling to 0 as the story moves on. `texto`: box of the active scene text.
+   * `topo`: bottom of a header the terms must stay below (the Fluxos Area keeps the site header on top).
+   */
+  atualizar(tempo: number, camera: THREE.PerspectiveCamera, opacidadeCena0: number, texto: DOMRect | null, topo?: number): void;
   destruir(): void;
 }
 
@@ -51,14 +54,17 @@ function embaralhar<T>(lista: T[], r: () => number): T[] {
 
 const frac = (v: number) => v - Math.floor(v);
 
-/** `lados`: the free space is the two gutters beside `texto` (full note pages) instead of the bands above and below it. */
-export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, lados = false): Promise<Termos | null> {
+/**
+ * `lados`: the free space is the two gutters beside `texto` (full note pages) instead of the bands above and below it.
+ * `tipos`: the types drawn (the Fluxos Area draws only its structure, roles and rites).
+ */
+export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, lados = false, tipos: readonly string[] = TIPOS): Promise<Termos | null> {
   let itens: Item[];
   try {
     const r = await fetch(`${base}/${locale}/api/index.json`);
     if (!r.ok) return null;
     const dados = (await r.json()) as { items: Array<Item & { layer: string }> };
-    itens = dados.items.filter((i) => TIPOS.includes(i.tipo) && i.nome.length <= 30 && !/^hub_/.test(i.id));
+    itens = dados.items.filter((i) => tipos.includes(i.tipo) && i.nome.length <= 30 && !/^hub_/.test(i.id));
   } catch {
     return null;
   }
@@ -127,7 +133,7 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
   }, 2200);
 
   return {
-    atualizar(tempo, camera, opacidadeCena0, texto) {
+    atualizar(tempo, camera, opacidadeCena0, texto, topo = 0) {
       const w = innerWidth;
       const h = innerHeight;
       if (lados) {
@@ -153,7 +159,7 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
       const topoFim = Math.min(texto ? texto.top - MARGEM : h * 0.3, h * 0.34);
       const baseIni = Math.max(texto ? texto.bottom + MARGEM : h * 0.7, h * 0.66);
       const faixas: Array<[number, number, number, number]> = [
-        [h * 0.065, topoFim, 0.03, 0.86],
+        [Math.max(h * 0.065, topo + MARGEM / 2), topoFim, 0.03, 0.86],
         [baseIni, h * 0.955, 0.2, 0.95],
       ];
       const porBanda = [Math.ceil(termos.length / 2), Math.floor(termos.length / 2)];

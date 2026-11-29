@@ -43,6 +43,13 @@ Trocar a condição em `Base.astro` por um mapa explícito:
 - `renderJourneys` mantém o HTML e os atributos que a ilha usa (`data-*`). Jornadas e competências viram cartões em grade (`jornada-card`), com etapas e itens em `<details>`. Os estilos ficam em `stage.css`, no escopo `body.palco-jornadas`, incluindo `[hidden]` (o `display: grid` do cartão não pode vencer o filtro da ilha).
 - `jornadas-app/island.ts` não muda de comportamento. Se algum seletor depender de classe, trocar para `data-*`.
 
+### Fluxos
+- Palco `fluxos` em `Base.astro` (Área flows), com o cabeçalho `palco-topo` e o satélite `flows` escondido.
+- `renderFluxos` em `render/areas.ts`: a cena (título, lede, dica, chips e legenda) e depois `renderArea(ctx, 'flows', { cabecalho: false })`. Os chips saem de `chipsDeDemanda(ctx)`, a mesma função que a home passa a usar.
+- `amostrarIcone`, `COR_DEMANDA` e `ICONE_PADRAO` saem de `home/palco.ts` para `home/icones.ts`, usados pela home e por `fluxos/palco.ts`.
+- `fluxos/palco.ts`: circuito, partículas e termos. A troca de ícone usa dois layouts e `definirMorph(0, mistura)` animado em 650 ms.
+- `criarTermos` ganha o parâmetro `tipos`. Na Área Fluxos: `decisao`, `raia`, `tarefa`, `papel`, `rito`.
+
 ## Riscos
 
 - Os testes de navegador de jornadas e de listagens procuram classes e títulos por letra. Atualizar junto.

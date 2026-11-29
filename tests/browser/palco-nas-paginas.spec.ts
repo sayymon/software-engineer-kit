@@ -85,7 +85,40 @@ test('Jornadas no palco: cartões, etapas recolhidas e filtros funcionando', asy
   expect(erros).toEqual([]);
 });
 
-for (const url of ['/pt-BR/ai/skills/', '/pt-BR/hubs/', '/pt-BR/journeys/', '/pt-BR/nao-existe/']) {
+test('Fluxos com a cena da home: menu do palco, ícone no foco do chip e termos da estrutura', async ({ page }) => {
+  const erros = errosDe(page);
+  await page.goto('/pt-BR/flows/');
+  await expect(page.locator('body')).toHaveClass(/palco-escuro palco-fluxos/);
+  await expect(page.locator('.site-header.palco-topo')).toBeVisible();
+  await expect(page.locator('.site-nav li[data-satelite="flows"]')).toBeHidden();
+  await expect(page.locator('#palco-fluxos')).toHaveCount(1, { timeout: 10_000 });
+  const chip = page.locator('[data-demanda="bug"]');
+  await chip.hover();
+  await expect(chip).toHaveClass(/em-foco/);
+  await expect(page.locator('.flow-legenda .flow-nome')).toHaveText('Bug');
+  await page.locator('[data-demanda="feature"]').focus();
+  await expect(page.locator('.flow-legenda .flow-nome')).toHaveText('Feature');
+  const termos = page.locator('#termos a');
+  await expect(termos.first()).toBeAttached({ timeout: 10_000 });
+  const tipos = await termos.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''));
+  for (const href of tipos) expect(href).toMatch(/\/pt-BR\/flows\//);
+  // Checked before navigating: an aborted cross-document view transition is logged by Chromium, not by the page.
+  expect(erros).toEqual([]);
+  await chip.click();
+  await expect(page).toHaveURL(/\/pt-BR\/flows\/bug\/$/);
+});
+
+test('com movimento reduzido os Fluxos ficam sem animação e os chips são links', async ({ browser }) => {
+  const ctx = await browser.newContext({ reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  await page.goto('/pt-BR/flows/');
+  await page.waitForTimeout(800);
+  await expect(page.locator('#palco-fluxos')).toHaveCount(0);
+  await expect(page.locator('[data-demanda="bug"]')).toHaveAttribute('href', '/pt-BR/flows/bug/');
+  await ctx.close();
+});
+
+for (const url of ['/pt-BR/ai/skills/', '/pt-BR/hubs/', '/pt-BR/journeys/', '/pt-BR/nao-existe/', '/pt-BR/flows/']) {
   test(`sem rolagem horizontal em 360 px: ${url}`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
     await page.goto(url);
