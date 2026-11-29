@@ -845,5 +845,19 @@
   "flow.resumo.aprova": "Who approves",
   "flow.resumo.consulta": "Who is consulted",
   "flow.resumo.recebe": "Comes in from outside",
-  "flow.resumo.entrega": "Delivers"
+  "flow.resumo.entrega": "Delivers",
+  "flow.mapa.titulo": "Task map",
+  "flow.mapa.dica": "Each key question with the technique that answers it, where the answer is recorded and the tools that support that technique.",
+  "flow.mapa.pergunta": "Key question",
+  "flow.mapa.tecnicas": "Techniques",
+  "flow.mapa.registra": "Recorded in",
+  "flow.mapa.ferramentas": "Tools",
+  "flow.mapa.nao_mapeado": "not mapped",
+  "flow.mapa.subtarefas": "Subtasks",
+  "flow.mapa.quando": "When",
+  "flow.mapa.sempre": "always",
+  "flow.mapa.quem": "Who does it",
+  "flow.mapa.entrega": "Delivers",
+  "flow.mapa.sem_ferramenta": "no tool: conversation or analysis work",
+  "flow.mapa.ver_catalogo": "see in the Catalog"
 }

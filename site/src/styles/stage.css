@@ -179,6 +179,29 @@ html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--colo
 .flow-raia-resumo a { color: #9ec5ff; }
 @media (max-width: 47.9rem) { .flow-raia-resumo dl { grid-template-columns: 1fr; } .flow-raia-resumo dd { margin-bottom: 0.4rem; } }
 /* The task panel: dark like the Catalogo panels */
+html body.palco-demanda .flow-modal { width: min(64rem, calc(100vw - 2rem)); }
+.flow-mapa__tabela { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.92rem; }
+.flow-mapa__tabela th { padding: 0.5rem 0.6rem; text-align: left; color: var(--color-muted); font-weight: 600; border-bottom: 1px solid var(--color-border); }
+.flow-mapa__tabela td { padding: 0.55rem 0.6rem; vertical-align: top; border-bottom: 1px solid rgba(160, 180, 255, 0.12); }
+.flow-mapa__tabela td:first-child { width: 32%; }
+.flow-mapa__vazio { color: #ffd38a; font-style: italic; }
+.flow-mapa__categoria { display: block; }
+.flow-mapa__categoria + .flow-mapa__categoria { margin-top: 0.3rem; }
+.flow-mapa__subtarefas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.7rem; }
+.flow-mapa__subtarefa { padding: 0.8rem 0.95rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.6), rgba(12, 16, 34, 0.85)); border: 1px solid var(--color-border); border-radius: 16px; }
+.flow-mapa__subtarefa h4 { margin: 0 0 0.5rem; font-size: 1rem; color: #fff; }
+.flow-mapa__subtarefa dl { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0.2rem 0.6rem; margin: 0; font-size: 0.88rem; }
+.flow-mapa__subtarefa dd { overflow-wrap: anywhere; }
+.flow-mapa__subtarefa dt { color: var(--color-muted); }
+.flow-mapa__subtarefa dd { margin: 0; }
+.flow-mapa__porque { margin: 0.55rem 0 0; color: #b9c3e6; font-size: 0.86rem; font-style: italic; }
+@media (max-width: 47.9rem) {
+  .flow-mapa__tabela thead { display: none; }
+  .flow-mapa__tabela, .flow-mapa__tabela tbody, .flow-mapa__tabela tr, .flow-mapa__tabela td { display: block; width: auto; }
+  .flow-mapa__tabela tr { padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
+  .flow-mapa__tabela td { border: 0; padding: 0.2rem 0; }
+  .flow-mapa__tabela td:not(:first-child)::before { content: attr(data-rotulo) ': '; color: var(--color-muted); }
+}
 html body.palco-demanda .flow-modal, html[data-visual='glass'] body.palco-demanda .flow-modal { color: var(--color-text); background: #0c1022; border: 1px solid var(--color-border); border-radius: 22px; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.8); }
 html body.palco-demanda .flow-modal::backdrop { background: rgb(2 4 12 / 0.7); }
 html body.palco-demanda .flow-modal__cabecalho, html[data-visual='glass'] body.palco-demanda .flow-modal__cabecalho { position: sticky; top: 0; z-index: 1; background: #0c1022; border-bottom-color: var(--color-border); }

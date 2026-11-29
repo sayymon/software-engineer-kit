@@ -76,14 +76,15 @@ test.describe('conteúdo por tipo de Nó', () => {
     await expect(secao(page, 'resumo')).toContainText('Registrar a necessidade ou oportunidade no formato que o time usa');
     await expect(secao(page, 'fazer').locator('li')).toHaveCount(3);
     await expect(secao(page, 'evitar').locator('li')).toHaveCount(2);
-    const perguntas = secao(page, 'perguntas').locator('li button');
+    // Key questions live in the task map (spec fluxo-de-demanda, 3), one row each, in guide order.
+    const perguntas = secao(page, 'mapa').locator('button[data-flow-item="pergunta"]');
     await expect(perguntas).toHaveCount(5);
     await expect(perguntas.first()).toContainText('É necessidade de usuário, oportunidade de negócio');
     await expect(perguntas.nth(1)).toContainText('Qual time vai atender');
     await expect(secao(page, 'saidas').locator('li')).toHaveCount(6);
     await expect(secao(page, 'saidas').locator('[data-tipo-dado="artefato"]').first()).toContainText('artefato');
     await expect(secao(page, 'saidas').locator('[data-tipo-dado="variavel"]').first()).toContainText('variável');
-    await expect(secao(page, 'tecnicas').locator('li button').first()).toBeVisible();
+    await expect(dialogo(page).locator('button[data-flow-item="tecnica"]').first()).toBeVisible();
     const papel = secao(page, 'papeis').locator('li', { hasText: 'PM' }).first();
     await expect(papel.locator('abbr[data-raci="R"]')).toHaveText('R');
     expect(erros).toEqual([]);
@@ -168,14 +169,14 @@ test.describe('histórico, voltar e links canônicos', () => {
     await clicarNo(page, 'feat_ent_t1');
     const tituloDoNo = (await titulo(page).textContent()) ?? '';
     const voltar = dialogo(page).locator('[data-flow-modal-voltar]');
-    const tecnica = secao(page, 'tecnicas').locator('button[data-flow-item="tecnica"]').first();
+    const tecnica = dialogo(page).locator('button[data-flow-item="tecnica"]').first();
     const nomeTecnica = ((await tecnica.textContent()) ?? '').trim();
     await empilhar(page, tecnica);
     await expect(titulo(page)).toHaveText(nomeTecnica);
     await expect(voltar).toBeVisible();
     await voltar.click();
     await expect(titulo(page)).toHaveText(tituloDoNo);
-    const pergunta = secao(page, 'perguntas').locator('button[data-flow-item="pergunta"]').first();
+    const pergunta = secao(page, 'mapa').locator('button[data-flow-item="pergunta"]').first();
     await empilhar(page, pergunta);
     await expect(voltar).toBeVisible();
     await expect(titulo(page)).not.toHaveText(tituloDoNo);
@@ -211,7 +212,7 @@ test.describe('histórico, voltar e links canônicos', () => {
   test('[6.8] técnica: link para a Pagina_Canonica da técnica', async ({ page }) => {
     await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
-    await empilhar(page, secao(page, 'tecnicas').locator('button[data-flow-item="tecnica"]').first());
+    await empilhar(page, dialogo(page).locator('button[data-flow-item="tecnica"]').first());
     await expect(dialogo(page).locator('[data-flow-conteudo] > a.flow-modal__pagina')).toHaveAttribute('href', /^\/pt-BR\/fundamentals\/techniques\/[^/]+\/$/);
   });
 });

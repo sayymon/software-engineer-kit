@@ -183,6 +183,20 @@ export const CHAVES_DO_CLIENTE = [
   'flow.modal.raci.A',
   'flow.modal.raci.C',
   'flow.modal.raci.I',
+  'flow.mapa.titulo',
+  'flow.mapa.dica',
+  'flow.mapa.pergunta',
+  'flow.mapa.tecnicas',
+  'flow.mapa.registra',
+  'flow.mapa.ferramentas',
+  'flow.mapa.nao_mapeado',
+  'flow.mapa.subtarefas',
+  'flow.mapa.quando',
+  'flow.mapa.sempre',
+  'flow.mapa.quem',
+  'flow.mapa.entrega',
+  'flow.mapa.sem_ferramenta',
+  'flow.mapa.ver_catalogo',
 ] as const;
 
 const LEGENDA = ['inicio', 'tarefa', 'bifurcacao', 'chamada', 'fim', 'subtarefa', 'subtarefa.cond'] as const;

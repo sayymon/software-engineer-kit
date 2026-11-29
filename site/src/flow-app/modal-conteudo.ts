@@ -14,6 +14,7 @@ import type { DecisaoJson, FatosDaPagina, FluxoJson, PlaybookJson } from './load
 import { resolverNo, TIPO_NO, type ContextoDoModal, type RenderizarConteudo } from './modal';
 import { botaoItem, el, juntar, limpar, lista, meta, secao, secaoDeDestinos, semWikilinks } from './modal-dom';
 import { botaoDestacar, detalheDoItem, secaoDeRitos } from './modal-itens';
+import { categoriasNoMapa, mapaDaTarefa } from './modal-mapa';
 
 export { semWikilinks };
 
@@ -96,11 +97,20 @@ function perguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb: Playbo
   return secao(doc, ctx.t('flow.modal.perguntas'), 'perguntas', lista(doc, itens, true)); // guide order
 }
 
-/** Tool categories and practical guides declared by the items, once each. */
-function ligacoes(doc: Document, ctx: ContextoDoModal, itens: Array<NoApi | SubtarefaApi | undefined>): Array<HTMLElement | undefined> {
+/** Techniques of a task that its map leaves out: they answer no key question and no Subtarefa uses them. */
+function tecnicasForaDoMapa(f: FluxoJson, pb: PlaybookJson | undefined, api: NoApi): RefTecnica[] {
+  const noMapa = new Set([
+    ...(pb?.perguntas_chave ?? []).flatMap((id) => (f.perguntas?.[id]?.respondeCom ?? []).map((t) => t.id)),
+    ...api.subtarefas.flatMap((s) => s.tecnicas.map((t) => t.id)),
+  ]);
+  return api.tecnicas.filter((t) => !noMapa.has(t.id));
+}
+
+/** Tool categories and practical guides declared by the items, once each. Categories the task map already shows are left out. */
+function ligacoes(doc: Document, ctx: ContextoDoModal, itens: Array<NoApi | SubtarefaApi | undefined>, jaNoMapa: Set<string> = new Set()): Array<HTMLElement | undefined> {
   const unicos = (chave: 'categorias' | 'guias') => [...new Map(itens.flatMap((i) => i?.[chave] ?? []).map((d) => [d.id, d])).values()];
   return [
-    secaoDeDestinos(doc, ctx.t('flow.modal.categorias'), 'categorias', unicos('categorias')),
+    secaoDeDestinos(doc, ctx.t('flow.modal.categorias'), 'categorias', unicos('categorias').filter((c) => !jaNoMapa.has(c.id))),
     secaoDeDestinos(doc, ctx.t('flow.modal.guias'), 'guias', unicos('guias')),
   ];
 }
@@ -171,6 +181,9 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
   const pb = idDoPlaybook ? [...f.playbooks, ...(f.comuns?.playbooks ?? [])].find((p) => p.id === idDoPlaybook) : undefined;
   const api: NoApi | undefined = f.nos.find((n) => n.id === no.id);
   const gateway = no.tipo === 'bifurcacao';
+  // A task shows its map (spec fluxo-de-demanda, 3): questions, techniques, artifacts and tools linked, then the Subtarefas.
+  const mapa = no.tipo === 'tarefa' ? mapaDaTarefa(doc, ctx, f, pb, api) : [];
+  const comMapa = mapa.length > 0;
   return juntar(
     meta(doc, [
       [ctx.t('flow.modal.tipo'), ctx.t(`flow.legend.${no.tipo}`)],
@@ -182,12 +195,14 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     pb?.resumo ? secao(doc, ctx.t('flow.modal.resumo'), 'resumo', el(doc, 'p', undefined, limpar(pb.resumo))) : undefined,
     textos(doc, pb?.fazer, 'fazer', ctx.t('flow.modal.fazer')),
     textos(doc, pb?.evitar, 'evitar', ctx.t('flow.modal.evitar')),
-    perguntas(doc, ctx, f, pb),
+    ...mapa,
+    comMapa ? undefined : perguntas(doc, ctx, f, pb),
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
     retornosDaChamada(doc, ctx, no), // beside the Saídas: both are what leaves the Nó
-    tecnicas(doc, ctx, api?.tecnicas ?? []),
-    ...ligacoes(doc, ctx, [api, ...(api?.subtarefas ?? [])]),
+    // With the map, only the techniques it does not show: not answering a question and not in a Subtarefa.
+    tecnicas(doc, ctx, comMapa && api ? tecnicasForaDoMapa(f, pb, api) : api?.tecnicas ?? []),
+    ...ligacoes(doc, ctx, [api, ...(api?.subtarefas ?? [])], comMapa && api ? categoriasNoMapa(f, pb, api) : undefined),
     skills(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     secaoDeRitos(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     gateway ? undefined : api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,

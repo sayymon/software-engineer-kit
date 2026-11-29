@@ -9,7 +9,7 @@
 
 ### Fase 2: mapa da tarefa
 - [x] 2.1 API: subtarefas completas e ferramentas por categoria. _Requirement 3_
-- [ ] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
+- [x] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
 
 ### Fase 3: diagramas dos dados
 - [ ] 3.1 Por papel (`swimlane-beta`). _Requirement 2.3, 4_

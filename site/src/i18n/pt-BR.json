@@ -845,5 +845,19 @@
   "flow.resumo.aprova": "Quem aprova",
   "flow.resumo.consulta": "Quem é consultado",
   "flow.resumo.recebe": "Recebe de fora",
-  "flow.resumo.entrega": "Entrega"
+  "flow.resumo.entrega": "Entrega",
+  "flow.mapa.titulo": "Mapa da tarefa",
+  "flow.mapa.dica": "Cada pergunta-chave com a técnica que a responde, onde a resposta fica registrada e as ferramentas que apoiam essa técnica.",
+  "flow.mapa.pergunta": "Pergunta-chave",
+  "flow.mapa.tecnicas": "Técnicas",
+  "flow.mapa.registra": "Registra em",
+  "flow.mapa.ferramentas": "Ferramentas",
+  "flow.mapa.nao_mapeado": "não mapeado",
+  "flow.mapa.subtarefas": "Subtarefas",
+  "flow.mapa.quando": "Quando",
+  "flow.mapa.sempre": "sempre",
+  "flow.mapa.quem": "Quem faz",
+  "flow.mapa.entrega": "Entrega",
+  "flow.mapa.sem_ferramenta": "nenhuma ferramenta: trabalho de conversa ou análise",
+  "flow.mapa.ver_catalogo": "ver no Catálogo"
 }

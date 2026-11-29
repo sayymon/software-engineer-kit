@@ -117,6 +117,9 @@ function dadosDoFluxo(
     return [...vistas.values()];
   };
   const destinos = (v: unknown): DestinoApi[] => strs(v).map((id) => ({ id, nome: nome(id), url: url(id) }));
+  /** The condition as people read it: variable ids become their names, enum values lose the underscores. */
+  const condicaoLegivel = (texto: string): string =>
+    texto.replace(/\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b/g, (t) => (ctx.index.byId.get(t)?.tipo === 'variavel' ? nome(t) : t.replace(/_/g, ' ')));
   const categoriasDoGuia = new Map<string, Record<string, unknown>>();
   for (const cf of Array.isArray(doc.categorias_ferramenta) ? doc.categorias_ferramenta : []) if (isMap(cf) && typeof cf.id === 'string') categoriasDoGuia.set(cf.id, cf);
   /** Editorial picks of a catalog category, in this order: essential, best value, cheapest, top quality. Only notes that exist. */
@@ -155,7 +158,7 @@ function dadosDoFluxo(
     const no = c.nos.get(id) as Record<string, unknown>;
     const subs = (Array.isArray(no.subtarefas) ? no.subtarefas : []).filter(isMap).filter((s) => typeof s.id === 'string');
     const subtarefas: SubtarefaApi[] = subs.map((s) => {
-      const quando = descreverCondicao(s.quando);
+      const quando = condicaoLegivel(descreverCondicao(s.quando));
       return {
         id: String(s.id),
         ...(typeof s.rotulo === 'string' ? { rotulo: s.rotulo } : {}),
