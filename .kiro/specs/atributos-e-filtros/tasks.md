@@ -21,7 +21,7 @@ Começar só depois da revisão de requirements, design e inventário.
 - [x] 3.4 Equivalência de nomes antigos no endereço do Catálogo. _Requirement 3.5_
 
 ### Fase 4: Linhas duplicadas
-- [ ] 4.1 Relatório de divergências entre linha e nota. _Requirement 4.2_
+- [x] 4.1 Relatório de divergências entre linha e nota. _Requirement 4.2_
 - [ ] 4.2 Trocar referências, remover linhas e a deduplicação de exibição. _Requirement 4.1_
 
 ### Fase 5: Verificação
