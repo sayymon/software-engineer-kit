@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Samples the title letters into normalized points (0..1 inside the title box), to be turned into particles.
+import { layoutTitulo, type Layout } from '@lib/home/layouts';
 
 /** Returns points inside the h1 box, or null when the text cannot be measured. The text stays in the DOM. */
 export function amostrarTitulo(h1: HTMLElement, maximo = 1800): Array<[number, number]> | null {
@@ -47,4 +48,18 @@ export function amostrarTitulo(h1: HTMLElement, maximo = 1800): Array<[number, n
   const saida: Array<[number, number]> = [];
   for (let i = 0; i < candidatos.length && saida.length < maximo; i += passo) saida.push(candidatos[Math.floor(i)]);
   return saida;
+}
+
+/**
+ * Particle layout of a title on screen: samples the h1 and places it where the h1 is, in world units. `paraMundo`
+ * converts a screen point to the z = 0 plane. Null when the h1 cannot be measured. Used by the Home and the 404 page.
+ */
+export function layoutDoTitulo(h1: HTMLElement, paraMundo: (px: number, py: number) => [number, number], n: number, semente: number): Layout | null {
+  const amostra = amostrarTitulo(h1);
+  if (!amostra) return null;
+  const r = h1.getBoundingClientRect();
+  const [cx, cy] = paraMundo(r.left + r.width / 2, r.top + r.height / 2);
+  const [x2] = paraMundo(r.right, 0);
+  const [, y2] = paraMundo(0, r.bottom);
+  return layoutTitulo(amostra, { x: cx, y: cy, w: Math.abs(x2 - cx) * 2, h: Math.abs(cy - y2) * 2 }, n, semente);
 }

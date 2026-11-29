@@ -226,11 +226,11 @@ export function renderJourneys(ctx: Ctx): string {
         )
         .join('');
       return (
-        `<article class="variant" data-jornadas-item data-tipo="jornada" data-q="${esc(textoDeBusca(d))}">` +
+        `<article class="variant jornada-card" data-jornadas-item data-tipo="jornada" data-q="${esc(textoDeBusca(d))}">` +
         `<h3>${anchor(ctx, j)}</h3>` +
         (d.descricao ? `<p>${inline(ctx, String(d.descricao))}</p>` : '') +
         (d.perfil ? `<p class="muted">${esc(label(ctx, 'perfil'))}: ${esc(String(d.perfil))}</p>` : '') +
-        (passos ? `<h4>${esc(label(ctx, 'etapas'))}</h4><ol class="steps">${passos}</ol>` : '') +
+        (passos ? `<details class="jornada-mais"><summary>${esc(label(ctx, 'etapas'))} <span class="count">${etapas.length}</span></summary><ol class="steps">${passos}</ol></details>` : '') +
         relDaEntidade(ctx, d, 'certificacoes') +
         relDaEntidade(ctx, d, 'competencias') +
         `</article>`
@@ -243,7 +243,7 @@ export function renderJourneys(ctx: Ctx): string {
       const d = c.entity.data;
       const itens = Array.isArray(d.itens) ? (d.itens as Array<Record<string, string>>) : [];
       return (
-        `<article class="variant" data-jornadas-item data-tipo="competencia" data-area="${esc(String(d.area ?? ''))}" data-q="${esc(textoDeBusca(d))}">` +
+        `<article class="variant jornada-card" data-jornadas-item data-tipo="competencia" data-area="${esc(String(d.area ?? ''))}" data-q="${esc(textoDeBusca(d))}">` +
         `<h3>${anchor(ctx, c)}</h3>` +
         (d.descricao ? `<p>${inline(ctx, String(d.descricao))}</p>` : '') +
         dl([
@@ -252,7 +252,7 @@ export function renderJourneys(ctx: Ctx): string {
           [label(ctx, 'estudo'), d.estudo ? inline(ctx, String(d.estudo)) : ''],
         ]) +
         (itens.length
-          ? `<h4>${esc(label(ctx, 'itens'))}</h4><ul class="links">${itens.map((i) => `<li><strong>${esc(i.nome)}</strong>${i.detalhe ? `: ${esc(i.detalhe)}` : ''}</li>`).join('')}</ul>`
+          ? `<details class="jornada-mais"><summary>${esc(label(ctx, 'itens'))} <span class="count">${itens.length}</span></summary><ul class="links">${itens.map((i) => `<li><strong>${esc(i.nome)}</strong>${i.detalhe ? `: ${esc(i.detalhe)}` : ''}</li>`).join('')}</ul></details>`
           : '') +
         relDaEntidade(ctx, d, 'habilidades') +
         relDaEntidade(ctx, d, 'certificacoes') +
@@ -312,8 +312,8 @@ export function renderJourneys(ctx: Ctx): string {
     inline: false,
     extra:
       ilha +
-      secao('jornadas', ctx.t('s.journeys'), jornadas.length, jornadaHtml) +
-      secao('competencias', ctx.t('s.competencies'), competencias.length, competenciaHtml) +
+      secao('jornadas', ctx.t('s.journeys'), jornadas.length, `<div class="jornadas-grade">${jornadaHtml}</div>`) +
+      secao('competencias', ctx.t('s.competencies'), competencias.length, `<div class="jornadas-grade">${competenciaHtml}</div>`) +
       secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, `${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`) +
       section(ctx.t('s.investmentRule'), rules ? `<ul class="links">${rules}</ul>` : '') +
       section(ctx.t('s.selfAssessment'), self),

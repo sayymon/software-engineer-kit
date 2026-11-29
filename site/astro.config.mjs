@@ -14,7 +14,7 @@ export default defineConfig({
   site,
   base,
   outDir,
-  trailingSlash: 'always',
+  trailingSlash: 'ignore',
   build: { format: 'directory' },
   i18n: {
     locales: ['pt-BR', 'en'],

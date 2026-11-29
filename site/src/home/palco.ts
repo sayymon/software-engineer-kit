@@ -2,7 +2,7 @@
 // The single WebGL stage of the Home: one renderer, one camera, one particle system, one animation loop.
 // The loop pauses when the tab is hidden. Quality steps down when frames get slow (never up).
 import * as THREE from 'three';
-import { hexParaRgb, layoutCatalogo, layoutTitulo, layoutVazio, preencherPoeira, type Area, type Layout, type NoCatalogo } from '@lib/home/layouts';
+import { hexParaRgb, layoutCatalogo, layoutVazio, preencherPoeira, type Area, type Layout, type NoCatalogo } from '@lib/home/layouts';
 import { layoutIcone, layoutJornadas, type DadosJornadas, type FocoJornadas } from '@lib/home/layouts-cena';
 import { CENAS, janelaDeMorph } from '@lib/home/progresso';
 import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel } from '@lib/home/qualidade';
@@ -10,7 +10,7 @@ import { carregarCatalogo, carregarJornadas } from './dados';
 import { criarCircuito, type Circuito } from './circuito';
 import { criarTermos, type Termos } from './termos';
 import { criarParticulas } from './particulas';
-import { amostrarTitulo } from './titulo';
+import { layoutDoTitulo } from './titulo';
 
 export interface EstadoDeScroll {
   progressos: number[];
@@ -107,18 +107,8 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
       preencherPoeira(l, 0, seed, [0.55, 0.65, 0.95]);
       return l;
     };
-    let titulo = poeira(11);
     const h1 = home.querySelector<HTMLElement>('[data-hero-title]');
-    if (h1) {
-      const amostra = amostrarTitulo(h1);
-      if (amostra) {
-        const r = h1.getBoundingClientRect();
-        const [cx, cy] = paraMundo(r.left + r.width / 2, r.top + r.height / 2);
-        const [x2] = paraMundo(r.right, 0);
-        const [, y2] = paraMundo(0, r.bottom);
-        titulo = layoutTitulo(amostra, { x: cx, y: cy, w: Math.abs(x2 - cx) * 2, h: Math.abs(cy - y2) * 2 }, n, 11);
-      }
-    }
+    const titulo = (h1 && layoutDoTitulo(h1, paraMundo, n, 11)) || poeira(11);
     const escolhida = demandas.find((a) => a.dataset.demanda === dados.demanda);
     const caminho = escolhida?.querySelector('path')?.getAttribute('d') ?? ICONE_PADRAO;
     const corIcone = hexParaRgb(escolhida ? COR_DEMANDA[dados.demanda] ?? '#56B4E9' : '#7aa8ff');

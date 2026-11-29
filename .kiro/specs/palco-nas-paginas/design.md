@@ -15,14 +15,15 @@ Trocar a condição em `Base.astro` por um mapa explícito:
 | `tipo` da rota | palco |
 |---|---|
 | entidade (exceto demanda) | `nota` |
-| `area` catalog e journeys | `catalogo` |
+| `area` catalog | `catalogo` |
+| `area` journeys | `jornadas` (esconde o próprio satélite no menu, como o Catálogo) |
 | `layer`, `section`, `licenses`, `hubs` | `lista` |
 | 404 | `erro` |
 
 `lista` reaproveita os tokens do palco e o fundo de `NotaPalco` (renomeado para `PalcoDeFundo.astro`, sem mudar o comportamento).
 
 ### Listagens
-- `groupedList` deixa de agrupar por letra. Fica `cardList` ordenado por `localeCompare` no idioma da página.
+- `groupedList` deixa de agrupar por letra. Grupos com sentido (família do modelo, grupo da categoria, emissor) continuam. Sem grupo, fica `cardList` ordenado por `localeCompare` no idioma da página.
 - O cartão passa a usar as classes do cartão do Catálogo (`catalog-card`), geradas no servidor. Nada de ilha.
 - A busca local é um script pequeno (`site/src/lista/busca.ts`) que esconde cartões cujo texto normalizado não contém o termo. Reusa `normalizarTexto` de `lib`.
 - "Abrir no Catálogo": a seção recebe o tipo quando todas as páginas dela têm o mesmo `tipo` e esse tipo está nos valores publicados de `facets.json`. Senão o link não aparece.
@@ -36,10 +37,10 @@ Trocar a condição em `Base.astro` por um mapa explícito:
 - O texto vem de `i18n` nos dois idiomas, embutido na página. Um script inline troca para `en` quando `location.pathname` começa com `<base>/en/`.
 - Animação: extrair de `home/palco.ts` uma função `criarTituloEmParticulas(h1, canvas)` que monta só a cena do título (partículas e `amostrarTitulo`), sem as cenas de rolagem. A home passa a usá-la também, para não haver duas cópias.
 - Sem WebGL ou com movimento reduzido: só o `h1` e o link.
-- A mensagem `404: Not Found (trailingSlash is set to "always")` é do `astro preview` para endereços sem barra final. Em produção, o GitHub Pages serve `404.html`. O teste de navegador cobre o caso servindo `dist` com o servidor de testes, que passa a responder `404.html` quando o arquivo não existe.
+- A mensagem `404: Not Found (trailingSlash is set to "always")` vinha do `astro preview` para endereços sem barra final. `trailingSlash` passa a `'ignore'`: o HTML gerado é idêntico byte a byte (conferido), os links já saem com barra e o preview passa a aceitar os dois formatos. Em produção, o GitHub Pages serve `404.html`. O teste de navegador cobre o caso servindo `dist` com o servidor de testes, que passa a responder `404.html` quando o arquivo não existe.
 
 ### Jornadas
-- `renderJourneys` mantém o HTML e os atributos que a ilha usa (`data-*`). Mudam as classes: cartões e filtros passam a usar as de `catalog.css`.
+- `renderJourneys` mantém o HTML e os atributos que a ilha usa (`data-*`). Jornadas e competências viram cartões em grade (`jornada-card`), com etapas e itens em `<details>`. Os estilos ficam em `stage.css`, no escopo `body.palco-jornadas`, incluindo `[hidden]` (o `display: grid` do cartão não pode vencer o filtro da ilha).
 - A Área Jornadas recebe o palco `catalogo`.
 - `jornadas-app/island.ts` não muda de comportamento. Se algum seletor depender de classe, trocar para `data-*`.
 

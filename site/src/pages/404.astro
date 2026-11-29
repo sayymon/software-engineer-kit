@@ -1,0 +1,60 @@
+---
+// SPDX-License-Identifier: MIT
+// Not found page (spec palco-nas-paginas, Requirement 3). Built once as dist/404.html, which GitHub Pages serves for every
+// missing route, so the language comes from the address: `<base>/en/...` shows English, anything else pt-BR.
+import '../styles/tokens.css';
+import '../styles/global.css';
+import '../styles/glass.css';
+import '../styles/stage.css';
+import { siteBase } from '../kit';
+import { makeT } from '../i18n';
+
+const base = siteBase();
+const textos = Object.fromEntries(
+  (['pt-BR', 'en'] as const).map((l) => {
+    const t = makeT(l);
+    return [l, { site: t('site.title'), titulo: t('erro.titulo'), texto: t('erro.texto'), voltar: t('erro.voltar'), href: `${base}/${l}/` }];
+  }),
+);
+const pt = textos['pt-BR'];
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{pt.titulo} | {pt.site}</title>
+  </head>
+  <body class="palco-escuro palco-erro">
+    <main id="main" class="erro" data-pagefind-ignore>
+      <h1 class="hero-title" data-hero-title><span class="hero-title-text" data-erro="site">{pt.site}</span></h1>
+      <p class="erro-codigo">404</p>
+      <h2 data-erro="titulo">{pt.titulo}</h2>
+      <p class="lede" data-erro="texto">{pt.texto}</p>
+      <p><a class="glass-btn" href={pt.href} data-erro="voltar">{pt.voltar}</a></p>
+    </main>
+    <script type="application/json" id="erro-i18n" set:html={JSON.stringify({ base, textos }).replace(/</g, '\\u003c')}></script>
+    <script is:inline>
+      (function () {
+        var c = JSON.parse(document.getElementById('erro-i18n').textContent);
+        if (location.pathname.indexOf(c.base + '/en/') !== 0) return;
+        var t = c.textos.en;
+        document.documentElement.lang = 'en';
+        document.title = t.titulo + ' | ' + t.site;
+        document.querySelectorAll('[data-erro]').forEach(function (el) {
+          var k = el.getAttribute('data-erro');
+          el.textContent = t[k];
+          if (k === 'voltar') el.setAttribute('href', t.href);
+        });
+      })();
+    </script>
+    <script>
+      import '../scripts/hero-title';
+      const h1 = document.querySelector<HTMLElement>('[data-hero-title]');
+      if (h1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        void import('../erro/palco').then((m) => m.iniciarPalcoDoErro(h1)).catch((e) => console.warn('404: palco indisponível', e));
+      }
+    </script>
+  </body>
+</html>
