@@ -12,7 +12,7 @@ Começar só depois da revisão de requirements, design e inventário.
 
 ### Fase 2: Verificar o inventário
 - [ ] 2.1 Revisar com o mantenedor as decisões do inventário. _Requirement 1_
-- [ ] 2.2 Comparar `precoUSD` e `precoMedio` nota a nota. _Requirement 1.2_
+- [x] 2.2 Comparar `precoUSD` e `precoMedio` nota a nota. _Requirement 1.2_
 
 ### Fase 3: Migração
 - [ ] 3.1 Script `tools/migrate-attrs/` com execução sem gravação. _Requirement 5.1_

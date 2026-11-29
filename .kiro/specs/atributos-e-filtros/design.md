@@ -5,7 +5,7 @@
 | Par | O que os dados mostram | Decisão proposta |
 |---|---|---|
 | `tipo` / `tipos` | vocabulários sem valor comum; `tipos` só em ferramenta (SOFTWARE, BIBLIOTECA) | renomear `tipos` para `formasDeEntrega` |
-| `casosDeUso` | em ferramenta e modelo aponta para notas; em padrão e algoritmo traz frases livres | manter `casosDeUso` para relação; frases viram `exemplosDeUso` |
+| `casosDeUso` | aponta para notas em ferramenta, modelo, padrão, stack e guia; traz frases só em algoritmo e estrutura de dados (132 valores); nenhuma nota mistura os dois | manter `casosDeUso` para relação; renomear as frases para `exemplosDeUso` |
 | `casosDeUso` / `casosDeUsoRelacionados` | os 28 valores do segundo (benchmark) estão no primeiro | fundir em `casosDeUso` |
 | `casosDeUsoKit` | presente em 47 notas, sempre vazio | remover |
 | `padroes` / `padroesRelacionados` | mesmo alvo; o segundo só em padrão | fundir em `padroes` |
@@ -17,10 +17,12 @@
 | `modelos` / `Recomendados` / `Avaliados` | idem | manter |
 | `quando_usar` / `quandoUsar` | mesmo conceito; `quandoUsar` só em licença | fundir em `quando_usar` (idem `quando_evitar`) |
 | `urlOficial` / `website` | endereço oficial com dois nomes | fundir em `website` |
-| `precoUSD` / `precoMedio` | os 15 valores de `precoMedio` aparecem em `precoUSD`, mas não se sabe se nota a nota | comparar nota a nota; se for derivável, remover `precoMedio` |
+| `precoUSD` / `precoMedio` | 343 notas com o mesmo número; todo `precoMedio` diferente de zero é igual a `precoUSD`; 110 trazem `0` onde `precoUSD` é "não verificado" e 47 trazem `0` onde há preço | remover `precoMedio`: não guarda informação própria e mostra preço zero falso em 157 notas |
 | `descricao`/`objetivo`, `area`/`subarea`, `familia`/`subfamilia`, `licenca`/`tipoLicenca`, `dataVerificacao`/`lancamento` | conceitos diferentes | manter |
 
 Observação: `area` existe em três tipos com vocabulários próprios. Fica como está e não vira filtro global.
+
+Verificações da Fase 2 (2026-11-28): em nenhuma nota os dois nomes de um par a fundir estão preenchidos ao mesmo tempo (`casosDeUso`, `padroes`, `categorias`, `ferramentas`, `quando_usar`, `website`), então a fusão não sobrescreve valor. `urlOficial` é citado no corpo de notas por `this.urlOficial`, e a migração precisa reescrever essas consultas.
 
 ## Convenção
 
