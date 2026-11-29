@@ -88,8 +88,9 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
       }
       const lista = pool.get(ciclo[cursor++])!;
       const item = lista[Math.floor(r() * lista.length)];
-      if (!usados.has(item.id)) {
-        usados.add(item.id);
+      // By name: a technique and an artifact may share a name, and the screen would show it twice.
+      if (!usados.has(item.nome)) {
+        usados.add(item.nome);
         return item;
       }
     }

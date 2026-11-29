@@ -60,6 +60,18 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run test:area -- fluxos` levou 146 s, com 128 dos 180 testes de navegador (2,3 min). As outras áreas levaram de 7 s a 44 s.
 - **Proposta:** dividir a área em subáreas (diagrama, ilha e modal, cena) em `tests/areas.ts`, ou paralelizar mais os specs que medem ordem e sobreposição em todas as demandas.
 
+### DT-10 · Código da home antiga sem uso
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
+- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/home/layouts.ts`), `layoutJornadas` (`lib/home/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
+- **Proposta:** confirmar que o Ecossistema 3D não precisa deles e remover funções, testes e endpoint juntos.
+
+### DT-11 · Critério de modelo "flagship"
+- **Prioridade:** média
+- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
+- **Evidência:** o mapa "Modelos de IA" da home leva a `ai/models/`, agrupado por família. As notas de modelo não têm campo que marque o principal de cada família, então um "mapa de modelos flagship" não tem como ser montado só com o conteúdo.
+- **Proposta:** decidir o critério (campo editorial `flagship: true` com fonte e data, ou regra derivada como o mais recente ativo de cada família) e montar o mapa.
+
 ## Pagas
 
 Nenhuma ainda.

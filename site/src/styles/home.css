@@ -41,7 +41,7 @@ main[data-layer='home'] { max-width: none; padding: 0; }
 .cena[data-cena='apresentacao'] .cena-texto { width: min(calc(100% - 2rem), 80rem); }
 .home-chips, .home-groups { list-style: none; margin: 1rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .home-chips a { display: inline-block; padding: 0.3rem 0.8rem; border: 1px solid var(--h-line); border-radius: 999px; background: rgba(255, 255, 255, 0.05); text-decoration: none; font-size: 0.88rem; }
-.home-chips a:hover, .home-chips a[aria-pressed='true'], .home-chips a[aria-current='true'] { background: rgba(255, 255, 255, 0.16); border-color: var(--h-accent); }
+.home-chips a:hover, .home-chips a:focus-visible, .home-chips a.em-foco, .home-chips a[aria-current='true'] { background: rgba(255, 255, 255, 0.16); border-color: var(--h-accent); }
 .home-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
 .home .glass-btn { display: inline-flex; align-items: center; padding: 0.65rem 1.2rem; border-radius: 999px; font-weight: 600; text-decoration: none; color: #fff; background: linear-gradient(135deg, #5b8def, #b078c9); border: 1px solid rgba(255, 255, 255, 0.25); }
 .home .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem 1rem; align-items: center; margin-top: 1.2rem; }
@@ -49,9 +49,6 @@ main[data-layer='home'] { max-width: none; padding: 0; }
 .home .search-box input { flex: 1; padding: 0.6rem 1rem; color: var(--h-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--h-line); border-radius: 999px; font: inherit; }
 .home .search-box button { padding: 0.6rem 1.1rem; color: var(--h-text); background: rgba(255, 255, 255, 0.1); border: 1px solid var(--h-line); border-radius: 999px; font: inherit; cursor: pointer; }
 .home-fim { width: min(calc(100% - 2rem), 76rem); margin: 0 auto; padding: 3rem 0 4rem; }
-.home-fim .cards li { border: 1px solid var(--h-line); border-radius: 18px; background: var(--h-glass); padding: 0.9rem 1rem; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-.home-fim .cards li a { font-weight: 700; text-decoration: none; }
-.home-fim .cards .muted { color: var(--h-muted); }
 
 /* Immersive mode: set by JavaScript only when WebGL works and motion is allowed */
 html.home-imersiva .cena { height: var(--faixa); padding: 0; }
@@ -59,10 +56,6 @@ html.home-imersiva .cena-fixa { position: sticky; top: 0; height: 100svh; displa
 html.home-imersiva .cena-texto { --entra: clamp(0, calc(var(--p, 0) * 12), 1); --sai: clamp(0, calc((1 - var(--p, 0)) * 7), 1); opacity: min(var(--entra), var(--sai)); transform: translateY(calc((1 - var(--entra)) * 1.5rem)); will-change: opacity, transform; }
 /* The active scene is always readable, also right after a jump from the indicator (progress 0). */
 html.home-imersiva .cena[data-ativa='true'] .cena-texto { --entra: 1; transition: opacity 0.35s; }
-html.home-imersiva .cena[data-cena='fluxos'] .cena-acao { opacity: 0; transform: translateY(0.6rem); pointer-events: none; transition: opacity 0.5s, transform 0.5s; }
-html.home-imersiva .cena[data-cena='fluxos'] .cena-acao a { visibility: hidden; }
-html.home-imersiva .cena[data-cena='fluxos'][data-escolhida='sim'] .cena-acao { opacity: 1; transform: none; pointer-events: auto; }
-html.home-imersiva .cena[data-cena='fluxos'][data-escolhida='sim'] .cena-acao a { visibility: visible; }
 html.home-imersiva .cena[data-cena='apresentacao'] .cena-texto { --entra: 1; }
 html.home-imersiva .cena-texto { text-shadow: 0 2px 24px rgba(0, 0, 0, 0.6); }
 html.home-imersiva .hero-title-text { opacity: 1; }
@@ -78,14 +71,9 @@ html[data-visual] .home .glass-btn { color: #fff; }
 /* Flow chips with icons */
 .home-chips a { display: inline-flex; align-items: center; gap: 0.45rem; }
 .chip-icon { flex: none; opacity: 0.9; }
-.home-chips a[aria-pressed='true'] .chip-icon { color: #7fd0ff; filter: drop-shadow(0 0 6px #56b4e9); }
+.home-chips a.em-foco .chip-icon { color: #7fd0ff; filter: drop-shadow(0 0 6px #56b4e9); }
 
 /* Layer cards at the end: strong contrast on a dark glass */
-html[data-visual] .home-fim .cards li { background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
-html[data-visual] .home-fim .cards li a { color: #ffffff; font-size: 1.1rem; text-decoration: none; }
-html[data-visual] .home-fim .cards li a:hover { text-decoration: underline; }
-html[data-visual] .home-fim .cards li .muted { color: #d3daf2; font-size: 0.95rem; line-height: 1.5; }
-html[data-visual] .home-fim .cards li .count { color: #ffffff; background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.28); }
 html[data-visual] .home-fim h2 { color: #fff; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6); }
 
 /* Footer on the dark stage */
@@ -94,8 +82,6 @@ body:has(.home) .site-footer a { color: #9ec5ff; }
 body:has(.home) .visual-switch { color: #d3daf2; border-color: rgba(160, 180, 255, 0.3); }
 
 /* Flow scene: pick a demand, an animated icon and a short caption appear, then the action */
-.flow-dica { color: var(--h-muted); font-size: 0.95rem; margin: 0.8rem 0 0.3rem; }
-html:not(.home-imersiva) .flow-dica { display: none; }
 .home-chips { gap: 0.35rem; }
 .home-chips a { padding: 0.35rem 0.8rem; font-size: 0.86rem; }
 .flow-legenda { display: none; }
@@ -110,3 +96,12 @@ html.home-imersiva .flow-legenda:not([hidden]) { display: block; position: absol
 /* Pointer events: the scenes let clicks through to the floating terms; only the real content catches them. */
 html.home-imersiva .home, html.home-imersiva .cena, html.home-imersiva .cena-fixa { pointer-events: none; }
 html.home-imersiva .cena-texto, html.home-imersiva .flow-legenda, html.home-imersiva .home-fim, html.home-imersiva .home-lang, html.home-imersiva .pular, html.home-imersiva .indicador { pointer-events: auto; }
+
+/* Maps of the kit (spec home-cenas-e-mapas): the chips of the scenes, the particles behind show the map in focus */
+.home-fim { position: relative; display: flex; flex-direction: column; justify-content: center; }
+.home-fim .lede { max-width: 36rem; color: #d3daf2; }
+.home-mapas { max-width: 40rem; }
+.home-fim { min-height: 100svh; }
+/* The caption of a scene belongs to it: once the page reaches the maps, only the maps caption shows. */
+.home[data-fim='sim'] .cena .flow-legenda { display: none; }
+@media (max-width: 64rem) { html.home-imersiva .home-fim .flow-legenda:not([hidden]) { position: static; transform: none; width: auto; max-width: 28rem; margin-top: 1rem; } }
