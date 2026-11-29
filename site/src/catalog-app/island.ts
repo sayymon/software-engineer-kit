@@ -137,13 +137,20 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     contagem.dataset.catalogCount = '';
     contagem.setAttribute('role', 'status');
 
-    const botaoSidebar = el(doc, 'button', 'catalog-sidebar-toggle', t('catalog.sidebar.collapse'));
+    // An arrow on the sidebar edge: CSS draws it, the label says what it does.
+    const botaoSidebar = el(doc, 'button', 'catalog-sidebar-toggle');
     botaoSidebar.type = 'button';
     botaoSidebar.dataset.catalogSidebarToggle = '';
-    botaoSidebar.setAttribute('aria-expanded', 'true');
+    const rotularSidebar = (recolhida: boolean): void => {
+      const rotulo = t(recolhida ? 'catalog.sidebar.expand' : 'catalog.sidebar.collapse');
+      botaoSidebar.setAttribute('aria-label', rotulo);
+      botaoSidebar.title = rotulo;
+      botaoSidebar.setAttribute('aria-expanded', String(!recolhida));
+    };
+    rotularSidebar(false);
 
     const controles = el(doc, 'div', 'catalog-controls');
-    controles.append(botaoSidebar, buscaEl, limpar, contagem, botaoFiltros);
+    controles.append(buscaEl, limpar, contagem, botaoFiltros);
 
     // Facetas: one <details> per Faceta, values rendered lazily on the first open (some Facetas have 400+ values).
     const painel = el(doc, 'div', 'catalog-active-filters');
@@ -369,18 +376,24 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     const resultados = el(doc, 'div', 'catalog-results');
     resultados.append(lista, sentinela);
     principal.append(detalheCategoria, tituloResultados, resultados, demais, guias.dobra, outros.dobra, usos, vazio);
-    layout.append(sidebar, principal);
+    // The sidebar starts at the top, level with the Area heading, which moves into the results column.
+    const lateral = el(doc, 'div', 'catalog-lateral');
+    lateral.append(botaoSidebar, sidebar);
+    const coluna = el(doc, 'div', 'catalog-coluna');
+    const cabecalhoDaArea = raiz.parentElement?.querySelector<HTMLElement>(':scope > header.entity-head') ?? undefined;
+    if (cabecalhoDaArea) coluna.append(cabecalhoDaArea);
+    coluna.append(controles, principal);
+    layout.append(lateral, coluna);
 
     raiz.classList.add('catalog-app');
     raiz.dataset.catalogTotal = String(M);
     const modal = doc.createElement('dialog');
     modal.className = 'catalog-modal';
     modal.dataset.catalogModal = '';
-    raiz.replaceChildren(controles, layout, menuFiltros, modal);
+    raiz.replaceChildren(layout, menuFiltros, modal);
     if (win.matchMedia?.('(max-width: 80rem)').matches) {
       raiz.classList.add('catalog-sidebar-collapsed');
-      botaoSidebar.setAttribute('aria-expanded', 'false');
-      botaoSidebar.textContent = t('catalog.sidebar.expand');
+      rotularSidebar(true);
     }
 
     // With the island running, the static groups are redundant: hide them (destruir restores them, and a failed load
@@ -640,9 +653,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     };
     botaoFiltros.addEventListener('click', aoToggleFiltros);
     const aoToggleSidebar = (): void => {
-      const expandida = raiz.classList.toggle('catalog-sidebar-collapsed');
-      botaoSidebar.setAttribute('aria-expanded', String(!expandida));
-      botaoSidebar.textContent = t(expandida ? 'catalog.sidebar.expand' : 'catalog.sidebar.collapse');
+      rotularSidebar(raiz.classList.toggle('catalog-sidebar-collapsed'));
     };
     botaoSidebar.addEventListener('click', aoToggleSidebar);
 
@@ -876,6 +887,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
         desfazer.removeEventListener('click', aoDesfazer);
         win.removeEventListener('popstate', aoMudarEstado);
         // The page returns to what the server rendered: the island hides, the static groups come back.
+        if (cabecalhoDaArea) raiz.before(cabecalhoDaArea);
         raiz.hidden = true;
         raiz.classList.remove('catalog-app', 'catalog-sidebar-collapsed');
         delete raiz.dataset.catalogTotal;

@@ -6,6 +6,7 @@ import {
   type Ctx,
   anchor,
   cardList,
+  cardText,
   dl,
   diagram,
   esc,
@@ -13,12 +14,15 @@ import {
   groupBy,
   inline,
   label,
-  linkList,
+  linkList as listaDeLinks,
   section,
   table,
   val,
 } from './util';
 import { renderDemand } from './flow';
+
+/** Inside a full note every list of links is a grid of cards. */
+const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);
 
 export type Rendered = { html: string; diagrams: number; flow?: boolean };
 
@@ -181,12 +185,22 @@ function skills(ctx: Ctx, page: Page): string {
   return list.length ? section(ctx.t('s.skills'), `<p class="muted">${esc(ctx.t('s.skills.hint'))}</p>${cardList(ctx, list)}`, 'skills') : '';
 }
 
+/** Cards shown per group of "Referenciado por" before the rest folds, so the page does not end in a wall of cards. */
+const INBOUND_VISIVEIS = 6;
+
 function inbound(ctx: Ctx, page: Page): string {
   const items = ctx.index.inbound(page.id).filter((i) => i.page.tipo !== 'skill');
   if (items.length === 0) return '';
   const groups = groupBy(items, (i) => ctx.t(`tipo.${i.page.tipo}`), ctx.locale);
+  const grid = (list: typeof items) => `<ul class="cards link-cards">${list.map((i) => `<li class="card-link">${anchor(ctx, i.page)}${cardText(i.page)}</li>`).join('')}</ul>`;
   const inner = groups
-    .map(([tipo, list]) => `<h3>${esc(tipo)} <span class="count">${list.length}</span></h3><ul class="links">${list.map((i) => `<li>${anchor(ctx, i.page)}</li>`).join('')}</ul>`)
+    .map(([tipo, list]) => {
+      const rest = list.slice(INBOUND_VISIVEIS);
+      return (
+        `<h3>${esc(tipo)} <span class="count">${list.length}</span></h3>${grid(list.slice(0, INBOUND_VISIVEIS))}` +
+        (rest.length ? `<details class="mais"><summary>${esc(ctx.t('s.inbound.more', { n: rest.length }))}</summary>${grid(rest)}</details>` : '')
+      );
+    })
     .join('');
   return section(ctx.t('s.inbound'), `<p class="muted">${esc(ctx.t('s.inbound.hint'))}</p>${inner}`, 'inbound');
 }
@@ -196,7 +210,7 @@ function fontes(ctx: Ctx, d: Record<string, unknown>): string {
   if (list.length === 0) return '';
   return section(
     ctx.t('s.sources'),
-    `<ul class="links">${list.map((f) => `<li>${ext(f.link, f.titulo)} <span class="muted">(${esc(f.tipo)})</span></li>`).join('')}</ul>`,
+    `<ul class="cards link-cards">${list.map((f) => `<li class="card-link">${ext(f.link, f.titulo)}<span class="muted">${esc(f.tipo)}</span></li>`).join('')}</ul>`,
   );
 }
 
@@ -484,7 +498,7 @@ function licenca(ctx: Ctx, page: Page): string {
     list('compatibilidade') +
     list('quando_usar') +
     list('quando_evitar') +
-    (tools.length ? section(label(ctx, 'ferramentas'), `<ul class="links">${tools.map((p) => `<li>${anchor(ctx, p)}</li>`).join('')}</ul>`, 'rel') : '') +
+    (tools.length ? section(label(ctx, 'ferramentas'), `<ul class="cards link-cards">${tools.map((p) => `<li class="card-link">${anchor(ctx, p)}${cardText(p)}</li>`).join('')}</ul>`, 'rel') : '') +
     relations(ctx, d, SPEC.licenca.rels)
   );
 }

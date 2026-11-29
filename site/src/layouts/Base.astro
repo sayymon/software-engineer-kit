@@ -4,6 +4,8 @@ import '../styles/tokens.css';
 import '../styles/global.css';
 import '../styles/glass.css';
 import '../styles/catalog.css';
+import '../styles/stage.css';
+import NotaPalco from '../components/NotaPalco.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Diagram from '../components/Diagram.astro';
@@ -24,14 +26,17 @@ interface Props {
   hasFlow?: boolean;
   searchPage?: boolean;
   immersive?: boolean;
+  /** Full note of an entity: same dark stage of the Catalogo, with the circuit backdrop and flying links. */
+  nota?: boolean;
   /** Navigation Area of the page, marked aria-current in the header (undefined outside any Area). */
   area?: 'flows' | 'journeys' | 'catalog';
 }
-const { locale, title, slug, base, description = '', layer = 'site', tipo = 'page', fallback = false, hasDiagram = false, hasFlow = false, immersive = false, area } = Astro.props;
+const { locale, title, slug, base, description = '', layer = 'site', tipo = 'page', fallback = false, hasDiagram = false, hasFlow = false, immersive = false, area, nota = false } = Astro.props;
 const t = makeT(locale);
 const home = layer === 'home';
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const site = t('site.title');
+const palco = nota ? 'nota' : area === 'catalog' && tipo === 'area' ? 'catalogo' : undefined;
 ---
 <!doctype html>
 <html lang={locale}>
@@ -44,8 +49,8 @@ const site = t('site.title');
     <link rel="alternate" hreflang="pt-BR" href={`${base}/pt-BR/${slug ? `${slug}/` : ''}`} />
     <link rel="alternate" hreflang="en" href={`${base}/en/${slug ? `${slug}/` : ''}`} />
   </head>
-  <body>
-    {!immersive && !home && <Header locale={locale} base={base} slug={slug} area={area} t={t} />}
+  <body class={palco ? `palco-escuro palco-${palco}` : undefined}>
+    {!immersive && !home && <Header locale={locale} base={base} slug={slug} area={area} t={t} palco={palco} />}
 
     {immersive && <a class="skip-link" href="#eco-stage">{t('a11y.skip')}</a>}
     <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} data-layer={layer} data-tipo={tipo}>
@@ -73,6 +78,7 @@ const site = t('site.title');
       })();
     </script>
     {hasFlow && <FlowIsland />}
+    {nota && <NotaPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
   </body>

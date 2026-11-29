@@ -525,6 +525,7 @@
   "s.diagrams.hint": "Pick the demand and the view. Without JavaScript the text flow below has the same information.",
   "s.inbound": "Referenced by",
   "s.inbound.hint": "Inverse relations, computed from links and relation fields.",
+  "s.inbound.more": "Show {n} more",
   "s.investmentRule": "Investment rule per layer",
   "s.journeys": "Journeys",
   "s.textflow": "Flow as text",
