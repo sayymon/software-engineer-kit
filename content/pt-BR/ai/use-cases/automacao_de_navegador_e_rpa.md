@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[mcp|MCP]]"
-categoriasRelacionadas:
+categorias:
   - "[[testes_qa|Testes e QA]]"
   - "[[agentes_computador_navegador|Agentes que usam computador e navegador]]"
   - "[[web_scraping|Ferramentas de web scraping]]"

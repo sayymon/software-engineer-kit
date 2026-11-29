@@ -2,7 +2,7 @@
 id: google_cloud
 tipo: ferramenta
 nome: Google Cloud
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[google|Google]]"
@@ -36,7 +36,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - nuvem-publica-generalista

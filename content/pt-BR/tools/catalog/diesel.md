@@ -2,7 +2,7 @@
 id: diesel
 tipo: ferramenta
 nome: Diesel
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[diesel_comunidade|Diesel (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/diesel-rs/diesel
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

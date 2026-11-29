@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Hooks de ciclo de vida de frameworks seguem o padrão
   - Prefira composição quando a hierarquia crescer
-padroesRelacionados:
+padroes:
   - "[[decorator|Decorator (GoF)]]"
   - "[[factory_method|Factory Method (GoF)]]"
   - "[[strategy|Strategy (GoF)]]"

@@ -2,7 +2,7 @@
 id: playwright_mcp
 tipo: ferramenta
 nome: Playwright MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - automação de navegador exige Node.js e navegador instalado
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/playwright-mcp
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

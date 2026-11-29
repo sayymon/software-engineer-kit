@@ -70,7 +70,7 @@ function fatosDe(page: Page, index: SiteIndex): Fato[] {
       if (typeof d.emissor === 'string') fatos.push({ rotulo: 'Emissor', valor: d.emissor });
       if (typeof d.nivel === 'string') fatos.push({ rotulo: 'Nível', valor: d.nivel });
       if (typeof d.validade === 'string') fatos.push({ rotulo: 'Validade', valor: d.validade });
-      fatos.push(dinheiro('Custo', d.custoUSD, d.urlOficial, d.dataVerificacao));
+      fatos.push(dinheiro('Custo', d.custoUSD, d.website, d.dataVerificacao));
       break;
     case 'tarefa':
       lista('Raia', d.raia);

@@ -2,7 +2,7 @@
 id: qwen
 tipo: ferramenta
 nome: Qwen
-tipos:
+formasDeEntrega:
   - SERVICO
   - BIBLIOTECA
 empresa: "[[alibaba|Alibaba]]"
@@ -61,7 +61,6 @@ restricoes:
   - context ate 1M tokens em modelos de topo
 dataVerificacao: 2026-11-20
 fontePreco: https://www.alibabacloud.com/en/product/modelstudio
-precoMedio: 0
 tags:
   - ferramenta
   - ia

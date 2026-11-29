@@ -2,7 +2,7 @@
 id: immich
 tipo: ferramenta
 nome: Immich
-tipos:
+formasDeEntrega:
   - REPOSITORIO
   - SOFTWARE
 empresa: "[[immich_comunidade|Immich (comunidade)]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/immich-app/immich
-precoMedio: 0
 tags:
   - ferramenta
   - aplicativos-self-hosted

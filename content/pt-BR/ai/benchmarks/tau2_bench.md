@@ -16,13 +16,13 @@ limitacoes: O modelo que simula o usuário muda o resultado (a OpenAI usa o GPT-
 saturacao: alta
 contaminacao: Cenários públicos desde 2025. Vazamento não verificado.
 mantenedor: Sierra
-urlOficial: https://arxiv.org/abs/2506.07982
+website: https://arxiv.org/abs/2506.07982
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[multiagente|Multiagente]]"
   - "[[human_in_the_loop_funcionalidade|Human in the loop]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[automacao_de_processos|Automação de processos]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"

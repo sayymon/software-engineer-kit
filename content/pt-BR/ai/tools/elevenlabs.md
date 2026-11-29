@@ -2,7 +2,7 @@
 id: elevenlabs
 tipo: ferramenta
 nome: ElevenLabs
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[elevenlabs_inc|ElevenLabs Inc]]"
@@ -49,7 +49,6 @@ restricoes:
   - sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://elevenlabs.io/pricing
-precoMedio: 6
 tags:
   - ferramenta
   - ia

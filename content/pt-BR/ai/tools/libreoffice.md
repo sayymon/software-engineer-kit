@@ -2,7 +2,7 @@
 id: libreoffice
 tipo: ferramenta
 nome: LibreOffice
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[the_document_foundation|The Document Foundation]]"
@@ -36,7 +36,6 @@ restricoes:
   - Envio de dados sensíveis a serviços de IA exige revisão da política de privacidade do plano
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/LibreOffice/core
-precoMedio: 0
 tags:
   - ferramenta
   - ia

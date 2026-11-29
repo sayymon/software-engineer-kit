@@ -2,7 +2,7 @@
 id: tokio
 tipo: ferramenta
 nome: Tokio
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[tokio_empresa|Tokio (empresa)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/tokio-rs/tokio
-precoMedio: 0
 licenca:
   - MIT
 tags:

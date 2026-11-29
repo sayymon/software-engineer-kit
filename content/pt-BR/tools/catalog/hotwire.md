@@ -2,7 +2,7 @@
 id: hotwire
 tipo: ferramenta
 nome: Hotwire
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[hotwire_comunidade|Hotwire (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/hotwired/turbo
-precoMedio: 0
 licenca:
   - MIT
 tags:

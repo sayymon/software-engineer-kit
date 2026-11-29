@@ -2,7 +2,7 @@
 id: confluent_cloud
 tipo: ferramenta
 nome: Confluent Cloud
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[confluent_inc|Confluent Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês)
 dataVerificacao: 2026-11-21
 fontePreco: https://www.confluent.io/confluent-cloud/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - mensageria-streaming

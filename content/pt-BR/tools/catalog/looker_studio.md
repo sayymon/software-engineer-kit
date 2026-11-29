@@ -2,7 +2,7 @@
 id: looker_studio
 tipo: ferramenta
 nome: Looker Studio
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[google|Google]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://lookerstudio.google.com
-precoMedio: 0
 tags:
   - ferramenta
   - bi-dashboards

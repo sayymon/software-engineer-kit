@@ -2,7 +2,7 @@
 id: github
 tipo: ferramenta
 nome: GitHub
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[github_inc|GitHub Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - controle-versao-colaboracao

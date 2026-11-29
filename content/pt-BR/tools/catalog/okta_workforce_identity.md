@@ -2,7 +2,7 @@
 id: okta_workforce_identity
 tipo: ferramenta
 nome: Okta Workforce Identity
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[okta_empresa|Okta (empresa)]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.okta.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - autenticacao-identidade

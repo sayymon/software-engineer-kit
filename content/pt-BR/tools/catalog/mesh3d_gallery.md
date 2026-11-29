@@ -2,7 +2,7 @@
 id: mesh3d_gallery
 tipo: ferramenta
 nome: mesh3d gallery
-tipos:
+formasDeEntrega:
 - SITE
 empresa: mesh3d
 aliases:
@@ -30,7 +30,6 @@ restricoes:
 - preço e termos de uso não verificado; confirme antes de reutilizar o material
 dataVerificacao: '2026-11-24'
 fontePreco: não verificado
-precoMedio: 0
 publico: false
 tags:
 - ferramenta

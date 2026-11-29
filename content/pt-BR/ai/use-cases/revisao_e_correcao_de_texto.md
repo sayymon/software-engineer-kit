@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[contexto_longo|Contexto longo]]"
   - "[[human_in_the_loop_funcionalidade|Human in the loop]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[traducao_idiomas|Tradução e idiomas]]"
 ferramentasRecomendadas:

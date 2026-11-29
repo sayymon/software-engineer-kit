@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Defina um teto de iterações e um critério numérico de aceite
   - Calibre o avaliador contra amostras avaliadas por humanos
-padroesRelacionados:
+padroes:
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[prompt_chaining|Prompt Chaining]]"
   - "[[reflection|Reflection]]"

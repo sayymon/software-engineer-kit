@@ -19,7 +19,7 @@ dataVerificacao: 2026-11-28
 tags:
   - categoria:referencia_owasp
   - seguranca
-padroesRelacionados:
+padroes:
   - "[[threat_modeling|Modelagem de ameaças]]"
   - "[[security_testing|Testes de segurança]]"
   - "[[least_privilege|Menor privilégio]]"

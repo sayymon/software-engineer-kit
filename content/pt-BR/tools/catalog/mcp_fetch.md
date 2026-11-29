@@ -2,7 +2,7 @@
 id: mcp_fetch
 tipo: ferramenta
 nome: MCP Fetch
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[model_context_protocol|Model Context Protocol]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - exige autenticação OAuth ou token da ferramenta de destino
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/modelcontextprotocol/servers
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Regras de negócio permanecem nos serviços de domínio
   - Cada BFF pertence ao time da sua experiência
-padroesRelacionados:
+padroes:
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[microservices|Microservices]]"

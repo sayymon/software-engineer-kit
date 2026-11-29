@@ -6,7 +6,7 @@ aliases:
   - privacidade-e-seguranca-digital-pessoa-fisica
 descricao: Proteger contas, autenticação em dois fatores e navegação com ferramentas abertas e confiáveis em todos os dispositivos.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[extensoes_navegador|Extensões de navegador]]"
   - "[[ios_utilitarios|iOS utilitários]]"

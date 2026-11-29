@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"

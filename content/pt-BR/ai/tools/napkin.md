@@ -2,7 +2,7 @@
 id: napkin
 tipo: ferramenta
 nome: Napkin
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[napkin_ai|Napkin AI]]"
@@ -45,7 +45,6 @@ restricoes:
   - creditos nao reembolsaveis apos uso
 dataVerificacao: 2026-11-20
 fontePreco: https://www.napkin.ai/pricing/
-precoMedio: 9
 tags:
   - ferramenta
   - ia

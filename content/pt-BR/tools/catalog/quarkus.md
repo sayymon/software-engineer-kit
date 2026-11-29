@@ -2,7 +2,7 @@
 id: quarkus
 tipo: ferramenta
 nome: Quarkus
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[red_hat|Red Hat]]"
 aliases:
@@ -38,7 +38,6 @@ restricoes:
   - builds nativos exigem GraalVM ou Mandrel
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/quarkusio/quarkus
-precoMedio: 0
 tags:
   - ferramenta
   - backend-java-kotlin

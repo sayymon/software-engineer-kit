@@ -54,7 +54,7 @@ tradeoffs:
 consequencias:
   - O ID de deduplicação precisa ser estável e vir do produtor
   - A verificação e o efeito devem ocorrer na mesma transação para evitar janela de duplicação
-padroesRelacionados:
+padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[dead_letter_queue|DLQ]]"
   - "[[retry_backoff_exponencial|Retry]]"

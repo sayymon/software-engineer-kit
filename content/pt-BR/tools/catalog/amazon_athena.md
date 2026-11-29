@@ -2,7 +2,7 @@
 id: amazon_athena
 tipo: ferramenta
 nome: Amazon Athena
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de TB escaneado, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/athena/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - warehouse-lakehouse

@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Um ponto de aprovação humana sobre o plano reduz risco
   - O estado do plano precisa ser persistido (checkpoints)
-padroesRelacionados:
+padroes:
   - "[[human_in_the_loop|Human-in-the-Loop]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
   - "[[react_agente|ReAct (padrão)]]"

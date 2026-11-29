@@ -2,7 +2,7 @@
 id: cloudflare_r2
 tipo: ferramenta
 nome: Cloudflare R2
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[cloudflare|Cloudflare]]"
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de GB por mês (armazenamento padrão), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://developers.cloudflare.com/r2/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - objetos-cdn

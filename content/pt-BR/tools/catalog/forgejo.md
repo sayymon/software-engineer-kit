@@ -2,7 +2,7 @@
 id: forgejo
 tipo: ferramenta
 nome: Forgejo
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[codeberg_e_v|Codeberg e.V.]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE
-precoMedio: 0
 tags:
   - ferramenta
   - controle-versao-colaboracao

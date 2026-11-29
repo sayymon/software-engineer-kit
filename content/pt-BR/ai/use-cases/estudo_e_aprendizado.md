@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[busca_na_web|Busca na web]]"
   - "[[voz_em_tempo_real|Voz em tempo real]]"
-categoriasRelacionadas:
+categorias:
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
   - "[[assistente_chat|Assistente de chat]]"
   - "[[aprendizado_cursos|Aprendizado e cursos]]"

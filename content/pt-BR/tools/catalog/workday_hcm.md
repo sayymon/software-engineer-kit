@@ -2,7 +2,7 @@
 id: workday_hcm
 tipo: ferramenta
 nome: Workday HCM
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[workday_inc|Workday Inc]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - rh-folha

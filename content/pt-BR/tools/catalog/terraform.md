@@ -2,7 +2,7 @@
 id: terraform
 tipo: ferramenta
 nome: Terraform
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - PLATAFORMA
 empresa: "[[hashicorp|HashiCorp]]"
@@ -34,7 +34,6 @@ restricoes:
   - "licença Business Source License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/hashicorp/terraform
-precoMedio: 0
 tags:
   - ferramenta
   - infraestrutura-como-codigo

@@ -2,7 +2,7 @@
 id: maven
 tipo: ferramenta
 nome: Apache Maven
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[apache_software_foundation|Apache Software Foundation]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://maven.apache.org/
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

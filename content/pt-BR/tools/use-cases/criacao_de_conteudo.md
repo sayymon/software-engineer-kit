@@ -5,7 +5,7 @@ nome: Criação de conteúdo
 aliases: []
 descricao: Produzir conteúdo para redes, vídeo, áudio, texto e cursos, do roteiro à publicação.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

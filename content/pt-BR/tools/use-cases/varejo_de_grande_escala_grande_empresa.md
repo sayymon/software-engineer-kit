@@ -6,7 +6,7 @@ aliases:
   - varejo-de-grande-escala-grande-empresa
 descricao: Operar e-commerce, ERP, CRM e busca com volumes altos e picos sazonais, distribuindo conteúdo por CDN.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[erp|ERP]]"
   - "[[crm|CRM]]"

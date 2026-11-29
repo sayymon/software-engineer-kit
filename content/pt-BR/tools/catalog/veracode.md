@@ -2,7 +2,7 @@
 id: veracode
 tipo: ferramenta
 nome: Veracode
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SAAS
 empresa: "[[veracode_inc|Veracode Inc]]"
@@ -31,7 +31,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - seguranca-codigo

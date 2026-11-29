@@ -2,7 +2,7 @@
 id: symfony
 tipo: ferramenta
 nome: Symfony
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[sensiolabs|SensioLabs]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/symfony/symfony
-precoMedio: 0
 licenca:
   - MIT
 tags:

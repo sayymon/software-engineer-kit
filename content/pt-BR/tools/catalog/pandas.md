@@ -2,7 +2,7 @@
 id: pandas
 tipo: ferramenta
 nome: pandas
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[numfocus|NumFOCUS]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pandas-dev/pandas
-precoMedio: 0
 tags:
   - ferramenta
   - dados-analise-python

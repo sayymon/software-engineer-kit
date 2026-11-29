@@ -29,7 +29,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: guloso
 subarea: otimização com capacidade
-categoria: algoritmos gulosos / otimização com capacidade
+classeDoAlgoritmo: algoritmos gulosos / otimização com capacidade
 entrada: n itens com peso e valor, e capacidade W
 saida: Valor máximo e a fração de cada item levada
 complexidade:
@@ -43,10 +43,9 @@ preCondicoes:
 limitacoes:
   - a versão com itens indivisíveis (0/1) pede programação dinâmica
   - peso zero exige tratamento da razão
-casosDeUso:
+exemplosDeUso:
   - Alocação de recursos divisíveis
   - Limite superior para mochila 0/1 em branch and bound
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -72,7 +71,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

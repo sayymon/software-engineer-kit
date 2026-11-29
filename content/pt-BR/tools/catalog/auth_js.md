@@ -2,7 +2,7 @@
 id: auth_js
 tipo: ferramenta
 nome: Auth.js
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SOFTWARE
 empresa: "[[auth_js_comunidade|Auth.js (comunidade)]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/nextauthjs/next-auth
-precoMedio: 0
 tags:
   - ferramenta
   - autenticacao-autorizacao-libs

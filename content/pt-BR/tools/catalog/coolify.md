@@ -2,7 +2,7 @@
 id: coolify
 tipo: ferramenta
 nome: Coolify
-tipos:
+formasDeEntrega:
   - REPOSITORIO
   - SOFTWARE
 empresa: "[[coolify_comunidade|Coolify (comunidade)]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/coollabsio/coolify
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

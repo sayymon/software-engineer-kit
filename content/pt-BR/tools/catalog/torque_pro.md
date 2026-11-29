@@ -2,7 +2,7 @@
 id: torque_pro
 tipo: ferramenta
 nome: Torque Pro
-tipos:
+formasDeEntrega:
   - APLICATIVO
   - PLATAFORMA
 empresa: "[[ian_hawkins|Ian Hawkins]]"
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - carro

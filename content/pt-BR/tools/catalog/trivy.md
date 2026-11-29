@@ -2,7 +2,7 @@
 id: trivy
 tipo: ferramenta
 nome: Trivy
-tipos:
+formasDeEntrega:
   - UTILITARIO
 empresa: "[[aqua_security_software_ltd|Aqua Security Software Ltd]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/aquasecurity/trivy
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Mudanças de esquema precisam de estratégia de compatibilidade nos consumidores
   - O atraso de replicação vira métrica de produção
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[cqrs|CQRS]]"
   - "[[database_per_service|Database per Service]]"

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[geracao_de_video|Geração de vídeo]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
-categoriasRelacionadas:
+categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[automacao_marketing|Automação de marketing]]"

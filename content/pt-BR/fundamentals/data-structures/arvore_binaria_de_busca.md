@@ -86,7 +86,7 @@ padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[iterator|Iterator (GoF)]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Mapas ordenados em memória
   - Consultas de predecessor e sucessor
 aliases: []

@@ -2,7 +2,7 @@
 id: perplexity
 tipo: ferramenta
 nome: Perplexity
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[perplexity_ai|Perplexity AI]]"
@@ -64,7 +64,6 @@ restricoes:
   - API Sonar cobrada a parte
 dataVerificacao: 2026-11-20
 fontePreco: https://www.perplexity.ai/pro
-precoMedio: 20
 tags:
   - ferramenta
   - ia

@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Time travel debugging do Redux é uma aplicação
   - Snapshots de Event Sourcing seguem a mesma ideia
-padroesRelacionados:
+padroes:
   - "[[command|Command (GoF)]]"
   - "[[event_sourcing|Event Sourcing]]"
   - "[[prototype|Prototype (GoF)]]"

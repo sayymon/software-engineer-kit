@@ -75,7 +75,7 @@ estruturasRelacionadas:
   - "[[grafo|Grafo]]"
 padroes: []
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Componentes conexos incrementais
   - Detecção de ciclos em grafos não dirigidos
 aliases: []

@@ -2,7 +2,7 @@
 id: typescript
 tipo: ferramenta
 nome: TypeScript
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[microsoft|Microsoft]]"
@@ -38,7 +38,6 @@ restricoes:
   - "camada de configuração (tsconfig) e integração com bundlers exigem maturidade do time"
 dataVerificacao: 2026-11-27
 fontePreco: https://www.typescriptlang.org/
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

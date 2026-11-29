@@ -2,7 +2,7 @@
 id: ruby_on_rails
 tipo: ferramenta
 nome: Ruby on Rails
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[ruby_on_rails_comunidade|Ruby on Rails (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/rails/rails
-precoMedio: 0
 licenca:
   - MIT
 tags:

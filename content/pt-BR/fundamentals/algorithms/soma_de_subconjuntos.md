@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: backtracking
 subarea: enumeração
-categoria: backtracking / enumeração
+classeDoAlgoritmo: backtracking / enumeração
 entrada: Conjunto de n inteiros positivos e um alvo S
 saida: Subconjunto com soma S ou ausente
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - exponencial no pior caso
   - alvos grandes com poucos números favorecem DP pseudo-polinomial
-casosDeUso:
+exemplosDeUso:
   - Conciliação de valores e problemas de partição
   - Base do estudo de problemas NP-completos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

@@ -11,7 +11,7 @@ funcionalidadesNecessarias:
   - "[[uso_de_computador|Uso de computador]]"
   - "[[contexto_longo|Contexto longo]]"
   - "[[checkpoints_de_estado|Checkpoints de estado]]"
-categoriasRelacionadas:
+categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[framework_agentes|Framework de agentes]]"
 ferramentasRecomendadas:

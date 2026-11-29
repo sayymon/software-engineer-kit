@@ -2,7 +2,7 @@
 id: salesforce_sales_cloud
 tipo: ferramenta
 nome: Salesforce Sales Cloud
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[salesforce|Salesforce]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.salesforce.com/sales/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - crm

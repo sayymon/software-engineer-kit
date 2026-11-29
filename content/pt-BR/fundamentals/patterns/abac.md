@@ -36,7 +36,7 @@ tradeoffs:
 consequencias:
   - Políticas precisam declarar quais atributos são confiáveis, sua validade e seu proprietário
   - Testes devem cobrir combinações permitidas e negadas de sujeito, recurso, ação e contexto
-padroesRelacionados:
+padroes:
   - "[[rbac|RBAC]]"
   - "[[access_control_list|Access Control List (ACL)]]"
   - "[[middleware|Middleware]]"

@@ -24,15 +24,15 @@ clausulaPatentes: 'Concessão explícita: cada contribuidor concede licença sob
 compatibilidade:
 - Obras maiores podem combinar arquivos MPL com arquivos de outra licença, inclusive proprietária
 - 'Em certos casos o código MPL pode ser relicenciado sob licenças GNU (ver seção de compatibilidade secundária do texto oficial: não verificado nesta leitura)'
-quandoUsar:
+quando_usar:
 - Projetos que querem que melhorias nos próprios arquivos voltem à comunidade sem barrar produtos fechados ao redor
 - Bibliotecas e componentes com contribuição de empresas
-quandoEvitar:
+quando_evitar:
 - Projetos que desejam copyleft sobre toda a obra combinada (GPL-3.0)
 - Projetos que querem o texto mais curto possível (MIT)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.mozilla.org/en-US/MPL/2.0/
+website: https://www.mozilla.org/en-US/MPL/2.0/
 fonte_ids:
 - spdx_mpl_2_0
 - choosealicense_mpl2

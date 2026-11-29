@@ -2,7 +2,7 @@
 id: mdn_web_docs
 tipo: ferramenta
 nome: MDN Web Docs
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[mozilla|Mozilla]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - documentacao-referencia

@@ -2,7 +2,7 @@
 id: claude_code
 tipo: ferramenta
 nome: Claude Code
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[anthropic|Anthropic]]"
@@ -66,7 +66,6 @@ restricoes:
   - limites de uso por plano
 dataVerificacao: 2026-11-20
 fontePreco: https://claude.com/pricing
-precoMedio: 20
 tags:
   - ferramenta
   - ia

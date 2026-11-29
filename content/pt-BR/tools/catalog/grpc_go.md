@@ -2,7 +2,7 @@
 id: grpc_go
 tipo: ferramenta
 nome: grpc-go
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/grpc/grpc-go
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

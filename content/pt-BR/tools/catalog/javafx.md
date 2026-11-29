@@ -2,7 +2,7 @@
 id: javafx
 tipo: ferramenta
 nome: JavaFX (OpenJFX)
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[openjdk_openjfx|OpenJDK (OpenJFX)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - "licença GPL-2.0 com Classpath Exception: distribuições seguem a GPL-2.0, com a exceção permitindo ligar módulos independentes de licença arbitrária"
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/openjdk/jfx
-precoMedio: 0
 licenca:
   - GPL-2.0-only
 tags:

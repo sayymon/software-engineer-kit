@@ -8,7 +8,7 @@ descricao: Gerar ilustrações, fotos e peças visuais a partir de descrições.
 funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
 ferramentasRecomendadas:
   - "[[midjourney|Midjourney]]"

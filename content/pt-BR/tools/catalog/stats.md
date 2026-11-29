@@ -2,7 +2,7 @@
 id: stats
 tipo: ferramenta
 nome: Stats
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[stats_comunidade|Stats (comunidade)]]"
@@ -32,7 +32,6 @@ restricoes:
   - Requer macOS, confira a versão mínima de cada aplicativo
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/exelban/stats
-precoMedio: 0
 licenca:
   - MIT
 tags:

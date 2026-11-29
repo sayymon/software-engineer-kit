@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - O orquestrador precisa de contratos claros de entrada e saída dos workers
   - Observabilidade por subtarefa é indispensável
-padroesRelacionados:
+padroes:
   - "[[multi_agent|Multi-Agent]]"
   - "[[parallelization_llm|Parallelization]]"
   - "[[plan_and_execute|Plan-and-Execute]]"

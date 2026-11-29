@@ -31,15 +31,15 @@ compatibilidade:
 - A seção 10 admite exceções negociadas com o autor para combinações com outros programas livres
 - O identificador SPDX atual diferencia GPL-2.0-only e GPL-2.0-or-later; o aviso de cada arquivo declara a variante (seção 9)
 - A Classpath Exception anexada pelo OpenJDK/OpenJFX permite ligar módulos independentes de licença arbitrária ao código GPL-2.0 (lida no arquivo LICENSE do repositório OpenJFX em 2026-11-27)
-quandoUsar:
+quando_usar:
 - Aplicações finais e ferramentas de linha de comando que exigem que toda distribuição volte como fonte
 - Projetos da era GPL 2 que precisam de continuidade de licenciamento, como o JavaFX (OpenJFX) do kit
-quandoEvitar:
+quando_evitar:
 - Bibliotecas que querem adoção ampla em produtos fechados (prefira LGPL-2.1, LGPL-3.0, MPL-2.0 ou licenças permissivas)
 - Projetos que precisam de concessão explícita de patentes e terminação defensiva, resolvida pela GPL-3.0
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+website: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 fonte_ids:
 - spdx_gpl_2_0_only
 - osi_gpl_2_0

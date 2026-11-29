@@ -42,7 +42,7 @@ tradeoffs:
 consequencias:
   - Pools de strings e de conexões são aplicações comuns
   - Só vale medir e aplicar quando o perfil de memória justificar
-padroesRelacionados:
+padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[prototype|Prototype (GoF)]]"
   - "[[singleton|Singleton (GoF)]]"

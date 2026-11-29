@@ -6,7 +6,7 @@ aliases:
   - clinica-e-consultorio-pequena-empresa
 descricao: Organizar agenda, prontuário, termos assinados e atendimento de pacientes protegendo dados sensíveis conforme a LGPD.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[crm|CRM]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"

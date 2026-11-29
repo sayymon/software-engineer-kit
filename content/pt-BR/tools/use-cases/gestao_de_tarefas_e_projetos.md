@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[raciocinio|Raciocínio]]"
-categoriasRelacionadas:
+categorias:
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[automacao_nocode|Automação e no-code]]"

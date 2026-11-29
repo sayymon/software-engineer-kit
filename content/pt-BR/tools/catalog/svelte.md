@@ -2,7 +2,7 @@
 id: svelte
 tipo: ferramenta
 nome: Svelte
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[svelte_comunidade|Svelte (comunidade)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sveltejs/svelte
-precoMedio: 0
 licenca:
   - MIT
 tags:

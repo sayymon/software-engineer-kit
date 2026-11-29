@@ -2,7 +2,7 @@
 id: stable_diffusion
 tipo: ferramenta
 nome: Stable Diffusion
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - BIBLIOTECA
 empresa: "[[stability_ai|Stability AI]]"
@@ -49,7 +49,6 @@ restricoes:
   - responsabilidade sobre o conteudo gerado regida pelo ToS
 dataVerificacao: 2026-11-20
 fontePreco: https://stability.ai/license
-precoMedio: 0
 tags:
   - ferramenta
   - ia

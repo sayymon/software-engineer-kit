@@ -2,7 +2,7 @@
 id: anthropic_skills
 tipo: ferramenta
 nome: Anthropic Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[anthropic|Anthropic]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - skills-codigo-revisao

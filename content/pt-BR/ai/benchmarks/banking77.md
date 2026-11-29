@@ -14,12 +14,12 @@ limitacoes: Domínio único (bancário) e em inglês. Intenções parecidas conf
 saturacao: media
 contaminacao: Conjunto público desde 2020 (artigo de Casanueva et al.). Vazamento não verificado.
 mantenedor: PolyAI (Casanueva et al.)
-urlOficial: https://arxiv.org/abs/2003.04807
+website: https://arxiv.org/abs/2003.04807
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[decisao_tipada_com_confianca|Decisão tipada com confiança]]"
   - "[[saida_estruturada|Saída estruturada]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
   - "[[analise_de_sentimento|Análise de sentimento]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"

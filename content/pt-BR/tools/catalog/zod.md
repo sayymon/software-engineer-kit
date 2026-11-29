@@ -2,7 +2,7 @@
 id: zod
 tipo: ferramenta
 nome: Zod
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[zod_comunidade|Zod (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/colinhacks/zod
-precoMedio: 0
 licenca:
   - MIT
 tags:

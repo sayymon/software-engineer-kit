@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[human_in_the_loop_funcionalidade|Human in the loop]]"
-categoriasRelacionadas:
+categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"

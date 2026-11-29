@@ -2,7 +2,7 @@
 id: instatus
 tipo: ferramenta
 nome: Instatus
-tipos:
+formasDeEntrega:
   - SITE
   - SAAS
 empresa: "[[instatus_inc|Instatus Inc]]"
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://instatus.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - status-incidentes

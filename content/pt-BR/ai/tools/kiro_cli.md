@@ -2,7 +2,7 @@
 id: kiro_cli
 tipo: ferramenta
 nome: Kiro CLI
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[aws|AWS]]"
 aliases:
@@ -46,7 +46,6 @@ restricoes:
   - requer conta Kiro ou chave de API para uso headless
 dataVerificacao: 2026-11-23
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

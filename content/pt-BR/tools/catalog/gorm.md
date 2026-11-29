@@ -2,7 +2,7 @@
 id: gorm
 tipo: ferramenta
 nome: GORM
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[gorm_comunidade|GORM (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/go-gorm/gorm
-precoMedio: 0
 licenca:
   - MIT
 tags:

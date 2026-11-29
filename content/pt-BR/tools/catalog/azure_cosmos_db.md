@@ -2,7 +2,7 @@
 id: azure_cosmos_db
 tipo: ferramenta
 nome: Azure Cosmos DB
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[microsoft|Microsoft]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - banco-documentos

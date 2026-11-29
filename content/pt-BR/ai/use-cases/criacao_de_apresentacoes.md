@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[geracao_de_infografico|Geração de infográfico]]"
-categoriasRelacionadas:
+categorias:
   - "[[apresentacoes_slides|Apresentações e slides]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
 ferramentasRecomendadas:

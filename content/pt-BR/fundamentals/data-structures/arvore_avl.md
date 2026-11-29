@@ -80,7 +80,7 @@ estruturasRelacionadas:
   - "[[b_tree|B-tree]]"
 padroes: []
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Índices ordenados em memória com leitura intensa
   - Mapas ordenados com pior caso garantido
 aliases: []

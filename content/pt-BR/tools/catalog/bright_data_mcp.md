@@ -2,7 +2,7 @@
 id: bright_data_mcp
 tipo: ferramenta
 nome: Bright Data MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[bright_data_empresa|Bright Data (empresa)]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - automação de navegador exige Node.js e navegador instalado
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/brightdata/brightdata-mcp
-precoMedio: 0
 licenca:
   - MIT
 tags:

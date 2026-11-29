@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Alarme sobre profundidade da DLQ passa a ser obrigatório
   - Redrive precisa de política para não repetir a falha
-padroesRelacionados:
+padroes:
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[competing_consumers|Competing Consumers]]"
   - "[[failover|Estratégias de failover]]"

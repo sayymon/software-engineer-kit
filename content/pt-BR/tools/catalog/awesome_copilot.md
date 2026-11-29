@@ -2,7 +2,7 @@
 id: awesome_copilot
 tipo: ferramenta
 nome: Awesome Copilot
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[github_inc|GitHub Inc]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/github/awesome-copilot
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Contratos de evento viram interface pública e precisam de versionamento
   - Cada assinante deve ser idempotente
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[claim_check|Claim Check]]"
   - "[[competing_consumers|Competing Consumers]]"

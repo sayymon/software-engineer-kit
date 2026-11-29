@@ -2,7 +2,7 @@
 id: mattpocock_skills
 tipo: ferramenta
 nome: Matt Pocock Skills
-tipos:
+formasDeEntrega:
   - SKILL
   - REPOSITORIO
 empresa: Matt Pocock
@@ -35,7 +35,6 @@ licenca:
   - MIT
 dataVerificacao: 2026-11-28
 fontePreco: https://github.com/mattpocock/skills/blob/main/LICENSE
-precoMedio: 0
 tags:
   - ferramenta
   - skills-codigo-revisao

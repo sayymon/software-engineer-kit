@@ -2,7 +2,7 @@
 id: keycloak
 tipo: ferramenta
 nome: Keycloak
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/keycloak/keycloak
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

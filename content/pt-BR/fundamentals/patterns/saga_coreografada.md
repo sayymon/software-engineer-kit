@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Observabilidade com correlation id vira requisito
   - Mudar o fluxo exige alterar vários serviços
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[event_sourcing|Event Sourcing]]"
   - "[[publish_subscribe|Publish-Subscribe]]"

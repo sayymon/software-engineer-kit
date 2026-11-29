@@ -2,7 +2,7 @@
 id: podman
 tipo: ferramenta
 nome: Podman
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[red_hat|Red Hat]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/containers/podman
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

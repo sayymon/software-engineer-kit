@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: busca
 subarea: em sequência ordenada
-categoria: busca / em sequência ordenada
+classeDoAlgoritmo: busca / em sequência ordenada
 entrada: Sequência ordenada (possivelmente de tamanho desconhecido) e um alvo
 saida: Posição do valor ou ausente
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - precisa de acesso aleatório
   - equivale à busca binária quando o alvo está longe do início
-casosDeUso:
+exemplosDeUso:
   - Sequências sem tamanho conhecido ou infinitas
   - Alvos concentrados no início da sequência
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

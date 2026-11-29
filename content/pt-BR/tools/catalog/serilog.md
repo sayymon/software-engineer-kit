@@ -2,7 +2,7 @@
 id: serilog
 tipo: ferramenta
 nome: Serilog
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[serilog_comunidade|Serilog (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/serilog/serilog
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

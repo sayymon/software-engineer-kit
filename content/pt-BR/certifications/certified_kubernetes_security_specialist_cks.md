@@ -15,13 +15,13 @@ renovacao: Nova aprovação no exame vigente
 preRequisitos: Aprovação prévia no CKA
 oQueComprova: Capacidade de proteger clusters e cargas de trabalho Kubernetes
 paraQuem: Engenheiros de plataforma e segurança com CKA
-urlOficial: https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/
+website: https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 445 USD só do exame, 2 anos de validade e pré-requisito CKA lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[kubernetes|Kubernetes (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[seguranca_codigo|Segurança de código]]"
 habilidadesRelacionadas: []
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: sequências
-categoria: programação dinâmica / sequências
+classeDoAlgoritmo: programação dinâmica / sequências
 entrada: Duas sequências A (tamanho n) e B (tamanho m)
 saida: Comprimento do LCS e uma das subsequências
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - quadrático em tempo e memória para sequências muito longas
   - reconstrução exige guardar a tabela inteira
-casosDeUso:
+exemplosDeUso:
   - Diff de textos e controle de versão
   - Comparação de sequências biológicas e detecção de similaridade
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

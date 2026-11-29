@@ -15,12 +15,12 @@ renovacao: Refazer a versão vigente do exame, com aviso prévio de expiração
 preRequisitos: Nenhum, mas treinamento relacionado é recomendado
 oQueComprova: Capacidade de construir aplicações de IA generativa e RAG na plataforma Databricks
 paraQuem: Engenheiros de IA e de dados
-urlOficial: https://www.databricks.com/learn/certification/genai-engineer-associate
+website: https://www.databricks.com/learn/certification/genai-engineer-associate
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 200 USD por tentativa, validade de 2 anos lidos na página oficial.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

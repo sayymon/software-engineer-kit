@@ -2,7 +2,7 @@
 id: chi
 tipo: ferramenta
 nome: chi
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[chi_comunidade|chi (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/go-chi/chi
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[checkpoints_de_estado|Checkpoints de estado]]"
-categoriasRelacionadas:
+categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
 ferramentasRecomendadas:

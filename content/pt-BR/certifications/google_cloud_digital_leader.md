@@ -15,13 +15,13 @@ renovacao: Exame padrão, exame de renovação mais curto ou cursos designados n
 preRequisitos: "Nenhum; experiência recomendada: colaboração com profissionais técnicos"
 oQueComprova: Visão de negócio sobre produtos e transformação digital com Google Cloud
 paraQuem: Perfis de negócio, gestores e iniciantes em Google Cloud
-urlOficial: https://cloud.google.com/learn/certification/cloud-digital-leader
+website: https://cloud.google.com/learn/certification/cloud-digital-leader
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 99 USD mais impostos aplicáveis, validade e pré-requisitos lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[google_cloud|Google Cloud (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

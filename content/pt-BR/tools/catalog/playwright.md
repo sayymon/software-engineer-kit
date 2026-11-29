@@ -2,7 +2,7 @@
 id: playwright
 tipo: ferramenta
 nome: Playwright
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SAAS
 empresa: "[[microsoft|Microsoft]]"
@@ -40,7 +40,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/playwright
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

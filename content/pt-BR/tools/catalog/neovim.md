@@ -2,7 +2,7 @@
 id: neovim
 tipo: ferramenta
 nome: Neovim
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[neovim_comunidade|Neovim (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - Disponibilidade varia por distribuição, confira o pacote da sua distro
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/neovim/neovim
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

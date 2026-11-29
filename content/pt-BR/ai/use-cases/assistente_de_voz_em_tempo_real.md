@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[voz_em_tempo_real|Voz em tempo real]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[geracao_de_audio|Geração de áudio]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
 ferramentasRecomendadas:

@@ -2,7 +2,7 @@
 id: retool
 tipo: ferramenta
 nome: Retool
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[retool_inc|Retool Inc]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - precoUSD é a tarifa de builder/mês (cobrança anual), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://retool.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - formularios-bancos-no-code

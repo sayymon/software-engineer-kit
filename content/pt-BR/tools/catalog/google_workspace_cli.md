@@ -2,7 +2,7 @@
 id: google_workspace_cli
 tipo: ferramenta
 nome: Google Workspace CLI
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[google|Google]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/googleworkspace/cli
-precoMedio: 0
 tags:
   - ferramenta
   - skills-documentos-escritorio

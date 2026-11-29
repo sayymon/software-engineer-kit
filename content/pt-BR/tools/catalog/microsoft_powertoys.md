@@ -2,7 +2,7 @@
 id: microsoft_powertoys
 tipo: ferramenta
 nome: Microsoft PowerToys
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[microsoft|Microsoft]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/PowerToys
-precoMedio: 0
 licenca:
   - MIT
 tags:

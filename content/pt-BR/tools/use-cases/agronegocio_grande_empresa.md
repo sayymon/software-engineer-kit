@@ -6,7 +6,7 @@ aliases:
   - agronegocio-grande-empresa
 descricao: Coletar dados de campo e máquinas, armazenar grandes volumes, analisar safras e integrar operação ao ERP.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[serie_temporal|Série temporal]]"
   - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
   - "[[erp|ERP]]"

@@ -26,15 +26,15 @@ clausulaPatentes: 'Concessão explícita: cada contribuidor concede licença sob
 compatibilidade:
 - Programas que usam a biblioteca por suas interfaces podem ter licença própria, inclusive proprietária
 - É um conjunto de permissões adicionais sobre a GPL-3.0
-quandoUsar:
+quando_usar:
 - Bibliotecas que querem adoção em produtos fechados e, ao mesmo tempo, retorno das melhorias da própria biblioteca
 - Componentes ligados dinamicamente a aplicações de terceiros
-quandoEvitar:
+quando_evitar:
 - Ambientes em que a troca da biblioteca pelo usuário é inviável, como firmware travado
 - Quando a permissividade total é o objetivo (MIT ou Apache-2.0)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.gnu.org/licenses/lgpl-3.0.html
+website: https://www.gnu.org/licenses/lgpl-3.0.html
 fonte_ids:
 - spdx_lgpl_3_0_only
 - choosealicense_lgpl3

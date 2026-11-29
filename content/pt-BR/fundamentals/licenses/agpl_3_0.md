@@ -26,15 +26,15 @@ clausulaPatentes: 'Concessão explícita: cada contribuidor concede licença sob
 compatibilidade:
 - 'Pode ser combinada com GPL-3.0 conforme a seção 13 do texto oficial (não verificado: seção não relida nesta verificação)'
 - Muitas empresas restringem o uso de AGPL por política interna
-quandoUsar:
+quando_usar:
 - Software de serviço (SaaS) em que o titular quer que melhorias hospedadas voltem para a comunidade
 - 'Modelo de licenciamento duplo: AGPL para a comunidade e licença comercial para quem precisa de outros termos'
-quandoEvitar:
+quando_evitar:
 - Bibliotecas que devem ser embutidas em produtos de terceiros
 - Quando o público adotante é corporativo e recusa copyleft de rede
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.gnu.org/licenses/agpl-3.0.html
+website: https://www.gnu.org/licenses/agpl-3.0.html
 fonte_ids:
 - spdx_agpl_3_0_only
 - choosealicense_agpl3

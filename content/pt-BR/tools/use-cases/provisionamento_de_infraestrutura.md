@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[deploy_gerenciado|Deploy gerenciado]]"
   - "[[raciocinio|Raciocínio]]"
-categoriasRelacionadas:
+categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"

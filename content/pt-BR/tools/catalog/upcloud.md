@@ -2,7 +2,7 @@
 id: upcloud
 tipo: ferramenta
 nome: UpCloud
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[upcloud_ltd|UpCloud Ltd]]"
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - vps-nuvem-baixo-custo

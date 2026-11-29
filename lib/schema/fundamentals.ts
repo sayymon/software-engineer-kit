@@ -22,7 +22,7 @@ export const Padrao = z.strictObject({
   problema: z.string().optional(),
   tradeoffs: tradeoffs.optional(),
   consequencias: z.array(text).optional(),
-  padroesRelacionados: wikilinks.optional(),
+  padroes: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
   variacoes: z.array(z.string()).optional(),
   ferramentas: z.array(wikilinkOrRow).optional(),
@@ -54,7 +54,7 @@ export const Algoritmo = z.strictObject({
   tipo: z.literal('algoritmo'),
   area: z.enum(AREAS_ALGORITMO),
   subarea: z.string().optional(),
-  categoria: z.string().optional(),
+  classeDoAlgoritmo: z.string().optional(),
   entrada: z.string(),
   saida: z.string(),
   complexidade: z.strictObject({
@@ -66,8 +66,7 @@ export const Algoritmo = z.strictObject({
   }),
   preCondicoes: z.array(text).min(1),
   limitacoes: z.array(text).min(1),
-  casosDeUso: z.array(text).min(2),
-  casosDeUsoKit: wikilinks.optional(),
+  exemplosDeUso: z.array(text).min(2),
   estruturasDeDados: wikilinks.optional(),
   algoritmosRelacionados: wikilinks.optional(),
   padroes: wikilinks.optional(),
@@ -77,12 +76,12 @@ export const Algoritmo = z.strictObject({
 export const ALGORITMO_TRANSLATABLE = [
   ...CONCEITUAL_TRANSLATABLE,
   'subarea',
-  'categoria',
+  'classeDoAlgoritmo',
   'entrada',
   'saida',
   'preCondicoes',
   'limitacoes',
-  'casosDeUso',
+  'exemplosDeUso',
 ] as const;
 
 export const EstruturaDeDados = z.strictObject({
@@ -97,11 +96,11 @@ export const EstruturaDeDados = z.strictObject({
   propriedades: z.array(text).optional(),
   tradeoffs,
   casosDeBorda: z.array(text).min(2),
-  casosDeUso: z.array(text).optional(),
+  exemplosDeUso: z.array(text).optional(),
   estruturasRelacionadas: wikilinks.optional(),
   algoritmosRelacionados: wikilinks.optional(),
   padroes: wikilinks.optional(),
   ferramentas: z.array(wikilinkOrRow).optional(),
   implementacao: implementacao.optional(),
 });
-export const ESTRUTURA_TRANSLATABLE = [...CONCEITUAL_TRANSLATABLE, 'propriedades', 'tradeoffs', 'casosDeBorda', 'casosDeUso'] as const;
+export const ESTRUTURA_TRANSLATABLE = [...CONCEITUAL_TRANSLATABLE, 'propriedades', 'tradeoffs', 'casosDeBorda', 'exemplosDeUso'] as const;

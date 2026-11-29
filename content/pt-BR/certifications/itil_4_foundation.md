@@ -15,12 +15,12 @@ renovacao: Renovação a cada 3 anos com 60 pontos de CPD
 preRequisitos: Nenhum obrigatório
 oQueComprova: Conhecimento do framework ITIL 4 de gestão de serviços
 paraQuem: Profissionais de operações, suporte e gestão de serviços de TI
-urlOficial: https://www.peoplecert.org/browse-certifications/it-governance-framework/ITIL-1/itil-4-foundation-2565
+website: https://www.peoplecert.org/browse-certifications/it-governance-framework/ITIL-1/itil-4-foundation-2565
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: 536 USD é o preço do pacote de exame com voucher e material (a página mostra opções de 536, 1153 e 1338 USD, valores com IVA). Voucher isolado não verificado.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[status_incidentes|Status e incidentes]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

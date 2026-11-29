@@ -2,7 +2,7 @@
 id: browser_use
 tipo: ferramenta
 nome: Browser Use
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[browser_use_inc|Browser Use Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - Agentes agem em seu nome, revise permissões, credenciais e ações irreversíveis antes de liberar
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/browser-use/browser-use
-precoMedio: 0
 licenca:
   - MIT
 tags:

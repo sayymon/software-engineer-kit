@@ -2,7 +2,7 @@
 id: swift
 tipo: ferramenta
 nome: Swift
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[apple|Apple]]"
@@ -36,7 +36,6 @@ restricoes:
   - desenvolvimento para plataformas Apple exige um Mac com Xcode; o toolchain oficial também roda em Linux e Windows (server, CLI e CI)
 dataVerificacao: 2026-11-27
 fontePreco: https://www.swift.org/legal/license.html
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

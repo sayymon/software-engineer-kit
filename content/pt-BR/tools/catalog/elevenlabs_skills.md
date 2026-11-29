@@ -2,7 +2,7 @@
 id: elevenlabs_skills
 tipo: ferramenta
 nome: ElevenLabs Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[elevenlabs_inc|ElevenLabs Inc]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - "a skill é gratuita; o serviço que ela chama cobra à parte (preço do serviço: não verificado em 2026-11-22)"
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/elevenlabs/skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-design-criatividade

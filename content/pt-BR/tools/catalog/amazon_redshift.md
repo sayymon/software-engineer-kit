@@ -2,7 +2,7 @@
 id: amazon_redshift
 tipo: ferramenta
 nome: Amazon Redshift
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -31,7 +31,6 @@ restricoes:
   - precoUSD é a tarifa de hora (provisionado, a partir de), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/redshift/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - warehouse-lakehouse

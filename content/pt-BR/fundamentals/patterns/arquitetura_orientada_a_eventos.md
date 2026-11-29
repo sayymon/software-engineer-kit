@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Esquemas de evento viram contratos públicos e pedem schema registry
   - Correlation id e tracing distribuído passam a ser obrigatórios
-padroesRelacionados:
+padroes:
   - "[[backpressure|Backpressure]]"
   - "[[change_data_capture|Change Data Capture]]"
   - "[[cqrs|CQRS]]"

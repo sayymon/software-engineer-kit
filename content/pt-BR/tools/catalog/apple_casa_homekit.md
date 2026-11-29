@@ -2,7 +2,7 @@
 id: apple_casa_homekit
 tipo: ferramenta
 nome: Apple Casa (HomeKit)
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - APLICATIVO
 empresa: "[[apple|Apple]]"
@@ -35,7 +35,6 @@ restricoes:
   - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
 dataVerificacao: 2026-11-21
 fontePreco: https://www.apple.com/home-app/
-precoMedio: 0
 tags:
   - ferramenta
   - casa-inteligente

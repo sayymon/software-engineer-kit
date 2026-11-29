@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - O gateway precisa de alta disponibilidade e deploy independente
   - Um gateway por tipo de cliente leva ao padrão Backend for Frontend
-padroesRelacionados:
+padroes:
   - "[[backend_for_frontend|Backend for Frontend]]"
   - "[[microservices|Microservices]]"
   - "[[rate_limiting|Rate Limiting (padrão)]]"

@@ -2,7 +2,7 @@
 id: gemini_decisions_api
 tipo: ferramenta
 nome: Gemini Decisions API
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -46,7 +46,6 @@ restricoes:
   - sem pesos abertos
 dataVerificacao: 2026-11-21
 fontePreco: https://ai.google.dev/gemini-api/docs/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

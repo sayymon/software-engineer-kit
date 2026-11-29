@@ -2,7 +2,7 @@
 id: vitest
 tipo: ferramenta
 nome: Vitest
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[vitest_comunidade|Vitest (comunidade)]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/vitest-dev/vitest
-precoMedio: 0
 licenca:
   - MIT
 tags:

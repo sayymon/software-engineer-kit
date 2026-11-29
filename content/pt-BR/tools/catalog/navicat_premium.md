@@ -2,7 +2,7 @@
 id: navicat_premium
 tipo: ferramenta
 nome: Navicat Premium
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[premiumsoft|PremiumSoft]]"
@@ -34,7 +34,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - migracao-administracao-banco

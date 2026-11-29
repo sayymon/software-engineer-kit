@@ -2,7 +2,7 @@
 id: amazon_eks
 tipo: ferramenta
 nome: Amazon EKS
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -30,7 +30,6 @@ restricoes:
   - precoUSD é a tarifa de cluster por hora, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/eks/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - containers-orquestracao

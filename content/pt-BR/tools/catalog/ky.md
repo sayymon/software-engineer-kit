@@ -2,7 +2,7 @@
 id: ky
 tipo: ferramenta
 nome: ky
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[ky_comunidade|ky (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sindresorhus/ky
-precoMedio: 0
 licenca:
   - MIT
 tags:

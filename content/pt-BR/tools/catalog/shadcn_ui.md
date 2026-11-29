@@ -2,7 +2,7 @@
 id: shadcn_ui
 tipo: ferramenta
 nome: shadcn-ui
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[shadcn_ui_comunidade|shadcn-ui (comunidade)]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/shadcn-ui/ui
-precoMedio: 0
 licenca:
   - MIT
 tags:

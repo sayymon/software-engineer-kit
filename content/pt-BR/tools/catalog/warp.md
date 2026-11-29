@@ -2,7 +2,7 @@
 id: warp
 tipo: ferramenta
 nome: Warp
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[warp_inc|Warp Inc]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.warp.dev/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - terminal-produtividade-local

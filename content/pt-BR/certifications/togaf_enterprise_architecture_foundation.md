@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado na página lida
 oQueComprova: Terminologia, estrutura e conceitos básicos do TOGAF e de arquitetura corporativa
 paraQuem: Arquitetos corporativos e engenheiros que atuam em arquitetura
-urlOficial: https://www.opengroup.org/certifications/togaf
+website: https://www.opengroup.org/certifications/togaf
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página lista a seção de taxas de exame sem valores no trecho lido.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

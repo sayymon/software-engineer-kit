@@ -2,7 +2,7 @@
 id: figma_dev_mode_mcp
 tipo: ferramenta
 nome: Figma Dev Mode MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[figma_inc|Figma Inc]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - exige conta ou token da ferramenta de design
 dataVerificacao: 2026-11-21
 fontePreco: https://www.figma.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - mcp-design

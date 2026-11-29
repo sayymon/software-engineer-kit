@@ -2,7 +2,7 @@
 id: n_1password
 tipo: ferramenta
 nome: 1Password
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[agilebits|AgileBits]]"
@@ -48,7 +48,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://1password.com/pricing/password-manager
-precoMedio: 0
 tags:
   - ferramenta
   - senhas-segredos

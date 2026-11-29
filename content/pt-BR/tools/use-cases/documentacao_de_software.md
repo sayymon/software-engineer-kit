@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_infografico|Geração de infográfico]]"
   - "[[raciocinio|Raciocínio]]"
-categoriasRelacionadas:
+categorias:
   - "[[documentacao_diagramas|Documentação e diagramas]]"
   - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"

@@ -2,7 +2,7 @@
 id: promptfoo
 tipo: ferramenta
 nome: Promptfoo
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - UTILITARIO
 empresa: "[[promptfoo_inc|Promptfoo Inc]]"
@@ -42,7 +42,6 @@ restricoes:
   - voce paga os tokens dos providers testados
 dataVerificacao: 2026-11-20
 fontePreco: https://promptfoo.dev/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

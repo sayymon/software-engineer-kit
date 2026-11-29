@@ -8,7 +8,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[apresentacoes_slides|Apresentações e slides]]"

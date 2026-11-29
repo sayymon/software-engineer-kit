@@ -16,13 +16,13 @@ renovacao: Nova prova mais recente do próprio exame, conforme a página oficial
 preRequisitos: "Recomendado: experiência avançada desenhando soluções na AWS (a página lista a trilha Associate como base)"
 oQueComprova: Domínio de arquiteturas complexas e multi-conta na AWS
 paraQuem: Arquitetos e engenheiros sêniores de nuvem
-urlOficial: https://aws.amazon.com/certification/certified-solutions-architect-professional/
+website: https://aws.amazon.com/certification/certified-solutions-architect-professional/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 300 USD, duração e validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

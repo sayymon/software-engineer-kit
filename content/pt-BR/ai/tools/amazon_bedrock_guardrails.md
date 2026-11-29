@@ -2,7 +2,7 @@
 id: amazon_bedrock_guardrails
 tipo: ferramenta
 nome: Amazon Bedrock Guardrails
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-22
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

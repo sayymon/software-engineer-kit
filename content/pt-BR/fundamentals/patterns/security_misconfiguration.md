@@ -19,7 +19,7 @@ dataVerificacao: 2026-11-28
 tags:
   - categoria:ataque
   - seguranca
-padroesRelacionados:
+padroes:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
   - "[[owasp_top_10_2025|OWASP Top 10]]"
   - "[[owasp_api_security_top_10_2023|OWASP API Security Top 10]]"

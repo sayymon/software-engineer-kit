@@ -9,8 +9,8 @@
     "limitacoes",
     "clausulaPatentes",
     "compatibilidade",
-    "quandoUsar",
-    "quandoEvitar"
+    "quando_usar",
+    "quando_evitar"
   ],
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
@@ -174,7 +174,7 @@
         "minLength": 1
       }
     },
-    "quandoUsar": {
+    "quando_usar": {
       "minItems": 1,
       "type": "array",
       "items": {
@@ -182,7 +182,7 @@
         "minLength": 1
       }
     },
-    "quandoEvitar": {
+    "quando_evitar": {
       "minItems": 1,
       "type": "array",
       "items": {
@@ -212,11 +212,11 @@
         }
       ]
     },
-    "urlOficial": {
+    "website": {
       "type": "string",
       "pattern": "^https:\\/\\/\\S+$"
     },
-    "ferramentasRelacionadas": {
+    "ferramentas": {
       "type": "array",
       "items": {
         "type": "string",
@@ -235,11 +235,11 @@
     "limitacoes",
     "clausulaPatentes",
     "compatibilidade",
-    "quandoUsar",
-    "quandoEvitar",
+    "quando_usar",
+    "quando_evitar",
     "aprovacaoOSI",
     "aprovacaoFSF",
-    "urlOficial"
+    "website"
   ],
   "additionalProperties": false
 }

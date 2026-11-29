@@ -2,7 +2,7 @@
 id: wordpress
 tipo: ferramenta
 nome: WordPress
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[automattic|Automattic]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/WordPress/WordPress
-precoMedio: 0
 tags:
   - ferramenta
   - cms

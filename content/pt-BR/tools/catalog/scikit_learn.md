@@ -2,7 +2,7 @@
 id: scikit_learn
 tipo: ferramenta
 nome: scikit-learn
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - FRAMEWORK
 empresa: "[[numfocus|NumFOCUS]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/scikit-learn/scikit-learn
-precoMedio: 0
 tags:
   - ferramenta
   - ml-deep-learning

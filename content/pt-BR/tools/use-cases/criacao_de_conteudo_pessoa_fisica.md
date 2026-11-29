@@ -6,7 +6,7 @@ aliases:
   - criacao-de-conteudo-pessoa-fisica
 descricao: Produzir vídeos, imagens, trilhas e apresentações para redes sociais com ferramentas gratuitas ou de baixo custo e apoio de IA.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[edicao_video|Edição de vídeo]]"
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[musica_audio|Música e áudio]]"

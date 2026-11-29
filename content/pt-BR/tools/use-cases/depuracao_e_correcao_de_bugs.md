@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[autocomplete_de_codigo|Autocomplete de código]]"
   - "[[tracing|Tracing]]"
-categoriasRelacionadas:
+categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[agente_codigo|Agente de código]]"
   - "[[ide_ia|IDE com IA]]"

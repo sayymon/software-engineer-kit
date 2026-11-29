@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - É a base dos adaptadores da Arquitetura Hexagonal
   - O adaptador isola o domínio do provedor, o que facilita testes com fakes
-padroesRelacionados:
+padroes:
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
   - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
   - "[[bridge|Bridge (GoF)]]"

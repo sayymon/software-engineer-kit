@@ -11,14 +11,14 @@ Começar só depois da revisão de requirements, design e inventário.
 - [x] 1.4 Atualizar testes de facetas e o spec de navegador do catálogo.
 
 ### Fase 2: Verificar o inventário
-- [ ] 2.1 Revisar com o mantenedor as decisões do inventário. _Requirement 1_
+- [x] 2.1 Revisar com o mantenedor as decisões do inventário. _Requirement 1_
 - [x] 2.2 Comparar `precoUSD` e `precoMedio` nota a nota. _Requirement 1.2_
 
 ### Fase 3: Migração
-- [ ] 3.1 Script `tools/migrate-attrs/` com execução sem gravação. _Requirement 5.1_
-- [ ] 3.2 Esquemas, notas, overlay e consumidores, um grupo de campos por commit. _Requirement 2, 5.2_
-- [ ] 3.3 Check `atributos` e convenção em `docs/content-contract.md`. _Requirement 2.1, 2.3_
-- [ ] 3.4 Equivalência de nomes antigos no endereço do Catálogo. _Requirement 3.5_
+- [x] 3.1 Script `tools/migrate-attrs/` com execução sem gravação. _Requirement 5.1_
+- [x] 3.2 Esquemas, notas, overlay e consumidores, um grupo de campos por commit. _Requirement 2, 5.2_
+- [x] 3.3 Check `atributos` e convenção em `docs/content-contract.md`. _Requirement 2.1, 2.3_
+- [x] 3.4 Equivalência de nomes antigos no endereço do Catálogo. _Requirement 3.5_
 
 ### Fase 4: Linhas duplicadas
 - [ ] 4.1 Relatório de divergências entre linha e nota. _Requirement 4.2_

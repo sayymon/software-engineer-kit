@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 import type { Check } from '../types';
+import { atributos } from './atributos';
 import { duplicates } from './duplicates';
 import { flows } from './flows';
 import { ids } from './ids';
@@ -11,4 +12,4 @@ import { skills } from './skills';
 import { terms } from './terms';
 
 /** Registered checks, in execution order. Add a module here to register a new check. */
-export const CHECKS: Check[] = [schema, links, ids, idsLock, flows, skills, duplicates, terms, licenses];
+export const CHECKS: Check[] = [schema, links, ids, idsLock, flows, skills, atributos, duplicates, terms, licenses];

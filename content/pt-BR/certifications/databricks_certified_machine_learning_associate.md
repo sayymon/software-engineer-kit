@@ -15,12 +15,12 @@ renovacao: Refazer a versão vigente do exame, com aviso prévio de expiração
 preRequisitos: Nenhum, mas treinamento relacionado é recomendado
 oQueComprova: Capacidade de executar tarefas básicas de ML na plataforma Databricks
 paraQuem: Cientistas de dados e engenheiros de ML
-urlOficial: https://www.databricks.com/learn/certification/machine-learning-associate
+website: https://www.databricks.com/learn/certification/machine-learning-associate
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Entra no lugar do TensorFlow Developer Certificate, cujo exame foi encerrado. Preço 200 USD por tentativa, validade de 2 anos lidos na página oficial.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

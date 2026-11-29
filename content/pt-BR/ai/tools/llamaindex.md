@@ -2,7 +2,7 @@
 id: llamaindex
 tipo: ferramenta
 nome: LlamaIndex
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[llamaindex_inc|LlamaIndex Inc]]"
@@ -56,7 +56,6 @@ restricoes:
   - custos de LLM e embeddings cobrados a parte pelo provider
 dataVerificacao: 2026-11-20
 fontePreco: https://www.llamaindex.ai/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

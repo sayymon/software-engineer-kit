@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Prática de liderança, gestão ágil e engajamento de equipes
 paraQuem: Líderes, gerentes e agentes de mudança
-urlOficial: https://management30.com/
+website: https://management30.com/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página de workshop específica retornou 404 em 2026-11-22. A URL oficial aponta para o site do emissor.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[comunicacao_equipe|Comunicação de equipe]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -16,12 +16,12 @@ renovacao: Renovação gratuita por avaliação online na Microsoft Learn, confo
 preRequisitos: Uma certificação prévia de associado (a página lista 1 certificação como pré-requisito)
 oQueComprova: Capacidade de desenhar soluções Azure de identidade, dados, continuidade e infraestrutura
 paraQuem: Arquitetos de soluções com experiência avançada em operações de TI
-urlOficial: https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/
+website: https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço por país, valor em USD não verificado. Qual certificação conta como pré-requisito não consta no trecho lido.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
 habilidadesRelacionadas: []
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

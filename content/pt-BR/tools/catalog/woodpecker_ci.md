@@ -2,7 +2,7 @@
 id: woodpecker_ci
 tipo: ferramenta
 nome: Woodpecker CI
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[woodpecker_ci_comunidade|Woodpecker CI (comunidade)]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/woodpecker-ci/woodpecker
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

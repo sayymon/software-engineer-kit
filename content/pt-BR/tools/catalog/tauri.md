@@ -2,7 +2,7 @@
 id: tauri
 tipo: ferramenta
 nome: Tauri
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[tauri_programme|Tauri Programme (Commons Conservancy)]]"
 aliases:
@@ -38,7 +38,6 @@ restricoes:
   - "interface renderizada no WebView nativo do sistema: o comportamento visual varia entre Windows, macOS e Linux"
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/tauri-apps/tauri
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

@@ -17,13 +17,13 @@ renovacao: Nova versão do exame ou AWS Certified DevOps Engineer Professional, 
 preRequisitos: "Recomendado: cerca de 1 ano de experiência implantando, gerenciando e operando cargas de trabalho na AWS"
 oQueComprova: Capacidade de operar, monitorar e manter cargas de trabalho na AWS
 paraQuem: Engenheiros de operações, SRE e suporte de nuvem
-urlOficial: https://aws.amazon.com/certification/certified-cloudops-engineer-associate/
+website: https://aws.amazon.com/certification/certified-cloudops-engineer-associate/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A AWS renomeou o antigo SysOps Administrator para CloudOps Engineer. O código SOA-C03 do plano não aparece na página lida, por isso o título não o inclui.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
 habilidadesRelacionadas: []
@@ -43,7 +43,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

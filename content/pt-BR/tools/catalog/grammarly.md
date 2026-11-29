@@ -2,7 +2,7 @@
 id: grammarly
 tipo: ferramenta
 nome: Grammarly
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[grammarly_inc|Grammarly Inc]]"
@@ -43,7 +43,6 @@ restricoes:
   - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
 dataVerificacao: 2026-11-21
 fontePreco: https://www.grammarly.com/plans
-precoMedio: 0
 tags:
   - ferramenta
   - escrita-documentos

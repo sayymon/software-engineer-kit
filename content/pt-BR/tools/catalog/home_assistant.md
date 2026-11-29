@@ -2,7 +2,7 @@
 id: home_assistant
 tipo: ferramenta
 nome: Home Assistant
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - APLICATIVO
 empresa: "[[open_home_foundation|Open Home Foundation]]"
@@ -36,7 +36,6 @@ restricoes:
   - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/home-assistant/core
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

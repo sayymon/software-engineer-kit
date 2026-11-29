@@ -2,7 +2,7 @@
 id: portal_do_empreendedor_mei
 tipo: ferramenta
 nome: Portal do Empreendedor MEI
-tipos:
+formasDeEntrega:
   - SAAS
   - SITE
 empresa: "[[governo_federal_do_brasil|Governo Federal do Brasil]]"
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
-precoMedio: 0
 tags:
   - ferramenta
   - fiscal-contabilidade-brasil

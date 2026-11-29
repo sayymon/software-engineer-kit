@@ -14,13 +14,13 @@ limitacoes: Cobre fatos isolados e deixa de fora raciocínio longo. Modelos com 
 saturacao: não verificado
 contaminacao: Conjunto público. Vazamento não verificado.
 mantenedor: OpenAI
-urlOficial: https://openai.com/index/introducing-simpleqa/
+website: https://openai.com/index/introducing-simpleqa/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[busca_na_web|Busca na web]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"

@@ -8,7 +8,7 @@ descricao: Comparar versões de prompts e modelos com testes repetíveis.
 funcionalidadesNecessarias:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-categoriasRelacionadas:
+categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
 ferramentasRecomendadas:
   - "[[promptfoo|Promptfoo]]"

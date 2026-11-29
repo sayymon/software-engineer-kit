@@ -2,7 +2,7 @@
 id: uptime_kuma
 tipo: ferramenta
 nome: Uptime Kuma
-tipos:
+formasDeEntrega:
   - REPOSITORIO
   - SOFTWARE
 empresa: "[[uptime_kuma_comunidade|Uptime Kuma (comunidade)]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/louislam/uptime-kuma
-precoMedio: 0
 licenca:
   - MIT
 tags:

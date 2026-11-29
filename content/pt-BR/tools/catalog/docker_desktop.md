@@ -2,7 +2,7 @@
 id: docker_desktop
 tipo: ferramenta
 nome: Docker Desktop
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[docker_inc|Docker Inc]]"
@@ -39,7 +39,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.docker.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - containers-orquestracao

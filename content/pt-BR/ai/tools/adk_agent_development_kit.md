@@ -2,7 +2,7 @@
 id: adk_agent_development_kit
 tipo: ferramenta
 nome: ADK - Agent Development Kit
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -48,7 +48,6 @@ restricoes:
   - comunidade menor que LangChain
 dataVerificacao: 2026-11-20
 fontePreco: https://google.github.io/adk-docs/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

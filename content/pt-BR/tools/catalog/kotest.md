@@ -2,7 +2,7 @@
 id: kotest
 tipo: ferramenta
 nome: Kotest
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[kotest_comunidade|Kotest (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/kotest/kotest
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

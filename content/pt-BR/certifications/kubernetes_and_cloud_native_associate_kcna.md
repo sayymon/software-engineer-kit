@@ -15,13 +15,13 @@ renovacao: Nova aprovação no exame vigente
 preRequisitos: Nenhum
 oQueComprova: Conhecimento básico de Kubernetes e do ecossistema cloud native
 paraQuem: Iniciantes em containers e Kubernetes
-urlOficial: https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-associate-kcna/
+website: https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-associate-kcna/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 250 USD só do exame, 2 anos de validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[kubernetes|Kubernetes (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

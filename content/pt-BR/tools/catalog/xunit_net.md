@@ -2,7 +2,7 @@
 id: xunit_net
 tipo: ferramenta
 nome: xUnit.net
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[dot_net_foundation|dot.NET Foundation]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/xunit/xunit
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

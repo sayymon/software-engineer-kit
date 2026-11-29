@@ -2,7 +2,7 @@
 id: opencode
 tipo: ferramenta
 nome: OpenCode
-tipos:
+formasDeEntrega:
   - SOFTWARE
 aliases:
   - OpenCode
@@ -40,7 +40,6 @@ licenca:
   - MIT
 dataVerificacao: 2026-11-28
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

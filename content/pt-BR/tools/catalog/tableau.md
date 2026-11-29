@@ -2,7 +2,7 @@
 id: tableau
 tipo: ferramenta
 nome: Tableau
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[salesforce|Salesforce]]"
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.tableau.com/pricing/teams-orgs
-precoMedio: 0
 tags:
   - ferramenta
   - bi-dashboards

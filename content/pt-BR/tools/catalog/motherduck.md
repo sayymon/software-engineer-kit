@@ -2,7 +2,7 @@
 id: motherduck
 tipo: ferramenta
 nome: MotherDuck
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[motherduck_inc|MotherDuck Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Lite gratuito; Business a US$ 250 por organização/mês)
 dataVerificacao: 2026-11-21
 fontePreco: https://motherduck.com/product/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - warehouse-lakehouse

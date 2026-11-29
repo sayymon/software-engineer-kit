@@ -2,7 +2,7 @@
 id: awesome
 tipo: ferramenta
 nome: Awesome
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[awesome_comunidade|Awesome (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/sindresorhus/awesome
-precoMedio: 0
 tags:
   - ferramenta
   - listas-curadas-awesome

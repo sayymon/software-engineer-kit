@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Split brain exige fencing tokens e leases com expiração
   - Clocks e partições de rede devem ser considerados no desenho
-padroesRelacionados:
+padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[failover|Estratégias de failover]]"
   - "[[sharding|Sharding]]"

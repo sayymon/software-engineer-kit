@@ -6,7 +6,7 @@ aliases:
   - software-b2b-media-empresa
 descricao: Entregar produto B2B com pipeline de entrega, containers, feature flags, cobrança recorrente e suporte ao cliente.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
   - "[[ci_cd_deploy|CI-CD e deploy]]"
   - "[[containers_orquestracao|Containers e orquestração]]"

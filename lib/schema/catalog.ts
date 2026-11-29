@@ -26,11 +26,11 @@ export const Certificacao = z.strictObject({
   preRequisitos: z.string().optional(),
   oQueComprova: z.string().optional(),
   paraQuem: z.string().optional(),
-  urlOficial: httpsUrl,
+  website: httpsUrl,
   status: z.enum(['ativa', 'descontinuada', 'em transição']),
   observacoes: z.string().optional(),
-  ferramentasRelacionadas: wikilinks.optional(),
-  categoriasRelacionadas: wikilinks.optional(),
+  ferramentas: wikilinks.optional(),
+  categorias: wikilinks.optional(),
   habilidadesRelacionadas: wikilinks.optional(),
 });
 export const CERTIFICACAO_TRANSLATABLE = [

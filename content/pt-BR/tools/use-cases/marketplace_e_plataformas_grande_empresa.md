@@ -6,7 +6,7 @@ aliases:
   - marketplace-e-plataformas-grande-empresa
 descricao: Conectar vendedores e compradores em escala com pagamentos divididos, busca, eventos, jobs duráveis e observabilidade.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[busca_analitico|Busca e analítico]]"

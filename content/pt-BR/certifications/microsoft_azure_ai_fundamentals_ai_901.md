@@ -17,12 +17,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Fundamentos de IA, ML, visão computacional, NLP e IA generativa no Azure
 paraQuem: Iniciantes e perfis de negócio em IA no Azure
-urlOficial: https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/
+website: https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/
 status: em transição
 dataVerificacao: 2026-11-22
 observacoes: A página lista o exame AI-901 no lugar do AI-900. Preço por país, valor em USD não verificado.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

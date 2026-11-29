@@ -2,7 +2,7 @@
 id: atlassian_statuspage
 tipo: ferramenta
 nome: Atlassian Statuspage
-tipos:
+formasDeEntrega:
   - SITE
   - SAAS
 empresa: "[[atlassian|Atlassian]]"
@@ -31,7 +31,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - status-incidentes

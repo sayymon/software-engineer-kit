@@ -2,7 +2,7 @@
 id: plane
 tipo: ferramenta
 nome: Plane
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[plane_comunidade|Plane (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/makeplane/plane
-precoMedio: 0
 tags:
   - ferramenta
   - gestao-projetos

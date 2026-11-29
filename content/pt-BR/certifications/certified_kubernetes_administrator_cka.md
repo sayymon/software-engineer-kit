@@ -15,13 +15,13 @@ renovacao: Nova aprovação no exame vigente
 preRequisitos: Nenhum
 oQueComprova: Capacidade de administrar clusters Kubernetes na prática
 paraQuem: Engenheiros de plataforma, SRE e DevOps
-urlOficial: https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/
+website: https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 445 USD só do exame (pacotes de 625 e 645 USD existem), 2 anos de validade e uma repetição incluída, lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[kubernetes|Kubernetes (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

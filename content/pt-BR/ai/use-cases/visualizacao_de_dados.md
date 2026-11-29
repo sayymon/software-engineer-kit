@@ -8,7 +8,7 @@ descricao: Transformar dados e ideias em gráficos, diagramas e infográficos.
 funcionalidadesNecessarias:
   - "[[geracao_de_infografico|Geração de infográfico]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[visualizacao_ia|Visualização com IA]]"
   - "[[assistente_chat|Assistente de chat]]"
 ferramentasRecomendadas:

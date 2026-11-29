@@ -2,7 +2,7 @@
 id: langfuse
 tipo: ferramenta
 nome: LangFuse
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[langfuse_gmbh|LangFuse GmbH]]"
@@ -45,7 +45,6 @@ restricoes:
   - retencao de dados varia por plano
 dataVerificacao: 2026-11-20
 fontePreco: https://langfuse.com/pricing
-precoMedio: 29
 tags:
   - ferramenta
   - ia

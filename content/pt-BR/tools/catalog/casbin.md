@@ -2,7 +2,7 @@
 id: casbin
 tipo: ferramenta
 nome: Casbin
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SOFTWARE
 empresa: "[[casbin_comunidade|Casbin (comunidade)]]"
@@ -43,7 +43,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/casbin/casbin
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

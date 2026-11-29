@@ -2,7 +2,7 @@
 id: github_actions
 tipo: ferramenta
 nome: GitHub Actions
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[github_inc|GitHub Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com minutos incluídos; excedente cobrado por minuto)
 dataVerificacao: 2026-11-21
 fontePreco: https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions
-precoMedio: 0
 tags:
   - ferramenta
   - ci-cd-deploy

@@ -2,7 +2,7 @@
 id: ente_auth
 tipo: ferramenta
 nome: Ente Auth
-tipos:
+formasDeEntrega:
   - APLICATIVO
 empresa: "[[ente_technologies|Ente Technologies]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - Disponível somente no iOS e iPadOS, confira a versão mínima do sistema na App Store
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ente-io/ente
-precoMedio: 0
 tags:
   - ferramenta
   - ios-utilitarios

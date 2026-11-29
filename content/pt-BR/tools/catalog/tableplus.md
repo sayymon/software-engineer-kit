@@ -2,7 +2,7 @@
 id: tableplus
 tipo: ferramenta
 nome: TablePlus
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[tableplus_inc|TablePlus Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - precoUSD é a tarifa de licença (pagamento único), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://tableplus.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - migracao-administracao-banco

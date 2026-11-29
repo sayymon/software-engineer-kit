@@ -6,7 +6,7 @@ aliases:
   - restaurante-e-delivery-pequena-empresa
 descricao: Gerir pedidos, estoque, pagamentos, nota fiscal e relacionamento com clientes de um restaurante ou operação de delivery.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[erp|ERP]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"

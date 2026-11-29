@@ -49,7 +49,7 @@ export function construirJornadas(index: SiteIndex, href: (route: string) => str
       const d = p.entity.data;
       const custo = typeof d.custoUSD === 'number' ? d.custoUSD : NAO_VERIFICADO;
       const data = typeof d.dataVerificacao === 'string' ? d.dataVerificacao : undefined;
-      const fonte = typeof d.urlOficial === 'string' ? d.urlOficial : undefined;
+      const fonte = typeof d.website === 'string' ? d.website : undefined;
       return {
         id: p.id,
         nome: p.nome,

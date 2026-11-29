@@ -2,7 +2,7 @@
 id: prometheus
 tipo: ferramenta
 nome: Prometheus
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - foco em métricas de séries temporais e alertas; logs e traces ficam para as outras ferramentas da categoria
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/prometheus/prometheus
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

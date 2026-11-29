@@ -2,7 +2,7 @@
 id: hubspot_marketing_hub
 tipo: ferramenta
 nome: HubSpot Marketing Hub
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[hubspot_inc|HubSpot Inc]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - automacao-marketing

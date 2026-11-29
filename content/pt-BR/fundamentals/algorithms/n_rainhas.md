@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: backtracking
 subarea: satisfação de restrições
-categoria: backtracking / satisfação de restrições
+classeDoAlgoritmo: backtracking / satisfação de restrições
 entrada: Inteiro n (tamanho do tabuleiro)
 saida: Uma ou todas as configurações válidas
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - crescimento fatorial no pior caso
   - n grande pede heurísticas
-casosDeUso:
+exemplosDeUso:
   - Satisfação de restrições e ensino de backtracking
   - Base de solvers de quebra-cabeças
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[pilha|Pilha]]"
@@ -80,7 +79,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

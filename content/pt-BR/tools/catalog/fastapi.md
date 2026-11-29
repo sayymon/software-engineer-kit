@@ -2,7 +2,7 @@
 id: fastapi
 tipo: ferramenta
 nome: FastAPI
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[fastapi_comunidade|FastAPI (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/fastapi/fastapi
-precoMedio: 0
 licenca:
   - MIT
 tags:

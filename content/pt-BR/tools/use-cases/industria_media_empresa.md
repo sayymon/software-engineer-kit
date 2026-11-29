@@ -6,7 +6,7 @@ aliases:
   - industria-media-empresa
 descricao: Coletar dados de máquinas, acompanhar produção e integrar o chão de fábrica ao ERP com painéis simples.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[serie_temporal|Série temporal]]"
   - "[[erp|ERP]]"
   - "[[bi_dashboards|BI e dashboards]]"

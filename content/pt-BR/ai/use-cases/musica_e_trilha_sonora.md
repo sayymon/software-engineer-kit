@@ -7,7 +7,7 @@ descricao: Compor, gerar e editar música e trilhas para vídeo, jogo e podcast.
 funcionalidadesNecessarias:
   - "[[geracao_de_audio|Geração de áudio]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[musica_audio|Música e áudio]]"
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
 ferramentasRecomendadas:

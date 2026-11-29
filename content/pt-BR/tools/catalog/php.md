@@ -2,7 +2,7 @@
 id: php
 tipo: ferramenta
 nome: PHP
-tipos:
+formasDeEntrega:
   - LINGUAGEM
   - SOFTWARE
 empresa: "[[php_foundation|PHP Foundation]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://www.php.net/license/
-precoMedio: 0
 licenca:
   - BSD-3-Clause
 tags:

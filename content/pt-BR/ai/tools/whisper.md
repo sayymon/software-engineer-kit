@@ -2,7 +2,7 @@
 id: whisper
 tipo: ferramenta
 nome: Whisper
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - BIBLIOTECA
 empresa: "[[openai|OpenAI]]"
@@ -51,7 +51,6 @@ restricoes:
   - modelos de transcricao mais novos da OpenAI de $0.003 a $0.017/min
 dataVerificacao: 2026-11-20
 fontePreco: https://openai.com/api/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

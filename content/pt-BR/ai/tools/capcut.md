@@ -2,7 +2,7 @@
 id: capcut
 tipo: ferramenta
 nome: CapCut
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[bytedance|ByteDance]]"
@@ -39,7 +39,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

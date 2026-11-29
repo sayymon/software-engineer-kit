@@ -2,7 +2,7 @@
 id: otter_ai
 tipo: ferramenta
 nome: Otter.ai
-tipos:
+formasDeEntrega:
   - SAAS
   - SERVICO
 empresa: "[[otter_ai_inc|Otter.ai Inc]]"
@@ -40,7 +40,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ia

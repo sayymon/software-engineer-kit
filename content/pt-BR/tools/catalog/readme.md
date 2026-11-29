@@ -2,7 +2,7 @@
 id: readme
 tipo: ferramenta
 nome: ReadMe
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[readme_inc|ReadMe Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://readme.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - testes-documentacao-apis

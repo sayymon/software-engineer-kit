@@ -2,7 +2,7 @@
 id: opentelemetry
 tipo: ferramenta
 nome: OpenTelemetry
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/open-telemetry/opentelemetry-collector
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

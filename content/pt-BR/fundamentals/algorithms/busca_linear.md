@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: busca
 subarea: sequencial
-categoria: busca / sequencial
+classeDoAlgoritmo: busca / sequencial
 entrada: Sequência de n elementos e um valor alvo
 saida: Posição do valor ou ausente
 complexidade:
@@ -49,10 +49,9 @@ preCondicoes:
   - nenhuma
 limitacoes:
   - tempo linear em entradas grandes
-casosDeUso:
+exemplosDeUso:
   - Dados pequenos ou sem ordem
   - Busca única em sequência que não vale ordenar
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[lista_ligada|Lista ligada]]"
@@ -77,7 +76,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

@@ -2,7 +2,7 @@
 id: apache_jmeter
 tipo: ferramenta
 nome: Apache JMeter
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[apache_software_foundation|Apache Software Foundation]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - scripts em XML (.jmx) são difíceis de revisar em pull requests
 dataVerificacao: 2026-11-23
 fontePreco: https://github.com/apache/jmeter
-precoMedio: 0
 tags:
   - ferramenta
   - testes-carga

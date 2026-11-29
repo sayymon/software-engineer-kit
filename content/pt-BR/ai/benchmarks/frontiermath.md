@@ -15,12 +15,12 @@ limitacoes: A OpenAI financia parte do conjunto, e o acesso aos problemas é res
 saturacao: baixa
 contaminacao: Problemas inéditos e majoritariamente privados reduzem o risco.
 mantenedor: Epoch AI
-urlOficial: https://epoch.ai/frontiermath
+website: https://epoch.ai/frontiermath
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 modelosAvaliados:

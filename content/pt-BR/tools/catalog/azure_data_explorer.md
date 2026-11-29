@@ -2,7 +2,7 @@
 id: azure_data_explorer
 tipo: ferramenta
 nome: Azure Data Explorer
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[microsoft|Microsoft]]"
@@ -33,7 +33,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - serie-temporal

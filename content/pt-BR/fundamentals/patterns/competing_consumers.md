@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - A ordem por chave exige partições ou grupos de mensagens
   - Mensagens venenosas precisam de DLQ
-padroesRelacionados:
+padroes:
   - "[[backpressure|Backpressure]]"
   - "[[claim_check|Claim Check]]"
   - "[[dead_letter_queue|DLQ]]"

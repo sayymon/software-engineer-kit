@@ -16,12 +16,12 @@ renovacao: Renovação gratuita por avaliação online na Microsoft Learn, confo
 preRequisitos: Não verificado na página oficial
 oQueComprova: Capacidade de implementar, gerenciar e monitorar o ambiente Azure
 paraQuem: Administradores e engenheiros de nuvem em Azure
-urlOficial: https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/
+website: https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Substitui o AZ-204 do plano, cuja página oficial informa certificação e avaliação de renovação aposentadas. Preço por país, valor em USD não verificado.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

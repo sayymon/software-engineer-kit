@@ -2,7 +2,7 @@
 id: zustand
 tipo: ferramenta
 nome: Zustand
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[zustand_comunidade|Zustand (comunidade)]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pmndrs/zustand
-precoMedio: 0
 licenca:
   - MIT
 tags:

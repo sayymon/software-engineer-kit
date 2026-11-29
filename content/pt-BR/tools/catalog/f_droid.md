@@ -2,7 +2,7 @@
 id: f_droid
 tipo: ferramenta
 nome: F-Droid
-tipos:
+formasDeEntrega:
   - APLICATIVO
 empresa: "[[f_droid_limited|F-Droid Limited]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - Disponível somente no Android, confira a versão mínima do sistema na loja
 dataVerificacao: 2026-11-21
 fontePreco: https://gitlab.com/fdroid/fdroidclient
-precoMedio: 0
 tags:
   - ferramenta
   - android-utilitarios

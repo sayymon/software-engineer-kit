@@ -2,7 +2,7 @@
 id: clickhouse
 tipo: ferramenta
 nome: ClickHouse
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[clickhouse_inc|ClickHouse Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ClickHouse/ClickHouse
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

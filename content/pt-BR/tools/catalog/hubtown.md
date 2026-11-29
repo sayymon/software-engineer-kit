@@ -2,7 +2,7 @@
 id: hubtown
 tipo: ferramenta
 nome: Hubtown
-tipos:
+formasDeEntrega:
 - SITE
 empresa: Hubtown Limited
 aliases:
@@ -30,7 +30,6 @@ restricoes:
 - preço e termos de uso não verificado; confirme antes de reutilizar o material
 dataVerificacao: '2026-11-24'
 fontePreco: não verificado
-precoMedio: 0
 publico: false
 tags:
 - ferramenta

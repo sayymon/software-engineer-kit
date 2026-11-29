@@ -24,15 +24,15 @@ clausulaPatentes: 'O texto não cita patentes: não há concessão explícita de
 compatibilidade:
 - Combina com MIT, Apache-2.0 e GPL em obras derivadas
 - A cláusula de não endosso não impede o uso comercial
-quandoUsar:
+quando_usar:
 - Projetos que querem permissividade e proteção do nome do projeto contra endosso indevido
 - Bibliotecas científicas e de sistema com tradição BSD
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de cláusula de patentes (Apache-2.0)
 - Projetos que exigem que derivados permaneçam abertos
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://opensource.org/license/bsd-3-clause
+website: https://opensource.org/license/bsd-3-clause
 fonte_ids:
 - spdx_bsd_3_clause
 - choosealicense_bsd3

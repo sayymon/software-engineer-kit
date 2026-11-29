@@ -2,7 +2,7 @@
 id: can_i_use
 tipo: ferramenta
 nome: Can I use
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[can_i_use_comunidade|Can I use (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - documentacao-referencia

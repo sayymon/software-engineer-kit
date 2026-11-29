@@ -2,7 +2,7 @@
 id: structlog
 tipo: ferramenta
 nome: structlog
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[structlog_comunidade|structlog (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/hynek/structlog
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

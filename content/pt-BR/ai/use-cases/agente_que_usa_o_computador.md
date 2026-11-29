@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[busca_na_web|Busca na web]]"
-categoriasRelacionadas:
+categorias:
   - "[[agentes_computador_navegador|Agentes que usam computador e navegador]]"
   - "[[agente_codigo|Agente de código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"

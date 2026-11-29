@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: strings
 subarea: busca de padrão
-categoria: strings / busca de padrão
+classeDoAlgoritmo: strings / busca de padrão
 entrada: Texto de tamanho n e um ou mais padrões de tamanho m
 saida: Posições das ocorrências
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - colisões forçam conferência caractere a caractere
   - o pior caso é quadrático
-casosDeUso:
+exemplosDeUso:
   - Vários padrões do mesmo tamanho (um hash por padrão em um conjunto)
   - Detecção de duplicatas e plágio por janelas
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[tabela_hash|Tabela hash]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

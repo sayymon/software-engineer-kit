@@ -26,15 +26,15 @@ clausulaPatentes: 'O texto não cita patentes: não há concessão explícita de
 compatibilidade:
 - Compatível com a GPL (a FSF lista a licença do Python como livre e compatível)
 - Derivados podem escolher outra licença, desde que as condições de aviso sejam mantidas
-quandoUsar:
+quando_usar:
 - Distribuir o interpretador Python ou derivados dele
 - Projetos que querem permissividade com apenas duas condições simples de aviso
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de concessão explícita de patentes (Apache-2.0)
 - Projetos que preferem licença de domínio público sem condições (MIT, Unlicense)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://opensource.org/license/Python-2.0
+website: https://opensource.org/license/Python-2.0
 fonte_ids:
 - spdx_python_2_0
 - psf_license_page

@@ -2,7 +2,7 @@
 id: focus_nfe
 tipo: ferramenta
 nome: Focus NFe
-tipos:
+formasDeEntrega:
   - SAAS
   - SITE
 empresa: "[[focus_nfe_empresa|Focus NFe (empresa)]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - fiscal-contabilidade-brasil

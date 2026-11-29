@@ -2,7 +2,7 @@
 id: amazon_quicksight
 tipo: ferramenta
 nome: Amazon QuickSight
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -33,7 +33,6 @@ restricoes:
   - precoUSD é a tarifa de leitor/mês, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/quicksight/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - bi-dashboards

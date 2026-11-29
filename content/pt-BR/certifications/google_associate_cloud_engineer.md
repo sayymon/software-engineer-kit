@@ -16,13 +16,13 @@ renovacao: Exame padrão, exame de renovação mais curto ou cursos designados n
 preRequisitos: Nenhum obrigatório na página lida
 oQueComprova: Capacidade de implantar aplicações, monitorar operações e gerenciar soluções no Google Cloud
 paraQuem: Engenheiros de nuvem e de operações no Google Cloud
-urlOficial: https://cloud.google.com/learn/certification/cloud-engineer
+website: https://cloud.google.com/learn/certification/cloud-engineer
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 125 USD mais impostos aplicáveis lido na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[google_cloud|Google Cloud (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 habilidadesRelacionadas: []
 tags:
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

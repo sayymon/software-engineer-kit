@@ -9,7 +9,7 @@ descricao: Produzir vídeos curtos a partir de texto, imagem ou clipes.
 funcionalidadesNecessarias:
   - "[[geracao_de_video|Geração de vídeo]]"
   - "[[multimodal|Multimodal]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_video|Ferramentas de geração de vídeo]]"
 ferramentasRecomendadas:
   - "[[runway|Runway]]"

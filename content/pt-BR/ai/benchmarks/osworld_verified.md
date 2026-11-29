@@ -14,13 +14,13 @@ limitacoes: Tarefas com limite de passos e ambientes de máquina virtual. A Anth
 saturacao: media
 contaminacao: Tarefas públicas. Vazamento não verificado.
 mantenedor: XLang Lab (Universidade de Hong Kong)
-urlOficial: https://os-world.github.io/
+website: https://os-world.github.io/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[uso_de_computador|Uso de computador]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[multimodal|Multimodal]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
   - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"

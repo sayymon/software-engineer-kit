@@ -6,7 +6,7 @@ aliases:
   - servicos-profissionais-pequena-empresa
 descricao: Estruturar escritório de serviços com contratos assinados online, contabilidade em dia, relacionamento com clientes e documentos organizados.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[crm|CRM]]"

@@ -19,7 +19,7 @@ dataVerificacao: 2026-11-28
 tags:
   - categoria:malware
   - seguranca
-padroesRelacionados:
+padroes:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 notaCompleta:
   - "[[botnet|Botnet]]"

@@ -2,7 +2,7 @@
 id: pino
 tipo: ferramenta
 nome: pino
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[pino_comunidade|pino (comunidade)]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/pinojs/pino
-precoMedio: 0
 licenca:
   - MIT
 tags:

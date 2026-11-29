@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: ordenação por dependência
-categoria: grafos / ordenação por dependência
+classeDoAlgoritmo: grafos / ordenação por dependência
 entrada: Grafo dirigido acíclico
 saida: Sequência de vértices respeitando as dependências (ou aviso de ciclo)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - só existe ordem em DAGs
   - a ordem resultante raramente é única
-casosDeUso:
+exemplosDeUso:
   - Resolução de dependências (pacotes, builds, migrações)
   - Agendamento de tarefas com precedência
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[fila|Fila]]"
   - "[[grafo|Grafo]]"
@@ -81,7 +80,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

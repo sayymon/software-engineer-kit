@@ -2,7 +2,7 @@
 id: mistral
 tipo: ferramenta
 nome: Mistral
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
   - BIBLIOTECA
@@ -64,7 +64,6 @@ restricoes:
   - custo de inferencia local depende do hardware
 dataVerificacao: 2026-11-20
 fontePreco: https://mistral.ai/pricing
-precoMedio: 14.99
 tags:
   - ferramenta
   - ia

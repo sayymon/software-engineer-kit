@@ -2,7 +2,7 @@
 id: github_copilot
 tipo: ferramenta
 nome: GitHub Copilot
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[github_inc|GitHub Inc]]"
@@ -64,7 +64,6 @@ restricoes:
   - sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://github.com/features/copilot/plans
-precoMedio: 10
 tags:
   - ferramenta
   - ia

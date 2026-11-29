@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Quase toda linguagem moderna oferece iteradores e geradores nativos
   - Streams reativos generalizam o conceito para fluxos assíncronos
-padroesRelacionados:
+padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[observer|Observer (GoF)]]"
   - "[[visitor|Visitor (GoF)]]"

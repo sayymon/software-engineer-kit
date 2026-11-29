@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: divisao-e-conquista
 subarea: multiplicação
-categoria: divisão e conquista / multiplicação
+classeDoAlgoritmo: divisão e conquista / multiplicação
 entrada: Dois inteiros de n dígitos
 saida: O produto dos inteiros
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - para operandos pequenos o método escolar é mais rápido
   - FFT supera Karatsuba em tamanhos enormes
-casosDeUso:
+exemplosDeUso:
   - Aritmética de inteiros grandes (BigInteger)
   - Multiplicação de polinômios de grau moderado
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

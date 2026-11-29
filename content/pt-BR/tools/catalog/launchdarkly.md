@@ -2,7 +2,7 @@
 id: launchdarkly
 tipo: ferramenta
 nome: LaunchDarkly
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[launchdarkly_inc|LaunchDarkly Inc]]"
@@ -31,7 +31,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito)
 dataVerificacao: 2026-11-21
 fontePreco: https://launchdarkly.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - feature-flags-experimentacao

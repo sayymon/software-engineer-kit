@@ -75,7 +75,7 @@ estruturasRelacionadas:
   - "[[pilha|Pilha]]"
 padroes: []
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Janela deslizante em fluxos de eventos
   - Histórico recente com tamanho limitado
 aliases: []

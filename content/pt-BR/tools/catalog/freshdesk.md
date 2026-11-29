@@ -2,7 +2,7 @@
 id: freshdesk
 tipo: ferramenta
 nome: Freshdesk
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[freshworks|Freshworks]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de agente/mês (cobrança anual), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://www.freshworks.com/freshdesk/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - suporte-atendimento

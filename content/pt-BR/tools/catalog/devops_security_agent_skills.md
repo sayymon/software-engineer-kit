@@ -2,7 +2,7 @@
 id: devops_security_agent_skills
 tipo: ferramenta
 nome: DevOps Security Agent Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[bagelhole_comunidade|BagelHole (comunidade)]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/BagelHole/DevOps-Security-Agent-Skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-devops-infraestrutura

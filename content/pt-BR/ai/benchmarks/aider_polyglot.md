@@ -14,12 +14,12 @@ limitacoes: Exercícios curtos e isolados. A consulta de 2026-11-22 mostrou no l
 saturacao: não verificado
 contaminacao: Exercícios públicos do Exercism. Vazamento não verificado.
 mantenedor: Aider (Paul Gauthier)
-urlOficial: https://aider.chat/docs/leaderboards/
+website: https://aider.chat/docs/leaderboards/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[geracao_de_codigo|Geração de código]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
 modelosAvaliados:

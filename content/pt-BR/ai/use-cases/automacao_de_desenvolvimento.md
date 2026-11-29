@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
-categoriasRelacionadas:
+categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[automacao_nocode|Automação e no-code]]"
 ferramentasRecomendadas:

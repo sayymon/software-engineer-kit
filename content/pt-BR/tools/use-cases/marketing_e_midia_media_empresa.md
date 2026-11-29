@@ -6,7 +6,7 @@ aliases:
   - marketing-e-midia-media-empresa
 descricao: Produzir e distribuir conteúdo em escala com automação de marketing, CMS, análise de audiência e produção audiovisual.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[cms|CMS]]"
   - "[[analytics_produto_web|Analytics de produto e web]]"

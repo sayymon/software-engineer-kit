@@ -9,7 +9,7 @@ funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[assistente_chat|Assistente de chat]]"
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"

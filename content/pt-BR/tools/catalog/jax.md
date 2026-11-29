@@ -2,7 +2,7 @@
 id: jax
 tipo: ferramenta
 nome: JAX
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - FRAMEWORK
 empresa: "[[google|Google]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/jax-ml/jax
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

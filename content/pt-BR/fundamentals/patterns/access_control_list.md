@@ -37,7 +37,7 @@ tradeoffs:
 consequencias:
   - Entradas de permissão e negação precisam de proprietário, expiração quando aplicável e revisão
   - A ausência de uma entrada deve ter comportamento definido e seguro pelo sistema
-padroesRelacionados:
+padroes:
   - "[[rbac|RBAC]]"
   - "[[abac|ABAC]]"
   - "[[middleware|Middleware]]"

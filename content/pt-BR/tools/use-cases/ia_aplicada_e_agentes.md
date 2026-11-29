@@ -5,7 +5,7 @@ nome: IA aplicada e agentes
 aliases: []
 descricao: "Construir produtos com IA: agentes, RAG, avaliação, embeddings, inferência local e modelos de decisão."
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

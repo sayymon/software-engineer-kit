@@ -2,7 +2,7 @@
 id: mui
 tipo: ferramenta
 nome: MUI
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[mui_sas|MUI SAS]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/mui/material-ui
-precoMedio: 0
 licenca:
   - MIT
 tags:

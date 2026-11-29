@@ -2,7 +2,7 @@
 id: amazon_msk
 tipo: ferramenta
 nome: Amazon MSK
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -32,7 +32,6 @@ restricoes:
   - precoUSD é a tarifa de hora (broker kafka.m7g.large), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/msk/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - mensageria-streaming

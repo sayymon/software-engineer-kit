@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Providers de autenticação do Passport e do Spring Security são estratégias
   - Funções de primeira classe reduzem o padrão a passar uma função
-padroesRelacionados:
+padroes:
   - "[[bridge|Bridge (GoF)]]"
   - "[[command|Command (GoF)]]"
   - "[[decorator|Decorator (GoF)]]"

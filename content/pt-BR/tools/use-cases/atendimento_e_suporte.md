@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"

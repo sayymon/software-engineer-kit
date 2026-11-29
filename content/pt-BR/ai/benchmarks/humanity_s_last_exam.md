@@ -15,13 +15,13 @@ limitacoes: "As condições variam: com ou sem ferramentas, conjunto completo ou
 saturacao: baixa
 contaminacao: Há conjunto público e conjunto privado de reserva para detectar sobreajuste. Vazamento do público não verificado.
 mantenedor: Center for AI Safety e Scale AI
-urlOficial: https://lastexam.ai
+website: https://lastexam.ai
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[busca_na_web|Busca na web]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 modelosAvaliados:

@@ -8,7 +8,7 @@ descricao: Acompanhar custo, latência, erros e qualidade de aplicações com IA
 funcionalidadesNecessarias:
   - "[[tracing|Tracing]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-categoriasRelacionadas:
+categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
 ferramentasRecomendadas:

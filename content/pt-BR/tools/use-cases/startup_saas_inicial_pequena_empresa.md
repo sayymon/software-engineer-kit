@@ -6,7 +6,7 @@ aliases:
   - startup-saas-inicial-pequena-empresa
 descricao: Lançar um produto SaaS com pouca equipe, usando pilha moderna, PaaS, autenticação, pagamentos e agente de código para ganhar velocidade.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
   - "[[frameworks_backend|Frameworks de backend]]"
   - "[[banco_relacional|Banco relacional]]"

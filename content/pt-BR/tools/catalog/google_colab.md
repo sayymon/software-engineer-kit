@@ -2,7 +2,7 @@
 id: google_colab
 tipo: ferramenta
 nome: Google Colab
-tipos:
+formasDeEntrega:
   - SITE
   - SAAS
 empresa: "[[google|Google]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - playgrounds-utilitarios-online

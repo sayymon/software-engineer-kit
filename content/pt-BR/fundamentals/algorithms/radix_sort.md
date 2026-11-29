@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: sem comparação
-categoria: ordenação / sem comparação
+classeDoAlgoritmo: ordenação / sem comparação
 entrada: Array de n chaves com d dígitos em base b
 saida: Array ordenado (estável)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - eficiente apenas para chaves curtas e discretas
   - usa memória auxiliar proporcional a n
-casosDeUso:
+exemplosDeUso:
   - Chaves inteiras ou strings de tamanho fixo em grande volume
   - Ordenar IPs, CEPs, datas e identificadores
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[trie|Trie]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

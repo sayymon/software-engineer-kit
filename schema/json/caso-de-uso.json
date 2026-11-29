@@ -140,7 +140,7 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
-    "categoriasRelacionadas": {
+    "categorias": {
       "type": "array",
       "items": {
         "type": "string",

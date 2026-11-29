@@ -22,15 +22,15 @@ clausulaPatentes: Direitos de patente e de marca não são licenciados (texto le
 compatibilidade:
 - Não combina com obras que exigem distribuição de derivados
 - Adaptações podem ser feitas para uso privado, sem redistribuição do resultado
-quandoUsar:
+quando_usar:
 - Artigos, relatórios e ilustrações que devem circular sem alteração
 - Obras de opinião em que a integridade do texto importa
-quandoEvitar:
+quando_evitar:
 - Código e bases de conhecimento colaborativas
 - Conteúdo educacional que precisa de tradução e adaptação (CC BY 4.0)
 aprovacaoOSI: false
 aprovacaoFSF: false
-urlOficial: https://creativecommons.org/licenses/by-nd/4.0/
+website: https://creativecommons.org/licenses/by-nd/4.0/
 fonte_ids:
 - spdx_cc_by_nd_4_0
 - cc_by_nd_deed

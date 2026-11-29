@@ -2,7 +2,7 @@
 id: cursor
 tipo: ferramenta
 nome: Cursor
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[anysphere|Anysphere]]"
 aliases:
@@ -57,7 +57,6 @@ restricoes:
   - sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://cursor.com/en/pricing
-precoMedio: 8
 tags:
   - ferramenta
   - ia

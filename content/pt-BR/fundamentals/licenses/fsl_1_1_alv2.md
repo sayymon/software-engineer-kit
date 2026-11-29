@@ -25,15 +25,15 @@ compatibilidade:
 - Cada versão converte para Apache-2.0 no segundo aniversário da data de disponibilização
 - 'A variante MIT converte para MIT: o identificador SPDX é FSL-1.1-MIT, documentado em [[fsl_1_1_mit|FSL-1.1-MIT]]'
 - É a licença do servidor do [[sentry|Sentry]], lida no LICENSE.md oficial em 2026-11-27
-quandoUsar:
+quando_usar:
 - Produtos comerciais que querem código visível e proteção contra cópia concorrente por dois anos
 - Projetos que preferem convergir para Apache-2.0 (compatível com concessão de patentes) em vez de MIT
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de aprovação da OSI desde o primeiro dia
 - Adotantes que pretendem oferecer produto concorrente com o software
 aprovacaoOSI: false
 aprovacaoFSF: não verificado
-urlOficial: https://fsl.software/
+website: https://fsl.software/
 fonte_ids:
 - spdx_fsl_1_1_alv2
 - fsl_site

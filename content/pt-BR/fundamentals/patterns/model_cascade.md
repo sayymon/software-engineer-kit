@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Métricas de taxa de escalonamento e de erro por faixa guiam o ajuste do limiar
   - Um modelo de decisão como portão dá confiança tipada para a regra de escalonamento
-padroesRelacionados:
+padroes:
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[routing_llm|Routing]]"
   - "[[semantic_caching|Semantic Caching]]"

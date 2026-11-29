@@ -2,7 +2,7 @@
 id: uv
 tipo: ferramenta
 nome: uv
-tipos:
+formasDeEntrega:
   - UTILITARIO
 empresa: "[[astral|Astral]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/astral-sh/uv
-precoMedio: 0
 licenca:
   - MIT
 tags:

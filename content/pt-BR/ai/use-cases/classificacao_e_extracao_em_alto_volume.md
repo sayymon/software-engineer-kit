@@ -8,7 +8,7 @@ descricao: Rotular e extrair campos de grandes volumes de texto com custo previs
 funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[inferencia_local|Inferência local]]"
   - "[[modelo_decisao|Modelo de decisão]]"

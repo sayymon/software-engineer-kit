@@ -96,7 +96,7 @@ padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[load_shedding|Load Shedding]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Agendadores de tarefas por prioridade
   - Top-k em fluxos de dados
 aliases: []

@@ -2,7 +2,7 @@
 id: kotlin
 tipo: ferramenta
 nome: Kotlin
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - SOFTWARE
 empresa: "[[jetbrains|JetBrains]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/JetBrains/kotlin
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

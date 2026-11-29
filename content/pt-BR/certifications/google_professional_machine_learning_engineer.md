@@ -16,13 +16,13 @@ renovacao: Exame padrão, exame de renovação mais curto ou cursos designados n
 preRequisitos: "Nenhum obrigatório; recomendado: 3 ou mais anos de experiência na indústria"
 oQueComprova: Capacidade de projetar, construir e produtivizar modelos de ML no Google Cloud
 paraQuem: Engenheiros de ML e de dados
-urlOficial: https://cloud.google.com/learn/certification/machine-learning-engineer
+website: https://cloud.google.com/learn/certification/machine-learning-engineer
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 200 USD mais impostos aplicáveis, validade de 2 anos lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[google_cloud|Google Cloud (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
 habilidadesRelacionadas: []
@@ -42,7 +42,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -16,13 +16,13 @@ renovacao: Nova prova ou opções de recertificação listadas pela AWS na pági
 preRequisitos: Nenhum obrigatório; indicado para quem não tem experiência prévia em TI ou nuvem
 oQueComprova: Entendimento de alto nível sobre a nuvem AWS, serviços e terminologia
 paraQuem: Pessoas em transição para nuvem, perfis de negócio e engenheiros iniciando na AWS
-urlOficial: https://aws.amazon.com/certification/certified-cloud-practitioner/
+website: https://aws.amazon.com/certification/certified-cloud-practitioner/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 100 USD, duração e validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[aws|AWS (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 habilidadesRelacionadas: []
 tags:
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

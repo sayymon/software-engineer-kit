@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: sequências
-categoria: programação dinâmica / sequências
+classeDoAlgoritmo: programação dinâmica / sequências
 entrada: Duas strings A (tamanho n) e B (tamanho m)
 saida: Número mínimo de operações e a sequência de edições
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - "quadrático: lento para textos longos"
   - mede similaridade de caracteres, sem semântica
-casosDeUso:
+exemplosDeUso:
   - Correção ortográfica e busca aproximada
   - Deduplicação de cadastros e alinhamento de textos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[trie|Trie]]"
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

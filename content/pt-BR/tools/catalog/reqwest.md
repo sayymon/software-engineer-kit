@@ -2,7 +2,7 @@
 id: reqwest
 tipo: ferramenta
 nome: reqwest
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[reqwest_comunidade|reqwest (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/seanmonstar/reqwest
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

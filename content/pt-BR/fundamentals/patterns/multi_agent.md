@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Protocolos de handoff e de memória compartilhada precisam de desenho explícito
   - Comece com um agente e divida só quando medir a necessidade
-padroesRelacionados:
+padroes:
   - "[[agent_memory|Agent Memory]]"
   - "[[human_in_the_loop|Human-in-the-Loop]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"

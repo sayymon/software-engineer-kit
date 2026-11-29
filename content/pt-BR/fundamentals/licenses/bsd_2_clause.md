@@ -22,15 +22,15 @@ clausulaPatentes: 'O texto não cita patentes: não há concessão explícita de
 compatibilidade:
 - Combina com MIT, Apache-2.0 e GPL em obras derivadas
 - Equivale na prática à MIT, com a diferença de exigir o aviso também na documentação ou nos materiais que acompanham binários
-quandoUsar:
+quando_usar:
 - Projetos de sistema e de rede com tradição BSD
 - Quando se quer a liberdade da MIT com texto de origem BSD
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de cláusula de patentes (Apache-2.0)
 - Projetos que exigem que derivados permaneçam abertos
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://opensource.org/license/bsd-2-clause
+website: https://opensource.org/license/bsd-2-clause
 fonte_ids:
 - spdx_bsd_2_clause
 - choosealicense_bsd2

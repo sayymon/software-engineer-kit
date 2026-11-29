@@ -2,7 +2,7 @@
 id: pinecone
 tipo: ferramenta
 nome: Pinecone
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[pinecone_systems_inc|Pinecone Systems Inc]]"
@@ -44,7 +44,6 @@ restricoes:
   - nomes de plano e minimos mudam; confirmar na pagina oficial
 dataVerificacao: 2026-11-20
 fontePreco: https://www.pinecone.io/pricing/
-precoMedio: 50
 tags:
   - ferramenta
   - ia

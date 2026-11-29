@@ -37,7 +37,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: otimização com capacidade
-categoria: programação dinâmica / otimização com capacidade
+classeDoAlgoritmo: programação dinâmica / otimização com capacidade
 entrada: n itens com peso e valor inteiros, e capacidade W
 saida: Valor máximo e o subconjunto de itens escolhido
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - "pseudo-polinomial: W muito grande inviabiliza a tabela"
   - NP-difícil no caso geral
-casosDeUso:
+exemplosDeUso:
   - Orçamento e alocação de recursos com itens indivisíveis
   - Seleção de investimentos, cargas e funcionalidades
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[tabela_hash|Tabela hash]]"
@@ -82,7 +81,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

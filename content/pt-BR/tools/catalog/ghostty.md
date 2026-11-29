@@ -2,7 +2,7 @@
 id: ghostty
 tipo: ferramenta
 nome: Ghostty
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[ghostty_empresa|Ghostty (empresa)]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ghostty-org/ghostty
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -8,7 +8,7 @@ descricao: Resolver problemas difíceis de lógica, matemática e ciência com v
 funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[contexto_longo|Contexto longo]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
 ferramentasRecomendadas:
   - "[[chatgpt|ChatGPT]]"

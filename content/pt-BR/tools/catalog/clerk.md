@@ -2,7 +2,7 @@
 id: clerk
 tipo: ferramenta
 nome: Clerk
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[clerk_inc|Clerk Inc]]"
@@ -35,7 +35,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito até 50 mil usuários)
 dataVerificacao: 2026-11-21
 fontePreco: https://clerk.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - autenticacao-identidade

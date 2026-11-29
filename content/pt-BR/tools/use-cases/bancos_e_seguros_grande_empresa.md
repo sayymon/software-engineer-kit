@@ -6,7 +6,7 @@ aliases:
   - bancos-e-seguros-grande-empresa
 descricao: Sustentar sistemas financeiros em escala com análise de dados, identidade corporativa, segredos, streaming e segurança de código.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"

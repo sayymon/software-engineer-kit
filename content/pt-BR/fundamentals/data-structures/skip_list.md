@@ -77,7 +77,7 @@ padroes:
   - "[[sharding|Sharding]]"
 ferramentas:
   - "[[redis|Redis (ferramenta)]]"
-casosDeUso:
+exemplosDeUso:
   - Conjuntos ordenados em armazenamentos chave-valor
   - Mapas ordenados concorrentes
 aliases: []

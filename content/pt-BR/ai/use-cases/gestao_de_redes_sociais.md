@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[integracao_de_apis|Integração de APIs]]"
-categoriasRelacionadas:
+categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[automacao_nocode|Automação e no-code]]"

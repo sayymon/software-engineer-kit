@@ -2,7 +2,7 @@
 id: vertx
 tipo: ferramenta
 nome: Eclipse Vert.x
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[eclipse_foundation|Eclipse Foundation]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/eclipse-vertx/vert.x
-precoMedio: 0
 licenca:
   - EPL-2.0
   - Apache-2.0

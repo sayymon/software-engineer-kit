@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Anotações ou geradores (como Lombok no Java) eliminam o boilerplate do builder
   - Builders encadeados formam DSLs fluentes
-padroesRelacionados:
+padroes:
   - "[[abstract_factory|Abstract Factory (GoF)]]"
   - "[[factory_method|Factory Method (GoF)]]"
   - "[[prototype|Prototype (GoF)]]"

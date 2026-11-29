@@ -84,7 +84,7 @@ padroes:
   - "[[flyweight|Flyweight (GoF)]]"
 ferramentas:
   - "[[opensearch|OpenSearch]]"
-casosDeUso:
+exemplosDeUso:
   - Autocompletar e busca por prefixo
   - Roteamento por prefixo mais longo
 aliases: []

@@ -2,7 +2,7 @@
 id: dbeaver_community
 tipo: ferramenta
 nome: DBeaver Community
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - UTILITARIO
 empresa: "[[dbeaver_corp|DBeaver Corp]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/dbeaver/dbeaver
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

@@ -2,7 +2,7 @@
 id: electron
 tipo: ferramenta
 nome: Electron
-tipos:
+formasDeEntrega:
   - FRAMEWORK
 empresa: "[[openjs_foundation|OpenJS Foundation]]"
 aliases:
@@ -35,7 +35,6 @@ restricoes:
   - "app embute Chromium e Node.js: binário e consumo de memória tipicamente maiores que toolkits nativos"
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/electron/electron
-precoMedio: 0
 licenca:
   - MIT
 tags:

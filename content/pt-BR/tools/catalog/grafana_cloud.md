@@ -2,7 +2,7 @@
 id: grafana_cloud
 tipo: ferramenta
 nome: Grafana Cloud
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[grafana_labs|Grafana Labs]]"
@@ -37,7 +37,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - observabilidade-apm

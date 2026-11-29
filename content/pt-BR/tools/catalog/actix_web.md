@@ -2,7 +2,7 @@
 id: actix_web
 tipo: ferramenta
 nome: Actix Web
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[actix_web_comunidade|Actix Web (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/actix/actix-web
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

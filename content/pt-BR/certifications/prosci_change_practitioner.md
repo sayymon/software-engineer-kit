@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum listado
 oQueComprova: Aplicação da metodologia Prosci de gestão de mudança organizacional
 paraQuem: Líderes de projeto, de produto e de transformação
-urlOficial: https://www.prosci.com/training/change-practitioner
+website: https://www.prosci.com/training/change-practitioner
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: O site da Prosci respondeu 403 ao acesso automático em 2026-11-22. Todos os detalhes seguem não verificados.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[comunicacao_equipe|Comunicação de equipe]]"
 habilidadesRelacionadas: []
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

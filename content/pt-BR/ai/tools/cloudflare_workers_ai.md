@@ -2,7 +2,7 @@
 id: cloudflare_workers_ai
 tipo: ferramenta
 nome: Cloudflare Workers AI
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SERVICO
 empresa: "[[cloudflare|Cloudflare]]"
@@ -49,7 +49,6 @@ restricoes:
   - saída sem cobrança
 dataVerificacao: 2026-11-21
 fontePreco: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

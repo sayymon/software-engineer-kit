@@ -15,13 +15,13 @@ renovacao: Nova aprovação no exame vigente
 preRequisitos: Nenhum listado na página lida
 oQueComprova: Capacidade de projetar, construir e executar aplicações em Kubernetes
 paraQuem: Desenvolvedores que implantam aplicações em Kubernetes
-urlOficial: https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+website: https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: Preço 445 USD só do exame, 2 anos de validade lidos na página oficial.
-ferramentasRelacionadas:
+ferramentas:
   - "[[kubernetes|Kubernetes (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

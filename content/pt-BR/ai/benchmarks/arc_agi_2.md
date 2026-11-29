@@ -14,12 +14,12 @@ limitacoes: Mede um tipo específico de abstração visual. O custo por tarefa v
 saturacao: media
 contaminacao: Conjunto de avaliação privado e verificado pelo ARC Prize reduz o risco. As linhas abaixo vêm de páginas dos fornecedores.
 mantenedor: ARC Prize Foundation
-urlOficial: https://arcprize.org/arc-agi/2
+website: https://arcprize.org/arc-agi/2
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 modelosAvaliados:

@@ -45,7 +45,7 @@ tradeoffs:
 consequencias:
   - Defina um limite de iterações e um critério objetivo de parada
   - Feedback externo (testes, linters) supera a autocrítica pura
-padroesRelacionados:
+padroes:
   - "[[agent_memory|Agent Memory]]"
   - "[[agentic_rag|Agentic RAG]]"
   - "[[evaluator_optimizer|Evaluator-Optimizer]]"

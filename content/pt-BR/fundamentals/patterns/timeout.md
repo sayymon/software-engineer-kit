@@ -49,7 +49,7 @@ tradeoffs:
 consequencias:
   - Os timeouts devem diminuir ao longo da cadeia de chamadas (deadline propagation)
   - O valor deve ser medido, não adivinhado
-padroesRelacionados:
+padroes:
   - "[[bulkhead|Bulkhead]]"
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[load_shedding|Load Shedding]]"

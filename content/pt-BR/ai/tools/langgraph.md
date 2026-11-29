@@ -2,7 +2,7 @@
 id: langgraph
 tipo: ferramenta
 nome: LangGraph
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[langchain_inc|LangChain Inc]]"
@@ -47,7 +47,6 @@ restricoes:
   - debug complexo sem LangSmith
 dataVerificacao: 2026-11-20
 fontePreco: https://www.langchain.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

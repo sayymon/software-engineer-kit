@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - A escolha da chave é difícil de reverter
   - Resharding precisa de estratégia desde o início
-padroesRelacionados:
+padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[cqrs|CQRS]]"
   - "[[database_per_service|Database per Service]]"

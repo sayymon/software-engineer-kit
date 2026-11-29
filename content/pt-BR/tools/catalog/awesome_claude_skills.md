@@ -2,7 +2,7 @@
 id: awesome_claude_skills
 tipo: ferramenta
 nome: Awesome Claude Skills
-tipos:
+formasDeEntrega:
   - SITE
   - REPOSITORIO
 empresa: "[[composio_inc|Composio Inc]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - colecoes-registros-skills

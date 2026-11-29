@@ -2,7 +2,7 @@
 id: flatpak
 tipo: ferramenta
 nome: Flatpak
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[flatpak_comunidade|Flatpak (comunidade)]]"
@@ -32,7 +32,6 @@ restricoes:
   - Disponibilidade varia por distribuição, confira o pacote da sua distro
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/flatpak/flatpak
-precoMedio: 0
 tags:
   - ferramenta
   - linux-utilitarios

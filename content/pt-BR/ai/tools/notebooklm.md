@@ -2,7 +2,7 @@
 id: notebooklm
 tipo: ferramenta
 nome: NotebookLM
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -56,7 +56,6 @@ restricoes:
   - sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://notebooklm.google/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

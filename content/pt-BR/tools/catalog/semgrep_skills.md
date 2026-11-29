@@ -2,7 +2,7 @@
 id: semgrep_skills
 tipo: ferramenta
 nome: Semgrep Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[semgrep_inc|Semgrep Inc]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/semgrep/skills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-seguranca

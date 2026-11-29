@@ -29,7 +29,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: programacao-dinamica
 subarea: parentização ótima
-categoria: programação dinâmica / parentização ótima
+classeDoAlgoritmo: programação dinâmica / parentização ótima
 entrada: Dimensões p[0..n] de n matrizes (matriz i tem p[i-1] x p[i])
 saida: Custo mínimo e a parentização ótima
 complexidade:
@@ -43,10 +43,9 @@ preCondicoes:
 limitacoes:
   - cúbico em n
   - resolve a ordem da multiplicação, sem reduzir o custo de cada produto
-casosDeUso:
+exemplosDeUso:
   - Otimização da ordem de multiplicações e junções
   - Exemplo clássico de DP por intervalos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -71,7 +70,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

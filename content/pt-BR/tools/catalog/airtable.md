@@ -2,7 +2,7 @@
 id: airtable
 tipo: ferramenta
 nome: Airtable
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[airtable_inc|Airtable Inc]]"
 aliases:
@@ -39,7 +39,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://airtable.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - formularios-bancos-no-code

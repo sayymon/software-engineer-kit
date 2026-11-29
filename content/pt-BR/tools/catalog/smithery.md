@@ -2,7 +2,7 @@
 id: smithery
 tipo: ferramenta
 nome: Smithery
-tipos:
+formasDeEntrega:
   - SITE
   - REPOSITORIO
 empresa: "[[smithery_ai|Smithery AI]]"
@@ -31,7 +31,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - registro-gateway-mcp

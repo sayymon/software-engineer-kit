@@ -2,7 +2,7 @@
 id: firebase
 tipo: ferramenta
 nome: Firebase
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[google|Google]]"
@@ -37,7 +37,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - baas-backend-pronto

@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Frameworks geram proxies dinâmicos para transações, segurança e cache
   - Proxies remotos mostram a ligação com Service Mesh e Sidecar
-padroesRelacionados:
+padroes:
   - "[[adapter|Adapter (GoF)]]"
   - "[[decorator|Decorator (GoF)]]"
   - "[[service_mesh|Service Mesh]]"

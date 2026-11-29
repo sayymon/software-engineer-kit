@@ -2,7 +2,7 @@
 id: nix
 tipo: ferramenta
 nome: Nix
-tipos:
+formasDeEntrega:
   - UTILITARIO
 empresa: "[[nixos_foundation|NixOS Foundation]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/NixOS/nix
-precoMedio: 0
 tags:
   - ferramenta
   - pacotes-ambientes-execucao

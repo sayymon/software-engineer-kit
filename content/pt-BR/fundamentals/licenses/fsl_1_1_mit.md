@@ -24,15 +24,15 @@ clausulaPatentes: 'Concessão explícita: a licença inclui as patentes do titul
 compatibilidade:
 - Cada versão converte para MIT no segundo aniversário da data de disponibilização
 - 'Existe a variante FSL-1.1-ALv2, que converte para Apache-2.0: o identificador SPDX correto é FSL-1.1-ALv2 (não FSL-1.1-Apache-2.0)'
-quandoUsar:
+quando_usar:
 - Produtos comerciais que querem código visível e proteção contra cópia concorrente por dois anos
 - Equipes que preferem prazo curto e fixo de conversão
-quandoEvitar:
+quando_evitar:
 - Projetos que precisam de aprovação da OSI desde o primeiro dia
 - Adotantes que pretendem oferecer produto concorrente com o software
 aprovacaoOSI: false
 aprovacaoFSF: não verificado
-urlOficial: https://fsl.software/
+website: https://fsl.software/
 fonte_ids:
 - spdx_fsl_1_1_mit
 - fsl_site

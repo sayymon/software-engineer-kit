@@ -2,7 +2,7 @@
 id: sharex
 tipo: ferramenta
 nome: ShareX
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[sharex_comunidade|ShareX (comunidade)]]"
@@ -32,7 +32,6 @@ restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ShareX/ShareX
-precoMedio: 0
 tags:
   - ferramenta
   - windows-utilitarios

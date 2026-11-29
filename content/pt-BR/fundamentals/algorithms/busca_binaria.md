@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: busca
 subarea: em sequência ordenada
-categoria: busca / em sequência ordenada
+classeDoAlgoritmo: busca / em sequência ordenada
 entrada: Vetor ordenado de n elementos e um valor alvo
 saida: Posição do valor, ou o ponto de inserção que preserva a ordem
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - exige acesso aleatório e dados ordenados
   - o custo de ordenar compensa apenas com muitas buscas
-casosDeUso:
+exemplosDeUso:
   - Buscas repetidas em dados estáticos ordenados
   - Achar limites (primeiro e último) e pontos de inserção, e busca pela resposta em problemas de otimização
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[array_dinamico|Array dinâmico]]"
@@ -82,7 +81,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

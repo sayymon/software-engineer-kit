@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[busca_na_web|Busca na web]]"
   - "[[geracao_de_infografico|Geração de infográfico]]"
-categoriasRelacionadas:
+categorias:
   - "[[crm|CRM]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[pesquisa_busca|Pesquisa e busca]]"

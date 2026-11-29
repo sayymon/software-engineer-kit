@@ -2,7 +2,7 @@
 id: lm_studio
 tipo: ferramenta
 nome: LM Studio
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[element_labs|Element Labs]]"
 aliases:
@@ -51,7 +51,6 @@ restricoes:
   - roda modelos open-weight em GGUF e MLX
 dataVerificacao: 2026-11-20
 fontePreco: https://lmstudio.ai/
-precoMedio: 0
 tags:
   - ferramenta
   - ia

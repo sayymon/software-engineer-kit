@@ -2,7 +2,7 @@
 id: odoo_community
 tipo: ferramenta
 nome: Odoo Community
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[odoo_sa|Odoo SA]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/odoo/odoo
-precoMedio: 0
 tags:
   - ferramenta
   - erp

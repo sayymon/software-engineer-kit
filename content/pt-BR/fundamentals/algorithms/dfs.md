@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: travessia
-categoria: grafos / travessia
+classeDoAlgoritmo: grafos / travessia
 entrada: Grafo e vértice de origem
 saida: Ordem de descoberta e de término, pais e classificação das arestas
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - recursão profunda pode estourar a pilha (use pilha explícita)
   - não entrega menores caminhos
-casosDeUso:
+exemplosDeUso:
   - Detecção de ciclos, componentes conexos e ordenação topológica
   - Resolver labirintos e explorar espaços de estados
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
   - "[[pilha|Pilha]]"
@@ -81,7 +80,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

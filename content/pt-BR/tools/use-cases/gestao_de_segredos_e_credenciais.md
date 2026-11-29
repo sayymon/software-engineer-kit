@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[memoria_persistente|Memória persistente]]"
   - "[[busca_semantica|Busca semântica]]"
   - "[[deploy_gerenciado|Deploy gerenciado]]"
-categoriasRelacionadas:
+categorias:
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"
   - "[[seguranca_codigo|Segurança de código]]"

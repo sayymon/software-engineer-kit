@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Expiração do objeto antes do consumo causa falhas
   - Permissões de leitura precisam cobrir todos os consumidores
-padroesRelacionados:
+padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[event_carried_state_transfer|Event-Carried State Transfer]]"
   - "[[publish_subscribe|Publish-Subscribe]]"

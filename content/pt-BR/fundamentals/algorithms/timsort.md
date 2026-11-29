@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: híbrido
-categoria: ordenação / híbrido
+classeDoAlgoritmo: ordenação / híbrido
 entrada: Sequência de n elementos comparáveis
 saida: Sequência ordenada (estável)
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - memória auxiliar O(n)
   - a implementação completa é longa e cheia de casos especiais
-casosDeUso:
+exemplosDeUso:
   - Ordenação estável de uso geral, em especial de dados parcialmente ordenados
   - Ordenar por várias chaves em passos sucessivos aproveitando a estabilidade
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[array_dinamico|Array dinâmico]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

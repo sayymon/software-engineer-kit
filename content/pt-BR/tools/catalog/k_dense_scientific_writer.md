@@ -2,7 +2,7 @@
 id: k_dense_scientific_writer
 tipo: ferramenta
 nome: K-Dense Scientific Writer
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[k_dense_ai|K-Dense AI]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/K-Dense-AI/claude-scientific-writer
-precoMedio: 0
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento

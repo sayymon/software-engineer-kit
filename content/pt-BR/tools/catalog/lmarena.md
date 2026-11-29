@@ -2,7 +2,7 @@
 id: lmarena
 tipo: ferramenta
 nome: LMArena
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[lmarena_empresa|LMArena (empresa)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ranking-modelos-ia

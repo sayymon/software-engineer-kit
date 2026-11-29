@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[geracao_de_imagem|Geração de imagem]]"
   - "[[busca_semantica|Busca semântica]]"
-categoriasRelacionadas:
+categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[pagamentos|Pagamentos]]"

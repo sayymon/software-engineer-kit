@@ -6,7 +6,7 @@ aliases:
   - Escrita e documentos
 descricao: Escrever, traduzir, resumir, revisar e formatar textos, contratos e apresentações.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

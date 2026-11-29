@@ -14,13 +14,13 @@ limitacoes: Mede achar e verificar fatos, e a produção de relatórios longos f
 saturacao: media
 contaminacao: O conjunto é distribuído criptografado para evitar vazamento em páginas indexadas.
 mantenedor: OpenAI
-urlOficial: https://openai.com/index/browsecomp/
+website: https://openai.com/index/browsecomp/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[busca_na_web|Busca na web]]"
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[raciocinio|Raciocínio]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
   - "[[construcao_de_agentes|Construção de agentes]]"

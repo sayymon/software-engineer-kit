@@ -2,7 +2,7 @@
 id: cobra
 tipo: ferramenta
 nome: Cobra
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[cobra_comunidade|Cobra (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/spf13/cobra
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

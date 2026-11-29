@@ -2,7 +2,7 @@
 id: three_d_force_graph
 tipo: ferramenta
 nome: 3d-force-graph
-tipos:
+formasDeEntrega:
 - BIBLIOTECA
 empresa: Vasco Asturiano
 aliases:
@@ -32,7 +32,6 @@ restricoes:
 - sem restrições relevantes registradas
 dataVerificacao: '2026-11-24'
 fontePreco: https://github.com/vasturiano/3d-force-graph
-precoMedio: 0
 licenca:
 - MIT
 publico: false

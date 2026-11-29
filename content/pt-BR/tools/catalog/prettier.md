@@ -2,7 +2,7 @@
 id: prettier
 tipo: ferramenta
 nome: Prettier
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[prettier_comunidade|Prettier (comunidade)]]"
 aliases:
@@ -36,7 +36,6 @@ restricoes:
   - Formatador opinativo com poucas opções de configuração por design (filosofia documentada no site oficial)
 dataVerificacao: 2026-11-27
 fontePreco: https://prettier.io/
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -8,7 +8,7 @@ descricao: Converter reuniões, entrevistas e vídeos em texto com marcação de
 funcionalidadesNecessarias:
   - "[[transcricao_de_audio|Transcrição de áudio]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[inferencia_local|Inferência local]]"
 ferramentasRecomendadas:

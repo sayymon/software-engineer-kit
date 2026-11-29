@@ -2,7 +2,7 @@
 id: jev_api
 tipo: ferramenta
 nome: Jev API
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[typesafe_ai|TypeSafe AI]]"
@@ -47,7 +47,6 @@ restricoes:
   - tools só com argumentos fechados (enum, literal, booleano)
 dataVerificacao: 2026-11-21
 fontePreco: https://docs.typesafe.ai/models.md
-precoMedio: 0
 tags:
   - ferramenta
   - ia

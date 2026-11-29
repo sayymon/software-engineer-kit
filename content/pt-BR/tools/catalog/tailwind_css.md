@@ -2,7 +2,7 @@
 id: tailwind_css
 tipo: ferramenta
 nome: Tailwind CSS
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[tailwind_labs|Tailwind Labs]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/tailwindlabs/tailwindcss
-precoMedio: 0
 licenca:
   - MIT
 tags:

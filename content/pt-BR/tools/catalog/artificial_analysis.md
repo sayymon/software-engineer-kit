@@ -2,7 +2,7 @@
 id: artificial_analysis
 tipo: ferramenta
 nome: Artificial Analysis
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[artificial_analysis_inc|Artificial Analysis Inc]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ranking-modelos-ia

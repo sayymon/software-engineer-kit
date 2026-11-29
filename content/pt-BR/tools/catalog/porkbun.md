@@ -2,7 +2,7 @@
 id: porkbun
 tipo: ferramenta
 nome: Porkbun
-tipos:
+formasDeEntrega:
   - SERVICO
   - SAAS
 empresa: "[[porkbun_llc|Porkbun LLC]]"
@@ -33,7 +33,6 @@ restricoes:
   - precoUSD é a tarifa de ano (domínio .com), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://porkbun.com/products/domains
-precoMedio: 0
 tags:
   - ferramenta
   - dns-dominios

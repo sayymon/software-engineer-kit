@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[apps_ia_celular|Apps de IA no celular]]"
   - "[[android_utilitarios|Android utilitários]]"
   - "[[ios_utilitarios|iOS utilitários]]"

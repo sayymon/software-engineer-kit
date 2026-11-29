@@ -2,7 +2,7 @@
 id: pytest
 tipo: ferramenta
 nome: pytest
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[pytest_comunidade|pytest (comunidade)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pytest-dev/pytest
-precoMedio: 0
 licenca:
   - MIT
 tags:

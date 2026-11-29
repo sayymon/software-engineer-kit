@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Consultas entre serviços viram composição de APIs, CQRS ou replicação por eventos
   - Consistência entre serviços usa Saga e Outbox
-padroesRelacionados:
+padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[change_data_capture|Change Data Capture]]"
   - "[[cqrs|CQRS]]"

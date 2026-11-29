@@ -83,7 +83,7 @@ padroes:
   - "[[command|Command (GoF)]]"
   - "[[memento|Memento (GoF)]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Desfazer e refazer em editores
   - Avaliação de expressões e análise sintática
 aliases: []

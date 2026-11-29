@@ -16,13 +16,13 @@ renovacao: 12 CEUs por ano
 preRequisitos: Nenhum obrigatório
 oQueComprova: Liderança Lean-Agile e adoção do SAFe em escala
 paraQuem: Líderes, gerentes e arquitetos em organizações que usam SAFe
-urlOficial: https://scaledagile.com/training/leading-safe/
+website: https://scaledagile.com/training/leading-safe/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página lista a versão AI-Empowered do SAFe Agilist. Preço não apareceu no trecho lido.
-ferramentasRelacionadas:
+ferramentas:
   - "[[jira|Jira (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -41,7 +41,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

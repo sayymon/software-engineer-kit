@@ -2,7 +2,7 @@
 id: microsoft_teams
 tipo: ferramenta
 nome: Microsoft Teams
-tipos:
+formasDeEntrega:
   - SAAS
   - APLICATIVO
 empresa: "[[microsoft|Microsoft]]"
@@ -35,7 +35,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - comunicacao-equipe

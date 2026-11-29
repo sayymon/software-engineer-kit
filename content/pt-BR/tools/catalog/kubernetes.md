@@ -2,7 +2,7 @@
 id: kubernetes
 tipo: ferramenta
 nome: Kubernetes
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - PLATAFORMA
 empresa: "[[cloud_native_computing_foundation|Cloud Native Computing Foundation]]"
@@ -38,7 +38,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/kubernetes/kubernetes
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

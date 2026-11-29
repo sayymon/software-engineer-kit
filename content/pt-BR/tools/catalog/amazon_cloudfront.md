@@ -2,7 +2,7 @@
 id: amazon_cloudfront
 tipo: ferramenta
 nome: Amazon CloudFront
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -35,7 +35,6 @@ restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Free; plano pago a partir de US$ 15/mês por distribuição)
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/cloudfront/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - objetos-cdn

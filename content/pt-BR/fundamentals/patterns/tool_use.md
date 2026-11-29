@@ -53,7 +53,7 @@ tradeoffs:
 consequencias:
   - Descrições claras e schemas estritos melhoram a seleção de ferramentas
   - Permissões mínimas e confirmação para ações sensíveis são obrigatórias
-padroesRelacionados:
+padroes:
   - "[[agentic_rag|Agentic RAG]]"
   - "[[guardrails_llm|Guardrails]]"
   - "[[human_in_the_loop|Human-in-the-Loop]]"

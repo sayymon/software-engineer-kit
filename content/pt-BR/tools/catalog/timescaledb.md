@@ -2,7 +2,7 @@
 id: timescaledb
 tipo: ferramenta
 nome: TimescaleDB
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[tiger_data|Tiger Data]]"
@@ -38,7 +38,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/timescale/timescaledb
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

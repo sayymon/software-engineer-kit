@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: fluxo em redes
-categoria: grafos / fluxo em redes
+classeDoAlgoritmo: grafos / fluxo em redes
 entrada: Rede de fluxo com capacidades, origem s e destino t
 saida: Valor do fluxo máximo e o fluxo em cada aresta
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - mais lento que Dinic ou push-relabel em redes grandes
   - grafo residual duplica as arestas na memória
-casosDeUso:
+exemplosDeUso:
   - Alocação de capacidade em redes e logística
   - Emparelhamento máximo em grafos bipartidos e corte mínimo
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[fila|Fila]]"
   - "[[grafo|Grafo]]"
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

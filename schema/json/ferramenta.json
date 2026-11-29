@@ -107,7 +107,7 @@
       "type": "string",
       "const": "ferramenta"
     },
-    "tipos": {
+    "formasDeEntrega": {
       "type": "array",
       "items": {
         "type": "string"
@@ -169,9 +169,6 @@
           "const": "não verificado"
         }
       ]
-    },
-    "precoMedio": {
-      "type": "number"
     },
     "plataformas": {
       "type": "array",

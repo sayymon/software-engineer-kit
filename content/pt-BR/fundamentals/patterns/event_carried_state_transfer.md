@@ -50,7 +50,7 @@ tradeoffs:
 consequencias:
   - Cada consumidor precisa tratar eventos fora de ordem e duplicados
   - Mudança de esquema do evento afeta todas as cópias
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[claim_check|Claim Check]]"
   - "[[cqrs|CQRS]]"

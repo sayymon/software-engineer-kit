@@ -124,7 +124,7 @@ describe('declared filter dimensions', () => {
   });
 
   it('has a readable label in both languages for every enumerated value, and a name for id values', () => {
-    for (const campo of ['tipos', 'plataformas', 'linguagens', 'porte', 'segmentos', 'modeloContratacao'])
+    for (const campo of ['formasDeEntrega', 'plataformas', 'linguagens', 'porte', 'segmentos', 'modeloContratacao'])
       for (const { valor } of facetas.facetas.find((f) => f.campo === campo)!.valores)
         for (const textos of [pt, en]) expect((textos as Record<string, string>)[`facet.valor.${valor}`], `${campo}:${valor}`).toBeTruthy();
     expect(facetas.facetas.find((f) => f.campo === 'categorias')!.valores.every((v) => v.rotulo)).toBe(true);

@@ -2,7 +2,7 @@
 id: amazon_route_53
 tipo: ferramenta
 nome: Amazon Route 53
-tipos:
+formasDeEntrega:
   - SERVICO
   - SAAS
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -32,7 +32,6 @@ restricoes:
   - precoUSD é a tarifa de zona hospedada por mês, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/route53/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - dns-dominios

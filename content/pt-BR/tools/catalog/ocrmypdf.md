@@ -2,7 +2,7 @@
 id: ocrmypdf
 tipo: ferramenta
 nome: OCRmyPDF
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - SAAS
 empresa: "[[ocrmypdf_comunidade|OCRmyPDF (comunidade)]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ocrmypdf/OCRmyPDF
-precoMedio: 0
 licenca:
   - MPL-2.0
 tags:

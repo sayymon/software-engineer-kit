@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[tracing|Tracing]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
   - "[[automacao_de_workflow|Automação de workflow]]"
-categoriasRelacionadas:
+categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[status_incidentes|Status e incidentes]]"
   - "[[agente_codigo|Agente de código]]"

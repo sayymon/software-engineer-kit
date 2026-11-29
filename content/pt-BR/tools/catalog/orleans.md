@@ -2,7 +2,7 @@
 id: orleans
 tipo: ferramenta
 nome: Orleans
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[microsoft|Microsoft]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/dotnet/orleans
-precoMedio: 0
 licenca:
   - MIT
 tags:

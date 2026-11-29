@@ -5,7 +5,7 @@ nome: Design e imagem
 aliases: []
 descricao: Criar e editar imagens, identidade visual, interfaces e diagramas com apoio de IA e de ferramentas de design.
 funcionalidadesNecessarias: []
-categoriasRelacionadas: []
+categorias: []
 ferramentasRecomendadas: []
 modelosRecomendados: []
 criteriosDesempate:

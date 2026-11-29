@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - Retries em várias camadas se multiplicam, e por isso um orçamento de retry por requisição é necessário
   - O número máximo de tentativas deve caber no timeout total
-padroesRelacionados:
+padroes:
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[dead_letter_queue|DLQ]]"
   - "[[failover|Estratégias de failover]]"

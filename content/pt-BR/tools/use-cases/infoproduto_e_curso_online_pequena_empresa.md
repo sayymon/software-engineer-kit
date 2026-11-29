@@ -6,7 +6,7 @@ aliases:
   - infoproduto-e-curso-online-pequena-empresa
 descricao: Produzir, vender e entregar um curso online com página de vendas, cobrança recorrente, e-mails e vídeos bem editados.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[cms|CMS]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"

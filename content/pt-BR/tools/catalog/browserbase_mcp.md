@@ -2,7 +2,7 @@
 id: browserbase_mcp
 tipo: ferramenta
 nome: Browserbase MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[browserbase_inc|Browserbase Inc]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - automação de navegador exige Node.js e navegador instalado
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/browserbase/mcp-server-browserbase
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

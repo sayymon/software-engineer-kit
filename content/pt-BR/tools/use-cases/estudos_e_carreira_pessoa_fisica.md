@@ -6,7 +6,7 @@ aliases:
   - estudos-e-carreira-pessoa-fisica
 descricao: Montar uma trilha de estudos em tecnologia com cursos, roadmaps, comunidade e uma base de notas própria.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
   - "[[roadmaps_aprendizado|Roadmaps e aprendizado]]"
   - "[[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]]"

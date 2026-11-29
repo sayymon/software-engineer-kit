@@ -2,7 +2,7 @@
 id: google_cloud_mcp
 tipo: ferramenta
 nome: Google Cloud MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[google|Google]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - restrinja permissões das credenciais de nuvem ao mínimo
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/googleapis/gcloud-mcp
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

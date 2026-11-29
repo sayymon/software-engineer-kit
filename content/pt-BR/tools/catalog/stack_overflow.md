@@ -2,7 +2,7 @@
 id: stack_overflow
 tipo: ferramenta
 nome: Stack Overflow
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[stack_exchange_inc|Stack Exchange Inc]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - comunidade-perguntas-respostas

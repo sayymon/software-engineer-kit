@@ -44,7 +44,7 @@ tradeoffs:
 consequencias:
   - Medir recall@k e MRR antes e depois evita complexidade sem retorno
   - O reranker costuma operar sobre 20 a 100 candidatos
-padroesRelacionados:
+padroes:
   - "[[agentic_rag|Agentic RAG]]"
   - "[[graphrag|GraphRAG]]"
   - "[[rag|RAG (padrão)]]"

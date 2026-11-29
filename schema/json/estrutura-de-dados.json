@@ -10,7 +10,7 @@
     "propriedades",
     "tradeoffs",
     "casosDeBorda",
-    "casosDeUso"
+    "exemplosDeUso"
   ],
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
@@ -229,7 +229,7 @@
         "minLength": 1
       }
     },
-    "casosDeUso": {
+    "exemplosDeUso": {
       "type": "array",
       "items": {
         "type": "string",

@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: grafos
 subarea: caminho mínimo
-categoria: grafos / caminho mínimo
+classeDoAlgoritmo: grafos / caminho mínimo
 entrada: Grafo ponderado (pesos podem ser negativos) e origem
 saida: Menores distâncias a partir da origem ou a indicação de ciclo negativo alcançável
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - mais lento que Dijkstra em grafos sem pesos negativos
   - ciclo negativo alcançável invalida as menores distâncias
-casosDeUso:
+exemplosDeUso:
   - Grafos com pesos negativos
   - Detecção de ciclos negativos, como em roteamento por vetor de distância (RIP)
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[grafo|Grafo]]"
 algoritmosRelacionados:
@@ -78,7 +77,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

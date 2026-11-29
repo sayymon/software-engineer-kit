@@ -2,7 +2,7 @@
 id: open_saas
 tipo: ferramenta
 nome: Open SaaS
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[open_saas_comunidade|Open SaaS (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/wasp-lang/open-saas
-precoMedio: 0
 licenca:
   - MIT
 tags:

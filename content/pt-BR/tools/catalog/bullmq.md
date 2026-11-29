@@ -2,7 +2,7 @@
 id: bullmq
 tipo: ferramenta
 nome: BullMQ
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - PLATAFORMA
 empresa: "[[taskforce_sh|Taskforce.sh]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/taskforcesh/bullmq
-precoMedio: 0
 licenca:
   - MIT
 tags:

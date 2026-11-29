@@ -2,7 +2,7 @@
 id: alfred
 tipo: ferramenta
 nome: Alfred
-tipos:
+formasDeEntrega:
   - UTILITARIO
   - SOFTWARE
 empresa: "[[running_with_crayons|Running with Crayons]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - macos-utilitarios

@@ -14,13 +14,13 @@ limitacoes: Mede a decisão, e a execução da chamada fica fora. As tabelas dos
 saturacao: baixa
 contaminacao: Conjunto e dados de treino são públicos (artigo NAACL 2025). Risco de vazamento não verificado.
 mantenedor: NVIDIA
-urlOficial: https://arxiv.org/abs/2504.18851
+website: https://arxiv.org/abs/2504.18851
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[tool_use_funcionalidade|Tool use]]"
   - "[[decisao_tipada_com_confianca|Decisão tipada com confiança]]"
   - "[[human_in_the_loop_funcionalidade|Human in the loop]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
   - "[[automacao_de_processos|Automação de processos]]"

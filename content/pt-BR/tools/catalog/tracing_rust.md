@@ -2,7 +2,7 @@
 id: tracing_rust
 tipo: ferramenta
 nome: tracing
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[tokio_empresa|Tokio (empresa)]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/tokio-rs/tracing
-precoMedio: 0
 licenca:
   - MIT
 tags:

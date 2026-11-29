@@ -14,13 +14,13 @@ limitacoes: Múltipla escolha premia estratégias de eliminação. Alguns itens 
 saturacao: não verificado
 contaminacao: Conjunto público, com risco de vazamento. Não verificado.
 mantenedor: TIGER-Lab
-urlOficial: https://arxiv.org/abs/2406.01574
+website: https://arxiv.org/abs/2406.01574
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[raciocinio|Raciocínio]]"
   - "[[geracao_de_texto|Geração de texto]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"

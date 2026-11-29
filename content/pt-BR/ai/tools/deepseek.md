@@ -2,7 +2,7 @@
 id: deepseek
 tipo: ferramenta
 nome: DeepSeek
-tipos:
+formasDeEntrega:
   - SERVICO
   - PLATAFORMA
   - BIBLIOTECA
@@ -59,7 +59,6 @@ restricoes:
   - pesos abertos (MIT) nas versoes V3/R1 e V4 conforme fonte
 dataVerificacao: 2026-11-20
 fontePreco: https://api-docs.deepseek.com/quick_start/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - ia

@@ -2,7 +2,7 @@
 id: metamcp
 tipo: ferramenta
 nome: MetaMCP
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SOFTWARE
 empresa: "[[metamcp_comunidade|MetaMCP (comunidade)]]"
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/metatool-ai/metamcp
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -6,7 +6,7 @@ aliases:
   - financas-pessoais-pessoa-fisica
 descricao: Controlar receitas, despesas e metas financeiras com planilhas, bancos de dados simples e apoio de IA, mantendo os dados sob controle.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"

@@ -2,7 +2,7 @@
 id: openhands
 tipo: ferramenta
 nome: OpenHands
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[all_hands_ai|All Hands AI]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/All-Hands-AI/OpenHands
-precoMedio: 0
 licenca:
   - MIT
 tags:

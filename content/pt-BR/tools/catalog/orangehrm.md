@@ -2,7 +2,7 @@
 id: orangehrm
 tipo: ferramenta
 nome: OrangeHRM
-tipos:
+formasDeEntrega:
   - SAAS
 empresa: "[[orangehrm_inc|OrangeHRM Inc]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/orangehrm/orangehrm
-precoMedio: 0
 tags:
   - ferramenta
   - rh-folha

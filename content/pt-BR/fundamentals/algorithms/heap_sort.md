@@ -37,7 +37,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: ordenacao
 subarea: baseada em heap
-categoria: ordenação / baseada em heap
+classeDoAlgoritmo: ordenação / baseada em heap
 entrada: Array de n elementos comparáveis
 saida: O mesmo array em ordem crescente (in-place, instável)
 complexidade:
@@ -51,10 +51,9 @@ preCondicoes:
 limitacoes:
   - instável
   - constante maior na prática por causa dos acessos espalhados à memória
-casosDeUso:
+exemplosDeUso:
   - Pior caso O(n log n) com memória O(1)
   - Base para a fila de prioridade e para fallback do introsort
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
   - "[[heap|Heap e fila de prioridade]]"
@@ -81,7 +80,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída

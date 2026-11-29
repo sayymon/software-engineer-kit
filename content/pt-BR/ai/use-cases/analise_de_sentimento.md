@@ -8,7 +8,7 @@ descricao: Classificar opiniões, avaliações e mensagens por sentimento e tema
 funcionalidadesNecessarias:
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[inferencia_local|Inferência local]]"
 ferramentasRecomendadas:

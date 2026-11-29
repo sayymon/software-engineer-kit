@@ -43,7 +43,7 @@ tradeoffs:
 consequencias:
   - Árvores de componentes em React, Angular e Svelte seguem esse padrão
   - Combina com Visitor e Iterator para percorrer a estrutura
-padroesRelacionados:
+padroes:
   - "[[decorator|Decorator (GoF)]]"
   - "[[flyweight|Flyweight (GoF)]]"
   - "[[interpreter|Interpreter (GoF)]]"

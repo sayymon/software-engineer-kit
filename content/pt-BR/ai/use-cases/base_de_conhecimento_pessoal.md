@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[memoria_persistente|Memória persistente]]"
   - "[[web_scraping_funcionalidade|Web scraping]]"
   - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
-categoriasRelacionadas:
+categorias:
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
   - "[[extensoes_navegador|Extensões de navegador]]"
   - "[[rag_categoria|Ferramentas de RAG]]"

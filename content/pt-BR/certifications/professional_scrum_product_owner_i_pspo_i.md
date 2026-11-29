@@ -15,13 +15,13 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: Nenhum obrigatório
 oQueComprova: Conhecimento sólido de Scrum e do papel de Product Owner
 paraQuem: Product Owners, gerentes de produto e líderes técnicos
-urlOficial: https://www.scrum.org/assessments/professional-scrum-product-owner-i-certification
+website: https://www.scrum.org/assessments/professional-scrum-product-owner-i-certification
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página oficial respondeu 403 ao acesso automático em 2026-11-22. O valor de 200 USD foi confirmado apenas para o PSM I.
-ferramentasRelacionadas:
+ferramentas:
   - "[[jira|Jira (ferramenta)]]"
-categoriasRelacionadas:
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -40,7 +40,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

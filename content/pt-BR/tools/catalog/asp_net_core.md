@@ -2,7 +2,7 @@
 id: asp_net_core
 tipo: ferramenta
 nome: ASP.NET Core
-tipos:
+formasDeEntrega:
   - FRAMEWORK
   - BIBLIOTECA
 empresa: "[[microsoft|Microsoft]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/dotnet/aspnetcore
-precoMedio: 0
 licenca:
   - MIT
 tags:

@@ -2,7 +2,7 @@
 id: httpx
 tipo: ferramenta
 nome: HTTPX
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[encode_oss_ltd|Encode OSS Ltd]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - requer Python 3.9 ou superior (documentação oficial consultada em 2026-11-27)
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/encode/httpx
-precoMedio: 0
 licenca:
   - BSD-3-Clause
 tags:

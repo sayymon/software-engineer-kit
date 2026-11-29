@@ -2,7 +2,7 @@
 id: android_auto
 tipo: ferramenta
 nome: Android Auto
-tipos:
+formasDeEntrega:
   - APLICATIVO
   - PLATAFORMA
 empresa: "[[google|Google]]"
@@ -33,7 +33,6 @@ restricoes:
   - Compatibilidade depende da marca, do modelo e do ano do carro
 dataVerificacao: 2026-11-21
 fontePreco: https://www.android.com/auto/
-precoMedio: 0
 tags:
   - ferramenta
   - carro

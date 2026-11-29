@@ -15,12 +15,12 @@ limitacoes: Foco em inglês, e o desempenho em português precisa de teste próp
 saturacao: não verificado
 contaminacao: Conjuntos públicos. Não verificado.
 mantenedor: Hugging Face
-urlOficial: https://huggingface.co/spaces/hf-audio/open_asr_leaderboard
+website: https://huggingface.co/spaces/hf-audio/open_asr_leaderboard
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[transcricao_de_audio|Transcrição de áudio]]"
   - "[[voz_em_tempo_real|Voz em tempo real]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
   - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
 modelosAvaliados:

@@ -2,7 +2,7 @@
 id: pytorch
 tipo: ferramenta
 nome: PyTorch
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
   - FRAMEWORK
 empresa: "[[pytorch_foundation|PyTorch Foundation]]"
@@ -37,7 +37,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/pytorch/pytorch
-precoMedio: 0
 tags:
   - ferramenta
   - ml-deep-learning

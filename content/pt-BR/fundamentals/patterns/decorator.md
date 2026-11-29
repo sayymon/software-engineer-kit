@@ -42,7 +42,7 @@ tradeoffs:
 consequencias:
   - Decoradores de linguagem (TypeScript, Python) e anotações de AOP aplicam a ideia
   - Bibliotecas de resiliência encadeiam retry, circuit breaker e timeout como decoradores
-padroesRelacionados:
+padroes:
   - "[[chain_of_responsibility|Chain of Responsibility (GoF)]]"
   - "[[circuit_breaker|Circuit Breaker]]"
   - "[[composite|Composite (GoF)]]"

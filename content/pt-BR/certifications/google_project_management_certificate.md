@@ -15,12 +15,12 @@ renovacao: não verificado (consulta em 2026-11-22)
 preRequisitos: "Nenhum: não exige experiência nem diploma"
 oQueComprova: Fundamentos de gestão de projetos, ágil e Scrum
 paraQuem: Iniciantes em gestão de projetos
-urlOficial: https://grow.google/certificates/project-management/
+website: https://grow.google/certificates/project-management/
 status: ativa
 dataVerificacao: 2026-11-22
 observacoes: A página cita assinatura de 49 USD por mês nos EUA e Canadá após teste de 7 dias. O custo total depende do tempo de estudo, por isso fica não verificado.
-ferramentasRelacionadas: []
-categoriasRelacionadas:
+ferramentas: []
+categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 habilidadesRelacionadas: []
 tags:
@@ -39,7 +39,7 @@ tags:
 - **Renovação:** `= this.renovacao`
 - **Pré-requisitos:** `= this.preRequisitos`
 - **Status:** `= this.status`
-- **Página oficial:** `= this.urlOficial`
+- **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
 ## 🎯 O que comprova
 `= this.oQueComprova`

@@ -2,7 +2,7 @@
 id: harness
 tipo: ferramenta
 nome: Harness
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SAAS
 empresa: "[[harness_inc|Harness Inc]]"
@@ -32,7 +32,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - ci-cd-deploy

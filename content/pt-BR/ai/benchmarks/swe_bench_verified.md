@@ -14,13 +14,13 @@ limitacoes: Apenas Python e 12 repositórios. O harness do agente altera muito o
 saturacao: alta
 contaminacao: Repositórios públicos de GitHub, com risco de memorização pelos modelos. Não verificado.
 mantenedor: Princeton NLP e equipe SWE-bench
-urlOficial: https://www.swebench.com/
+website: https://www.swebench.com/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[edicao_de_codebase|Edição de codebase]]"
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[tool_use_funcionalidade|Tool use]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"

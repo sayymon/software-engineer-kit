@@ -2,7 +2,7 @@
 id: awesome_python
 tipo: ferramenta
 nome: Awesome Python
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[awesome_python_comunidade|Awesome Python (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/vinta/awesome-python
-precoMedio: 0
 tags:
   - ferramenta
   - listas-curadas-awesome

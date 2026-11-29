@@ -14,12 +14,12 @@ limitacoes: A taxa de quadros e o número de quadros amostrados mudam o resultad
 saturacao: media
 contaminacao: Conjunto público. Vazamento não verificado.
 mantenedor: Video-MME (Fu et al.)
-urlOficial: https://video-mme.github.io/
+website: https://video-mme.github.io/
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[multimodal|Multimodal]]"
   - "[[raciocinio|Raciocínio]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
   - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelosAvaliados:

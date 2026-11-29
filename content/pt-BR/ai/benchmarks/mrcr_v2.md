@@ -15,12 +15,12 @@ limitacoes: Mede recuperação em contexto longo, e o raciocínio sobre ele fica
 saturacao: media
 contaminacao: Conteúdo sintético gerado para o teste. O risco de vazamento é baixo, e não foi verificado.
 mantenedor: OpenAI
-urlOficial: https://huggingface.co/datasets/openai/mrcr
+website: https://huggingface.co/datasets/openai/mrcr
 dataVerificacao: 2026-11-22
 funcionalidadesMedidas:
   - "[[contexto_longo|Contexto longo]]"
   - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
-casosDeUsoRelacionados:
+casosDeUso:
   - "[[resumo_de_documentos|Resumo de documentos]]"
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"

@@ -2,7 +2,7 @@
 id: jackson
 tipo: ferramenta
 nome: Jackson
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[fasterxml_empresa|FasterXML (empresa)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - desserialização polimórfica (default typing) permite instanciar classes arbitrárias do classpath, vetor de ataque de gadgets; restringir com whitelist de subtipos (validador de tipos polimórficos) e manter o databind atualizado
 dataVerificacao: 2026-11-26
 fontePreco: https://github.com/FasterXML/jackson
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

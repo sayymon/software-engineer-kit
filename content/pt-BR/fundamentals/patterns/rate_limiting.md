@@ -53,7 +53,7 @@ tradeoffs:
 consequencias:
   - Retornar 429 com Retry-After ajuda os clientes a se adaptarem
   - Limites por cliente, por rota e globais podem coexistir
-padroesRelacionados:
+padroes:
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[backpressure|Backpressure]]"
   - "[[bulkhead|Bulkhead]]"

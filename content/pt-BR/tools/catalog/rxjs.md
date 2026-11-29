@@ -2,7 +2,7 @@
 id: rxjs
 tipo: ferramenta
 nome: RxJS
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[rxjs_comunidade|RxJS (comunidade)]]"
 aliases:
@@ -32,7 +32,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/ReactiveX/rxjs
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

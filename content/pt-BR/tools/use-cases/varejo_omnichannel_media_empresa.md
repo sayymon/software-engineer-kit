@@ -6,7 +6,7 @@ aliases:
   - varejo-omnichannel-media-empresa
 descricao: Integrar loja física e online com catálogo único, estoque, pagamentos, CRM e busca eficiente no site.
 funcionalidadesNecessarias: []
-categoriasRelacionadas:
+categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[erp|ERP]]"
   - "[[crm|CRM]]"

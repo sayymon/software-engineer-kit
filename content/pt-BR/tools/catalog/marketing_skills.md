@@ -2,7 +2,7 @@
 id: marketing_skills
 tipo: ferramenta
 nome: Marketing Skills
-tipos:
+formasDeEntrega:
   - SKILL
 empresa: "[[marketing_skills_comunidade|Marketing Skills (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/coreyhaines31/marketingskills
-precoMedio: 0
 tags:
   - ferramenta
   - skills-marketing-conteudo

@@ -51,7 +51,7 @@ tradeoffs:
 consequencias:
   - Cada estado do circuito vira métrica e alerta
   - Precisa de comportamento de fallback definido para o circuito aberto
-padroesRelacionados:
+padroes:
   - "[[bulkhead|Bulkhead]]"
   - "[[decorator|Decorator (GoF)]]"
   - "[[dead_letter_queue|DLQ]]"

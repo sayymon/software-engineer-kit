@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[geracao_de_infografico|Geração de infográfico]]"
   - "[[raciocinio|Raciocínio]]"
   - "[[edicao_de_codebase|Edição de codebase]]"
-categoriasRelacionadas:
+categorias:
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[playgrounds_utilitarios_online|Playgrounds e utilitários online]]"

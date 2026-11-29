@@ -10,7 +10,7 @@ funcionalidadesNecessarias:
   - "[[raciocinio|Raciocínio]]"
   - "[[saida_estruturada|Saída estruturada]]"
   - "[[geracao_de_texto|Geração de texto]]"
-categoriasRelacionadas:
+categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[migracao_administracao_banco|Migração e administração de banco]]"
   - "[[containers_orquestracao|Containers e orquestração]]"

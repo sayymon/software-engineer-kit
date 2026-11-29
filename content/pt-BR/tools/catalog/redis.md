@@ -2,7 +2,7 @@
 id: redis
 tipo: ferramenta
 nome: Redis
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[redis_ltd|Redis Ltd]]"
@@ -35,7 +35,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/redis/redis
-precoMedio: 0
 tags:
   - ferramenta
   - chave-valor-cache

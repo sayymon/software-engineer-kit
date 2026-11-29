@@ -122,7 +122,7 @@ estruturasRelacionadas:
 padroes:
   - "[[iterator|Iterator (GoF)]]"
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Buffers de bytes e imagens
   - Tabelas de lookup e matrizes numéricas
 aliases: []

@@ -2,7 +2,7 @@
 id: supabase_mcp
 tipo: ferramenta
 nome: Supabase MCP
-tipos:
+formasDeEntrega:
   - SERVIDOR_MCP
 empresa: "[[supabase_inc|Supabase Inc]]"
 aliases:
@@ -33,7 +33,6 @@ restricoes:
   - use credenciais somente leitura em bases reais
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/supabase-community/supabase-mcp
-precoMedio: 0
 licenca:
   - Apache-2.0
 tags:

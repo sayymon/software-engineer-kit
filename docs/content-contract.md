@@ -21,6 +21,14 @@ Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `cate
 
 The Zod schemas in `lib/schema/` are the single source. `npm run schema:gen` writes JSON Schemas to `schema/json/<tipo>.json` for editors and other consumers, each with an `x-translatable` list.
 
+## Front matter names
+
+- One name per concept, in `camelCase`. Kept as published: `quando_usar`, `quando_evitar`, `fonte_ids` and the fields inside `fontes`.
+- A relation is named after the target type, in the plural (`categorias`, `ferramentas`, `padroes`, `casosDeUso`). A suffix appears only when the meaning changes (`ferramentasRecomendadas`, `funcionalidadesNecessarias`, `modelosAvaliados`).
+- A name never holds links in some notes and free text in others (`casosDeUso` is a relation; free sentences are `exemplosDeUso`).
+- Catalog filters come only from `lib/facets/declaradas.ts`.
+- Replaced names live in `tools/migrate-attrs/rules.ts`; the `atributos` check refuses them.
+
 ## Skills
 
 A `skill` is one agent skill per note, in `content/pt-BR/ai/skills/<id>.md` (schema `lib/schema/skills.ts`). The links live only in the skill:

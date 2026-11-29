@@ -2,7 +2,7 @@
 id: kong_ai_gateway
 tipo: ferramenta
 nome: Kong AI Gateway
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SOFTWARE
 empresa: "[[kong_inc|Kong Inc]]"
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://konghq.com/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - registro-gateway-mcp

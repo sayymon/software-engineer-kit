@@ -2,7 +2,7 @@
 id: kiro_ide
 tipo: ferramenta
 nome: Kiro IDE
-tipos:
+formasDeEntrega:
   - SOFTWARE
 empresa: "[[aws|AWS]]"
 aliases:
@@ -59,7 +59,6 @@ restricoes:
   - sem modo offline
 dataVerificacao: 2026-11-20
 fontePreco: https://kiro.dev/pricing/
-precoMedio: 20
 tags:
   - ferramenta
   - ia

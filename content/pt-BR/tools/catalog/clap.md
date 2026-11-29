@@ -2,7 +2,7 @@
 id: clap
 tipo: ferramenta
 nome: clap
-tipos:
+formasDeEntrega:
   - BIBLIOTECA
 empresa: "[[clap_comunidade|clap (comunidade)]]"
 aliases:
@@ -34,7 +34,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
 fontePreco: https://github.com/clap-rs/clap
-precoMedio: 0
 licenca:
   - MIT
   - Apache-2.0

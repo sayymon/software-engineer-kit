@@ -2,7 +2,7 @@
 id: penpot
 tipo: ferramenta
 nome: Penpot
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[kaleidos|Kaleidos]]"
@@ -33,7 +33,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/penpot/penpot
-precoMedio: 0
 licenca:
   - MPL-2.0
 tags:

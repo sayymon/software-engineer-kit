@@ -79,7 +79,7 @@ estruturasRelacionadas:
   - "[[arvore_de_segmentos|Árvore de segmentos]]"
 padroes: []
 ferramentas: []
-casosDeUso:
+exemplosDeUso:
   - Contadores acumulados por posição
   - Contagem de inversões em sequências
 aliases: []

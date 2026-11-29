@@ -2,7 +2,7 @@
 id: javascript_algorithms
 tipo: ferramenta
 nome: JavaScript Algorithms
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[javascript_algorithms_comunidade|JavaScript Algorithms (comunidade)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/trekhleb/javascript-algorithms
-precoMedio: 0
 licenca:
   - MIT
 tags:

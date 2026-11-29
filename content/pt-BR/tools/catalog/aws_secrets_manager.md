@@ -2,7 +2,7 @@
 id: aws_secrets_manager
 tipo: ferramenta
 nome: AWS Secrets Manager
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[amazon_web_services|Amazon Web Services]]"
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de segredo por mês, não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/secrets-manager/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - senhas-segredos

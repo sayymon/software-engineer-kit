@@ -2,7 +2,7 @@
 id: upstash
 tipo: ferramenta
 nome: Upstash
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SERVICO
 empresa: "[[upstash_inc|Upstash Inc]]"
@@ -34,7 +34,6 @@ restricoes:
   - precoUSD é a tarifa de 100 mil comandos (pay as you go; plano gratuito disponível), não um valor mensal
 dataVerificacao: 2026-11-21
 fontePreco: https://upstash.com/pricing/redis
-precoMedio: 0
 tags:
   - ferramenta
   - chave-valor-cache

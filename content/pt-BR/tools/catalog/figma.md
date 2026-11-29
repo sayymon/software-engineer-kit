@@ -2,7 +2,7 @@
 id: figma
 tipo: ferramenta
 nome: Figma
-tipos:
+formasDeEntrega:
   - SAAS
   - SOFTWARE
 empresa: "[[figma_inc|Figma Inc]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://www.figma.com/pricing/
-precoMedio: 0
 tags:
   - ferramenta
   - design-para-codigo

@@ -27,16 +27,16 @@ compatibilidade:
 - Obras derivadas e combinadas precisam sair sob GPL-3.0 (ou compatível)
 - 'Apache-2.0 pode ser combinada em obras GPL-3.0 (afirmação da FSF: não verificado nesta leitura)'
 - O identificador SPDX atual diferencia GPL-3.0-only e GPL-3.0-or-later; o identificador GPL-3.0 está marcado como obsoleto na lista SPDX
-quandoUsar:
+quando_usar:
 - Projetos que querem garantir que toda melhoria distribuída volte para a comunidade
 - Aplicações finais e ferramentas de linha de comando
 - Quando o titular aceita afastar adotantes que não podem abrir o código
-quandoEvitar:
+quando_evitar:
 - Bibliotecas que desejam adoção ampla em produtos fechados (prefira LGPL, MPL ou licenças permissivas)
 - Serviços de rede em que se quer exigir a abertura do código servido (veja AGPL-3.0)
 aprovacaoOSI: true
 aprovacaoFSF: true
-urlOficial: https://www.gnu.org/licenses/gpl-3.0.html
+website: https://www.gnu.org/licenses/gpl-3.0.html
 fonte_ids:
 - spdx_gpl_3_0_only
 - choosealicense_gpl3

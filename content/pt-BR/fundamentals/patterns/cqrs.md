@@ -52,7 +52,7 @@ tradeoffs:
 consequencias:
   - A UI precisa tolerar leitura defasada após um comando
   - A projeção precisa de reconstrução e de monitoramento de atraso
-padroesRelacionados:
+padroes:
   - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
   - "[[change_data_capture|Change Data Capture]]"
   - "[[command|Command (GoF)]]"

@@ -2,7 +2,7 @@
 id: insomnia
 tipo: ferramenta
 nome: Insomnia
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[kong_inc|Kong Inc]]"
@@ -36,7 +36,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://insomnia.rest/pricing
-precoMedio: 0
 tags:
   - ferramenta
   - testes-documentacao-apis

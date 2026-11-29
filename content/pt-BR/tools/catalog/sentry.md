@@ -2,7 +2,7 @@
 id: sentry
 tipo: ferramenta
 nome: Sentry
-tipos:
+formasDeEntrega:
   - SOFTWARE
   - SAAS
 empresa: "[[functional_software_inc|Functional Software, Inc.]]"
@@ -39,7 +39,6 @@ restricoes:
   - código do servidor source-available (FSL-1.1-Apache-2.0), sem aprovação OSI
 dataVerificacao: 2026-11-27
 fontePreco: https://sentry.io/pricing/
-precoMedio: 26
 licenca:
   - FSL-1.1-ALv2
 tags:

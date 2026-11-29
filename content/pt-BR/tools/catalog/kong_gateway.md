@@ -2,7 +2,7 @@
 id: kong_gateway
 tipo: ferramenta
 nome: Kong Gateway
-tipos:
+formasDeEntrega:
   - PLATAFORMA
   - SOFTWARE
 empresa: "[[kong_inc|Kong Inc]]"
@@ -39,7 +39,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-22
 fontePreco: https://github.com/Kong/kong
-precoMedio: 0
 tags:
   - ferramenta
   - gateway-api

@@ -2,7 +2,7 @@
 id: awesome_chatgpt_prompts
 tipo: ferramenta
 nome: Awesome ChatGPT Prompts
-tipos:
+formasDeEntrega:
   - REPOSITORIO
 empresa: "[[awesome_chatgpt_prompts_comunidade|Awesome ChatGPT Prompts (comunidade)]]"
 aliases:
@@ -31,7 +31,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://github.com/f/awesome-chatgpt-prompts
-precoMedio: 0
 licenca:
   - MIT
 tags:

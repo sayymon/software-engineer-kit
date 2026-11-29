@@ -8,7 +8,7 @@ descricao: Gerar narração e vozes sintéticas para vídeos, cursos e produtos.
 funcionalidadesNecessarias:
   - "[[geracao_de_audio|Geração de áudio]]"
   - "[[voz_em_tempo_real|Voz em tempo real]]"
-categoriasRelacionadas:
+categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
 ferramentasRecomendadas:
   - "[[elevenlabs|ElevenLabs]]"

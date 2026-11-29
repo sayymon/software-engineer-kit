@@ -2,7 +2,7 @@
 id: epoch_ai
 tipo: ferramenta
 nome: Epoch AI
-tipos:
+formasDeEntrega:
   - SITE
 empresa: "[[epoch_ai_empresa|Epoch AI (empresa)]]"
 aliases:
@@ -30,7 +30,6 @@ restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
 fontePreco: https://epoch.ai/data
-precoMedio: 0
 tags:
   - ferramenta
   - ranking-modelos-ia

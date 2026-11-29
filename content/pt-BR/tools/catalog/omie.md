@@ -2,7 +2,7 @@
 id: omie
 tipo: ferramenta
 nome: Omie
-tipos:
+formasDeEntrega:
   - SAAS
   - PLATAFORMA
 empresa: "[[omie_experience|Omie Experience]]"
@@ -36,7 +36,6 @@ restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
 fontePreco: não verificado
-precoMedio: 0
 tags:
   - ferramenta
   - erp

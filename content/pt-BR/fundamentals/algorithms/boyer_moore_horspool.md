@@ -36,7 +36,7 @@ fontes:
     proxima_revisao: 2027-11-23
 area: strings
 subarea: busca de padrão
-categoria: strings / busca de padrão
+classeDoAlgoritmo: strings / busca de padrão
 entrada: Texto de tamanho n e padrão de tamanho m
 saida: Posições das ocorrências
 complexidade:
@@ -50,10 +50,9 @@ preCondicoes:
 limitacoes:
   - pior caso quadrático em padrões repetitivos
   - tabela cresce com o alfabeto
-casosDeUso:
+exemplosDeUso:
   - Texto natural com padrões longos, com saltos grandes
   - Ferramentas de busca em arquivos
-casosDeUsoKit: []
 estruturasDeDados:
   - "[[array|Array]]"
 algoritmosRelacionados:
@@ -79,7 +78,7 @@ tags:
 ## 📋 Resumo
 `= this.descricao`
 
-Categoria: `= this.categoria`
+Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
 ## 🔁 Entrada e saída
