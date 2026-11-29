@@ -16,7 +16,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 | `content/ids.lock.json` | Ids estáveis dos conceitos |
 | `schema/`, `tools/` | Esquemas, validação, build e CLI do guia |
 | `site/` | Site estático em Astro |
-| `docs/` | PRD, arquitetura (C4), ADRs, contratos de conteúdo |
+| `docs/` | PRD, arquitetura (C4), ADRs, contratos de conteúdo, dívidas técnicas (`docs/dividas-tecnicas.md`) |
 | `.kiro/specs/` | Specs por entrega (requirements, design, tasks) |
 
 ## Comandos
@@ -27,7 +27,8 @@ npm run validate     # valida conteúdo e esquemas
 npm test             # Vitest
 npm run build        # gera o site
 npm run smoke        # smoke test do build
-npm run test:browser # Playwright
+npm run test:browser # Playwright (todas as áreas; medição só com KIT_MEDIR=1)
+npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem área, lista as áreas
 npm run guide        # CLI do guia
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto
@@ -43,6 +44,8 @@ npm run skills:restore # restaura as versões fixadas no skills-lock.json
 - Nada de dados pessoais, caminhos absolutos locais, e-mails ou segredos (o check `public-terms` bloqueia).
 - Commits e título de PR em Conventional Commits. Merge por squash para `main`.
 - Segurança: siga `.kiro/steering/appsec-rules.md` (espelhado em `.claude/rules/`). O gate `.appsec/` roda a cada escrita.
+- Testes: rode a área que você mudou (`npm run test:area -- <área>`, mapa em `tests/areas.ts`). Teste novo entra numa área do mapa, senão `tests/areas.test.ts` falha. A suíte completa roda antes do PR.
+- Dívida técnica encontrada e não paga vai para `docs/dividas-tecnicas.md`, com data e evidência.
 - Trabalho novo segue spec primeiro: `.kiro/specs/<nome>/` com requirements, design e tasks revisados antes do código.
 
 ## Agentes por papel

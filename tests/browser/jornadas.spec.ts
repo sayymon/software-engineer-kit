@@ -46,3 +46,26 @@ test('estado no hash: abrir URL com busca preserva o filtro', async ({ page }) =
   await expect(page.locator('#jornadas-busca')).toHaveValue('teste');
   expect(erros).toEqual([]);
 });
+
+// spec palco-nas-paginas, Requisito 4: a Área Jornadas no padrão do Catálogo.
+test('Jornadas no palco: cartões, etapas recolhidas e filtros funcionando', async ({ page }) => {
+  const erros: string[] = [];
+  page.on('pageerror', (e) => erros.push(e.message));
+  await page.goto('/pt-BR/journeys/');
+  await expect(page.locator('body')).toHaveClass(/palco-jornadas/);
+  await expect(page.locator('.site-nav li[data-satelite="catalog"]')).toBeVisible();
+  const card = page.locator('.jornada-card').first();
+  await expect(card.locator('ol.steps')).toBeHidden();
+  await card.locator('summary').click();
+  await expect(card.locator('ol.steps')).toBeVisible();
+  const busca = page.locator('[data-jornadas-search]');
+  await busca.fill('kubernetes');
+  await expect(page.locator('[data-jornadas-item]:visible').first()).toContainText(/kubernetes/i);
+  expect(erros).toEqual([]);
+});
+
+test('Jornadas sem rolagem horizontal em 360 px', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto('/pt-BR/journeys/');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
