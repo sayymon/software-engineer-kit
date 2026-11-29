@@ -161,7 +161,7 @@ export function cardList(ctx: Ctx, pages: Page[], withDescription = true): strin
     .map((p) => {
       const d = withDescription ? String(p.entity.data.descricao ?? '') : '';
       const short = d.length > 160 ? `${d.slice(0, 157)}...` : d;
-      return `<li>${anchor(ctx, p)}${short ? `<span class="muted">${esc(short)}</span>` : ''}</li>`;
+      return `<li class="card-link">${anchor(ctx, p)}${short ? `<span class="muted">${esc(short)}</span>` : ''}</li>`;
     })
     .join('')}</ul>`;
 }

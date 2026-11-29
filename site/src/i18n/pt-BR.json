@@ -805,5 +805,11 @@
   "catalog.tier.empty": "Nenhuma opção cadastrada nesta faixa.",
   "catalog.tier.quality": "Qualidade máxima",
   "catalog.tier.value": "Melhor custo-benefício",
-  "fluxos.demanda.biblioteca": "Biblioteca de raias comuns às demandas"
+  "fluxos.demanda.biblioteca": "Biblioteca de raias comuns às demandas",
+  "lista.busca": "Filtrar esta lista",
+  "lista.vazia": "Nenhum item com esse termo.",
+  "lista.abrirNoCatalogo": "Abrir no Catálogo",
+  "erro.titulo": "Página não encontrada",
+  "erro.texto": "Este endereço não existe ou mudou de lugar.",
+  "erro.voltar": "Ir para o índice"
 }

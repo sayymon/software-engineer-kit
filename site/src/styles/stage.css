@@ -63,7 +63,7 @@ html body .palco-busca input, html body .palco-busca button { padding: 0.55rem 1
 
 /* Full note: circuit behind, the note on a calm panel narrow enough to leave gutters for the flying links */
 #palco-nota { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-body.palco-nota main, body.palco-nota .site-footer { position: relative; z-index: 2; }
+body:is(.palco-nota, .palco-lista) main, body:is(.palco-nota, .palco-lista) .site-footer { position: relative; z-index: 2; }
 html body.palco-nota main[data-layer] { width: min(calc(100% - 1.2rem), 62rem); max-width: 62rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
 html body.palco-escuro .site-footer { background: rgba(10, 13, 26, 0.72); color: #d3daf2; border: 1px solid var(--color-border); box-shadow: none; }
 html body.palco-escuro .visual-switch { display: none; }
@@ -80,6 +80,23 @@ html body.palco-nota .entity-body .cards li .muted { color: #d3daf2; font-size: 
 html body.palco-nota .entity-body .facts dd a { display: inline-block; padding: 0.1rem 0.65rem; border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 10px; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
 html body.palco-nota .entity-body .facts dd a:hover { border-color: var(--color-accent); }
 .entity-body .mais > summary { cursor: pointer; color: var(--color-accent); }
+
+/* Listings (layers, sections, maps, licenses): the note panel, wider, with the cards of the Catalogo */
+html body.palco-lista main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-lista .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1.2rem; padding: 0; }
+html body.palco-lista .cards li { position: relative; display: grid; align-content: start; gap: 0.35rem; margin: 0; padding: 0.9rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
+html body.palco-lista .cards li[hidden], html body.palco-lista .cards[hidden], html body.palco-lista h3[hidden] { display: none; }
+html body.palco-lista .cards li a { color: #fff; font-weight: 700; font-size: 1.05rem; text-decoration: none; overflow-wrap: anywhere; }
+html body.palco-lista .cards li.card-link a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+html body.palco-lista .cards li:hover, html body.palco-lista .cards li:focus-within { border-color: var(--color-accent); }
+html body.palco-lista .cards li:focus-within { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+html body.palco-lista .cards li .muted { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: #d3daf2; font-size: 0.92rem; line-height: 1.5; }
+html body.palco-lista main h3 { margin: 1.4rem 0 0.4rem; color: #9ec5ff; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
+html body.palco-lista main h3 .count { color: var(--color-muted); }
+.lista-busca { display: block; margin: 0.4rem 0 1rem; }
+.lista-busca[hidden] { display: none; }
+html body .lista-busca input { width: min(100%, 32rem); padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+html body .lista-busca input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 
 /* Flying terms (Home and full notes) */
 #termos { position: fixed; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }

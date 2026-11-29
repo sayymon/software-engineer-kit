@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Listing pages: home, layer hubs, sections, licenses hub and the Area Jornadas_e_Competencias. Static lists, search is handled by Pagefind.
 import type { Page, SiteLayer } from '@lib/content/site';
-import { type Ctx, UNVERIFIED, anchor, cardList, dl, esc, groupBy, inline, label, linkList, section, table, val } from './util';
+import { type Ctx, UNVERIFIED, anchor, cardList, cardText, dl, esc, groupBy, inline, label, linkList, section, table, val } from './util';
 import { normalizarTexto } from '@lib/facets/filtrar';
-import { LAYER_PAGES, LICENSES_SLUG } from './routes';
+import { AREA_DE_CAMADA, LAYER_PAGES, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/ecossistema/camadas';
 import { messages } from '../i18n';
@@ -48,7 +48,7 @@ function groupKey(ctx: Ctx, p: Page): string {
     case 'modelo':
       return String(d.familia ?? '');
     default:
-      return p.nome.charAt(0).toUpperCase();
+      return '';
   }
 }
 
@@ -58,7 +58,28 @@ function groupedList(ctx: Ctx, pages: Page[]): string {
   return groups.map(([g, list]) => `<h3 id="g-${esc(g.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">${esc(ctx.t.has(`area.${g}`) ? ctx.t(`area.${g}`) : g || '-')} <span class="count">${list.length}</span></h3>${cardList(ctx, list)}`).join('');
 }
 
+/** Maps index (spec palco-nas-paginas, Requirement 2): every hub, grouped by the layer it maps, in `ordem`. */
+function renderMapas(ctx: Ctx): string {
+  const hubs = ctx.index.ofTipo('hub').sort((a, b) => Number(a.entity.data.ordem ?? 0) - Number(b.entity.data.ordem ?? 0));
+  const porCamada = new Map<string, Page[]>();
+  for (const h of hubs) {
+    const camada = String(h.entity.data.camada ?? '');
+    (porCamada.get(camada) ?? porCamada.set(camada, []).get(camada)!).push(h);
+  }
+  const grupos = [...porCamada].map(
+    ([camada, lista]) =>
+      `<h3>${esc(ctx.t.has(`layer.${camada}`) ? ctx.t(`layer.${camada}`) : camada || '-')} <span class="count">${lista.length}</span></h3>` +
+      `<ul class="cards">${lista.map((h) => `<li class="card-link">${anchor(ctx, h)}${cardText(h)}</li>`).join('')}</ul>`,
+  );
+  return (
+    `<header class="entity-head"><p class="eyebrow">${esc(ctx.t('layer.label'))}</p><h1>${esc(ctx.t('s.maps'))}</h1><p class="lede">${esc(ctx.t('layerdesc.hubs'))}</p></header>` +
+    buscaDaLista(ctx) +
+    grupos.join('')
+  );
+}
+
 export function renderLayer(ctx: Ctx, layer: SiteLayer): string {
+  if (layer === 'hubs') return renderMapas(ctx);
   const secs = sectionsOf(ctx, layer);
   const hubs = ctx.index.ofTipo('hub').filter((h) => h.entity.data.camada === layer).sort((a, b) => Number(a.entity.data.ordem ?? 0) - Number(b.entity.data.ordem ?? 0));
   const direct = secs.find((s) => s.dir === layer);
@@ -71,6 +92,7 @@ export function renderLayer(ctx: Ctx, layer: SiteLayer): string {
     .join('');
   return (
     `<header class="entity-head"><p class="eyebrow">${esc(ctx.t('layer.label'))}</p><h1>${esc(ctx.t(`layer.${layer}`))}</h1><p class="lede">${esc(ctx.t(`layerdesc.${layer}`))}</p></header>` +
+    buscaDaLista(ctx) +
     (sectionLinks.length ? section(ctx.t('s.sections'), `<ul class="cards">${cards}</ul>`) : '') +
     (direct ? section(ctx.t('s.all'), groupedList(ctx, direct.pages)) : '') +
     (layer === 'fundamentals' ? section(ctx.t('layer.licenses'), `<ul class="cards"><li><a href="${esc(ctx.href(LICENSES_SLUG))}">${esc(ctx.t('licenses.title'))}</a><span class="muted">${esc(ctx.t('licenses.lede'))}</span></li></ul>`) : '') +
@@ -83,9 +105,22 @@ export function renderSection(ctx: Ctx, layer: SiteLayer, dir: string): string {
   const key = dir.slice(layer.length + 1).replace(/\//g, '.');
   return (
     `<header class="entity-head"><p class="eyebrow"><a href="${esc(ctx.href(layer))}">${esc(ctx.t(`layer.${layer}`))}</a></p><h1>${esc(sectionTitle(ctx, layer, key))}</h1>` +
-    `<p class="lede">${esc(ctx.t('count.items', { n: pages.length }))}</p></header>` +
+    `<p class="lede">${esc(ctx.t('count.items', { n: pages.length }))}</p>${abrirNoCatalogo(ctx, layer, pages)}</header>` +
+    buscaDaLista(ctx) +
     groupedList(ctx, pages)
   );
+}
+
+/** Local filter of a listing (spec palco-nas-paginas, Requirement 1.4): hidden until the script in Base.astro runs. */
+export function buscaDaLista(ctx: Ctx): string {
+  return `<search class="lista-busca" data-lista-busca hidden><input type="search" aria-label="${esc(ctx.t('lista.busca'))}" placeholder="${esc(ctx.t('lista.busca'))}"><p class="muted" data-lista-vazia hidden>${esc(ctx.t('lista.vazia'))}</p></search>`;
+}
+
+/** "Abrir no Catálogo" when every page of the listing has one tipo the Catalogo filters (Requirement 1.5). */
+function abrirNoCatalogo(ctx: Ctx, layer: SiteLayer, pages: Page[]): string {
+  const tipos = new Set(pages.map((p) => p.tipo));
+  if (tipos.size !== 1 || AREA_DE_CAMADA[layer] !== 'catalog') return '';
+  return `<p><a class="glass-btn" href="${esc(ctx.href('catalog'))}#tipo=${encodeURIComponent([...tipos][0])}">${esc(ctx.t('lista.abrirNoCatalogo'))}</a></p>`;
 }
 
 export function renderLicenses(ctx: Ctx): string {

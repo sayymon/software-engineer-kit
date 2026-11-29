@@ -805,5 +805,11 @@
   "catalog.tier.empty": "No option is listed for this tier.",
   "catalog.tier.quality": "Maximum quality",
   "catalog.tier.value": "Best value",
-  "fluxos.demanda.biblioteca": "Library of lanes shared across demands"
+  "fluxos.demanda.biblioteca": "Library of lanes shared across demands",
+  "lista.busca": "Filter this list",
+  "lista.vazia": "No item matches that term.",
+  "lista.abrirNoCatalogo": "Open in the Catalog",
+  "erro.titulo": "Page not found",
+  "erro.texto": "This address does not exist or has moved.",
+  "erro.voltar": "Go to the index"
 }
