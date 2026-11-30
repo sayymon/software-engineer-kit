@@ -38,19 +38,19 @@ tags:
 - seguranca
 ---
 # sqlmap
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[sqlmap_mantenedores|sqlmap (mantenedores)]]
 - **Website:** https://sqlmap.org
 - **Preço (USD):** gratuito; licença no repositório (SPDX não verificado), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Automatiza a detecção de injeção de SQL.
-## 🛡️ Contramedida
+## Contramedida
 Consultas parametrizadas e conta de banco com menor privilégio.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[injection|Injeção]]
 - [[security_testing|Testes de segurança]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

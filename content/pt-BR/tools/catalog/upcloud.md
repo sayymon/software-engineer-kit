@@ -39,7 +39,7 @@ tags:
   - vps-nuvem-baixo-custo
 ---
 # UpCloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, PLATAFORMA
 - **Empresa/Fabricante:** [[upcloud_ltd|UpCloud Ltd]]
 - **Website:** https://upcloud.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://upcloud.com/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 VPS de alto desempenho com SLA de 100 por cento.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, linux, web, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[hetzner_cloud|Hetzner Cloud]]
 - Contabo
 - Hostinger VPS
@@ -71,10 +71,10 @@ VPS de alto desempenho com SLA de 100 por cento.
 - Akamai Cloud (Linode)
 - Amazon Lightsail
 - Latitude.sh
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://upcloud.com/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[upcloud_ltd|UpCloud Ltd]]
 - **Categorias:** [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

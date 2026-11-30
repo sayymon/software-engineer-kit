@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # MCP
-## 📝 Descrição
+## Descrição
 Model Context Protocol, padrão para expor ferramentas e dados a agentes de forma uniforme.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Servidores MCP consumidos por assistentes, IDEs e agentes de código
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

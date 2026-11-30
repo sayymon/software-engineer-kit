@@ -39,7 +39,7 @@ tags:
   - ci-cd-deploy
 ---
 # GitHub Actions
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/features/actions
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano gratuito com minutos incluídos; excedente cobrado por minuto (plano Free, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions
-## 📝 Descrição
+## Descrição
 CI/CD embutido no GitHub, com minutos gratuitos e marketplace de ações.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[ci_cd_deploy|CI-CD e deploy]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com minutos incluídos; excedente cobrado por minuto)
-## 🆚 Alternativas
+## Alternativas
 - [[woodpecker_ci|Woodpecker CI]]
 - Jenkins
 - Drone CI
@@ -71,10 +71,10 @@ CI/CD embutido no GitHub, com minutos gratuitos e marketplace de ações.
 - [[harness|Harness]]
 - Buildkite
 - Octopus Deploy
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano gratuito com minutos incluídos; excedente cobrado por minuto (plano Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[ci_cd_deploy|CI-CD e deploy]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

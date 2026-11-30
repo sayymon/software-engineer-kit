@@ -36,7 +36,7 @@ tags:
   - skills-design-criatividade
 ---
 # UI UX Pro Max
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[ui_ux_pro_max_comunidade|UI UX Pro Max (comunidade)]]
 - **Website:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-## 📝 Descrição
+## Descrição
 Skill de inteligência de design para construir interfaces profissionais em várias stacks.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[skills_design_criatividade|Skills de design e criatividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** design-criativo
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - Awesome Design Skills
 - Logo Design Skill
 - [[impeccable|Impeccable]]
@@ -68,10 +68,10 @@ Skill de inteligência de design para construir interfaces profissionais em vár
 - [[elevenlabs_skills|ElevenLabs Skills]]
 - HeyGen Skills
 - Open Design
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ui_ux_pro_max_comunidade|UI UX Pro Max (comunidade)]]
 - **Categorias:** [[skills_design_criatividade|Skills de design e criatividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

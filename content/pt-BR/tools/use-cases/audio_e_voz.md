@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Áudio e voz
-## 📝 Descrição
+## Descrição
 Narrar, transcrever, dublar, compor e conversar por voz com modelos de áudio.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

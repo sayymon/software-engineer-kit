@@ -41,7 +41,7 @@ tags:
   - mcp-navegador-testes
 ---
 # Bright Data MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[bright_data_empresa|Bright Data (empresa)]]
 - **Website:** https://github.com/brightdata/brightdata-mcp
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/brightdata/brightdata-mcp
-## 📝 Descrição
+## Descrição
 Acesso web com proxies e desbloqueio por MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_navegador_testes|MCP de navegador e testes]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** pesquisa-conhecimento
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - automação de navegador exige Node.js e navegador instalado
-## 🆚 Alternativas
+## Alternativas
 - [[playwright_mcp|Playwright MCP]]
 - MCP Puppeteer
 - Chrome DevTools MCP
@@ -74,10 +74,10 @@ Acesso web com proxies e desbloqueio por MCP.
 - Apify MCP
 - Steel MCP
 - Hyperbrowser MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/brightdata/brightdata-mcp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bright_data_empresa|Bright Data (empresa)]]
 - **Categorias:** [[mcp_navegador_testes|MCP de navegador e testes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

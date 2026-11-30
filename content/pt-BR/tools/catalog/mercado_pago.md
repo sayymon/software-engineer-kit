@@ -40,7 +40,7 @@ tags:
   - pagamentos
 ---
 # Mercado Pago
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SERVICO
 - **Empresa/Fabricante:** [[mercado_livre_empresa|Mercado Livre (empresa)]]
 - **Website:** https://www.mercadopago.com.br
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.mercadopago.com.br/costs-section)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Gateway e carteira digital líder na América Latina, cobrança por transação.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[pagamentos|Pagamentos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media
 - **Segmentos:** varejo-ecommerce
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - PagBank PagSeguro
 - Asaas
 - [[stripe|Stripe]]
@@ -72,10 +72,10 @@ Gateway e carteira digital líder na América Latina, cobrança por transação.
 - [[adyen|Adyen]]
 - Braintree
 - Checkout.com
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.mercadopago.com.br/costs-section)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mercado_livre_empresa|Mercado Livre (empresa)]]
 - **Categorias:** [[pagamentos|Pagamentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

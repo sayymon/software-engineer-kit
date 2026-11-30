@@ -75,7 +75,7 @@ tags:
 ---
 # Claude Code
 
-## 📋 Informações
+## Informações
 - **Tipo:** Tecnológico
 - **Área:** Engenharia de Software
 - **Nível de Domínio:** Iniciante
@@ -84,7 +84,7 @@ tags:
 - **Relevância Atual:** Sim
 - **Desenvolvedor:** Anthropic
 
-## 📖 Descrição
+## Descrição
 
 Claude Code é a interface CLI (Command Line Interface) oficial da Anthropic que permite interagir com o modelo Claude diretamente do terminal ou integrado a editores de código. Diferente de outras ferramentas de IA que são apenas assistentes de código, o Claude Code atua como um agente completo capaz de ler, escrever, executar comandos e navegar em codebases complexas.
 
@@ -102,7 +102,7 @@ Claude Code é um agente de desenvolvimento que:
 
 **"Agente autônomo para desenvolvimento"** - O Claude Code enfatiza autonomia e contexto completo, permitindo que o agente tome decisões informadas sobre o código e execute ações complexas com supervisão mínima.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 
 ### Principais Casos de Uso
 1. **Desenvolvimento Assistido**: Escrever, refatorar e depurar código
@@ -125,26 +125,26 @@ Claude Code é um agente de desenvolvimento que:
 - Código de segurança extremamente sensível sem revisão
 - Quando você só precisa de autocomplete simples
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[agente_codigo|Agente de código]]
 - **Funcionalidades:** [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[tool_use_funcionalidade|Tool use]], [[mcp|MCP]]
 - **Casos de uso mapeados:** [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[automacao_de_desenvolvimento|Automação de desenvolvimento]], [[construcao_de_agentes|Construção de agentes]]
 - **Modelos:** [[claude_fable_5_2|Claude Fable 5.2]], [[claude_haiku_4_5|Claude Haiku 4.5]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[claude_opus_4_8|Claude Opus 4.8]], [[claude_opus_5|Claude Opus 5]], [[claude_opus_5_5|Claude Opus 5.5]], [[claude_sonnet_4_6|Claude Sonnet 4.6]], [[claude_sonnet_5|Claude Sonnet 5]], [[claude_sonnet_5_5|Claude Sonnet 5.5]], [[glm_5_3|GLM-5.3]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** CLI (terminal), macOS, Linux, Windows, integração com VS Code e JetBrains
 - **Integra com:** [[claude|Claude]] (modelos Opus, Sonnet e Haiku), servidores MCP (Model Context Protocol), editores com terminal integrado
 - **Requisitos:** conta paga da Claude (Pro, Max, Team ou Enterprise) ou chave de API via Anthropic Console
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** depende do modelo Claude selecionado; limites de uso por plano, com pool compartilhado entre Claude Code, claude.ai e demais produtos
 - **Residência de dados / privacidade:** código é enviado aos serviços da Anthropic; controles corporativos no plano Enterprise
 - **Offline:** não
 - **ToS / licença:** uso sob os termos da Anthropic
 - **Outras restrições:** sem acesso no plano Free; excedente de uso cobrado a preços de API
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Gratuito:** o plano Free da Claude não inclui o Claude Code
@@ -154,7 +154,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Enterprise:** sob consulta
 - **Fonte:** https://claude.com/pricing (verificado em 2026-11-20)
 
-## 🧩 Conceitos Fundamentais
+## Conceitos Fundamentais
 
 ### 1. Agente Autônomo
 
@@ -276,7 +276,7 @@ Pressione caps lock para ditar, depois pressione novamente para finalizar.
 - `ExitPlanMode`: Sair do modo planejamento
 - Útil para tarefas complexas que requerem múltiplos passos
 
-## 🔄 Claude Code vs Kiro IDE
+## Claude Code vs Kiro IDE
 
 ### Semelhanças
 - Ambos são agentes autônomos
@@ -357,7 +357,7 @@ Tarefas Auxiliares (Claude):
 - Pesquisa em codebase
 ```
 
-## 🛠️ Arquitetura e Componentes
+## Arquitetura e Componentes
 
 ### Estrutura de Projeto
 
@@ -407,7 +407,7 @@ projeto/
 - Configurados em settings do usuário
 - Diferente do Kiro (menos eventos disponíveis)
 
-## 📚 Recursos e Ferramentas
+## Recursos e Ferramentas
 
 ### Comandos Principais
 
@@ -441,7 +441,7 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 - Qualquer editor com terminal integrado
 - Vim, Emacs, Sublime, etc.
 
-## 🔗 Relacionamentos
+## Relacionamentos
 
 ### Pré-requisitos
 - Git - Controle de versão
@@ -468,7 +468,7 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 - Python - Para scripts e integrações
 - TypeScript - Para desenvolvimento
 
-## 📝 Notas Importantes
+## Notas Importantes
 
 ### Melhores Práticas
 
@@ -511,7 +511,7 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 - **Enterprise:** sob consulta
 - Pool de uso compartilhado entre Claude Code e claude.ai. Fonte: https://claude.com/pricing (verificado em 2026-11-20). Detalhes em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 📚 Recursos para Aprofundamento
+## Recursos para Aprofundamento
 
 ### Documentação Oficial
 - Documentação do Claude Code

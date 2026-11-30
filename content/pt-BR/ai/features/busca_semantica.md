@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Busca semântica
-## 📝 Descrição
+## Descrição
 Recuperação de itens por similaridade de significado, em vez de palavras exatas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Vector stores e extensões de banco com índices de vetores
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

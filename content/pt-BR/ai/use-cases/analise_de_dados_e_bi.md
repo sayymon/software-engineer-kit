@@ -200,40 +200,40 @@ tags:
   - ia
 ---
 # Análise de dados e BI
-## 📝 Descrição
+## Descrição
 Explorar dados, criar indicadores e painéis e responder perguntas de negócio.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Painel de resultados da empresa
 - Análise exploratória com perguntas em linguagem natural
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[geracao_de_infografico|Geração de infográfico]] - Criação de infográficos e diagramas a partir de texto ou notas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
-## ✅ Recomendações
+## Recomendações
 - [[looker_studio|Looker Studio]] - Faixa custo-benefício em [[bi_dashboards|BI e dashboards]].
 - [[microsoft_excel|Microsoft Excel]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - [[airtable|Airtable]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - [[codesandbox|CodeSandbox]] - Faixa custo-benefício em [[playgrounds_utilitarios_online|Playgrounds e utilitários online]].
 - [[polars|Polars]] - Faixa custo-benefício em [[frameworks_analise_dados|Frameworks de análise de dados]].
-## 🧬 Variações
+## Variações
 - **Painel executivo** (`bi-painel-executivo`): Indicadores centrais com atualização periódica. Funcionalidades: [[geracao_de_infografico|Geração de infográfico]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Linguagem ou runtime: SQL e ferramenta de painel; Escala típica: Dezenas de indicadores atualizados todo dia; Público do resultado: Diretoria e gestores.
 - **Exploração em linguagem natural** (`bi-exploracao-linguagem-natural`): Perguntas em português sobre as tabelas. Funcionalidades: [[raciocinio|Raciocínio]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]. Custo-benefício: [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex. Por que difere do caso: Muda Público do resultado para analista de negócio sem SQL: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Pergunta em português traduzida para SQL; Escala típica: Poucas tabelas bem descritas; Público do resultado: Analista de negócio sem SQL.
 - **Notebook de análise** (`bi-notebook-analise`): Código, gráficos e narrativa no mesmo documento. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[geracao_de_infografico|Geração de infográfico]]. Mais barata: [[google_colab|Google Colab (ferramenta)]], Kaggle Notebooks, Observable. Custo-benefício: Hex, Replit, StackBlitz. Qualidade máxima: Databricks, Amazon SageMaker, Vertex AI. Por que difere do caso: Muda Público do resultado para time de dados e quem revisa a análise: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Python ou R em células; Escala típica: Um estudo por notebook; Público do resultado: Time de dados e quem revisa a análise.
 - **Análise com dataframes** (`bi-dataframes`): Transformações e estatística em código. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: [[pandas|pandas]], NumPy, Matplotlib. Custo-benefício: [[polars|Polars]], DuckDB, Plotly. Qualidade máxima: [[dask|Dask]], Apache Spark, Ray. Por que difere do caso: Muda Público do resultado para cientista e engenheiro de dados: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Python com dataframes; Escala típica: Dados que cabem em memória ou em cluster; Público do resultado: Cientista e engenheiro de dados.
 - **Consulta em data warehouse** (`bi-warehouse-consulta`): SQL sobre grandes volumes. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_codigo|Geração de código]]. Mais barata: [[clickhouse|ClickHouse]], DuckDB, Trino. Custo-benefício: [[motherduck|MotherDuck]], [[google_bigquery|Google BigQuery]], [[amazon_athena|Amazon Athena]]. Qualidade máxima: [[snowflake|Snowflake]], Databricks, [[amazon_redshift|Amazon Redshift (ferramenta)]]. Por que difere do caso: Muda Público do resultado para toda a empresa por consulta e painel: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: SQL analítico no warehouse; Escala típica: Bilhões de linhas; Público do resultado: Toda a empresa por consulta e painel.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[metabase|Metabase]], Apache Superset, Evidence
 - **Custo-benefício:** [[looker_studio|Looker Studio]], Power BI, Sigma Computing
 - **Qualidade máxima:** [[tableau|Tableau]], Looker, [[amazon_quicksight|Amazon QuickSight (ferramenta)]]
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. BI cobra por usuário e consulta, então o custo por analista decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[dados_e_analytics|Dados e analytics]]

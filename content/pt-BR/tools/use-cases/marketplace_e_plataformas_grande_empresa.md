@@ -102,12 +102,12 @@ tags:
   - ferramenta
 ---
 # Marketplace e plataformas (grande empresa)
-## 📝 Descrição
+## Descrição
 Conectar vendedores e compradores em escala com pagamentos divididos, busca, eventos, jobs duráveis e observabilidade.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Repassar valores entre várias partes
 - Manter busca e eventos em alta escala
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[pagamentos|Pagamentos]] - split e repasse
 - [[mensageria_streaming|Mensageria e streaming]] - eventos da plataforma
 - [[busca_analitico|Busca e analítico]] - busca de ofertas
@@ -115,26 +115,26 @@ Conectar vendedores e compradores em escala com pagamentos divididos, busca, eve
 - [[filas_jobs_background|Filas e jobs em background]] - processos duráveis
 - [[banco_relacional|Banco relacional]] - dados transacionais
 - [[serverless_edge|Serverless e edge]] - picos e latência global
-## ✅ Recomendações
+## Recomendações
 - [[adyen|Adyen]] - pagamentos com suporte a marketplaces
 - [[confluent_cloud|Confluent Cloud]] - eventos de alto volume
 - [[algolia|Algolia]] - busca de baixa latência
 - [[datadog|Datadog]] - observabilidade de ponta a ponta
 - [[temporal|Temporal]] - fluxos duráveis para processos longos
-## 🧬 Variações
+## Variações
 - **Pagamentos e eventos** (`marketplace-pagamentos-eventos`): Pagamento split, mensageria e jobs. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Marketplace de grande porte; Regulação aplicável: Regras do Pix e do arranjo de pagamentos do Banco Central (não verificado); Volume típico: Milhões de transações por mês.
 - **Busca e escala** (`marketplace-busca-escala`): Busca de catálogo, banco relacional e edge. Funcionalidades: [[busca_semantica|Busca semântica]], [[geracao_de_embeddings|Geração de embeddings]]. Mais barata: [[opensearch|OpenSearch]], Meilisearch, Typesense. Custo-benefício: [[algolia|Algolia]], Elastic Cloud, ClickHouse Cloud. Qualidade máxima: [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]], Azure AI Search, Google Vertex AI Search. Por que difere do caso: Muda Volume típico para milhões de buscas por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Marketplace de grande porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhões de buscas por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[mercado_pago|Mercado Pago]], PagBank PagSeguro, Asaas
 - **Custo-benefício:** [[stripe|Stripe]], PayPal, Paddle
 - **Qualidade máxima:** [[adyen|Adyen]], Braintree, Checkout.com
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Plataformas crescem por anos, e componentes de dados e eventos portáveis facilitam evoluir a arquitetura.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** grande empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

@@ -194,16 +194,16 @@ tags:
   - ia
 ---
 # Logo e identidade visual
-## 📝 Descrição
+## Descrição
 Criar logotipo, paleta, tipografia e manual de marca com IA e editores.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Marca nova de pequeno negócio
 - Atualização de identidade existente
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_imagem|Geração de imagem]] - Criação e edição de imagens a partir de prompts e referências.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[multimodal|Multimodal]] - Entendimento de mais de um tipo de entrada, como texto, imagem, áudio, vídeo e PDF.
-## ✅ Recomendações
+## Recomendações
 - [[midjourney|Midjourney]] - Faixa custo-benefício em [[geracao_imagem|Ferramentas de geração de imagem]].
 - [[canva|Canva]] - Faixa custo-benefício em [[edicao_imagem|Edição de imagem]].
 - [[impeccable|Impeccable]] - Faixa custo-benefício em [[skills_design_criatividade|Skills de design e criatividade]].
@@ -211,23 +211,23 @@ Criar logotipo, paleta, tipografia e manual de marca com IA e editores.
 - [[adobe_photoshop|Adobe Photoshop]] - Faixa qualidade máxima em [[edicao_imagem|Edição de imagem]].
 - [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]] - Modelo da faixa custo-benefício em [[geracao_imagem|Ferramentas de geração de imagem]].
 - [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]] - Modelo da faixa qualidade máxima em [[geracao_imagem|Ferramentas de geração de imagem]].
-## 🧬 Variações
+## Variações
 - **Logotipo gerado** (`logo-gerado`): Conceitos de logo por prompt e seleção de rotas visuais. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Fase da identidade: Exploração de rotas; Entregável: Conceitos de logo por prompt.
 - **Refino e versão vetorial** (`logo-refino-vetorial`): Ajuste fino, vetorização e versões para fundo claro e escuro. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Mais barata: Photopea, [[gimp|GIMP]], Krita. Custo-benefício: [[canva|Canva]], Recraft, Adobe Express. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], Magnific, Ideogram. Por que difere do caso: Muda a Fase da identidade para acabamento vetorial: pede ajuste fino e exportação em versões claro e escuro. Parâmetros: Fase da identidade: Acabamento; Entregável: Logo vetorial em versões claro e escuro; Formato de arquivo: SVG e PNG (não verificado).
 - **Manual de marca** (`manual-de-marca`): Documento com uso de logo, cores, tipografia e tom de voz. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_imagem|Geração de imagem]]. Mais barata: [[google_slides|Google Slides]], Marp, Slidev. Custo-benefício: [[canva|Canva]], Gamma, Beautiful.ai. Qualidade máxima: [[microsoft_powerpoint|Microsoft PowerPoint]], Pitch, Adobe Express. Por que difere do caso: Muda a Fase da identidade para documentação: o manual é um documento de apresentação com regras de uso. Parâmetros: Fase da identidade: Documentação; Entregável: Manual com logo, cores, tipografia e tom de voz; Formato de arquivo: PDF ou apresentação (não verificado).
 - **Kit para redes sociais** (`kit-redes-sociais`): Avatares, capas e modelos de post alinhados à marca. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_texto|Geração de texto]]. Mais barata: Photopea, [[gimp|GIMP]], [[excalidraw|Excalidraw (ferramenta)]]. Custo-benefício: [[canva|Canva]], Adobe Express, Adobe Firefly. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], [[figma|Figma]], Recraft. Por que difere do caso: Muda a Fase da identidade para aplicação digital: avatares, capas e modelos de post pedem templates editáveis. Parâmetros: Fase da identidade: Aplicação digital; Entregável: Avatares, capas e modelos de post; Plataforma de distribuição: Instagram, LinkedIn e YouTube.
 - **Mockups de aplicação** (`mockups-aplicacao`): Simular a marca em embalagem, camiseta e fachada. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Mais barata: Photopea, [[gimp|GIMP]], [[stable_diffusion|Stable Diffusion]]. Custo-benefício: [[canva|Canva]], Adobe Firefly, [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]], [[midjourney|Midjourney]]. Por que difere do caso: Muda a Fase da identidade para validação em contexto: simula a marca em embalagem, camiseta e fachada. Parâmetros: Fase da identidade: Validação em contexto; Entregável: Simulações em embalagem, camiseta e fachada.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[stable_diffusion|Stable Diffusion]], FLUX.1 (pesos abertos), ComfyUI
 - **Custo-benefício:** [[midjourney|Midjourney]], [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]], Ideogram
 - **Qualidade máxima:** [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]], Adobe Firefly, Recraft
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Identidade é projeto pontual e o orçamento inicial costuma ser pequeno.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[design_e_imagem|Design e imagem]]

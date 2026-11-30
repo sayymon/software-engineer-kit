@@ -36,7 +36,7 @@ tags:
   - status-incidentes
 ---
 # Downdetector
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, SAAS
 - **Empresa/Fabricante:** [[ookla|Ookla]]
 - **Website:** https://downdetector.com
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://downdetector.com)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Mostra problemas de serviços reportados por usuários.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[status_incidentes|Status e incidentes]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - IsItDownRightNow
 - Down For Everyone Or Just Me
 - [[instatus|Instatus]]
@@ -68,10 +68,10 @@ Mostra problemas de serviços reportados por usuários.
 - [[atlassian_statuspage|Atlassian Statuspage]]
 - incident.io
 - PagerDuty
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://downdetector.com)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ookla|Ookla]]
 - **Categorias:** [[status_incidentes|Status e incidentes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

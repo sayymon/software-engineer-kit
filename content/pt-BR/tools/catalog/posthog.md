@@ -43,7 +43,7 @@ tags:
   - analytics-produto-web
 ---
 # PostHog
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[posthog_inc|PostHog Inc]]
 - **Website:** https://posthog.com
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/PostHog/posthog
-## 📝 Descrição
+## Descrição
 Analytics de produto, replays e feature flags em um só lugar.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[analytics_produto_web|Analytics de produto e web]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[umami|Umami]]
 - Plausible
 - Matomo
@@ -75,10 +75,10 @@ Analytics de produto, replays e feature flags em um só lugar.
 - [[amplitude|Amplitude]]
 - Mixpanel
 - Heap
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/PostHog/posthog
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[posthog_inc|PostHog Inc]]
 - **Categorias:** [[analytics_produto_web|Analytics de produto e web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

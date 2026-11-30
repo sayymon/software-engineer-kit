@@ -38,7 +38,7 @@ tags:
   - warehouse-lakehouse
 ---
 # Snowflake
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[snowflake_inc|Snowflake Inc]]
 - **Website:** https://www.snowflake.com
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.snowflake.com/en/pricing-options/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Plataforma de dados em nuvem para warehouse, lakehouse e IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli
 - **Linguagens:** sql
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[clickhouse|ClickHouse]]
 - DuckDB
 - Trino
@@ -70,10 +70,10 @@ Plataforma de dados em nuvem para warehouse, lakehouse e IA.
 - [[amazon_athena|Amazon Athena]]
 - Databricks
 - [[amazon_redshift|Amazon Redshift (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.snowflake.com/en/pricing-options/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[snowflake_inc|Snowflake Inc]]
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

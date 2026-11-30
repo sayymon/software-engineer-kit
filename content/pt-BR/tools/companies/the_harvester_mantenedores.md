@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # theHarvester (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de theHarvester.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

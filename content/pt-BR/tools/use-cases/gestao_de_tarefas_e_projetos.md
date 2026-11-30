@@ -185,39 +185,39 @@ tags:
   - ferramenta
 ---
 # Gestão de tarefas e projetos
-## 📝 Descrição
+## Descrição
 Planejar, priorizar e acompanhar tarefas e projetos pessoais e de equipe.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Lista pessoal de tarefas
 - Projeto de equipe com prazos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
-## ✅ Recomendações
+## Recomendações
 - [[obsidian|Obsidian (ferramenta)]] - Faixa custo-benefício em [[ios_dev_produtividade|iOS para dev e produtividade]].
 - [[linear|Linear]] - Faixa custo-benefício em [[gestao_projetos|Gestão de projetos]].
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
 - [[notion|Notion]] - Faixa custo-benefício em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - [[things|Things]] - Faixa qualidade máxima em [[ios_dev_produtividade|iOS para dev e produtividade]].
-## 🧬 Variações
+## Variações
 - **Lista pessoal** (`tarefas-lista-pessoal`): Captura rápida e priorização diária. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: Joplin, [[obsidian|Obsidian (ferramenta)]], Logseq. Custo-benefício: Todoist, [[notion|Notion]], Trello. Qualidade máxima: [[things|Things]], Mem, [[linear|Linear]]. Por que difere do caso: Muda Tipo de rotina para rotina diária: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pessoa física; Volume típico: Dezenas de itens abertos; Tipo de rotina: Rotina diária.
 - **Quadro kanban** (`tarefas-quadro-kanban`): Fluxo visual de backlog a concluído. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Time pequeno; Volume típico: Dezenas de cartões ativos; Tipo de rotina: Fluxo de backlog a concluído.
 - **Roadmap e entregas** (`tarefas-roadmap`): Marcos, dependências e capacidade da equipe. Funcionalidades: [[raciocinio|Raciocínio]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Time de produto; Volume típico: Dezenas de entregas por trimestre; Tipo de rotina: Marcos e dependências.
 - **Automação de rotinas** (`tarefas-automacao`): Criar tarefas de e-mail, formulário e chat. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Tipo de rotina para entrada por e-mail, formulário e chat: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de pequeno a médio porte; Volume típico: Centenas de tarefas criadas por regra; Tipo de rotina: Entrada por e-mail, formulário e chat.
 - **Documentação do projeto** (`tarefas-documentacao-projeto`): Escopo, decisões e atas junto das tarefas. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[busca_semantica|Busca semântica]]. Mais barata: [[bookstack|BookStack]], Outline, Docmost. Custo-benefício: [[notion|Notion]], Slite, Coda. Qualidade máxima: [[confluence|Confluence (ferramenta)]], Guru, Microsoft SharePoint. Por que difere do caso: Muda Tipo de rotina para escopo, decisões e atas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de projeto; Volume típico: Dezenas de páginas por projeto; Tipo de rotina: Escopo, decisões e atas.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[plane|Plane]], Taiga, OpenProject
 - **Custo-benefício:** [[linear|Linear]], ClickUp, Trello
 - **Qualidade máxima:** [[jira|Jira (ferramenta)]], Asana, monday.com
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Histórico de projetos fica na ferramenta e a exportação define a liberdade de troca.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[produtividade_e_trabalho|Produtividade e trabalho]]

@@ -38,18 +38,18 @@ tags:
 - seguranca
 ---
 # Metasploit Framework
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[rapid7|Rapid7]]
 - **Website:** https://github.com/rapid7/metasploit-framework
 - **Preço (USD):** gratuito; licença no repositório (SPDX não verificado), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Framework de testes de intrusão para validar se uma falha é explorável.
-## 🛡️ Contramedida
+## Contramedida
 Aplique correções e segmente a rede; use só em escopo autorizado.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Automação e no-code
-## 📝 Descrição
+## Descrição
 Plataformas que conectam serviços e IA em fluxos visuais sem exigir código extenso.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Editor visual de fluxos com gatilhos e ações
 - Nós de IA e centenas de integrações
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Activepieces, Node-RED, Windmill
 - **Melhor custo-benefício:** [[n8n|n8n]], Make, Pipedream
 - **Qualidade máxima:** Zapier, Power Automate, Workato
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

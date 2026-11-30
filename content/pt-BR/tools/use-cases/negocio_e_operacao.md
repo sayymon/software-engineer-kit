@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Negócio e operação
-## 📝 Descrição
+## Descrição
 Operar vendas, atendimento, marketing, finanças, RH, loja virtual e cobrança.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

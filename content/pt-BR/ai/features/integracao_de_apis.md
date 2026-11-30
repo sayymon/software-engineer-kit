@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Integração de APIs
-## 📝 Descrição
+## Descrição
 Conexão de modelos e agentes a APIs e serviços de terceiros.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Conectores prontos e catálogos de integrações
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

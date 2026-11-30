@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Listas curadas (awesome)
-## 📝 Descrição
+## Descrição
 Repositórios que reúnem links e recursos selecionados por tema.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Repositórios GitHub.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[awesome|Awesome]], Free Programming Books, Public APIs
 - **Melhor custo-benefício:** [[awesome_python|Awesome Python]], Awesome Go, Awesome Node.js
 - **Qualidade máxima:** [[awesome_mcp_servers|Awesome MCP Servers]], Awesome LLM Apps, Awesome Cheatsheets
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

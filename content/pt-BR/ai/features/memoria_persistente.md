@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Memória persistente
-## 📝 Descrição
+## Descrição
 Retenção de informações entre sessões para manter contexto de longo prazo.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Arquivos de memória, bancos de conversas e armazenamento por usuário
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

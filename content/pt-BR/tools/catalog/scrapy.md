@@ -39,18 +39,18 @@ tags:
 - seguranca
 ---
 # Scrapy
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[scrapy_mantenedores|Scrapy (mantenedores)]]
 - **Website:** https://scrapy.org
 - **Preço (USD):** gratuito; BSD-3-Clause, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Framework de rastreamento e extração de páginas.
-## 🛡️ Contramedida
+## Contramedida
 Limite a taxa e proteja dados que não devem ser coletados em massa.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[rate_limiting|Rate Limiting]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[web_scraping_proxies|Coleta web e proxies]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

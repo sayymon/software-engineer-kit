@@ -41,19 +41,19 @@ tags:
 - aws
 ---
 # Amazon API Gateway
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/api-gateway/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Criação, publicação, monitoramento e proteção de APIs HTTP, REST e WebSocket. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[rate_limiting|Rate Limiting]]
 - [[api_gateway|API Gateway]]
 - [[webhook_forjado|Webhook forjado ou repetido]]
 - [[broken_access_control|Falha de controle de acesso]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -51,7 +51,7 @@ tags:
 ---
 # Midjourney
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço de geração de imagem por IA
 - **Empresa/Fabricante:** [[midjourney_inc|Midjourney Inc]]
 - **Website:** https://www.midjourney.com
@@ -61,10 +61,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.midjourney.com/pricing
 
-## 📝 Descrição
+## Descrição
 Serviço de geração de imagem por IA conhecido pela qualidade estética e estilo consistente. Opera pela web e pelo Discord. A assinatura compra tempo de GPU, dividido em modos Relax, Fast e Turbo, em vez de um número fixo de imagens. Versões recentes também geram vídeo curto a partir de imagens.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Criar imagens de alta qualidade a partir de prompts de texto, para arte conceitual, materiais de marketing, ilustração e exploração visual.
 
 ### Casos de Uso
@@ -73,7 +73,7 @@ Criar imagens de alta qualidade a partir de prompts de texto, para arte conceitu
 3. Exploração de estilos e moodboards
 4. Geração de vídeo curto a partir de imagens
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando a prioridade é qualidade estética e estilo coeso
 - Quando quer iterar rápido sobre variações visuais
 - Quando produz conteúdo visual com frequência (planos com mais GPU)
@@ -85,25 +85,25 @@ Criar imagens de alta qualidade a partir de prompts de texto, para arte conceitu
 - Quando o orçamento não cobre assinatura (não há plano gratuito)
 - Quando o caso exige vídeo longo e editável: avalie [[runway|Runway]]
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[geracao_imagem|Ferramentas de geração de imagem]]
 - **Funcionalidades:** [[geracao_de_imagem|Geração de imagem]], [[geracao_de_video|Geração de vídeo]]
 - **Casos de uso mapeados:** [[criacao_de_imagens|Criação de imagens]], [[geracao_de_conteudo|Geração de conteúdo]], [[producao_de_video|Produção de vídeo]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web (também via Discord)
 - **Integra com:** fluxo próprio na web e no Discord; sem API pública oficial ampla
 - **Requisitos:** conta Midjourney e assinatura ativa
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limite prático é o tempo de GPU do plano.
 - **Residência de dados / privacidade:** imagens públicas por padrão; privacidade só no Stealth (Pro e Mega).
 - **Offline:** não.
 - **ToS / licença:** uso comercial regido pelo ToS; empresas acima de certo faturamento precisam de plano Pro ou Mega.
 - **Outras restrições:** sem plano gratuito nem trial.
 
-## 🆚 Alternativas
+## Alternativas
 - [[stable_diffusion|Stable Diffusion]] - open source, roda local, uso comercial livre abaixo de $1M de receita
 - [[runway|Runway]] - foco em vídeo, também gera imagem
 - [[gemini|Gemini]] e [[chatgpt|ChatGPT]] - geração de imagem integrada ao chat (Nano Banana, gpt-image/DALL·E)
@@ -118,7 +118,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Sem modo offline
 - API pública limitada
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Basic:** $10/mês (cerca de 200 minutos de GPU Fast)
@@ -128,7 +128,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Anual:** 20% de desconto (Basic cai para cerca de $8/mês)
 - **Fonte:** https://www.midjourney.com/pricing (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[midjourney_inc|Midjourney Inc]]
 - **Usado em:** Arte conceitual, marketing, ilustração

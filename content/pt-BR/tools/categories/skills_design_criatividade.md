@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de design e criatividade
-## 📝 Descrição
+## Descrição
 Skills para agentes criarem interfaces, identidade visual, diagramas, vídeo e áudio.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: design-criativo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ui_ux_pro_max|UI UX Pro Max]], Awesome Design Skills, Logo Design Skill
 - **Melhor custo-benefício:** [[impeccable|Impeccable]], FFmpeg Skill, Diagram Design
 - **Qualidade máxima:** [[elevenlabs_skills|ElevenLabs Skills]], HeyGen Skills, Open Design
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

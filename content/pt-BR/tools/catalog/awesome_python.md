@@ -35,7 +35,7 @@ tags:
   - listas-curadas-awesome
 ---
 # Awesome Python
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[awesome_python_comunidade|Awesome Python (comunidade)]]
 - **Website:** https://github.com/vinta/awesome-python
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Creative Commons (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/vinta/awesome-python
-## 📝 Descrição
+## Descrição
 Bibliotecas e frameworks Python por tema.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[listas_curadas_awesome|Listas curadas (awesome)]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[awesome|Awesome]]
 - Free Programming Books
 - Public APIs
@@ -67,10 +67,10 @@ Bibliotecas e frameworks Python por tema.
 - [[awesome_mcp_servers|Awesome MCP Servers]]
 - Awesome LLM Apps
 - Awesome Cheatsheets
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Creative Commons (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/vinta/awesome-python
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[awesome_python_comunidade|Awesome Python (comunidade)]]
 - **Categorias:** [[listas_curadas_awesome|Listas curadas (awesome)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

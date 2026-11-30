@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Vector store
-## 📝 Descrição
+## Descrição
 Bancos que armazenam embeddings e respondem buscas por similaridade.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Serviço gerenciado, banco embutido ou extensão de banco relacional
 - Filtros por metadados e índices aproximados
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[pgvector|pgvector]], [[chromadb|ChromaDB]], Qdrant
 - **Melhor custo-benefício:** Weaviate, Milvus, LanceDB
 - **Qualidade máxima:** [[pinecone|Pinecone]], Azure AI Search, Vertex AI Vector Search
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

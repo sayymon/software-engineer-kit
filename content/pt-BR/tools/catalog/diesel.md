@@ -43,7 +43,7 @@ tags:
   - orm-acesso-dados
 ---
 # Diesel
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[diesel_comunidade|Diesel (comunidade)]]
 - **Website:** https://diesel.rs
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licenças MIT ou Apache-2.0 à escolha (arquivos LICENSE-MIT e LICENSE-APACHE do repositório lidos em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/diesel-rs/diesel
-## 📝 Descrição
+## Descrição
 ORM e query builder completo para Rust.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
 - ORM completo Rust: escolha quando o projeto quer mapeamento objeto-relacional com abstrações de custo zero e consultas verificadas em compile-time.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[sqlx|sqlx]]
 - [[gorm|GORM]]
 - [[prisma|Prisma]]
@@ -75,10 +75,10 @@ ORM e query builder completo para Rust.
 - [[sqlalchemy|SQLAlchemy]]
 - [[entity_framework_core|Entity Framework Core]]
 - SeaORM
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licenças MIT ou Apache-2.0 à escolha (arquivos LICENSE-MIT e LICENSE-APACHE do repositório lidos em 2026-11-26)
 - **Fonte:** https://github.com/diesel-rs/diesel
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[diesel_comunidade|Diesel (comunidade)]]
 - **Categorias:** [[orm_acesso_dados|ORM e acesso a dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

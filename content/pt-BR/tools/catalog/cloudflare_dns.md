@@ -38,7 +38,7 @@ tags:
   - dns-dominios
 ---
 # Cloudflare DNS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, SAAS
 - **Empresa/Fabricante:** [[cloudflare|Cloudflare]]
 - **Website:** https://www.cloudflare.com/application-services/products/dns/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.cloudflare.com/plans/
-## 📝 Descrição
+## Descrição
 DNS gratuito com proteção e propagação rápida.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[dns_dominios|DNS e domínios]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - DuckDNS
 - Hurricane Electric DNS
 - [[porkbun|Porkbun]]
@@ -70,10 +70,10 @@ DNS gratuito com proteção e propagação rápida.
 - [[amazon_route_53|Amazon Route 53]]
 - NS1 (IBM)
 - Azure DNS
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://www.cloudflare.com/plans/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloudflare|Cloudflare]]
 - **Categorias:** [[dns_dominios|DNS e domínios]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -871,7 +871,7 @@ tags:
   - guia-pratico
 ---
 # Como configurar code agents
-## 🎯 Objetivo
+## Objetivo
 `= this.objetivo`
 
 Resumo: `= this.descricao`
@@ -879,11 +879,11 @@ Resumo: `= this.descricao`
 Exemplo: `= this.exemplo`
 
 Grupo: `= this.grupo`
-## 🔀 Diagrama de decisão
-## 🎯 Casos de uso e variações
+## Diagrama de decisão
+## Casos de uso e variações
 
 Variações: `= this.variacoes`
-## 🧠 Práticas que melhoram o resultado do agente
+## Práticas que melhoram o resultado do agente
 Valem para qualquer agente. Cada prática aponta para a técnica que a explica.
 
 | Prática | Técnica |
@@ -897,7 +897,7 @@ Valem para qualquer agente. Cada prática aponta para a técnica que a explica.
 | Revisar o diff antes de aceitar | [[tec_revisao_de_pr]] |
 | Trabalhar em fatias pequenas | [[tec_slicing_vertical]] |
 
-## 🗺️ Skills, agentes e MCPs por raia comum
+## Skills, agentes e MCPs por raia comum
 Os agentes por papel vivem em `.agents/roles/` do repositório do kit e os MCPs em `.agents/mcp.servers.json`. É um ponto de partida: libere só o que a tarefa pede.
 
 | Raia | Skills | Agentes por papel | MCPs |
@@ -912,7 +912,7 @@ Os agentes por papel vivem em `.agents/roles/` do repositório do kit e os MCPs 
 | Liberação e monitoramento (`com_lib`, `com_mon`) | [[internal_comms]] | pm, sre, suporte | github |
 | Prontidão e decisão (`com_pro`, `com_dcs`, `com_frn`) | [[to_tickets]], [[research]], [[grilling]] | pm, tech-lead, arquiteto | github |
 
-## ⌨️ Como fazer hoje: setup, atalhos e comandos
+## Como fazer hoje: setup, atalhos e comandos
 Verificado em 2026-11-28 nas páginas oficiais listadas nas fontes. Atalhos mudam entre versões: confirme com a ajuda do próprio agente. Em todos, valide o setup com uma mudança pequena, revisada por uma pessoa, e mantenha credenciais só em variáveis de ambiente ou em um gerenciador de segredos. O arquivo de instruções deve ter os comandos de build e teste, as regras do repositório e os limites do agente.
 
 ### Claude Code
@@ -969,5 +969,5 @@ Versão: OpenCode 2. A tecla líder padrão é `Ctrl+X`.
 | Revisar | `Ctrl+X G` linha do tempo da sessão; `Ctrl+X Y` copia mensagens |
 | Desfazer | `Ctrl+X U` ou `/undo`; `Ctrl+X R` ou `/redo` |
 | Trocar contexto | `Ctrl+X M` modelos; `Ctrl+X N` nova sessão; `Esc` interrompe |
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]], [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

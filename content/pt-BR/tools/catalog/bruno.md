@@ -42,7 +42,7 @@ tags:
   - testes-documentacao-apis
 ---
 # Bruno
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[bruno_software|Bruno Software]]
 - **Website:** https://www.usebruno.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/usebruno/bruno
-## 📝 Descrição
+## Descrição
 Cliente de API offline com coleções em arquivos versionáveis no Git.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[testes_documentacao_apis|Testes e documentação de APIs]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Hoppscotch
 - HTTPie
 - [[insomnia|Insomnia]]
@@ -74,10 +74,10 @@ Cliente de API offline com coleções em arquivos versionáveis no Git.
 - [[postman|Postman]]
 - SwaggerHub
 - [[readme|ReadMe (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/usebruno/bruno
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bruno_software|Bruno Software]]
 - **Categorias:** [[testes_documentacao_apis|Testes e documentação de APIs]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

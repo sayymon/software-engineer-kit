@@ -69,7 +69,7 @@ tags:
 ---
 # Kiro IDE
 
-## 📋 Informações
+## Informações
 - **Tipo:** Tecnológico
 - **Área:** Engenharia de Software
 - **Nível de Domínio:** Iniciante
@@ -78,7 +78,7 @@ tags:
 - **Relevância Atual:** Sim
 - **Desenvolvedor:** Amazon Web Services (AWS)
 
-## 📖 Descrição
+## Descrição
 
 Kiro é uma IDE agêntica (agentic IDE) desenvolvida pela AWS que revoluciona o desenvolvimento de software através de uma abordagem estruturada chamada "spec-driven development". Diferente de outras IDEs com IA que apenas fornecem autocomplete ou geram código a partir de prompts, o Kiro atua como um co-desenvolvedor autônomo que transforma ideias em linguagem natural em especificações claras, design estruturado e código pronto para produção.
 
@@ -95,7 +95,7 @@ Uma IDE agêntica usa agentes de IA autônomos que podem:
 
 **"From Vibe Code to Viable Code"** - O Kiro enfatiza planejamento antecipado através de especificações, documentos de design e implementação estruturada antes de escrever código.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 
 ### Principais Casos de Uso
 1. **Desenvolvimento Spec-Driven**: Transformar requisitos em especificações formais antes de codificar
@@ -105,37 +105,37 @@ Uma IDE agêntica usa agentes de IA autônomos que podem:
 5. **Integração com Ferramentas**: Powers e MCP para conectar com APIs e serviços
 
 ### Quando Usar
-- ✅ Projetos que precisam de documentação clara
-- ✅ Times ágeis com user stories bem definidas
-- ✅ Desenvolvimento de MVPs estruturados
-- ✅ Projetos que exigem manutenibilidade
-- ✅ Quando você quer código pronto para produção, não apenas protótipos
+- Projetos que precisam de documentação clara
+- Times ágeis com user stories bem definidas
+- Desenvolvimento de MVPs estruturados
+- Projetos que exigem manutenibilidade
+- Quando você quer código pronto para produção, não apenas protótipos
 
 ### Quando NÃO Usar
-- ❌ Scripts rápidos e descartáveis
-- ❌ Quando você só precisa de autocomplete simples
-- ❌ Projetos sem requisitos claros
+- Scripts rápidos e descartáveis
+- Quando você só precisa de autocomplete simples
+- Projetos sem requisitos claros
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[ide_ia|IDE com IA]], [[agente_codigo|Agente de código]]
 - **Funcionalidades:** [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[tool_use_funcionalidade|Tool use]], [[mcp|MCP]], [[automacao_de_workflow|Automação de workflow]]
 - **Casos de uso mapeados:** [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[automacao_de_desenvolvimento|Automação de desenvolvimento]], [[construcao_de_agentes|Construção de agentes]]
 - **Modelos:** [[claude_opus_5_5|Claude Opus 5.5]], [[claude_sonnet_5_5|Claude Sonnet 5.5]], [[gpt_5_6_sol|GPT-5.6 Sol]], [[gpt_6_2_sol|GPT-6.2 Sol]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macOS, Windows, Linux (aplicativo desktop baseado em VS Code OSS)
 - **Integra com:** modelos da OpenAI (GPT-5.6) e da Anthropic [[claude|Claude]]; servidores MCP (Model Context Protocol); powers e hooks
 - **Requisitos:** conta Kiro; macOS, Windows ou Linux
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** depende do modelo selecionado; uso consome créditos, com allowance mensal por plano
 - **Residência de dados / privacidade:** código enviado aos serviços de IA; controles corporativos no plano Enterprise
 - **Offline:** não
 - **ToS / licença:** uso sob os termos do Kiro / AWS
 - **Outras restrições:** modelos diferentes consomem créditos em taxas diferentes; plano Free com 50 créditos/mês
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Gratuito:** Free $0/mês, 50 créditos/mês
@@ -144,7 +144,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Add-on:** créditos extras nos planos pagos
 - **Fonte:** https://kiro.dev/pricing/ (verificado em 2026-11-20)
 
-## 🧩 Conceitos Fundamentais
+## Conceitos Fundamentais
 
 ### 1. Spec-Driven Development (Desenvolvimento Orientado a Especificações)
 
@@ -282,20 +282,20 @@ user config < workspace1 < workspace2 < ...
 - Comunica via protocolo MCP
 - Exemplos: GitHub API, Jira, Confluence, AWS, etc.
 
-## 🔄 MCP vs Powers - Qual a Diferença?
+## MCP vs Powers - Qual a Diferença?
 
 ### MCP Server (Nível Baixo - Ferramentas)
 
 **O que é**: Servidor que fornece ferramentas individuais para o Kiro usar.
 
 **Características**:
-- ✅ Fornece ferramentas específicas (ex: criar issue, buscar PR)
-- ✅ Requer configuração manual no `mcp.json`
-- ✅ Sempre ativo quando configurado
-- ✅ Ferramentas aparecem diretamente no Kiro
-- ❌ Não inclui contexto ou documentação
-- ❌ Não tem steering files
-- ❌ Não tem ativação automática
+- Fornece ferramentas específicas (ex: criar issue, buscar PR)
+- Requer configuração manual no `mcp.json`
+- Sempre ativo quando configurado
+- Ferramentas aparecem diretamente no Kiro
+- Não inclui contexto ou documentação
+- Não tem steering files
+- Não tem ativação automática
 
 **Exemplo - MCP GitHub**:
 ```json
@@ -326,13 +326,13 @@ user config < workspace1 < workspace2 < ...
 **O que é**: Pacote completo que combina MCP servers + documentação + steering files + workflows.
 
 **Características**:
-- ✅ Inclui MCP servers (ferramentas)
-- ✅ Inclui POWER.md (documentação completa)
-- ✅ Inclui steering files (melhores práticas)
-- ✅ Inclui workflows (como usar)
-- ✅ Ativação automática por keywords
-- ✅ Carrega contexto on-demand (não sobrecarrega)
-- ✅ Instalação simplificada
+- Inclui MCP servers (ferramentas)
+- Inclui POWER.md (documentação completa)
+- Inclui steering files (melhores práticas)
+- Inclui workflows (como usar)
+- Ativação automática por keywords
+- Carrega contexto on-demand (não sobrecarrega)
+- Instalação simplificada
 
 **Exemplo - Power Postman**:
 ```
@@ -400,17 +400,17 @@ Kiro: *detecta keyword "API"*
 ### Quando Usar Cada Um?
 
 #### Use MCP Server quando:
-- ✅ Você já conhece bem a ferramenta
-- ✅ Precisa apenas de acesso às APIs
-- ✅ Vai criar seu próprio power customizado
-- ✅ Quer controle total da configuração
+- Você já conhece bem a ferramenta
+- Precisa apenas de acesso às APIs
+- Vai criar seu próprio power customizado
+- Quer controle total da configuração
 
 #### Use Power quando:
-- ✅ Quer começar rápido
-- ✅ Precisa de melhores práticas
-- ✅ Quer workflows prontos
-- ✅ Prefere ativação automática
-- ✅ Quer documentação integrada
+- Quer começar rápido
+- Precisa de melhores práticas
+- Quer workflows prontos
+- Prefere ativação automática
+- Quer documentação integrada
 
 ### Estrutura Técnica
 
@@ -520,7 +520,7 @@ MCP Server          Power
 **MCP** = Tijolo
 **Power** = Casa pronta com manual do proprietário
 
-## 🛠️ Arquitetura e Componentes
+## Arquitetura e Componentes
 
 ### Baseado em VS Code OSS
 - IDE completa, não apenas plugin
@@ -557,7 +557,7 @@ MCP Server          Power
 - Define comportamentos específicos
 - **Quando usar**: Padrões recorrentes de tarefas
 
-## 📚 Recursos e Ferramentas
+## Recursos e Ferramentas
 
 ### Chat Context
 - `#File`: Referenciar arquivo específico
@@ -579,7 +579,7 @@ MCP Server          Power
 - `readCode`: Ler código com análise AST
 - `editCode`: Editar código com AST
 
-## 🔗 Relacionamentos
+## Relacionamentos
 
 ### Pré-requisitos
 - VS Code - Familiaridade com VS Code
@@ -610,7 +610,7 @@ MCP Server          Power
 - Node.js - Runtime JavaScript
 - [[aws|AWS]] - Serviços cloud
 
-## 📝 Notas Importantes
+## Notas Importantes
 
 ### Pricing (Preços)
 - **Free:** $0/mês, 50 créditos/mês
@@ -626,7 +626,7 @@ MCP Server          Power
 - Curva de aprendizado para spec-driven
 - Necessita disciplina para manter specs
 
-## 📚 Recursos para Aprofundamento
+## Recursos para Aprofundamento
 
 ### Documentação Oficial
 - [Kiro Docs](https://kiro.dev/docs/) - Documentação completa

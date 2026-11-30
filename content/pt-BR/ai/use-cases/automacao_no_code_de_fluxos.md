@@ -184,39 +184,39 @@ tags:
   - ia
 ---
 # Automação no-code de fluxos
-## 📝 Descrição
+## Descrição
 Encadear aplicativos e IA em fluxos sem escrever um serviço dedicado.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Fluxo entre formulário, planilha e chat
 - Rotina que gera conteúdo e publica
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[human_in_the_loop_funcionalidade|Human in the loop]] - Pontos de aprovação ou correção humana dentro de um fluxo automatizado.
-## ✅ Recomendações
+## Recomendações
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
 - [[immich|Immich]] - Faixa custo-benefício em [[aplicativos_self_hosted|Aplicativos self-hosted]].
 - [[airtable|Airtable]] - Faixa custo-benefício em [[formularios_bancos_no_code|Formulários e bancos no-code]].
 - [[coolify|Coolify]] - Faixa qualidade máxima em [[aplicativos_self_hosted|Aplicativos self-hosted]].
 - [[retool|Retool]] - Faixa qualidade máxima em [[formularios_bancos_no_code|Formulários e bancos no-code]].
-## 🧬 Variações
+## Variações
 - **Gatilho e ação** (`nocode-gatilho-acao`): Evento em um app dispara ação em outro. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Plataforma de fluxos na nuvem; Escala típica: Dezenas de fluxos simples; Tipo de gatilho: Evento de um aplicativo.
 - **IA dentro do fluxo** (`nocode-ia-no-fluxo`): Classificar, resumir ou extrair no meio do processo. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[saida_estruturada|Saída estruturada]]. Mais barata: Node-RED, Activepieces, [[ollama|Ollama]]. Custo-benefício: [[n8n|n8n]], Pipedream, [[gemini|Gemini]]. Qualidade máxima: Zapier, [[claude|Claude AI]], [[chatgpt|ChatGPT]]. Por que difere do caso: Muda Tipo de gatilho para evento seguido de classificação ou resumo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Plataforma de fluxos com nó de modelo; Escala típica: Centenas de execuções por dia; Tipo de gatilho: Evento seguido de classificação ou resumo.
 - **Automação auto-hospedada** (`nocode-autohospedado`): Fluxos em servidor próprio para dados sensíveis. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Node-RED, Activepieces, Windmill. Custo-benefício: [[n8n|n8n]], [[coolify|Coolify]], Portainer. Qualidade máxima: [[temporal|Temporal]], Apache Airflow, Prefect. Por que difere do caso: Muda Tipo de gatilho para webhook interno e agenda: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Docker Compose do n8n na infraestrutura própria; Escala típica: Dados sensíveis em servidor próprio; Tipo de gatilho: Webhook interno e agenda.
 - **Formulários e dados** (`nocode-formularios-dados`): Captura e armazenamento de respostas. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[nocodb|NocoDB]], Baserow, Formbricks. Custo-benefício: [[airtable|Airtable]], Tally, Typeform. Qualidade máxima: [[retool|Retool]], Microsoft Power Apps, OutSystems. Por que difere do caso: Muda Tipo de gatilho para envio de formulário: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Aplicativo de formulário com banco; Escala típica: Respostas coletadas continuamente; Tipo de gatilho: Envio de formulário.
 - **Aprovação humana** (`nocode-aprovacao-humana`): Etapas que pausam para aprovação. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[human_in_the_loop_funcionalidade|Human in the loop]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Plataforma de fluxos com notificação; Escala típica: Solicitações diárias em equipe; Tipo de gatilho: Resposta de uma pessoa aprovadora.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** Activepieces, Node-RED, Windmill
 - **Custo-benefício:** [[n8n|n8n]], Make, Pipedream
 - **Qualidade máxima:** Zapier, Power Automate, Workato
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Plataformas cobram por execução e o custo por fluxo decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[automacao_e_integracoes|Automação e integrações]]

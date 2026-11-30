@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # E-commerce e lojas
-## 📝 Descrição
+## Descrição
 Plataformas para montar e operar lojas virtuais.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[medusa|Medusa]], WooCommerce, PrestaShop
 - **Melhor custo-benefício:** [[shopify|Shopify]], Nuvemshop, BigCommerce
 - **Qualidade máxima:** [[adobe_commerce|Adobe Commerce]], Salesforce Commerce Cloud, VTEX
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

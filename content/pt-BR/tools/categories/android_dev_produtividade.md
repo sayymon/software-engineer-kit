@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Android para dev e produtividade
-## 📝 Descrição
+## Descrição
 Aplicativos para ter no Android para programar, anotar e organizar tarefas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Aplicativos por dispositivo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[termux|Termux]], Joplin, GitHub Mobile
 - **Melhor custo-benefício:** [[obsidian|Obsidian (ferramenta)]], Todoist, Tasker
 - **Qualidade máxima:** [[termius|Termius]], [[notion|Notion]], [[n_1password|1Password]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

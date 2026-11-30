@@ -101,12 +101,12 @@ tags:
   - ferramenta
 ---
 # Startup SaaS inicial (pequena empresa)
-## 📝 Descrição
+## Descrição
 Lançar um produto SaaS com pouca equipe, usando pilha moderna, PaaS, autenticação, pagamentos e agente de código para ganhar velocidade.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Construir o primeiro MVP
 - Validar o produto com poucos clientes
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[frameworks_frontend_web|Frameworks de frontend web]] - interface do produto
 - [[frameworks_backend|Frameworks de backend]] - API e regras de negócio
 - [[banco_relacional|Banco relacional]] - dados do produto
@@ -114,26 +114,26 @@ Lançar um produto SaaS com pouca equipe, usando pilha moderna, PaaS, autentica�
 - [[autenticacao_identidade|Autenticação e identidade]] - login e contas
 - [[pagamentos|Pagamentos]] - cobrança dos clientes
 - [[agente_codigo|Agente de código]] - mais velocidade para um time pequeno
-## ✅ Recomendações
+## Recomendações
 - [[react|React]] - biblioteca de interface mais difundida
 - [[postgresql|PostgreSQL]] - banco relacional robusto e gratuito
 - [[vercel|Vercel]] - deploy simples para aplicações web
 - [[stripe|Stripe]] - pagamentos e cobrança com documentação sólida
 - [[claude_code|Claude-Code]] - agente de código no terminal
-## 🧬 Variações
+## Variações
 - **Stack do MVP** (`saas-stack-mvp`): Frontend, backend e banco para lançar rápido. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Startup em fase inicial; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de requisições por segundo no lançamento.
 - **Deploy, autenticação e cobrança** (`saas-deploy-auth-pagamento`): PaaS, login e pagamento recorrente. Funcionalidades: [[deploy_gerenciado|Deploy gerenciado]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[coolify|Coolify]], Dokku, CapRover. Custo-benefício: [[render|Render]], Railway, Fly.io. Qualidade máxima: [[vercel|Vercel]], Heroku, Platform.sh. Por que difere do caso: Muda Volume típico para centenas de assinantes pagantes: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Startup em fase inicial; Regulação aplicável: LGPD e Código de Defesa do Consumidor (não verificado); Volume típico: Centenas de assinantes pagantes.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[javalin|Javalin]], Hono, Gin
 - **Custo-benefício:** [[spring_boot|Spring Boot]], [[fastapi|FastAPI]], NestJS
 - **Qualidade máxima:** [[asp_net_core|ASP.NET Core]], [[spring_cloud|Spring Cloud]], [[ruby_on_rails|Ruby on Rails]]
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. No início a velocidade importa, mas escolher peças portáveis evita refazer a base quando o produto crescer.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pequena empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

@@ -42,7 +42,7 @@ tags:
   - clientes-http-api
 ---
 # ky
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[ky_comunidade|ky (comunidade)]]
 - **Website:** https://github.com/sindresorhus/ky
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sindresorhus/ky
-## 📝 Descrição
+## Descrição
 Cliente HTTP pequeno sobre fetch.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[clientes_http_api|Clientes HTTP e API]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - ofetch
 - got
 - [[axios|Axios]]
@@ -74,10 +74,10 @@ Cliente HTTP pequeno sobre fetch.
 - [[okhttp|OkHttp]]
 - Retrofit
 - reqwest
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sindresorhus/ky
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ky_comunidade|ky (comunidade)]]
 - **Categorias:** [[clientes_http_api|Clientes HTTP e API]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

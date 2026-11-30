@@ -42,7 +42,7 @@ tags:
   - orm-acesso-dados
 ---
 # GORM
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[gorm_comunidade|GORM (comunidade)]]
 - **Website:** https://gorm.io
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo LICENSE do repositório lido em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/go-gorm/gorm
-## 📝 Descrição
+## Descrição
 ORM convencional e completo para Go.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
 - ORM convencional Go: escolha quando o projeto quer associações, hooks, eager loading, transações e migrações automáticas no ORM mais difundido do ecossistema.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** go
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[sqlx|sqlx]]
 - [[diesel|Diesel]]
 - [[prisma|Prisma]]
@@ -75,10 +75,10 @@ ORM convencional e completo para Go.
 - [[entity_framework_core|Entity Framework Core]]
 - ent
 - sqlc
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo LICENSE do repositório lido em 2026-11-26)
 - **Fonte:** https://github.com/go-gorm/gorm
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gorm_comunidade|GORM (comunidade)]]
 - **Categorias:** [[orm_acesso_dados|ORM e acesso a dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

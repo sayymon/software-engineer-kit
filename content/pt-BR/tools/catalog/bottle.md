@@ -41,7 +41,7 @@ tags:
   - web-python
 ---
 # Bottle
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[bottle_comunidade|Bottle (comunidade)]]
 - **Website:** https://bottlepy.org
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/bottlepy/bottle
-## 📝 Descrição
+## Descrição
 Microframework Python em um único arquivo.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Flask
 - Starlette
 - [[fastapi|FastAPI]]
@@ -73,10 +73,10 @@ Microframework Python em um único arquivo.
 - [[django|Django]]
 - Django REST Framework
 - Wagtail
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/bottlepy/bottle
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bottle_comunidade|Bottle (comunidade)]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

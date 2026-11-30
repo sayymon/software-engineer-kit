@@ -46,7 +46,7 @@ tags:
   - segredos
 ---
 # GitGuardian
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA
 - **Empresa/Fabricante:** [[gitguardian_sas|GitGuardian SAS]]
 - **Website:** https://www.gitguardian.com/
@@ -55,32 +55,32 @@ tags:
 - **Preço (USD):** Plano gratuito com até 25 desenvolvedores (página de preços lida em 2026-11-23); planos Growth e Enterprise sob consulta (não verificado)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://www.gitguardian.com/pricing
-## 📝 Descrição
+## Descrição
 Plataforma de detecção e remediação de segredos em repositórios, CI/CD e contêineres, com monitoramento de segredos públicos e CLI ggshield para hooks de commit.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Equipes que querem painel, fluxos de remediação e integração com Slack e Jira.
 - Times pequenos (até 25 devs) que cabem no plano gratuito.
 ### Quando NÃO utilizar
 - Quando a varredura pontual em CI com ferramenta open source basta: [[trufflehog|TruffleHog]] atende.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli, api, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** seguranca
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito limitado a 25 desenvolvedores e 10 mil chamadas de API por mês
 - Growth e Enterprise sem preço público
-## 🆚 Alternativas
+## Alternativas
 - [[trufflehog|TruffleHog]]
 - Gitleaks
 - GitHub Advanced Security
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Plano gratuito com até 25 desenvolvedores (página de preços lida em 2026-11-23); planos Growth e Enterprise sob consulta (não verificado)
 - **Fonte:** https://www.gitguardian.com/pricing
-## 📚 Documentação
+## Documentação
 - https://www.gitguardian.com/pricing
 - https://docs.gitguardian.com/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gitguardian_sas|GitGuardian SAS]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]], [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Casos de uso:** [[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]], [[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]], [[resposta_a_incidentes|Resposta a incidentes]]

@@ -53,40 +53,40 @@ tags:
   - llm
 ---
 # Gemini 4 Neon
-## 📋 Informações Básicas
+## Informações Básicas
 - **Família:** Gemini
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-11-18
 - **Status:** ativo
 - **ID na API:** gemini-4-neon
 - **Disponibilidade:** api, assinatura
-## 📝 Descrição
+## Descrição
 Inteligência de nível de fronteira com conclusão rápida de tarefas em engenharia de software, trabalho de conhecimento e ciência.
-## ⚙️ Especificações
+## Especificações
 - **Janela de contexto:** 1.048.576 tokens
 - **Saída máxima:** 65.536 tokens
 - **Modalidades de entrada:** texto, imagem, audio, video, pdf
 - **Modalidades de saída:** texto
 - **Licença:** Proprietária
-## 💰 Preço (USD por 1M tokens)
+## Preço (USD por 1M tokens)
 - **Entrada:** US$ 3,00
 - **Saída:** US$ 15,00
 - **Cache:** US$ 0,15
 - **Fonte:** https://ai.google.dev/gemini-api/docs/pricing (verificado em 2026-11-20)
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Programação e agentes que precisam de resposta rápida
 - Trabalho de conhecimento multimodal
 ### Quando NÃO utilizar
 - Orçamento apertado em volume (use Hydrogen ou Flash)
-## 🧩 Casos de uso e funcionalidades
+## Casos de uso e funcionalidades
 - **Casos de uso:** [[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]], [[programacao_em_par|Programação em par]], [[analise_de_documentos_e_imagens|Análise de documentos e imagens]], [[pesquisa_aprofundada|Pesquisa aprofundada]]
 - **Funcionalidades:** [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]], [[uso_de_computador|Uso de computador]]
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]]
-## 🆚 Alternativas
+## Alternativas
 - [[claude_opus_5_5|Claude Opus 5.5]] - alternativa de outro fornecedor
 - [[gpt_6_2_sol|GPT-6.2 Sol]] - alternativa de outro fornecedor
 - [[gemini_4_hydrogen|Gemini 4 Hydrogen]] - mesma família
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Ferramentas:** [[gemini|Gemini]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

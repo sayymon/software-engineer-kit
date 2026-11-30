@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Vida pessoal
-## 📝 Descrição
+## Descrição
 Cenários de pessoa física: finanças, estudos, saúde, casa, viagem e privacidade.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

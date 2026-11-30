@@ -66,7 +66,7 @@ tags:
 ---
 # NotebookLM
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Assistente de pesquisa ancorado nas suas fontes (grounded RAG)
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://notebooklm.google
@@ -76,10 +76,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://notebooklm.google/
 
-## 📝 Descrição
+## Descrição
 Assistente de pesquisa do Google que responde com base apenas nas fontes que você carrega (PDFs, documentos, sites, vídeos). Gera resumos, respostas com citações para os trechos de origem, guias de estudo e Audio Overviews (visões em áudio no estilo podcast). Também aparece como Gemini Notebook. Reduz alucinação ao limitar o modelo ao seu material.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Estudar e extrair respostas de um conjunto de documentos próprios, com citações para a fonte, resumos e áudio, mantendo o modelo ancorado no seu material.
 
 ### Casos de Uso
@@ -88,7 +88,7 @@ Estudar e extrair respostas de um conjunto de documentos próprios, com citaçõ
 3. Audio Overviews para revisar conteúdo em áudio
 4. Organização de pesquisa por notebook
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando quer respostas ancoradas nos seus próprios documentos
 - Quando precisa de citações apontando para o trecho de origem
 - Quando quer resumir e estudar material extenso
@@ -100,26 +100,26 @@ Estudar e extrair respostas de um conjunto de documentos próprios, com citaçõ
 - Quando precisa montar RAG customizado em produto próprio: use [[llamaindex|LlamaIndex]] ou [[langchain|LangChain]]
 - Quando precisa de uso offline
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[pesquisa_busca|Pesquisa e busca]], [[rag_categoria|Ferramentas de RAG]]
 - **Funcionalidades:** [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[busca_semantica|Busca semântica]], [[geracao_de_texto|Geração de texto]], [[geracao_de_audio|Geração de áudio]], [[multimodal|Multimodal]]
 - **Casos de uso mapeados:** [[resumo_de_documentos|Resumo de documentos]], [[pesquisa_aprofundada|Pesquisa aprofundada]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[chat_e_assistente_geral|Chat e assistente geral]]
 - **Modelos:** [[gemini_3_8_flash|Gemini 3.8 Flash]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, ios, android
 - **Integra com:** ecossistema Google (Drive, Docs); usa modelos [[gemini|Gemini]]
 - **Requisitos:** conta Google; Plus via assinaturas Google AI
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** baseado nas fontes carregadas; limites maiores no Plus.
 - **Residência de dados / privacidade:** processamento na nuvem Google; regido pelo ToS.
 - **Offline:** não.
 - **ToS / licença:** serviço Google sob ToS.
 - **Outras restrições:** respostas limitadas às fontes carregadas; Plus só via assinaturas Google AI.
 
-## 🆚 Alternativas
+## Alternativas
 - [[perplexity|Perplexity]] - pesquisa com fontes da web aberta
 - [[chatgpt|ChatGPT]] - chat geral com upload de arquivos
 - [[llamaindex|LlamaIndex]] e [[langchain|LangChain]] - RAG customizado em produto próprio
@@ -135,7 +135,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Plus atrelado a assinaturas Google AI
 - Sem modo offline
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Gratuito:** $0 com conta Google
@@ -143,7 +143,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Workspace e Enterprise:** opções por usuário ou licença
 - **Fonte:** https://notebooklm.google/ (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[google|Google]]
 - **Usado em:** Estudo e pesquisa sobre documentos próprios

@@ -40,7 +40,7 @@ tags:
   - frontend-web
 ---
 # Svelte
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[svelte_comunidade|Svelte (comunidade)]]
 - **Website:** https://svelte.dev
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sveltejs/svelte
-## 📝 Descrição
+## Descrição
 Compilador de componentes com pouca sobrecarga em tempo de execução.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_frontend_web|Frameworks de frontend web]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - SolidJS
 - Astro
 - [[react|React]]
@@ -72,10 +72,10 @@ Compilador de componentes com pouca sobrecarga em tempo de execução.
 - [[angular|Angular]]
 - Nuxt
 - SvelteKit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sveltejs/svelte
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[svelte_comunidade|Svelte (comunidade)]]
 - **Categorias:** [[frameworks_frontend_web|Frameworks de frontend web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

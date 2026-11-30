@@ -37,7 +37,7 @@ tags:
   - rh-folha
 ---
 # Workday HCM
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[workday_inc|Workday Inc]]
 - **Website:** https://www.workday.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.workday.com/en-us/products/human-capital-management/overview.html)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 RH e finanças corporativos em nuvem.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[rh_folha|RH e folha]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[orangehrm|OrangeHRM]]
 - Frappe HR
 - Jorani
@@ -69,10 +69,10 @@ RH e finanças corporativos em nuvem.
 - Deel
 - SAP SuccessFactors
 - ADP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.workday.com/en-us/products/human-capital-management/overview.html)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[workday_inc|Workday Inc]]
 - **Categorias:** [[rh_folha|RH e folha]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

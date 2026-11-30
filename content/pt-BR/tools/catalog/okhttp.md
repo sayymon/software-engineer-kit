@@ -42,7 +42,7 @@ tags:
   - clientes-http-api
 ---
 # OkHttp
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[block_inc|Block Inc]]
 - **Website:** https://square.github.io/okhttp/
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/square/okhttp
-## 📝 Descrição
+## Descrição
 Cliente HTTP padrão no Android e JVM.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[clientes_http_api|Clientes HTTP e API]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** kotlin, java
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[ky|ky]]
 - ofetch
 - got
@@ -74,10 +74,10 @@ Cliente HTTP padrão no Android e JVM.
 - HTTPX
 - Retrofit
 - reqwest
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/square/okhttp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[block_inc|Block Inc]]
 - **Categorias:** [[clientes_http_api|Clientes HTTP e API]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

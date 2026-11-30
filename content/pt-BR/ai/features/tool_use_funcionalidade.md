@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Tool use
-## 📝 Descrição
+## Descrição
 Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Function calling nas APIs e ferramentas do agente
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

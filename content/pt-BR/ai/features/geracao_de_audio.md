@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Geração de áudio
-## 📝 Descrição
+## Descrição
 Síntese de fala, música e efeitos sonoros.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Vozes sintéticas e clonadas com controle de estilo
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

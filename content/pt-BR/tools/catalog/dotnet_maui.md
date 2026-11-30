@@ -44,7 +44,7 @@ tags:
   - mobile-multiplataforma
 ---
 # dotNET MAUI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://dotnet.microsoft.com/apps/maui
@@ -53,23 +53,23 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo LICENSE.txt do repositório dotnet/maui lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/dotnet/maui
-## 📝 Descrição
+## Descrição
 Sucessor do Xamarin.Forms: apps nativos multiplataforma em C# e XAML para Android, iOS, macOS e Windows, sobre o .NET.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa de qualidade máxima em [[frameworks_desktop|Frameworks de desktop]] e em [[frameworks_mobile|Frameworks de mobile]]; filtre pela linguagem do projeto no kit.
 - Escolha quando o requisito é o máximo de recursos e o time já trabalha com C# e .NET.
 - Um código C# para as quatro plataformas, com controles abertos do Community Toolkit e do Syncfusion Toolkit no template padrão.
 ### Quando NÃO utilizar
 - Quando o alvo inclui Linux desktop: .NET MAUI não cobre Linux; veja [[javafx|JavaFX (OpenJFX)]], [[qt|Qt]] ou [[electron|Electron]].
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, windows, macos, cli
 - **Linguagens:** csharp
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem suporte a Linux desktop: alvos oficiais são Android, iOS, macOS e Windows
-## 🆚 Alternativas
+## Alternativas
 - [[flutter|Flutter]]
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
 - [[tauri|Tauri]]
@@ -80,10 +80,10 @@ Sucessor do Xamarin.Forms: apps nativos multiplataforma em C# e XAML para Androi
 - Expo
 - Compose Multiplatform
 - Avalonia UI
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo LICENSE.txt do repositório dotnet/maui lido em 2026-11-27)
 - **Fonte:** https://github.com/dotnet/maui
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[frameworks_mobile|Frameworks de mobile]], [[frameworks_desktop|Frameworks de desktop]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

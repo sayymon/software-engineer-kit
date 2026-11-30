@@ -17,8 +17,8 @@ tags:
 - ferramenta
 ---
 # SCA e resposta a CVE
-## 📝 Descrição
+## Descrição
 Inventário, detecção e correção de vulnerabilidades em dependências.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -38,7 +38,7 @@ tags:
   - prompts-agentes-repos
 ---
 # Awesome ChatGPT Prompts
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[awesome_chatgpt_prompts_comunidade|Awesome ChatGPT Prompts (comunidade)]]
 - **Website:** https://github.com/f/awesome-chatgpt-prompts
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/f/awesome-chatgpt-prompts
-## 📝 Descrição
+## Descrição
 Coleção de prompts prontos para papéis e tarefas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[prompts_agentes_repos|Prompts e agentes]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Prompt Engineering Guide
 - System Prompts and Models of AI Tools
 - [[autogen|AutoGen]]
@@ -70,10 +70,10 @@ Coleção de prompts prontos para papéis e tarefas.
 - [[openhands|OpenHands]]
 - [[langgraph|LangGraph]]
 - [[crewai|CrewAI]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/f/awesome-chatgpt-prompts
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[awesome_chatgpt_prompts_comunidade|Awesome ChatGPT Prompts (comunidade)]]
 - **Categorias:** [[prompts_agentes_repos|Prompts e agentes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

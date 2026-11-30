@@ -41,7 +41,7 @@ tags:
   - registro-gateway-mcp
 ---
 # MetaMCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SOFTWARE
 - **Empresa/Fabricante:** [[metamcp_comunidade|MetaMCP (comunidade)]]
 - **Website:** https://github.com/metatool-ai/metamcp
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/metatool-ai/metamcp
-## 📝 Descrição
+## Descrição
 Agregador e gateway de MCP self-hosted com namespaces.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[registro_gateway_mcp|Registro e gateway de MCP]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** self-hosted, cloud, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - mcp-proxy
 - Docker MCP Gateway
 - [[composio|Composio]]
@@ -73,10 +73,10 @@ Agregador e gateway de MCP self-hosted com namespaces.
 - [[kong_ai_gateway|Kong AI Gateway]]
 - Portkey
 - Amazon Bedrock AgentCore Gateway
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/metatool-ai/metamcp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[metamcp_comunidade|MetaMCP (comunidade)]]
 - **Categorias:** [[registro_gateway_mcp|Registro e gateway de MCP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

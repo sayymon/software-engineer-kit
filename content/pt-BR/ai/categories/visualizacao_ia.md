@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Visualização com IA
-## 📝 Descrição
+## Descrição
 Ferramentas que transformam texto e dados em diagramas, infográficos e visuais.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Geração de visuais a partir de notas ou descrições
 - Exportação para apresentações e documentos
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mermaid|Mermaid]], [[excalidraw|Excalidraw (ferramenta)]], draw.io
 - **Melhor custo-benefício:** [[napkin|Napkin]], Miro, [[lucidchart|Lucidchart]]
 - **Qualidade máxima:** [[figma|Figma]], Microsoft Visio, Whimsical
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

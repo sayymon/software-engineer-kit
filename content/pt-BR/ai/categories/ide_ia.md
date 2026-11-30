@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # IDE com IA
-## 📝 Descrição
+## Descrição
 Editores de código com assistência de IA integrada para autocomplete, chat e edição em múltiplos arquivos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Extensão ou fork de editor com modelos selecionáveis
 - Contexto do projeto indexado e regras por repositório
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Zed, Continue, [[visual_studio_code|Visual Studio Code]]
 - **Melhor custo-benefício:** [[cursor|Cursor]], [[github_copilot|GitHub Copilot]], Windsurf
 - **Qualidade máxima:** [[kiro_ide|Kiro-IDE]], JetBrains Junie, Google Antigravity
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

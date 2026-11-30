@@ -86,11 +86,11 @@ Fila especial para mensagens que falharam apos multiplas tentativas de processam
 - [[retry_backoff_exponencial|Retry]]
 - [[inbox_idempotent_consumer|Idempotencia]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

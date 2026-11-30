@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Avaliação de qualidade
-## 📝 Descrição
+## Descrição
 Medição da qualidade das respostas com testes, métricas e juízes automáticos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Suítes de testes de prompts e avaliações em lote
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -42,7 +42,7 @@ tags:
   - mobile-multiplataforma
 ---
 # Flutter
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://flutter.dev
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/flutter/flutter
-## 📝 Descrição
+## Descrição
 Toolkit de UI multiplataforma em Dart com renderização própria.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_mobile|Frameworks de mobile]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, cli
 - **Linguagens:** dart
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[capacitor|Capacitor]]
 - NativeScript
 - Quasar
@@ -74,10 +74,10 @@ Toolkit de UI multiplataforma em Dart com renderização própria.
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
 - dotNET MAUI
 - Compose Multiplatform
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/flutter/flutter
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[frameworks_mobile|Frameworks de mobile]], [[frameworks_desktop|Frameworks de desktop]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

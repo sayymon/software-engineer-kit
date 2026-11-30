@@ -100,38 +100,38 @@ tags:
   - ferramenta
 ---
 # Varejo omnichannel (média empresa)
-## 📝 Descrição
+## Descrição
 Integrar loja física e online com catálogo único, estoque, pagamentos, CRM e busca eficiente no site.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Unificar estoque entre lojas e e-commerce
 - Personalizar a oferta com dados de clientes
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[ecommerce_lojas|E-commerce e lojas]] - vitrine e checkout
 - [[erp|ERP]] - estoque e financeiro integrados
 - [[crm|CRM]] - histórico do cliente
 - [[pagamentos|Pagamentos]] - adquirência e meios locais
 - [[busca_analitico|Busca e analítico]] - busca no catálogo
 - [[bi_dashboards|BI e dashboards]] - indicadores por canal
-## ✅ Recomendações
+## Recomendações
 - [[shopify|Shopify]] - e-commerce escalável com ecossistema de apps
 - [[odoo_community|Odoo Community]] - ERP modular com núcleo open source
 - [[hubspot_crm|HubSpot CRM]] - CRM com camada gratuita para começar
 - [[adyen|Adyen]] - pagamentos unificados online e presenciais
 - [[algolia|Algolia]] - busca rápida no catálogo
-## 🧬 Variações
+## Variações
 - **Loja, estoque e CRM** (`omni-loja-estoque-crm`): Plataforma de e-commerce integrada a ERP e CRM. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Rede de varejo de médio porte; Regulação aplicável: Código de Defesa do Consumidor e legislação fiscal (não verificado); Volume típico: Milhares de pedidos por dia.
 - **Busca e pagamento** (`omni-busca-pagamento`): Busca de produto, pagamento e painel de vendas. Funcionalidades: [[busca_semantica|Busca semântica]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[opensearch|OpenSearch]], Meilisearch, Typesense. Custo-benefício: [[algolia|Algolia]], Elastic Cloud, ClickHouse Cloud. Qualidade máxima: [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]], Azure AI Search, Google Vertex AI Search. Por que difere do caso: Muda Volume típico para milhares de buscas por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Rede de varejo de médio porte; Regulação aplicável: Regras do Pix e do arranjo de pagamentos do Banco Central (não verificado); Volume típico: Milhares de buscas por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[medusa|Medusa]], WooCommerce, PrestaShop
 - **Custo-benefício:** [[shopify|Shopify]], Nuvemshop, BigCommerce
 - **Qualidade máxima:** [[adobe_commerce|Adobe Commerce]], Salesforce Commerce Cloud, VTEX
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Integração entre canais cria dependências, e escolher peças com APIs abertas mantém a troca possível.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** média empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

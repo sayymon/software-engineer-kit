@@ -41,7 +41,7 @@ tags:
   - backend-php
 ---
 # Symfony
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[sensiolabs|SensioLabs]]
 - **Website:** https://symfony.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/symfony/symfony
-## 📝 Descrição
+## Descrição
 Framework e componentes PHP para aplicações corporativas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** php
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[slim|Slim]]
 - CodeIgniter
 - CakePHP
@@ -73,10 +73,10 @@ Framework e componentes PHP para aplicações corporativas.
 - Filament
 - Laminas
 - API Platform
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/symfony/symfony
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[sensiolabs|SensioLabs]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -38,20 +38,20 @@ tags:
 - seguranca
 ---
 # Burp Suite
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[portswigger|PortSwigger]]
 - **Website:** https://portswigger.net/burp
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Plataforma de teste de segurança de aplicações web com proxy de interceptação.
-## 🛡️ Contramedida
+## Contramedida
 Valide no servidor: o cliente pode ser alterado.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
 - [[input_validation|Validação de entradas]]
 - [[broken_access_control|Falha de controle de acesso]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

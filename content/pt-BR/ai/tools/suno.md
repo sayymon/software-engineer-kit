@@ -43,7 +43,7 @@ tags:
   - musica-audio
 ---
 # Suno
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[suno_inc|Suno Inc]]
 - **Website:** https://suno.com
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** US$ 10 por mês (US$ 8 no anual; plano gratuito disponível) (plano Pro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://suno.com/pricing
-## 📝 Descrição
+## Descrição
 Geração de músicas completas com voz a partir de texto, por IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[musica_audio|Música e áudio]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Uso comercial de faixas geradas por IA depende do plano e dos termos de cada serviço
-## 🆚 Alternativas
+## Alternativas
 - [[audacity|Audacity]]
 - LMMS
 - ocenaudio
@@ -75,10 +75,10 @@ Geração de músicas completas com voz a partir de texto, por IA.
 - [[elevenlabs|ElevenLabs]]
 - Logic Pro
 - Ableton Live
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 10 por mês (US$ 8 no anual; plano gratuito disponível) (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://suno.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[suno_inc|Suno Inc]]
 - **Categorias:** [[musica_audio|Música e áudio]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

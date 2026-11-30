@@ -54,7 +54,7 @@ tags:
 # Spec para tickets
 ## Como invocar
 Só roda quando você a chama pelo nome (`to-tickets`): o agente não a aciona sozinho. A forma de chamar uma skill pelo nome muda por agente e está no guia [[configurar_code_agents|Como configurar code agents]].
-## ⚠️ Riscos e permissões
+## Riscos e permissões
 Publica um ticket por fatia no tracker configurado, com as ligações de bloqueio. Revise a lista de tickets antes da publicação e confira que nenhuma issue pai é alterada.
 ## Origem
 - Coleção: [[mattpocock_skills]]

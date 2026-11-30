@@ -41,19 +41,19 @@ tags:
 - aws
 ---
 # AWS IAM
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/iam/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Gestão de acesso a serviços e recursos da AWS com permissões granulares e análise de acesso. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[least_privilege|Menor privilégio]]
 - [[broken_access_control|Falha de controle de acesso]]
 - [[secrets_management|Gestão de segredos]]
 - [[ssrf|Server-Side Request Forgery]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -45,7 +45,7 @@ tags:
   - linguagem
 ---
 # Dart
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** LINGUAGEM, SOFTWARE
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://dart.dev
@@ -56,9 +56,9 @@ tags:
 - Nota da licença: [[bsd_3_clause|BSD-3-Clause]]
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/dart-lang/sdk/blob/main/LICENSE
-## 📝 Descrição
+## Descrição
 Linguagem otimizada para apps de cliente, com tipagem forte, sound null safety e compilação AOT para ARM, x64 e RISC-V, além de JavaScript e WebAssembly para a web (dart.dev, 2026-11-27). Versão estável atual: 3.14 (dart.dev, 2026-11-27). É a linguagem do [[flutter|Flutter]], com hot reload para iterar UI em execução.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[linguagens_programacao|Linguagens de programação]]; filtre pela linguagem do projeto no kit.
 - **[[flutter|Flutter]] multiplataforma:** uma base de código para Android, iOS, web e desktop.
 - **Apps com UI rica e time único:** hot reload e o modelo client-optimised concentram o esforço em um só lugar.
@@ -68,35 +68,35 @@ Linguagem otimizada para apps de cliente, com tipagem forte, sound null safety e
 - **Lógica já escrita em Kotlin:** times investidos em [[kotlin_multiplatform|Kotlin Multiplatform]] reusam a lógica JVM/Android com UI nativa.
 - **Computação científica e dados pesados:** Python segue dominante nesse nicho (qualitativo).
 - **Backend corporativo de alta concorrência:** Go, Java e Rust têm ecossistema de servidor mais maduro (qualitativo).
-## 🧰 Toolchain embutida
+## Toolchain embutida
 - **dart pub:** gestão de pacotes embutida no SDK, com o repositório pub.dev.
 - **package:test:** framework de testes convencional, roda com `dart test`.
 - **dart analyze e dart format:** análise estática e formatação embutidas no SDK.
 - **dart compile e dart run:** compilação AOT para binário nativo e execução JIT.
 - **package:http:** cliente HTTP convencional do pub.dev para consumir APIs.
-## 🔄 Ciclo no kit
+## Ciclo no kit
 - **Mobile/UI:** [[flutter|Flutter]]; alternativa multiplataforma: [[kotlin_multiplatform|Kotlin Multiplatform]].
-- **Lacuna — Backend:** sem framework convencional com nota no kit; Shelf e Dart Frog são candidatos futuros.
-- **Lacuna — ORM:** sem representante convencional com nota no kit.
+- **Lacuna em Backend:** sem framework convencional com nota no kit; Shelf e Dart Frog são candidatos futuros.
+- **Lacuna em ORM:** sem representante convencional com nota no kit.
 - **Testes, build/lint e cliente HTTP:** cobertos pela toolchain embutida acima (package:test; dart pub, dart analyze/dart format; package:http).
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, web, linux, macos, windows, cli
 - **Linguagens:** dart
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[swift|Swift]]
 - [[kotlin|Kotlin]]
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
 - [[ruby|Ruby]]
 - TypeScript
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD-3-Clause (arquivo de licença do SDK oficial lido em 2026-11-27)
 - Nota da licença: [[bsd_3_clause|BSD-3-Clause]]
 - **Fonte:** https://github.com/dart-lang/sdk/blob/main/LICENSE
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[linguagens_programacao|Linguagens de programação]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

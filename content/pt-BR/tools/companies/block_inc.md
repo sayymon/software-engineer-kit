@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # Block Inc
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Tecnologia
 - **Website:** https://square.github.io
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Empresa ou organização responsável por OkHttp e outros produtos listados no kit.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

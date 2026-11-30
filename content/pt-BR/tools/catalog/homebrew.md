@@ -38,7 +38,7 @@ tags:
   - macos-dev-produtividade
 ---
 # Homebrew
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[homebrew_comunidade|Homebrew (comunidade)]]
 - **Website:** https://brew.sh
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/Homebrew/brew
-## 📝 Descrição
+## Descrição
 Gerenciador de pacotes para macOS e Linux.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[macos_dev_produtividade|macOS para dev e produtividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer macOS, confira a versão mínima de cada aplicativo
-## 🆚 Alternativas
+## Alternativas
 - Rectangle
 - [[ghostty|Ghostty]]
 - Raycast
@@ -70,10 +70,10 @@ Gerenciador de pacotes para macOS e Linux.
 - [[tower|Tower]]
 - [[jetbrains_all_products_pack|JetBrains All Products Pack]]
 - [[warp|Warp]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/Homebrew/brew
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[homebrew_comunidade|Homebrew (comunidade)]]
 - **Categorias:** [[macos_dev_produtividade|macOS para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Android utilitários
-## 📝 Descrição
+## Descrição
 Aplicativos utilitários para o Android: segurança, sincronização, rede e arquivos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Aplicativos por dispositivo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[f_droid|F-Droid]], Aegis Authenticator, Syncthing
 - **Melhor custo-benefício:** [[bitwarden|Bitwarden]], Tailscale, AdGuard
 - **Qualidade máxima:** [[n_1password|1Password]], Proton VPN, Solid Explorer
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

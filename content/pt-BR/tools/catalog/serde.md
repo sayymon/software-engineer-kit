@@ -43,7 +43,7 @@ tags:
   - validacao-schemas
 ---
 # Serde
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[serde_comunidade|serde (comunidade)]]
 - **Website:** https://serde.rs
@@ -52,33 +52,33 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT e Apache-2.0 (seção License do repositório lido em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/serde-rs/serde
-## 📝 Descrição
+## Descrição
 Framework de serialização e desserialização de estruturas de dados em Rust via derive, sem reflexão em tempo de execução.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Opção da faixa qualidade máxima em [[validacao_schemas|Validação e schemas]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 - Derive de serialização e desserialização: structs e enums Rust ganham os traits Serialize e Deserialize com uma linha de derive, sem reflexão em tempo de execução.
 - Base do ecossistema Rust: [[axum|axum]] e reqwest usam serde na borda HTTP; serde_json e os demais formatos assumem serde como camada comum.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-- Quando falta validar regras de negócio na entrada: serde cuida da forma dos dados, não de invariantes de domínio — complemente com validação explícita.
-## 🖥 Compatibilidade e Plataformas
+- Quando falta validar regras de negócio na entrada: serde cuida da forma dos dados, não de invariantes de domínio; complemente com validação explícita.
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[zod|zod]]
 - [[pydantic|pydantic]]
 - [[typebox|TypeBox]]
 - rkyv
 - bincode
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT e Apache-2.0 (seção License do repositório lido em 2026-11-26)
 - **Fonte:** https://github.com/serde-rs/serde
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[serde_comunidade|serde (comunidade)]]
 - **Categorias:** [[validacao_schemas|Validação e schemas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -43,7 +43,7 @@ tags:
   - gateway-api
 ---
 # Envoy
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://www.envoyproxy.io
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (licença lida no repositório oficial em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/envoyproxy/envoy
-## 📝 Descrição
+## Descrição
 Proxy L4 e L7 que sustenta service meshes e gateways modernos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Opção da faixa de custo-benefício e um dos essenciais em [[gateway_api_service_mesh|Gateway de API e service mesh]].
 - Escolha quando o tráfego precisa de proxy de borda e de serviço com observabilidade L7 e configuração dinâmica.
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[traefik|Traefik]]
 - [[nginx|NGINX]]
 - Apache APISIX
@@ -75,10 +75,10 @@ Proxy L4 e L7 que sustenta service meshes e gateways modernos.
 - [[istio|Istio]]
 - Linkerd
 - Amazon API Gateway
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/envoyproxy/envoy
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[gateway_api_service_mesh|Gateway de API e service mesh]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

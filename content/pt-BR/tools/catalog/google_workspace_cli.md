@@ -35,7 +35,7 @@ tags:
   - skills-documentos-escritorio
 ---
 # Google Workspace CLI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://github.com/googleworkspace/cli
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/googleworkspace/cli
-## 📝 Descrição
+## Descrição
 CLI única para Drive, Gmail, Agenda, Planilhas e Docs, usável por agentes com skills.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_documentos_escritorio|Skills de documentos e escritório]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[frontend_slides|Frontend Slides]]
 - Skywork Skills
 - Carbone Agent Plugin
@@ -67,10 +67,10 @@ CLI única para Drive, Gmail, Agenda, Planilhas e Docs, usável por agentes com 
 - [[anthropic_skills|Anthropic Skills]]
 - OpenAI Skills
 - Notion Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/googleworkspace/cli
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[skills_documentos_escritorio|Skills de documentos e escritório]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

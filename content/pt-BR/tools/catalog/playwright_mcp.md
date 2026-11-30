@@ -40,7 +40,7 @@ tags:
   - mcp-navegador-testes
 ---
 # Playwright MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://github.com/microsoft/playwright-mcp
@@ -49,22 +49,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/microsoft/playwright-mcp
-## 📝 Descrição
+## Descrição
 Controla o navegador por árvore de acessibilidade.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_navegador_testes|MCP de navegador e testes]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - automação de navegador exige Node.js e navegador instalado
-## 🆚 Alternativas
+## Alternativas
 - MCP Puppeteer
 - Chrome DevTools MCP
 - [[browserbase_mcp|Browserbase MCP]]
@@ -73,10 +73,10 @@ Controla o navegador por árvore de acessibilidade.
 - [[bright_data_mcp|Bright Data MCP]]
 - Steel MCP
 - Hyperbrowser MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/microsoft/playwright-mcp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[mcp_navegador_testes|MCP de navegador e testes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

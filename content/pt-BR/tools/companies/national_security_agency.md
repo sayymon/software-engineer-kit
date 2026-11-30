@@ -9,7 +9,7 @@ tags:
   - ferramenta
 ---
 # National Security Agency
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Ghidra.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

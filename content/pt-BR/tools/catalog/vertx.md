@@ -45,7 +45,7 @@ tags:
   - backend-java-kotlin
 ---
 # Eclipse Vert.x
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[eclipse_foundation|Eclipse Foundation]]
 - **Website:** https://vertx.io
@@ -54,32 +54,32 @@ tags:
 - **Preço (USD):** Gratuito, licenças EPL-2.0 e Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/eclipse-vertx/vert.x
-## 📝 Descrição
+## Descrição
 Toolkit reativo e poliglota para a JVM.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Toolkit reativo na JVM alternativo a [[spring_boot|Spring Boot]], orientado a eventos e com uso eficiente de recursos; escolha o modelo de concorrência entre callbacks, promises, futures e corrotinas.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[spring_boot|Spring Boot]]
 - [[javalin|Javalin]]
 - Ktor
 - Quarkus
 - Micronaut
 - Helidon
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licenças EPL-2.0 e Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/eclipse-vertx/vert.x
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[eclipse_foundation|Eclipse Foundation]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

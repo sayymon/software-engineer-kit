@@ -42,7 +42,7 @@ tags:
   - erp
 ---
 # Odoo Community
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[odoo_sa|Odoo SA]]
 - **Website:** https://www.odoo.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença LGPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/odoo/odoo
-## 📝 Descrição
+## Descrição
 ERP open source modular com contabilidade, estoque e vendas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[erp|ERP]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** python
 - **Porte:** pequena, media
 - **Segmentos:** geral, varejo-ecommerce, industria
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - ERPNext
 - Dolibarr
 - [[omie|Omie]]
@@ -74,10 +74,10 @@ ERP open source modular com contabilidade, estoque e vendas.
 - [[sap_s_4hana|SAP S-4HANA]]
 - Oracle NetSuite
 - TOTVS Protheus
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença LGPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/odoo/odoo
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[odoo_sa|Odoo SA]]
 - **Categorias:** [[erp|ERP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

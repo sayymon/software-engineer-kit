@@ -36,7 +36,7 @@ tags:
   - windows-utilitarios
 ---
 # Everything
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[voidtools|voidtools]]
 - **Website:** https://www.voidtools.com
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.voidtools.com/faq/
-## 📝 Descrição
+## Descrição
 Busca instantânea de arquivos por nome no Windows, gratuita.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[windows_utilitarios|Windows utilitários]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer Windows 10 ou 11, confira os requisitos de cada edição
-## 🆚 Alternativas
+## Alternativas
 - [[sharex|ShareX]]
 - 7-Zip
 - SumatraPDF
@@ -68,10 +68,10 @@ Busca instantânea de arquivos por nome no Windows, gratuita.
 - [[n_1password|1Password]]
 - Proton VPN
 - Adobe Acrobat
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://www.voidtools.com/faq/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[voidtools|voidtools]]
 - **Categorias:** [[windows_utilitarios|Windows utilitários]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -98,36 +98,36 @@ tags:
   - ferramenta
 ---
 # Serviços profissionais (pequena empresa)
-## 📝 Descrição
+## Descrição
 Estruturar escritório de serviços com contratos assinados online, contabilidade em dia, relacionamento com clientes e documentos organizados.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Assinar contratos com clientes à distância
 - Organizar carteira de clientes e processos
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[assinatura_eletronica|Assinatura eletrônica]] - contratos com validade jurídica
 - [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]] - notas e obrigações
 - [[crm|CRM]] - carteira de clientes
 - [[wiki_base_conhecimento|Wiki e base de conhecimento]] - modelos e procedimentos do escritório
-## ✅ Recomendações
+## Recomendações
 - [[zapsign|ZapSign]] - assinatura eletrônica voltada ao Brasil
 - [[docuseal|DocuSeal]] - assinatura eletrônica open source
 - [[contabilizei|Contabilizei]] - contabilidade online para pequenas empresas
 - [[twenty|Twenty]] - CRM open source moderno
 - [[notion|Notion]] - base de modelos e procedimentos
-## 🧬 Variações
+## Variações
 - **Contratos e assinatura** (`servicos-contratos-assinatura`): Propostas e contratos assinados online. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Escritório de serviços pequeno; Regulação aplicável: Código Civil e Lei 14.063/2020 sobre assinaturas eletrônicas (não verificado); Volume típico: Dezenas de contratos por mês.
 - **Relacionamento e conhecimento** (`servicos-crm-conhecimento`): CRM de clientes e wiki de procedimentos. Funcionalidades: [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[busca_semantica|Busca semântica]]. Mais barata: [[twenty|Twenty]], SuiteCRM, EspoCRM. Custo-benefício: [[hubspot_crm|HubSpot CRM]], Pipedrive, RD Station CRM. Qualidade máxima: [[salesforce_sales_cloud|Salesforce Sales Cloud]], Dynamics 365 Sales, SAP Sales Cloud. Por que difere do caso: Muda Volume típico para centenas de clientes ativos: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Escritório de serviços pequeno; Regulação aplicável: LGPD para dados de clientes (não verificado); Volume típico: Centenas de clientes ativos.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[docuseal|DocuSeal]], Documenso, OpenSign
 - **Custo-benefício:** [[zapsign|ZapSign]], D4Sign, Autentique
 - **Qualidade máxima:** [[docusign|DocuSign]], Adobe Acrobat Sign, Clicksign
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Escritórios pequenos buscam substituir papel e planilha com baixo investimento recorrente.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pequena empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

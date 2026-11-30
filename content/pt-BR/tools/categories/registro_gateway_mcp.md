@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Registro e gateway de MCP
-## 📝 Descrição
+## Descrição
 Gateways que centralizam, autenticam e auditam servidores MCP, e registros para descobri-los (Smithery, MCP Registry, PulseMCP, Glama, MCP.so, Docker MCP Catalog, GitHub MCP Registry).
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Servidores MCP.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[metamcp|MetaMCP]], mcp-proxy, Docker MCP Gateway
 - **Melhor custo-benefício:** [[composio|Composio]], IBM ContextForge, MCP Router
 - **Qualidade máxima:** [[kong_ai_gateway|Kong AI Gateway]], Portkey, Amazon Bedrock AgentCore Gateway
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

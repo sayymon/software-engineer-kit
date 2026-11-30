@@ -41,7 +41,7 @@ tags:
   - validacao-schemas
 ---
 # Pydantic
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[pydantic_services|Pydantic Services]]
 - **Website:** https://docs.pydantic.dev
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pydantic/pydantic
-## 📝 Descrição
+## Descrição
 Validação de dados em Python baseada em type hints.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[validacao_schemas|Validação e schemas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[zod|Zod]]
 - Valibot
 - Yup
@@ -73,10 +73,10 @@ Validação de dados em Python baseada em type hints.
 - [[typebox|TypeBox]]
 - ArkType
 - Ajv
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/pydantic/pydantic
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[pydantic_services|Pydantic Services]]
 - **Categorias:** [[validacao_schemas|Validação e schemas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

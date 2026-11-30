@@ -38,18 +38,18 @@ tags:
 - seguranca
 ---
 # Recon-ng
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[recon_ng_mantenedores|Recon-ng (mantenedores)]]
 - **Website:** https://github.com/lanmaster53/recon-ng
 - **Preço (USD):** gratuito; GPL (arquivo de licença do repositório), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Framework modular de reconhecimento com fontes abertas.
-## 🛡️ Contramedida
+## Contramedida
 Conheça e reduza a própria superfície.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[threat_modeling|Modelagem de ameaças]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[osint_recon|OSINT e reconhecimento]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

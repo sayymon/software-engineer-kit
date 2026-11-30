@@ -43,7 +43,7 @@ tags:
   - logs-estruturados
 ---
 # tracing
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[tokio_empresa|Tokio (empresa)]]
 - **Website:** https://tracing.rs
@@ -52,23 +52,23 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/tokio-rs/tracing
-## 📝 Descrição
+## Descrição
 Framework de instrumentação e diagnóstico estruturado para Rust: spans e eventos com contexto, mantido pelo projeto Tokio e independente do runtime tokio.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa de melhor custo-benefício em [[logs_estruturados|Logs estruturados]] para Rust; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Spans com contexto: a macro #[instrument] anota funções (inclusive async) e o tracing-subscriber coleta, filtra e formata a saída.
 ### Quando NÃO utilizar
 - Quando o executável não vai instalar subscriber: eventos sem subscriber não são coletados.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[logback|Logback]]
 - [[serilog|Serilog]]
 - [[pino|pino]]
@@ -76,10 +76,10 @@ Framework de instrumentação e diagnóstico estruturado para Rust: spans e even
 - [[structlog|structlog]]
 - log (crate)
 - env_logger
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/tokio-rs/tracing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tokio_empresa|Tokio (empresa)]]
 - **Categorias:** [[logs_estruturados|Logs estruturados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

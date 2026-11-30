@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # Blackmagic Design
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Inteligência Artificial
 - **Website:** https://www.blackmagicdesign.com
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Empresa ou organização responsável por DaVinci Resolve e outros produtos listados no kit.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

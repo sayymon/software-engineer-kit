@@ -48,7 +48,7 @@ tags:
   - filas-jobs-background
 ---
 # Inngest
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, PLATAFORMA
 - **Empresa/Fabricante:** [[inngest_inc|Inngest Inc]]
 - **Website:** https://www.inngest.com
@@ -57,21 +57,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/inngest/inngest
-## 📝 Descrição
+## Descrição
 Funções duráveis e workflows orientados a eventos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[filas_jobs_background|Filas e jobs em background]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** typescript, javascript, python, go
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bullmq|BullMQ]]
 - Celery
 - RQ
@@ -80,10 +80,10 @@ Funções duráveis e workflows orientados a eventos.
 - [[temporal|Temporal]]
 - Apache Airflow
 - Prefect
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/inngest/inngest
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[inngest_inc|Inngest Inc]]
 - **Categorias:** [[filas_jobs_background|Filas e jobs em background]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

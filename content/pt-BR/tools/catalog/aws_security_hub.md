@@ -40,17 +40,17 @@ tags:
 - aws
 ---
 # AWS Security Hub
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/security-hub/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Centralização e priorização de achados de segurança para resposta. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[security_misconfiguration|Configuração insegura]]
 - [[incident_response|Resposta a incidentes]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

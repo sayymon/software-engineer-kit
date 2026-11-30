@@ -69,7 +69,7 @@ tags:
 ---
 # DeepSeek
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço, Plataforma, Biblioteca (modelos abertos e chat)
 - **Empresa/Fabricante:** [[deepseek_ai|DeepSeek AI]] (empresa chinesa)
 - **Website:** https://www.deepseek.com
@@ -79,10 +79,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://api-docs.deepseek.com/quick_start/pricing
 
-## 📝 Descrição
+## Descrição
 DeepSeek é uma empresa chinesa conhecida por modelos de pesos abertos fortes em raciocínio e por preços de API muito baixos. O DeepSeek-R1 popularizou o raciocínio especializado a custo reduzido, e as gerações seguintes (V3, V4) mantêm o posicionamento de melhor custo-benefício do mercado. Oferece chat web gratuito, API pay-per-token e pesos abertos para self-host.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Entregar raciocínio e código fortes ao menor custo por token, com opção de rodar aberto e privado: chat, programação, refatoração, geração de conteúdo e agentes, mantendo a conta de custo baixa.
 
 ### Casos de Uso
@@ -93,7 +93,7 @@ Entregar raciocínio e código fortes ao menor custo por token, com opção de r
 5. Inferência privada e local com pesos abertos
 6. Construção de agentes econômicos
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o custo por token é o fator decisivo e você quer raciocínio forte.
 - Quando quer um modelo aberto (MIT) para self-host e fine-tuning.
 - Quando o volume é alto e o orçamento é apertado.
@@ -104,14 +104,14 @@ Entregar raciocínio e código fortes ao menor custo por token, com opção de r
 - Quando precisa de multimodal nativo (imagem/áudio): compare com [[gemini|Gemini]] ou [[chatgpt|ChatGPT]].
 - Quando precisa de SLA e suporte comercial de primeira linha.
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]], [[assistente_chat|Assistente de chat]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[tool_use_funcionalidade|Tool use]], [[execucao_local|Execução local]], [[fine_tuning|Fine-tuning]]
 - **Casos de uso mapeados:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[geracao_de_conteudo|Geração de conteúdo]], [[inferencia_privada_local|Inferência privada local]], [[construcao_de_agentes|Construção de agentes]]
 - **Modelos:** [[deepseek_r1|DeepSeek R1]], [[deepseek_v4_pro|DeepSeek V4 Pro]], [[deepseek_v4_1_flash|DeepSeek V4.1 Flash]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🤖 Modelos e API
+## Modelos e API
 
 Lineup de 2026. A DeepSeek introduziu preço peak/off-peak: as taxas dobram no horário de pico. Os números abaixo são off-peak salvo indicação.
 
@@ -126,19 +126,19 @@ Famílias e variantes citadas sem nota atômica própria:
 
 > Verificação (2026-11-20): preços variam entre fontes por causa do esquema peak/off-peak e de mudanças frequentes de lineup (V3.2, R1, V4). Os valores acima vêm de agregadores de novembro de 2026 e estão em parte **não verificados**: confirme em https://api-docs.deepseek.com/quick_start/pricing. A licença dos pesos V4 é citada como MIT por fonte secundária.
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, API, Python, self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos abertos), [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[promptfoo|Promptfoo]] (evals)
 - **Requisitos:** conta e chave de API; GPU para self-host
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** grande (varia por modelo); confira na doc oficial.
 - **Residência de dados / privacidade:** empresa chinesa; avalie a política de dados antes de enviar informações sensíveis.
 - **Offline:** sim para os pesos abertos quando self-hosted; não no chat web.
 - **ToS / licença:** pesos abertos sob MIT (V3/R1 e, conforme fonte, V4); API sujeita aos termos da DeepSeek.
 - **Outras restrições:** preço da API dobra no horário de pico.
 
-## 🆚 Alternativas
+## Alternativas
 - [[qwen|Qwen]] - família aberta chinesa sob Apache 2.0
 - [[llama|Llama]] - pesos abertos da Meta
 - [[mistral|Mistral]] - abertos europeus com bom custo
@@ -154,7 +154,7 @@ Famílias e variantes citadas sem nota atômica própria:
 - Preço variável por horário (peak/off-peak)
 - Sem multimodal nativo robusto
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** chat web em chat.deepseek.com
@@ -162,12 +162,12 @@ Famílias e variantes citadas sem nota atômica própria:
 - **Open source:** $0 de licença nos pesos MIT; custo de inferência conforme hardware
 - **Fonte:** https://api-docs.deepseek.com/quick_start/pricing (verificado em 2026-11-20; valores exatos em parte não verificados)
 
-## 📚 Documentação
+## Documentação
 - Site e chat: https://www.deepseek.com
 - API docs: https://api-docs.deepseek.com
 - Pesos abertos: [[hugging_face|Hugging Face]]
 
-## 📊 Experiência de Uso
+## Experiência de Uso
 
 ### Prós
 - Custo imbatível por token
@@ -182,7 +182,7 @@ Famílias e variantes citadas sem nota atômica própria:
 - **Nível:** Baixa para o chat; Média para API e self-host
 - **Tempo para proficiência:** Horas para uso geral; dias para self-host
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[deepseek_ai|DeepSeek AI]]
 - **Conceito base:** [[hub_ai|Inteligência Artificial]]
@@ -190,6 +190,6 @@ Famílias e variantes citadas sem nota atômica própria:
 - **Integra com:** [[hugging_face|Hugging Face]], [[ollama|Ollama]], [[lm_studio|LM Studio]], [[langchain|LangChain]], [[langgraph|LangGraph]], [[promptfoo|Promptfoo]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 
-## 📝 Notas
+## Notas
 - Para raciocínio barato, R1 é a escolha clássica; para volume geral, V4 Flash off-peak reduz muito a conta.
 - Avalie a política de dados antes de enviar informações sensíveis a um fornecedor fora do seu país.

@@ -10,14 +10,14 @@ tags:
   - tecnologia
 ---
 # pgvector (comunidade)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Inteligência Artificial
 - **Website:** https://github.com/pgvector/pgvector
 - **Vínculo:** nenhum (empresa externa que publica modelos e ferramentas do mapa de IA)
-## 📝 Descrição
+## Descrição
 Projeto open source mantido pela comunidade (mantenedor principal Andrew Kane), extensão de busca vetorial para PostgreSQL.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** [[hub_ai|Inteligência Artificial]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de modelos e ferramentas, sem lista manual.

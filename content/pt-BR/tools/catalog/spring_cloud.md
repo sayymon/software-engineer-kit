@@ -42,7 +42,7 @@ tags:
   - backend-java-kotlin
 ---
 # Spring Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[broadcom|Broadcom]]
 - **Website:** https://spring.io/projects/spring-cloud
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/spring-cloud/spring-cloud-release
-## 📝 Descrição
+## Descrição
 Padrões de microsserviços para o ecossistema Spring.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Opção da faixa qualidade máxima em [[frameworks_backend|Frameworks de backend]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[javalin|Javalin]]
 - Ktor
 - Eclipse Vert.x
@@ -74,10 +74,10 @@ Padrões de microsserviços para o ecossistema Spring.
 - Micronaut
 - Spring Framework
 - Helidon
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/spring-cloud/spring-cloud-release
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[broadcom|Broadcom]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

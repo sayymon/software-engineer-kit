@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Captura de mudanças e event store
-## 📝 Descrição
+## Descrição
 Captura de mudanças (CDC) do log dos bancos e armazenamento de eventos para Outbox, Event Sourcing e replicação.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[debezium|Debezium]], Marten, Kafka Connect
 - **Melhor custo-benefício:** Kurrent (EventStoreDB), Airbyte, Axon Server
 - **Qualidade máxima:** [[confluent_cloud|Confluent Cloud]], AWS Database Migration Service, Striim
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

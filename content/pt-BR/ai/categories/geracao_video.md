@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Ferramentas de geração de vídeo
-## 📝 Descrição
+## Descrição
 Serviços e modelos que produzem ou editam vídeo a partir de texto, imagens ou clipes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Créditos por segundo ou por geração
 - Controle de câmera, estilo e duração
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Wan (vídeo), HunyuanVideo, LTX-Video
 - **Melhor custo-benefício:** [[runway|Runway]], Pika, Luma Dream Machine
 - **Qualidade máxima:** [[gemini_omni_1_2_flash|Gemini Omni 1.2 Flash]], Sora, Kling
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

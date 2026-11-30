@@ -10,10 +10,10 @@ tags:
   - ia
 ---
 # Geração de embeddings
-## 📝 Descrição
+## Descrição
 Conversão de texto ou outras mídias em vetores numéricos que representam significado.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos de embedding em APIs e bibliotecas locais
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Conceitos relacionados:** [[geracao_de_embeddings|Embeddings]]

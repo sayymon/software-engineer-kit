@@ -61,7 +61,7 @@ tags:
   - senhas-segredos
 ---
 # Bitwarden
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[bitwarden_inc|Bitwarden Inc]]
 - **Website:** https://bitwarden.com
@@ -70,21 +70,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (pasta bitwarden_license sob licença própria) (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/bitwarden/server
-## 📝 Descrição
+## Descrição
 Gerenciador de senhas open source com plano gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[senhas_segredos|Gerenciador de senhas e segredos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux, android, ios, cli, extensao-navegador
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - KeePassXC
 - Infisical
 - [[n_1password|1Password]]
@@ -93,10 +93,10 @@ Gerenciador de senhas open source com plano gratuito.
 - [[hashicorp_vault|HashiCorp Vault]]
 - CyberArk Secrets Manager
 - [[aws_secrets_manager|AWS Secrets Manager]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (pasta bitwarden_license sob licença própria) (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/bitwarden/server
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bitwarden_inc|Bitwarden Inc]]
 - **Categorias:** [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

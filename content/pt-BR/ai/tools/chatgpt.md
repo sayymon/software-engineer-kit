@@ -93,7 +93,7 @@ tags:
 ---
 # ChatGPT
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço, Plataforma (assistente de chat sobre modelos GPT)
 - **Empresa/Fabricante:** [[openai|OpenAI]]
 - **Website:** https://chatgpt.com
@@ -104,12 +104,12 @@ tags:
 - **Fonte do preço:** https://openai.com/chatgpt/pricing e https://openai.com/api/pricing
 - **Playground da API:** https://platform.openai.com/playground/chat
 
-## 📝 Descrição
+## Descrição
 Assistente de chat da OpenAI construído sobre a família de modelos GPT. Combina geração de texto, raciocínio, código, visão, voz, busca na web e geração de imagem em uma interface única (web, apps e API). Serve tanto como produto de assinatura (ChatGPT) quanto como plataforma de desenvolvimento via API pay-per-token.
 
 A escolha do modelo é o que define custo e qualidade: modelos de raciocínio profundo entregam mais em tarefas difíceis a um custo maior, enquanto modelos "mini" e "nano" atendem volume e latência baixa por uma fração do preço.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Resolver tarefas de linguagem de ponta a ponta: conversar, escrever, programar, pesquisar, resumir, traduzir, analisar imagens e áudio, e orquestrar ferramentas via function calling.
 
 ### Casos de Uso
@@ -120,7 +120,7 @@ Resolver tarefas de linguagem de ponta a ponta: conversar, escrever, programar, 
 5. Programação em par (gerar, explicar e revisar código)
 6. Tradução entre idiomas
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa de um assistente versátil para texto, código e multimodal em um só lugar.
 - Quando quer os modelos de raciocínio mais fortes do mercado para problemas difíceis.
 - Quando vai integrar IA em um produto via API com controle de custo por modelo.
@@ -132,14 +132,14 @@ Resolver tarefas de linguagem de ponta a ponta: conversar, escrever, programar, 
 - Quando a tarefa é trivial e repetitiva em alto volume: um modelo mini/nano ou open source resolve mais barato.
 - Quando a política de dados exige que nada saia da sua infraestrutura.
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[multimodal|Multimodal]], [[tool_use_funcionalidade|Tool use]], [[busca_na_web|Busca na web]], [[geracao_de_imagem|Geração de imagem]], [[transcricao_de_audio|Transcrição de áudio]], [[geracao_de_embeddings|Geração de embeddings]]
 - **Casos de uso mapeados:** [[chat_e_assistente_geral|Chat e assistente geral]], [[geracao_de_conteudo|Geração de conteúdo]], [[pesquisa_aprofundada|Pesquisa aprofundada]], [[resumo_de_documentos|Resumo de documentos]], [[programacao_em_par|Programação em par]], [[traducao_de_textos|Tradução de textos]]
 - **Modelos:** [[gpt_5_4_mini|GPT-5.4 mini]], [[gpt_5_5|GPT-5.5]], [[gpt_5_6_sol|GPT-5.6 Sol]], [[gpt_6_luna|GPT-6 Luna]], [[gpt_6_1_terra|GPT-6.1 Terra]], [[gpt_6_2_astra|GPT-6.2 Astra]], [[gpt_6_2_sol|GPT-6.2 Sol]], [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]], [[gpt_realtime_2_1|GPT-Realtime-2.1]], [[gpt_transcribe|GPT-Transcribe]], [[text_embedding_3_large|text-embedding-3-large]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🤖 Modelos OpenAI por caso de uso
+## Modelos OpenAI por caso de uso
 
 Visão orientada a capacidade. A OpenAI organiza a oferta em famílias (flagship multimodal, raciocínio, mini/nano econômicos, embeddings, imagem e áudio). A escolha certa equilibra qualidade, latência e custo por token.
 
@@ -173,19 +173,19 @@ Regras práticas de escolha:
 
 > Verificação (2026-11-20): a estrutura de planos foi confirmada na página oficial (Free, Go, Plus, Business, Enterprise, por usuário/mês). As **versões mais recentes de modelo e os preços por token da API não foram confirmados em página oficial nesta data** (as tabelas da OpenAI são renderizadas via JavaScript e não retornaram valores). Fontes secundárias de 2026 indicam famílias GPT-5.x/GPT-6 e valores da ordem de poucos dólares por 1M de tokens, porém esses números estão **não verificados**. Confirme em https://openai.com/api/pricing antes de decisões de custo.
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, iOS, Android, macOS, Windows, API
 - **Integra com:** [[langchain|LangChain]] (provider), [[langfuse|LangFuse]] (observabilidade), [[promptfoo|Promptfoo]] (evals), [[pgvector|pgvector]] e [[chromadb|ChromaDB]] (embeddings)
 - **Requisitos:** conta OpenAI; chave de API para uso programático
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** varia por modelo e por plano; limites de mensagens/créditos nos planos de consumo.
 - **Residência de dados / privacidade:** nos planos de consumo, os dados podem ser usados para treino salvo opt-out; Business e Enterprise não treinam com dados do cliente por padrão.
 - **Offline:** não.
 - **ToS / licença:** uso sujeito aos termos da OpenAI.
 - **Outras restrições:** preços de API por token mudam com frequência.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Uso Básico (API)
 ```python
@@ -201,7 +201,7 @@ print(resp.choices[0].message.content)
 
 Playground do chat: https://platform.openai.com/playground/chat
 
-## 🆚 Alternativas
+## Alternativas
 - [[claude|Claude AI]] - forte em escrita e raciocínio longo, context grande
 - [[gemini|Gemini]] - multimodal, context window muito grande, ecossistema Google
 - [[perplexity|Perplexity]] - foco em pesquisa com citações
@@ -217,7 +217,7 @@ Playground do chat: https://platform.openai.com/playground/chat
 - Custo dos modelos de raciocínio é alto
 - Dependência de serviço externo (sem modo offline)
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** $0, acesso limitado aos modelos padrão
@@ -229,7 +229,7 @@ Playground do chat: https://platform.openai.com/playground/chat
 - **API (pay-per-token):** cobrança por 1M de tokens, separada por input, cached input e output; **valores não verificados em página oficial nesta data**
 - **Fonte:** https://openai.com/chatgpt/pricing e https://openai.com/api/pricing (verificado em 2026-11-20; preços por token flagados como não verificados)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[openai|OpenAI]]
 - **Conceito base:** [[hub_ai|Inteligência Artificial]]
@@ -237,6 +237,6 @@ Playground do chat: https://platform.openai.com/playground/chat
 - **Integra com:** [[langchain|LangChain]], [[langfuse|LangFuse]], [[promptfoo|Promptfoo]], [[pgvector|pgvector]], [[chromadb|ChromaDB]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 
-## 📝 Notas
+## Notas
 - A conta de custo é dominada pela escolha de modelo: padronize mini/nano para volume e reserve raciocínio para o que exige.
 - Para produto, use [[langfuse|LangFuse]] para medir custo por feature e [[promptfoo|Promptfoo]] para não deixar mudanças de prompt derrubarem a qualidade.

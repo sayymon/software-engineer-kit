@@ -39,7 +39,7 @@ tags:
   - nuvem-publica-generalista
 ---
 # Oracle Cloud Infrastructure
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[oracle|Oracle]]
 - **Website:** https://www.oracle.com/cloud/
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 0 por camada Always Free; excedente cobrado por uso (plano Always Free, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.oracle.com/cloud/free/
-## 📝 Descrição
+## Descrição
 Nuvem da Oracle com camada Always Free e preço de computação baixo.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[nuvem_publica_generalista|Nuvem pública generalista]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (camada Always Free; excedente cobrado por uso)
-## 🆚 Alternativas
+## Alternativas
 - [[ovhcloud|OVHcloud]]
 - Scaleway
 - IBM Cloud
@@ -71,10 +71,10 @@ Nuvem da Oracle com camada Always Free e preço de computação baixo.
 - [[aws|AWS (ferramenta)]]
 - Microsoft Azure
 - [[google_cloud|Google Cloud (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por camada Always Free; excedente cobrado por uso (plano Always Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.oracle.com/cloud/free/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[oracle|Oracle]]
 - **Categorias:** [[nuvem_publica_generalista|Nuvem pública generalista]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

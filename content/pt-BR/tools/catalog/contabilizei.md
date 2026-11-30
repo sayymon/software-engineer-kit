@@ -37,7 +37,7 @@ tags:
   - fiscal-contabilidade-brasil
 ---
 # Contabilizei
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SITE
 - **Empresa/Fabricante:** [[contabilizei_empresa|Contabilizei (empresa)]]
 - **Website:** https://www.contabilizei.com.br
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.contabilizei.com.br/planos/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Contabilidade online para pequenas empresas e MEIs.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena
 - **Segmentos:** servicos-profissionais
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[portal_do_empreendedor_mei|Portal do Empreendedor MEI]]
 - Emissor Nacional de NFS-e
 - Centro Virtual de Atendimento e-CAC
@@ -69,10 +69,10 @@ Contabilidade online para pequenas empresas e MEIs.
 - [[focus_nfe|Focus NFe]]
 - Arquivei
 - Sovos Brasil
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.contabilizei.com.br/planos/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[contabilizei_empresa|Contabilizei (empresa)]]
 - **Categorias:** [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -75,24 +75,24 @@ tags:
 ---
 # Algoritmo de Floyd-Warshall
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
-## 🔁 Entrada e saída
+## Entrada e saída
 - **Entrada:** `= this.entrada`
 - **Saída:** `= this.saida`
-## ⏱ Complexidade
+## Complexidade
 - **Tempo (melhor, médio, pior):** `= this.complexidade.tempoMelhor` · `= this.complexidade.tempoMedio` · `= this.complexidade.tempoPior`
 - **Memória extra:** `= this.complexidade.memoria`
 - **Observação:** `= this.complexidade.observacao`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo
+## Pseudocódigo
 ```text
 função floyd_warshall(dist):          // dist[i][j] inicial: peso da aresta, infinito, ou 0 se i == j
     para k de 0 até V-1:
@@ -101,5 +101,5 @@ função floyd_warshall(dist):          // dist[i][j] inicial: peso da aresta, i
                 se dist[i][k] + dist[k][j] < dist[i][j]: dist[i][j] = dist[i][k] + dist[k][j]
     retorne dist
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

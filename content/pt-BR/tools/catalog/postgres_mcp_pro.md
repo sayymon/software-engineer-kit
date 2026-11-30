@@ -40,7 +40,7 @@ tags:
   - mcp-banco-dados
 ---
 # Postgres MCP Pro
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[crystal_dba|Crystal DBA]]
 - **Website:** https://github.com/crystaldba/postgres-mcp
@@ -49,22 +49,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/crystaldba/postgres-mcp
-## 📝 Descrição
+## Descrição
 Análise de desempenho e saúde de Postgres por MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_banco_dados|MCP de banco de dados]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** dados-analytics
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - use credenciais somente leitura em bases reais
-## 🆚 Alternativas
+## Alternativas
 - [[dbhub|DBHub]]
 - MCP SQLite
 - MCP Toolbox for Databases
@@ -73,10 +73,10 @@ Análise de desempenho e saúde de Postgres por MCP.
 - MongoDB MCP
 - Snowflake MCP
 - Redis MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/crystaldba/postgres-mcp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[crystal_dba|Crystal DBA]]
 - **Categorias:** [[mcp_banco_dados|MCP de banco de dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

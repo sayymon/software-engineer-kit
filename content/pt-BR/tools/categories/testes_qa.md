@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Testes e QA
-## 📝 Descrição
+## Descrição
 Testes E2E, de carga e de integração, e execução em escala.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[playwright|Playwright]], Selenium, [[k6|Grafana k6]]
 - **Melhor custo-benefício:** [[cypress|Cypress (ferramenta)]], [[testcontainers|Testcontainers]], [[locust|Locust]]
 - **Qualidade máxima:** [[browserstack|BrowserStack]], Applitools, mabl
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

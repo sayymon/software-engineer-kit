@@ -99,37 +99,37 @@ tags:
   - ferramenta
 ---
 # Agência e freelancer (pequena empresa)
-## 📝 Descrição
+## Descrição
 Entregar projetos de design e sites para clientes com gestão de tarefas, contratos e produção visual eficientes.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Gerir vários clientes em paralelo
 - Entregar site e identidade visual
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[gestao_projetos|Gestão de projetos]] - tarefas e prazos por cliente
 - [[design_para_codigo|Design para código]] - do protótipo ao site
 - [[cms|CMS]] - sites entregues ao cliente
 - [[edicao_imagem|Edição de imagem]] - peças e retoques
 - [[assinatura_eletronica|Assinatura eletrônica]] - contratos e aprovações
-## ✅ Recomendações
+## Recomendações
 - [[plane|Plane]] - gestão de projetos open source
 - [[figma|Figma]] - padrão de mercado para design colaborativo
 - [[webflow|Webflow]] - sites visuais com CMS embutido
 - [[canva|Canva]] - peças rápidas para redes sociais
 - [[docuseal|DocuSeal]] - contratos assinados sem custo de licença por usuário
-## 🧬 Variações
+## Variações
 - **Design e entrega ao cliente** (`agencia-design-entrega`): Protótipo, edição de imagem e site para clientes. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_codigo|Geração de código]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Agência pequena ou freelancer; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de entregas de design por mês.
 - **Projetos e contratos** (`agencia-projetos-contratos`): Gestão de entregas e assinatura de propostas. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[plane|Plane]], Taiga, OpenProject. Custo-benefício: [[linear|Linear]], ClickUp, Trello. Qualidade máxima: [[jira|Jira (ferramenta)]], Asana, monday.com. Por que difere do caso: Muda Volume típico para dezenas de contratos por ano: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Agência pequena ou freelancer; Regulação aplicável: Código Civil e Lei 14.063/2020 sobre assinaturas eletrônicas (não verificado); Volume típico: Dezenas de contratos por ano.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[penpot|Penpot]], Onlook, Storybook
 - **Custo-benefício:** [[v0|v0]], Lovable, Bolt
 - **Qualidade máxima:** [[figma|Figma]], Framer, Builder.io
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Agências pequenas têm margem curta e várias contas de cliente, então a ferramenta barata e flexível vence.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pequena empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

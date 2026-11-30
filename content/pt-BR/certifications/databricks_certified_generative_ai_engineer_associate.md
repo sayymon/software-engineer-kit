@@ -30,7 +30,7 @@ tags:
   - databricks
 ---
 # Databricks Certified Generative AI Engineer Associate
-## 📋 Informações
+## Informações
 - **Emissor:** `= this.emissor`
 - **Área:** `= this.area`
 - **Nível:** `= this.nivel`
@@ -42,13 +42,13 @@ tags:
 - **Status:** `= this.status`
 - **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
-## 🎯 O que comprova
+## O que comprova
 `= this.oQueComprova`
-## 👥 Para quem
+## Para quem
 `= this.paraQuem`
-## 🔎 Verificação
+## Verificação
 `= this.observacoes`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** nenhuma nota de ferramenta correspondente
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]], [[prompts_agentes_repos|Prompts e agentes]]

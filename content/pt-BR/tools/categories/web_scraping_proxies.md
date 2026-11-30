@@ -17,8 +17,8 @@ tags:
 - ferramenta
 ---
 # Coleta web e proxies
-## 📝 Descrição
+## Descrição
 Rastreamento, extração e interceptação de tráfego web.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

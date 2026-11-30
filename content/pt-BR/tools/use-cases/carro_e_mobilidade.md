@@ -197,39 +197,39 @@ tags:
   - ferramenta
 ---
 # Carro e mobilidade
-## 📝 Descrição
+## Descrição
 Usar aplicativos e assistentes no carro para navegação, manutenção e carregamento.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Carro com Android Auto ou CarPlay
 - Carro elétrico ou conectado
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[voz_em_tempo_real|Voz em tempo real]] - Conversa falada com baixa latência, com interrupção natural e entrada de áudio contínua.
 - [[busca_na_web|Busca na web]] - Consulta à web em tempo real, com resposta fundamentada em fontes.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
-## ✅ Recomendações
+## Recomendações
 - [[bitwarden|Bitwarden]] - Faixa custo-benefício em [[android_utilitarios|Android utilitários]].
 - [[torque_pro|Torque Pro]] - Faixa custo-benefício em [[carro|Carro conectado]].
 - [[chatgpt|ChatGPT]] - Faixa custo-benefício em [[apps_ia_celular|Apps de IA no celular]].
 - [[perplexity|Perplexity]] - Faixa custo-benefício em [[apps_ia_celular|Apps de IA no celular]].
 - [[n_1password|1Password]] - Faixa qualidade máxima em [[android_utilitarios|Android utilitários]].
-## 🧬 Variações
+## Variações
 - **Projeção do celular** (`carro-projecao-celular`): Mapas, música e mensagens na tela do carro. Funcionalidades: [[voz_em_tempo_real|Voz em tempo real]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[android_auto|Android Auto]], Apple CarPlay, [[gemini|Gemini]]. Custo-benefício: Waze, [[chatgpt|ChatGPT]], Microsoft Copilot. Qualidade máxima: [[android_automotive_os|Android Automotive OS]], [[claude|Claude AI]], [[perplexity|Perplexity]]. Por que difere do caso: Muda Escala típica para uma pessoa por veículo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma do carro: Android Auto no celular com Android 9 (API 28) ou superior; Ambiente de execução: Celular conectado ao carro; Escala típica: Uma pessoa por veículo.
 - **Navegação e rotas** (`carro-navegacao`): Trânsito, paradas e alertas. Funcionalidades: [[busca_na_web|Busca na web]], [[geracao_de_texto|Geração de texto]]. Mais barata: Waze, [[android_auto|Android Auto]], Apple CarPlay. Custo-benefício: A Better Routeplanner, PlugShare, [[gemini|Gemini]]. Qualidade máxima: [[android_automotive_os|Android Automotive OS]], Tesla App, [[chatgpt|ChatGPT]]. Por que difere do caso: Muda Escala típica para trajetos diários e viagens: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma do carro: Android Auto no celular ou Android Automotive OS embarcado no carro; Ambiente de execução: Celular ou sistema do carro; Escala típica: Trajetos diários e viagens.
 - **Diagnóstico do veículo** (`carro-diagnostico`): Leitura de falhas e dados do motor. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Mais barata: [[torque_pro|Torque Pro]], [[f_droid|F-Droid]], Syncthing. Custo-benefício: Carly, Tesla App, [[gemini|Gemini]]. Qualidade máxima: [[android_automotive_os|Android Automotive OS]], [[chatgpt|ChatGPT]], [[claude|Claude AI]]. Por que difere do caso: Muda Escala típica para um veículo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma do carro: Celular com adaptador OBD; Ambiente de execução: Aplicativo no celular; Escala típica: Um veículo.
 - **Carro elétrico e carregamento** (`carro-eletrico`): Planejar viagem com pontos de recarga. Funcionalidades: [[raciocinio|Raciocínio]], [[busca_na_web|Busca na web]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Plataforma do carro: Aplicativo de rota e mapa de carregadores; Ambiente de execução: Celular e tela do carro; Escala típica: Viagens longas com paradas de recarga.
 - **Assistente de voz** (`carro-assistente-voz`): Comandos falados e resumo de mensagens. Funcionalidades: [[voz_em_tempo_real|Voz em tempo real]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[gemini|Gemini]], [[deepseek|DeepSeek]], PocketPal AI. Custo-benefício: [[chatgpt|ChatGPT]], [[perplexity|Perplexity]], Microsoft Copilot. Qualidade máxima: [[claude|Claude AI]], [[grok|Grok]], [[mistral|Mistral]]. Por que difere do caso: Muda Escala típica para mensagens e rotinas durante a direção: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma do carro: Celular ou carro com microfone; Ambiente de execução: Assistente de voz no carro; Escala típica: Mensagens e rotinas durante a direção.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[android_auto|Android Auto]], Apple CarPlay, Waze
 - **Custo-benefício:** [[torque_pro|Torque Pro]], A Better Routeplanner, PlugShare
 - **Qualidade máxima:** [[android_automotive_os|Android Automotive OS]], Tesla App, Carly
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Localização e hábitos de direção são dados sensíveis e a política do aplicativo decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[dispositivos_e_ambientes|Dispositivos e ambientes]]

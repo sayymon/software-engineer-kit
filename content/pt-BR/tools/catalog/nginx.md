@@ -43,7 +43,7 @@ tags:
   - gateway-api
 ---
 # NGINX
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[f5|F5]]
 - **Website:** https://nginx.org
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD-2-Clause (licença lida no repositório oficial em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/nginx/nginx
-## 📝 Descrição
+## Descrição
 Servidor web, proxy reverso e balanceador usado como gateway de borda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Opção da faixa mais barata e um dos essenciais em [[gateway_api_service_mesh|Gateway de API e service mesh]].
 - Escolha quando a borda precisa de servidor web, proxy reverso, cache e balanceamento em um único software.
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - implementação para Windows em estágio de prova de conceito, recomendada apenas para desenvolvimento e testes (README oficial lido em 2026-11-27)
-## 🆚 Alternativas
+## Alternativas
 - [[traefik|Traefik]]
 - Apache APISIX
 - [[kong_gateway|Kong Gateway]]
@@ -75,10 +75,10 @@ Servidor web, proxy reverso e balanceador usado como gateway de borda.
 - [[istio|Istio]]
 - Linkerd
 - Amazon API Gateway
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD-2-Clause (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/nginx/nginx
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[f5|F5]]
 - **Categorias:** [[gateway_api_service_mesh|Gateway de API e service mesh]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

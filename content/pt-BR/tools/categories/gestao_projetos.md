@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Gestão de projetos
-## 📝 Descrição
+## Descrição
 Quadros, backlog, sprints e acompanhamento de trabalho.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[plane|Plane]], Taiga, OpenProject
 - **Melhor custo-benefício:** [[linear|Linear]], ClickUp, Trello
 - **Qualidade máxima:** [[jira|Jira (ferramenta)]], Asana, monday.com
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

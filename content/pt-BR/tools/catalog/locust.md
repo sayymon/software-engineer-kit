@@ -44,7 +44,7 @@ tags:
   - testes-carga
 ---
 # Locust
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[locust_comunidade|Locust (comunidade)]]
 - **Website:** https://locust.io
@@ -53,32 +53,32 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/locustio/locust
-## 📝 Descrição
+## Descrição
 Ferramenta de teste de carga com cenários escritos em Python: usuários virtuais leves definidos em código atacam o sistema alvo, com modo distribuído em múltiplas máquinas e interface web para acompanhar as execuções em tempo real.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Cenários de carga em Python normal, com as bibliotecas do ecossistema reutilizáveis dentro do teste.
 - Distribuir a carga por múltiplos workers quando um único host não sustenta o volume.
 - Também é opção na faixa melhor custo-benefício em [[testes_qa|Testes e QA]].
 ### Quando NÃO utilizar
 - Quando o time prefere cenários em JavaScript: [[k6|Grafana k6]].
 - Quando precisa de interface gráfica para montar planos: [[apache_jmeter|Apache JMeter]].
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[apache_jmeter|Apache JMeter]]
 - [[k6|Grafana k6]]
 - [[gatling|Gatling]]
 - Artillery
 - Vegeta
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/locustio/locust
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[locust_comunidade|Locust (comunidade)]]
 - **Categorias:** [[testes_carga_desempenho|Testes de carga e desempenho]], [[testes_qa|Testes e QA]]
 - **Casos de uso:** [[testes_de_software_e_qa|Testes de software e QA]]

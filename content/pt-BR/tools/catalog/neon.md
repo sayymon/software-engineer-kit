@@ -39,7 +39,7 @@ tags:
   - banco-relacional
 ---
 # Neon
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[neon_inc|Neon Inc]]
 - **Website:** https://neon.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano gratuito; excedente cobrado por uso (plano Free, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://neon.com/pricing
-## 📝 Descrição
+## Descrição
 Postgres serverless com branches de banco e escala até zero.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[banco_relacional|Banco relacional]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, api
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito; excedente cobrado por uso)
-## 🆚 Alternativas
+## Alternativas
 - [[postgresql|PostgreSQL]]
 - MariaDB
 - SQLite
@@ -71,10 +71,10 @@ Postgres serverless com branches de banco e escala até zero.
 - [[amazon_aurora|Amazon Aurora (ferramenta)]]
 - Google Cloud Spanner
 - Azure SQL Database
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano gratuito; excedente cobrado por uso (plano Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://neon.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[neon_inc|Neon Inc]]
 - **Categorias:** [[banco_relacional|Banco relacional]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

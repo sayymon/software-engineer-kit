@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # IA aplicada e agentes
-## 📝 Descrição
+## Descrição
 Construir produtos com IA: agentes, RAG, avaliação, embeddings, inferência local e modelos de decisão.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

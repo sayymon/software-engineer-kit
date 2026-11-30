@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Rapid7
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Metasploit Framework.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -62,25 +62,25 @@ tags:
   - ia
 ---
 # BANKING77
-## 📝 Descrição
+## Descrição
 Conjunto de 77 intenções de atendimento bancário para classificação de texto. Mantido por PolyAI (Casanueva et al.). Página oficial: https://arxiv.org/abs/2003.04807
-## 🎯 O que avalia
+## O que avalia
 Detecção de intenção em mensagens de clientes de banco, com 77 classes de granularidade fina.
-## ⚙ Como funciona (método e métrica)
+## Como funciona (método e métrica)
 - **Método:** Cada mensagem recebe uma das 77 intenções. O modelo de decisão escolhe a classe sem retreino, e o resultado é comparado ao rótulo.
 - **Métrica:** Macro-F1 (%).
 - **Escala:** 0 a 100; maior é melhor.
-## ⚠ Limitações
+## Limitações
 Domínio único (bancário) e em inglês. Intenções parecidas confundem até anotadores humanos.
-## 🌡 Saturação e contaminação
+## Saturação e contaminação
 - **Saturação:** media. Clef marca 94,20 e Jev 79,74 na tabela da Cloudflare.
 - **Contaminação:** Conjunto público desde 2020 (artigo de Casanueva et al.). Vazamento não verificado.
-## 📊 Resultados
+## Resultados
 Cada linha vem do campo `resultados` (consulta em 2026-11-22: 4 pontuações lidas, 0 `não verificado`). Origem `autodeclarado-fornecedor` indica número publicado pelo próprio fornecedor ou por quem mede um concorrente. Valores `não verificado` registram consulta sem pontuação oficial legível.
 
-## 🧭 Como usar na escolha de modelo
+## Como usar na escolha de modelo
 Ainda há margem entre os modelos, então a pontuação ajuda a ordenar candidatos. Confirme com uma amostra do seu caso de uso. Combine com os benchmarks da mesma área (decisao) e com uma avaliação própria, porque cada fornecedor escolhe quais testes publicar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Funcionalidades medidas:** [[decisao_tipada_com_confianca|Decisão tipada com confiança]], [[saida_estruturada|Saída estruturada]]
 - **Casos de uso:** [[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]], [[analise_de_sentimento|Análise de sentimento]], [[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]
 - **Modelos avaliados:** [[clef|Clef]], [[clef_flash|Clef-flash]], [[jev|Jev]], [[laya|Laya]]

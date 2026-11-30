@@ -36,7 +36,7 @@ tags:
   - colecoes-registros-skills
 ---
 # Claude Plugins Official
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[anthropic|Anthropic]]
 - **Website:** https://github.com/anthropics/claude-plugins-official
@@ -45,22 +45,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/anthropics/claude-plugins-official
-## 📝 Descrição
+## Descrição
 Diretório oficial, mantido pela Anthropic, de plugins de qualidade para o Claude Code.
 Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, hooks e MCPs, então revise o que ele executa. Nenhuma skill desta coleção foi catalogada ainda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[colecoes_registros_skills|Coleções e registros de skills]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[awesome_claude_skills|Awesome Claude Skills]]
 - SkillsMP
 - VoltAgent Awesome Agent Skills
@@ -69,10 +69,10 @@ Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, ho
 - Agentic Awesome Skills
 - Agent Skills Specification
 - [[anthropic_skills|Anthropic Skills]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/anthropics/claude-plugins-official
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[anthropic|Anthropic]]
 - **Categorias:** [[colecoes_registros_skills|Coleções e registros de skills]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

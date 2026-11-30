@@ -199,39 +199,39 @@ tags:
   - ferramenta
 ---
 # E-mail e agenda
-## 📝 Descrição
+## Descrição
 Triar e-mails, responder, agendar e proteger tempo de foco.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Caixa de entrada cheia
 - Agenda com muitos compromissos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[tool_use_funcionalidade|Tool use]] - Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
-## ✅ Recomendações
+## Recomendações
 - [[grammarly|Grammarly]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
 - [[notion|Notion]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
 - [[gemini|Gemini]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[grok|Grok]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[perplexity|Perplexity]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
-## 🧬 Variações
+## Variações
 - **Triagem da caixa de entrada** (`email-triagem`): Prioridade, resumo e rótulos automáticos. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[gemma_4|Gemma 4]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[qwen3_8_flash|Qwen3.8-Flash]]. Custo-benefício: [[gemini|Gemini]], Google Workspace, [[claude|Claude AI]]. Qualidade máxima: Microsoft 365 Copilot, [[chatgpt|ChatGPT]], [[mistral|Mistral]]. Por que difere do caso: Muda Tipo de rotina para prioridade e resumo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Profissional com caixa cheia; Volume típico: Centenas de mensagens por dia; Tipo de rotina: Prioridade e resumo.
 - **Rascunhos de resposta** (`email-respostas`): Respostas no tom certo para revisar e enviar. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Profissional ou time de atendimento; Volume típico: Dezenas de respostas por dia; Tipo de rotina: Rascunho para revisar.
 - **Agendamento de compromissos** (`agenda-agendamento`): Encontrar horários e confirmar sem troca de mensagens. Funcionalidades: [[tool_use_funcionalidade|Tool use]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Google Workspace, [[gemini|Gemini]], [[mistral|Mistral]]. Custo-benefício: [[notion|Notion]], Microsoft 365 Copilot, Zoom Workplace. Qualidade máxima: [[claude|Claude AI]], Cisco Webex, [[chatgpt|ChatGPT]]. Por que difere do caso: Muda Tipo de rotina para marcação sem troca de mensagens: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Profissional autônomo ou time; Volume típico: Dezenas de compromissos por semana; Tipo de rotina: Marcação sem troca de mensagens.
 - **Regras e automações** (`email-automacao-regras`): Encaminhar, arquivar e criar tarefas por regra. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Tipo de rotina para encaminhar e criar tarefas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Profissional técnico; Volume típico: Dezenas de regras ativas; Tipo de rotina: Encaminhar e criar tarefas.
 - **Envio em massa e campanhas** (`email-campanhas`): Listas, modelos e métricas de entrega. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[amazon_ses|Amazon SES]], Resend, listmonk. Custo-benefício: [[postmark|Postmark]], Brevo, MailerSend. Qualidade máxima: [[twilio_sendgrid|Twilio SendGrid]], Mailgun, Customer.io. Por que difere do caso: Muda Tipo de rotina para listas e métricas de entrega: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pequena e média empresa; Volume típico: Milhares de envios por campanha; Tipo de rotina: Listas e métricas de entrega.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. E-mail e agenda guardam conversas e dados de terceiros e pedem controle sobre o tratamento.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[produtividade_e_trabalho|Produtividade e trabalho]]

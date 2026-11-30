@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Nuvem pública generalista
-## 📝 Descrição
+## Descrição
 Provedores de nuvem com computação, rede, armazenamento, dados e serviços gerenciados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ovhcloud|OVHcloud]], Scaleway, IBM Cloud
 - **Melhor custo-benefício:** [[oracle_cloud_infrastructure|Oracle Cloud Infrastructure]], Alibaba Cloud, Tencent Cloud
 - **Qualidade máxima:** [[aws|AWS (ferramenta)]], Microsoft Azure, [[google_cloud|Google Cloud (ferramenta)]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -59,25 +59,25 @@ tags:
   - ia
 ---
 # MRCR v2
-## 📝 Descrição
+## Descrição
 Multi-round co-reference resolution: o modelo precisa recuperar a n-ésima ocorrência de um pedido em um diálogo longo com várias agulhas parecidas. Mantido por OpenAI. Página oficial: https://huggingface.co/datasets/openai/mrcr
-## 🎯 O que avalia
+## O que avalia
 Recuperação precisa em contexto longo quando há várias passagens quase iguais.
-## ⚙ Como funciona (método e métrica)
+## Como funciona (método e métrica)
 - **Método:** O prompt reúne um diálogo longo com 2, 4 ou 8 pedidos parecidos. O modelo deve repetir a resposta de uma ocorrência indicada, e a similaridade com o gabarito dá a nota.
 - **Métrica:** Pontuação de correspondência (%), por faixa de tamanho de contexto.
 - **Escala:** 0 a 100; maior é melhor.
-## ⚠ Limitações
+## Limitações
 Mede recuperação em contexto longo, e o raciocínio sobre ele fica fora. A faixa de tokens e o número de agulhas mudam o valor; compare só a mesma configuração.
-## 🌡 Saturação e contaminação
+## Saturação e contaminação
 - **Saturação:** media. No 8-needle, de 128K a 256K, o GPT-5.5 marca 87,5%, e a faixa de 512K a 1M cai para 74,0%.
 - **Contaminação:** Conteúdo sintético gerado para o teste. O risco de vazamento é baixo, e não foi verificado.
-## 📊 Resultados
+## Resultados
 Cada linha vem do campo `resultados` (consulta em 2026-11-22: 4 pontuações lidas, 0 `não verificado`). Origem `autodeclarado-fornecedor` indica número publicado pelo próprio fornecedor ou por quem mede um concorrente. Valores `não verificado` registram consulta sem pontuação oficial legível.
 
-## 🧭 Como usar na escolha de modelo
+## Como usar na escolha de modelo
 Ainda há margem entre os modelos, então a pontuação ajuda a ordenar candidatos. Confirme com uma amostra do seu caso de uso. Combine com os benchmarks da mesma área (contexto-longo) e com uma avaliação própria, porque cada fornecedor escolhe quais testes publicar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Funcionalidades medidas:** [[contexto_longo|Contexto longo]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]
 - **Casos de uso:** [[resumo_de_documentos|Resumo de documentos]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[analise_de_documentos_e_imagens|Análise de documentos e imagens]]
 - **Modelos avaliados:** [[gpt_5_5|GPT-5.5]], [[gemini_3_1_pro|Gemini 3.1 Pro]], [[claude_sonnet_4_6|Claude Sonnet 4.6]]

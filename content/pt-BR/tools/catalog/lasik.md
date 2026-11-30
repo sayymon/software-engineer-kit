@@ -48,24 +48,24 @@ tags:
   - engenharia-reversa
 ---
 # LASIK
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[lasik_mantenedores|LASIK (mantenedores)]]
 - **Website:** https://github.com/pktq/lasik
 - **Repositório oficial:** https://github.com/pktq/lasik
 - **Preço (USD):** gratuito, MIT, lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Desofuscação estática das proteções aplicadas pelo BLA: grava uma cópia limpa sem executar a entrada. O README lista como limitação que informação destruída pela proteção não é recuperada e que técnicas novas podem exigir atualização. Pacote no npm: `lasik-agents`. Não é afiliado a BLA nem a REA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Analisar o próprio software, amostras de malware, desafios CTF ou alvos de uma auditoria autorizada que tenham proteções do BLA.
 ### Quando NÃO utilizar
 - Para remover proteção de software sem direito sobre ele: pode violar licença e leis como a DMCA §1201.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - uso autorizado apenas
 - cobertura medida pelo próprio projeto (não verificado)
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[bla|BLA]]
 - [[rea|REA]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

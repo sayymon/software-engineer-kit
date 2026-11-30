@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # ERP
-## 📝 Descrição
+## Descrição
 Sistemas de gestão integrada de finanças, estoque, vendas, compras e produção.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[odoo_community|Odoo Community]], ERPNext, Dolibarr
 - **Melhor custo-benefício:** [[omie|Omie]], Bling, Conta Azul
 - **Qualidade máxima:** [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

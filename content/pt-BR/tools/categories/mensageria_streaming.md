@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Mensageria e streaming
-## 📝 Descrição
+## Descrição
 Filas, tópicos e streaming de eventos entre serviços.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[rabbitmq|RabbitMQ]], [[nats|NATS]], [[apache_kafka|Apache Kafka]]
 - **Melhor custo-benefício:** [[amazon_sqs|Amazon SQS]], Google Pub/Sub, Redpanda
 - **Qualidade máxima:** [[confluent_cloud|Confluent Cloud]], [[amazon_msk|Amazon MSK (ferramenta)]], Azure Event Hubs
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

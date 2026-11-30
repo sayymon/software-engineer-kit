@@ -35,7 +35,7 @@ tags:
   - comunidade-perguntas-respostas
 ---
 # Hacker News
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[y_combinator|Y Combinator]]
 - **Website:** https://news.ycombinator.com
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://news.ycombinator.com)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Fórum de notícias e discussões sobre tecnologia e startups.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[stack_overflow|Stack Overflow]]
 - DEV Community
 - Lobsters
@@ -67,10 +67,10 @@ Fórum de notícias e discussões sobre tecnologia e startups.
 - [[stack_overflow_for_teams|Stack Overflow for Teams]]
 - Discourse
 - Reddit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://news.ycombinator.com)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[y_combinator|Y Combinator]]
 - **Categorias:** [[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

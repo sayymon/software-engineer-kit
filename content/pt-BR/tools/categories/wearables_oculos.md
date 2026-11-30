@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Wearables e óculos
-## 📝 Descrição
+## Descrição
 Relógios, anéis, pulseiras e óculos inteligentes com IA e saúde.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dispositivos inteligentes.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[gadgetbridge|Gadgetbridge]], Health Connect, Garmin Connect
 - **Melhor custo-benefício:** [[wear_os|Wear OS]], Fitbit, Ray-Ban Meta
 - **Qualidade máxima:** [[apple_watch|Apple Watch]], Apple Vision Pro, WHOOP
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

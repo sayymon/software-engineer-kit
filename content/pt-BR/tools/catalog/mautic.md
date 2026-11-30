@@ -37,7 +37,7 @@ tags:
   - automacao-marketing
 ---
 # Mautic
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[acquia|Acquia]]
 - **Website:** https://www.mautic.org
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mautic/mautic
-## 📝 Descrição
+## Descrição
 Automação de marketing open source.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[automacao_marketing|Automação de marketing]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** php
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Mailtrain
 - [[keila|Keila (ferramenta)]]
 - [[mailchimp|Mailchimp]]
@@ -69,10 +69,10 @@ Automação de marketing open source.
 - [[hubspot_marketing_hub|HubSpot Marketing Hub]]
 - Adobe Marketo Engage
 - Salesforce Marketing Cloud
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/mautic/mautic
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[acquia|Acquia]]
 - **Categorias:** [[automacao_marketing|Automação de marketing]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

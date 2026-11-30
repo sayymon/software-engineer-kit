@@ -38,7 +38,7 @@ tags:
   - crm
 ---
 # Salesforce Sales Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[salesforce|Salesforce]]
 - **Website:** https://www.salesforce.com/sales/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** US$ 25 por usuário/mês (plano Starter, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.salesforce.com/sales/pricing/
-## 📝 Descrição
+## Descrição
 CRM líder mundial para vendas corporativas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[crm|CRM]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[twenty|Twenty]]
 - SuiteCRM
 - EspoCRM
@@ -70,10 +70,10 @@ CRM líder mundial para vendas corporativas.
 - RD Station CRM
 - Dynamics 365 Sales
 - SAP Sales Cloud
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 25 por usuário/mês (plano Starter, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.salesforce.com/sales/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[salesforce|Salesforce]]
 - **Categorias:** [[crm|CRM]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

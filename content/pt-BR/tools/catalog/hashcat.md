@@ -38,19 +38,19 @@ tags:
 - seguranca
 ---
 # hashcat
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[hashcat_mantenedores|hashcat (mantenedores)]]
 - **Website:** https://hashcat.net/hashcat/
 - **Preço (USD):** gratuito; licença no repositório (SPDX não verificado), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Recuperação de senhas a partir de hashes.
-## 🛡️ Contramedida
+## Contramedida
 Use algoritmos lentos com sal para senhas e exija MFA.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[authentication_failure|Falha de autenticação]]
 - [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

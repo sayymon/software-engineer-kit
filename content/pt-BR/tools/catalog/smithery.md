@@ -36,7 +36,7 @@ tags:
   - registro-gateway-mcp
 ---
 # Smithery
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, REPOSITORIO
 - **Empresa/Fabricante:** [[smithery_ai|Smithery AI]]
 - **Website:** https://smithery.ai
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://smithery.ai/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Registro e hospedagem de servidores MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Registro para descobrir servidores MCP, listado em [[registro_gateway_mcp|Registro e gateway de MCP]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[awesome_claude_skills|Awesome Claude Skills]]
 - SkillsMP
 - MCP.so
@@ -68,10 +68,10 @@ Registro e hospedagem de servidores MCP.
 - [[mcp_registry|MCP Registry]]
 - Docker MCP Catalog
 - GitHub MCP Registry
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://smithery.ai/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[smithery_ai|Smithery AI]]
 - **Categorias:** [[registro_gateway_mcp|Registro e gateway de MCP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

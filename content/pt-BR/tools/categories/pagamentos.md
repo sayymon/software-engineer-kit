@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Pagamentos
-## 📝 Descrição
+## Descrição
 Meios de pagamento, gateways e adquirência para cobrar clientes online.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mercado_pago|Mercado Pago]], PagBank PagSeguro, Asaas
 - **Melhor custo-benefício:** [[stripe|Stripe]], PayPal, Paddle
 - **Qualidade máxima:** [[adyen|Adyen]], Braintree, Checkout.com
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

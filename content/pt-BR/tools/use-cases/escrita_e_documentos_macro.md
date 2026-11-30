@@ -32,8 +32,8 @@ tags:
   - macro
 ---
 # Escrita e documentos (macro)
-## 📝 Descrição
+## Descrição
 Escrever, traduzir, resumir, revisar e formatar textos, contratos e apresentações.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

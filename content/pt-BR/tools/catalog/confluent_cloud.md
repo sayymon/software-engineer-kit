@@ -40,7 +40,7 @@ tags:
   - mensageria-streaming
 ---
 # Confluent Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[confluent_inc|Confluent Inc]]
 - **Website:** https://www.confluent.io
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês (plano Basic, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.confluent.io/confluent-cloud/pricing/
-## 📝 Descrição
+## Descrição
 Kafka gerenciado com conectores e governança.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês)
-## 🆚 Alternativas
+## Alternativas
 - [[rabbitmq|RabbitMQ]]
 - NATS
 - Apache Kafka
@@ -72,10 +72,10 @@ Kafka gerenciado com conectores e governança.
 - Redpanda
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês (plano Basic, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.confluent.io/confluent-cloud/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[confluent_inc|Confluent Inc]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

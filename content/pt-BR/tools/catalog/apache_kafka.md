@@ -45,7 +45,7 @@ tags:
   - mensageria-streaming
 ---
 # Apache Kafka
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[apache_software_foundation|Apache Software Foundation]]
 - **Website:** https://kafka.apache.org
@@ -54,9 +54,9 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/apache/kafka
-## 📝 Descrição
+## Descrição
 Plataforma de streaming de eventos distribuída e open source, usada por milhares de empresas para pipelines de dados de alto desempenho, streaming analytics, integração de dados e aplicações críticas. Projeto da Apache Software Foundation que escala para até mil brokers, trilhões de mensagens por dia e petabytes de dados, com processamento de streams embutido (Kafka Streams), conectoria via Kafka Connect e latências da ordem de 2 ms (site oficial lido em 2026-11-27).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência nos essenciais em [[mensageria_streaming|Mensageria e streaming]].
 - Streaming de eventos durável com ordenação garantida, zero perda de mensagens e processamento exactly-once em pipelines críticos.
 - Desacoplar produtores e consumidores em larga escala, com retenção longa que permite replay e reprocessamento de eventos.
@@ -64,14 +64,14 @@ Plataforma de streaming de eventos distribuída e open source, usada por milhare
 ### Quando NÃO utilizar
 - Quando a mensageria precisa ser leve e barata em recursos: [[nats|NATS]] e [[rabbitmq|RabbitMQ]] operam com bem menos infraestrutura.
 - Quando basta uma fila de tarefas gerenciada em nuvem, sem operar cluster: [[amazon_sqs|Amazon SQS]] resolve direto no provedor.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[nats|NATS]]
 - [[rabbitmq|RabbitMQ]]
 - [[amazon_sqs|Amazon SQS]]
@@ -80,10 +80,10 @@ Plataforma de streaming de eventos distribuída e open source, usada por milhare
 - Redpanda
 - Google Pub/Sub
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial lido em 2026-11-27)
 - **Fonte:** https://github.com/apache/kafka
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[apache_software_foundation|Apache Software Foundation]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Casos de uso:** [[arquitetura_e_system_design|Arquitetura e system design]]

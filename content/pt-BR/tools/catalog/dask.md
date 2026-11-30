@@ -39,7 +39,7 @@ tags:
   - dados-analise-python
 ---
 # Dask
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[numfocus|NumFOCUS]]
 - **Website:** https://www.dask.org
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/dask/dask
-## 📝 Descrição
+## Descrição
 Computação paralela e distribuída para Python.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[frameworks_analise_dados|Frameworks de análise de dados]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[pandas|pandas]]
 - NumPy
 - Matplotlib
@@ -71,10 +71,10 @@ Computação paralela e distribuída para Python.
 - Plotly
 - Apache Spark
 - Ray
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/dask/dask
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[numfocus|NumFOCUS]]
 - **Categorias:** [[frameworks_analise_dados|Frameworks de análise de dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

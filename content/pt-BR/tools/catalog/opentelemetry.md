@@ -41,7 +41,7 @@ tags:
   - observabilidade-apm
 ---
 # OpenTelemetry
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://opentelemetry.io
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/open-telemetry/opentelemetry-collector
-## 📝 Descrição
+## Descrição
 Padrão aberto de instrumentação de traces, métricas e logs.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[observabilidade_apm|Observabilidade e APM]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Prometheus
 - SigNoz
 - [[grafana_cloud|Grafana Cloud]]
@@ -73,10 +73,10 @@ Padrão aberto de instrumentação de traces, métricas e logs.
 - [[datadog|Datadog]]
 - [[new_relic|New Relic (ferramenta)]]
 - Dynatrace
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/open-telemetry/opentelemetry-collector
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[observabilidade_apm|Observabilidade e APM]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -35,7 +35,7 @@ tags:
   - documentacao-referencia
 ---
 # Dash
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[kapeli|Kapeli]]
 - **Website:** https://kapeli.com/dash
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://kapeli.com/dash)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Navegador de documentação offline para macOS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[documentacao_referencia|Documentação e referência de APIs]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mdn_web_docs|MDN Web Docs]]
 - DevDocs
 - tldr pages
@@ -67,10 +67,10 @@ Navegador de documentação offline para macOS.
 - explainshell
 - DeepWiki
 - Sourcegraph
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://kapeli.com/dash)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[kapeli|Kapeli]]
 - **Categorias:** [[documentacao_referencia|Documentação e referência de APIs]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

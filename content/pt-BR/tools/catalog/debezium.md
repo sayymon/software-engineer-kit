@@ -46,7 +46,7 @@ tags:
   - cdc
 ---
 # Debezium
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, PLATAFORMA
 - **Empresa/Fabricante:** [[red_hat|Red Hat]]
 - **Website:** https://debezium.io
@@ -55,27 +55,27 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/debezium/debezium
-## 📝 Descrição
+## Descrição
 Captura de mudanças (CDC) do log dos bancos de dados para o Apache Kafka. Base prática do Transactional Outbox e da replicação de dados entre serviços.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em Captura de mudanças e event store.
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** dados-analytics, software-saas
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Kafka Connect
 - Striim
 - Airbyte
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/debezium/debezium
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[red_hat|Red Hat]]
 - **Categorias:** [[captura_mudancas_event_store|Captura de mudanças e event store]], [[mensageria_streaming|Mensageria e streaming]]
 - **Casos de uso:** [[arquitetura_e_system_design|Arquitetura e system design]]

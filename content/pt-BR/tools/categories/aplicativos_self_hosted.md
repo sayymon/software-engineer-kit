@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Aplicativos self-hosted
-## 📝 Descrição
+## Descrição
 Aplicações open source para rodar em servidor próprio.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Repositórios GitHub.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[uptime_kuma|Uptime Kuma]], Vaultwarden, Portainer
 - **Melhor custo-benefício:** [[immich|Immich]], Nextcloud, Paperless-ngx
 - **Qualidade máxima:** [[coolify|Coolify]], Supabase, [[n8n|n8n]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -38,7 +38,7 @@ tags:
   - skills-seguranca
 ---
 # Semgrep Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[semgrep_inc|Semgrep Inc]]
 - **Website:** https://github.com/semgrep/skills
@@ -47,22 +47,22 @@ tags:
 - **Preço (USD):** Gratuito para obter (repositório público no GitHub, lido em 2026-11-22); o GitHub não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/semgrep/skills
-## 📝 Descrição
+## Descrição
 Coleção de skills da Semgrep para agentes de código.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_seguranca|Skills de segurança]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** seguranca
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
-## 🆚 Alternativas
+## Alternativas
 - [[ctf_skills|CTF Skills]]
 - Snyk Studio Recipes
 - OpenQodex
@@ -71,10 +71,10 @@ Coleção de skills da Semgrep para agentes de código.
 - [[trail_of_bits_skills|Trail of Bits Skills]]
 - OpenAI Codex Security
 - Cisco Skill Scanner
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito para obter (repositório público no GitHub, lido em 2026-11-22); o GitHub não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
 - **Fonte:** https://github.com/semgrep/skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[semgrep_inc|Semgrep Inc]]
 - **Categorias:** [[skills_seguranca|Skills de segurança]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

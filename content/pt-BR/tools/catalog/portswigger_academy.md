@@ -37,21 +37,21 @@ tags:
 - seguranca
 ---
 # PortSwigger Web Security Academy
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[portswigger|PortSwigger]]
 - **Website:** https://portswigger.net/web-security
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Material e laboratórios sobre vulnerabilidades web.
-## 🛡️ Contramedida
+## Contramedida
 Use para treinar o reconhecimento e a correção de falhas.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[xss|Cross-Site Scripting (XSS)]]
 - [[injection|Injeção]]
 - [[ssrf|Server-Side Request Forgery]]
 - [[broken_access_control|Falha de controle de acesso]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[labs_ctf|Laboratórios e CTF]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

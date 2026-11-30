@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Geração de código
-## 📝 Descrição
+## Descrição
 Criação de código novo a partir de descrições, exemplos ou testes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos com treino forte em código e agentes de código
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

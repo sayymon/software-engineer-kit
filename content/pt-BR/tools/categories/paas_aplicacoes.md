@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # PaaS de aplicações
-## 📝 Descrição
+## Descrição
 Plataformas que recebem o código e cuidam de build, deploy, escala e certificados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Coolify, Dokku, CapRover
 - **Melhor custo-benefício:** [[render|Render]], Railway, Fly.io
 - **Qualidade máxima:** [[vercel|Vercel]], Heroku, Platform.sh
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

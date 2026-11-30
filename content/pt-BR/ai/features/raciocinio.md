@@ -10,10 +10,10 @@ tags:
   - ia
 ---
 # Raciocínio
-## 📝 Descrição
+## Descrição
 Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modos de pensamento estendido e modelos de raciocínio
 - Esforço de raciocínio ajustável por chamada
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

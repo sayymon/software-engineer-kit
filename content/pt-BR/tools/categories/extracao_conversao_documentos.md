@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Extração e conversão de documentos
-## 📝 Descrição
+## Descrição
 Utilitários, bibliotecas e serviços que convertem e extraem texto e dados de PDF, Word, Excel e PowerPoint (não são skills de agente).
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[markitdown|MarkItDown]], Pandoc, Docling
 - **Melhor custo-benefício:** [[ocrmypdf|OCRmyPDF]], Unstructured, LlamaParse
 - **Qualidade máxima:** [[azure_ai_document_intelligence|Azure AI Document Intelligence]], Google Document AI, Amazon Textract
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

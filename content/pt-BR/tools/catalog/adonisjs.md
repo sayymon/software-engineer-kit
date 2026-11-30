@@ -41,7 +41,7 @@ tags:
   - backend-nodejs-typescript
 ---
 # AdonisJS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[adonisjs_comunidade|AdonisJS (comunidade)]]
 - **Website:** https://adonisjs.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/adonisjs/core
-## 📝 Descrição
+## Descrição
 Framework full-stack com ORM, auth e validação embutidos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[express|Express]]
 - Hono
 - Koa
@@ -73,10 +73,10 @@ Framework full-stack com ORM, auth e validação embutidos.
 - Elysia
 - tRPC
 - Encore.ts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/adonisjs/core
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[adonisjs_comunidade|AdonisJS (comunidade)]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

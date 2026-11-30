@@ -42,7 +42,7 @@ tags:
   - edicao-imagem
 ---
 # GIMP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[gimp_comunidade|GIMP (comunidade)]]
 - **Website:** https://www.gimp.org
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://gitlab.gnome.org/GNOME/gimp
-## 📝 Descrição
+## Descrição
 Editor de imagens raster de código aberto, alternativa gratuita ao Photoshop.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[edicao_imagem|Edição de imagem]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Recursos de IA generativa usam créditos ou limites mensais em vários planos
-## 🆚 Alternativas
+## Alternativas
 - Krita
 - Photopea
 - [[canva|Canva]]
@@ -74,10 +74,10 @@ Editor de imagens raster de código aberto, alternativa gratuita ao Photoshop.
 - [[adobe_photoshop|Adobe Photoshop]]
 - Topaz Photo
 - Magnific
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://gitlab.gnome.org/GNOME/gimp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gimp_comunidade|GIMP (comunidade)]]
 - **Categorias:** [[edicao_imagem|Edição de imagem]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

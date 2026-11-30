@@ -30,14 +30,14 @@ tags:
   - ia
 ---
 # Inferência local
-## 📝 Descrição
+## Descrição
 Ferramentas e modelos que rodam na máquina ou na infraestrutura própria, mantendo os dados sob controle.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Execução de pesos abertos com quantização
 - API compatível com clientes populares para uso em aplicações
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ollama|Ollama]], [[lm_studio|LM Studio]], llama.cpp
 - **Melhor custo-benefício:** Jan, GPT4All, Open WebUI
 - **Qualidade máxima:** vLLM, SGLang, TensorRT-LLM
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -35,7 +35,7 @@ tags:
   - fiscal-contabilidade-brasil
 ---
 # Portal do Empreendedor MEI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SITE
 - **Empresa/Fabricante:** [[governo_federal_do_brasil|Governo Federal do Brasil]]
 - **Website:** https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
-## 📝 Descrição
+## Descrição
 Abertura, declaração anual e emissão de DAS do MEI, gratuitos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Emissor Nacional de NFS-e
 - Centro Virtual de Atendimento e-CAC
 - [[contabilizei|Contabilizei]]
@@ -67,10 +67,10 @@ Abertura, declaração anual e emissão de DAS do MEI, gratuitos.
 - [[focus_nfe|Focus NFe]]
 - Arquivei
 - Sovos Brasil
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[governo_federal_do_brasil|Governo Federal do Brasil]]
 - **Categorias:** [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

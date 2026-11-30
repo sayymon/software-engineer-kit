@@ -41,7 +41,7 @@ tags:
   - crm
 ---
 # Twenty
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[twenty_empresa|Twenty (empresa)]]
 - **Website:** https://twenty.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/twentyhq/twenty
-## 📝 Descrição
+## Descrição
 CRM open source moderno, alternativa ao Salesforce.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[crm|CRM]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios, self-hosted
 - **Linguagens:** typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - SuiteCRM
 - EspoCRM
 - [[hubspot_crm|HubSpot CRM]]
@@ -73,10 +73,10 @@ CRM open source moderno, alternativa ao Salesforce.
 - [[salesforce_sales_cloud|Salesforce Sales Cloud]]
 - Dynamics 365 Sales
 - SAP Sales Cloud
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/twentyhq/twenty
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[twenty_empresa|Twenty (empresa)]]
 - **Categorias:** [[crm|CRM]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

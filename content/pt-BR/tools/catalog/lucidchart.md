@@ -42,7 +42,7 @@ tags:
   - documentacao-diagramas
 ---
 # Lucidchart
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[lucid_software|Lucid Software]]
 - **Website:** https://www.lucidchart.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.lucidchart.com/pages/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Diagramas colaborativos com templates e integrações corporativas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[documentacao_diagramas|Documentação e diagramas]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mermaid|Mermaid]]
 - Docusaurus
 - MkDocs
@@ -74,10 +74,10 @@ Diagramas colaborativos com templates e integrações corporativas.
 - draw.io
 - Miro
 - Whimsical
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.lucidchart.com/pages/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[lucid_software|Lucid Software]]
 - **Categorias:** [[documentacao_diagramas|Documentação e diagramas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -66,7 +66,7 @@ tags:
 ---
 # n8n
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma de automação de workflows (no-code / low-code)
 - **Empresa/Fabricante:** n8n GmbH
 - **Website:** https://n8n.io
@@ -77,10 +77,10 @@ tags:
 - **Fonte do preço:** https://n8n.io/pricing/
 - **Licença:** fair-code (Sustainable Use License)
 
-## 📝 Descrição
+## Descrição
 Plataforma de automação de workflows que conecta apps, APIs e serviços em fluxos visuais, com a opção de escrever código quando necessário. Roda na nuvem da n8n ou em servidor próprio (Community Edition). A cobrança da Cloud é por execução de workflow, em que uma execução é uma rodada completa do fluxo, não por passo.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Automatizar processos entre sistemas ligando gatilhos, ações e integrações em um fluxo visual, com nós de IA para orquestrar modelos e agentes.
 
 ### Casos de Uso
@@ -89,7 +89,7 @@ Automatizar processos entre sistemas ligando gatilhos, ações e integrações e
 3. Ingestão de dados da web e de APIs em pipelines
 4. Orquestração de passos de IA dentro de fluxos
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando quer automação visual conectando muitos serviços
 - Quando quer self-host gratuito com controle dos dados (Community)
 - Quando precisa misturar nós prontos com código quando necessário
@@ -101,25 +101,25 @@ Automatizar processos entre sistemas ligando gatilhos, ações e integrações e
 - Quando o volume de execuções na Cloud fica caro frente ao self-host
 - Quando a equipe não quer operar o servidor do self-host
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[automacao_nocode|Automação e no-code]], [[mcp_integracoes|MCP e integrações]]
 - **Funcionalidades:** [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]], [[tool_use_funcionalidade|Tool use]]
 - **Casos de uso mapeados:** [[automacao_de_processos|Automação de processos]], [[automacao_de_desenvolvimento|Automação de desenvolvimento]], [[ingestao_de_dados_da_web|Ingestão de dados da web]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud, cli, api
 - **Integra com:** Google Tasks e centenas de apps; autenticação via OAuth2; nós de IA e MCP
 - **Requisitos:** conta n8n Cloud; ou servidor próprio (Node.js via nvm, Python 3.12 para alguns nós)
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; Cloud limita por execuções de workflow por mês.
 - **Residência de dados / privacidade:** total no self-host; na Cloud, dados na infraestrutura da n8n.
 - **Offline:** parcial (self-host roda na sua rede).
 - **ToS / licença:** fair-code (Sustainable Use License), não é licença OSI.
 - **Outras restrições:** recursos como SSO ficam em planos superiores; preços de Cloud exibidos em EUR em algumas páginas.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação local (self-hosted)
 ```bash
@@ -136,7 +136,7 @@ Acessar em http://localhost:5678/
 ### Referência útil
 - Como achar o idList de uma lista no Trello: https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.trello/#find-the-list-id
 
-## 🆚 Alternativas
+## Alternativas
 - [[composio|Composio]] - camada de ferramentas e MCP para agentes (foco em código)
 - Zapier - automação no-code gerenciada, sem self-host
 - Make (antigo Integromat) - automação visual por cenários
@@ -152,7 +152,7 @@ Acessar em http://localhost:5678/
 - Licença fair-code, não OSI
 - Recursos enterprise em planos superiores
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Community (self-hosted):** gratuita; custo é o servidor
@@ -162,7 +162,7 @@ Acessar em http://localhost:5678/
 - **Enterprise:** sob consulta
 - **Fonte:** https://n8n.io/pricing/ (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** n8n GmbH
 - **Usado em:** Automação de processos e integrações pessoais
@@ -170,5 +170,5 @@ Acessar em http://localhost:5678/
 - **Integra com:** Google Tasks, OAuth2
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 
-## 📝 Notas
+## Notas
 - Credenciais (contas, tokens, senhas) ficam fora desta nota. Guarde em gerenciador de segredos ou em arquivo sensível fora do versionamento, nunca no corpo do documento.

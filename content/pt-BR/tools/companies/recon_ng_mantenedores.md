@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Recon-ng (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Recon-ng.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

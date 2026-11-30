@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Chave-valor e cache
-## 📝 Descrição
+## Descrição
 Armazenamento em memória ou chave-valor para cache, filas leves, sessões e contadores.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[redis|Redis (ferramenta)]], Valkey, DragonflyDB
 - **Melhor custo-benefício:** [[upstash|Upstash]], Redis Cloud, Amazon ElastiCache
 - **Qualidade máxima:** [[amazon_dynamodb|Amazon DynamoDB (ferramenta)]], Azure Managed Redis, Google Memorystore
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

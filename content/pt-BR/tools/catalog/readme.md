@@ -39,7 +39,7 @@ tags:
   - testes-documentacao-apis
 ---
 # ReadMe (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[readme_inc|ReadMe Inc]]
 - **Website:** https://readme.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 250 por mês (cobrança anual) (plano Pro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://readme.com/pricing
-## 📝 Descrição
+## Descrição
 Portal de documentação de API interativo com analytics.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[testes_documentacao_apis|Testes e documentação de APIs]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bruno|Bruno]]
 - Hoppscotch
 - HTTPie
@@ -71,10 +71,10 @@ Portal de documentação de API interativo com analytics.
 - Redocly
 - [[postman|Postman]]
 - SwaggerHub
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 250 por mês (cobrança anual) (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://readme.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[readme_inc|ReadMe Inc]]
 - **Categorias:** [[testes_documentacao_apis|Testes e documentação de APIs]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

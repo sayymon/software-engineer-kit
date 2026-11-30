@@ -198,39 +198,39 @@ tags:
   - ferramenta
 ---
 # Operação de loja virtual
-## 📝 Descrição
+## Descrição
 Montar e operar loja online com catálogo, pagamento, logística e atendimento.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Loja própria em plataforma
 - Venda em marketplace
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[geracao_de_imagem|Geração de imagem]] - Criação e edição de imagens a partir de prompts e referências.
 - [[busca_semantica|Busca semântica]] - Recuperação de itens por similaridade de significado, em vez de palavras exatas.
-## ✅ Recomendações
+## Recomendações
 - [[shopify|Shopify]] - Faixa custo-benefício em [[ecommerce_lojas|E-commerce e lojas]].
 - [[canva|Canva]] - Faixa custo-benefício em [[edicao_imagem|Edição de imagem]].
 - [[stripe|Stripe]] - Faixa custo-benefício em [[pagamentos|Pagamentos]].
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
 - [[algolia|Algolia]] - Faixa custo-benefício em [[busca_analitico|Busca e analítico]].
-## 🧬 Variações
+## Variações
 - **Plataforma de loja** (`loja-plataforma-ecommerce`): Catálogo, carrinho e páginas. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Loja pequena ou média; Regulação aplicável: Código de Defesa do Consumidor (não verificado); Volume típico: Centenas de pedidos por mês.
 - **Catálogo com IA** (`loja-catalogo-ia`): Descrições e imagens de produto em lote. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_imagem|Geração de imagem]]. Mais barata: [[gimp|GIMP]], Krita, Photopea. Custo-benefício: [[canva|Canva]], Adobe Firefly, remove.bg. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], Topaz Photo, Magnific. Por que difere do caso: Muda Volume típico para milhares de fichas de produto: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Loja com milhares de produtos; Regulação aplicável: Nenhuma específica; Volume típico: Milhares de fichas de produto.
 - **Pagamento e checkout** (`loja-pagamento-checkout`): Cartão, Pix e antifraude. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[mercado_pago|Mercado Pago]], PagBank PagSeguro, Asaas. Custo-benefício: [[stripe|Stripe]], PayPal, Paddle. Qualidade máxima: [[adyen|Adyen]], Braintree, Checkout.com. Por que difere do caso: Muda Volume típico para milhares de transações por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Loja de pequena a grande escala; Regulação aplicável: Regras do Pix e do arranjo de pagamentos do Banco Central (não verificado); Volume típico: Milhares de transações por mês.
 - **Automação de pedidos** (`loja-automacao-pedidos`): Estoque, etiqueta e notificação. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Volume típico para centenas de pedidos por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Loja em crescimento; Regulação aplicável: Nenhuma específica; Volume típico: Centenas de pedidos por dia.
 - **Busca e recomendação** (`loja-busca-recomendacao`): Busca de catálogo e sugestões. Funcionalidades: [[busca_semantica|Busca semântica]], [[geracao_de_embeddings|Geração de embeddings]]. Mais barata: [[opensearch|OpenSearch]], Meilisearch, Typesense. Custo-benefício: [[algolia|Algolia]], Elastic Cloud, ClickHouse Cloud. Qualidade máxima: [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]], Azure AI Search, Google Vertex AI Search. Por que difere do caso: Muda Volume típico para milhões de buscas por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Loja grande; Regulação aplicável: Nenhuma específica; Volume típico: Milhões de buscas por mês.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[medusa|Medusa]], WooCommerce, PrestaShop
 - **Custo-benefício:** [[shopify|Shopify]], Nuvemshop, BigCommerce
 - **Qualidade máxima:** [[adobe_commerce|Adobe Commerce]], Salesforce Commerce Cloud, VTEX
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Margem de varejo é estreita e taxas de plataforma pesam por pedido.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[negocio_e_operacao|Negócio e operação]]

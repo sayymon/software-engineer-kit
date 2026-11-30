@@ -36,7 +36,7 @@ tags:
   - status-incidentes
 ---
 # Atlassian Statuspage
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, SAAS
 - **Empresa/Fabricante:** [[atlassian|Atlassian]]
 - **Website:** https://www.atlassian.com/software/statuspage
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.atlassian.com/software/statuspage/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Páginas de status e comunicação de incidentes.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[status_incidentes|Status e incidentes]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[downdetector|Downdetector]]
 - IsItDownRightNow
 - Down For Everyone Or Just Me
@@ -68,10 +68,10 @@ Páginas de status e comunicação de incidentes.
 - HetrixTools
 - incident.io
 - PagerDuty
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.atlassian.com/software/statuspage/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[atlassian|Atlassian]]
 - **Categorias:** [[status_incidentes|Status e incidentes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

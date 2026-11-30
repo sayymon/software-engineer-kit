@@ -100,38 +100,38 @@ tags:
   - ferramenta
 ---
 # Setor público (grande empresa)
-## 📝 Descrição
+## Descrição
 Prover serviços digitais com software aberto, identidade centralizada, repositórios próprios e infraestrutura declarada em código.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Reduzir dependência de fornecedores
 - Documentar e auditar infraestrutura
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[aplicativos_self_hosted|Aplicativos self-hosted]] - serviços sob controle do órgão
 - [[banco_relacional|Banco relacional]] - dados dos serviços
 - [[autenticacao_identidade|Autenticação e identidade]] - identidade do servidor e do cidadão
 - [[controle_versao_colaboracao|Controle de versão e colaboração]] - código próprio
 - [[infraestrutura_como_codigo|Infraestrutura como código]] - ambiente documentado
 - [[wiki_base_conhecimento|Wiki e base de conhecimento]] - documentação interna
-## ✅ Recomendações
+## Recomendações
 - [[keycloak|Keycloak]] - identidade open source auditável
 - [[postgresql|PostgreSQL]] - banco gratuito e padrão aberto
 - [[forgejo|Forgejo]] - forja de código self-hosted
 - [[opentofu|OpenTofu]] - infraestrutura como código open source
 - [[bookstack|BookStack]] - wiki self-hosted
-## 🧬 Variações
+## Variações
 - **Software aberto e self-hosted** (`publico-self-hosted-aberto`): Aplicativos hospedados pelo próprio órgão e código em repositório próprio. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Órgão público de grande porte; Regulação aplicável: Lei de Acesso à Informação e LGPD (não verificado); Volume típico: Milhares de servidores atendidos.
 - **Identidade e infraestrutura como código** (`publico-identidade-iac`): Identidade, banco relacional e provisionamento. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[keycloak|Keycloak]], SuperTokens, authentik. Custo-benefício: [[clerk|Clerk]], Auth0, Firebase Authentication. Qualidade máxima: [[okta_workforce_identity|Okta Workforce Identity]], Microsoft Entra ID, PingOne. Por que difere do caso: Muda Volume típico para milhares de contas de servidores: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Órgão público de grande porte; Regulação aplicável: Normas de segurança da informação do governo federal (não verificado); Volume típico: Milhares de contas de servidores.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[uptime_kuma|Uptime Kuma]], Vaultwarden, Portainer
 - **Custo-benefício:** [[immich|Immich]], Nextcloud, Paperless-ngx
 - **Qualidade máxima:** [[coolify|Coolify]], Supabase, [[n8n|n8n]]
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Contratações públicas valorizam software aberto e portabilidade para evitar dependência de um único fornecedor.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** grande empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

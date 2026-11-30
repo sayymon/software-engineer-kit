@@ -41,7 +41,7 @@ tags:
   - mcp-design
 ---
 # Figma Context MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[figma_context_mcp_comunidade|Figma Context MCP (comunidade)]]
 - **Website:** https://github.com/GLips/Figma-Context-MCP
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/GLips/Figma-Context-MCP
-## 📝 Descrição
+## Descrição
 Entrega layout do Figma ao agente de código.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_design|MCP de design]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, web
 - **Linguagens:** typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** design-criativo
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - exige conta ou token da ferramenta de design
-## 🆚 Alternativas
+## Alternativas
 - Penpot MCP
 - Excalidraw MCP
 - [[figma_dev_mode_mcp|Figma Dev Mode MCP]]
@@ -74,10 +74,10 @@ Entrega layout do Figma ao agente de código.
 - [[canva_mcp|Canva MCP]]
 - Framer MCP
 - Webflow MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/GLips/Figma-Context-MCP
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[figma_context_mcp_comunidade|Figma Context MCP (comunidade)]]
 - **Categorias:** [[mcp_design|MCP de design]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
