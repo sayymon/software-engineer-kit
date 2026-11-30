@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// Extra views below the diagram (spec fluxo-de-demanda, Requirement 4): "Por papel" on a lane tab, "Linha da demanda" and
-// "Estratégia de branch" on the overview. The server puts each Mermaid text of the demand in a <template>; this draws the ones of
+// Extra views below the diagram (spec fluxo-de-demanda, Requirement 4): "Linha da demanda" and "Estratégia de branch" on the
+// overview. The server puts each Mermaid text of the demand in a <template>; this draws the ones of
 // the selected tab with the same loader as the diagram, one figure each, and hides the block on views that have none.
 import { carregarMermaid, renderizarDiagrama } from './mermaid-loader';
 
 let desenho = 0;
 
-/** Key of the extra views for a tab: the lane itself, or `geral` for the overview. */
-const chaveDaVista = (view: string): string => (view.startsWith('raia:') ? view : view === 'geral' ? 'geral' : '');
+/** Key of the extra views for a tab: only the overview has them. */
+const chaveDaVista = (view: string): string => (view === 'geral' ? 'geral' : '');
 
 export async function mostrarVista(raiz: ParentNode, view: string, base: string): Promise<void> {
   const bloco = raiz.querySelector<HTMLElement>('[data-flow-vista]');

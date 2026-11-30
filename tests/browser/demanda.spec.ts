@@ -45,17 +45,41 @@ test('o mapa da tarefa liga pergunta, técnica, registro e ferramentas, e as sub
   await expect(secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st5"]')).toContainText('nenhuma ferramenta');
 });
 
-test('Por papel na aba da raia e Linha da demanda na visão geral', async ({ page }) => {
+test('a visão geral traz a linha da demanda e a estratégia de branch; as raias não têm vista extra', async ({ page }) => {
   await abrir(page, '/pt-BR/flows/bug/');
   const vista = page.locator('[data-flow-vista]');
-  await expect(vista.locator('h3')).toHaveText('Por papel');
-  await expect(vista.locator('[data-flow-vista-desenho] svg')).toHaveCount(1, { timeout: 30_000 });
+  await expect(vista).toBeHidden();
   await page.locator('[role=tab][data-view="geral"]').click();
   await expect(vista.locator('h3')).toHaveText(['Linha da demanda', 'Estratégia de branch']);
   await expect(vista.locator('[data-flow-vista-desenho] svg')).toHaveCount(2, { timeout: 30_000 });
   await expect(vista.locator('figure').nth(1)).toContainText('fix/boleto-vencido');
   await page.locator('[role=tab][data-view="completo"]').click();
   await expect(vista).toBeHidden();
+});
+
+test('o diagrama abre ajustado à tela, sem a legenda interna, e a página termina em Referenciado por', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
+  const zoom = Number.parseInt((await page.locator('[data-flow-zoom="reset"]').textContent()) ?? '100', 10);
+  expect(zoom).toBeLessThanOrEqual(100);
+  const svg = page.locator('[data-flow-stage] svg').first();
+  const caixa = (await svg.boundingBox())!;
+  const palco = (await page.locator('[data-flow-stage]').boundingBox())!;
+  expect(caixa.width).toBeLessThanOrEqual(palco.width);
+  await expect(page.locator('[data-flow-stage] svg [id*="z_LEG"]')).toHaveCount(0);
+  await expect(page.locator('main h2')).toHaveText(['Diagramas', 'Referenciado por']);
+});
+
+test('o painel mostra os papéis cedo e leva ao passo anterior e ao próximo', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
+  await page.locator('[data-flow-stage] g.node[data-id="feat_lev_t1"]').click();
+  const secoes = await dialogo(page).locator('[data-flow-secao]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.flowSecao));
+  expect(secoes.indexOf('papeis')).toBeLessThan(secoes.indexOf('mapa'));
+  const vizinhos = secao(page, 'vizinhos');
+  await expect(vizinhos.locator('.flow-modal__anteriores button')).toHaveText(['Necessidade entendida, levantar requisitos']);
+  await vizinhos.locator('.flow-modal__proximos button').first().click();
+  await expect(dialogo(page).locator('h2')).toHaveText('Requisitos claros e completos?');
+  await dialogo(page).locator('[data-flow-modal-voltar]').click();
+  await expect(dialogo(page).locator('h2')).toHaveText('Elicitar com as técnicas que o contexto pede');
 });
 
 test('sem rolagem horizontal em 360 px', async ({ page }) => {

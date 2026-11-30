@@ -192,11 +192,16 @@ html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--colo
 .flow-vista__desenho { overflow: auto; padding: 0.8rem; background: #eef1f7; color: #10131c; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 18px; }
 .flow-vista__desenho svg { max-width: 100%; height: auto; }
 /* Narrow screens: the controls wrap and the wide tables of the page scroll inside themselves */
-html body.palco-demanda .flow-toolbar, html body.palco-demanda .flow-controls { flex-wrap: wrap; }
+html body.palco-demanda .flow-toolbar, html body.palco-demanda .flow-controls, html body.palco-demanda .flow-zoom, html body.palco-demanda .flow-zoom__botoes { flex-wrap: wrap; }
 html body.palco-demanda :is(.flow-toolbar, .flow-persp) select { max-width: 100%; }
 html body.palco-demanda main table:not(.flow-mapa__tabela) { display: block; max-width: 100%; overflow-x: auto; }
 @media (max-width: 47.9rem) { html body.palco-demanda .flow-persp { margin-inline-start: 0; flex-wrap: wrap; } }
 /* The task panel: dark like the Catalogo panels */
+.flow-modal__vizinhos { display: grid; gap: 0.35rem; margin: 0.6rem 0 0.4rem; }
+.flow-modal__vizinhos > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; }
+.flow-modal__vizinhos .muted { min-width: 6.5rem; font-size: 0.85rem; }
+html body .flow-modal__vizinhos .flow-modal__item { padding: 0.2rem 0.7rem; border: 1px solid var(--color-border); border-radius: 999px; text-decoration: none; }
+html body .flow-modal__vizinhos .flow-modal__item:hover { border-color: var(--color-accent); }
 html body.palco-demanda .flow-modal { width: min(64rem, calc(100vw - 2rem)); }
 .flow-mapa__tabela { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.92rem; }
 .flow-mapa__tabela th { padding: 0.5rem 0.6rem; text-align: left; color: var(--color-muted); font-weight: 600; border-bottom: 1px solid var(--color-border); }

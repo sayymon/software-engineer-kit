@@ -12,7 +12,7 @@
 - [x] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
 
 ### Fase 3: diagramas dos dados
-- [x] 3.1 Por papel (`swimlane-beta`). _Requirement 2.3, 4_
+- [x] 3.1 Por papel (`swimlane-beta`), depois retirado (Requirement 7). _Requirement 4_
 - [x] 3.2 Linha da demanda (`timeline`). _Requirement 4_
 
 ### Fase 4: diagramas de conteúdo novo
@@ -23,6 +23,12 @@
 ### Fase 5: elos
 - [x] 5.1 Check `elos-da-tarefa`. _Requirement 5.1_
 - [x] 5.2 Revisão das 12 demandas até zerar o aviso. _Requirement 5.2_
+
+### Fase 7: ajustes
+- [x] 7.1 Zoom ajustado à tela e botão Ajustar. _Requirement 7.1_
+- [x] 7.2 Legenda só fora do diagrama; Por papel retirado. _Requirement 7.2, 7.3_
+- [x] 7.3 Painel: papéis depois do resumo, passo anterior e próximo. _Requirement 7.3, 7.4_
+- [x] 7.4 Página até Referenciado por; alternativa textual pela perspectiva Texto. _Requirement 7.5_
 
 ### Verificação
 - [x] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_

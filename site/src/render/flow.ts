@@ -6,7 +6,7 @@ import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
 import { type Ctx, esc, inline, label, section, table, dl, val } from './util';
 import { resumoDasRaias, type DestinoApi } from './api';
-import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda, gerarPorPapel } from '@lib/flow-mermaid/vistas';
+import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flow-mermaid/vistas';
 
 type Item = Record<string, any>;
 
@@ -198,6 +198,11 @@ export const CHAVES_DO_CLIENTE = [
   'flow.mapa.entrega',
   'flow.mapa.sem_ferramenta',
   'flow.mapa.ver_catalogo',
+  'flow.zoom.ajustar',
+  'flow.modal.vizinhos',
+  'flow.modal.anterior',
+  'flow.modal.proximo',
+  'flow.zoom.ajustar.rotulo',
   'flow.diagrama.ishikawa',
   'flow.diagrama.cynefin',
   'flow.diagrama.agentflow',
@@ -250,8 +255,8 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): stri
 }
 
 /**
- * Extra views of the demand (spec fluxo-de-demanda, 4): the Mermaid text of "Por papel" for each lane and of "Linha da demanda"
- * for the overview, in <template> elements; the island draws the one of the selected tab in the block below the diagram.
+ * Extra views of the overview (spec fluxo-de-demanda, 4): the Mermaid text of "Linha da demanda" and "Estratégia de branch", in
+ * <template> elements; the island draws them in the block below the diagram when the overview tab is selected.
  */
 /** The "why" of the branch strategy of a demand, shown as the caption of its gitGraph. */
 function estrategiaPorque(doc: Item, demandaId: string): string {
@@ -260,7 +265,7 @@ function estrategiaPorque(doc: Item, demandaId: string): string {
   return typeof e?.porque === 'string' ? e.porque : '';
 }
 
-function vistasExtras(ctx: Ctx, demandaId: string, raias: Item[]): string {
+function vistasExtras(ctx: Ctx, demandaId: string): string {
   const doc = ctx.doc() as Item;
   const modelo = (chave: string, titulo: string, dica: string, gerar: () => string): string => {
     let texto = '';
@@ -277,7 +282,6 @@ function vistasExtras(ctx: Ctx, demandaId: string, raias: Item[]): string {
       const demanda = (Array.isArray(doc.demandas) ? (doc.demandas as Item[]) : []).find((d) => d.id === demandaId);
       return demanda ? gerarEstrategiaDeBranch(demanda) : '';
     }),
-    ...raias.map((r) => modelo(`raia:${r.id}`, ctx.t('flow.vista.papel'), ctx.t('flow.vista.papel.dica'), () => gerarPorPapel(doc, demandaId, String(r.id)))),
   ].join('');
   if (!modelos) return '';
   return (
@@ -320,7 +324,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
     resumosDasRaias(ctx, page.id, viewInicial) +
     `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div>` +
     `<div class="flow-legend"><h3>${esc(ctx.t('flow.legend.title'))}</h3><ul>${legenda}</ul></div>` +
-    vistasExtras(ctx, page.id, raias) +
+    vistasExtras(ctx, page.id) +
     `</div></div>`
   );
 }
@@ -329,55 +333,16 @@ export function renderDemand(ctx: Ctx, page: Page): { html: string; diagrams: nu
   const d = page.entity.data;
   const raias = Array.isArray(d.raias) ? (d.raias as Item[]) : [];
   const decisoes = Array.isArray(d.decisoes) ? (d.decisoes as Item[]) : [];
-  const playbooks = new Map((Array.isArray(d.playbooks) ? (d.playbooks as Item[]) : []).map((p) => [String(p.id), p]));
   const library = d.biblioteca === true;
-  let diagramHtml = '';
-  let textHtml = '';
-  if (!library && raias.length) {
-    diagramHtml = ilhaDoDiagrama(ctx, page, raias);
-    textHtml = textoAcessivelHtml(ctx, page.id);
-  }
-  const raiaRows = raias.map((r) => [
-    `<span class="swatch" style="background:${esc(r.cor ?? '#888888')}" aria-hidden="true"></span> ${esc(r.nome)}`,
-    esc(r.responsabilidade ?? ''),
-    r.orquestradora ? esc(ctx.t('yes')) : '',
-  ]);
-  const byRaia = new Map<string, Item[]>();
-  for (const n of decisoes) (byRaia.get(String(n.raia)) ?? byRaia.set(String(n.raia), []).get(String(n.raia))!).push(n);
-  const playbookHtml = raias
-    .map((r) => {
-      const nodes = (byRaia.get(String(r.id)) ?? []).filter((n) => n.playbook && playbooks.has(String(n.playbook)));
-      if (nodes.length === 0) return '';
-      return (
-        `<h3>${esc(r.nome)}</h3>` +
-        nodes
-          .map((n) => {
-            const pb = playbooks.get(String(n.playbook)) as Item;
-            const q = Array.isArray(pb.perguntas_chave) ? (pb.perguntas_chave as string[]) : [];
-            return (
-              `<details><summary>${esc(n.rotulo)} <span class="muted">(${esc(ctx.t(`node.${n.tipo}`))})</span></summary>` +
-              `<p>${inline(ctx, String(pb.resumo ?? ''))}</p>` +
-              (q.length ? `<ul>${q.map((x) => `<li>${esc(x.replace(/^"|"$/g, ''))}</li>`).join('')}</ul>` : '') +
-              `</details>`
-            );
-          })
-          .join('')
-      );
-    })
-    .join('');
-  const papeis = Array.isArray(d.papeis) ? (d.papeis as Item[]) : [];
-  const papeisHtml = papeis.length ? `<ul class="links">${papeis.map((p) => `<li><strong>${esc(p.nome)}</strong>: ${inline(ctx, String(p.descricao ?? ''))}</li>`).join('')}</ul>` : '';
+  // The page is the diagram (spec fluxo-de-demanda): the text flow, the lanes table, the playbooks, the roles and the matrix
+  // left the page, since the task panel shows each step with its roles and the "Texto" perspective reads the flow as text.
+  const diagramHtml = !library && raias.length ? ilhaDoDiagrama(ctx, page, raias) : '';
   const html =
     dl([
       [label(ctx, 'sigla'), val(ctx, d.sigla)],
       [ctx.t('col.nodes'), esc(decisoes.length)],
       [ctx.t('col.lanes'), esc(raias.length)],
     ]) +
-    section(ctx.t('s.diagrams'), diagramHtml ? `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagramHtml}` : '', 'diagrams') +
-    section(ctx.t('s.textflow'), textHtml ? `<p class="muted">${esc(ctx.t('s.textflow.hint'))}</p>${textHtml}` : '', 'textflow') +
-    section(ctx.t('s.lanes'), table([ctx.t('col.lane'), ctx.t('col.responsibility'), ctx.t('col.orchestrator')], raiaRows)) +
-    section(ctx.t('s.playbooks'), playbookHtml) +
-    section(ctx.t('s.roles'), papeisHtml) +
-    section(ctx.t('s.matrix'), matrizTable(ctx));
+    section(ctx.t('s.diagrams'), diagramHtml ? `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagramHtml}` : '', 'diagrams');
   return { html, diagrams: 0, flow: diagramHtml !== '' };
 }

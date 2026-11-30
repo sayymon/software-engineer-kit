@@ -16,8 +16,15 @@ const URL_FEATURE = `/pt-BR/flows/${DEMANDA}/`;
 /** The Visão geral by URL: the bare URL opens the orchestration lane now. */
 const URL_GERAL = `${URL_FEATURE}#view=geral`;
 const grafo = grafoDe(DEMANDA);
-// The site draws a Nó without its id in the label (spec fluxo-de-demanda, 2.1); everything else equals the golden byte for byte.
-const golden = (nome: string) => readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8').replace(/<small><b>[^<]*<\/b><\/small><br\/>/g, '');
+// The site draws a Nó without its id in the label and without the legend inside the drawing (spec fluxo-de-demanda); everything else
+// equals the golden byte for byte.
+const golden = (nome: string) =>
+  readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8')
+    .replace(/<small><b>[^<]*<\/b><\/small><br\/>/g, '')
+    .replace(/\n {2}subgraph z_LEG\[[\s\S]*?\n {2}end(?=\n)/, '')
+    .split('\n')
+    .filter((l) => !/^\s*(classDef leg|classDef legc|classDef legcond|class z_LEG|style z_LEG)/.test(l))
+    .join('\n');
 /** The raias of the tests: small, with subtasks, and not the orchestrator. */
 const [A, B] = ['feat_ent', 'feat_lev'];
 const nosDa = (raia: string) => grafo.nos.filter((n) => n.raia === raia).map((n) => n.id);
@@ -43,7 +50,7 @@ test('abre na Visão geral: um render, só Clusters_de_Raia, legenda e totais (2
   expect(render, 'a abertura desenha uma vez').toHaveLength(1);
   const texto = render[0].texto;
   for (const no of grafo.nos) expect(aparece(texto, no.id), `${no.id} não pertence à Visão geral`).toBe(false);
-  expect(texto).toContain('z_LEG');
+  expect(texto).not.toContain('z_LEG'); // the legend lives outside the drawing
 
   // One Cluster_de_Raia per Raia, each a focusable button with the lane name and the totals, and the lane colour on the box.
   await expect(clusters(page)).toHaveCount(grafo.raias.length);
@@ -66,7 +73,7 @@ test('abre na Visão geral: um render, só Clusters_de_Raia, legenda e totais (2
   expect(contagens.length, 'arestas agregadas com ×N').toBeGreaterThan(0);
   expect(Math.min(...contagens)).toBeGreaterThanOrEqual(2);
   expect(contagens.every((n) => texto.includes(`×${n}`))).toBe(true);
-  expect(await palco(page).locator('svg [id*="z_LEG"]').count()).toBeGreaterThan(0);
+  expect(await palco(page).locator('svg [id*="z_LEG"]').count()).toBe(0);
   expect(erros).toEqual([]);
 });
 
@@ -262,7 +269,9 @@ test('limites do Mermaid cobrem as Demandas; ao recusar por limite, mostra a men
   await expect(painel.locator('button')).toHaveText(['Ver alternativa textual']); // a limit is not retried
   await expect(clusters(page)).toHaveCount(total); // the previous drawing stays
   await painel.locator('button').click();
-  await expect(page.locator('section.textflow h2')).toBeFocused();
+  // The text alternative is the Texto Perspectiva of the same View.
+  await expect(page.locator('[data-flow-stage]')).toBeFocused();
+  expect(page.url()).toContain('persp=texto');
   expect(erros).toEqual([]);
 });
 

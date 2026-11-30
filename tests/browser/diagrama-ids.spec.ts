@@ -63,7 +63,7 @@ for (const demand of demands) {
       await expect(palco(page)).toHaveAttribute('data-rendered', 'true', { timeout: 90_000 });
       await expect(palco(page)).toHaveAttribute('data-view', v.nome);
       const { nos, clusters, legenda } = await ler(page);
-      expect(legenda, `${demand}/${v.nome}: a legenda do diagrama some`).toBeGreaterThan(0);
+      expect(legenda, `${demand}/${v.nome}: a legenda fica fora do diagrama`).toBe(0);
       expect(nos.length, `${demand}/${v.nome}: nenhum g.node`).toBeGreaterThan(0);
 
       // Every g.node exposes a data-id: a Nó of the graph, or (Visão geral only) a collapsed Cluster_de_Raia `cluster:<raia>` of a real lane.

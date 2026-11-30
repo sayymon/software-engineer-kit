@@ -176,6 +176,34 @@ function acaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: str
   return p;
 }
 
+/**
+ * Shortcuts to the previous and the next steps of the flow (spec fluxo-de-demanda): the Nós linked to this one by a transition.
+ * A gateway has one next step per exit, named with its condition. Each opens in the panel, and "Voltar" returns.
+ */
+function passosVizinhos(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): HTMLElement | undefined {
+  const nos = new Map(ctx.grafo.nos.map((n) => [n.id, n]));
+  const transicoes = ctx.grafo.transicoes ?? [];
+  const botao = (id: string, condicao?: string) => {
+    const alvo = nos.get(id);
+    return alvo ? botaoItem(doc, ctx, TIPO_NO, id, limpar(alvo.rotulo) + (condicao ? ` (${limpar(condicao)})` : '')) : undefined;
+  };
+  const anteriores = [...new Set(transicoes.filter((a) => a.destino === no.id && a.origem !== no.id).map((a) => a.origem))].map((id) => botao(id)).filter((b): b is HTMLButtonElement => !!b);
+  const proximos = transicoes.filter((a) => a.origem === no.id && a.destino !== no.id).map((a) => botao(a.destino, a.rotulo)).filter((b): b is HTMLButtonElement => !!b);
+  if (!anteriores.length && !proximos.length) return undefined;
+  const nav = el(doc, 'nav', 'flow-modal__vizinhos');
+  nav.setAttribute('aria-label', ctx.t('flow.modal.vizinhos'));
+  const grupo = (titulo: string, classe: string, botoes: HTMLButtonElement[]) => {
+    if (!botoes.length) return;
+    const g = el(doc, 'div', classe);
+    g.append(el(doc, 'span', 'muted', titulo), ...botoes);
+    nav.appendChild(g);
+  };
+  grupo(ctx.t('flow.modal.anterior'), 'flow-modal__anteriores', anteriores);
+  grupo(ctx.t('flow.modal.proximo'), 'flow-modal__proximos', proximos);
+  nav.dataset.flowSecao = 'vizinhos';
+  return nav;
+}
+
 function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoDoGrafo): Node[] {
   const decisao = f.decisoes.find((d) => d.id === no.id);
   const idDoPlaybook = decisao?.playbook ?? f.comuns?.decisoes.find((d) => d.id === no.id)?.playbook;
@@ -191,9 +219,12 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
       [ctx.t('flow.modal.raia'), nomeDaRaia(ctx, no.raia)],
     ]),
     acaoDestacar(doc, ctx, no.id, no.rotulo),
+    passosVizinhos(doc, ctx, no),
     ...(gateway ? conteudoDoGateway(doc, ctx, f, no, decisao) : []),
     conteudoDaChamada(doc, ctx, no),
     pb?.resumo ? secao(doc, ctx.t('flow.modal.resumo'), 'resumo', el(doc, 'p', undefined, limpar(pb.resumo))) : undefined,
+    // Who takes part comes right after the summary (spec fluxo-de-demanda): the roles with their RACI letter.
+    gateway ? undefined : api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
     textos(doc, pb?.fazer, 'fazer', ctx.t('flow.modal.fazer')),
     textos(doc, pb?.evitar, 'evitar', ctx.t('flow.modal.evitar')),
     ...mapa,
@@ -207,7 +238,6 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     ...ligacoes(doc, ctx, [api, ...(api?.subtarefas ?? [])], comMapa && api ? categoriasNoMapa(f, pb, api) : undefined),
     skills(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     secaoDeRitos(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
-    gateway ? undefined : api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
   );
 }
 

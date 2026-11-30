@@ -10,7 +10,7 @@ import { mostrarVista } from './vistas';
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
-import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao } from './interaction';
+import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao, PERSPECTIVA_TEXTO } from './interaction';
 import { montarModal } from './modal';
 import { criarRenderizadorDeConteudo } from './modal-conteudo';
 import { criarBarraDeRaias } from './raias';
@@ -189,12 +189,10 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     /** The URL opened with a `persp` this site does not know: the default applies and the stored choice is ignored until the user chooses. */
     let perspDesconhecida = false;
 
+    // The text alternative is the "Texto" Perspectiva of the same View (the page no longer repeats the flow as text below).
     const mostrarAlternativaTextual = (): void => {
-      const titulo = doc.querySelector<HTMLElement>('section.textflow h2');
-      if (!titulo) return;
-      titulo.tabIndex = -1;
-      titulo.scrollIntoView?.({ block: 'start' });
-      titulo.focus();
+      guardarPerspectiva(PERSPECTIVA_TEXTO, win);
+      void desenhar(empurrar({ persp: PERSPECTIVA_TEXTO })).then(() => palco.focus());
     };
 
     // "Voltar": mirrors the entries this island pushes to `history` (see voltar.ts for the relation with the browser Back button).
@@ -299,6 +297,9 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       } else if (mesmaView) {
         palco.scrollLeft = esq;
         palco.scrollTop = topo;
+      } else if (!destacado && escolhida !== PERSPECTIVA_TEXTO) {
+        // A new View opens with the whole drawing in sight; zoom and scroll are the user's from then on.
+        interacao.ajustarATela();
       }
       if (focar) instancia?.focarNo(focar);
       else if (focoAntes && (doc.activeElement === doc.body || !doc.activeElement?.isConnected)) instancia?.focarNo(focoAntes);

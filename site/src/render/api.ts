@@ -354,7 +354,7 @@ export function flowJson(ctx: Ctx, page: Page) {
     // Same labels as the island (no id); the guide notes built in the same run keep the default.
     mostrarIdNoRotulo(false);
     try {
-      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view).texto;
+      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view, false).texto;
     } finally {
       mostrarIdNoRotulo(true);
     }

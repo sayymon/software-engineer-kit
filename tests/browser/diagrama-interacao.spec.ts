@@ -21,6 +21,12 @@ async function abrir(page: Page, url: string) {
   await page.goto(url);
   await page.reload();
   await pronto(page);
+  // The diagram opens fitted to the screen (spec fluxo-de-demanda); these tests measure the interaction from 100%.
+  await page.locator('[data-flow-zoom="reset"]').click();
+  await page.evaluate(() => {
+    const palco = document.querySelector<HTMLElement>('[data-flow-stage]');
+    if (palco) palco.scrollLeft = palco.scrollTop = 0;
+  });
   await page.evaluate(() => {
     const w = window as unknown as { __abertos: string[] };
     w.__abertos = [];
@@ -54,7 +60,15 @@ async function apontarParaOPalco(page: Page) {
 
 /** Centre of the first Nó of the stage that is fully visible in the viewport, after scrolling it into view. */
 async function centroDoNo(page: Page) {
-  const no = palco(page).locator(NO).first();
+  // A Nó with room on its left: the drags below start up to 150 px left of its center, and must stay on the stage.
+  const indice = await palco(page)
+    .locator(NO)
+    .evaluateAll((nos) => {
+      const esq = (nos[0]?.closest('[data-flow-stage]') as HTMLElement | null)?.getBoundingClientRect().left ?? 0;
+      const i = nos.findIndex((n) => n.getBoundingClientRect().left - esq > 250);
+      return i < 0 ? 0 : i;
+    });
+  const no = palco(page).locator(NO).nth(indice);
   await no.scrollIntoViewIfNeeded();
   const id = (await no.getAttribute('data-id')) as string;
   const caixa = (await no.boundingBox())!;
@@ -298,7 +312,7 @@ test('foco visível: Nó focado por teclado tem contorno calculado; Enter e Espa
   expect(contorno.largura).toBeGreaterThanOrEqual(2);
   expect(contorno.cor).not.toBe('rgba(0, 0, 0, 0)');
   // An unfocused Nó has no outline.
-  const outro = palco(page).locator(NO).nth(1);
+  const outro = palco(page).locator(`${NO}:not([data-id="${id}"])`).first();
   expect(await outro.evaluate((e) => getComputedStyle(e).outlineStyle)).toBe('none');
 
   await no.focus();

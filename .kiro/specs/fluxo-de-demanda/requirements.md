@@ -23,7 +23,6 @@ Estado: aprovado em 2026-11-29 com todos os diagramas do Requisito 4 e a revisã
 ### 2. Raias
 - THE nó SHALL mostrar só o rótulo; o id fica no `data-id` e no painel da tarefa.
 - THE aba de cada raia SHALL abrir com um resumo: objetivo, papéis (responsável, apoio, consultado), entradas e saídas da raia.
-- THE raia SHALL oferecer a vista "Por papel" (`swimlane-beta`): os passos da raia em faixas por papel, mostrando as passagens de bastão.
 
 ### 3. Mapa da tarefa
 - THE painel da tarefa SHALL mostrar o mapa: para cada pergunta-chave, as técnicas que a respondem, os artefatos onde a resposta fica registrada e as categorias de ferramenta que apoiam essas técnicas (com até 3 ferramentas do Catálogo por categoria e o link para a categoria).
@@ -43,6 +42,13 @@ Todos entram nesta entrega:
 ### 5. Revisão dos elos
 - THE `npm run validate` SHALL ganhar o check `elos-da-tarefa`, que avisa (sem falhar) pergunta sem técnica ou sem artefato, técnica de pergunta fora da tarefa e subtarefa sem categoria nem `sem_ferramenta`, com contagem por demanda.
 - THE conteúdo SHALL ser revisado por demanda até o aviso zerar, cada ligação com o porquê, como o resto do guia.
+
+### 7. Ajustes pedidos depois da primeira versão (2026-11-29)
+- THE diagrama SHALL abrir ajustado à tela (o diagrama inteiro na largura do palco e na altura visível, entre 25% e 100%), com o botão "Ajustar" para voltar a esse zoom.
+- THE legenda SHALL ficar só fora do diagrama (o gerador não desenha a dele).
+- THE vista "Por papel" SHALL sair: o painel da tarefa mostra os papéis logo depois do resumo, e a perspectiva Texto lê o fluxo em texto.
+- THE painel SHALL ter atalhos para o passo anterior e o próximo (um por saída num gateway, com a condição).
+- THE página de demanda SHALL terminar em "Referenciado por": o fluxo em texto, a tabela de raias, os playbooks, os papéis, a matriz e os itens desta página saem. No limite do Mermaid, a alternativa textual é a perspectiva Texto.
 
 ### 6. Comum
 - WHEN movimento reduzido ou sem WebGL THE página SHALL funcionar sem o fundo animado.

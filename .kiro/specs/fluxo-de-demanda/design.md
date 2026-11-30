@@ -21,7 +21,7 @@
 
 ## Fase 3: diagramas a partir dos dados
 
-- **Por papel** (`swimlane-beta`): em cada aba de raia, botão "Por papel". Faixas = papéis R dos nós da raia, na ordem do RACI; nós e arestas da raia. Gerado em `lib/flow-mermaid/papel.ts`.
+- **Por papel** (`swimlane-beta`): entrou e saiu na mesma entrega. Com as subtarefas em faixas, o desenho ficou poluído; os papéis passaram a aparecer no painel da tarefa.
 - **Linha da demanda** (`timeline`): na visão geral, as raias na ordem da orquestração, cada uma com seus artefatos de saída. `lib/flow-mermaid/linha.ts`.
 
 ## Fase 4: diagramas a partir de conteúdo novo
