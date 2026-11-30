@@ -14,18 +14,11 @@ status: rascunho
 publico: false
 fonte_ids:
   - mastg
-  - frida_docs
 fontes:
   - id: mastg
     tipo: artigo
     titulo: OWASP Mobile Application Security Testing Guide
     link: https://mas.owasp.org/MASTG/
-    status_revisao: pendente
-    proxima_revisao: '2027-11-29'
-  - id: frida_docs
-    tipo: artigo
-    titulo: 'Frida: documentação'
-    link: https://frida.re/docs/home/
     status_revisao: pendente
     proxima_revisao: '2027-11-29'
 dataVerificacao: '2026-11-29'
@@ -38,6 +31,3 @@ tags:
 - Depuração com pontos de parada.
 - Instrumentação de funções (hooking).
 - Observação de rede e de arquivos em ambiente isolado.
-
-## Ferramentas
-[[frida|Frida]] e [[rea|REA]].

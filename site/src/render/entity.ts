@@ -607,13 +607,15 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
     default:
       middle = generic(ctx, page);
   }
+  const prose = body(ctx, page);
+  diagrams += prose.split('data-island="mermaid"').length - 1;
   const html =
     head(ctx, page) +
     `<div class="entity-body">` +
     middle +
     // A demand page ends with "Referenciado por" only (spec fluxo-de-demanda): its Nós, Subtarefas and questions open in the panel.
     (page.tipo === 'demanda' ? '' : anchored(ctx, page)) +
-    body(ctx, page) +
+    prose +
     fontes(ctx, page.entity.data) +
     skills(ctx, page) +
     inbound(ctx, page) +

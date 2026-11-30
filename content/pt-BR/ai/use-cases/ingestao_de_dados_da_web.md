@@ -36,8 +36,8 @@ eixo: tarefa
 macro: "[[dados_e_analytics|Dados e analytics]]"
 faixasPadrao:
   maisBarata:
-    - tabela:crawl4ai
-    - tabela:scrapy
+    - "[[crawl4ai|Crawl4AI]]"
+    - "[[scrapy|Scrapy]]"
     - "[[playwright|Playwright]]"
   custoBeneficio:
     - "[[firecrawl|Firecrawl]]"
@@ -73,8 +73,8 @@ variacoes:
       - "[[geracao_de_embeddings|Geração de embeddings]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:crawl4ai
-      - tabela:scrapy
+      - "[[crawl4ai|Crawl4AI]]"
+      - "[[scrapy|Scrapy]]"
       - "[[markitdown|MarkItDown]]"
     custoBeneficio:
       - tabela:jina-reader

@@ -71,3 +71,6 @@ Blind LLM Agents: endurece os artefatos de build do próprio autor contra agente
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[ofuscacao_e_desofuscacao|Ofuscação e desofuscação]]

@@ -108,7 +108,7 @@ slots:
     obrigatorio: true
     maisBarata:
       - "[[gitleaks|Gitleaks (ferramenta)]]"
-      - tabela:semgrep-oss
+      - "[[semgrep_oss|Semgrep OSS]]"
     custoBeneficio:
       - "[[sonarqube|SonarQube]]"
     qualidadeMaxima:
@@ -486,7 +486,7 @@ ferramentas:
   - "[[github|GitHub (ferramenta)]]"
   - "[[github_enterprise|GitHub Enterprise]]"
   - "[[gitleaks|Gitleaks (ferramenta)]]"
-  - tabela:semgrep-oss
+  - "[[semgrep_oss|Semgrep OSS]]"
   - "[[sonarqube|SonarQube]]"
   - "[[veracode|Veracode]]"
   - "[[woodpecker_ci|Woodpecker CI]]"

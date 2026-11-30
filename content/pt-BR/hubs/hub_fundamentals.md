@@ -22,6 +22,8 @@ Hub dos fundamentos de engenharia do kit: padrões de projeto e de arquitetura, 
 ## 🔍 Engenharia reversa
 - Fundamentos e técnicas: [[engenharia_reversa|Engenharia reversa]]
 - Passo a passo: [[fazer_engenharia_reversa|Como fazer engenharia reversa]]
+## 🛡️ Segurança
+- [[mapas_de_ataque_e_defesa|Mapas de ataque e defesa]]
 ## 🔗 Relacionamentos
 - **Padrões:** [[hub_patterns|Mapa de Padrões de Engenharia]]
 - **Guias práticos:** [[hub_guides|Mapa de Guias Práticos]]

@@ -69,7 +69,7 @@ ferramentas:
   - "[[kong_gateway|Kong Gateway]]"
   - "[[envoy|Envoy]]"
   - "[[traefik|Traefik]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - "[[debezium|Debezium]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22

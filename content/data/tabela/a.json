@@ -1358,43 +1358,6 @@
     "nota": "Design e documentação de APIs OpenAPI em equipe."
   },
   {
-    "id": "semgrep-oss",
-    "nome": "Semgrep OSS",
-    "categorias": [
-      "Segurança de código"
-    ],
-    "empresa": "Semgrep Inc",
-    "url": "https://semgrep.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/semgrep/semgrep",
-      "data": "2026-11-21"
-    },
-    "plataformas": [
-      "cli",
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Análise estática com regras legíveis, rápida e open source."
-  },
-  {
     "id": "checkmarx",
     "nome": "Checkmarx",
     "categorias": [

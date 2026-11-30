@@ -80,3 +80,7 @@ CDN da AWS com ampla rede global.
 - **Categorias:** [[objetos_cdn|Armazenamento de objetos e CDN]]
 - **Nota anterior:** AWS CloudFront
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[xss|Cross-Site Scripting (XSS)]]
+- [[security_misconfiguration|Configuração insegura]]

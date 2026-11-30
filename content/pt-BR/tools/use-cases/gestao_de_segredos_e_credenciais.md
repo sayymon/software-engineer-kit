@@ -119,7 +119,7 @@ variacoes:
     qualidadeMaxima:
       - "[[hashicorp_vault|HashiCorp Vault]]"
       - tabela:cyberark
-      - tabela:aws-kms
+      - "[[aws_kms|AWS KMS]]"
     justificativaFerramentas: "Muda Objetivo de segurança para troca periódica e revogação rápida: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
@@ -174,7 +174,7 @@ variacoes:
     maisBarata:
       - "[[gitleaks|Gitleaks (ferramenta)]]"
       - "[[trivy|Trivy]]"
-      - tabela:semgrep-oss
+      - "[[semgrep_oss|Semgrep OSS]]"
     custoBeneficio:
       - "[[github_advanced_security|GitHub Advanced Security]]"
       - "[[snyk|Snyk]]"

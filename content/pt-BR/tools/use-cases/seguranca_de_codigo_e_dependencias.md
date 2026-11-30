@@ -41,7 +41,7 @@ faixasPadrao:
   maisBarata:
     - "[[gitleaks|Gitleaks (ferramenta)]]"
     - "[[trivy|Trivy]]"
-    - tabela:semgrep-oss
+    - "[[semgrep_oss|Semgrep OSS]]"
   custoBeneficio:
     - "[[github_advanced_security|GitHub Advanced Security]]"
     - "[[snyk|Snyk]]"
@@ -77,8 +77,8 @@ variacoes:
     herdaFerramentas: false
     maisBarata:
       - "[[trivy|Trivy]]"
-      - tabela:grype
-      - tabela:osv-scanner
+      - "[[grype|Grype]]"
+      - "[[osv_scanner|OSV-Scanner]]"
     custoBeneficio:
       - "[[snyk|Snyk]]"
       - "[[github_advanced_security|GitHub Advanced Security]]"

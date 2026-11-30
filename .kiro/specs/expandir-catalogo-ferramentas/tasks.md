@@ -52,7 +52,7 @@ Convenções:
 
 - [ ] 3.1 Gateway: notas de `nginx`, `envoy`, `traefik`, `istio` (e `apache_apisix` se a faixa pedir a quinta opção)
   - _Requisitos: 3.2_
-- [ ] 3.2 Segurança e CD: notas de `sonarqube`, `snyk`, `trivy`, `helm`, `argo_cd`
+- [ ] 3.2 Segurança e CD: notas de `sonarqube`, `helm`, `argo_cd` (`snyk`, `trivy` e `semgrep_oss` ficam na spec `seguranca-ofensiva-e-confiavel`)
   - _Requisitos: 3.2_
 - [ ] 3.3 CI e mensageria: notas de `gitlab`, `jenkins`, `apache_kafka`, `nats`
   - _Requisitos: 3.2_

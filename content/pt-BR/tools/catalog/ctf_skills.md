@@ -9,6 +9,7 @@ aliases:
   - CTF Skills
 categorias:
   - "[[skills_seguranca|Skills de segurança]]"
+  - "[[labs_ctf|Laboratórios e CTF]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

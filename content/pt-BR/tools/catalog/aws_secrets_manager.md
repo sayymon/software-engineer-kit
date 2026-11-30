@@ -10,6 +10,7 @@ aliases:
   - AWS Secrets Manager
 categorias:
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[seguranca_nuvem|Segurança de nuvem]]"
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
@@ -79,3 +80,9 @@ Segredos gerenciados na AWS com rotação automática.
 - **Categorias:** [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Nota anterior:** AWS Secret Manager
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[secrets_management|Gestão de segredos]]
+- [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]]
+- [[supply_chain_compromise|Comprometimento de supply chain]]
+- [[webhook_forjado|Webhook forjado ou repetido]]

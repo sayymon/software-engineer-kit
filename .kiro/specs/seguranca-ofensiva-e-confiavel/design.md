@@ -56,3 +56,12 @@ A camada de fluxos já cobre segurança (demanda `seguranca`, `tec_cvss`, `tec_d
 - O catálogo ganha ~30 notas e 5 categorias; fundamentals ganham 11 notas (5 referências + 6 classes) e uma seção nova no hub; patterns ganham 6; 1 guia prático novo.
 - A segurança deixa de ser um subproduto de `seguranca_codigo` e passa a ter o ciclo completo: referência -> classe -> ferramenta -> pipeline -> resposta.
 - A spec `expandir-catalogo-ferramentas` fica menor (perde 3 notas para cá) e sem sobreposição.
+
+## Revisão de 2026-11-29: mapas de ataque e defesa
+
+| # | Decisão | Motivo |
+|---|---|---|
+| D9 | Diagrama como bloco `mermaid` no corpo da nota do padrão do ataque | Um conceito, uma nota; o texto continua legível em Markdown |
+| D10 | O renderizador de notas converte o bloco na mesma figura usada pelos guias (`data-island="mermaid"`, `securityLevel: strict`) | Reusa o carregador existente, com teste |
+| D11 | Defesas como nós de estilo distinto e com rótulo textual | A leitura não depende só de cor |
+| D12 | A entrega vai no mesmo PR da engenharia reversa, na branch `feat/conteudo-engenharia-reversa` | Pedido do mantenedor; substitui a branch e o PR único citados nas tasks |

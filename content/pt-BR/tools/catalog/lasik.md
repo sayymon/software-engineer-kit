@@ -70,3 +70,6 @@ Desofuscação estática das proteções aplicadas pelo BLA: grava uma cópia li
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[ofuscacao_e_desofuscacao|Ofuscação e desofuscação]]

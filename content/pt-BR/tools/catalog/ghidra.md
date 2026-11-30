@@ -10,6 +10,7 @@ aliases:
 website: https://github.com/NationalSecurityAgency/ghidra
 categorias:
   - '[[engenharia_reversa_ferramentas|Engenharia reversa]]'
+  - "[[seguranca_ofensiva|Segurança ofensiva]]"
 funcionalidades: []
 casosDeUso:
   - '[[engenharia_reversa_de_software|Engenharia reversa de software]]'
@@ -67,3 +68,7 @@ Framework de engenharia reversa de software com desmontagem, descompilação e a
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[analise_estatica|Análise estática de artefatos]]
+- [[descompilacao|Descompilação]]

@@ -10,6 +10,7 @@ aliases:
 website: https://trivy.dev
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
+  - "[[sca_resposta_cve|SCA e resposta a CVE]]"
 funcionalidades: []
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
@@ -83,3 +84,8 @@ Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigura
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Casos de uso:** [[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[supply_chain_compromise|Comprometimento de supply chain]]
+- [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
+- [[security_testing|Testes de segurança]]

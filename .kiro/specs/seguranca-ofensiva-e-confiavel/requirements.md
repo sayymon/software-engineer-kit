@@ -1,5 +1,37 @@
 # Requirements Document
 
+## Revisão de 2026-11-29 (prevalece sobre o texto original)
+
+### O que já existe na `main`
+- 33 padrões de segurança, entre eles `injection`, `ssrf`, `least_privilege`, `rate_limiting`, `threat_modeling`, `supply_chain_compromise` e as quatro listas OWASP.
+- Notas `trivy`, `snyk`, `zap`, `ghidra`, `bright_data_mcp` e `ctf_skills`.
+
+Esses itens SHALL ser reutilizados. Saem como notas novas: `rate_limiter` (é `rate_limiting`), `least_privilege`, `owasp_top_10`, `threat_modeling_stride` (STRIDE entra em `threat_modeling`), `sql_injection` (entra em `injection`), `ssrf`, `supply_chain` e `owasp_zap` (é `zap`).
+
+### Requirement 9: Mapas de ataque e defesa (P0)
+1. THE kit SHALL desenhar um diagrama Mermaid por cenário: injeção, XSS, SSRF, quebra de controle de acesso, falha de autenticação, cadeia de suprimentos, vazamento de segredos, injeção de prompt e webhook forjado. Foco do mantenedor: APIs e sites, dependências e bibliotecas, chaves (aplicação, webhooks, modelos). Os mapas são agnósticos de linguagem; guias por stack ficam para depois.
+2. THE cada diagrama SHALL mostrar as etapas do ataque em nível conceitual e, em cada etapa, onde a defesa interrompe ou detecta.
+3. THE cada nota com diagrama SHALL ter uma tabela etapa, defesa e fundamento, sem citar ferramenta (regra de conteúdo agnóstico), com links para notas existentes e o que a defesa não cobre.
+4. THE site SHALL desenhar blocos `mermaid` do corpo de uma nota. Hoje só guias e fluxos têm diagrama.
+5. THE diagramas SHALL não conter payload nem comando de exploração.
+6. THE kit SHALL ter uma página de entrada que liste os cenários.
+
+### Requirement 10: Mapa de segurança e serviços de nuvem
+1. THE Mapas do kit SHALL ter um mapa de segurança.
+2. THE fundamentos de defesa SHALL ser referenciados pelos serviços AWS que os apoiam, e cada serviço SHALL ter nota própria.
+
+### Ajustes aplicados na execução
+- Casos de CVE (R5.2, R5.3) ficam no guia, porque nota abstrata não cita produto nem versão.
+- Linhas de backlog (R2) são dispensadas: as ferramentas ganharam nota direto.
+- Faixas das categorias novas (R1.6) ficam vazias até a decisão da revisão editorial.
+
+### Prioridade revisada
+P0 mapas de ataque e defesa; P1 fundamentos e padrões que faltam; P2 notas de ferramentas; P3 guia de auditoria de CVEs.
+
+---
+
+## Texto original
+
 ## Introduction
 
 Esta spec dá à segurança o mesmo tratamento que o resto do catálogo: ferramentas com nota, categorias com faixas reais, padrões e fundamentos com fonte, e um caminho prático rastreável. A revisão que a motivou mediu, em novembro de 2026:
