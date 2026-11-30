@@ -30,3 +30,25 @@
 - Remover campos é difícil de desfazer depois que outras notas forem editadas; por isso a remoção é a última fase.
 - Remover emojis muda âncoras de títulos; conferir os links `[[nota#secao]]`.
 - Seções do corpo lidas pelo catálogo (por exemplo, "Alternativas") não podem ser renomeadas sem ajustar o leitor.
+
+## Resultado da prova de conceito (2026-11-30)
+
+Pares em campos, do abstrato para o concreto, e quantos o lado concreto já declara:
+
+| Origem e destino | Pares | Já declarados |
+|---|---|---|
+| categoria para ferramenta | 570 | 562 |
+| categoria para linha de tabela | 784 | 769 |
+| categoria para modelo | 22 | 22 |
+| caso de uso para ferramenta | 1322 | 527 |
+| caso de uso para linha de tabela | 1637 | 0 |
+| caso de uso para modelo | 202 | 94 |
+| padrão para ferramenta, linha ou modelo | 457 | 0 |
+
+- Categorias já funcionam invertidas: a página lista as linhas que declaram a categoria. Faltam 23 declarações.
+- Casos de uso e padrões precisavam de campo: a linha de tabela ganhou `casosDeUso` e `padroes`, a ferramenta ganhou `padroes`, e a página mostra as linhas que a declaram. O check `links` valida o alvo.
+- As linhas ainda não entram nas arestas do ecossistema 3D nem na contagem de "Referenciado por" das notas; aparecem em um bloco próprio.
+
+## Em aberto para a tarefa 5
+
+Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.
