@@ -9,7 +9,7 @@
 - [x] R5. Fundamentos e padrões que faltam: `defense_in_depth`, `zero_trust`, `fail_secure`, `tokenizacao_pii`, `mitre_attack`, `sast_dast_sca`, `sbom_provenance`, `xss`, `desserializacao`, `prototype_pollution`
 - [x] R6. Categorias e notas das ferramentas que faltam, começando pelas citadas nos mapas
 - [x] R7. Guia `auditar_cves_dependencias`
-- [ ] R8. `validate`, `test`, `build`, `smoke`, `test:browser` e PR
+- [x] R8. `validate`, `test`, `build`, `smoke`, `test:browser` e PR
 
 ---
 

@@ -73,6 +73,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** o mapa "Modelos de IA" da home leva a `ai/models/`, agrupado por família. As notas de modelo não têm campo que marque o principal de cada família, então um "mapa de modelos flagship" não tem como ser montado só com o conteúdo.
 - **Proposta:** decidir o critério (campo editorial `flagship: true` com fonte e data, ou regra derivada como o mais recente ativo de cada família) e montar o mapa.
 
+### DT-12 · Teste de clique em termo da home é instável
+- **Prioridade:** média
+- **Observado em:** 2026-11-30
+- **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
+- **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
+
 ## Pagas
 
 Nenhuma ainda.
