@@ -82,7 +82,7 @@ const palco = nota ? 'nota' : tipo === 'demanda' ? 'demanda' : tipo === 'area' &
       })();
     </script>
     {hasFlow && <FlowIsland />}
-    {(palco === 'nota' || palco === 'lista' || palco === 'jornadas' || palco === 'demanda') && <PalcoDeFundo locale={locale} base={base} />}
+    {(palco === 'nota' || palco === 'lista' || palco === 'jornadas') && <PalcoDeFundo locale={locale} base={base} />}
     {palco === 'lista' && <ListaBusca />}
     {palco === 'fluxos' && <FluxosPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}

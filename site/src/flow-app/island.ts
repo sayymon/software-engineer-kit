@@ -6,6 +6,7 @@
 // HTML comes from the static site) and pushes the Demanda route to `history`.
 // The View opens on the orchestration lane (`viewInicial`); an explicit `geral` (the Visão geral) only comes from the URL, from a
 // tab or from Back. `visao` (old name of the Visão geral) is an alias.
+import { mostrarVista } from './vistas';
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
@@ -270,6 +271,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       // A redraw replaces the svg and drops the focus (Requirement 6.10: closing the modal returns it to a Nó, and Back redraws right after).
       const focoAntes = doc.activeElement instanceof Element && palco.contains(doc.activeElement) ? doc.activeElement.closest<HTMLElement>('[data-id]')?.dataset.id : undefined;
       marcarAba(raiz, view);
+      void mostrarVista(raiz, view, raiz.dataset.flowBase ?? '');
       barra.atualizar(estado.exp.raias, !view.startsWith('raia:'), view === VIEW_COMPLETO ? estado.semRaias !== true : undefined);
       barraSub.atualizar(estado);
       voltar.atualizar(historico.podeVoltar);

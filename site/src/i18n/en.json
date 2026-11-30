@@ -859,5 +859,9 @@
   "flow.mapa.quem": "Who does it",
   "flow.mapa.entrega": "Delivers",
   "flow.mapa.sem_ferramenta": "no tool: conversation or analysis work",
-  "flow.mapa.ver_catalogo": "see in the Catalog"
+  "flow.mapa.ver_catalogo": "see in the Catalog",
+  "flow.vista.linha": "Demand timeline",
+  "flow.vista.linha.dica": "The lanes in order, each with the artifacts it delivers.",
+  "flow.vista.papel": "By role",
+  "flow.vista.papel.dica": "The steps of this lane in bands by role; subtasks sit in the band of who does them, tied to their task by a dashed arrow (◆ when they depend on a condition)."
 }

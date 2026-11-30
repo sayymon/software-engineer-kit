@@ -37,6 +37,7 @@ export const AREAS_DE_TESTE = {
     ],
     browser: [
       'fluxos-cena.spec.ts',
+      'demanda.spec.ts',
       'flow-ilha.spec.ts',
       'demanda-troca.spec.ts',
       'diagrama-ids.spec.ts',

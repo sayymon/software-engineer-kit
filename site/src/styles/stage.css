@@ -158,6 +158,13 @@ html body.palco-fluxos .area-group h2 { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) { .palco-fluxos .flow-legenda.entra { animation: none; } }
 
 /* Demand flow (spec fluxo-de-demanda): the dark panel, controls as the Catalogo pills, the diagram on a light board */
+/* No WebGL circuit here: the diagram is the heaviest drawing of the site. A still trace grid gives the same stage. */
+html body.palco-demanda { background:
+  radial-gradient(circle at 18% 12%, rgba(122, 168, 255, 0.10), transparent 40%),
+  radial-gradient(circle at 85% 70%, rgba(176, 120, 201, 0.08), transparent 45%),
+  linear-gradient(rgba(122, 168, 255, 0.05) 1px, transparent 1px) 0 0 / 46px 46px,
+  linear-gradient(90deg, rgba(122, 168, 255, 0.05) 1px, transparent 1px) 0 0 / 46px 46px,
+  #04050b; }
 html body.palco-demanda main[data-layer] { width: min(calc(100% - 1.2rem), 92rem); max-width: 92rem; background: rgba(8, 11, 23, 0.9); border: 1px solid var(--color-border); border-radius: 28px; }
 html body.palco-demanda :is(.flow-toolbar, .flow-persp) select,
 html body.palco-demanda :is(.flow-app, .flow-modal) button:not(.flow-tab):not(.flow-modal__item) { padding: 0.4rem 0.9rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; cursor: pointer; }
@@ -178,6 +185,16 @@ html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--colo
 .flow-raia-resumo dd { margin: 0; color: #d3daf2; }
 .flow-raia-resumo a { color: #9ec5ff; }
 @media (max-width: 47.9rem) { .flow-raia-resumo dl { grid-template-columns: 1fr; } .flow-raia-resumo dd { margin-bottom: 0.4rem; } }
+.flow-vista { margin: 1.2rem 0 0.4rem; }
+.flow-vista[hidden] { display: none; }
+.flow-vista h3 { margin: 0 0 0.2rem; }
+.flow-vista__desenho { overflow: auto; padding: 0.8rem; background: #eef1f7; color: #10131c; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 18px; }
+.flow-vista__desenho svg { max-width: 100%; height: auto; }
+/* Narrow screens: the controls wrap and the wide tables of the page scroll inside themselves */
+html body.palco-demanda .flow-toolbar, html body.palco-demanda .flow-controls { flex-wrap: wrap; }
+html body.palco-demanda :is(.flow-toolbar, .flow-persp) select { max-width: 100%; }
+html body.palco-demanda main table:not(.flow-mapa__tabela) { display: block; max-width: 100%; overflow-x: auto; }
+@media (max-width: 47.9rem) { html body.palco-demanda .flow-persp { margin-inline-start: 0; flex-wrap: wrap; } }
 /* The task panel: dark like the Catalogo panels */
 html body.palco-demanda .flow-modal { width: min(64rem, calc(100vw - 2rem)); }
 .flow-mapa__tabela { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.92rem; }

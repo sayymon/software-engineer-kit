@@ -859,5 +859,9 @@
   "flow.mapa.quem": "Quem faz",
   "flow.mapa.entrega": "Entrega",
   "flow.mapa.sem_ferramenta": "nenhuma ferramenta: trabalho de conversa ou análise",
-  "flow.mapa.ver_catalogo": "ver no Catálogo"
+  "flow.mapa.ver_catalogo": "ver no Catálogo",
+  "flow.vista.linha": "Linha da demanda",
+  "flow.vista.linha.dica": "As raias em ordem, cada uma com os artefatos que entrega.",
+  "flow.vista.papel": "Por papel",
+  "flow.vista.papel.dica": "Os passos desta raia em faixas por papel; as subtarefas ficam na faixa de quem as faz, ligadas à tarefa por seta tracejada (◆ quando dependem de uma condição)."
 }

@@ -6,6 +6,7 @@ import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
 import { type Ctx, esc, inline, label, section, table, dl, val } from './util';
 import { resumoDasRaias, type DestinoApi } from './api';
+import { gerarLinhaDaDemanda, gerarPorPapel } from '@lib/flow-mermaid/vistas';
 
 type Item = Record<string, any>;
 
@@ -244,6 +245,32 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): stri
     .join('');
 }
 
+/**
+ * Extra views of the demand (spec fluxo-de-demanda, 4): the Mermaid text of "Por papel" for each lane and of "Linha da demanda"
+ * for the overview, in <template> elements; the island draws the one of the selected tab in the block below the diagram.
+ */
+function vistasExtras(ctx: Ctx, demandaId: string, raias: Item[]): string {
+  const doc = ctx.doc() as Item;
+  const modelo = (chave: string, titulo: string, dica: string, gerar: () => string): string => {
+    let texto = '';
+    try {
+      texto = gerar();
+    } catch {
+      return '';
+    }
+    return texto ? `<template data-flow-vista-texto="${esc(chave)}" data-titulo="${esc(titulo)}" data-dica="${esc(dica)}">${esc(texto)}</template>` : '';
+  };
+  const modelos = [
+    modelo('geral', ctx.t('flow.vista.linha'), ctx.t('flow.vista.linha.dica'), () => gerarLinhaDaDemanda(doc, demandaId)),
+    ...raias.map((r) => modelo(`raia:${r.id}`, ctx.t('flow.vista.papel'), ctx.t('flow.vista.papel.dica'), () => gerarPorPapel(doc, demandaId, String(r.id)))),
+  ].join('');
+  if (!modelos) return '';
+  return (
+    `<section class="flow-vista" data-flow-vista hidden><h3 data-flow-vista-titulo></h3><p class="muted" data-flow-vista-dica></p>` +
+    `<div class="flow-vista__desenho" data-flow-vista-desenho></div></section>${modelos}`
+  );
+}
+
 function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
   const demandas = demandasDoSeletor(ctx);
   const opcoes = demandas
@@ -279,6 +306,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
     resumosDasRaias(ctx, page.id, viewInicial) +
     `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div>` +
     `<div class="flow-legend"><h3>${esc(ctx.t('flow.legend.title'))}</h3><ul>${legenda}</ul></div>` +
+    vistasExtras(ctx, page.id, raias) +
     `</div></div>`
   );
 }

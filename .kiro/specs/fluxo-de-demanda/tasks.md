@@ -12,8 +12,8 @@
 - [x] 2.2 Modal: mapa da tarefa e cartões de subtarefa. _Requirement 3_
 
 ### Fase 3: diagramas dos dados
-- [ ] 3.1 Por papel (`swimlane-beta`). _Requirement 2.3, 4_
-- [ ] 3.2 Linha da demanda (`timeline`). _Requirement 4_
+- [x] 3.1 Por papel (`swimlane-beta`). _Requirement 2.3, 4_
+- [x] 3.2 Linha da demanda (`timeline`). _Requirement 4_
 
 ### Fase 4: diagramas de conteúdo novo
 - [ ] 4.1 Esquemas: `estrategia_de_branch` e `diagrama` da tarefa. _Requirement 4_
