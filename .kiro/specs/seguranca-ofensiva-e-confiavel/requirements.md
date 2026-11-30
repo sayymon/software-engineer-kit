@@ -1,5 +1,28 @@
 # Requirements Document
 
+## Revisão de 2026-11-29 (prevalece sobre o texto original)
+
+### O que já existe na `main`
+- 33 padrões de segurança, entre eles `injection`, `ssrf`, `least_privilege`, `rate_limiting`, `threat_modeling`, `supply_chain_compromise` e as quatro listas OWASP.
+- Notas `trivy`, `snyk`, `zap`, `ghidra`, `bright_data_mcp` e `ctf_skills`.
+
+Esses itens SHALL ser reutilizados. Saem como notas novas: `rate_limiter` (é `rate_limiting`), `least_privilege`, `owasp_top_10`, `threat_modeling_stride` (STRIDE entra em `threat_modeling`), `sql_injection` (entra em `injection`), `ssrf`, `supply_chain` e `owasp_zap` (é `zap`).
+
+### Requirement 9: Mapas de ataque e defesa (P0)
+1. THE kit SHALL desenhar um diagrama Mermaid por cenário: injeção, XSS, SSRF, quebra de controle de acesso, falha de autenticação, cadeia de suprimentos, vazamento de segredos, injeção de prompt e webhook forjado. Foco do mantenedor: APIs e sites, dependências e bibliotecas, chaves (aplicação, webhooks, modelos), em Java e Node.
+2. THE cada diagrama SHALL mostrar as etapas do ataque em nível conceitual e, em cada etapa, onde a defesa interrompe ou detecta.
+3. THE cada nota com diagrama SHALL ter uma tabela etapa, defesa, fundamento, ferramenta ou serviço, com links para notas existentes e o que a defesa não cobre.
+4. THE site SHALL desenhar blocos `mermaid` do corpo de uma nota. Hoje só guias e fluxos têm diagrama.
+5. THE diagramas SHALL não conter payload nem comando de exploração.
+6. THE kit SHALL ter uma página de entrada que liste os cenários.
+
+### Prioridade revisada
+P0 mapas de ataque e defesa; P1 fundamentos e padrões que faltam; P2 notas de ferramentas; P3 guia de auditoria de CVEs.
+
+---
+
+## Texto original
+
 ## Introduction
 
 Esta spec dá à segurança o mesmo tratamento que o resto do catálogo: ferramentas com nota, categorias com faixas reais, padrões e fundamentos com fonte, e um caminho prático rastreável. A revisão que a motivou mediu, em novembro de 2026:

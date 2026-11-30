@@ -73,7 +73,24 @@ function rehypeHeadingIds() {
   };
 }
 
-const processor = unified().use(remarkParse).use(remarkGfm).use(remarkRehype).use(rehypeHeadingIds).use(rehypeStringify);
+/** Turns ```mermaid fences into the diagram island of guides. The source stays readable without JavaScript. */
+function rehypeMermaid() {
+  return (tree: HastNode) => {
+    const walk = (node: HastNode) => {
+      const code = node.type === 'element' && node.tagName === 'pre' ? node.children?.[0] : undefined;
+      if (code?.tagName === 'code' && (code.properties?.className as string[] | undefined)?.includes('language-mermaid')) {
+        node.tagName = 'figure';
+        node.properties = { className: ['diagram'], dataIsland: 'mermaid' };
+        node.children = [{ type: 'element', tagName: 'pre', properties: { className: ['mermaid-source'], tabIndex: 0 }, children: [code] }];
+        return;
+      }
+      for (const child of node.children ?? []) walk(child);
+    };
+    walk(tree);
+  };
+}
+
+const processor = unified().use(remarkParse).use(remarkGfm).use(remarkRehype).use(rehypeHeadingIds).use(rehypeMermaid).use(rehypeStringify);
 
 export function markdownToHtml(markdown: string): string {
   return String(processor.processSync(markdown));

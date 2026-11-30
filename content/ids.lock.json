@@ -4072,7 +4072,10 @@
     "rea",
     "rea_mantenedores",
     "reconstrucao_clean_room",
-    "storytold"
+    "storytold",
+    "xss",
+    "webhook_forjado",
+    "mapas_de_ataque_e_defesa"
   ],
   "guides": {
     "criar_api": [
