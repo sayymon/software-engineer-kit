@@ -50,6 +50,12 @@ Todos entram nesta entrega:
 - THE painel SHALL ter atalhos para o passo anterior e o próximo (um por saída num gateway, com a condição).
 - THE página de demanda SHALL terminar em "Referenciado por": o fluxo em texto, a tabela de raias, os playbooks, os papéis, a matriz e os itens desta página saem. No limite do Mermaid, a alternativa textual é a perspectiva Texto.
 
+### 8. Painel e controles (2026-11-29)
+- THE cabeçalho do painel SHALL mostrar o ícone do tipo do item (o da legenda, com o nome do tipo como tooltip) antes do nome, e as ações "Destacar no Diagrama" e "Abrir a raia" ao lado de "Fechar". A linha "Tipo" sai.
+- THE cartões de subtarefa do mapa SHALL abrir a subtarefa no painel, com "Destacar no Diagrama" e os passos vizinhos (subtarefa anterior ou a tarefa; próxima subtarefa ou os passos depois da tarefa).
+- THE botão "Expandir subtarefas" SHALL ficar ao lado de "Tela expandida", e na tela expandida SHALL flutuar com o zoom e o "Ajustar".
+- THE cartões de "Referenciado por" SHALL seguir o cartão escuro das listagens, com o link no cartão inteiro.
+
 ### 6. Comum
 - WHEN movimento reduzido ou sem WebGL THE página SHALL funcionar sem o fundo animado.
 - THE testes da área `fluxos` SHALL cobrir cada requisito; contraste AA e sem rolagem horizontal em 360 px.

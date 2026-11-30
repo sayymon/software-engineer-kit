@@ -177,7 +177,7 @@ test('[8.4] destacar o Nó que já está desenhado: destaca no lugar e deixa a U
   const antes = page.url();
   await clicarNo(page, 'feat_cls_t1');
   expect(hash(page)).toContain('no=feat_cls_t1');
-  await dialogo(page).locator('.flow-modal__acoes button[data-flow-destacar="feat_cls_t1"]').click();
+  await dialogo(page).locator('[data-flow-modal-acoes] button[data-flow-destacar="feat_cls_t1"]').click();
   await expect(dialogo(page)).toBeHidden();
   await expect.poll(() => page.url()).toBe(antes);
   await pronto(page);

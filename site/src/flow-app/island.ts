@@ -475,6 +475,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     };
 
     const interacao = montarInteracao(palco, { t });
+    // The subtasks toggle sits beside "Tela expandida" (spec fluxo-de-demanda), in the bar that floats over the expanded stage.
+    raiz.querySelector<HTMLElement>('.flow-zoom')?.append(barraSub.elemento);
     aliasDaUrl(win);
     perspDesconhecida = fragmentoTemPersp(win.location.hash) && !lerDaUrl(grafo, win).persp;
     const inicial = lerDaUrl(grafo, win);

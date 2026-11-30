@@ -183,7 +183,8 @@ describe('artefato e variável (Requirements 8.2, 8.5, 8.7, 13.2)', () => {
   it('offers "Destacar no Diagrama" on each Nó listed and on the Nó content, with an accessible name', async () => {
     await abrir('a_t1');
     expect(secao('entradas')?.querySelector('[data-flow-destacar]')).toBeNull(); // entries are artefacts, not Nós
-    expect(dialogo().querySelector('.flow-modal__acoes button[data-flow-destacar="a_t1"]')).not.toBeNull();
+    // On the Nó content the action sits in the header, beside "Fechar" (spec fluxo-de-demanda).
+    expect(dialogo().querySelector('[data-flow-modal-acoes] button[data-flow-destacar="a_t1"]')).not.toBeNull();
     botao('Documento').click();
     await tick();
     const d = secao('produtores')?.querySelector('button[data-flow-destacar]') as HTMLButtonElement;

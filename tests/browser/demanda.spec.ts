@@ -82,6 +82,42 @@ test('o painel mostra os papéis cedo e leva ao passo anterior e ao próximo', a
   await expect(dialogo(page).locator('h2')).toHaveText('Elicitar com as técnicas que o contexto pede');
 });
 
+test('cabeçalho do painel: ícone do tipo com tooltip, Destacar e Abrir a raia ao lado de Fechar', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_orq');
+  await page.locator('[data-flow-stage] g.node[data-id="feat_orq_c2"]').click();
+  const cabecalho = dialogo(page).locator('.flow-modal__cabecalho');
+  await expect(cabecalho.locator('.flow-modal__tipo')).toHaveAttribute('title', 'chamada de outra raia');
+  await expect(cabecalho.locator('[data-flow-modal-acoes] button')).toHaveText(['Destacar no Diagrama', 'Abrir a raia']);
+  await expect(dialogo(page).locator('.flow-modal__meta')).not.toContainText('Tipo');
+});
+
+test('a subtarefa abre pelo cartão do mapa, com os mesmos atalhos da tarefa', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
+  await page.locator('[data-flow-stage] g.node[data-id="feat_lev_t1"]').click();
+  await secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st2"] h4 button').click();
+  await expect(dialogo(page).locator('h2')).toHaveText('Chegar à necessidade real com 5 porquês');
+  await expect(dialogo(page).locator('[data-flow-modal-acoes] [data-flow-destacar="feat_lev_t1_st2"]')).toBeVisible();
+  await expect(secao(page, 'vizinhos').locator('.flow-modal__anteriores button')).toHaveText(['Classificar o contexto da elicitação']);
+  await secao(page, 'vizinhos').locator('.flow-modal__proximos button').click();
+  await expect(dialogo(page).locator('h2')).toHaveText('Mapear os impactos entre sistemas');
+});
+
+test('Expandir subtarefas fica ao lado de Tela expandida e flutua com o zoom na tela expandida', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
+  const barra = page.locator('.flow-zoom');
+  await expect(barra.locator('[data-flow-subtarefas-alternar]')).toHaveText('Expandir subtarefas');
+  await barra.locator('[data-flow-expandir]').click();
+  await expect(page.locator('.flow-zoom--flutuante [data-flow-zoom="ajustar"]')).toBeVisible();
+  await expect(page.locator('.flow-zoom--flutuante [data-flow-subtarefas-alternar]')).toBeVisible();
+});
+
+test('os cartões de Referenciado por seguem o padrão escuro legível', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/');
+  const cartao = page.locator('section.inbound .cards li').first();
+  await expect(cartao.locator('a')).toHaveCSS('color', 'rgb(255, 255, 255)');
+  expect(await cartao.evaluate((e) => getComputedStyle(e).backgroundImage)).toContain('gradient');
+});
+
 test('sem rolagem horizontal em 360 px', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 });
   await abrir(page, '/pt-BR/flows/feature/');

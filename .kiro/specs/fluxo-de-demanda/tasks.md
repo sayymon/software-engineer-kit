@@ -29,6 +29,7 @@
 - [x] 7.2 Legenda só fora do diagrama; Por papel retirado. _Requirement 7.2, 7.3_
 - [x] 7.3 Painel: papéis depois do resumo, passo anterior e próximo. _Requirement 7.3, 7.4_
 - [x] 7.4 Página até Referenciado por; alternativa textual pela perspectiva Texto. _Requirement 7.5_
+- [x] 7.5 Cabeçalho do painel (tipo, Destacar, Abrir a raia), subtarefas clicáveis com atalhos, Expandir subtarefas na barra de zoom, cartões de Referenciado por. _Requirement 8_
 
 ### Verificação
 - [x] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_

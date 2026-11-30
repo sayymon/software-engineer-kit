@@ -137,7 +137,8 @@ function conteudoDaChamada(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): 
     b.dataset.flowAbrirRaia = alvo;
     b.setAttribute('aria-label', ctx.t('flow.modal.abrir_raia.rotulo', { nome: nomeDaRaia(ctx, alvo) }));
     b.addEventListener('click', () => ctx.abrirRaia?.(alvo));
-    corpo.push(b);
+    if (ctx.cabecalho) ctx.cabecalho(b);
+    else corpo.push(b);
   }
   return secao(doc, ctx.t('flow.modal.raia_chamada'), 'raia-chamada', ...corpo);
 }
@@ -171,6 +172,11 @@ function conteudoDoGateway(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no
 function acaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: string): HTMLElement | undefined {
   const b = botaoDestacar(doc, ctx, id, nome);
   if (!b) return undefined;
+  // In the header beside "Fechar" when the modal offers it (spec fluxo-de-demanda); in the body otherwise.
+  if (ctx.cabecalho) {
+    ctx.cabecalho(b);
+    return undefined;
+  }
   const p = el(doc, 'p', 'flow-modal__acoes');
   p.appendChild(b);
   return p;
@@ -181,15 +187,42 @@ function acaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: str
  * A gateway has one next step per exit, named with its condition. Each opens in the panel, and "Voltar" returns.
  */
 function passosVizinhos(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): HTMLElement | undefined {
-  const nos = new Map(ctx.grafo.nos.map((n) => [n.id, n]));
   const transicoes = ctx.grafo.transicoes ?? [];
-  const botao = (id: string, condicao?: string) => {
-    const alvo = nos.get(id);
-    return alvo ? botaoItem(doc, ctx, TIPO_NO, id, limpar(alvo.rotulo) + (condicao ? ` (${limpar(condicao)})` : '')) : undefined;
+  const anteriores = [...new Set(transicoes.filter((a) => a.destino === no.id && a.origem !== no.id).map((a) => a.origem))].map((id) => ({ id }));
+  const proximos = transicoes.filter((a) => a.origem === no.id && a.destino !== no.id).map((a) => ({ id: a.destino, condicao: a.rotulo }));
+  return navegacao(doc, ctx, anteriores, proximos);
+}
+
+/**
+ * Shortcuts of a Subtarefa: the previous Subtarefa (the task itself for the first one) and the next one (the steps after the task
+ * for the last one), so the whole task can be walked step by step.
+ */
+function subtarefasVizinhas(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo, sub: SubtarefaGrafo): HTMLElement | undefined {
+  const irmas = no.subtarefas;
+  const i = irmas.findIndex((s) => s.id === sub.id);
+  const transicoes = ctx.grafo.transicoes ?? [];
+  const anteriores = i > 0 ? [{ id: irmas[i - 1].id }] : [{ id: no.id }];
+  const proximos =
+    i >= 0 && i < irmas.length - 1
+      ? [{ id: irmas[i + 1].id }]
+      : transicoes.filter((a) => a.origem === no.id && a.destino !== no.id).map((a) => ({ id: a.destino, condicao: a.rotulo }));
+  return navegacao(doc, ctx, anteriores, proximos);
+}
+
+/** The "← Anterior" and "Próximo →" rows: one button per step, named with the condition of its exit when there is one. */
+function navegacao(doc: Document, ctx: ContextoDoModal, anteriores: Array<{ id: string }>, proximos: Array<{ id: string; condicao?: string }>): HTMLElement | undefined {
+  const nome = (id: string): string | undefined => {
+    const achado = resolverNo(ctx.grafo, id);
+    return achado ? (achado.subtarefa?.rotulo ?? achado.no.rotulo) : undefined;
   };
-  const anteriores = [...new Set(transicoes.filter((a) => a.destino === no.id && a.origem !== no.id).map((a) => a.origem))].map((id) => botao(id)).filter((b): b is HTMLButtonElement => !!b);
-  const proximos = transicoes.filter((a) => a.origem === no.id && a.destino !== no.id).map((a) => botao(a.destino, a.rotulo)).filter((b): b is HTMLButtonElement => !!b);
-  if (!anteriores.length && !proximos.length) return undefined;
+  const botao = (id: string, condicao?: string) => {
+    const rotulo = nome(id);
+    return rotulo ? botaoItem(doc, ctx, TIPO_NO, id, limpar(rotulo) + (condicao ? ` (${limpar(condicao)})` : '')) : undefined;
+  };
+  const doTipo = (lista: Array<{ id: string; condicao?: string }>) => lista.map((p) => botao(p.id, p.condicao)).filter((b): b is HTMLButtonElement => !!b);
+  const antes = doTipo(anteriores);
+  const depois = doTipo(proximos);
+  if (!antes.length && !depois.length) return undefined;
   const nav = el(doc, 'nav', 'flow-modal__vizinhos');
   nav.setAttribute('aria-label', ctx.t('flow.modal.vizinhos'));
   const grupo = (titulo: string, classe: string, botoes: HTMLButtonElement[]) => {
@@ -198,8 +231,8 @@ function passosVizinhos(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): HTM
     g.append(el(doc, 'span', 'muted', titulo), ...botoes);
     nav.appendChild(g);
   };
-  grupo(ctx.t('flow.modal.anterior'), 'flow-modal__anteriores', anteriores);
-  grupo(ctx.t('flow.modal.proximo'), 'flow-modal__proximos', proximos);
+  grupo(ctx.t('flow.modal.anterior'), 'flow-modal__anteriores', antes);
+  grupo(ctx.t('flow.modal.proximo'), 'flow-modal__proximos', depois);
   nav.dataset.flowSecao = 'vizinhos';
   return nav;
 }
@@ -215,7 +248,6 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
   const comMapa = mapa.length > 0;
   return juntar(
     meta(doc, [
-      [ctx.t('flow.modal.tipo'), ctx.t(`flow.legend.${no.tipo}`)],
       [ctx.t('flow.modal.raia'), nomeDaRaia(ctx, no.raia)],
     ]),
     acaoDestacar(doc, ctx, no.id, no.rotulo),
@@ -246,11 +278,12 @@ function conteudoDaSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, 
   const tarefa = botaoItem(doc, ctx, TIPO_NO, no.id, no.rotulo);
   return juntar(
     meta(doc, [
-      [ctx.t('flow.modal.tipo'), ctx.t(sub.condicional ? 'flow.legend.subtarefa.cond' : 'flow.legend.subtarefa')],
       [ctx.t('flow.modal.raia'), nomeDaRaia(ctx, no.raia)],
       [ctx.t('flow.modal.subtarefa_de'), tarefa],
     ]),
     acaoDestacar(doc, ctx, sub.id, sub.rotulo),
+    subtarefasVizinhas(doc, ctx, no, sub),
+    api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
     sub.condicional
       ? secao(doc, ctx.t('flow.modal.executar_quando'), 'executar-quando', el(doc, 'p', 'flow-modal__quando', sub.quando ? limpar(sub.quando) : ctx.t('flow.modal.nao_informado')))
       : undefined,
@@ -260,7 +293,6 @@ function conteudoDaSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, 
     ...ligacoes(doc, ctx, [api]),
     skills(doc, ctx, f, [sub.id]),
     secaoDeRitos(doc, ctx, f, [sub.id]),
-    api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
   );
 }
 

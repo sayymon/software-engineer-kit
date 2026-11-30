@@ -5,7 +5,7 @@
 // Every guide string reaches the DOM through `textContent`.
 import type { CategoriaApi, DestinoApi, NoApi, SubtarefaApi } from '../render/api';
 import type { FluxoJson, PlaybookJson } from './loader';
-import type { ContextoDoModal } from './modal';
+import { TIPO_NO, type ContextoDoModal } from './modal';
 import { botaoItem, el, limpar, secao } from './modal-dom';
 
 /** Link to a page, or plain text when there is none. */
@@ -105,7 +105,8 @@ const nomeDoPapel = (f: FluxoJson, id: string): string => f.papeis.find((p) => p
 function cartaoDeSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, s: SubtarefaApi): HTMLElement {
   const cartao = el(doc, 'article', 'flow-mapa__subtarefa');
   cartao.dataset.subtarefa = s.id;
-  cartao.appendChild(el(doc, 'h4', undefined, limpar(s.rotulo ?? s.id)));
+  // The card title opens the Subtarefa in the panel, with its own shortcuts (spec fluxo-de-demanda).
+  cartao.appendChild(el(doc, 'h4')).appendChild(botaoItem(doc, ctx, TIPO_NO, s.id, limpar(s.rotulo ?? s.id)));
   const dl = cartao.appendChild(el(doc, 'dl'));
   const linha = (rotulo: string, ...valor: Node[]) => {
     dl.appendChild(el(doc, 'dt', undefined, rotulo));

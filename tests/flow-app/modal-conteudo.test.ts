@@ -117,8 +117,9 @@ describe('tarefa (Requirement 6.1)', () => {
   it('shows name, type, Raia, summary, Fazer, Evitar, key questions in guide order, inputs, outputs, techniques and roles with the RACI letter', async () => {
     await abrir('a_t1');
     expect(dialogo().querySelector('h2')?.textContent).toBe('Registrar');
+    // The type is the legend icon before the name, with its name as tooltip (spec fluxo-de-demanda).
+    expect(dialogo().querySelector('.flow-modal__tipo')?.getAttribute('title')).toBe('tarefa');
     const meta = dialogo().querySelector('.flow-modal__meta')?.textContent ?? '';
-    expect(meta).toContain('tarefa');
     expect(meta).toContain('Raia A');
     expect(secao('resumo')?.textContent).toContain('Registre a necessidade <b>agora</b>'); // wikilink reduced to its label, markup kept as text
     expect(secao('resumo')?.querySelector('b')).toBeNull();
@@ -184,7 +185,7 @@ describe('gateway (Requirement 6.2)', () => {
   it('shows the decision question, the outcomes with their condition and the deciding role', async () => {
     await abrir('a_g1');
     expect(dialogo().querySelector('h2')?.textContent).toBe('Já existe?');
-    expect(dialogo().querySelector('.flow-modal__meta')?.textContent).toContain('gateway');
+    expect(dialogo().querySelector('.flow-modal__tipo')?.getAttribute('title')).toContain('gateway');
     expect(secao('pergunta')?.textContent).toContain('Já existe solução que atende?');
     expect(itens('saidas-condicao')).toEqual(['atende por completo → Tarefa B', 'atende em parte → Fim B']);
     expect(secao('decide')?.textContent).toBe('Quem decideArquiteto');
@@ -198,7 +199,7 @@ describe('Subtarefa (Requirement 6.3)', () => {
   it('shows "Executar quando" for a conditional Subtarefa and the task it belongs to', async () => {
     await abrir('a_t1_s2');
     expect(dialogo().querySelector('h2')?.textContent).toBe('Escolher o formato');
-    expect(dialogo().querySelector('.flow-modal__meta')?.textContent).toContain('subtarefa condicional');
+    expect(dialogo().querySelector('.flow-modal__tipo')?.getAttribute('title')).toContain('subtarefa condicional');
     expect(dialogo().querySelector('.flow-modal__meta button')?.textContent).toBe('Registrar');
     expect(secao('executar-quando')?.querySelector('h3')?.textContent).toBe('Executar quando');
     expect(secao('executar-quando')?.querySelector('p')?.textContent).toBe('o time é de plataforma');

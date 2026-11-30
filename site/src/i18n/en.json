@@ -509,7 +509,7 @@
   "flow.raias.alternador.rotulo": "Show or hide the lane grouping of the full diagram",
   "flow.cluster.label": "Lane {nome}: {nos} nodes, {tarefas} tasks, {gateways} gateways, {subtarefas} subtasks. Enter expands the lane.",
   "flow.sub.group": "Subtasks",
-  "flow.sub.alternador": "Subtasks",
+  "flow.sub.alternador": "Expand subtasks",
   "flow.sub.alternador.rotulo": "Show or hide the subtasks of every task in the expanded lanes",
   "flow.sub.aviso.completo": "In the full flow, drawing the subtasks takes about 10 s.",
   "flow.sub.resumo": "Subtasks per task ({n} of {total} expanded)",

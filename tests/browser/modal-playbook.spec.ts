@@ -70,8 +70,9 @@ test.describe('conteúdo por tipo de Nó', () => {
     await clicarNo(page, 'feat_ent_t1');
     expect(hash(page)).toContain('no=feat_ent_t1');
     await expect(titulo(page)).toHaveText('Registrar a necessidade ou oportunidade');
+    // The type is the legend icon before the name, with its name as tooltip (spec fluxo-de-demanda).
+    await expect(dialogo(page).locator('.flow-modal__tipo')).toHaveAttribute('title', 'tarefa');
     const meta = dialogo(page).locator('.flow-modal__meta');
-    await expect(meta).toContainText('tarefa');
     await expect(meta).toContainText('Entendimento da necessidade e contexto');
     await expect(secao(page, 'resumo')).toContainText('Registrar a necessidade ou oportunidade no formato que o time usa');
     await expect(secao(page, 'fazer').locator('li')).toHaveCount(3);
@@ -95,7 +96,7 @@ test.describe('conteúdo por tipo de Nó', () => {
     await clicarNo(page, 'feat_ent_g1');
     expect(hash(page)).toContain('no=feat_ent_g1');
     await expect(titulo(page)).toHaveText('Já existe solução que atende?');
-    await expect(dialogo(page).locator('.flow-modal__meta')).toContainText('gateway');
+    await expect(dialogo(page).locator('.flow-modal__tipo')).toHaveAttribute('title', /gateway/);
     await expect(secao(page, 'pergunta')).toContainText('Já existe solução que atende a necessidade?');
     const saidas = secao(page, 'saidas-condicao').locator('li');
     await expect(saidas).toHaveCount(2);
@@ -108,7 +109,7 @@ test.describe('conteúdo por tipo de Nó', () => {
     await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent&sub=1`);
     await clicarNo(page, 'feat_ent_t3_st2');
     expect(hash(page)).toContain('no=feat_ent_t3_st2');
-    await expect(dialogo(page).locator('.flow-modal__meta')).toContainText('subtarefa condicional');
+    await expect(dialogo(page).locator('.flow-modal__tipo')).toHaveAttribute('title', /subtarefa condicional/);
     await expect(secao(page, 'executar-quando').locator('h3')).toHaveText('Executar quando');
     await expect(secao(page, 'executar-quando').locator('p')).toContainText('origem_da_demanda = necessidade_de_usuario');
     await page.keyboard.press('Escape');

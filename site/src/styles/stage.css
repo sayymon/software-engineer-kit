@@ -69,14 +69,14 @@ html body.palco-escuro .site-footer { background: rgba(10, 13, 26, 0.72); color:
 html body.palco-escuro .visual-switch { display: none; }
 
 /* Links of a note as the cards of the Home "Camadas do kit" */
-html body.palco-nota .entity-body .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1rem; padding: 0; }
-html body.palco-nota .entity-body .cards li { position: relative; margin: 0; padding: 0.85rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
-html body.palco-nota .entity-body .cards li a { color: #fff; font-weight: 700; font-size: 1.02rem; text-decoration: none; overflow-wrap: anywhere; }
-html body.palco-nota .entity-body .cards li.card-link a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
-html body.palco-nota .entity-body .cards li.card-solto a { text-decoration: underline; }
-html body.palco-nota .entity-body .cards li.card-solto a::after { content: none; }
-html body.palco-nota .entity-body .cards li:hover { border-color: var(--color-accent); }
-html body.palco-nota .entity-body .cards li .muted { color: #d3daf2; font-size: 0.9rem; line-height: 1.5; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0.7rem; margin: 0.5rem 0 1rem; padding: 0; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li { position: relative; margin: 0; padding: 0.85rem 1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 18px; color: #f3f6ff; box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.7); }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li a { color: #fff; font-weight: 700; font-size: 1.02rem; text-decoration: none; overflow-wrap: anywhere; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li.card-link a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li.card-solto a { text-decoration: underline; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li.card-solto a::after { content: none; }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li:hover { border-color: var(--color-accent); }
+html body:is(.palco-nota, .palco-demanda) .entity-body .cards li .muted { color: #d3daf2; font-size: 0.9rem; line-height: 1.5; }
 html body.palco-nota .entity-body .facts dd a { display: inline-block; padding: 0.1rem 0.65rem; border: 1px solid rgba(160, 180, 255, 0.32); border-radius: 10px; background: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
 html body.palco-nota .entity-body .facts dd a:hover { border-color: var(--color-accent); }
 .entity-body .mais > summary { cursor: pointer; color: var(--color-accent); }
@@ -197,6 +197,15 @@ html body.palco-demanda :is(.flow-toolbar, .flow-persp) select { max-width: 100%
 html body.palco-demanda main table:not(.flow-mapa__tabela) { display: block; max-width: 100%; overflow-x: auto; }
 @media (max-width: 47.9rem) { html body.palco-demanda .flow-persp { margin-inline-start: 0; flex-wrap: wrap; } }
 /* The task panel: dark like the Catalogo panels */
+/* Header of the panel: type icon, name, then the actions beside Fechar */
+html body .flow-modal__cabecalho { flex-wrap: wrap; }
+.flow-modal__tipo { flex: none; }
+.flow-modal__tipo[hidden] { display: none; }
+.flow-modal__acoes-topo { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.flow-modal__acoes-topo:empty { display: none; }
+.flow-zoom .flow-subtarefas:not([hidden]) { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.flow-mapa__subtarefa h4 .flow-modal__item { font: inherit; color: #fff; text-align: left; }
+.flow-mapa__subtarefa h4 .flow-modal__item:hover { text-decoration: underline; }
 .flow-modal__vizinhos { display: grid; gap: 0.35rem; margin: 0.6rem 0 0.4rem; }
 .flow-modal__vizinhos > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; }
 .flow-modal__vizinhos .muted { min-width: 6.5rem; font-size: 0.85rem; }
@@ -251,3 +260,7 @@ body.palco-erro .erro-codigo { margin: 0; font: 700 clamp(1rem, 2.4vw, 1.4rem)/1
 body.palco-erro .erro h2 { margin: 0.6rem 0 0; font-size: clamp(1.3rem, 3vw, 2rem); }
 body.palco-erro .erro .lede { margin: 0 0 0.8rem; color: var(--color-muted); }
 html body.palco-erro .erro .glass-btn { color: #fff; }
+
+/* Referenciado por on a demand page: the same group headings as the listings */
+html body.palco-demanda .entity-body [data-section='inbound'] h3, html body.palco-demanda .entity-body section.inbound h3 { margin: 1.2rem 0 0.4rem; color: #9ec5ff; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
+html body.palco-demanda .entity-body .cards li::before { display: none; }

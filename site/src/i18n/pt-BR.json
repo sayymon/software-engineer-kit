@@ -509,7 +509,7 @@
   "flow.raias.alternador.rotulo": "Mostrar ou ocultar o agrupamento por raias do diagrama completo",
   "flow.cluster.label": "Raia {nome}: {nos} nós, {tarefas} tarefas, {gateways} gateways, {subtarefas} subtarefas. Enter expande a raia.",
   "flow.sub.group": "Subtarefas",
-  "flow.sub.alternador": "Subtarefas",
+  "flow.sub.alternador": "Expandir subtarefas",
   "flow.sub.alternador.rotulo": "Exibir ou ocultar as subtarefas de todas as tarefas das raias expandidas",
   "flow.sub.aviso.completo": "No fluxo completo, desenhar as subtarefas leva cerca de 10 s.",
   "flow.sub.resumo": "Subtarefas por tarefa ({n} de {total} expandidas)",
