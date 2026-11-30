@@ -1,0 +1,57 @@
+---
+id: burp_suite
+tipo: ferramenta
+nome: Burp Suite
+formasDeEntrega:
+- APLICATIVO
+empresa: '[[portswigger|PortSwigger]]'
+aliases:
+- Burp Suite
+website: https://portswigger.net/burp
+categorias:
+- '[[seguranca_ofensiva|Segurança ofensiva]]'
+- '[[seguranca_codigo|Segurança de código]]'
+funcionalidades: []
+casosDeUso: []
+modelos: []
+modeloContratacao:
+- subscription
+precoUSD: não verificado
+plataformas:
+- web
+linguagens:
+- agnostica
+porte:
+- pessoa-fisica
+- pequena
+- media
+- grande
+segmentos:
+- seguranca
+restricoes:
+- use somente em sistemas próprios ou com autorização escrita
+dataVerificacao: '2026-11-30'
+fontePreco: https://portswigger.net/burp
+licenca: []
+tags:
+- ferramenta
+- seguranca
+---
+# Burp Suite
+## 📋 Informações Básicas
+- **Empresa/Fabricante:** [[portswigger|PortSwigger]]
+- **Website:** https://portswigger.net/burp
+- **Preço (USD):** não verificado, lido em 2026-11-30
+## 📝 Descrição
+Plataforma de teste de segurança de aplicações web com proxy de interceptação.
+## 🛡️ Contramedida
+Valide no servidor: o cliente pode ser alterado.
+## ⏰ Quando NÃO utilizar
+- Contra sistemas de terceiros sem autorização.
+## Fundamentos que apoia
+- [[security_testing|Testes de segurança]]
+- [[input_validation|Validação de entradas]]
+- [[broken_access_control|Falha de controle de acesso]]
+## 🔗 Relacionamentos
+- **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
+- **Mapa:** [[hub_seguranca|Mapa de Segurança]]

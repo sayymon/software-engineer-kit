@@ -15,6 +15,8 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 ## 🗺️ Comece por aqui
 - [[mapas_de_ataque_e_defesa|Mapas de ataque e defesa]]
 ## ⚔️ Cenários
+- [[desserializacao|Desserialização e interpretação insegura]]
+- [[prototype_pollution|Poluição de protótipo]]
 - [[injection|Injeção]]
 - [[broken_access_control|Falha de controle de acesso]]
 - [[authentication_failure|Falha de autenticação]]
@@ -25,6 +27,13 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 - [[prompt_injection|Prompt injection]]
 - [[webhook_forjado|Webhook forjado ou repetido]]
 ## 🛡️ Fundamentos de defesa
+- [[defense_in_depth|Defesa em profundidade]]
+- [[zero_trust|Confiança zero]]
+- [[fail_secure|Falhar fechado]]
+- [[tokenizacao_pii|Tokenização de dados pessoais]]
+- [[mitre_attack|MITRE ATT&CK]]
+- [[sast_dast_sca|SAST, DAST e SCA]]
+- [[sbom_provenance|SBOM e proveniência]]
 - [[input_validation|Validação de entradas]]
 - [[least_privilege|Menor privilégio]]
 - [[secrets_management|Gestão de segredos]]
@@ -47,7 +56,14 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 ## 🔎 Engenharia reversa
 - [[engenharia_reversa|Engenharia reversa]]
 - [[fazer_engenharia_reversa|Como fazer engenharia reversa]]
+## 🧭 Passo a passo
+- [[auditar_cves_dependencias|Como auditar CVEs das dependências]]
 ## 🧰 Categorias de ferramenta
+- [[seguranca_ofensiva|Segurança ofensiva]]
+- [[osint_recon|OSINT e reconhecimento]]
+- [[web_scraping_proxies|Coleta web e proxies]]
+- [[sca_resposta_cve|SCA e resposta a CVE]]
+- [[labs_ctf|Laboratórios e CTF]]
 - [[seguranca_nuvem|Segurança de nuvem]]
 - [[seguranca_codigo|Segurança de código]]
 - [[engenharia_reversa_ferramentas|Engenharia reversa]]

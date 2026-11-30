@@ -1,0 +1,58 @@
+---
+id: semgrep_oss
+tipo: ferramenta
+nome: Semgrep OSS
+formasDeEntrega:
+- UTILITARIO
+empresa: '[[semgrep_inc|Semgrep Inc]]'
+aliases:
+- Semgrep OSS
+website: https://github.com/semgrep/semgrep
+categorias:
+- '[[sca_resposta_cve|SCA e resposta a CVE]]'
+- '[[seguranca_codigo|Segurança de código]]'
+funcionalidades: []
+casosDeUso: []
+modelos: []
+modeloContratacao:
+- open-source
+- free
+precoUSD: 0
+plataformas:
+- cli
+linguagens:
+- agnostica
+porte:
+- pessoa-fisica
+- pequena
+- media
+- grande
+segmentos:
+- seguranca
+restricoes:
+- use somente em sistemas próprios ou com autorização escrita
+dataVerificacao: '2026-11-30'
+fontePreco: https://github.com/semgrep/semgrep
+licenca: []
+tags:
+- ferramenta
+- seguranca
+---
+# Semgrep OSS
+## 📋 Informações Básicas
+- **Empresa/Fabricante:** [[semgrep_inc|Semgrep Inc]]
+- **Website:** https://github.com/semgrep/semgrep
+- **Preço (USD):** gratuito; LGPL-2.1 (arquivo de licença do repositório), lido em 2026-11-30
+## 📝 Descrição
+Análise estática por padrões próximos do código.
+## 🛡️ Contramedida
+Rode no pull request com regras do time.
+## ⏰ Quando NÃO utilizar
+- Contra sistemas de terceiros sem autorização.
+## Fundamentos que apoia
+- [[sast_dast_sca|SAST, DAST e SCA]]
+- [[injection|Injeção]]
+- [[xss|Cross-Site Scripting (XSS)]]
+## 🔗 Relacionamentos
+- **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
+- **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -9,6 +9,7 @@ aliases:
   - Bright Data MCP
 categorias:
   - "[[mcp_navegador_testes|MCP de navegador e testes]]"
+  - "[[web_scraping_proxies|Coleta web e proxies]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

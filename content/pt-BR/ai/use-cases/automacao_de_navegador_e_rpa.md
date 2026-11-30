@@ -110,8 +110,8 @@ variacoes:
       - "[[saida_estruturada|Saída estruturada]]"
     herdaFerramentas: false
     maisBarata:
-      - tabela:crawl4ai
-      - tabela:scrapy
+      - "[[crawl4ai|Crawl4AI]]"
+      - "[[scrapy|Scrapy]]"
       - "[[playwright|Playwright]]"
     custoBeneficio:
       - "[[firecrawl|Firecrawl]]"

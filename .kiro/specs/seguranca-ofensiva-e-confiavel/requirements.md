@@ -20,6 +20,11 @@ Esses itens SHALL ser reutilizados. Saem como notas novas: `rate_limiter` (é `r
 1. THE Mapas do kit SHALL ter um mapa de segurança.
 2. THE fundamentos de defesa SHALL ser referenciados pelos serviços AWS que os apoiam, e cada serviço SHALL ter nota própria.
 
+### Ajustes aplicados na execução
+- Casos de CVE (R5.2, R5.3) ficam no guia, porque nota abstrata não cita produto nem versão.
+- Linhas de backlog (R2) são dispensadas: as ferramentas ganharam nota direto.
+- Faixas das categorias novas (R1.6) ficam vazias até a decisão da revisão editorial.
+
 ### Prioridade revisada
 P0 mapas de ataque e defesa; P1 fundamentos e padrões que faltam; P2 notas de ferramentas; P3 guia de auditoria de CVEs.
 

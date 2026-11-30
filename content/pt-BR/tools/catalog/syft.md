@@ -1,0 +1,58 @@
+---
+id: syft
+tipo: ferramenta
+nome: Syft
+formasDeEntrega:
+- UTILITARIO
+empresa: '[[anchore|Anchore]]'
+aliases:
+- Syft
+website: https://github.com/anchore/syft
+categorias:
+- '[[sca_resposta_cve|SCA e resposta a CVE]]'
+- '[[seguranca_codigo|Segurança de código]]'
+funcionalidades: []
+casosDeUso: []
+modelos: []
+modeloContratacao:
+- open-source
+- free
+precoUSD: 0
+plataformas:
+- cli
+linguagens:
+- agnostica
+porte:
+- pessoa-fisica
+- pequena
+- media
+- grande
+segmentos:
+- seguranca
+restricoes:
+- use somente em sistemas próprios ou com autorização escrita
+dataVerificacao: '2026-11-30'
+fontePreco: https://github.com/anchore/syft
+licenca:
+- Apache-2.0
+tags:
+- ferramenta
+- seguranca
+---
+# Syft
+## 📋 Informações Básicas
+- **Empresa/Fabricante:** [[anchore|Anchore]]
+- **Website:** https://github.com/anchore/syft
+- **Preço (USD):** gratuito; Apache-2.0, lido em 2026-11-30
+## 📝 Descrição
+Gera SBOM a partir de imagens e sistemas de arquivos.
+## 🛡️ Contramedida
+Gere e guarde o inventário a cada build.
+## ⏰ Quando NÃO utilizar
+- Contra sistemas de terceiros sem autorização.
+## Fundamentos que apoia
+- [[sbom_provenance|SBOM e proveniência]]
+- [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
+## 🔗 Relacionamentos
+- **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
+- **Mapa:** [[hub_seguranca|Mapa de Segurança]]

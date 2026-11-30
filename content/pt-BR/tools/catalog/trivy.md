@@ -10,6 +10,7 @@ aliases:
 website: https://trivy.dev
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
+  - "[[sca_resposta_cve|SCA e resposta a CVE]]"
 funcionalidades: []
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"

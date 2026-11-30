@@ -10,6 +10,7 @@ aliases:
 website: https://github.com/uber-go/zap
 categorias:
   - "[[logs_estruturados|Logs estruturados]]"
+  - "[[seguranca_ofensiva|Segurança ofensiva]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

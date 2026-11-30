@@ -8,8 +8,8 @@ descricao: Ferramentas que coletam e estruturam conteúdo da web para uso por mo
 slug: web-scraping
 grupo: Agentes, automação e integrações
 maisBarata:
-  - tabela:crawl4ai
-  - tabela:scrapy
+  - "[[crawl4ai|Crawl4AI]]"
+  - "[[scrapy|Scrapy]]"
   - "[[playwright|Playwright]]"
 custoBeneficio:
   - "[[firecrawl|Firecrawl]]"
@@ -21,7 +21,7 @@ qualidadeMaxima:
   - tabela:browserbase
 essenciais:
   - "[[playwright|Playwright]]"
-  - tabela:scrapy
+  - "[[scrapy|Scrapy]]"
 excecao: ""
 guia: []
 tags:

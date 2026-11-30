@@ -6,9 +6,9 @@
 - [x] R2. Mapas de injeção, XSS, SSRF e controle de acesso _(R9.1 a R9.3, R9.5)_
 - [x] R3. Mapas de autenticação, cadeia de suprimentos, segredos e injeção de prompt _(R9.1 a R9.3)_
 - [x] R4. Página de entrada dos cenários _(R9.6)_
-- [ ] R5. Fundamentos e padrões que faltam: `defense_in_depth`, `zero_trust`, `fail_secure`, `tokenizacao_pii`, `mitre_attack`, `sast_dast_sca`, `sbom_provenance`, `xss`, `desserializacao`, `prototype_pollution`
-- [ ] R6. Categorias e notas das ferramentas que faltam, começando pelas citadas nos mapas
-- [ ] R7. Guia `auditar_cves_dependencias`
+- [x] R5. Fundamentos e padrões que faltam: `defense_in_depth`, `zero_trust`, `fail_secure`, `tokenizacao_pii`, `mitre_attack`, `sast_dast_sca`, `sbom_provenance`, `xss`, `desserializacao`, `prototype_pollution`
+- [x] R6. Categorias e notas das ferramentas que faltam, começando pelas citadas nos mapas
+- [x] R7. Guia `auditar_cves_dependencias`
 - [ ] R8. `validate`, `test`, `build`, `smoke`, `test:browser` e PR
 
 ---

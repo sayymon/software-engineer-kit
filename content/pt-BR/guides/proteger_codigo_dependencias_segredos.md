@@ -145,7 +145,7 @@ nos:
       ferramentas:
         - "[[gitleaks|Gitleaks (ferramenta)]]"
         - "[[trivy|Trivy]]"
-        - tabela:semgrep-oss
+        - "[[semgrep_oss|Semgrep OSS]]"
   - id: seg_orq_e2
     raia: seg_orq
     tipo: fim
@@ -471,7 +471,7 @@ stacks:
 ferramentas:
   - "[[gitleaks|Gitleaks (ferramenta)]]"
   - "[[trivy|Trivy]]"
-  - tabela:semgrep-oss
+  - "[[semgrep_oss|Semgrep OSS]]"
   - "[[github_advanced_security|GitHub Advanced Security]]"
   - "[[snyk|Snyk]]"
   - "[[sonarqube|SonarQube]]"
@@ -507,3 +507,4 @@ Grupo: `= this.grupo`
 Variações: `= this.variacoes`
 ## 🔗 Relacionamentos
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]], [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]
+- **Auditoria de CVEs:** [[auditar_cves_dependencias|Como auditar CVEs das dependências]]

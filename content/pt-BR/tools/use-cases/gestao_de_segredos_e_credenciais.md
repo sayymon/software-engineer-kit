@@ -174,7 +174,7 @@ variacoes:
     maisBarata:
       - "[[gitleaks|Gitleaks (ferramenta)]]"
       - "[[trivy|Trivy]]"
-      - tabela:semgrep-oss
+      - "[[semgrep_oss|Semgrep OSS]]"
     custoBeneficio:
       - "[[github_advanced_security|GitHub Advanced Security]]"
       - "[[snyk|Snyk]]"

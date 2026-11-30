@@ -10,6 +10,7 @@ aliases:
 website: https://github.com/NationalSecurityAgency/ghidra
 categorias:
   - '[[engenharia_reversa_ferramentas|Engenharia reversa]]'
+  - "[[seguranca_ofensiva|Segurança ofensiva]]"
 funcionalidades: []
 casosDeUso:
   - '[[engenharia_reversa_de_software|Engenharia reversa de software]]'
