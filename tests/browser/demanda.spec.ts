@@ -72,6 +72,7 @@ test('o diagrama abre ajustado à tela, sem a legenda interna, e a página termi
 test('o painel mostra os papéis cedo e leva ao passo anterior e ao próximo', async ({ page }) => {
   await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
   await page.locator('[data-flow-stage] g.node[data-id="feat_lev_t1"]').click();
+  await expect(secao(page, 'mapa')).toBeVisible(); // the panel content arrives after the flow data loads
   const secoes = await dialogo(page).locator('[data-flow-secao]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.flowSecao));
   expect(secoes.indexOf('papeis')).toBeLessThan(secoes.indexOf('mapa'));
   const vizinhos = secao(page, 'vizinhos');
@@ -107,8 +108,18 @@ test('Expandir subtarefas fica ao lado de Tela expandida e flutua com o zoom na 
   const barra = page.locator('.flow-zoom');
   await expect(barra.locator('[data-flow-subtarefas-alternar]')).toHaveText('Expandir subtarefas');
   await barra.locator('[data-flow-expandir]').click();
-  await expect(page.locator('.flow-zoom--flutuante [data-flow-zoom="ajustar"]')).toBeVisible();
-  await expect(page.locator('.flow-zoom--flutuante [data-flow-subtarefas-alternar]')).toBeVisible();
+  // The stage covers the window and the bar floats inside it: both measured against the viewport, not just "visible".
+  const janela = page.viewportSize()!;
+  const palco = (await page.locator('[data-flow-stage]').boundingBox())!;
+  expect([Math.round(palco.x), Math.round(palco.y), Math.round(palco.width)]).toEqual([0, 0, janela.width]);
+  // Nothing of the page (the site header included) is drawn over the expanded stage.
+  const noCentro = await page.evaluate(([x, y]) => document.elementFromPoint(x, y)?.closest('[data-flow-stage]') !== null, [janela.width / 2, 30]);
+  expect(noCentro).toBe(true);
+  for (const sel of ['[data-flow-zoom="ajustar"]', '[data-flow-subtarefas-alternar]']) {
+    const caixa = (await page.locator(`.flow-zoom--flutuante ${sel}`).boundingBox())!;
+    expect(caixa.y + caixa.height).toBeLessThanOrEqual(janela.height);
+    expect(caixa.x + caixa.width).toBeLessThanOrEqual(janela.width);
+  }
 });
 
 test('os cartões de Referenciado por seguem o padrão escuro legível', async ({ page }) => {

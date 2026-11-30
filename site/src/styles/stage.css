@@ -165,7 +165,10 @@ html body.palco-demanda { background:
   linear-gradient(rgba(122, 168, 255, 0.05) 1px, transparent 1px) 0 0 / 46px 46px,
   linear-gradient(90deg, rgba(122, 168, 255, 0.05) 1px, transparent 1px) 0 0 / 46px 46px,
   #04050b; }
-html body.palco-demanda main[data-layer] { width: min(calc(100% - 1.2rem), 92rem); max-width: 92rem; background: rgba(8, 11, 23, 0.9); border: 1px solid var(--color-border); border-radius: 28px; }
+html body.palco-demanda main[data-layer], html[data-visual='glass'] body.palco-demanda main[data-layer] { width: min(calc(100% - 1.2rem), 92rem); max-width: 92rem; background: rgba(8, 11, 23, 0.9); border: 1px solid var(--color-border); border-radius: 28px; -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* A backdrop filter on an ancestor makes position: fixed relative to it: the expanded stage and its floating bar need the viewport. */
+/* The page panel is a stacking context below the header: while the stage is expanded the panel comes to the front. */
+html body.palco-demanda main[data-layer]:has(.flow-stage--expandido) { z-index: 90; }
 html body.palco-demanda :is(.flow-toolbar, .flow-persp) select,
 html body.palco-demanda :is(.flow-app, .flow-modal) button:not(.flow-tab):not(.flow-modal__item) { padding: 0.4rem 0.9rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; cursor: pointer; }
 html body.palco-demanda :is(.flow-app, .flow-modal) button:not(.flow-tab):not(.flow-modal__item):is(:hover, :focus-visible) { border-color: var(--color-accent); background: rgba(255, 255, 255, 0.14); }
@@ -176,6 +179,7 @@ html body.palco-demanda .flow-tab:hover { background: rgba(255, 255, 255, 0.08);
 html body.palco-demanda .flow-tab[aria-selected='true'] { color: #fff; background: rgba(255, 255, 255, 0.1); border-color: var(--color-accent); }
 html body.palco-demanda .flow-tab--raia[aria-selected='true'] { border-color: var(--raia-cor); background: color-mix(in srgb, var(--raia-cor) 30%, transparent); }
 html body.palco-demanda .flow-stage { background: #eef1f7; color: #10131c; border-color: rgba(160, 180, 255, 0.35); border-radius: 18px; }
+html body.palco-demanda .flow-stage.flow-stage--expandido { border: 0; border-radius: 0; }
 html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .flow-raia-resumo { margin: 0.6rem 0 0.8rem; padding: 0.9rem 1.1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.6), rgba(12, 16, 34, 0.85)); border: 1px solid var(--color-border); border-radius: 18px; }
 .flow-raia-resumo[hidden] { display: none; }
