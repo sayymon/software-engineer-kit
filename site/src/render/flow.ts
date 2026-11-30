@@ -6,7 +6,7 @@ import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
 import { type Ctx, esc, inline, label, section, table, dl, val } from './util';
 import { resumoDasRaias, type DestinoApi } from './api';
-import { gerarLinhaDaDemanda, gerarPorPapel } from '@lib/flow-mermaid/vistas';
+import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda, gerarPorPapel } from '@lib/flow-mermaid/vistas';
 
 type Item = Record<string, any>;
 
@@ -198,6 +198,10 @@ export const CHAVES_DO_CLIENTE = [
   'flow.mapa.entrega',
   'flow.mapa.sem_ferramenta',
   'flow.mapa.ver_catalogo',
+  'flow.diagrama.ishikawa',
+  'flow.diagrama.cynefin',
+  'flow.diagrama.agentflow',
+  'flow.diagrama.erro',
 ] as const;
 
 const LEGENDA = ['inicio', 'tarefa', 'bifurcacao', 'chamada', 'fim', 'subtarefa', 'subtarefa.cond'] as const;
@@ -249,6 +253,13 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): stri
  * Extra views of the demand (spec fluxo-de-demanda, 4): the Mermaid text of "Por papel" for each lane and of "Linha da demanda"
  * for the overview, in <template> elements; the island draws the one of the selected tab in the block below the diagram.
  */
+/** The "why" of the branch strategy of a demand, shown as the caption of its gitGraph. */
+function estrategiaPorque(doc: Item, demandaId: string): string {
+  const d = (Array.isArray(doc.demandas) ? (doc.demandas as Item[]) : []).find((x) => x.id === demandaId);
+  const e = d?.estrategia_de_branch as Item | undefined;
+  return typeof e?.porque === 'string' ? e.porque : '';
+}
+
 function vistasExtras(ctx: Ctx, demandaId: string, raias: Item[]): string {
   const doc = ctx.doc() as Item;
   const modelo = (chave: string, titulo: string, dica: string, gerar: () => string): string => {
@@ -262,12 +273,15 @@ function vistasExtras(ctx: Ctx, demandaId: string, raias: Item[]): string {
   };
   const modelos = [
     modelo('geral', ctx.t('flow.vista.linha'), ctx.t('flow.vista.linha.dica'), () => gerarLinhaDaDemanda(doc, demandaId)),
+    modelo('geral', ctx.t('flow.vista.branch'), estrategiaPorque(doc, demandaId) || ctx.t('flow.vista.branch.dica'), () => {
+      const demanda = (Array.isArray(doc.demandas) ? (doc.demandas as Item[]) : []).find((d) => d.id === demandaId);
+      return demanda ? gerarEstrategiaDeBranch(demanda) : '';
+    }),
     ...raias.map((r) => modelo(`raia:${r.id}`, ctx.t('flow.vista.papel'), ctx.t('flow.vista.papel.dica'), () => gerarPorPapel(doc, demandaId, String(r.id)))),
   ].join('');
   if (!modelos) return '';
   return (
-    `<section class="flow-vista" data-flow-vista hidden><h3 data-flow-vista-titulo></h3><p class="muted" data-flow-vista-dica></p>` +
-    `<div class="flow-vista__desenho" data-flow-vista-desenho></div></section>${modelos}`
+    `<section class="flow-vista" data-flow-vista hidden></section>${modelos}`
   );
 }
 

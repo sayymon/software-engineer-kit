@@ -1242,6 +1242,27 @@ decisoes:
         exemplo: "O mesmo cache atende vale-presente; o caso entra na correção."
         status: rascunho
     playbook: pb_bug_cor_t1
+    diagrama:
+      tipo: ishikawa
+      problema: "Defeito reproduzido, causa desconhecida"
+      categorias:
+      - nome: "Código"
+        causas:
+        - "Mudança recente apontada pelo bisect"
+        - "Regra de negócio mal interpretada"
+      - nome: "Dados"
+        causas:
+        - "Registro em estado não previsto"
+        - "Valor no limite: vazio, zero ou data vencida"
+      - nome: "Ambiente"
+        causas:
+        - "Configuração diferente entre ambientes"
+        - "Dependência em outra versão"
+      - nome: "Processo"
+        causas:
+        - "Teste que não cobria o caso"
+        - "Revisão sem o critério de aceite"
+      porque: "organiza as hipóteses tiradas das evidências antes do bisect e dos 5 porquês"
     layout:
       coluna: 1
     status: rascunho

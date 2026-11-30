@@ -3,6 +3,7 @@
 import type { Page } from '@lib/content/site';
 import { gerarGrafo } from '@lib/flow-graph';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flow-mermaid';
+import { gerarDiagramaDaTarefa } from '@lib/flow-mermaid/vistas';
 import { construirFatos } from '@lib/ecossistema/fatos';
 import { construirJornadas } from '@lib/home/jornadas';
 import { construirPayload, construirShards } from '@lib/ecossistema/payload';
@@ -46,6 +47,8 @@ export type NoApi = {
   categorias?: CategoriaApi[];
   guias?: DestinoApi[];
   subtarefas: SubtarefaApi[];
+  /** Own diagram of the task (spec fluxo-de-demanda, 4): its kind, the Mermaid text and why it is there. */
+  diagrama?: { tipo: string; texto: string; porque?: string };
 };
 export type DadoApi = {
   tipo: 'artefato' | 'variavel';
@@ -146,6 +149,12 @@ function dadosDoFluxo(
     ...(strs(item.categorias_ferramenta).length ? { categorias: categorias(item.categorias_ferramenta) } : {}),
     ...(strs(item.guias_praticos).length ? { guias: destinos(item.guias_praticos) } : {}),
   });
+  const diagramaDe = (no: Record<string, unknown>): { diagrama?: NoApi['diagrama'] } => {
+    const d = no.diagrama;
+    if (!isMap(d) || typeof d.tipo !== 'string') return {};
+    const texto = gerarDiagramaDaTarefa(no, nome);
+    return texto ? { diagrama: { tipo: d.tipo, texto, ...(typeof d.porque === 'string' ? { porque: d.porque } : {}) } } : {};
+  };
   const usados = new Set<string>();
   const refs = (v: unknown): RefDado[] =>
     strs(v).flatMap((id) => {
@@ -182,6 +191,7 @@ function dadosDoFluxo(
       tecnicas: tecnicasDe(no.tecnicas, ...subs.map((s) => s.tecnicas)),
       ...ligacoes(no),
       subtarefas,
+      ...diagramaDe(no),
     };
   });
   const comPapel = new Set(nos.flatMap((n) => Object.values(n.raci).flat()));

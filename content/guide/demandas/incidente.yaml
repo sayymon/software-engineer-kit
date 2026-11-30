@@ -1804,6 +1804,26 @@ decisoes:
         exemplo: "Tentativa 2: reduzir a taxa de chamadas ao gateway; contador em 2 de 3."
         status: rascunho
     playbook: pb_inc_mit_t3
+    diagrama:
+      tipo: ishikawa
+      problema: "A mitigação anterior não restaurou o serviço"
+      categorias:
+      - nome: "Mudança recente"
+        causas:
+        - "Deploy ou flag desde o último estado saudável"
+        - "Configuração alterada"
+      - nome: "Capacidade"
+        causas:
+        - "Saturação de CPU, memória ou conexões"
+        - "Fila acumulada"
+      - nome: "Dependência"
+        causas:
+        - "Serviço externo lento ou fora"
+        - "Banco ou cache degradado"
+      - nome: "Dados"
+        causas:
+        - "Volume ou formato inesperado"
+      porque: "cada categoria vira uma hipótese a testar com baixo risco para escolher a próxima mitigação"
     layout:
       coluna: 3
     status: rascunho

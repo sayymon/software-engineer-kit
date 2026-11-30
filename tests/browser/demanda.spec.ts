@@ -51,8 +51,9 @@ test('Por papel na aba da raia e Linha da demanda na visão geral', async ({ pag
   await expect(vista.locator('h3')).toHaveText('Por papel');
   await expect(vista.locator('[data-flow-vista-desenho] svg')).toHaveCount(1, { timeout: 30_000 });
   await page.locator('[role=tab][data-view="geral"]').click();
-  await expect(vista.locator('h3')).toHaveText('Linha da demanda');
-  await expect(vista.locator('[data-flow-vista-desenho] svg')).toHaveCount(1, { timeout: 30_000 });
+  await expect(vista.locator('h3')).toHaveText(['Linha da demanda', 'Estratégia de branch']);
+  await expect(vista.locator('[data-flow-vista-desenho] svg')).toHaveCount(2, { timeout: 30_000 });
+  await expect(vista.locator('figure').nth(1)).toContainText('fix/boleto-vencido');
   await page.locator('[role=tab][data-view="completo"]').click();
   await expect(vista).toBeHidden();
 });
@@ -61,4 +62,17 @@ test('sem rolagem horizontal em 360 px', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 800 });
   await abrir(page, '/pt-BR/flows/feature/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('as tarefas com diagrama próprio o desenham no painel', async ({ page }) => {
+  for (const [url, id, tipo, titulo] of [
+    ['/pt-BR/flows/bug/#view=raia:bug_cor', 'bug_cor_t1', 'ishikawa', 'Causa raiz (espinha de peixe)'],
+    ['/pt-BR/flows/feature/#view=raia:feat_lev', 'feat_lev_t1', 'cynefin', 'Contexto (Cynefin)'],
+  ]) {
+    await abrir(page, url);
+    await page.locator(`[data-flow-stage] g.node[data-id="${id}"]`).click();
+    await expect(secao(page, 'diagrama').locator('h3')).toHaveText(titulo);
+    await expect(secao(page, 'diagrama').locator(`[data-flow-diagrama-tarefa="${tipo}"][data-rendered="true"] svg`)).toHaveCount(1, { timeout: 30_000 });
+    await page.keyboard.press('Escape');
+  }
 });

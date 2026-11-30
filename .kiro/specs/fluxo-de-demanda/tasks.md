@@ -17,8 +17,8 @@
 
 ### Fase 4: diagramas de conteúdo novo
 - [x] 4.1 Esquemas: `estrategia_de_branch` e `diagrama` da tarefa. _Requirement 4_
-- [ ] 4.2 Estratégia de branch das 12 demandas e `gitGraph`. _Requirement 4_
-- [ ] 4.3 Ishikawa, Cynefin e agentflow nas tarefas e no modal. _Requirement 4_
+- [x] 4.2 Estratégia de branch das 12 demandas e `gitGraph`. _Requirement 4_
+- [x] 4.3 Ishikawa, Cynefin e agentflow nas tarefas e no modal. _Requirement 4_
 
 ### Fase 5: elos
 - [ ] 5.1 Check `elos-da-tarefa`. _Requirement 5.1_

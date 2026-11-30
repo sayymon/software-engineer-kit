@@ -1176,6 +1176,19 @@ decisoes:
       status: rascunho
     categorias_ferramenta: [cf_analise_de_uso_do_produto, cf_documentacao_e_diagramas]
     playbook: pb_feat_lev_t1
+    diagrama:
+      tipo: cynefin
+      titulo: "Contexto da elicitação"
+      itens:
+      - dominio: complex
+        rotulo: "Necessidade incerta: 5 porquês e Event Storming"
+      - dominio: complicated
+        rotulo: "Contexto core com muitos dependentes: Impact Mapping e análise de dados"
+      - dominio: clear
+        rotulo: "Pedido bem entendido: registrar e seguir"
+      - dominio: chaotic
+        rotulo: "Urgência sem dados: estabilizar primeiro, elicitar depois"
+      porque: "o domínio do contexto escolhe as técnicas: sondar no complexo, analisar no complicado, seguir a prática no claro"
     layout:
       coluna: 1
     status: rascunho
@@ -2447,6 +2460,26 @@ decisoes:
     categorias_ferramenta: [cf_testes_automatizados, cf_observabilidade]
     guias_praticos: [investigar_bug]
     playbook: pb_feat_ite_t1
+    diagrama:
+      tipo: ishikawa
+      problema: "Feature reprovada"
+      categorias:
+      - nome: "Spec"
+        causas:
+        - "Critério de aceite ambíguo"
+        - "Requisito faltando"
+      - nome: "Contexto"
+        causas:
+        - "Contexto do agente incompleto"
+        - "Decisão de arquitetura não registrada"
+      - nome: "Implementação"
+        causas:
+        - "Defeito no código"
+        - "Teste que não cobre o critério"
+      - nome: "Ambiente"
+        causas:
+        - "Dados de teste diferentes dos de produção"
+      porque: "separar a causa na spec ou no contexto da causa na implementação decide para onde o fluxo volta"
     layout:
       coluna: 1
     status: rascunho

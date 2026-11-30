@@ -188,6 +188,7 @@ html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--colo
 .flow-vista { margin: 1.2rem 0 0.4rem; }
 .flow-vista[hidden] { display: none; }
 .flow-vista h3 { margin: 0 0 0.2rem; }
+.flow-vista__item { margin: 0 0 1.2rem; }
 .flow-vista__desenho { overflow: auto; padding: 0.8rem; background: #eef1f7; color: #10131c; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 18px; }
 .flow-vista__desenho svg { max-width: 100%; height: auto; }
 /* Narrow screens: the controls wrap and the wide tables of the page scroll inside themselves */

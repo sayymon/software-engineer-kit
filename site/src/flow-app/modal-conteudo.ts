@@ -15,6 +15,7 @@ import { resolverNo, TIPO_NO, type ContextoDoModal, type RenderizarConteudo } fr
 import { botaoItem, el, juntar, limpar, lista, meta, secao, secaoDeDestinos, semWikilinks } from './modal-dom';
 import { botaoDestacar, detalheDoItem, secaoDeRitos } from './modal-itens';
 import { categoriasNoMapa, mapaDaTarefa } from './modal-mapa';
+import { diagramaDaTarefa } from './modal-diagrama';
 
 export { semWikilinks };
 
@@ -196,6 +197,7 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     textos(doc, pb?.fazer, 'fazer', ctx.t('flow.modal.fazer')),
     textos(doc, pb?.evitar, 'evitar', ctx.t('flow.modal.evitar')),
     ...mapa,
+    no.tipo === 'tarefa' ? diagramaDaTarefa(doc, ctx, api) : undefined,
     comMapa ? undefined : perguntas(doc, ctx, f, pb),
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),

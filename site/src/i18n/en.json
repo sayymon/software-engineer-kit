@@ -863,5 +863,11 @@
   "flow.vista.linha": "Demand timeline",
   "flow.vista.linha.dica": "The lanes in order, each with the artifacts it delivers.",
   "flow.vista.papel": "By role",
-  "flow.vista.papel.dica": "The steps of this lane in bands by role; subtasks sit in the band of who does them, tied to their task by a dashed arrow (◆ when they depend on a condition)."
+  "flow.vista.papel.dica": "The steps of this lane in bands by role; subtasks sit in the band of who does them, tied to their task by a dashed arrow (◆ when they depend on a condition).",
+  "flow.vista.branch": "Branch strategy",
+  "flow.vista.branch.dica": "How the code moves in version control in this demand.",
+  "flow.diagrama.ishikawa": "Root cause (fishbone)",
+  "flow.diagrama.cynefin": "Context (Cynefin)",
+  "flow.diagrama.agentflow": "Agent flow",
+  "flow.diagrama.erro": "The diagram could not be drawn."
 }

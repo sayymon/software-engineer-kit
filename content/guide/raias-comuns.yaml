@@ -801,6 +801,21 @@ decisoes:
       exemplo: 'Pedido para acessar o banco de produção: recusado. Pedido para expor um token no log: recusado.'
       status: rascunho
     playbook: pb_com_set_t7
+    diagrama:
+      tipo: agentflow
+      agente: qa
+      passos:
+      - rotulo: "Casos de teste e evals do agente"
+        forma: input
+      - rotulo: "Rodar os evals"
+        forma: tool
+      - rotulo: "Testar limites: permissões e dados sensíveis"
+        forma: task
+      - rotulo: "Comportamento aprovado?"
+        forma: decision
+      - rotulo: "Resultado registrado"
+        forma: output
+      porque: "o agente também é software: só atua depois de passar nos testes e nos limites de segurança"
     layout:
       coluna: 9
     status: rascunho
@@ -1225,6 +1240,21 @@ decisoes:
     papel: dev
     apoio: [engenheiro_de_ia]
     playbook: pb_com_dea_t2
+    diagrama:
+      tipo: agentflow
+      agente: dev
+      passos:
+      - rotulo: "Spec aprovada"
+        forma: input
+      - rotulo: "Gerar código, testes e docs"
+        forma: task
+      - rotulo: "Rodar testes e linters"
+        forma: tool
+      - rotulo: "Passou?"
+        forma: decision
+      - rotulo: "Propor o PR com descrição"
+        forma: output
+      porque: "o agente gera, as ferramentas verificam e a pessoa revisa o PR"
     layout:
       coluna: 2
     status: rascunho
@@ -1520,6 +1550,21 @@ decisoes:
       exemplo: 'Novo caso no conjunto de evals do agente Dev: cupom expirado deve devolver 422.'
       status: rascunho
     playbook: pb_com_mel_t2
+    diagrama:
+      tipo: agentflow
+      agente: engenheiro_de_ia
+      passos:
+      - rotulo: "Desvio observado"
+        forma: input
+      - rotulo: "Ajustar instrução, contexto ou skill"
+        forma: task
+      - rotulo: "Ajustar ferramentas e permissões"
+        forma: task
+      - rotulo: "Transformar o desvio em caso de teste"
+        forma: tool
+      - rotulo: "Os evals passam?"
+        forma: decision
+      porque: "todo desvio vira um caso de teste, para o ajuste não regredir"
     layout:
       coluna: 2
     status: rascunho

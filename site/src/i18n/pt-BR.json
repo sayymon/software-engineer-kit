@@ -863,5 +863,11 @@
   "flow.vista.linha": "Linha da demanda",
   "flow.vista.linha.dica": "As raias em ordem, cada uma com os artefatos que entrega.",
   "flow.vista.papel": "Por papel",
-  "flow.vista.papel.dica": "Os passos desta raia em faixas por papel; as subtarefas ficam na faixa de quem as faz, ligadas à tarefa por seta tracejada (◆ quando dependem de uma condição)."
+  "flow.vista.papel.dica": "Os passos desta raia em faixas por papel; as subtarefas ficam na faixa de quem as faz, ligadas à tarefa por seta tracejada (◆ quando dependem de uma condição).",
+  "flow.vista.branch": "Estratégia de branch",
+  "flow.vista.branch.dica": "Como o código anda no controle de versão nesta demanda.",
+  "flow.diagrama.ishikawa": "Causa raiz (espinha de peixe)",
+  "flow.diagrama.cynefin": "Contexto (Cynefin)",
+  "flow.diagrama.agentflow": "Fluxo do agente",
+  "flow.diagrama.erro": "O diagrama não pôde ser desenhado."
 }
