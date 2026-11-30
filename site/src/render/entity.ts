@@ -142,10 +142,50 @@ function conceitual(ctx: Ctx, d: Record<string, unknown>): string {
   );
 }
 
+const normalizarTitulo = (s: string): string =>
+  s.normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
+
+/**
+ * Notes open their body with `# <nome>`, which repeats the page's <h1> (spec telas-largas, Requirement 4): the first
+ * heading leaves the body when it matches the name, ignoring accents and case. Any other heading stays.
+ */
+export function semTituloRepetido(texto: string, nome: string): string {
+  const m = /^# +(.+?) *#* *(?:\r?\n|$)/.exec(texto);
+  if (!m || normalizarTitulo(m[1]!) !== normalizarTitulo(nome)) return texto;
+  return texto.slice(m[0].length).trim();
+}
+
+/** Lists with more than this many items, each only a link, go to columns on wide screens (spec telas-largas, Requirement 3). */
+export const ITENS_DA_LISTA_LONGA = 8;
+
+/** Marks the long link-only lists of a body with `lista-longa`; CSS gives them columns on wide screens. */
+export function marcarListasLongas(html: string): string {
+  return html.replace(/<ul>((?:\s*<li><a [^>]*>[^<]*<\/a><\/li>)+\s*)<\/ul>/g, (todo, itens: string) =>
+    (itens.match(/<li>/g)?.length ?? 0) > ITENS_DA_LISTA_LONGA ? `<ul class="lista-longa">${itens}</ul>` : todo,
+  );
+}
+
+/** The note's sections for the side index: every <h2> with an id, in order; none below 3 sections. */
+export function secoesDaNota(html: string): Array<{ id: string; texto: string }> {
+  const secoes = [...html.matchAll(/<h2 id="([^"]+)"[^>]*>(.*?)<\/h2>/gs)].map((m) => ({
+    id: m[1]!,
+    // Already escaped by the Markdown renderer: only the tags leave.
+    texto: m[2]!.replace(/<[^>]+>/g, '').trim(),
+  }));
+  return secoes.length >= 3 ? secoes : [];
+}
+
+function indiceDaNota(ctx: Ctx, html: string): string {
+  const secoes = secoesDaNota(html);
+  if (secoes.length === 0) return '';
+  const itens = secoes.map((s) => `<li><a href="#${esc(s.id)}">${s.texto}</a></li>`).join('');
+  return `<nav class="nota-indice" aria-label="${esc(ctx.t('nota.indice'))}"><p>${esc(ctx.t('nota.indice'))}</p><ol>${itens}</ol></nav>`;
+}
+
 function body(ctx: Ctx, page: Page): string {
-  const text = page.entity.body.trim();
+  const text = semTituloRepetido(page.entity.body.trim(), page.nome);
   if (!text) return '';
-  return `<div class="prose">${ctx.index.render(text, { href: ctx.href, where: page.entity.relPath })}</div>`;
+  return `<div class="prose">${marcarListasLongas(ctx.index.render(text, { href: ctx.href, where: page.entity.relPath }))}</div>`;
 }
 
 /** Anchor-only guide items (no, subtarefa, playbook, pergunta, celula) rendered on the page that hosts them. */
@@ -609,8 +649,7 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
   }
   const prose = body(ctx, page);
   diagrams += prose.split('data-island="mermaid"').length - 1;
-  const html =
-    head(ctx, page) +
+  const corpo =
     `<div class="entity-body">` +
     middle +
     // A demand page ends with "Referenciado por" only (spec fluxo-de-demanda): its Nós, Subtarefas and questions open in the panel.
@@ -620,5 +659,6 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
     skills(ctx, page) +
     inbound(ctx, page) +
     `</div>`;
+  const html = head(ctx, page) + corpo + (page.tipo === 'demanda' ? '' : indiceDaNota(ctx, corpo));
   return { html, diagrams, flow };
 }

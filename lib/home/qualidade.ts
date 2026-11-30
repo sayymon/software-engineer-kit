@@ -24,6 +24,15 @@ export const CONFIG: Record<Nivel, ConfigDeNivel> = {
   baixo: { particulas: 900, dpr: 1, ondas: 4, trilhas: 40, pulsos: 60, termos: 16 },
 };
 
+/**
+ * Floating terms for the window (spec telas-largas, Requirement 2): the level's count is set for 1920x1080; a larger window
+ * gets more in proportion to its area, up to twice as many, so wide screens keep the same density. Smaller windows keep the count.
+ */
+export function termosParaTela(base: number, largura: number, altura: number): number {
+  const fator = (largura * altura) / (1920 * 1080);
+  return Math.round(base * Math.min(2, Math.max(1, fator)));
+}
+
 export interface Aparelho {
   toqueGrosso: boolean;
   nucleos?: number;

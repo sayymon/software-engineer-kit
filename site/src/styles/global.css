@@ -215,3 +215,5 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 /* The filterable items set `display: flex/grid` themselves, so the hidden attribute needs reinforcement. */
 [data-jornadas-item][hidden] { display: none; }
 .jornadas-vazia { color: var(--color-muted); }
+/* Note tags read as tags, not footnotes (spec telas-largas, Requirement 4). */
+.entity-head .chips li { font-size: 0.85rem; padding: 0.1rem 0.65rem; }

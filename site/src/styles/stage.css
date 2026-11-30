@@ -268,3 +268,23 @@ html body.palco-erro .erro .glass-btn { color: #fff; }
 /* Referenciado por on a demand page: the same group headings as the listings */
 html body.palco-demanda .entity-body [data-section='inbound'] h3, html body.palco-demanda .entity-body section.inbound h3 { margin: 1.2rem 0 0.4rem; color: #9ec5ff; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
 html body.palco-demanda .entity-body .cards li::before { display: none; }
+/* Wide screens (spec telas-largas, Requirement 3): the note panel widens, the side index sticks beside the body and long
+   link lists take columns. Below 120rem the layout stays as it was and the index is hidden. */
+.nota-indice { display: none; }
+@media (min-width: 120rem) {
+  html body.palco-nota main[data-layer] { width: min(calc(100% - 4rem), 84rem); max-width: 84rem; }
+  html body.palco-nota main[data-layer] > article { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; column-gap: 3rem; align-items: start; }
+  html body.palco-nota main[data-layer] > article > * { grid-column: 1; }
+  html body.palco-nota main[data-layer] > article > .nota-indice { display: block; grid-column: 2; grid-row: 1 / span 20; position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; margin-top: 1rem; padding: 0.9rem 1rem; border-left: 1px solid var(--color-border); font-size: 0.88rem; }
+  .nota-indice p { margin: 0 0 0.5rem; font-weight: 700; color: var(--color-text); }
+  .nota-indice ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
+  .nota-indice a { color: var(--color-muted); text-decoration: none; }
+  .nota-indice a:hover, .nota-indice a:focus-visible { color: var(--color-accent); text-decoration: underline; }
+  html body.palco-nota .entity-body .prose { max-width: none; }
+  html body.palco-nota .entity-body .prose > :is(p, blockquote, pre, table, h2, h3, ol) { max-width: var(--prose-width); }
+  .prose ul.lista-longa { columns: 2 16rem; column-gap: 2.5rem; }
+  .prose ul.lista-longa li { break-inside: avoid; }
+}
+@media (min-width: 160rem) {
+  .prose ul.lista-longa { columns: 3 16rem; }
+}
