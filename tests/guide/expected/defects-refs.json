@@ -74,10 +74,10 @@
  "decisoes.tecnicas.tecnica": [
   {
    "code": "REF_QUEBRADA",
-   "item_id": "com_dcs_t3",
-   "message": "'com_dcs_t3' referencia id inexistente 'id_inexistente_xyz' (esperado em tecnicas)",
    "nivel": "erro",
-   "path": "decisoes[129].tecnicas[0].tecnica"
+   "path": "decisoes[2].tecnicas[0].tecnica",
+   "item_id": "com_set_t2",
+   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em tecnicas)"
   }
  ],
  "fonte_ids": [
@@ -326,10 +326,10 @@
  "tecnicas.quando.var": [
   {
    "code": "REF_QUEBRADA",
-   "item_id": "com_dcs_t3",
-   "message": "'com_dcs_t3' referencia id inexistente 'id_inexistente_xyz' (esperado em variaveis)",
    "nivel": "erro",
-   "path": "decisoes[129].tecnicas[0].quando.todos[0].var"
+   "path": "decisoes[2].tecnicas[0].quando.todos[0].var",
+   "item_id": "com_set_t2",
+   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em variaveis)"
   }
  ]
 }

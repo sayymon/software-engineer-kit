@@ -103,6 +103,11 @@ decisoes:
     papel: pm
     apoio: [engenheiro_de_dados]
     playbook: pb_dsc_ava_t1
+    categorias_ferramenta: [cf_analise_de_uso_do_produto]
+    tecnicas:
+    - tecnica: tec_telemetria_padronizada
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para medir o uso e identificar os consumidores"
     status: rascunho
     publico: false
   - id: dsc_ava_g1
@@ -178,6 +183,11 @@ decisoes:
     papel: pm
     apoio: [suporte, tech_lead]
     playbook: pb_dsc_avi_t1
+    categorias_ferramenta: [cf_comunicacao_da_equipe]
+    tecnicas:
+    - tecnica: tec_versionamento_semantico
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para anunciar a deprecação com prazo e guia de migração"
     status: rascunho
     publico: false
   - id: dsc_avi_t2
@@ -196,6 +206,11 @@ decisoes:
     papel: pm
     apoio: [suporte, times_dependentes]
     playbook: pb_dsc_avi_t2
+    categorias_ferramenta: [cf_analise_de_uso_do_produto]
+    tecnicas:
+    - tecnica: tec_telemetria_padronizada
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para acompanhar a migração dos consumidores"
     status: rascunho
     publico: false
   - id: dsc_avi_e1
@@ -500,16 +515,22 @@ celulas:
     publico: false
 perguntas:
   - id: pq_dsc_ava_t1_1
+    responde_com: [tec_telemetria_padronizada]
+    registra_em: [mapa_de_consumidores]
     texto: "O que precisa estar claro para medir o uso e identificar os consumidores?"
     depende_de: [dsc_ava_t1]
     status: rascunho
     publico: false
   - id: pq_dsc_avi_t1_1
+    responde_com: [tec_versionamento_semantico]
+    registra_em: [aviso_de_deprecacao]
     texto: "O que precisa estar claro para anunciar a deprecação com prazo e guia de migração?"
     depende_de: [dsc_avi_t1]
     status: rascunho
     publico: false
   - id: pq_dsc_avi_t2_1
+    responde_com: [tec_telemetria_padronizada]
+    registra_em: [adocao_da_alternativa]
     texto: "O que precisa estar claro para acompanhar a migração dos consumidores?"
     depende_de: [dsc_avi_t2]
     status: rascunho

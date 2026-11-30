@@ -47,6 +47,8 @@ export type NoApi = {
   categorias?: CategoriaApi[];
   guias?: DestinoApi[];
   subtarefas: SubtarefaApi[];
+  /** The guide states that no tool helps this Nó (a task without Subtarefas). */
+  semFerramenta?: boolean;
   /** Own diagram of the task (spec fluxo-de-demanda, 4): its kind, the Mermaid text and why it is there. */
   diagrama?: { tipo: string; texto: string; porque?: string };
 };
@@ -191,6 +193,7 @@ function dadosDoFluxo(
       tecnicas: tecnicasDe(no.tecnicas, ...subs.map((s) => s.tecnicas)),
       ...ligacoes(no),
       subtarefas,
+      ...(no.sem_ferramenta === true ? { semFerramenta: true } : {}),
       ...diagramaDe(no),
     };
   });

@@ -72,6 +72,11 @@ decisoes:
     papel: dev
     apoio: [tech_lead]
     playbook: pb_cho_ent_t1
+    categorias_ferramenta: [cf_rastreio_de_tarefas]
+    tecnicas:
+    - tecnica: tec_criterios_aceitacao
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para descrever a tarefa e o critério de pronto"
     status: rascunho
     publico: false
   - id: cho_ent_g1
@@ -574,6 +579,8 @@ celulas:
     publico: false
 perguntas:
   - id: pq_cho_ent_t1_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [descricao_da_tarefa]
     texto: "O que precisa estar claro para descrever a tarefa e o critério de pronto?"
     depende_de: [cho_ent_t1]
     status: rascunho

@@ -38,6 +38,8 @@ Campos novos, validados por esquema, com fonte e "porquê" como o resto do guia:
 ## Fase 5: elos
 
 - Check `elos-da-tarefa` em `tools/validate/checks/`: aviso, nunca falha. Conta por demanda: pergunta sem `responde_com`, sem `registra_em`, técnica de pergunta fora da tarefa e subtarefa sem `categorias_ferramenta` nem `sem_ferramenta`.
+- Regra extra `tecnica-sem-ferramenta`: a técnica que responde a uma pergunta precisa estar num passo com categoria de ferramenta ou `sem_ferramenta`, senão a coluna "Ferramentas" do mapa ficaria vazia.
+- Resultado da revisão (2026-11-29): 531 avisos zerados. 110 perguntas ganharam técnica e registro; 119 técnicas citadas por perguntas entraram nas tarefas (15 delas na subtarefa que as aplica); 258 passos ganharam categoria ou `sem_ferramenta`; a pergunta genérica "Qual artefato esta tarefa entrega?", copiada em vários playbooks das raias comuns, ficou só no de E2E. No mapa publicado, 0 das 511 linhas de pergunta mostram "não mapeado".
 - Revisão demanda a demanda até zerar o aviso. Cada pergunta ganha técnica e artefato que a tarefa já usa (ou a técnica entra na subtarefa certa com `porque`); cada subtarefa ganha categoria ou `sem_ferramenta: true`. Categoria só quando existe no catálogo de categorias.
 
 ## Testes

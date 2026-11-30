@@ -51,6 +51,13 @@ function unicas(lista: CategoriaApi[]): CategoriaApi[] {
 }
 
 /** Tool categories of the steps (the Nó and its Subtarefas) that use one of the techniques. */
+/** The steps that use the techniques all state that no tool helps (conversation or analysis work). */
+function semFerramentaDasTecnicas(api: NoApi, tecnicas: string[]): boolean {
+  const passos: Array<NoApi | SubtarefaApi> = api.subtarefas.length ? api.subtarefas : [api];
+  const usam = passos.filter((s) => s.tecnicas.some((t) => tecnicas.includes(t.id)));
+  return usam.length > 0 && usam.every((s) => s.semFerramenta === true);
+}
+
 function categoriasDasTecnicas(api: NoApi, tecnicas: string[]): CategoriaApi[] {
   const passos: Array<NoApi | SubtarefaApi> = [api, ...api.subtarefas];
   return unicas(passos.filter((p) => p.tecnicas.some((t) => tecnicas.includes(t.id))).flatMap((p) => p.categorias ?? []));
@@ -85,7 +92,7 @@ function tabelaDePerguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb
       celula(doc, colunas[0], botaoItem(doc, ctx, 'pergunta', id, limpar(q?.texto ?? id))),
       celula(doc, colunas[1], tecnicas.length ? separados(doc, tecnicas.map((t) => botaoItem(doc, ctx, 'tecnica', t.id, t.nome))) : naoMapeado(doc, ctx)),
       celula(doc, colunas[2], registra.length ? separados(doc, registra.map((a) => botaoItem(doc, ctx, 'artefato', a.id, a.nome))) : naoMapeado(doc, ctx)),
-      celula(doc, colunas[3], categorias.length ? juntos(doc, categorias.map((c) => categoria(doc, ctx, c))) : naoMapeado(doc, ctx)),
+      celula(doc, colunas[3], categorias.length ? juntos(doc, categorias.map((c) => categoria(doc, ctx, c))) : semFerramentaDasTecnicas(api, tecnicas.map((t) => t.id)) ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta')) : naoMapeado(doc, ctx)),
     );
     corpo.appendChild(tr);
   }

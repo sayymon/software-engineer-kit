@@ -2,10 +2,10 @@
  "CONDICAO_AUSENTE em uso condicional de técnica sem `quando`": [
   {
    "code": "CONDICAO_AUSENTE",
-   "item_id": "com_dcs_t3",
-   "message": "o uso condicional da técnica 'tec_adrs' em 'com_dcs_t3' exige `quando`",
    "nivel": "erro",
-   "path": "decisoes[129].tecnicas[0]"
+   "path": "decisoes[2].tecnicas[0]",
+   "item_id": "com_set_t2",
+   "message": "o uso condicional da técnica 'tec_adrs' em 'com_set_t2' exige `quando`"
   }
  ],
  "CONDICAO_INVALIDA \"em\" com lista vazia": [

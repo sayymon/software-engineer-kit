@@ -134,6 +134,14 @@ decisoes:
     apoio: [pm]
     consultado: [arquiteto]
     playbook: pb_spk_def_t1
+    sem_ferramenta: true
+    tecnicas:
+    - tecnica: tec_x5_whys
+      uso: recomendada
+      porque: "responde à pergunta-chave: Qual é a pergunta, em uma frase"
+    - tecnica: tec_criterios_aceitacao
+      uso: recomendada
+      porque: "responde à pergunta-chave: Que resultado diz sim e que resultado diz não"
     status: rascunho
     publico: false
   - id: spk_def_t2
@@ -153,6 +161,7 @@ decisoes:
       uso: obrigatoria
       porque: "o prazo fixo obriga a investigar só o que responde à pergunta"
     playbook: pb_spk_def_t2
+    categorias_ferramenta: [cf_rastreio_de_tarefas]
     status: rascunho
     publico: false
   - id: spk_def_e1
@@ -200,6 +209,7 @@ decisoes:
       uso: recomendada
       porque: "protótipo rápido de interface quando a dúvida é de experiência"
     playbook: pb_spk_poc_t1
+    categorias_ferramenta: [cf_ide_e_editor]
     status: rascunho
     publico: false
   - id: spk_poc_t2
@@ -216,6 +226,11 @@ decisoes:
     papel: dev
     apoio: [qa]
     playbook: pb_spk_poc_t2
+    categorias_ferramenta: [cf_testes_automatizados]
+    tecnicas:
+    - tecnica: tec_criterios_aceitacao
+      uso: recomendada
+      porque: "responde à pergunta-chave: O resultado responde à pergunta ou só à parte fácil dela"
     status: rascunho
     publico: false
   - id: spk_poc_g1
@@ -284,6 +299,11 @@ decisoes:
     papel: tech_lead
     apoio: [arquiteto]
     playbook: pb_spk_rec_t1
+    categorias_ferramenta: [cf_documentacao_e_diagramas]
+    tecnicas:
+    - tecnica: tec_planning_poker
+      uso: recomendada
+      porque: "responde à pergunta-chave: Qual estimativa este spike tornou possível"
     status: rascunho
     publico: false
   - id: spk_rec_t2
@@ -301,6 +321,7 @@ decisoes:
     apoio: [pm]
     consultado: [stakeholder]
     playbook: pb_spk_rec_t2
+    categorias_ferramenta: [cf_comunicacao_da_equipe]
     status: rascunho
     publico: false
   - id: spk_rec_g1
@@ -610,31 +631,43 @@ celulas:
 
 perguntas:
   - id: pq_spk_def_t1_1
+    responde_com: [tec_x5_whys]
+    registra_em: [pergunta_do_spike]
     texto: "Qual é a pergunta, em uma frase?"
     depende_de: [spk_def_t1]
     status: rascunho
     publico: false
   - id: pq_spk_def_t1_2
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [pergunta_do_spike]
     texto: "Que resultado diz sim e que resultado diz não?"
     depende_de: [spk_def_t1]
     status: rascunho
     publico: false
   - id: pq_spk_def_t2_1
+    responde_com: [tec_timebox]
+    registra_em: [timebox_do_spike]
     texto: "Quanto tempo esta resposta vale?"
     depende_de: [spk_def_t2]
     status: rascunho
     publico: false
   - id: pq_spk_poc_t1_1
+    responde_com: [tec_poc]
+    registra_em: [poc]
     texto: "O que é o mínimo que responde à pergunta?"
     depende_de: [spk_poc_t1]
     status: rascunho
     publico: false
   - id: pq_spk_poc_t2_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [resultado_do_spike]
     texto: "O resultado responde à pergunta ou só à parte fácil dela?"
     depende_de: [spk_poc_t2]
     status: rascunho
     publico: false
   - id: pq_spk_rec_t1_1
+    responde_com: [tec_planning_poker]
+    registra_em: [recomendacao_do_spike]
     texto: "Qual estimativa este spike tornou possível?"
     depende_de: [spk_rec_t1]
     status: rascunho

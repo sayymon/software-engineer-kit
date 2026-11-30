@@ -21,8 +21,8 @@
 - [x] 4.3 Ishikawa, Cynefin e agentflow nas tarefas e no modal. _Requirement 4_
 
 ### Fase 5: elos
-- [ ] 5.1 Check `elos-da-tarefa`. _Requirement 5.1_
-- [ ] 5.2 Revisão das 12 demandas até zerar o aviso. _Requirement 5.2_
+- [x] 5.1 Check `elos-da-tarefa`. _Requirement 5.1_
+- [x] 5.2 Revisão das 12 demandas até zerar o aviso. _Requirement 5.2_
 
 ### Verificação
 - [ ] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_

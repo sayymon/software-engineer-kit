@@ -391,6 +391,7 @@ decisoes:
     - queries_de_dados
     subtarefas:
     - id: bug_rep_t1_st1
+      categorias_ferramenta: [cf_rastreio_de_tarefas]
       rotulo: Reunir o contexto do relato
       descricao: Versão, dispositivo, navegador, conta, flags ativas e horário em que o bug aconteceu
       papel: suporte
@@ -403,6 +404,7 @@ decisoes:
       exemplo: Versão 4.12.0, iPhone 13, conta comprador_recorrente_02, flag de cupom ligada, 14h32.
       status: rascunho
     - id: bug_rep_t1_st2
+      categorias_ferramenta: [cf_observabilidade]
       rotulo: Coletar logs, rastros e métricas do horário do erro
       papel: dev
       apoio:
@@ -418,6 +420,7 @@ decisoes:
       exemplo: Erro 500 no serviço de cupons, id de correlação 7f3a, timeout na consulta de saldo.
       status: rascunho
     - id: bug_rep_t1_st3
+      categorias_ferramenta: [cf_observabilidade]
       rotulo: Capturar o estado dos dados envolvidos
       papel: dev
       apoio:
@@ -435,6 +438,7 @@ decisoes:
       exemplo: Pedido 98213 com cupom expirado e status pendente, dados do comprador mascarados.
       status: rascunho
     - id: bug_rep_t1_st4
+      categorias_ferramenta: [cf_rastreio_de_tarefas]
       rotulo: Reproduzir em ambiente controlado e registrar os passos
       papel: qa
       entradas:
@@ -453,6 +457,7 @@ decisoes:
       exemplo: 3 passos com carrinho de 1 item e cupom expirado; gravação de 20 s anexada.
       status: rascunho
     - id: bug_rep_t1_st5
+      categorias_ferramenta: [cf_testes_automatizados]
       rotulo: Escrever o teste automatizado que falha com o bug
       papel: dev
       quando:
@@ -517,6 +522,7 @@ decisoes:
     - passos_de_reproducao
     subtarefas:
     - id: bug_rep_t2_st1
+      categorias_ferramenta: [cf_observabilidade]
       rotulo: Ampliar a coleta para outros serviços e um período maior
       papel: dev
       apoio:
@@ -532,6 +538,7 @@ decisoes:
       exemplo: Rastros de pagamentos e cupons nas 2 horas anteriores; 4 erros parecidos em outras contas.
       status: rascunho
     - id: bug_rep_t2_st2
+      categorias_ferramenta: [cf_comunicacao_da_equipe]
       rotulo: Pedir ao relator gravação de tela ou dados adicionais
       papel: suporte
       entradas:
@@ -541,6 +548,7 @@ decisoes:
       exemplo: O comprador enviou a gravação; o erro só aparece com o cupom aplicado depois do frete.
       status: rascunho
     - id: bug_rep_t2_st3
+      categorias_ferramenta: [cf_testes_automatizados]
       rotulo: Tentar em ambiente próximo de produção com dados mascarados
       papel: qa
       apoio:
@@ -683,6 +691,7 @@ decisoes:
     saidas: [resposta_ao_relator]
     subtarefas:
       - id: bug_tri_t1_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Resposta ao relator: \"Este é o comportamento previsto no requisito RF-12: o cupom só vale para a primeira compra. Segue o link da regra\"."
         rotulo: "Redigir a resposta citando o requisito"
         papel: qa
@@ -691,6 +700,7 @@ decisoes:
         saidas: [resposta_ao_relator]
         status: rascunho
       - id: bug_tri_t1_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
         exemplo: "A resposta foi enviada em 1 hora. Como é a 3ª vez no mês que chega essa dúvida, abre-se uma tarefa para deixar a regra visível na tela do cupom."
         rotulo: "Enviar a resposta e avaliar a melhoria de UX"
         papel: pm
@@ -716,6 +726,7 @@ decisoes:
     saidas: [demanda_de_feature, resposta_ao_relator]
     subtarefas:
       - id: bug_tri_t2_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "O ticket \"quero pagar com carteira digital\" vira uma demanda de produto, com o relato original, o print e a lista de quem pediu."
         rotulo: "Converter o ticket em demanda de produto"
         papel: pm
@@ -727,6 +738,7 @@ decisoes:
             porque: "descreve o problema do usuário em vez de só a solução pedida"
         status: rascunho
       - id: bug_tri_t2_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
         exemplo: "Mensagem ao relator: \"Isso é uma melhoria, não um defeito. Ela entrou no fluxo de produtos e você acompanha pelo novo link\"."
         rotulo: "Avisar o relator sobre o novo caminho"
         papel: pm
@@ -794,6 +806,7 @@ decisoes:
     saidas: [incidente_aberto, relato_do_bug]
     subtarefas:
       - id: bug_tri_t3_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Critérios atendidos no ticket: o defeito afeta o fluxo de pagamento e atinge mais de 5% dos clientes."
         rotulo: "Registrar os critérios atendidos no ticket"
         papel: qa
@@ -801,6 +814,7 @@ decisoes:
         saidas: [relato_do_bug]
         status: rascunho
       - id: bug_tri_t3_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "O incidente é aberto com o título \"Falha no pagamento com cartão\" e os dois tickets ficam ligados um ao outro."
         rotulo: "Abrir o incidente e linkar os dois tickets"
         papel: sre
@@ -808,7 +822,12 @@ decisoes:
         entradas: [criterios_incidente]
         saidas: [incidente_aberto]
         status: rascunho
+        tecnicas:
+        - tecnica: tec_incident_command
+          uso: recomendada
+          porque: "responde à pergunta-chave: O incidente já foi aberto e quem é o incident commander"
       - id: bug_tri_t3_st3
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Para o incidente seguem 4 evidências: horário da primeira falha, versão afetada, identificador de 3 compras e o trecho do log."
         rotulo: "Passar as evidências ao incidente"
         papel: qa
@@ -840,6 +859,7 @@ decisoes:
     saidas: [avaliacao_de_impacto, severidade_bug, prioridade, muda_jornada, justificativa_da_severidade]
     subtarefas:
       - id: bug_tri_t4_st1
+        categorias_ferramenta: [cf_analise_de_uso_do_produto]
         exemplo: "O defeito atinge cerca de 2% dos pedidos, todos no checkout, que é um fluxo crítico para a receita."
         rotulo: "Medir o alcance e a criticidade do fluxo"
         papel: qa
@@ -852,6 +872,7 @@ decisoes:
             porque: "mede quantos usuários e qual fluxo o defeito atinge"
         status: rascunho
       - id: bug_tri_t4_st2
+        sem_ferramenta: true
         exemplo: "Existe contorno: o cliente consegue concluir a compra pelo aplicativo. O contorno exige uma etapa extra, mas é aceitável por alguns dias."
         rotulo: "Verificar se há contorno aceitável"
         papel: pm
@@ -860,6 +881,7 @@ decisoes:
         saidas: [avaliacao_de_impacto]
         status: rascunho
       - id: bug_tri_t4_st3
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Severidade alta, por afetar o checkout, e prioridade média, porque há contorno: tratar na sprint atual."
         rotulo: "Definir a severidade e a prioridade"
         papel: pm
@@ -956,6 +978,7 @@ decisoes:
     saidas: [paliativo_aplicado, mitigacao_paliativa, prioridade, item_de_backlog]
     subtarefas:
       - id: bug_tri_t5_st1
+        categorias_ferramenta: [cf_sinalizadores_e_experimentos]
         exemplo: "O paliativo é desligar a flag do novo botão de pagamento, o que devolve o fluxo antigo sem mexer no código."
         rotulo: "Aplicar o paliativo seguro"
         papel: dev
@@ -971,6 +994,7 @@ decisoes:
             porque: "alternativa quando não há flag para o trecho afetado"
         status: rascunho
       - id: bug_tri_t5_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Retomada marcada para 10 dias após o fim da janela, com a pessoa responsável pelo checkout como dona e o ticket linkado."
         rotulo: "Registrar a data de retomada e o dono"
         papel: tech_lead
@@ -1027,6 +1051,7 @@ decisoes:
     saidas: [hotfix_aberto]
     subtarefas:
       - id: bug_tri_t6_st1
+        categorias_ferramenta: [cf_controle_de_versao]
         exemplo: "Branch criada a partir da tag da versão que está em produção, com o nome hotfix/pagamento-duplicado."
         rotulo: "Criar a branch a partir do que está em produção"
         papel: dev
@@ -1038,6 +1063,7 @@ decisoes:
             porque: "hotfix é a menor mudança que resolve, partindo do que roda em produção"
         status: rascunho
       - id: bug_tri_t6_st2
+        categorias_ferramenta: [cf_sinalizadores_e_experimentos]
         exemplo: "Antes de codar, avalia-se desligar a flag da funcionalidade: leva 2 minutos e resolve 90% dos casos, então vira o contorno imediato."
         rotulo: "Avaliar o contorno imediato"
         papel: tech_lead
@@ -1054,6 +1080,7 @@ decisoes:
             porque: "alternativa quando não existe flag para o trecho"
         status: rascunho
       - id: bug_tri_t6_st3
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
         exemplo: "Escopo fixado em corrigir só a validação do valor. O time recebe o aviso no canal de engenharia: \"hotfix em andamento, sem outras mudanças no checkout\"."
         rotulo: "Fixar o escopo mínimo e avisar o time"
         papel: tech_lead
@@ -1083,6 +1110,7 @@ decisoes:
     saidas: [item_de_backlog, prioridade]
     subtarefas:
       - id: bug_tri_t7_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "O bug entra na fila atrás de 2 demandas de maior impacto e à frente de 4 melhorias."
         rotulo: "Ordenar junto com as demais demandas"
         papel: pm
@@ -1094,6 +1122,7 @@ decisoes:
             porque: "ajuda a comparar o bug com o restante do backlog"
         status: rascunho
       - id: bug_tri_t7_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Para um bug de severidade média, o prazo é de 2 sprints. O ticket recebe a data e a pessoa responsável."
         rotulo: "Definir o prazo pela classe de serviço"
         papel: tech_lead
@@ -1198,6 +1227,7 @@ decisoes:
     saidas: [hipoteses_de_causa, causa_raiz, diagrama_de_ishikawa]
     subtarefas:
       - id: bug_cor_t1_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
         rotulo: "Levantar hipóteses a partir das evidências"
         papel: dev
         apoio: [qa]
@@ -1213,6 +1243,7 @@ decisoes:
         exemplo: "H1 cache de cupons sem tratar expiração; H2 fuso no cálculo de validade."
         status: rascunho
       - id: bug_cor_t1_st2
+        categorias_ferramenta: [cf_controle_de_versao]
         rotulo: "Localizar a mudança que introduziu o defeito"
         papel: dev
         quando: {todos: [{var: reproduzido, igual: sim}]}
@@ -1226,6 +1257,7 @@ decisoes:
         exemplo: "A busca binária entre as versões 4.10 e 4.12 aponta o commit do cache de cupons."
         status: rascunho
       - id: bug_cor_t1_st3
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Confirmar a causa raiz com o teste que reproduz"
         papel: dev
         apoio: [tech_lead]
@@ -1234,6 +1266,7 @@ decisoes:
         exemplo: "Desligando o cache, o teste passa; ligando, falha: causa confirmada."
         status: rascunho
       - id: bug_cor_t1_st4
+        categorias_ferramenta: [cf_ide_e_editor]
         rotulo: "Procurar outros pontos com a mesma causa"
         papel: tech_lead
         apoio: [arquiteto]
@@ -1280,6 +1313,7 @@ decisoes:
     entradas: [causa_raiz, teste_que_reproduz, hotfix_aberto, paliativo_aplicado]
     subtarefas:
       - id: bug_cor_t2_st1
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Garantir o teste que falha antes de corrigir"
         papel: dev
         entradas: [teste_que_reproduz, causa_raiz]
@@ -1291,6 +1325,7 @@ decisoes:
         exemplo: "O teste do cupom expirado existe e falha; o caso do vale-presente ganha o seu."
         status: rascunho
       - id: bug_cor_t2_st2
+        categorias_ferramenta: [cf_controle_de_versao]
         rotulo: "Corrigir na branch do hotfix com escopo mínimo"
         papel: dev
         quando: {todos: [{var: prioridade, igual: hotfix}]}
@@ -1304,6 +1339,7 @@ decisoes:
         exemplo: "Branch hotfix/cupom-expirado a partir da versão em produção, só com o tratamento da expiração."
         status: rascunho
       - id: bug_cor_t2_st3
+        categorias_ferramenta: [cf_ide_e_editor]
         rotulo: "Implementar a correção mínima na causa raiz"
         papel: dev
         quando: {todos: [{var: prioridade, igual: backlog}]}
@@ -1313,6 +1349,7 @@ decisoes:
         exemplo: "Tratamento de cupom expirado na consulta de saldo, 14 linhas."
         status: rascunho
       - id: bug_cor_t2_st4
+        categorias_ferramenta: [cf_sinalizadores_e_experimentos]
         rotulo: "Remover o paliativo aplicado na triagem"
         papel: dev
         quando: {todos: [{var: mitigacao_paliativa, igual: sim}]}
@@ -1322,6 +1359,7 @@ decisoes:
         exemplo: "A flag que escondia o campo de cupom no checkout é removida junto com a correção."
         status: rascunho
       - id: bug_cor_t2_st5
+        categorias_ferramenta: [cf_revisao_de_codigo]
         rotulo: "Abrir o PR com causa, correção e risco"
         papel: dev
         entradas: [codigo_da_correcao, teste_que_reproduz, causa_raiz]
@@ -1419,6 +1457,7 @@ decisoes:
     entradas: [entrega_integrada, passos_de_reproducao, causa_raiz]
     subtarefas:
       - id: bug_ent_t2_st1
+        sem_ferramenta: true
         rotulo: "Repetir o cenário do relato"
         papel: qa
         entradas: [passos_de_reproducao, entrega_integrada]
@@ -1426,6 +1465,7 @@ decisoes:
         exemplo: "Os 3 passos do relato no ambiente de testes: mensagem de cupom inválido, sem erro."
         status: rascunho
       - id: bug_ent_t2_st2
+        sem_ferramenta: true
         rotulo: "Explorar cenários vizinhos onde a mesma causa pode aparecer"
         papel: qa
         entradas: [causa_raiz, validacao_da_correcao]
@@ -1456,6 +1496,7 @@ decisoes:
     entradas: [entrega_integrada, passos_de_reproducao, teste_que_reproduz]
     subtarefas:
       - id: bug_ent_t3_st1
+        sem_ferramenta: true
         rotulo: "Demonstrar a correção a um par repetindo o relato"
         papel: dev
         entradas: [passos_de_reproducao, entrega_integrada]
@@ -1463,6 +1504,7 @@ decisoes:
         exemplo: "O autor repete os 3 passos do relato com outra pessoa do time olhando."
         status: rascunho
       - id: bug_ent_t3_st2
+        categorias_ferramenta: [cf_revisao_de_codigo]
         rotulo: "Par revisa a cobertura do teste automatizado"
         papel: dev
         entradas: [teste_que_reproduz, validacao_da_correcao]
@@ -1512,6 +1554,7 @@ decisoes:
     entradas: [passos_de_reproducao, logs_do_bug]
     subtarefas:
       - id: bug_ent_t5_st1
+        sem_ferramenta: true
         rotulo: "Repetir o cenário do relato em produção"
         papel: qa
         apoio: [suporte]
@@ -1520,6 +1563,7 @@ decisoes:
         exemplo: "Com a conta de teste, o cupom expirado mostra a mensagem certa em produção."
         status: rascunho
       - id: bug_ent_t5_st2
+        categorias_ferramenta: [cf_observabilidade]
         rotulo: "Comparar a métrica de erro antes e depois da correção"
         papel: sre
         entradas: [logs_do_bug, verificacao_em_producao]
@@ -1586,6 +1630,7 @@ decisoes:
     saidas: [relato_do_bug, aviso_de_correcao]
     subtarefas:
       - id: bug_ent_t6_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         rotulo: "Atualizar o ticket com causa, correção e versão"
         papel: dev
         entradas: [causa_raiz, verificacao_em_producao]
@@ -1593,6 +1638,7 @@ decisoes:
         exemplo: "Ticket fechado com a causa raiz, o link do PR e a versão 4.12.1."
         status: rascunho
       - id: bug_ent_t6_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
         rotulo: "Avisar quem reportou e o suporte"
         papel: suporte
         entradas: [relato_do_bug]
@@ -1659,6 +1705,7 @@ decisoes:
     saidas: [analise_de_escape, origem_escape, grafico_de_pareto]
     subtarefas:
       - id: bug_pre_t1_st1
+        sem_ferramenta: true
         rotulo: "Reconstruir o caminho do defeito até produção"
         papel: tech_lead
         apoio: [qa, dev]
@@ -1671,6 +1718,7 @@ decisoes:
         exemplo: "O defeito entrou com o cache de cupons, passou pelo review, pelos testes e pela homologação sem nenhum caso de expiração."
         status: rascunho
       - id: bug_pre_t1_st2
+        sem_ferramenta: true
         rotulo: "Classificar a origem do escape"
         papel: tech_lead
         entradas: [analise_de_escape]
@@ -1730,6 +1778,7 @@ decisoes:
     saidas: [teste_preventivo]
     subtarefas:
       - id: bug_pre_t2_st1
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Escrever o teste que teria pego o defeito"
         papel: dev
         apoio: [qa]
@@ -1764,6 +1813,7 @@ decisoes:
     saidas: [criterios_de_aceite]
     subtarefas:
       - id: bug_pre_t3_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         rotulo: "Reescrever o requisito ambíguo com critérios testáveis"
         papel: pm
         apoio: [qa]
@@ -1771,6 +1821,10 @@ decisoes:
         saidas: [criterios_de_aceite]
         exemplo: "Critério novo: cupom vencido no dia exato da validade é aceito até 23h59 no fuso do comprador."
         status: rascunho
+        tecnicas:
+        - tecnica: tec_criterios_aceitacao
+          uso: recomendada
+          porque: "responde à pergunta-chave: Dois engenheiros leriam isto da mesma forma"
     playbook: pb_bug_pre_t3
     layout:
       coluna: 2
@@ -1791,6 +1845,7 @@ decisoes:
     saidas: [regra_de_revisao]
     subtarefas:
       - id: bug_pre_t4_st1
+        categorias_ferramenta: [cf_revisao_de_codigo]
         rotulo: "Criar o item de revisão ou a regra de análise estática"
         papel: tech_lead
         entradas: [analise_de_escape]
@@ -1824,6 +1879,7 @@ decisoes:
     saidas: [alerta_e_slo]
     subtarefas:
       - id: bug_pre_t5_st1
+        categorias_ferramenta: [cf_observabilidade]
         rotulo: "Criar o alerta ligado a um indicador de serviço"
         papel: sre
         entradas: [analise_de_escape]
@@ -1857,6 +1913,7 @@ decisoes:
     saidas: [protecao_da_mudanca]
     subtarefas:
       - id: bug_pre_t6_st1
+        categorias_ferramenta: [cf_sinalizadores_e_experimentos]
         rotulo: "Configurar a proteção para a próxima mudança na área"
         papel: dev
         apoio: [sre]
@@ -1890,13 +1947,19 @@ decisoes:
     saidas: [registro_da_acao_preventiva, acao_preventiva, aprendizado_do_escape]
     subtarefas:
       - id: bug_pre_t7_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         rotulo: "Registrar a ação com dono, prazo e critério de pronto"
         papel: tech_lead
         entradas: [analise_de_escape, teste_preventivo, criterios_de_aceite, regra_de_revisao, alerta_e_slo, protecao_da_mudanca]
         saidas: [registro_da_acao_preventiva, acao_preventiva]
         exemplo: "Card do teste de contrato de cupons, dono do time de checkout, prazo de 2 semanas."
         status: rascunho
+        tecnicas:
+        - tecnica: tec_acoes_corretivas
+          uso: recomendada
+          porque: "responde à pergunta-chave: Quem faz, até quando e como saberemos que funcionou"
       - id: bug_pre_t7_st2
+        categorias_ferramenta: [cf_base_de_conhecimento]
         rotulo: "Compartilhar o aprendizado com os times"
         papel: tech_lead
         entradas: [analise_de_escape, registro_da_acao_preventiva]
@@ -2663,11 +2726,15 @@ perguntas:
     status: rascunho
     publico: false
   - id: pq_bug_rep_t1_1
+    responde_com: [tec_reproducao_minima]
+    registra_em: [passos_de_reproducao]
     texto: "Quais passos, dados e ambiente levam à falha?"
     depende_de: [bug_rep_t1]
     status: rascunho
     publico: false
   - id: pq_bug_rep_t1_2
+    responde_com: [tec_logs_e_rastreamento]
+    registra_em: [logs_do_bug]
     texto: "Falha sempre ou às vezes?"
     depende_de: [bug_rep_t1]
     status: rascunho
@@ -2708,21 +2775,29 @@ perguntas:
     status: rascunho
     publico: false
   - id: pq_bug_tri_t3_1
+    responde_com: [tec_incident_command]
+    registra_em: [incidente_aberto]
     texto: "O incidente já foi aberto e quem é o incident commander?"
     depende_de: [bug_tri_t3]
     status: rascunho
     publico: false
   - id: pq_bug_tri_t4_1
+    responde_com: [tec_blast_radius]
+    registra_em: [avaliacao_de_impacto]
     texto: "Quantos usuários e qual fluxo?"
     depende_de: [bug_tri_t4]
     status: rascunho
     publico: false
   - id: pq_bug_tri_t4_2
+    responde_com: [tec_matriz_severidade]
+    registra_em: [justificativa_da_severidade]
     texto: "Há contorno?"
     depende_de: [bug_tri_t4]
     status: rascunho
     publico: false
   - id: pq_bug_tri_t4_3
+    responde_com: [tec_matriz_severidade]
+    registra_em: [avaliacao_de_impacto]
     texto: "Há risco de dados ou segurança?"
     depende_de: [bug_tri_t4]
     status: rascunho
@@ -2748,16 +2823,22 @@ perguntas:
     status: rascunho
     publico: false
   - id: pq_bug_cor_t1_1
+    responde_com: [tec_bisect]
+    registra_em: [hipoteses_de_causa]
     texto: "Qual foi a última mudança que funcionou?"
     depende_de: [bug_cor_t1]
     status: rascunho
     publico: false
   - id: pq_bug_cor_t1_2
+    responde_com: [tec_x5_whys]
+    registra_em: [causa_raiz]
     texto: "Por que a falha não foi pega antes?"
     depende_de: [bug_cor_t1]
     status: rascunho
     publico: false
   - id: pq_bug_cor_t2_1
+    responde_com: [tec_tdd]
+    registra_em: [teste_que_reproduz]
     texto: "O teste falha sem a correção?"
     depende_de: [bug_cor_t2]
     status: rascunho
@@ -2788,31 +2869,43 @@ perguntas:
     status: rascunho
     publico: false
   - id: pq_bug_pre_t2_1
+    responde_com: [tec_contract_testing]
+    registra_em: [teste_preventivo]
     texto: "O limite entre serviços tem teste de contrato?"
     depende_de: [bug_pre_t2]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t3_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [criterios_de_aceite]
     texto: "Dois engenheiros leriam isto da mesma forma?"
     depende_de: [bug_pre_t3]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t4_1
+    responde_com: [tec_analise_estatica]
+    registra_em: [regra_de_revisao]
     texto: "Uma máquina poderia ter pego isso?"
     depende_de: [bug_pre_t4]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t5_1
+    responde_com: [tec_slo_sli]
+    registra_em: [alerta_e_slo]
     texto: "Que métrica teria mudado quando isto começou?"
     depende_de: [bug_pre_t5]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t6_1
+    responde_com: [tec_canary_release]
+    registra_em: [protecao_da_mudanca]
     texto: "Se esta mudança falhar, quantos usuários sentem?"
     depende_de: [bug_pre_t6]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t7_1
+    responde_com: [tec_acoes_corretivas]
+    registra_em: [registro_da_acao_preventiva]
     texto: "Quem faz, até quando e como saberemos que funcionou?"
     depende_de: [bug_pre_t7]
     status: rascunho
@@ -2833,11 +2926,15 @@ perguntas:
     status: rascunho
     publico: false
   - id: pq_bug_pre_t1_1
+    responde_com: [tec_blameless_postmortem]
+    registra_em: [analise_de_escape]
     texto: "Em qual etapa este defeito deveria ter parado?"
     depende_de: [bug_pre_t1]
     status: rascunho
     publico: false
   - id: pq_bug_pre_t1_2
+    responde_com: [tec_pareto]
+    registra_em: [analise_de_escape]
     texto: "O que faria a mesma classe de defeito parar ali da próxima vez?"
     depende_de: [bug_pre_t1]
     status: rascunho
