@@ -75,6 +75,8 @@ export function ctxFor(locale: Locale): Ctx {
     const rowById = new Map(rowList.map((r) => [r.id, r]));
     const rowsByCategory = new Map<string, TabelaRow[]>();
     for (const r of rowList) for (const c of r.categorias) (rowsByCategory.get(c) ?? rowsByCategory.set(c, []).get(c)!).push(r);
+    const rowsByRef = new Map<string, TabelaRow[]>();
+    for (const r of rowList) for (const id of [...(r.casosDeUso ?? []), ...(r.padroes ?? [])]) (rowsByRef.get(id) ?? rowsByRef.set(id, []).get(id)!).push(r);
     ctx = {
       locale,
       base,
@@ -82,6 +84,7 @@ export function ctxFor(locale: Locale): Ctx {
       index,
       rowById,
       rowsByCategory,
+      rowsByRef,
       href: (route: string) => (route ? `${base}/${locale}/${route}/` : `${base}/${locale}/`),
       data,
       doc: () => flowDoc(locale),

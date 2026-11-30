@@ -9,9 +9,9 @@ Um PR por fase.
 - [x] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
 
 ## Fase 2: inversão
-- [ ] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_
+- [x] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_
 - [ ] 4. Algoritmos, estruturas de dados e padrões _(R2)_
-- [ ] 5. Casos de uso _(R2)_
+- [ ] 5. Casos de uso (depende da decisão sobre o nível por caso de uso, ver design) _(R2)_
 - [ ] 6. Revisão do texto de abstratos e guias; links nos nomes permitidos _(R4.2, R4.3, R5.1)_
 
 ## Fase 3: preço
