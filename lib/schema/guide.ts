@@ -53,6 +53,8 @@ const nodeShape = {
   layout: rawMap.optional(),
   raia_chamada: id.optional(),
   retorno: z.string().optional(),
+  /** Own diagram of a task: ishikawa, cynefin or agentflow (validated by flows.schema.json, DiagramaDaTarefa). */
+  diagrama: rawMap.optional(),
   ...raci,
   ...ferramentas,
 };

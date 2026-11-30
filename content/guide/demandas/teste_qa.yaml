@@ -4,6 +4,24 @@ demandas:
     nome: Teste e qualidade
     sigla: tqa
     publico: false
+    estrategia_de_branch:
+      porque: "Os testes novos entram por PR com a suíte verde, como qualquer código do produto."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: test/regressao-checkout
+      - acao: checkout
+        ramo: test/regressao-checkout
+      - acao: commit
+        rotulo: "testes novos"
+      - acao: commit
+        rotulo: "dados de teste"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: test/regressao-checkout
+        rotulo: "PR com a suíte verde"
 artefatos:
   - id: mapa_de_cobertura
     nome: Mapa de cobertura

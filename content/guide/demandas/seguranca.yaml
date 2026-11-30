@@ -5,6 +5,28 @@ demandas:
     nome: "Segurança"
     sigla: sec
     publico: false
+    estrategia_de_branch:
+      porque: "A correção de vulnerabilidade anda em ramo restrito até a versão corrigida sair; a divulgação vem depois do patch."
+      passos:
+      - acao: commit
+        rotulo: "versão afetada"
+        tag: "v1.4.0"
+      - acao: branch
+        ramo: sec/correcao-restrita
+      - acao: checkout
+        ramo: sec/correcao-restrita
+      - acao: commit
+        rotulo: "teste que explora a falha"
+      - acao: commit
+        rotulo: "correção na causa"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: sec/correcao-restrita
+        rotulo: "PR revisado em sigilo"
+        tag: "v1.4.2"
+      - acao: commit
+        rotulo: "aviso de segurança publicado"
 
 artefatos:
   - id: achado_de_seguranca

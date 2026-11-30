@@ -98,3 +98,53 @@ export function gerarLinhaDaDemanda(doc: Item, demandaId: string): string {
   }
   return linhas.join('\n');
 }
+
+/** `gitGraph` of the branch strategy of a demand (`estrategia_de_branch.passos`), or '' when the demand has none. */
+export function gerarEstrategiaDeBranch(demanda: Item): string {
+  const passos = isMap(demanda.estrategia_de_branch) && Array.isArray(demanda.estrategia_de_branch.passos) ? demanda.estrategia_de_branch.passos.filter(isMap) : [];
+  if (passos.length === 0) return '';
+  const linhas = ['gitGraph'];
+  for (const p of passos) {
+    const id = p.rotulo ? ` id: "${texto(p.rotulo)}"` : '';
+    const tag = p.tag ? ` tag: "${texto(p.tag)}"` : '';
+    if (p.acao === 'commit') linhas.push(`  commit${id}${tag}`);
+    else if (p.acao === 'branch') linhas.push(`  branch ${p.ramo}`);
+    else if (p.acao === 'checkout') linhas.push(`  checkout ${p.ramo}`);
+    else if (p.acao === 'merge') linhas.push(`  merge ${p.ramo}${id}${tag}`);
+    else if (p.acao === 'cherry-pick') linhas.push(`  cherry-pick${id}`);
+  }
+  return linhas.join('\n');
+}
+
+/** Own diagram of a task (`diagrama`): `ishikawa-beta`, `cynefin-beta` or `agentflow-beta`; '' when the task has none. */
+export function gerarDiagramaDaTarefa(no: Item, nomeDoPapel: (id: string) => string = (id) => id): string {
+  const d = no.diagrama;
+  if (!isMap(d)) return '';
+  if (d.tipo === 'ishikawa') {
+    const linhas = ['ishikawa-beta', `    ${texto(d.problema)}`];
+    for (const c of (Array.isArray(d.categorias) ? d.categorias : []).filter(isMap)) {
+      linhas.push(`    ${texto(c.nome)}`);
+      for (const causa of Array.isArray(c.causas) ? c.causas : []) linhas.push(`        ${texto(causa)}`);
+    }
+    return linhas.join('\n');
+  }
+  if (d.tipo === 'cynefin') {
+    const linhas = ['cynefin-beta'];
+    if (d.titulo) linhas.push(`  title ${texto(d.titulo)}`);
+    const itens = (Array.isArray(d.itens) ? d.itens : []).filter(isMap);
+    for (const dominio of ['complex', 'complicated', 'clear', 'chaotic']) {
+      linhas.push(`  ${dominio}`);
+      for (const i of itens.filter((x) => x.dominio === dominio)) linhas.push(`    "${texto(i.rotulo)}"`);
+    }
+    return linhas.join('\n');
+  }
+  if (d.tipo === 'agentflow') {
+    const passos = (Array.isArray(d.passos) ? d.passos : []).filter(isMap);
+    const linhas = ['agentflow-beta TB', `  flow agente["${texto(nomeDoPapel(String(d.agente)))}"]`];
+    passos.forEach((p, i) => linhas.push(`    p${i}["${texto(p.rotulo)}"]@{ shape: ${p.forma === 'output' ? 'task' : p.forma} }`));
+    if (passos.length > 1) linhas.push(`    ${passos.map((_p, i) => `p${i}`).join(' --> ')}`);
+    linhas.push('  end');
+    return linhas.join('\n');
+  }
+  return '';
+}

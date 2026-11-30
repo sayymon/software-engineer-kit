@@ -4,6 +4,30 @@ demandas:
     nome: Incidente
     sigla: inc
     publico: false
+    estrategia_de_branch:
+      porque: "O hotfix parte da versão em produção, não da main com trabalho novo; sai como versão de correção e volta para a main para o defeito não reaparecer."
+      passos:
+      - acao: commit
+        rotulo: "versão em produção"
+        tag: "v1.4.0"
+      - acao: branch
+        ramo: hotfix/sev1
+      - acao: checkout
+        ramo: main
+      - acao: commit
+        rotulo: "trabalho da próxima versão"
+      - acao: checkout
+        ramo: hotfix/sev1
+      - acao: commit
+        rotulo: "mitigação"
+      - acao: commit
+        rotulo: "correção da causa"
+        tag: "v1.4.1"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: hotfix/sev1
+        rotulo: "hotfix de volta à main"
 # RASCUNHO: revisão humana. Raias com responsabilidade única (SRP) das três demandas (feature, bug e incidente). A feature cobre a variante com IA e agentes.
 raias:
   - id: inc_orq

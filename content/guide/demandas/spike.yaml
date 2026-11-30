@@ -5,6 +5,23 @@ demandas:
     nome: "Spike e prova de conceito"
     sigla: spk
     publico: false
+    estrategia_de_branch:
+      porque: "O código do spike é descartável: o ramo não entra na main; o que entra é a decisão registrada."
+      passos:
+      - acao: commit
+        rotulo: "pergunta do spike"
+      - acao: branch
+        ramo: spike/avaliar-fila
+      - acao: checkout
+        ramo: spike/avaliar-fila
+      - acao: commit
+        rotulo: "prova de conceito"
+      - acao: commit
+        rotulo: "medições"
+      - acao: checkout
+        ramo: main
+      - acao: commit
+        rotulo: "ADR com a decisão"
 
 artefatos:
   - id: pergunta_do_spike

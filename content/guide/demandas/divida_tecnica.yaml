@@ -4,6 +4,31 @@ demandas:
     nome: Dívida técnica e refatoração
     sigla: dvt
     publico: false
+    estrategia_de_branch:
+      porque: "Refatoração em passos pequenos, cada um com os testes verdes, protegida pelos testes de caracterização que entram antes."
+      passos:
+      - acao: commit
+        rotulo: "testes de caracterização"
+      - acao: branch
+        ramo: refactor/extrair-pagamento
+      - acao: checkout
+        ramo: refactor/extrair-pagamento
+      - acao: commit
+        rotulo: "passo 1 sem mudar comportamento"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: refactor/extrair-pagamento
+        rotulo: "PR pequeno 1"
+      - acao: checkout
+        ramo: refactor/extrair-pagamento
+      - acao: commit
+        rotulo: "passo 2 sem mudar comportamento"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: refactor/extrair-pagamento
+        rotulo: "PR pequeno 2"
 artefatos:
   - id: mapa_da_divida
     nome: Mapa da dívida

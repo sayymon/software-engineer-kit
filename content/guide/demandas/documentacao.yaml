@@ -4,6 +4,24 @@ demandas:
     nome: Documentação
     sigla: doc
     publico: false
+    estrategia_de_branch:
+      porque: "Documentação como código: escrita num ramo e revisada no PR por quem conhece o assunto."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: docs/guia-da-api
+      - acao: checkout
+        ramo: docs/guia-da-api
+      - acao: commit
+        rotulo: "rascunho"
+      - acao: commit
+        rotulo: "revisão técnica"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: docs/guia-da-api
+        rotulo: "PR da documentação"
 artefatos:
   - id: plano_da_documentacao
     nome: Plano da documentação

@@ -4,6 +4,26 @@ demandas:
     nome: Infraestrutura e DevOps
     sigla: inf
     publico: false
+    estrategia_de_branch:
+      porque: "A mudança de infraestrutura entra como código: o plano é revisado no PR e aplicado a partir da main."
+      passos:
+      - acao: commit
+        rotulo: "módulo atual"
+      - acao: branch
+        ramo: infra/novo-ambiente
+      - acao: checkout
+        ramo: infra/novo-ambiente
+      - acao: commit
+        rotulo: "plano revisado"
+      - acao: commit
+        rotulo: "ajuste do plano"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: infra/novo-ambiente
+        rotulo: "PR com o plano aprovado"
+      - acao: commit
+        rotulo: "aplicação pelo pipeline"
 artefatos:
   - id: mudanca_de_infraestrutura
     nome: "Infraestrutura como código da mudança"

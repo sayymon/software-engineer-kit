@@ -16,7 +16,7 @@
 - [x] 3.2 Linha da demanda (`timeline`). _Requirement 4_
 
 ### Fase 4: diagramas de conteúdo novo
-- [ ] 4.1 Esquemas: `estrategia_de_branch` e `diagrama` da tarefa. _Requirement 4_
+- [x] 4.1 Esquemas: `estrategia_de_branch` e `diagrama` da tarefa. _Requirement 4_
 - [ ] 4.2 Estratégia de branch das 12 demandas e `gitGraph`. _Requirement 4_
 - [ ] 4.3 Ishikawa, Cynefin e agentflow nas tarefas e no modal. _Requirement 4_
 

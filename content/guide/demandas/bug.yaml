@@ -4,6 +4,26 @@ demandas:
     nome: Bug
     sigla: bug
     publico: false
+    estrategia_de_branch:
+      porque: "A correção nasce de um teste que reproduz o defeito, num ramo próprio, e sai numa versão de correção."
+      passos:
+      - acao: commit
+        rotulo: "versão em produção"
+        tag: "v1.4.0"
+      - acao: branch
+        ramo: fix/boleto-vencido
+      - acao: checkout
+        ramo: fix/boleto-vencido
+      - acao: commit
+        rotulo: "teste que reproduz o bug"
+      - acao: commit
+        rotulo: "correção"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: fix/boleto-vencido
+        rotulo: "PR da correção"
+        tag: "v1.4.1"
 raias:
   - id: bug_orq
     nome: Orquestração do bug

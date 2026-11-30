@@ -4,6 +4,36 @@ demandas:
     nome: Migração e upgrade
     sigla: mig
     publico: false
+    estrategia_de_branch:
+      porque: "A migração sai em duas entregas, expandir e contrair, para sempre existir caminho de volta."
+      passos:
+      - acao: commit
+        rotulo: "versão atual"
+        tag: "v2.0.0"
+      - acao: branch
+        ramo: mig/expandir
+      - acao: checkout
+        ramo: mig/expandir
+      - acao: commit
+        rotulo: "esquema novo ao lado do antigo"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: mig/expandir
+        rotulo: "release com os dois esquemas"
+        tag: "v2.1.0"
+      - acao: branch
+        ramo: mig/contrair
+      - acao: checkout
+        ramo: mig/contrair
+      - acao: commit
+        rotulo: "remover o esquema antigo"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: mig/contrair
+        rotulo: "release sem o antigo"
+        tag: "v2.2.0"
 artefatos:
   - id: inventario_da_migracao
     nome: Inventário da migração

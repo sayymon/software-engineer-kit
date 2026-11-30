@@ -4,6 +4,22 @@ demandas:
     nome: Tarefa operacional (chore)
     sigla: cho
     publico: false
+    estrategia_de_branch:
+      porque: "Manutenção de rotina em ramo curto, com PR e verificações automáticas, sem se misturar com feature."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: chore/atualizar-dependencias
+      - acao: checkout
+        ramo: chore/atualizar-dependencias
+      - acao: commit
+        rotulo: "atualização automatizada"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: chore/atualizar-dependencias
+        rotulo: "PR de manutenção"
 artefatos:
   - id: descricao_da_tarefa
     nome: Descrição da tarefa

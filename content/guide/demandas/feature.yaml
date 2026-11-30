@@ -4,6 +4,27 @@ demandas:
     nome: Feature
     sigla: feat
     publico: false
+    estrategia_de_branch:
+      porque: "A feature cresce num ramo curto a partir da main, passa por PR com review e testes e entra por squash; a release marca a versão."
+      passos:
+      - acao: commit
+        rotulo: "spec aprovada"
+      - acao: branch
+        ramo: feat/cupom
+      - acao: checkout
+        ramo: feat/cupom
+      - acao: commit
+        rotulo: "teste de aceite falhando"
+      - acao: commit
+        rotulo: "implementação"
+      - acao: commit
+        rotulo: "ajuste do review"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: feat/cupom
+        rotulo: "PR por squash"
+        tag: "v1.4.0"
 raias:
   - id: feat_orq
     nome: Orquestração da feature

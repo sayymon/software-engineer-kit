@@ -4,6 +4,26 @@ demandas:
     nome: Descontinuação e deprecação
     sigla: dsc
     publico: false
+    estrategia_de_branch:
+      porque: "Primeiro o aviso numa versão, depois a remoção numa versão maior, quando o prazo de transição acaba."
+      passos:
+      - acao: commit
+        rotulo: "aviso de deprecação"
+        tag: "v2.3.0"
+      - acao: branch
+        ramo: remove/api-v1
+      - acao: checkout
+        ramo: remove/api-v1
+      - acao: commit
+        rotulo: "remoção da API v1"
+      - acao: checkout
+        ramo: main
+      - acao: commit
+        rotulo: "prazo de transição"
+      - acao: merge
+        ramo: remove/api-v1
+        rotulo: "remoção na versão maior"
+        tag: "v3.0.0"
 artefatos:
   - id: mapa_de_consumidores
     nome: Mapa de consumidores
