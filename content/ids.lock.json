@@ -4049,7 +4049,30 @@
     "superpowers_verification_before_completion",
     "superpowers_requesting_code_review",
     "superpowers_using_git_worktrees",
-    "superpowers_subagent_driven_development"
+    "superpowers_subagent_driven_development",
+    "analise_dinamica",
+    "analise_estatica",
+    "bla",
+    "bla_mantenedores",
+    "craft_anything",
+    "descompilacao",
+    "engenharia_reversa",
+    "engenharia_reversa_de_software",
+    "engenharia_reversa_ferramentas",
+    "fazer_engenharia_reversa",
+    "frida",
+    "frida_mantenedores",
+    "ghidra",
+    "jadx",
+    "jadx_mantenedores",
+    "lasik",
+    "lasik_mantenedores",
+    "national_security_agency",
+    "ofuscacao_e_desofuscacao",
+    "rea",
+    "rea_mantenedores",
+    "reconstrucao_clean_room",
+    "storytold"
   ],
   "guides": {
     "criar_api": [
@@ -4479,6 +4502,16 @@
       "val.medir_finalistas_nos_evals",
       "ent.decidir_e_registrar_o_modelo",
       "ops.revisar_a_cada_lancamento"
+    ],
+    "fazer_engenharia_reversa": [
+      "ctx.autorizacao_e_escopo",
+      "ctx.pergunta_e_criterio",
+      "prep.ambiente_isolado",
+      "prep.triagem_do_alvo",
+      "exec.analise_estatica",
+      "exec.analise_dinamica",
+      "val.confirmar_hipoteses",
+      "ent.registrar_evidencias"
     ]
   }
 }
