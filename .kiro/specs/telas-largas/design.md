@@ -49,6 +49,13 @@ botão Som (cabeçalho e home)
 - A energia é publicada como evento do `window` (`kit:som`, valor de 0 a 1, até 30 por segundo). `particulas.ts` e `circuito.ts` escutam se existirem na página.
 - A preferência fica em `localStorage`, com `try/catch`.
 
+### Decisões tomadas na implementação (2026-11-30)
+
+- **Player visível:** as regras do YouTube pedem o player embutido visível, com pelo menos 200x200. Ele não fica dentro do painel: vira um mini player fixo acima do botão enquanto a rádio toca, e o painel pode fechar.
+- **Troca de fonte imediata:** a nova fonte começa na hora e a anterior silencia sozinha, sem o botão passar por "Continuar o som".
+- **Canto ocupado:** o botão fica no canto inferior direito, com `z-index` 29, acima da página e abaixo dos painéis e modais das Áreas (30 ou mais). No Catálogo, que tem o "Filtros" flutuante no mesmo canto, ele fica à esquerda do "Filtros".
+- **Volume da rádio:** vai ao player pelo `postMessage` da API de embed (`enablejsapi=1`), só para a origem `youtube-nocookie.com`.
+
 ## Ponto aberto: o som para a cada navegação
 
 Como cada link recarrega a página e o navegador pede um gesto para tocar, o som para ao trocar de página. Opções:

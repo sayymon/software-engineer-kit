@@ -35,6 +35,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Observado em:** 2026-11-29
 - **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
 - **Também:** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
+- **Também:** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
 - **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
 
 ### DT-06 · Medição de desempenho regrava um arquivo versionado

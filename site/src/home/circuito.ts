@@ -2,6 +2,7 @@
 // Technology backdrop of the Home: printed-circuit traces with chips and vias, server racks with blinking LEDs, and data
 // packets that travel along the traces. Everything is generated from a fixed seed, so the board is the same on every visit.
 import * as THREE from 'three';
+import { energiaDoSom } from '../som/energia';
 import { semeada } from '@lib/home/layouts';
 
 interface Trilha {
@@ -165,11 +166,14 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
   return {
     grupo,
     atualizar(tempo, dt, camX, camY) {
+      // With the generated sound on, packets run faster and traces glow with its energy (spec telas-largas, Requirement 5).
+      const energia = energiaDoSom();
+      matLinhas.opacity = 0.2 + 0.35 * energia;
       const atrib = geoP.getAttribute('position') as THREE.BufferAttribute;
       for (let i = 0; i < nPulsos; i++) {
         const p = pulsos[i];
         const t = trilhas[p.trilha];
-        p.s += p.v * dt;
+        p.s += p.v * dt * (1 + 2.5 * energia);
         if (p.s > t.comprimento + 3) {
           p.s = -r() * 4;
           p.trilha = Math.floor(r() * trilhas.length);

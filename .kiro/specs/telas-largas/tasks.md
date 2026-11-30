@@ -12,9 +12,9 @@
 - [x] 2.2 Painel largo, listas em colunas e índice lateral. _Requirement 3_
 
 ### Fase 3: som
-- [ ] 3.1 Botão "Som" e módulo carregado sob demanda. _Requirements 5, 7_
-- [ ] 3.2 Ambiente gerado e energia para partículas e circuito. _Requirement 5_
-- [ ] 3.3 Rádio com player no clique (`youtube-nocookie`). _Requirement 6_
+- [x] 3.1 Botão "Som" e módulo carregado sob demanda. _Requirements 5, 7_
+- [x] 3.2 Ambiente gerado e energia para partículas e circuito. _Requirement 5_
+- [x] 3.3 Rádio com player no clique (`youtube-nocookie`). _Requirement 6_
 
 ### Verificação
-- [ ] 4.1 Área `telas-largas` em `tests/areas.ts`, `validate`, suíte completa e smoke. Capturas em 1440, 2560 e 3440 px.
+- [x] 4.1 Área `telas-largas` em `tests/areas.ts`, `validate`, suíte completa e smoke. Capturas em 1440, 2560 e 3440 px.
