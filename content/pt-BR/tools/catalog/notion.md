@@ -57,7 +57,7 @@ tags:
   - wiki-base-conhecimento
 ---
 # Notion
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[notion_labs|Notion Labs]]
 - **Website:** https://www.notion.com
@@ -66,21 +66,21 @@ tags:
 - **Preço (USD):** US$ 10 por membro/mês (plano Plus, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.notion.com/pricing
-## 📝 Descrição
+## Descrição
 Workspace de documentos, bancos e wikis, com plano gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bookstack|BookStack]]
 - Outline
 - Docmost
@@ -89,10 +89,10 @@ Workspace de documentos, bancos e wikis, com plano gratuito.
 - [[confluence|Confluence (ferramenta)]]
 - Guru
 - Microsoft SharePoint
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 10 por membro/mês (plano Plus, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.notion.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[notion_labs|Notion Labs]]
 - **Categorias:** [[wiki_base_conhecimento|Wiki e base de conhecimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Autocomplete de código
-## 📝 Descrição
+## Descrição
 Sugestões de código em linha, enquanto a pessoa digita.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Extensões de IDE com modelos de baixa latência
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

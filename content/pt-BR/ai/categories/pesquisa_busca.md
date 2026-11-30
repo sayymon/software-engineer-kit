@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Pesquisa e busca
-## 📝 Descrição
+## Descrição
 Ferramentas que pesquisam na web ou em acervos próprios e devolvem respostas com fontes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Respostas com citações e navegação em várias etapas
 - Resumo de documentos e coleções
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[notebooklm|NotebookLM]], SearXNG, DuckDuckGo
 - **Melhor custo-benefício:** [[perplexity|Perplexity]], [[firecrawl|Firecrawl]], Tavily
 - **Qualidade máxima:** Exa, SerpApi, Brave Search API
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

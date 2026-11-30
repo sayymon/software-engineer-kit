@@ -42,42 +42,42 @@ tags:
   - llm
 ---
 # text-embedding-3-large
-## 📋 Informações Básicas
+## Informações Básicas
 - **Família:** Embeddings
 - **Empresa:** [[openai|OpenAI]]
 - **Lançamento:** 2024-01-25
 - **Status:** ativo
 - **ID na API:** text-embedding-3-large
 - **Disponibilidade:** api
-## 📝 Descrição
+## Descrição
 Modelo de embeddings de maior qualidade da OpenAI, para busca semântica e recuperação em RAG. A data vem do changelog oficial (modelos de embedding V3).
 
 Sem custo de saída (embeddings). Janela máxima de entrada não consta na página consultada.
-## ⚙️ Especificações
+## Especificações
 - **Janela de contexto:** não verificado tokens
 - **Saída máxima:** 0 tokens
 - **Modalidades de entrada:** texto
 - **Modalidades de saída:** embedding
 - **Licença:** Proprietária
-## 💰 Preço (USD por 1M tokens)
+## Preço (USD por 1M tokens)
 - **Entrada:** US$ 0,13
 - **Saída:** US$ 0,00
 - **Cache:** não verificado
 - **Fonte:** https://developers.openai.com/api/docs/pricing (verificado em 2026-11-20)
 - **Observação:** Somente entrada: US$ 0,13 por 1M tokens.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Indexar documentos para RAG
 - Busca semântica em acervos
 ### Quando NÃO utilizar
 - Texto multimodal com imagens ou vídeo (use Gemini Embedding 2)
-## 🧩 Casos de uso e funcionalidades
+## Casos de uso e funcionalidades
 - **Casos de uso:** [[geracao_de_embeddings_para_busca|Geração de embeddings para busca]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[busca_semantica_em_acervos|Busca semântica em acervos]]
 - **Funcionalidades:** [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]]
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]], [[rag_categoria|Ferramentas de RAG]]
-## 🆚 Alternativas
+## Alternativas
 - [[gemini_embedding_2|Gemini Embedding 2]] - alternativa de outro fornecedor
 - [[qwen3_8_27b|Qwen3.8-27B]] - alternativa de outro fornecedor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[openai|OpenAI]]
 - **Ferramentas:** [[chatgpt|ChatGPT]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

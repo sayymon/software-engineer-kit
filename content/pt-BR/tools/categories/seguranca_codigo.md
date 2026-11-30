@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Segurança de código
-## 📝 Descrição
+## Descrição
 Detecção de segredos, vulnerabilidades em dependências e falhas no código.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[gitleaks|Gitleaks (ferramenta)]], [[trivy|Trivy]], Semgrep OSS
 - **Melhor custo-benefício:** [[github_advanced_security|GitHub Advanced Security]], [[snyk|Snyk]], [[sonarqube|SonarQube]]
 - **Qualidade máxima:** [[veracode|Veracode]], Checkmarx, Sonatype
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

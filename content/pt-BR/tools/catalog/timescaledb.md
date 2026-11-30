@@ -45,7 +45,7 @@ tags:
   - serie-temporal
 ---
 # TimescaleDB
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[tiger_data|Tiger Data]]
 - **Website:** https://www.timescale.com
@@ -54,21 +54,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/timescale/timescaledb
-## 📝 Descrição
+## Descrição
 Extensão do Postgres para séries temporais.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[serie_temporal|Série temporal]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - VictoriaMetrics
 - QuestDB
 - [[influxdb_cloud|InfluxDB Cloud]]
@@ -77,10 +77,10 @@ Extensão do Postgres para séries temporais.
 - [[azure_data_explorer|Azure Data Explorer]]
 - Google Cloud Bigtable
 - KX kdb Insights
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/timescale/timescaledb
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tiger_data|Tiger Data]]
 - **Categorias:** [[serie_temporal|Série temporal]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

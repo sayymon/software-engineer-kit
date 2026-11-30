@@ -100,38 +100,38 @@ tags:
   - ferramenta
 ---
 # Varejo de grande escala (grande empresa)
-## 📝 Descrição
+## Descrição
 Operar e-commerce, ERP, CRM e busca com volumes altos e picos sazonais, distribuindo conteúdo por CDN.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Suportar picos de Black Friday
 - Unificar visão do cliente em milhões de registros
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[ecommerce_lojas|E-commerce e lojas]] - plataforma de vendas
 - [[erp|ERP]] - gestão integrada
 - [[crm|CRM]] - visão do cliente
 - [[busca_analitico|Busca e analítico]] - busca no catálogo em escala
 - [[objetos_cdn|Armazenamento de objetos e CDN]] - entrega de mídia e páginas
 - [[observabilidade_apm|Observabilidade e APM]] - estabilidade em picos
-## ✅ Recomendações
+## Recomendações
 - [[adobe_commerce|Adobe Commerce]] - e-commerce corporativo customizável
 - [[sap_s_4hana|SAP S-4HANA]] - ERP corporativo de referência
 - [[salesforce_sales_cloud|Salesforce Sales Cloud]] - CRM corporativo de referência
 - [[algolia|Algolia]] - busca gerenciada com baixa latência
 - [[amazon_cloudfront|Amazon CloudFront]] - CDN integrada à AWS
-## 🧬 Variações
+## Variações
 - **Comércio e ERP em escala** (`varejo-grande-comercio-erp`): E-commerce, ERP e CRM de rede nacional. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Rede de varejo de grande porte; Regulação aplicável: Código de Defesa do Consumidor e legislação fiscal (não verificado); Volume típico: Milhões de pedidos por mês.
 - **Busca, CDN e observabilidade** (`varejo-grande-busca-cdn`): Busca de catálogo, entrega de mídia e monitoramento. Funcionalidades: [[busca_semantica|Busca semântica]], [[tracing|Tracing]]. Mais barata: [[opensearch|OpenSearch]], Meilisearch, Typesense. Custo-benefício: [[algolia|Algolia]], Elastic Cloud, ClickHouse Cloud. Qualidade máxima: [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]], Azure AI Search, Google Vertex AI Search. Por que difere do caso: Muda Volume típico para milhões de buscas por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Rede de varejo de grande porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhões de buscas por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[medusa|Medusa]], WooCommerce, PrestaShop
 - **Custo-benefício:** [[shopify|Shopify]], Nuvemshop, BigCommerce
 - **Qualidade máxima:** [[adobe_commerce|Adobe Commerce]], Salesforce Commerce Cloud, VTEX
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Contratos de grande porte criam dependência de fornecedor, e planejar a saída reduz risco estratégico.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** grande empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

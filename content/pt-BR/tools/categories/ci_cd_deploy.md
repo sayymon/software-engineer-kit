@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # CI-CD e deploy
-## 📝 Descrição
+## Descrição
 Build, teste e entrega contínua de aplicações.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[woodpecker_ci|Woodpecker CI]], [[jenkins|Jenkins]], Drone CI
 - **Melhor custo-benefício:** [[github_actions|GitHub Actions]], CircleCI, [[argo_cd|Argo CD]]
 - **Qualidade máxima:** [[harness|Harness]], Buildkite, Octopus Deploy
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -73,7 +73,7 @@ tags:
 ---
 # Perplexity
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Motor de resposta com IA (pesquisa e busca com citações)
 - **Empresa/Fabricante:** [[perplexity_ai|Perplexity AI]]
 - **Website:** https://www.perplexity.ai
@@ -83,10 +83,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.perplexity.ai/pro
 
-## 📝 Descrição
+## Descrição
 Motor de resposta com IA que combina busca na web com geração de texto e cita as fontes em cada resposta. Permite escolher modelos de raciocínio nos planos pagos e oferece Deep Research para investigações mais longas. Foco em respostas verificáveis, com links para as fontes.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Pesquisar e obter respostas sintetizadas com citações, substituindo parte do fluxo de busca tradicional por respostas diretas e rastreáveis.
 
 ### Casos de Uso
@@ -95,7 +95,7 @@ Pesquisar e obter respostas sintetizadas com citações, substituindo parte do f
 3. Resumo de tópicos e comparação de fontes
 4. Investigação com Deep Research
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa de respostas com fontes verificáveis
 - Quando a pergunta exige informação atual da web
 - Quando quer sintetizar várias fontes rapidamente
@@ -107,25 +107,25 @@ Pesquisar e obter respostas sintetizadas com citações, substituindo parte do f
 - Quando precisa de respostas sem depender de fontes web (offline)
 - Quando o uso é pesado e os limites do Pro pesam: avalie Max
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[pesquisa_busca|Pesquisa e busca]], [[assistente_chat|Assistente de chat]]
 - **Funcionalidades:** [[busca_na_web|Busca na web]], [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[multimodal|Multimodal]]
 - **Casos de uso mapeados:** [[pesquisa_aprofundada|Pesquisa aprofundada]], [[chat_e_assistente_geral|Chat e assistente geral]], [[resumo_de_documentos|Resumo de documentos]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, ios, android, macos, windows, api
 - **Integra com:** API Sonar para busca com IA em aplicações próprias
 - **Requisitos:** conta Perplexity; assinatura para recursos Pro e Max
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** varia por modelo; Pro tem limites semanais de Pro Search e mensais de Deep Research.
 - **Residência de dados / privacidade:** processamento na nuvem; regido pelo ToS.
 - **Offline:** não.
 - **ToS / licença:** serviço proprietário sob ToS.
 - **Outras restrições:** respostas dependem de fontes web e podem conter erros; conferir citações.
 
-## 🆚 Alternativas
+## Alternativas
 - [[chatgpt|ChatGPT]] - busca e chat integrados da OpenAI
 - [[gemini|Gemini]] - respostas com busca do Google
 - [[notebooklm|NotebookLM]] - pesquisa ancorada nos seus próprios documentos
@@ -141,7 +141,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Limites de uso mudam entre planos
 - Sem modo offline
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** $0 (modelos básicos, citações em toda resposta)
@@ -151,7 +151,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **API Sonar:** cobrada à parte por uso
 - **Fonte:** https://www.perplexity.ai/pro (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[perplexity_ai|Perplexity AI]]
 - **Usado em:** Pesquisa com fontes, respostas rápidas, Deep Research

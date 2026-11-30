@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Feature flags e experimentação
-## 📝 Descrição
+## Descrição
 Liberação gradual de funcionalidades e testes A/B.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[growthbook|GrowthBook]], Flagsmith, Flipt
 - **Melhor custo-benefício:** [[statsig|Statsig]], ConfigCat, DevCycle
 - **Qualidade máxima:** [[launchdarkly|LaunchDarkly]], Optimizely, Split by Harness
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

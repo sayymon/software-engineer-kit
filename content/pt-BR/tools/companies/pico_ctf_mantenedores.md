@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # picoCTF (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de picoCTF.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

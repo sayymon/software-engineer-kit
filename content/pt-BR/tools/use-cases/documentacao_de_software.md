@@ -198,39 +198,39 @@ tags:
   - ferramenta
 ---
 # Documentação de software
-## 📝 Descrição
+## Descrição
 Escrever e manter README, guias, referência de API e decisões de arquitetura.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Biblioteca ou serviço interno
 - API pública
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[geracao_de_infografico|Geração de infográfico]] - Criação de infográficos e diagramas a partir de texto ou notas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
-## ✅ Recomendações
+## Recomendações
 - [[obsidian|Obsidian (ferramenta)]] - Faixa custo-benefício em [[documentacao_diagramas|Documentação e diagramas]].
 - [[excalidraw|Excalidraw (ferramenta)]] - Faixa custo-benefício em [[documentacao_diagramas|Documentação e diagramas]].
 - [[insomnia|Insomnia]] - Faixa custo-benefício em [[testes_documentacao_apis|Testes e documentação de APIs]].
 - [[notion|Notion]] - Faixa custo-benefício em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - [[lucidchart|Lucidchart]] - Faixa qualidade máxima em [[documentacao_diagramas|Documentação e diagramas]].
-## 🧬 Variações
+## Variações
 - **README e guias** (`doc-readme-guias`): Instalação, uso e contribuição. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_codigo|Geração de código]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Repositório do projeto; Escala típica: Um README por repositório; Público do documento: Quem instala e contribui.
 - **Referência de API** (`doc-referencia-api`): Contrato, exemplos e ambiente de teste. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[bruno|Bruno]], Hoppscotch, HTTPie. Custo-benefício: [[insomnia|Insomnia]], Stoplight, Redocly. Qualidade máxima: [[postman|Postman]], SwaggerHub, [[readme|ReadMe (ferramenta)]]. Por que difere do caso: Muda Público do documento para quem integra a API: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Portal ou cliente de API; Escala típica: Dezenas de endpoints; Público do documento: Quem integra a API.
 - **Diagramas como código** (`doc-diagramas-codigo`): Fluxos e arquiteturas versionados. Funcionalidades: [[geracao_de_infografico|Geração de infográfico]], [[geracao_de_codigo|Geração de código]]. Mais barata: [[mermaid|Mermaid]], [[excalidraw|Excalidraw (ferramenta)]], C4-PlantUML. Custo-benefício: draw.io, [[obsidian|Obsidian (ferramenta)]], Whimsical. Qualidade máxima: [[lucidchart|Lucidchart]], Miro, Microsoft Visio. Por que difere do caso: Muda Público do documento para quem mantém a arquitetura: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Repositório com diagramas versionados; Escala típica: Diagramas revisados em pull request; Público do documento: Quem mantém a arquitetura.
 - **Decisões de arquitetura** (`doc-adr`): Registro de contexto, opções e consequências. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]]. Mais barata: [[bookstack|BookStack]], Outline, Docmost. Custo-benefício: [[notion|Notion]], Slite, Coda. Qualidade máxima: [[confluence|Confluence (ferramenta)]], Guru, Microsoft SharePoint. Por que difere do caso: Muda Público do documento para time atual e futuros mantenedores: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Wiki ou pasta de decisões no repositório; Escala típica: Um registro por decisão; Público do documento: Time atual e futuros mantenedores.
 - **Site de documentação** (`doc-site-publico`): Portal pesquisável com versões. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_codigo|Geração de código]]. Mais barata: MkDocs, Docusaurus, [[bookstack|BookStack]]. Custo-benefício: Redocly, Stoplight, [[readme|ReadMe (ferramenta)]]. Qualidade máxima: [[confluence|Confluence (ferramenta)]], [[mintlify|Mintlify]], Microsoft SharePoint. Por que difere do caso: Muda Público do documento para usuários finais e comunidade: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Site estático publicado com busca; Escala típica: Centenas de páginas com versões; Público do documento: Usuários finais e comunidade.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[mermaid|Mermaid]], Docusaurus, MkDocs
 - **Custo-benefício:** [[obsidian|Obsidian (ferramenta)]], [[excalidraw|Excalidraw (ferramenta)]], draw.io
 - **Qualidade máxima:** [[lucidchart|Lucidchart]], Miro, Whimsical
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Documentação é ativo de longa vida e formatos abertos evitam retrabalho.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[desenvolvimento_de_software|Desenvolvimento de software]]

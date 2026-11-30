@@ -66,40 +66,40 @@ tags:
   - llm
 ---
 # Gemini 3.1 Pro
-## 📋 Informações Básicas
+## Informações Básicas
 - **Família:** Gemini
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-02-19
 - **Status:** preview
 - **ID na API:** gemini-3.1-pro-preview
 - **Disponibilidade:** api, assinatura
-## 📝 Descrição
+## Descrição
 Versão Pro da geração Gemini 3.1, ainda em preview na API, com contexto de 1M tokens.
 
 Existe um endpoint separado (customtools) para uso com ferramentas.
-## ⚙️ Especificações
+## Especificações
 - **Janela de contexto:** 1.048.576 tokens
 - **Saída máxima:** 65.536 tokens
 - **Modalidades de entrada:** texto, imagem, audio, video, pdf
 - **Modalidades de saída:** texto
 - **Licença:** Proprietária
-## 💰 Preço (USD por 1M tokens)
+## Preço (USD por 1M tokens)
 - **Entrada:** US$ 2,00
 - **Saída:** US$ 12,00
 - **Cache:** US$ 0,20
 - **Fonte:** https://ai.google.dev/gemini-api/docs/pricing (verificado em 2026-11-20)
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Compatibilidade com integrações da geração 3.x
 ### Quando NÃO utilizar
 - Projetos novos (prefira a família Gemini 4)
-## 🧩 Casos de uso e funcionalidades
+## Casos de uso e funcionalidades
 - **Casos de uso:** [[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]], [[programacao_em_par|Programação em par]], [[analise_de_documentos_e_imagens|Análise de documentos e imagens]]
 - **Funcionalidades:** [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]]
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]]
-## 🆚 Alternativas
+## Alternativas
 - [[gemini_4_neon|Gemini 4 Neon]] - mesma família
 - [[claude_sonnet_4_6|Claude Sonnet 4.6]] - alternativa de outro fornecedor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Ferramentas:** [[gemini|Gemini]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

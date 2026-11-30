@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Documentação e diagramas
-## 📝 Descrição
+## Descrição
 Documentação técnica viva e diagramas como código ou visuais.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mermaid|Mermaid]], Docusaurus, MkDocs
 - **Melhor custo-benefício:** [[obsidian|Obsidian (ferramenta)]], [[excalidraw|Excalidraw (ferramenta)]], draw.io
 - **Qualidade máxima:** [[lucidchart|Lucidchart]], Miro, Whimsical
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

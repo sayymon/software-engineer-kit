@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Documentação e referência de APIs
-## 📝 Descrição
+## Descrição
 Sites de referência de linguagens, APIs, compatibilidade e comandos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Sites úteis.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mdn_web_docs|MDN Web Docs]], DevDocs, tldr pages
 - **Melhor custo-benefício:** [[can_i_use|Can I use]], regex101, explainshell
 - **Qualidade máxima:** [[dash|Dash]], DeepWiki, Sourcegraph
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

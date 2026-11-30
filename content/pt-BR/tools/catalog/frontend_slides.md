@@ -36,7 +36,7 @@ tags:
   - skills-documentos-escritorio
 ---
 # Frontend Slides
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[frontend_slides_comunidade|Frontend Slides (comunidade)]]
 - **Website:** https://github.com/zarazhangrui/frontend-slides
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/zarazhangrui/frontend-slides
-## 📝 Descrição
+## Descrição
 Cria apresentações web bonitas usando as habilidades de front-end do agente.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[skills_documentos_escritorio|Skills de documentos e escritório]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - Skywork Skills
 - Carbone Agent Plugin
 - [[google_workspace_cli|Google Workspace CLI]]
@@ -68,10 +68,10 @@ Cria apresentações web bonitas usando as habilidades de front-end do agente.
 - [[anthropic_skills|Anthropic Skills]]
 - OpenAI Skills
 - Notion Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/zarazhangrui/frontend-slides
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[frontend_slides_comunidade|Frontend Slides (comunidade)]]
 - **Categorias:** [[skills_documentos_escritorio|Skills de documentos e escritório]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

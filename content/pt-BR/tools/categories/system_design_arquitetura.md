@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # System design e arquitetura
-## 📝 Descrição
+## Descrição
 Repositórios de estudo de arquitetura, system design e decisões de projeto.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Repositórios GitHub.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[system_design_primer|System Design Primer]], System Design 101, Awesome Scalability
 - **Melhor custo-benefício:** [[architecture_decision_record|Architecture Decision Record]], Awesome Software Architecture, Awesome Design Patterns
 - **Qualidade máxima:** [[awesome_system_design_resources|Awesome System Design Resources]], Tech Interview Handbook, C4-PlantUML
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

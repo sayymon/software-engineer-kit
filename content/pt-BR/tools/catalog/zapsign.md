@@ -42,7 +42,7 @@ tags:
   - assinatura-eletronica
 ---
 # ZapSign
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[zapsign_empresa|ZapSign (empresa)]]
 - **Website:** https://zapsign.com.br
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://zapsign.com.br/precos/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Assinatura eletrônica brasileira com plano gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[assinatura_eletronica|Assinatura eletrônica]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, android, ios, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media
 - **Segmentos:** servicos-profissionais
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[docuseal|DocuSeal]]
 - Documenso
 - OpenSign
@@ -74,10 +74,10 @@ Assinatura eletrônica brasileira com plano gratuito.
 - [[docusign|DocuSign]]
 - Adobe Acrobat Sign
 - Clicksign
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://zapsign.com.br/precos/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[zapsign_empresa|ZapSign (empresa)]]
 - **Categorias:** [[assinatura_eletronica|Assinatura eletrônica]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

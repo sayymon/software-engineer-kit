@@ -27,14 +27,14 @@ tags:
   - ia
 ---
 # Reuniões e transcrição
-## 📝 Descrição
+## Descrição
 Gravação, transcrição e resumo de reuniões e áudios com IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: IA no dia a dia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[whisper|Whisper]], Fathom (reuniões), tl;dv
 - **Melhor custo-benefício:** [[otter_ai|Otter.ai]], Fireflies.ai, Read AI
 - **Qualidade máxima:** [[granola|Granola]], Avoma, Rev
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -36,7 +36,7 @@ tags:
   - warehouse-lakehouse
 ---
 # Amazon Redshift (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/redshift/
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** US$ 0.54 por hora (provisionado, a partir de) (plano Provisioned, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/redshift/pricing/
-## 📝 Descrição
+## Descrição
 Data warehouse gerenciado da AWS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli
 - **Linguagens:** sql
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de hora (provisionado, a partir de), não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[clickhouse|ClickHouse]]
 - DuckDB
 - Trino
@@ -68,10 +68,10 @@ Data warehouse gerenciado da AWS.
 - [[amazon_athena|Amazon Athena]]
 - [[snowflake|Snowflake]]
 - Databricks
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0.54 por hora (provisionado, a partir de) (plano Provisioned, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/redshift/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]]
 - **Nota anterior:** [[amazon_redshift|Amazon Redshift]]

@@ -44,7 +44,7 @@ tags:
   - comunicacao-equipe
 ---
 # Slack
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, APLICATIVO
 - **Empresa/Fabricante:** [[salesforce|Salesforce]]
 - **Website:** https://slack.com
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://slack.com/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Chat de equipe padrão de mercado com integrações e huddles.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[comunicacao_equipe|Comunicação de equipe]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mattermost|Mattermost]]
 - Zulip
 - Rocket.Chat
@@ -76,10 +76,10 @@ Chat de equipe padrão de mercado com integrações e huddles.
 - [[microsoft_teams|Microsoft Teams]]
 - Google Workspace
 - Cisco Webex
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://slack.com/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[salesforce|Salesforce]]
 - **Categorias:** [[comunicacao_equipe|Comunicação de equipe]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

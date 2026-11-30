@@ -38,7 +38,7 @@ tags:
   - chave-valor-cache
 ---
 # Amazon DynamoDB (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/dynamodb/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/dynamodb/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Banco chave-valor e documento serverless da AWS com latência de milissegundos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[chave_valor_cache|Chave-valor e cache]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[redis|Redis (ferramenta)]]
 - Valkey
 - DragonflyDB
@@ -70,10 +70,10 @@ Banco chave-valor e documento serverless da AWS com latência de milissegundos.
 - Amazon ElastiCache
 - Azure Managed Redis
 - Google Memorystore
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/dynamodb/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[chave_valor_cache|Chave-valor e cache]]
 - **Nota anterior:** [[amazon_dynamodb|Amazon DynamoDB]]

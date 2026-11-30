@@ -39,7 +39,7 @@ tags:
   - wearables-oculos
 ---
 # Gadgetbridge
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** HARDWARE, APLICATIVO
 - **Empresa/Fabricante:** [[gadgetbridge_comunidade|Gadgetbridge (comunidade)]]
 - **Website:** https://gadgetbridge.org
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://codeberg.org/Freeyourgadget/Gadgetbridge
-## 📝 Descrição
+## Descrição
 Substitui apps de fabricantes de relógios e pulseiras, sem nuvem, no Android.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[wearables_oculos|Wearables e óculos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** wearable, android
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Preço do aparelho e assinaturas de serviço são cobrados à parte, compatibilidade varia por celular
-## 🆚 Alternativas
+## Alternativas
 - Health Connect
 - Garmin Connect
 - [[wear_os|Wear OS]]
@@ -71,10 +71,10 @@ Substitui apps de fabricantes de relógios e pulseiras, sem nuvem, no Android.
 - [[apple_watch|Apple Watch]]
 - Apple Vision Pro
 - WHOOP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://codeberg.org/Freeyourgadget/Gadgetbridge
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gadgetbridge_comunidade|Gadgetbridge (comunidade)]]
 - **Categorias:** [[wearables_oculos|Wearables e óculos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

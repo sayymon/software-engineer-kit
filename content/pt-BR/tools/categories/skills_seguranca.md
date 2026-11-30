@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de segurança
-## 📝 Descrição
+## Descrição
 Skills e plugins para agentes auditarem código, achar vulnerabilidades e proteger o fluxo de entrega.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: seguranca.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ctf_skills|CTF Skills]], Snyk Studio Recipes, OpenQodex
 - **Melhor custo-benefício:** [[semgrep_skills|Semgrep Skills]], Claude Code Security Review, NVIDIA SkillSpector
 - **Qualidade máxima:** [[trail_of_bits_skills|Trail of Bits Skills]], OpenAI Codex Security, Cisco Skill Scanner
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -37,7 +37,7 @@ tags:
   - busca-analitico
 ---
 # Amazon OpenSearch Service (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/opensearch-service/
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/opensearch-service/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 OpenSearch gerenciado da AWS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[busca_analitico|Busca e analítico]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[opensearch|OpenSearch]]
 - Meilisearch
 - Typesense
@@ -69,10 +69,10 @@ OpenSearch gerenciado da AWS.
 - ClickHouse Cloud
 - Azure AI Search
 - Google Vertex AI Search
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/opensearch-service/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[busca_analitico|Busca e analítico]]
 - **Nota anterior:** [[amazon_opensearch_service|Amazon OpenSearch Service]]

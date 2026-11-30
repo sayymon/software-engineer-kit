@@ -38,7 +38,7 @@ tags:
   - dns-dominios
 ---
 # Porkbun
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, SAAS
 - **Empresa/Fabricante:** [[porkbun_llc|Porkbun LLC]]
 - **Website:** https://porkbun.com
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** US$ 11.81 por ano (domínio .com) (plano Registro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://porkbun.com/products/domains
-## 📝 Descrição
+## Descrição
 Registro de domínios com preço baixo e WHOIS privado gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[dns_dominios|DNS e domínios]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de ano (domínio .com), não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[cloudflare_dns|Cloudflare DNS]]
 - DuckDNS
 - Hurricane Electric DNS
@@ -70,10 +70,10 @@ Registro de domínios com preço baixo e WHOIS privado gratuito.
 - [[amazon_route_53|Amazon Route 53]]
 - NS1 (IBM)
 - Azure DNS
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 11.81 por ano (domínio .com) (plano Registro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://porkbun.com/products/domains
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[porkbun_llc|Porkbun LLC]]
 - **Categorias:** [[dns_dominios|DNS e domínios]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

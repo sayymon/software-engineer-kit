@@ -41,7 +41,7 @@ tags:
   - analytics-produto-web
 ---
 # Umami
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[umami_software|Umami Software]]
 - **Website:** https://umami.is
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/umami-software/umami
-## 📝 Descrição
+## Descrição
 Analytics web simples e privado, alternativa ao Google Analytics.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[analytics_produto_web|Analytics de produto e web]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, api
 - **Linguagens:** javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Plausible
 - Matomo
 - [[posthog|PostHog]]
@@ -73,10 +73,10 @@ Analytics web simples e privado, alternativa ao Google Analytics.
 - [[amplitude|Amplitude]]
 - Mixpanel
 - Heap
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/umami-software/umami
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[umami_software|Umami Software]]
 - **Categorias:** [[analytics_produto_web|Analytics de produto e web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

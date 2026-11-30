@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # Neo4j Inc
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Tecnologia
 - **Website:** https://neo4j.com
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Empresa que mantém o banco de grafos Neo4j.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

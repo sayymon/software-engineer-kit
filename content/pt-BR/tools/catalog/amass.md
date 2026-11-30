@@ -38,19 +38,19 @@ tags:
 - seguranca
 ---
 # Amass
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amass_mantenedores|Amass (mantenedores)]]
 - **Website:** https://github.com/owasp-amass/amass
 - **Preço (USD):** gratuito; licença no repositório (SPDX não verificado), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Mapeamento da superfície de ataque e descoberta de ativos.
-## 🛡️ Contramedida
+## Contramedida
 Mantenha inventário de domínios e remova registros órfãos.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_misconfiguration|Configuração insegura]]
 - [[threat_modeling|Modelagem de ameaças]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[osint_recon|OSINT e reconhecimento]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

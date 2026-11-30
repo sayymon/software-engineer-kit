@@ -58,7 +58,7 @@ tags:
 ---
 # ElevenLabs
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma de voz por IA (text to speech, speech to text, agentes de voz)
 - **Empresa/Fabricante:** [[elevenlabs_inc|ElevenLabs Inc]]
 - **Website:** https://elevenlabs.io
@@ -68,10 +68,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://elevenlabs.io/pricing
 
-## 📝 Descrição
+## Descrição
 Plataforma de voz por IA com text to speech de alta naturalidade em vários idiomas, clonagem de voz, dublagem, transcrição (Scribe) e agentes de voz. O uso é medido por créditos (caracteres), com planos que liberam licença comercial, clonagem e mais voz por mês.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Gerar narração e voz natural a partir de texto, clonar vozes com consentimento, dublar conteúdo e transcrever áudio, para mídia, produtos e automação de voz.
 
 ### Casos de Uso
@@ -80,7 +80,7 @@ Gerar narração e voz natural a partir de texto, clonar vozes com consentimento
 3. Vozes para produtos e assistentes
 4. Transcrição de áudio (Scribe)
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa de voz sintética natural e expressiva
 - Quando quer clonar uma voz (com consentimento) para produção
 - Quando precisa de dublagem multilíngue
@@ -92,25 +92,25 @@ Gerar narração e voz natural a partir de texto, clonar vozes com consentimento
 - Quando precisa de processamento 100% local e offline
 - Quando o volume de caracteres estoura o orçamento de créditos
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[geracao_audio|Ferramentas de áudio e voz]]
 - **Funcionalidades:** [[geracao_de_audio|Geração de áudio]], [[transcricao_de_audio|Transcrição de áudio]]
 - **Casos de uso mapeados:** [[narracao_de_voz|Narração de voz]], [[geracao_de_conteudo|Geração de conteúdo]], [[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api
 - **Integra com:** API ElevenLabs para TTS, STT e agentes de voz; SDKs em várias linguagens
 - **Requisitos:** conta ElevenLabs; créditos do plano
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** uso medido por créditos (caracteres) por mês.
 - **Residência de dados / privacidade:** processamento na nuvem; regido pelo ToS.
 - **Offline:** não.
 - **ToS / licença:** plano gratuito sem licença comercial; clonagem de voz exige consentimento.
 - **Outras restrições:** plano gratuito sem clonagem de voz.
 
-## 🆚 Alternativas
+## Alternativas
 - [[whisper|Whisper]] - foco em transcrição (speech to text), open source
 - [[chatgpt|ChatGPT]] - TTS da OpenAI e áudio integrado
 - PlayHT e Cartesia - outras plataformas de voz por IA
@@ -125,7 +125,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Sem modo offline
 - Restrições de licença no plano gratuito
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** $0 (cerca de 10.000 créditos/mês, sem licença comercial nem clonagem)
@@ -137,7 +137,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Enterprise:** sob consulta
 - **Fonte:** https://elevenlabs.io/pricing (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[elevenlabs_inc|ElevenLabs Inc]]
 - **Usado em:** Narração, dublagem, vozes de produto, transcrição

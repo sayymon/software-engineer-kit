@@ -37,7 +37,7 @@ tags:
   - roadmaps-aprendizado
 ---
 # Project Based Learning
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[project_based_learning_comunidade|Project Based Learning (comunidade)]]
 - **Website:** https://github.com/practical-tutorials/project-based-learning
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/practical-tutorials/project-based-learning
-## 📝 Descrição
+## Descrição
 Tutoriais de projetos completos organizados por linguagem.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[roadmaps_aprendizado|Roadmaps e aprendizado]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[developer_roadmap|Developer Roadmap]]
 - Coding Interview University
 - The Algorithms (Python)
@@ -69,10 +69,10 @@ Tutoriais de projetos completos organizados por linguagem.
 - [[javascript_algorithms|JavaScript Algorithms]]
 - You Don't Know JS
 - 33 JS Concepts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/practical-tutorials/project-based-learning
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[project_based_learning_comunidade|Project Based Learning (comunidade)]]
 - **Categorias:** [[roadmaps_aprendizado|Roadmaps e aprendizado]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

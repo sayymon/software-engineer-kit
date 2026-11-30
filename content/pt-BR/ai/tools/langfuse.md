@@ -56,7 +56,7 @@ tags:
 ---
 # LangFuse
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma, Serviço
 - **Empresa/Fabricante:** [[langfuse_gmbh|LangFuse GmbH]]
 - **Website:** https://langfuse.com
@@ -67,10 +67,10 @@ tags:
 - **Fonte do preço:** https://langfuse.com/pricing
 - **Linguagens:** Python, JavaScript/TypeScript, API REST
 
-## 📝 Descrição
+## Descrição
 Plataforma de observabilidade para aplicações LLM. Permite rastrear traces de chamadas a modelos, medir custos, latência, qualidade e criar datasets de avaliação. Pense nela como o "New Relic da IA".
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Entender o que acontece dentro das suas aplicações de IA em produção: quanto custa, quanto demora, onde surge alucinação, onde está o gargalo.
 
 ### Casos de Uso
@@ -81,7 +81,7 @@ Entender o que acontece dentro das suas aplicações de IA em produção: quanto
 5. Debug de chains e agentes complexos (ver cada passo)
 6. A/B testing de prompts
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Qualquer aplicação com LLM em produção
 - Precisa controlar custos de tokens
 - Precisa medir qualidade de respostas ao longo do tempo
@@ -92,25 +92,25 @@ Entender o que acontece dentro das suas aplicações de IA em produção: quanto
 - Aplicação sem LLM
 - Fase muito inicial de protótipo (overhead de setup)
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[evals_observabilidade|Evals e observabilidade]]
 - **Funcionalidades:** [[tracing|Tracing]], [[avaliacao_de_qualidade|Avaliação de qualidade]], [[comparacao_de_modelos|Comparação de modelos]]
 - **Casos de uso mapeados:** [[observabilidade_em_producao|Observabilidade em produção]], [[avaliacao_de_prompts|Avaliação de prompts]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, api, self-hosted, cloud
 - **Integra com:** [[langchain|LangChain]] e [[langgraph|LangGraph]] (callbacks), [[openai|OpenAI]] SDK (wrapper), [[claude|Claude AI]] e [[gemini|Gemini]] (genérico), [[adk_agent_development_kit|ADK]] (via API), Vercel AI SDK, [[llamaindex|LlamaIndex]]
 - **Requisitos:** chaves de API do projeto; para self-host, Postgres + ClickHouse
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável (é observabilidade).
 - **Residência de dados / privacidade:** self-hosted mantém tudo na sua infra; cloud na infra do LangFuse.
 - **Offline:** sim, via self-hosted.
 - **ToS / licença:** core MIT; cloud sob ToS próprio.
 - **Outras restrições:** retenção de dados varia por plano (ex.: Core com janela menor que Pro).
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -137,7 +137,7 @@ handler = CallbackHandler()
 result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - LangSmith (LangChain) - mais acoplado ao ecossistema, closed source
 - Weights & Biases - mais focado em treinamento que inference
 - Helicone - proxy que intercepta chamadas, simples
@@ -154,7 +154,7 @@ result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 - Setup inicial requer configuração
 - Self-host precisa de infra (Postgres + ClickHouse)
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Self-hosted:** gratuito (você paga a infra)
@@ -164,18 +164,18 @@ result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 - **Enterprise:** $2.499/mês
 - **Fonte:** https://langfuse.com/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Observabilidade - traces, spans, métricas
 - LLMs - tokens, modelos, custos
 - Python ou JavaScript - Básico
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://langfuse.com/docs)
 - [GitHub (langfuse)](https://github.com/langfuse/langfuse)
 - [Cloud](https://cloud.langfuse.com)
 - [Guia de self-host](https://langfuse.com/docs/deployment/self-host)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Engenharia de AI, AI em Producao
 - **Empresa:** [[langfuse_gmbh|LangFuse GmbH]]
 - **Alternativas:** LangSmith, Helicone, Arize Phoenix

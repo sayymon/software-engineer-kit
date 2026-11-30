@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # ffuf (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de ffuf.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

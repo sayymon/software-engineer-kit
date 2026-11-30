@@ -49,7 +49,7 @@ tags:
 # Wayfinder
 ## Como invocar
 Só roda quando você a chama pelo nome (`wayfinder`): o agente não a aciona sozinho. A forma de chamar uma skill pelo nome muda por agente e está no guia [[configurar_code_agents|Como configurar code agents]].
-## ⚠️ Riscos e permissões
+## Riscos e permissões
 Cria e atualiza tickets de decisão no tracker. Confirme o mapa antes da publicação e mantenha a decisão final com uma pessoa.
 ## Origem
 - Coleção: [[mattpocock_skills]]

@@ -42,7 +42,7 @@ tags:
   - edicao-video
 ---
 # DaVinci Resolve
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[blackmagic_design|Blackmagic Design]]
 - **Website:** https://www.blackmagicdesign.com/products/davinciresolve
@@ -51,22 +51,22 @@ tags:
 - **Preço (USD):** US$ 0 por versão gratuita; Studio é licença de US$ 236 (pagamento único) (plano Free, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.blackmagicdesign.com/products/davinciresolve
-## 📝 Descrição
+## Descrição
 Edição, cor, efeitos e áudio profissionais, com versão gratuita completa.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[edicao_video|Edição de vídeo]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Exportação em alta resolução e recursos de IA variam por plano
 - plano gratuito verificado; consumo acima do incluído é cobrado (versão gratuita; Studio é licença de US$ 236 (pagamento único))
-## 🆚 Alternativas
+## Alternativas
 - Kdenlive
 - Shotcut
 - [[capcut|CapCut]]
@@ -75,10 +75,10 @@ Edição, cor, efeitos e áudio profissionais, com versão gratuita completa.
 - [[adobe_premiere_pro|Adobe Premiere Pro]]
 - [[runway|Runway]]
 - Final Cut Pro
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por versão gratuita; Studio é licença de US$ 236 (pagamento único) (plano Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.blackmagicdesign.com/products/davinciresolve
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[blackmagic_design|Blackmagic Design]]
 - **Categorias:** [[edicao_video|Edição de vídeo]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

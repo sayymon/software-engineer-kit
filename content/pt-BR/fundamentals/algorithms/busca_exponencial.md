@@ -74,24 +74,24 @@ tags:
 ---
 # Busca exponencial
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
-## 🔁 Entrada e saída
+## Entrada e saída
 - **Entrada:** `= this.entrada`
 - **Saída:** `= this.saida`
-## ⏱ Complexidade
+## Complexidade
 - **Tempo (melhor, médio, pior):** `= this.complexidade.tempoMelhor` · `= this.complexidade.tempoMedio` · `= this.complexidade.tempoPior`
 - **Memória extra:** `= this.complexidade.memoria`
 - **Observação:** `= this.complexidade.observacao`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo
+## Pseudocódigo
 ```text
 função busca_exponencial(a, alvo):
     se a[0] == alvo: retorne 0
@@ -99,5 +99,5 @@ função busca_exponencial(a, alvo):
     enquanto limite < n e a[limite] < alvo: limite = limite * 2
     retorne busca_binaria(a, alvo, limite / 2, min(limite, n - 1))
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

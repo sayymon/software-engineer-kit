@@ -35,7 +35,7 @@ tags:
   - descoberta-ferramentas
 ---
 # There's An AI For That
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[there_s_an_ai_for_that_comunidade|There's An AI For That (comunidade)]]
 - **Website:** https://theresanaiforthat.com
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://theresanaiforthat.com
-## 📝 Descrição
+## Descrição
 Diretório de ferramentas de IA por tarefa.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[descoberta_ferramentas|Descoberta de ferramentas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[alternativeto|AlternativeTo]]
 - Product Hunt
 - Slant
@@ -67,10 +67,10 @@ Diretório de ferramentas de IA por tarefa.
 - [[g2|G2]]
 - Capterra
 - StackShare
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://theresanaiforthat.com
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[there_s_an_ai_for_that_comunidade|There's An AI For That (comunidade)]]
 - **Categorias:** [[descoberta_ferramentas|Descoberta de ferramentas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

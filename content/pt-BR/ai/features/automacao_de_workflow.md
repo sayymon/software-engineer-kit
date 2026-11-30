@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Automação de workflow
-## 📝 Descrição
+## Descrição
 Execução automática de processos entre sistemas, com gatilhos e ações.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Editores visuais de fluxos com nós de IA
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

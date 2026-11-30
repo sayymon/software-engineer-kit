@@ -37,7 +37,7 @@ tags:
   - colecoes-registros-skills
 ---
 # Awesome Claude Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, REPOSITORIO
 - **Empresa/Fabricante:** [[composio_inc|Composio Inc]]
 - **Website:** https://github.com/ComposioHQ/awesome-claude-skills
@@ -46,22 +46,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://github.com/ComposioHQ/awesome-claude-skills)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Lista curada de skills para Claude.
 Vale como índice para descobrir skills. A qualidade e a licença variam por item, então confira a origem antes de instalar. Nenhuma skill desta coleção foi catalogada ainda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[colecoes_registros_skills|Coleções e registros de skills]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - SkillsMP
 - MCP.so
 - [[smithery|Smithery]]
@@ -70,10 +70,10 @@ Vale como índice para descobrir skills. A qualidade e a licença variam por ite
 - [[mcp_registry|MCP Registry]]
 - Docker MCP Catalog
 - GitHub MCP Registry
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://github.com/ComposioHQ/awesome-claude-skills)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[composio_inc|Composio Inc]]
 - **Categorias:** [[colecoes_registros_skills|Coleções e registros de skills]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

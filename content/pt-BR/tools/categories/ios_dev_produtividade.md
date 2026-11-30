@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # iOS para dev e produtividade
-## 📝 Descrição
+## Descrição
 Aplicativos para ter no iPhone e iPad para programar, anotar e automatizar rotinas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Aplicativos por dispositivo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[atalhos_shortcuts|Atalhos (Shortcuts)]], a-Shell, Joplin
 - **Melhor custo-benefício:** [[obsidian|Obsidian (ferramenta)]], Todoist, Working Copy
 - **Qualidade máxima:** [[things|Things]], [[termius|Termius]], [[notion|Notion]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

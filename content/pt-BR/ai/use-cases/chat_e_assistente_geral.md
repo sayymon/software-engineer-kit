@@ -133,36 +133,36 @@ tags:
   - ia
 ---
 # Chat e assistente geral
-## 📝 Descrição
+## Descrição
 Conversar com um assistente para tirar dúvidas, redigir e organizar ideias no dia a dia.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Perguntas rápidas e tarefas variadas
 - Rascunhos e revisões de texto
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[busca_na_web|Busca na web]] - Consulta à web em tempo real, com resposta fundamentada em fontes.
-## ✅ Recomendações
+## Recomendações
 - [[chatgpt|ChatGPT]] - Assistente generalista com muitos recursos e planos gratuito e pago
 - [[claude|Claude AI]] - Respostas cuidadosas e bom trabalho com documentos longos
 - [[gemini|Gemini]] - Integração com serviços Google e contexto amplo
 - [[gpt_5_5|GPT-5.5]] - Bom equilíbrio entre qualidade e custo para uso geral
 - [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Qualidade alta com latência baixa para conversa diária
-## 🧬 Variações
+## Variações
 - **Assistente pessoal do dia a dia** (`chat-pessoal-diario`): Perguntas, rascunhos e planejamento em conversa. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[busca_na_web|Busca na web]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Plataforma: Web e aplicativo; Ambiente de execução: Navegador ou aplicativo; Escala típica: Uma pessoa com várias conversas por dia.
 - **Assistente de trabalho** (`chat-trabalho-escritorio`): Texto, e-mail e planilha no contexto do escritório. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]]. Mais barata: [[gemini|Gemini]], Microsoft Copilot, [[mistral|Mistral]]. Custo-benefício: Google Workspace, Microsoft 365 Copilot, [[chatgpt|ChatGPT]]. Qualidade máxima: [[claude|Claude AI]], [[grok|Grok]], [[perplexity|Perplexity]]. Por que difere do caso: Muda Escala típica para time com contas corporativas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma: Suíte de escritório; Ambiente de execução: E-mail, documentos e planilhas; Escala típica: Time com contas corporativas.
 - **Assistente no celular** (`chat-celular-voz`): Chat e voz no aplicativo móvel. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[voz_em_tempo_real|Voz em tempo real]]. Mais barata: [[gemini|Gemini]], [[deepseek|DeepSeek]], PocketPal AI. Custo-benefício: [[chatgpt|ChatGPT]], [[perplexity|Perplexity]], Microsoft Copilot. Qualidade máxima: [[claude|Claude AI]], [[grok|Grok]], [[mistral|Mistral]]. Por que difere do caso: Muda Escala típica para consultas rápidas ao longo do dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Plataforma: Android e iOS; Ambiente de execução: Aplicativo móvel com voz; Escala típica: Consultas rápidas ao longo do dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. O uso geral aceita qualquer assistente competente, então o menor gasto total decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[ia_aplicada_e_agentes|IA aplicada e agentes]]

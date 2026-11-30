@@ -28,15 +28,15 @@ tags:
   - ferramenta
 ---
 # Frameworks de frontend web
-## 📝 Descrição
+## Descrição
 Frameworks para interfaces web, de componentes reativos a full stack com renderização no servidor.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Frameworks por camada.
 - Inclui opções de outras linguagens com interface no servidor (Leptos em Rust, Livewire em PHP); filtre por linguagem.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência. As demais ferramentas da camada ficam em outras opções.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[svelte|Svelte]], SolidJS, Astro
 - **Melhor custo-benefício:** [[react|React]], [[vue|Vue.js]], [[nextjs|Next.js]]
 - **Qualidade máxima:** [[angular|Angular]], Nuxt, [[blazor|Blazor]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

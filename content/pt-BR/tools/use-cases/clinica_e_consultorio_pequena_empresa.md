@@ -99,37 +99,37 @@ tags:
   - ferramenta
 ---
 # Clínica e consultório (pequena empresa)
-## 📝 Descrição
+## Descrição
 Organizar agenda, prontuário, termos assinados e atendimento de pacientes protegendo dados sensíveis conforme a LGPD.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Colher consentimento e termos digitais
 - Transcrever consultas sem enviar dados a terceiros
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[assinatura_eletronica|Assinatura eletrônica]] - termos e consentimentos
 - [[crm|CRM]] - cadastro e relacionamento com pacientes
 - [[suporte_atendimento|Suporte e atendimento]] - confirmação e dúvidas por mensagem
 - [[senhas_segredos|Gerenciador de senhas e segredos]] - acesso seguro aos sistemas
 - [[inferencia_local|Inferência local]] - processar áudio e texto sem sair da máquina
-## ✅ Recomendações
+## Recomendações
 - [[zapsign|ZapSign]] - termos de consentimento assinados online
 - [[twenty|Twenty]] - cadastro de pacientes em CRM open source
 - [[chatwoot|Chatwoot]] - atendimento e lembretes de consulta
 - [[bitwarden|Bitwarden]] - cofre para acessos da equipe
 - [[whisper|Whisper]] - transcrição local de áudio
-## 🧬 Variações
+## Variações
 - **Atendimento e agenda de pacientes** (`clinica-atendimento-pacientes`): Contato, CRM e suporte por chat. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Clínica ou consultório pequeno; Regulação aplicável: LGPD para dados de saúde (não verificado); Volume típico: Dezenas de pacientes por dia.
 - **Prontuário e termos assinados** (`clinica-documentos-assinatura`): Documentos assinados e dados protegidos. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[docuseal|DocuSeal]], Documenso, OpenSign. Custo-benefício: [[zapsign|ZapSign]], D4Sign, Autentique. Qualidade máxima: [[docusign|DocuSign]], Adobe Acrobat Sign, Clicksign. Por que difere do caso: Muda Volume típico para dezenas de termos assinados por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Clínica ou consultório pequeno; Regulação aplicável: Resolução do CFM sobre prontuário e LGPD (não verificado); Volume típico: Dezenas de termos assinados por semana.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[twenty|Twenty]], SuiteCRM, EspoCRM
 - **Custo-benefício:** [[hubspot_crm|HubSpot CRM]], Pipedrive, RD Station CRM
 - **Qualidade máxima:** [[salesforce_sales_cloud|Salesforce Sales Cloud]], Dynamics 365 Sales, SAP Sales Cloud
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Dados de pacientes são sensíveis pela LGPD, e o processamento local ou controlado decide a escolha.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pequena empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

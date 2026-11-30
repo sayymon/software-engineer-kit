@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de pesquisa e conhecimento
-## 📝 Descrição
+## Descrição
 Skills para agentes pesquisarem na web, redigirem textos científicos e organizarem conhecimento.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: pesquisa-conhecimento.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[k_dense_scientific_writer|K-Dense Scientific Writer]], NotebookLM Py, GPT Researcher
 - **Melhor custo-benefício:** [[tavily_skills|Tavily Skills]], Firecrawl Skills, Bright Data Skills
 - **Qualidade máxima:** [[academic_research_skills|Academic Research Skills]], Anthropic Financial Services, Parallel Agent Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

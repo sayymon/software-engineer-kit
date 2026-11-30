@@ -44,7 +44,7 @@ tags:
   - formularios-bancos-no-code
 ---
 # Airtable
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[airtable_inc|Airtable Inc]]
 - **Website:** https://airtable.com
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** US$ 20 por usuário/mês (cobrança anual) (plano Team, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://airtable.com/pricing
-## 📝 Descrição
+## Descrição
 Planilha-banco de dados com automações e apps.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[formularios_bancos_no_code|Formulários e bancos no-code]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[nocodb|NocoDB]]
 - Baserow
 - Formbricks
@@ -76,10 +76,10 @@ Planilha-banco de dados com automações e apps.
 - [[retool|Retool]]
 - Microsoft Power Apps
 - OutSystems
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 20 por usuário/mês (cobrança anual) (plano Team, página oficial consultada em 2026-11-21)
 - **Fonte:** https://airtable.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[airtable_inc|Airtable Inc]]
 - **Categorias:** [[formularios_bancos_no_code|Formulários e bancos no-code]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

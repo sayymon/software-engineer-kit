@@ -40,19 +40,19 @@ tags:
 - seguranca
 ---
 # Grype
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[anchore|Anchore]]
 - **Website:** https://github.com/anchore/grype
 - **Preço (USD):** gratuito; Apache-2.0, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Scanner de vulnerabilidades em imagens de contêiner e sistemas de arquivos.
-## 🛡️ Contramedida
+## Contramedida
 Barre imagens vulneráveis antes da implantação.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
 - [[sast_dast_sca|SAST, DAST e SCA]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

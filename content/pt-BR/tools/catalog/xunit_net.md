@@ -42,7 +42,7 @@ tags:
   - testes-por-linguagem
 ---
 # xUnit.net
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[dot_net_foundation|dot.NET Foundation]]
 - **Website:** https://xunit.net
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/xunit/xunit
-## 📝 Descrição
+## Descrição
 Framework de testes moderno para .NET.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[frameworks_testes|Frameworks de testes]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** csharp
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[pytest|pytest]]
 - Vitest
 - JUnit 5
@@ -74,10 +74,10 @@ Framework de testes moderno para .NET.
 - PHPUnit
 - Kotest
 - Hypothesis
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/xunit/xunit
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[dot_net_foundation|dot.NET Foundation]]
 - **Categorias:** [[frameworks_testes|Frameworks de testes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

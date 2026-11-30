@@ -38,7 +38,7 @@ tags:
   - windows-dev-produtividade
 ---
 # Microsoft PowerToys
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://learn.microsoft.com/windows/powertoys/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/microsoft/PowerToys
-## 📝 Descrição
+## Descrição
 Utilitários da Microsoft para Windows: FancyZones, busca de comandos, renomeação em massa.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer Windows 10 ou 11, confira os requisitos de cada edição
-## 🆚 Alternativas
+## Alternativas
 - Windows Terminal
 - WSL (Windows Subsystem for Linux)
 - [[visual_studio_code|Visual Studio Code]]
@@ -70,10 +70,10 @@ Utilitários da Microsoft para Windows: FancyZones, busca de comandos, renomeaç
 - [[visual_studio|Visual Studio]]
 - [[jetbrains_all_products_pack|JetBrains All Products Pack]]
 - [[warp|Warp]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/microsoft/PowerToys
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[windows_dev_produtividade|Windows para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

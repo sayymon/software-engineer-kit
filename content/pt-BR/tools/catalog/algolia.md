@@ -43,7 +43,7 @@ tags:
   - busca-analitico
 ---
 # Algolia
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[algolia_inc|Algolia Inc]]
 - **Website:** https://www.algolia.com
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano gratuito com 10 mil buscas por mês; excedente cobrado (plano Build, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.algolia.com/pricing/
-## 📝 Descrição
+## Descrição
 Busca como serviço com relevância ajustável e resposta em milissegundos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[busca_analitico|Busca e analítico]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 10 mil buscas por mês; excedente cobrado)
-## 🆚 Alternativas
+## Alternativas
 - [[opensearch|OpenSearch]]
 - Meilisearch
 - Typesense
@@ -75,10 +75,10 @@ Busca como serviço com relevância ajustável e resposta em milissegundos.
 - [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]]
 - Azure AI Search
 - Google Vertex AI Search
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano gratuito com 10 mil buscas por mês; excedente cobrado (plano Build, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.algolia.com/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[algolia_inc|Algolia Inc]]
 - **Categorias:** [[busca_analitico|Busca e analítico]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

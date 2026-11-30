@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # MCP de navegador e testes
-## 📝 Descrição
+## Descrição
 Servidores MCP que controlam navegador, raspam páginas e rodam testes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Servidores MCP.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[playwright_mcp|Playwright MCP]], MCP Puppeteer, Chrome DevTools MCP
 - **Melhor custo-benefício:** [[browserbase_mcp|Browserbase MCP]], Firecrawl MCP, Apify MCP
 - **Qualidade máxima:** [[bright_data_mcp|Bright Data MCP]], Steel MCP, Hyperbrowser MCP
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

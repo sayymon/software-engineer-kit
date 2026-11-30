@@ -53,7 +53,7 @@ tags:
 ---
 # Pinecone
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Vector database gerenciado (managed cloud)
 - **Empresa/Fabricante:** [[pinecone_systems_inc|Pinecone Systems Inc]]
 - **Website:** https://www.pinecone.io
@@ -63,10 +63,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.pinecone.io/pricing/
 
-## 📝 Descrição
+## Descrição
 Vector database totalmente gerenciado, voltado a aplicações de IA em produção e em escala. Cuida de indexação, sharding, replicação e disponibilidade sem você operar infraestrutura. A cobrança dos planos pagos combina um mínimo mensal com uso medido (armazenamento, leituras e escritas).
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Armazenar e buscar embeddings em produção com baixa latência e alta disponibilidade, sem gerenciar a infraestrutura do banco vetorial.
 
 ### Casos de Uso
@@ -75,7 +75,7 @@ Armazenar e buscar embeddings em produção com baixa latência e alta disponibi
 3. Sistemas de recomendação baseados em similaridade
 4. Aplicações que precisam de disponibilidade gerenciada
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa de vector store em produção, gerenciado e escalável
 - Quando o volume de vetores cresce para milhões ou mais
 - Quando quer evitar operar infraestrutura de banco vetorial
@@ -87,25 +87,25 @@ Armazenar e buscar embeddings em produção com baixa latência e alta disponibi
 - Quando precisa de dados 100% on-premises ou offline
 - Quando o custo recorrente do mínimo mensal não se justifica
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[vector_store|Vector store]], [[rag_categoria|Ferramentas de RAG]]
 - **Funcionalidades:** [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]
 - **Casos de uso mapeados:** [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[busca_semantica_em_acervos|Busca semântica em acervos]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** api, cloud, python, javascript
 - **Integra com:** [[langchain|LangChain]], [[llamaindex|LlamaIndex]] (vector store), [[openai|OpenAI]] (embeddings)
 - **Requisitos:** conta Pinecone e chave de API; conexão com a nuvem
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites por plano de armazenamento e throughput.
 - **Residência de dados / privacidade:** dados na nuvem gerenciada; região configurável por plano.
 - **Offline:** não.
 - **ToS / licença:** serviço proprietário sob ToS.
 - **Outras restrições:** planos pagos têm mínimo mensal; nomes de plano e valores mudam, confirmar na página oficial.
 
-## 🆚 Alternativas
+## Alternativas
 - [[chromadb|ChromaDB]] - melhor para prototipação local
 - [[pgvector|pgvector]] - melhor se já usa Postgres
 - Qdrant - alternativa com opção self-hosted
@@ -121,7 +121,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Sem modo offline nem self-hosted
 - Lock-in no serviço gerenciado
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Starter:** gratuito (cerca de 2GB de armazenamento, sem cartão)
@@ -129,7 +129,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Enterprise:** mínimo mensal a partir de $500, mais uso
 - **Fonte:** https://www.pinecone.io/pricing/ (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[pinecone_systems_inc|Pinecone Systems Inc]]
 - **Usado em:** RAG e busca semântica em produção

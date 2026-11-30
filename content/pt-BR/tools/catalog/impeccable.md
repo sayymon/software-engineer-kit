@@ -37,7 +37,7 @@ tags:
   - skills-design-criatividade
 ---
 # Impeccable
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[impeccable_comunidade|Impeccable (comunidade)]]
 - **Website:** https://github.com/pbakaus/impeccable
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/pbakaus/impeccable
-## 📝 Descrição
+## Descrição
 Vocabulário de design para agentes de código, com comandos de refino e revisão.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_design_criatividade|Skills de design e criatividade]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** design-criativo
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[ui_ux_pro_max|UI UX Pro Max]]
 - Awesome Design Skills
 - Logo Design Skill
@@ -69,10 +69,10 @@ Vocabulário de design para agentes de código, com comandos de refino e revisã
 - [[elevenlabs_skills|ElevenLabs Skills]]
 - HeyGen Skills
 - Open Design
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/pbakaus/impeccable
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[impeccable_comunidade|Impeccable (comunidade)]]
 - **Categorias:** [[skills_design_criatividade|Skills de design e criatividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

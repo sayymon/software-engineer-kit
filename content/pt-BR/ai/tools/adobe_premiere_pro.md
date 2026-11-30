@@ -40,7 +40,7 @@ tags:
   - edicao-video
 ---
 # Adobe Premiere Pro
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[adobe|Adobe]]
 - **Website:** https://www.adobe.com/products/premiere.html
@@ -49,22 +49,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.adobe.com/products/premiere/plans.html)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Editor de vídeo profissional da Adobe, com recursos de IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[edicao_video|Edição de vídeo]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Exportação em alta resolução e recursos de IA variam por plano
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[davinci_resolve|DaVinci Resolve]]
 - Kdenlive
 - Shotcut
@@ -73,10 +73,10 @@ Editor de vídeo profissional da Adobe, com recursos de IA.
 - VEED
 - [[runway|Runway]]
 - Final Cut Pro
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.adobe.com/products/premiere/plans.html)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[adobe|Adobe]]
 - **Categorias:** [[edicao_video|Edição de vídeo]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

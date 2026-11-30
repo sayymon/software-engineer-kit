@@ -44,7 +44,7 @@ tags:
   - comunicacao-equipe
 ---
 # Mattermost
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, APLICATIVO
 - **Empresa/Fabricante:** [[mattermost_inc|Mattermost Inc]]
 - **Website:** https://mattermost.com
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mattermost/mattermost
-## 📝 Descrição
+## Descrição
 Chat de equipe open source e self-hosted.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[comunicacao_equipe|Comunicação de equipe]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Zulip
 - Rocket.Chat
 - [[slack|Slack]]
@@ -76,10 +76,10 @@ Chat de equipe open source e self-hosted.
 - [[microsoft_teams|Microsoft Teams]]
 - Google Workspace
 - Cisco Webex
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/mattermost/mattermost
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mattermost_inc|Mattermost Inc]]
 - **Categorias:** [[comunicacao_equipe|Comunicação de equipe]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

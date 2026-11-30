@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Infográficos e diagramas visuais
-## 📝 Descrição
+## Descrição
 Ferramentas para criar diagramas, fluxogramas e infográficos, com e sem IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Criação e mídia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[excalidraw|Excalidraw (ferramenta)]], [[mermaid|Mermaid]], draw.io
 - **Melhor custo-benefício:** [[napkin|Napkin]], [[canva|Canva]], Whimsical
 - **Qualidade máxima:** [[figma|Figma]], [[lucidchart|Lucidchart]], Miro
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

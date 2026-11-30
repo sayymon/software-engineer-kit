@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Data warehouse e lakehouse
-## 📝 Descrição
+## Descrição
 Armazéns de dados e lakehouses para análise em larga escala.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[clickhouse|ClickHouse]], DuckDB, Trino
 - **Melhor custo-benefício:** [[motherduck|MotherDuck]], [[google_bigquery|Google BigQuery]], [[amazon_athena|Amazon Athena]]
 - **Qualidade máxima:** [[snowflake|Snowflake]], Databricks, [[amazon_redshift|Amazon Redshift (ferramenta)]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

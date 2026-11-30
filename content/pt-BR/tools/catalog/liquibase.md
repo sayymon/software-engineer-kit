@@ -39,7 +39,7 @@ tags:
   - migracao-administracao-banco
 ---
 # Liquibase (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, UTILITARIO
 - **Empresa/Fabricante:** [[liquibase_inc|Liquibase Inc]]
 - **Website:** https://www.liquibase.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Functional Source License (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/liquibase/liquibase
-## 📝 Descrição
+## Descrição
 Versionamento e migração de esquema de banco por changelogs.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[migracao_administracao_banco|Migração e administração de banco]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, cli
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - licença Functional Source License: código disponível, mas fora da definição de código aberto da OSI
-## 🆚 Alternativas
+## Alternativas
 - [[dbeaver_community|DBeaver Community]]
 - Flyway
 - [[tableplus|TablePlus]]
@@ -71,10 +71,10 @@ Versionamento e migração de esquema de banco por changelogs.
 - [[navicat_premium|Navicat Premium]]
 - DbVisualizer
 - Redgate SQL Toolbelt
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Functional Source License (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/liquibase/liquibase
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[liquibase_inc|Liquibase Inc]]
 - **Categorias:** [[migracao_administracao_banco|Migração e administração de banco]]
 - **Nota anterior:** [[liquibase|Liquibase]]

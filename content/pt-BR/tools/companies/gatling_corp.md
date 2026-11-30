@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # Gatling Corp
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Tecnologia
 - **Website:** https://gatling.io
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Empresa que mantém o Gatling e o Gatling Enterprise.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

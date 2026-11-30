@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Human in the loop
-## 📝 Descrição
+## Descrição
 Pontos de aprovação ou correção humana dentro de um fluxo automatizado.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Confirmações antes de ações sensíveis e pausas em grafos
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

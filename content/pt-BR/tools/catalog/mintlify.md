@@ -42,7 +42,7 @@ tags:
   - api
 ---
 # Mintlify
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA
 - **Empresa/Fabricante:** [[mintlify_inc|Mintlify Inc]]
 - **Website:** https://mintlify.com/
@@ -51,32 +51,32 @@ tags:
 - **Preço (USD):** não verificado: a página oficial de preços (https://mintlify.com/pricing) bloqueia leitura automatizada (HTTP 403)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Plataforma de documentação de produtos e APIs que publica sites a partir de Markdown e OpenAPI, com busca, assistente de IA e integração com Git.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Documentação pública de API e produto com visual cuidado e pouca manutenção.
 - Equipes que querem publicar docs a partir do repositório Git.
 ### Quando NÃO utilizar
 - Quando o orçamento exige solução open source: MkDocs ou Docusaurus atendem.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço oficial não verificado
 - recursos de IA medidos em créditos
-## 🆚 Alternativas
+## Alternativas
 - Docusaurus
 - MkDocs
 - Redocly
 - [[readme|ReadMe (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado: a página oficial de preços (https://mintlify.com/pricing) bloqueia leitura automatizada (HTTP 403)
 - **Fonte:** não verificado
-## 📚 Documentação
+## Documentação
 - https://mintlify.com/docs
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mintlify_inc|Mintlify Inc]]
 - **Categorias:** [[documentacao_referencia|Documentação e referência de APIs]]
 - **Casos de uso:** [[documentacao_de_software|Documentação de software]]

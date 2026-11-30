@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Status e incidentes
-## 📝 Descrição
+## Descrição
 Monitoramento de disponibilidade, páginas de status e gestão de incidentes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Sites úteis.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[downdetector|Downdetector]], IsItDownRightNow, Down For Everyone Or Just Me
 - **Melhor custo-benefício:** [[instatus|Instatus]], UptimeRobot, HetrixTools
 - **Qualidade máxima:** [[atlassian_statuspage|Atlassian Statuspage]], incident.io, PagerDuty
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

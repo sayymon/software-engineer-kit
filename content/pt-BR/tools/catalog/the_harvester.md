@@ -38,19 +38,19 @@ tags:
 - seguranca
 ---
 # theHarvester
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[the_harvester_mantenedores|theHarvester (mantenedores)]]
 - **Website:** https://github.com/laramies/theHarvester
 - **Preço (USD):** gratuito; GPL (arquivo de licença do repositório), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Coleta de e-mails, subdomínios e nomes em fontes públicas.
-## 🛡️ Contramedida
+## Contramedida
 Reduza a exposição pública e treine contra phishing.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[threat_modeling|Modelagem de ameaças]]
 - [[authentication_failure|Falha de autenticação]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[osint_recon|OSINT e reconhecimento]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

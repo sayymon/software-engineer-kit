@@ -195,39 +195,39 @@ tags:
   - ferramenta
 ---
 # Automação da casa inteligente
-## 📝 Descrição
+## Descrição
 Automatizar luz, clima, câmeras e rotinas da casa com controle local ou em nuvem.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Casa com ecossistema único
 - Casa com controle local e privacidade
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[execucao_local|Execução local]] - Execução de modelos na própria máquina ou servidor, sem enviar dados a terceiros.
 - [[voz_em_tempo_real|Voz em tempo real]] - Conversa falada com baixa latência, com interrupção natural e entrada de áudio contínua.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[quantizacao_de_modelos|Quantização de modelos]] - Redução da precisão dos pesos para rodar modelos maiores em hardware menor.
-## ✅ Recomendações
+## Recomendações
 - [[google_home|Google Home]] - Faixa custo-benefício em [[casa_inteligente|Casa inteligente]].
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
 - [[immich|Immich]] - Faixa custo-benefício em [[aplicativos_self_hosted|Aplicativos self-hosted]].
 - [[bitwarden|Bitwarden]] - Faixa custo-benefício em [[linux_utilitarios|Linux utilitários]].
 - [[apple_casa_homekit|Apple Casa (HomeKit)]] - Faixa qualidade máxima em [[casa_inteligente|Casa inteligente]].
-## 🧬 Variações
+## Variações
 - **Controle local** (`casa-controle-local`): Automações sem depender da nuvem. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[execucao_local|Execução local]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Hub local na rede doméstica; Escala típica: Uma casa com dezenas de dispositivos; Protocolo ou integração: Zigbee, Z-Wave e Wi-Fi local.
 - **Assistente de voz** (`casa-assistente-voz`): Comandos falados para luz, clima e rotinas. Funcionalidades: [[voz_em_tempo_real|Voz em tempo real]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[home_assistant|Home Assistant]], Homebridge, [[gemini|Gemini]]. Custo-benefício: [[google_home|Google Home]], Amazon Alexa, [[chatgpt|ChatGPT]]. Qualidade máxima: [[apple_casa_homekit|Apple Casa (HomeKit)]], SmartThings, [[claude|Claude AI]]. Por que difere do caso: Muda Protocolo ou integração para comandos de voz em português: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Alto-falante ou celular com assistente; Escala típica: Uma casa; Protocolo ou integração: Comandos de voz em português.
 - **Automações avançadas** (`casa-automacoes-fluxo`): Regras por presença, horário e sensor. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Protocolo ou integração para gatilhos de presença, horário e sensor: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Plataforma de fluxos local ou na nuvem; Escala típica: Dezenas de regras; Protocolo ou integração: Gatilhos de presença, horário e sensor.
 - **Servidor doméstico** (`casa-servidor-proprio`): Mídia, arquivos e câmeras em equipamento próprio. Funcionalidades: [[execucao_local|Execução local]], [[quantizacao_de_modelos|Quantização de modelos]]. Mais barata: [[uptime_kuma|Uptime Kuma]], Vaultwarden, Portainer. Custo-benefício: [[immich|Immich]], Nextcloud, Paperless-ngx. Qualidade máxima: [[home_assistant|Home Assistant]], Tailscale, [[docker_desktop|Docker Desktop]]. Por que difere do caso: Muda Protocolo ou integração para rede local com acesso remoto: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Servidor doméstico com contêineres; Escala típica: Mídia, arquivos e câmeras da família; Protocolo ou integração: Rede local com acesso remoto.
 - **Segurança e monitoramento** (`casa-seguranca-monitoramento`): Câmeras, alertas e acesso remoto seguro. Funcionalidades: [[tracing|Tracing]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Mais barata: [[uptime_kuma|Uptime Kuma]], Tailscale, Vaultwarden. Custo-benefício: [[home_assistant|Home Assistant]], [[bitwarden|Bitwarden]], AdGuard. Qualidade máxima: [[apple_casa_homekit|Apple Casa (HomeKit)]], [[n_1password|1Password]], Proton VPN. Por que difere do caso: Muda Protocolo ou integração para acesso remoto autenticado: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Rede doméstica com VPN; Escala típica: Câmeras e alertas de uma casa; Protocolo ou integração: Acesso remoto autenticado.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[home_assistant|Home Assistant]], openHAB, Homebridge
 - **Custo-benefício:** [[google_home|Google Home]], Amazon Alexa, Tuya Smart
 - **Qualidade máxima:** [[apple_casa_homekit|Apple Casa (HomeKit)]], SmartThings, Control4
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Câmeras e sensores geram dados da família e o processamento local reduz o risco.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[dispositivos_e_ambientes|Dispositivos e ambientes]]

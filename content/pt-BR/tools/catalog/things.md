@@ -38,7 +38,7 @@ tags:
   - ios-dev-produtividade
 ---
 # Things
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** APLICATIVO
 - **Empresa/Fabricante:** [[cultured_code|Cultured Code]]
 - **Website:** https://culturedcode.com/things/
@@ -47,22 +47,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://culturedcode.com/things/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Gerenciador de tarefas premiado para Apple, com compra única por plataforma.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ios_dev_produtividade|iOS para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** ios, macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponível somente no iOS e iPadOS, confira a versão mínima do sistema na App Store
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[atalhos_shortcuts|Atalhos (Shortcuts)]]
 - a-Shell
 - Joplin
@@ -71,10 +71,10 @@ Gerenciador de tarefas premiado para Apple, com compra única por plataforma.
 - Working Copy
 - [[termius|Termius]]
 - [[notion|Notion]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://culturedcode.com/things/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cultured_code|Cultured Code]]
 - **Categorias:** [[ios_dev_produtividade|iOS para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

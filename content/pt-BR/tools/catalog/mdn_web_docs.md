@@ -35,7 +35,7 @@ tags:
   - documentacao-referencia
 ---
 # MDN Web Docs
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[mozilla|Mozilla]]
 - **Website:** https://developer.mozilla.org
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://developer.mozilla.org)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Referência de HTML, CSS, JavaScript e APIs web.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[documentacao_referencia|Documentação e referência de APIs]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - DevDocs
 - tldr pages
 - [[can_i_use|Can I use]]
@@ -67,10 +67,10 @@ Referência de HTML, CSS, JavaScript e APIs web.
 - [[dash|Dash]]
 - DeepWiki
 - Sourcegraph
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://developer.mozilla.org)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mozilla|Mozilla]]
 - **Categorias:** [[documentacao_referencia|Documentação e referência de APIs]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

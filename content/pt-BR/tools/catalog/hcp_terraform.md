@@ -36,7 +36,7 @@ tags:
   - infraestrutura-como-codigo
 ---
 # HCP Terraform
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, PLATAFORMA
 - **Empresa/Fabricante:** [[hashicorp|HashiCorp]]
 - **Website:** https://www.hashicorp.com/products/terraform
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.hashicorp.com/en/products/terraform/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Execução remota, estado e governança do Terraform como serviço.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[infraestrutura_como_codigo|Infraestrutura como código]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, cloud
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[opentofu|OpenTofu]]
 - Ansible
 - Terragrunt
@@ -68,10 +68,10 @@ Execução remota, estado e governança do Terraform como serviço.
 - AWS CDK
 - Spacelift
 - env0
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.hashicorp.com/en/products/terraform/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[hashicorp|HashiCorp]]
 - **Categorias:** [[infraestrutura_como_codigo|Infraestrutura como código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

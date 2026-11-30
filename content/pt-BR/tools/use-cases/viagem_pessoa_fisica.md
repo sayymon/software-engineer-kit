@@ -99,37 +99,37 @@ tags:
   - ferramenta
 ---
 # Viagem (pessoa física)
-## 📝 Descrição
+## Descrição
 Planejar roteiros, traduzir idiomas, navegar de carro e manter documentos seguros durante viagens.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Planejar roteiro e reservas
 - Viajar para país com outro idioma
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[apps_ia_celular|Apps de IA no celular]] - pesquisa e roteiros
 - [[traducao_idiomas|Tradução e idiomas]] - conversa e leitura em outro idioma
 - [[android_utilitarios|Android utilitários]] - mapas offline e utilidades no Android
 - [[ios_utilitarios|iOS utilitários]] - utilidades no iPhone
 - [[carro|Carro conectado]] - navegação e música no carro
-## ✅ Recomendações
+## Recomendações
 - [[perplexity|Perplexity]] - pesquisa com fontes para roteiros
 - [[deepl|DeepL]] - tradução de qualidade para textos
 - [[libretranslate|LibreTranslate]] - tradução open source, inclusive offline
 - [[android_auto|Android Auto]] - navegação no painel do carro
 - [[bitwarden|Bitwarden]] - documentos e senhas acessíveis em qualquer lugar
-## 🧬 Variações
+## Variações
 - **Planejamento de roteiro** (`viagem-planejamento-roteiro`): Pesquisa, comparação e itinerário com busca na web. Funcionalidades: [[busca_na_web|Busca na web]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Viajante individual ou família; Regulação aplicável: Nenhuma específica; Volume típico: Um roteiro por viagem.
 - **Idiomas e deslocamento** (`viagem-idiomas-deslocamento`): Tradução offline e navegação no carro. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[voz_em_tempo_real|Voz em tempo real]]. Mais barata: [[libretranslate|LibreTranslate]], Google Tradutor, Argos Translate. Custo-benefício: [[deepl|DeepL]], Duolingo, Speak. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Lokalise. Por que difere do caso: Muda Volume típico para conversas diárias em outro idioma durante a viagem: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Viajante individual ou família; Regulação aplicável: Nenhuma específica; Volume típico: Conversas diárias em outro idioma durante a viagem.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[gemini|Gemini]], [[deepseek|DeepSeek]], PocketPal AI
 - **Custo-benefício:** [[chatgpt|ChatGPT]], [[perplexity|Perplexity]], Microsoft Copilot
 - **Qualidade máxima:** [[claude|Claude AI]], [[grok|Grok]], [[mistral|Mistral]]
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Em viagem os custos de roaming e assinaturas pesam, então vale a opção gratuita ou offline.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pessoa física
 - **Macro:** [[vida_pessoal|Vida pessoal]]

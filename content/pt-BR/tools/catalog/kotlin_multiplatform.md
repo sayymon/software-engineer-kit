@@ -40,7 +40,7 @@ tags:
   - mobile-multiplataforma
 ---
 # Kotlin Multiplatform
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[jetbrains|JetBrains]]
 - **Website:** https://kotlinlang.org/lp/multiplatform/
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/JetBrains/kotlin
-## 📝 Descrição
+## Descrição
 Compartilha lógica de negócio entre Android, iOS e desktop.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[frameworks_mobile|Frameworks de mobile]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, cli
 - **Linguagens:** kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[capacitor|Capacitor]]
 - NativeScript
 - Quasar
@@ -72,10 +72,10 @@ Compartilha lógica de negócio entre Android, iOS e desktop.
 - Expo
 - dotNET MAUI
 - Compose Multiplatform
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/JetBrains/kotlin
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[jetbrains|JetBrains]]
 - **Categorias:** [[frameworks_mobile|Frameworks de mobile]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

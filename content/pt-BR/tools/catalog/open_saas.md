@@ -38,7 +38,7 @@ tags:
   - templates-boilerplates
 ---
 # Open SaaS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[open_saas_comunidade|Open SaaS (comunidade)]]
 - **Website:** https://github.com/wasp-lang/open-saas
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/wasp-lang/open-saas
-## 📝 Descrição
+## Descrição
 Template SaaS gratuito com pagamentos, auth e IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[templates_boilerplates|Templates e boilerplates]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[github_gitignore|github-gitignore]]
 - Cookiecutter
 - degit
@@ -70,10 +70,10 @@ Template SaaS gratuito com pagamentos, auth e IA.
 - Next.js SaaS Starter
 - Bulletproof React
 - Cookiecutter Django
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/wasp-lang/open-saas
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[open_saas_comunidade|Open SaaS (comunidade)]]
 - **Categorias:** [[templates_boilerplates|Templates e boilerplates]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

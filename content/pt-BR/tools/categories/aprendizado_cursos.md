@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Aprendizado e cursos
-## 📝 Descrição
+## Descrição
 Plataformas de cursos, trilhas e prática de programação e IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Sites úteis.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[freecodecamp|freeCodeCamp]], The Odin Project, CS50
 - **Melhor custo-benefício:** [[udemy|Udemy (ferramenta)]], Scrimba, Exercism
 - **Qualidade máxima:** [[frontend_masters|Frontend Masters]], O'Reilly Learning, DeepLearning.AI
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

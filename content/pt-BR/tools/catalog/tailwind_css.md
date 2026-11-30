@@ -41,7 +41,7 @@ tags:
   - ui-componentes-web
 ---
 # Tailwind CSS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[tailwind_labs|Tailwind Labs]]
 - **Website:** https://tailwindcss.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/tailwindlabs/tailwindcss
-## 📝 Descrição
+## Descrição
 CSS utilitário que acelera a construção de interfaces.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[ui_componentes_web|UI e componentes web]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[shadcn_ui|shadcn-ui]]
 - daisyUI
 - Headless UI
@@ -73,10 +73,10 @@ CSS utilitário que acelera a construção de interfaces.
 - [[mui|MUI]]
 - Ant Design
 - Chakra UI
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/tailwindlabs/tailwindcss
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tailwind_labs|Tailwind Labs]]
 - **Categorias:** [[ui_componentes_web|UI e componentes web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

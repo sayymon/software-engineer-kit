@@ -95,20 +95,20 @@ tags:
 ---
 # Tabela hash
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função buscar(t, chave):
     i = hash(chave) mod t.capacidade
@@ -121,5 +121,5 @@ função inserir(t, chave, valor):
     i = hash(chave) mod t.capacidade
     atualizar ou anexar (chave, valor) em t.baldes[i]
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

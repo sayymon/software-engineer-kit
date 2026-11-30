@@ -132,35 +132,35 @@ tags:
   - ia
 ---
 # Observabilidade em produção
-## 📝 Descrição
+## Descrição
 Acompanhar custo, latência, erros e qualidade de aplicações com IA em produção.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Aplicações com tráfego real
 - Investigação de regressões
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[tracing|Tracing]] - Registro detalhado de cada chamada de modelo e ferramenta, com tempo, custo e entrada e saída.
 - [[avaliacao_de_qualidade|Avaliação de qualidade]] - Medição da qualidade das respostas com testes, métricas e juízes automáticos.
-## ✅ Recomendações
+## Recomendações
 - [[langfuse|LangFuse]] - Traces, custos e avaliações em plataforma aberta
 - [[langgraph|LangGraph]] - Integração nativa de traces em grafos
 - [[adk_agent_development_kit|ADK]] - Telemetria para agentes em nuvem
 - [[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]] - Modelo barato para avaliar amostras de produção
 - [[claude_haiku_5_5|Claude Haiku 5.5]] - Avaliador barato para amostras de produção
-## 🧬 Variações
+## Variações
 - **Tracing de aplicações com LLM** (`obs-tracing-llm`): Rastro de cada chamada, custo e latência por requisição. Funcionalidades: [[tracing|Tracing]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: SDK na aplicação com LLM; Escala típica: Cada requisição ao modelo; Sinal observado: Custo, latência, entradas e saídas.
 - **APM e infraestrutura** (`obs-apm-infra`): Métricas, logs e traces de serviços e servidores. Funcionalidades: [[tracing|Tracing]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Mais barata: [[opentelemetry|OpenTelemetry]], Prometheus, SigNoz. Custo-benefício: [[grafana_cloud|Grafana Cloud]], Sentry, Better Stack. Qualidade máxima: [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace. Por que difere do caso: Muda Sinal observado para métricas, logs e traces: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Agente nos servidores e serviços; Escala típica: Todos os serviços em produção; Sinal observado: Métricas, logs e traces.
 - **Qualidade das respostas em produção** (`obs-qualidade-respostas`): Amostragem, avaliação automática e alerta de regressão. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[tracing|Tracing]]. Mais barata: Ragas, DeepEval, [[promptfoo|Promptfoo]]. Custo-benefício: Braintrust, [[langfuse|LangFuse]], LangSmith. Qualidade máxima: Datadog LLM Observability, [[microsoft_foundry|Microsoft Foundry]], Arize Phoenix. Por que difere do caso: Muda Sinal observado para qualidade e regressão das respostas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Avaliação em lote sobre amostra de produção; Escala típica: Amostra diária de respostas; Sinal observado: Qualidade e regressão das respostas.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[promptfoo|Promptfoo]], Ragas, DeepEval
 - **Custo-benefício:** [[langfuse|LangFuse]], Arize Phoenix, Braintrust
 - **Qualidade máxima:** [[microsoft_foundry|Microsoft Foundry]], LangSmith, Datadog LLM Observability
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Traces contêm entradas e saídas reais de usuários, então o local de hospedagem pesa na escolha.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[infraestrutura_devops_e_seguranca|Infraestrutura, DevOps e segurança]]

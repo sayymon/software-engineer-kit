@@ -37,7 +37,7 @@ tags:
   - skills-pesquisa-conhecimento
 ---
 # Tavily Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[tavily_inc|Tavily Inc]]
 - **Website:** https://github.com/tavily-ai/skills
@@ -46,22 +46,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/tavily-ai/skills
-## 📝 Descrição
+## Descrição
 Skills oficiais da Tavily para busca e extração de conteúdo pela web.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** pesquisa-conhecimento
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 - a skill é gratuita; o serviço que ela chama cobra à parte (preço do serviço: não verificado em 2026-11-22)
-## 🆚 Alternativas
+## Alternativas
 - [[k_dense_scientific_writer|K-Dense Scientific Writer]]
 - NotebookLM Py
 - GPT Researcher
@@ -70,10 +70,10 @@ Skills oficiais da Tavily para busca e extração de conteúdo pela web.
 - [[academic_research_skills|Academic Research Skills]]
 - Anthropic Financial Services
 - Parallel Agent Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/tavily-ai/skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tavily_inc|Tavily Inc]]
 - **Categorias:** [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

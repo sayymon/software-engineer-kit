@@ -41,7 +41,7 @@ tags:
   - senhas-segredos
 ---
 # HashiCorp Vault
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[hashicorp|HashiCorp]]
 - **Website:** https://www.vaultproject.io
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.hashicorp.com/en/products/vault/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Segredos, PKI e criptografia como serviço, com plano gratuito e HCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[senhas_segredos|Gerenciador de senhas e segredos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[bitwarden|Bitwarden]]
 - KeePassXC
 - Infisical
@@ -73,10 +73,10 @@ Segredos, PKI e criptografia como serviço, com plano gratuito e HCP.
 - Doppler
 - CyberArk Secrets Manager
 - [[aws_secrets_manager|AWS Secrets Manager]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.hashicorp.com/en/products/vault/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[hashicorp|HashiCorp]]
 - **Categorias:** [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

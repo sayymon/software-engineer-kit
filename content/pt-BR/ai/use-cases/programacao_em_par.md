@@ -136,37 +136,37 @@ tags:
   - ia
 ---
 # Programação em par
-## 📝 Descrição
+## Descrição
 Trabalhar com uma IA como par de programação durante o desenvolvimento.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Implementação de funcionalidades
 - Depuração e explicação de código
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
-## ✅ Recomendações
+## Recomendações
 - [[claude_code|Claude-Code]] - Agente de terminal que edita o repositório e roda testes
 - [[cursor|Cursor]] - IDE com edição em múltiplos arquivos e modelos selecionáveis
 - [[github_copilot|GitHub Copilot]] - Integração nativa com GitHub e editores
 - [[claude_opus_5_5|Claude Opus 5.5]] - Raciocínio forte para mudanças complexas
 - [[gpt_5_5|GPT-5.5]] - Alternativa sólida para código com custo menor
-## 🧬 Variações
+## Variações
 - **IDE com autocomplete** (`par-ide-autocomplete`): Sugestões em linha e chat dentro do editor durante a escrita. Funcionalidades: [[autocomplete_de_codigo|Autocomplete de código]], [[geracao_de_codigo|Geração de código]]. Mais barata: Zed, Continue, [[visual_studio_code|Visual Studio Code]]. Custo-benefício: [[cursor|Cursor]], [[github_copilot|GitHub Copilot]], Windsurf. Qualidade máxima: [[kiro_ide|Kiro-IDE]], JetBrains Junie, Google Antigravity. Por que difere do caso: Muda Modo de interação para sugestão em linha durante a digitação: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Editor com extensão ou IDE com IA; Escala típica: Uma pessoa por sessão; Modo de interação: Sugestão em linha durante a digitação.
 - **Agente no terminal** (`par-agente-terminal`): Agente que lê o repositório, edita arquivos e roda comandos com revisão humana. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[raciocinio|Raciocínio]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Terminal no repositório local; Escala típica: Uma pessoa por tarefa; Modo de interação: Agente com revisão humana de cada edição.
 - **Feature nova do zero** (`par-feature-do-zero`): Da especificação ao teste, com plano, código e verificação. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[contexto_longo|Contexto longo]]. Mais barata: OpenCode, Aider, Continue. Custo-benefício: [[kiro_ide|Kiro-IDE]], [[github_copilot|GitHub Copilot]], Windsurf. Qualidade máxima: [[claude_code|Claude-Code]], Google Antigravity, JetBrains Junie. Por que difere do caso: Muda Modo de interação para especificação, plano, código e teste em sequência: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Terminal ou IDE com agente e modo de planejamento; Escala típica: Uma feature por sessão; Modo de interação: Especificação, plano, código e teste em sequência.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** OpenCode, Aider, Cline
 - **Custo-benefício:** [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]
 - **Qualidade máxima:** [[claude_code|Claude-Code]], Codex CLI, Gemini CLI
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Ferramentas de código mudam rápido, e manter regras e contexto portáveis facilita trocar de agente.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[desenvolvimento_de_software|Desenvolvimento de software]]

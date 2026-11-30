@@ -37,7 +37,7 @@ tags:
   - playgrounds-utilitarios-online
 ---
 # Google Colab (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, SAAS
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://colab.research.google.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://colab.research.google.com/signup)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Notebooks Jupyter na nuvem com GPU gratuita limitada.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[playgrounds_utilitarios_online|Playgrounds e utilitários online]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[jsfiddle|JSFiddle]]
 - StackBlitz
 - Compiler Explorer
@@ -69,10 +69,10 @@ Notebooks Jupyter na nuvem com GPU gratuita limitada.
 - CodePen
 - Kaggle Notebooks
 - Observable
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://colab.research.google.com/signup)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[playgrounds_utilitarios_online|Playgrounds e utilitários online]]
 - **Nota anterior:** [[google_colab|Google Colab]]

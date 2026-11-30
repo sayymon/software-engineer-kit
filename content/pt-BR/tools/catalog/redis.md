@@ -40,7 +40,7 @@ tags:
   - chave-valor-cache
 ---
 # Redis (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[redis_ltd|Redis Ltd]]
 - **Website:** https://redis.io
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/redis/redis
-## 📝 Descrição
+## Descrição
 Armazenamento em memória para cache, filas leves e estruturas de dados.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[chave_valor_cache|Chave-valor e cache]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Valkey
 - DragonflyDB
 - [[upstash|Upstash]]
@@ -72,10 +72,10 @@ Armazenamento em memória para cache, filas leves e estruturas de dados.
 - [[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]
 - Azure Managed Redis
 - Google Memorystore
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/redis/redis
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[redis_ltd|Redis Ltd]]
 - **Categorias:** [[chave_valor_cache|Chave-valor e cache]]
 - **Nota anterior:** [[redis|Redis]]

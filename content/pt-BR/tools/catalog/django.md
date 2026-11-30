@@ -39,7 +39,7 @@ tags:
   - web-python
 ---
 # Django
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[django_software_foundation|Django Software Foundation]]
 - **Website:** https://www.djangoproject.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/django/django
-## 📝 Descrição
+## Descrição
 Framework Python completo com ORM, admin e auth.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bottle|Bottle]]
 - Flask
 - Starlette
@@ -71,10 +71,10 @@ Framework Python completo com ORM, admin e auth.
 - Sanic
 - Django REST Framework
 - Wagtail
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/django/django
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[django_software_foundation|Django Software Foundation]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

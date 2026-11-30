@@ -41,7 +41,7 @@ tags:
   - mcp-codigo-repositorio
 ---
 # GitHub MCP Server
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/github/github-mcp-server
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/github/github-mcp-server
-## 📝 Descrição
+## Descrição
 Servidor MCP oficial para repositórios, issues e PRs do GitHub.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[mcp_codigo_repositorio|MCP de código e repositório]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - confirme o transporte (stdio ou HTTP) na documentação do servidor
-## 🆚 Alternativas
+## Alternativas
 - [[mcp_filesystem|MCP Filesystem]]
 - MCP Git
 - MCP Memory
@@ -74,10 +74,10 @@ Servidor MCP oficial para repositórios, issues e PRs do GitHub.
 - [[sourcegraph_mcp|Sourcegraph MCP]]
 - Sentry MCP
 - CircleCI MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/github/github-mcp-server
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[mcp_codigo_repositorio|MCP de código e repositório]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

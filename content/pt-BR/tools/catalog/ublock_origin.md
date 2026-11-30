@@ -38,7 +38,7 @@ tags:
   - extensoes-navegador
 ---
 # uBlock Origin
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, UTILITARIO
 - **Empresa/Fabricante:** [[ublock_origin_comunidade|uBlock Origin (comunidade)]]
 - **Website:** https://ublockorigin.com
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/gorhill/uBlock
-## 📝 Descrição
+## Descrição
 Bloqueador de conteúdo leve e de código aberto.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[extensoes_navegador|Extensões de navegador]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** extensao-navegador
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
-## 🆚 Alternativas
+## Alternativas
 - Vimium
 - React Developer Tools
 - [[bitwarden|Bitwarden]]
@@ -70,10 +70,10 @@ Bloqueador de conteúdo leve e de código aberto.
 - [[n_1password|1Password]]
 - [[grammarly|Grammarly]]
 - Loom
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/gorhill/uBlock
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ublock_origin_comunidade|uBlock Origin (comunidade)]]
 - **Categorias:** [[extensoes_navegador|Extensões de navegador]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

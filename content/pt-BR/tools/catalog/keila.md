@@ -37,7 +37,7 @@ tags:
   - automacao-marketing
 ---
 # Keila (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[keila_comunidade|Keila (comunidade)]]
 - **Website:** https://www.keila.io
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pentacent/keila
-## 📝 Descrição
+## Descrição
 Newsletters open source em Elixir.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[automacao_marketing|Automação de marketing]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[mautic|Mautic]]
 - Mailtrain
 - [[mailchimp|Mailchimp]]
@@ -69,10 +69,10 @@ Newsletters open source em Elixir.
 - [[hubspot_marketing_hub|HubSpot Marketing Hub]]
 - Adobe Marketo Engage
 - Salesforce Marketing Cloud
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/pentacent/keila
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[keila_comunidade|Keila (comunidade)]]
 - **Categorias:** [[automacao_marketing|Automação de marketing]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

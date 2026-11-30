@@ -40,7 +40,7 @@ tags:
   - mcp-codigo-repositorio
 ---
 # MCP Filesystem
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[model_context_protocol|Model Context Protocol]]
 - **Website:** https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
@@ -49,22 +49,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/modelcontextprotocol/servers
-## 📝 Descrição
+## Descrição
 Servidor de referência para ler e escrever arquivos locais.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_codigo_repositorio|MCP de código e repositório]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - confirme o transporte (stdio ou HTTP) na documentação do servidor
-## 🆚 Alternativas
+## Alternativas
 - MCP Git
 - MCP Memory
 - [[github_mcp_server|GitHub MCP Server]]
@@ -73,10 +73,10 @@ Servidor de referência para ler e escrever arquivos locais.
 - [[sourcegraph_mcp|Sourcegraph MCP]]
 - Sentry MCP
 - CircleCI MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/modelcontextprotocol/servers
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[model_context_protocol|Model Context Protocol]]
 - **Categorias:** [[mcp_codigo_repositorio|MCP de código e repositório]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

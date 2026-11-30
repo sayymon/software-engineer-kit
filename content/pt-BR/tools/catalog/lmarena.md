@@ -35,7 +35,7 @@ tags:
   - ranking-modelos-ia
 ---
 # LMArena
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[lmarena_empresa|LMArena (empresa)]]
 - **Website:** https://lmarena.ai
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://lmarena.ai)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Ranking de modelos por votos humanos em comparações cegas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[ranking_modelos_ia|Ranking e comparação de modelos de IA]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - OpenRouter Rankings
 - Aider LLM Leaderboards
 - [[artificial_analysis|Artificial Analysis]]
@@ -67,10 +67,10 @@ Ranking de modelos por votos humanos em comparações cegas.
 - [[epoch_ai|Epoch AI]]
 - Scale SEAL Leaderboards
 - Open LLM Leaderboard
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://lmarena.ai)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[lmarena_empresa|LMArena (empresa)]]
 - **Categorias:** [[ranking_modelos_ia|Ranking e comparação de modelos de IA]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

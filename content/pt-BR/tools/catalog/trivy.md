@@ -42,7 +42,7 @@ tags:
   - seguranca-codigo
 ---
 # Trivy
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO
 - **Empresa/Fabricante:** [[aqua_security_software_ltd|Aqua Security Software Ltd]]
 - **Website:** https://trivy.dev
@@ -51,23 +51,23 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/aquasecurity/trivy
-## 📝 Descrição
+## Descrição
 Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigurações (IaC) em repositórios de código, artefatos binários, imagens de container e clusters Kubernetes (descrição do site oficial).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa mais barata em [[seguranca_codigo|Segurança de código]]; também consta nos essenciais da categoria.
 - Escanear imagens de container e dependências no pipeline, sem custo de licença.
 - Gerar SBOM e checar segredos, licenças e misconfigurações com uma ferramenta só.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito: avaliar [[snyk|Snyk]] ou [[veracode|Veracode]].
 - Quando a exigência é análise estática profunda de código-fonte com quality gates: avaliar [[sonarqube|SonarQube]].
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[gitleaks|Gitleaks (ferramenta)]]
 - [[sonarqube|SonarQube]]
 - [[snyk|Snyk]]
@@ -76,10 +76,10 @@ Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigura
 - Checkmarx
 - Sonatype
 - Semgrep OSS
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/aquasecurity/trivy
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[aqua_security_software_ltd|Aqua Security Software Ltd]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Casos de uso:** [[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]

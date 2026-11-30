@@ -197,40 +197,40 @@ tags:
   - ia
 ---
 # Revisão e correção de texto
-## 📝 Descrição
+## Descrição
 Revisar gramática, estilo, clareza e consistência de textos em vários idiomas.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Texto profissional ou acadêmico
 - Documentação técnica
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
 - [[human_in_the_loop_funcionalidade|Human in the loop]] - Pontos de aprovação ou correção humana dentro de um fluxo automatizado.
-## ✅ Recomendações
+## Recomendações
 - [[grammarly|Grammarly]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
 - [[notion|Notion]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
 - [[deepl|DeepL]] - Faixa custo-benefício em [[traducao_idiomas|Tradução e idiomas]].
 - [[claude|Claude AI]] - Faixa qualidade máxima em [[escrita_documentos|Escrita e documentos]].
 - [[chatgpt|ChatGPT]] - Faixa qualidade máxima em [[escrita_documentos|Escrita e documentos]].
-## 🧬 Variações
+## Variações
 - **Correção gramatical** (`revisao-gramatical`): Ortografia, concordância e pontuação. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pessoa ou pequena equipe; Volume típico: Dezenas de textos por semana; Tipo de documento: Mensagens e documentos curtos.
 - **Estilo e tom** (`revisao-estilo-tom`): Clareza, concisão e adequação ao público. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]]. Mais barata: LanguageTool, [[libreoffice|LibreOffice]], Google Docs. Custo-benefício: [[grammarly|Grammarly]], [[notion|Notion]], [[claude|Claude AI]]. Qualidade máxima: [[chatgpt|ChatGPT]], Microsoft 365 Copilot, [[gemini|Gemini]]. Por que difere do caso: Muda Tipo de documento para textos para público definido: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de comunicação; Volume típico: Textos de campanha e marca; Tipo de documento: Textos para público definido.
 - **Texto em outro idioma** (`revisao-idioma-estrangeiro`): Revisão de inglês e espanhol com explicação das mudanças. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[libretranslate|LibreTranslate]], Google Tradutor, Argos Translate. Custo-benefício: [[deepl|DeepL]], Duolingo, Speak. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Lokalise. Por que difere do caso: Muda Tipo de documento para e-mails e documentos em outro idioma: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Profissional que escreve em inglês ou espanhol; Volume típico: Textos de trabalho diários; Tipo de documento: E-mails e documentos em outro idioma.
 - **Consistência de termos** (`revisao-consistencia-termos`): Glossário e padronização em documentos longos. Funcionalidades: [[contexto_longo|Contexto longo]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[libreoffice|LibreOffice]], LanguageTool, [[obsidian|Obsidian (ferramenta)]]. Custo-benefício: Google Docs, [[notion|Notion]], [[grammarly|Grammarly]]. Qualidade máxima: Microsoft Word, [[claude|Claude AI]], Microsoft 365 Copilot. Por que difere do caso: Muda Tipo de documento para documentos longos com glossário: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Equipe de documentação; Volume típico: Centenas de páginas por manual; Tipo de documento: Documentos longos com glossário.
 - **Revisão colaborativa** (`revisao-colaborativa`): Comentários e sugestões rastreadas em equipe. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[human_in_the_loop_funcionalidade|Human in the loop]]. Mais barata: Google Docs, [[libreoffice|LibreOffice]], [[obsidian|Obsidian (ferramenta)]]. Custo-benefício: [[notion|Notion]], Microsoft Word, LanguageTool. Qualidade máxima: Microsoft 365 Copilot, [[confluence|Confluence (ferramenta)]], Google Workspace. Por que difere do caso: Muda Tipo de documento para documentos com comentários rastreados: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Equipe com várias pessoas revisoras; Volume típico: Dezenas de revisões por mês; Tipo de documento: Documentos com comentários rastreados.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[libreoffice|LibreOffice]], Google Docs, LanguageTool
 - **Custo-benefício:** [[grammarly|Grammarly]], [[notion|Notion]], Microsoft Word
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft 365 Copilot
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Revisão acontece o tempo todo e o custo por texto revisado decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[escrita_e_documentos_macro|Escrita e documentos (macro)]]

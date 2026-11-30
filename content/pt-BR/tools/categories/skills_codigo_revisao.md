@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de código e revisão
-## 📝 Descrição
+## Descrição
 Skills e regras para agentes de código seguirem processos de engenharia.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: desenvolvimento-software.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[superpowers|Superpowers]], wshobson-agents, Claude Code Templates
 - **Melhor custo-benefício:** [[awesome_copilot|Awesome Copilot]], Cursor Directory, Kiro Powers
 - **Qualidade máxima:** [[anthropic_skills|Anthropic Skills]], OpenAI Skills, Vercel Agent Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

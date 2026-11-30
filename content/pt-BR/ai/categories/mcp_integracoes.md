@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # MCP e integrações
-## 📝 Descrição
+## Descrição
 Camadas que conectam agentes a aplicativos e serviços por protocolos padronizados e conectores prontos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Servidores MCP e catálogos de integrações
 - Autenticação gerenciada para ações em serviços externos
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Servidores MCP de referência, mcpo, FastMCP
 - **Melhor custo-benefício:** [[n8n|n8n]], [[composio|Composio]], Docker MCP Toolkit
 - **Qualidade máxima:** [[aws_mcp_servers|AWS MCP Servers]], [[atlassian_remote_mcp|Atlassian Remote MCP]], [[github_mcp_server|GitHub MCP Server]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

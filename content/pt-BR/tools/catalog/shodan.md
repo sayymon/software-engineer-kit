@@ -37,19 +37,19 @@ tags:
 - seguranca
 ---
 # Shodan
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[shodan_mantenedores|Shodan (mantenedores)]]
 - **Website:** https://www.shodan.io
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Buscador de dispositivos e serviços expostos na internet.
-## 🛡️ Contramedida
+## Contramedida
 Inventarie e feche o que não precisa estar exposto.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_misconfiguration|Configuração insegura]]
 - [[threat_modeling|Modelagem de ameaças]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[osint_recon|OSINT e reconhecimento]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

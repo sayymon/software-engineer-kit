@@ -29,7 +29,7 @@ tags:
   - google
 ---
 # Google Project Management Certificate
-## 📋 Informações
+## Informações
 - **Emissor:** `= this.emissor`
 - **Área:** `= this.area`
 - **Nível:** `= this.nivel`
@@ -41,13 +41,13 @@ tags:
 - **Status:** `= this.status`
 - **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
-## 🎯 O que comprova
+## O que comprova
 `= this.oQueComprova`
-## 👥 Para quem
+## Para quem
 `= this.paraQuem`
-## 🔎 Verificação
+## Verificação
 `= this.observacoes`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** nenhuma nota de ferramenta correspondente
 - **Categorias:** [[gestao_projetos|Gestão de projetos]]

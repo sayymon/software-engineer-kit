@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Wireshark (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Wireshark.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

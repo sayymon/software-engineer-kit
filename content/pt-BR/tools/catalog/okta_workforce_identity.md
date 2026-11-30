@@ -38,7 +38,7 @@ tags:
   - autenticacao-identidade
 ---
 # Okta Workforce Identity
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[okta_empresa|Okta (empresa)]]
 - **Website:** https://www.okta.com
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** US$ 6 por usuário/mês (plano Starter, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.okta.com/pricing/
-## 📝 Descrição
+## Descrição
 Identidade corporativa com SSO e MFA para colaboradores.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[autenticacao_identidade|Autenticação e identidade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, api
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[keycloak|Keycloak]]
 - SuperTokens
 - authentik
@@ -70,10 +70,10 @@ Identidade corporativa com SSO e MFA para colaboradores.
 - Firebase Authentication
 - Microsoft Entra ID
 - PingOne
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 6 por usuário/mês (plano Starter, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.okta.com/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[okta_empresa|Okta (empresa)]]
 - **Categorias:** [[autenticacao_identidade|Autenticação e identidade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

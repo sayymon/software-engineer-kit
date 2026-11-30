@@ -44,7 +44,7 @@ tags:
   - autenticacao-identidade
 ---
 # Keycloak
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://www.keycloak.org
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/keycloak/keycloak
-## 📝 Descrição
+## Descrição
 Gestão de identidade e acesso open source com SSO, OIDC e SAML.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[autenticacao_identidade|Autenticação e identidade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - SuperTokens
 - authentik
 - [[clerk|Clerk]]
@@ -76,10 +76,10 @@ Gestão de identidade e acesso open source com SSO, OIDC e SAML.
 - [[okta_workforce_identity|Okta Workforce Identity]]
 - Microsoft Entra ID
 - PingOne
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/keycloak/keycloak
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[autenticacao_identidade|Autenticação e identidade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

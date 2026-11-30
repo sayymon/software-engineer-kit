@@ -101,12 +101,12 @@ tags:
   - ferramenta
 ---
 # Fintech (média empresa)
-## 📝 Descrição
+## Descrição
 Operar produto financeiro com consistência de dados, identidade segura, observabilidade e infraestrutura reproduzível.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Processar pagamentos e saldos com consistência
 - Passar por auditorias de segurança
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[banco_relacional|Banco relacional]] - consistência transacional
 - [[mensageria_streaming|Mensageria e streaming]] - eventos entre serviços
 - [[autenticacao_identidade|Autenticação e identidade]] - login e autorização
@@ -114,26 +114,26 @@ Operar produto financeiro com consistência de dados, identidade segura, observa
 - [[pagamentos|Pagamentos]] - movimentação de valores
 - [[seguranca_codigo|Segurança de código]] - reduzir vulnerabilidades
 - [[infraestrutura_como_codigo|Infraestrutura como código]] - ambientes auditáveis
-## ✅ Recomendações
+## Recomendações
 - [[postgresql|PostgreSQL]] - banco transacional robusto e portável
 - [[keycloak|Keycloak]] - identidade open source e auditável
 - [[adyen|Adyen]] - processamento de pagamentos global
 - [[datadog|Datadog]] - observabilidade completa para serviços críticos
 - [[terraform|Terraform]] - infraestrutura versionada e reproduzível
-## 🧬 Variações
+## Variações
 - **Núcleo transacional e pagamentos** (`fintech-core-pagamentos`): Banco relacional, mensageria e processamento de pagamento. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Fintech de médio porte; Regulação aplicável: Resoluções do Banco Central para instituições de pagamento (não verificado); Volume típico: Milhões de transações por mês.
 - **Identidade e segurança** (`fintech-identidade-seguranca`): Login, segredos e varredura de código. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[keycloak|Keycloak]], SuperTokens, authentik. Custo-benefício: [[clerk|Clerk]], Auth0, Firebase Authentication. Qualidade máxima: [[okta_workforce_identity|Okta Workforce Identity]], Microsoft Entra ID, PingOne. Por que difere do caso: Muda Volume típico para milhares de acessos por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Fintech de médio porte; Regulação aplicável: LGPD e regras de autenticação do Banco Central (não verificado); Volume típico: Milhares de acessos por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[postgresql|PostgreSQL]], MariaDB, SQLite
 - **Custo-benefício:** [[neon|Neon]], PlanetScale, CockroachDB
 - **Qualidade máxima:** [[amazon_aurora|Amazon Aurora (ferramenta)]], Google Cloud Spanner, Azure SQL Database
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Dados financeiros e requisitos regulatórios pedem controle sobre onde os dados ficam e quem os acessa.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** média empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

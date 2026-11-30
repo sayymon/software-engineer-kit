@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Cobrança e assinaturas (billing)
-## 📝 Descrição
+## Descrição
 Cobrança recorrente, faturas, planos e medição de uso.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[lago|Lago]], Kill Bill, OpenMeter
 - **Melhor custo-benefício:** [[stripe_billing|Stripe Billing]], Chargebee, Recurly
 - **Qualidade máxima:** [[zuora|Zuora]], Maxio, Metronome
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

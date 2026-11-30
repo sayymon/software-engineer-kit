@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Dispositivos e ambientes
-## 📝 Descrição
+## Descrição
 Escolher ferramentas para celular, casa inteligente, carro, wearables e computador pessoal.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

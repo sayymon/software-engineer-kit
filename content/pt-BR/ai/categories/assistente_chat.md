@@ -30,14 +30,14 @@ tags:
   - ia
 ---
 # Assistente de chat
-## 📝 Descrição
+## Descrição
 Aplicações de conversa que dão acesso direto a um ou mais modelos, com histórico, arquivos e ferramentas embutidas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Interface web, desktop e mobile com planos gratuito e pago
 - Recursos como projetos, busca na web e geração de arquivos
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Melhor custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

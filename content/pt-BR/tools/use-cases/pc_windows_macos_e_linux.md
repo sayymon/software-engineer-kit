@@ -198,38 +198,38 @@ tags:
   - ferramenta
 ---
 # PC (Windows, macOS e Linux)
-## 📝 Descrição
+## Descrição
 Montar o ambiente de trabalho do computador com utilitários, terminal, IA e segurança.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Máquina de desenvolvimento
 - Computador de uso geral
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[memoria_persistente|Memória persistente]] - Retenção de informações entre sessões para manter contexto de longo prazo.
 - [[busca_semantica|Busca semântica]] - Recuperação de itens por similaridade de significado, em vez de palavras exatas.
-## ✅ Recomendações
+## Recomendações
 - [[visual_studio_code|Visual Studio Code]] - Faixa custo-benefício em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - [[docker_desktop|Docker Desktop]] - Faixa custo-benefício em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - [[obsidian|Obsidian (ferramenta)]] - Faixa custo-benefício em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - [[ghostty|Ghostty]] - Faixa custo-benefício em [[linux_dev_produtividade|Linux para dev e produtividade]].
 - [[mise|mise]] - Faixa custo-benefício em [[linux_dev_produtividade|Linux para dev e produtividade]].
-## 🧬 Variações
+## Variações
 - **Windows para desenvolvimento** (`pc-windows-dev`): WSL, terminal e utilitários. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Sistema operacional: Windows com WSL; Ambiente de execução: Terminal e subsistema Linux; Escala típica: Uma estação de desenvolvimento.
 - **macOS para desenvolvimento** (`pc-macos-dev`): Gerenciador de pacotes, janelas e lançador. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: [[homebrew|Homebrew]], Rectangle, [[ghostty|Ghostty]]. Custo-benefício: Raycast, OrbStack, Xcode. Qualidade máxima: [[tower|Tower]], [[jetbrains_all_products_pack|JetBrains All Products Pack]], [[warp|Warp]]. Por que difere do caso: Muda Escala típica para uma estação de desenvolvimento com janelas e lançador: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Sistema operacional: macOS; Ambiente de execução: Terminal, Homebrew e contêineres; Escala típica: Uma estação de desenvolvimento com janelas e lançador.
 - **Linux para desenvolvimento** (`pc-linux-dev`): Editor, contêineres e gerenciador de versões. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: [[neovim|Neovim]], lazygit, Distrobox. Custo-benefício: [[visual_studio_code|Visual Studio Code]], [[ghostty|Ghostty]], [[mise|mise]]. Qualidade máxima: [[jetbrains_all_products_pack|JetBrains All Products Pack]], [[warp|Warp]], [[claude_code|Claude-Code]]. Por que difere do caso: Muda Escala típica para uma estação com versões de runtime por projeto: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Sistema operacional: Linux; Ambiente de execução: Shell, editor e contêineres de desenvolvimento; Escala típica: Uma estação com versões de runtime por projeto.
 - **Utilitários e segurança** (`pc-utilitarios-seguranca`): Senhas, VPN e arquivos em cada sistema. Funcionalidades: [[memoria_persistente|Memória persistente]], [[busca_semantica|Busca semântica]]. Mais barata: [[sharex|ShareX]], 7-Zip, SumatraPDF. Custo-benefício: [[everything|Everything]], [[bitwarden|Bitwarden]], Tailscale. Qualidade máxima: [[n_1password|1Password]], Proton VPN, Adobe Acrobat. Por que difere do caso: Muda Escala típica para senhas, VPN e arquivos nos três sistemas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Sistema operacional: Windows, macOS e Linux; Ambiente de execução: Aplicativos instalados em cada sistema; Escala típica: Senhas, VPN e arquivos nos três sistemas.
 - **Terminal com IA** (`pc-terminal-ia`): Agente de código na linha de comando. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[geracao_de_codigo|Geração de código]]. Mais barata: [[tmux|tmux]], ripgrep, fzf. Custo-benefício: [[ghostty|Ghostty]], iTerm2, WezTerm. Qualidade máxima: [[warp|Warp]], Raycast, [[claude_code|Claude-Code]]. Por que difere do caso: Muda Escala típica para sessões longas na linha de comando: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Sistema operacional: Windows, macOS e Linux; Ambiente de execução: Terminal com agente de código; Escala típica: Sessões longas na linha de comando.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[microsoft_powertoys|Microsoft PowerToys]], Windows Terminal, WSL (Windows Subsystem for Linux)
 - **Custo-benefício:** [[visual_studio_code|Visual Studio Code]], [[docker_desktop|Docker Desktop]], [[obsidian|Obsidian (ferramenta)]]
 - **Qualidade máxima:** [[visual_studio|Visual Studio]], [[jetbrains_all_products_pack|JetBrains All Products Pack]], [[warp|Warp]]
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. O ambiente de trabalho dura anos e formatos e atalhos abertos facilitam a troca de sistema.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[dispositivos_e_ambientes|Dispositivos e ambientes]]

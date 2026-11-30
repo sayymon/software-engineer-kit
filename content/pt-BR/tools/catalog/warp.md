@@ -41,7 +41,7 @@ tags:
   - terminal-produtividade-local
 ---
 # Warp
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[warp_inc|Warp Inc]]
 - **Website:** https://www.warp.dev
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** US$ 20 por mês (plano Build, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.warp.dev/pricing
-## 📝 Descrição
+## Descrição
 Terminal moderno com blocos de comando e agente de IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[terminal_produtividade_local|Terminal e produtividade local]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos, linux, windows
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[tmux|tmux]]
 - ripgrep
 - fzf
@@ -73,10 +73,10 @@ Terminal moderno com blocos de comando e agente de IA.
 - WezTerm
 - Raycast
 - [[claude_code|Claude-Code]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 20 por mês (plano Build, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.warp.dev/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[warp_inc|Warp Inc]]
 - **Categorias:** [[terminal_produtividade_local|Terminal e produtividade local]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Testes e documentação de APIs
-## 📝 Descrição
+## Descrição
 Explorar, testar e documentar endpoints e contratos de API.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[bruno|Bruno]], Hoppscotch, HTTPie
 - **Melhor custo-benefício:** [[insomnia|Insomnia]], Stoplight, Redocly
 - **Qualidade máxima:** [[postman|Postman]], SwaggerHub, [[readme|ReadMe (ferramenta)]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

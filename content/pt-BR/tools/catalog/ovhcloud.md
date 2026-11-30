@@ -39,7 +39,7 @@ tags:
   - nuvem-publica-generalista
 ---
 # OVHcloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[ovh_groupe|OVH Groupe]]
 - **Website:** https://www.ovhcloud.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.ovhcloud.com/en/public-cloud/prices/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Nuvem europeia com servidores dedicados e preço previsível.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[nuvem_publica_generalista|Nuvem pública generalista]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - Scaleway
 - IBM Cloud
 - [[oracle_cloud_infrastructure|Oracle Cloud Infrastructure]]
@@ -71,10 +71,10 @@ Nuvem europeia com servidores dedicados e preço previsível.
 - [[aws|AWS (ferramenta)]]
 - Microsoft Azure
 - [[google_cloud|Google Cloud (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.ovhcloud.com/en/public-cloud/prices/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ovh_groupe|OVH Groupe]]
 - **Categorias:** [[nuvem_publica_generalista|Nuvem pública generalista]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

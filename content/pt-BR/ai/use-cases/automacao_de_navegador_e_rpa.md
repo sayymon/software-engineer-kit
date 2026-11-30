@@ -201,40 +201,40 @@ tags:
   - ia
 ---
 # Automação de navegador e RPA
-## 📝 Descrição
+## Descrição
 Automatizar tarefas repetitivas em sites e sistemas sem API.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Preenchimento de formulários e extração de telas
 - Testes e rotinas em portais
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[uso_de_computador|Uso de computador]] - Operação de interfaces gráficas por captura de tela, cliques e digitação.
 - [[web_scraping_funcionalidade|Web scraping]] - Coleta e estruturação de conteúdo de páginas web.
 - [[tool_use_funcionalidade|Tool use]] - Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[mcp|MCP]] - Model Context Protocol, padrão para expor ferramentas e dados a agentes de forma uniforme.
-## ✅ Recomendações
+## Recomendações
 - [[cypress|Cypress (ferramenta)]] - Faixa custo-benefício em [[testes_qa|Testes e QA]].
 - [[manus|Manus]] - Faixa custo-benefício em [[agentes_computador_navegador|Agentes que usam computador e navegador]].
 - [[firecrawl|Firecrawl]] - Faixa custo-benefício em [[web_scraping|Ferramentas de web scraping]].
 - [[browserbase_mcp|Browserbase MCP]] - Faixa custo-benefício em [[mcp_navegador_testes|MCP de navegador e testes]].
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
-## 🧬 Variações
+## Variações
 - **Script de navegador** (`rpa-script-navegador`): Cliques e digitação programados com seletores estáveis. Funcionalidades: [[web_scraping_funcionalidade|Web scraping]], [[uso_de_computador|Uso de computador]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Linguagem ou runtime: JavaScript, TypeScript ou Python; Navegadores suportados: Chromium, Firefox e WebKit, além de Chrome e Edge, no Playwright; Escala típica: Dezenas de fluxos programados.
 - **Agente de navegador** (`rpa-agente-navegador`): Modelo que decide cliques a partir da página. Funcionalidades: [[uso_de_computador|Uso de computador]], [[tool_use_funcionalidade|Tool use]]. Mais barata: [[browser_use|Browser Use]], Skyvern, Stagehand. Custo-benefício: [[manus|Manus]], Comet, Genspark. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], [[gemini|Gemini]]. Por que difere do caso: Muda Escala típica para tarefas variáveis sem seletor fixo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Python com agente de navegador; Ambiente de execução: Navegador controlado por modelo; Escala típica: Tarefas variáveis sem seletor fixo.
 - **Extração estruturada** (`rpa-extracao-estruturada`): Páginas convertidas em dados limpos. Funcionalidades: [[web_scraping_funcionalidade|Web scraping]], [[saida_estruturada|Saída estruturada]]. Mais barata: Crawl4AI, Scrapy, [[playwright|Playwright]]. Custo-benefício: [[firecrawl|Firecrawl]], Apify, Jina Reader. Qualidade máxima: Bright Data, Zyte API, Browserbase. Por que difere do caso: Muda Escala típica para milhares de páginas convertidas em dados: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Python com extrator de páginas; Ambiente de execução: Navegador sem interface; Escala típica: Milhares de páginas convertidas em dados.
 - **Navegador via MCP** (`rpa-mcp-navegador`): Controle do navegador por agente com servidor MCP. Funcionalidades: [[mcp|MCP]], [[uso_de_computador|Uso de computador]]. Mais barata: [[playwright_mcp|Playwright MCP]], MCP Puppeteer, Chrome DevTools MCP. Custo-benefício: [[browserbase_mcp|Browserbase MCP]], Firecrawl MCP, Apify MCP. Qualidade máxima: [[bright_data_mcp|Bright Data MCP]], Steel MCP, Hyperbrowser MCP. Por que difere do caso: Muda Escala típica para sessões interativas de um agente: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Servidor MCP, padrão aberto, ligado ao agente; Ambiente de execução: Navegador controlado por servidor MCP; Escala típica: Sessões interativas de um agente.
 - **Rotina agendada** (`rpa-fluxo-agendado`): Execução diária com alerta de falha. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Escala típica para execução diária com alerta de falha: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Plataforma de fluxos com agendador; Ambiente de execução: Servidor ou nuvem; Escala típica: Execução diária com alerta de falha.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[playwright|Playwright]], Selenium, [[cypress|Cypress (ferramenta)]]
 - **Custo-benefício:** Browserbase, [[browserstack|BrowserStack]], Stagehand
 - **Qualidade máxima:** Apify, Bright Data, Zyte API
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Robôs usam credenciais e leem telas e o isolamento da sessão importa.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[automacao_e_integracoes|Automação e integrações]]

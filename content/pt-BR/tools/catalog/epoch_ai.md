@@ -35,7 +35,7 @@ tags:
   - ranking-modelos-ia
 ---
 # Epoch AI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[epoch_ai_empresa|Epoch AI (empresa)]]
 - **Website:** https://epoch.ai/data
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://epoch.ai/data
-## 📝 Descrição
+## Descrição
 Dados de pesquisa sobre modelos, computação e benchmarks.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ranking_modelos_ia|Ranking e comparação de modelos de IA]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[lmarena|LMArena]]
 - OpenRouter Rankings
 - Aider LLM Leaderboards
@@ -67,10 +67,10 @@ Dados de pesquisa sobre modelos, computação e benchmarks.
 - Vellum LLM Leaderboard
 - Scale SEAL Leaderboards
 - Open LLM Leaderboard
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://epoch.ai/data
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[epoch_ai_empresa|Epoch AI (empresa)]]
 - **Categorias:** [[ranking_modelos_ia|Ranking e comparação de modelos de IA]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -43,7 +43,7 @@ tags:
   - testes-por-linguagem
 ---
 # Kotest
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[kotest_comunidade|Kotest (comunidade)]]
 - **Website:** https://kotest.io
@@ -52,22 +52,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/kotest/kotest
-## 📝 Descrição
+## Descrição
 Framework de testes para Kotlin com propriedades e matchers.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa qualidade máxima em [[frameworks_testes|Frameworks de testes]]; referência de testes para Kotlin na matriz do kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o projeto é Java puro, sem dependências Kotlin: [[junit5|JUnit 5]] é a referência da faixa.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[pytest|pytest]]
 - [[jest|Jest]]
 - [[vitest|Vitest]]
@@ -77,10 +77,10 @@ Framework de testes para Kotlin com propriedades e matchers.
 - [[junit5|JUnit 5]]
 - [[testify|Testify]]
 - Hypothesis
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-26)
 - **Fonte:** https://github.com/kotest/kotest
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[kotest_comunidade|Kotest (comunidade)]]
 - **Categorias:** [[frameworks_testes|Frameworks de testes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

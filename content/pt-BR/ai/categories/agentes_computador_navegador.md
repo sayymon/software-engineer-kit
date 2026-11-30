@@ -27,14 +27,14 @@ tags:
   - ia
 ---
 # Agentes que usam computador e navegador
-## 📝 Descrição
+## Descrição
 Agentes de IA que operam navegador, terminal e aplicativos para executar tarefas por conta própria.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Agentes, automação e integrações.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[browser_use|Browser Use]], Skyvern, Stagehand
 - **Melhor custo-benefício:** [[manus|Manus]], Comet, Genspark
 - **Qualidade máxima:** [[chatgpt|ChatGPT]], [[claude|Claude AI]], [[gemini|Gemini]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

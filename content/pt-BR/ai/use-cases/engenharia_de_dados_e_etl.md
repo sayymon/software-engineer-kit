@@ -202,40 +202,40 @@ tags:
   - ia
 ---
 # Engenharia de dados e ETL
-## 📝 Descrição
+## Descrição
 Coletar, transformar e carregar dados com pipelines confiáveis e observáveis.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Pipeline diário de dados
 - Streaming de eventos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[orquestracao_de_fluxos|Orquestração de fluxos]] - Encadeamento de passos, ramificações e retentativas em fluxos controlados.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[web_scraping_funcionalidade|Web scraping]] - Coleta e estruturação de conteúdo de páginas web.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
-## ✅ Recomendações
+## Recomendações
 - [[inngest|Inngest]] - Faixa custo-benefício em [[filas_jobs_background|Filas e jobs em background]].
 - [[firecrawl|Firecrawl]] - Faixa custo-benefício em [[web_scraping|Ferramentas de web scraping]].
 - [[motherduck|MotherDuck]] - Faixa custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - [[google_bigquery|Google BigQuery]] - Faixa custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - [[amazon_athena|Amazon Athena]] - Faixa custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
-## 🧬 Variações
+## Variações
 - **Orquestração de pipelines** (`etl-orquestracao`): Dependências, agendas e reexecução. Funcionalidades: [[orquestracao_de_fluxos|Orquestração de fluxos]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Linguagem ou runtime: Python ou TypeScript com agendador; Escala típica: Dezenas de pipelines; Etapa do pipeline: Agenda, dependência e reexecução.
 - **Extração de web e APIs** (`etl-extracao-web-api`): Coleta de fontes externas com limites e retentativas. Funcionalidades: [[web_scraping_funcionalidade|Web scraping]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Crawl4AI, Scrapy, [[playwright|Playwright]]. Custo-benefício: [[firecrawl|Firecrawl]], Apify, Jina Reader. Qualidade máxima: Bright Data, Zyte API, Browserbase. Por que difere do caso: Muda Etapa do pipeline para coleta com limites e retentativas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Python com cliente HTTP e navegador; Escala típica: Centenas de fontes externas; Etapa do pipeline: Coleta com limites e retentativas.
 - **Transformação em SQL** (`etl-transformacao-sql`): Modelos testados e versionados no warehouse. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[clickhouse|ClickHouse]], DuckDB, Trino. Custo-benefício: [[motherduck|MotherDuck]], [[google_bigquery|Google BigQuery]], [[amazon_athena|Amazon Athena]]. Qualidade máxima: [[snowflake|Snowflake]], Databricks, [[amazon_redshift|Amazon Redshift (ferramenta)]]. Por que difere do caso: Muda Etapa do pipeline para modelagem testada e versionada: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: SQL select com Jinja e YAML no dbt; Escala típica: Centenas de modelos no warehouse; Etapa do pipeline: Modelagem testada e versionada.
 - **Streaming de eventos** (`etl-streaming-eventos`): Processamento contínuo de eventos. Funcionalidades: [[orquestracao_de_fluxos|Orquestração de fluxos]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[rabbitmq|RabbitMQ]], NATS, Apache Kafka. Custo-benefício: [[amazon_sqs|Amazon SQS]], Google Pub/Sub, Redpanda. Qualidade máxima: [[confluent_cloud|Confluent Cloud]], [[amazon_msk|Amazon MSK (ferramenta)]], Azure Event Hubs. Por que difere do caso: Muda Etapa do pipeline para processamento contínuo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Java, Kotlin ou Go com cliente de broker; Escala típica: Milhares de eventos por segundo; Etapa do pipeline: Processamento contínuo.
 - **Qualidade de dados** (`etl-qualidade-dados`): Testes de esquema e anomalias. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[zod|Zod]], Valibot, Yup. Custo-benefício: [[pydantic|Pydantic]], Joi, class-validator. Qualidade máxima: [[typebox|TypeBox]], ArkType, Ajv. Por que difere do caso: Muda Etapa do pipeline para testes de esquema e detecção de anomalia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Biblioteca de validação de esquema; Escala típica: Todas as cargas de entrada; Etapa do pipeline: Testes de esquema e detecção de anomalia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[bullmq|BullMQ]], Celery, RQ
 - **Custo-benefício:** [[inngest|Inngest]], Trigger.dev, Dramatiq
 - **Qualidade máxima:** [[temporal|Temporal]], Apache Airflow, Prefect
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Pipelines e formatos de armazenamento prendem a equipe ao ecossistema escolhido.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[dados_e_analytics|Dados e analytics]]

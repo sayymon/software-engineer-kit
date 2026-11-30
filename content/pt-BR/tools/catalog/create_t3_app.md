@@ -38,7 +38,7 @@ tags:
   - templates-boilerplates
 ---
 # create-t3-app
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[create_t3_app_comunidade|create-t3-app (comunidade)]]
 - **Website:** https://github.com/t3-oss/create-t3-app
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/t3-oss/create-t3-app
-## 📝 Descrição
+## Descrição
 Starter full-stack TypeScript com Next.js, tRPC e Tailwind.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[templates_boilerplates|Templates e boilerplates]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[github_gitignore|github-gitignore]]
 - Cookiecutter
 - degit
@@ -70,10 +70,10 @@ Starter full-stack TypeScript com Next.js, tRPC e Tailwind.
 - [[open_saas|Open SaaS]]
 - Bulletproof React
 - Cookiecutter Django
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/t3-oss/create-t3-app
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[create_t3_app_comunidade|create-t3-app (comunidade)]]
 - **Categorias:** [[templates_boilerplates|Templates e boilerplates]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

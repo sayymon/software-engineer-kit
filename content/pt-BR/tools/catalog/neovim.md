@@ -41,7 +41,7 @@ tags:
   - linux-dev-produtividade
 ---
 # Neovim
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[neovim_comunidade|Neovim (comunidade)]]
 - **Website:** https://neovim.io
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/neovim/neovim
-## 📝 Descrição
+## Descrição
 Editor de texto modal extensível, evolução do Vim.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[linux_dev_produtividade|Linux para dev e produtividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponibilidade varia por distribuição, confira o pacote da sua distro
-## 🆚 Alternativas
+## Alternativas
 - lazygit
 - Distrobox
 - [[visual_studio_code|Visual Studio Code]]
@@ -73,10 +73,10 @@ Editor de texto modal extensível, evolução do Vim.
 - [[jetbrains_all_products_pack|JetBrains All Products Pack]]
 - [[warp|Warp]]
 - [[claude_code|Claude-Code]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/neovim/neovim
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[neovim_comunidade|Neovim (comunidade)]]
 - **Categorias:** [[linux_dev_produtividade|Linux para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

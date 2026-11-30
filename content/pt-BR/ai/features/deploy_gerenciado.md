@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Deploy gerenciado
-## 📝 Descrição
+## Descrição
 Hospedagem de modelos e agentes em serviço gerenciado, com escala e monitoramento.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Endpoints de inferência e runtimes de agentes em nuvem
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -47,26 +47,26 @@ tags:
   - engenharia-reversa
 ---
 # BLA
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[bla_mantenedores|BLA (mantenedores)]]
 - **Website:** https://bla.tools
 - **Repositório oficial:** https://github.com/qybaihe/bla
 - **Preço (USD):** gratuito, MIT, lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Blind LLM Agents: endurece os artefatos de build do próprio autor contra agentes de engenharia reversa, com iscas, predicados opacos e entradas que estouram limites de analisadores. Pacote oficial no npm: `bla-agents`. Os ganhos de custo divulgados são estimativas internas do projeto (não verificado).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Dificultar a análise automatizada de um release que é seu, como camada adicional.
 ### Quando NÃO utilizar
 - Para proteger segredos: eles ficam no servidor, nunca no artefato distribuído.
 - Quando o aumento de tamanho do build ou o risco de mudar o comportamento não forem aceitáveis.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - uso defensivo, só em software próprio ou com autorização
 - teste o build protegido antes de publicar
 - há forks com README copiado: use o repositório oficial
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[lasik|LASIK]]
 - [[rea|REA]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

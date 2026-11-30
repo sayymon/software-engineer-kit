@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de dados e analytics
-## 📝 Descrição
+## Descrição
 Skills para agentes trabalharem com dados, SQL, pipelines, ciência de dados e machine learning.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: dados-analytics.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[k_dense_scientific_skills|K-Dense Scientific Skills]], DuckDB Skills, Astronomer Agents
 - **Melhor custo-benefício:** [[dbt_agent_skills|dbt Agent Skills]], MongoDB Agent Skills, Elastic Agent Skills
 - **Qualidade máxima:** [[hugging_face_skills|Hugging Face Skills]], Weights & Biases Skills, LangChain Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

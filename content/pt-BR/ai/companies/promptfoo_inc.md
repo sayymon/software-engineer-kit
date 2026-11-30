@@ -10,14 +10,14 @@ tags:
   - tecnologia
 ---
 # Promptfoo Inc
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Inteligência Artificial
 - **Website:** https://www.promptfoo.dev
 - **Vínculo:** nenhum (empresa externa que publica modelos e ferramentas do mapa de IA)
-## 📝 Descrição
+## Descrição
 Empresa do Promptfoo, ferramenta de avaliação e teste de prompts e de segurança para LLMs.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** [[hub_ai|Inteligência Artificial]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de modelos e ferramentas, sem lista manual.

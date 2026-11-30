@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Comunicação de equipe
-## 📝 Descrição
+## Descrição
 Chat, canais, chamadas de vídeo e colaboração para equipes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mattermost|Mattermost]], Zulip, Rocket.Chat
 - **Melhor custo-benefício:** [[slack|Slack]], Discord, Zoom Workplace
 - **Qualidade máxima:** [[microsoft_teams|Microsoft Teams]], Google Workspace, Cisco Webex
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

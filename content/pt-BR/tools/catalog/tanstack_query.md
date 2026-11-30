@@ -39,7 +39,7 @@ tags:
   - estado-dados-cliente
 ---
 # TanStack Query
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[tanstack|TanStack]]
 - **Website:** https://tanstack.com/query
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/TanStack/query
-## 📝 Descrição
+## Descrição
 Cache e sincronização de dados do servidor.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[estado_dados_cliente|Estado e dados no cliente]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[zustand|Zustand]]
 - Jotai
 - Valtio
@@ -71,10 +71,10 @@ Cache e sincronização de dados do servidor.
 - [[rxjs|RxJS]]
 - MobX
 - Apollo Client
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/TanStack/query
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tanstack|TanStack]]
 - **Categorias:** [[estado_dados_cliente|Estado e dados no cliente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

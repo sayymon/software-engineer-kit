@@ -127,34 +127,34 @@ tags:
   - ia
 ---
 # Narração de voz
-## 📝 Descrição
+## Descrição
 Gerar narração e vozes sintéticas para vídeos, cursos e produtos.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Locução de conteúdo
 - Vozes para aplicativos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_audio|Geração de áudio]] - Síntese de fala, música e efeitos sonoros.
 - [[voz_em_tempo_real|Voz em tempo real]] - Conversa falada com baixa latência, com interrupção natural e entrada de áudio contínua.
-## ✅ Recomendações
+## Recomendações
 - [[elevenlabs|ElevenLabs]] - Vozes naturais, clonagem e muitos idiomas
 - [[gpt_realtime_2_1|GPT-Realtime-2.1]] - Voz com baixa latência para conversa
 - [[whisper|Whisper]] - Complemento para transcrever e revisar o áudio gerado
 - [[gpt_transcribe|GPT-Transcribe]] - Transcrição para revisar e legendar a narração
-## 🧬 Variações
+## Variações
 - **Audiolivro e narração longa** (`narracao-audiolivro`): Narração contínua com voz consistente e pausas naturais. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Tipo de narração: Longa e contínua; Entregável: Narração com voz consistente e pausas naturais; Requisitos específicos: Revisão humana capítulo a capítulo.
 - **Narração de vídeo explicativo** (`narracao-video-explicativo`): Voz sintética sincronizada com roteiro e cortes. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: Piper, Kokoro TTS, [[audacity|Audacity]]. Custo-benefício: [[elevenlabs|ElevenLabs]], Cartesia, [[capcut|CapCut]]. Qualidade máxima: HeyGen Skills, [[adobe_premiere_pro|Adobe Premiere Pro]], Azure AI Speech. Por que difere do caso: Muda o Tipo de narração para sincronizada com imagem: o fluxo termina no editor de vídeo. Parâmetros: Tipo de narração: Sincronizada com imagem; Entregável: Voz sincronizada com roteiro e cortes.
 - **Voz de assistente em tempo real** (`narracao-ia-tempo-real`): Resposta falada com baixa latência para chat de voz. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[voz_em_tempo_real|Voz em tempo real]]. Mais barata: [[whisper|Whisper]], Kokoro TTS, Piper. Custo-benefício: Deepgram, Cartesia, [[elevenlabs|ElevenLabs]]. Qualidade máxima: [[gpt_realtime_2_1|GPT-Realtime-2.1]], Azure AI Speech, AssemblyAI. Por que difere do caso: Muda o Tipo de narração para conversa interativa: o critério é latência baixa na primeira palavra. Parâmetros: Tipo de narração: Conversa interativa; Entregável: Resposta falada de baixa latência; Latência alvo: Menos de 1 segundo até a primeira palavra.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[whisper|Whisper]], Piper, Kokoro TTS
 - **Custo-benefício:** [[elevenlabs|ElevenLabs]], Deepgram, AssemblyAI
 - **Qualidade máxima:** [[gpt_realtime_2_1|GPT-Realtime-2.1]], Azure AI Speech, Cartesia
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Vozes clonadas e projetos de áudio ficam no serviço, então exportar os arquivos e manter alternativas protege o trabalho.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[audio_e_voz|Áudio e voz]]

@@ -56,7 +56,7 @@ tags:
   - infograficos-diagramas
 ---
 # Canva
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[canva_pty|Canva Pty]]
 - **Website:** https://www.canva.com
@@ -65,22 +65,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.canva.com/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Design gráfico no navegador com modelos, edição de imagem e geração por IA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[edicao_imagem|Edição de imagem]]; melhor custo-benefício em [[apresentacoes_slides|Apresentações e slides]]; melhor custo-benefício em [[infograficos_diagramas|Infográficos e diagramas visuais]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios, windows, macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Recursos de IA generativa usam créditos ou limites mensais em vários planos
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[gimp|GIMP]]
 - Krita
 - Photopea
@@ -89,10 +89,10 @@ Design gráfico no navegador com modelos, edição de imagem e geração por IA.
 - [[adobe_photoshop|Adobe Photoshop]]
 - Topaz Photo
 - Magnific
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.canva.com/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[canva_pty|Canva Pty]]
 - **Categorias:** [[edicao_imagem|Edição de imagem]], [[apresentacoes_slides|Apresentações e slides]], [[infograficos_diagramas|Infográficos e diagramas visuais]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

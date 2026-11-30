@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # MCP de nuvem e infraestrutura
-## 📝 Descrição
+## Descrição
 Servidores MCP para operar Kubernetes, containers, Terraform e nuvens públicas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Servidores MCP.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[kubernetes_mcp_server|Kubernetes MCP Server]], Docker MCP, Terraform MCP Server
 - **Melhor custo-benefício:** [[aws_mcp_servers|AWS MCP Servers]], Azure MCP Server, Cloudflare MCP
 - **Qualidade máxima:** [[google_cloud_mcp|Google Cloud MCP]], Vercel MCP, Datadog MCP Server
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

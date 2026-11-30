@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Produtividade e trabalho
-## 📝 Descrição
+## Descrição
 Organizar reuniões, e-mail, agenda, planilhas e projetos no trabalho diário e remoto.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

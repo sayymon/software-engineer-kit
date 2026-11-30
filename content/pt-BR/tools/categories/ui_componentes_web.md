@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # UI e componentes web
-## 📝 Descrição
+## Descrição
 Bibliotecas de estilo e componentes para interfaces web.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[shadcn_ui|shadcn-ui]], daisyUI, Headless UI
 - **Melhor custo-benefício:** [[tailwind_css|Tailwind CSS]], Radix UI, Mantine
 - **Qualidade máxima:** [[mui|MUI]], Ant Design, Chakra UI
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

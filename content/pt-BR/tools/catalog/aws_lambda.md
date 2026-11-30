@@ -44,7 +44,7 @@ tags:
   - serverless-edge
 ---
 # AWS Lambda (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/lambda/
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** US$ 0.2 por milhão de requisições (plano On-demand, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/lambda/pricing/
-## 📝 Descrição
+## Descrição
 Funções serverless da AWS com cobrança por execução.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[serverless_edge|Serverless e edge]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, cli, api
 - **Linguagens:** javascript, typescript, python, java, csharp, ruby, go
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de milhão de requisições, não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[cloudflare_workers|Cloudflare Workers]]
 - Deno Deploy
 - Bunny Edge Scripting
@@ -76,10 +76,10 @@ Funções serverless da AWS com cobrança por execução.
 - [[fastly_compute|Fastly Compute]]
 - Akamai EdgeWorkers
 - Lambda@Edge
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0.2 por milhão de requisições (plano On-demand, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/lambda/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[serverless_edge|Serverless e edge]]
 - **Nota anterior:** [[aws_lambda|AWS Lambda]]

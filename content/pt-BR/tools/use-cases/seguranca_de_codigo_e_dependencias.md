@@ -199,38 +199,38 @@ tags:
   - ferramenta
 ---
 # Segurança de código e dependências
-## 📝 Descrição
+## Descrição
 Encontrar vulnerabilidades, segredos expostos e dependências arriscadas no código.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Repositório com dependências de terceiros
 - Auditoria antes de release
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[avaliacao_de_qualidade|Avaliação de qualidade]] - Medição da qualidade das respostas com testes, métricas e juízes automáticos.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
-## ✅ Recomendações
+## Recomendações
 - [[github_advanced_security|GitHub Advanced Security]] - Faixa custo-benefício em [[seguranca_codigo|Segurança de código]].
 - [[semgrep_skills|Semgrep Skills]] - Faixa custo-benefício em [[skills_seguranca|Skills de segurança]].
 - [[casbin|Casbin]] - Faixa custo-benefício em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - [[veracode|Veracode]] - Faixa qualidade máxima em [[seguranca_codigo|Segurança de código]].
 - [[trail_of_bits_skills|Trail of Bits Skills]] - Faixa qualidade máxima em [[skills_seguranca|Skills de segurança]].
-## 🧬 Variações
+## Variações
 - **Análise estática** (`sec-analise-estatica`): Padrões inseguros e falhas lógicas no código. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[edicao_de_codebase|Edição de codebase]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Etapa do pipeline com análise estática; Escala típica: Todo pull request; Tipo de achado: Padrões inseguros e falhas lógicas.
 - **Dependências e SBOM** (`sec-dependencias-sbom`): Vulnerabilidades conhecidas e licenças. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[raciocinio|Raciocínio]]. Mais barata: Trivy, Grype, OSV-Scanner. Custo-benefício: Snyk, [[github_advanced_security|GitHub Advanced Security]], Dependency-Track. Qualidade máxima: [[veracode|Veracode]], Checkmarx, Sonatype. Por que difere do caso: Muda Tipo de achado para vulnerabilidades conhecidas e licenças: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Etapa do pipeline com leitura de manifestos; Escala típica: Dependências diretas e transitivas; Tipo de achado: Vulnerabilidades conhecidas e licenças.
 - **Segredos vazados** (`sec-segredos-vazados`): Chaves e tokens no histórico do repositório. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[raciocinio|Raciocínio]]. Mais barata: [[gitleaks|Gitleaks (ferramenta)]], [[trufflehog|TruffleHog]], detect-secrets. Custo-benefício: [[github_advanced_security|GitHub Advanced Security]], Snyk, SonarQube. Qualidade máxima: [[gitguardian|GitGuardian]], Checkmarx, [[veracode|Veracode]]. Por que difere do caso: Muda Tipo de achado para chaves e tokens expostos: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Hook de pré-commit e varredura do histórico; Escala típica: Histórico completo do repositório; Tipo de achado: Chaves e tokens expostos.
 - **Revisão de segurança por agente** (`sec-revisao-agente`): Skills e agentes que revisam mudanças. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[raciocinio|Raciocínio]]. Mais barata: [[ctf_skills|CTF Skills]], Snyk Studio Recipes, OpenQodex. Custo-benefício: [[semgrep_skills|Semgrep Skills]], Claude Code Security Review, NVIDIA SkillSpector. Qualidade máxima: [[trail_of_bits_skills|Trail of Bits Skills]], OpenAI Codex Security, Cisco Skill Scanner. Por que difere do caso: Muda Tipo de achado para falhas de lógica e de configuração: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Agente de código com skills de segurança; Escala típica: Cada mudança relevante; Tipo de achado: Falhas de lógica e de configuração.
 - **Autenticação e autorização** (`sec-autenticacao`): Login, sessão e controle de acesso corretos. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: [[auth_js|Auth.js]], Passport, Better Auth. Custo-benefício: [[casbin|Casbin]], SuperTokens, OpenFGA. Qualidade máxima: [[spring_security|Spring Security]], OpenIddict, Ory Kratos. Por que difere do caso: Muda Tipo de achado para login, sessão e controle de acesso: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Biblioteca de autenticação na aplicação; Escala típica: Todas as rotas protegidas; Tipo de achado: Login, sessão e controle de acesso.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[gitleaks|Gitleaks (ferramenta)]], Trivy, Semgrep OSS
 - **Custo-benefício:** [[github_advanced_security|GitHub Advanced Security]], Snyk, SonarQube
 - **Qualidade máxima:** [[veracode|Veracode]], Checkmarx, Sonatype
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Código-fonte é ativo sensível e o envio a scanners externos exige cuidado.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[infraestrutura_devops_e_seguranca|Infraestrutura, DevOps e segurança]]

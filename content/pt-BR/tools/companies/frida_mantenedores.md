@@ -9,7 +9,7 @@ tags:
   - ferramenta
 ---
 # Frida (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Frida.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

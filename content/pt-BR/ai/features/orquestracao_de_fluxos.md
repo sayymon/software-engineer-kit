@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Orquestração de fluxos
-## 📝 Descrição
+## Descrição
 Encadeamento de passos, ramificações e retentativas em fluxos controlados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grafos de estado e cadeias de chamadas
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

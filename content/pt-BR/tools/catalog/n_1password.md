@@ -53,7 +53,7 @@ tags:
   - senhas-segredos
 ---
 # 1Password
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[agilebits|AgileBits]]
 - **Website:** https://1password.com
@@ -62,21 +62,21 @@ tags:
 - **Preço (USD):** US$ 2.99 por mês (preço atual; regular US$ 3,99) (plano Individual, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://1password.com/pricing/password-manager
-## 📝 Descrição
+## Descrição
 Gerenciador de senhas com foco em segurança e times.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[senhas_segredos|Gerenciador de senhas e segredos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux, android, ios, cli, extensao-navegador
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bitwarden|Bitwarden]]
 - KeePassXC
 - Infisical
@@ -85,10 +85,10 @@ Gerenciador de senhas com foco em segurança e times.
 - [[hashicorp_vault|HashiCorp Vault]]
 - CyberArk Secrets Manager
 - [[aws_secrets_manager|AWS Secrets Manager]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 2.99 por mês (preço atual; regular US$ 3,99) (plano Individual, página oficial consultada em 2026-11-21)
 - **Fonte:** https://1password.com/pricing/password-manager
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[agilebits|AgileBits]]
 - **Categorias:** [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

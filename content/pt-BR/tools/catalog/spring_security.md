@@ -43,7 +43,7 @@ tags:
   - autenticacao-autorizacao-libs
 ---
 # Spring Security
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, SOFTWARE
 - **Empresa/Fabricante:** [[broadcom|Broadcom]]
 - **Website:** https://spring.io/projects/spring-security
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/spring-projects/spring-security
-## 📝 Descrição
+## Descrição
 Autenticação e autorização padrão do ecossistema Spring.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[auth_js|Auth.js]]
 - Passport
 - Better Auth
@@ -75,10 +75,10 @@ Autenticação e autorização padrão do ecossistema Spring.
 - OpenFGA
 - OpenIddict
 - Ory Kratos
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/spring-projects/spring-security
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[broadcom|Broadcom]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

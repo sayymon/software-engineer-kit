@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Voz em tempo real
-## 📝 Descrição
+## Descrição
 Conversa falada com baixa latência, com interrupção natural e entrada de áudio contínua.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - APIs em tempo real com áudio de entrada e saída
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

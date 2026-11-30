@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Uso de computador
-## 📝 Descrição
+## Descrição
 Operação de interfaces gráficas por captura de tela, cliques e digitação.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos com ferramenta de computador em agentes de navegador e desktop
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

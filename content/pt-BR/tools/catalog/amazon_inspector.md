@@ -40,18 +40,18 @@ tags:
 - aws
 ---
 # Amazon Inspector
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/inspector/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Gestão automatizada de vulnerabilidades em instâncias, contêineres, funções e repositórios, incluindo exposição de rede não intencional. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
 - [[supply_chain_compromise|Comprometimento de supply chain]]
 - [[security_testing|Testes de segurança]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

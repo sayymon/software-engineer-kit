@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Assinatura eletrônica
-## 📝 Descrição
+## Descrição
 Assinatura digital de contratos e documentos com validade jurídica.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[docuseal|DocuSeal]], Documenso, OpenSign
 - **Melhor custo-benefício:** [[zapsign|ZapSign]], D4Sign, Autentique
 - **Qualidade máxima:** [[docusign|DocuSign]], Adobe Acrobat Sign, Clicksign
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

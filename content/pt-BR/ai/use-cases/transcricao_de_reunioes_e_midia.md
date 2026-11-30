@@ -131,34 +131,34 @@ tags:
   - ia
 ---
 # Transcrição de reuniões e mídia
-## 📝 Descrição
+## Descrição
 Converter reuniões, entrevistas e vídeos em texto com marcação de tempo.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Atas de reunião
 - Legendas e arquivos de mídia
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[transcricao_de_audio|Transcrição de áudio]] - Conversão de fala em texto, com tempo e identificação de falantes quando disponível.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
-## ✅ Recomendações
+## Recomendações
 - [[whisper|Whisper]] - Pesos abertos com ótima cobertura de idiomas
 - [[whisper_large_v3|Whisper Large v3]] - Versão mais precisa para execução local
 - [[gpt_transcribe|GPT-Transcribe]] - Transcrição via API com preço por minuto
 - [[notebooklm|NotebookLM]] - Resumo e perguntas sobre o conteúdo transcrito
-## 🧬 Variações
+## Variações
 - **Ata de reunião** (`transcricao-reuniao`): Transcrição com separação de falantes, resumo e itens de ação. Funcionalidades: [[transcricao_de_audio|Transcrição de áudio]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Contexto de uso: Reunião de equipe; Entregável: Ata com falantes, resumo e itens de ação.
 - **Legenda de podcast e vídeo** (`transcricao-podcast-video`): Transcrição com marcação de tempo para legendas e capítulos. Funcionalidades: [[transcricao_de_audio|Transcrição de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[whisper|Whisper]], [[whisper_large_v3|Whisper Large v3]], [[audacity|Audacity]]. Custo-benefício: Deepgram, AssemblyAI, Descript. Qualidade máxima: [[gpt_transcribe|GPT-Transcribe]], Rev, Azure AI Speech. Por que difere do caso: Muda o Contexto de uso para mídia publicada: pede transcrição com tempo para legendas e capítulos. Parâmetros: Contexto de uso: Publicação de mídia; Entregável: Transcrição com tempo para legendas e capítulos; Formato de arquivo: SRT ou VTT (não verificado).
 - **Transcrição local e privada** (`transcricao-local-privada`): Áudio sensível transcrito na própria máquina, sem enviar a terceiros. Funcionalidades: [[transcricao_de_audio|Transcrição de áudio]], [[execucao_local|Execução local]]. Mais barata: [[ollama|Ollama]], [[lm_studio|LM Studio]], llama.cpp. Custo-benefício: Jan, GPT4All, Open WebUI. Qualidade máxima: vLLM, SGLang, TensorRT-LLM. Por que difere do caso: Muda o Ambiente de execução para a própria máquina: o critério é rodar modelos locais sem enviar áudio a terceiros. Parâmetros: Contexto de uso: Áudio sensível; Entregável: Transcrição feita na própria máquina; Ambiente de execução: Computador local, sem enviar a terceiros; Regulação aplicável: LGPD.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[whisper|Whisper]], Fathom (reuniões), tl;dv
 - **Custo-benefício:** [[otter_ai|Otter.ai]], Fireflies.ai, Read AI
 - **Qualidade máxima:** [[granola|Granola]], Avoma, Rev
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Gravações de reuniões trazem informação sensível, e a execução local do Whisper mantém o áudio sob controle.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[audio_e_voz|Áudio e voz]]

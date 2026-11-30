@@ -40,7 +40,7 @@ tags:
   - baas-backend-pronto
 ---
 # AWS Amplify
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/amplify/
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/amplify/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Hospedagem e backend para apps web e mobile na AWS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[baas_backend_pronto|BaaS e backend pronto]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cloud, self-hosted, api, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[pocketbase|PocketBase]]
 - Appwrite
 - Nhost
@@ -72,10 +72,10 @@ Hospedagem e backend para apps web e mobile na AWS.
 - Convex
 - Hasura Cloud
 - Xano
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/amplify/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[baas_backend_pronto|BaaS e backend pronto]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -40,17 +40,17 @@ tags:
 - aws
 ---
 # Amazon ECR
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/ecr/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Registro gerenciado de imagens de contêiner. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[supply_chain_compromise|Comprometimento de supply chain]]
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

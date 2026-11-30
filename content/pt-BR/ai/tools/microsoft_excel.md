@@ -49,7 +49,7 @@ tags:
   - planilhas-analise-dados
 ---
 # Microsoft Excel
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://www.microsoft.com/microsoft-365/excel
@@ -58,22 +58,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Planilha de referência do mercado, com Copilot em planos pagos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, web, android, ios
 - **Linguagens:** sql, python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Envio de dados sensíveis a serviços de IA exige revisão da política de privacidade do plano
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[libreoffice|LibreOffice]]
 - Google Sheets
 - [[google_colab|Google Colab (ferramenta)]]
@@ -82,10 +82,10 @@ Planilha de referência do mercado, com Copilot em planos pagos.
 - [[chatgpt|ChatGPT]]
 - [[claude|Claude AI]]
 - Hex
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[planilhas_analise_dados|Planilhas e análise de dados]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

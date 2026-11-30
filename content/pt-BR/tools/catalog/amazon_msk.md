@@ -37,7 +37,7 @@ tags:
   - mensageria-streaming
 ---
 # Amazon MSK (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/msk/
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** US$ 0.2 por hora (broker kafka.m7g.large) (plano Provisioned, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/msk/pricing/
-## 📝 Descrição
+## Descrição
 Kafka gerenciado da AWS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de hora (broker kafka.m7g.large), não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[rabbitmq|RabbitMQ]]
 - NATS
 - Apache Kafka
@@ -69,10 +69,10 @@ Kafka gerenciado da AWS.
 - Redpanda
 - [[confluent_cloud|Confluent Cloud]]
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0.2 por hora (broker kafka.m7g.large) (plano Provisioned, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/msk/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Nota anterior:** [[amazon_msk|Amazon MSK]]

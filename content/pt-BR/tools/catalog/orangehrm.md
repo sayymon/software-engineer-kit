@@ -37,7 +37,7 @@ tags:
   - rh-folha
 ---
 # OrangeHRM
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[orangehrm_inc|OrangeHRM Inc]]
 - **Website:** https://www.orangehrm.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/orangehrm/orangehrm
-## 📝 Descrição
+## Descrição
 RH open source com ponto, férias e recrutamento.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[rh_folha|RH e folha]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** php
 - **Porte:** pequena, media
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Frappe HR
 - Jorani
 - [[gusto|Gusto]]
@@ -69,10 +69,10 @@ RH open source com ponto, férias e recrutamento.
 - [[workday_hcm|Workday HCM]]
 - SAP SuccessFactors
 - ADP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/orangehrm/orangehrm
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[orangehrm_inc|OrangeHRM Inc]]
 - **Categorias:** [[rh_folha|RH e folha]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -54,25 +54,25 @@ tags:
   - ia
 ---
 # LMArena Text
-## 📝 Descrição
+## Descrição
 Plataforma de comparação às cegas em que pessoas votam na melhor resposta entre dois modelos. Mantido por LMArena (UC Berkeley). Página oficial: https://lmarena.ai/
-## 🎯 O que avalia
+## O que avalia
 Preferência humana em conversas de texto abertas.
-## ⚙ Como funciona (método e métrica)
+## Como funciona (método e métrica)
 - **Método:** Usuários enviam um prompt, recebem duas respostas anônimas e votam. Os votos alimentam um ranking Elo (modelo Bradley-Terry).
 - **Métrica:** Pontuação Elo com intervalo de confiança.
 - **Escala:** Elo relativo; maior é melhor.
-## ⚠ Limitações
+## Limitações
 Mede preferência, e acerto factual ou segurança ficam fora. Estilo e comprimento da resposta influenciam os votos. O ranking muda ao longo do tempo.
-## 🌡 Saturação e contaminação
+## Saturação e contaminação
 - **Saturação:** não verificado. A página de ranking retornou HTTP 403 em 2026-11-22 e nenhuma pontuação foi lida.
 - **Contaminação:** Prompts vêm de usuários reais e mudam continuamente. Risco de vazamento baixo, não verificado.
-## 📊 Resultados
+## Resultados
 Cada linha vem do campo `resultados` (consulta em 2026-11-22: 0 pontuações lidas, 3 `não verificado`). Origem `autodeclarado-fornecedor` indica número publicado pelo próprio fornecedor ou por quem mede um concorrente. Valores `não verificado` registram consulta sem pontuação oficial legível.
 
-## 🧭 Como usar na escolha de modelo
+## Como usar na escolha de modelo
 Sem pontuações oficiais legíveis, trate o benchmark como referência de método e rode o teste você mesmo antes de decidir. Combine com os benchmarks da mesma área (conhecimento) e com uma avaliação própria, porque cada fornecedor escolhe quais testes publicar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Funcionalidades medidas:** [[geracao_de_texto|Geração de texto]], [[comparacao_de_modelos|Comparação de modelos]]
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[redacao_e_copywriting|Redação e copywriting]]
 - **Modelos avaliados:** [[claude_opus_5_5|Claude Opus 5.5]], [[gpt_5_5|GPT-5.5]], [[gemini_4_carbon|Gemini 4 Carbon]]

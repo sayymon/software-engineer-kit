@@ -44,7 +44,7 @@ tags:
   - containers-orquestracao
 ---
 # Docker Desktop
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, PLATAFORMA
 - **Empresa/Fabricante:** [[docker_inc|Docker Inc]]
 - **Website:** https://www.docker.com/products/docker-desktop/
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** US$ 9 por usuário/mês (cobrança anual; US$ 11 no mensal) (plano Pro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.docker.com/pricing/
-## 📝 Descrição
+## Descrição
 Ambiente local de containers e Compose para Mac, Windows e Linux.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[containers_orquestracao|Containers e orquestração]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[podman|Podman]]
 - K3s
 - Rancher Desktop
@@ -76,10 +76,10 @@ Ambiente local de containers e Compose para Mac, Windows e Linux.
 - [[amazon_eks|Amazon EKS]]
 - Google Kubernetes Engine
 - Red Hat OpenShift
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 9 por usuário/mês (cobrança anual; US$ 11 no mensal) (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.docker.com/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[docker_inc|Docker Inc]]
 - **Categorias:** [[containers_orquestracao|Containers e orquestração]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

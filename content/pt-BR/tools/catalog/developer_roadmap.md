@@ -36,7 +36,7 @@ tags:
   - roadmaps-aprendizado
 ---
 # Developer Roadmap
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[developer_roadmap_comunidade|Developer Roadmap (comunidade)]]
 - **Website:** https://github.com/kamranahmedse/developer-roadmap
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://github.com/kamranahmedse/developer-roadmap)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Roadmaps visuais de carreira e tecnologia, base do roadmap.sh.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[roadmaps_aprendizado|Roadmaps e aprendizado]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - Coding Interview University
 - The Algorithms (Python)
 - [[project_based_learning|Project Based Learning]]
@@ -68,10 +68,10 @@ Roadmaps visuais de carreira e tecnologia, base do roadmap.sh.
 - [[javascript_algorithms|JavaScript Algorithms]]
 - You Don't Know JS
 - 33 JS Concepts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://github.com/kamranahmedse/developer-roadmap)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[developer_roadmap_comunidade|Developer Roadmap (comunidade)]]
 - **Categorias:** [[roadmaps_aprendizado|Roadmaps e aprendizado]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

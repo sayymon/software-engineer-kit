@@ -41,7 +41,7 @@ tags:
   - mcp-produtividade-documentos
 ---
 # MCP Fetch
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[model_context_protocol|Model Context Protocol]]
 - **Website:** https://github.com/modelcontextprotocol/servers/tree/main/src/fetch
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/modelcontextprotocol/servers
-## 📝 Descrição
+## Descrição
 Servidor de referência que busca páginas e converte em Markdown.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_produtividade_documentos|MCP de produtividade e documentos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - exige autenticação OAuth ou token da ferramenta de destino
-## 🆚 Alternativas
+## Alternativas
 - MarkItDown MCP
 - MCP Time
 - [[notion_mcp|Notion MCP]]
@@ -74,10 +74,10 @@ Servidor de referência que busca páginas e converte em Markdown.
 - [[atlassian_remote_mcp|Atlassian Remote MCP]]
 - Google Workspace MCP
 - Microsoft 365 MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/modelcontextprotocol/servers
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[model_context_protocol|Model Context Protocol]]
 - **Categorias:** [[mcp_produtividade_documentos|MCP de produtividade e documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

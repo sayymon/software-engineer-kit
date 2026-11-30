@@ -37,7 +37,7 @@ tags:
   - skills-marketing-conteudo
 ---
 # Claude Skills Library
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[claude_skills_library_comunidade|Claude Skills Library (comunidade)]]
 - **Website:** https://github.com/alirezarezvani/claude-skills
@@ -46,22 +46,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/alirezarezvani/claude-skills
-## 📝 Descrição
+## Descrição
 Biblioteca com mais de quatrocentas skills, agentes e plugins, incluindo marketing e produto.
 Biblioteca grande, em que o trabalho é selecionar: instale só o que uma tarefa pede e revise o conteúdo antes. Nenhuma skill desta coleção foi catalogada ainda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_marketing_conteudo|Skills de marketing e conteúdo]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias, software-saas
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[marketing_skills|Marketing Skills]]
 - SEO Skills
 - Claude Blog
@@ -70,10 +70,10 @@ Biblioteca grande, em que o trabalho é selecionar: instale só o que uma tarefa
 - Kostja94 Marketing Skills
 - eCommerce Skills
 - Social Media Research Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/alirezarezvani/claude-skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[claude_skills_library_comunidade|Claude Skills Library (comunidade)]]
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

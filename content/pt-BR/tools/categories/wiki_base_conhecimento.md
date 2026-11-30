@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Wiki e base de conhecimento
-## 📝 Descrição
+## Descrição
 Documentação interna, wikis e bases de conhecimento de times.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[bookstack|BookStack]], Outline, Docmost
 - **Melhor custo-benefício:** [[notion|Notion]], Slite, Coda
 - **Qualidade máxima:** [[confluence|Confluence (ferramenta)]], Guru, Microsoft SharePoint
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

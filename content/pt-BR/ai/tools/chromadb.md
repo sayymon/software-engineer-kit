@@ -54,7 +54,7 @@ tags:
 ---
 # ChromaDB
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Vector database open source
 - **Empresa/Fabricante:** [[chroma|Chroma]] (open source)
 - **Website:** https://www.trychroma.com
@@ -65,10 +65,10 @@ tags:
 - **Fonte do preço:** https://www.trychroma.com/pricing
 - **Licença:** Apache 2.0
 
-## 📝 Descrição
+## Descrição
 Vector database open source, leve e focado em developer experience. Roda in-memory ou persistido localmente sem infraestrutura externa. Ideal para prototipação rápida e desenvolvimento local de aplicações RAG.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Armazenar e buscar embeddings de forma simples durante desenvolvimento e prototipação de aplicações de IA/RAG.
 
 ### Casos de Uso
@@ -77,7 +77,7 @@ Armazenar e buscar embeddings de forma simples durante desenvolvimento e prototi
 3. Testes e experimentação com embeddings
 4. Projetos pessoais e demos de IA
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando está prototipando uma aplicação RAG
 - Quando quer rodar tudo localmente sem infra
 - Quando precisa de setup rápido (zero config)
@@ -89,25 +89,25 @@ Armazenar e buscar embeddings de forma simples durante desenvolvimento e prototi
 - Quando tem milhões de vetores e precisa de performance garantida
 - Quando precisa de features enterprise (backup, replicação, auth): prefira [[pgvector|pgvector]] ou [[pinecone|Pinecone]]
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[vector_store|Vector store]], [[rag_categoria|Ferramentas de RAG]]
 - **Funcionalidades:** [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]
 - **Casos de uso mapeados:** [[prototipacao_de_rag|Prototipação de RAG]], [[busca_semantica_em_acervos|Busca semântica em acervos]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, self-hosted, cloud (Chroma Cloud)
 - **Integra com:** [[langchain|LangChain]] (vector store nativo), [[llamaindex|LlamaIndex]], [[openai|OpenAI]] (embeddings), [[ollama|Ollama]] (embeddings locais)
 - **Requisitos:** Python; pip install
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites práticos de memória/disco local.
 - **Residência de dados / privacidade:** local por padrão (dados ficam na máquina).
 - **Offline:** sim.
 - **ToS / licença:** Apache 2.0.
 - **Outras restrições:** sem features enterprise na versão local; performance cai com milhões de vetores.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -123,7 +123,7 @@ collection.add(documents=["Texto sobre Python"], ids=["doc1"], metadatas=[{"sour
 results = collection.query(query_texts=["linguagem de programacao"], n_results=2)
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[pgvector|pgvector]] - melhor para produção se já usa Postgres
 - [[pinecone|Pinecone]] - managed, escala enterprise
 - Weaviate - features avançadas, schema tipado
@@ -140,25 +140,25 @@ results = collection.query(query_texts=["linguagem de programacao"], n_results=2
 - Sem features enterprise na versão local
 - Performance limitada com milhões de vetores
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Open Source:** gratuito, sem restrições
 - **Chroma Cloud:** serviço hosted, cobrança por uso
 - **Fonte:** https://www.trychroma.com/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Básico
 - [[geracao_de_embeddings|Embeddings]] - Básico (conceito)
 - [[rag|RAG]] - Básico (entender o fluxo)
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://docs.trychroma.com)
 - [GitHub (chroma-core/chroma)](https://github.com/chroma-core/chroma)
 - [Cookbook](https://cookbook.chromadb.dev)
 - **Relacionados:** Sentence Transformers (modelos de embedding compatíveis)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[chroma|Chroma]]
 - **Usado em:** Protótipos RAG, desenvolvimento local

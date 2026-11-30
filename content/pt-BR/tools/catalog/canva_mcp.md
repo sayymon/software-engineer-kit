@@ -39,7 +39,7 @@ tags:
   - mcp-design
 ---
 # Canva MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[canva_pty_ltd|Canva Pty Ltd]]
 - **Website:** https://www.canva.dev/docs/connect/mcp/
@@ -48,23 +48,23 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.canva.com/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Cria e edita designs do Canva por MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_design|MCP de design]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, web
 - **Linguagens:** typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** design-criativo
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - exige conta ou token da ferramenta de design
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[figma_context_mcp|Figma Context MCP]]
 - Penpot MCP
 - Excalidraw MCP
@@ -73,10 +73,10 @@ Cria e edita designs do Canva por MCP.
 - Storybook MCP
 - Framer MCP
 - Webflow MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.canva.com/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[canva_pty_ltd|Canva Pty Ltd]]
 - **Categorias:** [[mcp_design|MCP de design]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Crawl4AI (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Crawl4AI.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

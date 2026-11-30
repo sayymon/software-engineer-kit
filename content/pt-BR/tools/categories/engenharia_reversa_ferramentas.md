@@ -25,8 +25,8 @@ tags:
   - ferramenta
 ---
 # Engenharia reversa
-## 📝 Descrição
+## Descrição
 Ferramentas para entender software sem o código-fonte, reconstruí-lo e proteger o próprio artefato contra essa análise.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Guia prático:** [[fazer_engenharia_reversa|Como fazer engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

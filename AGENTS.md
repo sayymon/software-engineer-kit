@@ -40,6 +40,7 @@ npm run skills:restore # restaura as versões fixadas no skills-lock.json
 - Um conceito, uma nota, um tipo. Fluxos, stacks e guias apontam para a nota e nunca copiam o conteúdo.
 - Conteúdo abstrato (padrões, fundamentos, técnicas, artefatos, categorias) é agnóstico: não cita ferramenta, empresa nem versão. A nota concreta aponta para a abstrata, nunca o contrário. Regra completa em `.kiro/steering/conteudo-agnostico.md`.
 - Dados com fonte e data. O que não foi confirmado fica como "não verificado".
+- Texto de `content/` sem travessões e sem emojis (check `estilo` do `npm run validate`).
 - Conteúdo nasce em pt-BR. Ids e campos estruturais ficam fora do overlay `en`.
 - Arquivos de código levam o cabeçalho SPDX com a licença MIT. Conteúdo é CC BY 4.0.
 - Nada de dados pessoais, caminhos absolutos locais, e-mails ou segredos (o check `public-terms` bloqueia).

@@ -36,7 +36,7 @@ tags:
   - aprendizado-cursos
 ---
 # freeCodeCamp
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[freecodecamp_empresa|freeCodeCamp (empresa)]]
 - **Website:** https://www.freecodecamp.org
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.freecodecamp.org)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Currículo gratuito de programação com projetos e certificações.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[aprendizado_cursos|Aprendizado e cursos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - The Odin Project
 - CS50
 - [[udemy|Udemy (ferramenta)]]
@@ -68,10 +68,10 @@ Currículo gratuito de programação com projetos e certificações.
 - [[frontend_masters|Frontend Masters]]
 - O'Reilly Learning
 - DeepLearning.AI
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.freecodecamp.org)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[freecodecamp_empresa|freeCodeCamp (empresa)]]
 - **Categorias:** [[aprendizado_cursos|Aprendizado e cursos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

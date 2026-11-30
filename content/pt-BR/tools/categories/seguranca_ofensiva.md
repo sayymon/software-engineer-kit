@@ -17,8 +17,8 @@ tags:
 - ferramenta
 ---
 # Segurança ofensiva
-## 📝 Descrição
+## Descrição
 Ferramentas para testar, com autorização, se uma falha é explorável.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

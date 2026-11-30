@@ -40,7 +40,7 @@ tags:
   - aplicativos-self-hosted
 ---
 # Uptime Kuma
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO, SOFTWARE
 - **Empresa/Fabricante:** [[uptime_kuma_comunidade|Uptime Kuma (comunidade)]]
 - **Website:** https://github.com/louislam/uptime-kuma
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/louislam/uptime-kuma
-## 📝 Descrição
+## Descrição
 Monitor de disponibilidade self-hosted com painel e alertas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[aplicativos_self_hosted|Aplicativos self-hosted]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** self-hosted, web, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Vaultwarden
 - Portainer
 - [[immich|Immich]]
@@ -72,10 +72,10 @@ Monitor de disponibilidade self-hosted com painel e alertas.
 - [[coolify|Coolify]]
 - Supabase
 - [[n8n|n8n]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/louislam/uptime-kuma
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[uptime_kuma_comunidade|Uptime Kuma (comunidade)]]
 - **Categorias:** [[aplicativos_self_hosted|Aplicativos self-hosted]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

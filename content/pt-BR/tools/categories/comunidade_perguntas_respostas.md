@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Comunidade e perguntas e respostas
-## 📝 Descrição
+## Descrição
 Fóruns e comunidades para tirar dúvidas e acompanhar novidades técnicas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Sites úteis.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[stack_overflow|Stack Overflow]], DEV Community, Lobsters
 - **Melhor custo-benefício:** [[hacker_news|Hacker News]], Hashnode, Product Hunt
 - **Qualidade máxima:** [[stack_overflow_for_teams|Stack Overflow for Teams]], Discourse, Reddit
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -37,18 +37,18 @@ tags:
 - seguranca
 ---
 # Hack The Box
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[hackthebox_mantenedores|Hack The Box (mantenedores)]]
 - **Website:** https://www.hackthebox.com
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Laboratórios e desafios práticos de segurança.
-## 🛡️ Contramedida
+## Contramedida
 Pratique só nos ambientes da plataforma.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[labs_ctf|Laboratórios e CTF]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

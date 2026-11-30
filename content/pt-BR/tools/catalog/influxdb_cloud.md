@@ -40,7 +40,7 @@ tags:
   - serie-temporal
 ---
 # InfluxDB Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[influxdata|InfluxData]]
 - **Website:** https://www.influxdata.com/products/influxdb-cloud/
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.influxdata.com/influxdb-pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 InfluxDB gerenciado para métricas e IoT.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[serie_temporal|Série temporal]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[timescaledb|TimescaleDB]]
 - VictoriaMetrics
 - QuestDB
@@ -72,10 +72,10 @@ InfluxDB gerenciado para métricas e IoT.
 - [[azure_data_explorer|Azure Data Explorer]]
 - Google Cloud Bigtable
 - KX kdb Insights
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.influxdata.com/influxdb-pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[influxdata|InfluxData]]
 - **Categorias:** [[serie_temporal|Série temporal]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

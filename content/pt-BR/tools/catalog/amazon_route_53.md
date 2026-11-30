@@ -37,7 +37,7 @@ tags:
   - dns-dominios
 ---
 # Amazon Route 53
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, SAAS
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/route53/
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** US$ 0.5 por zona hospedada por mês (plano Standard, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/route53/pricing/
-## 📝 Descrição
+## Descrição
 DNS gerenciado da AWS com health checks e roteamento por latência.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[dns_dominios|DNS e domínios]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, cli
 - **Linguagens:** agnostica
 - **Porte:** pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de zona hospedada por mês, não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[cloudflare_dns|Cloudflare DNS]]
 - DuckDNS
 - Hurricane Electric DNS
@@ -69,10 +69,10 @@ DNS gerenciado da AWS com health checks e roteamento por latência.
 - Cloudflare Registrar
 - NS1 (IBM)
 - Azure DNS
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0.5 por zona hospedada por mês (plano Standard, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/route53/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[dns_dominios|DNS e domínios]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
