@@ -8,6 +8,7 @@ A camada de fluxos já cobre segurança (demanda `seguranca`, `tec_cvss`, `tec_d
 
 | Nota | Espec `expandir-catalogo-ferramentas` | Esta spec |
 |---|---|---|
+| ghidra | não | referencia a nota; dona é a spec `engenharia-reversa` |
 | snyk, trivy, semgrep_oss, osv_scanner, grype, syft | não (transferidas) | dona, em `sca_resposta_cve` |
 | sonarqube, helm, argo_cd | dona (qualidade/entrega) | não |
 | nuclei, owasp_zap, burp_suite, wireshark, mitmproxy, scrapy, crawl4ai | não | dona, rows convertidas |

@@ -32,7 +32,7 @@ Convenções:
 
 ### Fase 2: notas de ferramenta
 
-- [ ] 2.1 `seguranca_ofensiva`: notas de `nmap`, `metasploit`, `sqlmap`, `hashcat`, `ghidra`, `ffuf`, `nuclei`, `burp_suite`, `owasp_zap`, `wireshark`, cada uma com contramedida citada no corpo
+- [ ] 2.1 `seguranca_ofensiva`: notas de `nmap`, `metasploit`, `sqlmap`, `hashcat`, `ffuf`, `nuclei`, `burp_suite`, `owasp_zap`, `wireshark` (`ghidra` já tem nota pela spec `engenharia-reversa`: só referenciar), cada uma com contramedida citada no corpo
   - _Requisitos: 1.1, 1.7, 1.8, 8.3_
 - [ ] 2.2 `osint_recon`: notas de `shodan`, `amass`, `the_harvester`, `maltego`, `recon_ng`
   - _Requisitos: 1.2, 1.7_
