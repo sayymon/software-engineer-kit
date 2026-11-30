@@ -25,4 +25,4 @@
 - [x] 5.2 Revisão das 12 demandas até zerar o aviso. _Requirement 5.2_
 
 ### Verificação
-- [ ] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_
+- [x] 6.1 Testes da área `fluxos`, suíte completa e smoke. _Requirement 6_
