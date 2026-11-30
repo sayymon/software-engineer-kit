@@ -81,3 +81,6 @@ Validação de schemas com inferência de tipos TypeScript.
 - **Empresa:** [[zod_comunidade|Zod (comunidade)]]
 - **Categorias:** [[validacao_schemas|Validação e schemas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[input_validation|Validação de entradas]]

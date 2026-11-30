@@ -69,7 +69,7 @@ ferramentas:
   - "[[envoy|Envoy]]"
   - "[[nginx|NGINX]]"
   - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - "[[traefik|Traefik]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22

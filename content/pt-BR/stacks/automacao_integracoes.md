@@ -90,7 +90,7 @@ slots:
     custoBeneficio:
       - "[[kong_gateway|Kong Gateway]]"
     qualidadeMaxima:
-      - tabela:amazon-api-gateway
+      - "[[amazon_api_gateway|Amazon API Gateway]]"
     lacuna: ""
   - id: teste_api
     papel: Teste de APIs integradas
@@ -456,7 +456,7 @@ ferramentas:
   - "[[httpx|HTTPX]]"
   - "[[nginx|NGINX]]"
   - "[[kong_gateway|Kong Gateway]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - "[[bruno|Bruno]]"
   - tabela:httpie
   - "[[insomnia|Insomnia]]"

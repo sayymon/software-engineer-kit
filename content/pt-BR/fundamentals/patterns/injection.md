@@ -60,20 +60,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. envia entrada que mistura dado e comando | validar tipo, formato e tamanho na borda | [[input_validation|Validação de entradas]] | Bean Validation (Java), [[zod|Zod]] (Node) |
-| 2. a aplicação concatena a entrada na consulta ou comando | consultas parametrizadas e APIs sem shell | [[input_validation|Validação de entradas]] | [[semgrep_skills|Semgrep Skills]], [[sonarqube|SonarQube]] no pull request |
-| 3. o interpretador executa a instrução alterada | conta de banco e processo com menor privilégio | [[least_privilege|Menor privilégio]] | papéis do banco, contêiner sem root |
-| 4. lê ou altera dados em volume | alerta de erro e de volume anômalo | [[security_logging_monitoring|Logging e monitoramento de segurança]] | [[opentelemetry|OpenTelemetry]] e alertas |
-
-## Em Java
-- `PreparedStatement` ou parâmetros nomeados do JPA; nunca concatenar em JPQL ou SQL nativo.
-- Evite `Runtime.exec` com string montada.
-
-## Em Node
-- Parâmetros do driver (`$1`, `?`); cuidado com os métodos "raw" de ORMs.
-- `execFile` com lista de argumentos no lugar de `exec`; em bancos de documentos, rejeite objetos onde se espera texto.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. envia entrada que mistura dado e comando | validar tipo, formato e tamanho na borda | [[input_validation|Validação de entradas]] |
+| 2. a aplicação concatena a entrada na consulta ou comando | consultas parametrizadas e APIs sem shell | [[input_validation|Validação de entradas]] |
+| 3. o interpretador executa a instrução alterada | conta de banco e processo com menor privilégio | [[least_privilege|Menor privilégio]] |
+| 4. lê ou altera dados em volume | alerta de erro e de volume anômalo | [[security_logging_monitoring|Logging e monitoramento de segurança]] |
 
 ## O que a defesa não cobre
 Parametrização não cobre nomes de tabela ou coluna montados dinamicamente: use lista de permitidos.

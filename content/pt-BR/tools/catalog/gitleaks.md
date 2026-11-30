@@ -80,3 +80,6 @@ Detecta segredos em repositórios e históricos Git.
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Nota anterior:** [[gitleaks|GitLeaks]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[secrets_management|Gestão de segredos]]

@@ -60,20 +60,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. autentica como usuário comum | autenticação forte e sessão curta | [[authentication_failure|Falha de autenticação]] | [[spring_security|Spring Security]], [[auth_js|Auth.js]] |
-| 2. troca o identificador de um objeto ou chama rota de outro papel | autorizar cada objeto e função no servidor, negando por padrão | [[rbac|RBAC]], [[abac|ABAC]], [[middleware|Middleware]] | [[spring_security|Spring Security]], [[casbin|Casbin]] |
-| 3. a API devolve ou altera dados de outra pessoa | filtrar por dono ou tenant na própria consulta e limitar campos aceitos e devolvidos | [[least_privilege|Menor privilégio]] | DTOs e esquemas de resposta |
-| 4. percorre muitos identificadores | limite de taxa e alerta de acesso negado repetido | [[rate_limiting|Rate Limiting]], [[security_logging_monitoring|Logging e monitoramento de segurança]] | [[kong_gateway|Kong Gateway]], [[nginx|NGINX]] |
-
-## Em Java
-- `@PreAuthorize` no serviço, não só na rota; consulta já filtrada pelo dono.
-- Não faça bind direto da requisição na entidade.
-
-## Em Node
-- Middleware de autorização por rota e checagem de dono no serviço.
-- Não repasse `req.body` inteiro ao ORM: escolha os campos.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. autentica como usuário comum | autenticação forte e sessão curta | [[authentication_failure|Falha de autenticação]] |
+| 2. troca o identificador de um objeto ou chama rota de outro papel | autorizar cada objeto e função no servidor, negando por padrão | [[rbac|RBAC]], [[abac|ABAC]], [[middleware|Middleware]] |
+| 3. a API devolve ou altera dados de outra pessoa | filtrar por dono ou tenant na própria consulta e limitar campos aceitos e devolvidos | [[least_privilege|Menor privilégio]] |
+| 4. percorre muitos identificadores | limite de taxa e alerta de acesso negado repetido | [[rate_limiting|Rate Limiting]], [[security_logging_monitoring|Logging e monitoramento de segurança]] |
 
 ## O que a defesa não cobre
 Gateway e identificador difícil de adivinhar não substituem a checagem por objeto.

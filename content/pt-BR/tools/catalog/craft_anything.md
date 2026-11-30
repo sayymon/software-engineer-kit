@@ -77,3 +77,6 @@ Estuda um site, aplicativo ou jogo, aciona um agente de código para construir u
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[reconstrucao_clean_room|Reconstrução clean room]]

@@ -12,22 +12,8 @@ quando_evitar:
 status: rascunho
 publico: false
 fonte_ids:
-  - bla_repo
-  - lasik_repo
   - mastg
 fontes:
-  - id: bla_repo
-    tipo: artigo
-    titulo: BLA (repositório oficial)
-    link: https://github.com/qybaihe/bla
-    status_revisao: pendente
-    proxima_revisao: '2027-11-29'
-  - id: lasik_repo
-    tipo: artigo
-    titulo: LASIK (repositório oficial)
-    link: https://github.com/pktq/lasik
-    status_revisao: pendente
-    proxima_revisao: '2027-11-29'
   - id: mastg
     tipo: artigo
     titulo: OWASP Mobile Application Security Testing Guide
@@ -46,5 +32,5 @@ Renomeação, textos cifrados, predicados opacos, código isca, verificação de
 ## O que fica claro
 Ofuscação atrasa a análise e não a impede. Segredos ficam no servidor.
 
-## Ferramentas
-[[bla|BLA]] (proteção) e [[lasik|LASIK]] (reversão, somente em uso autorizado). Quem analisa com agente deve tratar o texto lido do alvo como dado não confiável.
+## Análise por agentes
+Quem analisa com agente deve tratar o texto lido do alvo como dado não confiável.

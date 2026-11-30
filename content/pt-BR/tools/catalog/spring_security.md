@@ -82,3 +82,7 @@ Autenticação e autorização padrão do ecossistema Spring.
 - **Empresa:** [[broadcom|Broadcom]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[authentication_failure|Falha de autenticação]]
+- [[broken_access_control|Falha de controle de acesso]]

@@ -80,3 +80,6 @@ Autenticação para aplicações web em TypeScript com muitos provedores.
 - **Empresa:** [[auth_js_comunidade|Auth.js (comunidade)]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[authentication_failure|Falha de autenticação]]

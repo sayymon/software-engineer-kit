@@ -65,7 +65,7 @@ casosDeUso:
 variacoes: []
 ferramentas:
   - "[[kong_gateway|Kong Gateway]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - "[[nginx|NGINX]]"
   - "[[traefik|Traefik]]"
   - tabela:apache-apisix

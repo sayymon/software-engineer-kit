@@ -17,7 +17,7 @@ custoBeneficio:
 qualidadeMaxima:
   - "[[istio|Istio]]"
   - tabela:linkerd
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
 essenciais:
   - "[[nginx|NGINX]]"
   - "[[envoy|Envoy]]"

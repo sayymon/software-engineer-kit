@@ -89,3 +89,7 @@ Plataforma comercial de segurança de código (SAST, SCA, container, IaC, DAST e
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Casos de uso:** [[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[supply_chain_compromise|Comprometimento de supply chain]]
+- [[dependency_supply_chain_security|Segurança de dependências e supply chain]]

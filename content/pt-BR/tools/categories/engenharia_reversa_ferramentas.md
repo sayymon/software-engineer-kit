@@ -27,11 +27,6 @@ tags:
 # Engenharia reversa
 ## 📝 Descrição
 Ferramentas para entender software sem o código-fonte, reconstruí-lo e proteger o próprio artefato contra essa análise.
-## 🥇 Faixas
-- **Mais barata:** [[ghidra|Ghidra]], [[jadx|jadx]], [[frida|Frida]]
-- **Melhor custo-benefício:** [[rea|REA]], [[craft_anything|Craft Anything]]
-## 🛡️ Defesa e verificação
-- [[bla|BLA]] protege o próprio artefato e [[lasik|LASIK]] remove essa proteção em usos autorizados.
 ## 🔗 Relacionamentos
 - **Guia prático:** [[fazer_engenharia_reversa|Como fazer engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

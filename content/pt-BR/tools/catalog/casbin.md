@@ -89,3 +89,8 @@ Controle de acesso com modelos RBAC e ABAC em várias linguagens.
 - **Empresa:** [[casbin_comunidade|Casbin (comunidade)]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[broken_access_control|Falha de controle de acesso]]
+- [[rbac|RBAC]]
+- [[abac|ABAC]]

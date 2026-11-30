@@ -829,6 +829,8 @@
   "home.maps.cap.tecnicas": "The techniques that lanes and tasks apply.",
   "home.maps.padroes": "Engineering patterns",
   "home.maps.cap.padroes": "Design, architecture and integration patterns.",
+  "home.maps.seguranca": "Security",
+  "home.maps.cap.seguranca": "Attacks, defenses, services and tools.",
   "home.maps.skills": "Agent skills",
   "home.maps.cap.skills": "Ready skills for coding agents, by role.",
   "home.maps.casosDeUso": "AI use cases",

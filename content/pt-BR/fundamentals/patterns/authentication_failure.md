@@ -60,19 +60,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. obtém credenciais vazadas ou tenta senhas em massa | MFA e bloqueio de senhas conhecidas | [[authentication_failure|Falha de autenticação]] | provedor de identidade |
-| 2. dispara muitas tentativas de login | limite por conta e por origem, com atraso | [[rate_limiting|Rate Limiting]] | [[kong_gateway|Kong Gateway]], [[nginx|NGINX]] |
-| 3. rouba ou forja token ou sessão | validar assinatura, algoritmo, emissor, audiência e expiração | [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]] | [[spring_security|Spring Security]], [[auth_js|Auth.js]] |
-| 4. mantém o acesso | expiração curta, revogação e alerta de uso anômalo | [[security_logging_monitoring|Logging e monitoramento de segurança]] | [[opentelemetry|OpenTelemetry]] |
-
-## Em Java
-- Use o resource server do Spring Security para JWT; senhas com bcrypt ou Argon2.
-
-## Em Node
-- Fixe os algoritmos aceitos na verificação do JWT; cookies `HttpOnly`, `Secure` e `SameSite`.
-- Não guarde token em `localStorage`.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. obtém credenciais vazadas ou tenta senhas em massa | MFA e bloqueio de senhas conhecidas | [[authentication_failure|Falha de autenticação]] |
+| 2. dispara muitas tentativas de login | limite por conta e por origem, com atraso | [[rate_limiting|Rate Limiting]] |
+| 3. rouba ou forja token ou sessão | validar assinatura, algoritmo, emissor, audiência e expiração | [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]] |
+| 4. mantém o acesso | expiração curta, revogação e alerta de uso anômalo | [[security_logging_monitoring|Logging e monitoramento de segurança]] |
 
 ## O que a defesa não cobre
 MFA não protege uma sessão já roubada.

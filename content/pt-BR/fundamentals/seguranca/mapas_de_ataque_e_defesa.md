@@ -2,7 +2,7 @@
 id: mapas_de_ataque_e_defesa
 tipo: abordagem
 nome: Mapas de ataque e defesa
-descricao: Cenários de ataque a APIs, sites, dependências, chaves e webhooks, com o ponto em que cada defesa interrompe ou detecta, para Java e Node.
+descricao: Cenários de ataque a APIs, sites, dependências, chaves e webhooks, com o ponto em que cada defesa interrompe ou detecta.
 exemplo: Ao revisar uma rota nova, o time abre o mapa de controle de acesso e confere cada etapa contra o código.
 quando_usar:
   - Na modelagem de ameaças de uma funcionalidade ou integração.
@@ -26,7 +26,7 @@ tags:
   - fundamentos
 ---
 # Mapas de ataque e defesa
-Cada mapa mostra as etapas do ataque em nível conceitual, a defesa de cada etapa, o fundamento, a ferramenta e o que fica descoberto. Combine várias camadas: nenhuma defesa isolada basta.
+Cada mapa mostra as etapas do ataque em nível conceitual, a defesa de cada etapa, o fundamento relacionado e o que fica descoberto. Ferramentas e serviços aparecem em "Referenciado por", na página de cada fundamento. Combine várias camadas: nenhuma defesa isolada basta.
 
 ## APIs e sites
 - [[broken_access_control|Falha de controle de acesso]]

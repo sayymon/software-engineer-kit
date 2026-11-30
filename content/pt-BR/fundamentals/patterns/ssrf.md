@@ -60,18 +60,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. envia uma URL para a aplicação buscar | validar esquema e destino contra lista de permitidos | [[input_validation|Validação de entradas]] | validação no serviço |
-| 2. a aplicação resolve e segue a URL | conferir o IP resolvido e não seguir redirecionamentos sem revalidar | [[input_validation|Validação de entradas]] | cliente HTTP configurado |
-| 3. alcança a rede interna ou o serviço de metadados | controle de saída e segmentação; metadados protegidos | [[least_privilege|Menor privilégio]] | políticas de rede, [[envoy|Envoy]] como proxy de saída |
-| 4. usa credenciais obtidas | identidade de serviço com escopo mínimo e alerta | [[least_privilege|Menor privilégio]], [[security_logging_monitoring|Logging e monitoramento de segurança]] | IAM do provedor |
-
-## Em Java
-- Centralize as chamadas externas num cliente com lista de destinos e redirecionamento desligado.
-
-## Em Node
-- No `fetch`, use `redirect: "manual"` ou `"error"` e valide o host com `new URL`, nunca por prefixo de texto.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. envia uma URL para a aplicação buscar | validar esquema e destino contra lista de permitidos | [[input_validation|Validação de entradas]] |
+| 2. a aplicação resolve e segue a URL | conferir o IP resolvido e não seguir redirecionamentos sem revalidar | [[input_validation|Validação de entradas]] |
+| 3. alcança a rede interna ou o serviço de metadados | controle de saída e segmentação; metadados protegidos | [[least_privilege|Menor privilégio]] |
+| 4. usa credenciais obtidas | identidade de serviço com escopo mínimo e alerta | [[least_privilege|Menor privilégio]], [[security_logging_monitoring|Logging e monitoramento de segurança]] |
 
 ## O que a defesa não cobre
 Lista de bloqueio de IPs falha com mudança de DNS e formatos alternativos de endereço.

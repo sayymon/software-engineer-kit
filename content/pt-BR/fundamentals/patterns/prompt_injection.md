@@ -60,18 +60,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. esconde instrução em texto, página ou arquivo | tratar todo conteúdo externo como dado | [[input_validation|Validação de entradas]] | separação de papéis no prompt |
-| 2. o modelo passa a seguir a instrução | limitar ferramentas e permissões do agente | [[least_privilege|Menor privilégio]] | lista de ferramentas permitidas |
-| 3. aciona ferramenta ou devolve dado sensível | validar a saída e exigir aprovação humana em ação sensível | [[security_testing|Testes de segurança]] | esquemas de saída ([[zod|Zod]]) |
-| 4. o dado sai do ambiente | controle de saída e registro das ações | [[security_logging_monitoring|Logging e monitoramento de segurança]] | [[opentelemetry|OpenTelemetry]] |
-
-## Em Java
-- Valide os argumentos de cada ferramenta no servidor, com a identidade do usuário final.
-
-## Em Node
-- O mesmo: o modelo propõe, o código autoriza.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. esconde instrução em texto, página ou arquivo | tratar todo conteúdo externo como dado | [[input_validation|Validação de entradas]] |
+| 2. o modelo passa a seguir a instrução | limitar ferramentas e permissões do agente | [[least_privilege|Menor privilégio]] |
+| 3. aciona ferramenta ou devolve dado sensível | validar a saída e exigir aprovação humana em ação sensível | [[security_testing|Testes de segurança]] |
+| 4. o dado sai do ambiente | controle de saída e registro das ações | [[security_logging_monitoring|Logging e monitoramento de segurança]] |
 
 ## O que a defesa não cobre
 Nenhum filtro de texto elimina o risco.

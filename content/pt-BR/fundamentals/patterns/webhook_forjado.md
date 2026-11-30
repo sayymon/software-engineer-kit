@@ -48,18 +48,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. descobre a URL do webhook | HTTPS e não depender de URL secreta | [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]] | [[api_gateway|API Gateway]] |
-| 2. envia um evento falso | verificar a assinatura HMAC sobre o corpo bruto, em tempo constante | [[secrets_management|Gestão de segredos]] | segredo por integração no cofre |
-| 3. reenvia um evento verdadeiro | janela de tempo quando o emissor assina o horário, e idempotência pelo id da entrega | [[inbox_idempotent_consumer|Inbox e Idempotent Consumer]] | tabela de entregas processadas |
-| 4. inunda o endpoint | limite de taxa, tamanho máximo e processamento em fila | [[rate_limiting|Rate Limiting]] | [[nginx|NGINX]], fila de mensagens |
-
-## Em Java
-- Leia o corpo como `byte[]` antes de desserializar e compare com `MessageDigest.isEqual`.
-
-## Em Node
-- Capture o corpo bruto (`express.raw`) e compare com `crypto.timingSafeEqual`, conferindo o tamanho antes.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. descobre a URL do webhook | HTTPS e não depender de URL secreta | [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]] |
+| 2. envia um evento falso | verificar a assinatura HMAC sobre o corpo bruto, em tempo constante | [[secrets_management|Gestão de segredos]] |
+| 3. reenvia um evento verdadeiro | janela de tempo quando o emissor assina o horário, e idempotência pelo id da entrega | [[inbox_idempotent_consumer|Inbox e Idempotent Consumer]] |
+| 4. inunda o endpoint | limite de taxa, tamanho máximo e processamento em fila | [[rate_limiting|Rate Limiting]] |
 
 ## O que a defesa não cobre
 Se o segredo vazar, a assinatura não protege: rotacione.

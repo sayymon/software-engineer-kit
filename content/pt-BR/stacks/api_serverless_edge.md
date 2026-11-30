@@ -88,7 +88,7 @@ slots:
     custoBeneficio:
       - "[[kong_gateway|Kong Gateway]]"
     qualidadeMaxima:
-      - tabela:amazon-api-gateway
+      - "[[amazon_api_gateway|Amazon API Gateway]]"
     lacuna: ""
   - id: obs
     papel: Observabilidade e erros
@@ -442,7 +442,7 @@ ferramentas:
   - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
   - "[[nginx|NGINX]]"
   - "[[kong_gateway|Kong Gateway]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - "[[opentelemetry|OpenTelemetry]]"
   - "[[sentry|Sentry]]"
   - "[[datadog|Datadog]]"

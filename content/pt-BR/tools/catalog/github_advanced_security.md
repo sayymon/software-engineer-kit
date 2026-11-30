@@ -79,3 +79,8 @@ Varredura de código, segredos e dependências integrada ao GitHub.
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[supply_chain_compromise|Comprometimento de supply chain]]
+- [[secrets_management|Gestão de segredos]]
+- [[security_testing|Testes de segurança]]

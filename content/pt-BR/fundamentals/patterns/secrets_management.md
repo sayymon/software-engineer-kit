@@ -59,19 +59,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. uma chave vai para código, imagem, log ou frontend | cofre de segredos e variáveis em tempo de execução | [[secrets_management|Gestão de segredos]] | secret manager do provedor |
-| 2. a chave é publicada no repositório | varredura antes do commit e no push | [[security_testing|Testes de segurança]] | [[gitleaks|Gitleaks]], [[trufflehog|TruffleHog]], [[gitguardian|GitGuardian]] |
-| 3. alguém encontra e usa a chave | chave com escopo mínimo, curta e separada por ambiente | [[least_privilege|Menor privilégio]] | IAM, chaves por projeto no provedor de modelos |
-| 4. consome recursos ou acessa dados | alerta de uso e de custo, revogação e rotação | [[security_logging_monitoring|Logging e monitoramento de segurança]], [[incident_response|Resposta a incidentes]] | limites de gasto do provedor |
-
-## Em Java
-- Injete por variável de ambiente ou cofre; revise `application.properties` e o que o Actuator expõe.
-
-## Em Node
-- Chave de modelo só no servidor: variáveis de ambiente públicas do bundler vão para o navegador.
-- Redija cabeçalhos de autorização nos logs.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. uma chave vai para código, imagem, log ou frontend | cofre de segredos e variáveis em tempo de execução | [[secrets_management|Gestão de segredos]] |
+| 2. a chave é publicada no repositório | varredura antes do commit e no push | [[security_testing|Testes de segurança]] |
+| 3. alguém encontra e usa a chave | chave com escopo mínimo, curta e separada por ambiente | [[least_privilege|Menor privilégio]] |
+| 4. consome recursos ou acessa dados | alerta de uso e de custo, revogação e rotação | [[security_logging_monitoring|Logging e monitoramento de segurança]], [[incident_response|Resposta a incidentes]] |
 
 ## O que a defesa não cobre
 Apagar o commit não desfaz o vazamento: revogue a chave.

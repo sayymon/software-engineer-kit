@@ -372,6 +372,7 @@ export function renderHome(ctx: Ctx): string {
     ['ferramentas', 'hubs/hub_tools', '#56B4E9', 'M4 5h16v14H4z M7 9l3 3-3 3 M13 15h4'],
     ['stacks', 'hubs/hub_stacks', '#009E73', 'M12 3l9 5-9 5-9-5z M3 13l9 5 9-5 M3 17.5l9 5 9-5'],
     ['certificacoes', 'hubs/hub_certifications', '#E69F00', ICONE.certificacao],
+    ['seguranca', 'hubs/hub_seguranca', '#D55E00', 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4'],
     ['algoritmos', 'hubs/hub_fundamentals', '#D55E00', 'M6 4h4v6H6z M14 14h4v6h-4z M16 4v10 M8 10v10'],
   ];
   const mapas = MAPAS.filter(([, rota]) => ctx.index.byRoute.has(rota) || ctx.index.pages.some((p) => p.route.startsWith(`${rota}/`)))

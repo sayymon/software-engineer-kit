@@ -72,3 +72,7 @@ Conecta um agente de código a ferramentas de análise por MCP e CLI: binários 
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[analise_estatica|Análise estática de artefatos]]
+- [[analise_dinamica|Análise dinâmica de artefatos]]

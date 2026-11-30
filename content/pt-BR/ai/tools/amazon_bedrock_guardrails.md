@@ -10,6 +10,7 @@ aliases:
   - Amazon Bedrock Guardrails
 categorias:
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
+  - "[[seguranca_nuvem|Segurança de nuvem]]"
 funcionalidades:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
 casosDeUso:
@@ -78,3 +79,7 @@ Políticas gerenciadas de conteúdo, tópicos negados, filtros de dados sensíve
 - **Categorias:** [[guardrails_seguranca_llm|Guardrails e segurança de LLM]]
 - **Casos de uso:** [[construcao_de_agentes|Construção de agentes]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
+
+## Fundamentos que apoia
+- [[prompt_injection|Prompt injection]]
+- [[guardrails_llm|Guardrails]]

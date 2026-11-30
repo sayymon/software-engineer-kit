@@ -12,15 +12,6 @@ quando_evitar:
   - 'Como garantia jurídica: marcas, patentes e conteúdo têm regras próprias.'
 status: rascunho
 publico: false
-fonte_ids:
-  - craft_repo
-fontes:
-  - id: craft_repo
-    tipo: artigo
-    titulo: 'Craft Anything: modos Clean room e Deep'
-    link: https://github.com/storytold/craft-anything
-    status_revisao: pendente
-    proxima_revisao: '2027-11-29'
 dataVerificacao: '2026-11-29'
 tags:
   - engenharia-reversa
@@ -32,4 +23,4 @@ tags:
 2. Quem implementa recebe a especificação e nada do original.
 3. A comparação é feita por testes de comportamento.
 
-O modo Clean room do [[craft_anything|Craft Anything]] recusa ferramentas que olham o interior do alvo, mas não é um sandbox: o agente continua com as permissões de quem o roda.
+Um modo de ferramenta chamado clean room não é, por si só, um isolamento: confirme o que quem implementa consegue ler.

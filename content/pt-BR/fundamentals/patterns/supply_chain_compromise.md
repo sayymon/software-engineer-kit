@@ -62,19 +62,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. publica pacote malicioso ou uma falha crítica é divulgada numa dependência | inventário (SBOM) e alerta de vulnerabilidade | [[dependency_supply_chain_security|Segurança de dependências e supply chain]] | [[trivy|Trivy]], [[snyk|Snyk]], [[github_advanced_security|GitHub Advanced Security]], OSV-Scanner |
-| 2. o build baixa a versão comprometida | versões travadas, lockfile e registro confiável | [[dependency_supply_chain_security|Segurança de dependências e supply chain]] | `npm ci`, repositório interno de artefatos |
-| 3. script de instalação ou código roda no build | build isolado e sem segredos desnecessários | [[least_privilege|Menor privilégio]], [[secrets_management|Gestão de segredos]] | runners efêmeros |
-| 4. o artefato vulnerável chega à produção | portão no pipeline e atualização priorizada por severidade e explorabilidade | [[security_testing|Testes de segurança]] | Dependabot, Renovate, [[trivy|Trivy]] |
-
-## Em Java
-- `mvn dependency:tree` para achar transitivas; plugin CycloneDX para SBOM; fixe versões pelo BOM.
-
-## Em Node
-- `npm ci` com lockfile revisado, `npm audit` no pipeline e `--ignore-scripts` quando o projeto permitir.
-- Confira o nome exato do pacote antes de instalar.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. publica pacote malicioso ou uma falha crítica é divulgada numa dependência | inventário (SBOM) e alerta de vulnerabilidade | [[dependency_supply_chain_security|Segurança de dependências e supply chain]] |
+| 2. o build baixa a versão comprometida | versões travadas, lockfile e registro confiável | [[dependency_supply_chain_security|Segurança de dependências e supply chain]] |
+| 3. script de instalação ou código roda no build | build isolado e sem segredos desnecessários | [[least_privilege|Menor privilégio]], [[secrets_management|Gestão de segredos]] |
+| 4. o artefato vulnerável chega à produção | portão no pipeline e atualização priorizada por severidade e explorabilidade | [[security_testing|Testes de segurança]] |
 
 ## O que a defesa não cobre
 Scanner só conhece o que já foi publicado: pacote malicioso novo passa.

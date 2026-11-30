@@ -92,3 +92,7 @@ Plataforma de verificação contínua de código: análise estática que encontr
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Casos de uso:** [[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[injection|Injeção]]
+- [[security_testing|Testes de segurança]]

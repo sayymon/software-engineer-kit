@@ -13,18 +13,11 @@ status: rascunho
 publico: false
 fonte_ids:
   - mastg
-  - ghidra_repo
 fontes:
   - id: mastg
     tipo: artigo
     titulo: OWASP Mobile Application Security Testing Guide
     link: https://mas.owasp.org/MASTG/
-    status_revisao: pendente
-    proxima_revisao: '2027-11-29'
-  - id: ghidra_repo
-    tipo: artigo
-    titulo: Ghidra (repositório oficial)
-    link: https://github.com/NationalSecurityAgency/ghidra
     status_revisao: pendente
     proxima_revisao: '2027-11-29'
 dataVerificacao: '2026-11-29'
@@ -38,6 +31,3 @@ tags:
 - Extrair textos, importações, exportações e recursos embutidos.
 - Partir de uma âncora (mensagem de erro, URL, API do sistema) e seguir as referências.
 - Renomear funções e anotar tipos à medida que a hipótese se confirma.
-
-## Ferramentas
-[[ghidra|Ghidra]], [[jadx|jadx]] e [[rea|REA]].

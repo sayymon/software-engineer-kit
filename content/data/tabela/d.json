@@ -79,42 +79,6 @@
     "nota": "Service mesh leve para Kubernetes com mTLS automático e métricas por rota."
   },
   {
-    "id": "amazon-api-gateway",
-    "nome": "Amazon API Gateway",
-    "categorias": [
-      "Gateway de API e service mesh"
-    ],
-    "empresa": "Amazon Web Services",
-    "url": "https://aws.amazon.com/api-gateway/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
-    "plataformas": [
-      "cloud",
-      "api"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "Gateway gerenciado da AWS para APIs REST, HTTP e WebSocket."
-  },
-  {
     "id": "tyk",
     "nome": "Tyk",
     "categorias": [

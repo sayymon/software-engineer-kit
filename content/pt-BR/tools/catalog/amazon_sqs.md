@@ -80,3 +80,7 @@ Fila gerenciada da AWS com camada gratuita mensal.
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Nota anterior:** AWS Simple Queue Service (SQS)
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[webhook_forjado|Webhook forjado ou repetido]]
+- [[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]

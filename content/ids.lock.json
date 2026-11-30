@@ -4075,7 +4075,23 @@
     "storytold",
     "xss",
     "webhook_forjado",
-    "mapas_de_ataque_e_defesa"
+    "mapas_de_ataque_e_defesa",
+    "aws_kms",
+    "aws_certificate_manager",
+    "aws_iam",
+    "amazon_cognito",
+    "aws_waf",
+    "aws_shield",
+    "amazon_api_gateway",
+    "amazon_guardduty",
+    "aws_cloudtrail",
+    "amazon_cloudwatch",
+    "amazon_inspector",
+    "amazon_macie",
+    "aws_security_hub",
+    "amazon_ecr",
+    "seguranca_nuvem",
+    "hub_seguranca"
   ],
   "guides": {
     "criar_api": [

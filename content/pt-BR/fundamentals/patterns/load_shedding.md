@@ -66,7 +66,7 @@ ferramentas:
   - "[[nginx|NGINX]]"
   - "[[istio|Istio]]"
   - "[[kong_gateway|Kong Gateway]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

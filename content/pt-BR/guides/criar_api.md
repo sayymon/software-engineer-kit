@@ -311,7 +311,7 @@ nos:
       ferramentas:
         - "[[kong_gateway|Kong Gateway]]"
         - tabela:tyk
-        - tabela:amazon-api-gateway
+        - "[[amazon_api_gateway|Amazon API Gateway]]"
   - id: api_ctx_s0
     raia: api_ctx
     tipo: inicio
@@ -618,7 +618,7 @@ ferramentas:
   - "[[aws_amplify|AWS Amplify]]"
   - "[[kong_gateway|Kong Gateway]]"
   - tabela:tyk
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes:

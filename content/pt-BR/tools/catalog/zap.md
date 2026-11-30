@@ -82,3 +82,8 @@ Logger estruturado de alta performance para Go, sem reflexão: encoder JSON sem 
 - **Empresa:** [[uber|Uber]]
 - **Categorias:** [[logs_estruturados|Logs estruturados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[xss|Cross-Site Scripting (XSS)]]
+- [[injection|Injeção]]
+- [[security_testing|Testes de segurança]]

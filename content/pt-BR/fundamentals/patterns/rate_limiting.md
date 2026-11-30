@@ -70,7 +70,7 @@ ferramentas:
   - "[[nginx|NGINX]]"
   - "[[envoy|Envoy]]"
   - "[[redis|Redis (ferramenta)]]"
-  - tabela:amazon-api-gateway
+  - "[[amazon_api_gateway|Amazon API Gateway]]"
   - tabela:resilience4j
   - tabela:apache-apisix
 notaCompleta:

@@ -78,3 +78,8 @@ Coleção de skills da Semgrep para agentes de código.
 - **Empresa:** [[semgrep_inc|Semgrep Inc]]
 - **Categorias:** [[skills_seguranca|Skills de segurança]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
+
+## Fundamentos que apoia
+- [[injection|Injeção]]
+- [[xss|Cross-Site Scripting (XSS)]]
+- [[security_testing|Testes de segurança]]

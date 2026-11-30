@@ -48,18 +48,12 @@ flowchart TD
   classDef defesa fill:#e6f4ea,stroke:#1e7f45,color:#1f1f1f,stroke-dasharray: 4 2
 ```
 
-| Etapa do ataque | Defesa | Fundamento | Ferramenta ou serviço |
-| --- | --- | --- | --- |
-| 1. envia conteúdo com marcação ativa | validar entrada e aceitar HTML só quando necessário, sanitizado | [[input_validation|Validação de entradas]] | OWASP Java HTML Sanitizer, DOMPurify |
-| 2. a página insere o conteúdo sem codificar | codificação de saída por contexto, no template | [[input_validation|Validação de entradas]] | auto-escape do template, [[semgrep_skills|Semgrep Skills]] |
-| 3. o script roda no navegador da vítima | Content Security Policy restritiva | [[security_misconfiguration|Configuração insegura]] | cabeçalhos no [[nginx|NGINX]] ou na aplicação |
-| 4. age com a sessão da vítima | cookies HttpOnly, Secure e SameSite | [[authentication_failure|Falha de autenticação]] | [[zap|zap]] para testar |
-
-## Em Java
-- Thymeleaf com `th:text`, nunca `th:utext` com dado externo; cabeçalhos pelo Spring Security.
-
-## Em Node
-- Evite `dangerouslySetInnerHTML` e `innerHTML`; use Helmet para CSP em Express.
+| Etapa do ataque | Defesa | Fundamento |
+| --- | --- | --- |
+| 1. envia conteúdo com marcação ativa | validar entrada e aceitar HTML só quando necessário, sanitizado | [[input_validation|Validação de entradas]] |
+| 2. a página insere o conteúdo sem codificar | codificação de saída por contexto, no template | [[input_validation|Validação de entradas]] |
+| 3. o script roda no navegador da vítima | Content Security Policy restritiva | [[security_misconfiguration|Configuração insegura]] |
+| 4. age com a sessão da vítima | cookies HttpOnly, Secure e SameSite | [[authentication_failure|Falha de autenticação]] |
 
 ## O que a defesa não cobre
 HttpOnly impede ler o cookie, mas o script ainda faz requisições em nome da pessoa.
