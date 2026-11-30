@@ -24,6 +24,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 ```bash
 npm ci
 npm run validate     # valida conteúdo e esquemas
+npm run relatorio:nivel  # referências fora do nível e nomes sem link
 npm test             # Vitest
 npm run build        # gera o site
 npm run smoke        # smoke test do build

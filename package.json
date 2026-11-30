@@ -14,6 +14,7 @@
     "schema:gen": "tsx tools/schema/generate.ts",
     "migrate": "tsx tools/private/run.ts tools/migrate/index.ts",
     "linkback": "tsx tools/private/run.ts tools/linkback/linkback.ts",
+    "relatorio:nivel": "tsx tools/relatorio-nivel/index.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",
     "build:en": "tsx tools/site/build.ts en",
