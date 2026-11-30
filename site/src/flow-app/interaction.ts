@@ -37,6 +37,8 @@ export interface OpcoesDeInteracao {
 export interface InteracaoMontada {
   zoom(): number;
   definirZoom(valor: number): void;
+  /** Zoom that shows the whole drawing: the width of the stage and the visible height of the window, never above 100%. */
+  ajustarATela(): void;
   /** True while the stage covers the viewport (the "tela expandida" mode). */
   expandido(): boolean;
   /** Covers the viewport with the stage (`true`) or returns it to its place in the page (`false`). */
@@ -100,7 +102,8 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   const menos = botao('menos', '−', t('flow.zoom.out'));
   const reset = botao('reset', '100%', t('flow.zoom.reset'));
   const mais = botao('mais', '+', t('flow.zoom.in'));
-  grupoZoom.append(menos, reset, mais);
+  const ajustar = botao('ajustar', t('flow.zoom.ajustar'), t('flow.zoom.ajustar.rotulo'));
+  grupoZoom.append(menos, reset, mais, ajustar);
   // "Tela expandida": the stage covers the viewport (a fixed overlay, so it also works where the Fullscreen API is not
   // available), Esc and the button itself leave it, and the controls float over the stage.
   const expandir = doc.createElement('button');
@@ -139,12 +142,32 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   };
   mostrarZoom();
 
+  const ajustarATela = (): void => {
+    const svg = [...palco.querySelectorAll<SVGSVGElement>('svg')].find((x) => !x.closest('.flow-erro'));
+    // Without layout (a hidden stage, or a test document) there is nothing to measure: the zoom stays as it is.
+    if (!svg || !(palco.clientWidth > 0)) return;
+    svg.removeAttribute('data-flow-base');
+    const base = larguraBase(svg);
+    const vb = svg.viewBox?.baseVal;
+    if (!(base > 0) || !vb || !(vb.width > 0)) return;
+    const altura = base * (vb.height / vb.width);
+    const topo = Math.max(0, palco.getBoundingClientRect().top);
+    const larguraLivre = palco.clientWidth - 24;
+    const alturaLivre = Math.max(240, (doc.defaultView?.innerHeight ?? 800) - Math.min(topo, 160) - 48);
+    zoom = limitar(Math.min(1, larguraLivre / base, alturaLivre / altura));
+    aplicarZoom();
+    mostrarZoom();
+    palco.scrollLeft = 0;
+    palco.scrollTop = 0;
+  };
+
   const aoZoomClicar = (ev: Event): void => {
     const b = (ev.target as Element).closest<HTMLElement>('[data-flow-zoom]');
     if (!b) return;
     const acao = b.dataset.flowZoom;
     if (acao === 'mais') definirZoom(zoom * PASSO_ZOOM);
     else if (acao === 'menos') definirZoom(zoom / PASSO_ZOOM);
+    else if (acao === 'ajustar') ajustarATela();
     else definirZoom(1);
   };
   barra.addEventListener('click', aoZoomClicar);
@@ -297,6 +320,7 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
   return {
     zoom: () => zoom,
     definirZoom,
+    ajustarATela,
     expandido: () => emTelaExpandida,
     definirExpandido,
     aplicarPerspectiva(perspectiva: string) {

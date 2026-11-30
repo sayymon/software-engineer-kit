@@ -4,6 +4,24 @@ demandas:
     nome: Documentação
     sigla: doc
     publico: false
+    estrategia_de_branch:
+      porque: "Documentação como código: escrita num ramo e revisada no PR por quem conhece o assunto."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: docs/guia-da-api
+      - acao: checkout
+        ramo: docs/guia-da-api
+      - acao: commit
+        rotulo: "rascunho"
+      - acao: commit
+        rotulo: "revisão técnica"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: docs/guia-da-api
+        rotulo: "PR da documentação"
 artefatos:
   - id: plano_da_documentacao
     nome: Plano da documentação
@@ -97,6 +115,11 @@ decisoes:
     papel: tech_lead
     apoio: [pm]
     playbook: pb_doc_pla_t1
+    sem_ferramenta: true
+    tecnicas:
+    - tecnica: tec_mapa_de_interessados
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para definir público, tipo e fonte de verdade"
     status: rascunho
     publico: false
   - id: doc_pla_e1
@@ -138,6 +161,11 @@ decisoes:
     papel: tech_lead
     apoio: [dev]
     playbook: pb_doc_esc_t1
+    categorias_ferramenta: [cf_documentacao_e_diagramas]
+    tecnicas:
+    - tecnica: tec_design_docs
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para escrever a documentação"
     status: rascunho
     publico: false
   - id: doc_esc_t2
@@ -155,6 +183,11 @@ decisoes:
       - documentacao_validada
     papel: tech_lead
     playbook: pb_doc_esc_t2
+    sem_ferramenta: true
+    tecnicas:
+    - tecnica: tec_gemba_observa_o
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para validar com uma pessoa do público"
     status: rascunho
     publico: false
   - id: doc_esc_e1
@@ -196,6 +229,11 @@ decisoes:
     papel: tech_lead
     apoio: [pm]
     playbook: pb_doc_pub_t1
+    categorias_ferramenta: [cf_base_de_conhecimento]
+    tecnicas:
+    - tecnica: tec_mapa_de_interessados
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para publicar e avisar os interessados"
     status: rascunho
     publico: false
   - id: doc_pub_e1
@@ -432,21 +470,29 @@ celulas:
     publico: false
 perguntas:
   - id: pq_doc_pla_t1_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [plano_da_documentacao]
     texto: "O que precisa estar claro para definir público, tipo e fonte de verdade?"
     depende_de: [doc_pla_t1]
     status: rascunho
     publico: false
   - id: pq_doc_esc_t1_1
+    responde_com: [tec_design_docs]
+    registra_em: [documentacao_escrita]
     texto: "O que precisa estar claro para escrever a documentação?"
     depende_de: [doc_esc_t1]
     status: rascunho
     publico: false
   - id: pq_doc_esc_t2_1
+    responde_com: [tec_gemba_observa_o]
+    registra_em: [documentacao_validada]
     texto: "O que precisa estar claro para validar com uma pessoa do público?"
     depende_de: [doc_esc_t2]
     status: rascunho
     publico: false
   - id: pq_doc_pub_t1_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [aviso_de_documentacao]
     texto: "O que precisa estar claro para publicar e avisar os interessados?"
     depende_de: [doc_pub_t1]
     status: rascunho

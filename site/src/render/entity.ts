@@ -611,7 +611,8 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
     head(ctx, page) +
     `<div class="entity-body">` +
     middle +
-    anchored(ctx, page) +
+    // A demand page ends with "Referenciado por" only (spec fluxo-de-demanda): its Nós, Subtarefas and questions open in the panel.
+    (page.tipo === 'demanda' ? '' : anchored(ctx, page)) +
     body(ctx, page) +
     fontes(ctx, page.entity.data) +
     skills(ctx, page) +

@@ -33,5 +33,7 @@ export const Demanda = z.strictObject({
   abordagens: z.array(id).optional(),
   tecnicas: z.array(id).optional(),
   categorias_ferramenta: z.array(id).optional(),
+  /** How the code moves in version control for this demand (validated by flows.schema.json, EstrategiaDeBranch). */
+  estrategia_de_branch: z.record(z.string(), z.unknown()).optional(),
 });
 export const DEMANDA_TRANSLATABLE = [...BASE_TRANSLATABLE] as const;

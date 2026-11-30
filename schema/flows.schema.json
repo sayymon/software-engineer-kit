@@ -201,6 +201,9 @@
         "biblioteca": {
           "type": "boolean",
           "description": "Demanda que é só uma biblioteca de raias comuns: sem orquestradora, fora do seletor e da matriz; suas raias entram no diagrama de cada demanda que as chama."
+        },
+        "estrategia_de_branch": {
+          "$ref": "#/$defs/EstrategiaDeBranch"
         }
       }
     },
@@ -392,6 +395,9 @@
         "informado": {
           "$ref": "#/$defs/IdLista",
           "description": "RACI I: papéis avisados depois, quando é relevante comunicar. Os destinatários dos comunicados produzidos entram automaticamente."
+        },
+        "diagrama": {
+          "$ref": "#/$defs/DiagramaDaTarefa"
         }
       },
       "allOf": [
@@ -1318,6 +1324,197 @@
           "$ref": "#/$defs/Publico"
         }
       }
+    },
+    "EstrategiaDeBranch": {
+      "description": "Como o código anda no controle de versão nesta demanda (spec fluxo-de-demanda, 4). Gera o diagrama gitGraph da visão geral.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "porque",
+        "passos"
+      ],
+      "properties": {
+        "porque": {
+          "$ref": "#/$defs/Texto"
+        },
+        "passos": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "acao"
+            ],
+            "properties": {
+              "acao": {
+                "enum": [
+                  "commit",
+                  "branch",
+                  "checkout",
+                  "merge",
+                  "cherry-pick"
+                ]
+              },
+              "ramo": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._/-]*$",
+                "description": "Nome do ramo em branch, checkout e merge."
+              },
+              "rotulo": {
+                "$ref": "#/$defs/Texto",
+                "description": "Rótulo do commit, do merge ou do cherry-pick."
+              },
+              "tag": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "DiagramaDaTarefa": {
+      "description": "Diagrama próprio de uma tarefa (spec fluxo-de-demanda, 4): espinha de peixe da causa raiz, domínios Cynefin ou o fluxo de um agente.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tipo",
+            "problema",
+            "categorias",
+            "porque"
+          ],
+          "properties": {
+            "tipo": {
+              "const": "ishikawa"
+            },
+            "problema": {
+              "$ref": "#/$defs/Texto"
+            },
+            "porque": {
+              "$ref": "#/$defs/Texto"
+            },
+            "categorias": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "nome",
+                  "causas"
+                ],
+                "properties": {
+                  "nome": {
+                    "$ref": "#/$defs/Texto"
+                  },
+                  "causas": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "$ref": "#/$defs/Texto"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tipo",
+            "itens",
+            "porque"
+          ],
+          "properties": {
+            "tipo": {
+              "const": "cynefin"
+            },
+            "titulo": {
+              "$ref": "#/$defs/Texto"
+            },
+            "porque": {
+              "$ref": "#/$defs/Texto"
+            },
+            "itens": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "dominio",
+                  "rotulo"
+                ],
+                "properties": {
+                  "dominio": {
+                    "enum": [
+                      "clear",
+                      "complicated",
+                      "complex",
+                      "chaotic"
+                    ]
+                  },
+                  "rotulo": {
+                    "$ref": "#/$defs/Texto"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tipo",
+            "agente",
+            "passos",
+            "porque"
+          ],
+          "properties": {
+            "tipo": {
+              "const": "agentflow"
+            },
+            "agente": {
+              "$ref": "#/$defs/Id"
+            },
+            "porque": {
+              "$ref": "#/$defs/Texto"
+            },
+            "passos": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "rotulo",
+                  "forma"
+                ],
+                "properties": {
+                  "rotulo": {
+                    "$ref": "#/$defs/Texto"
+                  },
+                  "forma": {
+                    "enum": [
+                      "input",
+                      "task",
+                      "tool",
+                      "decision",
+                      "output"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

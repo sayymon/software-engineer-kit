@@ -4,6 +4,22 @@ demandas:
     nome: Tarefa operacional (chore)
     sigla: cho
     publico: false
+    estrategia_de_branch:
+      porque: "Manutenção de rotina em ramo curto, com PR e verificações automáticas, sem se misturar com feature."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: chore/atualizar-dependencias
+      - acao: checkout
+        ramo: chore/atualizar-dependencias
+      - acao: commit
+        rotulo: "atualização automatizada"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: chore/atualizar-dependencias
+        rotulo: "PR de manutenção"
 artefatos:
   - id: descricao_da_tarefa
     nome: Descrição da tarefa
@@ -56,6 +72,11 @@ decisoes:
     papel: dev
     apoio: [tech_lead]
     playbook: pb_cho_ent_t1
+    categorias_ferramenta: [cf_rastreio_de_tarefas]
+    tecnicas:
+    - tecnica: tec_criterios_aceitacao
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para descrever a tarefa e o critério de pronto"
     status: rascunho
     publico: false
   - id: cho_ent_g1
@@ -558,6 +579,8 @@ celulas:
     publico: false
 perguntas:
   - id: pq_cho_ent_t1_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [descricao_da_tarefa]
     texto: "O que precisa estar claro para descrever a tarefa e o critério de pronto?"
     depende_de: [cho_ent_t1]
     status: rascunho

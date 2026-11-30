@@ -53,6 +53,8 @@ export interface ContextoDoModal {
   destacarNo?(id: string): void;
   /** Sets the heading of the item being rendered (an item that is not a Nó only knows its name once the content has loaded). */
   titular(texto: string): void;
+  /** Puts actions of the item in the header, beside "Fechar" (spec fluxo-de-demanda): "Destacar no Diagrama" and "Abrir a raia". */
+  cabecalho?(...acoes: Node[]): void;
 }
 
 /** Extension point (tasks 7.3 and 7.4): builds the body of the item on top of the Historico_do_Modal. */
@@ -145,12 +147,19 @@ export function montarModal(opcoes: OpcoesDoModal): ModalMontado {
   const titulo = doc.createElement('h2');
   titulo.id = `${prefixo}-titulo`;
   titulo.className = 'flow-modal__titulo';
+  // Type of the item: the legend icon, with its name as tooltip (spec fluxo-de-demanda); the heading keeps the item name.
+  const tipoIcone = doc.createElement('span');
+  tipoIcone.className = 'flow-modal__tipo';
+  tipoIcone.hidden = true;
+  const acoesTopo = doc.createElement('div');
+  acoesTopo.className = 'flow-modal__acoes-topo';
+  acoesTopo.dataset.flowModalAcoes = '';
   const botaoFechar = doc.createElement('button');
   botaoFechar.type = 'button';
   botaoFechar.dataset.flowModalFechar = '';
   botaoFechar.textContent = t('flow.modal.fechar');
   botaoFechar.setAttribute('aria-label', t('flow.modal.fechar.rotulo'));
-  cabecalho.append(botaoVoltar, titulo, botaoFechar);
+  cabecalho.append(botaoVoltar, tipoIcone, titulo, acoesTopo, botaoFechar);
   const corpo = doc.createElement('div');
   corpo.className = 'flow-modal__corpo';
   corpo.dataset.flowModalCorpo = '';
@@ -183,8 +192,24 @@ export function montarModal(opcoes: OpcoesDoModal): ModalMontado {
     if (!item) return;
     const achado = item.tipo === TIPO_NO ? resolverNo(grafo, item.id) : undefined;
     titulo.textContent = achado?.subtarefa?.rotulo ?? achado?.no.rotulo ?? item.id;
-    // `titular` only counts while this item is still on top: a late answer must not rename the item the user has moved to.
-    const ctx: ContextoDoModal = { ...ctxBase, titular: (texto) => { if (topo() === item) titulo.textContent = texto; } };
+    const tipo = achado ? (achado.subtarefa ? (achado.subtarefa.condicional ? 'subtarefa.cond' : 'subtarefa') : achado.no.tipo) : '';
+    tipoIcone.hidden = !tipo;
+    tipoIcone.className = tipo ? `flow-modal__tipo flow-legend__icon flow-legend__icon--${tipo.replace('.', '-')}` : 'flow-modal__tipo';
+    const nomeDoTipo = tipo ? t(`flow.legend.${tipo}`) : '';
+    tipoIcone.title = nomeDoTipo;
+    tipoIcone.setAttribute('role', 'img');
+    tipoIcone.setAttribute('aria-label', nomeDoTipo);
+    acoesTopo.replaceChildren();
+    // `titular` and `cabecalho` only count while this item is still on top: a late answer must not touch the item the user has moved to.
+    const ctx: ContextoDoModal = {
+      ...ctxBase,
+      titular: (texto) => {
+        if (topo() === item) titulo.textContent = texto;
+      },
+      cabecalho: (...acoes) => {
+        if (topo() === item) acoesTopo.append(...acoes);
+      },
+    };
     corpo.replaceChildren(renderizar(item, ctx));
     botaoVoltar.hidden = pilha.length <= 1; // Requirement 6.7
     // The body was replaced: a focused control inside it is gone, and the focus must stay in the dialog (Requirement 6.9).

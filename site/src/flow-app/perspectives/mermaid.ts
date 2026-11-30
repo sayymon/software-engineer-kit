@@ -3,12 +3,15 @@
 // client (`gerarDiagramaExpandido` / `gerarDiagramaDoGrafo`), renders it with the loader of task 6.2 (kit limits, ESM first) and
 // stamps the real guide id on every `g.node` and `g.cluster` of the SVG, so clicks, focus and highlights never parse Mermaid ids.
 import { projetar, type ConjuntoExpandido } from '../../../../lib/flow-graph/expansao';
-import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, PREFIXO_RAIA } from '../../../../lib/flow-mermaid';
+import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, mostrarIdNoRotulo, PREFIXO_RAIA } from '../../../../lib/flow-mermaid';
 import type { ModeloDeGrafo } from '../../../../lib/schema/grafo';
 import { chaveDoEstado, criarExpansao } from '../expansao';
 import { carregarMermaid, renderizarDiagrama, type MermaidApi } from '../mermaid-loader';
 import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../renderer';
 import { contagemDeSubtarefas } from '../subtarefas';
+
+// The id of a Nó stays in `data-id` and in the task panel; the drawn label shows only its name (spec fluxo-de-demanda, 2.1).
+mostrarIdNoRotulo(false);
 
 export const PERSPECTIVA_MERMAID = 'mermaid';
 const PREFIXO_CLUSTER = 'cluster:';
@@ -17,10 +20,11 @@ const RE_ID_NO = /flowchart-([A-Za-z0-9_]+)-\d+$/;
 
 /** Text and id map for a state: `raia:<id>` focuses a lane, anything else is an expansion set (`completo` = every lane). */
 export function diagramaDoEstado(grafo: ModeloDeGrafo, estado: EstadoDiagrama): { texto: string; mapaIds: Record<string, string> } {
-  if (estado.view.startsWith(PREFIXO_RAIA)) return gerarDiagramaDoGrafo(grafo, estado.view, true, estado.subtarefas);
+  // The legend lives outside the drawing (spec fluxo-de-demanda): the generator leaves its own legend out.
+  if (estado.view.startsWith(PREFIXO_RAIA)) return gerarDiagramaDoGrafo(grafo, estado.view, false, estado.subtarefas);
   const raias = estado.view === 'completo' ? new Set(grafo.raias.map((r) => r.id)) : estado.expandidas.raias;
   const conj: ConjuntoExpandido = { raias, subtarefas: estado.expandidas.subtarefas, todasSubtarefas: estado.subtarefas };
-  return gerarDiagramaExpandido(grafo, conj, true, !(estado.view === 'completo' && estado.semRaias));
+  return gerarDiagramaExpandido(grafo, conj, false, !(estado.view === 'completo' && estado.semRaias));
 }
 
 type Traduzir = (chave: string, vars?: Record<string, string | number>) => string;

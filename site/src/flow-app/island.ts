@@ -6,10 +6,11 @@
 // HTML comes from the static site) and pushes the Demanda route to `history`.
 // The View opens on the orchestration lane (`viewInicial`); an explicit `geral` (the Visão geral) only comes from the URL, from a
 // tab or from Back. `visao` (old name of the Visão geral) is an alias.
+import { mostrarVista } from './vistas';
 import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
-import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao } from './interaction';
+import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao, PERSPECTIVA_TEXTO } from './interaction';
 import { montarModal } from './modal';
 import { criarRenderizadorDeConteudo } from './modal-conteudo';
 import { criarBarraDeRaias } from './raias';
@@ -104,6 +105,9 @@ export function marcarAba(raiz: ParentNode, view: string): void {
   }
   const painel = raiz.querySelector<HTMLElement>('[role="tabpanel"]');
   if (painel && alvo?.id) painel.setAttribute('aria-labelledby', alvo.id);
+  // The summary of the selected lane (spec fluxo-de-demanda, 2.2); none on the overview and the full flow.
+  const raia = alvo?.dataset.view?.startsWith('raia:') ? alvo.dataset.view.slice('raia:'.length) : '';
+  for (const r of raiz.querySelectorAll<HTMLElement>('[data-raia-resumo]')) r.hidden = r.dataset.raiaResumo !== raia;
 }
 
 function traduzirDe(raiz: HTMLElement): Traduzir {
@@ -185,12 +189,10 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     /** The URL opened with a `persp` this site does not know: the default applies and the stored choice is ignored until the user chooses. */
     let perspDesconhecida = false;
 
+    // The text alternative is the "Texto" Perspectiva of the same View (the page no longer repeats the flow as text below).
     const mostrarAlternativaTextual = (): void => {
-      const titulo = doc.querySelector<HTMLElement>('section.textflow h2');
-      if (!titulo) return;
-      titulo.tabIndex = -1;
-      titulo.scrollIntoView?.({ block: 'start' });
-      titulo.focus();
+      guardarPerspectiva(PERSPECTIVA_TEXTO, win);
+      void desenhar(empurrar({ persp: PERSPECTIVA_TEXTO })).then(() => palco.focus());
     };
 
     // "Voltar": mirrors the entries this island pushes to `history` (see voltar.ts for the relation with the browser Back button).
@@ -267,6 +269,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       // A redraw replaces the svg and drops the focus (Requirement 6.10: closing the modal returns it to a Nó, and Back redraws right after).
       const focoAntes = doc.activeElement instanceof Element && palco.contains(doc.activeElement) ? doc.activeElement.closest<HTMLElement>('[data-id]')?.dataset.id : undefined;
       marcarAba(raiz, view);
+      void mostrarVista(raiz, view, raiz.dataset.flowBase ?? '');
       barra.atualizar(estado.exp.raias, !view.startsWith('raia:'), view === VIEW_COMPLETO ? estado.semRaias !== true : undefined);
       barraSub.atualizar(estado);
       voltar.atualizar(historico.podeVoltar);
@@ -294,6 +297,9 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       } else if (mesmaView) {
         palco.scrollLeft = esq;
         palco.scrollTop = topo;
+      } else if (!destacado && escolhida !== PERSPECTIVA_TEXTO) {
+        // A new View opens with the whole drawing in sight; zoom and scroll are the user's from then on.
+        interacao.ajustarATela();
       }
       if (focar) instancia?.focarNo(focar);
       else if (focoAntes && (doc.activeElement === doc.body || !doc.activeElement?.isConnected)) instancia?.focarNo(focoAntes);
@@ -469,6 +475,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     };
 
     const interacao = montarInteracao(palco, { t });
+    // The subtasks toggle sits beside "Tela expandida" (spec fluxo-de-demanda), in the bar that floats over the expanded stage.
+    raiz.querySelector<HTMLElement>('.flow-zoom')?.append(barraSub.elemento);
     aliasDaUrl(win);
     perspDesconhecida = fragmentoTemPersp(win.location.hash) && !lerDaUrl(grafo, win).persp;
     const inicial = lerDaUrl(grafo, win);
