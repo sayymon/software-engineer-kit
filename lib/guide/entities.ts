@@ -75,6 +75,7 @@ const REF_FIELDS: Record<string, string[]> = {
   padroes: ['padrao-guia'],
   estrategias: ['estrategia'],
   categorias_ferramenta: ['categoria-ferramenta'],
+  categoria_catalogo: ['categoria'],
   guias_praticos: ['guia-pratico'],
   entradas: ARTEFATO_OU_VARIAVEL,
   saidas: ARTEFATO_OU_VARIAVEL,
@@ -92,9 +93,9 @@ const REF_FIELDS: Record<string, string[]> = {
 };
 /**
  * Fields resolved strictly: an id that is not of the expected tipo is a REF_QUEBRADA (no fallback to another tipo).
- * `guias_praticos` points to kit notes of tipo `guia-pratico`; `categorias_ferramenta` to guide tool categories.
+ * `guias_praticos` points to kit notes of tipo `guia-pratico`, `categoria_catalogo` to kit catalog categories; `categorias_ferramenta` to guide tool categories.
  */
-const STRICT_REF_FIELDS: Record<string, true> = { categorias_ferramenta: true, guias_praticos: true };
+const STRICT_REF_FIELDS: Record<string, true> = { categorias_ferramenta: true, categoria_catalogo: true, guias_praticos: true };
 const wiki = (id: string) => `[[${id}]]`;
 const strip = (o: Obj, drop: string[]): Obj => Object.fromEntries(Object.entries(o).filter(([k, v]) => !drop.includes(k) && v !== undefined));
 const asList = (v: unknown): unknown[] => (Array.isArray(v) ? v : v === undefined || v === null ? [] : [v]);
@@ -172,9 +173,16 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
   // Resolution of a guide id to a final id.
   const unresolved = new Set<string>();
   const broken = new Set<string>();
-  const kitGuideIds = new Map(kit.filter((k) => k.tipo === 'guia-pratico').map((k) => [k.id, k.id]));
-  const resolveStrict = (guideId: unknown, tipo: string): string | undefined =>
-    typeof guideId !== 'string' ? undefined : tipo === 'guia-pratico' ? kitGuideIds.get(guideId) : registry.get(guideId)?.find((x) => x.tipo === tipo)?.id;
+  // Kit notes the guide may point to: practical guides and catalog categories (`categoria_catalogo` of a tool category).
+  const kitIds: Record<string, Set<string>> = {
+    'guia-pratico': new Set(kit.filter((k) => k.tipo === 'guia-pratico').map((k) => k.id)),
+    categoria: new Set(kit.filter((k) => k.tipo === 'categoria').map((k) => k.id)),
+  };
+  const resolveStrict = (guideId: unknown, tipo: string): string | undefined => {
+    if (typeof guideId !== 'string') return undefined;
+    if (kitIds[tipo]) return kitIds[tipo].has(guideId) ? guideId : undefined;
+    return registry.get(guideId)?.find((x) => x.tipo === tipo)?.id;
+  };
   const resolve = (guideId: unknown, prefer: string[]): string | undefined => {
     if (typeof guideId !== 'string') return undefined;
     const list = registry.get(guideId);

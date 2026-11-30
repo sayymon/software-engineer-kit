@@ -114,7 +114,7 @@ function probes(index: SiteIndex): Probe[] {
     { kind: 'stack', route: stack.route, expect: ['class="checklist"'] },
     { kind: 'guide', route: guide.route, expect: ['data-island="mermaid"', 'vendor/mermaid/mermaid.min.js', 'mermaid-source'] },
     { kind: 'certification', route: cert.route, expect: ['data-tipo="certificacao"'] },
-    { kind: 'flow', route: flow.route, expect: ['data-island="flow"', 'role="tablist"', 'class="matrix"'] },
+    { kind: 'flow', route: flow.route, expect: ['data-island="flow"', 'role="tablist"', 'data-raia-resumo', 'data-flow-vista'] },
     { kind: 'flow seguranca', route: 'flows/seguranca', expect: ['data-island="flow"', 'data-tipo="demanda"'] },
     { kind: 'flow spike', route: 'flows/spike', expect: ['data-island="flow"', 'data-tipo="demanda"'] },
     { kind: 'rito', route: rito.route, expect: ['data-tipo="rito"'] },

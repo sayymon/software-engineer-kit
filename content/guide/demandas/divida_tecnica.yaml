@@ -4,6 +4,31 @@ demandas:
     nome: Dívida técnica e refatoração
     sigla: dvt
     publico: false
+    estrategia_de_branch:
+      porque: "Refatoração em passos pequenos, cada um com os testes verdes, protegida pelos testes de caracterização que entram antes."
+      passos:
+      - acao: commit
+        rotulo: "testes de caracterização"
+      - acao: branch
+        ramo: refactor/extrair-pagamento
+      - acao: checkout
+        ramo: refactor/extrair-pagamento
+      - acao: commit
+        rotulo: "passo 1 sem mudar comportamento"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: refactor/extrair-pagamento
+        rotulo: "PR pequeno 1"
+      - acao: checkout
+        ramo: refactor/extrair-pagamento
+      - acao: commit
+        rotulo: "passo 2 sem mudar comportamento"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: refactor/extrair-pagamento
+        rotulo: "PR pequeno 2"
 artefatos:
   - id: mapa_da_divida
     nome: Mapa da dívida
@@ -87,6 +112,11 @@ decisoes:
     papel: tech_lead
     apoio: [dev, arquiteto]
     playbook: pb_dvt_ava_t1
+    categorias_ferramenta: [cf_revisao_de_codigo]
+    tecnicas:
+    - tecnica: tec_pareto
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para mapear a dívida e onde ela dói"
     status: rascunho
     publico: false
   - id: dvt_ava_t2
@@ -105,6 +135,11 @@ decisoes:
     papel: tech_lead
     apoio: [pm]
     playbook: pb_dvt_ava_t2
+    sem_ferramenta: true
+    tecnicas:
+    - tecnica: tec_tco
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para estimar o custo de carregar e o risco de pagar"
     status: rascunho
     publico: false
   - id: dvt_ava_g1
@@ -180,6 +215,11 @@ decisoes:
     papel: dev
     apoio: [qa]
     playbook: pb_dvt_pla_t1
+    categorias_ferramenta: [cf_testes_automatizados]
+    tecnicas:
+    - tecnica: tec_teste_regressao
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para escrever testes de caracterização do comportamento atual"
     status: rascunho
     publico: false
   - id: dvt_pla_t2
@@ -198,6 +238,11 @@ decisoes:
     papel: tech_lead
     apoio: [dev]
     playbook: pb_dvt_pla_t2
+    categorias_ferramenta: [cf_rastreio_de_tarefas]
+    tecnicas:
+    - tecnica: tec_slicing_vertical
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para fatiar a refatoração em passos pequenos e reversíveis"
     status: rascunho
     publico: false
   - id: dvt_pla_e1
@@ -572,21 +617,29 @@ celulas:
     publico: false
 perguntas:
   - id: pq_dvt_ava_t1_1
+    responde_com: [tec_pareto]
+    registra_em: [mapa_da_divida]
     texto: "O que precisa estar claro para mapear a dívida e onde ela dói?"
     depende_de: [dvt_ava_t1]
     status: rascunho
     publico: false
   - id: pq_dvt_ava_t2_1
+    responde_com: [tec_tco]
+    registra_em: [custo_da_divida]
     texto: "O que precisa estar claro para estimar o custo de carregar e o risco de pagar?"
     depende_de: [dvt_ava_t2]
     status: rascunho
     publico: false
   - id: pq_dvt_pla_t1_1
+    responde_com: [tec_teste_regressao]
+    registra_em: [testes_de_caracterizacao]
     texto: "O que precisa estar claro para escrever testes de caracterização do comportamento atual?"
     depende_de: [dvt_pla_t1]
     status: rascunho
     publico: false
   - id: pq_dvt_pla_t2_1
+    responde_com: [tec_slicing_vertical]
+    registra_em: [plano_de_refatoracao]
     texto: "O que precisa estar claro para fatiar a refatoração em passos pequenos e reversíveis?"
     depende_de: [dvt_pla_t2]
     status: rascunho

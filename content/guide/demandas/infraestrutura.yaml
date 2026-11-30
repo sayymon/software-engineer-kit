@@ -4,6 +4,26 @@ demandas:
     nome: Infraestrutura e DevOps
     sigla: inf
     publico: false
+    estrategia_de_branch:
+      porque: "A mudança de infraestrutura entra como código: o plano é revisado no PR e aplicado a partir da main."
+      passos:
+      - acao: commit
+        rotulo: "módulo atual"
+      - acao: branch
+        ramo: infra/novo-ambiente
+      - acao: checkout
+        ramo: infra/novo-ambiente
+      - acao: commit
+        rotulo: "plano revisado"
+      - acao: commit
+        rotulo: "ajuste do plano"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: infra/novo-ambiente
+        rotulo: "PR com o plano aprovado"
+      - acao: commit
+        rotulo: "aplicação pelo pipeline"
 artefatos:
   - id: mudanca_de_infraestrutura
     nome: "Infraestrutura como código da mudança"
@@ -65,6 +85,11 @@ decisoes:
     papel: devops
     apoio: [sre]
     playbook: pb_inf_pla_t1
+    categorias_ferramenta: [cf_integracao_e_entrega_continuas]
+    tecnicas:
+    - tecnica: tec_ci_cd
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para descrever a mudança como infraestrutura como código"
     status: rascunho
     publico: false
   - id: inf_pla_t2
@@ -83,6 +108,11 @@ decisoes:
     papel: devops
     apoio: [sre, seguranca]
     playbook: pb_inf_pla_t2
+    sem_ferramenta: true
+    tecnicas:
+    - tecnica: tec_rollback
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para avaliar impacto, janela e plano de rollback"
     status: rascunho
     publico: false
   - id: inf_pla_e1
@@ -361,11 +391,15 @@ celulas:
     publico: false
 perguntas:
   - id: pq_inf_pla_t1_1
+    responde_com: [tec_ci_cd]
+    registra_em: [mudanca_de_infraestrutura]
     texto: "O que precisa estar claro para descrever a mudança como infraestrutura como código?"
     depende_de: [inf_pla_t1]
     status: rascunho
     publico: false
   - id: pq_inf_pla_t2_1
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_mudanca]
     texto: "O que precisa estar claro para avaliar impacto, janela e plano de rollback?"
     depende_de: [inf_pla_t2]
     status: rascunho

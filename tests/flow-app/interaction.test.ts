@@ -85,9 +85,9 @@ describe('zoom', () => {
     montada.definirZoom(99);
     expect(montada.zoom()).toBe(ZOOM_MAX);
   });
-  it('has labelled +, - and reset buttons and keeps data-id after zooming', () => {
+  it('has labelled +, -, reset and fit buttons and keeps data-id after zooming', () => {
     const botoes = [...document.querySelectorAll<HTMLButtonElement>('[data-flow-zoom]')];
-    expect(botoes.map((b) => b.getAttribute('aria-label'))).toEqual(['flow.zoom.out', 'flow.zoom.reset', 'flow.zoom.in']);
+    expect(botoes.map((b) => b.getAttribute('aria-label'))).toEqual(['flow.zoom.out', 'flow.zoom.reset', 'flow.zoom.in', 'flow.zoom.ajustar.rotulo']);
     botoes[2]?.click();
     expect(montada.zoom()).toBeCloseTo(1.2);
     expect(palco.querySelectorAll('[data-id]')).toHaveLength(2);

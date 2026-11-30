@@ -40,7 +40,10 @@ export async function instrumentarMermaid(page: Page): Promise<void> {
   );
 }
 
-export const chamadas = (page: Page): Promise<ChamadaDeRender[]> => page.evaluate(() => (window as unknown as { __mmd: Estado }).__mmd.chamadas);
+/** Renders of the main diagram. The extra view below it (spec fluxo-de-demanda, 4: "Por papel", "Linha da demanda") draws with ids
+ *  `flow-vista-<n>` and is left out, so the counts keep measuring the island's own redraws. */
+export const chamadas = (page: Page): Promise<ChamadaDeRender[]> =>
+  page.evaluate(() => (window as unknown as { __mmd: Estado }).__mmd.chamadas.filter((c) => !c.id.startsWith('flow-vista-')));
 export const totalDeChamadas = async (page: Page): Promise<number> => (await chamadas(page)).length;
 export const configDoMermaid = (page: Page) => page.evaluate(() => (window as unknown as { __mmd: Estado }).__mmd.config);
 export const ajustarMermaid = (page: Page, ajuste: Partial<Pick<Estado, 'atrasoMs' | 'limite'>>) =>

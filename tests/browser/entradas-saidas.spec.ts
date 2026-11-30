@@ -78,12 +78,10 @@ test('[8.1] entradas e saídas são botões clicáveis que distinguem artefato d
   expect(hash(page)).toContain('no=feat_ent_t2');
 });
 
-test('[8.6] perguntas-chave em lista ordenada, na ordem do guia', async ({ page }) => {
+test('[8.6] perguntas-chave em ordem, uma linha do mapa da tarefa cada, na ordem do guia', async ({ page }) => {
   await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t1');
-  const lista = secao(page, 'perguntas').locator('ol');
-  await expect(lista).toHaveCount(1);
-  const itens = lista.locator('> li');
+  const itens = secao(page, 'mapa').locator('tbody > tr');
   await expect(itens).toHaveCount(5);
   await expect(itens.nth(0)).toContainText('É necessidade de usuário, oportunidade de negócio');
   await expect(itens.nth(1)).toContainText('Qual time vai atender');
@@ -179,7 +177,7 @@ test('[8.4] destacar o Nó que já está desenhado: destaca no lugar e deixa a U
   const antes = page.url();
   await clicarNo(page, 'feat_cls_t1');
   expect(hash(page)).toContain('no=feat_cls_t1');
-  await dialogo(page).locator('.flow-modal__acoes button[data-flow-destacar="feat_cls_t1"]').click();
+  await dialogo(page).locator('[data-flow-modal-acoes] button[data-flow-destacar="feat_cls_t1"]').click();
   await expect(dialogo(page)).toBeHidden();
   await expect.poll(() => page.url()).toBe(antes);
   await pronto(page);

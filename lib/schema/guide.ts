@@ -53,6 +53,8 @@ const nodeShape = {
   layout: rawMap.optional(),
   raia_chamada: id.optional(),
   retorno: z.string().optional(),
+  /** Own diagram of a task: ishikawa, cynefin or agentflow (validated by flows.schema.json, DiagramaDaTarefa). */
+  diagrama: rawMap.optional(),
   ...raci,
   ...ferramentas,
 };
@@ -171,6 +173,8 @@ export const Rito = z.strictObject({
 export const CategoriaFerramentaGuia = z.strictObject({
   ...derived,
   tipo: z.literal('categoria-ferramenta'),
+  /** Equivalent category of the kit catalog (content/pt-BR/tools/categories), where its tools live. */
+  categoria_catalogo: id.optional(),
   custo: nivel,
   beneficio: nivel,
   dependencia_fornecedor: nivel,

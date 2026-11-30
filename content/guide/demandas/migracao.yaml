@@ -4,6 +4,36 @@ demandas:
     nome: Migração e upgrade
     sigla: mig
     publico: false
+    estrategia_de_branch:
+      porque: "A migração sai em duas entregas, expandir e contrair, para sempre existir caminho de volta."
+      passos:
+      - acao: commit
+        rotulo: "versão atual"
+        tag: "v2.0.0"
+      - acao: branch
+        ramo: mig/expandir
+      - acao: checkout
+        ramo: mig/expandir
+      - acao: commit
+        rotulo: "esquema novo ao lado do antigo"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: mig/expandir
+        rotulo: "release com os dois esquemas"
+        tag: "v2.1.0"
+      - acao: branch
+        ramo: mig/contrair
+      - acao: checkout
+        ramo: mig/contrair
+      - acao: commit
+        rotulo: "remover o esquema antigo"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: mig/contrair
+        rotulo: "release sem o antigo"
+        tag: "v2.2.0"
 artefatos:
   - id: inventario_da_migracao
     nome: Inventário da migração
@@ -78,6 +108,11 @@ decisoes:
     papel: arquiteto
     apoio: [dev, engenheiro_de_dados, times_dependentes]
     playbook: pb_mig_ava_t1
+    categorias_ferramenta: [cf_documentacao_e_diagramas]
+    tecnicas:
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para inventariar o que muda e quem depende"
     status: rascunho
     publico: false
   - id: mig_ava_t2
@@ -96,6 +131,11 @@ decisoes:
     papel: arquiteto
     apoio: [sre, devops]
     playbook: pb_mig_ava_t2
+    categorias_ferramenta: [cf_documentacao_e_diagramas]
+    tecnicas:
+    - tecnica: tec_rollback
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para planejar expandir, migrar e contrair com rollback"
     status: rascunho
     publico: false
   - id: mig_ava_e1
@@ -137,6 +177,11 @@ decisoes:
     papel: dev
     apoio: [tech_lead]
     playbook: pb_mig_lim_t1
+    categorias_ferramenta: [cf_controle_de_versao]
+    tecnicas:
+    - tecnica: tec_teste_regressao
+      uso: recomendada
+      porque: "responde à pergunta-chave: O que precisa estar claro para remover o caminho antigo e o código de transição"
     status: rascunho
     publico: false
   - id: mig_lim_e1
@@ -479,16 +524,22 @@ celulas:
     publico: false
 perguntas:
   - id: pq_mig_ava_t1_1
+    responde_com: [tec_analise_de_dependencias]
+    registra_em: [inventario_da_migracao]
     texto: "O que precisa estar claro para inventariar o que muda e quem depende?"
     depende_de: [mig_ava_t1]
     status: rascunho
     publico: false
   - id: pq_mig_ava_t2_1
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_migracao]
     texto: "O que precisa estar claro para planejar expandir, migrar e contrair com rollback?"
     depende_de: [mig_ava_t2]
     status: rascunho
     publico: false
   - id: pq_mig_lim_t1_1
+    responde_com: [tec_teste_regressao]
+    registra_em: [remocao_do_legado]
     texto: "O que precisa estar claro para remover o caminho antigo e o código de transição?"
     depende_de: [mig_lim_t1]
     status: rascunho

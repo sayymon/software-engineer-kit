@@ -5,6 +5,28 @@ demandas:
     nome: "Segurança"
     sigla: sec
     publico: false
+    estrategia_de_branch:
+      porque: "A correção de vulnerabilidade anda em ramo restrito até a versão corrigida sair; a divulgação vem depois do patch."
+      passos:
+      - acao: commit
+        rotulo: "versão afetada"
+        tag: "v1.4.0"
+      - acao: branch
+        ramo: sec/correcao-restrita
+      - acao: checkout
+        ramo: sec/correcao-restrita
+      - acao: commit
+        rotulo: "teste que explora a falha"
+      - acao: commit
+        rotulo: "correção na causa"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: sec/correcao-restrita
+        rotulo: "PR revisado em sigilo"
+        tag: "v1.4.2"
+      - acao: commit
+        rotulo: "aviso de segurança publicado"
 
 artefatos:
   - id: achado_de_seguranca
@@ -133,6 +155,11 @@ decisoes:
     papel: seguranca
     apoio: [dev]
     playbook: pb_sec_tri_t1
+    categorias_ferramenta: [cf_seguranca_de_codigo]
+    tecnicas:
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: "responde à pergunta-chave: Qual componente e qual versão estão afetados"
     status: rascunho
     publico: false
   - id: sec_tri_g1
@@ -169,7 +196,11 @@ decisoes:
     - tecnica: tec_cvss
       uso: obrigatoria
       porque: "a mesma régua de severidade para todos os achados"
+    - tecnica: tec_modelagem_de_ameacas
+      uso: recomendada
+      porque: "responde à pergunta-chave: O componente está exposto na internet"
     playbook: pb_sec_tri_t2
+    categorias_ferramenta: [cf_seguranca_de_codigo]
     status: rascunho
     publico: false
   - id: sec_tri_g2
@@ -276,6 +307,7 @@ decisoes:
       uso: recomendada
       porque: "desliga o recurso vulnerável sem novo deploy"
     playbook: pb_sec_con_t1
+    categorias_ferramenta: [cf_seguranca_de_codigo]
     status: rascunho
     publico: false
   - id: sec_con_e1
@@ -331,6 +363,7 @@ decisoes:
       uso: obrigatoria
       porque: "o teste de exploração protege contra a volta da vulnerabilidade"
     playbook: pb_sec_cor_t1
+    categorias_ferramenta: [cf_testes_automatizados]
     status: rascunho
     publico: false
   - id: sec_cor_t2
@@ -363,7 +396,11 @@ decisoes:
     - tecnica: tec_middleware
       uso: recomendada
       porque: "usar quando a correção altera o ponto do pipeline que aplica a decisão de autorização"
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: "responde à pergunta-chave: Outros serviços usam o mesmo componente vulnerável"
     playbook: pb_sec_cor_t2
+    categorias_ferramenta: [cf_seguranca_de_codigo]
     status: rascunho
     publico: false
   - id: sec_cor_e1
@@ -405,6 +442,11 @@ decisoes:
     apoio: [engenheiro_de_dados]
     consultado: [stakeholder]
     playbook: pb_sec_div_t1
+    categorias_ferramenta: [cf_observabilidade]
+    tecnicas:
+    - tecnica: tec_blast_radius
+      uso: recomendada
+      porque: "responde à pergunta-chave: Que dados pessoais, de quantas pessoas e por quanto tempo"
     status: rascunho
     publico: false
   - id: sec_div_g1
@@ -439,6 +481,7 @@ decisoes:
     apoio: [pm]
     consultado: [stakeholder]
     playbook: pb_sec_div_t2
+    sem_ferramenta: true
     status: rascunho
     publico: false
   - id: sec_div_t3
@@ -455,6 +498,7 @@ decisoes:
     papel: seguranca
     apoio: [tech_lead]
     playbook: pb_sec_div_t3
+    categorias_ferramenta: [cf_comunicacao_da_equipe]
     status: rascunho
     publico: false
   - id: sec_div_e1
@@ -929,31 +973,43 @@ celulas:
 
 perguntas:
   - id: pq_sec_tri_t1_1
+    responde_com: [tec_analise_de_dependencias]
+    registra_em: [achado_de_seguranca]
     texto: "Qual componente e qual versão estão afetados?"
     depende_de: [sec_tri_t1]
     status: rascunho
     publico: false
   - id: pq_sec_tri_t2_1
+    responde_com: [tec_modelagem_de_ameacas]
+    registra_em: [classificacao_de_risco]
     texto: "O componente está exposto na internet?"
     depende_de: [sec_tri_t2]
     status: rascunho
     publico: false
   - id: pq_sec_tri_t2_2
+    responde_com: [tec_cvss]
+    registra_em: [classificacao_de_risco]
     texto: "Existe exploração pública conhecida?"
     depende_de: [sec_tri_t2]
     status: rascunho
     publico: false
   - id: pq_sec_con_t1_1
+    responde_com: [tec_patch_virtual]
+    registra_em: [contencao_de_seguranca]
     texto: "Que medida reduz a exposição agora sem derrubar o serviço?"
     depende_de: [sec_con_t1]
     status: rascunho
     publico: false
   - id: pq_sec_cor_t2_1
+    responde_com: [tec_analise_de_dependencias]
+    registra_em: [codigo_da_correcao]
     texto: "Outros serviços usam o mesmo componente vulnerável?"
     depende_de: [sec_cor_t2]
     status: rascunho
     publico: false
   - id: pq_sec_div_t1_1
+    responde_com: [tec_blast_radius]
+    registra_em: [avaliacao_de_dados_pessoais]
     texto: "Que dados pessoais, de quantas pessoas e por quanto tempo?"
     depende_de: [sec_div_t1]
     status: rascunho

@@ -176,10 +176,19 @@ export function quebrarRotulo(valor: unknown, limite = LIMITE_LINHA_GATEWAY): st
   return linhas.length ? linhas : [''];
 }
 
+/**
+ * Whether the label of a Nó or a Subtarefa starts with its id. On by default (the goldens of tests/mermaid-parity and the guide notes
+ * keep it); the site turns it off, since the id stays in `data-id` and in the task panel (spec fluxo-de-demanda, 2.1).
+ */
+let idNoRotulo = true;
+export function mostrarIdNoRotulo(mostrar: boolean): void {
+  idNoRotulo = mostrar;
+}
+
 function rotuloNo(_ctx: Contexto, no: Item, indicadorSubtarefas = false): string {
   const texto = or(no.rotulo, no.id);
   const corpo = no.tipo === 'bifurcacao' ? quebrarRotulo(texto).map(escaparRotulo).join('<br/>') : escaparRotulo(texto);
-  const linhas = [`<small><b>${escaparRotulo(no.id)}</b></small>`, corpo];
+  const linhas = idNoRotulo ? [`<small><b>${escaparRotulo(no.id)}</b></small>`, corpo] : [corpo];
   const nSub = indicadorSubtarefas ? subtarefasDoNo(no).length : 0;
   if (nSub) linhas.push(`<i>▸ ${nSub} subtarefa${nSub > 1 ? 's' : ''}</i>`);
   if (no.tipo === 'fim' && truthy(no.retorno)) linhas.push(`<i>retorno: ${escaparRotulo(no.retorno)}</i>`);
@@ -204,7 +213,8 @@ function declaracaoSubtarefa(sub: Item, papeis: Map<string, string>): string {
   let selo = ROTULO_RESPONSAVEL[resp] ?? resp;
   if (truthy(sub.papel)) selo = papeis.get(String(sub.papel)) ?? String(sub.papel);
   const prefixo = truthy(sub.quando) ? '◆ ' : '';
-  const linhas = [`<small><b>${escaparRotulo(sub.id)}</b></small>`, prefixo + escaparRotulo(or(sub.rotulo, sub.id))];
+  const nome = prefixo + escaparRotulo(or(sub.rotulo, sub.id));
+  const linhas = idNoRotulo ? [`<small><b>${escaparRotulo(sub.id)}</b></small>`, nome] : [nome];
   if (selo) linhas.push(`<i>${escaparRotulo(selo)}</i>`);
   return `${sanitizarId(String(sub.id))}("${linhas.join('<br/>')}")`;
 }

@@ -17,14 +17,15 @@ async function abrirTarefa(page: Page) {
 
 test('com_set_t1 shows tool categories and practical guides as links, on an opaque modal', async ({ page }) => {
   await abrirTarefa(page);
-  await expect(secao(page, 'categorias').locator('a', { hasText: 'IDE e editor' })).toHaveAttribute('href', /cf_ide_e_editor/);
+  // In the task map (spec fluxo-de-demanda, 3) or, when the map does not show it, in the categories list.
+  await expect(dialogo(page).locator('a', { hasText: 'IDE e editor' }).first()).toHaveAttribute('href', /cf_ide_e_editor/);
   await expect(secao(page, 'guias').locator('a[href*="configurar_ide"]')).toBeVisible();
   await expect(dialogo(page)).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
 });
 
 test('a key question shows how to answer it and where to record it', async ({ page }) => {
   await abrirTarefa(page);
-  await secao(page, 'perguntas').locator('button[data-flow-item="pergunta"]', { hasText: 'só o acesso' }).click();
+  await secao(page, 'mapa').locator('button[data-flow-item="pergunta"]', { hasText: 'só o acesso' }).click();
   await expect(secao(page, 'como-responder').locator('a[href*="tec_menor_privilegio"]')).toBeVisible();
   await expect(secao(page, 'onde-registrar').locator('a[href*="ambiente_de_desenvolvimento"]')).toBeVisible();
 });
