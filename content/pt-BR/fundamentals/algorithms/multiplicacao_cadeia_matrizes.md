@@ -52,7 +52,6 @@ algoritmosRelacionados:
   - "[[fibonacci_memoizado|Fibonacci com memoização]]"
   - "[[mochila_0_1|Problema da mochila 0-1]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

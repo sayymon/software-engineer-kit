@@ -11,6 +11,8 @@ aliases:
 categorias:
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
   - "[[seguranca_nuvem|Segurança de nuvem]]"
+padroes:
+  - "[[guardrails_llm|Guardrails]]"
 funcionalidades:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
 casosDeUso:

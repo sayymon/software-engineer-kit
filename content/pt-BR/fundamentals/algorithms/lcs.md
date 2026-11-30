@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[distancia_de_edicao|Distância de edição]]"
   - "[[lis|Subsequência crescente mais longa (LIS)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

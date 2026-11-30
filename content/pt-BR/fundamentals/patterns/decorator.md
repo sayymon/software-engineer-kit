@@ -54,11 +54,6 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[revisao_de_codigo|Revisão de código]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:nestjs
-  - "[[spring_boot|Spring Boot]]"
-  - "[[angular|Angular]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

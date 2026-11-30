@@ -74,7 +74,6 @@ estruturasRelacionadas:
   - "[[fila|Fila]]"
   - "[[pilha|Pilha]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Janela deslizante em fluxos de eventos
   - Histórico recente com tamanho limitado

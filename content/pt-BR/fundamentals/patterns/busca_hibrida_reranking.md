@@ -54,14 +54,6 @@ casosDeUso:
   - "[[prototipacao_de_rag|Prototipação de RAG]]"
   - "[[geracao_de_embeddings_para_busca|Geração de embeddings para busca]]"
 variacoes: []
-ferramentas:
-  - tabela:cohere-rerank
-  - "[[pgvector|pgvector]]"
-  - tabela:qdrant
-  - tabela:weaviate
-  - tabela:milvus
-  - "[[llamaindex|LlamaIndex]]"
-  - tabela:haystack
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

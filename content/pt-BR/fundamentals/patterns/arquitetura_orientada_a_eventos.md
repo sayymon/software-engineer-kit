@@ -69,16 +69,6 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-eventbridge
-  - "[[rabbitmq|RabbitMQ]]"
-  - tabela:amazon-sns
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[nats|NATS]]"
-  - tabela:apache-pulsar
-  - tabela:amazon-kinesis
-  - tabela:apache-flink
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

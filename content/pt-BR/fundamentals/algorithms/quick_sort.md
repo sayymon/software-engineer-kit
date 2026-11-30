@@ -65,7 +65,6 @@ algoritmosRelacionados:
   - "[[radix_sort|Radix Sort]]"
 padroes:
   - "[[strategy|Strategy (GoF)]]"
-ferramentas: []
 implementacao:
   linguagemReferencia: Java
   versao: Java SE 21

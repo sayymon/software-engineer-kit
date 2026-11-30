@@ -10,6 +10,9 @@ aliases:
   - Casbin
 categorias:
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
+padroes:
+  - "[[abac|ABAC]]"
+  - "[[rbac|RBAC]]"
 funcionalidades: []
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"

@@ -9,6 +9,9 @@ aliases:
   - AutoGen
 categorias:
   - "[[prompts_agentes_repos|Prompts e agentes]]"
+padroes:
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

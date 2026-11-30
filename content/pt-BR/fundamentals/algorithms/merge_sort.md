@@ -64,7 +64,6 @@ algoritmosRelacionados:
   - "[[timsort|Timsort]]"
 padroes:
   - "[[competing_consumers|Competing Consumers]]"
-ferramentas: []
 implementacao:
   linguagemReferencia: Java
   versao: Java SE 21

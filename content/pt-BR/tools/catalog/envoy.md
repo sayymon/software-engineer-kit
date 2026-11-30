@@ -10,6 +10,18 @@ aliases:
 website: https://www.envoyproxy.io
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[bulkhead|Bulkhead]]"
+  - "[[circuit_breaker|Circuit Breaker]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[retry_backoff_exponencial|Retry com Backoff Exponencial]]"
+  - "[[service_mesh|Service Mesh]]"
+  - "[[sidecar|Sidecar]]"
+  - "[[strangler_fig|Strangler Fig]]"
+  - "[[timeout|Timeout]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

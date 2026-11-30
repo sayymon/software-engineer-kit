@@ -62,16 +62,6 @@ casosDeUso:
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 variacoes: []
-ferramentas:
-  - "[[crewai|CrewAI]]"
-  - "[[autogen|AutoGen]]"
-  - "[[langgraph|LangGraph]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - tabela:openai-agents-sdk
-  - "[[kiro_ide|Kiro-IDE]]"
-  - "[[kiro_crew|Kiro Crew]]"
-  - tabela:strands-agents
-  - tabela:koog
 notaCompleta:
   - "[[sistemas_multiagentes|Sistemas Multiagentes]]"
 dataVerificacao: 2026-11-22

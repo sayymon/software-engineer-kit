@@ -9,6 +9,27 @@ aliases:
   - Spring Boot
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[abstract_factory|Abstract Factory]]"
+  - "[[adapter|Adapter]]"
+  - "[[anti_corruption_layer|Anti-Corruption Layer]]"
+  - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
+  - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
+  - "[[bridge|Bridge]]"
+  - "[[builder|Builder]]"
+  - "[[circuit_breaker|Circuit Breaker]]"
+  - "[[clean_architecture|Clean Architecture]]"
+  - "[[decorator|Decorator]]"
+  - "[[facade|Facade]]"
+  - "[[factory_method|Factory Method]]"
+  - "[[iterator|Iterator]]"
+  - "[[microservices|Microservices]]"
+  - "[[monolito_modular|Monolito Modular]]"
+  - "[[proxy|Proxy]]"
+  - "[[singleton|Singleton]]"
+  - "[[strategy|Strategy]]"
+  - "[[template_method|Template Method]]"
+  - "[[visitor|Visitor]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

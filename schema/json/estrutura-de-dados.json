@@ -257,13 +257,6 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
-    "ferramentas": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-      }
-    },
     "implementacao": {
       "type": "object",
       "properties": {

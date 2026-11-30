@@ -51,9 +51,6 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
 variacoes: []
-ferramentas:
-  - "[[react|React]]"
-  - "[[svelte|Svelte]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

@@ -53,10 +53,6 @@ casosDeUso:
   - "[[documentacao_de_software|Documentação de software]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
-ferramentas:
-  - "[[laravel|Laravel]]"
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:retrofit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

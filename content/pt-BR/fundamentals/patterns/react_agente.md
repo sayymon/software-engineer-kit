@@ -56,17 +56,6 @@ casosDeUso:
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[langchain|LangChain]]"
-  - tabela:openai-agents-sdk
-  - "[[adk_agent_development_kit|ADK]]"
-  - "[[crewai|CrewAI]]"
-  - "[[claude_code|Claude-Code]]"
-  - tabela:strands-agents
-  - tabela:koog
-  - tabela:pydantic-ai
-  - tabela:mastra
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

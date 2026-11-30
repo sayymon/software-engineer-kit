@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[algoritmo_z|Algoritmo Z]]"
   - "[[rabin_karp|Rabin-Karp]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

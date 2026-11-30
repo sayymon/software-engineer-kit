@@ -13,6 +13,11 @@ categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
+padroes:
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[react_agente|ReAct]]"
 funcionalidades:
   - "[[multiagente|Multiagente]]"
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"

@@ -64,14 +64,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[temporal|Temporal]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - tabela:camunda
-  - tabela:openai-agents-sdk
-  - "[[kiro_cli|Kiro CLI]]"
-  - "[[kiro_crew|Kiro Crew]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

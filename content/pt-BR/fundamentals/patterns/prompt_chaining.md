@@ -61,12 +61,6 @@ casosDeUso:
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
 variacoes: []
-ferramentas:
-  - "[[langchain|LangChain]]"
-  - "[[langgraph|LangGraph]]"
-  - tabela:dspy
-  - tabela:vercel-ai-sdk
-  - tabela:semantic-kernel
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

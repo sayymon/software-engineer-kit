@@ -14,6 +14,11 @@ categorias:
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[framework_agentes|Framework de agentes]]"
+padroes:
+  - "[[agentic_rag|Agentic RAG]]"
+  - "[[busca_hibrida_reranking|Busca Híbrida e Reranking]]"
+  - "[[graphrag|GraphRAG]]"
+  - "[[rag|RAG]]"
 funcionalidades:
   - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
   - "[[geracao_de_embeddings|Geração de embeddings]]"

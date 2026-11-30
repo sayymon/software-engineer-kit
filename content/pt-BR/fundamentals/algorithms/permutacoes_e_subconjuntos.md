@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[n_rainhas|N-rainhas]]"
   - "[[soma_de_subconjuntos|Soma de subconjuntos]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

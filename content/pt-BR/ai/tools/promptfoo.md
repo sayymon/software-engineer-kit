@@ -10,6 +10,10 @@ aliases:
   - Promptfoo
 categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
+padroes:
+  - "[[evaluator_optimizer|Evaluator-Optimizer]]"
+  - "[[llm_as_judge|LLM-as-Judge]]"
+  - "[[reflection|Reflection]]"
 funcionalidades:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"

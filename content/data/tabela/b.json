@@ -2209,7 +2209,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mensageria global assíncrona do Google Cloud."
+    "nota": "Mensageria global assíncrona do Google Cloud.",
+    "padroes": [
+      "publish_subscribe"
+    ]
   },
   {
     "id": "redpanda",
@@ -2247,7 +2250,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Streaming compatível com Kafka escrito em C++, com edição comunitária."
+    "nota": "Streaming compatível com Kafka escrito em C++, com edição comunitária.",
+    "padroes": [
+      "backpressure",
+      "event_carried_state_transfer"
+    ]
   },
   {
     "id": "azure-event-hubs",

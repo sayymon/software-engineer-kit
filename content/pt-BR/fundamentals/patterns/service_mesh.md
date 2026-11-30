@@ -64,13 +64,6 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[istio|Istio]]"
-  - tabela:linkerd
-  - "[[envoy|Envoy]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[opentelemetry|OpenTelemetry]]"
-  - tabela:dapr
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

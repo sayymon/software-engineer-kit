@@ -62,13 +62,6 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 variacoes: []
-ferramentas:
-  - tabela:litellm
-  - tabela:openrouter
-  - tabela:portkey
-  - "[[langgraph|LangGraph]]"
-  - "[[jev|Jev]]"
-  - "[[laya|Laya]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

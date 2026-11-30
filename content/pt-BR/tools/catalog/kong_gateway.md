@@ -10,6 +10,12 @@ aliases:
   - Kong Gateway
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[backend_for_frontend|Backend for Frontend]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[strangler_fig|Strangler Fig]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

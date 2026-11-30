@@ -12,6 +12,11 @@ categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[terminal_produtividade_local|Terminal e produtividade local]]"
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
+padroes:
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[react_agente|ReAct]]"
+  - "[[reflection|Reflection]]"
 funcionalidades:
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[edicao_de_codebase|Edição de codebase]]"

@@ -9,6 +9,11 @@ aliases:
   - Svelte
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
+padroes:
+  - "[[composite|Composite]]"
+  - "[[flyweight|Flyweight]]"
+  - "[[observer|Observer]]"
+  - "[[prototype|Prototype]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

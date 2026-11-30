@@ -62,13 +62,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 variacoes: []
-ferramentas:
-  - "[[amazon_bedrock_guardrails|Amazon Bedrock Guardrails]]"
-  - tabela:guardrails-ai
-  - tabela:nemo-guardrails
-  - tabela:llm-guard
-  - tabela:llama-guard
-  - tabela:lakera-guard
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

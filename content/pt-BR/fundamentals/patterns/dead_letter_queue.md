@@ -64,12 +64,6 @@ casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-sns
-  - tabela:apache-pulsar
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

@@ -57,15 +57,6 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[bullmq|BullMQ]]"
-  - tabela:celery
-  - tabela:sidekiq
-  - tabela:apache-activemq
-  - tabela:amazon-mq
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

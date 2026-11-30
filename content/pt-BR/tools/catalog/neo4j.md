@@ -10,6 +10,13 @@ aliases:
   - Neo4j
 categorias:
   - "[[banco_grafos|Banco de grafos]]"
+padroes:
+  - "[[graphrag|GraphRAG]]"
+estruturasDeDados:
+  - "[[grafo|Grafo]]"
+algoritmos:
+  - "[[bfs|Busca em largura (BFS)]]"
+  - "[[dijkstra|Algoritmo de Dijkstra]]"
 funcionalidades: []
 casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"

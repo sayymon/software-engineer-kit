@@ -57,11 +57,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes: []
-ferramentas:
-  - "[[spring_security|Spring Security]]"
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:nestjs
-  - "[[express|Express]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

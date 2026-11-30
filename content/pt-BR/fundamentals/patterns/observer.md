@@ -57,12 +57,6 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - "[[rxjs|RxJS]]"
-  - tabela:mobx
-  - "[[zustand|Zustand]]"
-  - "[[angular|Angular]]"
-  - "[[svelte|Svelte]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

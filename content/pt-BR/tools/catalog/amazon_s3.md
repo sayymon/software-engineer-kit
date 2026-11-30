@@ -10,6 +10,8 @@ aliases:
   - Amazon S3
 categorias:
   - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+padroes:
+  - "[[claim_check|Claim Check]]"
 funcionalidades: []
 casosDeUso:
   - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"

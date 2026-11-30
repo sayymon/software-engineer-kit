@@ -10,6 +10,9 @@ aliases:
   - BullMQ
 categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
+padroes:
+  - "[[command|Command]]"
+  - "[[competing_consumers|Competing Consumers]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

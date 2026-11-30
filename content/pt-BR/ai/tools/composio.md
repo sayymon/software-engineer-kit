@@ -11,6 +11,8 @@ aliases:
 categorias:
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+padroes:
+  - "[[tool_use|Tool Use]]"
 funcionalidades:
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[mcp|MCP]]"

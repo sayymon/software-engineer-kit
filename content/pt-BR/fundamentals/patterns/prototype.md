@@ -54,10 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes: []
-ferramentas:
-  - "[[react|React]]"
-  - "[[svelte|Svelte]]"
-  - "[[zustand|Zustand]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

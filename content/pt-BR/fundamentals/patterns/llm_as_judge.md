@@ -56,13 +56,6 @@ casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
 variacoes: []
-ferramentas:
-  - "[[promptfoo|Promptfoo]]"
-  - tabela:ragas
-  - tabela:langsmith
-  - tabela:arize-phoenix
-  - "[[langfuse|LangFuse]]"
-  - tabela:dspy
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

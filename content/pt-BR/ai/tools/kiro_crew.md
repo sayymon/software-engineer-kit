@@ -10,6 +10,11 @@ aliases:
   - Kiro Crew
 categorias:
   - "[[agente_codigo|Agente de código]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
 funcionalidades:
   - "[[multiagente|Multiagente]]"
   - "[[automacao_de_workflow|Automação de workflow]]"

@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[dfs|Busca em profundidade (DFS)]]"
   - "[[ordenacao_topologica|Ordenação topológica]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

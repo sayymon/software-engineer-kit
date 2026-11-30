@@ -11,6 +11,12 @@ website: https://aws.amazon.com/api-gateway/
 categorias:
 - '[[seguranca_nuvem|Segurança de nuvem]]'
 - '[[gateway_api_service_mesh|Gateway de API e service mesh]]'
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[strangler_fig|Strangler Fig]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

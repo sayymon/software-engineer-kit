@@ -62,7 +62,6 @@ algoritmosRelacionados:
   - "[[n_rainhas|N-rainhas]]"
   - "[[ordenacao_topologica|Ordenação topológica]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

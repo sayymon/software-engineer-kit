@@ -54,11 +54,6 @@ casosDeUso:
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[spring_security|Spring Security]]"
-  - tabela:retrofit
-  - "[[nginx|NGINX]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

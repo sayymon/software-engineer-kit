@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[dijkstra|Algoritmo de Dijkstra]]"
   - "[[kruskal|Algoritmo de Kruskal]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

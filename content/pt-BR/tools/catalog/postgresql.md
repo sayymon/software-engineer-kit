@@ -10,6 +10,16 @@ aliases:
   - PostgreSQL
 categorias:
   - "[[banco_relacional|Banco relacional]]"
+padroes:
+  - "[[cache_aside|Cache-aside]]"
+  - "[[cqrs|CQRS]]"
+  - "[[database_per_service|Database per Service]]"
+  - "[[event_sourcing|Event Sourcing]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[sharding|Sharding]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
+estruturasDeDados:
+  - "[[b_tree|B-tree]]"
 funcionalidades: []
 casosDeUso:
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"

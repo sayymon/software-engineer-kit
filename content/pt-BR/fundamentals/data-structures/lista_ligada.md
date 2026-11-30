@@ -87,7 +87,6 @@ estruturasRelacionadas:
 padroes:
   - "[[iterator|Iterator (GoF)]]"
   - "[[composite|Composite (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Cadeias de colisão em tabelas hash
   - Listas de adjacência de grafos

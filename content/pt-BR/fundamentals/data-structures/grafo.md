@@ -92,8 +92,6 @@ estruturasRelacionadas:
 padroes:
   - "[[orchestrator_workers|Orchestrator-Workers]]"
   - "[[graphrag|GraphRAG]]"
-ferramentas:
-  - "[[neo4j|Neo4j]]"
 exemplosDeUso:
   - Redes sociais e recomendação
   - Roteamento e logística

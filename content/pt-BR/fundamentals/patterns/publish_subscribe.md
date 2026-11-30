@@ -65,16 +65,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-sns
-  - tabela:google-pubsub
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[nats|NATS]]"
-  - tabela:amazon-eventbridge
-  - tabela:apache-pulsar
-  - tabela:azure-service-bus
-  - tabela:apache-activemq
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

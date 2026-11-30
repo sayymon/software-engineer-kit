@@ -75,8 +75,6 @@ estruturasRelacionadas:
   - "[[lista_ligada|Lista ligada]]"
 padroes:
   - "[[sharding|Sharding]]"
-ferramentas:
-  - "[[redis|Redis (ferramenta)]]"
 exemplosDeUso:
   - Conjuntos ordenados em armazenamentos chave-valor
   - Mapas ordenados concorrentes

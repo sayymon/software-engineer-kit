@@ -53,10 +53,6 @@ casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes: []
-ferramentas:
-  - tabela:redux-toolkit
-  - "[[zustand|Zustand]]"
-  - tabela:mobx
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

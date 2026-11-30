@@ -82,7 +82,6 @@ estruturasRelacionadas:
   - "[[pilha|Pilha]]"
   - "[[tabela_hash|Tabela hash]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Acúmulo de resultados de consultas
   - Buffers de leitura de tamanho desconhecido

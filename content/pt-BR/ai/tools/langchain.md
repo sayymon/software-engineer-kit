@@ -13,6 +13,17 @@ categorias:
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[framework_agentes|Framework de agentes]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
+padroes:
+  - "[[agentic_rag|Agentic RAG]]"
+  - "[[graphrag|GraphRAG]]"
+  - "[[parallelization_llm|Parallelization]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[prompt_chaining|Prompt Chaining]]"
+  - "[[rag|RAG]]"
+  - "[[react_agente|ReAct]]"
+  - "[[reflection|Reflection]]"
+  - "[[structured_output|Structured Output]]"
+  - "[[tool_use|Tool Use]]"
 funcionalidades:
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"
   - "[[tool_use_funcionalidade|Tool use]]"

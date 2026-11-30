@@ -65,14 +65,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes: []
-ferramentas:
-  - "[[kong_gateway|Kong Gateway]]"
-  - "[[nginx|NGINX]]"
-  - "[[envoy|Envoy]]"
-  - "[[redis|Redis (ferramenta)]]"
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
-  - tabela:resilience4j
-  - tabela:apache-apisix
 notaCompleta:
   - "[[rate_limiting|Rate Limiting]]"
 dataVerificacao: 2026-11-22

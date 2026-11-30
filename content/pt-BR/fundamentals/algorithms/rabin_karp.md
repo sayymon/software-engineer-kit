@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[kmp|Algoritmo KMP]]"
   - "[[boyer_moore_horspool|Boyer-Moore-Horspool]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

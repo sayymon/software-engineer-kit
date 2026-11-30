@@ -52,10 +52,6 @@ casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:nestjs
-  - "[[django|Django]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

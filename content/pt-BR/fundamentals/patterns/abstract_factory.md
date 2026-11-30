@@ -54,10 +54,6 @@ casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[angular|Angular]]"
-  - "[[react|React]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

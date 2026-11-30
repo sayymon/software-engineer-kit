@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[busca_binaria|Busca binária]]"
   - "[[busca_exponencial|Busca exponencial]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

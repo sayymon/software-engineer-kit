@@ -9,6 +9,11 @@ aliases:
   - React
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
+padroes:
+  - "[[abstract_factory|Abstract Factory]]"
+  - "[[composite|Composite]]"
+  - "[[flyweight|Flyweight]]"
+  - "[[prototype|Prototype]]"
 funcionalidades: []
 casosDeUso:
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"

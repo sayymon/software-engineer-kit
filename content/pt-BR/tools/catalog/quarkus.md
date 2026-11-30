@@ -9,6 +9,9 @@ aliases:
   - Quarkus
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
+  - "[[microservices|Microservices]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

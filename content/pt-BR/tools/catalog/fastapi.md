@@ -9,6 +9,8 @@ aliases:
   - FastAPI
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[clean_architecture|Clean Architecture]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

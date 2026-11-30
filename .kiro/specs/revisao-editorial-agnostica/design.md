@@ -49,6 +49,8 @@ Pares em campos, do abstrato para o concreto, e quantos o lado concreto já decl
 - Casos de uso e padrões precisavam de campo: a linha de tabela ganhou `casosDeUso` e `padroes`, a ferramenta ganhou `padroes`, e a página mostra as linhas que a declaram. O check `links` valida o alvo.
 - As linhas ainda não entram nas arestas do ecossistema 3D nem na contagem de "Referenciado por" das notas; aparecem em um bloco próprio.
 
+Tarefa 4 (2026-11-30): 466 pares de padrões, algoritmos e estruturas de dados migrados para 63 notas concretas e 92 linhas, sem perda. A ferramenta ganhou também `algoritmos` e `estruturasDeDados`, e o modelo ganhou `padroes`.
+
 ## Em aberto para a tarefa 5
 
 Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.

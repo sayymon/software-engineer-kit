@@ -61,16 +61,6 @@ casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[crewai|CrewAI]]"
-  - "[[autogen|AutoGen]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - "[[claude_code|Claude-Code]]"
-  - tabela:openai-agents-sdk
-  - "[[kiro_crew|Kiro Crew]]"
-  - tabela:strands-agents
-  - tabela:embabel
 notaCompleta:
   - "[[sistemas_multiagentes|Sistemas Multiagentes]]"
 dataVerificacao: 2026-11-22

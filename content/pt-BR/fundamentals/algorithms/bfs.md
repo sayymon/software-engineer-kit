@@ -62,8 +62,6 @@ algoritmosRelacionados:
   - "[[edmonds_karp|Fluxo máximo (Edmonds-Karp)]]"
 padroes:
   - "[[iterator|Iterator (GoF)]]"
-ferramentas:
-  - "[[neo4j|Neo4j]]"
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

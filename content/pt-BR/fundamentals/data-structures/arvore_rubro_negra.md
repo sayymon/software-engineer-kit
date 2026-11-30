@@ -82,7 +82,6 @@ estruturasRelacionadas:
   - "[[tabela_hash|Tabela hash]]"
 padroes:
   - "[[iterator|Iterator (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Mapas ordenados de uso geral em bibliotecas padrão
   - Agendamento por chave de tempo em memória

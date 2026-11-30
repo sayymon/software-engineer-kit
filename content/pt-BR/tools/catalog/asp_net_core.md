@@ -10,6 +10,14 @@ aliases:
   - ASP.NET Core
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
+  - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
+  - "[[chain_of_responsibility|Chain of Responsibility]]"
+  - "[[clean_architecture|Clean Architecture]]"
+  - "[[middleware|Middleware]]"
+  - "[[singleton|Singleton]]"
+  - "[[template_method|Template Method]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

@@ -61,15 +61,6 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
-ferramentas:
-  - tabela:instructor
-  - "[[pydantic|Pydantic]]"
-  - "[[zod|Zod]]"
-  - tabela:vercel-ai-sdk
-  - "[[langchain|LangChain]]"
-  - tabela:pydantic-ai
-  - tabela:spring-ai
-  - tabela:langchain4j
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

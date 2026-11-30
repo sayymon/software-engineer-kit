@@ -62,12 +62,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

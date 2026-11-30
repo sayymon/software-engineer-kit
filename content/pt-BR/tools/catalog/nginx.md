@@ -10,6 +10,14 @@ aliases:
 website: https://nginx.org
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[proxy|Proxy]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[strangler_fig|Strangler Fig]]"
+  - "[[timeout|Timeout]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

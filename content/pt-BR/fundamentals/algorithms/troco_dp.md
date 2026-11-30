@@ -52,7 +52,6 @@ algoritmosRelacionados:
   - "[[mochila_0_1|Problema da mochila 0-1]]"
   - "[[troco_guloso|Troco guloso]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

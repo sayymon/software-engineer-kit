@@ -8,7 +8,6 @@ import {
   conceitualShape,
   text,
   tradeoffs,
-  wikilinkOrRow,
   wikilinks,
 } from './common';
 
@@ -25,7 +24,6 @@ export const Padrao = z.strictObject({
   padroes: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
   variacoes: z.array(z.string()).optional(),
-  ferramentas: z.array(wikilinkOrRow).optional(),
   notaCompleta: wikilinks.optional(),
 });
 export const PADRAO_TRANSLATABLE = [...CONCEITUAL_TRANSLATABLE, 'subfamilia', 'problema', 'tradeoffs', 'consequencias'] as const;
@@ -70,7 +68,6 @@ export const Algoritmo = z.strictObject({
   estruturasDeDados: wikilinks.optional(),
   algoritmosRelacionados: wikilinks.optional(),
   padroes: wikilinks.optional(),
-  ferramentas: z.array(wikilinkOrRow).optional(),
   implementacao: implementacao.optional(),
 });
 export const ALGORITMO_TRANSLATABLE = [
@@ -100,7 +97,6 @@ export const EstruturaDeDados = z.strictObject({
   estruturasRelacionadas: wikilinks.optional(),
   algoritmosRelacionados: wikilinks.optional(),
   padroes: wikilinks.optional(),
-  ferramentas: z.array(wikilinkOrRow).optional(),
   implementacao: implementacao.optional(),
 });
 export const ESTRUTURA_TRANSLATABLE = [...CONCEITUAL_TRANSLATABLE, 'propriedades', 'tradeoffs', 'casosDeBorda', 'exemplosDeUso'] as const;

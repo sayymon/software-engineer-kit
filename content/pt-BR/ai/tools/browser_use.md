@@ -10,6 +10,8 @@ aliases:
   - Browser Use
 categorias:
   - "[[agentes_computador_navegador|Agentes que usam computador e navegador]]"
+padroes:
+  - "[[tool_use|Tool Use]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

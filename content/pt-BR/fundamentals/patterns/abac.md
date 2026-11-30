@@ -43,8 +43,6 @@ padroes:
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 variacoes: []
-ferramentas:
-  - "[[casbin|Casbin]]"
 notaCompleta:
   - "[[abac|ABAC]]"
 dataVerificacao: 2026-11-22

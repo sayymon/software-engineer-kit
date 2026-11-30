@@ -52,11 +52,6 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[zod|Zod]]"
-  - "[[pydantic|Pydantic]]"
-  - tabela:lombok
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

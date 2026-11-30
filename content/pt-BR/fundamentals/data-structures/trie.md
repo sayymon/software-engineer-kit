@@ -82,8 +82,6 @@ estruturasRelacionadas:
   - "[[tabela_hash|Tabela hash]]"
 padroes:
   - "[[flyweight|Flyweight (GoF)]]"
-ferramentas:
-  - "[[opensearch|OpenSearch]]"
 exemplosDeUso:
   - Autocompletar e busca por prefixo
   - Roteamento por prefixo mais longo

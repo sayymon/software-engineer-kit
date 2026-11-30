@@ -10,6 +10,11 @@ aliases:
   - Spring Security
 categorias:
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
+padroes:
+  - "[[chain_of_responsibility|Chain of Responsibility]]"
+  - "[[middleware|Middleware]]"
+  - "[[proxy|Proxy]]"
+  - "[[strategy|Strategy]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

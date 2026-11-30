@@ -33,7 +33,7 @@ type Spec = { facts: string[]; rels: string[] };
 export const SPEC: Record<string, Spec> = {
   ferramenta: {
     facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'precoUSD', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
-    rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'modelos'],
+    rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'algoritmos', 'estruturasDeDados', 'modelos'],
   },
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'] },
   'caso-de-uso': {
@@ -43,21 +43,21 @@ export const SPEC: Record<string, Spec> = {
   empresa: { facts: ['setor', 'website', 'sede'], rels: ['ferramentas', 'modelos'] },
   modelo: {
     facts: ['familia', 'empresa', 'lancamento', 'status', 'idModeloApi', 'contextoTokens', 'saidaMaxTokens', 'modalidadesEntrada', 'modalidadesSaida', 'precoEntradaUSD', 'precoSaidaUSD', 'precoCacheUSD', 'licenca', 'disponibilidade', 'fontePreco', 'dataVerificacao'],
-    rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'benchmarks'],
+    rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'benchmarks'],
   },
   benchmark: {
     facts: ['area', 'avalia', 'metodo', 'metrica', 'escala', 'limitacoes', 'saturacao', 'contaminacao', 'mantenedor', 'website'],
     rels: ['funcionalidadesMedidas', 'casosDeUso', 'modelosAvaliados'],
   },
   funcionalidade: { facts: [], rels: [] },
-  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroes', 'casosDeUso', 'ferramentas', 'notaCompleta'] },
+  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroes', 'casosDeUso', 'notaCompleta'] },
   algoritmo: {
     facts: ['area', 'subarea', 'classeDoAlgoritmo', 'entrada', 'saida'],
-    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes', 'ferramentas'],
+    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes'],
   },
   'estrutura-de-dados': {
     facts: ['familia', 'memoria'],
-    rels: ['estruturasRelacionadas', 'algoritmosRelacionados', 'padroes', 'ferramentas'],
+    rels: ['estruturasRelacionadas', 'algoritmosRelacionados', 'padroes'],
   },
   stack: { facts: ['dominio', 'subdominio', 'linguagens'], rels: ['categorias', 'padroes', 'casosDeUso', 'ferramentas'] },
   'guia-pratico': {

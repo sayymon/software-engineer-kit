@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[heap_sort|Heap Sort]]"
   - "[[insertion_sort|Insertion Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

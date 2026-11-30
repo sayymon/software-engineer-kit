@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[merge_sort|Merge Sort]]"
   - "[[quickselect|Quickselect]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

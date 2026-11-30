@@ -64,13 +64,6 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:spring-modulith
-  - tabela:archunit
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:nestjs
-  - "[[django|Django]]"
-  - "[[laravel|Laravel]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

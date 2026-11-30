@@ -9,6 +9,13 @@ aliases:
   - Angular
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
+padroes:
+  - "[[abstract_factory|Abstract Factory]]"
+  - "[[bridge|Bridge]]"
+  - "[[composite|Composite]]"
+  - "[[decorator|Decorator]]"
+  - "[[mediator|Mediator]]"
+  - "[[observer|Observer]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

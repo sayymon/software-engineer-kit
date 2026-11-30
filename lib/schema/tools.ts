@@ -26,6 +26,8 @@ export const Ferramenta = z.strictObject({
   funcionalidades: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
   padroes: wikilinks.optional(),
+  algoritmos: wikilinks.optional(),
+  estruturasDeDados: wikilinks.optional(),
   modelos: wikilinks.optional(),
   modeloContratacao: vocab.optional(),
   precoUSD: numberOrUnverified.optional(),
@@ -134,6 +136,7 @@ export const Modelo = z.strictObject({
   categorias: wikilinks.optional(),
   funcionalidades: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
+  padroes: wikilinks.optional(),
   benchmarks: wikilinks.optional(),
   fontePreco: z.string().optional(),
 });

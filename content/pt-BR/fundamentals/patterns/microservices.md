@@ -68,16 +68,6 @@ casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes: []
-ferramentas:
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[spring_boot|Spring Boot]]"
-  - "[[quarkus|Quarkus]]"
-  - "[[micronaut|Micronaut]]"
-  - tabela:dapr
-  - "[[istio|Istio]]"
-  - "[[opentelemetry|OpenTelemetry]]"
-  - tabela:dropwizard
-  - tabela:open-liberty
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

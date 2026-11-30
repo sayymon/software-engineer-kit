@@ -10,6 +10,9 @@ aliases:
 categorias:
   - "[[ide_ia|IDE com IA]]"
   - "[[agente_codigo|Agente de código]]"
+padroes:
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
 funcionalidades:
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[edicao_de_codebase|Edição de codebase]]"

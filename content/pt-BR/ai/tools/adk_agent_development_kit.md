@@ -13,6 +13,13 @@ aliases:
 categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[react_agente|ReAct]]"
 funcionalidades:
   - "[[multiagente|Multiagente]]"
   - "[[tool_use_funcionalidade|Tool use]]"
