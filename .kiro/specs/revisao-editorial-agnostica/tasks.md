@@ -6,7 +6,7 @@ Um PR por fase.
 
 ## Fase 1: limpeza textual
 - [x] 1. Check de travessões e emojis, remoção por script _(R4.1)_
-- [ ] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
+- [x] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
 
 ## Fase 2: inversão
 - [ ] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_

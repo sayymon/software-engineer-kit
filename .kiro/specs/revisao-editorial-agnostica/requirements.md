@@ -20,6 +20,8 @@ Medida em 2026-11-29, só por wikilink e `tabela:`: 155 de 156 categorias, 83 de
 
 Medida em 2026-11-30: 12 travessões em 10 arquivos; cerca de 8 mil emojis ou símbolos em 1592 arquivos (contagem ampla). Preço numérico em 417 de 547 notas de ferramenta (346 iguais a zero) e preço verificado em 712 de 1092 linhas de tabela (629 gratuitas), com 56 unidades em texto livre.
 
+Medida em 2026-11-30 pelo check `nivel` e por `npm run relatorio:nivel`: 7250 referências fora do nível em 397 notas (4617 em casos de uso, 1970 em categorias, 458 em padrões, 196 em guias) e 1725 nomes sem link como candidatos, com falsos positivos esperados.
+
 ## Requirements
 
 ### Requirement 1: Medir e impedir regressão
