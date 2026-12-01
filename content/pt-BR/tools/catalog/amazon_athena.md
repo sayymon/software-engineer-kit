@@ -37,6 +37,10 @@ fontePreco: https://aws.amazon.com/athena/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse
+destaques:
+  - categoria: warehouse_lakehouse
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Amazon Athena
 ## Informações Básicas

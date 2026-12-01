@@ -37,6 +37,13 @@ fontePreco: https://github.com/hashicorp/terraform
 tags:
   - ferramenta
   - infraestrutura-como-codigo
+destaques:
+  - categoria: infraestrutura_como_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: infraestrutura_como_codigo
+    nivel: essencial
+    criterio: não verificado
 ---
 # Terraform
 ## Informações Básicas

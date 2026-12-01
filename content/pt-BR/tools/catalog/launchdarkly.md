@@ -34,6 +34,10 @@ fontePreco: https://launchdarkly.com/pricing/
 tags:
   - ferramenta
   - feature-flags-experimentacao
+destaques:
+  - categoria: feature_flags_experimentacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # LaunchDarkly
 ## Informações Básicas

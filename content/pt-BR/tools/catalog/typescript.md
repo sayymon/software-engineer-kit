@@ -44,6 +44,13 @@ tags:
   - ferramenta
   - linguagem
   - typescript
+destaques:
+  - categoria: linguagens_programacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: linguagens_programacao
+    nivel: essencial
+    criterio: não verificado
 ---
 # TypeScript
 ## Informações Básicas

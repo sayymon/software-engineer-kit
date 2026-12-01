@@ -35,6 +35,10 @@ licenca:
 tags:
   - ferramenta
   - roadmaps-aprendizado
+destaques:
+  - categoria: roadmaps_aprendizado
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # JavaScript Algorithms
 ## Informações Básicas

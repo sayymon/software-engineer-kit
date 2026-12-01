@@ -38,6 +38,10 @@ fontePreco: https://aws.amazon.com/secrets-manager/pricing/
 tags:
   - ferramenta
   - senhas-segredos
+destaques:
+  - categoria: senhas_segredos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # AWS Secrets Manager
 ## Informações Básicas

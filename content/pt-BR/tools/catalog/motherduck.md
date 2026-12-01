@@ -37,6 +37,10 @@ fontePreco: https://motherduck.com/product/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse
+destaques:
+  - categoria: warehouse_lakehouse
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # MotherDuck
 ## Informações Básicas

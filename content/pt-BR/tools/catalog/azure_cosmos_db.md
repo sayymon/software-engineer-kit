@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - banco-documentos
+destaques:
+  - categoria: banco_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Azure Cosmos DB
 ## Informações Básicas

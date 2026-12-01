@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - rh-folha
+destaques:
+  - categoria: rh_folha
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Workday HCM
 ## Informações Básicas

@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - fiscal-contabilidade-brasil
+destaques:
+  - categoria: fiscal_contabilidade_brasil
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # eNotas (ferramenta)
 ## Informações Básicas

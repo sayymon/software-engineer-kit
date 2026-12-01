@@ -46,6 +46,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - mensageria-streaming
+destaques:
+  - categoria: mensageria_streaming
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Amazon SQS
 ## Informações Básicas

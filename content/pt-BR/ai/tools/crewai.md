@@ -61,6 +61,10 @@ tags:
   - multiagentes
   - roles
   - tasks
+destaques:
+  - categoria: prompts_agentes_repos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # CrewAI
 

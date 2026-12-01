@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-nuvem-infraestrutura
+destaques:
+  - categoria: mcp_nuvem_infraestrutura
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Google Cloud MCP
 ## Informações Básicas

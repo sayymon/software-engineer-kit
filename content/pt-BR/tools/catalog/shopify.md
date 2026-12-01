@@ -40,6 +40,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ecommerce-lojas
+destaques:
+  - categoria: ecommerce_lojas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ecommerce_lojas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Shopify
 ## Informações Básicas

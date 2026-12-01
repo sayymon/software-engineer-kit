@@ -37,6 +37,13 @@ licenca:
 tags:
   - ferramenta
   - estado-dados-cliente
+destaques:
+  - categoria: estado_dados_cliente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: estado_dados_cliente
+    nivel: essencial
+    criterio: não verificado
 ---
 # TanStack Query
 ## Informações Básicas

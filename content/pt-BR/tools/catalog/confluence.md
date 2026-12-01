@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - wiki-base-conhecimento
+destaques:
+  - categoria: wiki_base_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Confluence (ferramenta)
 ## Informações Básicas

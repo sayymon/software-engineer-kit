@@ -44,6 +44,10 @@ licenca:
 tags:
   - ferramenta
   - desktop
+destaques:
+  - categoria: frameworks_desktop
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Qt
 ## Informações Básicas

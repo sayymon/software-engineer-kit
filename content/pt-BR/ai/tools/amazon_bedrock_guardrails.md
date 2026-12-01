@@ -45,6 +45,10 @@ tags:
   - ia
   - guardrails
   - seguranca
+destaques:
+  - categoria: guardrails_seguranca_llm
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon Bedrock Guardrails
 ## Informações Básicas

@@ -37,6 +37,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - carro
+destaques:
+  - categoria: carro
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Torque Pro
 ## Informações Básicas

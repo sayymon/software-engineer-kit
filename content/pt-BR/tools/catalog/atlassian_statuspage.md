@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - status-incidentes
+destaques:
+  - categoria: status_incidentes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Atlassian Statuspage
 ## Informações Básicas

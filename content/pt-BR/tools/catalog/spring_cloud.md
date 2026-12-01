@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - backend-java-kotlin
+destaques:
+  - categoria: frameworks_backend
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Spring Cloud
 ## Informações Básicas

@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - validacao-schemas
+destaques:
+  - categoria: validacao_schemas
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # TypeBox
 ## Informações Básicas

@@ -34,6 +34,10 @@ fontePreco: https://sourcegraph.com/pricing
 tags:
   - ferramenta
   - mcp-codigo-repositorio
+destaques:
+  - categoria: mcp_codigo_repositorio
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Sourcegraph MCP
 ## Informações Básicas

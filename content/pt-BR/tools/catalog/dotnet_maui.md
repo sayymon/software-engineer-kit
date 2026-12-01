@@ -42,6 +42,13 @@ licenca:
 tags:
   - ferramenta
   - mobile-multiplataforma
+destaques:
+  - categoria: frameworks_desktop
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: frameworks_mobile
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # dotNET MAUI
 ## Informações Básicas

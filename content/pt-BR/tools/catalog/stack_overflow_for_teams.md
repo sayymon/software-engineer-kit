@@ -32,6 +32,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - comunidade-perguntas-respostas
+destaques:
+  - categoria: comunidade_perguntas_respostas
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Stack Overflow for Teams
 ## Informações Básicas

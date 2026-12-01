@@ -37,6 +37,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - mcp-design
+destaques:
+  - categoria: mcp_design
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Canva MCP
 ## Informações Básicas

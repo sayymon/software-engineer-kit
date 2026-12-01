@@ -47,6 +47,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: geracao_audio
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-Realtime-2.1
 ## Informações Básicas

@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - testes-por-linguagem
+destaques:
+  - categoria: frameworks_testes
+    nivel: essencial
+    criterio: não verificado
 ---
 # JUnit 5
 ## Informações Básicas

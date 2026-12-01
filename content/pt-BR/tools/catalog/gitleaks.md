@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - seguranca-codigo
+destaques:
+  - categoria: seguranca_codigo
+    nivel: essencial
+    criterio: não verificado
 ---
 # Gitleaks (ferramenta)
 ## Informações Básicas

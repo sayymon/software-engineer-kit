@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - playgrounds-utilitarios-online
+destaques:
+  - categoria: playgrounds_utilitarios_online
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # CodeSandbox
 ## Informações Básicas

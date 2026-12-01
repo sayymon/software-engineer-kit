@@ -36,6 +36,10 @@ fontePreco: https://www.cloudflare.com/plans/
 tags:
   - ferramenta
   - dns-dominios
+destaques:
+  - categoria: dns_dominios
+    nivel: essencial
+    criterio: não verificado
 ---
 # Cloudflare DNS
 ## Informações Básicas

@@ -37,6 +37,10 @@ licenca: []
 tags:
 - ferramenta
 - seguranca
+destaques:
+  - categoria: seguranca_codigo
+    nivel: essencial
+    criterio: não verificado
 ---
 # Semgrep OSS
 ## Informações Básicas

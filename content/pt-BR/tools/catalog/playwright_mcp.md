@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-navegador-testes
+destaques:
+  - categoria: mcp_navegador_testes
+    nivel: essencial
+    criterio: não verificado
 ---
 # Playwright MCP
 ## Informações Básicas

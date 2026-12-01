@@ -40,6 +40,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - observabilidade-apm
+destaques:
+  - categoria: observabilidade_apm
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Grafana Cloud
 ## Informações Básicas

@@ -35,6 +35,10 @@ fontePreco: https://github.com/orangehrm/orangehrm
 tags:
   - ferramenta
   - rh-folha
+destaques:
+  - categoria: rh_folha
+    nivel: essencial
+    criterio: não verificado
 ---
 # OrangeHRM
 ## Informações Básicas

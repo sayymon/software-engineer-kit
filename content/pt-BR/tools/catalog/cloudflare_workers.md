@@ -39,6 +39,10 @@ fontePreco: https://developers.cloudflare.com/workers/platform/pricing/
 tags:
   - ferramenta
   - serverless-edge
+destaques:
+  - categoria: serverless_edge
+    nivel: essencial
+    criterio: não verificado
 ---
 # Cloudflare Workers
 ## Informações Básicas

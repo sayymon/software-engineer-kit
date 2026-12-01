@@ -40,6 +40,10 @@ fontePreco: https://github.com/gradle/gradle
 tags:
   - ferramenta
   - build
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gradle
 ## Informações Básicas

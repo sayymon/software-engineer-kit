@@ -51,6 +51,13 @@ licenca:
 tags:
   - ferramenta
   - autenticacao-autorizacao-libs
+destaques:
+  - categoria: autenticacao_autorizacao_libs
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: autenticacao_autorizacao_libs
+    nivel: essencial
+    criterio: não verificado
 ---
 # Casbin
 ## Informações Básicas

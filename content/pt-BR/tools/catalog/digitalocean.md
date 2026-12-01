@@ -37,6 +37,13 @@ fontePreco: https://www.digitalocean.com/pricing/droplets
 tags:
   - ferramenta
   - vps-nuvem-baixo-custo
+destaques:
+  - categoria: vps_nuvem_baixo_custo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: vps_nuvem_baixo_custo
+    nivel: essencial
+    criterio: não verificado
 ---
 # DigitalOcean
 ## Informações Básicas

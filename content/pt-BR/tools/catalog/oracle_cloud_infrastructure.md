@@ -37,6 +37,10 @@ fontePreco: https://www.oracle.com/cloud/free/
 tags:
   - ferramenta
   - nuvem-publica-generalista
+destaques:
+  - categoria: nuvem_publica_generalista
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Oracle Cloud Infrastructure
 ## Informações Básicas

@@ -45,6 +45,13 @@ licenca:
 tags:
   - ferramenta
   - documentacao-diagramas
+destaques:
+  - categoria: documentacao_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: infograficos_diagramas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Excalidraw (ferramenta)
 ## Informações Básicas

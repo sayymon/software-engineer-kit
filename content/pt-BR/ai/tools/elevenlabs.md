@@ -55,6 +55,16 @@ tags:
   - geracao-audio
   - voz
   - elevenlabs
+destaques:
+  - categoria: geracao_audio
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: geracao_audio
+    nivel: essencial
+    criterio: não verificado
+  - categoria: musica_audio
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # ElevenLabs
 

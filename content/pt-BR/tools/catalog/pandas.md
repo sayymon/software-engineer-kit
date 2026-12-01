@@ -37,6 +37,10 @@ fontePreco: https://github.com/pandas-dev/pandas
 tags:
   - ferramenta
   - dados-analise-python
+destaques:
+  - categoria: frameworks_analise_dados
+    nivel: essencial
+    criterio: não verificado
 ---
 # pandas
 ## Informações Básicas

@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - seguranca-codigo
+destaques:
+  - categoria: seguranca_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # GitHub Advanced Security
 ## Informações Básicas

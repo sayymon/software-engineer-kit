@@ -49,6 +49,22 @@ fontePreco: https://obsidian.md/pricing
 tags:
   - ferramenta
   - documentacao-diagramas
+destaques:
+  - categoria: android_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: documentacao_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: estudo_base_conhecimento
+    nivel: essencial
+    criterio: não verificado
+  - categoria: ios_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Obsidian (ferramenta)
 ## Informações Básicas

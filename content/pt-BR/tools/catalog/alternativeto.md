@@ -33,6 +33,10 @@ fontePreco: https://alternativeto.net
 tags:
   - ferramenta
   - descoberta-ferramentas
+destaques:
+  - categoria: descoberta_ferramentas
+    nivel: essencial
+    criterio: não verificado
 ---
 # AlternativeTo
 ## Informações Básicas

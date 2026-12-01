@@ -47,6 +47,13 @@ tags:
   - ferramenta
   - escrita-documentos
   - extensoes-navegador
+destaques:
+  - categoria: escrita_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: extensoes_navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Grammarly
 ## Informações Básicas

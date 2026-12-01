@@ -34,6 +34,10 @@ fontePreco: https://amplitude.com/pricing
 tags:
   - ferramenta
   - analytics-produto-web
+destaques:
+  - categoria: analytics_produto_web
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amplitude
 ## Informações Básicas

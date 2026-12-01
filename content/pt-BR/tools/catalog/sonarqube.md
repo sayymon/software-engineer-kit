@@ -43,6 +43,10 @@ licenca:
 tags:
   - ferramenta
   - seguranca-codigo
+destaques:
+  - categoria: seguranca_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # SonarQube
 ## Informações Básicas

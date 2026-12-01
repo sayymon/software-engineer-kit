@@ -53,6 +53,13 @@ tags:
   - vector-db
   - pinecone
   - rag
+destaques:
+  - categoria: rag_categoria
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: vector_store
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Pinecone
 

@@ -54,6 +54,13 @@ tags:
   - mcp
   - integracoes
   - composio
+destaques:
+  - categoria: mcp_integracoes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: registro_gateway_mcp
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Composio
 

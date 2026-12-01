@@ -35,6 +35,10 @@ fontePreco: https://www.tableau.com/pricing/teams-orgs
 tags:
   - ferramenta
   - bi-dashboards
+destaques:
+  - categoria: bi_dashboards
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Tableau
 ## Informações Básicas

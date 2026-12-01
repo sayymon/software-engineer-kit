@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - documentacao-referencia
+destaques:
+  - categoria: documentacao_referencia
+    nivel: essencial
+    criterio: não verificado
 ---
 # MDN Web Docs
 ## Informações Básicas

@@ -34,6 +34,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - gestao-projetos
+destaques:
+  - categoria: gestao_projetos
+    nivel: essencial
+    criterio: não verificado
+  - categoria: gestao_projetos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Jira (ferramenta)
 ## Informações Básicas

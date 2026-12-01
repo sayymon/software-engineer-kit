@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-codigo-repositorio
+destaques:
+  - categoria: mcp_codigo_repositorio
+    nivel: essencial
+    criterio: não verificado
 ---
 # MCP Filesystem
 ## Informações Básicas

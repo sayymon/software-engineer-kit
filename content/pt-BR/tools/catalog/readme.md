@@ -37,6 +37,10 @@ fontePreco: https://readme.com/pricing
 tags:
   - ferramenta
   - testes-documentacao-apis
+destaques:
+  - categoria: testes_documentacao_apis
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # ReadMe (ferramenta)
 ## Informações Básicas

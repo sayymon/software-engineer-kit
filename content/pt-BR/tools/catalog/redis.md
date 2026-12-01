@@ -51,6 +51,10 @@ fontePreco: https://github.com/redis/redis
 tags:
   - ferramenta
   - chave-valor-cache
+destaques:
+  - categoria: chave_valor_cache
+    nivel: essencial
+    criterio: não verificado
 ---
 # Redis (ferramenta)
 ## Informações Básicas

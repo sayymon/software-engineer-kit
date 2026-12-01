@@ -36,6 +36,13 @@ fontePreco: https://www.figma.com/pricing/
 tags:
   - ferramenta
   - mcp-design
+destaques:
+  - categoria: mcp_design
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: mcp_design
+    nivel: essencial
+    criterio: não verificado
 ---
 # Figma Dev Mode MCP
 ## Informações Básicas

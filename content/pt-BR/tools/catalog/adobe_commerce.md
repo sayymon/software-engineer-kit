@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ecommerce-lojas
+destaques:
+  - categoria: ecommerce_lojas
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Adobe Commerce
 ## Informações Básicas

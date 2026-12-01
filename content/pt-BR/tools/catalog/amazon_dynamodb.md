@@ -42,6 +42,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - chave-valor-cache
+destaques:
+  - categoria: chave_valor_cache
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon DynamoDB (ferramenta)
 ## Informações Básicas

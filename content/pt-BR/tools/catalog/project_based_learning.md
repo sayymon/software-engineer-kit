@@ -35,6 +35,10 @@ licenca:
 tags:
   - ferramenta
   - roadmaps-aprendizado
+destaques:
+  - categoria: roadmaps_aprendizado
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Project Based Learning
 ## Informações Básicas

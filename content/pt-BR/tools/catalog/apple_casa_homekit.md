@@ -38,6 +38,10 @@ fontePreco: https://www.apple.com/home-app/
 tags:
   - ferramenta
   - casa-inteligente
+destaques:
+  - categoria: casa_inteligente
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Apple Casa (HomeKit)
 ## Informações Básicas

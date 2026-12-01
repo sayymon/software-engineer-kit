@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - logs-estruturados
+destaques:
+  - categoria: logs_estruturados
+    nivel: essencial
+    criterio: não verificado
 ---
 # zap
 ## Informações Básicas

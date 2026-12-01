@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - extracao-conversao-documentos
+destaques:
+  - categoria: extracao_conversao_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # OCRmyPDF
 ## Informações Básicas

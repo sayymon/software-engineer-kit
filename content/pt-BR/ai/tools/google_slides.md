@@ -38,6 +38,10 @@ tags:
   - ferramenta
   - ia
   - apresentacoes-slides
+destaques:
+  - categoria: apresentacoes_slides
+    nivel: essencial
+    criterio: não verificado
 ---
 # Google Slides
 ## Informações Básicas

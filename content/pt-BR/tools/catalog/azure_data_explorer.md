@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - serie-temporal
+destaques:
+  - categoria: serie_temporal
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Azure Data Explorer
 ## Informações Básicas

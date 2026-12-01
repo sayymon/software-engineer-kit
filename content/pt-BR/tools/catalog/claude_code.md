@@ -77,6 +77,19 @@ tags:
   - agente-codigo
   - claude
   - anthropic
+destaques:
+  - categoria: agente_codigo
+    nivel: essencial
+    criterio: não verificado
+  - categoria: agente_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: linux_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: terminal_produtividade_local
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Claude Code
 

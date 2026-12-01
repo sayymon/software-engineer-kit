@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - carro
+destaques:
+  - categoria: carro
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Android Automotive OS
 ## Informações Básicas

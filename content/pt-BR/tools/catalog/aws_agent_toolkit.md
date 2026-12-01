@@ -34,6 +34,10 @@ fontePreco: https://github.com/aws/agent-toolkit-for-aws
 tags:
   - ferramenta
   - skills-devops-infraestrutura
+destaques:
+  - categoria: skills_devops_infraestrutura
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # AWS Agent Toolkit
 ## Informações Básicas

@@ -41,6 +41,10 @@ fontePreco: https://github.com/gatling/gatling
 tags:
   - ferramenta
   - testes-carga
+destaques:
+  - categoria: testes_carga_desempenho
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gatling
 ## Informações Básicas

@@ -46,6 +46,10 @@ licenca:
 tags:
   - ferramenta
   - filas-jobs-background
+destaques:
+  - categoria: filas_jobs_background
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Inngest
 ## Informações Básicas

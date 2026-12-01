@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: one renderer per tipo, built from the front matter (structure) and the Markdown body (prose).
 import type { TabelaRow } from '@lib/schema/tabela';
+import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
 import type { Page } from '@lib/content/site';
 import { visoesDoGuia } from '@lib/flow-mermaid';
 import {
@@ -324,9 +325,39 @@ function declaredRows(ctx: Ctx, page: Page): string {
   return section(ctx.t('s.declaredRows'), `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rowList(ctx, list)}`, 'inbound');
 }
 
+const NIVEL_DO_DESTAQUE: Array<[Destaque['nivel'], string]> = [
+  ['essencial', 'essenciais'],
+  ['custo-beneficio', 'custoBeneficio'],
+  ['qualidade-maxima', 'qualidadeMaxima'],
+];
+
+/** Highlights that tools, models and table rows declare about the category (spec revisao-editorial-agnostica, D8). */
+function destaquesDaCategoria(ctx: Ctx, page: Page): string {
+  const itens: Array<{ nivel: Destaque['nivel']; nome: string; html: string; criterio: string }> = [];
+  for (const p of ctx.index.pages) {
+    if (p.entity.tipo !== 'ferramenta' && p.entity.tipo !== 'modelo') continue;
+    const lista = p.entity.data.destaques;
+    if (!Array.isArray(lista)) continue;
+    for (const d of lista as Destaque[]) if (d.categoria === page.id) itens.push({ nivel: d.nivel, nome: p.nome, html: anchor(ctx, p), criterio: d.criterio });
+  }
+  for (const r of ctx.rowById.values()) {
+    for (const d of r.destaques ?? []) if (d.categoria === page.id) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
+  }
+  return NIVEL_DO_DESTAQUE.map(([nivel, chave]) => {
+    const lis = itens
+      .filter((i) => i.nivel === nivel)
+      .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
+      .map((i) => {
+        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? ctx.t('unverified') : i.criterio;
+        return `<li>${i.html} <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(criterio)})</span></li>`;
+      });
+    return section(label(ctx, chave), lis.length ? `<ul class="links">${lis.join('')}</ul>` : '', 'rel');
+  }).join('');
+}
+
 function categoria(ctx: Ctx, page: Page): string {
   const d = page.entity.data;
-  const tiers = ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'].map((k) => section(label(ctx, k), linkList(ctx, d[k]), 'rel')).join('');
+  const tiers = section(label(ctx, 'maisBarata'), linkList(ctx, d.maisBarata), 'rel') + destaquesDaCategoria(ctx, page);
   const names = [page.nome, ...(Array.isArray(d.aliases) ? (d.aliases as string[]) : [])];
   const rows = rowsTable(ctx, names);
   return facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '');

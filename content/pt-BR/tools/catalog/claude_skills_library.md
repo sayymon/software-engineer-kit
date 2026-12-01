@@ -35,6 +35,10 @@ fontePreco: https://github.com/alirezarezvani/claude-skills
 tags:
   - ferramenta
   - skills-marketing-conteudo
+destaques:
+  - categoria: skills_marketing_conteudo
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Claude Skills Library
 ## Informações Básicas

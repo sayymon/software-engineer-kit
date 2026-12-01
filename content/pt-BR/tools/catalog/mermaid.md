@@ -42,6 +42,16 @@ licenca:
 tags:
   - ferramenta
   - documentacao-diagramas
+destaques:
+  - categoria: documentacao_diagramas
+    nivel: essencial
+    criterio: não verificado
+  - categoria: infograficos_diagramas
+    nivel: essencial
+    criterio: não verificado
+  - categoria: visualizacao_ia
+    nivel: essencial
+    criterio: não verificado
 ---
 # Mermaid
 ## Informações Básicas

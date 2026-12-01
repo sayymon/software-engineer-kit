@@ -41,6 +41,10 @@ fontePreco: https://www.algolia.com/pricing/
 tags:
   - ferramenta
   - busca-analitico
+destaques:
+  - categoria: busca_analitico
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Algolia
 ## Informações Básicas

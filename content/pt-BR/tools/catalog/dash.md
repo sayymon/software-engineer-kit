@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - documentacao-referencia
+destaques:
+  - categoria: documentacao_referencia
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Dash
 ## Informações Básicas

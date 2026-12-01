@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - cobranca-assinaturas-billing
+destaques:
+  - categoria: cobranca_assinaturas_billing
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Zuora
 ## Informações Básicas

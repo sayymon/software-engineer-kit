@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - aplicativos-self-hosted
+destaques:
+  - categoria: aplicativos_self_hosted
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Coolify
 ## Informações Básicas

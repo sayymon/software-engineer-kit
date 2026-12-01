@@ -52,6 +52,10 @@ tags:
   - modelo
   - ia
   - classificacao
+destaques:
+  - categoria: modelo_decisao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Laya
 ## Informações Básicas

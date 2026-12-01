@@ -36,7 +36,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Sistema de controle de versão distribuído, base de todo fluxo de colaboração em código."
+    "nota": "Sistema de controle de versão distribuído, base de todo fluxo de colaboração em código.",
+    "destaques": [
+      {
+        "categoria": "controle_versao_colaboracao",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "curl",
@@ -75,7 +82,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente de linha de comando para chamar APIs e transferir dados por HTTP e outros protocolos."
+    "nota": "Cliente de linha de comando para chamar APIs e transferir dados por HTTP e outros protocolos.",
+    "destaques": [
+      {
+        "categoria": "testes_documentacao_apis",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "anthropic-sdk",
@@ -112,7 +126,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK oficial para chamar a API do Claude; a biblioteca é gratuita e o uso da API é cobrado à parte."
+    "nota": "SDK oficial para chamar a API do Claude; a biblioteca é gratuita e o uso da API é cobrado à parte.",
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openai-sdk",
@@ -149,6 +170,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK oficial para chamar a API da OpenAI; o formato é adotado por vários provedores compatíveis."
+    "nota": "SDK oficial para chamar a API da OpenAI; o formato é adotado por vários provedores compatíveis.",
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   }
 ]

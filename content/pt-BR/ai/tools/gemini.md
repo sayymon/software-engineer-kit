@@ -86,6 +86,16 @@ tags:
   - google
   - llm
   - assistente
+destaques:
+  - categoria: agentes_computador_navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: assistente_chat
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: assistente_chat
+    nivel: essencial
+    criterio: não verificado
 ---
 # Gemini
 

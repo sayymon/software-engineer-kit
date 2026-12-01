@@ -43,6 +43,13 @@ tags:
   - ferramenta
   - ia
   - traducao-idiomas
+destaques:
+  - categoria: traducao_idiomas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: traducao_idiomas
+    nivel: essencial
+    criterio: não verificado
 ---
 # DeepL
 ## Informações Básicas

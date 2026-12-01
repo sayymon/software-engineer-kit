@@ -33,6 +33,10 @@ fontePreco: https://github.com/sindresorhus/awesome
 tags:
   - ferramenta
   - listas-curadas-awesome
+destaques:
+  - categoria: listas_curadas_awesome
+    nivel: essencial
+    criterio: não verificado
 ---
 # Awesome
 ## Informações Básicas

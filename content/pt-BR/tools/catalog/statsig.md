@@ -37,6 +37,10 @@ fontePreco: https://www.statsig.com/pricing
 tags:
   - ferramenta
   - feature-flags-experimentacao
+destaques:
+  - categoria: feature_flags_experimentacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Statsig
 ## Informações Básicas

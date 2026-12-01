@@ -70,6 +70,22 @@ tags:
   - pesquisa
   - busca
   - perplexity
+destaques:
+  - categoria: apps_ia_celular
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: assistente_chat
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: estudo_base_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: pesquisa_busca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: pesquisa_busca
+    nivel: essencial
+    criterio: não verificado
 ---
 # Perplexity
 

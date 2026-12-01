@@ -38,6 +38,10 @@ tags:
   - ferramenta
   - ia
   - edicao-video
+destaques:
+  - categoria: edicao_video
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Adobe Premiere Pro
 ## Informações Básicas

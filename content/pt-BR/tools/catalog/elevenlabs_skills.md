@@ -36,6 +36,10 @@ fontePreco: https://github.com/elevenlabs/skills
 tags:
   - ferramenta
   - skills-design-criatividade
+destaques:
+  - categoria: skills_design_criatividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # ElevenLabs Skills
 ## Informações Básicas

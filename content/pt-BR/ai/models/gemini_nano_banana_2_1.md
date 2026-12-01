@@ -47,6 +47,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: geracao_imagem
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gemini Nano Banana 2.1
 ## Informações Básicas

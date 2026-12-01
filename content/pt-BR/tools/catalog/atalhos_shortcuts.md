@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ios-dev-produtividade
+destaques:
+  - categoria: ios_dev_produtividade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Atalhos (Shortcuts)
 ## Informações Básicas

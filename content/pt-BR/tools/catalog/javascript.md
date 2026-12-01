@@ -44,6 +44,10 @@ tags:
   - ferramenta
   - linguagem
   - javascript
+destaques:
+  - categoria: linguagens_programacao
+    nivel: essencial
+    criterio: não verificado
 ---
 # JavaScript
 ## Informações Básicas

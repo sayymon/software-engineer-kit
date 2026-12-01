@@ -36,6 +36,10 @@ fontePreco: https://github.com/gorhill/uBlock
 tags:
   - ferramenta
   - extensoes-navegador
+destaques:
+  - categoria: extensoes_navegador
+    nivel: essencial
+    criterio: não verificado
 ---
 # uBlock Origin
 ## Informações Básicas

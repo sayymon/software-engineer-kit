@@ -38,6 +38,10 @@ fontePreco: https://tableplus.com/pricing
 tags:
   - ferramenta
   - migracao-administracao-banco
+destaques:
+  - categoria: migracao_administracao_banco
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # TablePlus
 ## Informações Básicas

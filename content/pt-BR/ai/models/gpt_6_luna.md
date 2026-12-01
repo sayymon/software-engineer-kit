@@ -50,6 +50,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-6 Luna
 ## Informações Básicas

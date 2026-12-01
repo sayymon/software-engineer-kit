@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - rh-folha
+destaques:
+  - categoria: rh_folha
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gusto
 ## Informações Básicas

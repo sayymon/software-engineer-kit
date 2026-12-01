@@ -41,6 +41,10 @@ tags:
   - ia
   - escrita-documentos
   - planilhas-analise-dados
+destaques:
+  - categoria: escrita_documentos
+    nivel: essencial
+    criterio: não verificado
 ---
 # LibreOffice
 ## Informações Básicas

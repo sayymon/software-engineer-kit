@@ -51,6 +51,13 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: modelo_fundacional
+    nivel: essencial
+    criterio: não verificado
 ---
 # GPT-6.1 Terra
 ## Informações Básicas

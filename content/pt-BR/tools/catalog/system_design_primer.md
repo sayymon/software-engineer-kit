@@ -33,6 +33,10 @@ fontePreco: https://github.com/donnemartin/system-design-primer
 tags:
   - ferramenta
   - system-design-arquitetura
+destaques:
+  - categoria: system_design_arquitetura
+    nivel: essencial
+    criterio: não verificado
 ---
 # System Design Primer
 ## Informações Básicas

@@ -42,6 +42,16 @@ fontePreco: https://www.docker.com/pricing/
 tags:
   - ferramenta
   - containers-orquestracao
+destaques:
+  - categoria: containers_orquestracao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: containers_orquestracao
+    nivel: essencial
+    criterio: não verificado
+  - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Docker Desktop
 ## Informações Básicas

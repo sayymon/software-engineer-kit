@@ -36,6 +36,10 @@ licenca:
 tags:
   - ferramenta
   - prompts-agentes-repos
+destaques:
+  - categoria: prompts_agentes_repos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # OpenHands
 ## Informações Básicas

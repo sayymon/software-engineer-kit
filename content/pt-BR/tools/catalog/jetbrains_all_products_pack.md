@@ -40,6 +40,16 @@ tags:
   - linux-dev-produtividade
   - macos-dev-produtividade
   - windows-dev-produtividade
+destaques:
+  - categoria: linux_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: macos_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: windows_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # JetBrains All Products Pack
 ## Informações Básicas

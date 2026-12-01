@@ -49,6 +49,10 @@ tags:
   - modelo
   - ia
   - classificacao
+destaques:
+  - categoria: modelo_decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Gemini Decision 1
 ## Informações Básicas

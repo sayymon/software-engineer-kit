@@ -36,6 +36,10 @@ licenca:
 tags:
   - ferramenta
   - templates-boilerplates
+destaques:
+  - categoria: templates_boilerplates
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Open SaaS
 ## Informações Básicas

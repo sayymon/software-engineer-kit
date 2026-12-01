@@ -38,6 +38,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - warehouse-lakehouse
+destaques:
+  - categoria: warehouse_lakehouse
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: warehouse_lakehouse
+    nivel: essencial
+    criterio: não verificado
 ---
 # Google BigQuery
 ## Informações Básicas

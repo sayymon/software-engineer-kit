@@ -39,6 +39,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - nuvem-publica-generalista
+destaques:
+  - categoria: nuvem_publica_generalista
+    nivel: essencial
+    criterio: não verificado
+  - categoria: nuvem_publica_generalista
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Google Cloud (ferramenta)
 ## Informações Básicas

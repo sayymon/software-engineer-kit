@@ -107,7 +107,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Revisão de PR por IA com resumo, walkthrough e sugestões aplicáveis."
+    "nota": "Revisão de PR por IA com resumo, walkthrough e sugestões aplicáveis.",
+    "destaques": [
+      {
+        "categoria": "revisao_codigo_pr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sourcery",
@@ -143,7 +150,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Revisão de código por IA com foco em qualidade e refatoração."
+    "nota": "Revisão de código por IA com foco em qualidade e refatoração.",
+    "destaques": [
+      {
+        "categoria": "revisao_codigo_pr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "graphite",
@@ -179,7 +193,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fluxo de PRs empilhados com revisão por IA."
+    "nota": "Fluxo de PRs empilhados com revisão por IA.",
+    "destaques": [
+      {
+        "categoria": "revisao_codigo_pr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "qodo-merge",
@@ -215,7 +236,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Versão hospedada do PR-Agent com integrações e suporte."
+    "nota": "Versão hospedada do PR-Agent com integrações e suporte.",
+    "destaques": [
+      {
+        "categoria": "revisao_codigo_pr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "gitea",
@@ -324,7 +352,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Hospedagem Git integrada ao Jira e ao ecossistema Atlassian."
+    "nota": "Hospedagem Git integrada ao Jira e ao ecossistema Atlassian.",
+    "destaques": [
+      {
+        "categoria": "controle_versao_colaboracao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-devops",
@@ -358,7 +393,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Suíte de repositórios, boards, pipelines e artefatos da Microsoft."
+    "nota": "Suíte de repositórios, boards, pipelines e artefatos da Microsoft.",
+    "destaques": [
+      {
+        "categoria": "controle_versao_colaboracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "perforce",
@@ -392,7 +434,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Controle de versão para grandes monorepos e arquivos binários, comum em jogos."
+    "nota": "Controle de versão para grandes monorepos e arquivos binários, comum em jogos.",
+    "destaques": [
+      {
+        "categoria": "controle_versao_colaboracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "drone",
@@ -465,7 +514,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CI/CD hospedado com execução rápida e paralelismo."
+    "nota": "CI/CD hospedado com execução rápida e paralelismo.",
+    "destaques": [
+      {
+        "categoria": "ci_cd_deploy",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "buildkite",
@@ -501,7 +557,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pipelines com agentes na sua infraestrutura e orquestração hospedada."
+    "nota": "Pipelines com agentes na sua infraestrutura e orquestração hospedada.",
+    "destaques": [
+      {
+        "categoria": "ci_cd_deploy",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "octopus-deploy",
@@ -535,7 +598,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação de releases e deploys em múltiplos ambientes."
+    "nota": "Automação de releases e deploys em múltiplos ambientes.",
+    "destaques": [
+      {
+        "categoria": "ci_cd_deploy",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ansible",
@@ -572,7 +642,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação de configuração e provisionamento sem agente."
+    "nota": "Automação de configuração e provisionamento sem agente.",
+    "destaques": [
+      {
+        "categoria": "infraestrutura_como_codigo",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "terragrunt",
@@ -649,7 +726,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Infraestrutura como código em TypeScript, Python, Go e outras linguagens."
+    "nota": "Infraestrutura como código em TypeScript, Python, Go e outras linguagens.",
+    "destaques": [
+      {
+        "categoria": "infraestrutura_como_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aws-cdk",
@@ -690,7 +774,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Define infraestrutura AWS em linguagens de programação."
+    "nota": "Define infraestrutura AWS em linguagens de programação.",
+    "destaques": [
+      {
+        "categoria": "infraestrutura_como_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "spacelift",
@@ -724,7 +815,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de gestão de IaC com políticas e fluxos de aprovação."
+    "nota": "Plataforma de gestão de IaC com políticas e fluxos de aprovação.",
+    "destaques": [
+      {
+        "categoria": "infraestrutura_como_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "env0",
@@ -758,7 +856,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação e governança de IaC com controle de custo."
+    "nota": "Automação e governança de IaC com controle de custo.",
+    "destaques": [
+      {
+        "categoria": "infraestrutura_como_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "k3s",
@@ -872,7 +977,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Alternativa rápida e leve ao Docker Desktop para macOS."
+    "nota": "Alternativa rápida e leve ao Docker Desktop para macOS.",
+    "destaques": [
+      {
+        "categoria": "containers_orquestracao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "macos_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-gke",
@@ -906,7 +1023,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Kubernetes gerenciado no Google Cloud com modo Autopilot."
+    "nota": "Kubernetes gerenciado no Google Cloud com modo Autopilot.",
+    "destaques": [
+      {
+        "categoria": "containers_orquestracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "red-hat-openshift",
@@ -941,7 +1065,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma Kubernetes corporativa com ferramentas de desenvolvimento e segurança."
+    "nota": "Plataforma Kubernetes corporativa com ferramentas de desenvolvimento e segurança.",
+    "destaques": [
+      {
+        "categoria": "containers_orquestracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "signoz",
@@ -1016,7 +1147,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Uptime, logs e on-call em uma plataforma."
+    "nota": "Uptime, logs e on-call em uma plataforma.",
+    "destaques": [
+      {
+        "categoria": "observabilidade_apm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dynatrace",
@@ -1050,7 +1188,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Observabilidade corporativa com análise automática por IA."
+    "nota": "Observabilidade corporativa com análise automática por IA.",
+    "destaques": [
+      {
+        "categoria": "observabilidade_apm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "selenium",
@@ -1129,7 +1274,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Testes visuais com IA para detectar regressões de interface."
+    "nota": "Testes visuais com IA para detectar regressões de interface.",
+    "destaques": [
+      {
+        "categoria": "testes_qa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mabl",
@@ -1165,7 +1317,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Testes automatizados de baixo código com auto-reparo."
+    "nota": "Testes automatizados de baixo código com auto-reparo.",
+    "destaques": [
+      {
+        "categoria": "testes_qa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hoppscotch",
@@ -1281,7 +1440,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Design e documentação de APIs com OpenAPI."
+    "nota": "Design e documentação de APIs com OpenAPI.",
+    "destaques": [
+      {
+        "categoria": "testes_documentacao_apis",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "redocly",
@@ -1319,7 +1485,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Documentação de APIs a partir de OpenAPI com portal de desenvolvedor."
+    "nota": "Documentação de APIs a partir de OpenAPI com portal de desenvolvedor.",
+    "destaques": [
+      {
+        "categoria": "testes_documentacao_apis",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "swaggerhub",
@@ -1355,7 +1528,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Design e documentação de APIs OpenAPI em equipe."
+    "nota": "Design e documentação de APIs OpenAPI em equipe.",
+    "destaques": [
+      {
+        "categoria": "testes_documentacao_apis",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "checkmarx",
@@ -1388,7 +1568,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma corporativa de AppSec em nuvem."
+    "nota": "Plataforma corporativa de AppSec em nuvem.",
+    "destaques": [
+      {
+        "categoria": "seguranca_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sonatype",
@@ -1421,7 +1608,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Segurança da cadeia de suprimentos de software."
+    "nota": "Segurança da cadeia de suprimentos de software.",
+    "destaques": [
+      {
+        "categoria": "seguranca_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "docusaurus",
@@ -1460,7 +1654,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerador de sites de documentação com React e Markdown."
+    "nota": "Gerador de sites de documentação com React e Markdown.",
+    "destaques": [
+      {
+        "categoria": "documentacao_diagramas",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mkdocs",
@@ -1539,7 +1740,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diagramas gratuitos no navegador e no desktop."
+    "nota": "Diagramas gratuitos no navegador e no desktop.",
+    "destaques": [
+      {
+        "categoria": "documentacao_diagramas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "miro",
@@ -1578,7 +1786,24 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Quadro branco colaborativo para workshops e arquitetura."
+    "nota": "Quadro branco colaborativo para workshops e arquitetura.",
+    "destaques": [
+      {
+        "categoria": "documentacao_diagramas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "infograficos_diagramas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "visualizacao_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "whimsical",
@@ -1617,7 +1842,24 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fluxogramas, wireframes e mapas mentais rápidos."
+    "nota": "Fluxogramas, wireframes e mapas mentais rápidos.",
+    "destaques": [
+      {
+        "categoria": "documentacao_diagramas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "infograficos_diagramas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "visualizacao_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "onlook",
@@ -1691,7 +1933,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo e testes de componentes de interface."
+    "nota": "Catálogo e testes de componentes de interface.",
+    "destaques": [
+      {
+        "categoria": "design_para_codigo",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lovable",
@@ -1727,7 +1976,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cria aplicações web completas a partir de conversa."
+    "nota": "Cria aplicações web completas a partir de conversa.",
+    "destaques": [
+      {
+        "categoria": "design_para_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bolt",
@@ -1763,7 +2019,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gera e executa apps full-stack no navegador a partir de prompts."
+    "nota": "Gera e executa apps full-stack no navegador a partir de prompts.",
+    "destaques": [
+      {
+        "categoria": "design_para_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "framer",
@@ -1799,7 +2062,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Design e publicação de sites com animações."
+    "nota": "Design e publicação de sites com animações.",
+    "destaques": [
+      {
+        "categoria": "design_para_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "builder-io",
@@ -1835,7 +2105,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Design para código com CMS visual e agente de código."
+    "nota": "Design para código com CMS visual e agente de código.",
+    "destaques": [
+      {
+        "categoria": "design_para_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ripgrep",
@@ -1874,7 +2151,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca em código rápida respeitando .gitignore."
+    "nota": "Busca em código rápida respeitando .gitignore.",
+    "destaques": [
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fzf",
@@ -1913,7 +2197,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Filtro fuzzy interativo para linha de comando."
+    "nota": "Filtro fuzzy interativo para linha de comando.",
+    "destaques": [
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "iterm2",
@@ -1949,7 +2240,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Terminal completo para macOS com painéis e perfis."
+    "nota": "Terminal completo para macOS com painéis e perfis.",
+    "destaques": [
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wezterm",
@@ -1988,7 +2286,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Terminal multiplataforma configurável em Lua."
+    "nota": "Terminal multiplataforma configurável em Lua.",
+    "destaques": [
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "raycast",
@@ -2025,7 +2330,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Launcher para macOS com extensões e IA."
+    "nota": "Launcher para macOS com extensões e IA.",
+    "destaques": [
+      {
+        "categoria": "macos_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "nvm",
@@ -2104,7 +2421,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de pacotes Node.js rápido e econômico em disco."
+    "nota": "Gerenciador de pacotes Node.js rápido e econômico em disco.",
+    "destaques": [
+      {
+        "categoria": "pacotes_ambientes_execucao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "pacotes_ambientes_execucao",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bun",
@@ -2144,7 +2473,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Runtime, bundler e gerenciador de pacotes JavaScript tudo em um."
+    "nota": "Runtime, bundler e gerenciador de pacotes JavaScript tudo em um.",
+    "destaques": [
+      {
+        "categoria": "pacotes_ambientes_execucao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "devbox",
@@ -2183,7 +2519,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ambientes de desenvolvimento isolados sobre Nix, sem aprender Nix."
+    "nota": "Ambientes de desenvolvimento isolados sobre Nix, sem aprender Nix.",
+    "destaques": [
+      {
+        "categoria": "pacotes_ambientes_execucao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "github-codespaces",
@@ -2220,7 +2563,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ambientes de desenvolvimento na nuvem configurados por devcontainer."
+    "nota": "Ambientes de desenvolvimento na nuvem configurados por devcontainer.",
+    "destaques": [
+      {
+        "categoria": "pacotes_ambientes_execucao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "solidjs",
@@ -2334,7 +2684,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework full-stack sobre Vue."
+    "nota": "Framework full-stack sobre Vue.",
+    "destaques": [
+      {
+        "categoria": "frameworks_frontend_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sveltekit",
@@ -2507,6 +2864,13 @@
       "monolito_modular",
       "singleton",
       "strategy"
+    ],
+    "destaques": [
+      {
+        "categoria": "frameworks_backend",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -4198,7 +4562,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apps nativos com React e JavaScript."
+    "nota": "Apps nativos com React e JavaScript.",
+    "destaques": [
+      {
+        "categoria": "frameworks_mobile",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "frameworks_mobile",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "expo",
@@ -4276,7 +4652,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "UI declarativa em Kotlin para Android, iOS, desktop e web."
+    "nota": "UI declarativa em Kotlin para Android, iOS, desktop e web.",
+    "destaques": [
+      {
+        "categoria": "frameworks_desktop",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "jetpack-compose",
@@ -4315,7 +4698,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Toolkit declarativo oficial para UI Android."
+    "nota": "Toolkit declarativo oficial para UI Android.",
+    "destaques": [
+      {
+        "categoria": "frameworks_mobile",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "android-studio",
@@ -4389,7 +4779,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE oficial da Apple para iOS e macOS."
+    "nota": "IDE oficial da Apple para iOS e macOS.",
+    "destaques": [
+      {
+        "categoria": "macos_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "macos_dev_produtividade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hilt",
@@ -4626,7 +5028,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco analítico embutido para consultas SQL em arquivos locais."
+    "nota": "Banco analítico embutido para consultas SQL em arquivos locais.",
+    "destaques": [
+      {
+        "categoria": "frameworks_analise_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "warehouse_lakehouse",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "plotly",
@@ -4665,7 +5079,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gráficos interativos para Python e web."
+    "nota": "Gráficos interativos para Python e web.",
+    "destaques": [
+      {
+        "categoria": "frameworks_analise_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pyspark",
@@ -4705,7 +5126,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Processamento distribuído de dados em larga escala com API Python."
+    "nota": "Processamento distribuído de dados em larga escala com API Python.",
+    "destaques": [
+      {
+        "categoria": "frameworks_analise_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ray",
@@ -4744,7 +5172,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework distribuído para IA e Python em escala."
+    "nota": "Framework distribuído para IA e Python em escala.",
+    "destaques": [
+      {
+        "categoria": "frameworks_analise_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "xgboost",
@@ -4861,7 +5296,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de alto nível para deep learning com vários backends."
+    "nota": "API de alto nível para deep learning com vários backends.",
+    "destaques": [
+      {
+        "categoria": "frameworks_ml",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tensorflow",
@@ -4900,7 +5342,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de ML do Google com ferramentas de produção."
+    "nota": "Plataforma de ML do Google com ferramentas de produção.",
+    "destaques": [
+      {
+        "categoria": "frameworks_ml",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ml_framework",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pytorch-lightning",
@@ -4939,7 +5393,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Organiza código PyTorch e escala treino sem boilerplate."
+    "nota": "Organiza código PyTorch e escala treino sem boilerplate.",
+    "destaques": [
+      {
+        "categoria": "frameworks_ml",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "deepspeed",
@@ -4978,7 +5439,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Treino e inferência de grandes modelos com otimização de memória."
+    "nota": "Treino e inferência de grandes modelos com otimização de memória.",
+    "destaques": [
+      {
+        "categoria": "frameworks_ml",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "daisyui",
@@ -5089,7 +5557,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Primitivos de UI acessíveis e sem estilo para React."
+    "nota": "Primitivos de UI acessíveis e sem estilo para React.",
+    "destaques": [
+      {
+        "categoria": "ui_componentes_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mantine",
@@ -5126,7 +5601,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Biblioteca de componentes React e hooks completa."
+    "nota": "Biblioteca de componentes React e hooks completa.",
+    "destaques": [
+      {
+        "categoria": "ui_componentes_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ant-design",
@@ -5163,7 +5645,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Sistema de design corporativo com componentes React."
+    "nota": "Sistema de design corporativo com componentes React.",
+    "destaques": [
+      {
+        "categoria": "ui_componentes_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "chakra-ui",
@@ -5200,7 +5689,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Componentes React acessíveis e temáticos."
+    "nota": "Componentes React acessíveis e temáticos.",
+    "destaques": [
+      {
+        "categoria": "ui_componentes_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "jotai",
@@ -5317,6 +5813,18 @@
       "mediator",
       "memento",
       "state"
+    ],
+    "destaques": [
+      {
+        "categoria": "estado_dados_cliente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "estado_dados_cliente",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -5354,7 +5862,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Hooks de busca de dados com cache revalidado."
+    "nota": "Hooks de busca de dados com cache revalidado.",
+    "destaques": [
+      {
+        "categoria": "estado_dados_cliente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mobx",
@@ -5395,6 +5910,13 @@
     "padroes": [
       "memento",
       "observer"
+    ],
+    "destaques": [
+      {
+        "categoria": "estado_dados_cliente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -5432,7 +5954,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente GraphQL com cache normalizado."
+    "nota": "Cliente GraphQL com cache normalizado.",
+    "destaques": [
+      {
+        "categoria": "estado_dados_cliente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "valibot",
@@ -5552,7 +6081,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validação de schemas para JavaScript."
+    "nota": "Validação de schemas para JavaScript.",
+    "destaques": [
+      {
+        "categoria": "validacao_schemas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "class-validator",
@@ -5672,7 +6208,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validador JSON Schema mais usado em JavaScript."
+    "nota": "Validador JSON Schema mais usado em JavaScript.",
+    "destaques": [
+      {
+        "categoria": "validacao_schemas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ofetch",
@@ -5791,7 +6334,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente HTTP clássico para Python."
+    "nota": "Cliente HTTP clássico para Python.",
+    "destaques": [
+      {
+        "categoria": "clientes_http_api",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "clientes_http_api",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "retrofit",
@@ -5836,6 +6391,13 @@
       "adapter",
       "facade",
       "proxy"
+    ],
+    "destaques": [
+      {
+        "categoria": "clientes_http_api",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -6040,6 +6602,13 @@
     "padroes": [
       "command",
       "competing_consumers"
+    ],
+    "destaques": [
+      {
+        "categoria": "filas_jobs_background",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -6121,7 +6690,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Jobs em background de longa duração para TypeScript."
+    "nota": "Jobs em background de longa duração para TypeScript.",
+    "destaques": [
+      {
+        "categoria": "filas_jobs_background",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dramatiq",
@@ -6161,7 +6737,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Processamento de tarefas em Python simples e confiável."
+    "nota": "Processamento de tarefas em Python simples e confiável.",
+    "destaques": [
+      {
+        "categoria": "filas_jobs_background",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apache-airflow",
@@ -6202,7 +6785,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Orquestrador de pipelines de dados em Python."
+    "nota": "Orquestrador de pipelines de dados em Python.",
+    "destaques": [
+      {
+        "categoria": "filas_jobs_background",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "prefect",
@@ -6243,7 +6838,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Orquestração de fluxos de dados em Python."
+    "nota": "Orquestração de fluxos de dados em Python.",
+    "destaques": [
+      {
+        "categoria": "filas_jobs_background",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "passport",
@@ -6365,7 +6972,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Autenticação open source com core self-hosted."
+    "nota": "Autenticação open source com core self-hosted.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_autorizacao_libs",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openfga",
@@ -6409,7 +7023,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Autorização por relacionamentos inspirada no Zanzibar do Google."
+    "nota": "Autorização por relacionamentos inspirada no Zanzibar do Google.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_autorizacao_libs",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openiddict",
@@ -6448,7 +7069,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Servidor OpenID Connect para .NET."
+    "nota": "Servidor OpenID Connect para .NET.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_autorizacao_libs",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ory-kratos",
@@ -6487,7 +7115,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de identidade e login open source e headless."
+    "nota": "Gestão de identidade e login open source e headless.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_autorizacao_libs",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "free-programming-books",
@@ -6592,7 +7227,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Bibliotecas e frameworks Go por tema."
+    "nota": "Bibliotecas e frameworks Go por tema.",
+    "destaques": [
+      {
+        "categoria": "listas_curadas_awesome",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "awesome-nodejs",
@@ -6627,7 +7269,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pacotes e recursos Node.js por tema."
+    "nota": "Pacotes e recursos Node.js por tema.",
+    "destaques": [
+      {
+        "categoria": "listas_curadas_awesome",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "awesome-llm-apps",
@@ -6662,7 +7311,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Coleção de apps com LLMs, agentes e RAG com código."
+    "nota": "Coleção de apps com LLMs, agentes e RAG com código.",
+    "destaques": [
+      {
+        "categoria": "listas_curadas_awesome",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "awesome-cheatsheets",
@@ -6697,7 +7353,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cheatsheets de linguagens, ferramentas e frameworks."
+    "nota": "Cheatsheets de linguagens, ferramentas e frameworks.",
+    "destaques": [
+      {
+        "categoria": "listas_curadas_awesome",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "coding-interview-university",
@@ -6802,7 +7465,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Guias para recriar do zero bancos, Git, Docker e outras tecnologias."
+    "nota": "Guias para recriar do zero bancos, Git, Docker e outras tecnologias.",
+    "destaques": [
+      {
+        "categoria": "roadmaps_aprendizado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "30-seconds-of-code",
@@ -6837,7 +7507,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Snippets curtos de JavaScript e outras linguagens."
+    "nota": "Snippets curtos de JavaScript e outras linguagens.",
+    "destaques": [
+      {
+        "categoria": "roadmaps_aprendizado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "you-dont-know-js",
@@ -6872,7 +7549,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Série de livros abertos sobre a fundo do JavaScript."
+    "nota": "Série de livros abertos sobre a fundo do JavaScript.",
+    "destaques": [
+      {
+        "categoria": "roadmaps_aprendizado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "33-js-concepts",
@@ -6907,7 +7591,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Conceitos essenciais de JavaScript com links de estudo."
+    "nota": "Conceitos essenciais de JavaScript com links de estudo.",
+    "destaques": [
+      {
+        "categoria": "roadmaps_aprendizado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cookiecutter",
@@ -6943,7 +7634,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gera projetos a partir de templates parametrizados."
+    "nota": "Gera projetos a partir de templates parametrizados.",
+    "destaques": [
+      {
+        "categoria": "templates_boilerplates",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "degit",
@@ -7015,7 +7713,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Template full-stack com FastAPI, React e PostgreSQL."
+    "nota": "Template full-stack com FastAPI, React e PostgreSQL.",
+    "destaques": [
+      {
+        "categoria": "templates_boilerplates",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "next-saas-starter",
@@ -7051,7 +7756,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Starter oficial de SaaS com Next.js, Stripe e Postgres."
+    "nota": "Starter oficial de SaaS com Next.js, Stripe e Postgres.",
+    "destaques": [
+      {
+        "categoria": "templates_boilerplates",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bulletproof-react",
@@ -7087,7 +7799,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Arquitetura de referência para aplicações React escaláveis."
+    "nota": "Arquitetura de referência para aplicações React escaláveis.",
+    "destaques": [
+      {
+        "categoria": "templates_boilerplates",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cookiecutter-django",
@@ -7123,7 +7842,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Template Django pronto para produção com Docker."
+    "nota": "Template Django pronto para produção com Docker.",
+    "destaques": [
+      {
+        "categoria": "templates_boilerplates",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vaultwarden",
@@ -7197,7 +7923,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Interface web para gerenciar Docker e Kubernetes."
+    "nota": "Interface web para gerenciar Docker e Kubernetes.",
+    "destaques": [
+      {
+        "categoria": "aplicativos_self_hosted",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "nextcloud",
@@ -7234,7 +7967,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Nuvem pessoal com arquivos, calendário e colaboração."
+    "nota": "Nuvem pessoal com arquivos, calendário e colaboração.",
+    "destaques": [
+      {
+        "categoria": "aplicativos_self_hosted",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "paperless-ngx",
@@ -7271,7 +8011,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Arquivo de documentos com OCR e busca."
+    "nota": "Arquivo de documentos com OCR e busca.",
+    "destaques": [
+      {
+        "categoria": "aplicativos_self_hosted",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "supabase-repo",
@@ -7308,7 +8055,24 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Alternativa open source ao Firebase com Postgres, auth e storage."
+    "nota": "Alternativa open source ao Firebase com Postgres, auth e storage.",
+    "destaques": [
+      {
+        "categoria": "aplicativos_self_hosted",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "baas_backend_pronto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "baas_backend_pronto",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "system-design-101",
@@ -7413,7 +8177,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Recursos de arquitetura de software, DDD e microsserviços."
+    "nota": "Recursos de arquitetura de software, DDD e microsserviços.",
+    "destaques": [
+      {
+        "categoria": "system_design_arquitetura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "awesome-design-patterns",
@@ -7448,7 +8219,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Padrões de projeto e arquitetura em várias linguagens."
+    "nota": "Padrões de projeto e arquitetura em várias linguagens.",
+    "destaques": [
+      {
+        "categoria": "system_design_arquitetura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tech-interview-handbook",
@@ -7483,7 +8261,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Guia de entrevistas técnicas e carreira."
+    "nota": "Guia de entrevistas técnicas e carreira.",
+    "destaques": [
+      {
+        "categoria": "system_design_arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "c4-plantuml",
@@ -7518,7 +8303,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diagramas C4 como código em PlantUML."
+    "nota": "Diagramas C4 como código em PlantUML.",
+    "destaques": [
+      {
+        "categoria": "system_design_arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "prompt-engineering-guide",
@@ -7554,7 +8346,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Guia aberto de técnicas de engenharia de prompt."
+    "nota": "Guia aberto de técnicas de engenharia de prompt.",
+    "destaques": [
+      {
+        "categoria": "prompts_agentes_repos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "system-prompts-ai-tools",
@@ -7626,7 +8425,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK Python leve para construir agentes com ferramentas e handoffs."
+    "nota": "SDK Python leve para construir agentes com ferramentas e handoffs.",
+    "destaques": [
+      {
+        "categoria": "prompts_agentes_repos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "smolagents",
@@ -7662,7 +8468,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Biblioteca minimalista de agentes que escrevem código."
+    "nota": "Biblioteca minimalista de agentes que escrevem código.",
+    "destaques": [
+      {
+        "categoria": "prompts_agentes_repos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wshobson-agents",
@@ -7770,7 +8583,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Diretório de regras e prompts para o Cursor."
+    "nota": "Diretório de regras e prompts para o Cursor.",
+    "destaques": [
+      {
+        "categoria": "skills_codigo_revisao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kiro-powers",
@@ -7806,7 +8626,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Pacotes de contexto e MCP para o Kiro, instalados sob demanda."
+    "nota": "Pacotes de contexto e MCP para o Kiro, instalados sob demanda.",
+    "destaques": [
+      {
+        "categoria": "skills_codigo_revisao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openai-skills",
@@ -7844,7 +8671,19 @@
       "desenvolvimento-software",
       "escritorio-produtividade"
     ],
-    "nota": "Catálogo de skills para o Codex."
+    "nota": "Catálogo de skills para o Codex.",
+    "destaques": [
+      {
+        "categoria": "skills_codigo_revisao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "skills_documentos_escritorio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vercel-agent-skills",
@@ -7880,7 +8719,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Skills da Vercel para agentes de código."
+    "nota": "Skills da Vercel para agentes de código.",
+    "destaques": [
+      {
+        "categoria": "skills_codigo_revisao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pandoc",
@@ -7917,7 +8763,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Conversor universal entre formatos de documento."
+    "nota": "Conversor universal entre formatos de documento.",
+    "destaques": [
+      {
+        "categoria": "extracao_conversao_documentos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "docling",
@@ -7991,7 +8844,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Extração e particionamento de documentos para pipelines de IA."
+    "nota": "Extração e particionamento de documentos para pipelines de IA.",
+    "destaques": [
+      {
+        "categoria": "extracao_conversao_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "llamaparse",
@@ -8027,7 +8887,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Parser de documentos complexos feito para RAG."
+    "nota": "Parser de documentos complexos feito para RAG.",
+    "destaques": [
+      {
+        "categoria": "extracao_conversao_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-document-ai",
@@ -8061,7 +8928,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Processadores de documentos para formulários, faturas e contratos."
+    "nota": "Processadores de documentos para formulários, faturas e contratos.",
+    "destaques": [
+      {
+        "categoria": "extracao_conversao_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aws-textract",
@@ -8095,7 +8969,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Extração de texto, tabelas e formulários de documentos."
+    "nota": "Extração de texto, tabelas e formulários de documentos.",
+    "destaques": [
+      {
+        "categoria": "extracao_conversao_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "skillsmp",
@@ -8416,7 +9297,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Entrega documentação atualizada de bibliotecas ao agente."
+    "nota": "Entrega documentação atualizada de bibliotecas ao agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_codigo_repositorio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "serena",
@@ -8453,7 +9341,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Navegação e edição semântica de código por LSP para agentes."
+    "nota": "Navegação e edição semântica de código por LSP para agentes.",
+    "destaques": [
+      {
+        "categoria": "mcp_codigo_repositorio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sentry-mcp",
@@ -8489,7 +9384,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Leva erros e issues do Sentry para o agente."
+    "nota": "Leva erros e issues do Sentry para o agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_codigo_repositorio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "circleci-mcp",
@@ -8526,7 +9428,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Diagnostica falhas de pipeline do CircleCI pelo agente."
+    "nota": "Diagnostica falhas de pipeline do CircleCI pelo agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_codigo_repositorio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mcp-sqlite",
@@ -8637,7 +9546,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Cria branches e executa SQL no Neon por linguagem natural."
+    "nota": "Cria branches e executa SQL no Neon por linguagem natural.",
+    "destaques": [
+      {
+        "categoria": "mcp_banco_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mongodb-mcp",
@@ -8674,7 +9590,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Consulta e administra MongoDB e Atlas."
+    "nota": "Consulta e administra MongoDB e Atlas.",
+    "destaques": [
+      {
+        "categoria": "mcp_banco_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "snowflake-mcp",
@@ -8711,7 +9634,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Servidor MCP do Snowflake para consulta e Cortex."
+    "nota": "Servidor MCP do Snowflake para consulta e Cortex.",
+    "destaques": [
+      {
+        "categoria": "mcp_banco_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "redis-mcp",
@@ -8748,7 +9678,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Servidor MCP oficial para operar Redis."
+    "nota": "Servidor MCP oficial para operar Redis.",
+    "destaques": [
+      {
+        "categoria": "mcp_banco_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "puppeteer-mcp",
@@ -8822,7 +9759,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Depuração e análise de desempenho no Chrome pelo agente."
+    "nota": "Depuração e análise de desempenho no Chrome pelo agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_navegador_testes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "firecrawl-mcp",
@@ -8859,7 +9803,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Scraping e crawling por MCP."
+    "nota": "Scraping e crawling por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_navegador_testes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apify-mcp",
@@ -8896,7 +9847,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Acesso a milhares de scrapers (Actors) por MCP."
+    "nota": "Acesso a milhares de scrapers (Actors) por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_navegador_testes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "steel-mcp",
@@ -8933,7 +9891,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Sessões de navegador na nuvem por MCP."
+    "nota": "Sessões de navegador na nuvem por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_navegador_testes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hyperbrowser-mcp",
@@ -8970,7 +9935,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Navegador na nuvem e scraping por MCP."
+    "nota": "Navegador na nuvem e scraping por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_navegador_testes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "markitdown-mcp",
@@ -9084,7 +10056,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Servidor MCP comunitário para ler e publicar no Slack."
+    "nota": "Servidor MCP comunitário para ler e publicar no Slack.",
+    "destaques": [
+      {
+        "categoria": "mcp_produtividade_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "linear-mcp",
@@ -9121,7 +10100,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Servidor MCP remoto oficial do Linear."
+    "nota": "Servidor MCP remoto oficial do Linear.",
+    "destaques": [
+      {
+        "categoria": "mcp_produtividade_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-workspace-mcp",
@@ -9159,7 +10145,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Gmail, Drive, Docs, Sheets e Calendar por MCP."
+    "nota": "Gmail, Drive, Docs, Sheets e Calendar por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_produtividade_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-365-mcp",
@@ -9197,7 +10190,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Acesso ao Microsoft 365 por Graph API em MCP."
+    "nota": "Acesso ao Microsoft 365 por Graph API em MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_produtividade_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "penpot-mcp",
@@ -9311,7 +10311,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Busca e instala componentes shadcn/ui pelo agente."
+    "nota": "Busca e instala componentes shadcn/ui pelo agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_design",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "storybook-mcp",
@@ -9349,7 +10356,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Expõe componentes e docs do Storybook ao agente."
+    "nota": "Expõe componentes e docs do Storybook ao agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_design",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "framer-mcp",
@@ -9386,7 +10400,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Integra o Framer com agentes por MCP."
+    "nota": "Integra o Framer com agentes por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_design",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "webflow-mcp",
@@ -9424,7 +10445,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Gerencia sites e CMS do Webflow por MCP."
+    "nota": "Gerencia sites e CMS do Webflow por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_design",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "docker-mcp",
@@ -9462,7 +10490,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gerencia containers e Compose por MCP."
+    "nota": "Gerencia containers e Compose por MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_nuvem_infraestrutura",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "terraform-mcp",
@@ -9538,7 +10573,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Servidor MCP oficial para serviços do Azure."
+    "nota": "Servidor MCP oficial para serviços do Azure.",
+    "destaques": [
+      {
+        "categoria": "mcp_nuvem_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cloudflare-mcp",
@@ -9576,7 +10618,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Servidores MCP para Workers, R2, D1 e logs do Cloudflare."
+    "nota": "Servidores MCP para Workers, R2, D1 e logs do Cloudflare.",
+    "destaques": [
+      {
+        "categoria": "mcp_nuvem_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vercel-mcp",
@@ -9613,7 +10662,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Servidor MCP remoto para projetos e deploys da Vercel."
+    "nota": "Servidor MCP remoto para projetos e deploys da Vercel.",
+    "destaques": [
+      {
+        "categoria": "mcp_nuvem_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "datadog-mcp",
@@ -9650,7 +10706,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Leva dados de observabilidade do Datadog ao agente."
+    "nota": "Leva dados de observabilidade do Datadog ao agente.",
+    "destaques": [
+      {
+        "categoria": "mcp_nuvem_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mcp-proxy",
@@ -9764,7 +10827,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway e registro de MCP e A2A com governança."
+    "nota": "Gateway e registro de MCP e A2A com governança.",
+    "destaques": [
+      {
+        "categoria": "registro_gateway_mcp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mcp-router",
@@ -9801,7 +10871,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "App desktop que unifica e gerencia servidores MCP."
+    "nota": "App desktop que unifica e gerencia servidores MCP.",
+    "destaques": [
+      {
+        "categoria": "registro_gateway_mcp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "portkey",
@@ -9843,6 +10920,18 @@
       "model_cascade",
       "routing_llm",
       "semantic_caching"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "registro_gateway_mcp",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -9878,7 +10967,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway gerenciado que expõe APIs e funções como ferramentas MCP."
+    "nota": "Gateway gerenciado que expõe APIs e funções como ferramentas MCP.",
+    "destaques": [
+      {
+        "categoria": "registro_gateway_mcp",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "devdocs",
@@ -9985,7 +11081,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Testa e explica expressões regulares."
+    "nota": "Testa e explica expressões regulares.",
+    "destaques": [
+      {
+        "categoria": "documentacao_referencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "documentacao_referencia",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "explainshell",
@@ -10020,7 +11128,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Explica cada parte de um comando de shell."
+    "nota": "Explica cada parte de um comando de shell.",
+    "destaques": [
+      {
+        "categoria": "documentacao_referencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "deepwiki",
@@ -10055,7 +11170,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Documentação gerada por IA para repositórios GitHub."
+    "nota": "Documentação gerada por IA para repositórios GitHub.",
+    "destaques": [
+      {
+        "categoria": "documentacao_referencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sourcegraph",
@@ -10090,7 +11212,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca e navegação de código em muitos repositórios."
+    "nota": "Busca e navegação de código em muitos repositórios.",
+    "destaques": [
+      {
+        "categoria": "documentacao_referencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "the-odin-project",
@@ -10160,7 +11289,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Curso introdutório de ciência da computação de Harvard, gratuito."
+    "nota": "Curso introdutório de ciência da computação de Harvard, gratuito.",
+    "destaques": [
+      {
+        "categoria": "aprendizado_cursos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "scrimba",
@@ -10195,7 +11331,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cursos interativos em que você edita o código dentro do vídeo."
+    "nota": "Cursos interativos em que você edita o código dentro do vídeo.",
+    "destaques": [
+      {
+        "categoria": "aprendizado_cursos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "exercism",
@@ -10230,7 +11373,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Exercícios com mentoria em dezenas de linguagens, gratuito."
+    "nota": "Exercícios com mentoria em dezenas de linguagens, gratuito.",
+    "destaques": [
+      {
+        "categoria": "aprendizado_cursos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "oreilly",
@@ -10265,7 +11415,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Biblioteca de livros, vídeos e trilhas técnicas."
+    "nota": "Biblioteca de livros, vídeos e trilhas técnicas.",
+    "destaques": [
+      {
+        "categoria": "aprendizado_cursos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "deeplearning-ai",
@@ -10300,7 +11457,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cursos de IA e deep learning de Andrew Ng."
+    "nota": "Cursos de IA e deep learning de Andrew Ng.",
+    "destaques": [
+      {
+        "categoria": "aprendizado_cursos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dev-to",
@@ -10405,7 +11569,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de blog para desenvolvedores."
+    "nota": "Plataforma de blog para desenvolvedores.",
+    "destaques": [
+      {
+        "categoria": "comunidade_perguntas_respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "product-hunt",
@@ -10441,7 +11612,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Lançamentos diários de produtos e ferramentas."
+    "nota": "Lançamentos diários de produtos e ferramentas.",
+    "destaques": [
+      {
+        "categoria": "comunidade_perguntas_respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "discourse",
@@ -10477,7 +11655,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de fóruns de comunidade open source."
+    "nota": "Plataforma de fóruns de comunidade open source.",
+    "destaques": [
+      {
+        "categoria": "comunidade_perguntas_respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "reddit",
@@ -10512,7 +11697,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Comunidades por tema como r/programming e r/LocalLLaMA."
+    "nota": "Comunidades por tema como r/programming e r/LocalLLaMA.",
+    "destaques": [
+      {
+        "categoria": "comunidade_perguntas_respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openrouter-rankings",
@@ -10617,7 +11809,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Benchmark de LLMs com questões renovadas contra contaminação."
+    "nota": "Benchmark de LLMs com questões renovadas contra contaminação.",
+    "destaques": [
+      {
+        "categoria": "ranking_modelos_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vellum-leaderboard",
@@ -10652,7 +11851,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Placar de modelos com preço e contexto."
+    "nota": "Placar de modelos com preço e contexto.",
+    "destaques": [
+      {
+        "categoria": "ranking_modelos_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "scale-seal-leaderboards",
@@ -10687,7 +11893,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Rankings de modelos em avaliações privadas da Scale."
+    "nota": "Rankings de modelos em avaliações privadas da Scale.",
+    "destaques": [
+      {
+        "categoria": "ranking_modelos_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openllm-leaderboard",
@@ -10722,7 +11935,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ranking de modelos abertos no Hugging Face."
+    "nota": "Ranking de modelos abertos no Hugging Face.",
+    "destaques": [
+      {
+        "categoria": "ranking_modelos_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openrouter-models",
@@ -10831,7 +12051,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Estima custo de nuvem a partir de Terraform no PR."
+    "nota": "Estima custo de nuvem a partir de Terraform no PR.",
+    "destaques": [
+      {
+        "categoria": "precos_custos_nuvem_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "precos_custos_nuvem_ia",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "opencost",
@@ -10868,7 +12100,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Monitoramento de custo de Kubernetes."
+    "nota": "Monitoramento de custo de Kubernetes.",
+    "destaques": [
+      {
+        "categoria": "precos_custos_nuvem_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-pricing-calculator",
@@ -10904,7 +12143,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Calculadora oficial de custos do Azure."
+    "nota": "Calculadora oficial de custos do Azure.",
+    "destaques": [
+      {
+        "categoria": "precos_custos_nuvem_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "gcp-pricing-calculator",
@@ -10940,7 +12186,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Calculadora oficial de custos do Google Cloud."
+    "nota": "Calculadora oficial de custos do Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "precos_custos_nuvem_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "isitdownrightnow",
@@ -11045,7 +12298,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Monitoramento de disponibilidade com plano gratuito."
+    "nota": "Monitoramento de disponibilidade com plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "status_incidentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "status_incidentes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hetrixtools",
@@ -11080,7 +12345,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Monitoramento de uptime, servidores e blacklist."
+    "nota": "Monitoramento de uptime, servidores e blacklist.",
+    "destaques": [
+      {
+        "categoria": "status_incidentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "incident-io",
@@ -11115,7 +12387,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de incidentes e on-call integrada ao Slack."
+    "nota": "Gestão de incidentes e on-call integrada ao Slack.",
+    "destaques": [
+      {
+        "categoria": "status_incidentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pagerduty",
@@ -11150,7 +12429,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de resposta a incidentes e on-call."
+    "nota": "Plataforma de resposta a incidentes e on-call.",
+    "destaques": [
+      {
+        "categoria": "status_incidentes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "status_incidentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "stackblitz",
@@ -11221,7 +12512,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Compila trechos e mostra o assembly de dezenas de linguagens."
+    "nota": "Compila trechos e mostra o assembly de dezenas de linguagens.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "replit",
@@ -11256,7 +12554,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE na nuvem com agente de IA e hospedagem."
+    "nota": "IDE na nuvem com agente de IA e hospedagem.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "codepen",
@@ -11291,7 +12596,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Playground front-end com comunidade e planos pagos."
+    "nota": "Playground front-end com comunidade e planos pagos.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kaggle-notebooks",
@@ -11326,7 +12638,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Notebooks gratuitos com GPU e datasets públicos."
+    "nota": "Notebooks gratuitos com GPU e datasets públicos.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "observable",
@@ -11361,7 +12680,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Notebooks e dashboards de dados com JavaScript."
+    "nota": "Notebooks e dashboards de dados com JavaScript.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "slant",
@@ -11431,7 +12757,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diretório de ferramentas de IA com avaliações."
+    "nota": "Diretório de ferramentas de IA com avaliações.",
+    "destaques": [
+      {
+        "categoria": "descoberta_ferramentas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "toolify",
@@ -11466,7 +12799,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diretório de ferramentas de IA com rankings."
+    "nota": "Diretório de ferramentas de IA com rankings.",
+    "destaques": [
+      {
+        "categoria": "descoberta_ferramentas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "capterra",
@@ -11501,7 +12841,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Comparador e avaliações de software de negócio."
+    "nota": "Comparador e avaliações de software de negócio.",
+    "destaques": [
+      {
+        "categoria": "descoberta_ferramentas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "stackshare",
@@ -11536,7 +12883,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mostra as stacks usadas por empresas e equipes."
+    "nota": "Mostra as stacks usadas por empresas e equipes.",
+    "destaques": [
+      {
+        "categoria": "descoberta_ferramentas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "avalonia-ui",
@@ -11616,7 +12970,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework C++ com controles nativos, licença wxWidgets (LGPL modificada) que permite distribuir apps sem o código-fonte."
+    "nota": "Framework C++ com controles nativos, licença wxWidgets (LGPL modificada) que permite distribuir apps sem o código-fonte.",
+    "destaques": [
+      {
+        "categoria": "frameworks_desktop",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "duckdb-skills",
@@ -11724,7 +13085,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Skills oficiais da MongoDB para agentes de código."
+    "nota": "Skills oficiais da MongoDB para agentes de código.",
+    "destaques": [
+      {
+        "categoria": "skills_dados_analytics",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "elastic-agent-skills",
@@ -11760,7 +13128,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Skills oficiais da Elastic para busca e análise."
+    "nota": "Skills oficiais da Elastic para busca e análise.",
+    "destaques": [
+      {
+        "categoria": "skills_dados_analytics",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "weights-biases-skills",
@@ -11796,7 +13171,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Skills oficiais para experimentos (Models) e observabilidade de agentes (Weave) da W&B."
+    "nota": "Skills oficiais para experimentos (Models) e observabilidade de agentes (Weave) da W&B.",
+    "destaques": [
+      {
+        "categoria": "skills_dados_analytics",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "langchain-skills",
@@ -11833,7 +13215,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Skills da LangChain para construir agentes e fluxos de LLM."
+    "nota": "Skills da LangChain para construir agentes e fluxos de LLM.",
+    "destaques": [
+      {
+        "categoria": "skills_dados_analytics",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "awesome-design-skills",
@@ -11943,7 +13332,14 @@
       "design-criativo",
       "midia-criadores"
     ],
-    "nota": "Editor de vídeo local para agentes com 42 ferramentas FFmpeg."
+    "nota": "Editor de vídeo local para agentes com 42 ferramentas FFmpeg.",
+    "destaques": [
+      {
+        "categoria": "skills_design_criatividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "diagram-design",
@@ -11979,7 +13375,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Skill de diagramas editoriais para Claude Code, Codex, Copilot e Cursor."
+    "nota": "Skill de diagramas editoriais para Claude Code, Codex, Copilot e Cursor.",
+    "destaques": [
+      {
+        "categoria": "skills_design_criatividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "heygen-skills",
@@ -12016,7 +13419,14 @@
       "design-criativo",
       "midia-criadores"
     ],
-    "nota": "Skills oficiais da HeyGen para criar avatares e produzir vídeo pelo pipeline Video Agent."
+    "nota": "Skills oficiais da HeyGen para criar avatares e produzir vídeo pelo pipeline Video Agent.",
+    "destaques": [
+      {
+        "categoria": "skills_design_criatividade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "open-design",
@@ -12052,7 +13462,14 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Espaço de trabalho colaborativo e local-first para design com agentes."
+    "nota": "Espaço de trabalho colaborativo e local-first para design com agentes.",
+    "destaques": [
+      {
+        "categoria": "skills_design_criatividade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "terraform-skill",
@@ -12088,7 +13505,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Skill de Terraform e OpenTofu: testes, módulos, CI/CD e padrões de produção."
+    "nota": "Skill de Terraform e OpenTofu: testes, módulos, CI/CD e padrões de produção.",
+    "destaques": [
+      {
+        "categoria": "skills_devops_infraestrutura",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "golive-skill",
@@ -12160,7 +13584,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Skills e plugins oficiais para produtos HashiCorp (Terraform, Vault, Packer)."
+    "nota": "Skills e plugins oficiais para produtos HashiCorp (Terraform, Vault, Packer).",
+    "destaques": [
+      {
+        "categoria": "skills_devops_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "supabase-agent-skills",
@@ -12197,7 +13628,14 @@
       "devops-infra",
       "dados-analytics"
     ],
-    "nota": "Skills oficiais para agentes que usam Supabase."
+    "nota": "Skills oficiais para agentes que usam Supabase.",
+    "destaques": [
+      {
+        "categoria": "skills_devops_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aws-agent-plugins",
@@ -12233,7 +13671,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Plugins da AWS Labs com skills para arquitetar e implantar na AWS."
+    "nota": "Plugins da AWS Labs com skills para arquitetar e implantar na AWS.",
+    "destaques": [
+      {
+        "categoria": "skills_devops_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-azure-skills",
@@ -12269,7 +13714,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Plugin oficial com skills e configurações de servidor MCP para cenários Azure."
+    "nota": "Plugin oficial com skills e configurações de servidor MCP para cenários Azure.",
+    "destaques": [
+      {
+        "categoria": "skills_devops_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "snyk-studio-recipes",
@@ -12378,7 +13830,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "GitHub Action da Anthropic que usa o Claude para revisar mudanças em busca de problemas de segurança."
+    "nota": "GitHub Action da Anthropic que usa o Claude para revisar mudanças em busca de problemas de segurança.",
+    "destaques": [
+      {
+        "categoria": "skills_seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "nvidia-skillspector",
@@ -12414,7 +13873,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Scanner de segurança para skills de agentes: detecta vulnerabilidades e padrões maliciosos."
+    "nota": "Scanner de segurança para skills de agentes: detecta vulnerabilidades e padrões maliciosos.",
+    "destaques": [
+      {
+        "categoria": "skills_seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openai-codex-security",
@@ -12450,7 +13916,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "CLI e SDK TypeScript da OpenAI para achar, validar e corrigir falhas de segurança."
+    "nota": "CLI e SDK TypeScript da OpenAI para achar, validar e corrigir falhas de segurança.",
+    "destaques": [
+      {
+        "categoria": "skills_seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cisco-skill-scanner",
@@ -12486,7 +13959,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Scanner de segurança para skills de agentes da Cisco AI Defense."
+    "nota": "Scanner de segurança para skills de agentes da Cisco AI Defense.",
+    "destaques": [
+      {
+        "categoria": "skills_seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "skywork-skills",
@@ -12594,7 +14074,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Plugins de código aberto da Anthropic para profissionais do conhecimento."
+    "nota": "Plugins de código aberto da Anthropic para profissionais do conhecimento.",
+    "destaques": [
+      {
+        "categoria": "skills_documentos_escritorio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "obsidian-skills",
@@ -12631,7 +14118,14 @@
       "escritorio-produtividade",
       "pesquisa-conhecimento"
     ],
-    "nota": "Ensina agentes a usar Obsidian e formatos abertos: Markdown, Bases e JSON Canvas."
+    "nota": "Ensina agentes a usar Obsidian e formatos abertos: Markdown, Bases e JSON Canvas.",
+    "destaques": [
+      {
+        "categoria": "skills_documentos_escritorio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "notion-skills",
@@ -12667,7 +14161,14 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Skills oficiais da Notion para agentes."
+    "nota": "Skills oficiais da Notion para agentes.",
+    "destaques": [
+      {
+        "categoria": "skills_documentos_escritorio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "notebooklm-py",
@@ -12777,7 +14278,19 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Skills da Firecrawl para busca, scraping e crawling pela web."
+    "nota": "Skills da Firecrawl para busca, scraping e crawling pela web.",
+    "destaques": [
+      {
+        "categoria": "skills_pesquisa_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "skills_pesquisa_conhecimento",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bright-data-skills",
@@ -12813,7 +14326,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Skills oficiais da Bright Data para coleta de dados web."
+    "nota": "Skills oficiais da Bright Data para coleta de dados web.",
+    "destaques": [
+      {
+        "categoria": "skills_pesquisa_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "anthropic-financial-services",
@@ -12850,7 +14370,14 @@
       "pesquisa-conhecimento",
       "financeiro-fintech"
     ],
-    "nota": "Repositório da Anthropic com plugins e skills para análise do setor financeiro."
+    "nota": "Repositório da Anthropic com plugins e skills para análise do setor financeiro.",
+    "destaques": [
+      {
+        "categoria": "skills_pesquisa_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "parallel-agent-skills",
@@ -12886,7 +14413,14 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Skills da Parallel para busca e pesquisa na web por agentes."
+    "nota": "Skills da Parallel para busca e pesquisa na web por agentes.",
+    "destaques": [
+      {
+        "categoria": "skills_pesquisa_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "seo-skills",
@@ -12995,7 +14529,14 @@
     "segmentos": [
       "marketing-agencias"
     ],
-    "nota": "Skills de negócios, marketing, UX e código baseadas em frameworks de especialistas."
+    "nota": "Skills de negócios, marketing, UX e código baseadas em frameworks de especialistas.",
+    "destaques": [
+      {
+        "categoria": "skills_marketing_conteudo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kostja94-marketing-skills",
@@ -13031,7 +14572,14 @@
     "segmentos": [
       "marketing-agencias"
     ],
-    "nota": "Mais de cento e sessenta skills abertas de marketing: SEO, social e influenciadores."
+    "nota": "Mais de cento e sessenta skills abertas de marketing: SEO, social e influenciadores.",
+    "destaques": [
+      {
+        "categoria": "skills_marketing_conteudo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ecommerce-skills",
@@ -13068,7 +14616,14 @@
       "marketing-agencias",
       "varejo-ecommerce"
     ],
-    "nota": "Skills para e-commerce: pesquisa de produto e automação de marketing."
+    "nota": "Skills para e-commerce: pesquisa de produto e automação de marketing.",
+    "destaques": [
+      {
+        "categoria": "skills_marketing_conteudo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "social-media-research-skills",
@@ -13105,7 +14660,14 @@
       "marketing-agencias",
       "midia-criadores"
     ],
-    "nota": "Skills de pesquisa em redes sociais: posts fora da curva, comentários e análise de concorrentes."
+    "nota": "Skills de pesquisa em redes sociais: posts fora da curva, comentários e análise de concorrentes.",
+    "destaques": [
+      {
+        "categoria": "skills_marketing_conteudo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "voltagent-awesome-agent-skills",
@@ -13176,7 +14738,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ferramenta aberta de skills de agentes (npx skills) para instalar e gerenciar skills."
+    "nota": "Ferramenta aberta de skills de agentes (npx skills) para instalar e gerenciar skills.",
+    "destaques": [
+      {
+        "categoria": "colecoes_registros_skills",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "agentic-awesome-skills",
@@ -13212,7 +14781,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mais de três mil skills reutilizáveis para Claude Code, Codex, Cursor e Gemini CLI."
+    "nota": "Mais de três mil skills reutilizáveis para Claude Code, Codex, Cursor e Gemini CLI.",
+    "destaques": [
+      {
+        "categoria": "colecoes_registros_skills",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "agent-skills-specification",
@@ -13247,6 +14823,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Especificação e documentação do formato Agent Skills."
+    "nota": "Especificação e documentação do formato Agent Skills.",
+    "destaques": [
+      {
+        "categoria": "colecoes_registros_skills",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "colecoes_registros_skills",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   }
 ]

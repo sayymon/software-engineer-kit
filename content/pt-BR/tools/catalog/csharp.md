@@ -42,6 +42,10 @@ tags:
   - ferramenta
   - linguagem
   - backend-dotnet
+destaques:
+  - categoria: linguagens_programacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # C#
 ## Informações Básicas

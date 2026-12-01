@@ -54,3 +54,10 @@ Tarefa 4 (2026-11-30): 466 pares de padrões, algoritmos e estruturas de dados m
 ## Em aberto para a tarefa 5
 
 Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.
+
+## Resultado da tarefa 8 (2026-12-01)
+
+- `lib/schema/destaques.ts`: `destaques` na ferramenta, no modelo e na linha de tabela. Cada item tem `nivel` (`essencial`, `custo-beneficio`, `qualidade-maxima`), `criterio` obrigatório, `justificativa` opcional e exatamente um alvo: `categoria` ou `casoDeUso` (com `variacao` opcional). O alvo de caso de uso já existe no schema e será usado na tarefa 5, sem mudar o mecanismo.
+- Migradas 1169 entradas das faixas `essenciais`, `custoBeneficio` e `qualidadeMaxima` (180 notas de ferramenta, 77 linhas, 20 modelos entre elas), todas com critério "não verificado". Provado por conjunto: 1169 antes, 1169 depois, nenhum perdido ou sobrando. `maisBarata` não migra: será calculada pelos planos (tarefa 9).
+- Check `destaques`: alvo existente e do tipo certo, sem repetição, e a contagem dos que ainda têm critério "não verificado" aparece como aviso (DT-13), sem falhar. Sem critério, o schema já falha (R3.7).
+- A página da categoria monta "Essenciais", "Melhor custo-benefício" e "Qualidade máxima" a partir do que as ferramentas declaram, com o critério ao lado. As listas antigas continuam nos arquivos das categorias e no catálogo interativo até a tarefa 10.

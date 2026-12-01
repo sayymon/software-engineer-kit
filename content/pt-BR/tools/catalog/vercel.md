@@ -39,6 +39,13 @@ fontePreco: https://vercel.com/pricing
 tags:
   - ferramenta
   - paas-aplicacoes
+destaques:
+  - categoria: paas_aplicacoes
+    nivel: essencial
+    criterio: não verificado
+  - categoria: paas_aplicacoes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Vercel
 ## Informações Básicas

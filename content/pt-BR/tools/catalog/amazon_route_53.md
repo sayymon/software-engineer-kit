@@ -35,6 +35,10 @@ fontePreco: https://aws.amazon.com/route53/pricing/
 tags:
   - ferramenta
   - dns-dominios
+destaques:
+  - categoria: dns_dominios
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon Route 53
 ## Informações Básicas

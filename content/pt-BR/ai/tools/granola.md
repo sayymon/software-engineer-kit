@@ -40,6 +40,10 @@ tags:
   - ferramenta
   - ia
   - reunioes-transcricao
+destaques:
+  - categoria: reunioes_transcricao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Granola
 ## Informações Básicas

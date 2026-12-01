@@ -37,6 +37,10 @@ fontePreco: https://www.freshworks.com/freshdesk/pricing/
 tags:
   - ferramenta
   - suporte-atendimento
+destaques:
+  - categoria: suporte_atendimento
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Freshdesk
 ## Informações Básicas

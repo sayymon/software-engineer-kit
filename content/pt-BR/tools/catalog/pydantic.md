@@ -43,6 +43,13 @@ licenca:
 tags:
   - ferramenta
   - validacao-schemas
+destaques:
+  - categoria: validacao_schemas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: validacao_schemas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Pydantic
 ## Informações Básicas

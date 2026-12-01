@@ -69,6 +69,22 @@ tags:
   - ia
   - agente-codigo
   - autocomplete
+destaques:
+  - categoria: agente_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: agente_codigo
+    nivel: essencial
+    criterio: não verificado
+  - categoria: ide_ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: revisao_codigo_pr
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: revisao_codigo_pr
+    nivel: essencial
+    criterio: não verificado
 ---
 # GitHub Copilot
 

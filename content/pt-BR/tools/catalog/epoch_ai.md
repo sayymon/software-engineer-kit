@@ -33,6 +33,10 @@ fontePreco: https://epoch.ai/data
 tags:
   - ferramenta
   - ranking-modelos-ia
+destaques:
+  - categoria: ranking_modelos_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Epoch AI
 ## Informações Básicas

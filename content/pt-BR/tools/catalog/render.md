@@ -39,6 +39,10 @@ fontePreco: https://render.com/pricing
 tags:
   - ferramenta
   - paas-aplicacoes
+destaques:
+  - categoria: paas_aplicacoes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Render
 ## Informações Básicas

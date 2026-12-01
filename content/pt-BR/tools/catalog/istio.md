@@ -49,6 +49,10 @@ licenca:
 tags:
   - ferramenta
   - gateway-api
+destaques:
+  - categoria: gateway_api_service_mesh
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Istio
 ## Informações Básicas

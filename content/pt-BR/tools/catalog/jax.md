@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - ml-deep-learning
+destaques:
+  - categoria: frameworks_ml
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: ml_framework
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # JAX
 ## Informações Básicas

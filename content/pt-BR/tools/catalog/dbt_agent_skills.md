@@ -34,6 +34,13 @@ fontePreco: https://github.com/dbt-labs/dbt-agent-skills
 tags:
   - ferramenta
   - skills-dados-analytics
+destaques:
+  - categoria: skills_dados_analytics
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: skills_dados_analytics
+    nivel: essencial
+    criterio: não verificado
 ---
 # dbt Agent Skills
 ## Informações Básicas

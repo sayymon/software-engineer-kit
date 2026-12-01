@@ -37,6 +37,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - migracao-administracao-banco
+destaques:
+  - categoria: migracao_administracao_banco
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Navicat Premium
 ## Informações Básicas

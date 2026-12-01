@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - seguranca-codigo
+destaques:
+  - categoria: seguranca_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Veracode
 ## Informações Básicas

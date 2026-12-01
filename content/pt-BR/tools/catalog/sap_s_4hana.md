@@ -37,6 +37,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - erp
+destaques:
+  - categoria: erp
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # SAP S-4HANA
 ## Informações Básicas

@@ -51,6 +51,13 @@ tags:
   - napkin
   - infografico
   - visualizacao
+destaques:
+  - categoria: infograficos_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: visualizacao_ia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Napkin
 

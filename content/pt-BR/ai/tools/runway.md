@@ -53,6 +53,16 @@ tags:
   - ia
   - geracao-video
   - runway
+destaques:
+  - categoria: edicao_video
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: geracao_video
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: geracao_video
+    nivel: essencial
+    criterio: não verificado
 ---
 # Runway
 

@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - precos-custos-nuvem-ia
+destaques:
+  - categoria: precos_custos_nuvem_ia
+    nivel: essencial
+    criterio: não verificado
 ---
 # models.dev
 ## Informações Básicas

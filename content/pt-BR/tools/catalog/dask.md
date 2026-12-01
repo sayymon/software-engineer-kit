@@ -37,6 +37,10 @@ fontePreco: https://github.com/dask/dask
 tags:
   - ferramenta
   - dados-analise-python
+destaques:
+  - categoria: frameworks_analise_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Dask
 ## Informações Básicas

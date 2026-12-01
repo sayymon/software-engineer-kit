@@ -48,6 +48,10 @@ tags:
   - ferramenta
   - gateway
   - cdc
+destaques:
+  - categoria: captura_mudancas_event_store
+    nivel: essencial
+    criterio: não verificado
 ---
 # Debezium
 ## Informações Básicas

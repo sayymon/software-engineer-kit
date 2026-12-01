@@ -90,6 +90,31 @@ tags:
   - openai
   - llm
   - assistente
+destaques:
+  - categoria: agentes_computador_navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: apps_ia_celular
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: apps_ia_celular
+    nivel: essencial
+    criterio: não verificado
+  - categoria: assistente_chat
+    nivel: essencial
+    criterio: não verificado
+  - categoria: assistente_chat
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: escrita_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: planilhas_analise_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: traducao_idiomas
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # ChatGPT
 

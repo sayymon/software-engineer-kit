@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - serie-temporal
+destaques:
+  - categoria: serie_temporal
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Amazon Timestream (ferramenta)
 ## Informações Básicas

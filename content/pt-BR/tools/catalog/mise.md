@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - pacotes-ambientes-execucao
+destaques:
+  - categoria: linux_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # mise
 ## Informações Básicas

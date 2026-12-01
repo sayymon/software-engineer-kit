@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - engenharia-reversa
+destaques:
+  - categoria: engenharia_reversa_ferramentas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Ghidra
 ## Informações Básicas

@@ -41,6 +41,10 @@ fontePreco: https://github.com/mongodb/mongo
 tags:
   - ferramenta
   - banco-documentos
+destaques:
+  - categoria: banco_documentos
+    nivel: essencial
+    criterio: não verificado
 ---
 # MongoDB (ferramenta)
 ## Informações Básicas

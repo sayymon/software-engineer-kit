@@ -36,6 +36,10 @@ fontePreco: https://github.com/Imbad0202/academic-research-skills
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento
+destaques:
+  - categoria: skills_pesquisa_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Academic Research Skills
 ## Informações Básicas

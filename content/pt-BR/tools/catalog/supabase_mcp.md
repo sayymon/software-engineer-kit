@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-banco-dados
+destaques:
+  - categoria: mcp_banco_dados
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Supabase MCP
 ## Informações Básicas

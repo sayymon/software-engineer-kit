@@ -50,6 +50,13 @@ fontePreco: https://github.com/neo4j/neo4j
 tags:
   - ferramenta
   - banco-grafos
+destaques:
+  - categoria: banco_grafos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: banco_grafos
+    nivel: essencial
+    criterio: não verificado
 ---
 # Neo4j
 ## Informações Básicas

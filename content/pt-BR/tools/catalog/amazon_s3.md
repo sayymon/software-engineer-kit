@@ -40,6 +40,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - objetos-cdn
+destaques:
+  - categoria: objetos_cdn
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: objetos_cdn
+    nivel: essencial
+    criterio: não verificado
 ---
 # Amazon S3 (ferramenta)
 ## Informações Básicas

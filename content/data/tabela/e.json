@@ -2339,7 +2339,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Testes de carga e funcionais para APIs e aplicações web, em YAML ou JavaScript."
+    "nota": "Testes de carga e funcionais para APIs e aplicações web, em YAML ou JavaScript.",
+    "destaques": [
+      {
+        "categoria": "testes_carga_desempenho",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "blazemeter",
@@ -2376,7 +2383,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Plataforma em nuvem de testes de carga compatível com JMeter e Gatling."
+    "nota": "Plataforma em nuvem de testes de carga compatível com JMeter e Gatling.",
+    "destaques": [
+      {
+        "categoria": "testes_carga_desempenho",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "opentext-loadrunner",
@@ -2413,7 +2427,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Suíte corporativa de testes de desempenho com muitos protocolos."
+    "nota": "Suíte corporativa de testes de desempenho com muitos protocolos.",
+    "destaques": [
+      {
+        "categoria": "testes_carga_desempenho",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tricentis-neoload",
@@ -2450,7 +2471,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Plataforma corporativa de testes de desempenho integrada a CI."
+    "nota": "Plataforma corporativa de testes de desempenho integrada a CI.",
+    "destaques": [
+      {
+        "categoria": "testes_carga_desempenho",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "gatling-enterprise",
@@ -3687,7 +3715,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Painéis e alertas para métricas, logs e traces."
+    "nota": "Painéis e alertas para métricas, logs e traces.",
+    "destaques": [
+      {
+        "categoria": "observabilidade_apm",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "grafana-loki",
@@ -5890,7 +5925,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Sistema de build para monorepos com cache e grafo de projetos."
+    "nota": "Sistema de build para monorepos com cache e grafo de projetos.",
+    "destaques": [
+      {
+        "categoria": "build_lint_formatacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bazel",
@@ -5929,7 +5971,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Build reproduzível e escalável para monorepos multilíngues."
+    "nota": "Build reproduzível e escalável para monorepos multilíngues.",
+    "destaques": [
+      {
+        "categoria": "build_lint_formatacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "poetry",
@@ -6853,6 +6902,13 @@
     "nota": "Banco de grafos em memória compatível com Cypher.",
     "padroes": [
       "graphrag"
+    ],
+    "destaques": [
+      {
+        "categoria": "banco_grafos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -7011,6 +7067,13 @@
     "nota": "Banco de grafos gerenciado da AWS com openCypher e Gremlin.",
     "padroes": [
       "graphrag"
+    ],
+    "destaques": [
+      {
+        "categoria": "banco_grafos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -7050,7 +7113,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Neo4j gerenciado em nuvem, sem operar o cluster."
+    "nota": "Neo4j gerenciado em nuvem, sem operar o cluster.",
+    "destaques": [
+      {
+        "categoria": "banco_grafos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tigergraph",
@@ -7088,7 +7158,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Plataforma de grafos para análises em larga escala."
+    "nota": "Plataforma de grafos para análises em larga escala.",
+    "destaques": [
+      {
+        "categoria": "banco_grafos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "arangodb",
@@ -7125,7 +7202,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco multimodelo de grafo, documento e chave-valor."
+    "nota": "Banco multimodelo de grafo, documento e chave-valor.",
+    "destaques": [
+      {
+        "categoria": "banco_grafos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apache-cassandra",
@@ -7409,7 +7493,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Motor de busca e análise distribuído."
+    "nota": "Motor de busca e análise distribuído.",
+    "destaques": [
+      {
+        "categoria": "busca_analitico",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apache-solr",
@@ -7793,7 +7884,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Modelo unificado de pipelines em batch e streaming."
+    "nota": "Modelo unificado de pipelines em batch e streaming.",
+    "destaques": [
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fivetran",
@@ -7831,7 +7929,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Conectores gerenciados de ELT para warehouses."
+    "nota": "Conectores gerenciados de ELT para warehouses.",
+    "destaques": [
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kestra",
@@ -8143,7 +8248,14 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Notebooks interativos para análise de dados e ML."
+    "nota": "Notebooks interativos para análise de dados e ML.",
+    "destaques": [
+      {
+        "categoria": "frameworks_analise_dados",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "streamlit",
@@ -9528,7 +9640,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Processador de JSON em linha de comando."
+    "nota": "Processador de JSON em linha de comando.",
+    "destaques": [
+      {
+        "categoria": "terminal_produtividade_local",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "yq",
@@ -10429,7 +10548,14 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Conversão, edição e processamento de áudio e vídeo em linha de comando."
+    "nota": "Conversão, edição e processamento de áudio e vídeo em linha de comando.",
+    "destaques": [
+      {
+        "categoria": "edicao_video",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "obs-studio",
@@ -11563,7 +11689,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Decodifica e valida JSON Web Tokens."
+    "nota": "Decodifica e valida JSON Web Tokens.",
+    "destaques": [
+      {
+        "categoria": "playgrounds_utilitarios_online",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "crontab-guru",

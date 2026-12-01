@@ -45,6 +45,10 @@ licenca:
 tags:
   - ferramenta
   - filas-jobs-background
+destaques:
+  - categoria: filas_jobs_background
+    nivel: essencial
+    criterio: não verificado
 ---
 # BullMQ
 ## Informações Básicas

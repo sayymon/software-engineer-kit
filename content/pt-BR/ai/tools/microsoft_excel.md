@@ -47,6 +47,13 @@ tags:
   - ferramenta
   - ia
   - planilhas-analise-dados
+destaques:
+  - categoria: planilhas_analise_dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: planilhas_analise_dados
+    nivel: essencial
+    criterio: não verificado
 ---
 # Microsoft Excel
 ## Informações Básicas

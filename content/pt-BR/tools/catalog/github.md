@@ -38,6 +38,13 @@ fontePreco: https://github.com/pricing
 tags:
   - ferramenta
   - controle-versao-colaboracao
+destaques:
+  - categoria: controle_versao_colaboracao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: controle_versao_colaboracao
+    nivel: essencial
+    criterio: não verificado
 ---
 # GitHub (ferramenta)
 ## Informações Básicas

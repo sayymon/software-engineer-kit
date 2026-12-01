@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - build
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Apache Maven
 ## Informações Básicas

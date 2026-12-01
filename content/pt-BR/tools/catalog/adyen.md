@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - pagamentos
+destaques:
+  - categoria: pagamentos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Adyen
 ## Informações Básicas

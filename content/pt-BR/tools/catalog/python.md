@@ -45,6 +45,10 @@ tags:
   - ferramenta
   - linguagem
   - python
+destaques:
+  - categoria: linguagens_programacao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Python
 ## Informações Básicas

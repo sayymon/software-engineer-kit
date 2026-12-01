@@ -34,6 +34,10 @@ fontePreco: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 tags:
   - ferramenta
   - skills-design-criatividade
+destaques:
+  - categoria: skills_design_criatividade
+    nivel: essencial
+    criterio: não verificado
 ---
 # UI UX Pro Max
 ## Informações Básicas

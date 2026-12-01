@@ -38,6 +38,10 @@ fontePreco: https://clerk.com/pricing
 tags:
   - ferramenta
   - autenticacao-identidade
+destaques:
+  - categoria: autenticacao_identidade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Clerk
 ## Informações Básicas

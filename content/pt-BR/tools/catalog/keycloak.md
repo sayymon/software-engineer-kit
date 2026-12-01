@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - autenticacao-identidade
+destaques:
+  - categoria: autenticacao_identidade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Keycloak
 ## Informações Básicas

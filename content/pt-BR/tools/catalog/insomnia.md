@@ -39,6 +39,10 @@ fontePreco: https://insomnia.rest/pricing
 tags:
   - ferramenta
   - testes-documentacao-apis
+destaques:
+  - categoria: testes_documentacao_apis
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Insomnia
 ## Informações Básicas

@@ -40,6 +40,19 @@ fontePreco: https://github.com/pytorch/pytorch
 tags:
   - ferramenta
   - ml-deep-learning
+destaques:
+  - categoria: frameworks_ml
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_ml
+    nivel: essencial
+    criterio: não verificado
+  - categoria: ml_framework
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ml_framework
+    nivel: essencial
+    criterio: não verificado
 ---
 # PyTorch
 ## Informações Básicas

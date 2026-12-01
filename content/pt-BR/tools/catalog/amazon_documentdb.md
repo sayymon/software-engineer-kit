@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - banco-documentos
+destaques:
+  - categoria: banco_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Amazon DocumentDB (ferramenta)
 ## Informações Básicas

@@ -43,6 +43,13 @@ tags:
   - ferramenta
   - dados
   - etl
+destaques:
+  - categoria: pipelines_orquestracao_dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: pipelines_orquestracao_dados
+    nivel: essencial
+    criterio: não verificado
 ---
 # dbt Core
 ## Informações Básicas

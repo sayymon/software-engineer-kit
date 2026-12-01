@@ -46,6 +46,10 @@ tags:
   - modelo
   - ia
   - classificacao
+destaques:
+  - categoria: modelo_decisao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Microsoft-Decision-1.1
 ## Informações Básicas

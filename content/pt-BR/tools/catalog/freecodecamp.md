@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - aprendizado-cursos
+destaques:
+  - categoria: aprendizado_cursos
+    nivel: essencial
+    criterio: não verificado
 ---
 # freeCodeCamp
 ## Informações Básicas

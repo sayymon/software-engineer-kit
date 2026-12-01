@@ -40,6 +40,10 @@ fontePreco: https://github.com/metabase/metabase
 tags:
   - ferramenta
   - bi-dashboards
+destaques:
+  - categoria: bi_dashboards
+    nivel: essencial
+    criterio: não verificado
 ---
 # Metabase
 ## Informações Básicas

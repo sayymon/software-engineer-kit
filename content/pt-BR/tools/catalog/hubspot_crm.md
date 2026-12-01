@@ -38,6 +38,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - crm
+destaques:
+  - categoria: crm
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: crm
+    nivel: essencial
+    criterio: não verificado
 ---
 # HubSpot CRM
 ## Informações Básicas

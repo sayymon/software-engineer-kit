@@ -40,6 +40,10 @@ fontePreco: https://lookerstudio.google.com
 tags:
   - ferramenta
   - bi-dashboards
+destaques:
+  - categoria: bi_dashboards
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Looker Studio
 ## Informações Básicas

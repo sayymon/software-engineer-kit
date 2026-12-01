@@ -36,6 +36,10 @@ fontePreco: https://www.android.com/auto/
 tags:
   - ferramenta
   - carro
+destaques:
+  - categoria: carro
+    nivel: essencial
+    criterio: não verificado
 ---
 # Android Auto
 ## Informações Básicas

@@ -55,6 +55,13 @@ tags:
   - traces
   - custos
   - llm
+destaques:
+  - categoria: evals_observabilidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: evals_observabilidade
+    nivel: essencial
+    criterio: não verificado
 ---
 # LangFuse
 

@@ -44,6 +44,10 @@ tags:
   - ferramenta
   - lint
   - formatacao
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Biome
 ## Informações Básicas

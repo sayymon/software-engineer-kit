@@ -38,6 +38,10 @@ fontePreco: https://github.com/WordPress/WordPress
 tags:
   - ferramenta
   - cms
+destaques:
+  - categoria: cms
+    nivel: essencial
+    criterio: não verificado
 ---
 # WordPress
 ## Informações Básicas

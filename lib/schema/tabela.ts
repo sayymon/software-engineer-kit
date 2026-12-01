@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
 import { httpsUrl, isoDate } from './common';
+import { Destaques } from './destaques';
 
 /** Row of the tool tables (tools without an atomic note). Keeps the source row contract 1:1. */
 const rowId = z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'row id must be lowercase ascii');
@@ -30,6 +31,8 @@ export const TabelaRow = z.strictObject({
   /** Ids of the use case and pattern notes the tool declares. The note shows the row back (spec revisao-editorial-agnostica). */
   casosDeUso: z.array(rowId).optional(),
   padroes: z.array(rowId).optional(),
+  /** Highlights the tool declares in a category or use case (spec revisao-editorial-agnostica, D8). */
+  destaques: Destaques.optional(),
   empresa: z.string().optional(),
   url: z.string().optional(),
   preco: z.discriminatedUnion('status', [precoVerificado, precoNaoVerificado]),

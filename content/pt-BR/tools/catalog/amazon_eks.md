@@ -33,6 +33,10 @@ fontePreco: https://aws.amazon.com/eks/pricing/
 tags:
   - ferramenta
   - containers-orquestracao
+destaques:
+  - categoria: containers_orquestracao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon EKS
 ## Informações Básicas

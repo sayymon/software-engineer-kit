@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - terminal-produtividade-local
+destaques:
+  - categoria: linux_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: terminal_produtividade_local
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Ghostty
 ## Informações Básicas

@@ -50,6 +50,13 @@ licenca:
 tags:
   - ferramenta
   - containers-orquestracao
+destaques:
+  - categoria: containers_orquestracao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: containers_orquestracao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Kubernetes (ferramenta)
 ## Informações Básicas

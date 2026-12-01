@@ -39,6 +39,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - observabilidade-apm
+destaques:
+  - categoria: observabilidade_apm
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Datadog
 ## Informações Básicas

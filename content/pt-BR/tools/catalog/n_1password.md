@@ -51,6 +51,31 @@ fontePreco: https://1password.com/pricing/password-manager
 tags:
   - ferramenta
   - senhas-segredos
+destaques:
+  - categoria: android_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: android_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: extensoes_navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: ios_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: linux_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: macos_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: senhas_segredos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: windows_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # 1Password
 ## Informações Básicas

@@ -37,6 +37,10 @@ licenca:
 tags:
 - ferramenta
 - seguranca
+destaques:
+  - categoria: web_scraping
+    nivel: essencial
+    criterio: não verificado
 ---
 # Scrapy
 ## Informações Básicas

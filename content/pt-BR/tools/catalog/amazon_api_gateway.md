@@ -45,6 +45,10 @@ tags:
 - ferramenta
 - seguranca
 - aws
+destaques:
+  - categoria: gateway_api_service_mesh
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon API Gateway
 ## Informações Básicas

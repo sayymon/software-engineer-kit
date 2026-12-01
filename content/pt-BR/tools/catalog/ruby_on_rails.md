@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - backend-ruby
+destaques:
+  - categoria: frameworks_backend
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Ruby on Rails
 ## Informações Básicas

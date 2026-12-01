@@ -36,6 +36,24 @@ const SCENARIOS: Scenario[] = [
     expect: { links: 'fail' },
   },
   {
+    name: 'highlight pointing to a note that is not a category fails destaques',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([{ id: 'r', destaques: [{ categoria: 'alfa', nivel: 'essencial', criterio: 'x' }] }]),
+    },
+    expect: { destaques: 'fail' },
+  },
+  {
+    name: 'repeated highlight fails destaques',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([
+        { id: 'r', destaques: [{ categoria: 'alfa', nivel: 'essencial', criterio: 'x' }, { categoria: 'alfa', nivel: 'essencial', criterio: 'y' }] },
+      ]),
+    },
+    expect: { destaques: 'fail' },
+  },
+  {
     name: 'dash and emoji fail estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '## \u{1F4DD} Título\nUm \u2014 dois.') },
     expect: { estilo: 'fail' },

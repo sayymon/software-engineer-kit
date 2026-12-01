@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - fiscal-contabilidade-brasil
+destaques:
+  - categoria: fiscal_contabilidade_brasil
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Focus NFe
 ## Informações Básicas

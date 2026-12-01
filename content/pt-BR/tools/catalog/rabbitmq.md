@@ -48,6 +48,10 @@ fontePreco: https://github.com/rabbitmq/rabbitmq-server
 tags:
   - ferramenta
   - mensageria-streaming
+destaques:
+  - categoria: mensageria_streaming
+    nivel: essencial
+    criterio: não verificado
 ---
 # RabbitMQ
 ## Informações Básicas

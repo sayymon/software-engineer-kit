@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - frontend-web
+destaques:
+  - categoria: frameworks_frontend_web
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Next.js
 ## Informações Básicas

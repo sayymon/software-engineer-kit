@@ -34,6 +34,10 @@ fontePreco: https://github.com/huggingface/skills
 tags:
   - ferramenta
   - skills-dados-analytics
+destaques:
+  - categoria: skills_dados_analytics
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Hugging Face Skills
 ## Informações Básicas

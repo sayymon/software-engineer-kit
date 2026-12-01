@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-banco-dados
+destaques:
+  - categoria: mcp_banco_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Postgres MCP Pro
 ## Informações Básicas

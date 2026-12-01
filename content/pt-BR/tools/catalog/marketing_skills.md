@@ -34,6 +34,10 @@ fontePreco: https://github.com/coreyhaines31/marketingskills
 tags:
   - ferramenta
   - skills-marketing-conteudo
+destaques:
+  - categoria: skills_marketing_conteudo
+    nivel: essencial
+    criterio: não verificado
 ---
 # Marketing Skills
 ## Informações Básicas

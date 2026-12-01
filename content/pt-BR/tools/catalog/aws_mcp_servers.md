@@ -39,6 +39,13 @@ licenca:
 tags:
   - ferramenta
   - mcp-nuvem-infraestrutura
+destaques:
+  - categoria: mcp_integracoes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: mcp_nuvem_infraestrutura
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # AWS MCP Servers
 ## Informações Básicas

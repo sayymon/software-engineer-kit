@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - linux-dev-produtividade
+destaques:
+  - categoria: linux_dev_produtividade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Neovim
 ## Informações Básicas

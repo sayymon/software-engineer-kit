@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - comunicacao-equipe
+destaques:
+  - categoria: comunicacao_equipe
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Microsoft Teams
 ## Informações Básicas

@@ -565,6 +565,7 @@
   "s.sources": "Sources",
   "s.skills": "Skills",
   "s.skills.hint": "Agent skills that help here, declared in each skill note.",
+  "s.criterio": "criterion",
   "s.declaredRows": "Referenced by tools without a page",
   "s.tableRows": "More tools in this category",
   "s.tableRows.hint": "Rows of the kit table, without a page of their own.",

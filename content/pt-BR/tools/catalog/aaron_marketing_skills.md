@@ -34,6 +34,10 @@ fontePreco: https://github.com/aaron-he-zhu/aaron-marketing-skills
 tags:
   - ferramenta
   - skills-marketing-conteudo
+destaques:
+  - categoria: skills_marketing_conteudo
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Aaron Marketing Skills
 ## Informações Básicas

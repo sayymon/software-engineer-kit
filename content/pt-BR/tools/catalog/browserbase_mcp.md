@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-navegador-testes
+destaques:
+  - categoria: mcp_navegador_testes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Browserbase MCP
 ## Informações Básicas

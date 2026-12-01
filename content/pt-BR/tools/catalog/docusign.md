@@ -36,6 +36,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - assinatura-eletronica
+destaques:
+  - categoria: assinatura_eletronica
+    nivel: essencial
+    criterio: não verificado
+  - categoria: assinatura_eletronica
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # DocuSign
 ## Informações Básicas

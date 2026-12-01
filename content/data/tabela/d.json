@@ -84,6 +84,13 @@
     "padroes": [
       "service_mesh",
       "sidecar"
+    ],
+    "destaques": [
+      {
+        "categoria": "gateway_api_service_mesh",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -126,6 +133,13 @@
     "nota": "Gateway de API open source com portal de desenvolvedores e GraphQL.",
     "padroes": [
       "api_gateway"
+    ],
+    "destaques": [
+      {
+        "categoria": "gateway_api_service_mesh",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -215,6 +229,13 @@
       "human_in_the_loop",
       "saga_orquestrada",
       "state"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_workflows_sagas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -260,6 +281,13 @@
       "cqrs",
       "event_sourcing",
       "saga_orquestrada"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_workflows_sagas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -300,6 +328,13 @@
     "padroes": [
       "saga_orquestrada",
       "state"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_workflows_sagas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -342,6 +377,13 @@
     "nota": "Orquestração com estado sobre Azure Functions, em código, para sagas e fan-out.",
     "padroes": [
       "saga_orquestrada"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_workflows_sagas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -378,7 +420,14 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Orquestrador serverless de chamadas HTTP e serviços do Google Cloud."
+    "nota": "Orquestrador serverless de chamadas HTTP e serviços do Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "orquestracao_workflows_sagas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "guardrails-ai",
@@ -420,6 +469,13 @@
     "nota": "Validadores de entrada e saída de LLM com saída estruturada e hub de checagens.",
     "padroes": [
       "guardrails_llm"
+    ],
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -542,6 +598,13 @@
     "nota": "Modelo de moderação de entrada e saída da família PurpleLlama.",
     "padroes": [
       "guardrails_llm"
+    ],
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -577,7 +640,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "API de classificação de conteúdo para moderar entradas e saídas."
+    "nota": "API de classificação de conteúdo para moderar entradas e saídas.",
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-model-armor",
@@ -613,7 +683,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Serviço gerenciado que filtra prompts e respostas contra injeção e vazamento de dados."
+    "nota": "Serviço gerenciado que filtra prompts e respostas contra injeção e vazamento de dados.",
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lakera-guard",
@@ -652,6 +729,13 @@
     "nota": "API de proteção em tempo de execução contra injeção de prompt e vazamento.",
     "padroes": [
       "guardrails_llm"
+    ],
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -688,7 +772,14 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Detecção de conteúdo nocivo e ataques de prompt para aplicações com IA generativa."
+    "nota": "Detecção de conteúdo nocivo e ataques de prompt para aplicações com IA generativa.",
+    "destaques": [
+      {
+        "categoria": "guardrails_seguranca_llm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "marten",
@@ -823,6 +914,13 @@
     "padroes": [
       "cqrs",
       "event_sourcing"
+    ],
+    "destaques": [
+      {
+        "categoria": "captura_mudancas_event_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -867,6 +965,18 @@
     "nota": "Plataforma de integração de dados com conectores e replicação incremental.",
     "padroes": [
       "change_data_capture"
+    ],
+    "destaques": [
+      {
+        "categoria": "captura_mudancas_event_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -910,6 +1020,13 @@
     "nota": "Event store e roteador de mensagens do ecossistema Axon.",
     "padroes": [
       "event_sourcing"
+    ],
+    "destaques": [
+      {
+        "categoria": "captura_mudancas_event_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -949,6 +1066,13 @@
     "nota": "Serviço gerenciado de migração e replicação contínua (CDC) entre bancos.",
     "padroes": [
       "change_data_capture"
+    ],
+    "destaques": [
+      {
+        "categoria": "captura_mudancas_event_store",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -988,6 +1112,13 @@
     "nota": "Plataforma de streaming e CDC em tempo real para pipelines de dados.",
     "padroes": [
       "change_data_capture"
+    ],
+    "destaques": [
+      {
+        "categoria": "captura_mudancas_event_store",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -1165,6 +1296,13 @@
     "nota": "Cache em memória distribuído e simples, usado em cache-aside.",
     "padroes": [
       "cache_aside"
+    ],
+    "destaques": [
+      {
+        "categoria": "chave_valor_cache",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {

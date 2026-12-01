@@ -45,6 +45,13 @@ licenca:
 tags:
   - ferramenta
   - testes-qa
+destaques:
+  - categoria: testes_qa
+    nivel: essencial
+    criterio: não verificado
+  - categoria: web_scraping
+    nivel: essencial
+    criterio: não verificado
 ---
 # Playwright
 ## Informações Básicas

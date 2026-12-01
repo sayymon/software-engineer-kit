@@ -40,6 +40,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - baas-backend-pronto
+destaques:
+  - categoria: baas_backend_pronto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: baas_backend_pronto
+    nivel: essencial
+    criterio: não verificado
 ---
 # Firebase
 ## Informações Básicas

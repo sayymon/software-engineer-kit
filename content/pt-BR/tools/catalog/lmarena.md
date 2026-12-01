@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ranking-modelos-ia
+destaques:
+  - categoria: ranking_modelos_ia
+    nivel: essencial
+    criterio: não verificado
 ---
 # LMArena
 ## Informações Básicas

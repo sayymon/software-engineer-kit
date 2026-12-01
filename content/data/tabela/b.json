@@ -77,7 +77,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco relacional embutido em arquivo único, de domínio público."
+    "nota": "Banco relacional embutido em arquivo único, de domínio público.",
+    "destaques": [
+      {
+        "categoria": "banco_relacional",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "planetscale",
@@ -114,7 +121,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "MySQL e Postgres gerenciados com branches e alta disponibilidade."
+    "nota": "MySQL e Postgres gerenciados com branches e alta disponibilidade.",
+    "destaques": [
+      {
+        "categoria": "banco_relacional",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cockroachdb",
@@ -152,7 +166,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SQL distribuído compatível com Postgres, com escala horizontal e multirregião."
+    "nota": "SQL distribuído compatível com Postgres, com escala horizontal e multirregião.",
+    "destaques": [
+      {
+        "categoria": "banco_relacional",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-cloud-spanner",
@@ -188,7 +209,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco SQL globalmente distribuído com consistência forte."
+    "nota": "Banco SQL globalmente distribuído com consistência forte.",
+    "destaques": [
+      {
+        "categoria": "banco_relacional",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-sql-database",
@@ -224,7 +252,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SQL Server gerenciado na nuvem da Microsoft."
+    "nota": "SQL Server gerenciado na nuvem da Microsoft.",
+    "destaques": [
+      {
+        "categoria": "banco_relacional",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "couchdb",
@@ -341,7 +376,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco de documentos serverless do Firebase com sincronização em tempo real."
+    "nota": "Banco de documentos serverless do Firebase com sincronização em tempo real.",
+    "destaques": [
+      {
+        "categoria": "banco_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "couchbase-capella",
@@ -377,7 +419,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco de documentos gerenciado com SQL++ e cache integrado."
+    "nota": "Banco de documentos gerenciado com SQL++ e cache integrado.",
+    "destaques": [
+      {
+        "categoria": "banco_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ravendb",
@@ -415,7 +464,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco de documentos ACID com licença comunitária gratuita e planos pagos."
+    "nota": "Banco de documentos ACID com licença comunitária gratuita e planos pagos.",
+    "destaques": [
+      {
+        "categoria": "banco_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "valkey",
@@ -530,7 +586,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Redis gerenciado pela própria Redis em várias nuvens."
+    "nota": "Redis gerenciado pela própria Redis em várias nuvens.",
+    "destaques": [
+      {
+        "categoria": "chave_valor_cache",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "amazon-elasticache",
@@ -566,7 +629,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Redis e Valkey gerenciados da AWS."
+    "nota": "Redis e Valkey gerenciados da AWS.",
+    "destaques": [
+      {
+        "categoria": "chave_valor_cache",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-managed-redis",
@@ -602,7 +672,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Redis gerenciado da Microsoft com recursos empresariais."
+    "nota": "Redis gerenciado da Microsoft com recursos empresariais.",
+    "destaques": [
+      {
+        "categoria": "chave_valor_cache",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-memorystore",
@@ -638,7 +715,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Redis e Valkey gerenciados do Google Cloud."
+    "nota": "Redis e Valkey gerenciados do Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "chave_valor_cache",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "meilisearch",
@@ -754,7 +838,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Elasticsearch gerenciado com Kibana e observabilidade."
+    "nota": "Elasticsearch gerenciado com Kibana e observabilidade.",
+    "destaques": [
+      {
+        "categoria": "busca_analitico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "clickhouse-cloud",
@@ -792,7 +883,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "ClickHouse gerenciado para analítico em tempo real."
+    "nota": "ClickHouse gerenciado para analítico em tempo real.",
+    "destaques": [
+      {
+        "categoria": "busca_analitico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-ai-search",
@@ -828,7 +926,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca textual e vetorial gerenciada da Microsoft."
+    "nota": "Busca textual e vetorial gerenciada da Microsoft.",
+    "destaques": [
+      {
+        "categoria": "busca_analitico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "vector_store",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-vertex-ai-search",
@@ -864,7 +974,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca empresarial e para aplicativos com IA no Google Cloud."
+    "nota": "Busca empresarial e para aplicativos com IA no Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "busca_analitico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "victoriametrics",
@@ -980,7 +1097,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Postgres gerenciado com extensões de séries temporais."
+    "nota": "Postgres gerenciado com extensões de séries temporais.",
+    "destaques": [
+      {
+        "categoria": "serie_temporal",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-cloud-bigtable",
@@ -1015,7 +1139,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco wide-column de baixa latência para séries temporais em escala."
+    "nota": "Banco wide-column de baixa latência para séries temporais em escala.",
+    "destaques": [
+      {
+        "categoria": "serie_temporal",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kdb-insights",
@@ -1050,7 +1181,14 @@
     "segmentos": [
       "financeiro-fintech"
     ],
-    "nota": "Banco de séries temporais usado em mercado financeiro de alta frequência."
+    "nota": "Banco de séries temporais usado em mercado financeiro de alta frequência.",
+    "destaques": [
+      {
+        "categoria": "serie_temporal",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "trino",
@@ -1124,7 +1262,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de lakehouse com Spark, SQL e ML."
+    "nota": "Plataforma de lakehouse com Spark, SQL e ML.",
+    "destaques": [
+      {
+        "categoria": "pipelines_orquestracao_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "warehouse_lakehouse",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "flyway",
@@ -1163,7 +1313,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Migração de esquema de banco com scripts SQL versionados."
+    "nota": "Migração de esquema de banco com scripts SQL versionados.",
+    "destaques": [
+      {
+        "categoria": "migracao_administracao_banco",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "datagrip",
@@ -1201,7 +1358,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE de banco de dados da JetBrains com autocomplete avançado."
+    "nota": "IDE de banco de dados da JetBrains com autocomplete avançado.",
+    "destaques": [
+      {
+        "categoria": "migracao_administracao_banco",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "beekeeper-studio",
@@ -1240,7 +1404,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente SQL multiplataforma com edição simples e versão paga."
+    "nota": "Cliente SQL multiplataforma com edição simples e versão paga.",
+    "destaques": [
+      {
+        "categoria": "migracao_administracao_banco",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dbvisualizer",
@@ -1278,7 +1449,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente de banco universal com plano gratuito e versão Pro."
+    "nota": "Cliente de banco universal com plano gratuito e versão Pro.",
+    "destaques": [
+      {
+        "categoria": "migracao_administracao_banco",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "redgate-sql-toolbelt",
@@ -1314,7 +1492,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Conjunto de ferramentas de produtividade e entrega de banco SQL Server."
+    "nota": "Conjunto de ferramentas de produtividade e entrega de banco SQL Server.",
+    "destaques": [
+      {
+        "categoria": "migracao_administracao_banco",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "scaleway",
@@ -1424,7 +1609,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Maior nuvem da Ásia, com amplo catálogo de serviços."
+    "nota": "Maior nuvem da Ásia, com amplo catálogo de serviços.",
+    "destaques": [
+      {
+        "categoria": "nuvem_publica_generalista",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tencent-cloud",
@@ -1460,7 +1652,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Nuvem da Tencent com forte presença na Ásia."
+    "nota": "Nuvem da Tencent com forte presença na Ásia.",
+    "destaques": [
+      {
+        "categoria": "nuvem_publica_generalista",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-azure",
@@ -1497,7 +1696,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Nuvem da Microsoft, forte em ambientes corporativos e híbridos."
+    "nota": "Nuvem da Microsoft, forte em ambientes corporativos e híbridos.",
+    "destaques": [
+      {
+        "categoria": "nuvem_publica_generalista",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "nuvem_publica_generalista",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "contabo",
@@ -1611,7 +1822,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "VPS e bare metal em dezenas de regiões."
+    "nota": "VPS e bare metal em dezenas de regiões.",
+    "destaques": [
+      {
+        "categoria": "vps_nuvem_baixo_custo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "linode",
@@ -1649,7 +1867,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "VPS e Kubernetes com preço simples, agora sob a Akamai."
+    "nota": "VPS e Kubernetes com preço simples, agora sob a Akamai.",
+    "destaques": [
+      {
+        "categoria": "vps_nuvem_baixo_custo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aws-lightsail",
@@ -1687,7 +1912,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "VPS simplificada da AWS com preço mensal fixo."
+    "nota": "VPS simplificada da AWS com preço mensal fixo.",
+    "destaques": [
+      {
+        "categoria": "vps_nuvem_baixo_custo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "latitude-sh",
@@ -1723,7 +1955,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Servidores bare metal sob demanda com regiões na América Latina."
+    "nota": "Servidores bare metal sob demanda com regiões na América Latina.",
+    "destaques": [
+      {
+        "categoria": "vps_nuvem_baixo_custo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "deno-deploy",
@@ -1836,7 +2075,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Containers serverless com escala até zero."
+    "nota": "Containers serverless com escala até zero.",
+    "destaques": [
+      {
+        "categoria": "serverless_edge",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-functions",
@@ -1877,7 +2123,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Funções serverless da Microsoft com integração a eventos do Azure."
+    "nota": "Funções serverless da Microsoft com integração a eventos do Azure.",
+    "destaques": [
+      {
+        "categoria": "serverless_edge",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "akamai-edgeworkers",
@@ -1911,7 +2164,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Código na borda da maior CDN do mundo."
+    "nota": "Código na borda da maior CDN do mundo.",
+    "destaques": [
+      {
+        "categoria": "serverless_edge",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lambda-edge",
@@ -1947,7 +2207,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Funções executadas nos pontos da CloudFront."
+    "nota": "Funções executadas nos pontos da CloudFront.",
+    "destaques": [
+      {
+        "categoria": "serverless_edge",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "backblaze-b2",
@@ -2024,7 +2291,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Armazenamento de objetos compatível com S3, para rodar em servidor próprio."
+    "nota": "Armazenamento de objetos compatível com S3, para rodar em servidor próprio.",
+    "destaques": [
+      {
+        "categoria": "objetos_cdn",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bunny-net",
@@ -2062,7 +2336,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CDN e armazenamento com preço baixo por GB."
+    "nota": "CDN e armazenamento com preço baixo por GB.",
+    "destaques": [
+      {
+        "categoria": "objetos_cdn",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wasabi",
@@ -2100,7 +2381,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Armazenamento de objetos com preço fixo e sem taxa de saída."
+    "nota": "Armazenamento de objetos com preço fixo e sem taxa de saída.",
+    "destaques": [
+      {
+        "categoria": "objetos_cdn",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "akamai-cdn",
@@ -2135,7 +2423,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CDN de maior capacidade, usada em escala empresarial."
+    "nota": "CDN de maior capacidade, usada em escala empresarial.",
+    "destaques": [
+      {
+        "categoria": "objetos_cdn",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fastly-cdn",
@@ -2171,7 +2466,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CDN com configuração em tempo real e cache programável."
+    "nota": "CDN com configuração em tempo real e cache programável.",
+    "destaques": [
+      {
+        "categoria": "objetos_cdn",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-pubsub",
@@ -2212,6 +2514,13 @@
     "nota": "Mensageria global assíncrona do Google Cloud.",
     "padroes": [
       "publish_subscribe"
+    ],
+    "destaques": [
+      {
+        "categoria": "mensageria_streaming",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2254,6 +2563,13 @@
     "padroes": [
       "backpressure",
       "event_carried_state_transfer"
+    ],
+    "destaques": [
+      {
+        "categoria": "mensageria_streaming",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2290,7 +2606,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ingestão de eventos em escala, compatível com Kafka."
+    "nota": "Ingestão de eventos em escala, compatível com Kafka.",
+    "destaques": [
+      {
+        "categoria": "mensageria_streaming",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "duckdns",
@@ -2399,7 +2722,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Registrador popular com preços baixos e DNS premium."
+    "nota": "Registrador popular com preços baixos e DNS premium.",
+    "destaques": [
+      {
+        "categoria": "dns_dominios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cloudflare-registrar",
@@ -2436,7 +2766,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Registro de domínios ao preço de custo."
+    "nota": "Registro de domínios ao preço de custo.",
+    "destaques": [
+      {
+        "categoria": "dns_dominios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ns1",
@@ -2471,7 +2808,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "DNS programável com roteamento de tráfego avançado."
+    "nota": "DNS programável com roteamento de tráfego avançado.",
+    "destaques": [
+      {
+        "categoria": "dns_dominios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-dns",
@@ -2506,7 +2850,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Hospedagem de zonas DNS na Azure."
+    "nota": "Hospedagem de zonas DNS na Azure.",
+    "destaques": [
+      {
+        "categoria": "dns_dominios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dokku",
@@ -2620,7 +2971,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "PaaS com deploy a partir do GitHub e cobrança por uso."
+    "nota": "PaaS com deploy a partir do GitHub e cobrança por uso.",
+    "destaques": [
+      {
+        "categoria": "paas_aplicacoes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "flyio",
@@ -2658,7 +3016,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Máquinas virtuais leves distribuídas perto do usuário."
+    "nota": "Máquinas virtuais leves distribuídas perto do usuário.",
+    "destaques": [
+      {
+        "categoria": "paas_aplicacoes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "heroku",
@@ -2696,7 +3061,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "PaaS clássico com buildpacks e add-ons."
+    "nota": "PaaS clássico com buildpacks e add-ons.",
+    "destaques": [
+      {
+        "categoria": "paas_aplicacoes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "platform-sh",
@@ -2732,7 +3104,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "PaaS com ambientes clonáveis e foco corporativo."
+    "nota": "PaaS com ambientes clonáveis e foco corporativo.",
+    "destaques": [
+      {
+        "categoria": "paas_aplicacoes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "appwrite",
@@ -2851,7 +3230,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Backend reativo em TypeScript com banco e funções integrados."
+    "nota": "Backend reativo em TypeScript com banco e funções integrados.",
+    "destaques": [
+      {
+        "categoria": "baas_backend_pronto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hasura-cloud",
@@ -2890,7 +3276,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API GraphQL instantânea sobre bancos de dados, gerenciada."
+    "nota": "API GraphQL instantânea sobre bancos de dados, gerenciada.",
+    "destaques": [
+      {
+        "categoria": "baas_backend_pronto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "xano",
@@ -2929,7 +3322,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Backend no-code com banco, APIs e lógica visual."
+    "nota": "Backend no-code com banco, APIs e lógica visual.",
+    "destaques": [
+      {
+        "categoria": "baas_backend_pronto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "authentik",
@@ -3004,7 +3404,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de identidade para login de clientes, com plano gratuito."
+    "nota": "Plataforma de identidade para login de clientes, com plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_identidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "autenticacao_identidade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "firebase-auth",
@@ -3041,7 +3453,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Login por e-mail, redes sociais e telefone integrado ao Firebase."
+    "nota": "Login por e-mail, redes sociais e telefone integrado ao Firebase.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_identidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-entra-id",
@@ -3077,7 +3496,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Identidade corporativa da Microsoft integrada ao Microsoft 365 e Azure."
+    "nota": "Identidade corporativa da Microsoft integrada ao Microsoft 365 e Azure.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_identidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ping-identity",
@@ -3111,7 +3537,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Identidade para grandes empresas, com federação e MFA."
+    "nota": "Identidade para grandes empresas, com federação e MFA.",
+    "destaques": [
+      {
+        "categoria": "autenticacao_identidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pagbank",
@@ -3215,7 +3648,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Carteira digital e checkout global amplamente reconhecido."
+    "nota": "Carteira digital e checkout global amplamente reconhecido.",
+    "destaques": [
+      {
+        "categoria": "pagamentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "paddle",
@@ -3249,7 +3689,14 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Merchant of record para SaaS que cuida de impostos globais."
+    "nota": "Merchant of record para SaaS que cuida de impostos globais.",
+    "destaques": [
+      {
+        "categoria": "pagamentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "braintree",
@@ -3283,7 +3730,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gateway da PayPal com cartões, PayPal e carteiras."
+    "nota": "Gateway da PayPal com cartões, PayPal e carteiras.",
+    "destaques": [
+      {
+        "categoria": "pagamentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "checkout-com",
@@ -3316,7 +3770,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Adquirência global para empresas de grande porte."
+    "nota": "Adquirência global para empresas de grande porte.",
+    "destaques": [
+      {
+        "categoria": "pagamentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "resend",
@@ -3431,7 +3892,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "E-mail, SMS e CRM com plano gratuito de envios diários."
+    "nota": "E-mail, SMS e CRM com plano gratuito de envios diários.",
+    "destaques": [
+      {
+        "categoria": "email_transacional_marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mailersend",
@@ -3468,7 +3936,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "E-mail transacional com plano gratuito para começar."
+    "nota": "E-mail transacional com plano gratuito para começar.",
+    "destaques": [
+      {
+        "categoria": "email_transacional_marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mailgun",
@@ -3505,7 +3980,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de e-mail com validação e roteamento de entrada."
+    "nota": "API de e-mail com validação e roteamento de entrada.",
+    "destaques": [
+      {
+        "categoria": "email_transacional_marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "customer-io",
@@ -3540,7 +4022,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mensagens por evento para e-mail, push e SMS."
+    "nota": "Mensagens por evento para e-mail, push e SMS.",
+    "destaques": [
+      {
+        "categoria": "email_transacional_marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zulip",
@@ -3660,7 +4149,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Chat e voz com servidores, amplamente usado por comunidades."
+    "nota": "Chat e voz com servidores, amplamente usado por comunidades.",
+    "destaques": [
+      {
+        "categoria": "comunicacao_equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zoom",
@@ -3700,7 +4196,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Videochamadas, chat e telefonia."
+    "nota": "Videochamadas, chat e telefonia.",
+    "destaques": [
+      {
+        "categoria": "comunicacao_equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-workspace",
@@ -3740,7 +4243,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gmail, Meet, Chat, Drive e documentos colaborativos."
+    "nota": "Gmail, Meet, Chat, Drive e documentos colaborativos.",
+    "destaques": [
+      {
+        "categoria": "comunicacao_equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "webex",
@@ -3778,7 +4288,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Reuniões e colaboração corporativa com segurança forte."
+    "nota": "Reuniões e colaboração corporativa com segurança forte.",
+    "destaques": [
+      {
+        "categoria": "comunicacao_equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "taiga",
@@ -3894,7 +4411,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma tudo em um para tarefas, docs e metas."
+    "nota": "Plataforma tudo em um para tarefas, docs e metas.",
+    "destaques": [
+      {
+        "categoria": "gestao_projetos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "trello",
@@ -3932,7 +4456,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Quadros Kanban simples, com plano gratuito."
+    "nota": "Quadros Kanban simples, com plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "gestao_projetos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "asana",
@@ -3970,7 +4501,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de trabalho com portfólios e automações."
+    "nota": "Gestão de trabalho com portfólios e automações.",
+    "destaques": [
+      {
+        "categoria": "gestao_projetos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "monday",
@@ -4008,7 +4546,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma visual de gestão de trabalho."
+    "nota": "Plataforma visual de gestão de trabalho.",
+    "destaques": [
+      {
+        "categoria": "gestao_projetos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "outline",
@@ -4123,7 +4668,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Base de conhecimento simples para equipes."
+    "nota": "Base de conhecimento simples para equipes.",
+    "destaques": [
+      {
+        "categoria": "wiki_base_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "coda",
@@ -4161,7 +4713,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Documentos com tabelas e automações embutidas."
+    "nota": "Documentos com tabelas e automações embutidas.",
+    "destaques": [
+      {
+        "categoria": "wiki_base_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "guru",
@@ -4197,7 +4756,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Base de conhecimento com IA para equipes de suporte e vendas."
+    "nota": "Base de conhecimento com IA para equipes de suporte e vendas.",
+    "destaques": [
+      {
+        "categoria": "wiki_base_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-sharepoint",
@@ -4233,7 +4799,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Intranet e gestão de conteúdo do Microsoft 365."
+    "nota": "Intranet e gestão de conteúdo do Microsoft 365.",
+    "destaques": [
+      {
+        "categoria": "wiki_base_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zammad",
@@ -4349,7 +4922,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Caixa de entrada compartilhada com base de conhecimento."
+    "nota": "Caixa de entrada compartilhada com base de conhecimento.",
+    "destaques": [
+      {
+        "categoria": "suporte_atendimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "crisp",
@@ -4387,7 +4967,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Chat ao vivo e inbox unificada para pequenas equipes."
+    "nota": "Chat ao vivo e inbox unificada para pequenas equipes.",
+    "destaques": [
+      {
+        "categoria": "suporte_atendimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "intercom",
@@ -4425,7 +5012,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mensageria com agente de IA e help center."
+    "nota": "Mensageria com agente de IA e help center.",
+    "destaques": [
+      {
+        "categoria": "suporte_atendimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "servicenow",
@@ -4460,7 +5054,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de serviços de TI e fluxos de trabalho corporativos."
+    "nota": "Gestão de serviços de TI e fluxos de trabalho corporativos.",
+    "destaques": [
+      {
+        "categoria": "suporte_atendimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "plausible",
@@ -4574,7 +5175,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analytics web gratuito do Google."
+    "nota": "Analytics web gratuito do Google.",
+    "destaques": [
+      {
+        "categoria": "analytics_produto_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "analytics_produto_web",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fathom",
@@ -4611,7 +5224,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analytics web simples e privado."
+    "nota": "Analytics web simples e privado.",
+    "destaques": [
+      {
+        "categoria": "analytics_produto_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mixpanel",
@@ -4648,7 +5268,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analytics orientado a eventos com plano gratuito."
+    "nota": "Analytics orientado a eventos com plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "analytics_produto_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "heap",
@@ -4683,7 +5310,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Captura automática de eventos de produto."
+    "nota": "Captura automática de eventos de produto.",
+    "destaques": [
+      {
+        "categoria": "analytics_produto_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "flagsmith",
@@ -4721,7 +5355,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Feature flags open source com SaaS e self-hosted."
+    "nota": "Feature flags open source com SaaS e self-hosted.",
+    "destaques": [
+      {
+        "categoria": "feature_flags_experimentacao",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "flipt",
@@ -4796,7 +5437,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Feature flags simples com SDKs para muitas linguagens."
+    "nota": "Feature flags simples com SDKs para muitas linguagens.",
+    "destaques": [
+      {
+        "categoria": "feature_flags_experimentacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "devcycle",
@@ -4833,7 +5481,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Feature flags com liberação progressiva."
+    "nota": "Feature flags com liberação progressiva.",
+    "destaques": [
+      {
+        "categoria": "feature_flags_experimentacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "optimizely",
@@ -4867,7 +5522,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Experimentação e personalização em escala."
+    "nota": "Experimentação e personalização em escala.",
+    "destaques": [
+      {
+        "categoria": "feature_flags_experimentacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "split",
@@ -4902,7 +5564,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Feature flags e experimentação integrados ao Harness."
+    "nota": "Feature flags e experimentação integrados ao Harness.",
+    "destaques": [
+      {
+        "categoria": "feature_flags_experimentacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "documenso",
@@ -5019,7 +5688,14 @@
     "segmentos": [
       "servicos-profissionais"
     ],
-    "nota": "Assinatura eletrônica brasileira com certificação ICP-Brasil."
+    "nota": "Assinatura eletrônica brasileira com certificação ICP-Brasil.",
+    "destaques": [
+      {
+        "categoria": "assinatura_eletronica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "autentique",
@@ -5057,7 +5733,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assinatura eletrônica brasileira com plano gratuito."
+    "nota": "Assinatura eletrônica brasileira com plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "assinatura_eletronica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adobe-sign",
@@ -5094,7 +5777,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assinatura eletrônica integrada ao ecossistema Adobe."
+    "nota": "Assinatura eletrônica integrada ao ecossistema Adobe.",
+    "destaques": [
+      {
+        "categoria": "assinatura_eletronica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "clicksign",
@@ -5132,7 +5822,14 @@
     "segmentos": [
       "servicos-profissionais"
     ],
-    "nota": "Assinatura eletrônica brasileira usada por grandes empresas."
+    "nota": "Assinatura eletrônica brasileira usada por grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "assinatura_eletronica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apache-superset",
@@ -5246,7 +5943,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "BI da Microsoft com forte integração ao Excel e Azure."
+    "nota": "BI da Microsoft com forte integração ao Excel e Azure.",
+    "destaques": [
+      {
+        "categoria": "bi_dashboards",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "bi_dashboards",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sigma-computing",
@@ -5281,7 +5990,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "BI com interface de planilha sobre o data warehouse."
+    "nota": "BI com interface de planilha sobre o data warehouse.",
+    "destaques": [
+      {
+        "categoria": "bi_dashboards",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "looker",
@@ -5316,7 +6032,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "BI com camada semântica no Google Cloud."
+    "nota": "BI com camada semântica no Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "bi_dashboards",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "keepassxc",
@@ -5434,7 +6157,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de senhas com aliases de e-mail e plano gratuito."
+    "nota": "Gerenciador de senhas com aliases de e-mail e plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "senhas_segredos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "doppler",
@@ -5471,7 +6201,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de segredos centralizada para times de engenharia."
+    "nota": "Gestão de segredos centralizada para times de engenharia.",
+    "destaques": [
+      {
+        "categoria": "senhas_segredos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cyberark",
@@ -5510,7 +6247,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de acesso privilegiado e segredos em grandes empresas."
+    "nota": "Gestão de acesso privilegiado e segredos em grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "senhas_segredos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "erpnext",
@@ -5619,7 +6363,14 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "ERP brasileiro com foco em e-commerce e emissão de notas."
+    "nota": "ERP brasileiro com foco em e-commerce e emissão de notas.",
+    "destaques": [
+      {
+        "categoria": "erp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "conta-azul",
@@ -5655,7 +6406,14 @@
       "servicos-profissionais",
       "geral"
     ],
-    "nota": "ERP financeiro e contábil brasileiro para pequenas empresas."
+    "nota": "ERP financeiro e contábil brasileiro para pequenas empresas.",
+    "destaques": [
+      {
+        "categoria": "erp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "oracle-netsuite",
@@ -5690,7 +6448,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "ERP em nuvem para médias e grandes empresas em crescimento."
+    "nota": "ERP em nuvem para médias e grandes empresas em crescimento.",
+    "destaques": [
+      {
+        "categoria": "erp",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "totvs-protheus",
@@ -5727,7 +6492,14 @@
       "varejo-ecommerce",
       "logistica"
     ],
-    "nota": "ERP brasileiro líder em médias e grandes empresas."
+    "nota": "ERP brasileiro líder em médias e grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "erp",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "suitecrm",
@@ -5843,7 +6615,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CRM focado em funil de vendas visual."
+    "nota": "CRM focado em funil de vendas visual.",
+    "destaques": [
+      {
+        "categoria": "crm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rd-station-crm",
@@ -5880,7 +6659,14 @@
       "geral",
       "marketing-agencias"
     ],
-    "nota": "CRM brasileiro com plano gratuito e integração ao RD Station Marketing."
+    "nota": "CRM brasileiro com plano gratuito e integração ao RD Station Marketing.",
+    "destaques": [
+      {
+        "categoria": "crm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "dynamics-365-sales",
@@ -5917,7 +6703,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CRM da Microsoft integrado ao Microsoft 365."
+    "nota": "CRM da Microsoft integrado ao Microsoft 365.",
+    "destaques": [
+      {
+        "categoria": "crm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sap-sales-cloud",
@@ -5952,7 +6745,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CRM da SAP integrado ao S/4HANA."
+    "nota": "CRM da SAP integrado ao S/4HANA.",
+    "destaques": [
+      {
+        "categoria": "crm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "woocommerce",
@@ -6067,7 +6867,14 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Plataforma de lojas virtuais brasileira, líder na América Latina."
+    "nota": "Plataforma de lojas virtuais brasileira, líder na América Latina.",
+    "destaques": [
+      {
+        "categoria": "ecommerce_lojas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bigcommerce",
@@ -6104,7 +6911,14 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "E-commerce SaaS com APIs abertas para médias empresas."
+    "nota": "E-commerce SaaS com APIs abertas para médias empresas.",
+    "destaques": [
+      {
+        "categoria": "ecommerce_lojas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "salesforce-commerce-cloud",
@@ -6139,7 +6953,14 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Comércio digital corporativo da Salesforce."
+    "nota": "Comércio digital corporativo da Salesforce.",
+    "destaques": [
+      {
+        "categoria": "ecommerce_lojas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vtex",
@@ -6175,7 +6996,14 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Plataforma brasileira de commerce para grandes varejistas."
+    "nota": "Plataforma brasileira de commerce para grandes varejistas.",
+    "destaques": [
+      {
+        "categoria": "ecommerce_lojas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ghost",
@@ -6287,7 +7115,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CMS headless com conteúdo estruturado e editor customizável."
+    "nota": "CMS headless com conteúdo estruturado e editor customizável.",
+    "destaques": [
+      {
+        "categoria": "cms",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "directus-cloud",
@@ -6323,7 +7158,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CMS e API sobre bancos SQL, com opção open source."
+    "nota": "CMS e API sobre bancos SQL, com opção open source.",
+    "destaques": [
+      {
+        "categoria": "cms",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adobe-experience-manager",
@@ -6356,7 +7198,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CMS corporativo para experiências digitais em escala."
+    "nota": "CMS corporativo para experiências digitais em escala.",
+    "destaques": [
+      {
+        "categoria": "cms",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "contentstack",
@@ -6390,7 +7239,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CMS headless corporativo com governança."
+    "nota": "CMS headless corporativo com governança.",
+    "destaques": [
+      {
+        "categoria": "cms",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "emissor-nacional-nfse",
@@ -6424,7 +7280,14 @@
     "segmentos": [
       "servicos-profissionais"
     ],
-    "nota": "Emissor gratuito de nota fiscal de serviço padronizado nacionalmente."
+    "nota": "Emissor gratuito de nota fiscal de serviço padronizado nacionalmente.",
+    "destaques": [
+      {
+        "categoria": "fiscal_contabilidade_brasil",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "receita-federal-ecac",
@@ -6493,7 +7356,14 @@
     "segmentos": [
       "servicos-profissionais"
     ],
-    "nota": "Gestão financeira e contábil para escritórios e empresas."
+    "nota": "Gestão financeira e contábil para escritórios e empresas.",
+    "destaques": [
+      {
+        "categoria": "fiscal_contabilidade_brasil",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "arquivei",
@@ -6527,7 +7397,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de documentos fiscais eletrônicos em volume."
+    "nota": "Gestão de documentos fiscais eletrônicos em volume.",
+    "destaques": [
+      {
+        "categoria": "fiscal_contabilidade_brasil",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sovos-brasil",
@@ -6560,7 +7437,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Conformidade fiscal e emissão de documentos para grandes empresas."
+    "nota": "Conformidade fiscal e emissão de documentos para grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "fiscal_contabilidade_brasil",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "frappe-hr",
@@ -6669,7 +7553,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "RH, ponto e folha para pequenas e médias empresas."
+    "nota": "RH, ponto e folha para pequenas e médias empresas.",
+    "destaques": [
+      {
+        "categoria": "rh_folha",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "deel",
@@ -6706,7 +7597,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Contratação e pagamento de equipes globais."
+    "nota": "Contratação e pagamento de equipes globais.",
+    "destaques": [
+      {
+        "categoria": "rh_folha",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sap-successfactors",
@@ -6741,7 +7639,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de capital humano para grandes empresas."
+    "nota": "Gestão de capital humano para grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "rh_folha",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adp",
@@ -6777,7 +7682,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Folha e RH corporativos, com presença global."
+    "nota": "Folha e RH corporativos, com presença global.",
+    "destaques": [
+      {
+        "categoria": "rh_folha",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mailtrain",
@@ -6850,7 +7762,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação de marketing e CRM com jornadas."
+    "nota": "Automação de marketing e CRM com jornadas.",
+    "destaques": [
+      {
+        "categoria": "automacao_marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rd-station-marketing",
@@ -6884,7 +7803,14 @@
     "segmentos": [
       "marketing-agencias"
     ],
-    "nota": "Automação de marketing brasileira com landing pages e CRM."
+    "nota": "Automação de marketing brasileira com landing pages e CRM.",
+    "destaques": [
+      {
+        "categoria": "automacao_marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "marketo",
@@ -6917,7 +7843,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação de marketing B2B corporativa."
+    "nota": "Automação de marketing B2B corporativa.",
+    "destaques": [
+      {
+        "categoria": "automacao_marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "salesforce-marketing-cloud",
@@ -6950,7 +7883,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Marketing multicanal em escala corporativa."
+    "nota": "Marketing multicanal em escala corporativa.",
+    "destaques": [
+      {
+        "categoria": "automacao_marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "killbill",
@@ -7063,7 +8003,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de assinaturas e receita recorrente."
+    "nota": "Gestão de assinaturas e receita recorrente.",
+    "destaques": [
+      {
+        "categoria": "cobranca_assinaturas_billing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "recurly",
@@ -7100,7 +8047,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Billing de assinaturas com recuperação de falhas de pagamento."
+    "nota": "Billing de assinaturas com recuperação de falhas de pagamento.",
+    "destaques": [
+      {
+        "categoria": "cobranca_assinaturas_billing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "maxio",
@@ -7134,7 +8088,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Billing e relatórios financeiros para SaaS B2B."
+    "nota": "Billing e relatórios financeiros para SaaS B2B.",
+    "destaques": [
+      {
+        "categoria": "cobranca_assinaturas_billing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "metronome",
@@ -7169,7 +8130,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Billing por uso para empresas de infraestrutura e IA."
+    "nota": "Billing por uso para empresas de infraestrutura e IA.",
+    "destaques": [
+      {
+        "categoria": "cobranca_assinaturas_billing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "baserow",
@@ -7285,7 +8253,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Formulários com plano gratuito generoso."
+    "nota": "Formulários com plano gratuito generoso.",
+    "destaques": [
+      {
+        "categoria": "formularios_bancos_no_code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "typeform",
@@ -7323,7 +8298,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Formulários conversacionais."
+    "nota": "Formulários conversacionais.",
+    "destaques": [
+      {
+        "categoria": "formularios_bancos_no_code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-power-apps",
@@ -7359,7 +8341,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apps de baixo código integrados ao Microsoft 365."
+    "nota": "Apps de baixo código integrados ao Microsoft 365.",
+    "destaques": [
+      {
+        "categoria": "formularios_bancos_no_code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "outsystems",
@@ -7394,6 +8383,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de baixo código para aplicações corporativas."
+    "nota": "Plataforma de baixo código para aplicações corporativas.",
+    "destaques": [
+      {
+        "categoria": "formularios_bancos_no_code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   }
 ]

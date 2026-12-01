@@ -67,6 +67,16 @@ tags:
   - rag
   - orquestracao
   - llamaindex
+destaques:
+  - categoria: orquestracao_llm
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: rag_categoria
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: rag_categoria
+    nivel: essencial
+    criterio: não verificado
 ---
 # LlamaIndex
 

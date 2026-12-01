@@ -75,7 +75,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Aplicativo oficial do GitHub para revisar PRs, issues e notificações no celular."
+    "nota": "Aplicativo oficial do GitHub para revisar PRs, issues e notificações no celular.",
+    "destaques": [
+      {
+        "categoria": "android_dev_produtividade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "todoist",
@@ -115,7 +122,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de tarefas com linguagem natural, projetos e sincronização entre dispositivos."
+    "nota": "Gerenciador de tarefas com linguagem natural, projetos e sincronização entre dispositivos.",
+    "destaques": [
+      {
+        "categoria": "android_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ios_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tasker",
@@ -150,7 +169,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação avançada de eventos e ações no Android, com plugins e scripts."
+    "nota": "Automação avançada de eventos e ações no Android, com plugins e scripts.",
+    "destaques": [
+      {
+        "categoria": "android_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aegis-authenticator",
@@ -226,7 +252,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Sincronização contínua de arquivos entre dispositivos, sem nuvem de terceiros."
+    "nota": "Sincronização contínua de arquivos entre dispositivos, sem nuvem de terceiros.",
+    "destaques": [
+      {
+        "categoria": "android_utilitarios",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tailscale",
@@ -268,7 +301,29 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Rede privada (VPN mesh) simples sobre WireGuard, gratuita para uso pessoal."
+    "nota": "Rede privada (VPN mesh) simples sobre WireGuard, gratuita para uso pessoal.",
+    "destaques": [
+      {
+        "categoria": "android_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ios_utilitarios",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "linux_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "windows_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adguard",
@@ -307,7 +362,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Bloqueio de anúncios e rastreadores no sistema, com versões para celular e desktop."
+    "nota": "Bloqueio de anúncios e rastreadores no sistema, com versões para celular e desktop.",
+    "destaques": [
+      {
+        "categoria": "android_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ios_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "protonvpn",
@@ -349,7 +416,29 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "VPN com política de não registro de dados e plano gratuito sem limite de dados."
+    "nota": "VPN com política de não registro de dados e plano gratuito sem limite de dados.",
+    "destaques": [
+      {
+        "categoria": "android_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ios_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "linux_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "windows_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "solid-explorer",
@@ -384,7 +473,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de arquivos para Android com nuvem, FTP, SFTP e criptografia."
+    "nota": "Gerenciador de arquivos para Android com nuvem, FTP, SFTP e criptografia.",
+    "destaques": [
+      {
+        "categoria": "android_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "a-shell",
@@ -455,7 +551,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente Git completo para iPhone e iPad, com edição e integração com Arquivos."
+    "nota": "Cliente Git completo para iPhone e iPad, com edição e integração com Arquivos.",
+    "destaques": [
+      {
+        "categoria": "ios_dev_produtividade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "ios_dev_produtividade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "signal",
@@ -532,7 +640,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Leitor e editor de PDF para Mac, iPhone e iPad."
+    "nota": "Leitor e editor de PDF para Mac, iPhone e iPad.",
+    "destaques": [
+      {
+        "categoria": "ios_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "macos_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "goodnotes",
@@ -571,7 +691,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Anotações manuscritas e PDFs no iPad, com recursos de IA."
+    "nota": "Anotações manuscritas e PDFs no iPad, com recursos de IA.",
+    "destaques": [
+      {
+        "categoria": "ios_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "windows-terminal",
@@ -607,7 +734,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Terminal moderno do Windows com abas, painéis e perfis de PowerShell, cmd e WSL."
+    "nota": "Terminal moderno do Windows com abas, painéis e perfis de PowerShell, cmd e WSL.",
+    "destaques": [
+      {
+        "categoria": "windows_dev_produtividade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wsl",
@@ -643,7 +777,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ambiente Linux completo dentro do Windows, com kernel e integração com o sistema."
+    "nota": "Ambiente Linux completo dentro do Windows, com kernel e integração com o sistema.",
+    "destaques": [
+      {
+        "categoria": "windows_dev_produtividade",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "7zip",
@@ -679,7 +820,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Compactador de arquivos de código aberto com formato 7z e alta taxa de compressão."
+    "nota": "Compactador de arquivos de código aberto com formato 7z e alta taxa de compressão.",
+    "destaques": [
+      {
+        "categoria": "windows_utilitarios",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sumatrapdf",
@@ -754,7 +902,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Leitor e editor de PDF padrão do mercado, com assinatura e IA para resumo."
+    "nota": "Leitor e editor de PDF padrão do mercado, com assinatura e IA para resumo.",
+    "destaques": [
+      {
+        "categoria": "windows_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rectangle",
@@ -896,7 +1051,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Capturas e gravações de tela para Mac, com anotações e nuvem."
+    "nota": "Capturas e gravações de tela para Mac, com anotações e nuvem.",
+    "destaques": [
+      {
+        "categoria": "macos_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "setapp",
@@ -932,7 +1094,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assinatura com catálogo de dezenas de aplicativos para Mac e iOS."
+    "nota": "Assinatura com catálogo de dezenas de aplicativos para Mac e iOS.",
+    "destaques": [
+      {
+        "categoria": "macos_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lazygit",
@@ -1043,7 +1212,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Snapshots do sistema para restaurar o Linux ao estado anterior."
+    "nota": "Snapshots do sistema para restaurar o Linux ao estado anterior.",
+    "destaques": [
+      {
+        "categoria": "linux_utilitarios",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kdeconnect",
@@ -1082,7 +1258,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Integra celular Android e desktop: notificações, arquivos e área de transferência."
+    "nota": "Integra celular Android e desktop: notificações, arquivos e área de transferência.",
+    "destaques": [
+      {
+        "categoria": "linux_utilitarios",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mullvad-vpn",
@@ -1121,7 +1304,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "VPN com anonimato de conta e preço fixo em euros."
+    "nota": "VPN com anonimato de conta e preço fixo em euros.",
+    "destaques": [
+      {
+        "categoria": "linux_utilitarios",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vimium",
@@ -1193,7 +1383,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Extensão para inspecionar componentes e desempenho de aplicações React."
+    "nota": "Extensão para inspecionar componentes e desempenho de aplicações React.",
+    "destaques": [
+      {
+        "categoria": "extensoes_navegador",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tampermonkey",
@@ -1228,7 +1425,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de userscripts para personalizar páginas web."
+    "nota": "Gerenciador de userscripts para personalizar páginas web.",
+    "destaques": [
+      {
+        "categoria": "extensoes_navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wappalyzer",
@@ -1263,7 +1467,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Identifica tecnologias usadas por um site (frameworks, CMS, analytics)."
+    "nota": "Identifica tecnologias usadas por um site (frameworks, CMS, analytics).",
+    "destaques": [
+      {
+        "categoria": "extensoes_navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "loom",
@@ -1303,7 +1514,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gravação de tela com vídeo curto e compartilhamento por link."
+    "nota": "Gravação de tela com vídeo curto e compartilhamento por link.",
+    "destaques": [
+      {
+        "categoria": "extensoes_navegador",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pocketpal-ai",
@@ -1379,7 +1597,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assistente de IA da Microsoft com app gratuito para celular e web."
+    "nota": "Assistente de IA da Microsoft com app gratuito para celular e web.",
+    "destaques": [
+      {
+        "categoria": "apps_ia_celular",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "assistente_chat",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "krita",
@@ -1489,7 +1719,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Geração e edição de imagem, vídeo e áudio por IA, com foco em uso comercial."
+    "nota": "Geração e edição de imagem, vídeo e áudio por IA, com foco em uso comercial.",
+    "destaques": [
+      {
+        "categoria": "edicao_imagem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "geracao_imagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "remove-bg",
@@ -1525,7 +1767,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Remoção automática de fundo de imagens por IA, com API."
+    "nota": "Remoção automática de fundo de imagens por IA, com API.",
+    "destaques": [
+      {
+        "categoria": "edicao_imagem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "topaz-photo-ai",
@@ -1561,7 +1810,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ampliação, redução de ruído e nitidez de fotos com IA."
+    "nota": "Ampliação, redução de ruído e nitidez de fotos com IA.",
+    "destaques": [
+      {
+        "categoria": "edicao_imagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "magnific-ai",
@@ -1596,7 +1852,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ampliação de imagens com IA que reinventa detalhes."
+    "nota": "Ampliação de imagens com IA que reinventa detalhes.",
+    "destaques": [
+      {
+        "categoria": "edicao_imagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kdenlive",
@@ -1709,7 +1972,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Edição de vídeo e áudio por transcrição de texto, com IA."
+    "nota": "Edição de vídeo e áudio por transcrição de texto, com IA.",
+    "destaques": [
+      {
+        "categoria": "edicao_video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "veed",
@@ -1744,7 +2014,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Editor de vídeo no navegador com legendas, avatares e dublagem por IA."
+    "nota": "Editor de vídeo no navegador com legendas, avatares e dublagem por IA.",
+    "destaques": [
+      {
+        "categoria": "edicao_video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "final-cut-pro",
@@ -1780,7 +2057,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Editor de vídeo profissional da Apple, para Mac e iPad."
+    "nota": "Editor de vídeo profissional da Apple, para Mac e iPad.",
+    "destaques": [
+      {
+        "categoria": "edicao_video",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lmms",
@@ -1890,7 +2174,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Geração de músicas por IA a partir de texto e estilos."
+    "nota": "Geração de músicas por IA a partir de texto e estilos.",
+    "destaques": [
+      {
+        "categoria": "musica_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adobe-podcast",
@@ -1925,7 +2216,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gravação e melhoria de áudio de voz por IA (Enhance Speech)."
+    "nota": "Gravação e melhoria de áudio de voz por IA (Enhance Speech).",
+    "destaques": [
+      {
+        "categoria": "musica_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "logic-pro",
@@ -1961,7 +2259,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Estação de áudio digital da Apple para produção musical, no Mac e no iPad."
+    "nota": "Estação de áudio digital da Apple para produção musical, no Mac e no iPad.",
+    "destaques": [
+      {
+        "categoria": "musica_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ableton-live",
@@ -1997,7 +2302,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Estação de áudio digital para produção e performance musical."
+    "nota": "Estação de áudio digital para produção e performance musical.",
+    "destaques": [
+      {
+        "categoria": "musica_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-sheets",
@@ -2035,7 +2347,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Planilhas colaborativas no navegador, com Gemini integrado em planos pagos."
+    "nota": "Planilhas colaborativas no navegador, com Gemini integrado em planos pagos.",
+    "destaques": [
+      {
+        "categoria": "planilhas_analise_dados",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "julius-ai",
@@ -2071,7 +2390,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analista de dados com IA: faz perguntas sobre planilhas e gera gráficos."
+    "nota": "Analista de dados com IA: faz perguntas sobre planilhas e gera gráficos.",
+    "destaques": [
+      {
+        "categoria": "planilhas_analise_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hex",
@@ -2106,7 +2432,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Notebooks colaborativos de dados com SQL, Python e IA."
+    "nota": "Notebooks colaborativos de dados com SQL, Python e IA.",
+    "destaques": [
+      {
+        "categoria": "planilhas_analise_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-docs",
@@ -2143,7 +2476,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Editor de texto colaborativo no navegador, com Gemini em planos pagos."
+    "nota": "Editor de texto colaborativo no navegador, com Gemini em planos pagos.",
+    "destaques": [
+      {
+        "categoria": "escrita_documentos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "languagetool",
@@ -2221,7 +2561,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Processador de texto de referência, com Copilot em planos pagos."
+    "nota": "Processador de texto de referência, com Copilot em planos pagos.",
+    "destaques": [
+      {
+        "categoria": "escrita_documentos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-365-copilot",
@@ -2257,7 +2604,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Copilot integrado a Word, Excel, PowerPoint, Outlook e Teams."
+    "nota": "Copilot integrado a Word, Excel, PowerPoint, Outlook e Teams.",
+    "destaques": [
+      {
+        "categoria": "escrita_documentos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "marp",
@@ -2295,7 +2649,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apresentações a partir de Markdown, com exportação para PDF e PPTX."
+    "nota": "Apresentações a partir de Markdown, com exportação para PDF e PPTX.",
+    "destaques": [
+      {
+        "categoria": "apresentacoes_slides",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "slidev",
@@ -2368,7 +2729,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apresentações, documentos e sites gerados por IA."
+    "nota": "Apresentações, documentos e sites gerados por IA.",
+    "destaques": [
+      {
+        "categoria": "apresentacoes_slides",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "beautiful-ai",
@@ -2403,7 +2771,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Slides com design automático por IA."
+    "nota": "Slides com design automático por IA.",
+    "destaques": [
+      {
+        "categoria": "apresentacoes_slides",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pitch",
@@ -2440,7 +2815,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apresentações colaborativas para equipes, com modelos e analytics."
+    "nota": "Apresentações colaborativas para equipes, com modelos e analytics.",
+    "destaques": [
+      {
+        "categoria": "apresentacoes_slides",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "adobe-express",
@@ -2477,7 +2859,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Design rápido de posts, slides e vídeos, com IA Firefly."
+    "nota": "Design rápido de posts, slides e vídeos, com IA Firefly.",
+    "destaques": [
+      {
+        "categoria": "apresentacoes_slides",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fathom-video",
@@ -2585,7 +2974,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assistente que grava, transcreve e resume reuniões com busca por conversas."
+    "nota": "Assistente que grava, transcreve e resume reuniões com busca por conversas.",
+    "destaques": [
+      {
+        "categoria": "reunioes_transcricao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "read-ai",
@@ -2620,7 +3016,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Resumos de reuniões, e-mails e mensagens com métricas de engajamento."
+    "nota": "Resumos de reuniões, e-mails e mensagens com métricas de engajamento.",
+    "destaques": [
+      {
+        "categoria": "reunioes_transcricao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "avoma",
@@ -2654,7 +3057,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assistente de reuniões com resumos, playbooks e insights de vendas."
+    "nota": "Assistente de reuniões com resumos, playbooks e insights de vendas.",
+    "destaques": [
+      {
+        "categoria": "reunioes_transcricao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rev",
@@ -2691,7 +3101,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Transcrição automática e humana de áudio e vídeo."
+    "nota": "Transcrição automática e humana de áudio e vídeo.",
+    "destaques": [
+      {
+        "categoria": "reunioes_transcricao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-translate",
@@ -2802,7 +3219,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Aprendizado gamificado de idiomas, com plano gratuito e plano Super."
+    "nota": "Aprendizado gamificado de idiomas, com plano gratuito e plano Super.",
+    "destaques": [
+      {
+        "categoria": "traducao_idiomas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "speak",
@@ -2838,7 +3262,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Prática de conversação em idiomas com tutor de IA."
+    "nota": "Prática de conversação em idiomas com tutor de IA.",
+    "destaques": [
+      {
+        "categoria": "traducao_idiomas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "lokalise",
@@ -2873,7 +3304,14 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Plataforma de localização de produtos digitais, com tradução por IA."
+    "nota": "Plataforma de localização de produtos digitais, com tradução por IA.",
+    "destaques": [
+      {
+        "categoria": "traducao_idiomas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "logseq",
@@ -2954,7 +3392,14 @@
     "segmentos": [
       "educacao"
     ],
-    "nota": "Cartões de memorização com repetição espaçada."
+    "nota": "Cartões de memorização com repetição espaçada.",
+    "destaques": [
+      {
+        "categoria": "estudo_base_conhecimento",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "remnote",
@@ -2993,7 +3438,14 @@
     "segmentos": [
       "educacao"
     ],
-    "nota": "Notas com cartões de memorização e repetição espaçada, com IA."
+    "nota": "Notas com cartões de memorização e repetição espaçada, com IA.",
+    "destaques": [
+      {
+        "categoria": "estudo_base_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "readwise",
@@ -3030,7 +3482,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Revisão de destaques de leitura e leitor de artigos com IA (Reader)."
+    "nota": "Revisão de destaques de leitura e leitor de artigos com IA (Reader).",
+    "destaques": [
+      {
+        "categoria": "estudo_base_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mem-ai",
@@ -3067,7 +3526,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Notas com memória e busca por IA sobre o seu próprio conteúdo."
+    "nota": "Notas com memória e busca por IA sobre o seu próprio conteúdo.",
+    "destaques": [
+      {
+        "categoria": "estudo_base_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "skyvern",
@@ -3183,7 +3649,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Navegador com agente de IA da Perplexity que age em páginas por você."
+    "nota": "Navegador com agente de IA da Perplexity que age em páginas por você.",
+    "destaques": [
+      {
+        "categoria": "agentes_computador_navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "genspark",
@@ -3219,7 +3692,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Agente de IA que pesquisa, cria slides, planilhas e executa tarefas na web."
+    "nota": "Agente de IA que pesquisa, cria slides, planilhas e executa tarefas na web.",
+    "destaques": [
+      {
+        "categoria": "agentes_computador_navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openhab",
@@ -3332,7 +3812,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assistente de voz e app da Amazon para casa inteligente."
+    "nota": "Assistente de voz e app da Amazon para casa inteligente.",
+    "destaques": [
+      {
+        "categoria": "casa_inteligente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tuya-smart",
@@ -3369,7 +3856,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma e app (Smart Life) com milhares de dispositivos de marcas diversas."
+    "nota": "Plataforma e app (Smart Life) com milhares de dispositivos de marcas diversas.",
+    "destaques": [
+      {
+        "categoria": "casa_inteligente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "smartthings",
@@ -3406,7 +3900,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de casa inteligente da Samsung, compatível com Matter e Zigbee."
+    "nota": "Plataforma de casa inteligente da Samsung, compatível com Matter e Zigbee.",
+    "destaques": [
+      {
+        "categoria": "casa_inteligente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "control4",
@@ -3440,7 +3941,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação residencial profissional instalada por integradores."
+    "nota": "Automação residencial profissional instalada por integradores.",
+    "destaques": [
+      {
+        "categoria": "casa_inteligente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apple-carplay",
@@ -3551,7 +4059,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Planejador de rotas para carros elétricos com paradas de recarga."
+    "nota": "Planejador de rotas para carros elétricos com paradas de recarga.",
+    "destaques": [
+      {
+        "categoria": "carro",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "plugshare",
@@ -3589,7 +4104,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mapa colaborativo de carregadores de carros elétricos."
+    "nota": "Mapa colaborativo de carregadores de carros elétricos.",
+    "destaques": [
+      {
+        "categoria": "carro",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "tesla-app",
@@ -3626,7 +4148,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Aplicativo oficial para controlar o carro Tesla, com chave digital."
+    "nota": "Aplicativo oficial para controlar o carro Tesla, com chave digital.",
+    "destaques": [
+      {
+        "categoria": "carro",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "carly",
@@ -3663,7 +4192,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diagnóstico e codificação de carros VAG, BMW e outras marcas pelo celular."
+    "nota": "Diagnóstico e codificação de carros VAG, BMW e outras marcas pelo celular.",
+    "destaques": [
+      {
+        "categoria": "carro",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "health-connect",
@@ -3699,7 +4235,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Camada do Android que reúne dados de saúde de apps e wearables."
+    "nota": "Camada do Android que reúne dados de saúde de apps e wearables.",
+    "destaques": [
+      {
+        "categoria": "wearables_oculos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "garmin-connect",
@@ -3774,7 +4317,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pulseiras e relógios de saúde do Google, com assinatura Premium."
+    "nota": "Pulseiras e relógios de saúde do Google, com assinatura Premium.",
+    "destaques": [
+      {
+        "categoria": "wearables_oculos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ray-ban-meta",
@@ -3811,7 +4361,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Óculos inteligentes com câmera, áudio e assistente Meta AI."
+    "nota": "Óculos inteligentes com câmera, áudio e assistente Meta AI.",
+    "destaques": [
+      {
+        "categoria": "wearables_oculos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apple-vision-pro",
@@ -3846,7 +4403,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Headset de computação espacial da Apple."
+    "nota": "Headset de computação espacial da Apple.",
+    "destaques": [
+      {
+        "categoria": "wearables_oculos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "whoop",
@@ -3883,6 +4447,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pulseira de saúde e recuperação vendida por assinatura."
+    "nota": "Pulseira de saúde e recuperação vendida por assinatura.",
+    "destaques": [
+      {
+        "categoria": "wearables_oculos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   }
 ]

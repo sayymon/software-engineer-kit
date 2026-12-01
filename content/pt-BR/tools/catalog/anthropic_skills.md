@@ -39,6 +39,25 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - skills-codigo-revisao
+destaques:
+  - categoria: colecoes_registros_skills
+    nivel: essencial
+    criterio: não verificado
+  - categoria: colecoes_registros_skills
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: skills_codigo_revisao
+    nivel: essencial
+    criterio: não verificado
+  - categoria: skills_codigo_revisao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: skills_documentos_escritorio
+    nivel: essencial
+    criterio: não verificado
+  - categoria: skills_documentos_escritorio
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Anthropic Skills
 ## Informações Básicas

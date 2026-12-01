@@ -41,6 +41,10 @@ tags:
   - ferramenta
   - ia
   - musica-audio
+destaques:
+  - categoria: musica_audio
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Suno
 ## Informações Básicas

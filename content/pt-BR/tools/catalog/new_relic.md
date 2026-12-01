@@ -36,6 +36,10 @@ fontePreco: https://newrelic.com/pricing
 tags:
   - ferramenta
   - observabilidade-apm
+destaques:
+  - categoria: observabilidade_apm
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # New Relic (ferramenta)
 ## Informações Básicas

@@ -46,6 +46,10 @@ licenca:
 tags:
   - ferramenta
   - autenticacao-autorizacao-libs
+destaques:
+  - categoria: autenticacao_autorizacao_libs
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Spring Security
 ## Informações Básicas

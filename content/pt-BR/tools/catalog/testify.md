@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - testes-por-linguagem
+destaques:
+  - categoria: frameworks_testes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Testify
 ## Informações Básicas

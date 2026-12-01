@@ -11,6 +11,7 @@ import {
   wikilinkOrRow,
   wikilinks,
 } from './common';
+import { Destaques } from './destaques';
 
 const vocab = z.array(z.string());
 const kebab = z.string().regex(/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/);
@@ -28,6 +29,7 @@ export const Ferramenta = z.strictObject({
   padroes: wikilinks.optional(),
   algoritmos: wikilinks.optional(),
   estruturasDeDados: wikilinks.optional(),
+  destaques: Destaques.optional(),
   modelos: wikilinks.optional(),
   modeloContratacao: vocab.optional(),
   precoUSD: numberOrUnverified.optional(),
@@ -137,6 +139,7 @@ export const Modelo = z.strictObject({
   funcionalidades: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
   padroes: wikilinks.optional(),
+  destaques: Destaques.optional(),
   benchmarks: wikilinks.optional(),
   fontePreco: z.string().optional(),
 });

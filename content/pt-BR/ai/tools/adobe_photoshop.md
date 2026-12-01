@@ -42,6 +42,10 @@ tags:
   - ferramenta
   - ia
   - edicao-imagem
+destaques:
+  - categoria: edicao_imagem
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Adobe Photoshop
 ## Informações Básicas

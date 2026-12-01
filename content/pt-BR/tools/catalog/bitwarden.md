@@ -59,6 +59,37 @@ fontePreco: https://github.com/bitwarden/server
 tags:
   - ferramenta
   - senhas-segredos
+destaques:
+  - categoria: android_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: android_utilitarios
+    nivel: essencial
+    criterio: não verificado
+  - categoria: extensoes_navegador
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ios_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ios_utilitarios
+    nivel: essencial
+    criterio: não verificado
+  - categoria: linux_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: macos_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: macos_utilitarios
+    nivel: essencial
+    criterio: não verificado
+  - categoria: senhas_segredos
+    nivel: essencial
+    criterio: não verificado
+  - categoria: windows_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Bitwarden
 ## Informações Básicas

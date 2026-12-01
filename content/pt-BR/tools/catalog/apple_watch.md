@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - wearables-oculos
+destaques:
+  - categoria: wearables_oculos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Apple Watch
 ## Informações Básicas

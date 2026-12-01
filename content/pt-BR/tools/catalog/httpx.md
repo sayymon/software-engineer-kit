@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - clientes-http-api
+destaques:
+  - categoria: clientes_http_api
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # HTTPX
 ## Informações Básicas

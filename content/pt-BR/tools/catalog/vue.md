@@ -39,6 +39,13 @@ licenca:
 tags:
   - ferramenta
   - frontend-web
+destaques:
+  - categoria: frameworks_frontend_web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_frontend_web
+    nivel: essencial
+    criterio: não verificado
 ---
 # Vue.js
 ## Informações Básicas

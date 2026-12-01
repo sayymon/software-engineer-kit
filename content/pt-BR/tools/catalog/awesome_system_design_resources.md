@@ -33,6 +33,10 @@ fontePreco: https://github.com/ashishps1/awesome-system-design-resources
 tags:
   - ferramenta
   - system-design-arquitetura
+destaques:
+  - categoria: system_design_arquitetura
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Awesome System Design Resources
 ## Informações Básicas

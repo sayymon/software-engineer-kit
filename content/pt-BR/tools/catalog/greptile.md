@@ -35,6 +35,10 @@ fontePreco: https://www.greptile.com/pricing
 tags:
   - ferramenta
   - revisao-codigo-pr
+destaques:
+  - categoria: revisao_codigo_pr
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Greptile
 ## Informações Básicas

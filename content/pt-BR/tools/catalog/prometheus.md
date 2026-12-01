@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - observabilidade-apm
+destaques:
+  - categoria: observabilidade_apm
+    nivel: essencial
+    criterio: não verificado
 ---
 # Prometheus
 ## Informações Básicas

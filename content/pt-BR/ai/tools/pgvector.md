@@ -51,6 +51,13 @@ tags:
   - postgres
   - embeddings
   - rag
+destaques:
+  - categoria: rag_categoria
+    nivel: essencial
+    criterio: não verificado
+  - categoria: vector_store
+    nivel: essencial
+    criterio: não verificado
 ---
 # pgvector
 

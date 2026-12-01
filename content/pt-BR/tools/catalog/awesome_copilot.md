@@ -37,6 +37,13 @@ licenca:
 tags:
   - ferramenta
   - skills-codigo-revisao
+destaques:
+  - categoria: colecoes_registros_skills
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: skills_codigo_revisao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Awesome Copilot
 ## Informações Básicas

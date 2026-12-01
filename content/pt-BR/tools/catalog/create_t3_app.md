@@ -36,6 +36,10 @@ licenca:
 tags:
   - ferramenta
   - templates-boilerplates
+destaques:
+  - categoria: templates_boilerplates
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # create-t3-app
 ## Informações Básicas

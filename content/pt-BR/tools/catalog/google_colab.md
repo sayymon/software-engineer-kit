@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - playgrounds-utilitarios-online
+destaques:
+  - categoria: playgrounds_utilitarios_online
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Google Colab (ferramenta)
 ## Informações Básicas
