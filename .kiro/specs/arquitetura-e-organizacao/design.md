@@ -52,7 +52,7 @@ Estado: abandonada em <data>: <motivo>.
 ## 2. Regras checadas (fitness functions)
 
 - **Tipos:** paga a DT-04 (tipos de `d3-force-3d`, `ids` em `EngineDoCatalogo`, `IntersectionObserver`) e adiciona `tsc --noEmit -p site` e `-p .` como check `tipos` do `validate`.
-- **Linter:** Biome (proposta) com formatação, `noUnusedImports` e `useImportType`. Primeiro PR só formata, sem mudar lógica, para o diff ser revisável.
+- **Linter:** Biome (decisão do dono 4) com formatação, `noUnusedImports` e `useImportType`. Primeiro PR só formata, sem mudar lógica, para o diff ser revisável.
 - **Dependências:** `dependency-cruiser` com `.dependency-cruiser.cjs`:
 
 | Regra | De | Para | Proibido |

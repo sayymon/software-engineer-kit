@@ -13,7 +13,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 
 ### Fase 1: regras checadas
 - [ ] 1.1 Corrigir os erros de `tsc` (DT-04) e adicionar o check `tipos` ao `validate`. _Requirement 2_
-- [ ] 1.2 Linter (decisão do dono 4): configuração, commit só de formatação em `.git-blame-ignore-revs`, job no CI. _Requirement 2_
+- [ ] 1.2 Biome (decisão do dono 4): configuração, commit só de formatação em `.git-blame-ignore-revs`, job no CI. _Requirement 2_
 - [ ] 1.3 Imports de `lib` só por `@lib/` (hoje `flow-app/` usa caminho relativo), com a regra no linter. _Requirement 2_
 - [ ] 1.4 `dependency-cruiser` com as regras do design, em modo relatório, e check `deps` no `validate`. _Requirement 2_
 - [ ] 1.5 Pagar a DT-02 e a DT-03 (preview e smoke em sequência) e movê-las para "Pagas". _Requirement 2_

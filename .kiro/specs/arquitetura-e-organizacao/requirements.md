@@ -4,7 +4,7 @@
 
 Deixar a organização do repositório clara para quem chega (pessoa ou agente): pastas por domínio, componentes reutilizáveis visíveis, documentação atual e classificada, specs e backlog refletindo o que já foi entregue, e regras de arquitetura checadas pela máquina em vez da disciplina.
 
-Estado: rascunho em 2026-12-01, aguardando revisão do dono.
+Estado: aprovada em 2026-12-01, com as quatro decisões do dono.
 
 ## Diagnóstico (2026-12-01, `main` em `423cf9c`, v2.2.0)
 
@@ -112,4 +112,4 @@ Specs e backlog (tarefas abertas que já existem no código):
 1. (2026-12-01) Termo técnico genérico em inglês, termo do domínio em português. As pastas de domínio com nome em inglês mudam (`flow-app` vira `fluxos`, `catalog-app` vira `catalogo`, `jornadas-app` vira `jornadas`). A migração de pastas e nomes para inglês fica para a spec de internacionalização, feita com o dono participando da escolha dos termos (registrado no ADR 0009).
 2. (2026-12-01) O rascunho do post sai do backlog e vai para uma spec em rascunho, `monetizacao-e-divulgacao`, pausada, junto com links patrocinados, SEO e anúncios. A divulgação só começa depois do sistema de links e patrocínio.
 3. (2026-12-01) Os documentos em inglês (`architecture`, `content-contract`, `i18n`, `publishing`, `pages` e a parte inglesa de `governance`) continuam em inglês por enquanto. A tradução entra na spec de internacionalização. `docs/` aceita os dois idiomas até lá.
-4. (pendente) Linter: Biome ou ESLint com Prettier.
+4. (2026-12-01) Linter: Biome. O `tsc` no `validate` cobre os tipos e o `dependency-cruiser` cobre as fronteiras; se faltar uma regra que usa tipo, entra só o `typescript-eslint` para ela. O conceito foi registrado em `fundamentals/code-quality/analise_estatica_e_formatacao.md`.
