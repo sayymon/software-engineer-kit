@@ -166,13 +166,28 @@ export function marcarListasLongas(html: string): string {
   );
 }
 
+/**
+ * Text of a heading already escaped by the Markdown renderer: whatever sits between `<` and `>` leaves, and a stray
+ * `>` is escaped. It reads character by character, so nested or broken tags cannot rebuild markup.
+ */
+function soTexto(html: string): string {
+  let saida = '';
+  let dentro = false;
+  for (const c of html) {
+    if (c === '<') dentro = true;
+    else if (c === '>') {
+      if (dentro) dentro = false;
+      else saida += '&gt;';
+    } else if (!dentro) saida += c;
+  }
+  return saida;
+}
+
 /** The note's sections for the side index: every <h2> with an id, in order; none below 3 sections. */
 export function secoesDaNota(html: string): Array<{ id: string; texto: string }> {
   const secoes = [...html.matchAll(/<h2 id="([^"]+)"[^>]*>(.*?)<\/h2>/gs)].map((m) => ({
     id: m[1]!,
-    // Already escaped by the Markdown renderer: the tags leave, and any angle bracket left over (a broken or nested
-    // tag) is escaped so the index never carries raw markup.
-    texto: m[2]!.replace(/<[^>]*>/g, '').replace(/</g, '&lt;').replace(/>/g, '&gt;').trim(),
+    texto: soTexto(m[2]!).trim(),
   }));
   return secoes.length >= 3 ? secoes : [];
 }
