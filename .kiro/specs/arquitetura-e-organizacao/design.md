@@ -47,7 +47,7 @@ Estado: abandonada em <data>: <motivo>.
 | `3-12-decisor-…` | spec nova em rascunho `decisor-no-site`, com o que já foi feito marcado |
 | `fase-4-conteudo-…` | spec nova em rascunho `conteudo-das-demandas`, começando pela medição |
 | `fase-7-readme-do-guia` | tarefa desta spec (Fase 3: `docs/operacao/guia-de-engenharia.md`) |
-| `fases-6-4-a-6-6-…` | sai do repositório (decisão do dono 2) |
+| `fases-6-4-a-6-6-…` | spec em rascunho `monetizacao-e-divulgacao`, pausada, com links patrocinados, SEO e anúncios (decisão do dono 2) |
 
 ## 2. Regras checadas (fitness functions)
 
@@ -58,7 +58,7 @@ Estado: abandonada em <data>: <motivo>.
 | Regra | De | Para | Proibido |
 |---|---|---|---|
 | `lib-puro` | `^lib/` | `^(site\|tools)/` | sempre |
-| `navegador-sem-node` | `^site/src/<área>/(ilha\|cliente)/`, `^site/src/compartilhado/cliente/` | `^node:` | sempre |
+| `navegador-sem-node` | `^site/src/areas/[^/]+/client/`, `^site/src/shared/client/` | `^node:` | sempre |
 | `area-por-api` | `^site/src/areas/([^/]+)/` | `^site/src/areas/(?!$1)[^/]+/(?!index\.ts)` | sempre |
 | `lib-por-alias` | `^site/` | caminho relativo para `lib/` | sempre (lint de import) |
 | `sem-ciclo` | qualquer | qualquer | ciclos |
@@ -68,7 +68,7 @@ Estado: abandonada em <data>: <motivo>.
 
 ## 3. Template de HTML seguro
 
-`site/src/compartilhado/html.ts`:
+`site/src/shared/html.ts`:
 
 ```ts
 export type Html = { readonly __html: string };
@@ -82,7 +82,7 @@ type Valor = Html | Html[] | string | number | null | undefined | false; // null
 - `raw` exige a origem, para o review achar todo HTML confiável com um `grep`.
 - Na fronteira com o Astro, `set:html={pagina.__html}`.
 - Migração arquivo a arquivo: `util.ts` primeiro (`dl`, `label`, `inline`), depois `entity.ts`, `layers.ts`, `flow.ts`, `api.ts`. Para cada arquivo, o build antes e depois é comparado (`diff -r` em `site/dist`), e toda diferença é revisada.
-- No fim, um teste da área `arquitetura` falha se `esc(` aparecer fora de `compartilhado/html.ts`.
+- No fim, um teste da área `arquitetura` falha se `esc(` aparecer fora de `shared/html.ts`.
 
 ## 4. Pastas por domínio
 
@@ -95,29 +95,29 @@ lib/                          # domínio, usado por mais de uma camada
   fluxo/    (flow-graph + flow-mermaid)    # modelo do fluxo e geradores de texto
 site/src/
   pages/  layouts/                         # rotas do Astro, finas: chamam as áreas
-  compartilhado/
+  shared/
     html.ts  i18n/  styles/ (tokens, global, glass)
-    componentes/ Header, Footer, PalcoDeFundo, Diagram, ListaBusca
+    components/ Header, Footer, PalcoDeFundo, Diagram, ListaBusca
     palco/        # base comum dos palcos (hoje home/palco, fluxos/palco, nota/palco, erro/palco)
     kit.ts        # acesso ao conteúdo (SiteIndex)
   areas/
-    home/         index.ts  componentes/  cliente/ (palco, circuito, partículas, título)  logica/ (hoje lib/home)
-    fluxos/       index.ts  componentes/  cliente/ (hoje flow-app)  render/ (flow.ts)  logica/ (hoje lib/flows)
-    catalogo/     index.ts  componentes/  cliente/ (hoje catalog-app)  render/ (catalog-api.ts)  logica/ (hoje lib/facets)
-    ecossistema/  index.ts  cliente/  logica/ (hoje lib/ecossistema)
-    jornadas/     index.ts  componentes/  cliente/ (hoje jornadas-app)
-    nota/         index.ts  render/ (entity.ts dividido por tipo)  cliente/ (palco)
-    som/          index.ts  componentes/  cliente/
-    busca/        index.ts  cliente/ (scripts/search.ts, lista/busca.ts)
+    home/         index.ts  components/  client/ (palco, circuito, partículas, título)  logic/ (hoje lib/home)
+    fluxos/       index.ts  components/  client/ (hoje flow-app)  render/ (flow.ts)  logic/ (hoje lib/flows)
+    catalogo/     index.ts  components/  client/ (hoje catalog-app)  render/ (catalog-api.ts)  logic/ (hoje lib/facets)
+    ecossistema/  index.ts  client/  logic/ (hoje lib/ecossistema)
+    jornadas/     index.ts  components/  client/ (hoje jornadas-app)
+    nota/         index.ts  render/ (entity.ts dividido por tipo)  client/ (palco)
+    som/          index.ts  components/  client/
+    busca/        index.ts  client/ (scripts/search.ts, lista/busca.ts)
 ```
 
 Convenção dentro de uma área:
 - `index.ts`: a API pública da área, o que as páginas e as outras áreas podem usar.
-- `componentes/`: `.astro` da área.
-- `cliente/`: código que roda no navegador (ilha). Sem `node:*`.
+- `components/`: `.astro` da área.
+- `client/`: código que roda no navegador (ilha). Sem `node:*`.
 - `render/`: HTML gerado no build, com o template seguro.
-- `logica/`: funções puras, testáveis em Node, sem DOM. É o que hoje está em `lib/home`, `lib/ecossistema`, `lib/facets` e `lib/flows`, e que sai de `lib/` porque só o site usa.
-- `estilos.css` da área (hoje `catalog.css`, `ecossistema.css`, `home.css`, `som.css`).
+- `logic/`: funções puras, testáveis em Node, sem DOM. É o que hoje está em `lib/home`, `lib/ecossistema`, `lib/facets` e `lib/flows`, e que sai de `lib/` porque só o site usa.
+- `styles.css` da área (hoje `catalog.css`, `ecossistema.css`, `home.css`, `som.css`).
 
 Os testes acompanham a área em `tests/<área>/`, e `tests/areas.ts` aponta para os caminhos novos.
 
@@ -127,7 +127,7 @@ Os testes acompanham a área em `tests/<área>/`, e `tests/areas.ts` aponta para
 | Componente | Responsabilidade | API pública | Usado por | Testes |
 |---|---|---|---|---|
 
-Ele nasce do levantamento da Fase 4 e é mantido à mão. O teste da área `arquitetura` lista `lib/*`, `site/src/areas/*` e `site/src/compartilhado/*` e falha se algum não aparecer no mapa.
+Ele nasce do levantamento da Fase 4 e é mantido à mão. O teste da área `arquitetura` lista `lib/*`, `site/src/areas/*` e `site/src/shared/*` e falha se algum não aparecer no mapa.
 
 ### Movimentação sem quebra
 1. Antes de mover: build de referência (`site/dist` guardado em `private/`), suíte completa verde.
@@ -167,7 +167,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`):
 | 0006 | Testes por área (`tests/areas.ts`) |
 | 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main` |
 | 0008 | Pastas por domínio no site e `lib/` só com o domínio (esta spec) |
-| 0009 | Estratégia de i18n: `en` só na interface até decisão de tradução |
+| 0009 | Estratégia de i18n: `en` só na interface até a spec de internacionalização; nomes técnicos em inglês e de domínio em português até lá, com a migração para inglês feita junto com o dono |
 
 `AGENTS.md`, os READMEs e os steering são atualizados para os caminhos novos. Um teste da área `arquitetura` resolve todo link relativo de Markdown em `docs/`, `.kiro/`, `AGENTS.md` e `README*.md`.
 

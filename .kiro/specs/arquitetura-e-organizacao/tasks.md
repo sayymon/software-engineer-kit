@@ -8,7 +8,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [ ] 0.1 Conferir tarefa a tarefa as specs com tarefas abertas contra a `main` e marcar `[x]` com a evidência, ou riscar com o motivo (`superada por`, `não se aplica`). _Requirement 1_
 - [ ] 0.2 Linha `Estado:` em todas as specs, com a proposta do design confirmada pelo dono. _Requirement 1_
 - [ ] 0.3 `tools/specs/indice.ts`, `npm run specs`, `.kiro/specs/README.md` e o check `specs` no `validate`. _Requirement 1_
-- [ ] 0.4 Esvaziar `docs/backlog/`: specs em rascunho `decisor-no-site` e `conteudo-das-demandas`, o README do guia vira a tarefa 3.4, o rascunho do post sai (decisão do dono 2). _Requirement 1_
+- [ ] 0.4 Esvaziar `docs/backlog/`: specs em rascunho `decisor-no-site` e `conteudo-das-demandas`, o README do guia vira a tarefa 3.4, o rascunho do post vai para a spec em rascunho `monetizacao-e-divulgacao`, pausada (decisão do dono 2). _Requirement 1_
 - [ ] 0.5 Área `arquitetura` em `tests/areas.ts` com o teste do índice. _Requirement 7_
 
 ### Fase 1: regras checadas
@@ -26,14 +26,14 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 
 ### Fase 3: documentação
 - [ ] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
-- [ ] 3.2 Traduzir para português `architecture`, `i18n`, `publishing` e `pages` (decisão do dono 3), reescrevendo a visão geral com o estado atual. _Requirement 5_
+- [ ] 3.2 Reescrever a visão geral (`architecture`, em inglês por enquanto, decisão do dono 3) com o estado atual. _Requirement 5_
 - [ ] 3.3 ADRs 0002 a 0009. _Requirement 5_
 - [ ] 3.4 `docs/operacao/guia-de-engenharia.md`, executando cada comando do texto (antigo `fase-7-readme-do-guia`). _Requirement 5_
 - [ ] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
 
 ### Fase 4: pastas por domínio (sem branch de feature aberta)
 - [ ] 4.1 Levantar o mapa de componentes (`docs/arquitetura/componentes.md`) do estado atual e confirmar o alvo com o dono, incluindo a regra de nomes (decisão do dono 1). _Requirement 4_
-- [ ] 4.2 Build de referência e criação de `site/src/compartilhado/` (template, i18n, estilos de base, componentes comuns, `kit.ts`, base do palco). _Requirement 4_
+- [ ] 4.2 Build de referência e criação de `site/src/shared/` (template, i18n, estilos de base, componentes comuns, `kit.ts`, base do palco). _Requirement 4_
 - [ ] 4.3 Mover uma área por commit (som, busca, jornadas, ecossistema, catálogo, home, nota, fluxos), trazendo a lógica que hoje está em `lib/`, com `index.ts` e comparação do build. _Requirement 4_
 - [ ] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/fluxo/`. _Requirement 4_
 - [ ] 4.5 Dividir `render/entity.ts` (estratégia por tipo), `catalog-app/island.ts`, `ecossistema/main.ts` e `flow-mermaid/index.ts`. _Requirement 4_

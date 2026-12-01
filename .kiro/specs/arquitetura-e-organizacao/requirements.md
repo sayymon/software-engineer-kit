@@ -82,13 +82,14 @@ Specs e backlog (tarefas abertas que já existem no código):
 - THE `site/src/` SHALL organizar o código por área (home, fluxos, catálogo, ecossistema, jornadas, nota, som, busca), cada área com seus componentes, ilha, renderizadores, estilos e lógica pura, e uma API pública em `index.ts`.
 - THE peças usadas por mais de uma área (cabeçalho, rodapé, palco de fundo, diagrama, lista com busca, template de HTML, i18n, tokens e estilos de base) SHALL ficar em uma pasta de compartilhados.
 - THE repositório SHALL ter um mapa de componentes (`docs/arquitetura/componentes.md`) com cada módulo de `lib/`, cada área e cada componente compartilhado: responsabilidade, API pública, quem usa e onde estão os testes. Um teste SHALL falhar quando uma área ou módulo novo não estiver no mapa.
-- THE nomes de pasta SHALL seguir uma regra escrita em `docs/domain-model.md`: termo do domínio em português (como `fluxos`, `catalogo`, `palco`), termo técnico genérico em inglês (como `render`, `i18n`, `styles`).
+- THE nomes de pasta SHALL seguir uma regra escrita em `docs/domain-model.md`: termo do domínio em português (como `fluxos`, `catalogo`, `palco`), termo técnico genérico em inglês (como `render`, `i18n`, `styles`, `components`, `client`, `shared`).
+- A regra vale para o código. As pastas de `docs/` seguem o idioma da documentação.
 - THE arquivos acima de 500 linhas SHALL ser divididos por responsabilidade; o renderizador de entidade SHALL ter um módulo por grupo de tipo (estratégia por tipo) no lugar do `SPEC` único.
 - THE mudança de pastas SHALL preservar o histórico (`git mv`), as rotas e o HTML publicado.
 
 ### 5. Documentação atual e classificada
 - THE `docs/` SHALL ser organizada por finalidade: `produto/`, `arquitetura/` (visão geral C4, `adr/`, contratos, mapa de componentes), `operacao/` (publicação, governança, testes, guia de engenharia) e `registros/` (reviews, spikes, dívidas técnicas).
-- THE documentos SHALL estar em português, como o resto do conteúdo do repositório.
+- THE documentos SHALL manter o idioma atual (decisão do dono 3). Documento novo nasce em português.
 - THE visão geral de arquitetura SHALL descrever o estado atual: camadas, áreas, checks, testes por área, release por tag e diagramas C4.
 - THE decisões estruturais já tomadas SHALL ter ADR curto (contexto, decisão, consequências): Astro com ilhas, pipeline de Markdown próprio, Mermaid vendorizado, API estática como contrato, testes por área, release por tag, pastas por domínio (esta spec) e estratégia de i18n.
 - THE guia de engenharia SHALL ter o documento de uso e edição previsto em `fase-7-readme-do-guia`.
@@ -107,8 +108,8 @@ Specs e backlog (tarefas abertas que já existem no código):
 - Executar o conteúdo das specs reclassificadas como ativas (por exemplo, `certificacoes-jornadas-competencias`).
 - Mudar o visual do site.
 
-## Decisões do dono (pendentes)
-1. Regra de idioma dos nomes de pasta (proposta no Requisito 4) e se as pastas existentes em inglês de domínio (`flow-app`, `catalog-app`) mudam de nome.
-2. Destino do rascunho do post (`fases-6-4-a-6-6`): sair do repositório ou ir para `private/`.
-3. Se os documentos em inglês viram português (proposta) ou se `docs/` aceita os dois idiomas.
-4. Linter: Biome (proposta, uma ferramenta para formatação e lint) ou ESLint com Prettier.
+## Decisões do dono
+1. (2026-12-01) Termo técnico genérico em inglês, termo do domínio em português. As pastas de domínio com nome em inglês mudam (`flow-app` vira `fluxos`, `catalog-app` vira `catalogo`, `jornadas-app` vira `jornadas`). A migração de pastas e nomes para inglês fica para a spec de internacionalização, feita com o dono participando da escolha dos termos (registrado no ADR 0009).
+2. (2026-12-01) O rascunho do post sai do backlog e vai para uma spec em rascunho, `monetizacao-e-divulgacao`, pausada, junto com links patrocinados, SEO e anúncios. A divulgação só começa depois do sistema de links e patrocínio.
+3. (2026-12-01) Os documentos em inglês (`architecture`, `content-contract`, `i18n`, `publishing`, `pages` e a parte inglesa de `governance`) continuam em inglês por enquanto. A tradução entra na spec de internacionalização. `docs/` aceita os dois idiomas até lá.
+4. (pendente) Linter: Biome ou ESLint com Prettier.
