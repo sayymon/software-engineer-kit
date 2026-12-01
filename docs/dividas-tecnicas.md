@@ -80,6 +80,13 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
 - **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
 
+### DT-13 · Destaques das ferramentas sem critério definido
+- **Prioridade:** média
+- **Observado em:** 2026-11-30, spec `revisao-editorial-agnostica`
+- **Evidência:** as faixas das categorias (`custoBeneficio`, `qualidadeMaxima`, `essenciais`) dizem quais ferramentas foram escolhidas, mas não por qual critério.
+- **Efeito:** os destaques migrados para as ferramentas ficam com o critério "não verificado", e a pessoa leitora não sabe por que a ferramenta foi destacada.
+- **Proposta:** spec própria para definir os critérios por destaque e por categoria, e então revisar os destaques pendentes.
+
 ## Pagas
 
 Nenhuma ainda.
