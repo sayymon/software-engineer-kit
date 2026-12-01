@@ -83,6 +83,8 @@ Linter plugável para JavaScript e JSX que analisa o código estaticamente para 
 - **Fonte:** https://eslint.org/
 ## Documentação
 - https://eslint.org/docs/latest/
+## Fundamentos que apoia
+- [[analise_estatica_e_formatacao|Análise estática e formatação]]
 ## Relacionamentos
 - **Empresa:** [[openjs_foundation|OpenJS Foundation]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]
