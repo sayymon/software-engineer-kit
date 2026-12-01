@@ -1,0 +1,11 @@
+{
+  "produto": "grafana",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grafana/grafana",
+      "data": "2026-11-23"
+    }
+  ]
+}

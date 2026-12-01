@@ -1,0 +1,11 @@
+{
+  "produto": "open-webui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/open-webui/open-webui",
+      "data": "2026-11-21"
+    }
+  ]
+}

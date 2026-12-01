@@ -1,0 +1,11 @@
+{
+  "produto": "gin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/gin-gonic/gin",
+      "data": "2026-11-21"
+    }
+  ]
+}

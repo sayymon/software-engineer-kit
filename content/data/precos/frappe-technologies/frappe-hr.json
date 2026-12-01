@@ -1,0 +1,11 @@
+{
+  "produto": "frappe-hr",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/frappe/hrms",
+      "data": "2026-11-21"
+    }
+  ]
+}

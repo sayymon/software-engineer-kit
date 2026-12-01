@@ -25,6 +25,8 @@ export const UnidadeDePreco = z.enum(UNIDADES_DE_PRECO);
 export const Plano = z
   .strictObject({
     nome: z.string().min(1).optional(),
+    /** Id of the model note this price applies to. Omitted when the plan covers the whole product. */
+    modelo: z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii').optional(),
     cobranca: Cobranca,
     /** USD per `unidade`. Always 0 for `gratuito`. */
     valorUSD: z.number().min(0),
@@ -47,10 +49,12 @@ export const Plano = z
 export type Plano = z.infer<typeof Plano>;
 export const Planos = z.array(Plano);
 
-/** One entry of `content/data/precos/<grupo>.json`: the plans of a tool or model note, or of a table row, by id. */
-export const PrecoEntrada = z.strictObject({
-  id: z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii'),
+/**
+ * Content of `content/data/precos/<empresa>/<produto>.json`: the plans of one product (a tool note or a table row),
+ * so the same model can have a different price per product that sells it.
+ */
+export const PrecosProduto = z.strictObject({
+  produto: z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii'),
   planos: Planos.min(1),
 });
-export type PrecoEntrada = z.infer<typeof PrecoEntrada>;
-export const PrecosArquivo = z.array(PrecoEntrada);
+export type PrecosProduto = z.infer<typeof PrecosProduto>;

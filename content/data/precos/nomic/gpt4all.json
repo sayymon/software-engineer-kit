@@ -1,0 +1,11 @@
+{
+  "produto": "gpt4all",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nomic-ai/gpt4all",
+      "data": "2026-11-21"
+    }
+  ]
+}

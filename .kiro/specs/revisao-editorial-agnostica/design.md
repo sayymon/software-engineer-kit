@@ -8,7 +8,7 @@
 | D2 | Prova de conceito: linhas de tabela entrando no "Referenciado por" | É o maior risco da inversão; sem isso, ferramentas somem das categorias |
 | D3 | Antes de migrar, gravar o conjunto de pares (concreto, abstrato) e comparar depois | Prova que nada se perdeu |
 | D4 | Migração por script, um tipo por commit | Revisão possível |
-| D5 | Planos em `content/data/precos/<grupo>.json`, uma entrada por id (nota de ferramenta, nota de modelo ou linha de tabela), com unidade em lista fechada; `precoUSD`, `preco` e `precoEntradaUSD` continuam até a migração terminar | Preço muda sem tocar a nota e pode ser atualizado por automação; um arquivo por grupo da categoria principal evita copiar o preço em várias categorias (decisão de 2026-12-01) |
+| D5 | Planos em `content/data/precos/<empresa>/<produto>.json`, um arquivo por produto (nota de ferramenta ou linha de tabela), com unidade em lista fechada e `modelo` opcional no plano; `precoUSD`, `preco` e `precoEntradaUSD` continuam até a migração terminar | O preço depende de quem vende: o mesmo modelo tem valores diferentes na API do fabricante, no OpenRouter ou numa assinatura. Um arquivo por produto também deixa a atualização automática com diff mínimo (decisão de 2026-12-01) |
 | D6 | Classificação calculada no build, em `site/src/render/catalog-api.ts` | O cliente continua só exibindo |
 | D7 | Detecção de nome sem link por dicionário de nomes e aliases, como relatório; a troca é revisada à mão | Nomes ambíguos geram falso positivo |
 | D8 | O destaque é um campo da ferramenta e da linha de tabela: categoria, nível (`essencial`, `custo-beneficio` ou `qualidade-maxima`), `criterio` e `justificativa` | Mantém a curadoria sem a categoria citar ferramentas |
@@ -57,7 +57,10 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 
 ## Resultado da tarefa 7 (2026-12-01)
 
-- `lib/schema/planos.ts`: plano com cobrança (`gratuito`, `assinatura`, `por-uso`, `pagamento-unico`), valor, unidade fechada (`mes`, `ano`, `usuario-mes`, `usuario-ano`, `hora`, `gb`, `tb`, `1m-tokens`, `licenca`), fonte https e data. Gratuito tem valor 0 e não tem unidade; pago exige unidade.
-- Check `precos` no `validate`: schema, um id por entrada e id existente.
-- Migrados 1057 ids em 16 arquivos: 696 de 712 linhas verificadas, 318 ferramentas gratuitas e 43 modelos (entrada, saída e cache por 1M tokens).
-- Fora da migração, por falta de dado e não por erro: 16 linhas com unidade que a lista fechada não cobre (por exemplo "vCPU por hora", "plano gratuito; Growth a US$ 15"); 71 notas com `precoUSD` maior que 0 e sem unidade; 28 notas gratuitas sem `fontePreco`. Esses casos dependem de pesquisa e seguem com o campo antigo.
+- `lib/schema/planos.ts`: plano com cobrança (`gratuito`, `assinatura`, `por-uso`, `pagamento-unico`), valor, unidade fechada (`mes`, `ano`, `usuario-mes`, `usuario-ano`, `hora`, `gb`, `tb`, `1m-tokens`, `licenca`), fonte https, data e `modelo` opcional. Gratuito tem valor 0 e não tem unidade; pago exige unidade.
+- Arquivo por produto, `{ produto, planos }`. "Preço do modelo X por provider" é a lista dos produtos cujos planos citam X (`precosDoModelo`).
+- Check `precos`: schema, nome do arquivo igual ao produto, um arquivo por produto, produto existente e `modelo` existente.
+- Cinco linhas novas de API por fabricante (Claude API, OpenAI API, Gemini API, Z.ai API, Alibaba Cloud Model Studio), na categoria "Modelo fundacional". Os preços de modelo migrados vêm da página do fabricante, então pertencem a essas APIs; Cloudflare Workers AI, Laya Router e Jev API já eram notas.
+- Migrados 1019 produtos: 696 linhas verificadas, 318 ferramentas gratuitas e 42 modelos (entrada, saída e cache por 1M tokens).
+- Fora da migração, por falta de dado e não por erro: 16 linhas com unidade fora da lista; 71 notas com `precoUSD` maior que 0 e sem unidade; 28 notas gratuitas sem `fontePreco`; um modelo (`microsoft_decision_1_1`) com saída 0 e o resto não verificado, que parece marcador. Esses seguem com o campo antigo.
+- Ainda sem dados: assinaturas por produto (Claude Code Pro e Max, por exemplo) e o mesmo modelo em agregadores como o OpenRouter. O formato já comporta; falta pesquisar.

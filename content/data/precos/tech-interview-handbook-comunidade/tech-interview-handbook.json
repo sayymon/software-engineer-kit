@@ -1,0 +1,11 @@
+{
+  "produto": "tech-interview-handbook",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/yangshun/tech-interview-handbook",
+      "data": "2026-11-21"
+    }
+  ]
+}

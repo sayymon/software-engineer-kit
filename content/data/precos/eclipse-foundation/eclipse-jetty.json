@@ -1,0 +1,11 @@
+{
+  "produto": "eclipse-jetty",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jetty/jetty.project",
+      "data": "2026-11-23"
+    }
+  ]
+}

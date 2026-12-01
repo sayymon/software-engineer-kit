@@ -1,0 +1,11 @@
+{
+  "produto": "public-apis",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/public-apis/public-apis",
+      "data": "2026-11-21"
+    }
+  ]
+}

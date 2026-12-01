@@ -1,0 +1,11 @@
+{
+  "produto": "android_auto",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.android.com/auto/",
+      "data": "2026-11-21"
+    }
+  ]
+}

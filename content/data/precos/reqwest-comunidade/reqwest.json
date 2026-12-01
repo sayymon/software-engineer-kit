@@ -1,0 +1,11 @@
+{
+  "produto": "reqwest",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/seanmonstar/reqwest",
+      "data": "2026-11-27"
+    }
+  ]
+}

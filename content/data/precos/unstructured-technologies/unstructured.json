@@ -1,0 +1,11 @@
+{
+  "produto": "unstructured",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Unstructured-IO/unstructured",
+      "data": "2026-11-21"
+    }
+  ]
+}

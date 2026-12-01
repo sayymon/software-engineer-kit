@@ -1,0 +1,11 @@
+{
+  "produto": "jenkins",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jenkinsci/jenkins",
+      "data": "2026-11-27"
+    }
+  ]
+}

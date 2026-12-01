@@ -1,0 +1,11 @@
+{
+  "produto": "lm_studio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://lmstudio.ai/",
+      "data": "2026-11-20"
+    }
+  ]
+}

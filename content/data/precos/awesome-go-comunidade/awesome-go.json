@@ -1,0 +1,11 @@
+{
+  "produto": "awesome-go",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/avelino/awesome-go",
+      "data": "2026-11-21"
+    }
+  ]
+}

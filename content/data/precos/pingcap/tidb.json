@@ -1,0 +1,11 @@
+{
+  "produto": "tidb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pingcap/tidb",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "forgejo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE",
+      "data": "2026-11-21"
+    }
+  ]
+}

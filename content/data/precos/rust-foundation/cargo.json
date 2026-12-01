@@ -1,0 +1,11 @@
+{
+  "produto": "cargo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rust-lang/cargo",
+      "data": "2026-11-26"
+    }
+  ]
+}

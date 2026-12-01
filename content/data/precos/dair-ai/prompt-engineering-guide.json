@@ -1,0 +1,11 @@
+{
+  "produto": "prompt-engineering-guide",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "data": "2026-11-21"
+    }
+  ]
+}

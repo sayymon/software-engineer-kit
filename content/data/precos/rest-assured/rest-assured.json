@@ -1,0 +1,11 @@
+{
+  "produto": "rest-assured",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rest-assured/rest-assured",
+      "data": "2026-11-23"
+    }
+  ]
+}

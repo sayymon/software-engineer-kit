@@ -1,0 +1,11 @@
+{
+  "produto": "kdenlive",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/KDE/kdenlive",
+      "data": "2026-11-21"
+    }
+  ]
+}

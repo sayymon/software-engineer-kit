@@ -1,0 +1,11 @@
+{
+  "produto": "deepseek",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://api-docs.deepseek.com/quick_start/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

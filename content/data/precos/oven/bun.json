@@ -1,0 +1,11 @@
+{
+  "produto": "bun",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/oven-sh/bun",
+      "data": "2026-11-21"
+    }
+  ]
+}

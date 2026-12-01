@@ -1,0 +1,11 @@
+{
+  "produto": "tmux",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tmux/tmux",
+      "data": "2026-11-21"
+    }
+  ]
+}

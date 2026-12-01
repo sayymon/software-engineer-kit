@@ -1,0 +1,11 @@
+{
+  "produto": "entity_framework_core",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dotnet/efcore",
+      "data": "2026-11-26"
+    }
+  ]
+}

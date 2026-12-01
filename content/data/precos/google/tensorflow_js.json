@@ -1,0 +1,11 @@
+{
+  "produto": "tensorflow_js",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.tensorflow.org/js",
+      "data": "2026-11-20"
+    }
+  ]
+}

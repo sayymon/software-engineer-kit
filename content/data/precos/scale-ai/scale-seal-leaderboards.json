@@ -1,0 +1,11 @@
+{
+  "produto": "scale-seal-leaderboards",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://scale.com/leaderboard",
+      "data": "2026-11-21"
+    }
+  ]
+}

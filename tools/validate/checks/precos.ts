@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { PrecosArquivo } from '../../../lib/schema/planos';
+import { PrecosProduto } from '../../../lib/schema/planos';
 import { fail, na, ok, type Check } from '../types';
 
 function idsDeLinhas(dir: string): Set<string> {
@@ -15,29 +15,41 @@ function idsDeLinhas(dir: string): Set<string> {
 
 export const precos: Check = {
   name: 'precos',
-  description: 'content/data/precos/*.json: schema, one entry per id, and every id is a tool or model note or a table row',
+  description:
+    'content/data/precos/<empresa>/<produto>.json: schema, file named after its product, one file per product, the product is a tool note or table row and each plan model is a model note',
   run(ctx) {
     const dir = join(ctx.contentRoot, 'data/precos');
     if (!existsSync(dir)) return na('no price files yet');
     const { entities } = ctx.source();
-    const alvos = new Set(entities.filter((e) => e.tipo === 'ferramenta' || e.tipo === 'modelo').map((e) => e.id));
-    for (const id of idsDeLinhas(join(ctx.contentRoot, 'data/tabela'))) alvos.add(id);
+    const produtos = new Set(entities.filter((e) => e.tipo === 'ferramenta').map((e) => e.id));
+    for (const id of idsDeLinhas(join(ctx.contentRoot, 'data/tabela'))) produtos.add(id);
+    const modelos = new Set(entities.filter((e) => e.tipo === 'modelo').map((e) => e.id));
     const problems: string[] = [];
     const vistos = new Map<string, string>();
-    let total = 0;
-    for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
-      const parsed = PrecosArquivo.safeParse(JSON.parse(readFileSync(join(dir, f), 'utf8')));
-      if (!parsed.success) {
-        for (const i of parsed.error.issues) problems.push(`content/data/precos/${f}: ${i.path.join('.')}: ${i.message}`);
+    let arquivos = 0;
+    for (const empresa of readdirSync(dir).sort()) {
+      if (!statSync(join(dir, empresa)).isDirectory()) {
+        problems.push(`content/data/precos/${empresa}: expected a folder per company`);
         continue;
       }
-      for (const e of parsed.data) {
-        total++;
-        if (vistos.has(e.id)) problems.push(`content/data/precos/${f}: id ${e.id} repeats ${vistos.get(e.id)}`);
-        else vistos.set(e.id, f);
-        if (!alvos.has(e.id)) problems.push(`content/data/precos/${f}: id ${e.id} is not a tool or model note or a table row`);
+      for (const f of readdirSync(join(dir, empresa)).filter((x) => x.endsWith('.json')).sort()) {
+        const where = `content/data/precos/${empresa}/${f}`;
+        const parsed = PrecosProduto.safeParse(JSON.parse(readFileSync(join(dir, empresa, f), 'utf8')));
+        if (!parsed.success) {
+          for (const i of parsed.error.issues) problems.push(`${where}: ${i.path.join('.')}: ${i.message}`);
+          continue;
+        }
+        arquivos++;
+        const { produto, planos } = parsed.data;
+        if (f !== `${produto}.json`) problems.push(`${where}: file name must be ${produto}.json`);
+        if (vistos.has(produto)) problems.push(`${where}: product ${produto} repeats ${vistos.get(produto)}`);
+        else vistos.set(produto, where);
+        if (!produtos.has(produto)) problems.push(`${where}: product ${produto} is not a tool note or a table row`);
+        for (const p of planos) {
+          if (p.modelo && !modelos.has(p.modelo)) problems.push(`${where}: plan model ${p.modelo} is not a model note`);
+        }
       }
     }
-    return problems.length ? fail(problems) : ok(`${total} entries with structured prices`);
+    return problems.length ? fail(problems) : ok(`${arquivos} products with structured prices`);
   },
 };

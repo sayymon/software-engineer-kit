@@ -1,0 +1,11 @@
+{
+  "produto": "trivy",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/aquasecurity/trivy",
+      "data": "2026-11-27"
+    }
+  ]
+}

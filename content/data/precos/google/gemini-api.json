@@ -1,0 +1,266 @@
+{
+  "produto": "gemini-api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "gemini_3_1_pro",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_3_1_pro",
+      "cobranca": "por-uso",
+      "valorUSD": 12,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_3_1_pro",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_3_5_flash_lite",
+      "cobranca": "por-uso",
+      "valorUSD": 0.3,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_3_5_flash_lite",
+      "cobranca": "por-uso",
+      "valorUSD": 2.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_3_5_flash_lite",
+      "cobranca": "por-uso",
+      "valorUSD": 0.03,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_3_8_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.75,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_3_8_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 3.75,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_3_8_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.075,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_4_carbon",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_4_carbon",
+      "cobranca": "por-uso",
+      "valorUSD": 10,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_4_carbon",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_4_hydrogen",
+      "cobranca": "por-uso",
+      "valorUSD": 1.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_4_hydrogen",
+      "cobranca": "por-uso",
+      "valorUSD": 7.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_4_hydrogen",
+      "cobranca": "por-uso",
+      "valorUSD": 0.075,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_4_neon",
+      "cobranca": "por-uso",
+      "valorUSD": 3,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_4_neon",
+      "cobranca": "por-uso",
+      "valorUSD": 15,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemini_4_neon",
+      "cobranca": "por-uso",
+      "valorUSD": 0.15,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_decision_1",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_decision_1",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_embedding_2",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_embedding_2",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_nano_banana_2_1",
+      "cobranca": "por-uso",
+      "valorUSD": 1.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_nano_banana_2_1",
+      "cobranca": "por-uso",
+      "valorUSD": 30,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemini_omni_1_2_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 1.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemini_omni_1_2_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 9,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gemma_4",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gemma_4",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gemma_4",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

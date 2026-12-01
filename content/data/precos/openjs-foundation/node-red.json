@@ -1,0 +1,11 @@
+{
+  "produto": "node-red",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/node-red/node-red",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "lago",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/getlago/lago",
+      "data": "2026-11-21"
+    }
+  ]
+}

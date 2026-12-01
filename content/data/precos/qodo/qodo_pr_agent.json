@@ -1,0 +1,11 @@
+{
+  "produto": "qodo_pr_agent",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/qodo-ai/pr-agent",
+      "data": "2026-11-21"
+    }
+  ]
+}

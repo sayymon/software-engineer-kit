@@ -1,0 +1,11 @@
+{
+  "produto": "wildfly",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/wildfly/wildfly",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "swagger-ui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/swagger-api/swagger-ui",
+      "data": "2026-11-23"
+    }
+  ]
+}

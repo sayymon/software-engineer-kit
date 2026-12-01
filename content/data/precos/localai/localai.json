@@ -1,0 +1,11 @@
+{
+  "produto": "localai",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mudler/LocalAI",
+      "data": "2026-11-23"
+    }
+  ]
+}

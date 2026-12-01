@@ -1,0 +1,11 @@
+{
+  "produto": "vertx",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/eclipse-vertx/vert.x",
+      "data": "2026-11-27"
+    }
+  ]
+}

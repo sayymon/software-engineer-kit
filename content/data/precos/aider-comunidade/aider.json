@@ -1,0 +1,11 @@
+{
+  "produto": "aider",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Aider-AI/aider",
+      "data": "2026-11-21"
+    }
+  ]
+}

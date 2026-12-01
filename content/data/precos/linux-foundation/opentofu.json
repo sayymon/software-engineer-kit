@@ -1,0 +1,11 @@
+{
+  "produto": "opentofu",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/opentofu/opentofu",
+      "data": "2026-11-21"
+    }
+  ]
+}

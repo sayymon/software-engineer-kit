@@ -1,0 +1,11 @@
+{
+  "produto": "bat",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sharkdp/bat",
+      "data": "2026-11-23"
+    }
+  ]
+}

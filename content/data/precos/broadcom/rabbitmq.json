@@ -1,0 +1,11 @@
+{
+  "produto": "rabbitmq",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rabbitmq/rabbitmq-server",
+      "data": "2026-11-21"
+    }
+  ]
+}

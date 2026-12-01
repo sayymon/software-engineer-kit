@@ -1,0 +1,11 @@
+{
+  "produto": "system-prompts-ai-tools",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+      "data": "2026-11-21"
+    }
+  ]
+}

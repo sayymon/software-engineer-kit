@@ -1,0 +1,11 @@
+{
+  "produto": "syncthing",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/syncthing/syncthing",
+      "data": "2026-11-21"
+    }
+  ]
+}

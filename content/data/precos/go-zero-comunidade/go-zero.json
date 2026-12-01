@@ -1,0 +1,11 @@
+{
+  "produto": "go-zero",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zeromicro/go-zero",
+      "data": "2026-11-21"
+    }
+  ]
+}

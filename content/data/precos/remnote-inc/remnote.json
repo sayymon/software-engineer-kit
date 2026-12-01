@@ -1,0 +1,13 @@
+{
+  "produto": "remnote",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "mes",
+      "observacao": "cobrança anual; US$ 96 por ano",
+      "fonte": "https://www.remnote.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

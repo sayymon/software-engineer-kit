@@ -1,0 +1,12 @@
+{
+  "produto": "intercom",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "usuario-mes",
+      "fonte": "https://www.intercom.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

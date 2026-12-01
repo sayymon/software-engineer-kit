@@ -1,0 +1,13 @@
+{
+  "produto": "directus-cloud",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 89,
+      "unidade": "mes",
+      "observacao": "cobrança anual; US$ 99 no mensal",
+      "fonte": "https://directus.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

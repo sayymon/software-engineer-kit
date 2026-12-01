@@ -1,0 +1,11 @@
+{
+  "produto": "appium",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/appium/appium",
+      "data": "2026-11-23"
+    }
+  ]
+}

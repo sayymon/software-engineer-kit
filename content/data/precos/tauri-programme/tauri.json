@@ -1,0 +1,11 @@
+{
+  "produto": "tauri",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tauri-apps/tauri",
+      "data": "2026-11-27"
+    }
+  ]
+}

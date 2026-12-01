@@ -1,0 +1,11 @@
+{
+  "produto": "helm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/helm/helm",
+      "data": "2026-11-27"
+    }
+  ]
+}

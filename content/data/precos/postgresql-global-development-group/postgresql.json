@@ -1,0 +1,11 @@
+{
+  "produto": "postgresql",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/postgres/postgres",
+      "data": "2026-11-21"
+    }
+  ]
+}

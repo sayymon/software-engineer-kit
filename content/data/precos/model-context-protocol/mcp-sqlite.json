@@ -1,0 +1,11 @@
+{
+  "produto": "mcp-sqlite",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/modelcontextprotocol/servers-archived",
+      "data": "2026-11-21"
+    }
+  ]
+}

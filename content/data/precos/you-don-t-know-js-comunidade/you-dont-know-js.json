@@ -1,0 +1,11 @@
+{
+  "produto": "you-dont-know-js",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/getify/You-Dont-Know-JS",
+      "data": "2026-11-21"
+    }
+  ]
+}

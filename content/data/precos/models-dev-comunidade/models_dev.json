@@ -1,0 +1,11 @@
+{
+  "produto": "models_dev",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sst/models.dev",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "full-stack-fastapi-template",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/fastapi/full-stack-fastapi-template",
+      "data": "2026-11-21"
+    }
+  ]
+}

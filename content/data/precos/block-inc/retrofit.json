@@ -1,0 +1,11 @@
+{
+  "produto": "retrofit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/square/retrofit",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "kamal",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/basecamp/kamal",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "penpot-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/penpot/penpot-mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

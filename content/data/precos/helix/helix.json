@@ -1,0 +1,11 @@
+{
+  "produto": "helix",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/helix-editor/helix",
+      "data": "2026-11-23"
+    }
+  ]
+}

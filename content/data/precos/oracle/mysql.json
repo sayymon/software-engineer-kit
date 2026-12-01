@@ -1,0 +1,11 @@
+{
+  "produto": "mysql",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mysql/mysql-server",
+      "data": "2026-11-23"
+    }
+  ]
+}

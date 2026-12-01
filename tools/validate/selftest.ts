@@ -36,23 +36,25 @@ const SCENARIOS: Scenario[] = [
     expect: { links: 'fail' },
   },
   {
-    name: 'price entry for an unknown id fails precos',
+    name: 'prices of an unknown product fail precos',
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa'),
-      'content/data/precos/x.json': JSON.stringify([
-        { id: 'sumiu', planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }] },
-      ]),
+      'content/data/precos/x/sumiu.json': JSON.stringify({
+        produto: 'sumiu',
+        planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }],
+      }),
     },
     expect: { precos: 'fail' },
   },
   {
-    name: 'price entry for a table row passes precos',
+    name: 'prices of a table row pass precos',
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa'),
       'content/data/tabela/x.json': JSON.stringify([{ id: 'r' }]),
-      'content/data/precos/x.json': JSON.stringify([
-        { id: 'r', planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }] },
-      ]),
+      'content/data/precos/x/r.json': JSON.stringify({
+        produto: 'r',
+        planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }],
+      }),
     },
     expect: { precos: 'ok' },
   },

@@ -1,0 +1,11 @@
+{
+  "produto": "mcp-proxy",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sparfenyuk/mcp-proxy",
+      "data": "2026-11-21"
+    }
+  ]
+}

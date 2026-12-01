@@ -1,0 +1,11 @@
+{
+  "produto": "rancher",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rancher/rancher",
+      "data": "2026-11-23"
+    }
+  ]
+}

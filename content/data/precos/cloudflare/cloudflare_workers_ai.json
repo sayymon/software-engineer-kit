@@ -1,0 +1,47 @@
+{
+  "produto": "cloudflare_workers_ai",
+  "planos": [
+    {
+      "nome": "saída",
+      "modelo": "clef",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "clef_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.038,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "saída",
+      "modelo": "clef_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "saída",
+      "modelo": "clef_omni",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "data": "2026-11-21"
+    },
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "data": "2026-11-21"
+    }
+  ]
+}

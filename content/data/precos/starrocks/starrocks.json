@@ -1,0 +1,11 @@
+{
+  "produto": "starrocks",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/StarRocks/starrocks",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "capterra",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.capterra.com",
+      "data": "2026-11-21"
+    }
+  ]
+}

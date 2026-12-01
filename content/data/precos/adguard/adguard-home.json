@@ -1,0 +1,11 @@
+{
+  "produto": "adguard-home",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/AdguardTeam/AdGuardHome",
+      "data": "2026-11-23"
+    }
+  ]
+}

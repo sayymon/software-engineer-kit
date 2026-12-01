@@ -1,0 +1,11 @@
+{
+  "produto": "redis",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/redis/redis",
+      "data": "2026-11-21"
+    }
+  ]
+}

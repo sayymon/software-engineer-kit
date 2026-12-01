@@ -1,0 +1,13 @@
+{
+  "produto": "ns1",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 108,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://ns1.com/products/managed-dns",
+      "data": "2026-11-21"
+    }
+  ]
+}

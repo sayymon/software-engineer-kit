@@ -1,0 +1,11 @@
+{
+  "produto": "apache-airflow",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/airflow",
+      "data": "2026-11-21"
+    }
+  ]
+}

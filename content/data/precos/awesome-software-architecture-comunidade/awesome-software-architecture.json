@@ -1,0 +1,11 @@
+{
+  "produto": "awesome-software-architecture",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mehdihadeli/awesome-software-architecture",
+      "data": "2026-11-21"
+    }
+  ]
+}

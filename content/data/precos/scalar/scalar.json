@@ -1,0 +1,11 @@
+{
+  "produto": "scalar",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/scalar/scalar",
+      "data": "2026-11-23"
+    }
+  ]
+}

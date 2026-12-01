@@ -1,0 +1,12 @@
+{
+  "produto": "orbstack",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "usuario-mes",
+      "fonte": "https://orbstack.dev/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

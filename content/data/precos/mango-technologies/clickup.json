@@ -1,0 +1,13 @@
+{
+  "produto": "clickup",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual; US$ 12 regular",
+      "fonte": "https://clickup.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

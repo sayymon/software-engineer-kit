@@ -1,0 +1,11 @@
+{
+  "produto": "ffmpeg",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/FFmpeg/FFmpeg",
+      "data": "2026-11-23"
+    }
+  ]
+}

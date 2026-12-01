@@ -1,0 +1,11 @@
+{
+  "produto": "starlight",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/withastro/starlight",
+      "data": "2026-11-23"
+    }
+  ]
+}

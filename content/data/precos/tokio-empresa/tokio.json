@@ -1,0 +1,11 @@
+{
+  "produto": "tokio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tokio-rs/tokio",
+      "data": "2026-11-21"
+    }
+  ]
+}

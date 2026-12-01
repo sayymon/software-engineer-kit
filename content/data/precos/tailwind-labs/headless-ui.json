@@ -1,0 +1,11 @@
+{
+  "produto": "headless-ui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tailwindlabs/headlessui",
+      "data": "2026-11-21"
+    }
+  ]
+}

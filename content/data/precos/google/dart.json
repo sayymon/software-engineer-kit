@@ -1,0 +1,11 @@
+{
+  "produto": "dart",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dart-lang/sdk/blob/main/LICENSE",
+      "data": "2026-11-27"
+    }
+  ]
+}

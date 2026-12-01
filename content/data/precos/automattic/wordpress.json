@@ -1,0 +1,11 @@
+{
+  "produto": "wordpress",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/WordPress/WordPress",
+      "data": "2026-11-21"
+    }
+  ]
+}

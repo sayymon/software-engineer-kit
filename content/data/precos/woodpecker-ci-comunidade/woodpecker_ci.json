@@ -1,0 +1,11 @@
+{
+  "produto": "woodpecker_ci",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/woodpecker-ci/woodpecker",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "apache_jmeter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/jmeter",
+      "data": "2026-11-23"
+    }
+  ]
+}

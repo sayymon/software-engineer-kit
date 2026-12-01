@@ -1,0 +1,11 @@
+{
+  "produto": "golive-skill",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mikehasa/golive-skill",
+      "data": "2026-11-22"
+    }
+  ]
+}

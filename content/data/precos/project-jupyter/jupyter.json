@@ -1,0 +1,11 @@
+{
+  "produto": "jupyter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jupyterlab/jupyterlab",
+      "data": "2026-11-23"
+    }
+  ]
+}

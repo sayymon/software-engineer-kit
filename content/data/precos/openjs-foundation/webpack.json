@@ -1,0 +1,11 @@
+{
+  "produto": "webpack",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/webpack/webpack",
+      "data": "2026-11-23"
+    }
+  ]
+}

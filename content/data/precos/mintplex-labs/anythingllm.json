@@ -1,0 +1,11 @@
+{
+  "produto": "anythingllm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Mintplex-Labs/anything-llm",
+      "data": "2026-11-23"
+    }
+  ]
+}

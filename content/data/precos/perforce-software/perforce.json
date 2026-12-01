@@ -1,0 +1,12 @@
+{
+  "produto": "perforce",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 39,
+      "unidade": "usuario-mes",
+      "fonte": "https://www.perforce.com/products/helix-core/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

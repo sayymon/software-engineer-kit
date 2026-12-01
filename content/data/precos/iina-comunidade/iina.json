@@ -1,0 +1,11 @@
+{
+  "produto": "iina",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/iina/iina",
+      "data": "2026-11-21"
+    }
+  ]
+}

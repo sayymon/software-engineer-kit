@@ -1,0 +1,11 @@
+{
+  "produto": "ferretdb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/FerretDB/FerretDB",
+      "data": "2026-11-21"
+    }
+  ]
+}

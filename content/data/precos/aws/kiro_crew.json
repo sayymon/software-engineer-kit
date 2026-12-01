@@ -1,0 +1,11 @@
+{
+  "produto": "kiro_crew",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kirodotdev/KiroCrew",
+      "data": "2026-11-23"
+    }
+  ]
+}

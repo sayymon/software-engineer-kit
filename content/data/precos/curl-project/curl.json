@@ -1,0 +1,11 @@
+{
+  "produto": "curl",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://curl.se/docs/copyright.html",
+      "data": "2026-11-23"
+    }
+  ]
+}

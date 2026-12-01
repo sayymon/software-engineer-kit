@@ -1,0 +1,11 @@
+{
+  "produto": "posthog",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/PostHog/posthog",
+      "data": "2026-11-21"
+    }
+  ]
+}

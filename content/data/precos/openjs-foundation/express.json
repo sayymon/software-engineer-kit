@@ -1,0 +1,11 @@
+{
+  "produto": "express",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/expressjs/express",
+      "data": "2026-11-21"
+    }
+  ]
+}

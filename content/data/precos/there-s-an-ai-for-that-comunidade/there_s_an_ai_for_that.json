@@ -1,0 +1,11 @@
+{
+  "produto": "there_s_an_ai_for_that",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://theresanaiforthat.com",
+      "data": "2026-11-21"
+    }
+  ]
+}

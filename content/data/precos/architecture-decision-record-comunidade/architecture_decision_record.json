@@ -1,0 +1,11 @@
+{
+  "produto": "architecture_decision_record",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/joelparkerhenderson/architecture-decision-record",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "gradle",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/gradle/gradle",
+      "data": "2026-11-23"
+    }
+  ]
+}

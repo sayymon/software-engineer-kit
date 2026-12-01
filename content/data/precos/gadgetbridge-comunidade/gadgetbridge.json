@@ -1,0 +1,11 @@
+{
+  "produto": "gadgetbridge",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
+      "data": "2026-11-21"
+    }
+  ]
+}

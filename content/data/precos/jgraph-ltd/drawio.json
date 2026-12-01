@@ -1,0 +1,11 @@
+{
+  "produto": "drawio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jgraph/drawio",
+      "data": "2026-11-21"
+    }
+  ]
+}
