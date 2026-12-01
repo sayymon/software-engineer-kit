@@ -170,8 +170,9 @@ export function marcarListasLongas(html: string): string {
 export function secoesDaNota(html: string): Array<{ id: string; texto: string }> {
   const secoes = [...html.matchAll(/<h2 id="([^"]+)"[^>]*>(.*?)<\/h2>/gs)].map((m) => ({
     id: m[1]!,
-    // Already escaped by the Markdown renderer: only the tags leave.
-    texto: m[2]!.replace(/<[^>]+>/g, '').trim(),
+    // Already escaped by the Markdown renderer: the tags leave, and any angle bracket left over (a broken or nested
+    // tag) is escaped so the index never carries raw markup.
+    texto: m[2]!.replace(/<[^>]*>/g, '').replace(/</g, '&lt;').replace(/>/g, '&gt;').trim(),
   }));
   return secoes.length >= 3 ? secoes : [];
 }
