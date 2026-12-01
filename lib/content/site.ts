@@ -285,18 +285,27 @@ export function tabelaRows(contentRoot: string): TabelaRow[] {
   return rows;
 }
 
-/** Structured prices by product id, from `content/data/precos/<empresa>/<produto>.json` (spec revisao-editorial-agnostica, D5). */
-export function planosPorProduto(contentRoot: string): Map<string, Plano[]> {
-  const dir = join(contentRoot, 'data', 'precos');
-  const out = new Map<string, Plano[]>();
-  if (!existsSync(dir)) return out;
-  for (const empresa of readdirSync(dir).sort()) {
-    const sub = join(dir, empresa);
-    if (!statSync(sub).isDirectory()) continue;
-    for (const f of readdirSync(sub).filter((x) => x.endsWith('.json')).sort()) {
-      const e = JSON.parse(readFileSync(join(sub, f), 'utf8')) as PrecosProduto;
-      out.set(e.produto, e.planos);
+/** Price files, as paths relative to `content/data/precos`, at any depth. */
+export function arquivosDePrecos(contentRoot: string): string[] {
+  const base = join(contentRoot, 'data', 'precos');
+  const out: string[] = [];
+  const andar = (dir: string, rel: string) => {
+    for (const nome of readdirSync(dir).sort()) {
+      const cheio = join(dir, nome);
+      if (statSync(cheio).isDirectory()) andar(cheio, rel ? `${rel}/${nome}` : nome);
+      else if (nome.endsWith('.json')) out.push(rel ? `${rel}/${nome}` : nome);
     }
+  };
+  if (existsSync(base)) andar(base, '');
+  return out;
+}
+
+/** Structured prices by product id, from `content/data/precos/**` (spec revisao-editorial-agnostica, D5). */
+export function planosPorProduto(contentRoot: string): Map<string, Plano[]> {
+  const out = new Map<string, Plano[]>();
+  for (const rel of arquivosDePrecos(contentRoot)) {
+    const e = JSON.parse(readFileSync(join(contentRoot, 'data', 'precos', rel), 'utf8')) as PrecosProduto;
+    out.set(e.produto, e.planos);
   }
   return out;
 }

@@ -8,7 +8,7 @@
 | D2 | Prova de conceito: linhas de tabela entrando no "Referenciado por" | É o maior risco da inversão; sem isso, ferramentas somem das categorias |
 | D3 | Antes de migrar, gravar o conjunto de pares (concreto, abstrato) e comparar depois | Prova que nada se perdeu |
 | D4 | Migração por script, um tipo por commit | Revisão possível |
-| D5 | Planos em `content/data/precos/<empresa>/<produto>.json`, um arquivo por produto (nota de ferramenta ou linha de tabela), com unidade em lista fechada e `modelo` opcional no plano; `precoUSD`, `preco` e `precoEntradaUSD` continuam até a migração terminar | O preço depende de quem vende: o mesmo modelo tem valores diferentes na API do fabricante, no OpenRouter ou numa assinatura. Um arquivo por produto também deixa a atualização automática com diff mínimo (decisão de 2026-12-01) |
+| D5 | Planos em `content/data/precos/<segmento>/[<empresa>/]<produto>.json`, um arquivo por produto (nota de ferramenta ou linha de tabela), com unidade em lista fechada e `modelo` opcional no plano; `precoUSD`, `preco` e `precoEntradaUSD` continuam até a migração terminar | O preço depende de quem vende: o mesmo modelo tem valores diferentes na API do fabricante, no OpenRouter ou numa assinatura. Um arquivo por produto também deixa a atualização automática com diff mínimo (decisão de 2026-12-01) |
 | D6 | Classificação calculada no build, em `site/src/render/catalog-api.ts` | O cliente continua só exibindo |
 | D7 | Detecção de nome sem link por dicionário de nomes e aliases, como relatório; a troca é revisada à mão | Nomes ambíguos geram falso positivo |
 | D8 | O destaque é um campo da ferramenta e da linha de tabela: categoria, nível (`essencial`, `custo-beneficio` ou `qualidade-maxima`), `criterio` e `justificativa` | Mantém a curadoria sem a categoria citar ferramentas |
@@ -58,7 +58,7 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 ## Resultado da tarefa 7 (2026-12-01)
 
 - `lib/schema/planos.ts`: plano com cobrança (`gratuito`, `assinatura`, `por-uso`, `pagamento-unico`), valor, unidade fechada (`mes`, `ano`, `usuario-mes`, `usuario-ano`, `hora`, `gb`, `tb`, `1m-tokens`, `licenca`), fonte https, data e `modelo` opcional. Gratuito tem valor 0 e não tem unidade; pago exige unidade.
-- Arquivo por produto, `{ produto, planos }`. "Preço do modelo X por provider" é a lista dos produtos cujos planos citam X (`precosDoModelo`).
+- Arquivo por produto, `{ produto, planos }`. O segmento é o grupo da categoria principal; a pasta da empresa só existe quando ela tem 2 ou mais produtos com preço no segmento (`lib/content/precos-layout.ts`). O loader acha o arquivo pelo campo `produto`, o check cobra o lugar certo e `npm run precos:organizar` move os arquivos. "Preço do modelo X por provider" é a lista dos produtos cujos planos citam X (`precosDoModelo`).
 - Check `precos`: schema, nome do arquivo igual ao produto, um arquivo por produto, produto existente e `modelo` existente.
 - Cinco linhas novas de API por fabricante (Claude API, OpenAI API, Gemini API, Z.ai API, Alibaba Cloud Model Studio), na categoria "Modelo fundacional". Os preços de modelo migrados vêm da página do fabricante, então pertencem a essas APIs; Cloudflare Workers AI, Laya Router e Jev API já eram notas.
 - Migrados 1019 produtos: 696 linhas verificadas, 318 ferramentas gratuitas e 42 modelos (entrada, saída e cache por 1M tokens).

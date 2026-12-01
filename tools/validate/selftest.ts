@@ -51,12 +51,24 @@ const SCENARIOS: Scenario[] = [
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa'),
       'content/data/tabela/x.json': JSON.stringify([{ id: 'r' }]),
-      'content/data/precos/x/r.json': JSON.stringify({
+      'content/data/precos/outros/r.json': JSON.stringify({
         produto: 'r',
         planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }],
       }),
     },
     expect: { precos: 'ok' },
+  },
+  {
+    name: 'prices in the wrong folder fail precos',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([{ id: 'r' }]),
+      'content/data/precos/errada/r.json': JSON.stringify({
+        produto: 'r',
+        planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }],
+      }),
+    },
+    expect: { precos: 'fail' },
   },
   {
     name: 'dash and emoji fail estilo',
