@@ -62,7 +62,6 @@ algoritmosRelacionados:
   - "[[quick_sort|Quick Sort]]"
   - "[[selection_sort|Selection Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

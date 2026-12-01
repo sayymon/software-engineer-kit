@@ -54,11 +54,6 @@ casosDeUso:
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_s3|Amazon S3 (ferramenta)]]"
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[rabbitmq|RabbitMQ]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

@@ -59,7 +59,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[lcs|Subsequência comum mais longa (LCS)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

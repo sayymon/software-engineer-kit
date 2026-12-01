@@ -11,6 +11,8 @@ aliases:
   - Langfuse
 categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
+padroes:
+  - "[[llm_as_judge|LLM-as-Judge]]"
 funcionalidades:
   - "[[tracing|Tracing]]"
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"

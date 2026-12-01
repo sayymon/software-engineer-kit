@@ -64,13 +64,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:archunit
-  - tabela:nestjs
-  - "[[quarkus|Quarkus]]"
-  - "[[micronaut|Micronaut]]"
-  - "[[asp_net_core|ASP.NET Core]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

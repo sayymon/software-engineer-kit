@@ -53,7 +53,6 @@ algoritmosRelacionados:
   - "[[exponenciacao_rapida|Exponenciação rápida]]"
   - "[[multiplicacao_cadeia_matrizes|Multiplicação de cadeia de matrizes]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: Python 3.10+

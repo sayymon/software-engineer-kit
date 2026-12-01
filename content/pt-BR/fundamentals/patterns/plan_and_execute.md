@@ -62,15 +62,6 @@ casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - "[[crewai|CrewAI]]"
-  - "[[langchain|LangChain]]"
-  - "[[claude_code|Claude-Code]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-  - "[[kiro_cli|Kiro CLI]]"
-  - tabela:strands-agents
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[karatsuba|Algoritmo de Karatsuba]]"
   - "[[fibonacci_memoizado|Fibonacci com memoização]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: Python 3.10+

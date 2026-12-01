@@ -95,7 +95,6 @@ estruturasRelacionadas:
 padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[load_shedding|Load Shedding]]"
-ferramentas: []
 exemplosDeUso:
   - Agendadores de tarefas por prioridade
   - Top-k em fluxos de dados

@@ -63,7 +63,6 @@ algoritmosRelacionados:
   - "[[busca_por_interpolacao|Busca por interpolação]]"
   - "[[lis|Subsequência crescente mais longa (LIS)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: Python 3.10+

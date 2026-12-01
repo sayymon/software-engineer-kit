@@ -648,7 +648,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Métricas open source para avaliar RAG."
+    "nota": "Métricas open source para avaliar RAG.",
+    "padroes": [
+      "evaluator_optimizer",
+      "llm_as_judge"
+    ]
   },
   {
     "id": "deepeval",
@@ -721,7 +725,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Observabilidade e evals de LLM com OpenTelemetry."
+    "nota": "Observabilidade e evals de LLM com OpenTelemetry.",
+    "padroes": [
+      "llm_as_judge"
+    ]
   },
   {
     "id": "braintrust",
@@ -791,7 +798,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Tracing, evals e monitoramento de apps LLM."
+    "nota": "Tracing, evals e monitoramento de apps LLM.",
+    "padroes": [
+      "evaluator_optimizer",
+      "llm_as_judge"
+    ]
   },
   {
     "id": "datadog-llm-observability",
@@ -865,7 +876,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco vetorial em Rust, open source e gerenciado."
+    "nota": "Banco vetorial em Rust, open source e gerenciado.",
+    "padroes": [
+      "busca_hibrida_reranking",
+      "rag"
+    ]
   },
   {
     "id": "cohere-rerank",
@@ -900,7 +915,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Reranking que melhora a precisão da busca em RAG."
+    "nota": "Reranking que melhora a precisão da busca em RAG.",
+    "padroes": [
+      "busca_hibrida_reranking"
+    ]
   },
   {
     "id": "weaviate",
@@ -939,7 +957,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco vetorial com busca híbrida."
+    "nota": "Banco vetorial com busca híbrida.",
+    "padroes": [
+      "busca_hibrida_reranking",
+      "rag"
+    ]
   },
   {
     "id": "milvus",
@@ -977,7 +999,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco vetorial para escala de bilhões de vetores."
+    "nota": "Banco vetorial para escala de bilhões de vetores.",
+    "padroes": [
+      "busca_hibrida_reranking"
+    ]
   },
   {
     "id": "lancedb",
@@ -1945,7 +1970,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK leve para agentes com handoffs e guardrails."
+    "nota": "SDK leve para agentes com handoffs e guardrails.",
+    "padroes": [
+      "agentic_rag",
+      "human_in_the_loop",
+      "multi_agent",
+      "orchestrator_workers",
+      "react_agente",
+      "tool_use"
+    ]
   },
   {
     "id": "claude-agent-sdk",
@@ -2499,7 +2532,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gateway que unifica dezenas de provedores de LLM."
+    "nota": "Gateway que unifica dezenas de provedores de LLM.",
+    "padroes": [
+      "model_cascade",
+      "parallelization_llm",
+      "routing_llm",
+      "semantic_caching"
+    ]
   },
   {
     "id": "haystack",
@@ -2535,7 +2574,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pipelines de RAG e agentes em Python."
+    "nota": "Pipelines de RAG e agentes em Python.",
+    "padroes": [
+      "agentic_rag",
+      "busca_hibrida_reranking",
+      "rag"
+    ]
   },
   {
     "id": "dspy",
@@ -2571,7 +2615,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Programa prompts e otimiza pipelines em vez de escrevê-los à mão."
+    "nota": "Programa prompts e otimiza pipelines em vez de escrevê-los à mão.",
+    "padroes": [
+      "evaluator_optimizer",
+      "llm_as_judge",
+      "prompt_chaining",
+      "reflection"
+    ]
   },
   {
     "id": "semantic-kernel",
@@ -2607,7 +2657,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK de orquestração para .NET, Python e Java."
+    "nota": "SDK de orquestração para .NET, Python e Java.",
+    "padroes": [
+      "prompt_chaining"
+    ]
   },
   {
     "id": "vercel-ai-sdk",
@@ -2643,7 +2696,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK TypeScript para apps de IA com streaming."
+    "nota": "SDK TypeScript para apps de IA com streaming.",
+    "padroes": [
+      "prompt_chaining",
+      "structured_output",
+      "tool_use"
+    ]
   },
   {
     "id": "searxng",
@@ -3039,7 +3097,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Uma API para centenas de modelos de vários provedores."
+    "nota": "Uma API para centenas de modelos de vários provedores.",
+    "padroes": [
+      "model_cascade",
+      "routing_llm"
+    ]
   },
   {
     "id": "aws-bedrock",

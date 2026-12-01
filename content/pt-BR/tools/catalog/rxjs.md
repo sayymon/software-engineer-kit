@@ -9,6 +9,10 @@ aliases:
   - RxJS
 categorias:
   - "[[estado_dados_cliente|Estado e dados no cliente]]"
+padroes:
+  - "[[backpressure|Backpressure]]"
+  - "[[iterator|Iterator]]"
+  - "[[observer|Observer]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

@@ -62,13 +62,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
 variacoes: []
-ferramentas:
-  - "[[jev|Jev]]"
-  - "[[laya|Laya]]"
-  - "[[clef|Clef]]"
-  - tabela:litellm
-  - tabela:openrouter
-  - tabela:portkey
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

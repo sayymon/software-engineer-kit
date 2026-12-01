@@ -66,8 +66,6 @@ algoritmosRelacionados:
   - "[[bfs|Busca em largura (BFS)]]"
 padroes:
   - "[[strategy|Strategy (GoF)]]"
-ferramentas:
-  - "[[neo4j|Neo4j]]"
 implementacao:
   linguagemReferencia: Java
   versao: Java SE 21

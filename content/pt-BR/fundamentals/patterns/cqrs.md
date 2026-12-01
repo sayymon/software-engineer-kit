@@ -68,13 +68,6 @@ casosDeUso:
 variacoes:
   - arq-escolha-dados
   - arq-mensageria
-ferramentas:
-  - tabela:axon-framework
-  - tabela:kurrent-eventstoredb
-  - tabela:marten
-  - "[[postgresql|PostgreSQL]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[mongodb|MongoDB (ferramenta)]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

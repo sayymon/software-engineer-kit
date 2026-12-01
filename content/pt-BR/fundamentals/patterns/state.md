@@ -53,11 +53,6 @@ casosDeUso:
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:aws-step-functions
-  - "[[temporal|Temporal]]"
-  - tabela:camunda
-  - tabela:redux-toolkit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

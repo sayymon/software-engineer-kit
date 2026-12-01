@@ -10,6 +10,10 @@ aliases:
 website: https://traefik.io/traefik
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[strangler_fig|Strangler Fig]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

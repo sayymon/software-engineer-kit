@@ -67,12 +67,6 @@ casosDeUso:
   - "[[fintech_media_empresa|Fintech (média empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[redis|Redis (ferramenta)]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

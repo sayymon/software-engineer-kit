@@ -53,9 +53,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[revisao_de_codigo|Revisão de código]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:archunit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

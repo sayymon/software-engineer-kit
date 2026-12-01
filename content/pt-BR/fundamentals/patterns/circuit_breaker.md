@@ -67,12 +67,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
-  - "[[spring_boot|Spring Boot]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

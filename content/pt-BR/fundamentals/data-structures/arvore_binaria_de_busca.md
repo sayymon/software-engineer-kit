@@ -85,7 +85,6 @@ estruturasRelacionadas:
 padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[iterator|Iterator (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Mapas ordenados em memória
   - Consultas de predecessor e sucessor

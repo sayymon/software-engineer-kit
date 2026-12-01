@@ -10,6 +10,9 @@ aliases:
   - OpenTelemetry
 categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
+padroes:
+  - "[[microservices|Microservices]]"
+  - "[[service_mesh|Service Mesh]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

@@ -9,6 +9,11 @@ aliases:
   - Laravel
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
+  - "[[facade|Facade]]"
+  - "[[monolito_modular|Monolito Modular]]"
+  - "[[template_method|Template Method]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

@@ -64,11 +64,6 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes:
   - arq-escolha-dados
-ferramentas:
-  - "[[redis|Redis (ferramenta)]]"
-  - tabela:memcached
-  - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
-  - "[[postgresql|PostgreSQL]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

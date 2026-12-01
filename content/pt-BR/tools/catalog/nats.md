@@ -12,6 +12,11 @@ aliases:
 website: https://nats.io
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
+  - "[[backpressure|Backpressure]]"
+  - "[[event_carried_state_transfer|Event-Carried State Transfer]]"
+  - "[[publish_subscribe|Publish-Subscribe]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

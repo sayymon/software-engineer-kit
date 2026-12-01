@@ -29,6 +29,8 @@ ferramentas:
 categorias:
   - "[[modelo_decisao|Modelo de decisão]]"
   - "[[inferencia_local|Inferência local]]"
+padroes:
+  - "[[model_cascade|Model Cascade]]"
 funcionalidades:
   - "[[decisao_tipada_com_confianca|Decisão tipada com confiança]]"
   - "[[saida_estruturada|Saída estruturada]]"

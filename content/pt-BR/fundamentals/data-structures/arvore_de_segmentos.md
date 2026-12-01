@@ -78,7 +78,6 @@ estruturasRelacionadas:
   - "[[array|Array]]"
   - "[[arvore_de_fenwick|Árvore de Fenwick]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Métricas por intervalo de tempo
   - Consultas de mínimo e soma em séries

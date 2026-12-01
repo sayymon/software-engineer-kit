@@ -58,7 +58,6 @@ algoritmosRelacionados:
   - "[[busca_binaria|Busca binária]]"
   - "[[lcs|Subsequência comum mais longa (LCS)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

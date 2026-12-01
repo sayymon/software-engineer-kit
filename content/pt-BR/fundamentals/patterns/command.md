@@ -56,11 +56,6 @@ casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:redux-toolkit
-  - "[[bullmq|BullMQ]]"
-  - tabela:celery
-  - "[[temporal|Temporal]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

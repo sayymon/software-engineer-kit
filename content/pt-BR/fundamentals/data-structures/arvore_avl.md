@@ -79,7 +79,6 @@ estruturasRelacionadas:
   - "[[arvore_rubro_negra|Árvore rubro-negra]]"
   - "[[b_tree|B-tree]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Índices ordenados em memória com leitura intensa
   - Mapas ordenados com pior caso garantido

@@ -54,12 +54,6 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 variacoes: []
-ferramentas:
-  - "[[express|Express]]"
-  - "[[spring_security|Spring Security]]"
-  - "[[asp_net_core|ASP.NET Core]]"
-  - tabela:nestjs
-  - "[[django|Django]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

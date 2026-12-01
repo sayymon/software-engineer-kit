@@ -52,9 +52,6 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
 variacoes: []
-ferramentas:
-  - "[[zod|Zod]]"
-  - "[[pydantic|Pydantic]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

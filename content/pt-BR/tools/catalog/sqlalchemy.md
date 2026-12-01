@@ -10,6 +10,8 @@ aliases:
 website: https://www.sqlalchemy.org
 categorias:
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
+padroes:
+  - "[[adapter|Adapter]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

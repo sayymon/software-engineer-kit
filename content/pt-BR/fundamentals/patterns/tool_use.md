@@ -66,18 +66,6 @@ casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
 variacoes: []
-ferramentas:
-  - "[[langchain|LangChain]]"
-  - "[[langgraph|LangGraph]]"
-  - tabela:openai-agents-sdk
-  - "[[composio|Composio]]"
-  - "[[browser_use|Browser Use]]"
-  - tabela:vercel-ai-sdk
-  - "[[kiro_cli|Kiro CLI]]"
-  - tabela:strands-agents
-  - tabela:spring-ai
-  - tabela:langchain4j
-  - tabela:mastra
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

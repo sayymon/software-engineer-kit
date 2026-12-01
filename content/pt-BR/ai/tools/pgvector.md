@@ -10,6 +10,11 @@ aliases:
 categorias:
   - "[[vector_store|Vector store]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[busca_hibrida_reranking|Busca Híbrida e Reranking]]"
+  - "[[rag|RAG]]"
+  - "[[semantic_caching|Semantic Caching]]"
 funcionalidades:
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"

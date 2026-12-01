@@ -9,6 +9,10 @@ aliases:
   - Kiro CLI
 categorias:
   - "[[agente_codigo|Agente de código]]"
+padroes:
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[tool_use|Tool Use]]"
 funcionalidades:
   - "[[geracao_de_codigo|Geração de código]]"
   - "[[edicao_de_codebase|Edição de codebase]]"

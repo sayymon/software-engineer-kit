@@ -10,6 +10,13 @@ aliases:
   - Kubernetes
 categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
+padroes:
+  - "[[bulkhead|Bulkhead]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[leader_election|Leader Election]]"
+  - "[[microservices|Microservices]]"
+  - "[[service_mesh|Service Mesh]]"
+  - "[[sidecar|Sidecar]]"
 funcionalidades: []
 casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"

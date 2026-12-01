@@ -60,13 +60,6 @@ casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[envoy|Envoy]]"
-  - "[[istio|Istio]]"
-  - "[[nginx|NGINX]]"
-  - "[[okhttp|OkHttp]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

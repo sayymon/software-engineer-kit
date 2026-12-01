@@ -63,13 +63,6 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[rxjs|RxJS]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[nats|NATS]]"
-  - tabela:redpanda
-  - tabela:apache-pulsar
-  - tabela:apache-flink
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

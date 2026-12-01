@@ -60,7 +60,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[dijkstra|Algoritmo de Dijkstra]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

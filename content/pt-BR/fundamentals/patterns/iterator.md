@@ -53,9 +53,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
 variacoes: []
-ferramentas:
-  - "[[rxjs|RxJS]]"
-  - "[[spring_boot|Spring Boot]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

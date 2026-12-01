@@ -62,12 +62,6 @@ casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[django|Django]]"
-  - "[[laravel|Laravel]]"
-  - "[[asp_net_core|ASP.NET Core]]"
-  - tabela:nestjs
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

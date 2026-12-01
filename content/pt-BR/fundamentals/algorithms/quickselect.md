@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[par_de_pontos_mais_proximo|Par de pontos mais próximo]]"
   - "[[quick_sort|Quick Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

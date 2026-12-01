@@ -54,10 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
 variacoes: []
-ferramentas:
-  - "[[react|React]]"
-  - "[[angular|Angular]]"
-  - "[[svelte|Svelte]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

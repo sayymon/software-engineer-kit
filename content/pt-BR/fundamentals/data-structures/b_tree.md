@@ -80,8 +80,6 @@ estruturasRelacionadas:
   - "[[arvore_rubro_negra|Árvore rubro-negra]]"
 padroes:
   - "[[sharding|Sharding]]"
-ferramentas:
-  - "[[postgresql|PostgreSQL]]"
 exemplosDeUso:
   - Índices de bancos de dados relacionais
   - Metadados de sistemas de arquivos

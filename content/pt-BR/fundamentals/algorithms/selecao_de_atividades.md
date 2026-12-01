@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[huffman|Codificação de Huffman]]"
   - "[[mochila_fracionaria|Mochila fracionária]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

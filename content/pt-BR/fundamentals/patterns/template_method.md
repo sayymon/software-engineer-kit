@@ -53,11 +53,6 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[django|Django]]"
-  - "[[laravel|Laravel]]"
-  - "[[asp_net_core|ASP.NET Core]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

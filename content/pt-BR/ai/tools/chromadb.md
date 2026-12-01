@@ -12,6 +12,9 @@ aliases:
 categorias:
   - "[[vector_store|Vector store]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[rag|RAG]]"
 funcionalidades:
   - "[[geracao_de_embeddings|Geração de embeddings]]"
   - "[[busca_semantica|Busca semântica]]"

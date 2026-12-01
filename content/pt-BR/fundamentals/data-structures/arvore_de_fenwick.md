@@ -78,7 +78,6 @@ estruturasRelacionadas:
   - "[[array|Array]]"
   - "[[arvore_de_segmentos|Árvore de segmentos]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Contadores acumulados por posição
   - Contagem de inversões em sequências

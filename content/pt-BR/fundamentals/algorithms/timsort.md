@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[insertion_sort|Insertion Sort]]"
   - "[[merge_sort|Merge Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: Python 3.10+

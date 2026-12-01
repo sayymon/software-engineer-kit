@@ -150,6 +150,27 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
+    "padroes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+      }
+    },
+    "algoritmos": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+      }
+    },
+    "estruturasDeDados": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+      }
+    },
     "modelos": {
       "type": "array",
       "items": {

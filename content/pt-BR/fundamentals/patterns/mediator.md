@@ -54,11 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:redux-toolkit
-  - "[[zustand|Zustand]]"
-  - "[[angular|Angular]]"
-  - tabela:masstransit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

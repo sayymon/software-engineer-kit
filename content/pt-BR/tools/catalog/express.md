@@ -9,6 +9,11 @@ aliases:
   - Express
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[backend_for_frontend|Backend for Frontend]]"
+  - "[[chain_of_responsibility|Chain of Responsibility]]"
+  - "[[middleware|Middleware]]"
+  - "[[strategy|Strategy]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

@@ -10,6 +10,19 @@ aliases:
   - Redis
 categorias:
   - "[[chave_valor_cache|Chave-valor e cache]]"
+estruturasDeDados:
+  - "[[bloom_filter|Bloom filter]]"
+  - "[[skip_list|Skip list]]"
+  - "[[tabela_hash|Tabela hash]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[cache_aside|Cache-aside]]"
+  - "[[database_per_service|Database per Service]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[leader_election|Leader Election]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[semantic_caching|Semantic Caching]]"
+  - "[[sharding|Sharding]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

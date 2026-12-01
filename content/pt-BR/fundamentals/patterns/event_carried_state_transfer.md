@@ -63,12 +63,6 @@ casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-eventbridge
-  - tabela:amazon-sns
-  - "[[nats|NATS]]"
-  - tabela:redpanda
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

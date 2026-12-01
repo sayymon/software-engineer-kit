@@ -61,7 +61,6 @@ algoritmosRelacionados:
   - "[[permutacoes_e_subconjuntos|Permutações e subconjuntos]]"
   - "[[sudoku|Resolvedor de Sudoku]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

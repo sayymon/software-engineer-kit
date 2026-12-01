@@ -64,13 +64,6 @@ casosDeUso:
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
-  - "[[nginx|NGINX]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
-  - "[[traefik|Traefik]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

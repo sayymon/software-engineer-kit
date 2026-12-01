@@ -9,6 +9,10 @@ aliases:
   - Pydantic
 categorias:
   - "[[validacao_schemas|Validação e schemas]]"
+padroes:
+  - "[[builder|Builder]]"
+  - "[[interpreter|Interpreter]]"
+  - "[[structured_output|Structured Output]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

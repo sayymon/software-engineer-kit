@@ -60,7 +60,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[bfs|Busca em largura (BFS)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

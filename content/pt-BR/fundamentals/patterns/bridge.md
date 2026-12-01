@@ -52,9 +52,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[angular|Angular]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

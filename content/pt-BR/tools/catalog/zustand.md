@@ -9,6 +9,11 @@ aliases:
   - Zustand
 categorias:
   - "[[estado_dados_cliente|Estado e dados no cliente]]"
+padroes:
+  - "[[mediator|Mediator]]"
+  - "[[memento|Memento]]"
+  - "[[observer|Observer]]"
+  - "[[prototype|Prototype]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

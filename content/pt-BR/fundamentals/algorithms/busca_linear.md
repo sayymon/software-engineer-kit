@@ -58,7 +58,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[busca_binaria|Busca binária]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

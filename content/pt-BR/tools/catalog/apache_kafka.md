@@ -12,6 +12,22 @@ aliases:
 website: https://kafka.apache.org
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[anti_corruption_layer|Anti-Corruption Layer]]"
+  - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
+  - "[[backpressure|Backpressure]]"
+  - "[[change_data_capture|Change Data Capture]]"
+  - "[[claim_check|Claim Check]]"
+  - "[[competing_consumers|Competing Consumers]]"
+  - "[[cqrs|CQRS]]"
+  - "[[dead_letter_queue|Dead Letter Queue]]"
+  - "[[event_carried_state_transfer|Event-Carried State Transfer]]"
+  - "[[event_sourcing|Event Sourcing]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[leader_election|Leader Election]]"
+  - "[[publish_subscribe|Publish-Subscribe]]"
+  - "[[saga_coreografada|SAGA Coreografada]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

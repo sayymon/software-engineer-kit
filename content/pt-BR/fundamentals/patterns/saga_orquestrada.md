@@ -67,13 +67,6 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[temporal|Temporal]]"
-  - tabela:camunda
-  - tabela:conductor
-  - tabela:aws-step-functions
-  - tabela:axon-framework
-  - tabela:azure-durable-functions
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

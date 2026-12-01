@@ -11,6 +11,10 @@ aliases:
 categorias:
   - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[change_data_capture|Change Data Capture]]"
+  - "[[strangler_fig|Strangler Fig]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

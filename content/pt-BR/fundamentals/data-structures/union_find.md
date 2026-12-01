@@ -74,7 +74,6 @@ estruturasRelacionadas:
   - "[[array|Array]]"
   - "[[grafo|Grafo]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Componentes conexos incrementais
   - Detecção de ciclos em grafos não dirigidos

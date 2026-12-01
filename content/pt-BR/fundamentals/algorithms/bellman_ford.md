@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[dijkstra|Algoritmo de Dijkstra]]"
   - "[[floyd_warshall|Algoritmo de Floyd-Warshall]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[exponenciacao_rapida|Exponenciação rápida]]"
   - "[[merge_sort|Merge Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Java
   versao: Java SE 21

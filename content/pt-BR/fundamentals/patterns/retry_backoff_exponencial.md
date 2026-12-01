@@ -65,12 +65,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
-  - "[[temporal|Temporal]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

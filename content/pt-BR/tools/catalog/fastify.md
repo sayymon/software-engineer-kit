@@ -9,6 +9,8 @@ aliases:
   - Fastify
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[backend_for_frontend|Backend for Frontend]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

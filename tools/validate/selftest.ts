@@ -28,6 +28,14 @@ type Scenario = { name: string; files: Files; expect: Record<string, CheckStatus
 
 const SCENARIOS: Scenario[] = [
   {
+    name: 'row declaring an unknown use case fails links',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([{ id: 'r', casosDeUso: ['sumiu'] }]),
+    },
+    expect: { links: 'fail' },
+  },
+  {
     name: 'dash and emoji fail estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '## \u{1F4DD} Título\nUm \u2014 dois.') },
     expect: { estilo: 'fail' },

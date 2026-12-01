@@ -87,6 +87,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Efeito:** os destaques migrados para as ferramentas ficam com o critério "não verificado", e a pessoa leitora não sabe por que a ferramenta foi destacada.
 - **Proposta:** spec própria para definir os critérios por destaque e por categoria, e então revisar os destaques pendentes.
 
+### DT-14 · Esquemas JSON gerados estão desatualizados
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-30
+- **Evidência:** `npm run schema:gen` na `main` acrescenta `diagrama` em `schema/json/{decisao,demanda,no,tarefa}.json` (campo da v2.1.0).
+- **Proposta:** regenerar e criar um teste que compare o gerado com o versionado.
+
 ## Pagas
 
 Nenhuma ainda.

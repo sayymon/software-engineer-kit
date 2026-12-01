@@ -52,7 +52,6 @@ algoritmosRelacionados:
   - "[[mochila_fracionaria|Mochila fracionária]]"
   - "[[troco_dp|Troco com menor número de moedas (programação dinâmica)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

@@ -59,7 +59,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[selecao_de_atividades|Seleção de atividades]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

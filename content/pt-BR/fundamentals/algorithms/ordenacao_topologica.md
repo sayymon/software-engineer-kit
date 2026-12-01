@@ -62,7 +62,6 @@ algoritmosRelacionados:
   - "[[tarjan_scc|Componentes fortemente conexos (Tarjan)]]"
 padroes:
   - "[[prompt_chaining|Prompt Chaining]]"
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

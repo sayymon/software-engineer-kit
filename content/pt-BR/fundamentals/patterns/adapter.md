@@ -54,11 +54,6 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
 variacoes: []
-ferramentas:
-  - tabela:retrofit
-  - "[[okhttp|OkHttp]]"
-  - "[[spring_boot|Spring Boot]]"
-  - "[[sqlalchemy|SQLAlchemy]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

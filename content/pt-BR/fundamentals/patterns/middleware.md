@@ -46,10 +46,6 @@ casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 variacoes: []
-ferramentas:
-  - "[[express|Express]]"
-  - "[[spring_security|Spring Security]]"
-  - "[[asp_net_core|ASP.NET Core]]"
 notaCompleta:
   - "[[middleware|Middleware]]"
 dataVerificacao: 2026-11-22

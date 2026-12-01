@@ -36,7 +36,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Runtime Jakarta EE e MicroProfile modular da IBM."
+    "nota": "Runtime Jakarta EE e MicroProfile modular da IBM.",
+    "padroes": [
+      "microservices"
+    ]
   },
   {
     "id": "wildfly",
@@ -153,7 +156,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework Java leve para serviços REST com métricas, health checks e configuração prontos."
+    "nota": "Framework Java leve para serviços REST com métricas, health checks e configuração prontos.",
+    "padroes": [
+      "microservices"
+    ]
   },
   {
     "id": "jooby",
@@ -740,7 +746,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Gera getters, construtores e builders em compilação para reduzir código repetitivo em Java."
+    "nota": "Gera getters, construtores e builders em compilação para reduzir código repetitivo em Java.",
+    "padroes": [
+      "builder"
+    ]
   },
   {
     "id": "mapstruct",
@@ -818,7 +827,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Injeção de dependência leve para Java."
+    "nota": "Injeção de dependência leve para Java.",
+    "padroes": [
+      "singleton"
+    ]
   },
   {
     "id": "dagger",
@@ -858,7 +870,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Injeção de dependência em tempo de compilação para Java, Kotlin e Android."
+    "nota": "Injeção de dependência em tempo de compilação para Java, Kotlin e Android.",
+    "padroes": [
+      "singleton"
+    ]
   },
   {
     "id": "micrometer",
@@ -938,7 +953,12 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Integração de LLMs, RAG e agentes para aplicações Java."
+    "nota": "Integração de LLMs, RAG e agentes para aplicações Java.",
+    "padroes": [
+      "rag",
+      "structured_output",
+      "tool_use"
+    ]
   },
   {
     "id": "spring-ai",
@@ -978,7 +998,12 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Abstrações Spring para modelos, RAG, vector stores e tool calling."
+    "nota": "Abstrações Spring para modelos, RAG, vector stores e tool calling.",
+    "padroes": [
+      "rag",
+      "structured_output",
+      "tool_use"
+    ]
   },
   {
     "id": "koog",
@@ -1017,7 +1042,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Framework Kotlin para construir agentes de IA."
+    "nota": "Framework Kotlin para construir agentes de IA.",
+    "padroes": [
+      "multi_agent",
+      "react_agente"
+    ]
   },
   {
     "id": "embabel",
@@ -1057,7 +1086,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Framework JVM de agentes com planejamento orientado a objetivos."
+    "nota": "Framework JVM de agentes com planejamento orientado a objetivos.",
+    "padroes": [
+      "orchestrator_workers"
+    ]
   },
   {
     "id": "junit",
@@ -6246,7 +6278,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Ingestão e processamento de dados em streaming na AWS."
+    "nota": "Ingestão e processamento de dados em streaming na AWS.",
+    "padroes": [
+      "arquitetura_orientada_a_eventos"
+    ]
   },
   {
     "id": "amazon-mq",
@@ -6284,7 +6319,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Brokers gerenciados de ActiveMQ e RabbitMQ."
+    "nota": "Brokers gerenciados de ActiveMQ e RabbitMQ.",
+    "padroes": [
+      "competing_consumers"
+    ]
   },
   {
     "id": "apache-flink",
@@ -6323,7 +6361,13 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Processamento de streams com estado e semântica exactly-once."
+    "nota": "Processamento de streams com estado e semântica exactly-once.",
+    "padroes": [
+      "arquitetura_orientada_a_eventos",
+      "backpressure",
+      "change_data_capture",
+      "event_sourcing"
+    ]
   },
   {
     "id": "apache-activemq",
@@ -6362,7 +6406,11 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Broker de mensagens com JMS e vários protocolos."
+    "nota": "Broker de mensagens com JMS e vários protocolos.",
+    "padroes": [
+      "competing_consumers",
+      "publish_subscribe"
+    ]
   },
   {
     "id": "zeromq",
@@ -6439,7 +6487,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Mensageria corporativa gerenciada do Azure."
+    "nota": "Mensageria corporativa gerenciada do Azure.",
+    "padroes": [
+      "publish_subscribe"
+    ]
   },
   {
     "id": "aws-glue",
@@ -6515,7 +6566,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "RAG gerenciado no Amazon Bedrock com conectores, chunking e recuperação."
+    "nota": "RAG gerenciado no Amazon Bedrock com conectores, chunking e recuperação.",
+    "padroes": [
+      "agentic_rag",
+      "rag"
+    ]
   },
   {
     "id": "amazon-kendra",
@@ -6553,7 +6608,10 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Busca corporativa inteligente sobre documentos e fontes internas."
+    "nota": "Busca corporativa inteligente sobre documentos e fontes internas.",
+    "padroes": [
+      "rag"
+    ]
   },
   {
     "id": "strands-agents",
@@ -6593,7 +6651,15 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "SDK open source da AWS para agentes com ferramentas, MCP e multiagente."
+    "nota": "SDK open source da AWS para agentes com ferramentas, MCP e multiagente.",
+    "padroes": [
+      "agentic_rag",
+      "multi_agent",
+      "orchestrator_workers",
+      "plan_and_execute",
+      "react_agente",
+      "tool_use"
+    ]
   },
   {
     "id": "amazon-ec2",
@@ -6784,7 +6850,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco de grafos em memória compatível com Cypher."
+    "nota": "Banco de grafos em memória compatível com Cypher.",
+    "padroes": [
+      "graphrag"
+    ]
   },
   {
     "id": "janusgraph",
@@ -6860,7 +6929,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco de grafos distribuído para grafos muito grandes."
+    "nota": "Banco de grafos distribuído para grafos muito grandes.",
+    "padroes": [
+      "graphrag"
+    ]
   },
   {
     "id": "dgraph",
@@ -6936,7 +7008,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco de grafos gerenciado da AWS com openCypher e Gremlin."
+    "nota": "Banco de grafos gerenciado da AWS com openCypher e Gremlin.",
+    "padroes": [
+      "graphrag"
+    ]
   },
   {
     "id": "neo4j-auradb",
@@ -7088,7 +7163,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco colunar distribuído de alta disponibilidade."
+    "nota": "Banco colunar distribuído de alta disponibilidade.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "scylladb",
@@ -7126,7 +7204,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco colunar compatível com Cassandra e DynamoDB, escrito em C++."
+    "nota": "Banco colunar compatível com Cassandra e DynamoDB, escrito em C++.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "tidb",
@@ -7165,7 +7246,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco SQL distribuído compatível com MySQL."
+    "nota": "Banco SQL distribuído compatível com MySQL.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "yugabytedb",
@@ -7203,7 +7287,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Banco SQL distribuído compatível com PostgreSQL."
+    "nota": "Banco SQL distribuído compatível com PostgreSQL.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "turso",
@@ -8172,7 +8259,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Framework TypeScript para agentes, workflows e RAG."
+    "nota": "Framework TypeScript para agentes, workflows e RAG.",
+    "padroes": [
+      "react_agente",
+      "tool_use"
+    ]
   },
   {
     "id": "pydantic-ai",
@@ -8211,7 +8302,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Framework de agentes tipado com saídas validadas."
+    "nota": "Framework de agentes tipado com saídas validadas.",
+    "padroes": [
+      "react_agente",
+      "structured_output"
+    ]
   },
   {
     "id": "mem0",
@@ -8251,7 +8346,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Camada de memória persistente para agentes e assistentes."
+    "nota": "Camada de memória persistente para agentes e assistentes.",
+    "padroes": [
+      "agent_memory"
+    ]
   },
   {
     "id": "letta",
@@ -8290,7 +8388,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Plataforma de agentes com memória gerenciada."
+    "nota": "Plataforma de agentes com memória gerenciada.",
+    "padroes": [
+      "agent_memory"
+    ]
   },
   {
     "id": "graphiti",
@@ -8329,7 +8430,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Grafos de conhecimento temporais para memória de agentes."
+    "nota": "Grafos de conhecimento temporais para memória de agentes.",
+    "padroes": [
+      "agent_memory",
+      "graphrag"
+    ]
   },
   {
     "id": "cognee",
@@ -8368,7 +8473,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Memória de agentes com grafos e vetores."
+    "nota": "Memória de agentes com grafos e vetores.",
+    "padroes": [
+      "agent_memory",
+      "graphrag"
+    ]
   },
   {
     "id": "dify",
@@ -8408,7 +8517,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Plataforma open source para apps de LLM com workflows e RAG."
+    "nota": "Plataforma open source para apps de LLM com workflows e RAG.",
+    "padroes": [
+      "rag"
+    ]
   },
   {
     "id": "langflow",

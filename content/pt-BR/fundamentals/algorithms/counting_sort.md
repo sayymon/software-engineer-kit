@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[quick_sort|Quick Sort]]"
   - "[[radix_sort|Radix Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

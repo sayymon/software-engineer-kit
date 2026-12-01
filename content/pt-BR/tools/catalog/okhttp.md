@@ -9,6 +9,9 @@ aliases:
   - OkHttp
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
+padroes:
+  - "[[adapter|Adapter]]"
+  - "[[timeout|Timeout]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

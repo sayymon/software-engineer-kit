@@ -63,7 +63,6 @@ algoritmosRelacionados:
   - "[[soma_de_subconjuntos|Soma de subconjuntos]]"
   - "[[troco_dp|Troco com menor número de moedas (programação dinâmica)]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

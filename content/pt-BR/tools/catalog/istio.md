@@ -10,6 +10,16 @@ aliases:
 website: https://istio.io
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[bulkhead|Bulkhead]]"
+  - "[[circuit_breaker|Circuit Breaker]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[microservices|Microservices]]"
+  - "[[retry_backoff_exponencial|Retry com Backoff Exponencial]]"
+  - "[[service_mesh|Service Mesh]]"
+  - "[[sidecar|Sidecar]]"
+  - "[[timeout|Timeout]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

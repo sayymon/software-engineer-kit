@@ -11,6 +11,14 @@ aliases:
 categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
+padroes:
+  - "[[command|Command]]"
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[parallelization_llm|Parallelization]]"
+  - "[[retry_backoff_exponencial|Retry com Backoff Exponencial]]"
+  - "[[saga_orquestrada|SAGA Orquestrada]]"
+  - "[[state|State]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[logistica_media_empresa|Logística (média empresa)]]"

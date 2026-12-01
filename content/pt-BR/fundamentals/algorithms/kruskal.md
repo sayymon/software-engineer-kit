@@ -60,7 +60,6 @@ estruturasDeDados:
 algoritmosRelacionados:
   - "[[prim|Algoritmo de Prim]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

@@ -61,7 +61,6 @@ algoritmosRelacionados:
   - "[[timsort|Timsort]]"
 padroes:
   - "[[strategy|Strategy (GoF)]]"
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

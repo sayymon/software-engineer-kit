@@ -64,14 +64,6 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[langchain|LangChain]]"
-  - tabela:haystack
-  - tabela:openai-agents-sdk
-  - tabela:amazon-bedrock-knowledge-bases
-  - tabela:strands-agents
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:

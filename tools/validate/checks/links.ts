@@ -20,10 +20,18 @@ export const links: Check = {
     const known = new Set(entities.map((e) => e.id));
     const problems: string[] = [];
     const rows = new Set<string>();
+    const tipoDe = new Map(entities.map((e) => [e.id, e.tipo as string]));
     const rowDir = join(ctx.contentRoot, 'data/tabela');
     if (existsSync(rowDir)) {
       for (const f of readdirSync(rowDir).filter((x) => x.endsWith('.json'))) {
-        for (const r of JSON.parse(readFileSync(join(rowDir, f), 'utf8')) as Array<{ id: string }>) rows.add(r.id);
+        for (const r of JSON.parse(readFileSync(join(rowDir, f), 'utf8')) as Array<{ id: string; casosDeUso?: string[]; padroes?: string[] }>) {
+          rows.add(r.id);
+          for (const [campo, tipo] of [['casosDeUso', 'caso-de-uso'], ['padroes', 'padrao']] as const) {
+            for (const alvo of r[campo] ?? []) {
+              if (tipoDe.get(alvo) !== tipo) problems.push(`content/data/tabela/${f} row ${r.id}: ${campo} "${alvo}" is not a ${tipo} note`);
+            }
+          }
+        }
       }
     }
     for (const e of entities) {

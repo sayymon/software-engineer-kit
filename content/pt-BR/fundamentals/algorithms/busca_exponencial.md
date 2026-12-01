@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[busca_binaria|Busca binária]]"
   - "[[busca_por_interpolacao|Busca por interpolação]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

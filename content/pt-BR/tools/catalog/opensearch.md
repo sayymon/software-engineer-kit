@@ -10,6 +10,8 @@ aliases:
   - OpenSearch
 categorias:
   - "[[busca_analitico|Busca e analítico]]"
+estruturasDeDados:
+  - "[[trie|Trie]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

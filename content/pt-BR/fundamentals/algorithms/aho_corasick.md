@@ -59,7 +59,6 @@ algoritmosRelacionados:
   - "[[kmp|Algoritmo KMP]]"
   - "[[algoritmo_z|Algoritmo Z]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

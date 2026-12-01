@@ -10,6 +10,10 @@ aliases:
   - MongoDB
 categorias:
   - "[[banco_documentos|Banco de documentos]]"
+padroes:
+  - "[[cqrs|CQRS]]"
+  - "[[database_per_service|Database per Service]]"
+  - "[[sharding|Sharding]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

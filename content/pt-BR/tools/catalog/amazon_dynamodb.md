@@ -10,6 +10,12 @@ aliases:
   - Amazon DynamoDB
 categorias:
   - "[[chave_valor_cache|Chave-valor e cache]]"
+estruturasDeDados:
+  - "[[tabela_hash|Tabela hash]]"
+padroes:
+  - "[[cache_aside|Cache-aside]]"
+  - "[[database_per_service|Database per Service]]"
+  - "[[sharding|Sharding]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []

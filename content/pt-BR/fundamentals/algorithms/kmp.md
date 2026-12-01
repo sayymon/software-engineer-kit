@@ -61,7 +61,6 @@ algoritmosRelacionados:
   - "[[boyer_moore_horspool|Boyer-Moore-Horspool]]"
   - "[[rabin_karp|Rabin-Karp]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

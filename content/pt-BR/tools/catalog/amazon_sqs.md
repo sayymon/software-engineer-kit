@@ -10,6 +10,14 @@ aliases:
   - Amazon SQS
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
+  - "[[claim_check|Claim Check]]"
+  - "[[competing_consumers|Competing Consumers]]"
+  - "[[dead_letter_queue|Dead Letter Queue]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[saga_coreografada|SAGA Coreografada]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

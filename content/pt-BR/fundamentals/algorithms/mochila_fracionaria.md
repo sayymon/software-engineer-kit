@@ -53,7 +53,6 @@ algoritmosRelacionados:
   - "[[selecao_de_atividades|Seleção de atividades]]"
   - "[[troco_guloso|Troco guloso]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado

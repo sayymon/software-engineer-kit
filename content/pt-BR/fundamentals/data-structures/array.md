@@ -121,7 +121,6 @@ estruturasRelacionadas:
   - "[[union_find|Union-Find]]"
 padroes:
   - "[[iterator|Iterator (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Buffers de bytes e imagens
   - Tabelas de lookup e matrizes numéricas

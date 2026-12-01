@@ -82,9 +82,6 @@ padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[sharding|Sharding]]"
   - "[[inbox_idempotent_consumer|Idempotência]]"
-ferramentas:
-  - "[[redis|Redis (ferramenta)]]"
-  - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
 exemplosDeUso:
   - Caches e armazenamento chave-valor
   - Deduplicação e contagem de eventos
