@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Full note stage: the Home circuit board behind the page and catalog links flying in the side gutters.
+import { termosParaTela } from '@lib/home/qualidade';
 import * as THREE from 'three';
 import { criarCircuito } from '../home/circuito';
 import { criarTermos, type Termos } from '../home/termos';
@@ -28,7 +29,7 @@ export async function iniciarPalcoDaNota(): Promise<void> {
   addEventListener('resize', redimensionar, { passive: true });
 
   let termos: Termos | null = null;
-  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', TERMOS, config.rotulos ?? {}, 'lados').then((t) => (termos = t));
+  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', termosParaTela(TERMOS, innerWidth, innerHeight), config.rotulos ?? {}, 'lados').then((t) => (termos = t));
   const nota = document.getElementById('main');
   const t0 = performance.now();
   let ultimo = t0;

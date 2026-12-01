@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: MIT */
+/* "Som" button, panel and radio player (spec telas-largas, Requirements 5 to 7). Bottom right on every page; the radio
+   player stays visible while it plays (YouTube embeds must be seen, at least 200x200). */
+.som { position: fixed; z-index: 29; /* above the page, below the panels and modals of each Area (30+) */ right: clamp(0.75rem, 1.5vw, 1.5rem); bottom: clamp(0.75rem, 1.5vw, 1.5rem); display: flex; flex-direction: column; align-items: flex-end; gap: 0.6rem; color: #e8ecff; font-size: 0.92rem; }
+.som__botao { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.45rem 0.95rem 0.45rem 0.8rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 999px; background: rgba(10, 13, 26, 0.78); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: inherit; font: 600 0.88rem/1.2 var(--font-body); cursor: pointer; }
+.som__botao:hover, .som__botao[aria-expanded='true'] { border-color: #8fb3ff; }
+.som :is(button, input):focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.som__barras { display: inline-flex; align-items: flex-end; gap: 2px; height: 0.9rem; }
+.som__barras i { display: block; width: 3px; height: 30%; border-radius: 2px; background: #8fb3ff; }
+.som[data-tocando]:not([data-tocando='']) .som__barras i { animation: som-barra 0.9s ease-in-out infinite alternate; }
+.som[data-tocando]:not([data-tocando='']) .som__barras i:nth-child(2) { animation-duration: 0.7s; animation-delay: -0.3s; }
+.som[data-tocando]:not([data-tocando='']) .som__barras i:nth-child(3) { animation-duration: 1.1s; animation-delay: -0.6s; }
+@keyframes som-barra { from { height: 25%; } to { height: 100%; } }
+@media (prefers-reduced-motion: reduce) { .som .som__barras i { animation: none !important; height: 70% !important; } }
+.som__painel { width: min(20rem, calc(100vw - 1.5rem)); max-height: calc(100vh - 6rem); overflow-y: auto; padding: 0.9rem 1rem; border: 1px solid rgba(160, 180, 255, 0.3); border-radius: 18px; background: rgba(9, 12, 26, 0.94); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.8); display: grid; gap: 0.85rem; }
+.som__painel[hidden] { display: none; }
+.som__painel section { display: grid; gap: 0.35rem; }
+.som__titulo { margin: 0; font-weight: 700; }
+.som__dica { margin: 0; color: #a9b3d1; font-size: 0.8rem; line-height: 1.4; }
+.som__radios { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.3rem; }
+.som__fonte { width: 100%; text-align: left; padding: 0.45rem 0.7rem; border: 1px solid rgba(160, 180, 255, 0.22); border-radius: 10px; background: rgba(255, 255, 255, 0.04); color: inherit; font: inherit; cursor: pointer; }
+.som__fonte:hover { border-color: #8fb3ff; }
+.som__fonte[aria-pressed='true'] { border-color: #8fb3ff; background: rgba(91, 141, 239, 0.22); font-weight: 700; }
+.som__volume { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0.7rem; }
+.som__volume input { accent-color: #8fb3ff; width: 100%; }
+.som__parar { justify-self: start; padding: 0.35rem 0.8rem; border: 1px solid rgba(255, 160, 160, 0.4); border-radius: 999px; background: none; color: #ffc9c9; font: inherit; cursor: pointer; }
+.som__parar[hidden] { display: none; }
+.som__player:empty { display: none; }
+.som__player { width: min(23rem, calc(100vw - 1.5rem)); aspect-ratio: 16 / 9; min-height: 202px; /* 200 px of player inside the 1 px border */ border-radius: 14px; overflow: hidden; border: 1px solid rgba(160, 180, 255, 0.3); background: #000; }
+.som__player iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* The Catalogo has its own floating "Filtros" in this corner (and its menu above it): there the sound control sits to its left. */
+body:has(.catalog-filter-toggle) .som { right: 7.4rem; bottom: 1.2rem; }

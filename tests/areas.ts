@@ -59,6 +59,11 @@ export const AREAS_DE_TESTE = {
     unit: ['tests/jornadas-app/', 'tests/site/jornadas.test.ts'],
     browser: ['jornadas.spec.ts'],
   },
+  'telas-largas': {
+    descricao: 'Telas largas, título da nota e som ambiente',
+    unit: ['tests/telas-largas/'],
+    browser: ['telas-largas.spec.ts'],
+  },
   navegacao: {
     descricao: 'Menu das Áreas, rotas, listagens, mapas e 404',
     unit: ['tests/site/areas.test.ts', 'tests/site/rotas.test.ts', 'tests/site/listagens.test.ts', 'tests/site/notas-diagrama.test.ts'],

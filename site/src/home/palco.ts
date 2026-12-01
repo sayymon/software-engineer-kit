@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { hexParaRgb, layoutVazio, preencherPoeira, type Area, type Layout } from '@lib/home/layouts';
 import { layoutIcone } from '@lib/home/layouts-cena';
 import { CENAS, janelaDeMorph } from '@lib/home/progresso';
-import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel } from '@lib/home/qualidade';
+import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel, termosParaTela } from '@lib/home/qualidade';
 import { criarCircuito, type Circuito } from './circuito';
 import { criarTermos, type Termos } from './termos';
 import { criarParticulas } from './particulas';
@@ -174,7 +174,7 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
   ligarChips(fim, 3, true);
   // Floating catalog terms: fetched after the stage is up, so they never delay the first scene.
   const rotulos = JSON.parse(document.getElementById('home-i18n')?.textContent ?? '{}') as Record<string, string>;
-  void criarTermos(base, locale, CONFIG[nivel].termos, rotulos).then((t) => (termos = t));
+  void criarTermos(base, locale, termosParaTela(CONFIG[nivel].termos, innerWidth, innerHeight), rotulos).then((t) => (termos = t));
 
   let progressos = estado.progressos;
   let ativa = estado.ativa;

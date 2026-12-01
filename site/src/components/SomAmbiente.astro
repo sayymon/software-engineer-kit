@@ -1,0 +1,32 @@
+---
+// SPDX-License-Identifier: MIT
+// "Som" button and panel (spec telas-largas, Requirements 5 to 7). The markup is static; site/src/som/painel.ts wires it.
+import { RADIOS } from '../som/radios';
+import { makeT } from '../i18n';
+interface Props { locale: 'pt-BR' | 'en' }
+const t = makeT(Astro.props.locale);
+---
+<div class="som" data-som>
+  <div class="som__player" data-som-player></div>
+  <div class="som__painel" id="som-painel" data-som-painel role="group" aria-label={t('som.botao')} hidden>
+    <section>
+      <button type="button" class="som__fonte" data-som-ambiente aria-pressed="false">{t('som.ambiente')}</button>
+      <p class="som__dica">{t('som.ambiente.dica')}</p>
+    </section>
+    <label class="som__volume">{t('som.volume')} <input type="range" min="0" max="1" step="0.05" value="0.5" data-som-volume /></label>
+    <section>
+      <p class="som__titulo">{t('som.radio')}</p>
+      <ul class="som__radios">
+        {RADIOS.map((r) => <li><button type="button" class="som__fonte" data-som-radio={r.id} aria-pressed="false">{t(r.rotulo)}</button></li>)}
+      </ul>
+      <p class="som__dica">{t('som.radio.dica')}</p>
+    </section>
+    <button type="button" class="som__parar" data-som-parar hidden>{t('som.parar')}</button>
+  </div>
+  <button type="button" class="som__botao" data-som-botao aria-expanded="false" aria-controls="som-painel" data-rotulo-som={t('som.botao')} data-rotulo-continuar={t('som.continuar')}><span class="som__barras" aria-hidden="true"><i></i><i></i><i></i></span><span data-som-rotulo>{t('som.botao')}</span></button>
+</div>
+<script>
+  import { montarPainelDeSom } from '../som/painel';
+  const raiz = document.querySelector<HTMLElement>('[data-som]');
+  if (raiz) montarPainelDeSom(raiz);
+</script>

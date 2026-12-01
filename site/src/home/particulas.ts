@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // One Points object whose particles morph between four scene layouts, entirely in the vertex shader (one draw call).
 import * as THREE from 'three';
+import { energiaDoSom } from '../som/energia';
 import type { Layout } from '@lib/home/layouts';
 
 const VERT = `
@@ -66,6 +67,7 @@ export interface Particulas {
 }
 
 export function criarParticulas(n: number, pixelRatio: number): Particulas {
+  let ganho = 1;
   const geo = new THREE.BufferGeometry();
   const vazios = () => new Float32Array(n * 4);
   const cores = () => new Float32Array(n * 3);
@@ -102,7 +104,7 @@ export function criarParticulas(n: number, pixelRatio: number): Particulas {
       mat.uniforms.uMix.value = mistura;
     },
     definirGanho(g) {
-      mat.uniforms.uGain.value = g;
+      ganho = g;
     },
     definirPonteiro(x, y, forca) {
       mat.uniforms.uPointer.value.set(x, y);
@@ -110,6 +112,7 @@ export function criarParticulas(n: number, pixelRatio: number): Particulas {
     },
     atualizar(tempo) {
       mat.uniforms.uTime.value = tempo;
+      mat.uniforms.uGain.value = ganho * (1 + 0.6 * energiaDoSom()); // brighter with the generated sound
     },
     destruir() {
       geo.dispose();

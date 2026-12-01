@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { hexParaRgb, type Layout } from '@lib/home/layouts';
 import { layoutIcone } from '@lib/home/layouts-cena';
-import { CONFIG, nivelInicial } from '@lib/home/qualidade';
+import { CONFIG, nivelInicial, termosParaTela } from '@lib/home/qualidade';
 import { criarCircuito } from '../home/circuito';
 import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from '../home/icones';
 import { criarParticulas } from '../home/particulas';
@@ -110,7 +110,7 @@ export function iniciarPalcoDosFluxos(): void {
   document.addEventListener('pointerleave', () => (ponteiro.f = 0));
 
   let termos: Termos | null = null;
-  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', CONFIG[nivel].termos, config.rotulos ?? {}, 'livre', TIPOS_DOS_FLUXOS).then((t) => (termos = t));
+  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', termosParaTela(CONFIG[nivel].termos, innerWidth, innerHeight), config.rotulos ?? {}, 'livre', TIPOS_DOS_FLUXOS).then((t) => (termos = t));
   const texto = cena.querySelector<HTMLElement>('.fluxos-texto');
   const cabecalho = document.querySelector<HTMLElement>('.site-header');
 

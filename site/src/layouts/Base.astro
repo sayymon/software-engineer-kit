@@ -5,6 +5,7 @@ import '../styles/global.css';
 import '../styles/glass.css';
 import '../styles/catalog.css';
 import '../styles/stage.css';
+import '../styles/som.css';
 import PalcoDeFundo from '../components/PalcoDeFundo.astro';
 import ListaBusca from '../components/ListaBusca.astro';
 import FluxosPalco from '../components/FluxosPalco.astro';
@@ -14,6 +15,7 @@ import Diagram from '../components/Diagram.astro';
 import FlowIsland from '../components/FlowIsland.astro';
 import CatalogIsland from '../components/CatalogIsland.astro';
 import JourneysIsland from '../components/JourneysIsland.astro';
+import SomAmbiente from '../components/SomAmbiente.astro';
 import { makeT } from '../i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -87,5 +89,6 @@ const palco = nota ? 'nota' : tipo === 'demanda' ? 'demanda' : tipo === 'area' &
     {palco === 'fluxos' && <FluxosPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
+    <SomAmbiente locale={locale} />
   </body>
 </html>
