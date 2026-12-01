@@ -1,0 +1,679 @@
+[
+  {
+    "id": "alembic",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sqlalchemy/alembic",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "algolia",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.algolia.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "apache-beam",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/beam",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-cassandra",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/cassandra",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-druid",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/druid",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-hudi",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/hudi",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-iceberg",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/iceberg",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-pinot",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/pinot",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-solr",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/solr",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "apache-zookeeper",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/zookeeper",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "beekeeper-studio",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/beekeeper-studio/beekeeper-studio",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "citus",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/citusdata/citus",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "clickhouse",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ClickHouse/ClickHouse",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "couchdb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/couchdb",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "dagster",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/dagster-io/dagster",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "datahub",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/datahub-project/datahub",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "dbeaver_community",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/dbeaver/dbeaver",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "dbt_core",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/dbt-labs/dbt",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "debezium",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/debezium/debezium",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "delta-lake",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/delta-io/delta",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "dgraph",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/dgraph-io/dgraph",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "dragonfly",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/dragonflydb/dragonfly",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "etcd",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/etcd-io/etcd",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "ferretdb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/FerretDB/FerretDB",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "flyway",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/flyway/flyway",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "great-expectations",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/fivetran/great_expectations",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "influxdb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/influxdata/influxdb",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "janusgraph",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/JanusGraph/janusgraph",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kafka-connect",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/kafka",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "kestra",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kestra-io/kestra",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "liquibase",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/liquibase/liquibase",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mariadb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/MariaDB/server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "marten",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/JasperFx/marten",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "meilisearch",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/meilisearch/meilisearch",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "meltano",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/meltano/meltano",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "memcached",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/memcached/memcached",
+        "data": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "id": "mongodb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mongodb/mongo",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "motherduck",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://motherduck.com/product/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mysql",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mysql/mysql-server",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "nebulagraph",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vesoft-inc/nebula",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "neo4j",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/neo4j/neo4j",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "neon",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://neon.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openlineage",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/OpenLineage/OpenLineage",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "opensearch",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/opensearch-project/OpenSearch",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "pgadmin",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pgadmin-org/pgadmin4",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "postgresql",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/postgres/postgres",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "questdb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/questdb/questdb",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redgate-sql-toolbelt",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 117.5,
+        "unidade": "usuario-mes",
+        "observacao": "US$ 1.410 por usuário/ano",
+        "fonte": "https://www.red-gate.com/products/sql-toolbelt-essentials/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redis",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/redis/redis",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redis-cloud",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 5,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "fonte": "https://redis.io/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sqlite",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.sqlite.org/copyright.html",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "starrocks",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/StarRocks/starrocks",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "tidb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pingcap/tidb",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "timescale-cloud",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 30,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "fonte": "https://www.timescale.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "timescaledb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/timescale/timescaledb",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "trino",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/trinodb/trino",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "turso",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tursodatabase/libsql",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "typesense",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/typesense/typesense",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "valkey",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/valkey-io/valkey",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "victoriametrics",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "vitess",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vitessio/vitess",
+        "data": "2026-11-22"
+      }
+    ]
+  }
+]

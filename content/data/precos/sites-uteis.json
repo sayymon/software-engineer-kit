@@ -1,0 +1,380 @@
+[
+  {
+    "id": "aider-leaderboard",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://aider.chat/docs/leaderboards/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "alternativeto",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://alternativeto.net",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "azure-pricing-calculator",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://azure.microsoft.com/pricing/calculator/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "backstage",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/backstage/backstage",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "capterra",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.capterra.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cs50",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://cs50.harvard.edu/x/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "dev-to",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://dev.to",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "devdocs",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/freeCodeCamp/devdocs",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "discourse",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/discourse/discourse",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "epoch_ai",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://epoch.ai/data",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "exercism",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://exercism.org",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "futurepedia",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.futurepedia.io",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.g2.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "godbolt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/compiler-explorer/compiler-explorer",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "hashnode",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://hashnode.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "incident-io",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 19,
+        "unidade": "usuario-mes",
+        "fonte": "https://incident.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "infracost",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/infracost/infracost",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "jsfiddle",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://jsfiddle.net",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "livebench",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://livebench.ai",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "models_dev",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sst/models.dev",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openapi-generator",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/OpenAPITools/openapi-generator",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "opencost",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/opencost/opencost",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openrouter-rankings",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://openrouter.ai/rankings",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "pricepertoken",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://pricepertoken.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "replit",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 20,
+        "unidade": "mes",
+        "fonte": "https://replit.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "scalar",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/scalar/scalar",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "scale-seal-leaderboards",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://scale.com/leaderboard",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sourcegraph",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 16000,
+        "unidade": "ano",
+        "observacao": "contrato mínimo",
+        "fonte": "https://sourcegraph.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "swagger-ui",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/swagger-api/swagger-ui",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "there_s_an_ai_for_that",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://theresanaiforthat.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "tldr-pages",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tldr-pages/tldr",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "toolify",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.toolify.ai",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "typedoc",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/TypeStrong/typedoc",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vellum-leaderboard",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.vellum.ai/llm-leaderboard",
+        "data": "2026-11-21"
+      }
+    ]
+  }
+]

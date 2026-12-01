@@ -8,7 +8,7 @@
 | D2 | Prova de conceito: linhas de tabela entrando no "Referenciado por" | É o maior risco da inversão; sem isso, ferramentas somem das categorias |
 | D3 | Antes de migrar, gravar o conjunto de pares (concreto, abstrato) e comparar depois | Prova que nada se perdeu |
 | D4 | Migração por script, um tipo por commit | Revisão possível |
-| D5 | Campo `planos` na ferramenta e na linha de tabela, com unidade em lista fechada; `precoUSD` continua até a migração terminar | Mudança compatível e reversível |
+| D5 | Planos em `content/data/precos/<grupo>.json`, uma entrada por id (nota de ferramenta, nota de modelo ou linha de tabela), com unidade em lista fechada; `precoUSD`, `preco` e `precoEntradaUSD` continuam até a migração terminar | Preço muda sem tocar a nota e pode ser atualizado por automação; um arquivo por grupo da categoria principal evita copiar o preço em várias categorias (decisão de 2026-12-01) |
 | D6 | Classificação calculada no build, em `site/src/render/catalog-api.ts` | O cliente continua só exibindo |
 | D7 | Detecção de nome sem link por dicionário de nomes e aliases, como relatório; a troca é revisada à mão | Nomes ambíguos geram falso positivo |
 | D8 | O destaque é um campo da ferramenta e da linha de tabela: categoria, nível (`essencial`, `custo-beneficio` ou `qualidade-maxima`), `criterio` e `justificativa` | Mantém a curadoria sem a categoria citar ferramentas |
@@ -54,3 +54,10 @@ Tarefa 4 (2026-11-30): 466 pares de padrões, algoritmos e estruturas de dados m
 ## Em aberto para a tarefa 5
 
 Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.
+
+## Resultado da tarefa 7 (2026-12-01)
+
+- `lib/schema/planos.ts`: plano com cobrança (`gratuito`, `assinatura`, `por-uso`, `pagamento-unico`), valor, unidade fechada (`mes`, `ano`, `usuario-mes`, `usuario-ano`, `hora`, `gb`, `tb`, `1m-tokens`, `licenca`), fonte https e data. Gratuito tem valor 0 e não tem unidade; pago exige unidade.
+- Check `precos` no `validate`: schema, um id por entrada e id existente.
+- Migrados 1057 ids em 16 arquivos: 696 de 712 linhas verificadas, 318 ferramentas gratuitas e 43 modelos (entrada, saída e cache por 1M tokens).
+- Fora da migração, por falta de dado e não por erro: 16 linhas com unidade que a lista fechada não cobre (por exemplo "vCPU por hora", "plano gratuito; Growth a US$ 15"); 71 notas com `precoUSD` maior que 0 e sem unidade; 28 notas gratuitas sem `fontePreco`. Esses casos dependem de pesquisa e seguem com o campo antigo.

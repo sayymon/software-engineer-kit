@@ -1,0 +1,964 @@
+[
+  {
+    "id": "amplitude",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://amplitude.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "apache-superset",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/superset",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "asana",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10.99,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://asana.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "auth0",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 35,
+        "unidade": "mes",
+        "fonte": "https://auth0.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "authentik",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/goauthentik/authentik",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "bitwarden",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bitwarden/server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "bookstack",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/BookStackApp/BookStack",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "brevo",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 9,
+        "unidade": "mes",
+        "fonte": "https://www.brevo.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "chatwoot",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/chatwoot/chatwoot",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "clerk",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://clerk.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "clickup",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 9,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual; US$ 12 regular",
+        "fonte": "https://clickup.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "customer-io",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 100,
+        "unidade": "mes",
+        "fonte": "https://customer.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "deel",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 14,
+        "unidade": "usuario-mes",
+        "aPartirDe": true,
+        "fonte": "https://www.deel.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "directus-cloud",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 89,
+        "unidade": "mes",
+        "observacao": "cobrança anual; US$ 99 no mensal",
+        "fonte": "https://directus.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "discord",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://discord.com/nitro",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "docmost",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/docmost/docmost",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "documenso",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/documenso/documenso",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "docuseal",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/docusealco/docuseal",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "dolibarr",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Dolibarr/dolibarr",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "erpnext",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/frappe/erpnext",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "espocrm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/espocrm/espocrm",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "evidence",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/evidence-dev/evidence",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "external-secrets-operator",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/external-secrets/external-secrets",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "factorial",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 8,
+        "unidade": "usuario-mes",
+        "aPartirDe": true,
+        "fonte": "https://factorialhr.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "fathom",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 15,
+        "unidade": "mes",
+        "fonte": "https://usefathom.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "flagsmith",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Flagsmith/flagsmith",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "flipt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/flipt-io/flipt",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "formbricks",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/formbricks/formbricks",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "frappe-hr",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/frappe/hrms",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "freescout",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/freescout-help-desk/freescout",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ghost",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/TryGhost/Ghost",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "google-analytics",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://marketingplatform.google.com/about/analytics/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "growthbook",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/growthbook/growthbook",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "infisical",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Infisical/infisical",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "intercom",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 29,
+        "unidade": "usuario-mes",
+        "fonte": "https://www.intercom.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "jorani",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bbalet/jorani",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "keepassxc",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/keepassxreboot/keepassxc",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "keila",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pentacent/keila",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "keycloak",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/keycloak/keycloak",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "killbill",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/killbill/killbill",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "lago",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/getlago/lago",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "launchdarkly",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://launchdarkly.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "lightdash",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/lightdash/lightdash",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "listmonk",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/knadh/listmonk",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "looker_studio",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://lookerstudio.google.com",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mailgun",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 15,
+        "unidade": "mes",
+        "fonte": "https://www.mailgun.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mailtrain",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Mailtrain-org/mailtrain",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "matomo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/matomo-org/matomo",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mattermost",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mattermost/mattermost",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mautic",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mautic/mautic",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "maxio",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 599,
+        "unidade": "mes",
+        "observacao": "até US$ 100 mil em faturamento mensal",
+        "fonte": "https://www.maxio.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "medusa",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/medusajs/medusa",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "metabase",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/metabase/metabase",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "nocodb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/nocodb/nocodb",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "odoo_community",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/odoo/odoo",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openmeter",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/openmeterio/openmeter",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openproject",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/opf/openproject",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "opensign",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/OpenSignLabs/OpenSign",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "orangehrm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/orangehrm/orangehrm",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ory",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ory/kratos",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "outline",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/outline/outline",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "pipedrive",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 14,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://www.pipedrive.com/en/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "plane",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/makeplane/plane",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "plausible",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/plausible/analytics",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "portal_do_empreendedor_mei",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "posthog",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/PostHog/posthog",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "prestashop",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/PrestaShop/PrestaShop",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redash",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/getredash/redash",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "rocket-chat",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/RocketChat/Rocket.Chat",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sealed-secrets",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bitnami/sealed-secrets",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "slite",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://slite.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sops",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/getsops/sops",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "spicedb",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/authzed/spicedb",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "strapi",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/strapi/strapi",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "suitecrm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/salesagility/SuiteCRM",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "taiga",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/taigaio/taiga-back",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "tally",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 24,
+        "unidade": "mes",
+        "fonte": "https://tally.so/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "trello",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 5,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual; US$ 6 no mensal",
+        "fonte": "https://trello.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "twenty",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/twentyhq/twenty",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "typeform",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 25,
+        "unidade": "mes",
+        "observacao": "cobrança anual; US$ 29 no mensal",
+        "fonte": "https://www.typeform.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "umami",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/umami-software/umami",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "woocommerce",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/woocommerce/woocommerce",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "wordpress",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/WordPress/WordPress",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "zammad",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/zammad/zammad",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "zulip",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/zulip/zulip",
+        "data": "2026-11-21"
+      }
+    ]
+  }
+]

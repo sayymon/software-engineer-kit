@@ -13,6 +13,7 @@ import { ANCHOR_TIPOS } from '../guide/entities';
 import { routePath } from '../routes';
 import { linkTarget, parseWikilinks, replaceWikilinks } from '../wikilinks';
 import type { TabelaRow } from '../schema/tabela';
+import type { Plano, PrecoEntrada } from '../schema/planos';
 
 /** Top-level folder of a content path is the layer. */
 export const SITE_LAYERS = ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys', 'hubs'] as const;
@@ -282,6 +283,17 @@ export function tabelaRows(contentRoot: string): TabelaRow[] {
     rows.push(...(JSON.parse(readFileSync(join(dir, f), 'utf8')) as TabelaRow[]));
   }
   return rows;
+}
+
+/** Structured prices by tool, model or table row id, from `content/data/precos/*.json` (spec revisao-editorial-agnostica, D5). */
+export function planosPorId(contentRoot: string): Map<string, Plano[]> {
+  const dir = join(contentRoot, 'data', 'precos');
+  const out = new Map<string, Plano[]>();
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
+    for (const e of JSON.parse(readFileSync(join(dir, f), 'utf8')) as PrecoEntrada[]) out.set(e.id, e.planos);
+  }
+  return out;
 }
 
 export function readData<T = unknown>(contentRoot: string, name: string): T {

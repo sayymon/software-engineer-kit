@@ -1,0 +1,79 @@
+[
+  {
+    "id": "android_auto",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.android.com/auto/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "apple_casa_homekit",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.apple.com/home-app/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "gadgetbridge",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "home_assistant",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/home-assistant/core",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "homebridge",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/homebridge/homebridge",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openhab",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/openhab/openhab-core",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "zigbee2mqtt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Koenkk/zigbee2mqtt",
+        "data": "2026-11-23"
+      }
+    ]
+  }
+]

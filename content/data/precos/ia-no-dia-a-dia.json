@@ -1,0 +1,178 @@
+[
+  {
+    "id": "anki",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ankitects/anki",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "argos-translate",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/argosopentech/argos-translate",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "fathom-video",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 15,
+        "unidade": "usuario-mes",
+        "aPartirDe": true,
+        "observacao": "a partir de; plano gratuito disponível",
+        "fonte": "https://fathom.video/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "fireflies-ai",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual; US$ 18 no mensal",
+        "fonte": "https://fireflies.ai/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "languagetool",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/languagetool-org/languagetool",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "libreoffice",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/LibreOffice/core",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "libretranslate",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/LibreTranslate/LibreTranslate",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "logseq",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/logseq/logseq",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "lokalise",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 149,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "fonte": "https://lokalise.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "marp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/marp-team/marp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "notebooklm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://notebooklm.google/",
+        "data": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "readwise",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 9.99,
+        "unidade": "mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://readwise.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "remnote",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 8,
+        "unidade": "mes",
+        "observacao": "cobrança anual; US$ 96 por ano",
+        "fonte": "https://www.remnote.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "searxng",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/searxng/searxng",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "slidev",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/slidevjs/slidev",
+        "data": "2026-11-21"
+      }
+    ]
+  }
+]

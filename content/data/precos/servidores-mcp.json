@@ -1,0 +1,662 @@
+[
+  {
+    "id": "apify-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apify/apify-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "aws_mcp_servers",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/awslabs/mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "azure-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Azure/azure-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "brave-search-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/brave/brave-search-mcp-server",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "bright_data_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/brightdata/brightdata-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "browserbase_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/browserbase/mcp-server-browserbase",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "chrome-devtools-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "circleci-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/CircleCI-Public/mcp-server-circleci",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "context7",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/upstash/context7",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "contextforge",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/IBM/mcp-context-forge",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "dbhub",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bytebase/dbhub",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "docker-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/QuantGeekDev/docker-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "docker-mcp-gateway",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/docker/mcp-gateway",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "fastmcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jlowin/fastmcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "figma_context_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/GLips/Figma-Context-MCP",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "firecrawl-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/firecrawl/firecrawl-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "github_mcp_server",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/github/github-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "glama",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://glama.ai/mcp/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "google-workspace-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/taylorwilsdon/google_workspace_mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "google_cloud_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/googleapis/gcloud-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "hyperbrowser-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hyperbrowserai/mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "kubernetes_mcp_server",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/containers/kubernetes-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "linear-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://linear.app/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "markitdown-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/microsoft/markitdown",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-git",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-memory",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-proxy",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sparfenyuk/mcp-proxy",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-reference-servers",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-router",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mcp-router/mcp-router",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-so",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://mcp.so",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-sqlite",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers-archived",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-time",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp-toolbox-databases",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/googleapis/genai-toolbox",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp_fetch",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp_filesystem",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcp_registry",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/registry",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mcpo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/open-webui/mcpo",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "metamcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/metatool-ai/metamcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-365-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Softeria/ms-365-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mongodb-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mongodb-js/mongodb-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "neon-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/neondatabase/mcp-server-neon",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "notion_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/makenotion/notion-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "penpot-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/penpot/penpot-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "playwright_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/microsoft/playwright-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "postgres_mcp_pro",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/crystaldba/postgres-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "puppeteer-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/modelcontextprotocol/servers-archived",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redis-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/redis/mcp-redis",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sentry-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/getsentry/sentry-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "serena",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/oraios/serena",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "shadcn-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/shadcn-ui/ui",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "slack-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/korotovsky/slack-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "snowflake-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Snowflake-Labs/mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "steel-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/steel-dev/steel-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "storybook-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/storybookjs/mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "stripe-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/stripe/ai",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "supabase_mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/supabase-community/supabase-mcp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "terraform-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hashicorp/terraform-mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "vercel-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://vercel.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "webflow-mcp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/webflow/mcp-server",
+        "data": "2026-11-21"
+      }
+    ]
+  }
+]

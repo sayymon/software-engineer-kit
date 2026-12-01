@@ -1,0 +1,283 @@
+[
+  {
+    "id": "ardour",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Ardour/ardour",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "audacity",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/audacity/audacity",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "blender",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/blender/blender",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "comfyui",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/comfyanonymous/ComfyUI",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "davinci_resolve",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.blackmagicdesign.com/products/davinciresolve",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "descript",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 16,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual; US$ 24 no mensal",
+        "fonte": "https://www.descript.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ffmpeg",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/FFmpeg/FFmpeg",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "final-cut-pro",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 12.99,
+        "unidade": "mes",
+        "observacao": "assinatura para iPad, após teste",
+        "fonte": "https://www.apple.com/final-cut-pro/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "flux",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/black-forest-labs/flux",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "gimp",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://gitlab.gnome.org/GNOME/gimp",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "kdenlive",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/KDE/kdenlive",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "kokoro",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hexgrad/kokoro",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "krita",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/KDE/krita",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "livekit",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/livekit/livekit",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "lmms",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/LMMS/lmms",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "logic-pro",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 12.99,
+        "unidade": "mes",
+        "observacao": "assinatura para iPad, após teste",
+        "fonte": "https://www.apple.com/logic-pro/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ltx-video",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Lightricks/LTX-Video",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "obs-studio",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/obsproject/obs-studio",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "photopea",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.photopea.com/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "piper-tts",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/rhasspy/piper",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "rvc-webui",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "shotcut",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mltframework/shotcut",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "stable_diffusion",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://stability.ai/license",
+        "data": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "wan-video",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Wan-Video/Wan2.1",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "whisper",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://openai.com/api/pricing/",
+        "data": "2026-11-20"
+      }
+    ]
+  }
+]

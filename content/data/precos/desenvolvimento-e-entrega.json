@@ -1,0 +1,2257 @@
+[
+  {
+    "id": "aider",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Aider-AI/aider",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "alacritty",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/alacritty/alacritty",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "allure-report",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/allure-framework/allure2",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "ansible",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ansible/ansible",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "apache_jmeter",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/apache/jmeter",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "appium",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/appium/appium",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "applitools",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 667,
+        "unidade": "mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://applitools.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "argo-workflows",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/argoproj/argo-workflows",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "argo_cd",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/argoproj/argo-cd",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "artillery",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/artilleryio/artillery",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "asdf",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/asdf-vm/asdf",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "atlantis",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/runatlantis/atlantis",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "aws-cdk",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aws/aws-cdk",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "aws-distro-for-opentelemetry",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aws-observability/aws-otel-collector",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "aws-sam",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aws/serverless-application-model",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "bandit",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/PyCQA/bandit",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "bat",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sharkdp/bat",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "bazel",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bazelbuild/bazel",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "better-stack",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 29,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "observacao": "a partir de; a página também exibe US$ 34",
+        "fonte": "https://betterstack.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "bicep",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Azure/bicep",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "biome",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://biomejs.dev/",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "bruno",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/usebruno/bruno",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "btop",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aristocratos/btop",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "buildkite",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 30,
+        "unidade": "usuario-mes",
+        "fonte": "https://buildkite.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "bun",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/oven-sh/bun",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cargo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/rust-lang/cargo",
+        "data": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "id": "chaos-mesh",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/chaos-mesh/chaos-mesh",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "checkov",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/bridgecrewio/checkov",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "checkstyle",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/checkstyle/checkstyle",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "chef",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/chef/chef",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "cilium",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/cilium/cilium",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "circleci",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 15,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "fonte": "https://circleci.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cline",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/cline/cline",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "codeberg",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://docs.codeberg.org/getting-started/faq/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "codeql",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/github/codeql",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "coderabbit",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 24,
+        "unidade": "usuario-mes",
+        "fonte": "https://www.coderabbit.ai/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "colima",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/abiosoft/colima",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "continue-dev",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/continuedev/continue",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cosign",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sigstore/cosign",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "crossplane",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/crossplane/crossplane",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "curl",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://curl.se/docs/copyright.html",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "cypress",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/cypress-io/cypress",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/d2lang/d2",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "danger-js",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/danger/danger-js",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "deno",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/denoland/deno",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "dependency-track",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/DependencyTrack/dependency-track",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "detect-secrets",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Yelp/detect-secrets",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "detox",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/wix/Detox",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "devbox",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jetify-com/devbox",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "docker-compose",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/docker/compose",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "docusaurus",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/facebook/docusaurus",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "drawio",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jgraph/drawio",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "drone",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/harness/drone",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "drone-ci-cd-e-depl",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/harness/harness",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "dynatrace",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 7,
+        "unidade": "mes",
+        "fonte": "https://www.dynatrace.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "esbuild",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/evanw/esbuild",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "eslint",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://eslint.org/",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "excalidraw",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/excalidraw/excalidraw",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "eza",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/eza-community/eza",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "falco",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/falcosecurity/falco",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "fluent-bit",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/fluent/fluent-bit",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "flux-ci-cd-e-depl",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/fluxcd/flux2",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "forgejo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "framer",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10,
+        "unidade": "mes",
+        "fonte": "https://www.framer.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "fzf",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/junegunn/fzf",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "gatling",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/gatling/gatling",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "gemini-cli",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/google-gemini/gemini-cli",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ghostty",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ghostty-org/ghostty",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "git",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://git-scm.com/about",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "gitea",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/go-gitea/gitea",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "gitguardian",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.gitguardian.com/pricing",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "github-codespaces",
+    "planos": [
+      {
+        "cobranca": "por-uso",
+        "valorUSD": 0.18,
+        "unidade": "hora",
+        "observacao": "máquina de 2 núcleos",
+        "fonte": "https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "github_actions",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "gitleaks",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/gitleaks/gitleaks",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "goose",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aaif-goose/goose",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "gradle",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/gradle/gradle",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "grafana",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/grafana",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "grafana-alloy",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/alloy",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "grafana-loki",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/loki",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "grafana-tempo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/tempo",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "graphite",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 20,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://graphite.dev/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "healthchecks-io",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/healthchecks/healthchecks",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "helix",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/helix-editor/helix",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "helm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/helm/helm",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "hoppscotch",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hoppscotch/hoppscotch",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "httpie",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/httpie/cli",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "iterm2",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/gnachman/iTerm2",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "jaeger",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jaegertracing/jaeger",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "jenkins",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jenkinsci/jenkins",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "jq",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jqlang/jq",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "k3s",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/k3s-io/k3s",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "k6",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/k6",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "k9s",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/derailed/k9s",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kamal",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/basecamp/kamal",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "karate",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/karatelabs/karate",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kilo-code",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Kilo-Org/kilocode",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kind",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kubernetes-sigs/kind",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kiro_crew",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kirodotdev/KiroCrew",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kubernetes",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kubernetes/kubernetes",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "kustomize",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kubernetes-sigs/kustomize",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "kyverno",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kyverno/kyverno",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "litmuschaos",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/litmuschaos/litmus",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "locust",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/locustio/locust",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "lombok",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/projectlombok/lombok",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "maestro",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mobile-dev-inc/Maestro",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "mapstruct",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mapstruct/mapstruct",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "maven",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://maven.apache.org/",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "mermaid",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mermaid-js/mermaid",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "micrometer",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/micrometer-metrics/micrometer",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "minikube",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/kubernetes/minikube",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "miro",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 8,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://miro.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mise",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/jdx/mise",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mkdocs",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mkdocs/mkdocs",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "mockoon",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mockoon/mockoon",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "mockserver",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mock-server/mockserver-monorepo",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "netdata",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/netdata/netdata",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "new_relic",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://newrelic.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "nextra",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/shuding/nextra",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "nix",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/NixOS/nix",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "nvm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/nvm-sh/nvm",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "nx",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/nrwl/nx",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "obsidian",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://obsidian.md/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "octopus-deploy",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 4330,
+        "unidade": "ano",
+        "fonte": "https://octopus.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "oh-my-zsh",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ohmyzsh/ohmyzsh",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "onlook",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/onlook-dev/onlook",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "open-policy-agent",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/open-policy-agent/opa",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "openai-codex",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/openai/codex",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "opencode",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://opencode.ai/docs/go/",
+        "data": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "opentelemetry",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/open-telemetry/opentelemetry-collector",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "opentofu",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/opentofu/opentofu",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "orbstack",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 8,
+        "unidade": "usuario-mes",
+        "fonte": "https://orbstack.dev/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "owasp-zap",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/zaproxy/zaproxy",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "pact",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pact-foundation/pact-specification",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "penpot",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/penpot/penpot",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "perforce",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 39,
+        "unidade": "usuario-mes",
+        "fonte": "https://www.perforce.com/products/helix-core/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "plantuml",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/plantuml/plantuml",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "playwright",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/microsoft/playwright",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "pnpm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pnpm/pnpm",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "podman",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/containers/podman",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "podman-desktop",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/podman-desktop/podman-desktop",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "poetry",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/python-poetry/poetry",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "prettier",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://prettier.io/",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "prism",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/stoplightio/prism",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "prometheus",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/prometheus/prometheus",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "pulumi",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 40,
+        "unidade": "mes",
+        "fonte": "https://www.pulumi.com/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "puppet",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/puppetlabs/puppet",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "puppeteer",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/puppeteer/puppeteer",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "pyroscope",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/grafana/pyroscope",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "qodo-merge",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 30,
+        "unidade": "mes",
+        "observacao": "plano Pro Team",
+        "fonte": "https://www.qodo.ai/pricing/",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "qodo_pr_agent",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/qodo-ai/pr-agent",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "qwen-code",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/QwenLM/qwen-code",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "rancher",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/rancher/rancher",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "rancher-desktop",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/rancher-sandbox/rancher-desktop",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "raycast",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10,
+        "unidade": "mes",
+        "fonte": "https://www.raycast.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "redocly",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 249,
+        "unidade": "mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://redocly.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "reviewdog",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/reviewdog/reviewdog",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "ripgrep",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/BurntSushi/ripgrep",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "robot-framework",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/robotframework/robotframework",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "ruff",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://docs.astral.sh/ruff/",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "salt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/saltstack/salt",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "schemathesis",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/schemathesis/schemathesis",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "selenium",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/SeleniumHQ/selenium",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "signoz",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/SigNoz/signoz",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "skaffold",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/GoogleContainerTools/skaffold",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "sourcery",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 12,
+        "unidade": "usuario-mes",
+        "observacao": "cobrança anual",
+        "fonte": "https://www.sourcery.ai/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "spacelift",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 399,
+        "unidade": "mes",
+        "aPartirDe": true,
+        "fonte": "https://spacelift.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "sphinx",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/sphinx-doc/sphinx",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "spotbugs",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/spotbugs/spotbugs",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "sst",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/anomalyco/sst",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "starlight",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/withastro/starlight",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "starship",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/starship/starship",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "stoplight",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 44,
+        "unidade": "mes",
+        "observacao": "a página também exibe US$ 56",
+        "fonte": "https://stoplight.io/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "storybook",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/storybookjs/storybook",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "tekton",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tektoncd/pipeline",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "terraform",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hashicorp/terraform",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "terragrunt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/gruntwork-io/terragrunt",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "testcontainers",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/testcontainers/testcontainers-java",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "thanos",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/thanos-io/thanos",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "tilt",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tilt-dev/tilt",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "tmux",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tmux/tmux",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "toxiproxy",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Shopify/toxiproxy",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "trivy",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/aquasecurity/trivy",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "trufflehog",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/trufflesecurity/trufflehog",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "turborepo",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vercel/turborepo",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "uv",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/astral-sh/uv",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "vagrant",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/hashicorp/vagrant",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vector",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vectordotdev/vector",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vegeta",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/tsenart/vegeta",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vim",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vim/vim",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vite",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vitejs/vite",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "vitepress",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/vuejs/vitepress",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "webdriverio",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/webdriverio/webdriverio",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "webpack",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/webpack/webpack",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "wezterm",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/wezterm/wezterm",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "whimsical",
+    "planos": [
+      {
+        "cobranca": "assinatura",
+        "valorUSD": 10,
+        "unidade": "usuario-mes",
+        "fonte": "https://whimsical.com/pricing",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "wiremock",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/wiremock/wiremock",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "woodpecker_ci",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/woodpecker-ci/woodpecker",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "yq",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mikefarah/yq",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "zed",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/zed-industries/zed",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "zellij",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/zellij-org/zellij",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "zipkin",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/openzipkin/zipkin",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "zoxide",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/ajeetdsouza/zoxide",
+        "data": "2026-11-23"
+      }
+    ]
+  }
+]

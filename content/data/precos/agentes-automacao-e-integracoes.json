@@ -1,0 +1,244 @@
+[
+  {
+    "id": "activepieces",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/activepieces/activepieces",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "adk_agent_development_kit",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://google.github.io/adk-docs/",
+        "data": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "browser_use",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/browser-use/browser-use",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "claude-agent-sdk",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/anthropics/claude-agent-sdk-python",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "cognee",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/topoteretes/cognee",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "crewai",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://crewai.com/pricing",
+        "data": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "embabel",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/embabel/embabel-agent",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "graphiti",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/getzep/graphiti",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "koog",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/JetBrains/koog",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "langchain4j",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/langchain4j/langchain4j",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "langgraph",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.langchain.com/pricing",
+        "data": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "letta",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/letta-ai/letta",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "mem0",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/mem0ai/mem0",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "node-red",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/node-red/node-red",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "openai-agents-sdk",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/openai/openai-agents-python",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "perplexity-comet",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://www.perplexity.ai/comet",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "pydantic-ai",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/pydantic/pydantic-ai",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "skyvern",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/Skyvern-AI/skyvern",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "spring-ai",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/spring-projects/spring-ai",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "stagehand",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/browserbase/stagehand",
+        "data": "2026-11-21"
+      }
+    ]
+  },
+  {
+    "id": "strands-agents",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/strands-agents/harness-sdk",
+        "data": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "windmill",
+    "planos": [
+      {
+        "cobranca": "gratuito",
+        "valorUSD": 0,
+        "fonte": "https://github.com/windmill-labs/windmill",
+        "data": "2026-11-21"
+      }
+    ]
+  }
+]

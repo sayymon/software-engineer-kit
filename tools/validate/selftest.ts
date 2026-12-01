@@ -36,6 +36,27 @@ const SCENARIOS: Scenario[] = [
     expect: { links: 'fail' },
   },
   {
+    name: 'price entry for an unknown id fails precos',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/precos/x.json': JSON.stringify([
+        { id: 'sumiu', planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }] },
+      ]),
+    },
+    expect: { precos: 'fail' },
+  },
+  {
+    name: 'price entry for a table row passes precos',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([{ id: 'r' }]),
+      'content/data/precos/x.json': JSON.stringify([
+        { id: 'r', planos: [{ cobranca: 'gratuito', valorUSD: 0, fonte: 'https://x.dev/p', data: '2026-11-21' }] },
+      ]),
+    },
+    expect: { precos: 'ok' },
+  },
+  {
     name: 'dash and emoji fail estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '## \u{1F4DD} Título\nUm \u2014 dois.') },
     expect: { estilo: 'fail' },
