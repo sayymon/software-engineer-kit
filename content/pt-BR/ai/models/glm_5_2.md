@@ -44,40 +44,40 @@ tags:
   - llm
 ---
 # GLM-5.2
-## 📋 Informações Básicas
+## Informações Básicas
 - **Família:** GLM
 - **Empresa:** [[zhipu_ai_z_ai|Zhipu AI (Z.ai)]]
 - **Lançamento:** 2026-06-16
 - **Status:** legado
 - **ID na API:** glm-5.2
 - **Disponibilidade:** api
-## 📝 Descrição
+## Descrição
 Geração anterior da Z.ai para tarefas de longo horizonte, com 1M de contexto utilizável e bom desempenho em contexto de projeto inteiro.
 
 Mesmo preço do GLM-5.3 na página oficial.
-## ⚙️ Especificações
+## Especificações
 - **Janela de contexto:** 1.000.000 tokens
 - **Saída máxima:** não verificado tokens
 - **Modalidades de entrada:** texto
 - **Modalidades de saída:** texto
 - **Licença:** não verificado
-## 💰 Preço (USD por 1M tokens)
+## Preço (USD por 1M tokens)
 - **Entrada:** US$ 1,40
 - **Saída:** US$ 4,40
 - **Cache:** US$ 0,26
 - **Fonte:** https://docs.z.ai/guides/overview/pricing (verificado em 2026-11-20)
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Manter integrações já estáveis
 ### Quando NÃO utilizar
 - Projetos novos (prefira GLM-5.3)
-## 🧩 Casos de uso e funcionalidades
+## Casos de uso e funcionalidades
 - **Casos de uso:** [[programacao_em_par|Programação em par]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]]
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]]
-## 🆚 Alternativas
+## Alternativas
 - [[glm_5_3|GLM-5.3]] - alternativa de outro fornecedor
 - [[qwen3_7_plus|Qwen3.7-Plus]] - alternativa de outro fornecedor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[zhipu_ai_z_ai|Zhipu AI (Z.ai)]]
 - **Ferramentas:** [[hugging_face|Hugging Face]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

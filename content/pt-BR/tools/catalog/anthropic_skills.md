@@ -41,7 +41,7 @@ tags:
   - skills-codigo-revisao
 ---
 # Anthropic Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[anthropic|Anthropic]]
 - **Website:** https://github.com/anthropics/skills
@@ -50,23 +50,23 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://github.com/anthropics/skills)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Repositório oficial de Agent Skills da Anthropic.
 Referência para skills de documento, de interface e de construção de outras skills. As skills já catalogadas aparecem na seção Skills desta página, com papéis, tarefas e licença de cada uma.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_codigo_revisao|Skills de código e revisão]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software, escritorio-produtividade, design-criativo
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[superpowers|Superpowers]]
 - wshobson-agents
 - Claude Code Templates
@@ -75,10 +75,10 @@ Referência para skills de documento, de interface e de construção de outras s
 - Kiro Powers
 - OpenAI Skills
 - Vercel Agent Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://github.com/anthropics/skills)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[anthropic|Anthropic]]
 - **Categorias:** [[skills_codigo_revisao|Skills de código e revisão]], [[skills_documentos_escritorio|Skills de documentos e escritório]], [[colecoes_registros_skills|Coleções e registros de skills]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

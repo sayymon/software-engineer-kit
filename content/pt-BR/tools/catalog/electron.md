@@ -43,7 +43,7 @@ tags:
   - desktop
 ---
 # Electron
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[openjs_foundation|OpenJS Foundation]]
 - **Website:** https://www.electronjs.org
@@ -52,23 +52,23 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo LICENSE do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/electron/electron
-## 📝 Descrição
+## Descrição
 Apps desktop multiplataforma com JavaScript, HTML e CSS embutindo Chromium e Node.js; usado por VS Code, Slack e Figma.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa mais barata em [[frameworks_desktop|Frameworks de desktop]]; opção essencial da camada.
 - Escolha quando a web é a stack do time: a mesma base de código roda nos três sistemas com os pacotes do npm.
 - Ecossistema maduro: auto-update, instaladores e crash reporting embutidos no framework, com Electron Forge para empacotar.
 ### Quando NÃO utilizar
 - Quando binário e memória leves são requisito: [[tauri|Tauri]] renderiza no WebView nativo do sistema.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, desktop
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - app embute Chromium e Node.js: binário e consumo de memória tipicamente maiores que toolkits nativos
-## 🆚 Alternativas
+## Alternativas
 - [[tauri|Tauri]]
 - [[flutter|Flutter]]
 - [[javafx|JavaFX (OpenJFX)]]
@@ -77,10 +77,10 @@ Apps desktop multiplataforma com JavaScript, HTML e CSS embutindo Chromium e Nod
 - Compose Multiplatform
 - Avalonia UI
 - wxWidgets
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo LICENSE do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/electron/electron
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[openjs_foundation|OpenJS Foundation]]
 - **Categorias:** [[frameworks_desktop|Frameworks de desktop]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -40,7 +40,7 @@ tags:
   - seguranca-codigo
 ---
 # Gitleaks (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SAAS
 - **Empresa/Fabricante:** [[gitleaks_comunidade|Gitleaks (comunidade)]]
 - **Website:** https://github.com/gitleaks/gitleaks
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/gitleaks/gitleaks
-## 📝 Descrição
+## Descrição
 Detecta segredos em repositórios e históricos Git.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[seguranca_codigo|Segurança de código]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Trivy
 - Semgrep OSS
 - [[github_advanced_security|GitHub Advanced Security]]
@@ -72,10 +72,10 @@ Detecta segredos em repositórios e históricos Git.
 - [[veracode|Veracode]]
 - Checkmarx
 - Sonatype
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/gitleaks/gitleaks
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gitleaks_comunidade|Gitleaks (comunidade)]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Nota anterior:** [[gitleaks|GitLeaks]]

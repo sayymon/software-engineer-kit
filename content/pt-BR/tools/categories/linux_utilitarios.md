@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Linux utilitários
-## 📝 Descrição
+## Descrição
 Utilitários para o Linux: pacotes, backup, sincronização, segurança e conexão com o celular.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Aplicativos por dispositivo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[flatpak|Flatpak]], Timeshift, Syncthing
 - **Melhor custo-benefício:** [[bitwarden|Bitwarden]], Tailscale, KDE Connect
 - **Qualidade máxima:** [[n_1password|1Password]], Proton VPN, Mullvad VPN
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

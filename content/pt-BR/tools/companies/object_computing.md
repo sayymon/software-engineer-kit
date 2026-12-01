@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # Object Computing
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Tecnologia
 - **Website:** https://objectcomputing.com
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Empresa que mantém o Micronaut.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

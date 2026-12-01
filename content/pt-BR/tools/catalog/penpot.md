@@ -40,7 +40,7 @@ tags:
   - design-para-codigo
 ---
 # Penpot
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[kaleidos|Kaleidos]]
 - **Website:** https://penpot.app
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/penpot/penpot
-## 📝 Descrição
+## Descrição
 Design open source para times, com exportação de CSS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[design_para_codigo|Design para código]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Onlook
 - Storybook
 - [[v0|v0]]
@@ -72,10 +72,10 @@ Design open source para times, com exportação de CSS.
 - [[figma|Figma]]
 - Framer
 - Builder.io
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/penpot/penpot
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[kaleidos|Kaleidos]]
 - **Categorias:** [[design_para_codigo|Design para código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

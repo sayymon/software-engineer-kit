@@ -84,7 +84,7 @@ tags:
 ---
 # Hugging Face
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma/repositório de modelos e datasets de IA
 - **Empresa/Fabricante:** [[hugging_face_inc|Hugging Face Inc]]
 - **Website:** https://huggingface.co
@@ -95,10 +95,10 @@ tags:
 - **Fonte do preço:** https://huggingface.co/pricing
 - **Fundação:** 2016, Nova York
 
-## 📝 Descrição
+## Descrição
 Maior plataforma e repositório de modelos e datasets de IA open source do mundo, o "GitHub dos modelos de IA". Oferece Hub de modelos, Spaces (demos interativas), datasets, Inference Providers e bibliotecas como Transformers, Diffusers e Tokenizers.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Descobrir, compartilhar, testar e deployar modelos de IA open source. Serve tanto para consumir modelos prontos quanto para publicar os seus.
 
 ### Casos de Uso
@@ -108,7 +108,7 @@ Descobrir, compartilhar, testar e deployar modelos de IA open source. Serve tant
 4. Inference Providers para usar modelos sem infra própria
 5. Fine-tuning de modelos com AutoTrain
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa de um modelo open source específico
 - Quando quer testar modelos antes de integrar
 - Quando precisa de datasets para treinar/avaliar
@@ -120,26 +120,26 @@ Descobrir, compartilhar, testar e deployar modelos de IA open source. Serve tant
 - Quando precisa de SLA enterprise sem pagar (free tier tem limites)
 - Quando o modelo já está disponível via API do provider
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[repositorio_modelos|Repositório de modelos]], [[ml_framework|Framework de ML]], [[inferencia_local|Inferência local]]
 - **Funcionalidades:** [[fine_tuning|Fine-tuning]], [[deploy_gerenciado|Deploy gerenciado]], [[geracao_de_embeddings|Geração de embeddings]], [[execucao_local|Execução local]], [[multimodal|Multimodal]]
 - **Casos de uso mapeados:** [[aprendizado_de_ml|Aprendizado de ML]], [[inferencia_privada_local|Inferência privada local]], [[prototipacao_de_rag|Prototipação de RAG]]
 - **Modelos:** [[deepseek_r1|DeepSeek R1]], [[deepseek_v4_pro|DeepSeek V4 Pro]], [[deepseek_v4_1_flash|DeepSeek V4.1 Flash]], [[glm_5_2|GLM-5.2]], [[glm_5_3|GLM-5.3]], [[glm_5_3_flash|GLM-5.3-Flash]], [[gemma_4|Gemma 4]], [[kimi_k3|Kimi K3]], [[llama_4_maverick|Llama 4 Maverick]], [[llama_4_scout|Llama 4 Scout]], [[mistral_large_4|Mistral Large 4]], [[mistral_medium_3_5|Mistral Medium 3.5]], [[mistral_small_4|Mistral Small 4]], [[muse_spark_open|Muse Spark Open]], [[qwen3_8_27b|Qwen3.8-27B]], [[whisper_large_v3|Whisper Large v3]], [[gpt_oss_120b|gpt-oss-120b]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, web, api, cloud
 - **Integra com:** [[langchain|LangChain]] (embeddings e LLMs), [[ollama|Ollama]] (modelos GGUF do Hub), Gradio (Spaces), [[pytorch|PyTorch]] (backend), vLLM (serving)
 - **Requisitos:** Python; conta HF para upload/token
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** depende do modelo escolhido.
 - **Residência de dados / privacidade:** Hub público por padrão; Enterprise com private Hub e SSO.
 - **Offline:** sim (modelos baixados rodam local).
 - **ToS / licença:** cada modelo tem sua própria licença; verifique o model card.
 - **Outras restrições:** free inference com rate limits; compute cobrado por uso.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -157,7 +157,7 @@ from datasets import load_dataset
 dataset = load_dataset("squad")
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[ollama|Ollama]] - para rodar modelos localmente (mais simples)
 - Replicate - inference API paga
 - [[together_ai|Together AI]] - inference de modelos open source
@@ -175,7 +175,7 @@ dataset = load_dataset("squad")
 - Qualidade varia (comunidade vs oficiais)
 - Compute para fine-tuning e treinamento é pago
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** Hub, Inference (rate limited), Spaces (CPU)
@@ -185,12 +185,12 @@ dataset = load_dataset("squad")
 - **Inference Endpoints:** pay-per-use (deploy dedicado)
 - **Fonte:** https://huggingface.co/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Básico a intermediário
 - Machine Learning - Básico (modelos, tokenização)
 - [[pytorch|PyTorch]] - Básico (para fine-tuning)
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://huggingface.co/docs)
 - [Docs Transformers](https://huggingface.co/docs/transformers)
 - [Models Hub](https://huggingface.co/models)
@@ -198,7 +198,7 @@ dataset = load_dataset("squad")
 - [Spaces](https://huggingface.co/spaces)
 - **Bibliotecas relacionadas:** Transformers, Diffusers, Sentence Transformers
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[hugging_face_inc|Hugging Face Inc]]
 - **Usado em:** Download de modelos, datasets, demos

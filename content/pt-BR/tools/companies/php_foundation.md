@@ -10,13 +10,13 @@ tags:
   - tecnologia
 ---
 # PHP Foundation
-## 📋 Informações Básicas
+## Informações Básicas
 - **Setor:** Tecnologia
 - **Website:** https://thephp.foundation
 - **Vínculo:** nenhum (empresa externa que publica ferramentas do kit)
-## 📝 Descrição
+## Descrição
 Fundação coletiva de pessoas e organizações que dependem da linguagem PHP. Financia desenvolvedores core, apoia o crescimento da comunidade e representa o PHP em discussões de política open source (site oficial consultado em 2026-11-27); o php.net credita a fundação como financiadora do trabalho de desenvolvimento da linguagem.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
-## 📝 Notas
+## Notas
 - As listas acima vêm de consultas Dataview sobre os links das notas de ferramentas e modelos, sem lista manual.

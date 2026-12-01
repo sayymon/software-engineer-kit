@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Design e imagem
-## 📝 Descrição
+## Descrição
 Criar e editar imagens, identidade visual, interfaces e diagramas com apoio de IA e de ferramentas de design.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

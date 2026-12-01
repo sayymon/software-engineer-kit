@@ -40,19 +40,19 @@ tags:
 - seguranca
 ---
 # Nuclei
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[projectdiscovery|ProjectDiscovery]]
 - **Website:** https://github.com/projectdiscovery/nuclei
 - **Preço (USD):** gratuito; MIT, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Scanner de vulnerabilidades baseado em modelos.
-## 🛡️ Contramedida
+## Contramedida
 Corrija e rode no próprio ambiente antes do atacante.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
 - [[security_misconfiguration|Configuração insegura]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

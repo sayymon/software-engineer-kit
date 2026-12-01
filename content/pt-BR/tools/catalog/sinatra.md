@@ -42,7 +42,7 @@ tags:
   - backend-ruby
 ---
 # Sinatra
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[sinatra_comunidade|Sinatra (comunidade)]]
 - **Website:** https://sinatrarb.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sinatra/sinatra
-## 📝 Descrição
+## Descrição
 Microframework Ruby para apps e APIs pequenas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** ruby
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Roda
 - Cuba
 - [[ruby_on_rails|Ruby on Rails]]
@@ -74,10 +74,10 @@ Microframework Ruby para apps e APIs pequenas.
 - [[hotwire|Hotwire]]
 - dry-rb
 - Sidekiq
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sinatra/sinatra
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[sinatra_comunidade|Sinatra (comunidade)]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -35,7 +35,7 @@ tags:
   - aprendizado-cursos
 ---
 # Frontend Masters
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[frontend_masters_empresa|Frontend Masters (empresa)]]
 - **Website:** https://frontendmasters.com
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** US$ 39 por mês (plano Individual, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://master.dev/join/
-## 📝 Descrição
+## Descrição
 Cursos aprofundados de web com especialistas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[aprendizado_cursos|Aprendizado e cursos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[freecodecamp|freeCodeCamp]]
 - The Odin Project
 - CS50
@@ -67,10 +67,10 @@ Cursos aprofundados de web com especialistas.
 - Exercism
 - O'Reilly Learning
 - DeepLearning.AI
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 39 por mês (plano Individual, página oficial consultada em 2026-11-21)
 - **Fonte:** https://master.dev/join/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[frontend_masters_empresa|Frontend Masters (empresa)]]
 - **Categorias:** [[aprendizado_cursos|Aprendizado e cursos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

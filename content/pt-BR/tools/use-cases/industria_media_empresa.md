@@ -99,37 +99,37 @@ tags:
   - ferramenta
 ---
 # Indústria (média empresa)
-## 📝 Descrição
+## Descrição
 Coletar dados de máquinas, acompanhar produção e integrar o chão de fábrica ao ERP com painéis simples.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Monitorar sensores e paradas de máquina
 - Integrar produção, estoque e financeiro
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[serie_temporal|Série temporal]] - dados de sensores
 - [[erp|ERP]] - produção, estoque e custos
 - [[bi_dashboards|BI e dashboards]] - indicadores de produção
 - [[observabilidade_apm|Observabilidade e APM]] - alertas de falhas
 - [[aplicativos_self_hosted|Aplicativos self-hosted]] - serviços próprios na rede da fábrica
-## ✅ Recomendações
+## Recomendações
 - [[influxdb_cloud|InfluxDB Cloud]] - série temporal gerenciada
 - [[timescaledb|TimescaleDB]] - série temporal sobre SQL
 - [[odoo_community|Odoo Community]] - ERP modular para manufatura
 - [[grafana_cloud|Grafana Cloud]] - painéis e alertas de operação
 - [[metabase|Metabase]] - relatórios gerenciais simples
-## 🧬 Variações
+## Variações
 - **Telemetria do chão de fábrica** (`industria-telemetria-chao-fabrica`): Séries temporais de máquinas e alertas. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Indústria de médio porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhares de sensores no chão de fábrica.
 - **ERP e indicadores** (`industria-erp-indicadores`): Produção integrada ao ERP e painéis de OEE. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[odoo_community|Odoo Community]], ERPNext, Dolibarr. Custo-benefício: [[omie|Omie]], Bling, Conta Azul. Qualidade máxima: [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus. Por que difere do caso: Muda Volume típico para dezenas de indicadores por turno: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Indústria de médio porte; Regulação aplicável: Legislação fiscal e contábil brasileira (não verificado); Volume típico: Dezenas de indicadores por turno.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[timescaledb|TimescaleDB]], VictoriaMetrics, QuestDB
 - **Custo-benefício:** [[influxdb_cloud|InfluxDB Cloud]], Timescale Cloud, [[amazon_timestream|Amazon Timestream (ferramenta)]]
 - **Qualidade máxima:** [[azure_data_explorer|Azure Data Explorer]], Google Cloud Bigtable, KX kdb Insights
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Sistemas industriais duram décadas, então formatos abertos e software portável evitam dependência do fornecedor.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** média empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

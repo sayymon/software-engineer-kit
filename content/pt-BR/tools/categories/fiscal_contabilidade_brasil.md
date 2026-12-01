@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Fiscal e contabilidade (Brasil)
-## 📝 Descrição
+## Descrição
 Emissão de notas, obrigações fiscais e contabilidade para empresas no Brasil.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[portal_do_empreendedor_mei|Portal do Empreendedor MEI]], Emissor Nacional de NFS-e, Centro Virtual de Atendimento e-CAC
 - **Melhor custo-benefício:** [[contabilizei|Contabilizei]], Nibo, [[enotas|eNotas (ferramenta)]]
 - **Qualidade máxima:** [[focus_nfe|Focus NFe]], Arquivei, Sovos Brasil
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -55,7 +55,7 @@ tags:
   - filas-jobs-background
 ---
 # Temporal
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, PLATAFORMA
 - **Empresa/Fabricante:** [[temporal_technologies|Temporal Technologies]]
 - **Website:** https://temporal.io
@@ -64,21 +64,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/temporalio/temporal
-## 📝 Descrição
+## Descrição
 Orquestração de workflows duráveis com retries e estado.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[filas_jobs_background|Filas e jobs em background]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** go, java, csharp, php, python, ruby, rust, typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[bullmq|BullMQ]]
 - Celery
 - RQ
@@ -87,10 +87,10 @@ Orquestração de workflows duráveis com retries e estado.
 - Dramatiq
 - Apache Airflow
 - Prefect
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/temporalio/temporal
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[temporal_technologies|Temporal Technologies]]
 - **Categorias:** [[filas_jobs_background|Filas e jobs em background]], [[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

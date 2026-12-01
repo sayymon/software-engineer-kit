@@ -45,7 +45,7 @@ tags:
   - mensageria-streaming
 ---
 # NATS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://nats.io
@@ -54,23 +54,23 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial e página oficial About lidos em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/nats-io/nats-server
-## 📝 Descrição
+## Descrição
 Infraestrutura open source de conectividade e dados para sistemas distribuídos, da nuvem à borda: mensageria pub/sub e request/reply, streaming persistente com JetStream, key-value e descoberta de serviços em um único binário sem dependências externas, com milhões de mensagens por segundo, latências sub-milissegundo e uso típico de menos de 20 MB de RAM. Projeto graduado da Cloud Native Computing Foundation, com clientes oficiais para mais de 10 linguagens e 30+ mantidos pela comunidade (site oficial lido em 2026-11-27).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa mais barata em [[mensageria_streaming|Mensageria e streaming]].
 - Mensageria leve na borda, em clusters e entre nuvens: leaf nodes e superclusters estendem a topologia sem downtime nem redesign.
 - Conectar serviços, dispositivos e agentes de IA no mesmo sistema, com contas isolando tenants.
 ### Quando NÃO utilizar
 - Quando o cenário é streaming pesado com retenção longa e ecossistema de conectores: [[apache_kafka|Apache Kafka]] é o padrão de mercado para pipelines de eventos em larga escala.
 - Quando basta uma fila gerenciada simples em nuvem, sem operar infraestrutura: [[amazon_sqs|Amazon SQS]] resolve direto no provedor.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[apache_kafka|Apache Kafka]]
 - [[rabbitmq|RabbitMQ]]
 - [[amazon_sqs|Amazon SQS]]
@@ -79,10 +79,10 @@ Infraestrutura open source de conectividade e dados para sistemas distribuídos,
 - Redpanda
 - Google Pub/Sub
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial e página oficial About lidos em 2026-11-27)
 - **Fonte:** https://github.com/nats-io/nats-server
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Casos de uso:** [[arquitetura_e_system_design|Arquitetura e system design]]

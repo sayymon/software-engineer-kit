@@ -36,7 +36,7 @@ tags:
   - wiki-base-conhecimento
 ---
 # Confluence (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[atlassian|Atlassian]]
 - **Website:** https://www.atlassian.com/software/confluence
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.atlassian.com/software/confluence/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Wiki corporativa integrada ao Jira.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[bookstack|BookStack]]
 - Outline
 - Docmost
@@ -68,10 +68,10 @@ Wiki corporativa integrada ao Jira.
 - Coda
 - Guru
 - Microsoft SharePoint
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.atlassian.com/software/confluence/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[atlassian|Atlassian]]
 - **Categorias:** [[wiki_base_conhecimento|Wiki e base de conhecimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

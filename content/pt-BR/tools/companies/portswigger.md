@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # PortSwigger
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Burp Suite.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

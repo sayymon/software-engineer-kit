@@ -194,40 +194,40 @@ tags:
   - ia
 ---
 # Gestão de redes sociais
-## 📝 Descrição
+## Descrição
 Planejar, produzir, publicar e acompanhar conteúdo em várias redes com apoio de IA.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Perfil pessoal ou de marca com rotina semanal
 - Agência com vários clientes
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[geracao_de_imagem|Geração de imagem]] - Criação e edição de imagens a partir de prompts e referências.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
-## ✅ Recomendações
+## Recomendações
 - [[gemini|Gemini]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[grok|Grok]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[perplexity|Perplexity]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[canva|Canva]] - Faixa custo-benefício em [[edicao_imagem|Edição de imagem]].
 - [[n8n|n8n]] - Faixa custo-benefício em [[automacao_nocode|Automação e no-code]].
-## 🧬 Variações
+## Variações
 - **Calendário editorial** (`calendario-editorial`): Pauta mensal por rede com temas, formatos e datas. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Rotina de gestão: Planejamento mensal; Entregável: Pauta com temas, formatos e datas por rede.
 - **Posts e carrosséis** (`posts-carrossel`): Artes e carrosséis com identidade visual consistente. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[gimp|GIMP]], Krita, Photopea. Custo-benefício: [[canva|Canva]], Adobe Firefly, remove.bg. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], Topaz Photo, Magnific. Por que difere do caso: Muda a Rotina de gestão para produção visual: exige editor de imagem e identidade consistente. Parâmetros: Rotina de gestão: Produção visual; Entregável: Artes e carrosséis com identidade consistente; Plataforma de distribuição: Instagram e LinkedIn.
 - **Agendamento e publicação** (`agendamento-publicacao`): Fluxo que agenda e publica posts em várias redes. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda a Rotina de gestão para publicação automatizada: a escolha vem de integrações com as redes. Parâmetros: Rotina de gestão: Publicação; Entregável: Fluxo que agenda e publica em várias redes; Ambiente de execução: Fluxo automatizado na nuvem ou self-hosted.
 - **Moderação e respostas** (`moderacao-respostas`): Triagem de comentários e mensagens com respostas sugeridas. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[tool_use_funcionalidade|Tool use]]. Mais barata: [[chatwoot|Chatwoot]], Zammad, FreeScout. Custo-benefício: [[freshdesk|Freshdesk]], Help Scout, Crisp. Qualidade máxima: [[zendesk|Zendesk]], Intercom, ServiceNow. Por que difere do caso: Muda a Rotina de gestão para atendimento: o volume de comentários pede caixa de entrada unificada. Parâmetros: Rotina de gestão: Atendimento diário; Entregável: Triagem de comentários e respostas sugeridas.
 - **Análise de desempenho** (`analise-desempenho`): Leitura de alcance e engajamento por post com recomendações. Funcionalidades: [[raciocinio|Raciocínio]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[umami|Umami]], Plausible, Matomo. Custo-benefício: [[posthog|PostHog]], Google Analytics, Fathom Analytics. Qualidade máxima: [[amplitude|Amplitude]], Mixpanel, Heap. Por que difere do caso: Muda a Rotina de gestão para revisão de métricas: pede ferramentas de análise de produto e web. Parâmetros: Rotina de gestão: Revisão semanal; Entregável: Leitura de alcance e engajamento com recomendações; Métrica principal: Engajamento por post.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. O volume de posts por mês multiplica o gasto, então custo por publicação decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[criacao_de_conteudo|Criação de conteúdo]]

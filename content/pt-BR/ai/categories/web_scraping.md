@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Ferramentas de web scraping
-## 📝 Descrição
+## Descrição
 Ferramentas que coletam e estruturam conteúdo da web para uso por modelos e pipelines.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Conversão de páginas em markdown ou JSON
 - Rastreamento de sites e extração com esquema
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Crawl4AI, Scrapy, [[playwright|Playwright]]
 - **Melhor custo-benefício:** [[firecrawl|Firecrawl]], Apify, Jina Reader
 - **Qualidade máxima:** Bright Data, Zyte API, Browserbase
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

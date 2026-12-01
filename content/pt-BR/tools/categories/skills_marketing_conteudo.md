@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de marketing e conteúdo
-## 📝 Descrição
+## Descrição
 Skills para agentes ajudarem em SEO, copywriting, conteúdo, e-commerce e pesquisa de redes sociais.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: marketing-agencias.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[marketing_skills|Marketing Skills]], SEO Skills, Claude Blog
 - **Melhor custo-benefício:** [[aaron_marketing_skills|Aaron Marketing Skills]], Wondel.ai Skills, Kostja94 Marketing Skills
 - **Qualidade máxima:** [[claude_skills_library|Claude Skills Library]], eCommerce Skills, Social Media Research Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

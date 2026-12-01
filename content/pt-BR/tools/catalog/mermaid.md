@@ -44,7 +44,7 @@ tags:
   - documentacao-diagramas
 ---
 # Mermaid
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[mermaid_comunidade|Mermaid (comunidade)]]
 - **Website:** https://mermaid.js.org
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mermaid-js/mermaid
-## 📝 Descrição
+## Descrição
 Diagramas como código em Markdown, renderizados no GitHub e no Obsidian.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[documentacao_diagramas|Documentação e diagramas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Docusaurus
 - MkDocs
 - [[obsidian|Obsidian (ferramenta)]]
@@ -76,10 +76,10 @@ Diagramas como código em Markdown, renderizados no GitHub e no Obsidian.
 - [[lucidchart|Lucidchart]]
 - Miro
 - Whimsical
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/mermaid-js/mermaid
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mermaid_comunidade|Mermaid (comunidade)]]
 - **Categorias:** [[documentacao_diagramas|Documentação e diagramas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

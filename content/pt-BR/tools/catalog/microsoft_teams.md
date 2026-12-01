@@ -40,7 +40,7 @@ tags:
   - comunicacao-equipe
 ---
 # Microsoft Teams
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, APLICATIVO
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://www.microsoft.com/microsoft-teams
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.microsoft.com/microsoft-teams/compare-microsoft-teams-business-options)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Chat, reuniões e arquivos integrados ao Microsoft 365.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[comunicacao_equipe|Comunicação de equipe]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux, android, ios
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mattermost|Mattermost]]
 - Zulip
 - Rocket.Chat
@@ -72,10 +72,10 @@ Chat, reuniões e arquivos integrados ao Microsoft 365.
 - Zoom Workplace
 - Google Workspace
 - Cisco Webex
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.microsoft.com/microsoft-teams/compare-microsoft-teams-business-options)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[comunicacao_equipe|Comunicação de equipe]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

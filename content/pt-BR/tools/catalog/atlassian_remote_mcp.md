@@ -39,7 +39,7 @@ tags:
   - mcp-produtividade-documentos
 ---
 # Atlassian Remote MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[atlassian|Atlassian]]
 - **Website:** https://www.atlassian.com/platform/remote-mcp-server
@@ -48,23 +48,23 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.atlassian.com/platform/remote-mcp-server)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Servidor MCP remoto para Jira, Confluence e Compass.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_produtividade_documentos|MCP de produtividade e documentos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - exige autenticação OAuth ou token da ferramenta de destino
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mcp_fetch|MCP Fetch]]
 - MarkItDown MCP
 - MCP Time
@@ -73,10 +73,10 @@ Servidor MCP remoto para Jira, Confluence e Compass.
 - Linear MCP
 - Google Workspace MCP
 - Microsoft 365 MCP
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.atlassian.com/platform/remote-mcp-server)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[atlassian|Atlassian]]
 - **Categorias:** [[mcp_produtividade_documentos|MCP de produtividade e documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -66,7 +66,7 @@ tags:
 ---
 # GNU General Public License v2.0
 ## Em resumo
-A GPL-2.0 é o copyleft forte da era pré-patentes: quem distribui deve oferecer o código-fonte completo sob os mesmos termos, e nenhuma concessão explícita de patentes é feita — o texto completo foi lido na lista SPDX em 2026-11-27.
+A GPL-2.0 é o copyleft forte da era pré-patentes: quem distribui deve oferecer o código-fonte completo sob os mesmos termos, e nenhuma concessão explícita de patentes é feita; o texto completo foi lido na lista SPDX em 2026-11-27.
 
 ## Como aplicar
 Copie o texto oficial para `LICENSE`, preencha o titular e registre `GPL-2.0-only` (ou `GPL-2.0-or-later` quando o aviso declarar any later version) nos metadados; o aviso de cada arquivo deve citar a FSF e a versão 2.

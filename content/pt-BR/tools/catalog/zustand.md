@@ -39,7 +39,7 @@ tags:
   - estado-dados-cliente
 ---
 # Zustand
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[zustand_comunidade|Zustand (comunidade)]]
 - **Website:** https://zustand-demo.pmnd.rs
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pmndrs/zustand
-## 📝 Descrição
+## Descrição
 Estado global minimalista para React.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[estado_dados_cliente|Estado e dados no cliente]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Jotai
 - Valtio
 - [[tanstack_query|TanStack Query]]
@@ -71,10 +71,10 @@ Estado global minimalista para React.
 - [[rxjs|RxJS]]
 - MobX
 - Apollo Client
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/pmndrs/zustand
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[zustand_comunidade|Zustand (comunidade)]]
 - **Categorias:** [[estado_dados_cliente|Estado e dados no cliente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

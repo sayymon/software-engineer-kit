@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # MCP de produtividade e documentos
-## 📝 Descrição
+## Descrição
 Servidores MCP para Notion, Slack, Linear, Atlassian e Google Workspace.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Servidores MCP.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mcp_fetch|MCP Fetch]], MarkItDown MCP, MCP Time
 - **Melhor custo-benefício:** [[notion_mcp|Notion MCP]], Slack MCP Server, Linear MCP
 - **Qualidade máxima:** [[atlassian_remote_mcp|Atlassian Remote MCP]], Google Workspace MCP, Microsoft 365 MCP
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

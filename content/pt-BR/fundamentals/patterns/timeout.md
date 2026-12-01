@@ -83,11 +83,11 @@ Define tempo maximo de espera por uma resposta antes de considerar a operacao co
 - [[retry_backoff_exponencial|Retry]]
 - [[circuit_breaker|Circuit Breaker]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

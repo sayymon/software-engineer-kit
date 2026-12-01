@@ -41,7 +41,7 @@ tags:
   - erp
 ---
 # Omie
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[omie_experience|Omie Experience]]
 - **Website:** https://www.omie.com.br
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.omie.com.br/precos/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 ERP em nuvem brasileiro para pequenas e médias empresas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[erp|ERP]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** pequena, media
 - **Segmentos:** geral, servicos-profissionais, varejo-ecommerce
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[odoo_community|Odoo Community]]
 - ERPNext
 - Dolibarr
@@ -73,10 +73,10 @@ ERP em nuvem brasileiro para pequenas e médias empresas.
 - [[sap_s_4hana|SAP S-4HANA]]
 - Oracle NetSuite
 - TOTVS Protheus
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.omie.com.br/precos/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[omie_experience|Omie Experience]]
 - **Categorias:** [[erp|ERP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

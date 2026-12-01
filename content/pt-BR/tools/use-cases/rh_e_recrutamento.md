@@ -183,39 +183,39 @@ tags:
   - ferramenta
 ---
 # RH e recrutamento
-## 📝 Descrição
+## Descrição
 Recrutar, integrar e administrar pessoas com triagem e folha.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Contratação em volume
 - Gestão de pessoas em PME
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[human_in_the_loop_funcionalidade|Human in the loop]] - Pontos de aprovação ou correção humana dentro de um fluxo automatizado.
 - [[transcricao_de_audio|Transcrição de áudio]] - Conversão de fala em texto, com tempo e identificação de falantes quando disponível.
-## ✅ Recomendações
+## Recomendações
 - [[gusto|Gusto]] - Faixa custo-benefício em [[rh_folha|RH e folha]].
 - [[otter_ai|Otter.ai]] - Faixa custo-benefício em [[reunioes_transcricao|Reuniões e transcrição]].
 - [[notion|Notion]] - Faixa custo-benefício em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - [[slack|Slack]] - Faixa custo-benefício em [[comunicacao_equipe|Comunicação de equipe]].
 - [[workday_hcm|Workday HCM]] - Faixa qualidade máxima em [[rh_folha|RH e folha]].
-## 🧬 Variações
+## Variações
 - **Triagem de currículos** (`rh-triagem-curriculos`): Resumo e aderência à vaga com revisão humana. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[human_in_the_loop_funcionalidade|Human in the loop]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Empresa em crescimento; Regulação aplicável: LGPD e legislação antidiscriminatória (não verificado); Volume típico: Centenas de currículos por vaga.
 - **Entrevistas e transcrição** (`rh-entrevistas-transcricao`): Registro e síntese de entrevistas. Funcionalidades: [[transcricao_de_audio|Transcrição de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[whisper|Whisper]], Fathom (reuniões), tl;dv. Custo-benefício: [[otter_ai|Otter.ai]], Fireflies.ai, Read AI. Qualidade máxima: [[granola|Granola]], Avoma, Rev. Por que difere do caso: Muda Volume típico para dezenas de entrevistas por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de recrutamento; Regulação aplicável: LGPD para gravações (não verificado); Volume típico: Dezenas de entrevistas por semana.
 - **Folha e ponto** (`rh-folha-ponto`): Cálculo, benefícios e obrigações. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pequena e média empresa; Regulação aplicável: CLT e obrigações trabalhistas (não verificado); Volume típico: Dezenas a centenas de colaboradores.
 - **Integração de novos colaboradores** (`rh-onboarding`): Trilhas e documentos de entrada. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[bookstack|BookStack]], Outline, Docmost. Custo-benefício: [[notion|Notion]], Slite, Coda. Qualidade máxima: [[confluence|Confluence (ferramenta)]], Guru, Microsoft SharePoint. Por que difere do caso: Muda Volume típico para dezenas de admissões por trimestre: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa com muitas admissões; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de admissões por trimestre.
 - **Comunicação interna** (`rh-comunicacao-interna`): Comunicados e canais de equipe. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[mattermost|Mattermost]], Zulip, Rocket.Chat. Custo-benefício: [[slack|Slack]], Discord, Zoom Workplace. Qualidade máxima: [[microsoft_teams|Microsoft Teams]], Google Workspace, Cisco Webex. Por que difere do caso: Muda Volume típico para centenas de mensagens por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa de qualquer porte; Regulação aplicável: Nenhuma específica; Volume típico: Centenas de mensagens por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[orangehrm|OrangeHRM]], Frappe HR, Jorani
 - **Custo-benefício:** [[gusto|Gusto]], Factorial, Deel
 - **Qualidade máxima:** [[workday_hcm|Workday HCM]], SAP SuccessFactors, ADP
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Dados de candidatos e funcionários são pessoais e a LGPD pede cuidado no tratamento.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[negocio_e_operacao|Negócio e operação]]

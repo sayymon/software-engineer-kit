@@ -42,7 +42,7 @@ tags:
   - wiki-base-conhecimento
 ---
 # BookStack
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[bookstack_comunidade|BookStack (comunidade)]]
 - **Website:** https://www.bookstackapp.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/BookStackApp/BookStack
-## 📝 Descrição
+## Descrição
 Wiki open source organizada em livros, capítulos e páginas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** php
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Outline
 - Docmost
 - [[notion|Notion]]
@@ -74,10 +74,10 @@ Wiki open source organizada em livros, capítulos e páginas.
 - [[confluence|Confluence (ferramenta)]]
 - Guru
 - Microsoft SharePoint
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/BookStackApp/BookStack
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bookstack_comunidade|BookStack (comunidade)]]
 - **Categorias:** [[wiki_base_conhecimento|Wiki e base de conhecimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

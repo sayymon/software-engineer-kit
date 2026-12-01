@@ -37,7 +37,7 @@ tags:
   - listas-curadas-awesome
 ---
 # Awesome MCP Servers
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[awesome_mcp_servers_comunidade|Awesome MCP Servers (comunidade)]]
 - **Website:** https://github.com/punkpeye/awesome-mcp-servers
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/punkpeye/awesome-mcp-servers
-## 📝 Descrição
+## Descrição
 Lista de servidores MCP por categoria.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[listas_curadas_awesome|Listas curadas (awesome)]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[awesome|Awesome]]
 - Free Programming Books
 - Public APIs
@@ -69,10 +69,10 @@ Lista de servidores MCP por categoria.
 - Awesome Node.js
 - Awesome LLM Apps
 - Awesome Cheatsheets
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/punkpeye/awesome-mcp-servers
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[awesome_mcp_servers_comunidade|Awesome MCP Servers (comunidade)]]
 - **Categorias:** [[listas_curadas_awesome|Listas curadas (awesome)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

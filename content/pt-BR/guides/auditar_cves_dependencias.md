@@ -270,14 +270,14 @@ tags:
 - seguranca
 ---
 # Como auditar CVEs das dependências
-## 🎯 Objetivo
+## Objetivo
 `= this.objetivo`
 
 Resumo: `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## 🔀 Diagrama de decisão
-## 📚 Casos de estudo
+## Diagrama de decisão
+## Casos de estudo
 Exemplos históricos, não um boletim. Fontes vivas: [NVD](https://nvd.nist.gov) e [OSV](https://osv.dev). Versões conferidas em 2026-11-30.
 
 | Caso | Classe | Afetado | Correção |
@@ -288,7 +288,7 @@ Exemplos históricos, não um boletim. Fontes vivas: [NVD](https://nvd.nist.gov)
 | [CVE-2024-3094](https://nvd.nist.gov/vuln/detail/CVE-2024-3094) xz | [[supply_chain_compromise|cadeia de suprimentos]] | código malicioso nos pacotes de origem a partir de 5.6.0 | voltar a uma versão não comprometida, conforme o aviso da distribuição |
 | [GHSA-mh6f-8j2x-4483](https://osv.dev/vulnerability/GHSA-mh6f-8j2x-4483) event-stream | cadeia de suprimentos | event-stream a partir de 3.3.6 e flatmap-stream | event-stream 4.0.0 |
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Proteção no ciclo:** [[proteger_codigo_dependencias_segredos|Proteger código, dependências e segredos]]
 - **Fluxo:** [[seguranca|Segurança]], com as técnicas [[tec_cvss|CVSS]] e [[tec_patch_virtual|patch virtual]]
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]] e [[hub_seguranca|Mapa de Segurança]]

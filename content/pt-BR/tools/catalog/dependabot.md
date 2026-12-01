@@ -40,19 +40,19 @@ tags:
 - seguranca
 ---
 # Dependabot
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/dependabot/dependabot-core
 - **Preço (USD):** gratuito; MIT (núcleo), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Alertas e pedidos de atualização de dependências.
-## 🛡️ Contramedida
+## Contramedida
 Priorize os achados por severidade e explorabilidade.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
 - [[supply_chain_compromise|Comprometimento de supply chain]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

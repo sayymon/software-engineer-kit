@@ -41,7 +41,7 @@ tags:
   - infraestrutura-como-codigo
 ---
 # OpenTofu
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, PLATAFORMA
 - **Empresa/Fabricante:** [[linux_foundation|Linux Foundation]]
 - **Website:** https://opentofu.org
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/opentofu/opentofu
-## 📝 Descrição
+## Descrição
 Fork open source do Terraform mantido pela Linux Foundation.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[infraestrutura_como_codigo|Infraestrutura como código]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Ansible
 - Terragrunt
 - [[terraform|Terraform]]
@@ -73,10 +73,10 @@ Fork open source do Terraform mantido pela Linux Foundation.
 - [[hcp_terraform|HCP Terraform]]
 - Spacelift
 - env0
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/opentofu/opentofu
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[linux_foundation|Linux Foundation]]
 - **Categorias:** [[infraestrutura_como_codigo|Infraestrutura como código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

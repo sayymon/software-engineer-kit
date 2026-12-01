@@ -39,7 +39,7 @@ tags:
   - skills-codigo-revisao
 ---
 # Awesome Copilot
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/github/awesome-copilot
@@ -48,22 +48,22 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/github/awesome-copilot
-## 📝 Descrição
+## Descrição
 Instruções, prompts e agentes da comunidade para GitHub Copilot.
 Vale como fonte de instruções e agentes para adaptar ao seu repositório. Leia cada item antes de instalar. Nenhuma skill desta coleção foi catalogada ainda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_codigo_revisao|Skills de código e revisão]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[superpowers|Superpowers]]
 - wshobson-agents
 - Claude Code Templates
@@ -72,10 +72,10 @@ Vale como fonte de instruções e agentes para adaptar ao seu repositório. Leia
 - [[anthropic_skills|Anthropic Skills]]
 - OpenAI Skills
 - Vercel Agent Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/github/awesome-copilot
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[skills_codigo_revisao|Skills de código e revisão]], [[colecoes_registros_skills|Coleções e registros de skills]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

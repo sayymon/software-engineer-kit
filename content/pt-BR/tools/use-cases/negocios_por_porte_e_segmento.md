@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Negócios por porte e segmento
-## 📝 Descrição
+## Descrição
 Pilhas de ferramentas por porte (pequena, média, grande) e por segmento de mercado.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

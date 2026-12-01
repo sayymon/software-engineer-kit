@@ -42,7 +42,7 @@ tags:
   - observabilidade-apm
 ---
 # Prometheus
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://prometheus.io
@@ -51,23 +51,23 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/prometheus/prometheus
-## 📝 Descrição
+## Descrição
 Sistema open-source de monitoramento e alertas: coleta métricas de séries temporais dos serviços por HTTP pull, armazena em banco local e consulta com PromQL. Projeto hospedado na Cloud Native Computing Foundation.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa mais barata em [[observabilidade_apm|Observabilidade e APM]]; também consta nos essenciais da categoria.
 - Métricas e alertas self-hosted sem custo de licença, com o modelo pull do ecossistema cloud native.
 - Fonte de dados de métricas para dashboards da família Grafana.
 ### Quando NÃO utilizar
 - Quando precisa de logs e traces além de métricas: [[opentelemetry|OpenTelemetry]] cobre a instrumentação; SigNoz junta os três sinais em um produto só.
 - Quando quer plataforma SaaS gerenciada com suporte dedicado: [[grafana_cloud|Grafana Cloud]] ou [[datadog|Datadog]].
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - foco em métricas de séries temporais e alertas; logs e traces ficam para as outras ferramentas da categoria
-## 🆚 Alternativas
+## Alternativas
 - [[opentelemetry|OpenTelemetry]]
 - SigNoz
 - [[grafana_cloud|Grafana Cloud]]
@@ -76,12 +76,12 @@ Sistema open-source de monitoramento e alertas: coleta métricas de séries temp
 - [[datadog|Datadog]]
 - [[new_relic|New Relic (ferramenta)]]
 - Dynatrace
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/prometheus/prometheus
-## 📚 Documentação
+## Documentação
 - https://prometheus.io/docs/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[observabilidade_apm|Observabilidade e APM]]
 - **Casos de uso:** [[resposta_a_incidentes|Resposta a incidentes]]

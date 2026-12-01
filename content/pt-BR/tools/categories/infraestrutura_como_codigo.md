@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Infraestrutura como código
-## 📝 Descrição
+## Descrição
 Descrever e provisionar infraestrutura por código versionado.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[opentofu|OpenTofu]], Ansible, Terragrunt
 - **Melhor custo-benefício:** [[terraform|Terraform]], Pulumi, AWS CDK
 - **Qualidade máxima:** [[hcp_terraform|HCP Terraform]], Spacelift, env0
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

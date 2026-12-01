@@ -45,7 +45,7 @@ tags:
   - traducao-idiomas
 ---
 # DeepL
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, APLICATIVO
 - **Empresa/Fabricante:** [[deepl_se|DeepL SE]]
 - **Website:** https://www.deepl.com
@@ -54,22 +54,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.deepl.com/pro)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Tradução de alta qualidade para textos e documentos, com API.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[traducao_idiomas|Tradução e idiomas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, android, ios, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Qualidade varia por par de idiomas, revise traduções de contratos e textos técnicos
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[libretranslate|LibreTranslate]]
 - Google Tradutor
 - Argos Translate
@@ -78,10 +78,10 @@ Tradução de alta qualidade para textos e documentos, com API.
 - [[chatgpt|ChatGPT]]
 - [[claude|Claude AI]]
 - Lokalise
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.deepl.com/pro)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[deepl_se|DeepL SE]]
 - **Categorias:** [[traducao_idiomas|Tradução e idiomas]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

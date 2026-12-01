@@ -42,7 +42,7 @@ tags:
   - build
 ---
 # Gradle
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[gradle_inc|Gradle Inc]]
 - **Website:** https://gradle.org/
@@ -51,30 +51,30 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/gradle/gradle
-## 📝 Descrição
+## Descrição
 Ferramenta de build para JVM e Android com builds incrementais, cache e scripts em Kotlin ou Groovy.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Projetos Java, Kotlin e Android com builds grandes.
 - Monorepos JVM que se beneficiam de cache incremental.
 ### Quando NÃO utilizar
 - Projetos pequenos que seguem convenções Maven simples.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Develocity (cache remoto e scans) é produto pago separado (preço não verificado)
-## 🆚 Alternativas
+## Alternativas
 - Apache Maven
 - Bazel
 - Nx
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Fonte:** https://github.com/gradle/gradle
-## 📚 Documentação
+## Documentação
 - https://docs.gradle.org/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[gradle_inc|Gradle Inc]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]
 - **Casos de uso:** [[pipelines_de_ci_e_cd|Pipelines de CI e CD]], [[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]

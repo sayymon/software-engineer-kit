@@ -58,7 +58,7 @@ tags:
 ---
 # Stable Diffusion
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Modelo de geração de imagem com pesos abertos
 - **Empresa/Fabricante:** [[stability_ai|Stability AI]]
 - **Website:** https://stability.ai
@@ -68,10 +68,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://stability.ai/license e https://platform.stability.ai/pricing
 
-## 📝 Descrição
+## Descrição
 Família de modelos de geração de imagem com pesos abertos. Os pesos podem ser baixados e executados localmente ou acessados pela API da Stability AI. Interfaces populares da comunidade (AUTOMATIC1111, ComfyUI) facilitam o uso local, com controle fino via LoRAs, ControlNet e fine-tuning.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Gerar imagens a partir de texto com total controle do pipeline, rodando local ou via API, com liberdade para customizar e fazer fine-tuning.
 
 ### Casos de Uso
@@ -80,7 +80,7 @@ Gerar imagens a partir de texto com total controle do pipeline, rodando local ou
 3. Fine-tuning para estilos ou marcas específicas
 4. Integração da geração de imagem em produtos próprios
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando quer rodar geração de imagem local e offline
 - Quando precisa de controle fino do pipeline (ControlNet, LoRA, inpainting)
 - Quando quer uso comercial sem custo de assinatura (abaixo de $1M de receita)
@@ -92,25 +92,25 @@ Gerar imagens a partir de texto com total controle do pipeline, rodando local ou
 - Quando a empresa tem receita acima de $1M e não quer licença enterprise
 - Quando precisa de resultado rápido sem curva técnica
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[geracao_imagem|Ferramentas de geração de imagem]]
 - **Funcionalidades:** [[geracao_de_imagem|Geração de imagem]]
 - **Casos de uso mapeados:** [[criacao_de_imagens|Criação de imagens]], [[geracao_de_conteudo|Geração de conteúdo]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, python, api, self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos e difusores), interfaces da comunidade (AUTOMATIC1111, ComfyUI)
 - **Requisitos:** GPU com VRAM adequada para rodar local; ou chave de API da Stability AI
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites práticos de VRAM local ou de créditos na API.
 - **Residência de dados / privacidade:** total quando roda local; na nuvem depende do provider.
 - **Offline:** sim (execução local).
 - **ToS / licença:** Stability AI Community License, uso comercial livre para receita anual abaixo de $1M; acima disso, licença enterprise.
 - **Outras restrições:** responsabilidade sobre o conteúdo gerado regida pelo ToS.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Uso Básico (Python, difusores)
 ```python
@@ -123,7 +123,7 @@ image = pipe("uma cidade futurista ao entardecer").images[0]
 image.save("saida.png")
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[midjourney|Midjourney]] - melhor estética pronta, sem rodar local
 - [[runway|Runway]] - foco em vídeo, também gera imagem
 - [[gemini|Gemini]] e [[chatgpt|ChatGPT]] - geração de imagem integrada ao chat
@@ -139,7 +139,7 @@ image.save("saida.png")
 - Estética padrão abaixo de [[midjourney|Midjourney]] sem ajustes
 - Qualidade depende de modelo, prompt e configuração
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Pesos abertos:** gratuitos para baixar e rodar local
@@ -148,7 +148,7 @@ image.save("saida.png")
 - **API (pay-per-use):** por crédito (1 crédito = $0.01); Core cerca de $0.03/imagem, Ultra cerca de $0.08/imagem
 - **Fonte:** https://stability.ai/license e https://platform.stability.ai/pricing (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[stability_ai|Stability AI]]
 - **Usado em:** Geração local, pipelines customizados, fine-tuning

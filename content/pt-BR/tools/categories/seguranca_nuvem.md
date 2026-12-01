@@ -17,7 +17,7 @@ tags:
   - ferramenta
 ---
 # Segurança de nuvem
-## 📝 Descrição
+## Descrição
 Serviços de provedores de nuvem para identidade, chaves, proteção de borda, detecção e auditoria.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

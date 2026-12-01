@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Armazenamento de objetos e CDN
-## 📝 Descrição
+## Descrição
 Armazenamento de arquivos por API e distribuição de conteúdo em rede global.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[cloudflare_r2|Cloudflare R2]], Backblaze B2, MinIO
 - **Melhor custo-benefício:** [[amazon_s3|Amazon S3 (ferramenta)]], Bunny.net, Wasabi
 - **Qualidade máxima:** [[amazon_cloudfront|Amazon CloudFront]], Akamai CDN, Fastly CDN
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

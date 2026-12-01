@@ -38,7 +38,7 @@ tags:
   - skills-pesquisa-conhecimento
 ---
 # Academic Research Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[academic_research_skills_comunidade|Academic Research Skills (comunidade)]]
 - **Website:** https://github.com/Imbad0202/academic-research-skills
@@ -47,22 +47,22 @@ tags:
 - **Preço (USD):** Gratuito para obter (repositório público no GitHub, lido em 2026-11-22); o GitHub não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/Imbad0202/academic-research-skills
-## 📝 Descrição
+## Descrição
 Fluxo de pesquisa acadêmica para agentes: pesquisar, escrever, revisar e finalizar.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** pesquisa-conhecimento, educacao
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
-## 🆚 Alternativas
+## Alternativas
 - [[k_dense_scientific_writer|K-Dense Scientific Writer]]
 - NotebookLM Py
 - GPT Researcher
@@ -71,10 +71,10 @@ Fluxo de pesquisa acadêmica para agentes: pesquisar, escrever, revisar e finali
 - Bright Data Skills
 - Anthropic Financial Services
 - Parallel Agent Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito para obter (repositório público no GitHub, lido em 2026-11-22); o GitHub não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
 - **Fonte:** https://github.com/Imbad0202/academic-research-skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[academic_research_skills_comunidade|Academic Research Skills (comunidade)]]
 - **Categorias:** [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

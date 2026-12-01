@@ -39,7 +39,7 @@ tags:
   - testes-qa
 ---
 # BrowserStack
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, SAAS
 - **Empresa/Fabricante:** [[browserstack_inc|BrowserStack Inc]]
 - **Website:** https://www.browserstack.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 12.5 por mês (a partir de) (plano Live, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.browserstack.com/pricing
-## 📝 Descrição
+## Descrição
 Testes em milhares de dispositivos e navegadores reais na nuvem.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[testes_qa|Testes e QA]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[playwright|Playwright]]
 - Selenium
 - Grafana k6
@@ -71,10 +71,10 @@ Testes em milhares de dispositivos e navegadores reais na nuvem.
 - Locust
 - Applitools
 - mabl
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 12.5 por mês (a partir de) (plano Live, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.browserstack.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[browserstack_inc|BrowserStack Inc]]
 - **Categorias:** [[testes_qa|Testes e QA]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

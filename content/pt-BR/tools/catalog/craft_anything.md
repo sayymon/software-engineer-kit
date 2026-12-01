@@ -50,29 +50,29 @@ tags:
   - engenharia-reversa
 ---
 # Craft Anything
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[storytold|Storytold (ArtCraft)]]
 - **Website:** https://github.com/storytold/craft-anything
 - **Repositório oficial:** https://github.com/storytold/craft-anything
 - **Preço (USD):** gratuito, MIT ou Apache-2.0 (README; a API do GitHub informa só Apache-2.0), lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Estuda um site, aplicativo ou jogo, aciona um agente de código para construir um projeto novo e compara o resultado com o original. O modo Clean room (padrão) trabalha só com o que se vê de fora; o modo Deep libera as ferramentas que olham o interior do alvo.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Reconstruir em projeto próprio uma interface ou um comportamento observável, com direito de fazê-lo.
 - Comparar uma reimplementação com o original.
 ### Quando NÃO utilizar
 - Quando for preciso uma ferramenta estável: o projeto se declara em alfa inicial.
 - Quando marca, arte ou conteúdo do original não puderem ser reproduzidos.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - alfa inicial
 - o modo Clean room não é um sandbox do sistema operacional
 - o agente de código roda com as suas permissões
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[rea|REA]]
 - [[ghidra|Ghidra]]
 - [[jadx|jadx]]
 - [[frida|Frida]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

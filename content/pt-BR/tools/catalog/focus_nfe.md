@@ -37,7 +37,7 @@ tags:
   - fiscal-contabilidade-brasil
 ---
 # Focus NFe
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SITE
 - **Empresa/Fabricante:** [[focus_nfe_empresa|Focus NFe (empresa)]]
 - **Website:** https://focusnfe.com.br
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://focusnfe.com.br/precos/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 API de emissão de NF-e, NFC-e e NFS-e para sistemas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api
 - **Linguagens:** agnostica
 - **Porte:** pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[portal_do_empreendedor_mei|Portal do Empreendedor MEI]]
 - Emissor Nacional de NFS-e
 - Centro Virtual de Atendimento e-CAC
@@ -69,10 +69,10 @@ API de emissão de NF-e, NFC-e e NFS-e para sistemas.
 - [[enotas|eNotas (ferramenta)]]
 - Arquivei
 - Sovos Brasil
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://focusnfe.com.br/precos/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[focus_nfe_empresa|Focus NFe (empresa)]]
 - **Categorias:** [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

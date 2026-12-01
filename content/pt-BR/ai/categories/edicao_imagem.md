@@ -27,14 +27,14 @@ tags:
   - ia
 ---
 # Edição de imagem
-## 📝 Descrição
+## Descrição
 Editores de imagem para retoque, remoção de fundo, ampliação e edição com IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Criação e mídia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[gimp|GIMP]], Krita, Photopea
 - **Melhor custo-benefício:** [[canva|Canva]], Adobe Firefly, remove.bg
 - **Qualidade máxima:** [[adobe_photoshop|Adobe Photoshop]], Topaz Photo, Magnific
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

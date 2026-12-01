@@ -26,14 +26,14 @@ tags:
   - ferramenta
 ---
 # Logs estruturados
-## 📝 Descrição
+## Descrição
 Bibliotecas de log estruturado por linguagem: eventos como dados, prontos para busca e correlação.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada linguagem tem sua biblioteca; use o filtro Linguagem. Plataformas de agregação e observabilidade ficam em Observabilidade e APM.
 - A faixa de qualidade máxima fica vazia: todas as opções são gratuitas e a escolha é pela linguagem, não pela faixa.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[structlog|structlog]], [[pino|pino]], [[zap|zap]]
 - **Melhor custo-benefício:** [[logback|Logback]], [[serilog|Serilog]], [[tracing_rust|tracing]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

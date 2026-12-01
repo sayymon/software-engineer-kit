@@ -40,7 +40,7 @@ tags:
   - warehouse-lakehouse
 ---
 # Google BigQuery
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://cloud.google.com/bigquery
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://cloud.google.com/bigquery/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Data warehouse serverless do Google Cloud, com camada gratuita mensal.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[clickhouse|ClickHouse]]
 - DuckDB
 - Trino
@@ -72,10 +72,10 @@ Data warehouse serverless do Google Cloud, com camada gratuita mensal.
 - [[snowflake|Snowflake]]
 - Databricks
 - [[amazon_redshift|Amazon Redshift (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://cloud.google.com/bigquery/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]]
 - **Nota anterior:** BigQuery

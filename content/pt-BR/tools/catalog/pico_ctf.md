@@ -37,19 +37,19 @@ tags:
 - seguranca
 ---
 # picoCTF
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[pico_ctf_mantenedores|picoCTF (mantenedores)]]
 - **Website:** https://picoctf.org
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Competição e prática de CTF para aprendizado.
-## 🛡️ Contramedida
+## Contramedida
 Pratique só nos ambientes da competição.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
 - [[analise_estatica|Análise estática de artefatos]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[labs_ctf|Laboratórios e CTF]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -30,14 +30,14 @@ tags:
   - ia
 ---
 # Orquestração de LLM
-## 📝 Descrição
+## Descrição
 Camadas que encadeiam chamadas de modelo, ferramentas e dados em fluxos reproduzíveis.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grafos ou cadeias com passos, ramificações e retentativas
 - Integração com vector stores, APIs e observabilidade
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[langchain|LangChain]], LiteLLM, Haystack
 - **Melhor custo-benefício:** [[llamaindex|LlamaIndex]], DSPy, Portkey
 - **Qualidade máxima:** [[langgraph|LangGraph]], Semantic Kernel, Vercel AI SDK
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -39,7 +39,7 @@ tags:
   - controle-versao-colaboracao
 ---
 # Forgejo
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[codeberg_e_v|Codeberg e.V.]]
 - **Website:** https://forgejo.org
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE
-## 📝 Descrição
+## Descrição
 Forja Git self-hosted leve, fork comunitário do Gitea.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[controle_versao_colaboracao|Controle de versão e colaboração]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Gitea
 - Codeberg
 - [[github|GitHub (ferramenta)]]
@@ -71,10 +71,10 @@ Forja Git self-hosted leve, fork comunitário do Gitea.
 - [[github_enterprise|GitHub Enterprise]]
 - Azure DevOps
 - Perforce Helix Core
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[codeberg_e_v|Codeberg e.V.]]
 - **Categorias:** [[controle_versao_colaboracao|Controle de versão e colaboração]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

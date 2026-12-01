@@ -36,7 +36,7 @@ tags:
   - playgrounds-utilitarios-online
 ---
 # JSFiddle
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, SAAS
 - **Empresa/Fabricante:** [[oracle|Oracle]]
 - **Website:** https://jsfiddle.net
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://jsfiddle.net
-## 📝 Descrição
+## Descrição
 Playground rápido de HTML, CSS e JavaScript.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[playgrounds_utilitarios_online|Playgrounds e utilitários online]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - StackBlitz
 - Compiler Explorer
 - [[codesandbox|CodeSandbox]]
@@ -68,10 +68,10 @@ Playground rápido de HTML, CSS e JavaScript.
 - [[google_colab|Google Colab (ferramenta)]]
 - Kaggle Notebooks
 - Observable
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://jsfiddle.net
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[oracle|Oracle]]
 - **Categorias:** [[playgrounds_utilitarios_online|Playgrounds e utilitários online]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

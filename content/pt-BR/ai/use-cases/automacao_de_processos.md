@@ -119,35 +119,35 @@ tags:
   - ia
 ---
 # Automação de processos
-## 📝 Descrição
+## Descrição
 Automatizar processos de negócio entre aplicativos com apoio de IA.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Fluxos repetitivos entre sistemas
 - Triagem e roteamento de pedidos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[tool_use_funcionalidade|Tool use]] - Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
-## ✅ Recomendações
+## Recomendações
 - [[n8n|n8n]] - Editor visual com hospedagem própria e nós de IA
 - [[composio|Composio]] - Conectores prontos para agentes agirem em serviços
 - [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Decisões e extração dentro dos fluxos
 - [[gpt_5_4_mini|GPT-5.4 mini]] - Passos simples de classificação com custo baixo
-## 🧬 Variações
+## Variações
 - **Integração entre SaaS** (`proc-integracao-saas`): Dados passando de um sistema para outro sem código próprio. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Plataforma de fluxos na nuvem; Escala típica: Dezenas de integrações entre SaaS; Participação humana: Nenhuma, roda sozinha.
 - **Fluxo de aprovação** (`proc-fluxo-aprovacao`): Etapas com aprovação humana e notificação. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[human_in_the_loop_funcionalidade|Human in the loop]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Plataforma de fluxos com notificação; Escala típica: Dezenas de solicitações por semana; Participação humana: Aprovação humana por etapa.
 - **Tarefas repetitivas com agente** (`proc-agente-tarefas-repetitivas`): Rotina operacional executada por modelo com ferramentas. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[tool_use_funcionalidade|Tool use]]. Mais barata: Servidores MCP de referência, mcpo, FastMCP. Custo-benefício: [[n8n|n8n]], [[composio|Composio]], Docker MCP Toolkit. Qualidade máxima: [[aws_mcp_servers|AWS MCP Servers]], [[atlassian_remote_mcp|Atlassian Remote MCP]], [[github_mcp_server|GitHub MCP Server]]. Por que difere do caso: Muda Participação humana para revisão por amostragem: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Agente com servidores MCP; Escala típica: Rotina operacional diária; Participação humana: Revisão por amostragem.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** Activepieces, Node-RED, Windmill
 - **Custo-benefício:** [[n8n|n8n]], Make, Pipedream
 - **Qualidade máxima:** Zapier, Power Automate, Workato
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Fluxos ficam presos à plataforma, e opções abertas ou hospedáveis facilitam migrar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[automacao_e_integracoes|Automação e integrações]]

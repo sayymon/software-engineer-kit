@@ -37,7 +37,7 @@ tags:
   - bi-dashboards
 ---
 # Tableau
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[salesforce|Salesforce]]
 - **Website:** https://www.tableau.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** US$ 15 por usuário/mês (cobrança anual) (plano Viewer, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.tableau.com/pricing/teams-orgs
-## 📝 Descrição
+## Descrição
 BI de visualização avançada, referência no mercado.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[bi_dashboards|BI e dashboards]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, windows
 - **Linguagens:** sql
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[metabase|Metabase]]
 - Apache Superset
 - Evidence
@@ -69,10 +69,10 @@ BI de visualização avançada, referência no mercado.
 - Sigma Computing
 - Looker
 - [[amazon_quicksight|Amazon QuickSight (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 15 por usuário/mês (cobrança anual) (plano Viewer, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.tableau.com/pricing/teams-orgs
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[salesforce|Salesforce]]
 - **Categorias:** [[bi_dashboards|BI e dashboards]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

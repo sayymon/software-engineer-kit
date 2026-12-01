@@ -134,36 +134,36 @@ tags:
   - ia
 ---
 # Inferência privada local
-## 📝 Descrição
+## Descrição
 Executar modelos na própria máquina ou infraestrutura, sem enviar dados a terceiros.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Dados confidenciais
 - Uso offline ou com custo fixo
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[execucao_local|Execução local]] - Execução de modelos na própria máquina ou servidor, sem enviar dados a terceiros.
 - [[quantizacao_de_modelos|Quantização de modelos]] - Redução da precisão dos pesos para rodar modelos maiores em hardware menor.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
-## ✅ Recomendações
+## Recomendações
 - [[ollama|Ollama]] - Execução local simples com API compatível
 - [[lm_studio|LM Studio]] - Interface desktop para baixar e testar modelos
 - [[hugging_face|Hugging Face]] - Catálogo de pesos abertos e licenças
 - [[gemma_4|Gemma 4]] - Modelo aberto eficiente para hardware modesto
 - [[gpt_oss_120b|gpt-oss-120b]] - Pesos abertos de alto desempenho para servidores
-## 🧬 Variações
+## Variações
 - **Notebook pessoal** (`local-notebook-pessoal`): Modelo quantizado rodando em máquina comum sem internet. Funcionalidades: [[execucao_local|Execução local]], [[quantizacao_de_modelos|Quantização de modelos]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Notebook sem internet; Escala típica: Uma pessoa; Requisito de privacidade: Dados nunca saem da máquina.
 - **Servidor da equipe** (`local-servidor-equipe`): Modelo aberto em servidor interno com API compatível. Funcionalidades: [[execucao_local|Execução local]], [[geracao_de_texto|Geração de texto]]. Mais barata: llama.cpp, [[ollama|Ollama]], [[lm_studio|LM Studio]]. Custo-benefício: vLLM, Open WebUI, Jan. Qualidade máxima: SGLang, TensorRT-LLM, [[kubernetes|Kubernetes (ferramenta)]]. Por que difere do caso: Muda Requisito de privacidade para dados dentro da rede da equipe: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Servidor interno com API compatível com OpenAI em /v1/chat/completions, como no Ollama; Escala típica: Dezenas de pessoas simultâneas; Requisito de privacidade: Dados dentro da rede da equipe.
 - **Dados sensíveis e regulados** (`local-dados-sensiveis`): Processamento sem sair da rede da empresa. Funcionalidades: [[execucao_local|Execução local]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[ollama|Ollama]], GPT4All, Jan. Custo-benefício: vLLM, Open WebUI, [[hashicorp_vault|HashiCorp Vault]]. Qualidade máxima: SGLang, TensorRT-LLM, [[hugging_face|Hugging Face]]. Por que difere do caso: Muda Requisito de privacidade para auditoria e isolamento total da rede: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Servidor na rede da empresa; Escala típica: Cargas reguladas contínuas; Requisito de privacidade: Auditoria e isolamento total da rede.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[ollama|Ollama]], [[lm_studio|LM Studio]], llama.cpp
 - **Custo-benefício:** Jan, GPT4All, Open WebUI
 - **Qualidade máxima:** vLLM, SGLang, TensorRT-LLM
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. O motivo principal de rodar local é manter os dados sob controle, então esse critério vem primeiro.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[ia_aplicada_e_agentes|IA aplicada e agentes]]

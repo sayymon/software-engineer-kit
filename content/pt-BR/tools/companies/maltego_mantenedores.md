@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Maltego (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Maltego.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

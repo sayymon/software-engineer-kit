@@ -43,7 +43,7 @@ tags:
   - logs-estruturados
 ---
 # zap
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[uber|Uber]]
 - **Website:** https://github.com/uber-go/zap
@@ -52,23 +52,23 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/uber-go/zap
-## 📝 Descrição
+## Descrição
 Logger estruturado de alta performance para Go, sem reflexão: encoder JSON sem alocações na base e dois modos de uso, o Logger tipado e o SugaredLogger mais solto.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para Go; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Hot path sensível a alocação: o Logger base trabalha com campos fortemente tipados e o projeto publica benchmarks próprios frente ao log/slog da biblioteca padrão.
 ### Quando NÃO utilizar
 - Quando a política do time é usar apenas o log/slog da biblioteca padrão de Go, sem dependências externas.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** go
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[pino|pino]]
 - [[structlog|structlog]]
 - [[logback|Logback]]
@@ -76,10 +76,10 @@ Logger estruturado de alta performance para Go, sem reflexão: encoder JSON sem 
 - [[tracing|tracing]]
 - zerolog
 - logrus
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/uber-go/zap
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[uber|Uber]]
 - **Categorias:** [[logs_estruturados|Logs estruturados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

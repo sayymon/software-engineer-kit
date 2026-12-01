@@ -43,7 +43,7 @@ tags:
   - casa-inteligente
 ---
 # Home Assistant
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, APLICATIVO
 - **Empresa/Fabricante:** [[open_home_foundation|Open Home Foundation]]
 - **Website:** https://www.home-assistant.io
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/home-assistant/core
-## 📝 Descrição
+## Descrição
 Plataforma de automação residencial local e de código aberto, com milhares de integrações.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[casa_inteligente|Casa inteligente]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** casa, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
-## 🆚 Alternativas
+## Alternativas
 - openHAB
 - Homebridge
 - [[google_home|Google Home]]
@@ -75,10 +75,10 @@ Plataforma de automação residencial local e de código aberto, com milhares de
 - [[apple_casa_homekit|Apple Casa (HomeKit)]]
 - SmartThings
 - Control4
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/home-assistant/core
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[open_home_foundation|Open Home Foundation]]
 - **Categorias:** [[casa_inteligente|Casa inteligente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

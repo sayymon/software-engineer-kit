@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Observabilidade e APM
-## 📝 Descrição
+## Descrição
 Logs, métricas, traces, erros e alertas de aplicações em produção.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[opentelemetry|OpenTelemetry]], [[prometheus|Prometheus]], SigNoz
 - **Melhor custo-benefício:** [[grafana_cloud|Grafana Cloud]], [[sentry|Sentry]], Better Stack
 - **Qualidade máxima:** [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

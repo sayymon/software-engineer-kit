@@ -45,7 +45,7 @@ tags:
   - testes-qa
 ---
 # Cypress (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, SAAS
 - **Empresa/Fabricante:** [[cypress_io|Cypress.io]]
 - **Website:** https://www.cypress.io
@@ -54,21 +54,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/cypress-io/cypress
-## 📝 Descrição
+## Descrição
 Framework de testes E2E e de componentes para web.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[testes_qa|Testes e QA]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[playwright|Playwright]]
 - Selenium
 - Grafana k6
@@ -77,10 +77,10 @@ Framework de testes E2E e de componentes para web.
 - [[browserstack|BrowserStack]]
 - Applitools
 - mabl
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/cypress-io/cypress
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cypress_io|Cypress.io]]
 - **Categorias:** [[testes_qa|Testes e QA]]
 - **Nota anterior:** [[cypress|Cypress]]

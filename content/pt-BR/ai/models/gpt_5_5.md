@@ -68,41 +68,41 @@ tags:
   - llm
 ---
 # GPT-5.5
-## 📋 Informações Básicas
+## Informações Básicas
 - **Família:** GPT
 - **Empresa:** [[openai|OpenAI]]
 - **Lançamento:** 2026-04-23
 - **Status:** legado
 - **ID na API:** gpt-5.5
 - **Disponibilidade:** api
-## 📝 Descrição
+## Descrição
 Geração anterior para programação e trabalho profissional. A data de lançamento vem do nome do snapshot padrão (gpt-5.5-2026-04-23).
 
 Preço vale para prompts de até 272 mil tokens.
-## ⚙️ Especificações
+## Especificações
 - **Janela de contexto:** 1.050.000 tokens
 - **Saída máxima:** 128.000 tokens
 - **Modalidades de entrada:** texto, imagem
 - **Modalidades de saída:** texto
 - **Licença:** Proprietária
-## 💰 Preço (USD por 1M tokens)
+## Preço (USD por 1M tokens)
 - **Entrada:** US$ 5,00
 - **Saída:** US$ 30,00
 - **Cache:** US$ 0,50
 - **Fonte:** https://developers.openai.com/api/docs/pricing (verificado em 2026-11-20)
 - **Observação:** preço para prompts <272K tokens
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Manter fluxos antigos estáveis
 ### Quando NÃO utilizar
 - Projetos novos (prefira GPT-6.2 Sol)
-## 🧩 Casos de uso e funcionalidades
+## Casos de uso e funcionalidades
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[construcao_de_agentes|Construção de agentes]], [[geracao_de_conteudo|Geração de conteúdo]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[saida_estruturada|Saída estruturada]], [[contexto_longo|Contexto longo]]
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]]
-## 🆚 Alternativas
+## Alternativas
 - [[gpt_6_2_sol|GPT-6.2 Sol]] - alternativa de outro fornecedor
 - [[gpt_5_4_mini|GPT-5.4 mini]] - alternativa de outro fornecedor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[openai|OpenAI]]
 - **Ferramentas:** [[chatgpt|ChatGPT]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

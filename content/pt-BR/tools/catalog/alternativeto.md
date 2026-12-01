@@ -35,7 +35,7 @@ tags:
   - descoberta-ferramentas
 ---
 # AlternativeTo
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE
 - **Empresa/Fabricante:** [[alternativeto_as|AlternativeTo AS]]
 - **Website:** https://alternativeto.net
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://alternativeto.net
-## 📝 Descrição
+## Descrição
 Encontra alternativas a softwares e serviços.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[descoberta_ferramentas|Descoberta de ferramentas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Product Hunt
 - Slant
 - [[there_s_an_ai_for_that|There's An AI For That]]
@@ -67,10 +67,10 @@ Encontra alternativas a softwares e serviços.
 - [[g2|G2]]
 - Capterra
 - StackShare
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://alternativeto.net
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[alternativeto_as|AlternativeTo AS]]
 - **Categorias:** [[descoberta_ferramentas|Descoberta de ferramentas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

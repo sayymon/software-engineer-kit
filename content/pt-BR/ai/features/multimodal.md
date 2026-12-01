@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Multimodal
-## 📝 Descrição
+## Descrição
 Entendimento de mais de um tipo de entrada, como texto, imagem, áudio, vídeo e PDF.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos que aceitam imagens e documentos junto do texto
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

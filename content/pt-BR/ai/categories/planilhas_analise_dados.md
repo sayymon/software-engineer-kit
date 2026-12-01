@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Planilhas e análise de dados
-## 📝 Descrição
+## Descrição
 Planilhas e assistentes de IA para limpar, analisar e visualizar dados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: IA no dia a dia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]
 - **Melhor custo-benefício:** [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]
 - **Qualidade máxima:** [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

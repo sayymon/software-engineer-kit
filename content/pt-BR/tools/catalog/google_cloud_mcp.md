@@ -41,7 +41,7 @@ tags:
   - mcp-nuvem-infraestrutura
 ---
 # Google Cloud MCP
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVIDOR_MCP
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://github.com/googleapis/gcloud-mcp
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/googleapis/gcloud-mcp
-## 📝 Descrição
+## Descrição
 Servidor MCP do gcloud para operar o Google Cloud.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_nuvem_infraestrutura|MCP de nuvem e infraestrutura]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - requer cliente compatível com MCP
 - restrinja permissões das credenciais de nuvem ao mínimo
-## 🆚 Alternativas
+## Alternativas
 - [[kubernetes_mcp_server|Kubernetes MCP Server]]
 - Docker MCP
 - Terraform MCP Server
@@ -74,10 +74,10 @@ Servidor MCP do gcloud para operar o Google Cloud.
 - Cloudflare MCP
 - Vercel MCP
 - Datadog MCP Server
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/googleapis/gcloud-mcp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[mcp_nuvem_infraestrutura|MCP de nuvem e infraestrutura]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

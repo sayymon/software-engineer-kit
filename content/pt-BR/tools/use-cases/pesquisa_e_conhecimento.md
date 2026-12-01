@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Pesquisa e conhecimento
-## 📝 Descrição
+## Descrição
 Pesquisar, estudar e organizar conhecimento com busca, resumo, RAG e bases pessoais.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

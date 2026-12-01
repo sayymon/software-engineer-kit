@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Serverless e edge
-## 📝 Descrição
+## Descrição
 Funções e containers sem servidor, executados na nuvem ou na borda da rede.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[cloudflare_workers|Cloudflare Workers]], Deno Deploy, Bunny Edge Scripting
 - **Melhor custo-benefício:** [[aws_lambda|AWS Lambda (ferramenta)]], Google Cloud Run, Azure Functions
 - **Qualidade máxima:** [[fastly_compute|Fastly Compute]], Akamai EdgeWorkers, Lambda@Edge
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

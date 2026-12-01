@@ -41,19 +41,19 @@ tags:
 - aws
 ---
 # Amazon GuardDuty
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/guardduty/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Detecção de ameaças que monitora atividade maliciosa e anômala em contas, cargas e dados. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[security_logging_monitoring|Logging e monitoramento de segurança]]
 - [[secrets_management|Gestão de segredos]]
 - [[ssrf|Server-Side Request Forgery]]
 - [[incident_response|Resposta a incidentes]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

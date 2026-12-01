@@ -71,7 +71,7 @@ tags:
 ---
 # GNU Lesser General Public License v2.1
 ## Em resumo
-A LGPL-2.1 é o copyleft fraco da era GPL 2: a biblioteca e suas modificações permanecem abertas e o programa que só a usa por ligação pode continuar com licença própria — o texto completo foi lido na lista SPDX em 2026-11-27.
+A LGPL-2.1 é o copyleft fraco da era GPL 2: a biblioteca e suas modificações permanecem abertas e o programa que só a usa por ligação pode continuar com licença própria; o texto completo foi lido na lista SPDX em 2026-11-27.
 
 ## Como aplicar
 Copie o texto oficial para `LICENSE`, preencha o titular e registre `LGPL-2.1-only` (ou `LGPL-2.1-or-later` quando o aviso declarar any later version) nos metadados; o aviso de cada arquivo deve citar a FSF e a versão 2.1.

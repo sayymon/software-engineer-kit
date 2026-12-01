@@ -44,7 +44,7 @@ tags:
   - ecommerce-lojas
 ---
 # Medusa
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[medusa_commerce|Medusa Commerce]]
 - **Website:** https://medusajs.com
@@ -53,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/medusajs/medusa
-## 📝 Descrição
+## Descrição
 Plataforma de e-commerce headless open source em Node.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[ecommerce_lojas|E-commerce e lojas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** varejo-ecommerce
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - WooCommerce
 - PrestaShop
 - [[shopify|Shopify]]
@@ -76,10 +76,10 @@ Plataforma de e-commerce headless open source em Node.
 - [[adobe_commerce|Adobe Commerce]]
 - Salesforce Commerce Cloud
 - VTEX
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/medusajs/medusa
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[medusa_commerce|Medusa Commerce]]
 - **Categorias:** [[ecommerce_lojas|E-commerce e lojas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

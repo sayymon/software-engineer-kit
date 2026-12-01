@@ -9,7 +9,7 @@ tags:
   - ferramenta
 ---
 # Storytold (ArtCraft)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Craft Anything.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

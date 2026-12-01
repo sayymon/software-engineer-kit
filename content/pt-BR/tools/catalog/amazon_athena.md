@@ -39,7 +39,7 @@ tags:
   - warehouse-lakehouse
 ---
 # Amazon Athena
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/athena/
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 5 por TB escaneado (plano On-demand, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/athena/pricing/
-## 📝 Descrição
+## Descrição
 SQL serverless sobre dados no S3, cobrado por consulta.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de TB escaneado, não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[clickhouse|ClickHouse]]
 - DuckDB
 - Trino
@@ -71,10 +71,10 @@ SQL serverless sobre dados no S3, cobrado por consulta.
 - [[snowflake|Snowflake]]
 - Databricks
 - [[amazon_redshift|Amazon Redshift (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 5 por TB escaneado (plano On-demand, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/athena/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]]
 - **Nota anterior:** AWS Athena

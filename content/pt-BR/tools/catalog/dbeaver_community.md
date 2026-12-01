@@ -42,7 +42,7 @@ tags:
   - migracao-administracao-banco
 ---
 # DBeaver Community
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, UTILITARIO
 - **Empresa/Fabricante:** [[dbeaver_corp|DBeaver Corp]]
 - **Website:** https://dbeaver.io
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/dbeaver/dbeaver
-## 📝 Descrição
+## Descrição
 Cliente SQL universal gratuito para dezenas de bancos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[migracao_administracao_banco|Migração e administração de banco]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, cli
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[liquibase|Liquibase (ferramenta)]]
 - Flyway
 - [[tableplus|TablePlus]]
@@ -74,10 +74,10 @@ Cliente SQL universal gratuito para dezenas de bancos.
 - [[navicat_premium|Navicat Premium]]
 - DbVisualizer
 - Redgate SQL Toolbelt
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/dbeaver/dbeaver
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[dbeaver_corp|DBeaver Corp]]
 - **Categorias:** [[migracao_administracao_banco|Migração e administração de banco]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

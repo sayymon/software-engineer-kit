@@ -2,11 +2,11 @@
 
 Um PR por fase.
 
-- [ ] 0. Mantenedor aprova a spec (decisões respondidas em 2026-11-30)
+- [x] 0. Mantenedor aprova a spec (decisões respondidas em 2026-11-30)
 
 ## Fase 1: limpeza textual
-- [ ] 1. Check de travessões e emojis, remoção por script _(R4.1)_
-- [ ] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
+- [x] 1. Check de travessões e emojis, remoção por script _(R4.1)_
+- [x] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
 
 ## Fase 2: inversão
 - [ ] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_

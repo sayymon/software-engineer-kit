@@ -42,7 +42,7 @@ tags:
   - bi-dashboards
 ---
 # Looker Studio
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://lookerstudio.google.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://lookerstudio.google.com
-## 📝 Descrição
+## Descrição
 Dashboards gratuitos do Google conectados a várias fontes.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[bi_dashboards|BI e dashboards]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, windows
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[metabase|Metabase]]
 - Apache Superset
 - Evidence
@@ -74,10 +74,10 @@ Dashboards gratuitos do Google conectados a várias fontes.
 - [[tableau|Tableau]]
 - Looker
 - [[amazon_quicksight|Amazon QuickSight (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://lookerstudio.google.com
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[bi_dashboards|BI e dashboards]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

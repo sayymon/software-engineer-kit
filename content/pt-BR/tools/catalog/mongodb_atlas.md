@@ -39,7 +39,7 @@ tags:
   - banco-documentos
 ---
 # MongoDB Atlas
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[mongodb_inc|MongoDB Inc]]
 - **Website:** https://www.mongodb.com/atlas
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 0.01 por hora (plano Flex, teto de US$ 30 por mês) (plano Flex, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.mongodb.com/pricing
-## 📝 Descrição
+## Descrição
 MongoDB gerenciado em várias nuvens, com busca e vetores.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[banco_documentos|Banco de documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de hora (plano Flex, teto de US$ 30 por mês), não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[mongodb|MongoDB (ferramenta)]]
 - Apache CouchDB
 - FerretDB
@@ -71,10 +71,10 @@ MongoDB gerenciado em várias nuvens, com busca e vetores.
 - [[azure_cosmos_db|Azure Cosmos DB]]
 - Couchbase Capella
 - RavenDB
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0.01 por hora (plano Flex, teto de US$ 30 por mês) (plano Flex, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.mongodb.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mongodb_inc|MongoDB Inc]]
 - **Categorias:** [[banco_documentos|Banco de documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

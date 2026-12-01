@@ -9,7 +9,7 @@ tags:
   - ferramenta
 ---
 # LASIK (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de LASIK.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

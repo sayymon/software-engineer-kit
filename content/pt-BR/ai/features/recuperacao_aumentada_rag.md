@@ -10,10 +10,10 @@ tags:
   - ia
 ---
 # Recuperação aumentada (RAG)
-## 📝 Descrição
+## Descrição
 Combinação de recuperação de documentos com geração, para respostas baseadas em dados próprios.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Frameworks de RAG, notebooks com fontes e pipelines de indexação
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Conceitos relacionados:** [[rag|RAG]]

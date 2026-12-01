@@ -56,7 +56,7 @@ tags:
 ---
 # Runway
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma de geração de vídeo e imagem por IA
 - **Empresa/Fabricante:** [[runway_ai|Runway AI]]
 - **Website:** https://runwayml.com
@@ -66,10 +66,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://runwayml.com/pricing
 
-## 📝 Descrição
+## Descrição
 Plataforma de geração de vídeo e imagem por IA, com os modelos da família Gen para texto para vídeo e imagem para vídeo. Oferece ferramentas de edição assistida (motion brush, inpainting de vídeo, extensão de cenas). A geração consome créditos mensais do plano.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Gerar e editar vídeo curto a partir de texto ou imagem, com recursos de edição criativa, para produção audiovisual e protótipos de vídeo.
 
 ### Casos de Uso
@@ -78,7 +78,7 @@ Gerar e editar vídeo curto a partir de texto ou imagem, com recursos de ediçã
 3. Conteúdo audiovisual para marketing e redes sociais
 4. Protótipos e storyboards animados
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o foco é geração e edição de vídeo por IA
 - Quando quer transformar imagem em vídeo com controle criativo
 - Quando precisa de ferramentas de edição além da geração pura
@@ -90,25 +90,25 @@ Gerar e editar vídeo curto a partir de texto ou imagem, com recursos de ediçã
 - Quando o volume de geração estoura os créditos do plano
 - Quando o caso exige geração de áudio ou voz: veja [[elevenlabs|ElevenLabs]]
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[geracao_video|Ferramentas de geração de vídeo]], [[geracao_imagem|Ferramentas de geração de imagem]]
 - **Funcionalidades:** [[geracao_de_video|Geração de vídeo]], [[geracao_de_imagem|Geração de imagem]]
 - **Casos de uso mapeados:** [[producao_de_video|Produção de vídeo]], [[criacao_de_imagens|Criação de imagens]], [[geracao_de_conteudo|Geração de conteúdo]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, ios
 - **Integra com:** API Runway para geração programática; fluxo de edição na web
 - **Requisitos:** conta Runway; créditos do plano
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limite prático é o saldo de créditos mensais.
 - **Residência de dados / privacidade:** processamento na nuvem; regido pelo ToS.
 - **Offline:** não.
 - **ToS / licença:** uso comercial regido pelo ToS da Runway.
 - **Outras restrições:** plano gratuito dá créditos únicos (não recorrentes).
 
-## 🆚 Alternativas
+## Alternativas
 - [[chatgpt|ChatGPT]] - Sora (geração de vídeo da OpenAI) integrada
 - [[gemini|Gemini]] - geração de vídeo com Veo
 - [[midjourney|Midjourney]] - imagem e vídeo curto a partir de imagem
@@ -124,7 +124,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Sem modo offline
 - Duração de clipe por geração limitada
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** créditos únicos (125) para experimentar
@@ -134,7 +134,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Enterprise:** sob consulta
 - **Fonte:** https://runwayml.com/pricing (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[runway_ai|Runway AI]]
 - **Usado em:** Produção de vídeo, marketing, protótipos audiovisuais

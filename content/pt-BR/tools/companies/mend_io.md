@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Mend.io
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Renovate.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

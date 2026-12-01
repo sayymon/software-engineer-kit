@@ -37,7 +37,7 @@ tags:
   - ci-cd-deploy
 ---
 # Harness
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[harness_inc|Harness Inc]]
 - **Website:** https://www.harness.io
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.harness.io/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Plataforma de entrega de software com CI, CD, flags e custos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ci_cd_deploy|CI-CD e deploy]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[woodpecker_ci|Woodpecker CI]]
 - Jenkins
 - Drone CI
@@ -69,10 +69,10 @@ Plataforma de entrega de software com CI, CD, flags e custos.
 - Argo CD
 - Buildkite
 - Octopus Deploy
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.harness.io/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[harness_inc|Harness Inc]]
 - **Categorias:** [[ci_cd_deploy|CI-CD e deploy]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

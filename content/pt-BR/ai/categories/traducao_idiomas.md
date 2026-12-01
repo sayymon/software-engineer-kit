@@ -27,14 +27,14 @@ tags:
   - ia
 ---
 # Tradução e idiomas
-## 📝 Descrição
+## Descrição
 Tradução de textos, documentos e voz, e aprendizado de idiomas com IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: IA no dia a dia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[libretranslate|LibreTranslate]], Google Tradutor, Argos Translate
 - **Melhor custo-benefício:** [[deepl|DeepL]], Duolingo, Speak
 - **Qualidade máxima:** [[chatgpt|ChatGPT]], [[claude|Claude AI]], Lokalise
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

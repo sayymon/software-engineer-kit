@@ -41,7 +41,7 @@ tags:
   - nuvem-publica-generalista
 ---
 # AWS (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano Free com créditos; uso cobrado por serviço (plano Free, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/free/
-## 📝 Descrição
+## Descrição
 Maior nuvem pública, com mais de 200 serviços e camada gratuita.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[nuvem_publica_generalista|Nuvem pública generalista]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano Free com créditos; uso cobrado por serviço)
-## 🆚 Alternativas
+## Alternativas
 - [[ovhcloud|OVHcloud]]
 - Scaleway
 - IBM Cloud
@@ -73,10 +73,10 @@ Maior nuvem pública, com mais de 200 serviços e camada gratuita.
 - Tencent Cloud
 - Microsoft Azure
 - [[google_cloud|Google Cloud (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano Free com créditos; uso cobrado por serviço (plano Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/free/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[nuvem_publica_generalista|Nuvem pública generalista]]
 - **Nota anterior:** [[aws|AWS]]

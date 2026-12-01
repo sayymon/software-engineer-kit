@@ -38,18 +38,18 @@ tags:
 - seguranca
 ---
 # Nmap
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[nmap_mantenedores|Nmap (mantenedores)]]
 - **Website:** https://nmap.org
 - **Preço (USD):** gratuito; licença própria (arquivo LICENSE do projeto), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Mapeador de redes: descobre hosts, portas e serviços.
-## 🛡️ Contramedida
+## Contramedida
 Reduza a superfície exposta e alerte sobre varreduras.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_misconfiguration|Configuração insegura]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

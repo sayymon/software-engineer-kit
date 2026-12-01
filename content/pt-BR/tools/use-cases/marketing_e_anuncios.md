@@ -202,18 +202,18 @@ tags:
   - ferramenta
 ---
 # Marketing e anúncios
-## 📝 Descrição
+## Descrição
 Planejar, anunciar e medir campanhas digitais com IA e analytics.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Campanha de captação
 - Marca com presença contínua
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[geracao_de_imagem|Geração de imagem]] - Criação e edição de imagens a partir de prompts e referências.
 - [[geracao_de_video|Geração de vídeo]] - Criação e edição de vídeo a partir de texto, imagem ou clipes.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
-## ✅ Recomendações
+## Recomendações
 - [[gemini|Gemini]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[grok|Grok]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
 - [[perplexity|Perplexity]] - Faixa custo-benefício em [[assistente_chat|Assistente de chat]].
@@ -221,22 +221,22 @@ Planejar, anunciar e medir campanhas digitais com IA e analytics.
 - [[mailchimp|Mailchimp]] - Faixa custo-benefício em [[automacao_marketing|Automação de marketing]].
 - [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]] - Modelo da faixa custo-benefício em [[geracao_imagem|Ferramentas de geração de imagem]].
 - [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]] - Modelo da faixa qualidade máxima em [[geracao_imagem|Ferramentas de geração de imagem]].
-## 🧬 Variações
+## Variações
 - **Planejamento de campanha** (`mkt-planejamento-campanha`): Público, mensagem e canais. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pequena e média empresa; Regulação aplicável: Nenhuma específica; Volume típico: Algumas campanhas por trimestre.
 - **Criativos de anúncio** (`mkt-criativos`): Imagens e vídeos curtos para teste. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_video|Geração de vídeo]]. Mais barata: [[stable_diffusion|Stable Diffusion]], FLUX.1 (pesos abertos), ComfyUI. Custo-benefício: [[midjourney|Midjourney]], [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]], Ideogram. Qualidade máxima: [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]], Adobe Firefly, Recraft. Por que difere do caso: Muda Volume típico para dezenas de criativos por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de marketing enxuto; Regulação aplicável: CONAR e regras de publicidade das plataformas (não verificado); Volume típico: Dezenas de criativos por semana.
 - **E-mail e automação** (`mkt-e-mail-automacao`): Réguas de relacionamento. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[mautic|Mautic]], Mailtrain, [[keila|Keila (ferramenta)]]. Custo-benefício: [[mailchimp|Mailchimp]], ActiveCampaign, RD Station Marketing. Qualidade máxima: [[hubspot_marketing_hub|HubSpot Marketing Hub]], Adobe Marketo Engage, Salesforce Marketing Cloud. Por que difere do caso: Muda Volume típico para milhares de envios por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa com base de contatos; Regulação aplicável: LGPD e consentimento do destinatário (não verificado); Volume típico: Milhares de envios por semana.
 - **Analytics e atribuição** (`mkt-analytics-atribuicao`): Origem de conversões e funil. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[umami|Umami]], Plausible, Matomo. Custo-benefício: [[posthog|PostHog]], Google Analytics, Fathom Analytics. Qualidade máxima: [[amplitude|Amplitude]], Mixpanel, Heap. Por que difere do caso: Muda Volume típico para milhões de eventos por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa com site ou aplicativo; Regulação aplicável: LGPD e consentimento de cookies (não verificado); Volume típico: Milhões de eventos por mês.
 - **SEO e conteúdo** (`mkt-seo-conteudo`): Palavras-chave, pauta e páginas. Funcionalidades: [[busca_na_web|Busca na web]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[wordpress|WordPress]], Ghost, Strapi. Custo-benefício: [[webflow|Webflow]], Sanity, Directus Cloud. Qualidade máxima: [[contentful|Contentful]], Adobe Experience Manager, Contentstack. Por que difere do caso: Muda Volume típico para centenas de páginas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa com site de conteúdo; Regulação aplicável: Nenhuma específica; Volume típico: Centenas de páginas.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Mídia paga já consome orçamento e o custo das ferramentas deve ser baixo.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[negocio_e_operacao|Negócio e operação]]

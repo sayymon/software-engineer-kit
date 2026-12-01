@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Geração de vídeo
-## 📝 Descrição
+## Descrição
 Criação e edição de vídeo a partir de texto, imagem ou clipes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Serviços de vídeo por créditos e modelos multimodais de vídeo
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

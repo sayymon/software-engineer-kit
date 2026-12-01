@@ -40,20 +40,20 @@ tags:
 - seguranca
 ---
 # OSV-Scanner
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://github.com/google/osv-scanner
 - **Preço (USD):** gratuito; Apache-2.0, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Scanner de vulnerabilidades em dependências com a base OSV.
-## 🛡️ Contramedida
+## Contramedida
 Rode no pipeline e trate os achados.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
 - [[supply_chain_compromise|Comprometimento de supply chain]]
 - [[sast_dast_sca|SAST, DAST e SCA]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

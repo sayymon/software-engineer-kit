@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Tracing
-## 📝 Descrição
+## Descrição
 Registro detalhado de cada chamada de modelo e ferramenta, com tempo, custo e entrada e saída.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Plataformas de observabilidade e SDKs de instrumentação
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

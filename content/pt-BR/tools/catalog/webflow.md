@@ -39,7 +39,7 @@ tags:
   - cms
 ---
 # Webflow
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[webflow_inc|Webflow Inc]]
 - **Website:** https://webflow.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 15 por mês (cobrança anual) (plano Basic, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://webflow.com/pricing
-## 📝 Descrição
+## Descrição
 Construtor visual de sites com CMS integrado.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[cms|CMS]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[wordpress|WordPress]]
 - Ghost
 - Strapi
@@ -71,10 +71,10 @@ Construtor visual de sites com CMS integrado.
 - [[contentful|Contentful]]
 - Adobe Experience Manager
 - Contentstack
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 15 por mês (cobrança anual) (plano Basic, página oficial consultada em 2026-11-21)
 - **Fonte:** https://webflow.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[webflow_inc|Webflow Inc]]
 - **Categorias:** [[cms|CMS]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

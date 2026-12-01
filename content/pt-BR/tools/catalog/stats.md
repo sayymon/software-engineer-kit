@@ -39,7 +39,7 @@ tags:
   - macos-utilitarios
 ---
 # Stats
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[stats_comunidade|Stats (comunidade)]]
 - **Website:** https://github.com/exelban/stats
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/exelban/stats
-## 📝 Descrição
+## Descrição
 Monitor de CPU, memória, disco e rede na barra de menus do macOS.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[macos_utilitarios|macOS utilitários]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer macOS, confira a versão mínima de cada aplicativo
-## 🆚 Alternativas
+## Alternativas
 - AppCleaner
 - IINA
 - [[alfred|Alfred]]
@@ -71,10 +71,10 @@ Monitor de CPU, memória, disco e rede na barra de menus do macOS.
 - [[n_1password|1Password]]
 - Setapp
 - PDF Expert
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/exelban/stats
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[stats_comunidade|Stats (comunidade)]]
 - **Categorias:** [[macos_utilitarios|macOS utilitários]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

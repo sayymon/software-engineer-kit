@@ -38,7 +38,7 @@ tags:
   - email-transacional-marketing
 ---
 # Amazon SES
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/ses/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/ses/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Envio de e-mail em massa e transacional com preço por mil mensagens.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[email_transacional_marketing|E-mail transacional e marketing]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - Resend
 - listmonk
 - [[postmark|Postmark]]
@@ -70,10 +70,10 @@ Envio de e-mail em massa e transacional com preço por mil mensagens.
 - [[twilio_sendgrid|Twilio SendGrid]]
 - Mailgun
 - Customer.io
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/ses/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[email_transacional_marketing|E-mail transacional e marketing]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

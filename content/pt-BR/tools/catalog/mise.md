@@ -43,7 +43,7 @@ tags:
   - pacotes-ambientes-execucao
 ---
 # mise
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO
 - **Empresa/Fabricante:** [[mise_comunidade|mise (comunidade)]]
 - **Website:** https://mise.jdx.dev
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/jdx/mise
-## 📝 Descrição
+## Descrição
 Gerencia versões de linguagens, ferramentas e variáveis de ambiente.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[pacotes_ambientes_execucao|Pacotes e ambientes de execução]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[asdf|asdf (ferramenta)]]
 - nvm
 - [[uv|uv]]
@@ -75,10 +75,10 @@ Gerencia versões de linguagens, ferramentas e variáveis de ambiente.
 - [[nix|Nix]]
 - Devbox
 - GitHub Codespaces
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/jdx/mise
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mise_comunidade|mise (comunidade)]]
 - **Categorias:** [[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -39,7 +39,7 @@ tags:
   - vps-nuvem-baixo-custo
 ---
 # Hetzner Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, PLATAFORMA
 - **Empresa/Fabricante:** [[hetzner_online|Hetzner Online]]
 - **Website:** https://www.hetzner.com/cloud
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.hetzner.com/cloud/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 VPS europeias de preço muito baixo e bom desempenho.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, linux, web, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - Contabo
 - Hostinger VPS
 - [[digitalocean|DigitalOcean]]
@@ -71,10 +71,10 @@ VPS europeias de preço muito baixo e bom desempenho.
 - [[upcloud|UpCloud]]
 - Amazon Lightsail
 - Latitude.sh
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.hetzner.com/cloud/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[hetzner_online|Hetzner Online]]
 - **Categorias:** [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

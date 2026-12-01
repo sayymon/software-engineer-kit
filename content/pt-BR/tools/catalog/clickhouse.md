@@ -42,7 +42,7 @@ tags:
   - warehouse-lakehouse
 ---
 # ClickHouse
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SERVICO
 - **Empresa/Fabricante:** [[clickhouse_inc|ClickHouse Inc]]
 - **Website:** https://clickhouse.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/ClickHouse/ClickHouse
-## 📝 Descrição
+## Descrição
 Banco colunar open source para análise em tempo real.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, web, cli
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - DuckDB
 - Trino
 - [[motherduck|MotherDuck]]
@@ -74,10 +74,10 @@ Banco colunar open source para análise em tempo real.
 - [[snowflake|Snowflake]]
 - Databricks
 - [[amazon_redshift|Amazon Redshift (ferramenta)]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/ClickHouse/ClickHouse
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[clickhouse_inc|ClickHouse Inc]]
 - **Categorias:** [[warehouse_lakehouse|Data warehouse e lakehouse]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

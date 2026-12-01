@@ -97,35 +97,35 @@ tags:
   - ferramenta
 ---
 # Finanças pessoais (pessoa física)
-## 📝 Descrição
+## Descrição
 Controlar receitas, despesas e metas financeiras com planilhas, bancos de dados simples e apoio de IA, mantendo os dados sob controle.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Controle mensal de gastos e metas
 - Declaração de imposto e organização de comprovantes
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[planilhas_analise_dados|Planilhas e análise de dados]] - registro e análise dos lançamentos
 - [[formularios_bancos_no_code|Formulários e bancos no-code]] - base própria com visões e formulários
 - [[senhas_segredos|Gerenciador de senhas e segredos]] - proteção das credenciais bancárias
 - [[assistente_chat|Assistente de chat]] - explicar relatórios e simular cenários
-## ✅ Recomendações
+## Recomendações
 - [[microsoft_excel|Microsoft Excel]] - planilha de referência para orçamento e fórmulas
 - [[nocodb|NocoDB]] - banco no-code self-hosted, sem custo de licença
 - [[bitwarden|Bitwarden]] - cofre de senhas com plano gratuito
 - [[chatgpt|ChatGPT]] - apoio para simular cenários e entender extratos
-## 🧬 Variações
+## Variações
 - **Controle em planilha** (`fin-pessoais-planilha`): Orçamento mensal e metas com fórmulas e gráficos. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pessoa física; Regulação aplicável: Nenhuma específica; Volume típico: Centenas de lançamentos por mês.
 - **Banco de dados pessoal no-code** (`fin-pessoais-banco-no-code`): Lançamentos e recibos em tabela com formulário. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[nocodb|NocoDB]], Baserow, Formbricks. Custo-benefício: [[airtable|Airtable]], Tally, Typeform. Qualidade máxima: [[retool|Retool]], Microsoft Power Apps, OutSystems. Por que difere do caso: Muda Volume típico para dezenas de contas e categorias: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pessoa física; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de contas e categorias.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]
 - **Custo-benefício:** [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]
 - **Qualidade máxima:** [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. Extratos e senhas bancárias são dados sensíveis, e a ferramenta que os processa decide a escolha.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pessoa física
 - **Macro:** [[vida_pessoal|Vida pessoal]]

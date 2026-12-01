@@ -41,7 +41,7 @@ tags:
   - mobile-multiplataforma
 ---
 # Capacitor
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[ionic|Ionic]]
 - **Website:** https://capacitorjs.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/ionic-team/capacitor
-## 📝 Descrição
+## Descrição
 Empacota apps web como apps nativos com acesso a APIs do dispositivo.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_mobile|Frameworks de mobile]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - NativeScript
 - Quasar
 - [[flutter|Flutter]]
@@ -73,10 +73,10 @@ Empacota apps web como apps nativos com acesso a APIs do dispositivo.
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
 - dotNET MAUI
 - Compose Multiplatform
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/ionic-team/capacitor
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ionic|Ionic]]
 - **Categorias:** [[frameworks_mobile|Frameworks de mobile]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

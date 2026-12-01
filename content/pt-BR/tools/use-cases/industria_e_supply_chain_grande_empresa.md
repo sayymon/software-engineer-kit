@@ -101,38 +101,38 @@ tags:
   - ferramenta
 ---
 # Indústria e supply chain (grande empresa)
-## 📝 Descrição
+## Descrição
 Conectar planta, fornecedores e finanças com ERP corporativo, dados de sensores, data warehouse e RH global.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Planejar produção e compras em escala
 - Analisar dados de várias plantas
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[erp|ERP]] - processos corporativos integrados
 - [[serie_temporal|Série temporal]] - dados de sensores das plantas
 - [[warehouse_lakehouse|Data warehouse e lakehouse]] - análise consolidada
 - [[bi_dashboards|BI e dashboards]] - visão executiva
 - [[rh_folha|RH e folha]] - gestão de pessoas global
 - [[mensageria_streaming|Mensageria e streaming]] - integração entre sistemas
-## ✅ Recomendações
+## Recomendações
 - [[sap_s_4hana|SAP S-4HANA]] - ERP corporativo para manufatura
 - [[azure_data_explorer|Azure Data Explorer]] - análise de séries temporais em escala
 - [[snowflake|Snowflake]] - data warehouse corporativo
 - [[tableau|Tableau]] - visualização para a diretoria
 - [[workday_hcm|Workday HCM]] - RH corporativo global
-## 🧬 Variações
+## Variações
 - **ERP global e RH** (`supply-erp-global`): ERP, folha e integração entre unidades. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Indústria global de grande porte; Regulação aplicável: Legislação fiscal de cada país e LGPD (não verificado); Volume típico: Milhares de colaboradores no ERP.
 - **Analítica e telemetria** (`supply-analitica-telemetria`): Séries temporais, data warehouse e BI. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[clickhouse|ClickHouse]], DuckDB, Trino. Custo-benefício: [[motherduck|MotherDuck]], [[google_bigquery|Google BigQuery]], [[amazon_athena|Amazon Athena]]. Qualidade máxima: [[snowflake|Snowflake]], Databricks, [[amazon_redshift|Amazon Redshift (ferramenta)]]. Por que difere do caso: Muda Volume típico para milhões de eventos de telemetria por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Indústria global de grande porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhões de eventos de telemetria por dia.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[odoo_community|Odoo Community]], ERPNext, Dolibarr
 - **Custo-benefício:** [[omie|Omie]], Bling, Conta Azul
 - **Qualidade máxima:** [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Sistemas centrais duram muito e custam caro para migrar, então o custo de saída pesa na decisão.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** grande empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

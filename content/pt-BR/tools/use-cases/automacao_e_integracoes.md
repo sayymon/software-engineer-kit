@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Automação e integrações
-## 📝 Descrição
+## Descrição
 Automatizar processos, integrar APIs e webhooks e delegar tarefas a robôs de navegador e de computador.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

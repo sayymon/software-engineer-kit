@@ -41,7 +41,7 @@ tags:
   - autenticacao-autorizacao-libs
 ---
 # Auth.js
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, SOFTWARE
 - **Empresa/Fabricante:** [[auth_js_comunidade|Auth.js (comunidade)]]
 - **Website:** https://authjs.dev
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença ISC (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/nextauthjs/next-auth
-## 📝 Descrição
+## Descrição
 Autenticação para aplicações web em TypeScript com muitos provedores.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Passport
 - Better Auth
 - [[casbin|Casbin]]
@@ -73,10 +73,10 @@ Autenticação para aplicações web em TypeScript com muitos provedores.
 - [[spring_security|Spring Security]]
 - OpenIddict
 - Ory Kratos
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença ISC (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/nextauthjs/next-auth
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[auth_js_comunidade|Auth.js (comunidade)]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

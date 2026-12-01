@@ -37,7 +37,7 @@ tags:
   - windows-utilitarios
 ---
 # ShareX
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[sharex_comunidade|ShareX (comunidade)]]
 - **Website:** https://getsharex.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/ShareX/ShareX
-## 📝 Descrição
+## Descrição
 Captura de tela, gravação e envio automático para dezenas de destinos, no Windows.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[windows_utilitarios|Windows utilitários]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer Windows 10 ou 11, confira os requisitos de cada edição
-## 🆚 Alternativas
+## Alternativas
 - 7-Zip
 - SumatraPDF
 - [[everything|Everything]]
@@ -69,10 +69,10 @@ Captura de tela, gravação e envio automático para dezenas de destinos, no Win
 - [[n_1password|1Password]]
 - Proton VPN
 - Adobe Acrobat
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/ShareX/ShareX
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[sharex_comunidade|ShareX (comunidade)]]
 - **Categorias:** [[windows_utilitarios|Windows utilitários]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

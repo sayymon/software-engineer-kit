@@ -36,7 +36,7 @@ tags:
   - skills-marketing-conteudo
 ---
 # Marketing Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[marketing_skills_comunidade|Marketing Skills (comunidade)]]
 - **Website:** https://github.com/coreyhaines31/marketingskills
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/coreyhaines31/marketingskills
-## 📝 Descrição
+## Descrição
 Skills de marketing para agentes: CRO, copywriting, SEO, analytics e growth.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[skills_marketing_conteudo|Skills de marketing e conteúdo]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - SEO Skills
 - Claude Blog
 - [[aaron_marketing_skills|Aaron Marketing Skills]]
@@ -68,10 +68,10 @@ Skills de marketing para agentes: CRO, copywriting, SEO, analytics e growth.
 - [[claude_skills_library|Claude Skills Library]]
 - eCommerce Skills
 - Social Media Research Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/coreyhaines31/marketingskills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[marketing_skills_comunidade|Marketing Skills (comunidade)]]
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

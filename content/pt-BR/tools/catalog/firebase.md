@@ -42,7 +42,7 @@ tags:
   - baas-backend-pronto
 ---
 # Firebase
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://firebase.google.com
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://firebase.google.com/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Plataforma de backend do Google com auth, banco, hosting e mensageria.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[baas_backend_pronto|BaaS e backend pronto]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cloud, android, ios, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[pocketbase|PocketBase]]
 - Appwrite
 - Nhost
@@ -74,10 +74,10 @@ Plataforma de backend do Google com auth, banco, hosting e mensageria.
 - [[aws_amplify|AWS Amplify]]
 - Hasura Cloud
 - Xano
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://firebase.google.com/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[baas_backend_pronto|BaaS e backend pronto]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

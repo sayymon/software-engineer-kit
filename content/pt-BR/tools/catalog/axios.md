@@ -43,7 +43,7 @@ tags:
   - clientes-http-api
 ---
 # Axios
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[axios_comunidade|Axios (comunidade)]]
 - **Website:** https://axios-http.com
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/axios/axios
-## 📝 Descrição
+## Descrição
 Cliente HTTP mais usado em JavaScript.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[clientes_http_api|Clientes HTTP e API]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[ky|ky]]
 - ofetch
 - got
@@ -75,10 +75,10 @@ Cliente HTTP mais usado em JavaScript.
 - [[okhttp|OkHttp]]
 - Retrofit
 - reqwest
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/axios/axios
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[axios_comunidade|Axios (comunidade)]]
 - **Categorias:** [[clientes_http_api|Clientes HTTP e API]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

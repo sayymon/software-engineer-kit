@@ -43,7 +43,7 @@ tags:
   - logs-estruturados
 ---
 # structlog
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[structlog_comunidade|structlog (comunidade)]]
 - **Website:** https://www.structlog.org
@@ -52,33 +52,33 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT e Apache-2.0 (repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/hynek/structlog
-## 📝 Descrição
+## Descrição
 Biblioteca de logging estruturado para Python centrada em funções e dicionários, com renderização pronta em JSON, logfmt e console colorido.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para Python; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Integrável com o logging da biblioteca padrão: o structlog pode cuidar da saída ou encaminhar os eventos ao módulo logging existente.
 ### Quando NÃO utilizar
 - Quando a política do time é usar apenas o módulo logging da biblioteca padrão de Python, sem camada estruturada.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[pino|pino]]
 - [[zap|zap]]
 - [[logback|Logback]]
 - [[serilog|Serilog]]
 - [[tracing|tracing]]
 - logging (módulo padrão de Python)
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT e Apache-2.0 (repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/hynek/structlog
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[structlog_comunidade|structlog (comunidade)]]
 - **Categorias:** [[logs_estruturados|Logs estruturados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

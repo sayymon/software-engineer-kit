@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Multiagente
-## 📝 Descrição
+## Descrição
 Colaboração entre vários agentes com papéis distintos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Frameworks com papéis, delegação e coordenação
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

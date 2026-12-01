@@ -65,7 +65,7 @@ tags:
 ---
 # LlamaIndex
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Framework de dados para aplicações LLM (foco em RAG)
 - **Empresa/Fabricante:** [[llamaindex_inc|LlamaIndex Inc]] (Jerry Liu)
 - **Website:** https://www.llamaindex.ai
@@ -76,10 +76,10 @@ tags:
 - **Fonte do preço:** https://www.llamaindex.ai/pricing
 - **Licença:** MIT (framework)
 
-## 📝 Descrição
+## Descrição
 Framework de dados para conectar LLMs a fontes privadas (documentos, bancos, APIs). Nasceu com foco em indexação e recuperação para RAG, com mais de 160 conectores de dados e índices prontos. O LlamaCloud adiciona uma camada gerenciada de parsing e indexação (LlamaParse para extrair texto de PDFs complexos, tabelas e imagens).
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Ingerir, indexar e recuperar dados próprios para alimentar LLMs com contexto relevante, montando pipelines de RAG e agentes orientados a dados.
 
 ### Casos de Uso
@@ -88,7 +88,7 @@ Ingerir, indexar e recuperar dados próprios para alimentar LLMs com contexto re
 3. Parsing de PDFs complexos com LlamaParse
 4. Agentes que consultam dados estruturados e não estruturados
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o problema central é indexação e recuperação de dados próprios
 - Quando precisa extrair texto de documentos complexos (tabelas, PDFs ruins)
 - Quando quer montar RAG com poucos passos e boas abstrações de ingestão
@@ -99,25 +99,25 @@ Ingerir, indexar e recuperar dados próprios para alimentar LLMs com contexto re
 - Quando a aplicação é tão simples que basta chamar a API do modelo direto
 - Quando quer evitar dependência de serviço gerenciado e o parsing local já resolve
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[orquestracao_llm|Orquestração de LLM]], [[rag_categoria|Ferramentas de RAG]], [[framework_agentes|Framework de agentes]]
 - **Funcionalidades:** [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]], [[orquestracao_de_fluxos|Orquestração de fluxos]], [[tool_use_funcionalidade|Tool use]]
 - **Casos de uso mapeados:** [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[prototipacao_de_rag|Prototipação de RAG]], [[busca_semantica_em_acervos|Busca semântica em acervos]], [[resumo_de_documentos|Resumo de documentos]], [[construcao_de_agentes|Construção de agentes]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, cli, api, cloud (LlamaCloud)
 - **Integra com:** [[chromadb|ChromaDB]], [[pgvector|pgvector]], [[pinecone|Pinecone]] (vector stores), [[openai|OpenAI]], [[ollama|Ollama]] (modelos e embeddings)
 - **Requisitos:** Python ou TypeScript; chave de API do provider de LLM
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
 - **Residência de dados / privacidade:** local no framework; LlamaCloud processa dados na nuvem.
 - **Offline:** parcial (framework com modelos locais via [[ollama|Ollama]]; LlamaCloud exige nuvem).
 - **ToS / licença:** framework MIT; LlamaCloud sob ToS próprio.
 - **Outras restrições:** LlamaCloud cobra por créditos (1.000 créditos = $1.25); custos de LLM e embeddings à parte.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -133,7 +133,7 @@ query_engine = index.as_query_engine()
 print(query_engine.query("O que e RAG?"))
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[langchain|LangChain]] - ecossistema maior, foco em orquestração e agentes
 - Haystack - framework de NLP/RAG (deepset)
 - [[langgraph|LangGraph]] - para fluxos com estado e ciclos
@@ -148,7 +148,7 @@ print(query_engine.query("O que e RAG?"))
 - LlamaCloud adiciona custo por créditos
 - Abstrações evoluem rápido
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Framework:** gratuito, open source (MIT)
@@ -158,12 +158,12 @@ print(query_engine.query("O que e RAG?"))
 - **Enterprise:** sob consulta
 - **Fonte:** https://www.llamaindex.ai/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Intermediário
 - [[rag|RAG]] - Básico
 - [[geracao_de_embeddings|Embeddings]] - Básico
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[llamaindex_inc|LlamaIndex Inc]]
 - **Usado em:** Pipelines de RAG, busca semântica, agentes de dados

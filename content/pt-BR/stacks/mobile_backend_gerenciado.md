@@ -453,9 +453,9 @@ tags:
 ---
 # App mobile com backend gerenciado
 <!-- stack:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 Exemplo: `= this.exemplo`
 Domínio: `= this.dominio` / `= this.subdominio`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

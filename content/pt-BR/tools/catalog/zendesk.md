@@ -37,7 +37,7 @@ tags:
   - suporte-atendimento
 ---
 # Zendesk
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[zendesk_inc|Zendesk Inc]]
 - **Website:** https://www.zendesk.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.zendesk.com/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Suporte e atendimento em escala corporativa.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[suporte_atendimento|Suporte e atendimento]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[chatwoot|Chatwoot]]
 - Zammad
 - FreeScout
@@ -69,10 +69,10 @@ Suporte e atendimento em escala corporativa.
 - Crisp
 - Intercom
 - ServiceNow
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.zendesk.com/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[zendesk_inc|Zendesk Inc]]
 - **Categorias:** [[suporte_atendimento|Suporte e atendimento]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

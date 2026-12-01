@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Transcrição de áudio
-## 📝 Descrição
+## Descrição
 Conversão de fala em texto, com tempo e identificação de falantes quando disponível.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos de fala como Whisper e APIs de transcrição
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

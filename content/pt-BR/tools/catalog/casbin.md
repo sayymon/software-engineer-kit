@@ -50,7 +50,7 @@ tags:
   - autenticacao-autorizacao-libs
 ---
 # Casbin
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, SOFTWARE
 - **Empresa/Fabricante:** [[casbin_comunidade|Casbin (comunidade)]]
 - **Website:** https://casbin.org
@@ -59,21 +59,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/casbin/casbin
-## 📝 Descrição
+## Descrição
 Controle de acesso com modelos RBAC e ABAC em várias linguagens.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** go, java, javascript, typescript, python, csharp, php, rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[auth_js|Auth.js]]
 - Passport
 - Better Auth
@@ -82,10 +82,10 @@ Controle de acesso com modelos RBAC e ABAC em várias linguagens.
 - [[spring_security|Spring Security]]
 - OpenIddict
 - Ory Kratos
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/casbin/casbin
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[casbin_comunidade|Casbin (comunidade)]]
 - **Categorias:** [[autenticacao_autorizacao_libs|Autenticação e autorização]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

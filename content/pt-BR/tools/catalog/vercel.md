@@ -41,7 +41,7 @@ tags:
   - paas-aplicacoes
 ---
 # Vercel
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[vercel_inc|Vercel Inc]]
 - **Website:** https://vercel.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** US$ 20 por mês (plano Pro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://vercel.com/pricing
-## 📝 Descrição
+## Descrição
 PaaS focado em frontend, Next.js e funções na borda.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[paas_aplicacoes|PaaS de aplicações]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli, cloud, self-hosted
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Coolify
 - Dokku
 - CapRover
@@ -73,10 +73,10 @@ PaaS focado em frontend, Next.js e funções na borda.
 - Fly.io
 - Heroku
 - Platform.sh
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 20 por mês (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://vercel.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[vercel_inc|Vercel Inc]]
 - **Categorias:** [[paas_aplicacoes|PaaS de aplicações]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

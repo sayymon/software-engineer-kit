@@ -49,7 +49,7 @@ tags:
   - extensoes-navegador
 ---
 # Grammarly
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, UTILITARIO
 - **Empresa/Fabricante:** [[grammarly_inc|Grammarly Inc]]
 - **Website:** https://www.grammarly.com
@@ -58,21 +58,21 @@ tags:
 - **Preço (USD):** US$ 12 por mês (plano gratuito disponível) (plano Pro, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.grammarly.com/plans
-## 📝 Descrição
+## Descrição
 Revisão de gramática e estilo com IA em editores e navegador.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[extensoes_navegador|Extensões de navegador]]; melhor custo-benefício em [[escrita_documentos|Escrita e documentos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo. Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema. Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, extensao-navegador, windows, macos, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
-## 🆚 Alternativas
+## Alternativas
 - [[ublock_origin|uBlock Origin]]
 - Vimium
 - React Developer Tools
@@ -81,10 +81,10 @@ Revisão de gramática e estilo com IA em editores e navegador.
 - Wappalyzer
 - [[n_1password|1Password]]
 - Loom
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 12 por mês (plano gratuito disponível) (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.grammarly.com/plans
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[grammarly_inc|Grammarly Inc]]
 - **Categorias:** [[extensoes_navegador|Extensões de navegador]], [[escrita_documentos|Escrita e documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

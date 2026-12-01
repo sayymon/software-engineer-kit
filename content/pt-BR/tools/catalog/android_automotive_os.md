@@ -38,7 +38,7 @@ tags:
   - carro
 ---
 # Android Automotive OS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** APLICATIVO, PLATAFORMA
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://source.android.com/docs/automotive
@@ -47,22 +47,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://source.android.com/docs/automotive)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Sistema Android embarcado no carro, com Google Maps e Play Store.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[carro|Carro conectado]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** carro
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Compatibilidade depende da marca, do modelo e do ano do carro
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[android_auto|Android Auto]]
 - Apple CarPlay
 - Waze
@@ -71,10 +71,10 @@ Sistema Android embarcado no carro, com Google Maps e Play Store.
 - PlugShare
 - Tesla App
 - Carly
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://source.android.com/docs/automotive)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[carro|Carro conectado]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

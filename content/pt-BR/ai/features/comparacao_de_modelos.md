@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Comparação de modelos
-## 📝 Descrição
+## Descrição
 Execução do mesmo conjunto de entradas em vários modelos para escolher o mais adequado.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Painéis lado a lado e matrizes de avaliação
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

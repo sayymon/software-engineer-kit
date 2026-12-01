@@ -73,25 +73,25 @@ tags:
   - ia
 ---
 # Humanity's Last Exam
-## 📝 Descrição
+## Descrição
 Conjunto de questões acadêmicas difíceis, escrito por especialistas de várias áreas, para medir o limite do conhecimento fechado. Mantido por Center for AI Safety e Scale AI. Página oficial: https://lastexam.ai
-## 🎯 O que avalia
+## O que avalia
 Conhecimento e raciocínio de fronteira em matemática, ciências e humanidades, com respostas verificáveis.
-## ⚙ Como funciona (método e métrica)
+## Como funciona (método e métrica)
 - **Método:** Questões de resposta curta ou múltipla escolha, filtradas por terem derrotado modelos de fronteira. O fornecedor informa se o modelo usou ferramentas (busca e código).
 - **Métrica:** Acurácia (%), com e sem ferramentas.
 - **Escala:** 0 a 100; maior é melhor.
-## ⚠ Limitações
+## Limitações
 As condições variam: com ou sem ferramentas, conjunto completo ou subconjunto (HLE-Diamond). Compare apenas a mesma condição.
-## 🌡 Saturação e contaminação
+## Saturação e contaminação
 - **Saturação:** baixa. Sem ferramentas, os valores lidos ficam entre 33,2% e 44,4%.
 - **Contaminação:** Há conjunto público e conjunto privado de reserva para detectar sobreajuste. Vazamento do público não verificado.
-## 📊 Resultados
+## Resultados
 Cada linha vem do campo `resultados` (consulta em 2026-11-22: 6 pontuações lidas, 0 `não verificado`). Origem `autodeclarado-fornecedor` indica número publicado pelo próprio fornecedor ou por quem mede um concorrente. Valores `não verificado` registram consulta sem pontuação oficial legível.
 
-## 🧭 Como usar na escolha de modelo
+## Como usar na escolha de modelo
 A pontuação ainda separa bem os modelos, então ela serve para ordenar candidatos. Compare apenas a mesma condição de teste. Combine com os benchmarks da mesma área (raciocinio) e com uma avaliação própria, porque cada fornecedor escolhe quais testes publicar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Funcionalidades medidas:** [[raciocinio|Raciocínio]], [[busca_na_web|Busca na web]], [[comparacao_de_modelos|Comparação de modelos]]
 - **Casos de uso:** [[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]], [[pesquisa_aprofundada|Pesquisa aprofundada]]
 - **Modelos avaliados:** [[gemini_3_1_pro|Gemini 3.1 Pro]], [[gpt_5_5|GPT-5.5]], [[claude_opus_5_5|Claude Opus 5.5]], [[claude_sonnet_4_6|Claude Sonnet 4.6]]

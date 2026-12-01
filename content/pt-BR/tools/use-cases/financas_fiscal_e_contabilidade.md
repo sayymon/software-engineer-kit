@@ -199,39 +199,39 @@ tags:
   - ferramenta
 ---
 # Finanças, fiscal e contabilidade
-## 📝 Descrição
+## Descrição
 Controlar caixa, emitir notas e cumprir obrigações fiscais da empresa.
-## ⏰ Quando aplicar
+## Quando aplicar
 - MEI e pequena empresa
 - Empresa com emissão de notas em volume
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[geracao_de_infografico|Geração de infográfico]] - Criação de infográficos e diagramas a partir de texto ou notas.
-## ✅ Recomendações
+## Recomendações
 - [[omie|Omie]] - Faixa custo-benefício em [[erp|ERP]].
 - [[contabilizei|Contabilizei]] - Faixa custo-benefício em [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]].
 - [[enotas|eNotas (ferramenta)]] - Faixa custo-benefício em [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]].
 - [[stripe_billing|Stripe Billing]] - Faixa custo-benefício em [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]].
 - [[microsoft_excel|Microsoft Excel]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
-## 🧬 Variações
+## Variações
 - **ERP e gestão** (`fin-erp-gestao`): Estoque, financeiro e vendas integrados. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pequena e média empresa; Regulação aplicável: Legislação fiscal e contábil brasileira (não verificado); Volume típico: Milhares de lançamentos por mês.
 - **Notas fiscais** (`fin-fiscal-notas`): Emissão de NF-e e NFS-e. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[portal_do_empreendedor_mei|Portal do Empreendedor MEI]], Emissor Nacional de NFS-e, Centro Virtual de Atendimento e-CAC. Custo-benefício: [[contabilizei|Contabilizei]], Nibo, [[enotas|eNotas (ferramenta)]]. Qualidade máxima: [[focus_nfe|Focus NFe]], Arquivei, Sovos Brasil. Por que difere do caso: Muda Volume típico para dezenas a milhares de notas por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: MEI e pequena empresa; Regulação aplicável: Legislação de NF-e e NFS-e (não verificado); Volume típico: Dezenas a milhares de notas por mês.
 - **Cobrança e faturamento** (`fin-cobranca-recorrente`): Assinaturas, boletos e cartão. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[lago|Lago]], Kill Bill, OpenMeter. Custo-benefício: [[stripe_billing|Stripe Billing]], Chargebee, Recurly. Qualidade máxima: [[zuora|Zuora]], Maxio, Metronome. Por que difere do caso: Muda Volume típico para milhares de cobranças por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa de assinaturas; Regulação aplicável: Código de Defesa do Consumidor (não verificado); Volume típico: Milhares de cobranças por mês.
 - **Conciliação em planilhas** (`fin-conciliacao-planilha`): Cruzar extratos e lançamentos. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[raciocinio|Raciocínio]]. Mais barata: [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]. Custo-benefício: [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex. Por que difere do caso: Muda Volume típico para centenas de lançamentos por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pessoa ou pequena empresa; Regulação aplicável: Nenhuma específica; Volume típico: Centenas de lançamentos por mês.
 - **Painel financeiro** (`fin-painel-resultados`): Fluxo de caixa e margem. Funcionalidades: [[geracao_de_infografico|Geração de infográfico]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[metabase|Metabase]], Apache Superset, Evidence. Custo-benefício: [[looker_studio|Looker Studio]], Power BI, Sigma Computing. Qualidade máxima: [[tableau|Tableau]], Looker, [[amazon_quicksight|Amazon QuickSight (ferramenta)]]. Por que difere do caso: Muda Volume típico para dezenas de indicadores: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Média empresa; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de indicadores.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[odoo_community|Odoo Community]], ERPNext, Dolibarr
 - **Custo-benefício:** [[omie|Omie]], Bling, Conta Azul
 - **Qualidade máxima:** [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Obrigações fiscais são fixas e o custo mensal das ferramentas pesa no caixa pequeno.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[negocio_e_operacao|Negócio e operação]]

@@ -39,7 +39,7 @@ tags:
   - formularios-bancos-no-code
 ---
 # NocoDB
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[nocodb_inc|NocoDB Inc]]
 - **Website:** https://nocodb.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Sustainable Use License (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/nocodb/nocodb
-## 📝 Descrição
+## Descrição
 Planilha-banco open source sobre bancos SQL, alternativa ao Airtable.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[formularios_bancos_no_code|Formulários e bancos no-code]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - licença Sustainable Use License: código disponível, mas fora da definição de código aberto da OSI
-## 🆚 Alternativas
+## Alternativas
 - Baserow
 - Formbricks
 - [[airtable|Airtable]]
@@ -71,10 +71,10 @@ Planilha-banco open source sobre bancos SQL, alternativa ao Airtable.
 - [[retool|Retool]]
 - Microsoft Power Apps
 - OutSystems
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Sustainable Use License (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/nocodb/nocodb
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[nocodb_inc|NocoDB Inc]]
 - **Categorias:** [[formularios_bancos_no_code|Formulários e bancos no-code]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

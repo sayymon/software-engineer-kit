@@ -38,7 +38,7 @@ tags:
   - assinatura-eletronica
 ---
 # DocuSign
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[docusign_inc|DocuSign Inc]]
 - **Website:** https://www.docusign.com
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.docusign.com/products/electronic-signature/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Assinatura eletrônica global mais conhecida.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[assinatura_eletronica|Assinatura eletrônica]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, android, ios, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[docuseal|DocuSeal]]
 - Documenso
 - OpenSign
@@ -70,10 +70,10 @@ Assinatura eletrônica global mais conhecida.
 - Autentique
 - Adobe Acrobat Sign
 - Clicksign
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.docusign.com/products/electronic-signature/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[docusign_inc|DocuSign Inc]]
 - **Categorias:** [[assinatura_eletronica|Assinatura eletrônica]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # RH e folha
-## 📝 Descrição
+## Descrição
 Gestão de pessoas, folha de pagamento, ponto e contratação.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[orangehrm|OrangeHRM]], Frappe HR, Jorani
 - **Melhor custo-benefício:** [[gusto|Gusto]], Factorial, Deel
 - **Qualidade máxima:** [[workday_hcm|Workday HCM]], SAP SuccessFactors, ADP
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

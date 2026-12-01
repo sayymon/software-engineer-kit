@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # ProjectDiscovery
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Nuclei.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

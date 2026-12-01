@@ -133,36 +133,36 @@ tags:
   - ia
 ---
 # Revisão de código
-## 📝 Descrição
+## Descrição
 Revisar mudanças em busca de erros, riscos de segurança e melhorias.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Pull requests
 - Auditoria de trechos críticos
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
-## ✅ Recomendações
+## Recomendações
 - [[github_copilot|GitHub Copilot]] - Revisão integrada aos pull requests do GitHub
 - [[claude_code|Claude-Code]] - Revisão com acesso ao repositório e execução de testes
 - [[cursor|Cursor]] - Revisão assistida dentro do editor
 - [[claude_opus_5_5|Claude Opus 5.5]] - Raciocínio profundo para achar falhas sutis
 - [[gpt_5_5|GPT-5.5]] - Segunda opinião com perfil diferente
-## 🧬 Variações
+## Variações
 - **Revisão de pull request** (`revisao-pull-request`): Comentários automáticos sobre bugs, estilo e riscos antes da revisão humana. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: App no repositório ou etapa do pipeline; Escala típica: Todo pull request; Foco da revisão: Bugs, estilo e riscos.
 - **Revisão de segurança** (`revisao-seguranca-codigo`): Busca de vulnerabilidades e segredos expostos no diff. Funcionalidades: [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]]. Mais barata: [[gitleaks|Gitleaks (ferramenta)]], Trivy, Semgrep OSS. Custo-benefício: [[github_advanced_security|GitHub Advanced Security]], Snyk, SonarQube. Qualidade máxima: [[veracode|Veracode]], Checkmarx, Sonatype. Por que difere do caso: Muda Foco da revisão para vulnerabilidades e segredos expostos no diff: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Etapa do pipeline com scanner; Escala típica: Todo pull request e varredura noturna; Foco da revisão: Vulnerabilidades e segredos expostos no diff.
 - **Qualidade e padrões do projeto** (`revisao-qualidade-padroes`): Aderência a convenções, cobertura de testes e complexidade. Funcionalidades: [[contexto_longo|Contexto longo]], [[geracao_de_codigo|Geração de código]]. Mais barata: reviewdog, Danger JS, Semgrep OSS. Custo-benefício: SonarQube, CodeRabbit, Sourcery. Qualidade máxima: Qodo Merge, [[greptile|Greptile]], Snyk. Por que difere do caso: Muda Foco da revisão para convenções, cobertura de testes e complexidade: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Etapa do pipeline com regras do projeto; Escala típica: Todo pull request; Foco da revisão: Convenções, cobertura de testes e complexidade.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[qodo_pr_agent|Qodo PR-Agent]], reviewdog, Danger JS
 - **Custo-benefício:** [[github_copilot|GitHub Copilot]], CodeRabbit, Sourcery
 - **Qualidade máxima:** [[greptile|Greptile]], Graphite, Qodo Merge
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** privacidade-de-dados. O código é ativo sensível, então importa onde ele é processado e se alimenta treino.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[desenvolvimento_de_software|Desenvolvimento de software]]

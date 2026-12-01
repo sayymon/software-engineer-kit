@@ -44,26 +44,26 @@ tags:
   - engenharia-reversa
 ---
 # Ghidra
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[national_security_agency|National Security Agency]]
 - **Website:** https://github.com/NationalSecurityAgency/ghidra
 - **Repositório oficial:** https://github.com/NationalSecurityAgency/ghidra
 - **Preço (USD):** gratuito, Apache-2.0, lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Framework de engenharia reversa de software com desmontagem, descompilação e automação por scripts.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Análise estática e descompilação de binários nativos sem custo de licença.
 - Base de análise para ferramentas de agente como o REA.
 ### Quando NÃO utilizar
 - Quando o alvo é bytecode Android: o jadx é mais direto.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - trate amostras suspeitas em ambiente isolado
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[rea|REA]]
 - [[jadx|jadx]]
 - [[frida|Frida]]
 - [[craft_anything|Craft Anything]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

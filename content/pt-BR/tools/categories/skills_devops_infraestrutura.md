@@ -27,15 +27,15 @@ tags:
   - ferramenta
 ---
 # Skills de DevOps e infraestrutura
-## 📝 Descrição
+## Descrição
 Skills para agentes operarem nuvem, infraestrutura como código, deploy e plataformas gerenciadas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Skills.
 - Segmento: devops-infra.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando for repositório de skills.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[devops_security_agent_skills|DevOps Security Agent Skills]], Terraform Skill, Golive Skill
 - **Melhor custo-benefício:** [[cloudflare_skills|Cloudflare Skills]], HashiCorp Agent Skills, Supabase Agent Skills
 - **Qualidade máxima:** [[aws_agent_toolkit|AWS Agent Toolkit]], AWS Agent Plugins, Microsoft Azure Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

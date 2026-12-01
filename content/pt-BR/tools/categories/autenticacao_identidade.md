@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Autenticação e identidade
-## 📝 Descrição
+## Descrição
 Login, SSO, MFA e gestão de identidade de usuários e equipes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[keycloak|Keycloak]], SuperTokens, authentik
 - **Melhor custo-benefício:** [[clerk|Clerk]], Auth0, Firebase Authentication
 - **Qualidade máxima:** [[okta_workforce_identity|Okta Workforce Identity]], Microsoft Entra ID, PingOne
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -39,19 +39,19 @@ tags:
 - seguranca
 ---
 # Wireshark
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[wireshark_mantenedores|Wireshark (mantenedores)]]
 - **Website:** https://www.wireshark.org
 - **Preço (USD):** gratuito; GPL (arquivo de licença do repositório), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Analisador de protocolos de rede.
-## 🛡️ Contramedida
+## Contramedida
 Criptografe o tráfego em trânsito.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]]
 - [[security_logging_monitoring|Logging e monitoramento de segurança]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_ofensiva|Segurança ofensiva]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

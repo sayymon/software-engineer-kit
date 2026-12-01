@@ -39,19 +39,19 @@ tags:
 - seguranca
 ---
 # Renovate
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[mend_io|Mend.io]]
 - **Website:** https://github.com/renovatebot/renovate
 - **Preço (USD):** gratuito; AGPL-3.0 (arquivo de licença do repositório), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Abre pedidos de atualização de dependências.
-## 🛡️ Contramedida
+## Contramedida
 Reduz o tempo entre a correção publicada e a aplicada.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[dependency_supply_chain_security|Segurança de dependências e supply chain]]
 - [[supply_chain_compromise|Comprometimento de supply chain]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

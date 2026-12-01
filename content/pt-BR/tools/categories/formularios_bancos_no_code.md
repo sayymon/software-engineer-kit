@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Formulários e bancos no-code
-## 📝 Descrição
+## Descrição
 Planilhas-banco de dados, formulários e apps internos sem código.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[nocodb|NocoDB]], Baserow, Formbricks
 - **Melhor custo-benefício:** [[airtable|Airtable]], Tally, Typeform
 - **Qualidade máxima:** [[retool|Retool]], Microsoft Power Apps, OutSystems
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

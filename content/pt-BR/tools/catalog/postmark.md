@@ -39,7 +39,7 @@ tags:
   - email-transacional-marketing
 ---
 # Postmark
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SERVICO
 - **Empresa/Fabricante:** [[activecampaign|ActiveCampaign]]
 - **Website:** https://postmarkapp.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 15 por mês (plano Basic, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://postmarkapp.com/pricing
-## 📝 Descrição
+## Descrição
 E-mail transacional com foco em entregabilidade.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[email_transacional_marketing|E-mail transacional e marketing]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[amazon_ses|Amazon SES]]
 - Resend
 - listmonk
@@ -71,10 +71,10 @@ E-mail transacional com foco em entregabilidade.
 - [[twilio_sendgrid|Twilio SendGrid]]
 - Mailgun
 - Customer.io
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 15 por mês (plano Basic, página oficial consultada em 2026-11-21)
 - **Fonte:** https://postmarkapp.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[activecampaign|ActiveCampaign]]
 - **Categorias:** [[email_transacional_marketing|E-mail transacional e marketing]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

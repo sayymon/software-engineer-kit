@@ -42,7 +42,7 @@ tags:
   - windows-dev-produtividade
 ---
 # JetBrains All Products Pack
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[jetbrains|JetBrains]]
 - **Website:** https://www.jetbrains.com/all/
@@ -51,22 +51,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.jetbrains.com/store/#commercial)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Assinatura com todas as IDEs da JetBrains (IntelliJ, PyCharm, WebStorm e outras).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[windows_dev_produtividade|Windows para dev e produtividade]]; qualidade máxima em [[macos_dev_produtividade|macOS para dev e produtividade]]; qualidade máxima em [[linux_dev_produtividade|Linux para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer Windows 10 ou 11, confira os requisitos de cada edição
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[microsoft_powertoys|Microsoft PowerToys]]
 - Windows Terminal
 - WSL (Windows Subsystem for Linux)
@@ -75,10 +75,10 @@ Assinatura com todas as IDEs da JetBrains (IntelliJ, PyCharm, WebStorm e outras)
 - [[obsidian|Obsidian (ferramenta)]]
 - [[visual_studio|Visual Studio]]
 - [[warp|Warp]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.jetbrains.com/store/#commercial)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[jetbrains|JetBrains]]
 - **Categorias:** [[windows_dev_produtividade|Windows para dev e produtividade]], [[macos_dev_produtividade|macOS para dev e produtividade]], [[linux_dev_produtividade|Linux para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

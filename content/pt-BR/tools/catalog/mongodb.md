@@ -39,7 +39,7 @@ tags:
   - banco-documentos
 ---
 # MongoDB (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[mongodb_inc|MongoDB Inc]]
 - **Website:** https://www.mongodb.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Server Side Public License (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mongodb/mongo
-## 📝 Descrição
+## Descrição
 Banco de documentos mais usado do mercado, com licença SSPL no servidor.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[banco_documentos|Banco de documentos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - licença Server Side Public License: código disponível, mas fora da definição de código aberto da OSI
-## 🆚 Alternativas
+## Alternativas
 - Apache CouchDB
 - FerretDB
 - [[mongodb_atlas|MongoDB Atlas]]
@@ -71,10 +71,10 @@ Banco de documentos mais usado do mercado, com licença SSPL no servidor.
 - [[azure_cosmos_db|Azure Cosmos DB]]
 - Couchbase Capella
 - RavenDB
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Server Side Public License (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/mongodb/mongo
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mongodb_inc|MongoDB Inc]]
 - **Categorias:** [[banco_documentos|Banco de documentos]]
 - **Nota anterior:** [[mongodb|MongoDB]]

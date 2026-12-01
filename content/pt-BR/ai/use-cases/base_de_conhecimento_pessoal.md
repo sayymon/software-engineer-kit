@@ -185,41 +185,41 @@ tags:
   - ia
 ---
 # Base de conhecimento pessoal
-## 📝 Descrição
+## Descrição
 Organizar notas, leituras e referências em uma base pessoal pesquisável.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Notas pessoais interligadas
 - Leituras e anotações
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[busca_semantica|Busca semântica]] - Recuperação de itens por similaridade de significado, em vez de palavras exatas.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[memoria_persistente|Memória persistente]] - Retenção de informações entre sessões para manter contexto de longo prazo.
 - [[web_scraping_funcionalidade|Web scraping]] - Coleta e estruturação de conteúdo de páginas web.
 - [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]] - Combinação de recuperação de documentos com geração, para respostas baseadas em dados próprios.
-## ✅ Recomendações
+## Recomendações
 - [[notebooklm|NotebookLM]] - Faixa custo-benefício em [[estudo_base_conhecimento|Estudo e base de conhecimento]].
 - [[notion|Notion]] - Faixa custo-benefício em [[estudo_base_conhecimento|Estudo e base de conhecimento]].
 - [[bitwarden|Bitwarden]] - Faixa custo-benefício em [[extensoes_navegador|Extensões de navegador]].
 - [[llamaindex|LlamaIndex]] - Faixa custo-benefício em [[rag_categoria|Ferramentas de RAG]].
 - [[langchain|LangChain]] - Faixa custo-benefício em [[rag_categoria|Ferramentas de RAG]].
 - [[gemini_embedding_2|Gemini Embedding 2]] - Modelo da faixa qualidade máxima em [[rag_categoria|Ferramentas de RAG]].
-## 🧬 Variações
+## Variações
 - **Notas conectadas** (`kb-notas-conectadas`): Notas atômicas com links e grafo. Funcionalidades: [[busca_semantica|Busca semântica]], [[memoria_persistente|Memória persistente]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Aplicativo de notas com arquivos locais; Escala típica: Centenas de notas atômicas; Modo de captura: Escrita própria com links.
 - **Captura da web** (`kb-captura-web`): Artigos e páginas salvos com resumo. Funcionalidades: [[web_scraping_funcionalidade|Web scraping]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[obsidian|Obsidian (ferramenta)]], Logseq, Joplin. Custo-benefício: Readwise, [[notion|Notion]], [[notebooklm|NotebookLM]]. Qualidade máxima: Mem, [[perplexity|Perplexity]], RemNote. Por que difere do caso: Muda Modo de captura para página salva com resumo: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Extensão de navegador com leitor; Escala típica: Dezenas de artigos por semana; Modo de captura: Página salva com resumo.
 - **Leituras e destaques** (`kb-leituras-destaques`): Livros e artigos com destaques revisados. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[busca_semantica|Busca semântica]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Aplicativo de leitura com exportação; Escala típica: Dezenas de livros por ano; Modo de captura: Destaques revisados periodicamente.
 - **Busca semântica nas notas** (`kb-busca-semantica`): Perguntas em linguagem natural sobre o acervo. Funcionalidades: [[busca_semantica|Busca semântica]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]. Mais barata: [[pgvector|pgvector]], [[chromadb|ChromaDB]], Qdrant. Custo-benefício: [[llamaindex|LlamaIndex]], [[langchain|LangChain]], Weaviate. Qualidade máxima: [[pinecone|Pinecone]], [[gemini_embedding_2|Gemini Embedding 2]], Cohere Rerank. Por que difere do caso: Muda Modo de captura para pergunta em linguagem natural: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Índice vetorial com pgvector no Postgres 13 ou superior; Escala típica: Milhares de notas; Modo de captura: Pergunta em linguagem natural.
 - **Wiki compartilhada** (`kb-wiki-equipe`): Base de conhecimento da equipe com permissões. Funcionalidades: [[busca_semantica|Busca semântica]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[bookstack|BookStack]], Outline, Docmost. Custo-benefício: [[notion|Notion]], Slite, Coda. Qualidade máxima: [[confluence|Confluence (ferramenta)]], Guru, Microsoft SharePoint. Por que difere do caso: Muda Modo de captura para escrita colaborativa: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Wiki hospedada com permissões; Escala típica: Centenas de páginas de equipe; Modo de captura: Escrita colaborativa.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[obsidian|Obsidian (ferramenta)]], Logseq, Anki
 - **Custo-benefício:** [[notebooklm|NotebookLM]], [[notion|Notion]], RemNote
 - **Qualidade máxima:** [[perplexity|Perplexity]], Readwise, Mem
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Notas são de longa vida e o formato aberto protege contra a troca de ferramenta.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[pesquisa_e_conhecimento|Pesquisa e conhecimento]]

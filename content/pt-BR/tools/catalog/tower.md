@@ -37,7 +37,7 @@ tags:
   - macos-dev-produtividade
 ---
 # Tower
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[fournova|Fournova]]
 - **Website:** https://www.git-tower.com
@@ -46,22 +46,22 @@ tags:
 - **Preço (USD):** US$ 69 por usuário/ano (plano Basic, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.git-tower.com/pricing
-## 📝 Descrição
+## Descrição
 Cliente Git gráfico para Mac e Windows.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[macos_dev_produtividade|macOS para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos, windows
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer macOS, confira a versão mínima de cada aplicativo
 - precoUSD é a tarifa de usuário/ano, não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[homebrew|Homebrew]]
 - Rectangle
 - [[ghostty|Ghostty]]
@@ -70,10 +70,10 @@ Cliente Git gráfico para Mac e Windows.
 - Xcode
 - [[jetbrains_all_products_pack|JetBrains All Products Pack]]
 - [[warp|Warp]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 69 por usuário/ano (plano Basic, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.git-tower.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[fournova|Fournova]]
 - **Categorias:** [[macos_dev_produtividade|macOS para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

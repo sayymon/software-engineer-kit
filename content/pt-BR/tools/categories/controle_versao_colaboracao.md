@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Controle de versão e colaboração
-## 📝 Descrição
+## Descrição
 Hospedagem de repositórios Git, pull requests, issues e colaboração em código.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[forgejo|Forgejo]], Gitea, Codeberg
 - **Melhor custo-benefício:** [[github|GitHub (ferramenta)]], GitLab, Bitbucket
 - **Qualidade máxima:** [[github_enterprise|GitHub Enterprise]], Azure DevOps, Perforce Helix Core
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

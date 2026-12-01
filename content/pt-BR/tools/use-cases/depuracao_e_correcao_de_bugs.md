@@ -201,18 +201,18 @@ tags:
   - ferramenta
 ---
 # Depuração e correção de bugs
-## 📝 Descrição
+## Descrição
 Reproduzir, localizar e corrigir defeitos com logs, traces e agentes de código.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Bug em produção
 - Falha intermitente de teste
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[autocomplete_de_codigo|Autocomplete de código]] - Sugestões de código em linha, enquanto a pessoa digita.
 - [[tracing|Tracing]] - Registro detalhado de cada chamada de modelo e ferramenta, com tempo, custo e entrada e saída.
-## ✅ Recomendações
+## Recomendações
 - [[grafana_cloud|Grafana Cloud]] - Faixa custo-benefício em [[observabilidade_apm|Observabilidade e APM]].
 - [[github_copilot|GitHub Copilot]] - Faixa custo-benefício em [[agente_codigo|Agente de código]].
 - [[cursor|Cursor]] - Faixa custo-benefício em [[agente_codigo|Agente de código]].
@@ -221,22 +221,22 @@ Reproduzir, localizar e corrigir defeitos com logs, traces e agentes de código.
 - [[gpt_6_1_terra|GPT-6.1 Terra]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
 - [[gemini_3_8_flash|Gemini 3.8 Flash]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
 - [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
-## 🧬 Variações
+## Variações
 - **Reprodução e logs** (`bug-reproducao-logs`): Isolar o defeito com logs e dados mínimos. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Ambiente local ou de homologação com logs; Escala típica: Um defeito por vez; Fase do diagnóstico: Reprodução mínima do defeito.
 - **Correção com agente** (`bug-correcao-agente`): Patch proposto, testado e revisado. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[raciocinio|Raciocínio]]. Mais barata: OpenCode, Aider, Cline. Custo-benefício: [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]. Qualidade máxima: [[claude_code|Claude-Code]], Codex CLI, Gemini CLI. Por que difere do caso: Muda Fase do diagnóstico para patch proposto e testado: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Terminal no repositório; Escala típica: Um defeito por pull request; Fase do diagnóstico: Patch proposto e testado.
 - **Depurador na IDE** (`bug-depurador-ide`): Pontos de parada, inspeção de estado e perfil. Funcionalidades: [[autocomplete_de_codigo|Autocomplete de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: Zed, Continue, [[visual_studio_code|Visual Studio Code]]. Custo-benefício: [[cursor|Cursor]], [[github_copilot|GitHub Copilot]], Windsurf. Qualidade máxima: [[kiro_ide|Kiro-IDE]], JetBrains Junie, Google Antigravity. Por que difere do caso: Muda Fase do diagnóstico para inspeção de estado e perfil: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Depurador da IDE; Escala típica: Uma sessão de depuração; Fase do diagnóstico: Inspeção de estado e perfil.
 - **Erros em produção** (`bug-erros-em-producao`): Agrupamento de exceções com contexto de release. Funcionalidades: [[tracing|Tracing]], [[raciocinio|Raciocínio]]. Mais barata: SigNoz, [[opentelemetry|OpenTelemetry]], Prometheus. Custo-benefício: Better Stack, [[grafana_cloud|Grafana Cloud]], Dynatrace. Qualidade máxima: Sentry, [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]]. Por que difere do caso: Muda Fase do diagnóstico para agrupamento de exceções por release: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Produção com agente de coleta; Escala típica: Milhares de eventos por dia; Fase do diagnóstico: Agrupamento de exceções por release.
 - **Análise de causa raiz** (`bug-causa-raiz`): Linha do tempo e hipóteses ranqueadas por evidência. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Mais barata: [[gemma_4|Gemma 4]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[qwen3_8_flash|Qwen3.8-Flash]]. Custo-benefício: [[gpt_6_1_terra|GPT-6.1 Terra]], [[gemini_3_8_flash|Gemini 3.8 Flash]], [[claude_sonnet_5_5|Claude Sonnet 5.5]]. Qualidade máxima: [[claude_opus_5_5|Claude Opus 5.5]], [[gpt_6_2_astra|GPT-6.2 Astra]], [[gemini_4_neon|Gemini 4 Neon]]. Por que difere do caso: Muda Fase do diagnóstico para hipóteses ranqueadas por evidência: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Modelo de linguagem com contexto de logs; Escala típica: Incidente com várias fontes de dados; Fase do diagnóstico: Hipóteses ranqueadas por evidência.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[opentelemetry|OpenTelemetry]], Prometheus, SigNoz
 - **Custo-benefício:** [[grafana_cloud|Grafana Cloud]], Sentry, Better Stack
 - **Qualidade máxima:** [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Depuração com agente consome contexto grande, então o custo por correção decide.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[desenvolvimento_de_software|Desenvolvimento de software]]

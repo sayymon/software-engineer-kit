@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Repositório de modelos
-## 📝 Descrição
+## Descrição
 Catálogos onde modelos, datasets e demos são publicados, versionados e baixados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Páginas de modelo com licença, cartão e arquivos
 - Hospedagem e endpoints de inferência
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[hugging_face|Hugging Face]], Biblioteca do Ollama, ModelScope
 - **Melhor custo-benefício:** Kaggle Models, Replicate, OpenRouter
 - **Qualidade máxima:** Amazon Bedrock, Catálogo do Azure AI Foundry, Vertex AI Model Garden
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

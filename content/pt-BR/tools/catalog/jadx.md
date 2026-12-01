@@ -45,25 +45,25 @@ tags:
   - engenharia-reversa
 ---
 # jadx
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[jadx_mantenedores|jadx (mantenedores)]]
 - **Website:** https://github.com/skylot/jadx
 - **Repositório oficial:** https://github.com/skylot/jadx
 - **Preço (USD):** gratuito, Apache-2.0, lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Descompilador de Dex para Java, para examinar aplicativos Android.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Ler o código de um APK que você tem autorização para examinar.
 ### Quando NÃO utilizar
 - Quando o alvo é um binário nativo: use o Ghidra.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - o código recuperado não é o original e pode ter falhas de descompilação
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[rea|REA]]
 - [[ghidra|Ghidra]]
 - [[frida|Frida]]
 - [[craft_anything|Craft Anything]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

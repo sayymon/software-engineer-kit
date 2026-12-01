@@ -39,20 +39,20 @@ tags:
 - seguranca
 ---
 # Semgrep OSS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[semgrep_inc|Semgrep Inc]]
 - **Website:** https://github.com/semgrep/semgrep
 - **Preço (USD):** gratuito; LGPL-2.1 (arquivo de licença do repositório), lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Análise estática por padrões próximos do código.
-## 🛡️ Contramedida
+## Contramedida
 Rode no pull request com regras do time.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[sast_dast_sca|SAST, DAST e SCA]]
 - [[injection|Injeção]]
 - [[xss|Cross-Site Scripting (XSS)]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[sca_resposta_cve|SCA e resposta a CVE]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

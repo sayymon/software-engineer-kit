@@ -36,7 +36,7 @@ tags:
   - seguranca-codigo
 ---
 # Veracode
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SAAS
 - **Empresa/Fabricante:** [[veracode_inc|Veracode Inc]]
 - **Website:** https://www.veracode.com
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.veracode.com/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Plataforma corporativa de AppSec com SAST, DAST e SCA.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[seguranca_codigo|Segurança de código]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, web
 - **Linguagens:** agnostica
 - **Porte:** grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[gitleaks|Gitleaks (ferramenta)]]
 - Trivy
 - Semgrep OSS
@@ -68,10 +68,10 @@ Plataforma corporativa de AppSec com SAST, DAST e SCA.
 - SonarQube
 - Checkmarx
 - Sonatype
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.veracode.com/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[veracode_inc|Veracode Inc]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

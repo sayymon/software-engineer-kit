@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Busca na web
-## 📝 Descrição
+## Descrição
 Consulta à web em tempo real, com resposta fundamentada em fontes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Assistentes com navegação e ferramentas de pesquisa
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

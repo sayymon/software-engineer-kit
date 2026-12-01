@@ -30,14 +30,14 @@ tags:
   - ia
 ---
 # Agente de código
-## 📝 Descrição
+## Descrição
 Agentes que leem o repositório, editam arquivos, rodam comandos e entregam mudanças de código com supervisão humana.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Operam em terminal ou IDE com acesso ao codebase
 - Combinam raciocínio, edição de arquivos e uso de ferramentas
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** OpenCode, Aider, Cline
 - **Melhor custo-benefício:** [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]
 - **Qualidade máxima:** [[claude_code|Claude-Code]], Codex CLI, Gemini CLI
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
