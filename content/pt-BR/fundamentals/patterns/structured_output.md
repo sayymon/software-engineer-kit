@@ -61,15 +61,6 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
-ferramentas:
-  - tabela:instructor
-  - "[[pydantic|Pydantic]]"
-  - "[[zod|Zod]]"
-  - tabela:vercel-ai-sdk
-  - "[[langchain|LangChain]]"
-  - tabela:pydantic-ai
-  - tabela:spring-ai
-  - tabela:langchain4j
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -77,11 +68,11 @@ tags:
 ---
 # Structured Output
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

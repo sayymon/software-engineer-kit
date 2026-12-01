@@ -2412,7 +2412,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework ultrarrápido para edge, Node, Bun e Deno."
+    "nota": "Framework ultrarrápido para edge, Node, Bun e Deno.",
+    "padroes": [
+      "backend_for_frontend"
+    ]
   },
   {
     "id": "koa",
@@ -2491,7 +2494,20 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework estruturado inspirado no Angular para backends TypeScript."
+    "nota": "Framework estruturado inspirado no Angular para backends TypeScript.",
+    "padroes": [
+      "anti_corruption_layer",
+      "arquitetura_em_camadas",
+      "arquitetura_hexagonal",
+      "backend_for_frontend",
+      "chain_of_responsibility",
+      "clean_architecture",
+      "decorator",
+      "factory_method",
+      "monolito_modular",
+      "singleton",
+      "strategy"
+    ]
   },
   {
     "id": "elysia",
@@ -3546,7 +3562,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Runtime com blocos de construção para microsserviços."
+    "nota": "Runtime com blocos de construção para microsserviços.",
+    "padroes": [
+      "microservices",
+      "service_mesh",
+      "sidecar"
+    ]
   },
   {
     "id": "masstransit",
@@ -3585,7 +3606,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mensageria distribuída para .NET sobre vários brokers."
+    "nota": "Mensageria distribuída para .NET sobre vários brokers.",
+    "padroes": [
+      "anti_corruption_layer",
+      "mediator",
+      "saga_coreografada"
+    ]
   },
   {
     "id": "codeigniter",
@@ -4052,7 +4078,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Processamento de jobs em background para Ruby, com edições Pro e Enterprise."
+    "nota": "Processamento de jobs em background para Ruby, com edições Pro e Enterprise.",
+    "padroes": [
+      "competing_consumers"
+    ]
   },
   {
     "id": "nativescript",
@@ -5282,7 +5311,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Forma padrão de escrever Redux com menos código."
+    "nota": "Forma padrão de escrever Redux com menos código.",
+    "padroes": [
+      "command",
+      "mediator",
+      "memento",
+      "state"
+    ]
   },
   {
     "id": "swr",
@@ -5356,7 +5391,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Estado reativo transparente."
+    "nota": "Estado reativo transparente.",
+    "padroes": [
+      "memento",
+      "observer"
+    ]
   },
   {
     "id": "apollo-client",
@@ -5792,7 +5831,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente REST tipado para Android e JVM."
+    "nota": "Cliente REST tipado para Android e JVM.",
+    "padroes": [
+      "adapter",
+      "facade",
+      "proxy"
+    ]
   },
   {
     "id": "kysely",
@@ -5992,7 +6036,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fila de tarefas distribuída padrão em Python."
+    "nota": "Fila de tarefas distribuída padrão em Python.",
+    "padroes": [
+      "command",
+      "competing_consumers"
+    ]
   },
   {
     "id": "rq",
@@ -9790,7 +9838,12 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway de IA com roteamento, guardrails e gestão de MCP."
+    "nota": "Gateway de IA com roteamento, guardrails e gestão de MCP.",
+    "padroes": [
+      "model_cascade",
+      "routing_llm",
+      "semantic_caching"
+    ]
   },
   {
     "id": "agentcore-gateway",

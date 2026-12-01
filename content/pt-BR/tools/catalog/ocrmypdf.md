@@ -41,7 +41,7 @@ tags:
   - extracao-conversao-documentos
 ---
 # OCRmyPDF
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, SAAS
 - **Empresa/Fabricante:** [[ocrmypdf_comunidade|OCRmyPDF (comunidade)]]
 - **Website:** https://github.com/ocrmypdf/OCRmyPDF
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/ocrmypdf/OCRmyPDF
-## 📝 Descrição
+## Descrição
 Adiciona camada de texto pesquisável a PDFs digitalizados.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[extracao_conversao_documentos|Extração e conversão de documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[markitdown|MarkItDown]]
 - Pandoc
 - Docling
@@ -73,10 +73,10 @@ Adiciona camada de texto pesquisável a PDFs digitalizados.
 - [[azure_ai_document_intelligence|Azure AI Document Intelligence]]
 - Google Document AI
 - Amazon Textract
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MPL-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/ocrmypdf/OCRmyPDF
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ocrmypdf_comunidade|OCRmyPDF (comunidade)]]
 - **Categorias:** [[extracao_conversao_documentos|Extração e conversão de documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

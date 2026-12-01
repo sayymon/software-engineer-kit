@@ -135,36 +135,36 @@ tags:
   - ia
 ---
 # Prototipação de RAG
-## 📝 Descrição
+## Descrição
 Montar rapidamente um protótipo de RAG para validar uma ideia.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Provas de conceito
 - Demonstrações para stakeholders
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]] - Combinação de recuperação de documentos com geração, para respostas baseadas em dados próprios.
 - [[geracao_de_embeddings|Geração de embeddings]] - Conversão de texto ou outras mídias em vetores numéricos que representam significado.
 - [[busca_semantica|Busca semântica]] - Recuperação de itens por similaridade de significado, em vez de palavras exatas.
-## ✅ Recomendações
+## Recomendações
 - [[notebooklm|NotebookLM]] - Protótipo imediato com fontes enviadas, sem código
 - [[llamaindex|LlamaIndex]] - Protótipo em poucas linhas com muitos conectores
 - [[chromadb|ChromaDB]] - Banco local sem infraestrutura
 - [[gemini_3_8_flash|Gemini 3.8 Flash]] - Geração rápida e barata para iterar
 - [[gemini_embedding_2|Gemini Embedding 2]] - Embeddings acessíveis para o protótipo
-## 🧬 Variações
+## Variações
 - **Protótipo em notebook** (`proto-rag-notebook`): Prova de conceito com poucos documentos em um dia. Funcionalidades: [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[geracao_de_embeddings|Geração de embeddings]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Notebook hospedado; Escala típica: Poucos documentos em um dia; Fonte dos documentos: Arquivos enviados à mão.
 - **Protótipo local com vetor leve** (`proto-rag-local`): Índice em ChromaDB ou pgvector na máquina do time. Funcionalidades: [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[busca_semantica|Busca semântica]], [[execucao_local|Execução local]]. Mais barata: [[pgvector|pgvector]], [[chromadb|ChromaDB]], Qdrant. Custo-benefício: Weaviate, Milvus, LanceDB. Qualidade máxima: [[pinecone|Pinecone]], Azure AI Search, Vertex AI Vector Search. Por que difere do caso: Muda Fonte dos documentos para pasta de arquivos do time: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Máquina do time com pgvector no Postgres 13 ou superior ou ChromaDB; Escala típica: Centenas de documentos; Fonte dos documentos: Pasta de arquivos do time.
 - **Protótipo com avaliação** (`proto-rag-avaliado`): Conjunto de perguntas de referência para medir acerto. Funcionalidades: [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Mais barata: [[promptfoo|Promptfoo]], Ragas, DeepEval. Custo-benefício: [[langfuse|LangFuse]], Arize Phoenix, Braintrust. Qualidade máxima: [[microsoft_foundry|Microsoft Foundry]], LangSmith, Datadog LLM Observability. Por que difere do caso: Muda Fonte dos documentos para documentos com respostas conhecidas: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Suíte de avaliação ao lado do protótipo; Escala típica: Dezenas de perguntas de referência; Fonte dos documentos: Documentos com respostas conhecidas.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[notebooklm|NotebookLM]], SearXNG, DuckDuckGo
 - **Custo-benefício:** [[perplexity|Perplexity]], [[firecrawl|Firecrawl]], Tavily
 - **Qualidade máxima:** Exa, SerpApi, Brave Search API
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Protótipos são descartáveis, então o menor esforço e gasto para validar a ideia manda.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[ia_aplicada_e_agentes|IA aplicada e agentes]]

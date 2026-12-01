@@ -40,7 +40,7 @@ tags:
   - precos-custos-nuvem-ia
 ---
 # models.dev
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, UTILITARIO
 - **Empresa/Fabricante:** [[models_dev_comunidade|models.dev (comunidade)]]
 - **Website:** https://models.dev
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sst/models.dev
-## 📝 Descrição
+## Descrição
 Base aberta de modelos com preços e limites de contexto.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - OpenRouter Models
 - Price Per Token
 - [[instances_vantage|Instances (Vantage)]]
@@ -72,10 +72,10 @@ Base aberta de modelos com preços e limites de contexto.
 - [[aws_pricing_calculator|AWS Pricing Calculator]]
 - Azure Pricing Calculator
 - Google Cloud Pricing Calculator
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sst/models.dev
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[models_dev_comunidade|models.dev (comunidade)]]
 - **Categorias:** [[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

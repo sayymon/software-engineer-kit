@@ -40,17 +40,17 @@ tags:
 - aws
 ---
 # Amazon Macie
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/macie/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Descoberta e proteção de dados sensíveis com aprendizado de máquina e correspondência de padrões. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[cryptography_at_rest_transit|Criptografia em trânsito e repouso]]
 - [[security_misconfiguration|Configuração insegura]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Carro conectado
-## 📝 Descrição
+## Descrição
 Aplicativos e sistemas para integrar celular e IA ao carro: navegação, diagnóstico e recarga.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dispositivos inteligentes.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[android_auto|Android Auto]], Apple CarPlay, Waze
 - **Melhor custo-benefício:** [[torque_pro|Torque Pro]], A Better Routeplanner, PlugShare
 - **Qualidade máxima:** [[android_automotive_os|Android Automotive OS]], Tesla App, Carly
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

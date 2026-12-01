@@ -82,7 +82,6 @@ estruturasRelacionadas:
   - "[[tabela_hash|Tabela hash]]"
 padroes:
   - "[[iterator|Iterator (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Mapas ordenados de uso geral em bibliotecas padrão
   - Agendamento por chave de tempo em memória
@@ -93,20 +92,20 @@ tags:
 ---
 # Árvore rubro-negra
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função inserir_fixup(z):
     enquanto cor(pai(z)) == vermelho:
@@ -119,5 +118,5 @@ função inserir_fixup(z):
             rotacionar avô(z) no sentido oposto
     cor(raiz) = preto
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

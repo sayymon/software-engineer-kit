@@ -36,7 +36,7 @@ tags:
   - gestao-projetos
 ---
 # Jira (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[atlassian|Atlassian]]
 - **Website:** https://www.atlassian.com/software/jira
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.atlassian.com/software/jira/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Gestão de projetos e issues padrão em times de software.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[gestao_projetos|Gestão de projetos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[plane|Plane]]
 - Taiga
 - OpenProject
@@ -68,10 +68,10 @@ Gestão de projetos e issues padrão em times de software.
 - Trello
 - Asana
 - monday.com
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.atlassian.com/software/jira/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[atlassian|Atlassian]]
 - **Categorias:** [[gestao_projetos|Gestão de projetos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

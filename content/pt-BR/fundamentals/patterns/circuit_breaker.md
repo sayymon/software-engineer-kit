@@ -67,12 +67,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
-  - "[[spring_boot|Spring Boot]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -92,11 +86,11 @@ Padrao de resiliencia que protege sistemas de falhas em cascata, monitorando cha
 - [[timeout|Timeout]]
 - [[bulkhead|Bulkhead]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

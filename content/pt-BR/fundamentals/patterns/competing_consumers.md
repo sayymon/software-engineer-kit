@@ -57,15 +57,6 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[bullmq|BullMQ]]"
-  - tabela:celery
-  - tabela:sidekiq
-  - tabela:apache-activemq
-  - tabela:amazon-mq
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -73,11 +64,11 @@ tags:
 ---
 # Competing Consumers
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -41,7 +41,7 @@ tags:
   - aplicativos-self-hosted
 ---
 # Immich
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO, SOFTWARE
 - **Empresa/Fabricante:** [[immich_comunidade|Immich (comunidade)]]
 - **Website:** https://github.com/immich-app/immich
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/immich-app/immich
-## 📝 Descrição
+## Descrição
 Backup e galeria de fotos self-hosted, alternativa ao Google Fotos.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[aplicativos_self_hosted|Aplicativos self-hosted]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** self-hosted, web, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[uptime_kuma|Uptime Kuma]]
 - Vaultwarden
 - Portainer
@@ -73,10 +73,10 @@ Backup e galeria de fotos self-hosted, alternativa ao Google Fotos.
 - [[coolify|Coolify]]
 - Supabase
 - [[n8n|n8n]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/immich-app/immich
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[immich_comunidade|Immich (comunidade)]]
 - **Categorias:** [[aplicativos_self_hosted|Aplicativos self-hosted]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

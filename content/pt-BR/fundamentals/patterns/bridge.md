@@ -52,9 +52,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[angular|Angular]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -62,11 +59,11 @@ tags:
 ---
 # Bridge
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

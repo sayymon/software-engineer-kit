@@ -41,7 +41,7 @@ tags:
   - backend-php
 ---
 # Slim
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[slim_comunidade|Slim (comunidade)]]
 - **Website:** https://www.slimframework.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/slimphp/Slim
-## 📝 Descrição
+## Descrição
 Microframework PHP para APIs e aplicações pequenas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** php
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - CodeIgniter
 - CakePHP
 - [[laravel|Laravel]]
@@ -73,10 +73,10 @@ Microframework PHP para APIs e aplicações pequenas.
 - [[symfony|Symfony]]
 - Laminas
 - API Platform
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/slimphp/Slim
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[slim_comunidade|Slim (comunidade)]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

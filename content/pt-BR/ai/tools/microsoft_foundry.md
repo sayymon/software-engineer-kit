@@ -53,7 +53,7 @@ tags:
   - classificacao
 ---
 # Microsoft Foundry
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma Azure para modelos, agentes e avaliações
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://ai.azure.com
@@ -62,35 +62,35 @@ tags:
 - **Preço (USD):** por uso; valor do Microsoft-Decision-1.1 não verificado
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://commandline.microsoft.com/microsoft-decision-model-ga/
-## 📝 Descrição
+## Descrição
 Plataforma da Microsoft no Azure para hospedar modelos, construir agentes e rodar avaliações. Aqui ela entra como a casa do [[microsoft_decision_1_1|Microsoft-Decision-1.1]], que também pode ser o juiz das avaliações do Foundry.
-## 🎯 Para Que Serve
+## Para Que Serve
 Usar modelos de decisão com governança, faturamento e observabilidade do Azure.
 ### Casos de Uso
 1. Classificação e roteamento em produção enterprise
 2. Juiz rápido e barato em avaliações
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - A empresa já padroniza no Azure
 - Você quer avaliações com um juiz de decisão barato
 ### Quando NÃO utilizar
 - Projeto pessoal pequeno: [[jev_api|Jev API]] ou [[laya_router|Laya Router]] são mais simples
 - Fora do ecossistema Azure: o mesmo modelo está no OpenRouter e na Vercel
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[modelo_decisao|Modelo de decisão]], [[evals_observabilidade|Evals e observabilidade]]
 - **Funcionalidades:** [[decisao_tipada_com_confianca|Decisão tipada com confiança]], [[saida_estruturada|Saída estruturada]], [[human_in_the_loop_funcionalidade|Human in the loop]], [[avaliacao_de_qualidade|Avaliação de qualidade]], [[deploy_gerenciado|Deploy gerenciado]]
 - **Casos de uso mapeados:** [[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]], [[construcao_de_agentes|Construção de agentes]], [[automacao_de_processos|Automação de processos]], [[avaliacao_de_prompts|Avaliação de prompts]]
 - **Modelos:** [[microsoft_decision_1_1|Microsoft-Decision-1.1]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** api, python, cloud
 - **Integra com:** Azure, OpenRouter, Vercel
 - **Requisitos:** assinatura Azure e recurso Foundry
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Limites:** conforme o deployment no Azure
 - **Residência de dados / privacidade:** regiões Azure
 - **Offline:** não
 - **Outras:** juiz de avaliação em preview, sem SLA
-## 🆚 Alternativas
+## Alternativas
 - [[jev_api|Jev API]] - pioneira, menor preço em texto
 - [[cloudflare_workers_ai|Cloudflare Workers AI]] - Clef com pesos abertos
 ### Vantagens sobre alternativas
@@ -99,12 +99,12 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ### Desvantagens
 - Preço da 1.1 não publicado no anúncio
 - Mais burocracia de setup
-## 💰 Custo e Contratação
+## Custo e Contratação
 ### Planos (USD)
 - **Pay-per-use:** conforme o modelo no Azure (Decision-1 lançado a US$ 0,042 por 1M de entrada, fonte de apoio)
 - **Enterprise:** contratos Azure
 - **Fonte:** https://commandline.microsoft.com/microsoft-decision-model-ga/ (verificado em 2026-11-21)
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[microsoft|Microsoft]]
 - **Alternativas:** [[jev_api|Jev API]], [[cloudflare_workers_ai|Cloudflare Workers AI]]

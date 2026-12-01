@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # E-mail transacional e marketing
-## 📝 Descrição
+## Descrição
 Envio de e-mails de sistema e campanhas, com entregabilidade e métricas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[amazon_ses|Amazon SES]], Resend, listmonk
 - **Melhor custo-benefício:** [[postmark|Postmark]], Brevo, MailerSend
 - **Qualidade máxima:** [[twilio_sendgrid|Twilio SendGrid]], Mailgun, Customer.io
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

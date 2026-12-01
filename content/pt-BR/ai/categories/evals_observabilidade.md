@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Evals e observabilidade
-## 📝 Descrição
+## Descrição
 Ferramentas que medem qualidade de prompts e modelos e acompanham custo, latência e erros em produção.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Conjuntos de testes e comparações lado a lado
 - Traces de chamadas, métricas e painéis
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[promptfoo|Promptfoo]], Ragas, DeepEval
 - **Melhor custo-benefício:** [[langfuse|LangFuse]], Arize Phoenix, Braintrust
 - **Qualidade máxima:** [[microsoft_foundry|Microsoft Foundry]], LangSmith, Datadog LLM Observability
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -79,7 +79,6 @@ estruturasRelacionadas:
   - "[[arvore_rubro_negra|Árvore rubro-negra]]"
   - "[[b_tree|B-tree]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Índices ordenados em memória com leitura intensa
   - Mapas ordenados com pior caso garantido
@@ -90,20 +89,20 @@ tags:
 ---
 # Árvore AVL
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função rebalancear(no):
     atualizar_altura(no)
@@ -116,5 +115,5 @@ função rebalancear(no):
         retorne rotacionar_esquerda(no)
     retorne no
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

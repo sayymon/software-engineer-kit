@@ -11,6 +11,8 @@ aliases:
 categorias:
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
   - "[[seguranca_nuvem|Segurança de nuvem]]"
+padroes:
+  - "[[guardrails_llm|Guardrails]]"
 funcionalidades:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
 casosDeUso:
@@ -45,7 +47,7 @@ tags:
   - seguranca
 ---
 # Amazon Bedrock Guardrails
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, PLATAFORMA
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/bedrock/guardrails/
@@ -54,27 +56,27 @@ tags:
 - **Preço (USD):** não verificado
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Políticas gerenciadas de conteúdo, tópicos negados, filtros de dados sensíveis e checagem de fundamentação para modelos e aplicações no Amazon Bedrock.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em Guardrails e segurança de LLM.
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** api, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** seguranca, desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Guardrails AI
 - NeMo Guardrails
 - LLM Guard
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Preço ainda não confirmado na página oficial
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[guardrails_seguranca_llm|Guardrails e segurança de LLM]]
 - **Casos de uso:** [[construcao_de_agentes|Construção de agentes]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]

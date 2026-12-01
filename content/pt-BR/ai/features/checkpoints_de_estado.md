@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Checkpoints de estado
-## 📝 Descrição
+## Descrição
 Gravação do estado de uma execução para retomar, repetir ou depurar.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Persistência de grafos e pontos de retomada em frameworks de agentes
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

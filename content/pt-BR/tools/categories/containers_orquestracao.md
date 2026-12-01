@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Containers e orquestração
-## 📝 Descrição
+## Descrição
 Empacotar, rodar e orquestrar aplicações em containers.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[podman|Podman]], K3s, Rancher Desktop
 - **Melhor custo-benefício:** [[docker_desktop|Docker Desktop]], OrbStack, [[kubernetes|Kubernetes (ferramenta)]]
 - **Qualidade máxima:** [[amazon_eks|Amazon EKS]], Google Kubernetes Engine, Red Hat OpenShift
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

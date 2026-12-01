@@ -135,37 +135,37 @@ tags:
   - ia
 ---
 # Automação de desenvolvimento
-## 📝 Descrição
+## Descrição
 Automatizar tarefas do ciclo de desenvolvimento, como testes, documentação e manutenção.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Tarefas recorrentes de engenharia
 - Fluxos em CI e scripts
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[tool_use_funcionalidade|Tool use]] - Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
-## ✅ Recomendações
+## Recomendações
 - [[claude_code|Claude-Code]] - Execução não interativa e uso de ferramentas em scripts
 - [[n8n|n8n]] - Orquestra fluxos que chamam modelos e APIs
 - [[kiro_ide|Kiro-IDE]] - Specs e hooks para automatizar etapas do desenvolvimento
 - [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Equilíbrio entre custo e capacidade em agentes
 - [[gpt_5_4_mini|GPT-5.4 mini]] - Tarefas simples de automação com custo baixo
-## 🧬 Variações
+## Variações
 - **De issue para pull request** (`auto-dev-issues-para-pr`): Agente que pega uma issue, implementa e abre o PR. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Terminal e repositório local ou runner de CI; Escala típica: Equipe de 3 a 15 pessoas; Etapa do fluxo: Do ticket ao pull request.
 - **IA dentro do pipeline** (`auto-dev-pipeline-ia`): Passos de IA em CI para revisar, resumir mudanças e gerar notas de versão. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[qodo_pr_agent|Qodo PR-Agent]], Aider, [[woodpecker_ci|Woodpecker CI]]. Custo-benefício: [[github_actions|GitHub Actions]], CodeRabbit, [[github_copilot|GitHub Copilot]]. Qualidade máxima: [[claude_code|Claude-Code]], [[greptile|Greptile]], [[harness|Harness]]. Por que difere do caso: Muda Etapa do fluxo para revisão e notas de versão dentro do pipeline: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Runner do pipeline de CI; Escala típica: Todo pull request e cada release; Etapa do fluxo: Revisão e notas de versão dentro do pipeline.
 - **Fluxos no-code para o time de dev** (`auto-dev-fluxos-no-code`): Alertas, sincronização de tickets e rotinas sem escrever serviço. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Etapa do fluxo para alertas e sincronização de tickets: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Plataforma de fluxos na nuvem ou self-hosted; Escala típica: Dezenas de rotinas por equipe; Etapa do fluxo: Alertas e sincronização de tickets.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** OpenCode, Aider, Cline
 - **Custo-benefício:** [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]
 - **Qualidade máxima:** [[claude_code|Claude-Code]], Codex CLI, Gemini CLI
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Automações rodam com frequência, e o custo recorrente pesa mais que picos de qualidade.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[desenvolvimento_de_software|Desenvolvimento de software]]

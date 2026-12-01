@@ -66,11 +66,6 @@ casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes:
   - arq-escolha-dados
-ferramentas:
-  - "[[postgresql|PostgreSQL]]"
-  - "[[mongodb|MongoDB (ferramenta)]]"
-  - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
-  - "[[redis|Redis (ferramenta)]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -78,11 +73,11 @@ tags:
 ---
 # Database per Service
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

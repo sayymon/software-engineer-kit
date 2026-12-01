@@ -17,8 +17,8 @@ tags:
 - ferramenta
 ---
 # OSINT e reconhecimento
-## 📝 Descrição
+## Descrição
 Coleta de informação pública para mapear a própria superfície de ataque.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

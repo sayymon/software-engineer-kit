@@ -35,7 +35,7 @@ tags:
   - listas-curadas-awesome
 ---
 # Awesome
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[awesome_comunidade|Awesome (comunidade)]]
 - **Website:** https://github.com/sindresorhus/awesome
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Creative Commons (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sindresorhus/awesome
-## 📝 Descrição
+## Descrição
 Lista mestre de listas curadas por tema.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[listas_curadas_awesome|Listas curadas (awesome)]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Free Programming Books
 - Public APIs
 - [[awesome_python|Awesome Python]]
@@ -67,10 +67,10 @@ Lista mestre de listas curadas por tema.
 - [[awesome_mcp_servers|Awesome MCP Servers]]
 - Awesome LLM Apps
 - Awesome Cheatsheets
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Creative Commons (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sindresorhus/awesome
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[awesome_comunidade|Awesome (comunidade)]]
 - **Categorias:** [[listas_curadas_awesome|Listas curadas (awesome)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

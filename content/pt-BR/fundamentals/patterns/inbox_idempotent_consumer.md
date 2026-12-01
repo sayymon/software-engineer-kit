@@ -67,12 +67,6 @@ casosDeUso:
   - "[[fintech_media_empresa|Fintech (média empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[redis|Redis (ferramenta)]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -89,11 +83,11 @@ Operacao que pode ser executada multiplas vezes sem efeitos colaterais adicionai
 - [[dead_letter_queue|DLQ]]
 - [[retry_backoff_exponencial|Retry]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

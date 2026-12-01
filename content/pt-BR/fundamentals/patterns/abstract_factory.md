@@ -54,10 +54,6 @@ casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[angular|Angular]]"
-  - "[[react|React]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -65,11 +61,11 @@ tags:
 ---
 # Abstract Factory
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

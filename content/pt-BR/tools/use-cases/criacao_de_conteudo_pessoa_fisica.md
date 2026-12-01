@@ -121,38 +121,38 @@ tags:
   - ferramenta
 ---
 # Criação de conteúdo (pessoa física)
-## 📝 Descrição
+## Descrição
 Produzir vídeos, imagens, trilhas e apresentações para redes sociais com ferramentas gratuitas ou de baixo custo e apoio de IA.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Gravar e editar vídeos curtos
 - Criar capas e peças gráficas
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[edicao_video|Edição de vídeo]] - montagem e finalização
 - [[edicao_imagem|Edição de imagem]] - capas e peças
 - [[musica_audio|Música e áudio]] - trilha e limpeza de áudio
 - [[apresentacoes_slides|Apresentações e slides]] - conteúdo em formato de slides
 - [[infograficos_diagramas|Infográficos e diagramas visuais]] - explicar ideias de forma visual
-## ✅ Recomendações
+## Recomendações
 - [[capcut|CapCut]] - edição rápida com recursos de IA para vídeos curtos
 - [[davinci_resolve|DaVinci Resolve]] - edição profissional com versão gratuita
 - [[canva|Canva]] - peças gráficas com modelos prontos
 - [[audacity|Audacity]] - edição de áudio gratuita e aberta
 - [[suno|Suno]] - geração de trilhas com IA
-## 🧬 Variações
+## Variações
 - **Criador de vídeo para redes** (`criador-video-redes`): Pessoa que grava e edita vídeos curtos para seguidores. Funcionalidades: [[geracao_de_video|Geração de vídeo]], [[transcricao_de_audio|Transcrição de áudio]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Perfil do criador: Quem grava e edita vídeos curtos; Entregável: Vídeos verticais para seguidores.
 - **Criador de imagem e design** (`criador-imagem-design`): Pessoa que produz artes, capas e posts visuais. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Mais barata: [[gimp|GIMP]], Krita, Photopea. Custo-benefício: [[canva|Canva]], Adobe Firefly, remove.bg. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], Topaz Photo, Magnific. Por que difere do caso: Muda o Entregável para imagens: o perfil trabalha com edição de imagem e templates de design. Parâmetros: Perfil do criador: Quem produz artes, capas e posts; Entregável: Imagens para redes e capas.
 - **Criador de áudio e música** (`criador-podcast-musica`): Pessoa que grava podcast, limpa áudio ou compõe trilhas. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[transcricao_de_audio|Transcrição de áudio]]. Mais barata: [[audacity|Audacity]], LMMS, ocenaudio. Custo-benefício: [[suno|Suno]], Udio, Adobe Podcast. Qualidade máxima: [[elevenlabs|ElevenLabs]], Logic Pro, Ableton Live. Por que difere do caso: Muda o Entregável para áudio: o perfil precisa de edição de áudio e geração de música. Parâmetros: Perfil do criador: Quem grava podcast, limpa áudio ou compõe trilhas; Entregável: Episódios, áudio limpo e trilhas.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[davinci_resolve|DaVinci Resolve]], Kdenlive, Shotcut
 - **Custo-benefício:** [[capcut|CapCut]], Descript, VEED
 - **Qualidade máxima:** [[adobe_premiere_pro|Adobe Premiere Pro]], [[runway|Runway]], Final Cut Pro
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Criadores iniciantes ainda não têm receita, e ferramentas gratuitas bastam para começar.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pessoa física
 - **Macro:** [[criacao_de_conteudo|Criação de conteúdo]]

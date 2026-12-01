@@ -54,10 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
 variacoes: []
-ferramentas:
-  - "[[react|React]]"
-  - "[[angular|Angular]]"
-  - "[[svelte|Svelte]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -65,11 +61,11 @@ tags:
 ---
 # Composite
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

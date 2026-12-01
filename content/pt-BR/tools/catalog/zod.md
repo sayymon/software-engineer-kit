@@ -9,6 +9,10 @@ aliases:
   - Zod
 categorias:
   - "[[validacao_schemas|Validação e schemas]]"
+padroes:
+  - "[[builder|Builder]]"
+  - "[[interpreter|Interpreter]]"
+  - "[[structured_output|Structured Output]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -42,7 +46,7 @@ tags:
   - validacao-schemas
 ---
 # Zod
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[zod_comunidade|Zod (comunidade)]]
 - **Website:** https://zod.dev
@@ -51,21 +55,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/colinhacks/zod
-## 📝 Descrição
+## Descrição
 Validação de schemas com inferência de tipos TypeScript.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[validacao_schemas|Validação e schemas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Valibot
 - Yup
 - [[pydantic|Pydantic]]
@@ -74,10 +78,10 @@ Validação de schemas com inferência de tipos TypeScript.
 - [[typebox|TypeBox]]
 - ArkType
 - Ajv
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/colinhacks/zod
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[zod_comunidade|Zod (comunidade)]]
 - **Categorias:** [[validacao_schemas|Validação e schemas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -10,6 +10,14 @@ aliases:
   - ASP.NET Core
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[arquitetura_em_camadas|Arquitetura em Camadas]]"
+  - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
+  - "[[chain_of_responsibility|Chain of Responsibility]]"
+  - "[[clean_architecture|Clean Architecture]]"
+  - "[[middleware|Middleware]]"
+  - "[[singleton|Singleton]]"
+  - "[[template_method|Template Method]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -42,7 +50,7 @@ tags:
   - backend-dotnet
 ---
 # ASP.NET Core
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://dotnet.microsoft.com/apps/aspnet
@@ -51,21 +59,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/dotnet/aspnetcore
-## 📝 Descrição
+## Descrição
 Framework web multiplataforma e de alto desempenho da Microsoft.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_backend|Frameworks de backend]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** csharp
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[fastendpoints|FastEndpoints]]
 - Carter
 - ServiceStack
@@ -74,10 +82,10 @@ Framework web multiplataforma e de alto desempenho da Microsoft.
 - [[orleans|Orleans]]
 - Dapr
 - MassTransit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/dotnet/aspnetcore
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

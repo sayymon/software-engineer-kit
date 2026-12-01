@@ -82,8 +82,6 @@ estruturasRelacionadas:
   - "[[tabela_hash|Tabela hash]]"
 padroes:
   - "[[flyweight|Flyweight (GoF)]]"
-ferramentas:
-  - "[[opensearch|OpenSearch]]"
 exemplosDeUso:
   - Autocompletar e busca por prefixo
   - Roteamento por prefixo mais longo
@@ -94,20 +92,20 @@ tags:
 ---
 # Trie
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função inserir(raiz, palavra):
     no = raiz
@@ -123,5 +121,5 @@ função tem_prefixo(raiz, prefixo):
         no = no.filhos[c]
     retorne verdadeiro
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

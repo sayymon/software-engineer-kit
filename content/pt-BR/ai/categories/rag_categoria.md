@@ -29,14 +29,14 @@ tags:
   - ia
 ---
 # Ferramentas de RAG
-## 📝 Descrição
+## Descrição
 Ferramentas para indexar documentos, recuperar trechos relevantes e alimentar o modelo com contexto confiável.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Conectores de dados, divisão em trechos e embeddings
 - Pipelines de recuperação e geração com avaliação
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[pgvector|pgvector]], [[chromadb|ChromaDB]], Qdrant
 - **Melhor custo-benefício:** [[llamaindex|LlamaIndex]], [[langchain|LangChain]], Weaviate
 - **Qualidade máxima:** [[pinecone|Pinecone]], [[gemini_embedding_2|Gemini Embedding 2]], Cohere Rerank
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

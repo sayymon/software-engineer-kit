@@ -61,12 +61,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes: []
-ferramentas:
-  - tabela:nestjs
-  - "[[fastify|Fastify]]"
-  - "[[express|Express]]"
-  - tabela:hono
-  - "[[kong_gateway|Kong Gateway]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -74,11 +68,11 @@ tags:
 ---
 # Backend for Frontend
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

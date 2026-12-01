@@ -41,7 +41,7 @@ tags:
   - paas-aplicacoes
 ---
 # Render
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[render_services|Render Services]]
 - **Website:** https://render.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** US$ 0 por plano Hobby gratuito mais computação (plano Hobby, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://render.com/pricing
-## 📝 Descrição
+## Descrição
 PaaS com web services, bancos, jobs e plano gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[paas_aplicacoes|PaaS de aplicações]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli, cloud, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano Hobby gratuito mais computação)
-## 🆚 Alternativas
+## Alternativas
 - Coolify
 - Dokku
 - CapRover
@@ -73,10 +73,10 @@ PaaS com web services, bancos, jobs e plano gratuito.
 - [[vercel|Vercel]]
 - Heroku
 - Platform.sh
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 0 por plano Hobby gratuito mais computação (plano Hobby, página oficial consultada em 2026-11-21)
 - **Fonte:** https://render.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[render_services|Render Services]]
 - **Categorias:** [[paas_aplicacoes|PaaS de aplicações]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

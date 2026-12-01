@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Infraestrutura, DevOps e segurança
-## 📝 Descrição
+## Descrição
 Entregar, operar e proteger sistemas: pipelines, infraestrutura como código, incidentes e segredos.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

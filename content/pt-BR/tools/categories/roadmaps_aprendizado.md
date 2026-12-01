@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Roadmaps e aprendizado
-## 📝 Descrição
+## Descrição
 Repositórios de trilhas de estudo, exercícios e projetos para aprender.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Repositórios GitHub.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[developer_roadmap|Developer Roadmap]], Coding Interview University, The Algorithms (Python)
 - **Melhor custo-benefício:** [[project_based_learning|Project Based Learning]], Build Your Own X, 30 Seconds of Code
 - **Qualidade máxima:** [[javascript_algorithms|JavaScript Algorithms]], You Don't Know JS, 33 JS Concepts
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

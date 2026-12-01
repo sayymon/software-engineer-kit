@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Execução local
-## 📝 Descrição
+## Descrição
 Execução de modelos na própria máquina ou servidor, sem enviar dados a terceiros.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Runtimes locais e aplicativos desktop para pesos abertos
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

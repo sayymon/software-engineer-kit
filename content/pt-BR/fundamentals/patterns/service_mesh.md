@@ -64,13 +64,6 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[istio|Istio]]"
-  - tabela:linkerd
-  - "[[envoy|Envoy]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[opentelemetry|OpenTelemetry]]"
-  - tabela:dapr
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -78,11 +71,11 @@ tags:
 ---
 # Service Mesh
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

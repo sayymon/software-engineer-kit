@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Apresentações e slides
-## 📝 Descrição
+## Descrição
 Ferramentas para montar apresentações, com geração de slides por IA.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: IA no dia a dia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[google_slides|Google Slides]], Marp, Slidev
 - **Melhor custo-benefício:** [[canva|Canva]], Gamma, Beautiful.ai
 - **Qualidade máxima:** [[microsoft_powerpoint|Microsoft PowerPoint]], Pitch, Adobe Express
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

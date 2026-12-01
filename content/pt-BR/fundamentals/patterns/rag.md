@@ -66,20 +66,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
 variacoes: []
-ferramentas:
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[langchain|LangChain]]"
-  - "[[pgvector|pgvector]]"
-  - "[[pinecone|Pinecone]]"
-  - tabela:weaviate
-  - tabela:qdrant
-  - tabela:haystack
-  - "[[chromadb|ChromaDB]]"
-  - tabela:amazon-bedrock-knowledge-bases
-  - tabela:amazon-kendra
-  - tabela:dify
-  - tabela:langchain4j
-  - tabela:spring-ai
 notaCompleta:
   - "[[rag|RAG]]"
 dataVerificacao: 2026-11-22
@@ -88,11 +74,11 @@ tags:
 ---
 # RAG
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

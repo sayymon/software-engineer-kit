@@ -37,7 +37,7 @@ tags:
   - windows-dev-produtividade
 ---
 # Visual Studio
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://visualstudio.microsoft.com
@@ -46,22 +46,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://visualstudio.microsoft.com/vs/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 IDE completa da Microsoft para .NET, C++ e desenvolvimento no Windows, com edição Community gratuita.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Requer Windows 10 ou 11, confira os requisitos de cada edição
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[microsoft_powertoys|Microsoft PowerToys]]
 - Windows Terminal
 - WSL (Windows Subsystem for Linux)
@@ -70,10 +70,10 @@ IDE completa da Microsoft para .NET, C++ e desenvolvimento no Windows, com ediç
 - [[obsidian|Obsidian (ferramenta)]]
 - [[jetbrains_all_products_pack|JetBrains All Products Pack]]
 - [[warp|Warp]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://visualstudio.microsoft.com/vs/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[windows_dev_produtividade|Windows para dev e produtividade]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

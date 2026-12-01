@@ -63,14 +63,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[kong_gateway|Kong Gateway]]"
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
-  - "[[nginx|NGINX]]"
-  - "[[traefik|Traefik]]"
-  - tabela:apache-apisix
-  - tabela:tyk
-  - "[[envoy|Envoy]]"
 notaCompleta:
   - "[[api_gateway|API Gateway]]"
 dataVerificacao: 2026-11-22
@@ -79,11 +71,11 @@ tags:
 ---
 # API Gateway
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

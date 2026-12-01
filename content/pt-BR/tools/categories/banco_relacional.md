@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Banco relacional
-## 📝 Descrição
+## Descrição
 Bancos SQL transacionais, locais ou gerenciados, para dados estruturados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[postgresql|PostgreSQL]], MariaDB, SQLite
 - **Melhor custo-benefício:** [[neon|Neon]], PlanetScale, CockroachDB
 - **Qualidade máxima:** [[amazon_aurora|Amazon Aurora (ferramenta)]], Google Cloud Spanner, Azure SQL Database
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

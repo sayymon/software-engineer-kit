@@ -40,7 +40,7 @@ tags:
   - terminal-produtividade-local
 ---
 # tmux
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[tmux_comunidade|tmux (comunidade)]]
 - **Website:** https://github.com/tmux/tmux
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença ISC (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/tmux/tmux
-## 📝 Descrição
+## Descrição
 Multiplexador de terminal para sessões persistentes.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[terminal_produtividade_local|Terminal e produtividade local]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** macos, linux, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - ripgrep
 - fzf
 - [[ghostty|Ghostty]]
@@ -72,10 +72,10 @@ Multiplexador de terminal para sessões persistentes.
 - [[warp|Warp]]
 - Raycast
 - [[claude_code|Claude-Code]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença ISC (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/tmux/tmux
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tmux_comunidade|tmux (comunidade)]]
 - **Categorias:** [[terminal_produtividade_local|Terminal e produtividade local]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

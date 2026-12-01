@@ -37,7 +37,7 @@ tags:
   - formularios-bancos-no-code
 ---
 # Retool
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[retool_inc|Retool Inc]]
 - **Website:** https://retool.com
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** US$ 10 por builder/mês (cobrança anual) (plano Team, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://retool.com/pricing
-## 📝 Descrição
+## Descrição
 Construção de ferramentas internas com baixo código.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[formularios_bancos_no_code|Formulários e bancos no-code]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, android, ios
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de builder/mês (cobrança anual), não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[nocodb|NocoDB]]
 - Baserow
 - Formbricks
@@ -69,10 +69,10 @@ Construção de ferramentas internas com baixo código.
 - Typeform
 - Microsoft Power Apps
 - OutSystems
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 10 por builder/mês (cobrança anual) (plano Team, página oficial consultada em 2026-11-21)
 - **Fonte:** https://retool.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[retool_inc|Retool Inc]]
 - **Categorias:** [[formularios_bancos_no_code|Formulários e bancos no-code]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

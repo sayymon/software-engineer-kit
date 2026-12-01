@@ -64,13 +64,6 @@ casosDeUso:
   - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - tabela:amazon-eventbridge
-  - tabela:amazon-sns
-  - "[[amazon_sqs|Amazon SQS]]"
-  - tabela:masstransit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -78,11 +71,11 @@ tags:
 ---
 # SAGA Coreografada
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

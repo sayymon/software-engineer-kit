@@ -53,11 +53,6 @@ casosDeUso:
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:aws-step-functions
-  - "[[temporal|Temporal]]"
-  - tabela:camunda
-  - tabela:redux-toolkit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -65,11 +60,11 @@ tags:
 ---
 # State
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

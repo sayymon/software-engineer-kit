@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Desenvolvimento de software
-## 📝 Descrição
+## Descrição
 Programar, revisar, testar, depurar, documentar e modernizar código com agentes e IDEs.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

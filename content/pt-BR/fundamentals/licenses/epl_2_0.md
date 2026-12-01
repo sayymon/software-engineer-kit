@@ -70,7 +70,7 @@ tags:
 ---
 # Eclipse Public License 2.0
 ## Em resumo
-A EPL-2.0 é o copyleft fraco do ecossistema Eclipse e da JVM: modificações distribuídas voltam como fonte, patentes são concedidas explicitamente e a GPL pode entrar como licença secundária declarada no Exhibit A — o texto completo foi lido na lista SPDX em 2026-11-27.
+A EPL-2.0 é o copyleft fraco do ecossistema Eclipse e da JVM: modificações distribuídas voltam como fonte, patentes são concedidas explicitamente e a GPL pode entrar como licença secundária declarada no Exhibit A; o texto completo foi lido na lista SPDX em 2026-11-27.
 
 ## Como aplicar
 Copie o texto oficial para `LICENSE`, preencha o titular e registre `EPL-2.0` nos metadados. Para permitir combinação com GPL, anexe o aviso do Exhibit A nomeando a licença secundária.

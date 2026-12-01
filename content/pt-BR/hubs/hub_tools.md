@@ -20,7 +20,7 @@ Hub das ferramentas que não são de IA: frameworks, bibliotecas, repositórios,
 - **Categorias:** notas de categoria, cada uma com 3 faixas (mais barata, melhor custo-benefício e qualidade máxima).
 - **Casos de uso:** macros e casos por tarefa ou por porte e segmento (com variações).
 - **Empresas:** fabricantes. Empresa que já existe na área de IA é reutilizada por link.
-- **Padrões:** padrões de projeto e de arquitetura (distribuído, GoF e IA), hub [[hub_patterns|Mapa de Padrões de Engenharia]]. Cada padrão lista os casos de uso que o demandam e as ferramentas que o implementam; as notas de caso, categoria e ferramenta mostram o inverso na seção `🧩 Padrões`.
+- **Padrões:** padrões de projeto e de arquitetura (distribuído, GoF e IA), hub [[hub_patterns|Mapa de Padrões de Engenharia]]. Cada padrão lista os casos de uso que o demandam e as ferramentas que o implementam; as notas de caso, categoria e ferramenta mostram o inverso na seção `Padrões`.
 - Títulos de nota são únicos em todo o kit (comparação sem acento e sem caixa). Em colisão com nota existente, a nova usa o sufixo `(ferramenta)`.
 
 ### Casos de uso por macro
@@ -57,7 +57,7 @@ Placeholder opcional: `usa`, `avaliando`, `evitar` ou vazio. Reservado para a co
 ### Ganchos para o guia de engenharia
 Cada categoria traz `slug` (candidato a id de `categorias_ferramenta`) e `guia` (ids do guia, preenchidos na conexão).
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Guias práticos:** [[hub_guides|Mapa de Guias Práticos]]
 - **Stacks:** [[hub_stacks|Mapa de Stacks de Engenharia]]
 - **Área de IA:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -54,7 +54,7 @@ tags:
 ---
 # Napkin
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço, Plataforma (texto para visual)
 - **Empresa/Fabricante:** [[napkin_ai|Napkin AI]]
 - **Website:** https://www.napkin.ai
@@ -65,12 +65,12 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.napkin.ai/pricing/
 
-## 📝 Descrição
+## Descrição
 Ferramenta que transforma texto em visuais editáveis: infográficos, diagramas, fluxogramas e gráficos. Cola-se o texto, aciona-se o "Napkinify" e escolhe-se o visual. Útil para explicar conceitos e comparações de forma rápida.
 
 Exemplo: gerar um infográfico comparando Java e Kotlin.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Converter texto em visuais claros para apresentações, documentação e conteúdo didático, sem precisar de ferramenta de design.
 
 ### Casos de Uso
@@ -79,7 +79,7 @@ Converter texto em visuais claros para apresentações, documentação e conteú
 3. Visuais para apresentações e posts
 4. Material didático e explicações rápidas
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa transformar texto em visual rápido e editável
 - Quando quer ilustrar conceitos sem abrir ferramenta de design
 - Quando produz conteúdo didático ou de marketing
@@ -89,31 +89,31 @@ Converter texto em visuais claros para apresentações, documentação e conteú
 - Quando o visual exige identidade de marca rígida no plano free (carrega marca Napkin)
 - Quando precisa de geração de imagem fotorrealista (prefira ferramentas de geração de imagem)
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[geracao_imagem|Ferramentas de geração de imagem]], [[visualizacao_ia|Visualização com IA]]
 - **Funcionalidades:** [[geracao_de_infografico|Geração de infográfico]], [[geracao_de_imagem|Geração de imagem]]
 - **Casos de uso mapeados:** [[visualizacao_de_dados|Visualização de dados]], [[geracao_de_conteudo|Geração de conteúdo]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Integra com:** exporta PNG/PDF (todos os planos) e PPT/SVG (planos pagos)
 - **Requisitos:** conta Napkin; navegador
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** créditos por texto (cerca de 1 crédito por palavra selecionada).
 - **Residência de dados / privacidade:** processamento na nuvem do Napkin.
 - **Offline:** não.
 - **ToS / licença:** uso sob ToS do Napkin; visuais free com marca.
 - **Outras restrições:** exports PPT/SVG só em plano pago; créditos não reembolsáveis após uso.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 1. Acesse https://app.napkin.ai/
 2. Cole ou escreva o texto base.
 3. Acione "Napkinify" e escolha o estilo de visual.
 4. Edite e exporte (PNG/PDF no free; PPT/SVG no pago).
 
-## 🆚 Alternativas
+## Alternativas
 - [[canva|Canva]] - design geral com IA
 - Gamma - apresentações geradas por IA
 - [[excalidraw|Excalidraw]] - diagramas manuais
@@ -129,7 +129,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Plano free marca os visuais
 - Menos controle que ferramentas de design dedicadas
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** $0, 500 créditos/semana, edição ilimitada, export PNG/PDF (com marca Napkin)
@@ -137,7 +137,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Pro:** $22/usuário/mês
 - **Fonte:** https://www.napkin.ai/pricing/ (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[napkin_ai|Napkin AI]]
 - **Usado em:** Visualização de conceitos, conteúdo didático

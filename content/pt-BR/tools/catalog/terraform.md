@@ -39,7 +39,7 @@ tags:
   - infraestrutura-como-codigo
 ---
 # Terraform
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, PLATAFORMA
 - **Empresa/Fabricante:** [[hashicorp|HashiCorp]]
 - **Website:** https://www.terraform.io
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Business Source License (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/hashicorp/terraform
-## 📝 Descrição
+## Descrição
 Padrão de infraestrutura como código multicloud com HCL.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[infraestrutura_como_codigo|Infraestrutura como código]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - licença Business Source License: código disponível, mas fora da definição de código aberto da OSI
-## 🆚 Alternativas
+## Alternativas
 - [[opentofu|OpenTofu]]
 - Ansible
 - Terragrunt
@@ -71,10 +71,10 @@ Padrão de infraestrutura como código multicloud com HCL.
 - [[hcp_terraform|HCP Terraform]]
 - Spacelift
 - env0
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Business Source License (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/hashicorp/terraform
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[hashicorp|HashiCorp]]
 - **Categorias:** [[infraestrutura_como_codigo|Infraestrutura como código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

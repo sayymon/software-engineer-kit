@@ -41,7 +41,7 @@ tags:
   - ml-deep-learning
 ---
 # scikit-learn
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, FRAMEWORK
 - **Empresa/Fabricante:** [[numfocus|NumFOCUS]]
 - **Website:** https://scikit-learn.org
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/scikit-learn/scikit-learn
-## 📝 Descrição
+## Descrição
 Aprendizado de máquina clássico para Python.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_ml|Frameworks de ML e deep learning]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - XGBoost
 - LightGBM
 - [[pytorch|PyTorch]]
@@ -73,10 +73,10 @@ Aprendizado de máquina clássico para Python.
 - [[jax|JAX]]
 - PyTorch Lightning
 - DeepSpeed
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/scikit-learn/scikit-learn
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[numfocus|NumFOCUS]]
 - **Categorias:** [[frameworks_ml|Frameworks de ML e deep learning]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

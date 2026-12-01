@@ -9,6 +9,8 @@ aliases:
   - Fastify
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[backend_for_frontend|Backend for Frontend]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -42,7 +44,7 @@ tags:
   - backend-nodejs-typescript
 ---
 # Fastify
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[openjs_foundation|OpenJS Foundation]]
 - **Website:** https://fastify.dev
@@ -51,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/fastify/fastify
-## 📝 Descrição
+## Descrição
 Framework de alto desempenho com validação por schema.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[express|Express]]
 - Hono
 - Koa
@@ -74,10 +76,10 @@ Framework de alto desempenho com validação por schema.
 - [[adonisjs|AdonisJS]]
 - tRPC
 - Encore.ts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/fastify/fastify
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[openjs_foundation|OpenJS Foundation]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

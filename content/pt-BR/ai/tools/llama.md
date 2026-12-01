@@ -70,7 +70,7 @@ tags:
 ---
 # Llama
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço, Biblioteca (família de modelos de pesos abertos)
 - **Empresa/Fabricante:** [[meta_ai|Meta AI]]
 - **Website:** https://www.llama.com
@@ -80,10 +80,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.llama.com/
 
-## 📝 Descrição
+## Descrição
 Llama é a família de modelos de pesos abertos da [[meta_ai|Meta AI]]. A geração Llama 4 (lançada em abril de 2025) é nativamente multimodal e usa arquitetura mixture-of-experts, com variantes Scout e Maverick. Por ter pesos abertos, roda localmente (via [[ollama|Ollama]], [[lm_studio|LM Studio]]) ou em provedores de nuvem, com liberdade de fine-tuning e deploy comercial dentro da licença Llama Community.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Oferecer um LLM forte e self-hostable para quem quer controle, privacidade e custo previsível: rodar inferência na própria infraestrutura, fazer fine-tuning para domínios específicos e evitar dependência de um único fornecedor.
 
 ### Casos de Uso
@@ -93,7 +93,7 @@ Oferecer um LLM forte e self-hostable para quem quer controle, privacidade e cus
 4. Fine-tuning para domínios específicos
 5. Construção de agentes com modelo aberto
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa rodar o modelo localmente ou on-premises por privacidade ou custo.
 - Quando quer liberdade para fazer fine-tuning e deploy comercial.
 - Quando quer evitar dependência de uma API proprietária.
@@ -104,14 +104,14 @@ Oferecer um LLM forte e self-hostable para quem quer controle, privacidade e cus
 - Quando não tem hardware nem provedor para servir o modelo.
 - Quando o caso de uso exige SLA gerenciado e suporte comercial de primeira parte.
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[multimodal|Multimodal]], [[tool_use_funcionalidade|Tool use]], [[execucao_local|Execução local]], [[fine_tuning|Fine-tuning]]
 - **Casos de uso mapeados:** [[chat_e_assistente_geral|Chat e assistente geral]], [[geracao_de_conteudo|Geração de conteúdo]], [[programacao_em_par|Programação em par]], [[inferencia_privada_local|Inferência privada local]], [[construcao_de_agentes|Construção de agentes]], [[resumo_de_documentos|Resumo de documentos]]
 - **Modelos:** [[llama_4_maverick|Llama 4 Maverick]], [[llama_4_scout|Llama 4 Scout]], [[muse_spark_1_3|Muse Spark 1.3]], [[muse_spark_open|Muse Spark Open]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🤖 Modelos e variantes
+## Modelos e variantes
 
 Geração Llama 4 (pesos abertos, abril de 2025), arquitetura mixture-of-experts e multimodal:
 
@@ -126,19 +126,19 @@ Famílias e variantes citadas sem nota atômica própria:
 
 > Verificação (2026-11-20): Llama 4 Scout e Maverick (pesos abertos, abril de 2025) e a janela de 10M tokens do Scout confirmados por múltiplas fontes de 2026. Em 2026 a Meta criou o Meta Superintelligence Labs e passou a oferecer modelos fechados via API (Muse Spark, abril de 2026) ao lado de novos abertos (Muse Glimmer, 30B Apache, agosto de 2026). Relatos de um "Llama 5" de 400B com context de 5M tokens aparecem em fonte isolada e estão marcados como **não verificado**.
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** Linux, macOS, Windows, API (via provedores), Python, self-hosted, cloud
 - **Integra com:** [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[hugging_face|Hugging Face]] (download dos pesos), [[langchain|LangChain]] e [[langgraph|LangGraph]] (orquestração), provedores de nuvem (API)
 - **Requisitos:** GPU/CPU conforme a variante; conta para baixar os pesos
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** até 10M tokens no Scout; 1M no Maverick (variam por variante e por como você serve o modelo).
 - **Residência de dados / privacidade:** total controle quando self-hosted; os dados não saem da sua infraestrutura.
 - **Offline:** sim, quando rodado localmente.
 - **ToS / licença:** licença Llama Community (open-weight com restrições; não é OSI pura). Uso acima de 700M de usuários ativos mensais exige licença separada da Meta.
 - **Outras restrições:** o custo real é o de inferência (hardware ou provedor).
 
-## 🆚 Alternativas
+## Alternativas
 - [[qwen|Qwen]] - família aberta sob Apache 2.0, muitas variantes
 - [[mistral|Mistral]] - modelos abertos franceses, bom custo
 - [[deepseek|DeepSeek]] - pesos abertos fortes em raciocínio a custo baixo
@@ -154,7 +154,7 @@ Famílias e variantes citadas sem nota atômica própria:
 - Exige hardware ou provedor para servir
 - Sem suporte comercial de primeira parte da Meta para self-host
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Open source (open-weight):** $0 de licença; baixe e rode os pesos
@@ -162,12 +162,12 @@ Famílias e variantes citadas sem nota atômica própria:
 - **API (pay-per-token):** via provedores de nuvem que servem Llama; preço por token varia por provedor
 - **Fonte:** https://www.llama.com/ (verificado em 2026-11-20)
 
-## 📚 Documentação
+## Documentação
 - Site e modelos: https://www.llama.com
 - Pesos e cards: [[hugging_face|Hugging Face]]
 - Rodar local: [[ollama|Ollama]], [[lm_studio|LM Studio]]
 
-## 📊 Experiência de Uso
+## Experiência de Uso
 
 ### Prós
 - Aberto, self-hostable e com fine-tuning livre
@@ -182,7 +182,7 @@ Famílias e variantes citadas sem nota atômica própria:
 - **Nível:** Média a Alta (serving, quantização, fine-tuning)
 - **Tempo para proficiência:** Dias a semanas para operar em produção
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[meta_ai|Meta AI]]
 - **Conceito base:** [[hub_ai|Inteligência Artificial]]
@@ -190,6 +190,6 @@ Famílias e variantes citadas sem nota atômica própria:
 - **Integra com:** [[ollama|Ollama]], [[lm_studio|LM Studio]], [[hugging_face|Hugging Face]], [[langchain|LangChain]], [[langgraph|LangGraph]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 
-## 📝 Notas
+## Notas
 - Para rodar local rápido, combine Llama com [[ollama|Ollama]]; o Scout roda em GPU modesta (a partir de cerca de 12GB de VRAM).
 - Em 2026 a Meta adotou estratégia híbrida: abertos (Llama, Muse Glimmer) ao lado de fechados via API (Muse Spark).

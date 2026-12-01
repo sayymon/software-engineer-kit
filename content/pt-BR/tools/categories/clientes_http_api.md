@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Clientes HTTP e API
-## 📝 Descrição
+## Descrição
 Bibliotecas para consumir APIs HTTP.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ky|ky]], ofetch, got
 - **Melhor custo-benefício:** [[axios|Axios]], Requests, [[httpx|HTTPX]]
 - **Qualidade máxima:** [[okhttp|OkHttp]], Retrofit, [[reqwest|reqwest]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

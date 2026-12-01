@@ -61,12 +61,6 @@ casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[envoy|Envoy]]"
-  - "[[nginx|NGINX]]"
-  - "[[istio|Istio]]"
-  - "[[kong_gateway|Kong Gateway]]"
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -74,11 +68,11 @@ tags:
 ---
 # Load Shedding
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

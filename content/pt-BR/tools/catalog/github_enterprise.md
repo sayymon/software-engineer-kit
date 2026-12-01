@@ -35,7 +35,7 @@ tags:
   - controle-versao-colaboracao
 ---
 # GitHub Enterprise
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/enterprise
@@ -44,21 +44,21 @@ tags:
 - **Preço (USD):** US$ 21 por usuário/mês (plano Enterprise, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pricing
-## 📝 Descrição
+## Descrição
 Plano corporativo do GitHub com SSO, auditoria e controles de segurança.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[controle_versao_colaboracao|Controle de versão e colaboração]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[forgejo|Forgejo]]
 - Gitea
 - Codeberg
@@ -67,10 +67,10 @@ Plano corporativo do GitHub com SSO, auditoria e controles de segurança.
 - Bitbucket
 - Azure DevOps
 - Perforce Helix Core
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 21 por usuário/mês (plano Enterprise, página oficial consultada em 2026-11-21)
 - **Fonte:** https://github.com/pricing
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[controle_versao_colaboracao|Controle de versão e colaboração]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

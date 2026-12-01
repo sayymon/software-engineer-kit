@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # sqlmap (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de sqlmap.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

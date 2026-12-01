@@ -47,7 +47,7 @@ tags:
   - documentacao-diagramas
 ---
 # Excalidraw (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[excalidraw_empresa|Excalidraw (empresa)]]
 - **Website:** https://excalidraw.com
@@ -56,21 +56,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/excalidraw/excalidraw
-## 📝 Descrição
+## Descrição
 Quadro branco colaborativo com traço de desenho à mão.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[documentacao_diagramas|Documentação e diagramas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, windows, macos, linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[mermaid|Mermaid]]
 - Docusaurus
 - MkDocs
@@ -79,10 +79,10 @@ Quadro branco colaborativo com traço de desenho à mão.
 - [[lucidchart|Lucidchart]]
 - Miro
 - Whimsical
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/excalidraw/excalidraw
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[excalidraw_empresa|Excalidraw (empresa)]]
 - **Categorias:** [[documentacao_diagramas|Documentação e diagramas]]
 - **Nota anterior:** [[excalidraw|Excalidraw]]

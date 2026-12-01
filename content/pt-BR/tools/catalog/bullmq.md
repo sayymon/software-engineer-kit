@@ -10,6 +10,9 @@ aliases:
   - BullMQ
 categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
+padroes:
+  - "[[command|Command]]"
+  - "[[competing_consumers|Competing Consumers]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -44,7 +47,7 @@ tags:
   - filas-jobs-background
 ---
 # BullMQ
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, PLATAFORMA
 - **Empresa/Fabricante:** [[taskforce_sh|Taskforce.sh]]
 - **Website:** https://bullmq.io
@@ -53,21 +56,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/taskforcesh/bullmq
-## 📝 Descrição
+## Descrição
 Filas sobre Redis para Node.js.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[filas_jobs_background|Filas e jobs em background]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Celery
 - RQ
 - [[inngest|Inngest]]
@@ -76,10 +79,10 @@ Filas sobre Redis para Node.js.
 - [[temporal|Temporal]]
 - Apache Airflow
 - Prefect
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/taskforcesh/bullmq
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[taskforce_sh|Taskforce.sh]]
 - **Categorias:** [[filas_jobs_background|Filas e jobs em background]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

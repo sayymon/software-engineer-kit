@@ -37,7 +37,7 @@ tags:
   - android-utilitarios
 ---
 # F-Droid
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** APLICATIVO
 - **Empresa/Fabricante:** [[f_droid_limited|F-Droid Limited]]
 - **Website:** https://f-droid.org
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://gitlab.com/fdroid/fdroidclient
-## 📝 Descrição
+## Descrição
 Loja de aplicativos Android de código aberto, com builds verificáveis.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[android_utilitarios|Android utilitários]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponível somente no Android, confira a versão mínima do sistema na loja
-## 🆚 Alternativas
+## Alternativas
 - Aegis Authenticator
 - Syncthing
 - [[bitwarden|Bitwarden]]
@@ -69,10 +69,10 @@ Loja de aplicativos Android de código aberto, com builds verificáveis.
 - [[n_1password|1Password]]
 - Proton VPN
 - Solid Explorer
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://gitlab.com/fdroid/fdroidclient
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[f_droid_limited|F-Droid Limited]]
 - **Categorias:** [[android_utilitarios|Android utilitários]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

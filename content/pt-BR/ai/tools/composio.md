@@ -11,6 +11,8 @@ aliases:
 categorias:
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+padroes:
+  - "[[tool_use|Tool Use]]"
 funcionalidades:
   - "[[integracao_de_apis|Integração de APIs]]"
   - "[[mcp|MCP]]"
@@ -55,7 +57,7 @@ tags:
 ---
 # Composio
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Plataforma de integrações e camada de ferramentas para agentes (MCP)
 - **Empresa/Fabricante:** [[composio_inc|Composio Inc]]
 - **Website:** https://composio.dev
@@ -65,10 +67,10 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://composio.dev/pricing
 
-## 📝 Descrição
+## Descrição
 Plataforma que dá aos agentes de IA uma camada única de ferramentas, com mais de 1.000 integrações de aplicativos, OAuth gerenciado, sessões por usuário e gatilhos. Expõe as integrações via SDK e via MCP (Model Context Protocol), para conectar modelos e agentes a serviços externos sem implementar cada autenticação manualmente.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Conectar agentes de IA a muitos aplicativos externos com autenticação gerenciada, para que o agente execute ações reais (criar tarefas, enviar mensagens, consultar sistemas) via tool use e MCP.
 
 ### Casos de Uso
@@ -77,7 +79,7 @@ Conectar agentes de IA a muitos aplicativos externos com autenticação gerencia
 3. Automação de processos entre sistemas
 4. Conectar IDEs e assistentes a serviços via MCP
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o agente precisa agir em muitos apps sem você codar cada OAuth
 - Quando quer uma camada de ferramentas padronizada via MCP
 - Quando precisa de sessões por usuário e gatilhos gerenciados
@@ -89,25 +91,25 @@ Conectar agentes de IA a muitos aplicativos externos com autenticação gerencia
 - Quando precisa de execução 100% local e offline
 - Quando o volume de tool calls torna o custo relevante sem ganho claro
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[mcp_integracoes|MCP e integrações]]
 - **Funcionalidades:** [[integracao_de_apis|Integração de APIs]], [[mcp|MCP]], [[tool_use_funcionalidade|Tool use]]
 - **Casos de uso mapeados:** [[construcao_de_agentes|Construção de agentes]], [[automacao_de_desenvolvimento|Automação de desenvolvimento]], [[automacao_de_processos|Automação de processos]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, api, cloud
 - **Integra com:** [[langchain|LangChain]], [[crewai|CrewAI]] (frameworks de agentes); [[claude_code|Claude Code]], [[cursor|Cursor]], [[chatgpt|ChatGPT]] (via MCP e conectores)
 - **Requisitos:** conta Composio e chave de API; conexões OAuth com os apps
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limite prático é o número de tool calls do plano.
 - **Residência de dados / privacidade:** serviço gerenciado na nuvem, com OAuth gerenciado; regido pelo ToS.
 - **Offline:** não.
 - **ToS / licença:** serviço proprietário sob ToS.
 - **Outras restrições:** camada paga por uso acima do free; depende de disponibilidade dos apps conectados.
 
-## 🆚 Alternativas
+## Alternativas
 - [[n8n|n8n]] - automação no-code com muitos conectores
 - Zapier MCP e Make - plataformas de automação com camada MCP
 - SDKs diretos dos apps - quando são poucas integrações
@@ -123,7 +125,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Custo por uso acima do plano free
 - Dependência da disponibilidade dos apps conectados
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Hobby/Free:** $0 (100.000 tool calls/mês, sem cartão)
@@ -132,7 +134,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Enterprise:** sob consulta
 - **Fonte:** https://composio.dev/pricing (verificado em 2026-11-20)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[composio_inc|Composio Inc]]
 - **Usado em:** Agentes com ações em apps externos, automação via MCP

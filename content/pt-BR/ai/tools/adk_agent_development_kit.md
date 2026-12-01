@@ -13,6 +13,13 @@ aliases:
 categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[react_agente|ReAct]]"
 funcionalidades:
   - "[[multiagente|Multiagente]]"
   - "[[tool_use_funcionalidade|Tool use]]"
@@ -60,7 +67,7 @@ tags:
 
 Conceito, arquitetura e exemplos aprofundados em [[adk_agent_development_kit|ADK (conceito e engenharia)]]. Esta nota é a ficha de ferramenta do mapa; a nota de conceito traz os detalhes de design de agentes.
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Framework, Plataforma
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://google.github.io/adk-docs/
@@ -71,10 +78,10 @@ Conceito, arquitetura e exemplos aprofundados em [[adk_agent_development_kit|ADK
 - **Fonte do preço:** https://google.github.io/adk-docs/ (framework) e https://ai.google.dev/pricing (Gemini)
 - **Linguagens:** Python
 
-## 📝 Descrição
+## Descrição
 Kit de desenvolvimento de agentes do Google. Opinativo e produtivo, com convenções claras para criar, testar e deployar agentes com integração nativa ao ecossistema Google (Gemini, Vertex AI, Google Cloud).
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Criar agentes de forma rápida e estruturada com o ecossistema Google. Ideal para quem já usa [[gemini|Gemini]] e GCP e quer produtividade máxima sem montar infra própria.
 
 ### Casos de Uso
@@ -84,7 +91,7 @@ Criar agentes de forma rápida e estruturada com o ecossistema Google. Ideal par
 4. Prototipação de agentes para validação
 5. Agentes com acesso a serviços Google (Search, Maps, Calendar)
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Já usa ecossistema Google (Gemini, GCP, Vertex)
 - Quer ir rápido do protótipo ao deploy
 - Agentes com hierarquia simples (root + sub-agents)
@@ -96,25 +103,25 @@ Criar agentes de forma rápida e estruturada com o ecossistema Google. Ideal par
 - Quer independência de provider (model-agnostic): prefira [[langgraph|LangGraph]] ou [[crewai|CrewAI]]
 - Precisa de grafos de estado com checkpoints: prefira [[langgraph|LangGraph]]
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
 - **Funcionalidades:** [[multiagente|Multiagente]], [[tool_use_funcionalidade|Tool use]], [[orquestracao_de_fluxos|Orquestração de fluxos]], [[deploy_gerenciado|Deploy gerenciado]]
 - **Casos de uso mapeados:** [[construcao_de_agentes|Construção de agentes]], [[sistemas_multiagentes|Sistemas multiagentes]], [[automacao_de_desenvolvimento|Automação de desenvolvimento]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, cli, api, cloud (Vertex AI)
 - **Integra com:** [[gemini|Gemini]] (nativo), Google Search/Maps/Calendar (tools), Vertex AI Agent Builder (deploy), Cloud Functions (tools serverless), BigQuery (dados), [[langfuse|LangFuse]] (via API)
 - **Requisitos:** Python; conta Google Cloud para deploy
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** herdados do modelo Gemini escolhido.
 - **Residência de dados / privacidade:** segue políticas do Google Cloud / Vertex AI.
 - **Offline:** não (depende de Gemini/GCP).
 - **ToS / licença:** framework open source; serviços Google sob ToS do GCP.
 - **Outras restrições:** Gemini-first; sem grafos de estado/checkpoints nativos.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -148,7 +155,7 @@ adk deploy               # Deploy no Vertex AI
 adk test                 # Testes automatizados
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[langgraph|LangGraph]] - mais controle, mais complexo, model-agnostic
 - [[crewai|CrewAI]] - multiagente simples, model-agnostic
 - [[langchain|LangChain]] - chains e tools, ecossistema amplo
@@ -166,7 +173,7 @@ adk test                 # Testes automatizados
 - Ecossistema mais jovem (menos exemplos, comunidade menor)
 - Sem grafos de estado ou checkpoints nativos
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Framework:** gratuito, open source
@@ -174,17 +181,17 @@ adk test                 # Testes automatizados
 - **Vertex AI deploy:** pay-per-use (requests + compute)
 - **Fonte:** https://google.github.io/adk-docs/ e https://ai.google.dev/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Básico a Intermediário
 - AI Agents - conceitos de agentes e tools
 - Google Cloud - Básico (para deploy)
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://google.github.io/adk-docs/)
 - [Guia de início rápido](https://google.github.io/adk-docs/get-started/quickstart/)
 - [GitHub (adk-python)](https://github.com/google/adk-python)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Conceito:** [[adk_agent_development_kit|ADK (conceito e engenharia)]]
 - **Empresa:** [[google|Google]]

@@ -10,6 +10,15 @@ aliases:
   - RabbitMQ
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
+  - "[[claim_check|Claim Check]]"
+  - "[[competing_consumers|Competing Consumers]]"
+  - "[[dead_letter_queue|Dead Letter Queue]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[publish_subscribe|Publish-Subscribe]]"
+  - "[[saga_coreografada|SAGA Coreografada]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[logistica_media_empresa|Logística (média empresa)]]"
@@ -41,7 +50,7 @@ tags:
   - mensageria-streaming
 ---
 # RabbitMQ
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[broadcom|Broadcom]]
 - **Website:** https://www.rabbitmq.com
@@ -50,21 +59,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MPL-2.0 e Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/rabbitmq/rabbitmq-server
-## 📝 Descrição
+## Descrição
 Broker de mensagens open source com AMQP e filas flexíveis.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - NATS
 - Apache Kafka
 - [[amazon_sqs|Amazon SQS]]
@@ -73,10 +82,10 @@ Broker de mensagens open source com AMQP e filas flexíveis.
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MPL-2.0 e Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/rabbitmq/rabbitmq-server
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[broadcom|Broadcom]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

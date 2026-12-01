@@ -9,7 +9,7 @@ tags:
   - ferramenta
 ---
 # BLA (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de BLA.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

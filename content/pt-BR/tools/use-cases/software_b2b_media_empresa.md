@@ -101,12 +101,12 @@ tags:
   - ferramenta
 ---
 # Software B2B (média empresa)
-## 📝 Descrição
+## Descrição
 Entregar produto B2B com pipeline de entrega, containers, feature flags, cobrança recorrente e suporte ao cliente.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Escalar o time de engenharia
 - Liberar funcionalidades de forma gradual
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[controle_versao_colaboracao|Controle de versão e colaboração]] - código e revisão
 - [[ci_cd_deploy|CI-CD e deploy]] - entrega contínua
 - [[containers_orquestracao|Containers e orquestração]] - execução padronizada
@@ -114,26 +114,26 @@ Entregar produto B2B com pipeline de entrega, containers, feature flags, cobran�
 - [[feature_flags_experimentacao|Feature flags e experimentação]] - liberação gradual
 - [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]] - planos e faturas
 - [[suporte_atendimento|Suporte e atendimento]] - chamados dos clientes
-## ✅ Recomendações
+## Recomendações
 - [[github|GitHub (ferramenta)]] - plataforma padrão de colaboração em código
 - [[github_actions|GitHub Actions]] - CI-CD integrado ao repositório
 - [[kubernetes|Kubernetes (ferramenta)]] - orquestração de containers de referência
 - [[growthbook|GrowthBook]] - feature flags e testes A/B open source
 - [[stripe_billing|Stripe Billing]] - cobrança recorrente por plano
-## 🧬 Variações
+## Variações
 - **Entrega contínua** (`b2b-entrega-continua`): Versionamento, CI-CD e contêineres. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Software house B2B de médio porte; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de deploys por dia.
 - **Operação e cobrança** (`b2b-operacao-cobranca`): Observabilidade, flags, billing e suporte. Funcionalidades: [[tracing|Tracing]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[opentelemetry|OpenTelemetry]], Prometheus, SigNoz. Custo-benefício: [[grafana_cloud|Grafana Cloud]], Sentry, Better Stack. Qualidade máxima: [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace. Por que difere do caso: Muda Volume típico para milhares de eventos de cobrança por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Software house B2B de médio porte; Regulação aplicável: LGPD e contratos com clientes empresariais (não verificado); Volume típico: Milhares de eventos de cobrança por mês.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[woodpecker_ci|Woodpecker CI]], Jenkins, Drone CI
 - **Custo-benefício:** [[github_actions|GitHub Actions]], CircleCI, Argo CD
 - **Qualidade máxima:** [[harness|Harness]], Buildkite, Octopus Deploy
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** lock-in. Contratos B2B duram anos, e padrões abertos como containers e Git reduzem o custo de uma troca futura.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** média empresa
 - **Macro:** [[negocios_por_porte_e_segmento|Negócios por porte e segmento]]

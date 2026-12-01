@@ -39,19 +39,19 @@ tags:
 - seguranca
 ---
 # Crawl4AI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[crawl4ai_mantenedores|Crawl4AI (mantenedores)]]
 - **Website:** https://github.com/unclecode/crawl4ai
 - **Preço (USD):** gratuito; Apache-2.0, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Rastreador e extrator voltado a agentes de IA.
-## 🛡️ Contramedida
+## Contramedida
 Trate o conteúdo coletado como não confiável.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[prompt_injection|Prompt injection]]
 - [[rate_limiting|Rate Limiting]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[web_scraping_proxies|Coleta web e proxies]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

@@ -40,7 +40,7 @@ tags:
   - casa-inteligente
 ---
 # Apple Casa (HomeKit)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, APLICATIVO
 - **Empresa/Fabricante:** [[apple|Apple]]
 - **Website:** https://www.apple.com/home-app/
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.apple.com/home-app/
-## 📝 Descrição
+## Descrição
 Plataforma de casa inteligente da Apple, com Siri e Matter.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[casa_inteligente|Casa inteligente]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** casa, ios, macos
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
-## 🆚 Alternativas
+## Alternativas
 - [[home_assistant|Home Assistant]]
 - openHAB
 - Homebridge
@@ -72,10 +72,10 @@ Plataforma de casa inteligente da Apple, com Siri e Matter.
 - Tuya Smart
 - SmartThings
 - Control4
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito (página oficial confirma o plano gratuito, consultada em 2026-11-21)
 - **Fonte:** https://www.apple.com/home-app/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[apple|Apple]]
 - **Categorias:** [[casa_inteligente|Casa inteligente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

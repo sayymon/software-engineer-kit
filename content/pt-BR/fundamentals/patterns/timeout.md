@@ -60,13 +60,6 @@ casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes: []
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[envoy|Envoy]]"
-  - "[[istio|Istio]]"
-  - "[[nginx|NGINX]]"
-  - "[[okhttp|OkHttp]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -83,11 +76,11 @@ Define tempo maximo de espera por uma resposta antes de considerar a operacao co
 - [[retry_backoff_exponencial|Retry]]
 - [[circuit_breaker|Circuit Breaker]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

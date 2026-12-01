@@ -37,7 +37,7 @@ tags:
   - roadmaps-aprendizado
 ---
 # JavaScript Algorithms
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** REPOSITORIO
 - **Empresa/Fabricante:** [[javascript_algorithms_comunidade|JavaScript Algorithms (comunidade)]]
 - **Website:** https://github.com/trekhleb/javascript-algorithms
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/trekhleb/javascript-algorithms
-## 📝 Descrição
+## Descrição
 Algoritmos e estruturas de dados em JavaScript com explicações.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[roadmaps_aprendizado|Roadmaps e aprendizado]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[developer_roadmap|Developer Roadmap]]
 - Coding Interview University
 - The Algorithms (Python)
@@ -69,10 +69,10 @@ Algoritmos e estruturas de dados em JavaScript com explicações.
 - 30 Seconds of Code
 - You Don't Know JS
 - 33 JS Concepts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/trekhleb/javascript-algorithms
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[javascript_algorithms_comunidade|JavaScript Algorithms (comunidade)]]
 - **Categorias:** [[roadmaps_aprendizado|Roadmaps e aprendizado]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

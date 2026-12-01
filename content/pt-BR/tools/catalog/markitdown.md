@@ -40,7 +40,7 @@ tags:
   - extracao-conversao-documentos
 ---
 # MarkItDown
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA, SAAS
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://github.com/microsoft/markitdown
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/microsoft/markitdown
-## 📝 Descrição
+## Descrição
 Converte PDF, Office e outros formatos em Markdown para LLMs.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[extracao_conversao_documentos|Extração e conversão de documentos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Pandoc
 - Docling
 - [[ocrmypdf|OCRmyPDF]]
@@ -72,10 +72,10 @@ Converte PDF, Office e outros formatos em Markdown para LLMs.
 - [[azure_ai_document_intelligence|Azure AI Document Intelligence]]
 - Google Document AI
 - Amazon Textract
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/microsoft/markitdown
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[extracao_conversao_documentos|Extração e conversão de documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -46,8 +46,6 @@ casosDeUso:
 variacoes:
   - Hierarchical RBAC
   - Constrained RBAC
-ferramentas:
-  - "[[casbin|Casbin]]"
 notaCompleta:
   - "[[rbac|RBAC]]"
 dataVerificacao: 2026-11-22

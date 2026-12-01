@@ -39,7 +39,7 @@ tags:
   - vps-nuvem-baixo-custo
 ---
 # DigitalOcean
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SERVICO, PLATAFORMA
 - **Empresa/Fabricante:** [[digitalocean_empresa|DigitalOcean (empresa)]]
 - **Website:** https://www.digitalocean.com
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** US$ 4 por mês (plano Droplet 512 MiB, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.digitalocean.com/pricing/droplets
-## 📝 Descrição
+## Descrição
 Droplets, Kubernetes e bancos gerenciados com preço previsível.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, linux, web, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[hetzner_cloud|Hetzner Cloud]]
 - Contabo
 - Hostinger VPS
@@ -71,10 +71,10 @@ Droplets, Kubernetes e bancos gerenciados com preço previsível.
 - [[upcloud|UpCloud]]
 - Amazon Lightsail
 - Latitude.sh
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 4 por mês (plano Droplet 512 MiB, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.digitalocean.com/pricing/droplets
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[digitalocean_empresa|DigitalOcean (empresa)]]
 - **Categorias:** [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

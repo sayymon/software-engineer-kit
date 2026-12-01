@@ -42,7 +42,7 @@ tags:
   - observabilidade-apm
 ---
 # Grafana Cloud
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SAAS
 - **Empresa/Fabricante:** [[grafana_labs|Grafana Labs]]
 - **Website:** https://grafana.com/products/cloud/
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://grafana.com/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Stack Grafana hospedada com Loki, Tempo e Prometheus e plano gratuito.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[observabilidade_apm|Observabilidade e APM]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[opentelemetry|OpenTelemetry]]
 - Prometheus
 - SigNoz
@@ -74,10 +74,10 @@ Stack Grafana hospedada com Loki, Tempo e Prometheus e plano gratuito.
 - [[datadog|Datadog]]
 - [[new_relic|New Relic (ferramenta)]]
 - Dynatrace
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://grafana.com/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[grafana_labs|Grafana Labs]]
 - **Categorias:** [[observabilidade_apm|Observabilidade e APM]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

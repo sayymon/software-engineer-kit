@@ -64,14 +64,6 @@ casosDeUso:
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[debezium|Debezium]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[temporal|Temporal]]"
-  - "[[postgresql|PostgreSQL]]"
-  - tabela:kafka-connect
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -79,11 +71,11 @@ tags:
 ---
 # Transactional Outbox
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

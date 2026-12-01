@@ -54,10 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes: []
-ferramentas:
-  - "[[react|React]]"
-  - "[[svelte|Svelte]]"
-  - "[[zustand|Zustand]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -65,11 +61,11 @@ tags:
 ---
 # Prototype
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

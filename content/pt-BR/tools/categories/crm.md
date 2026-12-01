@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # CRM
-## 📝 Descrição
+## Descrição
 Gestão de relacionamento, funil de vendas, contatos e pós-venda.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[twenty|Twenty]], SuiteCRM, EspoCRM
 - **Melhor custo-benefício:** [[hubspot_crm|HubSpot CRM]], Pipedrive, RD Station CRM
 - **Qualidade máxima:** [[salesforce_sales_cloud|Salesforce Sales Cloud]], Dynamics 365 Sales, SAP Sales Cloud
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -63,13 +63,6 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[rxjs|RxJS]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[nats|NATS]]"
-  - tabela:redpanda
-  - tabela:apache-pulsar
-  - tabela:apache-flink
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -77,11 +70,11 @@ tags:
 ---
 # Backpressure
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

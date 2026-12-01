@@ -33,7 +33,7 @@ tags:
   - amazon-web-services
 ---
 # AWS Certified Machine Learning Engineer Associate
-## 📋 Informações
+## Informações
 - **Emissor:** `= this.emissor`
 - **Área:** `= this.area`
 - **Nível:** `= this.nivel`
@@ -45,13 +45,13 @@ tags:
 - **Status:** `= this.status`
 - **Página oficial:** `= this.website`
 - **Verificado em:** `= this.dataVerificacao`
-## 🎯 O que comprova
+## O que comprova
 `= this.oQueComprova`
-## 👥 Para quem
+## Para quem
 `= this.paraQuem`
-## 🔎 Verificação
+## Verificação
 `= this.observacoes`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** [[aws|AWS (ferramenta)]]
 - **Categorias:** [[nuvem_publica_generalista|Nuvem pública generalista]], [[frameworks_ml|Frameworks de ML e deep learning]]

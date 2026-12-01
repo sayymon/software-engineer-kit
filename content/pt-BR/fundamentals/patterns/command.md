@@ -56,11 +56,6 @@ casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:redux-toolkit
-  - "[[bullmq|BullMQ]]"
-  - tabela:celery
-  - "[[temporal|Temporal]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -68,11 +63,11 @@ tags:
 ---
 # Command
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

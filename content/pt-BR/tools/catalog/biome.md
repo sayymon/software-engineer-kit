@@ -46,7 +46,7 @@ tags:
   - formatacao
 ---
 # Biome
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[biome_comunidade|Biome (comunidade)]]
 - **Website:** https://biomejs.dev/
@@ -55,33 +55,33 @@ tags:
 - **Preço (USD):** Gratuito, licenças duplas MIT e Apache-2.0 (arquivos LICENSE-MIT e LICENSE-APACHE do repositório oficial lidos em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://biomejs.dev/
-## 📝 Descrição
+## Descrição
 Toolchain para web que faz lint, formatação e organização de imports em uma única ferramenta e um único comando (biome check), cobrindo JavaScript, TypeScript, JSX, JSON, HTML, CSS, SCSS, GraphQL, YAML e Markdown.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Lint, formatação e organização de imports em uma ferramenta só, no lugar do par [[eslint|ESLint]] + [[prettier|Prettier]].
 - CI onde o tempo de formatação importa: o benchmark oficial declara cerca de 35x mais rápido que Prettier ao formatar 171 mil linhas.
 - Lint com cobertura ampla: a documentação oficial declara 844 regras vindas de ESLint, TypeScript ESLint e outras fontes.
 ### Quando NÃO utilizar
 - Quando o projeto depende de plugins ou regras ESLint específicas ainda não cobertas pelo conjunto de regras do Biome.
 - Quando a paridade total com a saída do Prettier é requisito: a compatibilidade declarada é de 97%, com limitações conhecidas.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Compatibilidade de formatação com Prettier declarada em 97% pela documentação oficial, com limitações conhecidas documentadas
-## 🆚 Alternativas
+## Alternativas
 - [[eslint|ESLint]]
 - [[prettier|Prettier]]
 - [[ruff|ruff]] (análogo Python)
 - dprint
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licenças duplas MIT e Apache-2.0 (arquivos LICENSE-MIT e LICENSE-APACHE do repositório oficial lidos em 2026-11-27)
 - **Fonte:** https://biomejs.dev/
-## 📚 Documentação
+## Documentação
 - https://biomejs.dev/guides/getting-started
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[biome_comunidade|Biome (comunidade)]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]
 - **Casos de uso:** [[pipelines_de_ci_e_cd|Pipelines de CI e CD]]

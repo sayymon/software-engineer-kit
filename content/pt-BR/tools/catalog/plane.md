@@ -41,7 +41,7 @@ tags:
   - gestao-projetos
 ---
 # Plane
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS
 - **Empresa/Fabricante:** [[plane_comunidade|Plane (comunidade)]]
 - **Website:** https://plane.so
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/makeplane/plane
-## 📝 Descrição
+## Descrição
 Gestão de projetos open source, alternativa ao Jira e ao Linear.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[gestao_projetos|Gestão de projetos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Taiga
 - OpenProject
 - [[linear|Linear]]
@@ -73,10 +73,10 @@ Gestão de projetos open source, alternativa ao Jira e ao Linear.
 - [[jira|Jira (ferramenta)]]
 - Asana
 - monday.com
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença AGPL-3.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/makeplane/plane
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[plane_comunidade|Plane (comunidade)]]
 - **Categorias:** [[gestao_projetos|Gestão de projetos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -60,7 +60,6 @@ algoritmosRelacionados:
   - "[[quick_sort|Quick Sort]]"
   - "[[radix_sort|Radix Sort]]"
 padroes: []
-ferramentas: []
 implementacao:
   linguagemReferencia: Python
   versao: não verificado
@@ -75,24 +74,24 @@ tags:
 ---
 # Counting Sort
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Categoria: `= this.classeDoAlgoritmo`
 
 Exemplo: `= this.exemplo`
-## 🔁 Entrada e saída
+## Entrada e saída
 - **Entrada:** `= this.entrada`
 - **Saída:** `= this.saida`
-## ⏱ Complexidade
+## Complexidade
 - **Tempo (melhor, médio, pior):** `= this.complexidade.tempoMelhor` · `= this.complexidade.tempoMedio` · `= this.complexidade.tempoPior`
 - **Memória extra:** `= this.complexidade.memoria`
 - **Observação:** `= this.complexidade.observacao`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo
+## Pseudocódigo
 ```text
 função counting_sort(a, k):
     cont[0..k] = 0
@@ -103,5 +102,5 @@ função counting_sort(a, k):
         saida[cont[a[i]]] = a[i]
     retorne saida
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

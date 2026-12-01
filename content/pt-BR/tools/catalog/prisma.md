@@ -42,7 +42,7 @@ tags:
   - orm-acesso-dados
 ---
 # Prisma
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[prisma_data|Prisma Data]]
 - **Website:** https://www.prisma.io
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/prisma/prisma
-## 📝 Descrição
+## Descrição
 ORM TypeScript com schema declarativo e migrações.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[orm_acesso_dados|ORM e acesso a dados]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[drizzle_orm|Drizzle ORM]]
 - Kysely
 - Knex.js
@@ -74,10 +74,10 @@ ORM TypeScript com schema declarativo e migrações.
 - [[hibernate_orm|Hibernate ORM]]
 - GORM
 - Sequelize
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/prisma/prisma
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[prisma_data|Prisma Data]]
 - **Categorias:** [[orm_acesso_dados|ORM e acesso a dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -36,7 +36,7 @@ tags:
   - skills-marketing-conteudo
 ---
 # Aaron Marketing Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[aaron_marketing_skills_comunidade|Aaron Marketing Skills (comunidade)]]
 - **Website:** https://github.com/aaron-he-zhu/aaron-marketing-skills
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/aaron-he-zhu/aaron-marketing-skills
-## 📝 Descrição
+## Descrição
 Cento e vinte skills de marketing como equipe de IA, em plugin ou skills portáteis.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_marketing_conteudo|Skills de marketing e conteúdo]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - [[marketing_skills|Marketing Skills]]
 - SEO Skills
 - Claude Blog
@@ -68,10 +68,10 @@ Cento e vinte skills de marketing como equipe de IA, em plugin ou skills portát
 - [[claude_skills_library|Claude Skills Library]]
 - eCommerce Skills
 - Social Media Research Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/aaron-he-zhu/aaron-marketing-skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[aaron_marketing_skills_comunidade|Aaron Marketing Skills (comunidade)]]
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

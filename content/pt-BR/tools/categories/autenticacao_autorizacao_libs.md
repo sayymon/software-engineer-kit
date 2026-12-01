@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Autenticação e autorização
-## 📝 Descrição
+## Descrição
 Bibliotecas e servidores para login, sessão e controle de acesso em código.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[auth_js|Auth.js]], Passport, Better Auth
 - **Melhor custo-benefício:** [[casbin|Casbin]], SuperTokens, OpenFGA
 - **Qualidade máxima:** [[spring_security|Spring Security]], OpenIddict, Ory Kratos
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

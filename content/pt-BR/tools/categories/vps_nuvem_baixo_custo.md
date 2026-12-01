@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # VPS e nuvem de baixo custo
-## 📝 Descrição
+## Descrição
 Servidores virtuais e bare metal com preço previsível para projetos próprios e pequenos negócios.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[hetzner_cloud|Hetzner Cloud]], Contabo, Hostinger VPS
 - **Melhor custo-benefício:** [[digitalocean|DigitalOcean]], Vultr, Akamai Cloud (Linode)
 - **Qualidade máxima:** [[upcloud|UpCloud]], Amazon Lightsail, Latitude.sh
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Gerenciador de senhas e segredos
-## 📝 Descrição
+## Descrição
 Cofres de senhas pessoais e de segredos de aplicações e equipes.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[bitwarden|Bitwarden]], KeePassXC, Infisical
 - **Melhor custo-benefício:** [[n_1password|1Password]], Proton Pass, Doppler
 - **Qualidade máxima:** [[hashicorp_vault|HashiCorp Vault]], CyberArk Secrets Manager, [[aws_secrets_manager|AWS Secrets Manager]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

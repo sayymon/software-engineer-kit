@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # BI e dashboards
-## 📝 Descrição
+## Descrição
 Painéis, relatórios e análise de dados para o negócio.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[metabase|Metabase]], Apache Superset, Evidence
 - **Melhor custo-benefício:** [[looker_studio|Looker Studio]], Power BI, Sigma Computing
 - **Qualidade máxima:** [[tableau|Tableau]], Looker, [[amazon_quicksight|Amazon QuickSight (ferramenta)]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

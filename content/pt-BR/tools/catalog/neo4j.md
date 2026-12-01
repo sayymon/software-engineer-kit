@@ -10,6 +10,13 @@ aliases:
   - Neo4j
 categorias:
   - "[[banco_grafos|Banco de grafos]]"
+padroes:
+  - "[[graphrag|GraphRAG]]"
+estruturasDeDados:
+  - "[[grafo|Grafo]]"
+algoritmos:
+  - "[[bfs|Busca em largura (BFS)]]"
+  - "[[dijkstra|Algoritmo de Dijkstra]]"
 funcionalidades: []
 casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
@@ -45,7 +52,7 @@ tags:
   - banco-grafos
 ---
 # Neo4j
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, PLATAFORMA
 - **Empresa/Fabricante:** [[neo4j_inc|Neo4j Inc]]
 - **Website:** https://neo4j.com/
@@ -54,31 +61,31 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/neo4j/neo4j
-## 📝 Descrição
+## Descrição
 Banco de grafos mais usado, com a linguagem Cypher, índices vetoriais e ecossistema para GraphRAG.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Dados com muitas relações (conhecimento, recomendação, fraude).
 - GraphRAG: recuperação sobre grafo de conhecimento.
 ### Quando NÃO utilizar
 - Quando as consultas são tabulares e o relacional resolve.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** dados-analytics
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - a edição Community é GPLv3; recursos de cluster e segurança avançada ficam na edição Enterprise (preço não verificado)
-## 🆚 Alternativas
+## Alternativas
 - Memgraph
 - ArangoDB
 - Amazon Neptune
 - JanusGraph
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Fonte:** https://github.com/neo4j/neo4j
-## 📚 Documentação
+## Documentação
 - https://neo4j.com/docs/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[neo4j_inc|Neo4j Inc]]
 - **Categorias:** [[banco_grafos|Banco de grafos]]
 - **Casos de uso:** [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[busca_semantica_em_acervos|Busca semântica em acervos]]

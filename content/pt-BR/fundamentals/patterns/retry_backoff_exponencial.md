@@ -65,12 +65,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - tabela:resilience4j
-  - tabela:polly
-  - "[[istio|Istio]]"
-  - "[[envoy|Envoy]]"
-  - "[[temporal|Temporal]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -87,11 +81,11 @@ Padrao que tenta novamente uma operacao que falhou, aumentando progressivamente 
 - [[circuit_breaker|Circuit Breaker]]
 - [[dead_letter_queue|DLQ]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

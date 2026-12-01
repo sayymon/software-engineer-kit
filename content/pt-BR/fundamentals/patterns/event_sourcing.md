@@ -63,14 +63,6 @@ casosDeUso:
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes:
   - arq-escolha-dados
-ferramentas:
-  - tabela:kurrent-eventstoredb
-  - tabela:axon-server
-  - tabela:axon-framework
-  - tabela:marten
-  - "[[apache_kafka|Apache Kafka]]"
-  - "[[postgresql|PostgreSQL]]"
-  - tabela:apache-flink
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -78,11 +70,11 @@ tags:
 ---
 # Event Sourcing
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

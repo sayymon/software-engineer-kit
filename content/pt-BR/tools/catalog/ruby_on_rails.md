@@ -42,7 +42,7 @@ tags:
   - backend-ruby
 ---
 # Ruby on Rails
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[ruby_on_rails_comunidade|Ruby on Rails (comunidade)]]
 - **Website:** https://rubyonrails.org
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/rails/rails
-## 📝 Descrição
+## Descrição
 Framework Ruby full-stack com convenções e alta produtividade.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Opção da faixa qualidade máxima em [[frameworks_backend|Frameworks de backend]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** ruby
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[sinatra|Sinatra]]
 - Roda
 - Cuba
@@ -74,10 +74,10 @@ Framework Ruby full-stack com convenções e alta produtividade.
 - [[hotwire|Hotwire]]
 - dry-rb
 - Sidekiq
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/rails/rails
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[ruby_on_rails_comunidade|Ruby on Rails (comunidade)]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

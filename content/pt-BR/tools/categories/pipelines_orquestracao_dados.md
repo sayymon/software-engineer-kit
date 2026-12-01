@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Pipelines e orquestração de dados
-## 📝 Descrição
+## Descrição
 Ferramentas que extraem, transformam e orquestram pipelines de dados em lote e streaming.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Apache Airflow, Meltano, Dagster
 - **Melhor custo-benefício:** [[dbt_core|dbt Core]], Airbyte, Prefect
 - **Qualidade máxima:** Fivetran, Databricks, Apache Beam
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

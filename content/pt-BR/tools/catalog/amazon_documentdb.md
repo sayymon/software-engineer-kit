@@ -37,7 +37,7 @@ tags:
   - banco-documentos
 ---
 # Amazon DocumentDB (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/documentdb/
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/documentdb/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Banco de documentos gerenciado da AWS, compatível com a API do MongoDB.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[banco_documentos|Banco de documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mongodb|MongoDB (ferramenta)]]
 - Apache CouchDB
 - FerretDB
@@ -69,10 +69,10 @@ Banco de documentos gerenciado da AWS, compatível com a API do MongoDB.
 - [[azure_cosmos_db|Azure Cosmos DB]]
 - Couchbase Capella
 - RavenDB
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/documentdb/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[banco_documentos|Banco de documentos]]
 - **Nota anterior:** [[amazon_documentdb|Amazon DocumentDB]]

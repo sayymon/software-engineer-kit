@@ -40,7 +40,7 @@ tags:
   - seguranca-codigo
 ---
 # GitHub Advanced Security
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SAAS
 - **Empresa/Fabricante:** [[github_inc|GitHub Inc]]
 - **Website:** https://github.com/security/advanced-security
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://github.com/security/advanced-security)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Varredura de código, segredos e dependências integrada ao GitHub.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[seguranca_codigo|Segurança de código]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[gitleaks|Gitleaks (ferramenta)]]
 - Trivy
 - Semgrep OSS
@@ -72,10 +72,10 @@ Varredura de código, segredos e dependências integrada ao GitHub.
 - [[veracode|Veracode]]
 - Checkmarx
 - Sonatype
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://github.com/security/advanced-security)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[github_inc|GitHub Inc]]
 - **Categorias:** [[seguranca_codigo|Segurança de código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

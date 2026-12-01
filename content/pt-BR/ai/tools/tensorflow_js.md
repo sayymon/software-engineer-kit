@@ -55,7 +55,7 @@ tags:
 ---
 # TensorFlow.js
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Biblioteca, Framework de Machine Learning
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://www.tensorflow.org/js
@@ -66,7 +66,7 @@ tags:
 - **Fonte do preço:** https://www.tensorflow.org/js
 - **Nível de domínio (pessoal):** Básico
 
-## 📝 Descrição
+## Descrição
 
 Biblioteca de Machine Learning do Google para rodar modelos diretamente no browser ou em Node.js. O nome vem do conceito central: tensores, estruturas de dados numéricas em formato de vetores multidimensionais (tabelas de números) que fluem (flow) através de operações matemáticas.
 
@@ -114,7 +114,7 @@ Após treinado, o modelo recebe novos dados (como tensor) e retorna as probabili
 
 Tensores ocupam memória GPU/CPU. Usar `tensor.dispose()` libera a memória manualmente quando os tensores não são mais necessários.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Treinar e rodar modelos de Machine Learning em JavaScript, no browser ou em Node.js, aproveitando dados e interação do lado do cliente.
 
 ### Casos de Uso
@@ -123,7 +123,7 @@ Treinar e rodar modelos de Machine Learning em JavaScript, no browser ou em Node
 3. Inferência local sem enviar dados para servidor
 4. Aprendizado prático de ML em JavaScript
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o app é web e quer ML rodando no cliente
 - Quando quer inferência local (dados não saem do browser)
 - Quando o time domina JavaScript e quer ML sem Python
@@ -134,25 +134,25 @@ Treinar e rodar modelos de Machine Learning em JavaScript, no browser ou em Node
 - Quando o modelo é pesado demais para o browser
 - Quando já existe pipeline de ML em Python consolidado
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[ml_framework|Framework de ML]], [[inferencia_local|Inferência local]]
 - **Funcionalidades:** [[execucao_local|Execução local]], [[fine_tuning|Fine-tuning]], [[multimodal|Multimodal]]
 - **Casos de uso mapeados:** [[aprendizado_de_ml|Aprendizado de ML]], [[inferencia_privada_local|Inferência privada local]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** javascript, web (browser), self-hosted (Node.js)
 - **Integra com:** navegador (WebGL/WebGPU), Node.js (`@tensorflow/tfjs-node`), Teachable Machine
 - **Requisitos:** JavaScript; para treino pesado, GPU via backend Node
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limitado por memória do browser/CPU/GPU.
 - **Residência de dados / privacidade:** inferência local mantém dados no cliente.
 - **Offline:** sim (modelo carregado roda offline).
 - **ToS / licença:** Apache 2.0.
 - **Outras restrições:** performance inferior a treino em Python/GPU; gerenciamento manual de memória de tensores.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -210,7 +210,7 @@ const prediction = model.predict(novaPessoa)
 const resultado = await prediction.array() // Converte tensor em array JS
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - [[pytorch|PyTorch]] - padrão para treino em Python
 - TensorFlow (Python) - versão principal, treino pesado
 - Teachable Machine - treino no-code no browser
@@ -227,25 +227,25 @@ const resultado = await prediction.array() // Converte tensor em array JS
 - Modelos grandes pesam no browser
 - Ecossistema de ML ainda centrado em Python
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Gratuito:** open source, Apache 2.0, sem custo
 - **Fonte:** https://www.tensorflow.org/js (verificado em 2026-11-20)
 
-## 🧩 Conceitos Relacionados
+## Conceitos Relacionados
 - Machine Learning - Framework para ML na web
 - Deep Learning - Suporta redes neurais profundas no browser
 - Redes Neurais - Arquitetura base dos modelos (camadas, neurônios, ativação)
 - Transfer Learning - Reutilização de modelos pré-treinados
 - Regressão Logística - Softmax é uma generalização multi-classe da regressão logística
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - JavaScript - Linguagem base
 - Matemática - Álgebra linear, tensores
 - Machine Learning - Conceitos fundamentais
 
-## 🎓 Como Aprendi
+## Como Aprendi
 
 ### Fonte Principal
 - **Tipo:** Pós-Graduação
@@ -256,7 +256,7 @@ const resultado = await prediction.array() // Converte tensor em array JS
 ### Fontes Complementares
 - Practical Machine Learning in JavaScript (Gerard, C. - Apress, 2020)
 
-## 🛠️ Aplicações Práticas
+## Aplicações Práticas
 
 ### Projeto 1: Classificação de Pessoas (Aula Prática)
 Modelo sequencial treinado com `@tensorflow/tfjs-node` para classificar pessoas em categorias (premium, medium, basic) usando idade normalizada, cor e localização como features com one-hot encoding. Aplicou ReLU + Softmax, adam, categoricalCrossentropy e 100 épocas de treinamento.
@@ -267,13 +267,13 @@ Modelo sequencial treinado com `@tensorflow/tfjs-node` para classificar pessoas 
 Usa Deep Learning com TensorFlow.js para capturar movimentos pela câmera e controlar o Pac-Man via processamento de imagem em tempo real.
 - Código: https://github.com/tensorflow/tfjs-examples/tree/master/webcam-transfer-learning
 
-## 📚 Recursos
+## Recursos
 
 ### Documentação
 - TensorFlow.js - https://www.tensorflow.org/js
 - Exemplos oficiais - https://github.com/tensorflow/tfjs-examples
 
-## 📊 Nível de Domínio
+## Nível de Domínio
 
 ### Iniciante
 - [x] Entendo os conceitos básicos (tensores, normalização, categorização)
@@ -290,7 +290,7 @@ Usa Deep Learning com TensorFlow.js para capturar movimentos pela câmera e cont
 - [ ] Aplico em projetos reais
 - [ ] Resolvo problemas complexos
 
-## 🔄 Evolução do Conhecimento
+## Evolução do Conhecimento
 
 ### 18/03/2026
 - **Nível:** Iniciante
@@ -302,7 +302,7 @@ Usa Deep Learning com TensorFlow.js para capturar movimentos pela câmera e cont
 - **Contexto:** Aula prática da pós AI Engineer, projeto de classificação com `@tensorflow/tfjs-node`
 - **Aprendizado:** Construção de modelo sequencial, camadas densas (ReLU/Softmax), compilação (adam, categoricalCrossentropy, accuracy), treinamento com fit (epochs, shuffle, callbacks) e predição com model.predict
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Área:** [[hub_ai|Inteligência Artificial]]
 - **Empresa:** [[google|Google]]

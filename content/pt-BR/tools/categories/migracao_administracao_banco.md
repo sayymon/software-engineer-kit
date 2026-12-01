@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Migração e administração de banco
-## 📝 Descrição
+## Descrição
 Clientes SQL, administração visual e versionamento de esquema de banco.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[dbeaver_community|DBeaver Community]], [[liquibase|Liquibase (ferramenta)]], Flyway
 - **Melhor custo-benefício:** [[tableplus|TablePlus]], DataGrip, Beekeeper Studio
 - **Qualidade máxima:** [[navicat_premium|Navicat Premium]], DbVisualizer, Redgate SQL Toolbelt
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

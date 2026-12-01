@@ -74,7 +74,6 @@ estruturasRelacionadas:
   - "[[array|Array]]"
   - "[[grafo|Grafo]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Componentes conexos incrementais
   - Detecção de ciclos em grafos não dirigidos
@@ -85,20 +84,20 @@ tags:
 ---
 # Union-Find
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função find(x):
     se pai[x] != x: pai[x] = find(pai[x])      // compressão de caminho
@@ -110,5 +109,5 @@ função union(a, b):
     se tamanho[ra] < tamanho[rb]: trocar(ra, rb)
     pai[rb] = ra ; tamanho[ra] = tamanho[ra] + tamanho[rb]
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

@@ -63,17 +63,6 @@ casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
 variacoes:
   - arq-escolha-dados
-ferramentas:
-  - tabela:vitess
-  - tabela:citus
-  - "[[mongodb|MongoDB (ferramenta)]]"
-  - "[[amazon_dynamodb|Amazon DynamoDB (ferramenta)]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[redis|Redis (ferramenta)]]"
-  - tabela:apache-cassandra
-  - tabela:scylladb
-  - tabela:tidb
-  - tabela:yugabytedb
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -81,11 +70,11 @@ tags:
 ---
 # Sharding
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

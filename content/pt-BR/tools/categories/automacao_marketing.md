@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Automação de marketing
-## 📝 Descrição
+## Descrição
 Campanhas, nutrição de leads, segmentação e jornadas automatizadas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: SaaS e plataformas de negócio.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[mautic|Mautic]], Mailtrain, [[keila|Keila (ferramenta)]]
 - **Melhor custo-benefício:** [[mailchimp|Mailchimp]], ActiveCampaign, RD Station Marketing
 - **Qualidade máxima:** [[hubspot_marketing_hub|HubSpot Marketing Hub]], Adobe Marketo Engage, Salesforce Marketing Cloud
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

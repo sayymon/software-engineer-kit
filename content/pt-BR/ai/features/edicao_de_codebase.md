@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Edição de codebase
-## 📝 Descrição
+## Descrição
 Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Agentes de terminal e IDEs que aplicam diffs em múltiplos arquivos
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

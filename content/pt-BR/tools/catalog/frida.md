@@ -46,25 +46,25 @@ tags:
   - engenharia-reversa
 ---
 # Frida
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[frida_mantenedores|Frida (mantenedores)]]
 - **Website:** https://frida.re
 - **Repositório oficial:** https://github.com/frida/frida
 - **Preço (USD):** gratuito, wxWindows Library Licence 3.1 (arquivo COPYING), lido em 2026-11-29
-## 📝 Descrição
+## Descrição
 Kit de instrumentação dinâmica: injeta scripts em processos em execução para observar chamadas e dados.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Confirmar em tempo de execução uma hipótese levantada na análise estática.
 ### Quando NÃO utilizar
 - Em processos de terceiros ou de produção sem autorização.
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - executa código dentro do processo observado: use ambiente isolado
-## 🆚 Alternativas e complementos
+## Alternativas e complementos
 - [[rea|REA]]
 - [[ghidra|Ghidra]]
 - [[jadx|jadx]]
 - [[craft_anything|Craft Anything]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - **Casos de uso:** [[engenharia_reversa_de_software|Engenharia reversa de software]]
 - **Fundamentos:** [[engenharia_reversa|Engenharia reversa]]

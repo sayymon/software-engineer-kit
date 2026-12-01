@@ -37,18 +37,18 @@ tags:
 - seguranca
 ---
 # TryHackMe
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[tryhackme_mantenedores|TryHackMe (mantenedores)]]
 - **Website:** https://tryhackme.com
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Trilhas guiadas e salas práticas de segurança.
-## 🛡️ Contramedida
+## Contramedida
 Pratique só nos ambientes da plataforma.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[security_testing|Testes de segurança]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[labs_ctf|Laboratórios e CTF]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

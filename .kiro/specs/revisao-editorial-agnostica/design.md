@@ -1,8 +1,56 @@
 # Design Document
 
+## Decisões
+
 | # | Decisão | Motivo |
 |---|---|---|
-| D1 | Check novo em `tools/validate/checks/` com lista de exceções explícita | Impede regressão |
-| D2 | Migração por script, um tipo por commit, conferindo "Referenciado por" antes e depois | Prova que nada se perdeu |
-| D3 | A ferramenta ganha uma relação em campo (hoje só há link no corpo) | Relação consultável; exige decidir o nome no contrato de conteúdo |
-| D4 | Categorias por último, após a decisão sobre faixas | Maior volume e afeta o decisor |
+| D1 | Check novo em `tools/validate/checks/`, com a classificação por tipo e lista de exceções explícita | Impede regressão |
+| D2 | Prova de conceito: linhas de tabela entrando no "Referenciado por" | É o maior risco da inversão; sem isso, ferramentas somem das categorias |
+| D3 | Antes de migrar, gravar o conjunto de pares (concreto, abstrato) e comparar depois | Prova que nada se perdeu |
+| D4 | Migração por script, um tipo por commit | Revisão possível |
+| D5 | Campo `planos` na ferramenta e na linha de tabela, com unidade em lista fechada; `precoUSD` continua até a migração terminar | Mudança compatível e reversível |
+| D6 | Classificação calculada no build, em `site/src/render/catalog-api.ts` | O cliente continua só exibindo |
+| D7 | Detecção de nome sem link por dicionário de nomes e aliases, como relatório; a troca é revisada à mão | Nomes ambíguos geram falso positivo |
+| D8 | O destaque é um campo da ferramenta e da linha de tabela: categoria, nível (`essencial`, `custo-beneficio` ou `qualidade-maxima`), `criterio` e `justificativa` | Mantém a curadoria sem a categoria citar ferramentas |
+
+## Impacto
+
+| Área | Mudança |
+|---|---|
+| `lib/schema/` | categoria, caso de uso, ferramenta, linha de tabela, stack (usa faixas) |
+| `lib/content/site.ts` | "Referenciado por" com linhas de tabela |
+| `site/src/render/` e `site/src/catalog-app/` | projeção e tela do catálogo sem faixas |
+| `site/src/home/`, `lib/home/` | termos e progresso que leem faixas |
+| `schema/json/`, `tests/` | regenerar e ajustar |
+| `docs/` | contrato de conteúdo e ADR da inversão |
+
+## Riscos
+
+- Categorias com pouco preço verificado ficam com classificação fraca até haver pesquisa.
+- Remover campos é difícil de desfazer depois que outras notas forem editadas; por isso a remoção é a última fase.
+- Remover emojis muda âncoras de títulos; conferir os links `[[nota#secao]]`.
+- Seções do corpo lidas pelo catálogo (por exemplo, "Alternativas") não podem ser renomeadas sem ajustar o leitor.
+
+## Resultado da prova de conceito (2026-11-30)
+
+Pares em campos, do abstrato para o concreto, e quantos o lado concreto já declara:
+
+| Origem e destino | Pares | Já declarados |
+|---|---|---|
+| categoria para ferramenta | 570 | 562 |
+| categoria para linha de tabela | 784 | 769 |
+| categoria para modelo | 22 | 22 |
+| caso de uso para ferramenta | 1322 | 527 |
+| caso de uso para linha de tabela | 1637 | 0 |
+| caso de uso para modelo | 202 | 94 |
+| padrão para ferramenta, linha ou modelo | 457 | 0 |
+
+- Categorias já funcionam invertidas: a página lista as linhas que declaram a categoria. Faltam 23 declarações.
+- Casos de uso e padrões precisavam de campo: a linha de tabela ganhou `casosDeUso` e `padroes`, a ferramenta ganhou `padroes`, e a página mostra as linhas que a declaram. O check `links` valida o alvo.
+- As linhas ainda não entram nas arestas do ecossistema 3D nem na contagem de "Referenciado por" das notas; aparecem em um bloco próprio.
+
+Tarefa 4 (2026-11-30): 466 pares de padrões, algoritmos e estruturas de dados migrados para 63 notas concretas e 92 linhas, sem perda. A ferramenta ganhou também `algoritmos` e `estruturasDeDados`, e o modelo ganhou `padroes`.
+
+## Em aberto para a tarefa 5
+
+Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.

@@ -64,13 +64,6 @@ casosDeUso:
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
   - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[nginx|NGINX]]"
-  - "[[kong_gateway|Kong Gateway]]"
-  - "[[envoy|Envoy]]"
-  - "[[traefik|Traefik]]"
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
-  - "[[debezium|Debezium]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -78,11 +71,11 @@ tags:
 ---
 # Strangler Fig
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

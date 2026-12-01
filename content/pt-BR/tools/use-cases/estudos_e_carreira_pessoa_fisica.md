@@ -99,37 +99,37 @@ tags:
   - ferramenta
 ---
 # Estudos e carreira (pessoa física)
-## 📝 Descrição
+## Descrição
 Montar uma trilha de estudos em tecnologia com cursos, roadmaps, comunidade e uma base de notas própria.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Aprender uma linguagem ou área nova
 - Preparar entrevistas e portfólio
-## 🧱 Pilha por categoria
+## Pilha por categoria
 - [[aprendizado_cursos|Aprendizado e cursos]] - conteúdo estruturado
 - [[roadmaps_aprendizado|Roadmaps e aprendizado]] - mapa do que estudar e em que ordem
 - [[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]] - tirar dúvidas e ver soluções
 - [[estudo_base_conhecimento|Estudo e base de conhecimento]] - notas e resumos conectados
 - [[playgrounds_utilitarios_online|Playgrounds e utilitários online]] - praticar sem instalar nada
-## ✅ Recomendações
+## Recomendações
 - [[freecodecamp|freeCodeCamp]] - currículo gratuito e prático
 - [[developer_roadmap|Developer Roadmap]] - roadmaps visuais por carreira
 - [[stack_overflow|Stack Overflow]] - perguntas e respostas técnicas
 - [[notebooklm|NotebookLM]] - resumos e perguntas sobre o material estudado
 - [[obsidian|Obsidian (ferramenta)]] - base de notas local em Markdown
-## 🧬 Variações
+## Variações
 - **Aprender a programar** (`estudo-aprender-programar`): Trilhas gratuitas e roteiros para quem começa. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[raciocinio|Raciocínio]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pessoa física estudando; Regulação aplicável: Nenhuma específica; Volume típico: Algumas horas de estudo por semana.
 - **Transição de carreira** (`estudo-transicao-carreira`): Mapa de habilidades, comunidade e base de notas de estudo. Funcionalidades: [[busca_na_web|Busca na web]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]. Mais barata: [[developer_roadmap|Developer Roadmap]], Coding Interview University, The Algorithms (Python). Custo-benefício: [[project_based_learning|Project Based Learning]], Build Your Own X, 30 Seconds of Code. Qualidade máxima: [[javascript_algorithms|JavaScript Algorithms]], You Don't Know JS, 33 JS Concepts. Por que difere do caso: Muda Volume típico para dezenas de projetos e vagas no ano: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pessoa física estudando; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de projetos e vagas no ano.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[freecodecamp|freeCodeCamp]], The Odin Project, CS50
 - **Custo-benefício:** [[udemy|Udemy (ferramenta)]], Scrimba, Exercism
 - **Qualidade máxima:** [[frontend_masters|Frontend Masters]], O'Reilly Learning, DeepLearning.AI
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Quem estuda por conta própria tem orçamento curto, e a opção gratuita de boa qualidade vence.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Porte:** pessoa física
 - **Macro:** [[vida_pessoal|Vida pessoal]]

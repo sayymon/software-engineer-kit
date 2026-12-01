@@ -28,15 +28,15 @@ tags:
   - ferramenta
 ---
 # Frameworks de análise de dados
-## 📝 Descrição
+## Descrição
 Manipulação, análise, visualização e processamento distribuído de dados.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Frameworks por camada.
 - Predomina o ecossistema Python; DuckDB também usa SQL.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência. As demais ferramentas da camada ficam em outras opções.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[pandas|pandas]], NumPy, Matplotlib
 - **Melhor custo-benefício:** [[polars|Polars]], DuckDB, Plotly
 - **Qualidade máxima:** [[dask|Dask]], Apache Spark, Ray
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

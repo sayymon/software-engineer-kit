@@ -62,12 +62,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[envoy|Envoy]]"
-  - "[[istio|Istio]]"
-  - tabela:linkerd
-  - tabela:dapr
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -75,11 +69,11 @@ tags:
 ---
 # Sidecar
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # BaaS e backend pronto
-## 📝 Descrição
+## Descrição
 Backend como serviço com banco, autenticação, storage e APIs prontas.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[pocketbase|PocketBase]], Appwrite, Nhost
 - **Melhor custo-benefício:** [[firebase|Firebase]], Supabase, Convex
 - **Qualidade máxima:** [[aws_amplify|AWS Amplify]], Hasura Cloud, Xano
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

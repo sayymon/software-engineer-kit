@@ -37,18 +37,18 @@ tags:
 - seguranca
 ---
 # Maltego
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[maltego_mantenedores|Maltego (mantenedores)]]
 - **Website:** https://www.maltego.com
 - **Preço (USD):** não verificado, lido em 2026-11-30
-## 📝 Descrição
+## Descrição
 Análise de relações em dados de fontes abertas.
-## 🛡️ Contramedida
+## Contramedida
 Conheça o que é público sobre a organização.
-## ⏰ Quando NÃO utilizar
+## Quando NÃO utilizar
 - Contra sistemas de terceiros sem autorização.
 ## Fundamentos que apoia
 - [[threat_modeling|Modelagem de ameaças]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[osint_recon|OSINT e reconhecimento]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

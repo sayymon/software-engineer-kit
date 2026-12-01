@@ -53,16 +53,6 @@ casosDeUso:
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
 variacoes: []
-ferramentas:
-  - tabela:microsoft-graphrag
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[langchain|LangChain]]"
-  - "[[neo4j|Neo4j]]"
-  - tabela:memgraph
-  - tabela:amazon-neptune
-  - tabela:nebulagraph
-  - tabela:graphiti
-  - tabela:cognee
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -70,11 +60,11 @@ tags:
 ---
 # GraphRAG
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

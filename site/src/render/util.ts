@@ -14,6 +14,8 @@ export type Ctx = {
   index: SiteIndex;
   rowById: Map<string, TabelaRow>;
   rowsByCategory: Map<string, TabelaRow[]>;
+  /** Rows by the id of each use case or pattern they declare. */
+  rowsByRef: Map<string, TabelaRow[]>;
   /** Link target for a route path (without locale), e.g. `tools/catalog/git`. */
   href: (route: string) => string;
   data: <T>(name: string) => T;

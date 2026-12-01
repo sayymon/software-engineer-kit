@@ -64,12 +64,6 @@ casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[amazon_sqs|Amazon SQS]]"
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-sns
-  - tabela:apache-pulsar
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -86,11 +80,11 @@ Fila especial para mensagens que falharam apos multiplas tentativas de processam
 - [[retry_backoff_exponencial|Retry]]
 - [[inbox_idempotent_consumer|Idempotencia]]
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

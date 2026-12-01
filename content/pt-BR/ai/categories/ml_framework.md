@@ -30,14 +30,14 @@ tags:
   - ia
 ---
 # Framework de ML
-## 📝 Descrição
+## Descrição
 Bibliotecas para treinar, ajustar e executar modelos de aprendizado de máquina.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - APIs de tensores, treino e inferência
 - Execução em servidor ou no navegador
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[tensorflow_js|TensorFlow.js]], [[scikit_learn|scikit-learn]], XGBoost
 - **Melhor custo-benefício:** [[pytorch|PyTorch]], [[jax|JAX]], TensorFlow
 - **Qualidade máxima:** [[hugging_face|Hugging Face]], Amazon SageMaker, Vertex AI
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Gateway de API e service mesh
-## 📝 Descrição
+## Descrição
 Gateways de API, proxies de borda e service meshes que roteiam, protegem e observam o tráfego entre serviços.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[traefik|Traefik]], [[nginx|NGINX]], Apache APISIX
 - **Melhor custo-benefício:** [[kong_gateway|Kong Gateway]], [[envoy|Envoy]], Tyk
 - **Qualidade máxima:** [[istio|Istio]], Linkerd, Amazon API Gateway
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

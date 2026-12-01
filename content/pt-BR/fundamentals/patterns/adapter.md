@@ -54,11 +54,6 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
 variacoes: []
-ferramentas:
-  - tabela:retrofit
-  - "[[okhttp|OkHttp]]"
-  - "[[spring_boot|Spring Boot]]"
-  - "[[sqlalchemy|SQLAlchemy]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -66,11 +61,11 @@ tags:
 ---
 # Adapter
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

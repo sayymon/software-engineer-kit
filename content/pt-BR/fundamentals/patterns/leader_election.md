@@ -60,12 +60,6 @@ casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes: []
-ferramentas:
-  - tabela:etcd
-  - tabela:apache-zookeeper
-  - "[[redis|Redis (ferramenta)]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[apache_kafka|Apache Kafka]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -73,11 +67,11 @@ tags:
 ---
 # Leader Election
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

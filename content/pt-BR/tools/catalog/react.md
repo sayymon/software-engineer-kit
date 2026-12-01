@@ -9,6 +9,11 @@ aliases:
   - React
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
+padroes:
+  - "[[abstract_factory|Abstract Factory]]"
+  - "[[composite|Composite]]"
+  - "[[flyweight|Flyweight]]"
+  - "[[prototype|Prototype]]"
 funcionalidades: []
 casosDeUso:
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
@@ -42,7 +47,7 @@ tags:
   - frontend-web
 ---
 # React
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[meta_ai|Meta AI]]
 - **Website:** https://react.dev
@@ -51,21 +56,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/facebook/react
-## 📝 Descrição
+## Descrição
 Biblioteca de interfaces com maior ecossistema do mercado.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_frontend_web|Frameworks de frontend web]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[svelte|Svelte]]
 - SolidJS
 - Astro
@@ -74,10 +79,10 @@ Biblioteca de interfaces com maior ecossistema do mercado.
 - [[angular|Angular]]
 - Nuxt
 - SvelteKit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/facebook/react
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[meta_ai|Meta AI]]
 - **Categorias:** [[frameworks_frontend_web|Frameworks de frontend web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

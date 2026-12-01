@@ -37,7 +37,7 @@ tags:
   - skills-devops-infraestrutura
 ---
 # DevOps Security Agent Skills
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SKILL
 - **Empresa/Fabricante:** [[bagelhole_comunidade|BagelHole (comunidade)]]
 - **Website:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
-## 📝 Descrição
+## Descrição
 Base de conhecimento pronta para agentes com mais de 80 skills de DevOps, segurança e conformidade.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando o cliente de agente em uso não carrega skills no formato Agent Skills.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, vscode
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra, seguranca
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
-## 🆚 Alternativas
+## Alternativas
 - Terraform Skill
 - Golive Skill
 - [[cloudflare_skills|Cloudflare Skills]]
@@ -69,10 +69,10 @@ Base de conhecimento pronta para agentes com mais de 80 skills de DevOps, segura
 - [[aws_agent_toolkit|AWS Agent Toolkit]]
 - AWS Agent Plugins
 - Microsoft Azure Skills
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[bagelhole_comunidade|BagelHole (comunidade)]]
 - **Categorias:** [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

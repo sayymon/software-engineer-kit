@@ -17,8 +17,8 @@ tags:
 - ferramenta
 ---
 # Laboratórios e CTF
-## 📝 Descrição
+## Descrição
 Ambientes legais para praticar segurança.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

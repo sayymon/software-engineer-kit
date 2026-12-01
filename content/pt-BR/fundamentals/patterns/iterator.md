@@ -53,9 +53,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
 variacoes: []
-ferramentas:
-  - "[[rxjs|RxJS]]"
-  - "[[spring_boot|Spring Boot]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -63,11 +60,11 @@ tags:
 ---
 # Iterator
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

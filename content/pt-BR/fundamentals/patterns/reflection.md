@@ -59,12 +59,6 @@ casosDeUso:
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - tabela:dspy
-  - "[[claude_code|Claude-Code]]"
-  - "[[promptfoo|Promptfoo]]"
-  - "[[langchain|LangChain]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -72,11 +66,11 @@ tags:
 ---
 # Reflection
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

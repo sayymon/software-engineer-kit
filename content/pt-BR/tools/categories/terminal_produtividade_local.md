@@ -29,14 +29,14 @@ tags:
   - ferramenta
 ---
 # Terminal e produtividade local
-## 📝 Descrição
+## Descrição
 Emuladores de terminal, atalhos e utilitários de linha de comando.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Desenvolvimento e entrega.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[tmux|tmux]], ripgrep, fzf
 - **Melhor custo-benefício:** [[ghostty|Ghostty]], iTerm2, WezTerm
 - **Qualidade máxima:** [[warp|Warp]], Raycast, [[claude_code|Claude-Code]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

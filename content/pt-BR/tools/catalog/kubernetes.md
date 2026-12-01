@@ -10,6 +10,13 @@ aliases:
   - Kubernetes
 categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
+padroes:
+  - "[[bulkhead|Bulkhead]]"
+  - "[[failover|Estratégias de Failover]]"
+  - "[[leader_election|Leader Election]]"
+  - "[[microservices|Microservices]]"
+  - "[[service_mesh|Service Mesh]]"
+  - "[[sidecar|Sidecar]]"
 funcionalidades: []
 casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
@@ -45,7 +52,7 @@ tags:
   - containers-orquestracao
 ---
 # Kubernetes (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, PLATAFORMA
 - **Empresa/Fabricante:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Website:** https://kubernetes.io
@@ -54,21 +61,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/kubernetes/kubernetes
-## 📝 Descrição
+## Descrição
 Orquestrador padrão de containers em produção.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[containers_orquestracao|Containers e orquestração]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[podman|Podman]]
 - K3s
 - Rancher Desktop
@@ -77,10 +84,10 @@ Orquestrador padrão de containers em produção.
 - [[amazon_eks|Amazon EKS]]
 - Google Kubernetes Engine
 - Red Hat OpenShift
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/kubernetes/kubernetes
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[cloud_native_computing_foundation|Cloud Native Computing Foundation]]
 - **Categorias:** [[containers_orquestracao|Containers e orquestração]]
 - **Nota anterior:** [[kubernetes|Kubernetes]]

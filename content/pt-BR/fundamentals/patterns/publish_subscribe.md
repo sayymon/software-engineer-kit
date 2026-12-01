@@ -65,16 +65,6 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[apache_kafka|Apache Kafka]]"
-  - tabela:amazon-sns
-  - tabela:google-pubsub
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[nats|NATS]]"
-  - tabela:amazon-eventbridge
-  - tabela:apache-pulsar
-  - tabela:azure-service-bus
-  - tabela:apache-activemq
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -82,11 +72,11 @@ tags:
 ---
 # Publish-Subscribe
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -43,7 +43,7 @@ tags:
   - orm-acesso-dados
 ---
 # sqlx
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[launchbadge|LaunchBadge]]
 - **Website:** https://github.com/launchbadge/sqlx
@@ -52,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licenças MIT ou Apache-2.0 à escolha (arquivos LICENSE-MIT e LICENSE-APACHE do repositório lidos em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/launchbadge/sqlx
-## 📝 Descrição
+## Descrição
 Biblioteca Rust de SQL assíncrono com verificação das consultas em compile-time.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
 - SQL assíncrono com verificação em compile-time: escolha quando o serviço Rust quer SQL direto, sem ORM completo, com as macros verificando as consultas contra o banco em compile-time.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[diesel|Diesel]]
 - [[gorm|GORM]]
 - [[prisma|Prisma]]
@@ -75,10 +75,10 @@ Biblioteca Rust de SQL assíncrono com verificação das consultas em compile-ti
 - [[sqlalchemy|SQLAlchemy]]
 - SeaORM
 - sqlc
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licenças MIT ou Apache-2.0 à escolha (arquivos LICENSE-MIT e LICENSE-APACHE do repositório lidos em 2026-11-26)
 - **Fonte:** https://github.com/launchbadge/sqlx
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[launchbadge|LaunchBadge]]
 - **Categorias:** [[orm_acesso_dados|ORM e acesso a dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

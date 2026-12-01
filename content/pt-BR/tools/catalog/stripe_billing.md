@@ -42,7 +42,7 @@ tags:
   - cobranca-assinaturas-billing
 ---
 # Stripe Billing
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[stripe_inc|Stripe Inc]]
 - **Website:** https://stripe.com/billing
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://stripe.com/billing/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Assinaturas, faturas e cobrança por uso da Stripe.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[lago|Lago]]
 - Kill Bill
 - OpenMeter
@@ -74,10 +74,10 @@ Assinaturas, faturas e cobrança por uso da Stripe.
 - [[zuora|Zuora]]
 - Maxio
 - Metronome
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://stripe.com/billing/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[stripe_inc|Stripe Inc]]
 - **Categorias:** [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

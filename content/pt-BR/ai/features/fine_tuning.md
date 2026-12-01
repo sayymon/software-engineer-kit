@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Fine-tuning
-## 📝 Descrição
+## Descrição
 Ajuste de um modelo com dados próprios para um estilo ou tarefa específica.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Serviços de ajuste e bibliotecas de treino leve
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -91,7 +91,7 @@ tags:
 ---
 # Claude
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço, Plataforma (assistente de chat sobre a família de modelos Claude)
 - **Empresa/Fabricante:** [[anthropic|Anthropic]]
 - **Website:** https://claude.ai
@@ -101,12 +101,12 @@ tags:
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://claude.com/pricing e https://platform.claude.com/docs/en/about-claude/pricing
 
-## 📝 Descrição
+## Descrição
 Claude é o assistente de chat da [[anthropic|Anthropic]], construído sobre a família de modelos Claude. A Anthropic foi fundada por ex-funcionários da OpenAI, com foco em segurança e em modelos fortes para escrita, raciocínio longo e trabalho agêntico de código. Claude combina geração de texto, raciocínio, código, leitura de imagens (visão), uso de ferramentas (tool use) e busca na web, disponível na web, em apps desktop e mobile, e via API pay-per-token.
 
 A escolha do modelo define custo e qualidade: os modelos de topo entregam raciocínio profundo e trabalho agêntico de longo horizonte a um custo maior, enquanto os modelos rápidos atendem alto volume e baixa latência por uma fração do preço.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Resolver tarefas de linguagem de ponta a ponta com ênfase em escrita de qualidade, raciocínio longo e código: conversar, escrever, programar, revisar e refatorar código, resumir documentos extensos, traduzir, analisar imagens e orquestrar ferramentas (tool use) em fluxos agênticos.
 
 ### Casos de Uso
@@ -118,7 +118,7 @@ Resolver tarefas de linguagem de ponta a ponta com ênfase em escrita de qualida
 6. Construção de agentes e automações com uso de ferramentas
 7. Pesquisa aprofundada com a função de research
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando a qualidade de escrita e o raciocínio longo importam mais que o preço mínimo.
 - Quando o trabalho é agêntico e de longo horizonte (coding, tarefas multi-step com ferramentas).
 - Quando precisa ler documentos muito grandes em uma só janela (até 1M tokens nos modelos Claude 5).
@@ -131,14 +131,14 @@ Resolver tarefas de linguagem de ponta a ponta com ênfase em escrita de qualida
 - Quando o volume é enorme e trivial e o custo por token manda: um modelo rápido ou aberto resolve mais barato (ex.: [[deepseek|DeepSeek]]).
 - Quando precisa de embeddings de primeira parte: a Anthropic recomenda provedores externos para embeddings.
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[multimodal|Multimodal]], [[tool_use_funcionalidade|Tool use]], [[busca_na_web|Busca na web]], [[memoria_persistente|Memória persistente]]
 - **Casos de uso mapeados:** [[chat_e_assistente_geral|Chat e assistente geral]], [[geracao_de_conteudo|Geração de conteúdo]], [[resumo_de_documentos|Resumo de documentos]], [[programacao_em_par|Programação em par]], [[revisao_de_codigo|Revisão de código]], [[refatoracao_de_codigo|Refatoração de código]], [[traducao_de_textos|Tradução de textos]], [[construcao_de_agentes|Construção de agentes]], [[pesquisa_aprofundada|Pesquisa aprofundada]]
 - **Modelos:** [[claude_fable_5_2|Claude Fable 5.2]], [[claude_haiku_4_5|Claude Haiku 4.5]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[claude_mythos_5_2|Claude Mythos 5.2]], [[claude_opus_4_8|Claude Opus 4.8]], [[claude_opus_5|Claude Opus 5]], [[claude_opus_5_5|Claude Opus 5.5]], [[claude_sonnet_4_6|Claude Sonnet 4.6]], [[claude_sonnet_5|Claude Sonnet 5]], [[claude_sonnet_5_5|Claude Sonnet 5.5]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🤖 Modelos e API
+## Modelos e API
 
 A Anthropic organiza a família Claude em quatro modelos vigentes (lineup de outubro/novembro de 2026), do mais econômico ao de raciocínio máximo. Todos compartilham a mesma janela de contexto de 1M tokens e saída máxima de 128K tokens por resposta na API, com corte de conhecimento de junho de 2026. A escolha equilibra profundidade de raciocínio, latência e custo por token.
 
@@ -165,19 +165,19 @@ Regras práticas de escolha:
 
 > Verificação (2026-11-20): planos de assinatura e preços por token de Haiku 5.5, Sonnet 5.5 e Opus 5.5 confirmados em https://platform.claude.com/docs/en/about-claude/pricing e corroborados por múltiplas fontes de outubro de 2026. A versão e o preço exatos do modelo de topo (Fable) divergem entre fontes (5.1 a $10/$50 vs 5.2 a $8/$40), portanto estão marcados como **não verificado**: confirme na página oficial antes de decisões de custo.
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, iOS, Android, macOS, Windows, API, CLI (via Claude Code)
 - **Integra com:** [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[langfuse|LangFuse]] (observabilidade), [[promptfoo|Promptfoo]] (evals), [[claude_code|Claude Code]] (agente de código no terminal), MCP (Model Context Protocol, padrão criado pela Anthropic)
 - **Requisitos:** conta Anthropic; chave de API para uso programático
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** até 1M tokens nos modelos Claude 5 (Fable, Opus, Sonnet, Haiku); 200k nos modelos 4.5 anteriores; saída máxima de 128K tokens por resposta na API.
 - **Residência de dados / privacidade:** nos planos de consumo, os dados não são usados para treino por padrão (treino apenas sob opt-in); Enterprise com governança e controles adicionais.
 - **Offline:** não.
 - **ToS / licença:** uso sujeito aos termos da Anthropic; modelo proprietário (closed source).
 - **Outras restrições:** preços de API por token mudam com frequência; sem geração nativa de imagem; sem embeddings de primeira parte.
 
-## 🆚 Alternativas
+## Alternativas
 - [[chatgpt|ChatGPT]] - ecossistema de API mais amplo (imagem, áudio, embeddings), modelos de raciocínio de ponta
 - [[gemini|Gemini]] - multimodal nativo, ecossistema Google, planos de consumo mais baratos
 - [[grok|Grok]] - integração com X e dados em tempo real
@@ -195,7 +195,7 @@ Regras práticas de escolha:
 - Custo dos modelos de topo (Opus, Fable) é alto
 - Dependência de serviço externo (sem modo offline)
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** $0, chat do dia a dia com limites de uso
@@ -207,12 +207,12 @@ Regras práticas de escolha:
 - **API (pay-per-token):** cobrança por 1M de tokens, separada por input e output; Haiku 5.5 $0,10/$0,50, Sonnet 5.5 $2/$10, Opus 5.5 $4/$20, Fable (topo) cerca de $8 a $10 / $40 a $50 (**não verificado**, confere versão vigente)
 - **Fonte:** https://claude.com/pricing e https://platform.claude.com/docs/en/about-claude/pricing (verificado em 2026-11-20)
 
-## 📚 Documentação
+## Documentação
 - Site e app: https://claude.ai (onboarding: https://claude.ai/onboarding)
 - Docs da plataforma e API: https://platform.claude.com/docs
 - Preços: https://claude.com/pricing
 
-## 📊 Experiência de Uso
+## Experiência de Uso
 
 ### Prós
 - Qualidade de escrita e raciocínio longo de referência
@@ -227,7 +227,7 @@ Regras práticas de escolha:
 - **Nível:** Baixa para chat; Média para API e fluxos agênticos
 - **Tempo para proficiência:** Horas para uso geral; dias para integração via API
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[anthropic|Anthropic]]
 - **Conceito base:** [[hub_ai|Inteligência Artificial]]
@@ -235,7 +235,7 @@ Regras práticas de escolha:
 - **Integra com:** [[claude_code|Claude Code]], [[langchain|LangChain]], [[langgraph|LangGraph]], [[langfuse|LangFuse]], [[promptfoo|Promptfoo]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 
-## 📝 Notas
+## Notas
 - A conta de custo é dominada pela escolha de modelo: padronize Haiku/Sonnet para volume e reserve Opus/Fable para o que exige raciocínio profundo.
 - A Anthropic criou o MCP (Model Context Protocol), hoje adotado por várias ferramentas do mapa; útil para conectar Claude a fontes de dados e ferramentas.
-- ⚠️ API Key movida para arquivo local `sensitive-data.md` (não versionado). Nunca inserir a chave em notas versionadas.
+- API Key movida para arquivo local `sensitive-data.md` (não versionado). Nunca inserir a chave em notas versionadas.

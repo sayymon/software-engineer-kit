@@ -42,7 +42,7 @@ tags:
   - validacao-schemas
 ---
 # TypeBox
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[typebox_comunidade|TypeBox (comunidade)]]
 - **Website:** https://github.com/sinclairzx81/typebox
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sinclairzx81/typebox
-## 📝 Descrição
+## Descrição
 Schemas JSON Schema com tipos TypeScript.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[validacao_schemas|Validação e schemas]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[zod|Zod]]
 - Valibot
 - Yup
@@ -74,10 +74,10 @@ Schemas JSON Schema com tipos TypeScript.
 - class-validator
 - ArkType
 - Ajv
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sinclairzx81/typebox
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[typebox_comunidade|TypeBox (comunidade)]]
 - **Categorias:** [[validacao_schemas|Validação e schemas]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -40,7 +40,7 @@ tags:
   - apresentacoes-slides
 ---
 # Google Slides
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SAAS
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://workspace.google.com/products/slides/
@@ -49,22 +49,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://workspace.google.com/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Apresentações colaborativas no navegador.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[apresentacoes_slides|Apresentações e slides]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Exportação sem marca d'água e recursos de IA variam por plano
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - Marp
 - Slidev
 - [[canva|Canva]]
@@ -73,10 +73,10 @@ Apresentações colaborativas no navegador.
 - [[microsoft_powerpoint|Microsoft PowerPoint]]
 - Pitch
 - Adobe Express
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://workspace.google.com/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[apresentacoes_slides|Apresentações e slides]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

@@ -510,7 +510,7 @@ tags:
   - guia-pratico
 ---
 # Como criar um bot de atendimento
-## 🎯 Objetivo
+## Objetivo
 `= this.objetivo`
 
 Resumo: `= this.descricao`
@@ -518,9 +518,9 @@ Resumo: `= this.descricao`
 Exemplo: `= this.exemplo`
 
 Grupo: `= this.grupo`
-## 🔀 Diagrama de decisão
-## 🎯 Casos de uso e variações
+## Diagrama de decisão
+## Casos de uso e variações
 
 Variações: `= this.variacoes`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_guides|Mapa de Guias Práticos]], [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

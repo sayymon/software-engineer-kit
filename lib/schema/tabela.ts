@@ -27,6 +27,9 @@ export const TabelaRow = z.strictObject({
   id: rowId,
   nome: z.string().min(1),
   categorias: stringList.min(1),
+  /** Ids of the use case and pattern notes the tool declares. The note shows the row back (spec revisao-editorial-agnostica). */
+  casosDeUso: z.array(rowId).optional(),
+  padroes: z.array(rowId).optional(),
   empresa: z.string().optional(),
   url: z.string().optional(),
   preco: z.discriminatedUnion('status', [precoVerificado, precoNaoVerificado]),

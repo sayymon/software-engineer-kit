@@ -78,7 +78,6 @@ estruturasRelacionadas:
   - "[[array|Array]]"
   - "[[arvore_de_segmentos|Árvore de segmentos]]"
 padroes: []
-ferramentas: []
 exemplosDeUso:
   - Contadores acumulados por posição
   - Contagem de inversões em sequências
@@ -89,20 +88,20 @@ tags:
 ---
 # Árvore de Fenwick
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função atualizar(i, delta):
     enquanto i <= n:
@@ -116,5 +115,5 @@ função prefixo(i):
         i = i - (i AND -i)
     retorne s
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

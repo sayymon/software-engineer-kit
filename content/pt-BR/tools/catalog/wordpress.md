@@ -40,7 +40,7 @@ tags:
   - cms
 ---
 # WordPress
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[automattic|Automattic]]
 - **Website:** https://wordpress.org
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/WordPress/WordPress
-## 📝 Descrição
+## Descrição
 CMS open source que alimenta grande parte da web.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[cms|CMS]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** php
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Ghost
 - Strapi
 - [[webflow|Webflow]]
@@ -72,10 +72,10 @@ CMS open source que alimenta grande parte da web.
 - [[contentful|Contentful]]
 - Adobe Experience Manager
 - Contentstack
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença GPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/WordPress/WordPress
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[automattic|Automattic]]
 - **Categorias:** [[cms|CMS]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

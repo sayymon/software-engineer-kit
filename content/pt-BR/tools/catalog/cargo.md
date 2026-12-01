@@ -43,7 +43,7 @@ tags:
   - build
 ---
 # Cargo
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE
 - **Empresa/Fabricante:** [[rust_foundation|Rust Foundation]]
 - **Website:** https://github.com/rust-lang/cargo
@@ -52,29 +52,29 @@ tags:
 - **Preço (USD):** Gratuito, licença dupla MIT/Apache-2.0 (arquivos de licença do repositório lidos em 2026-11-26)
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/rust-lang/cargo
-## 📝 Descrição
+## Descrição
 Gerenciador de pacotes e build do Rust; executa também a suíte de testes do projeto (cargo test).
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa qualidade máxima em [[build_lint_formatacao|Build, lint e formatação]]; cobre Rust na matriz de testes do kit como runner embutido no ciclo de build (cargo test).
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando a linguagem não é Rust: filtre [[build_lint_formatacao|Build, lint e formatação]] pela linguagem do projeto no kit.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** rust
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Ferramenta embutida no toolchain padrão do Rust, instalada junto com o compilador; não é uma decisão de adoção separada
-## 🆚 Alternativas
+## Alternativas
 - Apache Maven
 - [[gradle|Gradle]]
 - Bazel
 - Nx
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença dupla MIT/Apache-2.0 (arquivos de licença do repositório lidos em 2026-11-26)
 - **Fonte:** https://github.com/rust-lang/cargo
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[rust_foundation|Rust Foundation]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

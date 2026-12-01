@@ -10,11 +10,11 @@ camada: fundamentals
 ordem: 9
 ---
 # Mapa de Segurança
-## 📖 Descrição
+## Descrição
 Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defesa e categorias de ferramenta.
-## 🗺️ Comece por aqui
+## Comece por aqui
 - [[mapas_de_ataque_e_defesa|Mapas de ataque e defesa]]
-## ⚔️ Cenários
+## Cenários
 - [[desserializacao|Desserialização e interpretação insegura]]
 - [[prototype_pollution|Poluição de protótipo]]
 - [[injection|Injeção]]
@@ -26,7 +26,7 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 - [[secrets_management|Gestão de segredos]]
 - [[prompt_injection|Prompt injection]]
 - [[webhook_forjado|Webhook forjado ou repetido]]
-## 🛡️ Fundamentos de defesa
+## Fundamentos de defesa
 - [[defense_in_depth|Defesa em profundidade]]
 - [[zero_trust|Confiança zero]]
 - [[fail_secure|Falhar fechado]]
@@ -48,17 +48,17 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 - [[rbac|RBAC]]
 - [[abac|ABAC]]
 - [[access_control_list|Access Control List (ACL)]]
-## 📚 Referências OWASP
+## Referências OWASP
 - [[owasp_top_10_2025|OWASP Top 10]]
 - [[owasp_api_security_top_10_2023|OWASP API Security Top 10]]
 - [[owasp_llm_top_10_2026|OWASP Top 10 for LLM Applications]]
 - [[owasp_mobile_top_10_2024|OWASP Mobile Top 10]]
-## 🔎 Engenharia reversa
+## Engenharia reversa
 - [[engenharia_reversa|Engenharia reversa]]
 - [[fazer_engenharia_reversa|Como fazer engenharia reversa]]
-## 🧭 Passo a passo
+## Passo a passo
 - [[auditar_cves_dependencias|Como auditar CVEs das dependências]]
-## 🧰 Categorias de ferramenta
+## Categorias de ferramenta
 - [[seguranca_ofensiva|Segurança ofensiva]]
 - [[osint_recon|OSINT e reconhecimento]]
 - [[web_scraping_proxies|Coleta web e proxies]]
@@ -68,6 +68,6 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 - [[seguranca_codigo|Segurança de código]]
 - [[engenharia_reversa_ferramentas|Engenharia reversa]]
 - [[autenticacao_identidade|Autenticação e identidade]]
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Fluxo:** [[seguranca|Segurança]]
 - **Mapas:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]], [[hub_patterns|Mapa de Padrões de Engenharia]]

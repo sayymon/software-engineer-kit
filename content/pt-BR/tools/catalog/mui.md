@@ -40,7 +40,7 @@ tags:
   - ui-componentes-web
 ---
 # MUI
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[mui_sas|MUI SAS]]
 - **Website:** https://mui.com
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mui/material-ui
-## 📝 Descrição
+## Descrição
 Componentes React no padrão Material Design, com edições pagas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ui_componentes_web|UI e componentes web]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[shadcn_ui|shadcn-ui]]
 - daisyUI
 - Headless UI
@@ -72,10 +72,10 @@ Componentes React no padrão Material Design, com edições pagas.
 - Mantine
 - Ant Design
 - Chakra UI
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/mui/material-ui
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[mui_sas|MUI SAS]]
 - **Categorias:** [[ui_componentes_web|UI e componentes web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

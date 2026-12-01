@@ -50,7 +50,7 @@ tags:
 # Triagem
 ## Como invocar
 Só roda quando você a chama pelo nome (`triage`): o agente não a aciona sozinho. A forma de chamar uma skill pelo nome muda por agente e está no guia [[configurar_code_agents|Como configurar code agents]].
-## ⚠️ Riscos e permissões
+## Riscos e permissões
 Comenta, rotula e pode fechar issues e PRs externos. Cada comentário publicado leva o aviso de que foi escrito por agente. Revise as transições de estado antes de aplicar.
 ## Origem
 - Coleção: [[mattpocock_skills]]

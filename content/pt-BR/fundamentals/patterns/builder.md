@@ -52,11 +52,6 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[zod|Zod]]"
-  - "[[pydantic|Pydantic]]"
-  - tabela:lombok
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -64,11 +59,11 @@ tags:
 ---
 # Builder
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

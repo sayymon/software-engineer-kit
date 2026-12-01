@@ -42,7 +42,7 @@ tags:
   - orm-acesso-dados
 ---
 # Drizzle ORM
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[drizzle_team|Drizzle Team]]
 - **Website:** https://orm.drizzle.team
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/drizzle-team/drizzle-orm
-## 📝 Descrição
+## Descrição
 ORM TypeScript leve com SQL tipado.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[orm_acesso_dados|ORM e acesso a dados]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** typescript, javascript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Kysely
 - Knex.js
 - [[prisma|Prisma]]
@@ -74,10 +74,10 @@ ORM TypeScript leve com SQL tipado.
 - [[hibernate_orm|Hibernate ORM]]
 - GORM
 - Sequelize
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/drizzle-team/drizzle-orm
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[drizzle_team|Drizzle Team]]
 - **Categorias:** [[orm_acesso_dados|ORM e acesso a dados]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

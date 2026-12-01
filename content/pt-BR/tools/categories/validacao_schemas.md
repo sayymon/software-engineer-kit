@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Validação e schemas
-## 📝 Descrição
+## Descrição
 Validação de dados e definição de schemas em tempo de execução.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[zod|Zod]], Valibot, Yup
 - **Melhor custo-benefício:** [[pydantic|Pydantic]], Joi, [[jackson|Jackson]]
 - **Qualidade máxima:** [[typebox|TypeBox]], [[serde|serde]], Ajv
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -95,7 +95,6 @@ estruturasRelacionadas:
 padroes:
   - "[[competing_consumers|Competing Consumers]]"
   - "[[load_shedding|Load Shedding]]"
-ferramentas: []
 exemplosDeUso:
   - Agendadores de tarefas por prioridade
   - Top-k em fluxos de dados
@@ -106,20 +105,20 @@ tags:
 ---
 # Heap e fila de prioridade
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função inserir(h, x):
     h.dados[h.n] = x ; i = h.n ; h.n = h.n + 1
@@ -131,5 +130,5 @@ função extrair_minimo(h):
     h.dados[0] = h.dados[h.n] ; afundar(h, 0)
     retorne min
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

@@ -60,12 +60,6 @@ casosDeUso:
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
 variacoes: []
-ferramentas:
-  - "[[promptfoo|Promptfoo]]"
-  - tabela:dspy
-  - "[[langgraph|LangGraph]]"
-  - tabela:langsmith
-  - tabela:ragas
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -73,11 +67,11 @@ tags:
 ---
 # Evaluator-Optimizer
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

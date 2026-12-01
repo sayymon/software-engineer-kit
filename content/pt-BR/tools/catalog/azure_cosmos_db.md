@@ -37,7 +37,7 @@ tags:
   - banco-documentos
 ---
 # Azure Cosmos DB
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://azure.microsoft.com/products/cosmos-db
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://azure.microsoft.com/pricing/details/cosmos-db/autoscale-provisioned/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Banco multimodelo globalmente distribuído com várias APIs.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[banco_documentos|Banco de documentos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, cli
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[mongodb|MongoDB (ferramenta)]]
 - Apache CouchDB
 - FerretDB
@@ -69,10 +69,10 @@ Banco multimodelo globalmente distribuído com várias APIs.
 - Cloud Firestore
 - Couchbase Capella
 - RavenDB
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://azure.microsoft.com/pricing/details/cosmos-db/autoscale-provisioned/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[banco_documentos|Banco de documentos]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -1,9 +1,24 @@
 # Tasks
 
-- [ ] 0. Mantenedor responde as decisões pendentes
-- [ ] 1. Check em modo aviso e relatório _(R1)_
-- [ ] 2. Algoritmos e estruturas de dados _(R2, R3)_
-- [ ] 3. Padrões _(R2, R3)_
-- [ ] 4. Guia: técnicas e artefatos _(R3)_
-- [ ] 5. Categorias _(R2)_
-- [ ] 6. Check em modo erro
+Um PR por fase.
+
+- [x] 0. Mantenedor aprova a spec (decisões respondidas em 2026-11-30)
+
+## Fase 1: limpeza textual
+- [x] 1. Check de travessões e emojis, remoção por script _(R4.1)_
+- [x] 2. Check de nível em modo aviso e relatório de nomes sem link _(R1, R4.2)_
+
+## Fase 2: inversão
+- [x] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_
+- [x] 4. Algoritmos, estruturas de dados e padrões _(R2)_
+- [ ] 5. Casos de uso (depende da decisão sobre o nível por caso de uso, ver design) _(R2)_
+- [ ] 6. Revisão do texto de abstratos e guias; links nos nomes permitidos _(R4.2, R4.3, R5.1)_
+
+## Fase 3: preço
+- [ ] 7. Campo `planos` e migração do que já está verificado _(R3.2)_
+- [ ] 8. Destaques declarados pela ferramenta, com critério, migrados das faixas atuais _(R3.6 a R3.8)_
+- [ ] 9. Classificação no catálogo _(R3.3 a R3.5)_
+
+## Fase 4: remoção
+- [ ] 10. Remover faixas das categorias e seções repetidas do corpo _(R3.1, R4.4)_
+- [ ] 11. Check em modo erro e atualização da regra _(R1, R5.2)_

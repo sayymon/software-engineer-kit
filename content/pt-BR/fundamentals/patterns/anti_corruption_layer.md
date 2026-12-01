@@ -63,11 +63,6 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:nestjs
-  - tabela:masstransit
-  - "[[apache_kafka|Apache Kafka]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -75,11 +70,11 @@ tags:
 ---
 # Anti-Corruption Layer
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

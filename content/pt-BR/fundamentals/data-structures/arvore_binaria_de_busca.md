@@ -85,7 +85,6 @@ estruturasRelacionadas:
 padroes:
   - "[[composite|Composite (GoF)]]"
   - "[[iterator|Iterator (GoF)]]"
-ferramentas: []
 exemplosDeUso:
   - Mapas ordenados em memória
   - Consultas de predecessor e sucessor
@@ -96,20 +95,20 @@ tags:
 ---
 # Árvore binária de busca
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 função buscar(no, chave):
     enquanto no não é nulo:
@@ -124,5 +123,5 @@ função inserir(no, chave):
     senão se chave > no.chave: no.direita = inserir(no.direita, chave)
     retorne no
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

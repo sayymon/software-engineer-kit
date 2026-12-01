@@ -10,6 +10,12 @@ aliases:
   - Kong Gateway
 categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+padroes:
+  - "[[api_gateway|API Gateway]]"
+  - "[[backend_for_frontend|Backend for Frontend]]"
+  - "[[load_shedding|Load Shedding]]"
+  - "[[rate_limiting|Rate Limiting]]"
+  - "[[strangler_fig|Strangler Fig]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
@@ -44,7 +50,7 @@ tags:
   - gateway-api
 ---
 # Kong Gateway
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, SOFTWARE
 - **Empresa/Fabricante:** [[kong_inc|Kong Inc]]
 - **Website:** https://konghq.com/products/kong-gateway
@@ -53,27 +59,27 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/Kong/kong
-## 📝 Descrição
+## Descrição
 Gateway de API open source com ecossistema de plugins para autenticação, limite de taxa e observabilidade, e edição enterprise.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa custo-benefício em Gateway de API e service mesh.
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software, devops-infra
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Traefik
 - Envoy
 - Apache APISIX
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
 - **Fonte:** https://github.com/Kong/kong
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[kong_inc|Kong Inc]]
 - **Categorias:** [[gateway_api_service_mesh|Gateway de API e service mesh]]
 - **Casos de uso:** [[arquitetura_e_system_design|Arquitetura e system design]]

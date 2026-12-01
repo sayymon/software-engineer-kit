@@ -201,39 +201,39 @@ tags:
   - ferramenta
 ---
 # Pipelines de CI e CD
-## 📝 Descrição
+## Descrição
 Integrar, testar e entregar código em produção com pipelines confiáveis.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Pipeline de aplicação web
 - Entrega contínua com rollback
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[deploy_gerenciado|Deploy gerenciado]] - Hospedagem de modelos e agentes em serviço gerenciado, com escala e monitoramento.
-## ✅ Recomendações
+## Recomendações
 - [[github_actions|GitHub Actions]] - Faixa custo-benefício em [[ci_cd_deploy|CI-CD e deploy]].
 - [[github_copilot|GitHub Copilot]] - Faixa custo-benefício em [[revisao_codigo_pr|Revisão de código e PR]].
 - [[statsig|Statsig]] - Faixa custo-benefício em [[feature_flags_experimentacao|Feature flags e experimentação]].
 - [[render|Render]] - Faixa custo-benefício em [[paas_aplicacoes|PaaS de aplicações]].
 - [[harness|Harness]] - Faixa qualidade máxima em [[ci_cd_deploy|CI-CD e deploy]].
-## 🧬 Variações
+## Variações
 - **Pipeline de build e teste** (`cicd-pipeline-build`): Compilar, testar e publicar artefato a cada commit. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Runner hospedado ou próprio; Escala típica: Todo commit; Definição do pipeline: Arquivo YAML em .github/workflows no GitHub Actions.
 - **Entrega com GitOps** (`cicd-deploy-gitops`): Estado desejado em Git e sincronização automática. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Argo CD, [[woodpecker_ci|Woodpecker CI]], [[kubernetes|Kubernetes (ferramenta)]]. Custo-benefício: [[github_actions|GitHub Actions]], CircleCI, [[harness|Harness]]. Qualidade máxima: Octopus Deploy, Buildkite, Spacelift. Por que difere do caso: Muda Gatilho para merge na branch principal: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Cluster com controlador de sincronização; Escala típica: Estado desejado versionado em Git; Gatilho: Merge na branch principal.
 - **Revisão de pull request** (`cicd-revisao-pr`): Comentários automáticos de qualidade e risco. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[raciocinio|Raciocínio]]. Mais barata: [[qodo_pr_agent|Qodo PR-Agent]], reviewdog, Danger JS. Custo-benefício: [[github_copilot|GitHub Copilot]], CodeRabbit, Sourcery. Qualidade máxima: [[greptile|Greptile]], Graphite, Qodo Merge. Por que difere do caso: Muda Gatilho para abertura de pull request: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Etapa do pipeline com revisor automático; Escala típica: Todo pull request; Gatilho: Abertura de pull request.
 - **Feature flags e rollout** (`cicd-feature-flags`): Liberação gradual e reversão sem deploy. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[growthbook|GrowthBook]], Flagsmith, Flipt. Custo-benefício: [[statsig|Statsig]], ConfigCat, DevCycle. Qualidade máxima: [[launchdarkly|LaunchDarkly]], Optimizely, Split by Harness. Por que difere do caso: Muda Gatilho para mudança de flag sem deploy: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Serviço de flags com SDK; Escala típica: Liberação gradual por porcentagem; Gatilho: Mudança de flag sem deploy.
 - **Ambientes efêmeros** (`cicd-ambientes-efemeros`): Ambiente de teste por pull request. Funcionalidades: [[deploy_gerenciado|Deploy gerenciado]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[coolify|Coolify]], Dokku, CapRover. Custo-benefício: [[render|Render]], Railway, Fly.io. Qualidade máxima: [[vercel|Vercel]], Heroku, Platform.sh. Por que difere do caso: Muda Gatilho para abertura de pull request com ambiente de teste: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Plataforma de deploy por branch; Escala típica: Um ambiente por pull request; Gatilho: Abertura de pull request com ambiente de teste.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[woodpecker_ci|Woodpecker CI]], Jenkins, Drone CI
 - **Custo-benefício:** [[github_actions|GitHub Actions]], CircleCI, Argo CD
 - **Qualidade máxima:** [[harness|Harness]], Buildkite, Octopus Deploy
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Minutos de pipeline se acumulam e o custo mensal pesa em equipes pequenas.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Macro:** [[infraestrutura_devops_e_seguranca|Infraestrutura, DevOps e segurança]]

@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Criação de conteúdo
-## 📝 Descrição
+## Descrição
 Produzir conteúdo para redes, vídeo, áudio, texto e cursos, do roteiro à publicação.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

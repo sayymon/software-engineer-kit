@@ -92,8 +92,6 @@ estruturasRelacionadas:
 padroes:
   - "[[orchestrator_workers|Orchestrator-Workers]]"
   - "[[graphrag|GraphRAG]]"
-ferramentas:
-  - "[[neo4j|Neo4j]]"
 exemplosDeUso:
   - Redes sociais e recomendação
   - Roteamento e logística
@@ -104,20 +102,20 @@ tags:
 ---
 # Grafo
 <!-- fundamento:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Família: `= this.familia`
 
 Exemplo: `= this.exemplo`
-## ⏱ Operações e complexidade
+## Operações e complexidade
 
 Memória: `= this.memoria`
-## 🧪 Implementação e testes
+## Implementação e testes
 - **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
 - **Versão:** `= this.implementacao.versao`
 - **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
-## 🧾 Pseudocódigo das operações-chave
+## Pseudocódigo das operações-chave
 ```text
 estrutura Grafo: n vértices, adj[0..n-1] listas de (destino, peso)
 
@@ -127,5 +125,5 @@ função adicionar_aresta(g, u, v, w):
 
 função vizinhos(g, u): retorne g.adj[u]
 ```
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_fundamentals|Mapa de Fundamentos de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]

@@ -13,6 +13,11 @@ categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
+padroes:
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[react_agente|ReAct]]"
 funcionalidades:
   - "[[multiagente|Multiagente]]"
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"
@@ -61,7 +66,7 @@ tags:
 
 Conceito, formas de trabalhar (sequencial, hierárquica, assíncrona), memória e exemplos de código em [[crewai|CrewAI (conceito e exemplos)]]. Esta nota é a ficha de ferramenta do mapa.
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Framework para sistemas multiagentes
 - **Empresa/Fabricante:** [[crewai_inc|CrewAI Inc]] (João Moura)
 - **Website:** https://www.crewai.com
@@ -72,10 +77,10 @@ Conceito, formas de trabalhar (sequencial, hierárquica, assíncrona), memória 
 - **Fonte do preço:** https://crewai.com/pricing
 - **Licença:** MIT
 
-## 📝 Descrição
+## Descrição
 Framework para criar sistemas multiagentes onde cada agente tem um role (papel), um goal (objetivo) e tools (ferramentas). Agentes colaboram para completar tasks de forma sequencial, hierárquica ou assíncrona. Mais simples e opinado que [[langgraph|LangGraph]], troca controle fino por facilidade de uso.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Construir sistemas onde múltiplos agentes de IA colaboram para resolver problemas complexos, cada um com sua especialidade.
 
 ### Casos de Uso
@@ -84,7 +89,7 @@ Construir sistemas onde múltiplos agentes de IA colaboram para resolver problem
 3. Automações de negócio com agentes especializados por função
 4. Geração de conteúdo com review automatizado
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando o problema se decompõe naturalmente em roles/papéis
 - Quando quer multiagentes sem complexidade de grafos de estado
 - Quando precisa de protótipo rápido de sistema colaborativo
@@ -96,25 +101,25 @@ Construir sistemas onde múltiplos agentes de IA colaboram para resolver problem
 - Quando precisa de determinismo e reproducibilidade exata
 - Quando tem um único agente simples (overhead desnecessário)
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
 - **Funcionalidades:** [[multiagente|Multiagente]], [[orquestracao_de_fluxos|Orquestração de fluxos]], [[tool_use_funcionalidade|Tool use]], [[memoria_persistente|Memória persistente]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]
 - **Casos de uso mapeados:** [[construcao_de_agentes|Construção de agentes]], [[sistemas_multiagentes|Sistemas multiagentes]], [[automacao_de_processos|Automação de processos]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, cli, cloud (CrewAI AMP), self-hosted
 - **Integra com:** [[openai|OpenAI]] (LLM padrão), [[ollama|Ollama]] (modelos locais), [[langchain|LangChain]] (tools e integrações), Serper API (search)
 - **Requisitos:** Python; chave de API do provider de LLM
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
 - **Residência de dados / privacidade:** depende do provider de LLM; AMP Enterprise oferece deploy em VPC própria.
 - **Offline:** parcial (com [[ollama|Ollama]] local).
 - **ToS / licença:** framework MIT; plataforma AMP sob contrato.
 - **Outras restrições:** agentes podem entrar em loops; custo de tokens sobe quando conversam entre si.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -137,7 +142,7 @@ result = crew.kickoff(inputs={"topic": "pgvector para RAG"})
 
 Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|CrewAI (conceito e exemplos)]].
 
-## 🆚 Alternativas
+## Alternativas
 - [[langgraph|LangGraph]] - mais controle, mais complexo (grafos de estado)
 - [[adk_agent_development_kit|ADK]] - Google, deploy fácil no Vertex AI
 - [[autogen|AutoGen]] - framework multiagentes da Microsoft
@@ -155,7 +160,7 @@ Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|C
 - Output pode ser imprevisível com muitos agentes
 - Menos maduro que LangChain/LangGraph
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Open Source:** gratuito, licença MIT (rode você mesmo)
@@ -163,17 +168,17 @@ Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|C
 - **Referência:** listagem AWS Marketplace cita contrato Basic por volta de $99/mês (não é preço público do site oficial)
 - **Fonte:** https://crewai.com/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Básico a intermediário
 - LLMs - Básico (prompts, roles)
 - AI Agents - Básico (agentes com tools)
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://docs.crewai.com)
 - [GitHub (crewAI)](https://github.com/crewAIInc/crewAI)
 - [Exemplos (crewAI-examples)](https://github.com/crewAIInc/crewAI-examples)
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Conceito:** [[crewai|CrewAI (conceito e exemplos)]]
 - **Empresa:** [[crewai_inc|CrewAI Inc]]

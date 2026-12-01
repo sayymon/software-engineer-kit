@@ -9,7 +9,7 @@ tags:
 - ferramenta
 ---
 # Nmap (mantenedores)
-## 📝 Descrição
+## Descrição
 Responsável pela publicação de Nmap.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

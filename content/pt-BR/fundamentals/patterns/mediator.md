@@ -54,11 +54,6 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 variacoes: []
-ferramentas:
-  - tabela:redux-toolkit
-  - "[[zustand|Zustand]]"
-  - "[[angular|Angular]]"
-  - tabela:masstransit
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -66,11 +61,11 @@ tags:
 ---
 # Mediator
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

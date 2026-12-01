@@ -44,7 +44,6 @@ padroes:
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 variacoes: []
-ferramentas: []
 notaCompleta:
   - "[[access_control_list|Access Control List (ACL)]]"
 dataVerificacao: 2026-11-22

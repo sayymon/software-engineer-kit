@@ -28,14 +28,14 @@ tags:
   - ia
 ---
 # Estudo e base de conhecimento
-## 📝 Descrição
+## Descrição
 Notas, memória e assistentes de IA para estudar e organizar conhecimento.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: IA no dia a dia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[obsidian|Obsidian (ferramenta)]], Logseq, Anki
 - **Melhor custo-benefício:** [[notebooklm|NotebookLM]], [[notion|Notion]], RemNote
 - **Qualidade máxima:** [[perplexity|Perplexity]], Readwise, Mem
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

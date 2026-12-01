@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: one renderer per tipo, built from the front matter (structure) and the Markdown body (prose).
+import type { TabelaRow } from '@lib/schema/tabela';
 import type { Page } from '@lib/content/site';
 import { visoesDoGuia } from '@lib/flow-mermaid';
 import {
@@ -32,7 +33,7 @@ type Spec = { facts: string[]; rels: string[] };
 export const SPEC: Record<string, Spec> = {
   ferramenta: {
     facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'precoUSD', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
-    rels: ['categorias', 'funcionalidades', 'casosDeUso', 'modelos'],
+    rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'algoritmos', 'estruturasDeDados', 'modelos'],
   },
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'] },
   'caso-de-uso': {
@@ -42,21 +43,21 @@ export const SPEC: Record<string, Spec> = {
   empresa: { facts: ['setor', 'website', 'sede'], rels: ['ferramentas', 'modelos'] },
   modelo: {
     facts: ['familia', 'empresa', 'lancamento', 'status', 'idModeloApi', 'contextoTokens', 'saidaMaxTokens', 'modalidadesEntrada', 'modalidadesSaida', 'precoEntradaUSD', 'precoSaidaUSD', 'precoCacheUSD', 'licenca', 'disponibilidade', 'fontePreco', 'dataVerificacao'],
-    rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'benchmarks'],
+    rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'benchmarks'],
   },
   benchmark: {
     facts: ['area', 'avalia', 'metodo', 'metrica', 'escala', 'limitacoes', 'saturacao', 'contaminacao', 'mantenedor', 'website'],
     rels: ['funcionalidadesMedidas', 'casosDeUso', 'modelosAvaliados'],
   },
   funcionalidade: { facts: [], rels: [] },
-  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroes', 'casosDeUso', 'ferramentas', 'notaCompleta'] },
+  padrao: { facts: ['familia', 'subfamilia', 'problema'], rels: ['categorias', 'padroes', 'casosDeUso', 'notaCompleta'] },
   algoritmo: {
     facts: ['area', 'subarea', 'classeDoAlgoritmo', 'entrada', 'saida'],
-    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes', 'ferramentas'],
+    rels: ['estruturasDeDados', 'algoritmosRelacionados', 'padroes'],
   },
   'estrutura-de-dados': {
     facts: ['familia', 'memoria'],
-    rels: ['estruturasRelacionadas', 'algoritmosRelacionados', 'padroes', 'ferramentas'],
+    rels: ['estruturasRelacionadas', 'algoritmosRelacionados', 'padroes'],
   },
   stack: { facts: ['dominio', 'subdominio', 'linguagens'], rels: ['categorias', 'padroes', 'casosDeUso', 'ferramentas'] },
   'guia-pratico': {
@@ -278,16 +279,14 @@ function relationIds(value: unknown): string[] {
 }
 
 function rowsTable(ctx: Ctx, names: string[]): string {
-  const seen = new Set<string>();
-  const rows: string[][] = [];
-  for (const name of names) {
-    for (const r of ctx.rowsByCategory.get(name) ?? []) {
-      if (seen.has(r.id)) continue;
-      seen.add(r.id);
-      const price = r.preco.status === 'verificado' ? `US$ ${esc(r.preco.usd)} (${esc(r.preco.unidade)})` : esc(ctx.t('unverified'));
-      rows.push([r.url ? ext(r.url, r.nome) : esc(r.nome), esc(r.empresa ?? ''), price, esc(r.plataformas.join(', '))]);
-    }
-  }
+  return rowList(ctx, names.flatMap((name) => ctx.rowsByCategory.get(name) ?? []));
+}
+
+function rowList(ctx: Ctx, list: TabelaRow[]): string {
+  const rows = [...new Map(list.map((r) => [r.id, r])).values()].map((r) => {
+    const price = r.preco.status === 'verificado' ? `US$ ${esc(r.preco.usd)} (${esc(r.preco.unidade)})` : esc(ctx.t('unverified'));
+    return [r.url ? ext(r.url, r.nome) : esc(r.nome), esc(r.empresa ?? ''), price, esc(r.plataformas.join(', '))];
+  });
   rows.sort((a, b) => a[0].localeCompare(b[0], ctx.locale));
   return table([ctx.t('col.name'), ctx.t('col.company'), ctx.t('col.price'), ctx.t('col.platforms')], rows, 'rows');
 }
@@ -300,6 +299,13 @@ function ferramenta(ctx: Ctx, page: Page): string {
     relations(ctx, d, SPEC.ferramenta.rels) +
     section(ctx.t('s.alternatives'), alt.length ? `<p class="muted">${esc(ctx.t('s.alternatives.hint'))}</p>${cardList(ctx, alt, false)}` : '')
   );
+}
+
+/** Table rows that declare the page as a use case or pattern: the part of "Referenciado por" for tools without a note. */
+function declaredRows(ctx: Ctx, page: Page): string {
+  const list = ctx.rowsByRef.get(page.id) ?? [];
+  if (list.length === 0) return '';
+  return section(ctx.t('s.declaredRows'), `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rowList(ctx, list)}`, 'inbound');
 }
 
 function categoria(ctx: Ctx, page: Page): string {
@@ -658,6 +664,7 @@ export function renderEntity(ctx: Ctx, page: Page): Rendered {
     fontes(ctx, page.entity.data) +
     skills(ctx, page) +
     inbound(ctx, page) +
+    declaredRows(ctx, page) +
     `</div>`;
   const html = head(ctx, page) + corpo + (page.tipo === 'demanda' ? '' : indiceDaNota(ctx, corpo));
   return { html, diagrams, flow };

@@ -39,7 +39,7 @@ tags:
   - erp
 ---
 # SAP S-4HANA
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, PLATAFORMA
 - **Empresa/Fabricante:** [[sap_se|SAP SE]]
 - **Website:** https://www.sap.com/products/erp/s4hana.html
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://www.sap.com/products/erp/s4hana/pricing.html)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 ERP de referência para grandes empresas.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[erp|ERP]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cloud
 - **Linguagens:** agnostica
 - **Porte:** grande
 - **Segmentos:** industria, logistica, financeiro-fintech
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[odoo_community|Odoo Community]]
 - ERPNext
 - Dolibarr
@@ -71,10 +71,10 @@ ERP de referência para grandes empresas.
 - Conta Azul
 - Oracle NetSuite
 - TOTVS Protheus
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://www.sap.com/products/erp/s4hana/pricing.html)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[sap_se|SAP SE]]
 - **Categorias:** [[erp|ERP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

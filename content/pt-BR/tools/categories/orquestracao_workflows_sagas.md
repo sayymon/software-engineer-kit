@@ -27,14 +27,14 @@ tags:
   - ferramenta
 ---
 # Orquestração de workflows e sagas
-## 📝 Descrição
+## Descrição
 Orquestradores de processos de longa duração, com estado, compensação e retry, usados para sagas e fluxos de negócio.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** Conductor, Dapr, MassTransit
 - **Melhor custo-benefício:** [[temporal|Temporal]], Camunda, Axon Framework
 - **Qualidade máxima:** AWS Step Functions, Azure Durable Functions, Google Cloud Workflows
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

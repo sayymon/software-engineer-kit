@@ -82,6 +82,7 @@ export const AREAS_DE_TESTE = {
       'tests/wikilinks/',
       'tests/i18n/',
       'tests/validate.test.ts',
+      'tests/nivel.test.ts',
       'tests/areas.test.ts',
       'private/tests/',
     ],

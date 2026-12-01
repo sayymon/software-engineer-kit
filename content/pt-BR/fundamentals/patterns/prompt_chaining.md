@@ -61,12 +61,6 @@ casosDeUso:
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
 variacoes: []
-ferramentas:
-  - "[[langchain|LangChain]]"
-  - "[[langgraph|LangGraph]]"
-  - tabela:dspy
-  - tabela:vercel-ai-sdk
-  - tabela:semantic-kernel
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -74,11 +68,11 @@ tags:
 ---
 # Prompt Chaining
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

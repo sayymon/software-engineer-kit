@@ -40,7 +40,7 @@ tags:
   - revisao-codigo-pr
 ---
 # Qodo PR-Agent
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[qodo|Qodo]]
 - **Website:** https://github.com/qodo-ai/pr-agent
@@ -49,21 +49,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/qodo-ai/pr-agent
-## 📝 Descrição
+## Descrição
 Revisor de PR open source que comenta, resume e sugere melhorias usando o modelo que você configurar.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[revisao_codigo_pr|Revisão de código e PR]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - reviewdog
 - Danger JS
 - [[github_copilot|GitHub Copilot]]
@@ -72,10 +72,10 @@ Revisor de PR open source que comenta, resume e sugere melhorias usando o modelo
 - [[greptile|Greptile]]
 - Graphite
 - Qodo Merge
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/qodo-ai/pr-agent
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[qodo|Qodo]]
 - **Categorias:** [[revisao_codigo_pr|Revisão de código e PR]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

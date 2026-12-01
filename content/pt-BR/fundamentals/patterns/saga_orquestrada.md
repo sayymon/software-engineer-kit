@@ -67,13 +67,6 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes:
   - arq-mensageria
-ferramentas:
-  - "[[temporal|Temporal]]"
-  - tabela:camunda
-  - tabela:conductor
-  - tabela:aws-step-functions
-  - tabela:axon-framework
-  - tabela:azure-durable-functions
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -81,11 +74,11 @@ tags:
 ---
 # SAGA Orquestrada
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

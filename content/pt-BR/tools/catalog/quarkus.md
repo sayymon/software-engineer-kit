@@ -9,6 +9,9 @@ aliases:
   - Quarkus
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[arquitetura_hexagonal|Arquitetura Hexagonal]]"
+  - "[[microservices|Microservices]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
@@ -43,7 +46,7 @@ tags:
   - backend-java-kotlin
 ---
 # Quarkus
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[red_hat|Red Hat]]
 - **Website:** https://quarkus.io
@@ -52,33 +55,33 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/quarkusio/quarkus
-## 📝 Descrição
+## Descrição
 Framework Java nativo de nuvem com inicialização rápida e baixo consumo de memória, modo dev com recarga viva e compilação nativa opcional.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Microsserviços e funções serverless em Java com tempo de partida curto.
 - Equipes Java que querem Jakarta EE e MicroProfile com experiência de desenvolvimento moderna.
 ### Quando NÃO utilizar
 - Quando o time já domina [[spring_boot|Spring Boot]] e a migração não paga o custo.
 - Aplicações fora da JVM.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java, kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - foco em Java e Kotlin
 - builds nativos exigem GraalVM ou Mandrel
-## 🆚 Alternativas
+## Alternativas
 - [[spring_boot|Spring Boot]]
 - Micronaut
 - Helidon
 - Eclipse Vert.x
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
 - **Fonte:** https://github.com/quarkusio/quarkus
-## 📚 Documentação
+## Documentação
 - https://quarkus.io/guides/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[red_hat|Red Hat]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Casos de uso:** [[arquitetura_e_system_design|Arquitetura e system design]], [[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]

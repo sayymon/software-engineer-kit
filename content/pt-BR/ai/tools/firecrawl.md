@@ -59,7 +59,7 @@ tags:
 ---
 # Firecrawl
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Serviço de web scraping otimizado para IA
 - **Empresa/Fabricante:** [[firecrawl_inc|Firecrawl Inc]] (originada na Mendable)
 - **Website:** https://firecrawl.dev
@@ -70,10 +70,10 @@ tags:
 - **Fonte do preço:** https://firecrawl.dev/pricing
 - **Licença:** open source (self-host) + SaaS
 
-## 📝 Descrição
+## Descrição
 Ferramenta de web scraping projetada para pipelines de IA e RAG. Extrai conteúdo de páginas web e retorna em Markdown limpo, pronto para LLMs. Lida com JavaScript rendering, limpeza de HTML e extração estruturada.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Extrair conteúdo de websites de forma limpa e estruturada para alimentar bases de conhecimento, pipelines de RAG e treinamento de modelos.
 
 ### Casos de Uso
@@ -82,7 +82,7 @@ Extrair conteúdo de websites de forma limpa e estruturada para alimentar bases 
 3. Extração de dados estruturados de páginas web
 4. Monitoramento de mudanças em conteúdo web
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Quando precisa extrair conteúdo web para RAG
 - Quando quer Markdown limpo sem HTML/CSS/JS residual
 - Quando precisa crawlear sites inteiros recursivamente
@@ -93,25 +93,25 @@ Extrair conteúdo de websites de forma limpa e estruturada para alimentar bases 
 - Quando o conteúdo está atrás de login complexo com CAPTCHA
 - Quando já tem o conteúdo em formato estruturado (API disponível)
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[web_scraping|Ferramentas de web scraping]], [[pesquisa_busca|Pesquisa e busca]], [[rag_categoria|Ferramentas de RAG]]
 - **Funcionalidades:** [[web_scraping_funcionalidade|Web scraping]], [[busca_na_web|Busca na web]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]
 - **Casos de uso mapeados:** [[ingestao_de_dados_da_web|Ingestão de dados da web]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, api, cloud, self-hosted
 - **Integra com:** [[langchain|LangChain]] (document loader nativo), [[llamaindex|LlamaIndex]] (data connector), [[pgvector|pgvector]] e [[chromadb|ChromaDB]] (armazenam os embeddings do conteúdo)
 - **Requisitos:** chave de API (cloud) ou infra própria (self-host)
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites por créditos do plano.
 - **Residência de dados / privacidade:** cloud na infra do Firecrawl; self-host mantém local.
 - **Offline:** parcial (self-host).
 - **ToS / licença:** open source para self-host; SaaS sob ToS.
 - **Outras restrições:** subscription-only, sem pay-as-you-go; créditos não acumulam nos planos menores.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -130,7 +130,7 @@ print(result["markdown"])
 crawl_result = app.crawl_url("https://docs.example.com", params={"limit": 100, "scrapeOptions": {"formats": ["markdown"]}})
 ```
 
-## 🆚 Alternativas
+## Alternativas
 - Jina Reader - API simples de extração (r.jina.ai)
 - Crawl4AI - open source, self-hosted
 - Beautiful Soup - scraping manual em Python (mais trabalho)
@@ -147,7 +147,7 @@ crawl_result = app.crawl_url("https://docs.example.com", params={"limit": 100, "
 - Latência maior que scraping direto (rendering)
 - Dependência de serviço externo (SaaS)
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Free:** 1000 créditos/mês (sem cartão)
@@ -158,18 +158,18 @@ crawl_result = app.crawl_url("https://docs.example.com", params={"limit": 100, "
 - **Self-hosted:** gratuito (infra própria)
 - **Fonte:** https://firecrawl.dev/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python ou Node.js - Básico
 - [[rag|RAG]] - Básico (entender o pipeline)
 - APIs REST - Básico
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://docs.firecrawl.dev)
 - [Referência da API](https://docs.firecrawl.dev/api-reference)
 - [GitHub (firecrawl)](https://github.com/mendableai/firecrawl)
 - **Relacionados:** Markdown (formato de saída), [[geracao_de_embeddings|Embeddings]]
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[firecrawl_inc|Firecrawl Inc]]
 - **Usado em:** Pipelines de RAG, ingestão de conhecimento

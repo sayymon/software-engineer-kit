@@ -53,11 +53,6 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - "[[django|Django]]"
-  - "[[laravel|Laravel]]"
-  - "[[asp_net_core|ASP.NET Core]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -65,11 +60,11 @@ tags:
 ---
 # Template Method
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

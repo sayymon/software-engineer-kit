@@ -53,12 +53,6 @@ casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
 variacoes: []
-ferramentas:
-  - "[[spring_boot|Spring Boot]]"
-  - tabela:nestjs
-  - "[[asp_net_core|ASP.NET Core]]"
-  - tabela:google-guice
-  - tabela:dagger
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -66,11 +60,11 @@ tags:
 ---
 # Singleton
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -9,6 +9,11 @@ aliases:
   - Express
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
+padroes:
+  - "[[backend_for_frontend|Backend for Frontend]]"
+  - "[[chain_of_responsibility|Chain of Responsibility]]"
+  - "[[middleware|Middleware]]"
+  - "[[strategy|Strategy]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -42,7 +47,7 @@ tags:
   - backend-nodejs-typescript
 ---
 # Express
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[openjs_foundation|OpenJS Foundation]]
 - **Website:** https://expressjs.com
@@ -51,21 +56,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/expressjs/express
-## 📝 Descrição
+## Descrição
 Framework web minimalista e mais usado de Node.js.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Hono
 - Koa
 - [[fastify|Fastify]]
@@ -74,10 +79,10 @@ Framework web minimalista e mais usado de Node.js.
 - [[adonisjs|AdonisJS]]
 - tRPC
 - Encore.ts
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/expressjs/express
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[openjs_foundation|OpenJS Foundation]]
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

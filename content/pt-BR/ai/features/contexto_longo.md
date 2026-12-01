@@ -10,9 +10,9 @@ tags:
   - ia
 ---
 # Contexto longo
-## 📝 Descrição
+## Descrição
 Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Modelos com centenas de milhares a milhões de tokens de contexto
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

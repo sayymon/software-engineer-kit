@@ -10,6 +10,8 @@ aliases:
   - Browser Use
 categorias:
   - "[[agentes_computador_navegador|Agentes que usam computador e navegador]]"
+padroes:
+  - "[[tool_use|Tool Use]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -42,7 +44,7 @@ tags:
   - agentes-computador-navegador
 ---
 # Browser Use
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[browser_use_inc|Browser Use Inc]]
 - **Website:** https://browser-use.com
@@ -51,21 +53,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/browser-use/browser-use
-## 📝 Descrição
+## Descrição
 Biblioteca Python de código aberto que deixa agentes de IA controlarem o navegador.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[agentes_computador_navegador|Agentes que usam computador e navegador]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, api, cloud
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Agentes agem em seu nome, revise permissões, credenciais e ações irreversíveis antes de liberar
-## 🆚 Alternativas
+## Alternativas
 - Skyvern
 - Stagehand
 - [[manus|Manus]]
@@ -74,10 +76,10 @@ Biblioteca Python de código aberto que deixa agentes de IA controlarem o navega
 - [[chatgpt|ChatGPT]]
 - [[claude|Claude AI]]
 - [[gemini|Gemini]]
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/browser-use/browser-use
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[browser_use_inc|Browser Use Inc]]
 - **Categorias:** [[agentes_computador_navegador|Agentes que usam computador e navegador]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

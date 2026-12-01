@@ -36,7 +36,7 @@ tags:
   - email-transacional-marketing
 ---
 # Twilio SendGrid
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SERVICO
 - **Empresa/Fabricante:** [[twilio|Twilio]]
 - **Website:** https://sendgrid.com
@@ -45,21 +45,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://sendgrid.com/en-us/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 E-mail transacional e marketing em grande escala.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[email_transacional_marketing|E-mail transacional e marketing]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, api, self-hosted
 - **Linguagens:** agnostica
 - **Porte:** media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[amazon_ses|Amazon SES]]
 - Resend
 - listmonk
@@ -68,10 +68,10 @@ E-mail transacional e marketing em grande escala.
 - MailerSend
 - Mailgun
 - Customer.io
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://sendgrid.com/en-us/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[twilio|Twilio]]
 - **Categorias:** [[email_transacional_marketing|E-mail transacional e marketing]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

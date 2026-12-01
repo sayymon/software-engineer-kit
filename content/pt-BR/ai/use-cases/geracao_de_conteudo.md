@@ -150,36 +150,36 @@ tags:
   - ia
 ---
 # Geração de conteúdo
-## 📝 Descrição
+## Descrição
 Criar textos de marketing, posts, roteiros e documentos com o tom desejado.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Campanhas, artigos e roteiros
 - Adaptação de tom e formato
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
-## ✅ Recomendações
+## Recomendações
 - [[chatgpt|ChatGPT]] - Variedade de formatos e recursos de projetos
 - [[claude|Claude AI]] - Texto natural e fiel ao tom pedido
 - [[gemini|Gemini]] - Integração com Docs e Gmail
 - [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Redação de alta qualidade com custo moderado
 - [[gpt_5_4_mini|GPT-5.4 mini]] - Volume de rascunhos com custo baixo
-## 🧬 Variações
+## Variações
 - **Post de blog e SEO** (`post-blog-seo`): Artigo com pesquisa de palavra-chave, estrutura de títulos e meta descrição. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]], [[busca_na_web|Busca na web]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Canal de publicação: Blog; Entregável: Artigo com estrutura de títulos e meta descrição; Tom de voz: Informativo e objetivo.
 - **Texto para redes sociais** (`copy-redes-sociais`): Legendas, threads e calendário editorial adaptados ao tom de cada rede. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Canal de publicação: Redes sociais; Entregável: Legendas, threads e calendário com tom por rede; Tom de voz: Adaptado a cada rede.
 - **E-mail e newsletter** (`email-newsletter`): Sequência de e-mails e edição de newsletter com assunto testável. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[amazon_ses|Amazon SES]], Resend, listmonk. Custo-benefício: [[postmark|Postmark]], Brevo, MailerSend. Qualidade máxima: [[twilio_sendgrid|Twilio SendGrid]], Mailgun, Customer.io. Por que difere do caso: Muda o Canal de publicação para e-mail: pede serviço de envio com entregabilidade e teste de assunto. Parâmetros: Canal de publicação: E-mail; Entregável: Sequência de e-mails com assunto testável; Tom de voz: Direto e pessoal.
 - **Roteiro e script** (`roteiro-script`): Roteiros de vídeo e podcast com estrutura de gancho, desenvolvimento e fechamento. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]]. Mais barata: [[gemma_4|Gemma 4]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[qwen3_8_flash|Qwen3.8-Flash]]. Custo-benefício: [[gpt_6_1_terra|GPT-6.1 Terra]], [[gemini_3_8_flash|Gemini 3.8 Flash]], [[claude_sonnet_5_5|Claude Sonnet 5.5]]. Qualidade máxima: [[claude_opus_5_5|Claude Opus 5.5]], [[gpt_6_2_astra|GPT-6.2 Astra]], [[gemini_4_neon|Gemini 4 Neon]]. Por que difere do caso: Muda o Entregável para roteiro falado: compara modelos específicos por criatividade narrativa e custo por token. Parâmetros: Canal de publicação: Vídeo e podcast; Entregável: Roteiro com gancho, desenvolvimento e fechamento; Tom de voz: Falado e narrativo.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]
 - **Custo-benefício:** [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]
 - **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot
-## ⚖️ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Rascunhos são revisados por pessoas, então o custo por texto pesa mais que a diferença fina de qualidade.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[criacao_de_conteudo|Criação de conteúdo]]

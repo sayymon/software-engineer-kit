@@ -41,19 +41,19 @@ tags:
 - aws
 ---
 # AWS WAF
-## 📋 Informações Básicas
+## Informações Básicas
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/waf/
 - **Preço (USD):** não verificado
-## 📝 Descrição
+## Descrição
 Firewall de aplicação web gerenciado contra bots, explorações e ataques de camada 7. Resumo da página oficial, lida em 2026-11-29.
-## 🛡️ Fundamentos que apoia
+## Fundamentos que apoia
 - [[injection|Injeção]]
 - [[xss|Cross-Site Scripting (XSS)]]
 - [[rate_limiting|Rate Limiting]]
 - [[authentication_failure|Falha de autenticação]]
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - O serviço precisa ser configurado: ativá-lo não garante proteção.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Categorias:** [[seguranca_nuvem|Segurança de nuvem]]
 - **Mapa:** [[hub_seguranca|Mapa de Segurança]]

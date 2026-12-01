@@ -37,7 +37,7 @@ tags:
   - playgrounds-utilitarios-online
 ---
 # CodeSandbox
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, SAAS
 - **Empresa/Fabricante:** [[together_ai|Together AI]]
 - **Website:** https://codesandbox.io
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://codesandbox.io/pricing)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Ambientes de desenvolvimento em nuvem e sandboxes.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[playgrounds_utilitarios_online|Playgrounds e utilitários online]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[jsfiddle|JSFiddle]]
 - StackBlitz
 - Compiler Explorer
@@ -69,10 +69,10 @@ Ambientes de desenvolvimento em nuvem e sandboxes.
 - [[google_colab|Google Colab (ferramenta)]]
 - Kaggle Notebooks
 - Observable
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://codesandbox.io/pricing)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[together_ai|Together AI]]
 - **Categorias:** [[playgrounds_utilitarios_online|Playgrounds e utilitários online]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -44,7 +44,7 @@ tags:
   - backend-dotnet
 ---
 # C#
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** LINGUAGEM, SOFTWARE
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://dotnet.microsoft.com/en-us/languages/csharp
@@ -53,9 +53,9 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (repositórios oficiais dotnet/runtime e dotnet/roslyn lidos em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://dotnet.microsoft.com/en-us/languages/csharp
-## 📝 Descrição
+## Descrição
 Linguagem moderna, open-source e multiplataforma da plataforma .NET, orientada a objetos com recursos funcionais como generics, pattern matching, async/await e records. Segundo a página oficial, é a linguagem mais popular para desenvolvimento .NET e uma das cinco mais usadas em projetos do GitHub; o compilador Roslyn e o runtime são desenvolvidos em repositórios abertos da Microsoft.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Sistemas corporativos e de linha de negócio: ASP.NET Core, Entity Framework e o tooling Visual Studio formam o ecossistema .NET suportado pela Microsoft, com caminho maduro para APIs, serviços e aplicações internas.
 - Times que já operam em Microsoft e Azure: identidade, telemetria e integração de nuvem são de primeira classe na plataforma.
 - Backend multiplataforma com performance competitiva: .NET roda em Linux, macOS e contêineres, e a página oficial destaca o desempenho da plataforma em benchmarks públicos (TechEmpower Round 23).
@@ -65,33 +65,33 @@ Linguagem moderna, open-source e multiplataforma da plataforma .NET, orientada a
 - Quando a distância do ecossistema Microsoft (runtime, IDE e vendor) é requisito do time: linguagens com ferramental totalmente comunitário pesam menos nessa conta.
 - Prototipagem rápida e ciência de dados: Python tem ecossistema mais direto para iteração dinâmica e notebooks.
 - Alvos embarcados ou de controle manual de memória: prefira [[rust|Rust]].
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** csharp
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🛠 Toolchain embutida
+## Toolchain embutida
 - **dotnet CLI:** build, testes, restauração de pacotes e templates de projeto (dotnet new, build, test, publish) num único comando.
 - **dotnet format:** formatação de código seguindo o .editorconfig do projeto.
 - **HttpClient:** cliente HTTP da biblioteca padrão (System.Net.Http) para consumir APIs.
-## 🔄 Ciclo no kit
+## Ciclo no kit
 - **Testes:** [[xunit_net|xUnit.net]].
 - **ORM:** [[entity_framework_core|Entity Framework Core]].
 - **Backend:** [[asp_net_core|ASP.NET Core]] e [[fastendpoints|FastEndpoints]].
 - **Logs estruturados:** [[serilog|Serilog]].
 - **Frontend web:** [[blazor|Blazor]].
-## 🆚 Alternativas
+## Alternativas
 - [[go|Go]]
 - [[rust|Rust]]
 - [[kotlin|Kotlin]]
 - Java
 - F#
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (repositórios oficiais dotnet/runtime e dotnet/roslyn lidos em 2026-11-27)
 - **Fonte:** https://dotnet.microsoft.com/en-us/languages/csharp
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[microsoft|Microsoft]]
 - **Categorias:** [[linguagens_programacao|Linguagens de programação]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

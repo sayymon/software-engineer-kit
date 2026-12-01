@@ -54,12 +54,6 @@ casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes: []
-ferramentas:
-  - tabela:gptcache
-  - "[[redis|Redis (ferramenta)]]"
-  - tabela:litellm
-  - tabela:portkey
-  - "[[pgvector|pgvector]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -67,11 +61,11 @@ tags:
 ---
 # Semantic Caching
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

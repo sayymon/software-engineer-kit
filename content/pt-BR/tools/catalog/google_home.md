@@ -41,7 +41,7 @@ tags:
   - casa-inteligente
 ---
 # Google Home
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** PLATAFORMA, APLICATIVO
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://home.google.com
@@ -50,22 +50,22 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://home.google.com)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Aplicativo do Google para controlar dispositivos Nest e compatíveis com Matter.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[casa_inteligente|Casa inteligente]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** casa, android, ios
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[home_assistant|Home Assistant]]
 - openHAB
 - Homebridge
@@ -74,10 +74,10 @@ Aplicativo do Google para controlar dispositivos Nest e compatíveis com Matter.
 - [[apple_casa_homekit|Apple Casa (HomeKit)]]
 - SmartThings
 - Control4
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://home.google.com)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[casa_inteligente|Casa inteligente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

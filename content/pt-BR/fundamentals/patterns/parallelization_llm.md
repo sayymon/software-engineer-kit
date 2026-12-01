@@ -54,11 +54,6 @@ casosDeUso:
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - tabela:litellm
-  - "[[temporal|Temporal]]"
-  - "[[langchain|LangChain]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -66,11 +61,11 @@ tags:
 ---
 # Parallelization
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

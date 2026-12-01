@@ -47,7 +47,7 @@ tags:
   - desktop
 ---
 # Tauri
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[tauri_programme|Tauri Programme (Commons Conservancy)]]
 - **Website:** https://tauri.app
@@ -56,23 +56,23 @@ tags:
 - **Preço (USD):** Gratuito, licença dupla MIT ou Apache-2.0 (arquivo LICENSE-MIT e seção Licenses do README do repositório lidos em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/tauri-apps/tauri
-## 📝 Descrição
+## Descrição
 Apps multiplataforma leves e seguros com interface web renderizada no WebView nativo do sistema e backend em Rust; binário mínimo na casa de 600 KB segundo o site oficial.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_desktop|Frameworks de desktop]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 - Frontend independente: traga [[react|React]], [[vue|Vue.js]] ou [[svelte|Svelte]] e escreva a lógica de sistema em Rust, com alvo estendido a Android e iOS.
 ### Quando NÃO utilizar
 - Quando o time não escreve Rust: a camada de backend em Rust exige a curva da linguagem.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, android, ios, desktop
 - **Linguagens:** rust, javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - interface renderizada no WebView nativo do sistema: o comportamento visual varia entre Windows, macOS e Linux
-## 🆚 Alternativas
+## Alternativas
 - [[electron|Electron]]
 - [[flutter|Flutter]]
 - [[javafx|JavaFX (OpenJFX)]]
@@ -81,10 +81,10 @@ Apps multiplataforma leves e seguros com interface web renderizada no WebView na
 - Compose Multiplatform
 - Avalonia UI
 - wxWidgets
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença dupla MIT ou Apache-2.0 (arquivo LICENSE-MIT e seção Licenses do README do repositório lidos em 2026-11-27)
 - **Fonte:** https://github.com/tauri-apps/tauri
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[tauri_programme|Tauri Programme (Commons Conservancy)]]
 - **Categorias:** [[frameworks_desktop|Frameworks de desktop]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

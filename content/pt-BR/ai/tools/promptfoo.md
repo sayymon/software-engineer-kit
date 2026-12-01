@@ -10,6 +10,10 @@ aliases:
   - Promptfoo
 categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
+padroes:
+  - "[[evaluator_optimizer|Evaluator-Optimizer]]"
+  - "[[llm_as_judge|LLM-as-Judge]]"
+  - "[[reflection|Reflection]]"
 funcionalidades:
   - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
   - "[[comparacao_de_modelos|Comparação de modelos]]"
@@ -52,7 +56,7 @@ tags:
 ---
 # Promptfoo
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Framework de testes, Utilitário CLI
 - **Empresa/Fabricante:** [[promptfoo_inc|Promptfoo Inc]] (parte da OpenAI desde março de 2026)
 - **Website:** https://promptfoo.dev
@@ -63,10 +67,10 @@ tags:
 - **Fonte do preço:** https://promptfoo.dev/pricing
 - **Linguagens:** JavaScript/TypeScript, CLI universal
 
-## 📝 Descrição
+## Descrição
 Framework de testes automatizados para prompts e modelos de IA. Permite comparar múltiplos prompts contra múltiplos modelos com assertions automáticas. É o "Jest/Vitest da engenharia de prompt" e inclui red teaming de segurança. Open source MIT, mantido pela OpenAI desde a aquisição em março de 2026.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Garantir que mudanças em prompts não quebrem a qualidade das respostas. Testar antes de deployar, comparar modelos e detectar regressões.
 
 ### Casos de Uso
@@ -76,7 +80,7 @@ Garantir que mudanças em prompts não quebrem a qualidade das respostas. Testar
 4. Benchmark de qualidade para eval sets
 5. CI/CD de prompts (rodar testes antes de deploy)
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Tem prompts em produção que não pode quebrar
 - Quer comparar modelos antes de escolher
 - Precisa medir impacto de mudanças em prompts
@@ -87,25 +91,25 @@ Garantir que mudanças em prompts não quebrem a qualidade das respostas. Testar
 - Fase muito exploratória (ainda testando ideias na mão)
 - Um único prompt simples que raramente muda
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[evals_observabilidade|Evals e observabilidade]]
 - **Funcionalidades:** [[avaliacao_de_qualidade|Avaliação de qualidade]], [[comparacao_de_modelos|Comparação de modelos]]
 - **Casos de uso mapeados:** [[avaliacao_de_prompts|Avaliação de prompts]], [[observabilidade_em_producao|Observabilidade em produção]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cli, javascript, self-hosted, cloud
 - **Integra com:** [[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], qualquer provider; GitHub Actions (CI/CD); [[langchain|LangChain]] e [[langgraph|LangGraph]] (providers customizados); [[ollama|Ollama]] (modelos locais)
 - **Requisitos:** Node.js; chaves de API dos providers testados
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** não aplicável.
 - **Residência de dados / privacidade:** roda local ou self-hosted por padrão.
 - **Offline:** parcial (depende dos providers testados).
 - **ToS / licença:** MIT.
 - **Outras restrições:** você paga os tokens dos providers nos testes; assertions llm-rubric têm custo extra.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -147,7 +151,7 @@ npx promptfoo view
 | latency | Latência abaixo de threshold |
 | javascript / python | Custom assertion em código |
 
-## 🆚 Alternativas
+## Alternativas
 - Eval manual - não escala, não é reproduzível
 - LangSmith Eval - acoplado ao ecossistema LangChain
 - Ragas - focado em RAG evaluation
@@ -164,7 +168,7 @@ npx promptfoo view
 - Config YAML pode ficar verbosa em cenários complexos
 - Assertions baseadas em LLM têm custo
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Community (open source):** gratuito, MIT; roda local ou self-hosted; inclui 10k red-team probes/mês
@@ -172,18 +176,18 @@ npx promptfoo view
 - **Custo real:** tokens consumidos nos testes (você paga o provider)
 - **Fonte:** https://promptfoo.dev/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - [[escrever_prompt|Engenharia de Prompt]] - Básico
 - YAML - Básico
 - LLMs - entender como modelos respondem
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://promptfoo.dev/docs)
 - [GitHub (promptfoo)](https://github.com/promptfoo/promptfoo)
 - [Red teaming](https://promptfoo.dev/docs/red-team)
 - **Relacionados:** Qualidade de Software
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Engenharia de AI, Avaliacao e Evals
 - **Empresa:** [[promptfoo_inc|Promptfoo Inc]]
 - **Equivalente tradicional:** Jest/Vitest (testes de prompts)

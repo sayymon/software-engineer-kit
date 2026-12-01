@@ -27,14 +27,14 @@ tags:
   - ia
 ---
 # Música e áudio
-## 📝 Descrição
+## Descrição
 Ferramentas para gravar, editar e gerar música, voz e áudio.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Criação e mídia.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[audacity|Audacity]], LMMS, ocenaudio
 - **Melhor custo-benefício:** [[suno|Suno]], Udio, Adobe Podcast
 - **Qualidade máxima:** [[elevenlabs|ElevenLabs]], Logic Pro, Ableton Live
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

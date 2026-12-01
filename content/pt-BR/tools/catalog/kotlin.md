@@ -42,7 +42,7 @@ tags:
   - mobile-nativo
 ---
 # Kotlin
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, SOFTWARE
 - **Empresa/Fabricante:** [[jetbrains|JetBrains]]
 - **Website:** https://kotlinlang.org
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/JetBrains/kotlin
-## 📝 Descrição
+## Descrição
 Linguagem moderna oficial do Android e da JVM.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção em [[linguagens_programacao|Linguagens de programação]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** android, ios, macos, cli
 - **Linguagens:** kotlin
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Swift
 - Jetpack Compose
 - [[swiftui|SwiftUI]]
@@ -74,10 +74,10 @@ Linguagem moderna oficial do Android e da JVM.
 - [[swift_composable_architecture|Swift Composable Architecture]]
 - Hilt
 - Room
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/JetBrains/kotlin
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[jetbrains|JetBrains]]
 - **Categorias:** [[linguagens_programacao|Linguagens de programação]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

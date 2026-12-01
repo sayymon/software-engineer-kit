@@ -12,6 +12,20 @@ categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[prompts_agentes_repos|Prompts e agentes]]"
+padroes:
+  - "[[agent_memory|Agent Memory]]"
+  - "[[agentic_rag|Agentic RAG]]"
+  - "[[evaluator_optimizer|Evaluator-Optimizer]]"
+  - "[[human_in_the_loop|Human-in-the-Loop]]"
+  - "[[multi_agent|Multi-Agent]]"
+  - "[[orchestrator_workers|Orchestrator-Workers]]"
+  - "[[parallelization_llm|Parallelization]]"
+  - "[[plan_and_execute|Plan-and-Execute]]"
+  - "[[prompt_chaining|Prompt Chaining]]"
+  - "[[react_agente|ReAct]]"
+  - "[[reflection|Reflection]]"
+  - "[[routing_llm|Routing]]"
+  - "[[tool_use|Tool Use]]"
 funcionalidades:
   - "[[orquestracao_de_fluxos|Orquestração de fluxos]]"
   - "[[multiagente|Multiagente]]"
@@ -59,7 +73,7 @@ tags:
 
 Conceito, State/Nodes/Edges, padrões (ReAct, Supervisor, Plan-and-Execute, Human-in-the-loop) e exemplos em [[langgraph|LangGraph (conceito e padroes)]]. Esta nota é a ficha de ferramenta do mapa.
 
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** Framework, Biblioteca
 - **Empresa/Fabricante:** [[langchain_inc|LangChain Inc]]
 - **Website:** https://langchain-ai.github.io/langgraph/
@@ -70,10 +84,10 @@ Conceito, State/Nodes/Edges, padrões (ReAct, Supervisor, Plan-and-Execute, Huma
 - **Fonte do preço:** https://www.langchain.com/pricing
 - **Linguagens:** Python, JavaScript/TypeScript
 
-## 📝 Descrição
+## Descrição
 Framework para construir agentes e workflows complexos usando grafos de estado. Cada nó do grafo é um passo, cada edge é uma transição (condicional ou não), e o estado é compartilhado entre todos os nós.
 
-## 🎯 Para Que Serve
+## Para Que Serve
 Construir agentes que precisam de fluxos não-lineares: decisões, loops, paralelismo, checkpoints e human-in-the-loop. É o framework quando [[langchain|LangChain]] simples (chains lineares) não basta.
 
 ### Casos de Uso
@@ -83,7 +97,7 @@ Construir agentes que precisam de fluxos não-lineares: decisões, loops, parale
 4. Pipelines RAG com refinamento iterativo
 5. Geração de código com autocorreção
 
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Fluxo tem decisões condicionais (if/else baseado em output do LLM)
 - Precisa de loops (agente tenta, avalia, tenta de novo)
 - Precisa persistir estado (checkpoints, resume)
@@ -95,25 +109,25 @@ Construir agentes que precisam de fluxos não-lineares: decisões, loops, parale
 - Protótipo rápido sem complexidade: use [[adk_agent_development_kit|ADK]] ou [[crewai|CrewAI]]
 - Não precisa de loops ou decisões: use LCEL
 
-## 🧩 Categorias e Funcionalidades
+## Categorias e Funcionalidades
 - **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
 - **Funcionalidades:** [[orquestracao_de_fluxos|Orquestração de fluxos]], [[multiagente|Multiagente]], [[tool_use_funcionalidade|Tool use]], [[checkpoints_de_estado|Checkpoints de estado]], [[human_in_the_loop_funcionalidade|Human in the loop]], [[memoria_persistente|Memória persistente]]
 - **Casos de uso mapeados:** [[construcao_de_agentes|Construção de agentes]], [[sistemas_multiagentes|Sistemas multiagentes]]
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
-## 🖥️ Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, self-hosted, cloud (LangGraph Platform)
 - **Integra com:** LangSmith (tracing nativo), [[langfuse|LangFuse]] (callbacks), qualquer LLM ([[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], local), vector DBs, APIs externas
 - **Requisitos:** Python ou JavaScript; chave de API do provider
 
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
 - **Residência de dados / privacidade:** depende do provider; self-hosted mantém tudo local.
 - **Offline:** parcial (com [[ollama|Ollama]]).
 - **ToS / licença:** framework open source; Platform sob contrato.
 - **Outras restrições:** verboso para casos simples; debug complexo sem LangSmith.
 
-## 🔧 Como Utilizar
+## Como Utilizar
 
 ### Instalação
 ```bash
@@ -140,7 +154,7 @@ app = graph.compile()
 
 Padrões completos (ReAct, Supervisor, Plan-and-Execute) em [[langgraph|LangGraph (conceito e padroes)]].
 
-## 🆚 Alternativas
+## Alternativas
 - [[crewai|CrewAI]] - mais simples, menos controle, foco em roles
 - [[adk_agent_development_kit|ADK]] - Google, mais opinativo, deploy fácil
 - [[autogen|AutoGen]] - conversação entre agentes (Microsoft)
@@ -158,7 +172,7 @@ Padrões completos (ReAct, Supervisor, Plan-and-Execute) em [[langgraph|LangGrap
 - Verboso para casos simples
 - Debugging complexo sem LangSmith
 
-## 💰 Custo e Contratação
+## Custo e Contratação
 
 ### Planos (USD)
 - **Open Source:** gratuito, self-hosted
@@ -166,19 +180,19 @@ Padrões completos (ReAct, Supervisor, Plan-and-Execute) em [[langgraph|LangGrap
 - **LangSmith:** observabilidade, free tier + planos pagos
 - **Fonte:** https://www.langchain.com/pricing (verificado em 2026-11-20)
 
-## 🧠 Conhecimentos Necessários
+## Conhecimentos Necessários
 - Python - Intermediário
 - [[langchain|LangChain]] - Básico (chains, tools, memory)
 - AI Agents - conceitos de agentes
 - LLMs - function calling, prompts
 
-## 📚 Documentação
+## Documentação
 - [Documentação oficial](https://langchain-ai.github.io/langgraph/)
 - [Tutoriais](https://langchain-ai.github.io/langgraph/tutorials/)
 - [LangChain Academy](https://academy.langchain.com/)
 - **Ecossistema relacionado:** LangSmith
 
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Contexto:** Ferramentas
 - **Conceito:** [[langgraph|LangGraph (conceito e padroes)]]
 - **Empresa:** [[langchain_inc|LangChain Inc]]

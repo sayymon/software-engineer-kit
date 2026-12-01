@@ -61,18 +61,6 @@ casosDeUso:
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
 variacoes: []
-ferramentas:
-  - "[[langgraph|LangGraph]]"
-  - "[[pgvector|pgvector]]"
-  - "[[redis|Redis (ferramenta)]]"
-  - "[[pinecone|Pinecone]]"
-  - "[[chromadb|ChromaDB]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - tabela:mem0
-  - tabela:letta
-  - tabela:graphiti
-  - tabela:cognee
-  - "[[kiro_crew|Kiro Crew]]"
 notaCompleta: []
 dataVerificacao: 2026-11-22
 tags:
@@ -80,11 +68,11 @@ tags:
 ---
 # Agent Memory
 <!-- padrao:gen -->
-## 📋 Resumo
+## Resumo
 `= this.descricao`
 
 Exemplo: `= this.exemplo`
-## ❓ Problema
+## Problema
 `= this.problema`
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -42,7 +42,7 @@ tags:
   - testes-por-linguagem
 ---
 # pytest
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK, BIBLIOTECA
 - **Empresa/Fabricante:** [[pytest_comunidade|pytest (comunidade)]]
 - **Website:** https://pytest.org
@@ -51,21 +51,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pytest-dev/pytest
-## 📝 Descrição
+## Descrição
 Framework de testes Python com fixtures e plugins.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_testes|Frameworks de testes]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** python
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - Vitest
 - JUnit 5
 - [[jest|Jest]]
@@ -74,10 +74,10 @@ Framework de testes Python com fixtures e plugins.
 - [[xunit_net|xUnit.net]]
 - Kotest
 - Hypothesis
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/pytest-dev/pytest
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[pytest_comunidade|pytest (comunidade)]]
 - **Categorias:** [[frameworks_testes|Frameworks de testes]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

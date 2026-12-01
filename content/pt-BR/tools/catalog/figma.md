@@ -41,7 +41,7 @@ tags:
   - design-para-codigo
 ---
 # Figma
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[figma_inc|Figma Inc]]
 - **Website:** https://www.figma.com
@@ -50,21 +50,21 @@ tags:
 - **Preço (USD):** US$ 16 por assento completo/mês (plano Professional, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.figma.com/pricing/
-## 📝 Descrição
+## Descrição
 Design colaborativo com Dev Mode e integração com agentes por MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[design_para_codigo|Design para código]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[penpot|Penpot]]
 - Onlook
 - Storybook
@@ -73,10 +73,10 @@ Design colaborativo com Dev Mode e integração com agentes por MCP.
 - Bolt
 - Framer
 - Builder.io
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 16 por assento completo/mês (plano Professional, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.figma.com/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[figma_inc|Figma Inc]]
 - **Categorias:** [[design_para_codigo|Design para código]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

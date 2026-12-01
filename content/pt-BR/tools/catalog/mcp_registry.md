@@ -39,7 +39,7 @@ tags:
   - registro-gateway-mcp
 ---
 # MCP Registry
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SITE, REPOSITORIO
 - **Empresa/Fabricante:** [[model_context_protocol|Model Context Protocol]]
 - **Website:** https://registry.modelcontextprotocol.io
@@ -48,21 +48,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/modelcontextprotocol/registry
-## 📝 Descrição
+## Descrição
 Registro oficial de servidores MCP.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Registro para descobrir servidores MCP, listado em [[registro_gateway_mcp|Registro e gateway de MCP]].
 - Escolha para encontrar servidores MCP prontos antes de escrever um novo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[awesome_claude_skills|Awesome Claude Skills]]
 - SkillsMP
 - MCP.so
@@ -71,10 +71,10 @@ Registro oficial de servidores MCP.
 - Glama
 - Docker MCP Catalog
 - GitHub MCP Registry
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/modelcontextprotocol/registry
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[model_context_protocol|Model Context Protocol]]
 - **Categorias:** [[registro_gateway_mcp|Registro e gateway de MCP]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -28,14 +28,14 @@ tags:
   - ferramenta
 ---
 # Extensões de navegador
-## 📝 Descrição
+## Descrição
 Extensões de navegador para segurança, produtividade e depuração de aplicações web.
-## 🧰 Como aparece nas ferramentas
+## Como aparece nas ferramentas
 - Grupo do kit: Aplicativos por dispositivo.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## 🥇 Faixas
+## Faixas
 - **Mais barata:** [[ublock_origin|uBlock Origin]], Vimium, React Developer Tools
 - **Melhor custo-benefício:** [[bitwarden|Bitwarden]], Tampermonkey, Wappalyzer
 - **Qualidade máxima:** [[n_1password|1Password]], [[grammarly|Grammarly]], Loom
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

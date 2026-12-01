@@ -10,6 +10,14 @@ aliases:
   - Amazon SQS
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
+padroes:
+  - "[[arquitetura_orientada_a_eventos|Arquitetura Orientada a Eventos]]"
+  - "[[claim_check|Claim Check]]"
+  - "[[competing_consumers|Competing Consumers]]"
+  - "[[dead_letter_queue|Dead Letter Queue]]"
+  - "[[inbox_idempotent_consumer|Inbox e Idempotent Consumer]]"
+  - "[[saga_coreografada|SAGA Coreografada]]"
+  - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
@@ -40,7 +48,7 @@ tags:
   - mensageria-streaming
 ---
 # Amazon SQS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SOFTWARE, SERVICO
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/sqs/
@@ -49,21 +57,21 @@ tags:
 - **Preço (USD):** não verificado (página oficial: https://aws.amazon.com/sqs/pricing/)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
-## 📝 Descrição
+## Descrição
 Fila gerenciada da AWS com camada gratuita mensal.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** cloud, self-hosted, linux, api
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - preço não verificado nas páginas oficiais; confirme antes de contratar
-## 🆚 Alternativas
+## Alternativas
 - [[rabbitmq|RabbitMQ]]
 - NATS
 - Apache Kafka
@@ -72,10 +80,10 @@ Fila gerenciada da AWS com camada gratuita mensal.
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Azure Event Hubs
-## 💰 Custo e Contratação
+## Custo e Contratação
 - não verificado (página oficial: https://aws.amazon.com/sqs/pricing/)
 - **Fonte:** não verificado
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[mensageria_streaming|Mensageria e streaming]]
 - **Nota anterior:** AWS Simple Queue Service (SQS)

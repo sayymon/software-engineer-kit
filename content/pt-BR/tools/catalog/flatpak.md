@@ -37,7 +37,7 @@ tags:
   - linux-utilitarios
 ---
 # Flatpak
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** UTILITARIO, SOFTWARE
 - **Empresa/Fabricante:** [[flatpak_comunidade|Flatpak (comunidade)]]
 - **Website:** https://flatpak.org
@@ -46,21 +46,21 @@ tags:
 - **Preço (USD):** Gratuito, licença LGPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/flatpak/flatpak
-## 📝 Descrição
+## Descrição
 Distribuição de aplicativos em sandbox para qualquer distribuição Linux.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa mais barata em [[linux_utilitarios|Linux utilitários]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** linux
 - **Linguagens:** agnostica
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - Disponibilidade varia por distribuição, confira o pacote da sua distro
-## 🆚 Alternativas
+## Alternativas
 - Timeshift
 - Syncthing
 - [[bitwarden|Bitwarden]]
@@ -69,10 +69,10 @@ Distribuição de aplicativos em sandbox para qualquer distribuição Linux.
 - [[n_1password|1Password]]
 - Proton VPN
 - Mullvad VPN
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença LGPL (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/flatpak/flatpak
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[flatpak_comunidade|Flatpak (comunidade)]]
 - **Categorias:** [[linux_utilitarios|Linux utilitários]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

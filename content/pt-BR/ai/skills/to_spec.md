@@ -51,7 +51,7 @@ tags:
 # Conversa para spec
 ## Como invocar
 Só roda quando você a chama pelo nome (`to-spec`): o agente não a aciona sozinho. A forma de chamar uma skill pelo nome muda por agente e está no guia [[configurar_code_agents|Como configurar code agents]].
-## ⚠️ Riscos e permissões
+## Riscos e permissões
 Publica a spec no tracker de issues do projeto e aplica rótulos de triagem. Confirme o destino e o texto antes de deixar a skill publicar, e use um token com escopo só de issues.
 ## Origem
 - Coleção: [[mattpocock_skills]]

@@ -9,6 +9,10 @@ aliases:
   - RxJS
 categorias:
   - "[[estado_dados_cliente|Estado e dados no cliente]]"
+padroes:
+  - "[[backpressure|Backpressure]]"
+  - "[[iterator|Iterator]]"
+  - "[[observer|Observer]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -39,7 +43,7 @@ tags:
   - estado-dados-cliente
 ---
 # RxJS
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** BIBLIOTECA
 - **Empresa/Fabricante:** [[rxjs_comunidade|RxJS (comunidade)]]
 - **Website:** https://rxjs.dev
@@ -48,21 +52,21 @@ tags:
 - **Preço (USD):** Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/ReactiveX/rxjs
-## 📝 Descrição
+## Descrição
 Programação reativa com observables.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[estado_dados_cliente|Estado e dados no cliente]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[zustand|Zustand]]
 - Jotai
 - Valtio
@@ -71,10 +75,10 @@ Programação reativa com observables.
 - SWR
 - MobX
 - Apollo Client
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/ReactiveX/rxjs
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[rxjs_comunidade|RxJS (comunidade)]]
 - **Categorias:** [[estado_dados_cliente|Estado e dados no cliente]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

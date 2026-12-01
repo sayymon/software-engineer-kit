@@ -38,7 +38,7 @@ tags:
   - bi-dashboards
 ---
 # Amazon QuickSight (ferramenta)
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** SAAS, SOFTWARE
 - **Empresa/Fabricante:** [[amazon_web_services|Amazon Web Services]]
 - **Website:** https://aws.amazon.com/quicksight/
@@ -47,21 +47,21 @@ tags:
 - **Preço (USD):** US$ 3 por leitor/mês (plano Reader, página oficial consultada em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/quicksight/pricing/
-## 📝 Descrição
+## Descrição
 BI serverless da AWS com cobrança por usuário.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[bi_dashboards|BI e dashboards]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, windows
 - **Linguagens:** sql
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - precoUSD é a tarifa de leitor/mês, não um valor mensal
-## 🆚 Alternativas
+## Alternativas
 - [[metabase|Metabase]]
 - Apache Superset
 - Evidence
@@ -70,10 +70,10 @@ BI serverless da AWS com cobrança por usuário.
 - Sigma Computing
 - [[tableau|Tableau]]
 - Looker
-## 💰 Custo e Contratação
+## Custo e Contratação
 - US$ 3 por leitor/mês (plano Reader, página oficial consultada em 2026-11-21)
 - **Fonte:** https://aws.amazon.com/quicksight/pricing/
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]
 - **Categorias:** [[bi_dashboards|BI e dashboards]]
 - **Nota anterior:** [[amazon_quicksight|Amazon QuickSight]]

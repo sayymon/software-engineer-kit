@@ -196,39 +196,39 @@ tags:
   - ia
 ---
 # Criação de apresentações
-## 📝 Descrição
+## Descrição
 Montar apresentações a partir de roteiro, dados e identidade visual.
-## ⏰ Quando aplicar
+## Quando aplicar
 - Pitch e reunião de resultados
 - Aula e palestra
-## 🧩 Funcionalidades necessárias
+## Funcionalidades necessárias
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[geracao_de_imagem|Geração de imagem]] - Criação e edição de imagens a partir de prompts e referências.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[geracao_de_infografico|Geração de infográfico]] - Criação de infográficos e diagramas a partir de texto ou notas.
-## ✅ Recomendações
+## Recomendações
 - [[canva|Canva]] - Faixa custo-benefício em [[apresentacoes_slides|Apresentações e slides]].
 - [[microsoft_excel|Microsoft Excel]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - [[airtable|Airtable]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - [[microsoft_powerpoint|Microsoft PowerPoint]] - Faixa qualidade máxima em [[apresentacoes_slides|Apresentações e slides]].
 - [[chatgpt|ChatGPT]] - Faixa qualidade máxima em [[planilhas_analise_dados|Planilhas e análise de dados]].
-## 🧬 Variações
+## Variações
 - **Deck rápido por prompt** (`slides-deck-rapido`): Apresentação completa gerada do tema à última lâmina. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_imagem|Geração de imagem]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pessoa ou time pequeno; Volume típico: Uma apresentação por tema; Público do resultado: Reunião interna.
 - **Pitch para investidores** (`slides-pitch`): Narrativa, números e design de lâminas de captação. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_imagem|Geração de imagem]]. Mais barata: [[google_slides|Google Slides]], [[canva|Canva]], Gamma. Custo-benefício: Pitch, Beautiful.ai, [[microsoft_powerpoint|Microsoft PowerPoint]]. Qualidade máxima: Adobe Express, [[figma|Figma]], [[napkin|Napkin]]. Por que difere do caso: Muda Público do resultado para investidores: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Startup em captação; Volume típico: Um deck por rodada; Público do resultado: Investidores.
 - **Slides como código** (`slides-codigo`): Apresentações em Markdown versionadas em Git. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_codigo|Geração de código]]. Mais barata: Marp, Slidev, [[google_slides|Google Slides]]. Custo-benefício: Gamma, Beautiful.ai, Pitch. Qualidade máxima: [[microsoft_powerpoint|Microsoft PowerPoint]], Adobe Express, [[canva|Canva]]. Por que difere do caso: Muda Público do resultado para comunidade e eventos de tecnologia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time técnico; Volume típico: Dezenas de decks versionados; Público do resultado: Comunidade e eventos de tecnologia.
 - **Relatório com dados** (`slides-relatorio-dados`): Gráficos e tabelas atualizados para reunião de resultados. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_infografico|Geração de infográfico]]. Mais barata: [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]. Custo-benefício: [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex. Por que difere do caso: Muda Público do resultado para diretoria em reunião de resultados: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Time de operações ou financeiro; Volume típico: Um relatório por mês; Público do resultado: Diretoria em reunião de resultados.
 - **Aula e palestra** (`slides-aula-palestra`): Roteiro, notas do apresentador e exercícios. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[geracao_de_imagem|Geração de imagem]]. Mais barata: [[google_slides|Google Slides]], Marp, Slidev. Custo-benefício: [[notebooklm|NotebookLM]], [[canva|Canva]], Gamma. Qualidade máxima: [[claude|Claude AI]], [[microsoft_powerpoint|Microsoft PowerPoint]], Beautiful.ai. Por que difere do caso: Muda Público do resultado para alunos e plateia de evento: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Professor ou palestrante independente; Volume típico: Uma aula ou palestra por semana; Público do resultado: Alunos e plateia de evento.
-## 🧰 Faixas padrão do caso
+## Faixas padrão do caso
 Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
 - **Mais barata:** [[google_slides|Google Slides]], Marp, Slidev
 - **Custo-benefício:** [[canva|Canva]], Gamma, Beautiful.ai
 - **Qualidade máxima:** [[microsoft_powerpoint|Microsoft PowerPoint]], Pitch, Adobe Express
-## ⚖ Critérios de desempate
+## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
 - **lock-in:** facilidade de trocar de fornecedor depois
 - **Critério padrão deste caso:** custo. Editores gratuitos e de código resolvem a maioria dos decks.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
 - **Macro:** [[escrita_e_documentos_macro|Escrita e documentos (macro)]]

@@ -31,8 +31,8 @@ tags:
   - macro
 ---
 # Dados e analytics
-## 📝 Descrição
+## Descrição
 Ingerir, transformar, analisar e visualizar dados, de ETL a painéis e classificação em volume.
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Hierarquia:** macro > caso de uso > variação (campo `variacoes` de cada caso)

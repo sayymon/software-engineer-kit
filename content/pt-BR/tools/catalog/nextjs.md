@@ -41,7 +41,7 @@ tags:
   - frontend-web
 ---
 # Next.js
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[vercel_inc|Vercel Inc]]
 - **Website:** https://nextjs.org
@@ -50,23 +50,23 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo license.md do repositório lido em 2026-11-27)
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/vercel/next.js
-## 📝 Descrição
+## Descrição
 Framework full-stack sobre React com roteamento, renderização no servidor, cache e data fetching, e ferramentas de build em Rust.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Outra opção na faixa de melhor custo-benefício em [[frameworks_frontend_web|Frameworks de frontend web]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Full-stack sobre React: roteamento por arquivo, renderização no servidor e cache no mesmo framework.
 ### Quando NÃO utilizar
 - Quando o site é puramente estático ou um SPA sem servidor: Astro, [[svelte|Svelte]] ou Vite direto resolvem com menos camadas.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** javascript, typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[svelte|Svelte]]
 - [[react|React]]
 - [[vue|Vue.js]]
@@ -76,10 +76,10 @@ Framework full-stack sobre React com roteamento, renderização no servidor, cac
 - Astro
 - Nuxt
 - SvelteKit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo license.md do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/vercel/next.js
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[vercel_inc|Vercel Inc]]
 - **Categorias:** [[frameworks_frontend_web|Frameworks de frontend web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

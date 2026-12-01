@@ -37,7 +37,11 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway de API dinâmico com plugins para autenticação, limite de taxa e observabilidade."
+    "nota": "Gateway de API dinâmico com plugins para autenticação, limite de taxa e observabilidade.",
+    "padroes": [
+      "api_gateway",
+      "rate_limiting"
+    ]
   },
   {
     "id": "linkerd",
@@ -76,7 +80,11 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Service mesh leve para Kubernetes com mTLS automático e métricas por rota."
+    "nota": "Service mesh leve para Kubernetes com mTLS automático e métricas por rota.",
+    "padroes": [
+      "service_mesh",
+      "sidecar"
+    ]
   },
   {
     "id": "tyk",
@@ -115,7 +123,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway de API open source com portal de desenvolvedores e GraphQL."
+    "nota": "Gateway de API open source com portal de desenvolvedores e GraphQL.",
+    "padroes": [
+      "api_gateway"
+    ]
   },
   {
     "id": "conductor",
@@ -159,7 +170,10 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Orquestrador de workflows originado na Netflix, usado para sagas e processos de longa duração."
+    "nota": "Orquestrador de workflows originado na Netflix, usado para sagas e processos de longa duração.",
+    "padroes": [
+      "saga_orquestrada"
+    ]
   },
   {
     "id": "camunda",
@@ -196,7 +210,12 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Plataforma de orquestração de processos com BPMN para sagas e fluxos de negócio."
+    "nota": "Plataforma de orquestração de processos com BPMN para sagas e fluxos de negócio.",
+    "padroes": [
+      "human_in_the_loop",
+      "saga_orquestrada",
+      "state"
+    ]
   },
   {
     "id": "axon-framework",
@@ -236,7 +255,12 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Framework JVM para CQRS, Event Sourcing e sagas orientadas a eventos."
+    "nota": "Framework JVM para CQRS, Event Sourcing e sagas orientadas a eventos.",
+    "padroes": [
+      "cqrs",
+      "event_sourcing",
+      "saga_orquestrada"
+    ]
   },
   {
     "id": "aws-step-functions",
@@ -272,7 +296,11 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Orquestrador serverless de máquinas de estado que coordena serviços AWS e sagas."
+    "nota": "Orquestrador serverless de máquinas de estado que coordena serviços AWS e sagas.",
+    "padroes": [
+      "saga_orquestrada",
+      "state"
+    ]
   },
   {
     "id": "azure-durable-functions",
@@ -311,7 +339,10 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Orquestração com estado sobre Azure Functions, em código, para sagas e fan-out."
+    "nota": "Orquestração com estado sobre Azure Functions, em código, para sagas e fan-out.",
+    "padroes": [
+      "saga_orquestrada"
+    ]
   },
   {
     "id": "google-cloud-workflows",
@@ -386,7 +417,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Validadores de entrada e saída de LLM com saída estruturada e hub de checagens."
+    "nota": "Validadores de entrada e saída de LLM com saída estruturada e hub de checagens.",
+    "padroes": [
+      "guardrails_llm"
+    ]
   },
   {
     "id": "nemo-guardrails",
@@ -424,7 +458,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Toolkit open source para trilhos programáveis em conversas com LLM."
+    "nota": "Toolkit open source para trilhos programáveis em conversas com LLM.",
+    "padroes": [
+      "guardrails_llm"
+    ]
   },
   {
     "id": "llm-guard",
@@ -463,7 +500,10 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Scanners de prompt e resposta para PII, injeção de prompt e toxicidade."
+    "nota": "Scanners de prompt e resposta para PII, injeção de prompt e toxicidade.",
+    "padroes": [
+      "guardrails_llm"
+    ]
   },
   {
     "id": "llama-guard",
@@ -499,7 +539,10 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Modelo de moderação de entrada e saída da família PurpleLlama."
+    "nota": "Modelo de moderação de entrada e saída da família PurpleLlama.",
+    "padroes": [
+      "guardrails_llm"
+    ]
   },
   {
     "id": "openai-moderation",
@@ -606,7 +649,10 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "API de proteção em tempo de execução contra injeção de prompt e vazamento."
+    "nota": "API de proteção em tempo de execução contra injeção de prompt e vazamento.",
+    "padroes": [
+      "guardrails_llm"
+    ]
   },
   {
     "id": "azure-ai-content-safety",
@@ -681,7 +727,11 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Event store e banco de documentos sobre PostgreSQL para .NET."
+    "nota": "Event store e banco de documentos sobre PostgreSQL para .NET.",
+    "padroes": [
+      "cqrs",
+      "event_sourcing"
+    ]
   },
   {
     "id": "kafka-connect",
@@ -722,7 +772,11 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Framework de conectores do Apache Kafka para mover dados de e para sistemas externos."
+    "nota": "Framework de conectores do Apache Kafka para mover dados de e para sistemas externos.",
+    "padroes": [
+      "change_data_capture",
+      "transactional_outbox"
+    ]
   },
   {
     "id": "kurrent-eventstoredb",
@@ -765,7 +819,11 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Banco de dados de eventos para Event Sourcing, antes chamado EventStoreDB."
+    "nota": "Banco de dados de eventos para Event Sourcing, antes chamado EventStoreDB.",
+    "padroes": [
+      "cqrs",
+      "event_sourcing"
+    ]
   },
   {
     "id": "airbyte",
@@ -806,7 +864,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Plataforma de integração de dados com conectores e replicação incremental."
+    "nota": "Plataforma de integração de dados com conectores e replicação incremental.",
+    "padroes": [
+      "change_data_capture"
+    ]
   },
   {
     "id": "axon-server",
@@ -846,7 +907,10 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Event store e roteador de mensagens do ecossistema Axon."
+    "nota": "Event store e roteador de mensagens do ecossistema Axon.",
+    "padroes": [
+      "event_sourcing"
+    ]
   },
   {
     "id": "aws-dms",
@@ -882,7 +946,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Serviço gerenciado de migração e replicação contínua (CDC) entre bancos."
+    "nota": "Serviço gerenciado de migração e replicação contínua (CDC) entre bancos.",
+    "padroes": [
+      "change_data_capture"
+    ]
   },
   {
     "id": "striim",
@@ -918,7 +985,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Plataforma de streaming e CDC em tempo real para pipelines de dados."
+    "nota": "Plataforma de streaming e CDC em tempo real para pipelines de dados.",
+    "padroes": [
+      "change_data_capture"
+    ]
   },
   {
     "id": "apache-pulsar",
@@ -961,7 +1031,13 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Plataforma de mensageria e streaming com multi-tenancy e geo-replicação."
+    "nota": "Plataforma de mensageria e streaming com multi-tenancy e geo-replicação.",
+    "padroes": [
+      "arquitetura_orientada_a_eventos",
+      "backpressure",
+      "dead_letter_queue",
+      "publish_subscribe"
+    ]
   },
   {
     "id": "amazon-sns",
@@ -997,7 +1073,14 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Pub/Sub gerenciado da AWS para fan-out de mensagens a filas, funções e HTTP."
+    "nota": "Pub/Sub gerenciado da AWS para fan-out de mensagens a filas, funções e HTTP.",
+    "padroes": [
+      "arquitetura_orientada_a_eventos",
+      "dead_letter_queue",
+      "event_carried_state_transfer",
+      "publish_subscribe",
+      "saga_coreografada"
+    ]
   },
   {
     "id": "amazon-eventbridge",
@@ -1033,7 +1116,13 @@
     "segmentos": [
       "software-saas"
     ],
-    "nota": "Barramento de eventos serverless com regras de roteamento e integrações SaaS."
+    "nota": "Barramento de eventos serverless com regras de roteamento e integrações SaaS.",
+    "padroes": [
+      "arquitetura_orientada_a_eventos",
+      "event_carried_state_transfer",
+      "publish_subscribe",
+      "saga_coreografada"
+    ]
   },
   {
     "id": "memcached",
@@ -1073,7 +1162,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Cache em memória distribuído e simples, usado em cache-aside."
+    "nota": "Cache em memória distribuído e simples, usado em cache-aside.",
+    "padroes": [
+      "cache_aside"
+    ]
   },
   {
     "id": "etcd",
@@ -1113,7 +1205,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Armazenamento chave-valor consistente com locks e eleição de líder (base do Kubernetes)."
+    "nota": "Armazenamento chave-valor consistente com locks e eleição de líder (base do Kubernetes).",
+    "padroes": [
+      "leader_election"
+    ]
   },
   {
     "id": "apache-zookeeper",
@@ -1153,7 +1248,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Serviço de coordenação distribuída para locks, configuração e eleição de líder."
+    "nota": "Serviço de coordenação distribuída para locks, configuração e eleição de líder.",
+    "padroes": [
+      "leader_election"
+    ]
   },
   {
     "id": "vitess",
@@ -1194,7 +1292,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Camada de sharding horizontal para MySQL em larga escala."
+    "nota": "Camada de sharding horizontal para MySQL em larga escala.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "citus",
@@ -1234,7 +1335,10 @@
     "segmentos": [
       "dados-analytics"
     ],
-    "nota": "Extensão do PostgreSQL para sharding e consultas distribuídas."
+    "nota": "Extensão do PostgreSQL para sharding e consultas distribuídas.",
+    "padroes": [
+      "sharding"
+    ]
   },
   {
     "id": "resilience4j",
@@ -1274,7 +1378,15 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Biblioteca JVM de circuit breaker, retry, bulkhead, rate limiter e time limiter."
+    "nota": "Biblioteca JVM de circuit breaker, retry, bulkhead, rate limiter e time limiter.",
+    "padroes": [
+      "bulkhead",
+      "circuit_breaker",
+      "decorator",
+      "rate_limiting",
+      "retry_backoff_exponencial",
+      "timeout"
+    ]
   },
   {
     "id": "polly",
@@ -1313,7 +1425,13 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Biblioteca .NET de resiliência: retry, circuit breaker, timeout, bulkhead e hedging."
+    "nota": "Biblioteca .NET de resiliência: retry, circuit breaker, timeout, bulkhead e hedging.",
+    "padroes": [
+      "bulkhead",
+      "circuit_breaker",
+      "retry_backoff_exponencial",
+      "timeout"
+    ]
   },
   {
     "id": "archunit",
@@ -1352,7 +1470,13 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Testa regras de arquitetura (camadas, ciclos, dependências) como testes unitários em Java."
+    "nota": "Testa regras de arquitetura (camadas, ciclos, dependências) como testes unitários em Java.",
+    "padroes": [
+      "arquitetura_hexagonal",
+      "clean_architecture",
+      "monolito_modular",
+      "visitor"
+    ]
   },
   {
     "id": "spring-modulith",
@@ -1392,7 +1516,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Estrutura e verifica módulos de um monolito modular Spring Boot."
+    "nota": "Estrutura e verifica módulos de um monolito modular Spring Boot.",
+    "padroes": [
+      "monolito_modular"
+    ]
   },
   {
     "id": "instructor",
@@ -1432,7 +1559,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Extrai saída estruturada validada de LLMs com Pydantic ou Zod."
+    "nota": "Extrai saída estruturada validada de LLMs com Pydantic ou Zod.",
+    "padroes": [
+      "structured_output"
+    ]
   },
   {
     "id": "gptcache",
@@ -1471,7 +1601,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Cache semântico para respostas de LLM baseado em embeddings."
+    "nota": "Cache semântico para respostas de LLM baseado em embeddings.",
+    "padroes": [
+      "semantic_caching"
+    ]
   },
   {
     "id": "microsoft-graphrag",
@@ -1510,6 +1643,9 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Pipeline de RAG com grafo de conhecimento e resumos de comunidades."
+    "nota": "Pipeline de RAG com grafo de conhecimento e resumos de comunidades.",
+    "padroes": [
+      "graphrag"
+    ]
   }
 ]

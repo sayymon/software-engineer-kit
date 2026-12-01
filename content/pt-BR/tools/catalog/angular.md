@@ -9,6 +9,13 @@ aliases:
   - Angular
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
+padroes:
+  - "[[abstract_factory|Abstract Factory]]"
+  - "[[bridge|Bridge]]"
+  - "[[composite|Composite]]"
+  - "[[decorator|Decorator]]"
+  - "[[mediator|Mediator]]"
+  - "[[observer|Observer]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -39,7 +46,7 @@ tags:
   - frontend-web
 ---
 # Angular
-## 📋 Informações Básicas
+## Informações Básicas
 - **Tipos:** FRAMEWORK
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://angular.dev
@@ -48,21 +55,21 @@ tags:
 - **Preço (USD):** Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/angular/angular
-## 📝 Descrição
+## Descrição
 Framework completo com injeção de dependência e tooling oficial.
-## ⏰ Quando Utilizar
+## Quando Utilizar
 - Referência da faixa qualidade máxima em [[frameworks_frontend_web|Frameworks de frontend web]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
-## 🖥 Compatibilidade e Plataformas
+## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** typescript
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
-## 🔒 Restrições e Especificações
+## Restrições e Especificações
 - sem restrições relevantes registradas
-## 🆚 Alternativas
+## Alternativas
 - [[svelte|Svelte]]
 - SolidJS
 - Astro
@@ -71,10 +78,10 @@ Framework completo com injeção de dependência e tooling oficial.
 - Next.js
 - Nuxt
 - SvelteKit
-## 💰 Custo e Contratação
+## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/angular/angular
-## 🔗 Relacionamentos
+## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Categorias:** [[frameworks_frontend_web|Frameworks de frontend web]]
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
