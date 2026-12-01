@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[carro|Carro conectado]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -38,6 +39,21 @@ tags:
   - carro
 destaques:
   - categoria: carro
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-diagnostico
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-navegacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-projecao-celular
     nivel: qualidade-maxima
     criterio: não verificado
 ---

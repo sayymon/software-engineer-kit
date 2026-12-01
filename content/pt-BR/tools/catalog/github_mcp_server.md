@@ -11,7 +11,9 @@ categorias:
   - "[[mcp_codigo_repositorio|MCP de código e repositório]]"
   - "[[mcp_integracoes|MCP e integrações]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_processos|Automação de processos]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -47,6 +49,14 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: mcp_integracoes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    variacao: proc-agente-tarefas-repetitivas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-ferramentas-mcp
     nivel: qualidade-maxima
     criterio: não verificado
 ---

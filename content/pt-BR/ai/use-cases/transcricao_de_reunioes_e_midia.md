@@ -11,12 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[inferencia_local|Inferência local]]"
-ferramentasRecomendadas:
-  - "[[whisper|Whisper]]"
-  - "[[notebooklm|NotebookLM]]"
-modelosRecomendados:
-  - "[[whisper_large_v3|Whisper Large v3]]"
-  - "[[gpt_transcribe|GPT-Transcribe]]"
 criteriosDesempate:
   - privacidade-de-dados
   - custo

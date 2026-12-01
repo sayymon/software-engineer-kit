@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +41,13 @@ tags:
   - nuvem-publica-generalista
 destaques:
   - categoria: nuvem_publica_generalista
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-nuvem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_hospitais_media_empresa
     nivel: custo-beneficio
     criterio: não verificado
 ---

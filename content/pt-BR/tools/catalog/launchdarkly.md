@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -36,6 +37,10 @@ tags:
   - feature-flags-experimentacao
 destaques:
   - categoria: feature_flags_experimentacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-feature-flags
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -6,8 +6,6 @@ aliases: []
 descricao: Automatizar processos, integrar APIs e webhooks e delegar tarefas a robôs de navegador e de computador.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

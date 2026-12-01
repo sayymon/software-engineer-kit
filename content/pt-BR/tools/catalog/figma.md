@@ -16,6 +16,12 @@ funcionalidades: []
 casosDeUso:
   - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
+  - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -50,6 +56,45 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: visualizacao_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agencia_e_freelancer_pequena_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-pitch
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-handoff-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: storyboard
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-colaborativo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: infografico-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: kit-redes-sociais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
     nivel: qualidade-maxima
     criterio: não verificado
 ---

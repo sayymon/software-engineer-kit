@@ -11,7 +11,12 @@ aliases:
 categorias:
   - "[[busca_analitico|Busca e analítico]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
+  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +42,26 @@ tags:
   - busca-analitico
 destaques:
   - categoria: busca_analitico
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: busca_semantica_em_acervos
+    variacao: busca-catalogo-produtos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketplace_e_plataformas_grande_empresa
+    variacao: marketplace-busca-escala
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-busca-recomendacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: varejo_de_grande_escala_grande_empresa
+    variacao: varejo-grande-busca-cdn
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: varejo_omnichannel_media_empresa
+    variacao: omni-busca-pagamento
     nivel: qualidade-maxima
     criterio: não verificado
 ---

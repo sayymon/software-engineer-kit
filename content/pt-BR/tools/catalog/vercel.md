@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +46,18 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: paas_aplicacoes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-ambientes-efemeros
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-deploy-rapido
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: startup_saas_inicial_pequena_empresa
+    variacao: saas-deploy-auth-pagamento
     nivel: qualidade-maxima
     criterio: não verificado
 ---

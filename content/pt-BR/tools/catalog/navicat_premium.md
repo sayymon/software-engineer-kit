@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[migracao_administracao_banco|Migração e administração de banco]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +40,10 @@ tags:
   - migracao-administracao-banco
 destaques:
   - categoria: migracao_administracao_banco
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-banco-schema
     nivel: qualidade-maxima
     criterio: não verificado
 ---

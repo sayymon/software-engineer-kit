@@ -29,6 +29,8 @@ casosDeUso:
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
   - "[[carro_e_mobilidade|Carro e mobilidade]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -88,6 +90,42 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: windows_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-seguranca-monitoramento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: casa_e_familia_pessoa_fisica
+    variacao: familia-arquivo-fotos-senhas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-cofre-aplicacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-rotacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-utilitarios-seguranca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+    variacao: priv-navegador-celular
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-dados-abertos
     nivel: custo-beneficio
     criterio: não verificado
 ---

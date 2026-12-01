@@ -41,6 +41,7 @@ casosDeUso:
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[observabilidade_em_producao|Observabilidade em produção]]"
 benchmarks:
   - "[[jevbench|JevBench]]"
   - "[[video_mme|Video-MME]]"

@@ -15,6 +15,9 @@ casosDeUso:
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[logistica_media_empresa|Logística (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -43,6 +46,20 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: mensageria_streaming
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-mensageria
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-streaming-eventos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logistica_media_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: telecom_grande_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

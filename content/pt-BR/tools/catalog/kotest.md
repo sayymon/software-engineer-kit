@@ -12,7 +12,8 @@ website: https://kotest.io
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -43,6 +44,14 @@ tags:
   - testes-por-linguagem
 destaques:
   - categoria: frameworks_testes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-integracao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-unitario
     nivel: qualidade-maxima
     criterio: não verificado
 ---

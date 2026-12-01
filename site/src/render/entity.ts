@@ -39,7 +39,7 @@ export const SPEC: Record<string, Spec> = {
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'] },
   'caso-de-uso': {
     facts: ['nivel', 'eixo', 'macro', 'nicho', 'criterioPadrao', 'criteriosDesempate', 'porte', 'segmentos'],
-    rels: ['funcionalidadesNecessarias', 'categorias', 'ferramentasRecomendadas', 'modelosRecomendados'],
+    rels: ['funcionalidadesNecessarias', 'categorias'],
   },
   empresa: { facts: ['setor', 'website', 'sede'], rels: ['ferramentas', 'modelos'] },
   modelo: {
@@ -331,17 +331,17 @@ const NIVEL_DO_DESTAQUE: Array<[Destaque['nivel'], string]> = [
   ['qualidade-maxima', 'qualidadeMaxima'],
 ];
 
-/** Highlights that tools, models and table rows declare about the category (spec revisao-editorial-agnostica, D8). */
-function destaquesDaCategoria(ctx: Ctx, page: Page): string {
+/** Highlights that tools, models and table rows declare, filtered by target (spec revisao-editorial-agnostica, D8). */
+function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo: string, lista: string) => string): string {
   const itens: Array<{ nivel: Destaque['nivel']; nome: string; html: string; criterio: string }> = [];
   for (const p of ctx.index.pages) {
     if (p.entity.tipo !== 'ferramenta' && p.entity.tipo !== 'modelo') continue;
     const lista = p.entity.data.destaques;
     if (!Array.isArray(lista)) continue;
-    for (const d of lista as Destaque[]) if (d.categoria === page.id) itens.push({ nivel: d.nivel, nome: p.nome, html: anchor(ctx, p), criterio: d.criterio });
+    for (const d of lista as Destaque[]) if (filtro(d)) itens.push({ nivel: d.nivel, nome: p.nome, html: anchor(ctx, p), criterio: d.criterio });
   }
   for (const r of ctx.rowById.values()) {
-    for (const d of r.destaques ?? []) if (d.categoria === page.id) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
+    for (const d of r.destaques ?? []) if (filtro(d)) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
   }
   return NIVEL_DO_DESTAQUE.map(([nivel, chave]) => {
     const lis = itens
@@ -351,13 +351,16 @@ function destaquesDaCategoria(ctx: Ctx, page: Page): string {
         const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? ctx.t('unverified') : i.criterio;
         return `<li>${i.html} <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(criterio)})</span></li>`;
       });
-    return section(label(ctx, chave), lis.length ? `<ul class="links">${lis.join('')}</ul>` : '', 'rel');
+    return lis.length ? bloco(label(ctx, chave), `<ul class="links">${lis.join('')}</ul>`) : '';
   }).join('');
 }
 
+const blocoDeSecao = (titulo: string, lista: string) => section(titulo, lista, 'rel');
+const blocoDeVariacao = (titulo: string, lista: string) => `<h4>${esc(titulo)}</h4>${lista}`;
+
 function categoria(ctx: Ctx, page: Page): string {
   const d = page.entity.data;
-  const tiers = section(label(ctx, 'maisBarata'), linkList(ctx, d.maisBarata), 'rel') + destaquesDaCategoria(ctx, page);
+  const tiers = section(label(ctx, 'maisBarata'), linkList(ctx, d.maisBarata), 'rel') + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const names = [page.nome, ...(Array.isArray(d.aliases) ? (d.aliases as string[]) : [])];
   const rows = rowsTable(ctx, names);
   return facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '');
@@ -371,14 +374,16 @@ function casoDeUso(ctx: Ctx, page: Page): string {
     .map(
       (x) =>
         `<article class="variant"><h3>${esc(x.nome)}</h3>${x.descricao ? `<p>${inline(ctx, String(x.descricao))}</p>` : ''}` +
-        ['maisBarata', 'custoBeneficio', 'qualidadeMaxima'].map((k) => (Array.isArray(x[k]) && (x[k] as unknown[]).length ? `<h4>${esc(label(ctx, k))}</h4>${linkList(ctx, x[k])}` : '')).join('') +
+        (Array.isArray(x.maisBarata) && (x.maisBarata as unknown[]).length ? `<h4>${esc(label(ctx, 'maisBarata'))}</h4>${linkList(ctx, x.maisBarata)}` : '') +
+        destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao) +
         `</article>`,
     )
     .join('');
   return (
     facts(ctx, d, SPEC['caso-de-uso'].facts) +
     relations(ctx, d, SPEC['caso-de-uso'].rels) +
-    ['maisBarata', 'custoBeneficio', 'qualidadeMaxima'].map((k) => section(label(ctx, k), linkList(ctx, faixas[k]), 'rel')).join('') +
+    section(label(ctx, 'maisBarata'), linkList(ctx, faixas.maisBarata), 'rel') +
+    destaquesDe(ctx, (d) => d.casoDeUso === page.id && !d.variacao, blocoDeSecao) +
     section(label(ctx, 'variacoes'), v)
   );
 }

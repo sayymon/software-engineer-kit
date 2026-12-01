@@ -13,7 +13,12 @@ categorias:
 estruturasDeDados:
   - "[[trie|Trie]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
+  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

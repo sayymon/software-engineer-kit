@@ -31,7 +31,8 @@ padroes:
   - "[[template_method|Template Method]]"
   - "[[visitor|Visitor]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -67,6 +68,9 @@ destaques:
     criterio: não verificado
   - categoria: frameworks_backend
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: startup_saas_inicial_pequena_empresa
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Spring Boot

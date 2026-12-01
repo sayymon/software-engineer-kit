@@ -10,7 +10,10 @@ aliases:
 categorias:
   - "[[automacao_marketing|Automação de marketing]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
+  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
   - open-source

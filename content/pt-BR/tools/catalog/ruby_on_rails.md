@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -42,6 +43,9 @@ tags:
   - backend-ruby
 destaques:
   - categoria: frameworks_backend
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: startup_saas_inicial_pequena_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -17,6 +17,8 @@ casosDeUso:
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
   - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -50,6 +52,29 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-ambiente-isolado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-servidor-proprio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-monolito-servicos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-containers
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-integracao
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -41,6 +41,7 @@ casosDeUso:
   - "[[analise_de_sentimento|Análise de sentimento]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[automacao_de_processos|Automação de processos]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 benchmarks:
   - "[[jevbench|JevBench]]"
   - "[[when2call|When2Call]]"

@@ -61,6 +61,18 @@ destaques:
   - categoria: registro_gateway_mcp
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    variacao: proc-agente-tarefas-repetitivas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-ferramentas-mcp
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-gateway-seguranca
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Composio
 

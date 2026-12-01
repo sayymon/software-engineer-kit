@@ -13,6 +13,11 @@ funcionalidades: []
 casosDeUso:
   - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
   - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
   - open-source

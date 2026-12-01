@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[inferencia_local|Inferência local]]"
-ferramentasRecomendadas:
-  - "[[ollama|Ollama]]"
-  - "[[hugging_face|Hugging Face]]"
-modelosRecomendados:
-  - "[[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]]"
-  - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
-  - "[[qwen3_8_flash|Qwen3.8-Flash]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

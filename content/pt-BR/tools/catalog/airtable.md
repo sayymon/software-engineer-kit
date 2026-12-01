@@ -17,6 +17,8 @@ casosDeUso:
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -50,6 +52,40 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: planilhas_analise_dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-exploracao-linguagem-natural
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-formularios-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-relatorio-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-conciliacao-planilha
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_pessoais_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_pessoais_pessoa_fisica
+    variacao: fin-pessoais-banco-no-code
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-conciliacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-banco-no-code
     nivel: custo-beneficio
     criterio: não verificado
 ---

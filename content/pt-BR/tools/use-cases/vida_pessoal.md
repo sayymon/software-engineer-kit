@@ -6,8 +6,6 @@ aliases: []
 descricao: "Cenários de pessoa física: finanças, estudos, saúde, casa, viagem e privacidade."
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

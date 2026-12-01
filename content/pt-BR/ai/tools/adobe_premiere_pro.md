@@ -13,6 +13,13 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
+  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[narracao_de_voz|Narração de voz]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -40,6 +47,56 @@ tags:
   - edicao-video
 destaques:
   - categoria: edicao_video
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-gravacao-edicao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    variacao: limpeza-ruido
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    variacao: masterizacao-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+    variacao: infoproduto-producao-aulas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_midia_media_empresa
+    variacao: marketing-producao-criativa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    variacao: narracao-video-explicativo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-videocast
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-instagram-reels
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-linkedin
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-tiktok
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-youtube
     nivel: qualidade-maxima
     criterio: não verificado
 ---

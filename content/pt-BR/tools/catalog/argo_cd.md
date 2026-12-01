@@ -14,6 +14,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -46,6 +47,12 @@ destaques:
     criterio: não verificado
   - categoria: ci_cd_deploy
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: software_b2b_media_empresa
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Argo CD

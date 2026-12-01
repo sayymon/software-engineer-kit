@@ -16,13 +16,6 @@ categorias:
   - "[[ui_componentes_web|UI e componentes web]]"
   - "[[paas_aplicacoes|PaaS de aplicações]]"
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
-ferramentasRecomendadas:
-  - "[[v0|v0]]"
-  - "[[react|React]]"
-  - "[[tailwind_css|Tailwind CSS]]"
-  - "[[render|Render]]"
-  - "[[firebase|Firebase]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

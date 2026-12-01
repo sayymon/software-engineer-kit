@@ -12,12 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[web_scraping|Ferramentas de web scraping]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
-ferramentasRecomendadas:
-  - "[[firecrawl|Firecrawl]]"
-  - "[[perplexity|Perplexity]]"
-modelosRecomendados:
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[deepseek_v4_1_flash|DeepSeek V4.1 Flash]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

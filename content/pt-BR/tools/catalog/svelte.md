@@ -15,7 +15,8 @@ padroes:
   - "[[observer|Observer]]"
   - "[[prototype|Prototype]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source

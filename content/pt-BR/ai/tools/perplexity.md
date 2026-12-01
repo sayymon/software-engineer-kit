@@ -34,6 +34,18 @@ casosDeUso:
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
   - "[[blog_e_newsletter|Blog e newsletter]]"
   - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[construcao_de_agentes|Construção de agentes]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - free
@@ -85,6 +97,134 @@ destaques:
     criterio: não verificado
   - categoria: pesquisa_busca
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-pesquisa-autonoma
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-contrato-pdf
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-assistente-pessoal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-captura-web
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: pesquisa-de-pauta
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: reaproveitamento-formatos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-assistente-voz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-projecao-celular
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-celular-voz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-trabalho-escritorio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: construcao_de_agentes
+    variacao: agente-pesquisa-analise
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-tutor-socratico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: mapa-mental
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-academica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-tecnica-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-divulgacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_rag
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-planejamento-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: copy-anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    variacao: resumo-pdf-longo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    variacao: saude-rotina-atalhos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-prospeccao-ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-assistente-voz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-oculos-camera
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Perplexity

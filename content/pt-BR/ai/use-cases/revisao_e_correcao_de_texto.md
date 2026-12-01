@@ -13,13 +13,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[escrita_documentos|Escrita e documentos]]"
   - "[[traducao_idiomas|Tradução e idiomas]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[deepl|DeepL]]"
-  - "[[claude|Claude AI]]"
-  - "[[chatgpt|ChatGPT]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

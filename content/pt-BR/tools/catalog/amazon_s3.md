@@ -47,6 +47,10 @@ destaques:
   - categoria: objetos_cdn
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    variacao: agro-imagens-erp
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Amazon S3 (ferramenta)
 ## Informações Básicas

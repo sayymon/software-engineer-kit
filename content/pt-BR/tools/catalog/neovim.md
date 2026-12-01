@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - open-source

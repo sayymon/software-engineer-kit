@@ -24,6 +24,9 @@ casosDeUso:
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
   - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[criacao_de_imagens|Criação de imagens]]"
+  - "[[producao_de_video|Produção de vídeo]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -62,6 +65,90 @@ destaques:
     nivel: custo-beneficio
     criterio: não verificado
   - categoria: infograficos_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-aula-palestra
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    variacao: criador-imagem-design
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    variacao: imagem-marketing-social
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    variacao: imagem-produto-ecommerce
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-materiais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: remocao-fundo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: posts-carrossel
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: arte-final-pintura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: storyboard
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: kit-redes-sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: logo-refino-vetorial
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: manual-de-marca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: mockups-aplicacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-catalogo-ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-apresentacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-linkedin
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-tiktok
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -44,6 +44,10 @@ destaques:
   - categoria: frameworks_analise_dados
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-dataframes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Polars
 ## Informações Básicas

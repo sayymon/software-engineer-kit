@@ -15,6 +15,8 @@ casosDeUso:
   - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
   - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[industria_media_empresa|Indústria (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,6 +43,22 @@ tags:
   - erp
 destaques:
   - categoria: erp
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: comercio_local_pequena_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: industria_e_supply_chain_grande_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: industria_media_empresa
+    variacao: industria-erp-indicadores
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: restaurante_e_delivery_pequena_empresa
     nivel: custo-beneficio
     criterio: não verificado
 ---

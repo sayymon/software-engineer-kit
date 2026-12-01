@@ -16,6 +16,10 @@ casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[observabilidade_em_producao|Observabilidade em produção]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,6 +45,33 @@ tags:
   - observabilidade-apm
 destaques:
   - categoria: observabilidade_apm
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-erros-em-producao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: observabilidade_em_producao
+    variacao: obs-apm-infra
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-deteccao-alertas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: software_b2b_media_empresa
+    variacao: b2b-operacao-cobranca
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: telecom_grande_empresa
+    variacao: telecom-operacao-suporte
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-carga
     nivel: qualidade-maxima
     criterio: não verificado
 ---

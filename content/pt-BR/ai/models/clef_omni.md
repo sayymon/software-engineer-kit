@@ -53,6 +53,12 @@ destaques:
   - categoria: modelo_decisao
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Clef-omni
 ## Informações Básicas

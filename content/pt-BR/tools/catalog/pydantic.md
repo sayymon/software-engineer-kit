@@ -14,7 +14,8 @@ padroes:
   - "[[interpreter|Interpreter]]"
   - "[[structured_output|Structured Output]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -49,6 +50,10 @@ destaques:
     criterio: não verificado
   - categoria: validacao_schemas
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-qualidade-dados
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Pydantic

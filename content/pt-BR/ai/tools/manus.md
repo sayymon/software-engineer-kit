@@ -14,6 +14,7 @@ funcionalidades: []
 casosDeUso:
   - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,6 +42,17 @@ tags:
   - agentes-computador-navegador
 destaques:
   - categoria: agentes_computador_navegador
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    variacao: longa-duracao-computador
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-agente-navegador
     nivel: custo-beneficio
     criterio: não verificado
 ---

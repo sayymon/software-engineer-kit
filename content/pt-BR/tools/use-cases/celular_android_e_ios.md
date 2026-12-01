@@ -16,13 +16,6 @@ categorias:
   - "[[ios_utilitarios|iOS utilitários]]"
   - "[[android_dev_produtividade|Android para dev e produtividade]]"
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
-ferramentasRecomendadas:
-  - "[[chatgpt|ChatGPT]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[claude|Claude AI]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

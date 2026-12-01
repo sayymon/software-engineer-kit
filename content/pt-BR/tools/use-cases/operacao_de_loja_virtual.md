@@ -16,13 +16,6 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[busca_analitico|Busca e analítico]]"
-ferramentasRecomendadas:
-  - "[[shopify|Shopify]]"
-  - "[[canva|Canva]]"
-  - "[[stripe|Stripe]]"
-  - "[[n8n|n8n]]"
-  - "[[algolia|Algolia]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

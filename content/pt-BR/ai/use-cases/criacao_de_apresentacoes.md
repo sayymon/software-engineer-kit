@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[apresentacoes_slides|Apresentações e slides]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
-ferramentasRecomendadas:
-  - "[[canva|Canva]]"
-  - "[[microsoft_excel|Microsoft Excel]]"
-  - "[[airtable|Airtable]]"
-  - "[[microsoft_powerpoint|Microsoft PowerPoint]]"
-  - "[[chatgpt|ChatGPT]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

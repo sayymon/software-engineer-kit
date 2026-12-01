@@ -50,6 +50,13 @@ destaques:
   - categoria: filas_jobs_background
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-webhooks-recebimento
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Inngest
 ## Informações Básicas

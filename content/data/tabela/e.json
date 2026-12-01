@@ -2786,7 +2786,18 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Plataforma de análise de componentes e SBOM contínua."
+    "nota": "Plataforma de análise de componentes e SBOM contínua.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-dependencias-sbom",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "detect-secrets",
@@ -2826,7 +2837,10 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Detecção de segredos com baseline auditável para hooks de commit."
+    "nota": "Detecção de segredos com baseline auditável para hooks de commit.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ]
   },
   {
     "id": "sops",
@@ -2865,7 +2879,18 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Criptografa valores em arquivos YAML, JSON e ENV versionáveis."
+    "nota": "Criptografa valores em arquivos YAML, JSON e ENV versionáveis.",
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-cofre-aplicacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sealed-secrets",
@@ -2941,7 +2966,18 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Sincroniza segredos de cofres externos para Kubernetes."
+    "nota": "Sincroniza segredos de cofres externos para Kubernetes.",
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-rotacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "falco",
@@ -4451,7 +4487,18 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Cria imagens de máquina reproduzíveis."
+    "nota": "Cria imagens de máquina reproduzíveis.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-configuracao-servidores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vagrant",
@@ -4568,7 +4615,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gestão de configuração com receitas em Ruby."
+    "nota": "Gestão de configuração com receitas em Ruby.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ]
   },
   {
     "id": "puppet",
@@ -4607,7 +4657,18 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gestão de configuração declarativa."
+    "nota": "Gestão de configuração declarativa.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-configuracao-servidores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "salt",
@@ -4646,7 +4707,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Automação e gestão de configuração em escala."
+    "nota": "Automação e gestão de configuração em escala.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ]
   },
   {
     "id": "atlantis",
@@ -4724,7 +4788,18 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Infraestrutura e aplicação serverless definidas em TypeScript."
+    "nota": "Infraestrutura e aplicação serverless definidas em TypeScript.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-linguagem-geral",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "serverless-framework",
@@ -10749,7 +10824,24 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Estação de trabalho de áudio digital leve e extensível."
+    "nota": "Estação de trabalho de áudio digital leve e extensível.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "efeitos-sonoros",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "producao-daw",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pro-tools",
@@ -10787,7 +10879,30 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Estação de áudio digital padrão em estúdios profissionais."
+    "nota": "Estação de áudio digital padrão em estúdios profissionais.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora",
+      "producao_de_podcast"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "efeitos-sonoros",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "producao-daw",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_podcast",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "fl-studio",
@@ -10824,7 +10939,18 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Estação de áudio digital popular para produção musical."
+    "nota": "Estação de áudio digital popular para produção musical.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "producao-daw",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ardour",
@@ -10863,7 +10989,10 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Estação de áudio digital open source para gravação e mixagem."
+    "nota": "Estação de áudio digital open source para gravação e mixagem.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ]
   },
   {
     "id": "freesound",
@@ -10898,7 +11027,10 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Banco colaborativo de sons e efeitos com licenças Creative Commons."
+    "nota": "Banco colaborativo de sons e efeitos com licenças Creative Commons.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ]
   },
   {
     "id": "kits-ai",
@@ -10935,7 +11067,18 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Conversão e clonagem de voz cantada autorizada."
+    "nota": "Conversão e clonagem de voz cantada autorizada.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "voz-cantada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "synthesizer-v",
@@ -10973,7 +11116,18 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Sintetizador de voz cantada com bancos de vozes."
+    "nota": "Sintetizador de voz cantada com bancos de vozes.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "voz-cantada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vocaloid",
@@ -11010,7 +11164,18 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Software de voz cantada sintética com bancos de vozes."
+    "nota": "Software de voz cantada sintética com bancos de vozes.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "musica_e_trilha_sonora",
+        "variacao": "voz-cantada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rvc-webui",
@@ -11050,7 +11215,10 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Conversão de voz baseada em recuperação, com interface web."
+    "nota": "Conversão de voz baseada em recuperação, com interface web.",
+    "casosDeUso": [
+      "musica_e_trilha_sonora"
+    ]
   },
   {
     "id": "rootly",
@@ -11087,7 +11255,18 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gestão de incidentes dentro do Slack, com runbooks e retrospectivas."
+    "nota": "Gestão de incidentes dentro do Slack, com runbooks e retrospectivas.",
+    "casosDeUso": [
+      "resposta_a_incidentes"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-comunicacao-status",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "firehydrant",

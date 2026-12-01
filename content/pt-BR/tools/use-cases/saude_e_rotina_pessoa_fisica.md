@@ -11,12 +11,6 @@ categorias:
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
   - "[[android_dev_produtividade|Android para dev e produtividade]]"
   - "[[apps_ia_celular|Apps de IA no celular]]"
-ferramentasRecomendadas:
-  - "[[gadgetbridge|Gadgetbridge]]"
-  - "[[wear_os|Wear OS]]"
-  - "[[apple_watch|Apple Watch]]"
-  - "[[atalhos_shortcuts|Atalhos (Shortcuts)]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -25,6 +25,9 @@ casosDeUso:
   - "[[inferencia_privada_local|Inferência privada local]]"
   - "[[prototipacao_de_rag|Prototipação de RAG]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[geracao_de_embeddings_para_busca|Geração de embeddings para busca]]"
 modelos:
   - "[[deepseek_r1|DeepSeek R1]]"
   - "[[deepseek_v4_pro|DeepSeek V4 Pro]]"
@@ -90,6 +93,18 @@ destaques:
     criterio: não verificado
   - categoria: repositorio_modelos
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: aprendizado_de_ml
+    variacao: ml-deep-learning
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: inferencia_privada_local
+    variacao: local-dados-sensiveis
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
+    variacao: decisao-fine-tuning
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Hugging Face

@@ -13,6 +13,7 @@ funcionalidades: []
 casosDeUso:
   - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
   - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
 modelos: []
 modeloContratacao:
   - open-source

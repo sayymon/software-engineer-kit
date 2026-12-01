@@ -12,7 +12,11 @@ categorias:
   - "[[testes_qa|Testes e QA]]"
   - "[[web_scraping|Ferramentas de web scraping]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source

@@ -14,6 +14,10 @@ funcionalidades: []
 casosDeUso:
   - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
   - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
   - free
@@ -43,6 +47,10 @@ tags:
 destaques:
   - categoria: edicao_video
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-instagram-reels
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # DaVinci Resolve

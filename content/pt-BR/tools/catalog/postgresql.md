@@ -26,6 +26,7 @@ casosDeUso:
   - "[[fintech_media_empresa|Fintech (média empresa)]]"
   - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
   - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 modelos: []
 modeloContratacao:
   - open-source

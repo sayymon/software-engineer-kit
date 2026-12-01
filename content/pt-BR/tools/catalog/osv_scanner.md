@@ -12,7 +12,8 @@ categorias:
 - '[[sca_resposta_cve|SCA e resposta a CVE]]'
 - '[[seguranca_codigo|Segurança de código]]'
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 modelos: []
 modeloContratacao:
 - open-source

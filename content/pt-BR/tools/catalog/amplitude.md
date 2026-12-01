@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[analytics_produto_web|Analytics de produto e web]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -36,6 +38,14 @@ tags:
   - analytics-produto-web
 destaques:
   - categoria: analytics_produto_web
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: analise-desempenho
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-analytics-atribuicao
     nivel: qualidade-maxima
     criterio: não verificado
 ---

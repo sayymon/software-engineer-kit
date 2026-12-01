@@ -43,6 +43,10 @@ destaques:
   - categoria: skills_seguranca
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-revisao-agente
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Semgrep Skills
 ## Informações Básicas

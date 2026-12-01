@@ -40,6 +40,7 @@ casosDeUso:
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
   - "[[inferencia_privada_local|Inferência privada local]]"
   - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 benchmarks:
   - "[[when2call|When2Call]]"
   - "[[bfcl|BFCL]]"

@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[windows_utilitarios|Windows utilitários]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - free
@@ -36,6 +37,10 @@ tags:
   - windows-utilitarios
 destaques:
   - categoria: windows_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-utilitarios-seguranca
     nivel: custo-beneficio
     criterio: não verificado
 ---

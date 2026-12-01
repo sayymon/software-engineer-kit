@@ -39,6 +39,9 @@ destaques:
   - categoria: rh_folha
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Workday HCM
 ## Informações Básicas

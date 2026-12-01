@@ -22,6 +22,12 @@ casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
   - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[construcao_de_agentes|Construção de agentes]]"
+  - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
+  - "[[resumo_de_documentos|Resumo de documentos]]"
 modelos: []
 modeloContratacao:
   - free
@@ -61,6 +67,47 @@ destaques:
     nivel: custo-beneficio
     criterio: não verificado
   - categoria: web_scraping
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-pesquisa-autonoma
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-extracao-estruturada
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: pesquisa-de-pauta
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: construcao_de_agentes
+    variacao: agente-pesquisa-analise
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-extracao-web-api
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ingestao_de_dados_da_web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ingestao_de_dados_da_web
+    variacao: web-crawl-para-rag
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_rag
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    variacao: resumo-pdf-longo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-prospeccao-ia
     nivel: custo-beneficio
     criterio: não verificado
 ---

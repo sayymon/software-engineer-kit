@@ -13,13 +13,6 @@ categorias:
   - "[[seguranca_codigo|Segurança de código]]"
   - "[[skills_seguranca|Skills de segurança]]"
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
-ferramentasRecomendadas:
-  - "[[github_advanced_security|GitHub Advanced Security]]"
-  - "[[semgrep_skills|Semgrep Skills]]"
-  - "[[casbin|Casbin]]"
-  - "[[veracode|Veracode]]"
-  - "[[trail_of_bits_skills|Trail of Bits Skills]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

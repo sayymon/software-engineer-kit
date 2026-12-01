@@ -10,12 +10,6 @@ funcionalidadesNecessarias:
   - "[[comparacao_de_modelos|Comparação de modelos]]"
 categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
-ferramentasRecomendadas:
-  - "[[promptfoo|Promptfoo]]"
-  - "[[langfuse|LangFuse]]"
-modelosRecomendados:
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[gpt_5_5|GPT-5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -47,6 +47,7 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://developers.openai.com/api/docs/pricing
@@ -54,6 +55,11 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-depuracao-logica
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-6.2 Sol
 ## Informações Básicas

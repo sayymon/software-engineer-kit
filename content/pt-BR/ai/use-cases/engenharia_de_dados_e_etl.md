@@ -18,13 +18,6 @@ categorias:
   - "[[validacao_schemas|Validação e schemas]]"
   - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
   - "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
-ferramentasRecomendadas:
-  - "[[inngest|Inngest]]"
-  - "[[firecrawl|Firecrawl]]"
-  - "[[motherduck|MotherDuck]]"
-  - "[[google_bigquery|Google BigQuery]]"
-  - "[[amazon_athena|Amazon Athena]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

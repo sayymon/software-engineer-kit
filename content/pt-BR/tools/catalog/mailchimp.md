@@ -16,6 +16,7 @@ casosDeUso:
   - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
+  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -45,6 +46,17 @@ destaques:
     criterio: não verificado
   - categoria: automacao_marketing
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-e-mail-automacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketing_e_midia_media_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-automacao-marketing
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Mailchimp

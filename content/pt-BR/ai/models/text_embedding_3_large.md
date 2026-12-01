@@ -40,6 +40,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - casoDeUso: geracao_de_embeddings_para_busca
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # text-embedding-3-large
 ## Informações Básicas

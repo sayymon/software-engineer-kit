@@ -47,6 +47,14 @@ destaques:
   - categoria: cobranca_assinaturas_billing
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-cobranca-recorrente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-assinaturas-recorrencia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Stripe Billing
 ## Informações Básicas

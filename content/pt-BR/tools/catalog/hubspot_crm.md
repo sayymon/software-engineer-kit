@@ -13,6 +13,8 @@ funcionalidades: []
 casosDeUso:
   - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +46,16 @@ destaques:
     criterio: não verificado
   - categoria: crm
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: clinica_e_consultorio_pequena_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: servicos_profissionais_pequena_empresa
+    variacao: servicos-crm-conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # HubSpot CRM

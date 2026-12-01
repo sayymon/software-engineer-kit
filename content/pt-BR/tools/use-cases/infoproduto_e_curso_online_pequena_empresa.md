@@ -12,13 +12,6 @@ categorias:
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"
   - "[[edicao_video|Edição de vídeo]]"
-ferramentasRecomendadas:
-  - "[[wordpress|WordPress]]"
-  - "[[mercado_pago|Mercado Pago]]"
-  - "[[stripe_billing|Stripe Billing]]"
-  - "[[mailchimp|Mailchimp]]"
-  - "[[davinci_resolve|DaVinci Resolve]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

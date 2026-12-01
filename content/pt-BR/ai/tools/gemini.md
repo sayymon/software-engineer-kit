@@ -40,6 +40,22 @@ casosDeUso:
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
+  - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
+  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
   - "[[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]]"
@@ -95,6 +111,99 @@ destaques:
     criterio: não verificado
   - categoria: assistente_chat
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    variacao: longa-duracao-computador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-contrato-pdf
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-agente-navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-ia-no-fluxo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: reaproveitamento-formatos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-diagnostico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-navegacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: email-triagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-idioma
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-tutor-socratico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-tecnica-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-limpeza-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-divulgacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-planejamento-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: copy-anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-estilo-tom
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-conversa-tempo-real
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-realidade-mista
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Gemini

@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos: []
 modeloContratacao:
   - open-source

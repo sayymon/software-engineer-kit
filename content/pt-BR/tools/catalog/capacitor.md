@@ -10,7 +10,9 @@ aliases:
 categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[logistica_media_empresa|Logística (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

@@ -41,6 +41,18 @@ casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://ai.google.dev/gemini-api/docs/pricing

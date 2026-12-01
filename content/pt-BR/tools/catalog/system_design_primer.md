@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 modelos: []
 modeloContratacao:
   - open-source

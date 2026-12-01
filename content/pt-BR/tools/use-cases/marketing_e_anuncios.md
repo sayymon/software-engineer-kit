@@ -16,15 +16,6 @@ categorias:
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[analytics_produto_web|Analytics de produto e web]]"
   - "[[cms|CMS]]"
-ferramentasRecomendadas:
-  - "[[gemini|Gemini]]"
-  - "[[grok|Grok]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[midjourney|Midjourney]]"
-  - "[[mailchimp|Mailchimp]]"
-modelosRecomendados:
-  - "[[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]"
-  - "[[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

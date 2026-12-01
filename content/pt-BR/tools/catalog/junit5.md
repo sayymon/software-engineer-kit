@@ -12,7 +12,8 @@ website: https://junit.org/junit5/
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -45,6 +46,10 @@ tags:
 destaques:
   - categoria: frameworks_testes
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-integracao
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # JUnit 5

@@ -12,13 +12,6 @@ categorias:
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[analytics_produto_web|Analytics de produto e web]]"
-ferramentasRecomendadas:
-  - "[[shopify|Shopify]]"
-  - "[[medusa|Medusa]]"
-  - "[[mercado_pago|Mercado Pago]]"
-  - "[[mailchimp|Mailchimp]]"
-  - "[[chatwoot|Chatwoot]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

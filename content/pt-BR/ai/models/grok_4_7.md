@@ -43,6 +43,8 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://docs.x.ai/developers/models
@@ -50,6 +52,15 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-redes-sociais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-qualidade-sentimento
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Grok 4.7
 ## Informações Básicas

@@ -15,16 +15,6 @@ categorias:
   - "[[ml_framework|Framework de ML]]"
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[inferencia_local|Inferência local]]"
-ferramentasRecomendadas:
-  - "[[langfuse|LangFuse]]"
-  - "[[hugging_face|Hugging Face]]"
-  - "[[microsoft_foundry|Microsoft Foundry]]"
-  - "[[tensorflow_js|TensorFlow.js]]"
-  - "[[promptfoo|Promptfoo]]"
-modelosRecomendados:
-  - "[[clef|Clef]]"
-  - "[[clef_omni|Clef-omni]]"
-  - "[[microsoft_decision_1_1|Microsoft-Decision-1.1]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

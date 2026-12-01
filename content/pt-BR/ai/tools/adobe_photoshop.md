@@ -15,6 +15,10 @@ casosDeUso:
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
   - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[criacao_de_imagens|Criação de imagens]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +48,53 @@ tags:
   - edicao-imagem
 destaques:
   - categoria: edicao_imagem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    variacao: criador-imagem-design
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    variacao: imagem-produto-ecommerce
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: remocao-fundo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: restauracao-ampliacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: posts-carrossel
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: arte-final-pintura
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: storyboard
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: kit-redes-sociais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: logo-refino-vetorial
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: mockups-aplicacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-catalogo-ia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

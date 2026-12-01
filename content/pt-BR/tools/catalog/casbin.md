@@ -58,6 +58,10 @@ destaques:
   - categoria: autenticacao_autorizacao_libs
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-autenticacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Casbin
 ## Informações Básicas

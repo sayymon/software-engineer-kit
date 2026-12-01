@@ -15,13 +15,6 @@ categorias:
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
   - "[[windows_utilitarios|Windows utilitários]]"
   - "[[terminal_produtividade_local|Terminal e produtividade local]]"
-ferramentasRecomendadas:
-  - "[[visual_studio_code|Visual Studio Code]]"
-  - "[[docker_desktop|Docker Desktop]]"
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[ghostty|Ghostty]]"
-  - "[[mise|mise]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -11,7 +11,12 @@ aliases:
 categorias:
   - "[[bi_dashboards|BI e dashboards]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -38,6 +43,25 @@ tags:
   - bi-dashboards
 destaques:
   - categoria: bi_dashboards
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-painel-resultados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-painel
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-previsao-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-painel-bi
     nivel: qualidade-maxima
     criterio: não verificado
 ---

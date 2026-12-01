@@ -11,7 +11,8 @@ categorias:
   - "[[mcp_navegador_testes|MCP de navegador e testes]]"
   - "[[web_scraping_proxies|Coleta web e proxies]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -41,6 +42,10 @@ tags:
   - mcp-navegador-testes
 destaques:
   - categoria: mcp_navegador_testes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-mcp-navegador
     nivel: qualidade-maxima
     criterio: não verificado
 ---

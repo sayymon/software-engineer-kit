@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source

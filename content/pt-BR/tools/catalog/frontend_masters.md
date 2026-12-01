@@ -10,7 +10,9 @@ aliases:
 categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -35,6 +37,13 @@ tags:
   - aprendizado-cursos
 destaques:
   - categoria: aprendizado_cursos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-curso-online
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudos_e_carreira_pessoa_fisica
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -15,13 +15,6 @@ categorias:
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[automacao_nocode|Automação e no-code]]"
-ferramentasRecomendadas:
-  - "[[microsoft_excel|Microsoft Excel]]"
-  - "[[airtable|Airtable]]"
-  - "[[looker_studio|Looker Studio]]"
-  - "[[n8n|n8n]]"
-  - "[[chatgpt|ChatGPT]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[validacao_schemas|Validação e schemas]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -42,6 +43,10 @@ tags:
   - validacao-schemas
 destaques:
   - categoria: validacao_schemas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-qualidade-dados
     nivel: qualidade-maxima
     criterio: não verificado
 ---

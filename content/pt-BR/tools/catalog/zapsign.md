@@ -15,6 +15,8 @@ casosDeUso:
   - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -42,6 +44,29 @@ tags:
   - assinatura-eletronica
 destaques:
   - categoria: assinatura_eletronica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: clinica_e_consultorio_pequena_empresa
+    variacao: clinica-documentos-assinatura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-assinatura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_farmaceutico_grande_empresa
+    variacao: pharma-assinatura-segredos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_hospitais_media_empresa
+    variacao: hospital-assinatura-indicadores
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: servicos_profissionais_pequena_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-propostas-contratos
     nivel: custo-beneficio
     criterio: não verificado
 ---

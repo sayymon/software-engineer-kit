@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +42,22 @@ tags:
   - email-transacional-marketing
 destaques:
   - categoria: email_transacional_marketing
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: newsletter-semanal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: email-campanhas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    variacao: email-newsletter
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: copy-e-mail-marketing
     nivel: custo-beneficio
     criterio: não verificado
 ---

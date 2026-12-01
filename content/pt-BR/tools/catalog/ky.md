@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source

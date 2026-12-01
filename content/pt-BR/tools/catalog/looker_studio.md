@@ -16,6 +16,9 @@ casosDeUso:
   - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - free
@@ -42,6 +45,25 @@ tags:
   - bi-dashboards
 destaques:
   - categoria: bi_dashboards
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-painel-resultados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-painel
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-previsao-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-painel-bi
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -22,6 +22,9 @@ padroes:
 funcionalidades: []
 casosDeUso:
   - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

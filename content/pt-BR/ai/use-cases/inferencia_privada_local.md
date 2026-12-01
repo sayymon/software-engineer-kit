@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[inferencia_local|Inferência local]]"
   - "[[repositorio_modelos|Repositório de modelos]]"
-ferramentasRecomendadas:
-  - "[[ollama|Ollama]]"
-  - "[[lm_studio|LM Studio]]"
-  - "[[hugging_face|Hugging Face]]"
-modelosRecomendados:
-  - "[[gemma_4|Gemma 4]]"
-  - "[[gpt_oss_120b|gpt-oss-120b]]"
 criteriosDesempate:
   - privacidade-de-dados
   - custo

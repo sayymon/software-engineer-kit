@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[roadmaps_aprendizado|Roadmaps e aprendizado]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -37,6 +38,10 @@ tags:
   - roadmaps-aprendizado
 destaques:
   - categoria: roadmaps_aprendizado
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudos_e_carreira_pessoa_fisica
+    variacao: estudo-transicao-carreira
     nivel: qualidade-maxima
     criterio: não verificado
 ---

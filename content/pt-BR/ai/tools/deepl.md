@@ -14,6 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -49,6 +51,25 @@ destaques:
     criterio: não verificado
   - categoria: traducao_idiomas
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-idioma
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-idioma-estrangeiro
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-conversa-tempo-real
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    variacao: viagem-idiomas-deslocamento
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # DeepL

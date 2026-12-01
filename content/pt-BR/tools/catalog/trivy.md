@@ -14,6 +14,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
 modelos: []
 modeloContratacao:
   - open-source

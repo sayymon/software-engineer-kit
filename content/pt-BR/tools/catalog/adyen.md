@@ -15,6 +15,11 @@ casosDeUso:
   - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
   - "[[fintech_media_empresa|Fintech (média empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -38,6 +43,32 @@ tags:
   - pagamentos
 destaques:
   - categoria: pagamentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: comercio_local_pequena_empresa
+    variacao: comercio-pagamentos-vendas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-checkout
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: loja_virtual_pequena_empresa
+    variacao: loja-pagamento-pos-venda
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketplace_e_plataformas_grande_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-pagamento-checkout
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-antifraude-seguranca
     nivel: qualidade-maxima
     criterio: não verificado
 ---

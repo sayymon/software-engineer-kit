@@ -11,15 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[edicao_imagem|Edição de imagem]]"
-ferramentasRecomendadas:
-  - "[[midjourney|Midjourney]]"
-  - "[[canva|Canva]]"
-  - "[[adobe_photoshop|Adobe Photoshop]]"
-  - "[[stable_diffusion|Stable Diffusion]]"
-  - "[[gimp|GIMP]]"
-modelosRecomendados:
-  - "[[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]"
-  - "[[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

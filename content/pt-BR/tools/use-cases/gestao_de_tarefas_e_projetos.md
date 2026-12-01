@@ -15,13 +15,6 @@ categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[linear|Linear]]"
-  - "[[n8n|n8n]]"
-  - "[[notion|Notion]]"
-  - "[[things|Things]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

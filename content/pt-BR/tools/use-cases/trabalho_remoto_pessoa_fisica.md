@@ -11,13 +11,6 @@ categorias:
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[slack|Slack]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[plane|Plane]]"
-  - "[[notion|Notion]]"
-  - "[[bitwarden|Bitwarden]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

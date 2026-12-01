@@ -32,6 +32,7 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
 modelos:
   - "[[claude_opus_5_5|Claude Opus 5.5]]"
   - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
@@ -75,6 +76,61 @@ destaques:
     criterio: não verificado
   - categoria: ide_ia
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-agente-codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-correcao-agente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-depurador-ide
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-troca-linguagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: programacao_em_par
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: programacao_em_par
+    variacao: par-feature-do-zero
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: programacao_em_par
+    variacao: par-ide-autocomplete
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: refatoracao_de_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: refatoracao_de_codigo
+    variacao: refator-legado-testes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: refatoracao_de_codigo
+    variacao: refator-migrar-linguagem-framework
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-investigacao-agente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-gerado-ia
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Kiro IDE

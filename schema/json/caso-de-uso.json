@@ -147,20 +147,6 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
-    "ferramentasRecomendadas": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
-      }
-    },
-    "modelosRecomendados": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
-      }
-    },
     "criteriosDesempate": {
       "type": "array",
       "items": {

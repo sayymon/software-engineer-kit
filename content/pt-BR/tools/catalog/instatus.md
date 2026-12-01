@@ -39,6 +39,13 @@ destaques:
   - categoria: status_incidentes
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-comunicacao-status
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Instatus
 ## Informações Básicas

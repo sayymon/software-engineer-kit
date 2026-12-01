@@ -28,6 +28,7 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[sistemas_multiagentes|Sistemas multiagentes]]"
   - "[[automacao_de_processos|Automação de processos]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -64,6 +65,10 @@ tags:
 destaques:
   - categoria: prompts_agentes_repos
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: construcao_de_agentes
+    variacao: agente-pesquisa-analise
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # CrewAI

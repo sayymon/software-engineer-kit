@@ -18,6 +18,8 @@ casosDeUso:
   - "[[reunioes_e_atas|Reuniões e atas]]"
   - "[[rh_e_recrutamento|RH e recrutamento]]"
   - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[resumo_de_documentos|Resumo de documentos]]"
+  - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -46,6 +48,35 @@ tags:
   - reunioes-transcricao
 destaques:
   - categoria: reunioes_transcricao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-pesquisa-usuario
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    variacao: legendas-sincronizadas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-entrevista
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    variacao: resumo-reuniao-chamadas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-entrevistas-transcricao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: trabalho_remoto_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: transcricao_de_reunioes_e_midia
     nivel: custo-beneficio
     criterio: não verificado
 ---

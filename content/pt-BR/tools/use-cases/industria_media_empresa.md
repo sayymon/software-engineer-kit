@@ -12,13 +12,6 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
-ferramentasRecomendadas:
-  - "[[influxdb_cloud|InfluxDB Cloud]]"
-  - "[[timescaledb|TimescaleDB]]"
-  - "[[odoo_community|Odoo Community]]"
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[metabase|Metabase]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

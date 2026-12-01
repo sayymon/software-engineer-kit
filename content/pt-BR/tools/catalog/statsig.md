@@ -41,6 +41,10 @@ destaques:
   - categoria: feature_flags_experimentacao
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-feature-flags
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Statsig
 ## Informações Básicas

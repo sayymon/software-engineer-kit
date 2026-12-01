@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -38,6 +39,10 @@ tags:
   - skills-pesquisa-conhecimento
 destaques:
   - categoria: skills_pesquisa_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-academica
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -21,6 +21,7 @@ casosDeUso:
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
   - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
 modelos: []
 modeloContratacao:
   - free
@@ -56,6 +57,24 @@ destaques:
     nivel: custo-beneficio
     criterio: não verificado
   - categoria: visualizacao_ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-pitch
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-colaborativo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: infografico-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
     nivel: custo-beneficio
     criterio: não verificado
 ---

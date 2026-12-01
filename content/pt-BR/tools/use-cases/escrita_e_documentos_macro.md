@@ -7,8 +7,6 @@ aliases:
 descricao: Escrever, traduzir, resumir, revisar e formatar textos, contratos e apresentações.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

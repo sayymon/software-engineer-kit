@@ -16,16 +16,6 @@ categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[extracao_conversao_documentos|Extração e conversão de documentos]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[zapsign|ZapSign]]"
-  - "[[ocrmypdf|OCRmyPDF]]"
-  - "[[llamaindex|LlamaIndex]]"
-modelosRecomendados:
-  - "[[gpt_6_1_terra|GPT-6.1 Terra]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

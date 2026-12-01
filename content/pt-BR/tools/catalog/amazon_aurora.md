@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[banco_relacional|Banco relacional]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[fintech_media_empresa|Fintech (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -38,6 +40,13 @@ tags:
   - banco-relacional
 destaques:
   - categoria: banco_relacional
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-escolha-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: fintech_media_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

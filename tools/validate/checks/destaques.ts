@@ -11,6 +11,11 @@ export const destaques: Check = {
   run(ctx) {
     const { entities } = ctx.source();
     const tipoDe = new Map(entities.map((e) => [e.id, e.tipo as string]));
+    const variacoesDe = new Map(
+      entities
+        .filter((e) => e.tipo === 'caso-de-uso')
+        .map((e) => [e.id, new Set(((e.data.variacoes as Array<{ id: string }> | undefined) ?? []).map((v) => v.id))]),
+    );
     const donos: Array<{ onde: string; lista: Destaque[] }> = [];
     for (const e of entities) {
       if ((e.tipo === 'ferramenta' || e.tipo === 'modelo') && Array.isArray(e.data.destaques)) {
@@ -32,6 +37,7 @@ export const destaques: Check = {
         const alvo = d.categoria ?? d.casoDeUso ?? '';
         const esperado = d.categoria ? 'categoria' : 'caso-de-uso';
         if (tipoDe.get(alvo) !== esperado) problems.push(`${onde}: destaque aponta "${alvo}", que não é ${esperado === 'categoria' ? 'uma categoria' : 'um caso de uso'}`);
+        if (d.variacao && !variacoesDe.get(alvo)?.has(d.variacao)) problems.push(`${onde}: o caso de uso "${alvo}" não tem a variação "${d.variacao}"`);
         const chave = `${alvo}|${d.variacao ?? ''}|${d.nivel}`;
         if (vistos.has(chave)) problems.push(`${onde}: destaque repetido (${alvo}, ${d.nivel})`);
         vistos.add(chave);

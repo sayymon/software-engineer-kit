@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -37,6 +40,18 @@ tags:
   - ecommerce-lojas
 destaques:
   - categoria: ecommerce_lojas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: loja_virtual_pequena_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: varejo_de_grande_escala_grande_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: varejo_omnichannel_media_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

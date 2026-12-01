@@ -13,7 +13,10 @@ padroes:
   - "[[multi_agent|Multi-Agent]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[construcao_de_agentes|Construção de agentes]]"
+  - "[[sistemas_multiagentes|Sistemas multiagentes]]"
 modelos: []
 modeloContratacao:
   - open-source

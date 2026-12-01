@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[frameworks_analise_dados|Frameworks de análise de dados]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -39,6 +40,10 @@ tags:
   - dados-analise-python
 destaques:
   - categoria: frameworks_analise_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-dataframes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

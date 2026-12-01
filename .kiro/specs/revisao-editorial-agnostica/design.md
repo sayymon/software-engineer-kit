@@ -51,7 +51,9 @@ Pares em campos, do abstrato para o concreto, e quantos o lado concreto já decl
 
 Tarefa 4 (2026-11-30): 466 pares de padrões, algoritmos e estruturas de dados migrados para 63 notas concretas e 92 linhas, sem perda. A ferramenta ganhou também `algoritmos` e `estruturasDeDados`, e o modelo ganhou `padroes`.
 
-## Em aberto para a tarefa 5
+## Decidido para a tarefa 5 (2026-12-01)
+
+O destaque aponta para o caso de uso (e a variação), reaproveitando o mecanismo da tarefa 8. O texto abaixo é o problema original.
 
 Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada variação. Remover as faixas perde o nível de cada ferramenta naquele caso de uso. Opções: o destaque aceitar caso de uso e variação como alvo (proposta), ou manter só a relação simples.
 
@@ -61,3 +63,10 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 - Migradas 1169 entradas das faixas `essenciais`, `custoBeneficio` e `qualidadeMaxima` (180 notas de ferramenta, 77 linhas, 20 modelos entre elas), todas com critério "não verificado". Provado por conjunto: 1169 antes, 1169 depois, nenhum perdido ou sobrando. `maisBarata` não migra: será calculada pelos planos (tarefa 9).
 - Check `destaques`: alvo existente e do tipo certo, sem repetição, e a contagem dos que ainda têm critério "não verificado" aparece como aviso (DT-13), sem falhar. Sem critério, o schema já falha (R3.7).
 - A página da categoria monta "Essenciais", "Melhor custo-benefício" e "Qualidade máxima" a partir do que as ferramentas declaram, com o critério ao lado. As listas antigas continuam nos arquivos das categorias e no catálogo interativo até a tarefa 10.
+
+## Resultado da tarefa 5 (2026-12-01)
+
+- `ferramentasRecomendadas` e `modelosRecomendados` saíram do schema e das notas dos casos de uso. Cada ferramenta, modelo ou linha que aparecia em uma delas, em `faixasPadrao` ou nas faixas de uma variação passou a declarar o caso de uso em `casosDeUso`: 3161 pares (ferramenta ou modelo e caso de uso), nenhum perdido.
+- 2436 entradas de `custoBeneficio` e `qualidadeMaxima` do caso de uso e de suas variações viraram `destaques` com `casoDeUso` e `variacao`, com critério "não verificado" (DT-13). Nenhuma perdida. `maisBarata` segue calculada na tarefa 9.
+- O check `destaques` confere que a variação existe no caso de uso.
+- A página do caso de uso mostra os destaques por caso e por variação; a lista de quem o declara está em "Referenciado por". `faixasPadrao` e as faixas das variações continuam nos arquivos até a tarefa 10, que passa a remover também as dos casos de uso.

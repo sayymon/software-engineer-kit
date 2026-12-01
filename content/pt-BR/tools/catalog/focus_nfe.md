@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +39,14 @@ tags:
   - fiscal-contabilidade-brasil
 destaques:
   - categoria: fiscal_contabilidade_brasil
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-fiscal-notas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-notas-fiscais
     nivel: qualidade-maxima
     criterio: não verificado
 ---

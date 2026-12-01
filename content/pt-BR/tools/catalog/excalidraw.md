@@ -17,6 +17,9 @@ casosDeUso:
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[documentacao_de_software|Documentação de software]]"
+  - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -51,6 +54,21 @@ destaques:
     criterio: não verificado
   - categoria: infograficos_diagramas
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-diagrama-c4
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-arquitetura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-diagrama-arquitetura
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Excalidraw (ferramenta)

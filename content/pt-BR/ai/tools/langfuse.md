@@ -21,6 +21,7 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -61,6 +62,28 @@ destaques:
     criterio: não verificado
   - categoria: evals_observabilidade
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: avaliacao_de_prompts
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: avaliacao_de_prompts
+    variacao: eval-llm-juiz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
+    variacao: decisao-avaliacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: observabilidade_em_producao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: observabilidade_em_producao
+    variacao: obs-qualidade-respostas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_rag
+    variacao: proto-rag-avaliado
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # LangFuse

@@ -36,6 +36,8 @@ funcionalidades:
 casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[sistemas_multiagentes|Sistemas multiagentes]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[observabilidade_em_producao|Observabilidade em produção]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -79,6 +81,24 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: prompts_agentes_repos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    variacao: longa-duracao-pesquisa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: construcao_de_agentes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: construcao_de_agentes
+    variacao: agente-operacoes-internas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: sistemas_multiagentes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: sistemas_multiagentes
+    variacao: multi-orquestrador-subagentes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

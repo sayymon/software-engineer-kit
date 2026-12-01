@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[extracao_conversao_documentos|Extração e conversão de documentos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
 modelos: []
 modeloContratacao:
   - api-pay-per-token
@@ -35,6 +38,17 @@ tags:
   - extracao-conversao-documentos
 destaques:
   - categoria: extracao_conversao_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-extracao-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
+    variacao: rag-juridico-compliance
     nivel: qualidade-maxima
     criterio: não verificado
 ---

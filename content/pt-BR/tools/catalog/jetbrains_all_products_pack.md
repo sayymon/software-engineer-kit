@@ -12,7 +12,8 @@ categorias:
   - "[[macos_dev_produtividade|macOS para dev e produtividade]]"
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -48,6 +49,17 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: windows_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-linux-dev
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-macos-dev
     nivel: qualidade-maxima
     criterio: não verificado
 ---

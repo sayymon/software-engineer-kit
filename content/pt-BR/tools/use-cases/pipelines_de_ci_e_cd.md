@@ -16,13 +16,6 @@ categorias:
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"
   - "[[paas_aplicacoes|PaaS de aplicações]]"
   - "[[build_lint_formatacao|Build, lint e formatação]]"
-ferramentasRecomendadas:
-  - "[[github_actions|GitHub Actions]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[statsig|Statsig]]"
-  - "[[render|Render]]"
-  - "[[harness|Harness]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

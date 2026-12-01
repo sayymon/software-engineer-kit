@@ -54,6 +54,14 @@ const SCENARIOS: Scenario[] = [
     expect: { destaques: 'fail' },
   },
   {
+    name: 'highlight with an unknown variation fails destaques',
+    files: {
+      'content/pt-BR/tools/uc.md': '---\nid: uc\ntipo: caso-de-uso\nnome: Uc\npublico: false\nnivel: caso\n---\nTexto limpo.\n',
+      'content/data/tabela/x.json': JSON.stringify([{ id: 'r', destaques: [{ casoDeUso: 'uc', variacao: 'sumiu', nivel: 'essencial', criterio: 'x' }] }]),
+    },
+    expect: { destaques: 'fail' },
+  },
+  {
     name: 'dash and emoji fail estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '## \u{1F4DD} Título\nUm \u2014 dois.') },
     expect: { estilo: 'fail' },

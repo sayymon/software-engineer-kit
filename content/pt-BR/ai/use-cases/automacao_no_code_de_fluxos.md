@@ -13,13 +13,6 @@ categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
-ferramentasRecomendadas:
-  - "[[n8n|n8n]]"
-  - "[[immich|Immich]]"
-  - "[[airtable|Airtable]]"
-  - "[[coolify|Coolify]]"
-  - "[[retool|Retool]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

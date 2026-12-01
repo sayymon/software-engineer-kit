@@ -15,13 +15,6 @@ categorias:
   - "[[testes_qa|Testes e QA]]"
   - "[[agente_codigo|Agente de código]]"
   - "[[testes_carga_desempenho|Testes de carga e desempenho]]"
-ferramentasRecomendadas:
-  - "[[jest|Jest]]"
-  - "[[cypress|Cypress (ferramenta)]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[cursor|Cursor]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

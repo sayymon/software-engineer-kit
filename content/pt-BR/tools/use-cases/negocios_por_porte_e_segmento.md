@@ -6,8 +6,6 @@ aliases: []
 descricao: Pilhas de ferramentas por porte (pequena, média, grande) e por segmento de mercado.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

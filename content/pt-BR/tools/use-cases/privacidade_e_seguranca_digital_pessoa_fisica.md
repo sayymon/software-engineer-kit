@@ -11,13 +11,6 @@ categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
   - "[[ios_utilitarios|iOS utilitários]]"
   - "[[android_utilitarios|Android utilitários]]"
-ferramentasRecomendadas:
-  - "[[bitwarden|Bitwarden]]"
-  - "[[n_1password|1Password]]"
-  - "[[ublock_origin|uBlock Origin]]"
-  - "[[ente_auth|Ente Auth]]"
-  - "[[f_droid|F-Droid]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -53,6 +53,11 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-depuracao-logica
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Gemini 4 Carbon
 ## Informações Básicas

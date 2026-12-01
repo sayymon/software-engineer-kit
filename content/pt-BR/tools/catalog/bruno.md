@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[documentacao_de_software|Documentação de software]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source

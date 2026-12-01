@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[mcp_design|MCP de design]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -42,6 +43,10 @@ destaques:
     criterio: não verificado
   - categoria: mcp_design
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-handoff-codigo
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Figma Dev Mode MCP

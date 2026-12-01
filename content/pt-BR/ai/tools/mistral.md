@@ -30,6 +30,22 @@ casosDeUso:
   - "[[resumo_de_documentos|Resumo de documentos]]"
   - "[[inferencia_privada_local|Inferência privada local]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
+  - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
+  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[mistral_large_4|Mistral Large 4]]"
   - "[[mistral_medium_3_5|Mistral Medium 3.5]]"
@@ -73,6 +89,36 @@ tags:
   - assistente
 destaques:
   - categoria: apps_ia_celular
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-assistente-pessoal
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-celular-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: email-triagem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    variacao: saude-rotina-atalhos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-assistente-voz
     nivel: qualidade-maxima
     criterio: não verificado
 ---

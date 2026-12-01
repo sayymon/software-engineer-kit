@@ -13,13 +13,6 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[edicao_video|Edição de vídeo]]"
   - "[[edicao_imagem|Edição de imagem]]"
-ferramentasRecomendadas:
-  - "[[hubspot_marketing_hub|HubSpot Marketing Hub]]"
-  - "[[wordpress|WordPress]]"
-  - "[[posthog|PostHog]]"
-  - "[[looker_studio|Looker Studio]]"
-  - "[[adobe_premiere_pro|Adobe Premiere Pro]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

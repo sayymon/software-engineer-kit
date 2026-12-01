@@ -40,6 +40,11 @@ tags:
   - ferramenta
   - documentacao
   - api
+destaques:
+  - casoDeUso: documentacao_de_software
+    variacao: doc-site-publico
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Mintlify
 ## Informações Básicas

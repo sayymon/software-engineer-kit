@@ -15,13 +15,6 @@ categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
   - "[[traducao_idiomas|Tradução e idiomas]]"
-ferramentasRecomendadas:
-  - "[[notebooklm|NotebookLM]]"
-  - "[[notion|Notion]]"
-  - "[[gemini|Gemini]]"
-  - "[[grok|Grok]]"
-  - "[[perplexity|Perplexity]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

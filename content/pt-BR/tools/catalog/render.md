@@ -14,6 +14,7 @@ funcionalidades: []
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,6 +42,18 @@ tags:
   - paas-aplicacoes
 destaques:
   - categoria: paas_aplicacoes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-ambientes-efemeros
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-deploy-rapido
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: startup_saas_inicial_pequena_empresa
+    variacao: saas-deploy-auth-pagamento
     nivel: custo-beneficio
     criterio: não verificado
 ---

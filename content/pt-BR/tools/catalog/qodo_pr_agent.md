@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[revisao_codigo_pr|Revisão de código e PR]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
 modelos: []
 modeloContratacao:
   - open-source

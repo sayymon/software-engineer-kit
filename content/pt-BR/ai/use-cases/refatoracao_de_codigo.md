@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[ide_ia|IDE com IA]]"
-ferramentasRecomendadas:
-  - "[[claude_code|Claude-Code]]"
-  - "[[cursor|Cursor]]"
-  - "[[github_copilot|GitHub Copilot]]"
-modelosRecomendados:
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-  - "[[gpt_5_5|GPT-5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

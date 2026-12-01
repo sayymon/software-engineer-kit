@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +46,13 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: nuvem_publica_generalista
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-nuvem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: saude_e_hospitais_media_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

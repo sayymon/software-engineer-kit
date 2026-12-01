@@ -47,6 +47,14 @@ destaques:
   - categoria: geracao_video
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-anuncio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-filme-curta
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Gemini Omni 1.2 Flash
 ## Informações Básicas

@@ -14,13 +14,6 @@ categorias:
   - "[[seguranca_codigo|Segurança de código]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
-ferramentasRecomendadas:
-  - "[[snowflake|Snowflake]]"
-  - "[[confluent_cloud|Confluent Cloud]]"
-  - "[[okta_workforce_identity|Okta Workforce Identity]]"
-  - "[[hashicorp_vault|HashiCorp Vault]]"
-  - "[[veracode|Veracode]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

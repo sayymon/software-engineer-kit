@@ -10,7 +10,9 @@ aliases:
 categorias:
   - "[[mcp_produtividade_documentos|MCP de produtividade e documentos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_processos|Automação de processos]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -42,6 +44,14 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: mcp_produtividade_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    variacao: proc-agente-tarefas-repetitivas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-ferramentas-mcp
     nivel: qualidade-maxima
     criterio: não verificado
 ---

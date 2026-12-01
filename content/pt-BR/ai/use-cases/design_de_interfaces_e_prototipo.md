@@ -14,13 +14,6 @@ categorias:
   - "[[design_para_codigo|Design para código]]"
   - "[[ui_componentes_web|UI e componentes web]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
-ferramentasRecomendadas:
-  - "[[v0|v0]]"
-  - "[[tailwind_css|Tailwind CSS]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[figma|Figma]]"
-  - "[[mui|MUI]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

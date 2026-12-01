@@ -42,6 +42,10 @@ destaques:
   - categoria: migracao_administracao_banco
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-banco-schema
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # TablePlus
 ## Informações Básicas

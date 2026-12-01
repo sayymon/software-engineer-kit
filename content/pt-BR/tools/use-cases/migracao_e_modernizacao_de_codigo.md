@@ -15,13 +15,6 @@ categorias:
   - "[[migracao_administracao_banco|Migração e administração de banco]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
-ferramentasRecomendadas:
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[cursor|Cursor]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-  - "[[tableplus|TablePlus]]"
-  - "[[docker_desktop|Docker Desktop]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

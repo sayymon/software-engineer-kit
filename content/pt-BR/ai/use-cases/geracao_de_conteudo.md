@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[chatgpt|ChatGPT]]"
-  - "[[claude|Claude AI]]"
-  - "[[gemini|Gemini]]"
-modelosRecomendados:
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-  - "[[gpt_5_4_mini|GPT-5.4 mini]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

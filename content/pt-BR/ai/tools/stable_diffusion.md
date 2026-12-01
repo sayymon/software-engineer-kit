@@ -18,6 +18,9 @@ casosDeUso:
   - "[[criacao_de_imagens|Criação de imagens]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
+  - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - open-source

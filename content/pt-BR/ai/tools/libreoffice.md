@@ -12,7 +12,19 @@ categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[escrita_documentos|Escrita e documentos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
 modelos: []
 modeloContratacao:
   - open-source

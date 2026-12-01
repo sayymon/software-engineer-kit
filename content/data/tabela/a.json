@@ -34,7 +34,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Publica resultados de linters como comentários de revisão no PR."
+    "nota": "Publica resultados de linters como comentários de revisão no PR.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
+    ]
   },
   {
     "id": "danger-js",
@@ -71,7 +75,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automatiza regras de revisão de PR em JavaScript e TypeScript."
+    "nota": "Automatiza regras de revisão de PR em JavaScript e TypeScript.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
+    ]
   },
   {
     "id": "coderabbit",
@@ -113,7 +121,35 @@
         "categoria": "revisao_codigo_pr",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-pipeline-ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-revisao-pr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "variacao": "revisao-qualidade-padroes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_desenvolvimento",
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
     ]
   },
   {
@@ -156,7 +192,28 @@
         "categoria": "revisao_codigo_pr",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-revisao-pr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "variacao": "revisao-qualidade-padroes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
     ]
   },
   {
@@ -199,7 +256,22 @@
         "categoria": "revisao_codigo_pr",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-revisao-pr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
     ]
   },
   {
@@ -242,7 +314,28 @@
         "categoria": "revisao_codigo_pr",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-revisao-pr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "variacao": "revisao-qualidade-padroes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "revisao_de_codigo"
     ]
   },
   {
@@ -478,7 +571,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CI/CD open source baseado em containers e pipelines em YAML."
+    "nota": "CI/CD open source baseado em containers e pipelines em YAML.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "software_b2b_media_empresa"
+    ]
   },
   {
     "id": "circleci",
@@ -520,7 +617,27 @@
         "categoria": "ci_cd_deploy",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-deploy-gitops",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "software_b2b_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "software_b2b_media_empresa"
     ]
   },
   {
@@ -563,7 +680,27 @@
         "categoria": "ci_cd_deploy",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-deploy-gitops",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "software_b2b_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "software_b2b_media_empresa"
     ]
   },
   {
@@ -604,7 +741,27 @@
         "categoria": "ci_cd_deploy",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-deploy-gitops",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "software_b2b_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "software_b2b_media_empresa"
     ]
   },
   {
@@ -649,6 +806,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -686,7 +846,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Wrapper do Terraform e OpenTofu para manter configuração DRY."
+    "nota": "Wrapper do Terraform e OpenTofu para manter configuração DRY.",
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-linguagem-geral",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pulumi",
@@ -732,7 +903,21 @@
         "categoria": "infraestrutura_como_codigo",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-linguagem-geral",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -780,7 +965,15 @@
         "categoria": "infraestrutura_como_codigo",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -821,7 +1014,34 @@
         "categoria": "infraestrutura_como_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-deploy-gitops",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-configuracao-servidores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-linguagem-geral",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -862,7 +1082,27 @@
         "categoria": "infraestrutura_como_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-configuracao-servidores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-linguagem-geral",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -902,7 +1142,21 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Kubernetes leve para edge, laboratório e clusters pequenos."
+    "nota": "Kubernetes leve para edge, laboratório e clusters pequenos.",
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "migracao_e_modernizacao_de_codigo",
+      "provisionamento_de_infraestrutura",
+      "testes_de_software_e_qa"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-integracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "rancher-desktop",
@@ -941,7 +1195,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Kubernetes e gerenciamento de containers no desktop, gratuito."
+    "nota": "Kubernetes e gerenciamento de containers no desktop, gratuito.",
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "migracao_e_modernizacao_de_codigo",
+      "provisionamento_de_infraestrutura"
+    ]
   },
   {
     "id": "orbstack",
@@ -988,7 +1247,37 @@
         "categoria": "macos_dev_produtividade",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-ambiente-isolado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-monolito-servicos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-macos-dev",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-containers",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "migracao_e_modernizacao_de_codigo",
+      "pc_windows_macos_e_linux",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -1029,7 +1318,30 @@
         "categoria": "containers_orquestracao",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-ambiente-isolado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-monolito-servicos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-containers",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "migracao_e_modernizacao_de_codigo",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -1071,7 +1383,30 @@
         "categoria": "containers_orquestracao",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-ambiente-isolado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-monolito-servicos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-containers",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "migracao_e_modernizacao_de_codigo",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -1110,7 +1445,23 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "APM open source com logs, métricas e traces em um só lugar."
+    "nota": "APM open source com logs, métricas e traces em um só lugar.",
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "observabilidade_em_producao",
+      "resposta_a_incidentes",
+      "software_b2b_media_empresa",
+      "telecom_grande_empresa",
+      "testes_de_software_e_qa"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-carga",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "better-stack",
@@ -1153,7 +1504,55 @@
         "categoria": "observabilidade_apm",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-erros-em-producao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-apm-infra",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-comunicacao-status",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-deteccao-alertas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "software_b2b_media_empresa",
+        "variacao": "b2b-operacao-cobranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "telecom_grande_empresa",
+        "variacao": "telecom-operacao-suporte",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "observabilidade_em_producao",
+      "resposta_a_incidentes",
+      "software_b2b_media_empresa",
+      "telecom_grande_empresa"
     ]
   },
   {
@@ -1194,7 +1593,56 @@
         "categoria": "observabilidade_apm",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-erros-em-producao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-apm-infra",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-deteccao-alertas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "software_b2b_media_empresa",
+        "variacao": "b2b-operacao-cobranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "telecom_grande_empresa",
+        "variacao": "telecom-operacao-suporte",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-carga",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "observabilidade_em_producao",
+      "resposta_a_incidentes",
+      "software_b2b_media_empresa",
+      "telecom_grande_empresa",
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -1238,7 +1686,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação de navegador mais antiga e com maior suporte de linguagens."
+    "nota": "Automação de navegador mais antiga e com maior suporte de linguagens.",
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "testes_de_software_e_qa"
+    ]
   },
   {
     "id": "applitools",
@@ -1280,7 +1732,15 @@
         "categoria": "testes_qa",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -1323,7 +1783,15 @@
         "categoria": "testes_qa",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -1363,7 +1831,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente de API leve no navegador e self-hosted."
+    "nota": "Cliente de API leve no navegador e self-hosted.",
+    "casosDeUso": [
+      "documentacao_de_software",
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "httpie",
@@ -1402,7 +1874,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente HTTP de linha de comando legível e colorido."
+    "nota": "Cliente HTTP de linha de comando legível e colorido.",
+    "casosDeUso": [
+      "documentacao_de_software",
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "stoplight",
@@ -1446,7 +1922,29 @@
         "categoria": "testes_documentacao_apis",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-referencia-api",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-site-publico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-teste-contrato",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "documentacao_de_software",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -1491,7 +1989,29 @@
         "categoria": "testes_documentacao_apis",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-referencia-api",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-site-publico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-teste-contrato",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "documentacao_de_software",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -1534,7 +2054,23 @@
         "categoria": "testes_documentacao_apis",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-referencia-api",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-teste-contrato",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "documentacao_de_software",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -1574,7 +2110,41 @@
         "categoria": "seguranca_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-auditoria-leaks",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "variacao": "revisao-seguranca-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-dependencias-sbom",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-segredos-vazados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "revisao_de_codigo",
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -1614,7 +2184,35 @@
         "categoria": "seguranca_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-auditoria-leaks",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_de_codigo",
+        "variacao": "revisao-seguranca-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-dependencias-sbom",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "revisao_de_codigo",
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -1661,6 +2259,12 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software",
+      "infograficos_e_diagramas",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -1700,7 +2304,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerador de sites de documentação a partir de Markdown."
+    "nota": "Gerador de sites de documentação a partir de Markdown.",
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software",
+      "infograficos_e_diagramas",
+      "visualizacao_de_dados"
+    ]
   },
   {
     "id": "drawio",
@@ -1746,7 +2356,42 @@
         "categoria": "documentacao_diagramas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-diagrama-c4",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-diagramas-codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-arquitetura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-diagrama-arquitetura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software",
+      "infograficos_e_diagramas",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -1802,7 +2447,64 @@
         "categoria": "visualizacao_ia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-diagrama-c4",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-diagramas-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-colaborativo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "infografico-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-diagrama-arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software",
+      "infograficos_e_diagramas",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -1858,7 +2560,64 @@
         "categoria": "visualizacao_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-diagrama-c4",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-diagramas-codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-colaborativo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "infografico-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-diagrama-arquitetura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software",
+      "infograficos_e_diagramas",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -1896,7 +2655,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Editor visual open source que altera código React e Tailwind."
+    "nota": "Editor visual open source que altera código React e Tailwind.",
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "storybook",
@@ -1940,6 +2704,11 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -1982,7 +2751,27 @@
         "categoria": "design_para_codigo",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -2025,7 +2814,27 @@
         "categoria": "design_para_codigo",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -2068,7 +2877,27 @@
         "categoria": "design_para_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -2111,7 +2940,33 @@
         "categoria": "design_para_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-handoff-codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -2158,6 +3013,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -2204,6 +3063,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -2246,7 +3108,16 @@
         "categoria": "terminal_produtividade_local",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-terminal-ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -2292,7 +3163,16 @@
         "categoria": "terminal_produtividade_local",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-terminal-ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -2341,7 +3221,22 @@
         "categoria": "terminal_produtividade_local",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-macos-dev",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-terminal-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -2608,7 +3503,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Reatividade fina com sintaxe parecida com React e alto desempenho."
+    "nota": "Reatividade fina com sintaxe parecida com React e alto desempenho.",
+    "casosDeUso": [
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "astro",
@@ -2646,7 +3544,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Sites orientados a conteúdo com pouco JavaScript no cliente."
+    "nota": "Sites orientados a conteúdo com pouco JavaScript no cliente.",
+    "casosDeUso": [
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "nuxt",
@@ -2690,7 +3591,16 @@
         "categoria": "frameworks_frontend_web",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-framework-web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -2729,7 +3639,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework full-stack oficial do Svelte."
+    "nota": "Framework full-stack oficial do Svelte.",
+    "casosDeUso": [
+      "prototipacao_de_front_end"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-framework-web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "hono",
@@ -2772,6 +3693,9 @@
     "nota": "Framework ultrarrápido para edge, Node, Bun e Deno.",
     "padroes": [
       "backend_for_frontend"
+    ],
+    "casosDeUso": [
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -2870,7 +3794,15 @@
         "categoria": "frameworks_backend",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -3381,7 +4313,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework HTTP Go popular e rápido."
+    "nota": "Framework HTTP Go popular e rápido.",
+    "casosDeUso": [
+      "startup_saas_inicial_pequena_empresa"
+    ]
   },
   {
     "id": "echo",
@@ -4484,7 +5419,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Apps nativos com JavaScript e TypeScript sem WebView."
+    "nota": "Apps nativos com JavaScript e TypeScript sem WebView.",
+    "casosDeUso": [
+      "educacao_e_edtech_media_empresa",
+      "logistica_media_empresa"
+    ]
   },
   {
     "id": "quasar",
@@ -4573,7 +5512,22 @@
         "categoria": "frameworks_mobile",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logistica_media_empresa",
+        "variacao": "logistica-app-motorista",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "educacao_e_edtech_media_empresa",
+      "logistica_media_empresa"
     ]
   },
   {
@@ -4613,7 +5567,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma e ferramentas sobre React Native com serviços de build."
+    "nota": "Plataforma e ferramentas sobre React Native com serviços de build.",
+    "casosDeUso": [
+      "educacao_e_edtech_media_empresa",
+      "logistica_media_empresa"
+    ]
   },
   {
     "id": "compose-multiplatform",
@@ -4704,7 +5662,22 @@
         "categoria": "frameworks_mobile",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logistica_media_empresa",
+        "variacao": "logistica-app-motorista",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "educacao_e_edtech_media_empresa",
+      "logistica_media_empresa"
     ]
   },
   {
@@ -4790,7 +5763,16 @@
         "categoria": "macos_dev_produtividade",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pc_windows_macos_e_linux",
+        "variacao": "pc-macos-dev",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pc_windows_macos_e_linux"
     ]
   },
   {
@@ -4910,7 +5892,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Testes baseados em propriedades para Python."
+    "nota": "Testes baseados em propriedades para Python.",
+    "casosDeUso": [
+      "testes_de_software_e_qa"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-unitario",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "numpy",
@@ -4949,7 +5942,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Computação numérica com arrays para Python."
+    "nota": "Computação numérica com arrays para Python.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
+    ]
   },
   {
     "id": "matplotlib",
@@ -4988,7 +5984,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Biblioteca clássica de gráficos para Python."
+    "nota": "Biblioteca clássica de gráficos para Python.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
+    ]
   },
   {
     "id": "duckdb",
@@ -5039,7 +6038,19 @@
         "categoria": "warehouse_lakehouse",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-dataframes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "bancos_e_seguros_grande_empresa",
+      "engenharia_de_dados_e_etl",
+      "industria_e_supply_chain_grande_empresa"
     ]
   },
   {
@@ -5085,7 +6096,16 @@
         "categoria": "frameworks_analise_dados",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-dataframes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
     ]
   },
   {
@@ -5132,7 +6152,16 @@
         "categoria": "frameworks_analise_dados",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-dataframes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
     ]
   },
   {
@@ -5178,7 +6207,16 @@
         "categoria": "frameworks_analise_dados",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-dataframes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
     ]
   },
   {
@@ -5218,7 +6256,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gradient boosting eficiente para dados tabulares."
+    "nota": "Gradient boosting eficiente para dados tabulares.",
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "saude_e_farmaceutico_grande_empresa"
+    ]
   },
   {
     "id": "lightgbm",
@@ -5257,7 +6299,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gradient boosting rápido e leve em memória."
+    "nota": "Gradient boosting rápido e leve em memória.",
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "saude_e_farmaceutico_grande_empresa"
+    ]
   },
   {
     "id": "keras",
@@ -5302,7 +6348,22 @@
         "categoria": "frameworks_ml",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "modelos_de_decisao_e_fine_tuning",
+      "saude_e_farmaceutico_grande_empresa"
     ]
   },
   {
@@ -5353,7 +6414,21 @@
         "categoria": "ml_framework",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "saude_e_farmaceutico_grande_empresa"
     ]
   },
   {
@@ -5399,7 +6474,34 @@
         "categoria": "frameworks_ml",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-deep-learning",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-fine-tuning",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "modelos_de_decisao_e_fine_tuning",
+      "saude_e_farmaceutico_grande_empresa"
     ]
   },
   {
@@ -5445,7 +6547,34 @@
         "categoria": "frameworks_ml",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-deep-learning",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-fine-tuning",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "modelos_de_decisao_e_fine_tuning",
+      "saude_e_farmaceutico_grande_empresa"
     ]
   },
   {
@@ -5483,7 +6612,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Componentes semânticos como plugin do Tailwind."
+    "nota": "Componentes semânticos como plugin do Tailwind.",
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "headless-ui",
@@ -5520,7 +6653,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Componentes acessíveis sem estilo para React e Vue."
+    "nota": "Componentes acessíveis sem estilo para React e Vue.",
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "radix-ui",
@@ -5563,7 +6700,23 @@
         "categoria": "ui_componentes_web",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-design-system",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-componentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -5607,7 +6760,23 @@
         "categoria": "ui_componentes_web",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-design-system",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-componentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -5651,7 +6820,23 @@
         "categoria": "ui_componentes_web",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-design-system",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-componentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -5695,7 +6880,23 @@
         "categoria": "ui_componentes_web",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-design-system",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-componentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo",
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -6001,7 +7202,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validação modular e pequena para TypeScript."
+    "nota": "Validação modular e pequena para TypeScript.",
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
+    ]
   },
   {
     "id": "yup",
@@ -6041,7 +7245,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validação de schemas para JavaScript."
+    "nota": "Validação de schemas para JavaScript.",
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
+    ]
   },
   {
     "id": "joi",
@@ -6087,7 +7294,16 @@
         "categoria": "validacao_schemas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-qualidade-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
     ]
   },
   {
@@ -6128,7 +7344,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validação por decoradores em classes TypeScript."
+    "nota": "Validação por decoradores em classes TypeScript.",
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-qualidade-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "arktype",
@@ -6168,7 +7395,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Validação que usa a sintaxe de tipos do TypeScript."
+    "nota": "Validação que usa a sintaxe de tipos do TypeScript.",
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-qualidade-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ajv",
@@ -6214,7 +7452,16 @@
         "categoria": "validacao_schemas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-qualidade-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl"
     ]
   },
   {
@@ -6255,7 +7502,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fetch melhorado com retry e interceptors."
+    "nota": "Fetch melhorado com retry e interceptors.",
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "got",
@@ -6295,7 +7545,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cliente HTTP completo para Node.js."
+    "nota": "Cliente HTTP completo para Node.js.",
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "requests",
@@ -6345,7 +7598,15 @@
         "categoria": "clientes_http_api",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6397,7 +7658,15 @@
         "categoria": "clientes_http_api",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6609,6 +7878,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6649,7 +7922,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fila simples de jobs em Python sobre Redis."
+    "nota": "Fila simples de jobs em Python sobre Redis.",
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "trigger-dev",
@@ -6696,7 +7973,22 @@
         "categoria": "filas_jobs_background",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-webhooks-recebimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6743,7 +8035,22 @@
         "categoria": "filas_jobs_background",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-webhooks-recebimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6796,7 +8103,29 @@
         "categoria": "pipelines_orquestracao_dados",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-autohospedado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-webhooks-recebimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6849,7 +8178,29 @@
         "categoria": "pipelines_orquestracao_dados",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-autohospedado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-webhooks-recebimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "engenharia_de_dados_e_etl",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -6890,7 +8241,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Middleware de autenticação para Node.js com estratégias plugáveis."
+    "nota": "Middleware de autenticação para Node.js com estratégias plugáveis.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ]
   },
   {
     "id": "better-auth",
@@ -6930,7 +8284,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Biblioteca de autenticação TypeScript completa e extensível."
+    "nota": "Biblioteca de autenticação TypeScript completa e extensível.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ]
   },
   {
     "id": "supertokens",
@@ -6978,7 +8335,20 @@
         "categoria": "autenticacao_autorizacao_libs",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-autenticacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "seguranca_de_codigo_e_dependencias",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -7029,7 +8399,16 @@
         "categoria": "autenticacao_autorizacao_libs",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-autenticacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -7075,7 +8454,16 @@
         "categoria": "autenticacao_autorizacao_libs",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-autenticacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -7121,7 +8509,16 @@
         "categoria": "autenticacao_autorizacao_libs",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-autenticacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -7395,7 +8792,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plano de estudo de ciência da computação para entrevistas técnicas."
+    "nota": "Plano de estudo de ciência da computação para entrevistas técnicas.",
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
+    ]
   },
   {
     "id": "the-algorithms",
@@ -7430,7 +8830,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Implementações de algoritmos clássicos em Python."
+    "nota": "Implementações de algoritmos clássicos em Python.",
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
+    ]
   },
   {
     "id": "build-your-own-x",
@@ -7471,7 +8874,16 @@
         "categoria": "roadmaps_aprendizado",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "variacao": "estudo-transicao-carreira",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -7513,7 +8925,16 @@
         "categoria": "roadmaps_aprendizado",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "variacao": "estudo-transicao-carreira",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -7555,7 +8976,16 @@
         "categoria": "roadmaps_aprendizado",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "variacao": "estudo-transicao-carreira",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -7597,7 +9027,16 @@
         "categoria": "roadmaps_aprendizado",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "variacao": "estudo-transicao-carreira",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -7886,7 +9325,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Servidor compatível com Bitwarden, leve e self-hosted."
+    "nota": "Servidor compatível com Bitwarden, leve e self-hosted.",
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "casa_e_familia_pessoa_fisica",
+      "setor_publico_grande_empresa"
+    ]
   },
   {
     "id": "portainer",
@@ -7929,7 +9373,19 @@
         "categoria": "aplicativos_self_hosted",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-autohospedado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_no_code_de_fluxos",
+      "casa_e_familia_pessoa_fisica",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -7973,7 +9429,29 @@
         "categoria": "aplicativos_self_hosted",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-servidor-proprio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "variacao": "familia-arquivo-fotos-senhas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "casa_e_familia_pessoa_fisica",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -8017,7 +9495,29 @@
         "categoria": "aplicativos_self_hosted",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-servidor-proprio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "variacao": "familia-arquivo-fotos-senhas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "casa_e_familia_pessoa_fisica",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -8071,7 +9571,22 @@
         "categoria": "baas_backend_pronto",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-backend-pronto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "prototipacao_de_front_end",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -8107,7 +9622,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Explicações visuais de conceitos de sistemas distribuídos."
+    "nota": "Explicações visuais de conceitos de sistemas distribuídos.",
+    "casosDeUso": [
+      "arquitetura_e_system_design"
+    ]
   },
   {
     "id": "awesome-scalability",
@@ -8142,7 +9660,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Artigos de engenharia sobre escalabilidade de grandes empresas."
+    "nota": "Artigos de engenharia sobre escalabilidade de grandes empresas.",
+    "casosDeUso": [
+      "arquitetura_e_system_design"
+    ]
   },
   {
     "id": "awesome-software-architecture",
@@ -8183,7 +9704,15 @@
         "categoria": "system_design_arquitetura",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design"
     ]
   },
   {
@@ -8225,7 +9754,15 @@
         "categoria": "system_design_arquitetura",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design"
     ]
   },
   {
@@ -8267,7 +9804,15 @@
         "categoria": "system_design_arquitetura",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design"
     ]
   },
   {
@@ -8309,7 +9854,16 @@
         "categoria": "system_design_arquitetura",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "documentacao_de_software"
     ]
   },
   {
@@ -8432,6 +9986,9 @@
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes"
     ]
   },
   {
@@ -8475,6 +10032,11 @@
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agentes_autonomos_de_longa_duracao",
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -8770,6 +10332,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos"
     ]
   },
   {
@@ -8807,7 +10373,20 @@
     "segmentos": [
       "escritorio-produtividade"
     ],
-    "nota": "Converte documentos com layout complexo em formatos estruturados."
+    "nota": "Converte documentos com layout complexo em formatos estruturados.",
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos",
+      "ingestao_de_dados_da_web"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-crawl-para-rag",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "unstructured",
@@ -8850,7 +10429,29 @@
         "categoria": "extracao_conversao_documentos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_documentos_e_imagens",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-extracao-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-crawl-para-rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -8893,7 +10494,22 @@
         "categoria": "extracao_conversao_documentos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_documentos_e_imagens",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-extracao-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos"
     ]
   },
   {
@@ -8934,7 +10550,22 @@
         "categoria": "extracao_conversao_documentos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_documentos_e_imagens",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-extracao-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos"
     ]
   },
   {
@@ -8975,7 +10606,22 @@
         "categoria": "extracao_conversao_documentos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_documentos_e_imagens",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-extracao-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_documentos_e_imagens",
+      "contratos_e_documentos_juridicos"
     ]
   },
   {
@@ -9722,7 +11368,10 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Servidor de referência de automação com Puppeteer (arquivado)."
+    "nota": "Servidor de referência de automação com Puppeteer (arquivado).",
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
+    ]
   },
   {
     "id": "chrome-devtools-mcp",
@@ -9766,6 +11415,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
     ]
   },
   {
@@ -9809,7 +11461,16 @@
         "categoria": "mcp_navegador_testes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-mcp-navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
     ]
   },
   {
@@ -9853,7 +11514,16 @@
         "categoria": "mcp_navegador_testes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-mcp-navegador",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
     ]
   },
   {
@@ -9897,7 +11567,16 @@
         "categoria": "mcp_navegador_testes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-mcp-navegador",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
     ]
   },
   {
@@ -9941,7 +11620,16 @@
         "categoria": "mcp_navegador_testes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-mcp-navegador",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa"
     ]
   },
   {
@@ -10273,7 +11961,10 @@
     "segmentos": [
       "design-criativo"
     ],
-    "nota": "Desenha diagramas no Excalidraw por MCP."
+    "nota": "Desenha diagramas no Excalidraw por MCP.",
+    "casosDeUso": [
+      "infograficos_e_diagramas"
+    ]
   },
   {
     "id": "shadcn-mcp",
@@ -10318,6 +12009,9 @@
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo"
     ]
   },
   {
@@ -10362,7 +12056,16 @@
         "categoria": "mcp_design",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-handoff-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo"
     ]
   },
   {
@@ -10406,7 +12109,16 @@
         "categoria": "mcp_design",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "design_de_interfaces_e_prototipo",
+        "variacao": "ui-handoff-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "design_de_interfaces_e_prototipo"
     ]
   },
   {
@@ -10751,7 +12463,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Converte transportes entre stdio e HTTP/SSE de MCP."
+    "nota": "Converte transportes entre stdio e HTTP/SSE de MCP.",
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "docker-mcp-gateway",
@@ -10789,7 +12504,10 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Gateway do Docker que executa servidores MCP em containers."
+    "nota": "Gateway do Docker que executa servidores MCP em containers.",
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "contextforge",
@@ -10833,7 +12551,16 @@
         "categoria": "registro_gateway_mcp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-gateway-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -10877,7 +12604,16 @@
         "categoria": "registro_gateway_mcp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-gateway-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -10931,7 +12667,30 @@
         "categoria": "registro_gateway_mcp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-operacoes-internas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-gateway-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "variacao": "multi-orquestrador-subagentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "integracao_de_apis_e_webhooks",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -10973,7 +12732,16 @@
         "categoria": "registro_gateway_mcp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-gateway-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -11218,7 +12986,16 @@
         "categoria": "documentacao_referencia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-base-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos"
     ]
   },
   {
@@ -11254,7 +13031,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Currículo full-stack gratuito e open source."
+    "nota": "Currículo full-stack gratuito e open source.",
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
+    ]
   },
   {
     "id": "cs50",
@@ -11296,6 +13077,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -11337,7 +13122,22 @@
         "categoria": "aprendizado_cursos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudo_e_aprendizado",
+        "variacao": "estudo-curso-online",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -11379,7 +13179,22 @@
         "categoria": "aprendizado_cursos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudo_e_aprendizado",
+        "variacao": "estudo-curso-online",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -11421,7 +13236,22 @@
         "categoria": "aprendizado_cursos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudo_e_aprendizado",
+        "variacao": "estudo-curso-online",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -11463,7 +13293,22 @@
         "categoria": "aprendizado_cursos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudo_e_aprendizado",
+        "variacao": "estudo-curso-online",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "estudo_e_aprendizado",
+      "estudos_e_carreira_pessoa_fisica"
     ]
   },
   {
@@ -11739,7 +13584,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Uso real de modelos por tokens no OpenRouter."
+    "nota": "Uso real de modelos por tokens no OpenRouter.",
+    "casosDeUso": [
+      "avaliacao_de_prompts"
+    ]
   },
   {
     "id": "aider-leaderboard",
@@ -11774,7 +13622,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Ranking de modelos em tarefas de edição de código."
+    "nota": "Ranking de modelos em tarefas de edição de código.",
+    "casosDeUso": [
+      "avaliacao_de_prompts"
+    ]
   },
   {
     "id": "livebench",
@@ -11815,7 +13666,16 @@
         "categoria": "ranking_modelos_ia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-comparar-modelos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts"
     ]
   },
   {
@@ -11857,7 +13717,16 @@
         "categoria": "ranking_modelos_ia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-comparar-modelos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts"
     ]
   },
   {
@@ -11899,7 +13768,16 @@
         "categoria": "ranking_modelos_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-comparar-modelos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts"
     ]
   },
   {
@@ -11941,7 +13819,16 @@
         "categoria": "ranking_modelos_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-comparar-modelos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts"
     ]
   },
   {
@@ -11978,7 +13865,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo de modelos com preços por provedor."
+    "nota": "Catálogo de modelos com preços por provedor.",
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
+    ]
   },
   {
     "id": "pricepertoken",
@@ -12014,7 +13905,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Comparador de preço por token de modelos de IA."
+    "nota": "Comparador de preço por token de modelos de IA.",
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
+    ]
   },
   {
     "id": "infracost",
@@ -12062,7 +13957,23 @@
         "categoria": "precos_custos_nuvem_ia",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-custos-nuvem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-custo-previsto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -12106,7 +14017,23 @@
         "categoria": "precos_custos_nuvem_ia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-custos-nuvem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-custo-previsto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -12149,7 +14076,23 @@
         "categoria": "precos_custos_nuvem_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-custos-nuvem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-custo-previsto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -12192,7 +14135,23 @@
         "categoria": "precos_custos_nuvem_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-custos-nuvem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "provisionamento_de_infraestrutura",
+        "variacao": "iac-custo-previsto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "provisionamento_de_infraestrutura"
     ]
   },
   {
@@ -12228,7 +14187,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Verifica se um site está fora do ar."
+    "nota": "Verifica se um site está fora do ar.",
+    "casosDeUso": [
+      "resposta_a_incidentes"
+    ]
   },
   {
     "id": "down-for-everyone",
@@ -12263,7 +14225,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Confirma se um site está fora para todos ou só para você."
+    "nota": "Confirma se um site está fora para todos ou só para você.",
+    "casosDeUso": [
+      "resposta_a_incidentes"
+    ]
   },
   {
     "id": "uptimerobot",
@@ -12309,7 +14274,15 @@
         "categoria": "status_incidentes",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "resposta_a_incidentes"
     ]
   },
   {
@@ -12351,7 +14324,15 @@
         "categoria": "status_incidentes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "resposta_a_incidentes"
     ]
   },
   {
@@ -12393,7 +14374,21 @@
         "categoria": "status_incidentes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-comunicacao-status",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "resposta_a_incidentes"
     ]
   },
   {
@@ -12440,7 +14435,21 @@
         "categoria": "status_incidentes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-comunicacao-status",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "resposta_a_incidentes"
     ]
   },
   {
@@ -12476,7 +14485,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE no navegador com Node.js executando localmente via WebContainers."
+    "nota": "IDE no navegador com Node.js executando localmente via WebContainers.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
+    ],
+    "destaques": [
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-notebook-analise",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "godbolt",
@@ -12560,7 +14580,16 @@
         "categoria": "playgrounds_utilitarios_online",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-notebook-analise",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
     ]
   },
   {
@@ -12644,7 +14673,17 @@
         "categoria": "playgrounds_utilitarios_online",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-deep-learning",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "aprendizado_de_ml"
     ]
   },
   {
@@ -12687,6 +14726,9 @@
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi"
     ]
   },
   {
@@ -13425,7 +15467,23 @@
         "categoria": "skills_design_criatividade",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-video-explicativo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-apresentacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "narracao_de_voz",
+      "producao_de_video"
     ]
   },
   {
@@ -13757,7 +15815,10 @@
     "segmentos": [
       "seguranca"
     ],
-    "nota": "Regras, comandos e hooks sugeridos do Snyk Studio para agentes."
+    "nota": "Regras, comandos e hooks sugeridos do Snyk Studio para agentes.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ]
   },
   {
     "id": "openqodex",
@@ -13794,7 +15855,10 @@
       "seguranca",
       "desenvolvimento-software"
     ],
-    "nota": "Revisão de código por IA em que um revisor separado confere cada mudança do agente."
+    "nota": "Revisão de código por IA em que um revisor separado confere cada mudança do agente.",
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
+    ]
   },
   {
     "id": "claude-code-security-review",
@@ -13836,7 +15900,16 @@
         "categoria": "skills_seguranca",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-revisao-agente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -13879,7 +15952,16 @@
         "categoria": "skills_seguranca",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-revisao-agente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -13922,7 +16004,16 @@
         "categoria": "skills_seguranca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-revisao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -13965,7 +16056,16 @@
         "categoria": "skills_seguranca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "seguranca_de_codigo_e_dependencias",
+        "variacao": "sec-revisao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "seguranca_de_codigo_e_dependencias"
     ]
   },
   {
@@ -14242,7 +16342,10 @@
     "segmentos": [
       "pesquisa-conhecimento"
     ],
-    "nota": "Agente autônomo de pesquisa profunda sobre qualquer fonte, com vários provedores de LLM."
+    "nota": "Agente autônomo de pesquisa profunda sobre qualquer fonte, com vários provedores de LLM.",
+    "casosDeUso": [
+      "pesquisa_aprofundada"
+    ]
   },
   {
     "id": "firecrawl-skills",

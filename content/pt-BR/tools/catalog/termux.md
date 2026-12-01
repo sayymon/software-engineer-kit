@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[android_dev_produtividade|Android para dev e produtividade]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:
   - open-source

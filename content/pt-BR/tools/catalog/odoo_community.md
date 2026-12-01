@@ -15,6 +15,10 @@ casosDeUso:
   - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
   - "[[industria_media_empresa|Indústria (média empresa)]]"
   - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -43,6 +47,10 @@ tags:
 destaques:
   - categoria: erp
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    variacao: agro-imagens-erp
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Odoo Community

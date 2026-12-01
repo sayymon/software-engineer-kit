@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -43,6 +46,33 @@ tags:
   - apresentacoes-slides
 destaques:
   - categoria: apresentacoes_slides
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-aula-palestra
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-pitch
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-materiais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: manual-de-marca
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-apresentacao
     nivel: qualidade-maxima
     criterio: não verificado
 ---

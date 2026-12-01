@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[fintech_media_empresa|Fintech (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +40,13 @@ tags:
   - banco-relacional
 destaques:
   - categoria: banco_relacional
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-escolha-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: fintech_media_empresa
     nivel: custo-beneficio
     criterio: não verificado
 ---

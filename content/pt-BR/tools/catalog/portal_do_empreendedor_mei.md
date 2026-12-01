@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - free

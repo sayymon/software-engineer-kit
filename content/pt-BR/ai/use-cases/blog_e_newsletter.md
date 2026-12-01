@@ -16,13 +16,6 @@ categorias:
   - "[[cms|CMS]]"
   - "[[pesquisa_busca|Pesquisa e busca]]"
   - "[[assistente_chat|Assistente de chat]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[postmark|Postmark]]"
-  - "[[webflow|Webflow]]"
-  - "[[perplexity|Perplexity]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -11,7 +11,8 @@ categorias:
   - "[[android_dev_produtividade|Android para dev e produtividade]]"
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +45,14 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: ios_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-produtividade
     nivel: qualidade-maxima
     criterio: não verificado
 ---

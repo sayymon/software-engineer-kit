@@ -12,6 +12,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +42,21 @@ tags:
   - suporte-atendimento
 destaques:
   - categoria: suporte_atendimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: educacao_e_edtech_media_empresa
+    variacao: edtech-suporte-conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: moderacao-respostas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: restaurante_e_delivery_pequena_empresa
+    variacao: restaurante-pedidos-atendimento
     nivel: custo-beneficio
     criterio: não verificado
 ---

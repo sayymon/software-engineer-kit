@@ -16,13 +16,6 @@ categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[analytics_produto_web|Analytics de produto e web]]"
-ferramentasRecomendadas:
-  - "[[gemini|Gemini]]"
-  - "[[grok|Grok]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[canva|Canva]]"
-  - "[[n8n|n8n]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

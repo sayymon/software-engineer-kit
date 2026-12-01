@@ -14,13 +14,6 @@ categorias:
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
-ferramentasRecomendadas:
-  - "[[github|GitHub (ferramenta)]]"
-  - "[[github_actions|GitHub Actions]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[growthbook|GrowthBook]]"
-  - "[[stripe_billing|Stripe Billing]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

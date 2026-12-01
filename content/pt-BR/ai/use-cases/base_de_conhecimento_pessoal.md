@@ -15,14 +15,6 @@ categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[notebooklm|NotebookLM]]"
-  - "[[notion|Notion]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[langchain|LangChain]]"
-modelosRecomendados:
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

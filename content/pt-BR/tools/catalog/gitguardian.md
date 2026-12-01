@@ -44,6 +44,11 @@ tags:
   - ferramenta
   - seguranca
   - segredos
+destaques:
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-segredos-vazados
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GitGuardian
 ## Informações Básicas

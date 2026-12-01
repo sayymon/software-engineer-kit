@@ -48,6 +48,9 @@ destaques:
   - categoria: clientes_http_api
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Axios
 ## Informações Básicas

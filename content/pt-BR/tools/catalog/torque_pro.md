@@ -41,6 +41,9 @@ destaques:
   - categoria: carro
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Torque Pro
 ## Informações Básicas

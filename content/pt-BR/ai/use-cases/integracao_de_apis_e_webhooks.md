@@ -16,13 +16,6 @@ categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
-ferramentasRecomendadas:
-  - "[[axios|Axios]]"
-  - "[[insomnia|Insomnia]]"
-  - "[[inngest|Inngest]]"
-  - "[[n8n|n8n]]"
-  - "[[composio|Composio]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

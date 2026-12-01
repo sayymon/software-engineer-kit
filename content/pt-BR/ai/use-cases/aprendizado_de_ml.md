@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[ml_framework|Framework de ML]]"
   - "[[repositorio_modelos|Repositório de modelos]]"
-ferramentasRecomendadas:
-  - "[[tensorflow_js|TensorFlow.js]]"
-  - "[[hugging_face|Hugging Face]]"
-  - "[[claude|Claude AI]]"
-modelosRecomendados:
-  - "[[qwen3_8_27b|Qwen3.8-27B]]"
-  - "[[gemma_4|Gemma 4]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

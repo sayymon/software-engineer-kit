@@ -21,6 +21,12 @@ funcionalidades:
 casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[geracao_de_embeddings_para_busca|Geração de embeddings para busca]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 modelos: []
 modeloContratacao:
   - free
@@ -59,6 +65,48 @@ destaques:
     criterio: não verificado
   - categoria: vector_store
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-chatbot-rag
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-busca-semantica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: busca_semantica_em_acervos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: busca_semantica_em_acervos
+    variacao: busca-base-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-conformidade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-tutor-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: geracao_de_embeddings_para_busca
+    variacao: emb-indexacao-vetorial
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_rag
+    variacao: proto-rag-local
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
+    variacao: rag-documentacao-interna
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
+    variacao: rag-juridico-compliance
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Pinecone

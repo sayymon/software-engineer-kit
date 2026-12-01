@@ -15,6 +15,7 @@ casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -40,6 +41,25 @@ tags:
   - seguranca-codigo
 destaques:
   - categoria: seguranca_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-auditoria-leaks
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_de_codigo
+    variacao: revisao-seguranca-codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-dependencias-sbom
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-segredos-vazados
     nivel: custo-beneficio
     criterio: não verificado
 ---

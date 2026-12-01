@@ -13,12 +13,6 @@ categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
-ferramentasRecomendadas:
-  - "[[n8n|n8n]]"
-  - "[[composio|Composio]]"
-modelosRecomendados:
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-  - "[[gpt_5_4_mini|GPT-5.4 mini]]"
 criteriosDesempate:
   - lock-in
   - custo

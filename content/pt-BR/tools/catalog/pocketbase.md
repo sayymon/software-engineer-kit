@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source

@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[cms|CMS]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -35,6 +38,17 @@ tags:
   - cms
 destaques:
   - categoria: cms
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: publicacao-cms
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-seo-conteudo
     nivel: qualidade-maxima
     criterio: não verificado
 ---

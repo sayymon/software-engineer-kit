@@ -12,7 +12,9 @@ categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[logistica_media_empresa|Logística (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -47,6 +49,13 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: frameworks_mobile
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: educacao_e_edtech_media_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logistica_media_empresa
+    variacao: logistica-app-motorista
     nivel: qualidade-maxima
     criterio: não verificado
 ---

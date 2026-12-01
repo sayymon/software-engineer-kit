@@ -48,6 +48,39 @@ destaques:
   - categoria: geracao_imagem
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    variacao: imagem-marketing-social
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: preenchimento-generativo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: personagem-consistente
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: storyboard
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: mockups-aplicacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-criativos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-Image-2.6 Sunburst
 ## Informações Básicas

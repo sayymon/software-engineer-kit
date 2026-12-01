@@ -13,6 +13,11 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[observabilidade_em_producao|Observabilidade em produção]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -43,6 +48,10 @@ tags:
 destaques:
   - categoria: observabilidade_apm
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-carga
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Prometheus

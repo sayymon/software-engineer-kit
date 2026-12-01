@@ -13,6 +13,10 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

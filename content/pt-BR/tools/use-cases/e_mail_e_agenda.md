@@ -16,13 +16,6 @@ categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[gemini|Gemini]]"
-  - "[[grok|Grok]]"
-  - "[[perplexity|Perplexity]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

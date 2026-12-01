@@ -32,6 +32,19 @@ casosDeUso:
   - "[[e_mail_e_agenda|E-mail e agenda]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[resumo_de_documentos|Resumo de documentos]]"
+  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[grok_4_6|Grok 4.6]]"
   - "[[grok_4_7|Grok 4.7]]"
@@ -76,6 +89,94 @@ destaques:
     criterio: não verificado
   - categoria: assistente_chat
     nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-contrato-pdf
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-redes-sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-assistente-pessoal
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-qualidade-sentimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: reaproveitamento-formatos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-celular-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-trabalho-escritorio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-tutor-socratico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-tecnica-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-divulgacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-planejamento-decisao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: copy-anuncios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    variacao: saude-rotina-atalhos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-realidade-mista
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # Grok

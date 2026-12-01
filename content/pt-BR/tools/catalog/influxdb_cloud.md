@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[industria_media_empresa|Indústria (média empresa)]]"
+  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -40,6 +41,12 @@ tags:
   - serie-temporal
 destaques:
   - categoria: serie_temporal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: industria_media_empresa
     nivel: custo-beneficio
     criterio: não verificado
 ---

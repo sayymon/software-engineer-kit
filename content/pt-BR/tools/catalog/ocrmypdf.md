@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -41,6 +42,13 @@ tags:
   - extracao-conversao-documentos
 destaques:
   - categoria: extracao_conversao_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-extracao-dados
     nivel: custo-beneficio
     criterio: não verificado
 ---

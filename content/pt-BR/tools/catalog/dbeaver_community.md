@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[migracao_administracao_banco|Migração e administração de banco]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 modelos: []
 modeloContratacao:
   - open-source

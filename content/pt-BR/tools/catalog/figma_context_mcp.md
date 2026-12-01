@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[mcp_design|MCP de design]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
 modelos: []
 modeloContratacao:
   - open-source

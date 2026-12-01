@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -35,6 +37,14 @@ tags:
   - cobranca-assinaturas-billing
 destaques:
   - categoria: cobranca_assinaturas_billing
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-cobranca-recorrente
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-assinaturas-recorrencia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

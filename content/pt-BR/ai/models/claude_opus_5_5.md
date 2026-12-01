@@ -45,6 +45,17 @@ casosDeUso:
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
   - "[[pesquisa_aprofundada|Pesquisa aprofundada]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[avaliacao_de_prompts|Avaliação de prompts]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
+  - "[[sistemas_multiagentes|Sistemas multiagentes]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 benchmarks:
   - "[[mmlu_pro|MMLU-Pro]]"
   - "[[gpqa_diamond|GPQA Diamond]]"
@@ -67,6 +78,52 @@ tags:
   - llm
 destaques:
   - categoria: modelo_fundacional
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-grafico-tabela-imagem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-atendimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-tutor-idiomas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-extracao-documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-revisao-clausulas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-causa-raiz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    variacao: roteiro-script
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-depuracao-logica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: redacao-tecnica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-localizacao-software
     nivel: qualidade-maxima
     criterio: não verificado
 ---

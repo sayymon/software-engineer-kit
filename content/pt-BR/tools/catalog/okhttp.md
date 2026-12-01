@@ -13,7 +13,8 @@ padroes:
   - "[[adapter|Adapter]]"
   - "[[timeout|Timeout]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -45,6 +46,9 @@ tags:
   - clientes-http-api
 destaques:
   - categoria: clientes_http_api
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
     nivel: qualidade-maxima
     criterio: não verificado
 ---

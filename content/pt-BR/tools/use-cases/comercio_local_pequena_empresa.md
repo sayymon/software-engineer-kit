@@ -11,13 +11,6 @@ categorias:
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[bi_dashboards|BI e dashboards]]"
-ferramentasRecomendadas:
-  - "[[omie|Omie]]"
-  - "[[portal_do_empreendedor_mei|Portal do Empreendedor MEI]]"
-  - "[[enotas|eNotas (ferramenta)]]"
-  - "[[mercado_pago|Mercado Pago]]"
-  - "[[looker_studio|Looker Studio]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

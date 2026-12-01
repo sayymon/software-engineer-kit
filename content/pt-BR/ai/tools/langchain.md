@@ -38,6 +38,9 @@ casosDeUso:
   - "[[prototipacao_de_rag|Prototipação de RAG]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[sistemas_multiagentes|Sistemas multiagentes]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -69,6 +72,25 @@ tags:
   - rag
 destaques:
   - categoria: rag_categoria
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-chatbot-rag
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-busca-semantica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-conformidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-tutor-ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
     nivel: custo-beneficio
     criterio: não verificado
 ---

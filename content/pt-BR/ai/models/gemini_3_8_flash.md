@@ -50,6 +50,17 @@ casosDeUso:
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
+  - "[[resumo_de_documentos|Resumo de documentos]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://ai.google.dev/gemini-api/docs/pricing
@@ -59,6 +70,64 @@ tags:
   - llm
 destaques:
   - categoria: modelo_fundacional
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-grafico-tabela-imagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-atendimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-redes-sociais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-tutor-idiomas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-qualidade-sentimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-extracao-documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-moderacao-conteudo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-revisao-clausulas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-causa-raiz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    variacao: roteiro-script
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-depuracao-logica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: redacao-tecnica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-localizacao-software
     nivel: custo-beneficio
     criterio: não verificado
 ---

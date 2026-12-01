@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[logistica_media_empresa|Logística (média empresa)]]"
 modelos: []
 modeloContratacao:
   - free
@@ -39,6 +41,13 @@ tags:
   - mobile-nativo
 destaques:
   - categoria: frameworks_mobile
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: educacao_e_edtech_media_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logistica_media_empresa
+    variacao: logistica-app-motorista
     nivel: custo-beneficio
     criterio: não verificado
 ---

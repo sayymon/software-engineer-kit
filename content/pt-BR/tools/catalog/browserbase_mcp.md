@@ -43,6 +43,10 @@ destaques:
   - categoria: mcp_navegador_testes
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-mcp-navegador
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Browserbase MCP
 ## Informações Básicas

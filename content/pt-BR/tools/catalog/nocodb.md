@@ -12,6 +12,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
 modelos: []
 modeloContratacao:
   - free

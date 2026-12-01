@@ -14,13 +14,6 @@ categorias:
   - "[[documentacao_diagramas|Documentação e diagramas]]"
   - "[[visualizacao_ia|Visualização com IA]]"
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[napkin|Napkin]]"
-  - "[[canva|Canva]]"
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[excalidraw|Excalidraw (ferramenta)]]"
-  - "[[notebooklm|NotebookLM]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

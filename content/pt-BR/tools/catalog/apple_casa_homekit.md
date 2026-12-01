@@ -42,6 +42,20 @@ destaques:
   - categoria: casa_inteligente
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-seguranca-monitoramento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: casa_e_familia_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Apple Casa (HomeKit)
 ## Informações Básicas

@@ -6,8 +6,6 @@ aliases: []
 descricao: Narrar, transcrever, dublar, compor e conversar por voz com modelos de áudio.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

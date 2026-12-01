@@ -6,8 +6,6 @@ aliases: []
 descricao: "Construir produtos com IA: agentes, RAG, avaliação, embeddings, inferência local e modelos de decisão."
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

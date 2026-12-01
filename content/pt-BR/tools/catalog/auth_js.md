@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 modelos: []
 modeloContratacao:
   - open-source

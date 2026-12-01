@@ -11,7 +11,8 @@ categorias:
   - "[[skills_seguranca|Skills de segurança]]"
   - "[[labs_ctf|Laboratórios e CTF]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 modelos: []
 modeloContratacao:
   - open-source

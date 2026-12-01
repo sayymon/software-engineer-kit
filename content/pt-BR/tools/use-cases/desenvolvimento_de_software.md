@@ -6,8 +6,6 @@ aliases: []
 descricao: Programar, revisar, testar, depurar, documentar e modernizar código com agentes e IDEs.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -15,16 +15,6 @@ categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[ide_ia|IDE com IA]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[cursor|Cursor]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-  - "[[datadog|Datadog]]"
-modelosRecomendados:
-  - "[[gpt_6_1_terra|GPT-6.1 Terra]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

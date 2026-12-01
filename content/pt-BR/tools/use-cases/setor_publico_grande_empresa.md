@@ -13,13 +13,6 @@ categorias:
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[keycloak|Keycloak]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[forgejo|Forgejo]]"
-  - "[[opentofu|OpenTofu]]"
-  - "[[bookstack|BookStack]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

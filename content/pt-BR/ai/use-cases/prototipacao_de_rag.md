@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[vector_store|Vector store]]"
-ferramentasRecomendadas:
-  - "[[notebooklm|NotebookLM]]"
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[chromadb|ChromaDB]]"
-modelosRecomendados:
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[terminal_produtividade_local|Terminal e produtividade local]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - open-source

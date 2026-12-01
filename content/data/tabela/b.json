@@ -36,7 +36,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco relacional open source compatível com MySQL."
+    "nota": "Banco relacional open source compatível com MySQL.",
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
+    ]
   },
   {
     "id": "sqlite",
@@ -84,6 +88,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
     ]
   },
   {
@@ -127,7 +135,22 @@
         "categoria": "banco_relacional",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-escolha-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
     ]
   },
   {
@@ -172,7 +195,22 @@
         "categoria": "banco_relacional",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-escolha-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
     ]
   },
   {
@@ -215,7 +253,22 @@
         "categoria": "banco_relacional",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-escolha-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
     ]
   },
   {
@@ -258,7 +311,22 @@
         "categoria": "banco_relacional",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-escolha-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "fintech_media_empresa"
     ]
   },
   {
@@ -761,7 +829,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca textual rápida e tolerante a erros de digitação."
+    "nota": "Busca textual rápida e tolerante a erros de digitação.",
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
+    ]
   },
   {
     "id": "typesense",
@@ -800,7 +875,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Motor de busca open source em memória, alternativa ao Algolia."
+    "nota": "Motor de busca open source em memória, alternativa ao Algolia.",
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
+    ]
   },
   {
     "id": "elastic-cloud",
@@ -844,7 +926,44 @@
         "categoria": "busca_analitico",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-catalogo-produtos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "variacao": "marketplace-busca-escala",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-busca-recomendacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "variacao": "varejo-grande-busca-cdn",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "variacao": "omni-busca-pagamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -889,7 +1008,44 @@
         "categoria": "busca_analitico",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-catalogo-produtos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "variacao": "marketplace-busca-escala",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-busca-recomendacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "variacao": "varejo-grande-busca-cdn",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "variacao": "omni-busca-pagamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -937,7 +1093,76 @@
         "categoria": "vector_store",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-catalogo-produtos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-indexacao-vetorial",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "variacao": "marketplace-busca-escala",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-busca-recomendacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-documentacao-interna",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-juridico-compliance",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "variacao": "varejo-grande-busca-cdn",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "variacao": "omni-busca-pagamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "geracao_de_embeddings_para_busca",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -980,7 +1205,44 @@
         "categoria": "busca_analitico",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-catalogo-produtos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "variacao": "marketplace-busca-escala",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-busca-recomendacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "variacao": "varejo-grande-busca-cdn",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "variacao": "omni-busca-pagamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -1020,7 +1282,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco de séries temporais compatível com Prometheus, com baixo consumo de recursos."
+    "nota": "Banco de séries temporais compatível com Prometheus, com baixo consumo de recursos.",
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "industria_media_empresa"
+    ]
   },
   {
     "id": "questdb",
@@ -1059,7 +1325,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco de séries temporais de alto desempenho com SQL."
+    "nota": "Banco de séries temporais de alto desempenho com SQL.",
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "industria_media_empresa"
+    ]
   },
   {
     "id": "timescale-cloud",
@@ -1103,7 +1373,21 @@
         "categoria": "serie_temporal",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agronegocio_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "industria_media_empresa"
     ]
   },
   {
@@ -1145,7 +1429,21 @@
         "categoria": "serie_temporal",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agronegocio_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "industria_media_empresa"
     ]
   },
   {
@@ -1187,7 +1485,21 @@
         "categoria": "serie_temporal",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agronegocio_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "industria_media_empresa"
     ]
   },
   {
@@ -1226,7 +1538,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Motor SQL distribuído que consulta vários data lakes e bancos."
+    "nota": "Motor SQL distribuído que consulta vários data lakes e bancos.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "bancos_e_seguros_grande_empresa",
+      "engenharia_de_dados_e_etl",
+      "industria_e_supply_chain_grande_empresa"
+    ]
   },
   {
     "id": "databricks",
@@ -1273,7 +1591,42 @@
         "categoria": "warehouse_lakehouse",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-notebook-analise",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-warehouse-consulta",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "bancos_e_seguros_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-transformacao-sql",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_e_supply_chain_grande_empresa",
+        "variacao": "supply-analitica-telemetria",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "bancos_e_seguros_grande_empresa",
+      "engenharia_de_dados_e_etl",
+      "industria_e_supply_chain_grande_empresa"
     ]
   },
   {
@@ -1320,6 +1673,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo"
     ]
   },
   {
@@ -1364,7 +1720,16 @@
         "categoria": "migracao_administracao_banco",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-banco-schema",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo"
     ]
   },
   {
@@ -1410,7 +1775,16 @@
         "categoria": "migracao_administracao_banco",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-banco-schema",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo"
     ]
   },
   {
@@ -1455,7 +1829,16 @@
         "categoria": "migracao_administracao_banco",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-banco-schema",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo"
     ]
   },
   {
@@ -1498,7 +1881,16 @@
         "categoria": "migracao_administracao_banco",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-banco-schema",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo"
     ]
   },
   {
@@ -1537,7 +1929,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Nuvem europeia com computação, containers e GPU."
+    "nota": "Nuvem europeia com computação, containers e GPU.",
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo",
+      "saude_e_hospitais_media_empresa"
+    ]
   },
   {
     "id": "ibm-cloud",
@@ -1573,7 +1969,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Nuvem da IBM com plano Lite gratuito e foco empresarial."
+    "nota": "Nuvem da IBM com plano Lite gratuito e foco empresarial.",
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo",
+      "saude_e_hospitais_media_empresa"
+    ]
   },
   {
     "id": "alibaba-cloud",
@@ -1615,7 +2015,22 @@
         "categoria": "nuvem_publica_generalista",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-nuvem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo",
+      "saude_e_hospitais_media_empresa"
     ]
   },
   {
@@ -1658,7 +2073,22 @@
         "categoria": "nuvem_publica_generalista",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-nuvem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo",
+      "saude_e_hospitais_media_empresa"
     ]
   },
   {
@@ -1707,7 +2137,22 @@
         "categoria": "nuvem_publica_generalista",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-nuvem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "migracao_e_modernizacao_de_codigo",
+      "saude_e_hospitais_media_empresa"
     ]
   },
   {
@@ -2252,7 +2697,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Armazenamento de objetos compatível com S3 de baixo custo."
+    "nota": "Armazenamento de objetos compatível com S3 de baixo custo.",
+    "casosDeUso": [
+      "agronegocio_grande_empresa"
+    ]
   },
   {
     "id": "minio",
@@ -2298,6 +2746,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa"
     ]
   },
   {
@@ -2387,7 +2838,16 @@
         "categoria": "objetos_cdn",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agronegocio_grande_empresa",
+        "variacao": "agro-imagens-erp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa"
     ]
   },
   {
@@ -2520,7 +2980,35 @@
         "categoria": "mensageria_streaming",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-mensageria",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-streaming-eventos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logistica_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "telecom_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "engenharia_de_dados_e_etl",
+      "logistica_media_empresa",
+      "telecom_grande_empresa"
     ]
   },
   {
@@ -2569,7 +3057,35 @@
         "categoria": "mensageria_streaming",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-mensageria",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-streaming-eventos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logistica_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "telecom_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "engenharia_de_dados_e_etl",
+      "logistica_media_empresa",
+      "telecom_grande_empresa"
     ]
   },
   {
@@ -2612,7 +3128,35 @@
         "categoria": "mensageria_streaming",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "arquitetura_e_system_design",
+        "variacao": "arq-mensageria",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-streaming-eventos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logistica_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "telecom_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "arquitetura_e_system_design",
+      "engenharia_de_dados_e_etl",
+      "logistica_media_empresa",
+      "telecom_grande_empresa"
     ]
   },
   {
@@ -2895,7 +3439,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Mini-PaaS self-hosted baseado em Docker, com git push para deploy."
+    "nota": "Mini-PaaS self-hosted baseado em Docker, com git push para deploy.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
+    ]
   },
   {
     "id": "caprover",
@@ -2933,7 +3482,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "PaaS self-hosted com interface web e one-click apps."
+    "nota": "PaaS self-hosted com interface web e one-click apps.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
+    ]
   },
   {
     "id": "railway",
@@ -2977,7 +3531,30 @@
         "categoria": "paas_aplicacoes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-ambientes-efemeros",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-deploy-rapido",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "variacao": "saas-deploy-auth-pagamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -3022,7 +3599,30 @@
         "categoria": "paas_aplicacoes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-ambientes-efemeros",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-deploy-rapido",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "variacao": "saas-deploy-auth-pagamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -3067,7 +3667,30 @@
         "categoria": "paas_aplicacoes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-ambientes-efemeros",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-deploy-rapido",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "variacao": "saas-deploy-auth-pagamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -3110,7 +3733,30 @@
         "categoria": "paas_aplicacoes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-ambientes-efemeros",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-deploy-rapido",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "variacao": "saas-deploy-auth-pagamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd",
+      "prototipacao_de_front_end",
+      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {
@@ -3151,7 +3797,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Backend open source com auth, banco, storage e funções."
+    "nota": "Backend open source com auth, banco, storage e funções.",
+    "casosDeUso": [
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "nhost",
@@ -3191,7 +3840,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Backend com Postgres, GraphQL (Hasura), auth e storage."
+    "nota": "Backend com Postgres, GraphQL (Hasura), auth e storage.",
+    "casosDeUso": [
+      "prototipacao_de_front_end"
+    ]
   },
   {
     "id": "convex",
@@ -3236,7 +3888,16 @@
         "categoria": "baas_backend_pronto",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-backend-pronto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -3282,7 +3943,16 @@
         "categoria": "baas_backend_pronto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-backend-pronto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -3328,7 +3998,16 @@
         "categoria": "baas_backend_pronto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_front_end",
+        "variacao": "proto-backend-pronto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "prototipacao_de_front_end"
     ]
   },
   {
@@ -3367,7 +4046,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Provedor de identidade open source moderno e self-hosted."
+    "nota": "Provedor de identidade open source moderno e self-hosted.",
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "setor_publico_grande_empresa"
+    ]
   },
   {
     "id": "auth0",
@@ -3415,7 +4100,37 @@
         "categoria": "autenticacao_identidade",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "bancos_e_seguros_grande_empresa",
+        "variacao": "banco-identidade-conformidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "variacao": "fintech-identidade-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-identidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "variacao": "publico-identidade-iac",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -3459,7 +4174,37 @@
         "categoria": "autenticacao_identidade",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "bancos_e_seguros_grande_empresa",
+        "variacao": "banco-identidade-conformidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "variacao": "fintech-identidade-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-identidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "variacao": "publico-identidade-iac",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -3502,7 +4247,37 @@
         "categoria": "autenticacao_identidade",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "bancos_e_seguros_grande_empresa",
+        "variacao": "banco-identidade-conformidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "variacao": "fintech-identidade-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-identidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "variacao": "publico-identidade-iac",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -3543,7 +4318,37 @@
         "categoria": "autenticacao_identidade",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "bancos_e_seguros_grande_empresa",
+        "variacao": "banco-identidade-conformidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "fintech_media_empresa",
+        "variacao": "fintech-identidade-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-identidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "setor_publico_grande_empresa",
+        "variacao": "publico-identidade-iac",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "bancos_e_seguros_grande_empresa",
+      "fintech_media_empresa",
+      "gestao_de_segredos_e_credenciais",
+      "setor_publico_grande_empresa"
     ]
   },
   {
@@ -3579,7 +4384,15 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Maquininhas, link de pagamento e gateway brasileiro."
+    "nota": "Maquininhas, link de pagamento e gateway brasileiro.",
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
+    ]
   },
   {
     "id": "asaas",
@@ -3613,7 +4426,15 @@
     "segmentos": [
       "servicos-profissionais"
     ],
-    "nota": "Cobranças por boleto, Pix e cartão, com conta digital."
+    "nota": "Cobranças por boleto, Pix e cartão, com conta digital.",
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
+    ]
   },
   {
     "id": "paypal",
@@ -3654,7 +4475,55 @@
         "categoria": "pagamentos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "variacao": "comercio-pagamentos-vendas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-checkout",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "variacao": "loja-pagamento-pos-venda",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-pagamento-checkout",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-antifraude-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -3695,7 +4564,55 @@
         "categoria": "pagamentos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "variacao": "comercio-pagamentos-vendas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-checkout",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "variacao": "loja-pagamento-pos-venda",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-pagamento-checkout",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-antifraude-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -3736,7 +4653,55 @@
         "categoria": "pagamentos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "variacao": "comercio-pagamentos-vendas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-checkout",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "variacao": "loja-pagamento-pos-venda",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-pagamento-checkout",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-antifraude-seguranca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -3776,7 +4741,55 @@
         "categoria": "pagamentos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "variacao": "comercio-pagamentos-vendas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-checkout",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "variacao": "loja-pagamento-pos-venda",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketplace_e_plataformas_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-pagamento-checkout",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-antifraude-seguranca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "curso_e_infoproduto",
+      "loja_virtual_pequena_empresa",
+      "marketplace_e_plataformas_grande_empresa",
+      "operacao_de_loja_virtual",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -3817,7 +4830,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de e-mail para desenvolvedores com React Email."
+    "nota": "API de e-mail para desenvolvedores com React Email.",
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
+    ]
   },
   {
     "id": "listmonk",
@@ -3855,7 +4874,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de newsletters e listas self-hosted em Go."
+    "nota": "Gerenciador de newsletters e listas self-hosted em Go.",
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
+    ]
   },
   {
     "id": "brevo",
@@ -3898,7 +4923,37 @@
         "categoria": "email_transacional_marketing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "newsletter-semanal",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-campanhas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_conteudo",
+        "variacao": "email-newsletter",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "redacao_e_copywriting",
+        "variacao": "copy-e-mail-marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
     ]
   },
   {
@@ -3942,7 +4997,37 @@
         "categoria": "email_transacional_marketing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "newsletter-semanal",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-campanhas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_conteudo",
+        "variacao": "email-newsletter",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "redacao_e_copywriting",
+        "variacao": "copy-e-mail-marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
     ]
   },
   {
@@ -3986,7 +5071,37 @@
         "categoria": "email_transacional_marketing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "newsletter-semanal",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-campanhas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_conteudo",
+        "variacao": "email-newsletter",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "redacao_e_copywriting",
+        "variacao": "copy-e-mail-marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
     ]
   },
   {
@@ -4028,7 +5143,37 @@
         "categoria": "email_transacional_marketing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "newsletter-semanal",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-campanhas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_conteudo",
+        "variacao": "email-newsletter",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "redacao_e_copywriting",
+        "variacao": "copy-e-mail-marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "e_mail_e_agenda",
+      "geracao_de_conteudo",
+      "redacao_e_copywriting"
     ]
   },
   {
@@ -4070,7 +5215,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Chat organizado por tópicos, open source."
+    "nota": "Chat organizado por tópicos, open source.",
+    "casosDeUso": [
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "rocket-chat",
@@ -4111,7 +5260,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Comunicação de equipe open source com omnichannel."
+    "nota": "Comunicação de equipe open source com omnichannel.",
+    "casosDeUso": [
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "discord",
@@ -4155,7 +5308,23 @@
         "categoria": "comunicacao_equipe",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-videoconferencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-comunicacao-interna",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4202,7 +5371,30 @@
         "categoria": "comunicacao_equipe",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "agenda-agendamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-videoconferencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-comunicacao-interna",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "e_mail_e_agenda",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4249,7 +5441,50 @@
         "categoria": "comunicacao_equipe",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "chat_e_assistente_geral",
+        "variacao": "chat-trabalho-escritorio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-triagem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-pauta",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-videoconferencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "revisao_e_correcao_de_texto",
+        "variacao": "revisao-colaborativa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-comunicacao-interna",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "chat_e_assistente_geral",
+      "e_mail_e_agenda",
+      "reunioes_e_atas",
+      "revisao_e_correcao_de_texto",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4294,7 +5529,30 @@
         "categoria": "comunicacao_equipe",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "agenda-agendamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-videoconferencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-comunicacao-interna",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "e_mail_e_agenda",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4334,7 +5592,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão ágil open source com Scrum e Kanban."
+    "nota": "Gestão ágil open source com Scrum e Kanban.",
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
+    ]
   },
   {
     "id": "openproject",
@@ -4373,7 +5636,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de projetos open source com Gantt e custos."
+    "nota": "Gestão de projetos open source com Gantt e custos.",
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
+    ]
   },
   {
     "id": "clickup",
@@ -4417,7 +5685,29 @@
         "categoria": "gestao_projetos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "variacao": "agencia-projetos-contratos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "variacao": "remoto-gestao-tarefas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
     ]
   },
   {
@@ -4462,7 +5752,35 @@
         "categoria": "gestao_projetos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "variacao": "agencia-projetos-contratos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-lista-pessoal",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "variacao": "remoto-gestao-tarefas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
     ]
   },
   {
@@ -4507,7 +5825,29 @@
         "categoria": "gestao_projetos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "variacao": "agencia-projetos-contratos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "variacao": "remoto-gestao-tarefas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
     ]
   },
   {
@@ -4552,7 +5892,29 @@
         "categoria": "gestao_projetos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "variacao": "agencia-projetos-contratos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "variacao": "remoto-gestao-tarefas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agencia_e_freelancer_pequena_empresa",
+      "gestao_de_tarefas_e_projetos",
+      "trabalho_remoto_pessoa_fisica"
     ]
   },
   {
@@ -4591,7 +5953,16 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Base de conhecimento open source com editor rápido."
+    "nota": "Base de conhecimento open source com editor rápido.",
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "docmost",
@@ -4630,7 +6001,16 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Wiki e documentação colaborativa open source."
+    "nota": "Wiki e documentação colaborativa open source.",
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "slite",
@@ -4674,7 +6054,64 @@
         "categoria": "wiki_base_conhecimento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-base-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-wiki-equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-adr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-documentacao-projeto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-pos-mortem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-pauta",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-registro-wiki",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-onboarding",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4719,7 +6156,58 @@
         "categoria": "wiki_base_conhecimento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-base-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-wiki-equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-adr",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-documentacao-projeto",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-pos-mortem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-registro-wiki",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-onboarding",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4762,7 +6250,58 @@
         "categoria": "wiki_base_conhecimento",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-base-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-wiki-equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-adr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-documentacao-projeto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-pos-mortem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-registro-wiki",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-onboarding",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4805,7 +6344,64 @@
         "categoria": "wiki_base_conhecimento",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-base-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-wiki-equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-adr",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-site-publico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-documentacao-projeto",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-pos-mortem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "reunioes_e_atas",
+        "variacao": "reuniao-registro-wiki",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "variacao": "rh-onboarding",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "documentacao_de_software",
+      "gestao_de_tarefas_e_projetos",
+      "resposta_a_incidentes",
+      "reunioes_e_atas",
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -4845,7 +6441,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Help desk open source com e-mail, chat e telefone."
+    "nota": "Help desk open source com e-mail, chat e telefone.",
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
+    ]
   },
   {
     "id": "freescout",
@@ -4884,7 +6486,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Help desk open source leve, alternativa ao Help Scout."
+    "nota": "Help desk open source leve, alternativa ao Help Scout.",
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
+    ]
   },
   {
     "id": "help-scout",
@@ -4928,7 +6536,36 @@
         "categoria": "suporte_atendimento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "variacao": "edtech-suporte-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "moderacao-respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "variacao": "restaurante-pedidos-atendimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -4973,7 +6610,36 @@
         "categoria": "suporte_atendimento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "variacao": "edtech-suporte-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "moderacao-respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "variacao": "restaurante-pedidos-atendimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -5018,7 +6684,36 @@
         "categoria": "suporte_atendimento",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "variacao": "edtech-suporte-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "moderacao-respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "variacao": "restaurante-pedidos-atendimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -5060,7 +6755,36 @@
         "categoria": "suporte_atendimento",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "variacao": "edtech-suporte-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "moderacao-respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "variacao": "restaurante-pedidos-atendimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "educacao_e_edtech_media_empresa",
+      "gestao_de_redes_sociais",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -5099,7 +6823,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analytics leve sem cookies e com foco em privacidade."
+    "nota": "Analytics leve sem cookies e com foco em privacidade.",
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
+    ]
   },
   {
     "id": "matomo",
@@ -5138,7 +6866,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Analytics web completo, open source e self-hosted."
+    "nota": "Analytics web completo, open source e self-hosted.",
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
+    ]
   },
   {
     "id": "google-analytics",
@@ -5186,7 +6918,23 @@
         "categoria": "analytics_produto_web",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "analise-desempenho",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-analytics-atribuicao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -5230,7 +6978,23 @@
         "categoria": "analytics_produto_web",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "analise-desempenho",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-analytics-atribuicao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -5274,7 +7038,23 @@
         "categoria": "analytics_produto_web",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "analise-desempenho",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-analytics-atribuicao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -5316,7 +7096,23 @@
         "categoria": "analytics_produto_web",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "analise-desempenho",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-analytics-atribuicao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_redes_sociais",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -5362,6 +7158,9 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
     ]
   },
   {
@@ -5400,7 +7199,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Feature flags open source com Git como fonte da verdade."
+    "nota": "Feature flags open source com Git como fonte da verdade.",
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
+    ]
   },
   {
     "id": "configcat",
@@ -5443,7 +7245,16 @@
         "categoria": "feature_flags_experimentacao",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-feature-flags",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
     ]
   },
   {
@@ -5487,7 +7298,16 @@
         "categoria": "feature_flags_experimentacao",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-feature-flags",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
     ]
   },
   {
@@ -5528,7 +7348,16 @@
         "categoria": "feature_flags_experimentacao",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-feature-flags",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
     ]
   },
   {
@@ -5570,7 +7399,16 @@
         "categoria": "feature_flags_experimentacao",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pipelines_de_ci_e_cd",
+        "variacao": "cicd-feature-flags",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "pipelines_de_ci_e_cd"
     ]
   },
   {
@@ -5611,7 +7449,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assinatura eletrônica open source, alternativa ao DocuSign."
+    "nota": "Assinatura eletrônica open source, alternativa ao DocuSign.",
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "opensign",
@@ -5651,7 +7497,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assinatura eletrônica open source."
+    "nota": "Assinatura eletrônica open source.",
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "d4sign",
@@ -5694,7 +7548,50 @@
         "categoria": "assinatura_eletronica",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "variacao": "clinica-documentos-assinatura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-assinatura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "variacao": "pharma-assinatura-segredos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "variacao": "hospital-assinatura-indicadores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-propostas-contratos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -5739,7 +7636,50 @@
         "categoria": "assinatura_eletronica",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "variacao": "clinica-documentos-assinatura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-assinatura",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "variacao": "pharma-assinatura-segredos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "variacao": "hospital-assinatura-indicadores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-propostas-contratos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -5783,7 +7723,50 @@
         "categoria": "assinatura_eletronica",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "variacao": "clinica-documentos-assinatura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-assinatura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "variacao": "pharma-assinatura-segredos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "variacao": "hospital-assinatura-indicadores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-propostas-contratos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -5828,7 +7811,50 @@
         "categoria": "assinatura_eletronica",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "variacao": "clinica-documentos-assinatura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-assinatura",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "variacao": "pharma-assinatura-segredos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "saude_e_hospitais_media_empresa",
+        "variacao": "hospital-assinatura-indicadores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-propostas-contratos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "contratos_e_documentos_juridicos",
+      "saude_e_farmaceutico_grande_empresa",
+      "saude_e_hospitais_media_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -5868,7 +7894,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "BI open source para exploração e dashboards em escala."
+    "nota": "BI open source para exploração e dashboards em escala.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "financas_fiscal_e_contabilidade",
+      "planilhas_e_relatorios",
+      "vendas_e_crm",
+      "visualizacao_de_dados"
+    ]
   },
   {
     "id": "evidence",
@@ -5906,7 +7939,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Relatórios como código, em Markdown e SQL."
+    "nota": "Relatórios como código, em Markdown e SQL.",
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "financas_fiscal_e_contabilidade",
+      "planilhas_e_relatorios",
+      "vendas_e_crm",
+      "visualizacao_de_dados"
+    ]
   },
   {
     "id": "power-bi",
@@ -5954,7 +7994,43 @@
         "categoria": "bi_dashboards",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-painel-resultados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-painel",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-previsao-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-painel-bi",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "financas_fiscal_e_contabilidade",
+      "planilhas_e_relatorios",
+      "vendas_e_crm",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -5996,7 +8072,43 @@
         "categoria": "bi_dashboards",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-painel-resultados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-painel",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-previsao-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-painel-bi",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "financas_fiscal_e_contabilidade",
+      "planilhas_e_relatorios",
+      "vendas_e_crm",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -6038,7 +8150,43 @@
         "categoria": "bi_dashboards",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-painel-resultados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-painel",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-previsao-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "visualizacao_de_dados",
+        "variacao": "viz-painel-bi",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "financas_fiscal_e_contabilidade",
+      "planilhas_e_relatorios",
+      "vendas_e_crm",
+      "visualizacao_de_dados"
     ]
   },
   {
@@ -6076,7 +8224,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Cofre de senhas local e gratuito, em arquivo."
+    "nota": "Cofre de senhas local e gratuito, em arquivo.",
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "privacidade_e_seguranca_digital_pessoa_fisica"
+    ]
   },
   {
     "id": "infisical",
@@ -6115,7 +8267,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de segredos open source para times de desenvolvimento."
+    "nota": "Gestão de segredos open source para times de desenvolvimento.",
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "privacidade_e_seguranca_digital_pessoa_fisica"
+    ]
   },
   {
     "id": "proton-pass",
@@ -6163,7 +8319,28 @@
         "categoria": "senhas_segredos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "variacao": "familia-arquivo-fotos-senhas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "casa_e_familia_pessoa_fisica",
+      "gestao_de_segredos_e_credenciais",
+      "privacidade_e_seguranca_digital_pessoa_fisica"
     ]
   },
   {
@@ -6207,7 +8384,21 @@
         "categoria": "senhas_segredos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "privacidade_e_seguranca_digital_pessoa_fisica"
     ]
   },
   {
@@ -6253,7 +8444,33 @@
         "categoria": "senhas_segredos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-cofre-aplicacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_segredos_e_credenciais",
+        "variacao": "segredos-rotacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "gestao_de_segredos_e_credenciais",
+      "privacidade_e_seguranca_digital_pessoa_fisica"
     ]
   },
   {
@@ -6292,7 +8509,14 @@
       "industria",
       "varejo-ecommerce"
     ],
-    "nota": "ERP open source completo para pequenas e médias empresas."
+    "nota": "ERP open source completo para pequenas e médias empresas.",
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
+    ]
   },
   {
     "id": "dolibarr",
@@ -6329,7 +8553,14 @@
       "geral",
       "servicos-profissionais"
     ],
-    "nota": "ERP e CRM open source leve para pequenas empresas."
+    "nota": "ERP e CRM open source leve para pequenas empresas.",
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
+    ]
   },
   {
     "id": "bling",
@@ -6369,7 +8600,40 @@
         "categoria": "erp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_e_supply_chain_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "variacao": "industria-erp-indicadores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -6412,7 +8676,40 @@
         "categoria": "erp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_e_supply_chain_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "variacao": "industria-erp-indicadores",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -6454,7 +8751,47 @@
         "categoria": "erp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agronegocio_grande_empresa",
+        "variacao": "agro-imagens-erp",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_e_supply_chain_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "variacao": "industria-erp-indicadores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agronegocio_grande_empresa",
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -6498,7 +8835,40 @@
         "categoria": "erp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "comercio_local_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_e_supply_chain_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "industria_media_empresa",
+        "variacao": "industria-erp-indicadores",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "restaurante_e_delivery_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "comercio_local_pequena_empresa",
+      "financas_fiscal_e_contabilidade",
+      "industria_e_supply_chain_grande_empresa",
+      "industria_media_empresa",
+      "restaurante_e_delivery_pequena_empresa"
     ]
   },
   {
@@ -6538,7 +8908,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CRM open source maduro com automações e relatórios."
+    "nota": "CRM open source maduro com automações e relatórios.",
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "espocrm",
@@ -6577,7 +8952,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CRM open source leve e personalizável."
+    "nota": "CRM open source leve e personalizável.",
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "pipedrive",
@@ -6621,7 +9001,28 @@
         "categoria": "crm",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "variacao": "servicos-crm-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -6665,7 +9066,28 @@
         "categoria": "crm",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "variacao": "servicos-crm-conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -6709,7 +9131,28 @@
         "categoria": "crm",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "variacao": "servicos-crm-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -6751,7 +9194,28 @@
         "categoria": "crm",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "clinica_e_consultorio_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "servicos_profissionais_pequena_empresa",
+        "variacao": "servicos-crm-conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "clinica_e_consultorio_pequena_empresa",
+      "servicos_profissionais_pequena_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -6791,7 +9255,13 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Plugin de e-commerce para WordPress, o mais usado do mundo."
+    "nota": "Plugin de e-commerce para WordPress, o mais usado do mundo.",
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
+    ]
   },
   {
     "id": "prestashop",
@@ -6830,7 +9300,13 @@
     "segmentos": [
       "varejo-ecommerce"
     ],
-    "nota": "Plataforma de e-commerce open source em PHP."
+    "nota": "Plataforma de e-commerce open source em PHP.",
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
+    ]
   },
   {
     "id": "nuvemshop",
@@ -6873,7 +9349,33 @@
         "categoria": "ecommerce_lojas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -6917,7 +9419,33 @@
         "categoria": "ecommerce_lojas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -6959,7 +9487,33 @@
         "categoria": "ecommerce_lojas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -7002,7 +9556,33 @@
         "categoria": "ecommerce_lojas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "loja_virtual_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_de_grande_escala_grande_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "varejo_omnichannel_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "loja_virtual_pequena_empresa",
+      "operacao_de_loja_virtual",
+      "varejo_de_grande_escala_grande_empresa",
+      "varejo_omnichannel_media_empresa"
     ]
   },
   {
@@ -7040,7 +9620,12 @@
     "segmentos": [
       "midia-criadores"
     ],
-    "nota": "Plataforma de publicação e newsletters open source."
+    "nota": "Plataforma de publicação e newsletters open source.",
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
+    ]
   },
   {
     "id": "strapi",
@@ -7078,7 +9663,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "CMS headless open source em Node."
+    "nota": "CMS headless open source em Node.",
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
+    ]
   },
   {
     "id": "sanity",
@@ -7121,7 +9711,29 @@
         "categoria": "cms",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "publicacao-cms",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-seo-conteudo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -7164,7 +9776,29 @@
         "categoria": "cms",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "publicacao-cms",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-seo-conteudo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -7204,7 +9838,29 @@
         "categoria": "cms",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "publicacao-cms",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-seo-conteudo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -7245,7 +9901,29 @@
         "categoria": "cms",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "publicacao-cms",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-seo-conteudo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "blog_e_newsletter",
+      "infoproduto_e_curso_online_pequena_empresa",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -7287,6 +9965,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -7322,7 +10004,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Portal da Receita Federal para consultas fiscais e declarações."
+    "nota": "Portal da Receita Federal para consultas fiscais e declarações.",
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
+    ]
   },
   {
     "id": "nibo",
@@ -7362,7 +10048,23 @@
         "categoria": "fiscal_contabilidade_brasil",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-fiscal-notas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-notas-fiscais",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -7403,7 +10105,23 @@
         "categoria": "fiscal_contabilidade_brasil",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-fiscal-notas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-notas-fiscais",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -7443,7 +10161,23 @@
         "categoria": "fiscal_contabilidade_brasil",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-fiscal-notas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-notas-fiscais",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -7481,7 +10215,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "RH e folha open source integrado ao ERPNext."
+    "nota": "RH e folha open source integrado ao ERPNext.",
+    "casosDeUso": [
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "jorani",
@@ -7517,7 +10254,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gestão de férias e ausências open source."
+    "nota": "Gestão de férias e ausências open source.",
+    "casosDeUso": [
+      "rh_e_recrutamento"
+    ]
   },
   {
     "id": "factorial",
@@ -7559,7 +10299,15 @@
         "categoria": "rh_folha",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -7603,7 +10351,15 @@
         "categoria": "rh_folha",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -7645,7 +10401,15 @@
         "categoria": "rh_folha",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -7688,7 +10452,15 @@
         "categoria": "rh_folha",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rh_e_recrutamento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "rh_e_recrutamento"
     ]
   },
   {
@@ -7726,7 +10498,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Gerenciador de newsletters open source."
+    "nota": "Gerenciador de newsletters open source.",
+    "casosDeUso": [
+      "marketing_e_anuncios",
+      "marketing_e_midia_media_empresa",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "activecampaign",
@@ -7768,7 +10545,29 @@
         "categoria": "automacao_marketing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-e-mail-automacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_midia_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-automacao-marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "marketing_e_anuncios",
+      "marketing_e_midia_media_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -7809,7 +10608,29 @@
         "categoria": "automacao_marketing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-e-mail-automacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_midia_media_empresa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-automacao-marketing",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "marketing_e_anuncios",
+      "marketing_e_midia_media_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -7849,7 +10670,29 @@
         "categoria": "automacao_marketing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-e-mail-automacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_midia_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-automacao-marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "marketing_e_anuncios",
+      "marketing_e_midia_media_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -7889,7 +10732,29 @@
         "categoria": "automacao_marketing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-e-mail-automacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_midia_media_empresa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-automacao-marketing",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "marketing_e_anuncios",
+      "marketing_e_midia_media_empresa",
+      "vendas_e_crm"
     ]
   },
   {
@@ -7928,7 +10793,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de billing e assinaturas open source em Java."
+    "nota": "Plataforma de billing e assinaturas open source em Java.",
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
+    ]
   },
   {
     "id": "openmeter",
@@ -7966,7 +10835,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Medição de uso e billing open source para APIs e IA."
+    "nota": "Medição de uso e billing open source para APIs e IA.",
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
+    ]
   },
   {
     "id": "chargebee",
@@ -8009,7 +10882,23 @@
         "categoria": "cobranca_assinaturas_billing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-cobranca-recorrente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-assinaturas-recorrencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -8053,7 +10942,23 @@
         "categoria": "cobranca_assinaturas_billing",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-cobranca-recorrente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-assinaturas-recorrencia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -8094,7 +10999,23 @@
         "categoria": "cobranca_assinaturas_billing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-cobranca-recorrente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-assinaturas-recorrencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -8136,7 +11057,23 @@
         "categoria": "cobranca_assinaturas_billing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_fiscal_e_contabilidade",
+        "variacao": "fin-cobranca-recorrente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pagamentos_e_cobranca",
+        "variacao": "pag-assinaturas-recorrencia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "financas_fiscal_e_contabilidade",
+      "pagamentos_e_cobranca"
     ]
   },
   {
@@ -8176,7 +11113,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco no-code open source e self-hosted."
+    "nota": "Banco no-code open source e self-hosted.",
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
+    ]
   },
   {
     "id": "formbricks",
@@ -8215,7 +11157,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pesquisas e formulários open source."
+    "nota": "Pesquisas e formulários open source.",
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
+    ]
   },
   {
     "id": "tally",
@@ -8259,7 +11206,30 @@
         "categoria": "formularios_bancos_no_code",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-formularios-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "variacao": "fin-pessoais-banco-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-banco-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -8304,7 +11274,30 @@
         "categoria": "formularios_bancos_no_code",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-formularios-dados",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "variacao": "fin-pessoais-banco-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-banco-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -8347,7 +11340,30 @@
         "categoria": "formularios_bancos_no_code",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-formularios-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "variacao": "fin-pessoais-banco-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-banco-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -8389,7 +11405,30 @@
         "categoria": "formularios_bancos_no_code",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-formularios-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "variacao": "fin-pessoais-banco-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-banco-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_no_code_de_fluxos",
+      "financas_pessoais_pessoa_fisica",
+      "planilhas_e_relatorios"
     ]
   }
 ]

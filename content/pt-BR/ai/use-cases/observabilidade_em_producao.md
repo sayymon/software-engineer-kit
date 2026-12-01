@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
-ferramentasRecomendadas:
-  - "[[langfuse|LangFuse]]"
-  - "[[langgraph|LangGraph]]"
-  - "[[adk_agent_development_kit|ADK]]"
-modelosRecomendados:
-  - "[[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]]"
-  - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
 criteriosDesempate:
   - privacidade-de-dados
   - custo

@@ -39,6 +39,7 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[automacao_de_processos|Automação de processos]]"
   - "[[inferencia_privada_local|Inferência privada local]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 benchmarks:
   - "[[when2call|When2Call]]"
   - "[[bfcl|BFCL]]"

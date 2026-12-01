@@ -6,8 +6,6 @@ aliases: []
 descricao: Produzir conteúdo para redes, vídeo, áudio, texto e cursos, do roteiro à publicação.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -39,6 +39,7 @@ casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[automacao_de_processos|Automação de processos]]"
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 benchmarks:
   - "[[jevbench|JevBench]]"
   - "[[when2call|When2Call]]"
@@ -51,6 +52,16 @@ tags:
   - classificacao
 destaques:
   - categoria: modelo_decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-moderacao-conteudo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
     nivel: qualidade-maxima
     criterio: não verificado
 ---

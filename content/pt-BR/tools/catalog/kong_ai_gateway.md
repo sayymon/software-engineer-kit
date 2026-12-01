@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -36,6 +37,10 @@ tags:
   - registro-gateway-mcp
 destaques:
   - categoria: registro_gateway_mcp
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-gateway-seguranca
     nivel: qualidade-maxima
     criterio: não verificado
 ---

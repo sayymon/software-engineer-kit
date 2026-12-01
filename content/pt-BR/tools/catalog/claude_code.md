@@ -31,6 +31,13 @@ casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos:
   - "[[claude_fable_5_2|Claude Fable 5.2]]"
   - "[[claude_haiku_4_5|Claude Haiku 4.5]]"
@@ -88,6 +95,61 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: terminal_produtividade_local
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-agente-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    variacao: auto-dev-pipeline-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-correcao-agente
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-troca-linguagem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-linux-dev
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-terminal-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: programacao_em_par
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: programacao_em_par
+    variacao: par-feature-do-zero
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: refatoracao_de_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: refatoracao_de_codigo
+    variacao: refator-migrar-linguagem-framework
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-investigacao-agente
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-gerado-ia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

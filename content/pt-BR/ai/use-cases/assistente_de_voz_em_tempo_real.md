@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[elevenlabs|ElevenLabs]]"
-  - "[[gemini|Gemini]]"
-  - "[[whisper|Whisper]]"
-modelosRecomendados:
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

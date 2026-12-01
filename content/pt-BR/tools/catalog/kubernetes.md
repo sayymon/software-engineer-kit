@@ -22,6 +22,10 @@ casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
   - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[inferencia_privada_local|Inferência privada local]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -56,6 +60,22 @@ destaques:
     criterio: não verificado
   - categoria: containers_orquestracao
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-ambiente-isolado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: inferencia_privada_local
+    variacao: local-servidor-equipe
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-monolito-servicos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-containers
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Kubernetes (ferramenta)

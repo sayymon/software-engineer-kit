@@ -14,6 +14,11 @@ funcionalidades: []
 casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
   - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[industria_media_empresa|Indústria (média empresa)]]"
+  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -39,6 +44,26 @@ tags:
   - erp
 destaques:
   - categoria: erp
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    variacao: agro-imagens-erp
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: comercio_local_pequena_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: industria_e_supply_chain_grande_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: industria_media_empresa
+    variacao: industria-erp-indicadores
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: restaurante_e_delivery_pequena_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:
   - open-source

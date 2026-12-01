@@ -12,6 +12,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
   - per-seat
@@ -38,6 +41,16 @@ tags:
   - crm
 destaques:
   - categoria: crm
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: clinica_e_consultorio_pequena_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: servicos_profissionais_pequena_empresa
+    variacao: servicos-crm-conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
     nivel: qualidade-maxima
     criterio: não verificado
 ---

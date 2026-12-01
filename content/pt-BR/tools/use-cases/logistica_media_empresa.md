@@ -12,13 +12,6 @@ categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[frameworks_mobile|Frameworks de mobile]]"
-ferramentasRecomendadas:
-  - "[[rabbitmq|RabbitMQ]]"
-  - "[[timescaledb|TimescaleDB]]"
-  - "[[temporal|Temporal]]"
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[flutter|Flutter]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

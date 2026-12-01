@@ -14,6 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
   - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - open-source

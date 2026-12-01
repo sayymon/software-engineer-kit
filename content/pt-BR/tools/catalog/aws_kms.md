@@ -12,7 +12,8 @@ categorias:
 - '[[seguranca_nuvem|Segurança de nuvem]]'
 - '[[senhas_segredos|Gerenciador de senhas e segredos]]'
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
 modelos: []
 modeloContratacao:
 - subscription
@@ -39,6 +40,11 @@ tags:
 - ferramenta
 - seguranca
 - aws
+destaques:
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-rotacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # AWS KMS
 ## Informações Básicas

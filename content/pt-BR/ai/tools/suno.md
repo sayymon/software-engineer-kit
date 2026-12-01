@@ -45,6 +45,17 @@ destaques:
   - categoria: musica_audio
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    variacao: criador-podcast-musica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: musica_e_trilha_sonora
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: musica_e_trilha_sonora
+    variacao: voz-cantada
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Suno
 ## Informações Básicas

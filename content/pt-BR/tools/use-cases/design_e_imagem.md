@@ -6,8 +6,6 @@ aliases: []
 descricao: Criar e editar imagens, identidade visual, interfaces e diagramas com apoio de IA e de ferramentas de design.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados
