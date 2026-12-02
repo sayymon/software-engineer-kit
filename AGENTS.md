@@ -35,6 +35,7 @@ npm run test:browser # Playwright (todas as áreas; medição só com KIT_MEDIR=
 npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem área, lista as áreas
 npm run guide        # CLI do guia
 npm run specs        # regenera o índice das specs (.kiro/specs/README.md)
+npm run ids:lock     # trava no content/ids.lock.json os ids de notas novas
 npm run precos:organizar  # move os arquivos de content/data/precos para o lugar que o layout manda
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto

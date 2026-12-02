@@ -127,7 +127,7 @@ const SCENARIOS: Scenario[] = [
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa', '', 'Veja [[beta]].'),
       'content/pt-BR/tools/beta.md': entity('beta'),
-      'content/ids.lock.json': JSON.stringify({ entities: ['alfa'], guides: {} }),
+      'content/ids.lock.json': JSON.stringify({ entities: ['alfa', 'beta'], guides: {} }),
       'README.md': 'Kit de engenharia.\n',
     },
     expect: { schema: 'ok', links: 'ok', ids: 'ok', 'ids-lock': 'ok', duplicates: 'ok', terms: 'ok', licenses: 'na' },
@@ -151,6 +151,15 @@ const SCENARIOS: Scenario[] = [
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa'),
       'content/ids.lock.json': JSON.stringify({ entities: ['alfa', 'sumiu'], guides: {} }),
+    },
+    expect: { 'ids-lock': 'fail', ids: 'ok' },
+  },
+  {
+    name: 'new id missing from the lock fails ids-lock',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/pt-BR/tools/beta.md': entity('beta'),
+      'content/ids.lock.json': JSON.stringify({ entities: ['alfa'], guides: {} }),
     },
     expect: { 'ids-lock': 'fail', ids: 'ok' },
   },
