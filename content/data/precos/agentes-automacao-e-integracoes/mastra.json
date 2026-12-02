@@ -1,0 +1,29 @@
+{
+  "produto": "mastra",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://mastra.ai/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "workspace-mes",
+      "fonte": "https://mastra.ai/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 250,
+      "unidade": "workspace-mes",
+      "observacao": "3 projetos e relatório SOC 2",
+      "fonte": "https://mastra.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

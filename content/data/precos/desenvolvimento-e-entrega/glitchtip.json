@@ -1,0 +1,37 @@
+{
+  "produto": "glitchtip",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://glitchtip.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Small",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "mes",
+      "fonte": "https://glitchtip.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Medium",
+      "cobranca": "assinatura",
+      "valorUSD": 50,
+      "unidade": "mes",
+      "observacao": "até 500 mil eventos por mês",
+      "fonte": "https://glitchtip.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Large",
+      "cobranca": "assinatura",
+      "valorUSD": 250,
+      "unidade": "mes",
+      "fonte": "https://glitchtip.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

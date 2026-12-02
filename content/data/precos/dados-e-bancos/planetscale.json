@@ -1,0 +1,23 @@
+{
+  "produto": "planetscale",
+  "planos": [
+    {
+      "nome": "Postgres nó único",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "observacao": "a partir de, para desenvolvimento e produção de baixo tráfego",
+      "fonte": "https://planetscale.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Metal",
+      "cobranca": "assinatura",
+      "valorUSD": 50,
+      "unidade": "mes",
+      "observacao": "a partir de, com NVMe local",
+      "fonte": "https://planetscale.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "produto": "hex",
+  "planos": [
+    {
+      "nome": "Professional",
+      "cobranca": "assinatura",
+      "valorUSD": 36,
+      "unidade": "usuario-mes",
+      "observacao": "por editor por mês",
+      "fonte": "https://hex.tech/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 75,
+      "unidade": "usuario-mes",
+      "observacao": "por editor por mês",
+      "fonte": "https://hex.tech/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
