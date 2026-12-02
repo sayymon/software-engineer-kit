@@ -1,0 +1,31 @@
+{
+  "produto": "ngrok",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "US$ 5 de uso único incluído",
+      "fonte": "https://ngrok.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Hobbyist",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "observacao": "US$ 10 de uso mensal incluído; US$ 24 a menos por ano no plano anual",
+      "fonte": "https://ngrok.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pay-as-you-go",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "mais uso adicional cobrado mensalmente",
+      "fonte": "https://ngrok.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "produto": "codecov",
+  "planos": [
+    {
+      "nome": "Developer",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "para código aberto e privado, com limites",
+      "fonte": "https://about.codecov.io/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "usuario-mes",
+      "observacao": "US$ 4 no plano anual",
+      "fonte": "https://about.codecov.io/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "usuario-mes",
+      "fonte": "https://about.codecov.io/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "produto": "checkly",
+  "planos": [
+    {
+      "nome": "Hobby",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.checklyhq.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 24,
+      "unidade": "mes",
+      "observacao": "no plano anual",
+      "fonte": "https://www.checklyhq.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 64,
+      "unidade": "mes",
+      "observacao": "no plano anual",
+      "fonte": "https://www.checklyhq.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

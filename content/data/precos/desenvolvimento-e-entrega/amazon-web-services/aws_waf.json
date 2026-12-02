@@ -1,0 +1,14 @@
+{
+  "produto": "aws_waf",
+  "planos": [
+    {
+      "nome": "Web ACL",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "observacao": "por web ACL por mês, cobrada por hora proporcional; regras e requisições têm preço à parte; API de preços oficial; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/awswaf/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}

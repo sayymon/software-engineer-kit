@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_sqs",
+  "planos": [
+    {
+      "nome": "Fila padrão",
+      "cobranca": "por-uso",
+      "valorUSD": 0.4,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de requisições, primeiras faixas; primeiro milhão por mês gratuito; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSQueueService/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}
