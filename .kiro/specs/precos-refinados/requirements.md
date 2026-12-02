@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: rascunho em 2026-12-02, decisões do dono registradas no design (D8). Começa pela tarefa 1.
+
 ## Introduction
 
 A spec `revisao-editorial-agnostica` criou o modelo de planos (`content/data/precos`) e a classificação por preço nas categorias. Esta spec preenche e refina esse dado: planos pagos que faltam, preço de modelos e assinaturas de IA, distinção de gratuito puro e com camada paga, frescor e cobertura. A fonte do dado continua sendo a página oficial de preço de cada produto; o que não for confirmado fica "não verificado".
