@@ -19,18 +19,7 @@ type Spec = { facts: string[]; rels: string[] };
 /** Fields shown in the fact table and relation lists, per tipo. Every key needs a `f.<key>` UI string. */
 export const SPEC: Record<string, Spec> = {
   ferramenta: {
-    facts: [
-      'empresa',
-      'formasDeEntrega',
-      'modeloContratacao',
-      'plataformas',
-      'linguagens',
-      'porte',
-      'segmentos',
-      'restricoes',
-      'licenca',
-      'dataVerificacao',
-    ],
+    facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'licenca', 'dataVerificacao'],
     rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'algoritmos', 'estruturasDeDados', 'modelos'],
   },
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: [] },
@@ -406,7 +395,8 @@ function rowsTable(ctx: Ctx, names: string[]): string {
 function rowList(ctx: Ctx, list: TabelaRow[]): string {
   const rows = [...new Map(list.map((r) => [r.id, r])).values()].map((r) => {
     const c = classificar(ctx.planos?.get(r.id));
-    const price = c.classe === 'gratuito' ? 'US$ 0' : c.menor ? `US$ ${esc(c.menor.valorUSD)} (${esc(ctx.t(`unidade.${c.menor.unidade}`))})` : esc(ctx.t('unverified'));
+    const price =
+      c.classe === 'gratuito' ? 'US$ 0' : c.menor ? `US$ ${esc(c.menor.valorUSD)} (${esc(ctx.t(`unidade.${c.menor.unidade}`))})` : esc(ctx.t('unverified'));
     return [r.url ? ext(r.url, r.nome) : esc(r.nome), esc(r.empresa ?? ''), price, esc(r.plataformas.join(', '))];
   });
   rows.sort((a, b) => a[0].localeCompare(b[0], ctx.locale));

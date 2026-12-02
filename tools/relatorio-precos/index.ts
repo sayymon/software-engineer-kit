@@ -22,12 +22,9 @@ if (process.argv.includes('--json')) {
     seg[l.estado] = (seg[l.estado] ?? 0) + 1;
   }
   const total = (e: string) => linhas.filter((l) => l.estado === e).length;
-  console.log(
-    `Produtos: ${linhas.length} | com plano ${total('com-plano')} | não verificado ${total('nao-verificado')}`,
-  );
+  console.log(`Produtos: ${linhas.length} | com plano ${total('com-plano')} | não verificado ${total('nao-verificado')}`);
   console.log('\nPor segmento (com plano / não verificado)');
-  for (const [s, c] of [...por].sort((a, b) => a[0].localeCompare(b[0])))
-    console.log(`  ${s.padEnd(40)} ${c['com-plano']} / ${c['nao-verificado']}`);
+  for (const [s, c] of [...por].sort((a, b) => a[0].localeCompare(b[0]))) console.log(`  ${s.padEnd(40)} ${c['com-plano']} / ${c['nao-verificado']}`);
   console.log('\nPrioridade: mais referenciados sem plano');
   for (const l of prioridade.slice(0, 40)) console.log(`  ${String(l.referencias).padStart(4)}  ${l.id} (${l.tipo}, ${l.estado})`);
   console.log(`\nPlanos com mais de 180 dias: ${velhos.length}`);
