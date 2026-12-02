@@ -27,7 +27,10 @@ export const Skill = z.strictObject({
   /** Path of the SKILL.md inside the repository. */
   caminho: text,
   /** Commit the note was verified against, when the project pins one (skills-lock.json). */
-  commit: z.string().regex(/^[0-9a-f]{7,40}$/).optional(),
+  commit: z
+    .string()
+    .regex(/^[0-9a-f]{7,40}$/)
+    .optional(),
   /** SPDX ids confirmed from the repository. Empty when not verified. */
   licenca: z.array(text),
   dataVerificacao: isoDate,

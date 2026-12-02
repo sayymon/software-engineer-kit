@@ -17,7 +17,14 @@ export const AREA_GRUPOS: Record<Area, readonly string[]> = {
   catalog: ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'demand-catalog', 'maps'],
 };
 
-const FLOWS_GRUPO: Record<string, string> = { demanda: 'demands', raia: 'structure', tarefa: 'structure', decisao: 'structure', papel: 'people', rito: 'people' };
+const FLOWS_GRUPO: Record<string, string> = {
+  demanda: 'demands',
+  raia: 'structure',
+  tarefa: 'structure',
+  decisao: 'structure',
+  papel: 'people',
+  rito: 'people',
+};
 
 /** Group id of a page inside its Area (every page of an Area belongs to exactly one group). */
 export function grupoDePagina(p: Pick<Page, 'layer' | 'tipo'>): string {
@@ -115,12 +122,9 @@ export function cartaoDeDemanda(ctx: Ctx, p: Page): string {
   const d = p.entity.data as Record<string, unknown>;
   const raias = Array.isArray(d.raias) ? d.raias.length : 0;
   const nos = Array.isArray(d.decisoes) ? d.decisoes.length : 0;
-  const marcador = d.biblioteca === true && ctx.t.has('fluxos.demanda.biblioteca') ? `<span class="muted">${esc(ctx.t('fluxos.demanda.biblioteca'))}</span>` : '';
-  return (
-    `<li>${anchor(ctx, p)}` +
-    `<span class="muted">${esc(ctx.t('col.lanes'))}: ${raias} · ${esc(ctx.t('col.nodes'))}: ${nos}</span>` +
-    `${marcador}</li>`
-  );
+  const marcador =
+    d.biblioteca === true && ctx.t.has('fluxos.demanda.biblioteca') ? `<span class="muted">${esc(ctx.t('fluxos.demanda.biblioteca'))}</span>` : '';
+  return `<li>${anchor(ctx, p)}` + `<span class="muted">${esc(ctx.t('col.lanes'))}: ${raias} · ${esc(ctx.t('col.nodes'))}: ${nos}</span>` + `${marcador}</li>`;
 }
 
 /** Per-Area order and card of the pages of an inline row (rows with no listing page of their own). */
@@ -131,7 +135,10 @@ const AREA_DE_PAGINAS: Partial<Record<Area, { order: (ctx: Ctx, pages: Page[]) =
 function listaDePaginas(ctx: Ctx, area: Area, row: AreaRow): string {
   const custom = AREA_DE_PAGINAS[area];
   if (!custom) return cardList(ctx, row.pages);
-  return `<ul class="cards">${custom.order(ctx, row.pages).map((p) => custom.card(ctx, p)).join('')}</ul>`;
+  return `<ul class="cards">${custom
+    .order(ctx, row.pages)
+    .map((p) => custom.card(ctx, p))
+    .join('')}</ul>`;
 }
 
 /**
@@ -154,7 +161,8 @@ const ICONE_DEMANDA: Record<string, string> = {
   migracao: 'M4 8h14 M14 4l4 4-4 4 M20 16H6 M10 12l-4 4 4 4',
   descontinuacao: 'M12 3v8 M7 6.5a8 8 0 1 0 10 0',
 };
-const svgIcone = (id: string) => `<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${ICONE_DEMANDA[id] ?? ICONE_DEMANDA.feature}"/></svg>`;
+const svgIcone = (id: string) =>
+  `<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${ICONE_DEMANDA[id] ?? ICONE_DEMANDA.feature}"/></svg>`;
 
 /**
  * Demand chips of the Home flows scene and of the Fluxos Area scene: a link to each flow with its icon, name and caption.
@@ -163,7 +171,12 @@ const svgIcone = (id: string) => `<svg class="chip-icon" viewBox="0 0 24 24" wid
 export function chipsDeDemanda(ctx: Ctx): string {
   const t = ctx.t;
   const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
-  return demandas.map((p) => `<li><a href="${esc(ctx.href(p.route))}" data-demanda="${esc(p.id)}" data-nome="${esc(p.nome)}" data-legenda="${esc(t.has(`home.flows.cap.${p.id}`) ? t(`home.flows.cap.${p.id}`) : '')}">${svgIcone(p.id)}<span>${esc(p.nome)}</span></a></li>`).join('');
+  return demandas
+    .map(
+      (p) =>
+        `<li><a href="${esc(ctx.href(p.route))}" data-demanda="${esc(p.id)}" data-nome="${esc(p.nome)}" data-legenda="${esc(t.has(`home.flows.cap.${p.id}`) ? t(`home.flows.cap.${p.id}`) : '')}">${svgIcone(p.id)}<span>${esc(p.nome)}</span></a></li>`,
+    )
+    .join('');
 }
 
 /**
@@ -182,7 +195,6 @@ export function renderFluxos(ctx: Ctx): string {
     renderArea(ctx, 'flows', { cabecalho: false })
   );
 }
-
 
 export function renderArea(ctx: Ctx, area: Area, opts: { extra?: string; inline?: boolean; cabecalho?: boolean } = {}): string {
   const groups = areaGroups(ctx, area);
@@ -222,10 +234,5 @@ export function renderArea(ctx: Ctx, area: Area, opts: { extra?: string; inline?
       ? ''
       : `<header class="entity-head"><p class="eyebrow">${esc(ctx.t('areas.eyebrow'))}</p><h1>${esc(ctx.t(`nav.area.${area}`))}</h1>` +
         `<p class="lede">${esc(ctx.t(`areadesc.${area}`))} <span class="count" data-area-total="${total}">${esc(ctx.t('count.items', { n: total }))}</span></p></header>`;
-  return (
-    cabecalho +
-    island +
-    body +
-    (opts.extra ?? '')
-  );
+  return cabecalho + island + body + (opts.extra ?? '');
 }

@@ -123,7 +123,9 @@ test('[8.2] variável: tipo, descrição, produtores e consumidores', async ({ p
   expect(hash(page)).toContain('no=feat_cls_t1');
 });
 
-test('[8.3/8.4] destacar um produtor de outra raia: fecha o modal, expande a raia, destaca, rola e foca o Nó; Voltar retorna ao estado anterior', async ({ page }) => {
+test('[8.3/8.4] destacar um produtor de outra raia: fecha o modal, expande a raia, destaca, rola e foca o Nó; Voltar retorna ao estado anterior', async ({
+  page,
+}) => {
   const erros = await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_cls`);
   const antes = page.url();
   await clicarNo(page, 'feat_cls_t1');

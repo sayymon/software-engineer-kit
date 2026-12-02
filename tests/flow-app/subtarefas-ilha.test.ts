@@ -10,7 +10,15 @@ import { contagemDeSubtarefas, tarefasComSubtarefas } from '../../site/src/flow-
 import { estadoVazio } from '../../site/src/flow-app/state';
 
 const sub = (id: string, quando?: string) => ({ id, rotulo: id, quando });
-const no = (id: string, raia: string, subtarefas: unknown[] = []) => ({ id, tipo: 'tarefa', rotulo: `Tarefa ${id}`, raia, ordem: 0, subtarefas, temPlaybook: false });
+const no = (id: string, raia: string, subtarefas: unknown[] = []) => ({
+  id,
+  tipo: 'tarefa',
+  rotulo: `Tarefa ${id}`,
+  raia,
+  ordem: 0,
+  subtarefas,
+  temPlaybook: false,
+});
 const grafo = {
   versaoContrato: 1,
   demanda: 'd',
@@ -68,7 +76,9 @@ beforeEach(() => {
     },
   };
   document.body.innerHTML =
-    '<main><article><div data-island="flow" data-flow-id="d" data-flow-base="" data-flow-locale="" data-flow-i18n=\'' + I18N + '\'>' +
+    '<main><article><div data-island="flow" data-flow-id="d" data-flow-base="" data-flow-locale="" data-flow-i18n=\'' +
+    I18N +
+    "'>" +
     '<div data-flow-controls hidden><select data-flow-select></select>' +
     '<div data-flow-tabs role="tablist"><button role="tab" id="t0" data-view="geral"></button><button role="tab" id="t1" data-view="raia:a"></button><button role="tab" id="t2" data-view="completo"></button></div>' +
     '<div id="flow-panel" role="tabpanel" data-flow-stage></div></div></div></article></main>';

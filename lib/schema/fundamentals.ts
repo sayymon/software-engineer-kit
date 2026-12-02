@@ -1,15 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import {
-  CONCEITUAL_TRANSLATABLE,
-  baseShape,
-  bigO,
-  bigOOrNa,
-  conceitualShape,
-  text,
-  tradeoffs,
-  wikilinks,
-} from './common';
+import { CONCEITUAL_TRANSLATABLE, baseShape, bigO, bigOOrNa, conceitualShape, text, tradeoffs, wikilinks } from './common';
 
 export const Padrao = z.strictObject({
   ...baseShape,
@@ -35,16 +26,7 @@ const implementacao = z.strictObject({
   casosDeBorda: z.array(text).min(2).optional(),
 });
 
-export const AREAS_ALGORITMO = [
-  'ordenacao',
-  'busca',
-  'grafos',
-  'programacao-dinamica',
-  'guloso',
-  'divisao-e-conquista',
-  'backtracking',
-  'strings',
-] as const;
+export const AREAS_ALGORITMO = ['ordenacao', 'busca', 'grafos', 'programacao-dinamica', 'guloso', 'divisao-e-conquista', 'backtracking', 'strings'] as const;
 
 export const Algoritmo = z.strictObject({
   ...baseShape,
@@ -86,9 +68,7 @@ export const EstruturaDeDados = z.strictObject({
   ...conceitualShape,
   tipo: z.literal('estrutura-de-dados'),
   familia: z.enum(['linear', 'associativa', 'arvore', 'grafo', 'especializada']),
-  operacoes: z
-    .array(z.strictObject({ nome: text, melhor: bigOOrNa, medio: bigOOrNa, pior: bigO, observacao: z.string().optional() }))
-    .min(1),
+  operacoes: z.array(z.strictObject({ nome: text, melhor: bigOOrNa, medio: bigOOrNa, pior: bigO, observacao: z.string().optional() })).min(1),
   memoria: bigO,
   propriedades: z.array(text).optional(),
   tradeoffs,

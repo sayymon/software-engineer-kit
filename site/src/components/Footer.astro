@@ -1,7 +1,11 @@
 ---
 // SPDX-License-Identifier: MIT
 import type { T } from '../i18n';
-interface Props { locale: 'pt-BR' | 'en'; base: string; t: T }
+interface Props {
+  locale: 'pt-BR' | 'en';
+  base: string;
+  t: T;
+}
 const { locale, base, t } = Astro.props;
 ---
 <footer class="site-footer">

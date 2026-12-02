@@ -2,7 +2,9 @@
 // SPDX-License-Identifier: MIT
 // Mermaid island loader. Pages with diagrams render <figure data-island="mermaid"> blocks (see render/util.ts diagram())
 // and include this component once. The bundle is loaded only here, from the vendored local copy.
-interface Props { base: string }
+interface Props {
+  base: string;
+}
 const { base } = Astro.props;
 const src = `${base}/vendor/mermaid/mermaid.min.js`;
 ---

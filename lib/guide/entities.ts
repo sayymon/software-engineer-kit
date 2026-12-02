@@ -57,7 +57,22 @@ const COLLECTION_TIPO: Record<string, string> = {
   fontes: 'fonte-guia',
   padroes: 'padrao-guia',
 };
-const KNOWN_KEYS = new Set(['versao', 'ordem_das_demandas', 'demandas', 'raias', 'decisoes', 'playbooks', 'perguntas', 'celulas', 'artefatos', 'variaveis', 'papeis', 'ritos', 'decisor_construir_comprar_assinar', ...Object.keys(COLLECTION_TIPO)]);
+const KNOWN_KEYS = new Set([
+  'versao',
+  'ordem_das_demandas',
+  'demandas',
+  'raias',
+  'decisoes',
+  'playbooks',
+  'perguntas',
+  'celulas',
+  'artefatos',
+  'variaveis',
+  'papeis',
+  'ritos',
+  'decisor_construir_comprar_assinar',
+  ...Object.keys(COLLECTION_TIPO),
+]);
 
 /** Reference fields by the tipos they point to (preference order when a guide id is ambiguous). */
 const PAPEL = ['papel'];
@@ -114,7 +129,9 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
   const raiasComuns = byFile(ARQUIVO_RAIAS_COMUNS);
   const ritos = byFile(ARQUIVO_RITOS);
   const demandFiles = files.filter((f) => f.name.startsWith(`${PASTA_DEMANDAS}/`));
-  for (const f of files) for (const key of Object.keys(f.data)) if (!KNOWN_KEYS.has(key) && Array.isArray(f.data[key]) && f.data[key].length > 0) problems.push(`${f.name}: collection "${key}" has no mapping`);
+  for (const f of files)
+    for (const key of Object.keys(f.data))
+      if (!KNOWN_KEYS.has(key) && Array.isArray(f.data[key]) && f.data[key].length > 0) problems.push(`${f.name}: collection "${key}" has no mapping`);
   const demandSources: Array<{ file: GuideFile; header: Obj; parts: GuideFile[] }> = [];
   if (raiasComuns) demandSources.push({ file: raiasComuns, header: (raiasComuns.data.demandas as Obj[])[0], parts: [...commonFiles, raiasComuns] });
   for (const f of demandFiles) demandSources.push({ file: f, header: (f.data.demandas as Obj[])[0], parts: [f] });
@@ -122,7 +139,8 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
 
   // Pass 1: nodes, to know the tipo of each.
   const nodes: Array<{ item: Obj; file: GuideFile; demanda: string }> = [];
-  for (const d of demandSources) for (const part of d.parts) for (const n of (part.data.decisoes as Obj[] | undefined) ?? []) nodes.push({ item: n, file: part, demanda: d.header.id });
+  for (const d of demandSources)
+    for (const part of d.parts) for (const n of (part.data.decisoes as Obj[] | undefined) ?? []) nodes.push({ item: n, file: part, demanda: d.header.id });
   const nodeTipo = (n: Obj) => (n.tipo === 'tarefa' ? 'tarefa' : n.tipo === 'bifurcacao' ? 'decisao' : 'no');
 
   // Registry of guide id -> (tipo, final id), filled while claiming ids in plan order.
@@ -143,17 +161,22 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
 
   type Plan = { tipo: string; guideId: string; id: string; file: string; item: Obj; ctx: Obj };
   const plan: Plan[] = [];
-  const add = (tipo: string, guideId: string, file: string, item: Obj, ctx: Obj = {}) => plan.push({ tipo, guideId, id: claim(guideId, tipo), file, item, ctx });
+  const add = (tipo: string, guideId: string, file: string, item: Obj, ctx: Obj = {}) =>
+    plan.push({ tipo, guideId, id: claim(guideId, tipo), file, item, ctx });
   const fileOf = (f: GuideFile) => f.file;
   for (const d of demandSources) add('demanda', d.header.id, fileOf(d.file), d.header, { parts: d.parts });
   for (const d of demandSources) for (const part of d.parts) for (const r of (part.data.raias as Obj[] | undefined) ?? []) add('raia', r.id, fileOf(part), r);
   for (const n of nodes) if (nodeTipo(n.item) === 'tarefa') add('tarefa', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
   for (const n of nodes) if (nodeTipo(n.item) === 'decisao') add('decisao', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
   for (const n of nodes) if (nodeTipo(n.item) === 'no') add('no', n.item.id, fileOf(n.file), n.item, { demanda: n.demanda });
-  for (const n of nodes) for (const s of (n.item.subtarefas as Obj[] | undefined) ?? []) add('subtarefa', s.id, fileOf(n.file), s, { tarefa: n.item.id, publico: n.item.publico });
-  for (const d of demandSources) for (const part of d.parts) for (const p of (part.data.playbooks as Obj[] | undefined) ?? []) add('playbook', p.id, fileOf(part), p);
+  for (const n of nodes)
+    for (const s of (n.item.subtarefas as Obj[] | undefined) ?? []) add('subtarefa', s.id, fileOf(n.file), s, { tarefa: n.item.id, publico: n.item.publico });
+  for (const d of demandSources)
+    for (const part of d.parts) for (const p of (part.data.playbooks as Obj[] | undefined) ?? []) add('playbook', p.id, fileOf(part), p);
   for (const f of files) for (const q of (f.data.perguntas as Obj[] | undefined) ?? []) add('pergunta', q.id, fileOf(f), q);
-  for (const d of demandSources) for (const part of d.parts) for (const c of (part.data.celulas as Obj[] | undefined) ?? []) add('celula', `celula_${c.demanda}_${c.requisito}`, fileOf(part), c);
+  for (const d of demandSources)
+    for (const part of d.parts)
+      for (const c of (part.data.celulas as Obj[] | undefined) ?? []) add('celula', `celula_${c.demanda}_${c.requisito}`, fileOf(part), c);
   for (const f of commonFiles) for (const a of (f.data.artefatos as Obj[] | undefined) ?? []) add('artefato', a.id, fileOf(f), a);
   for (const d of demandFiles) for (const a of (d.data.artefatos as Obj[] | undefined) ?? []) add('artefato', a.id, fileOf(d), a);
   for (const f of commonFiles) for (const v of (f.data.variaveis as Obj[] | undefined) ?? []) add('variavel', v.id, fileOf(f), v);
@@ -168,7 +191,8 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
     }
   }
   const taxFile = join(dirname(contentRoot), 'lib/guide/taxonomia.ts');
-  for (const t of [...TIPOS, ...TIPOS_LEGADOS]) add('tipo-de-artefato', `tipo_artefato_${t}`, taxFile, { id: `tipo_artefato_${t}`, tipo: t }, { legado: (TIPOS_LEGADOS as readonly string[]).includes(t) });
+  for (const t of [...TIPOS, ...TIPOS_LEGADOS])
+    add('tipo-de-artefato', `tipo_artefato_${t}`, taxFile, { id: `tipo_artefato_${t}`, tipo: t }, { legado: (TIPOS_LEGADOS as readonly string[]).includes(t) });
 
   // Resolution of a guide id to a final id.
   const unresolved = new Set<string>();
@@ -333,7 +357,11 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
           ...strip(i, ['id', 'nome']),
           publico: i.publico ?? false,
           ...(p.guideId === 'comum' && comum
-            ? { versao: comum.data.versao, ordem_das_demandas: comum.data.ordem_das_demandas, decisor_construir_comprar_assinar: parts.map((f) => f.data.decisor_construir_comprar_assinar).find((v) => v !== undefined) }
+            ? {
+                versao: comum.data.versao,
+                ordem_das_demandas: comum.data.ordem_das_demandas,
+                decisor_construir_comprar_assinar: parts.map((f) => f.data.decisor_construir_comprar_assinar).find((v) => v !== undefined),
+              }
             : {}),
           ...lists,
         };
@@ -343,7 +371,11 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
         data = { ...base, ...strip(i, ['id', 'nome']) };
         break;
       case 'tarefa':
-        data = { ...base, ...strip(i, ['id', 'tipo', 'subtarefas']), ...(i.subtarefas ? { subtarefas: (i.subtarefas as Obj[]).map((s) => resolve(s.id, ['subtarefa']) as string) } : {}) };
+        data = {
+          ...base,
+          ...strip(i, ['id', 'tipo', 'subtarefas']),
+          ...(i.subtarefas ? { subtarefas: (i.subtarefas as Obj[]).map((s) => resolve(s.id, ['subtarefa']) as string) } : {}),
+        };
         break;
       case 'decisao':
         data = { ...base, ...strip(i, ['id', 'tipo']) };

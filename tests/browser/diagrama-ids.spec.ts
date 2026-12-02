@@ -9,7 +9,10 @@ import { join } from 'node:path';
 const flowsDir = join('site', 'dist', 'pt-BR', 'flows');
 if (!existsSync(flowsDir)) throw new Error('site/dist ausente: rode npm run build');
 
-const filtro = (process.env.PLAYWRIGHT_DEMANDS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+const filtro = (process.env.PLAYWRIGHT_DEMANDS ?? '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
 const demands = readdirSync(flowsDir, { withFileTypes: true })
   .filter((d) => d.isDirectory() && existsSync(join(flowsDir, d.name, 'index.html')))
   .filter((d) => readFileSync(join(flowsDir, d.name, 'index.html'), 'utf8').includes('data-island="flow"'))
@@ -35,7 +38,9 @@ async function ler(page: Page) {
     return {
       nos: todos.filter((n) => !naLegenda(n)).map(dados),
       legenda: todos.filter((n) => /-z_LEG(_|$)/.test(n.id)).length,
-      clusters: Array.from(stage.querySelectorAll('g.cluster')).filter((c) => !naLegenda(c)).map(dados),
+      clusters: Array.from(stage.querySelectorAll('g.cluster'))
+        .filter((c) => !naLegenda(c))
+        .map(dados),
     };
   });
 }
@@ -84,7 +89,10 @@ for (const demand of demands) {
       // Lane subgraphs also carry a lane id of the graph.
       const clustersSemId = clusters.filter((c) => !c.dataId).map((c) => c.domId);
       expect(clustersSemId, `${demand}/${v.nome}: g.cluster sem data-id`).toEqual([]);
-      expect(clusters.map((c) => c.dataId as string).filter((id) => !idsDeRaia.has(id)), `${demand}/${v.nome}: raia fora do grafo`).toEqual([]);
+      expect(
+        clusters.map((c) => c.dataId as string).filter((id) => !idsDeRaia.has(id)),
+        `${demand}/${v.nome}: raia fora do grafo`,
+      ).toEqual([]);
     }
     expect(erros).toEqual([]);
   });

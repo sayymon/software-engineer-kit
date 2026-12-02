@@ -66,13 +66,32 @@ const resumoConjuntos = Object.fromEntries(
   CONJUNTOS.map((c) => {
     const v = projetar(grafo, conjDe(c));
     const subs = c.todasSubtarefas ? v.nos.reduce((n, no) => n + no.subtarefas.length, 0) : 0;
-    return [c.id, { descricao: c.descricao, raias_expandidas: c.raias.length, clusters_recolhidos: v.clusters.length, nos_do_modelo: v.nos.length, subtarefas: subs, arestas_do_modelo: v.arestas.length }];
+    return [
+      c.id,
+      {
+        descricao: c.descricao,
+        raias_expandidas: c.raias.length,
+        clusters_recolhidos: v.clusters.length,
+        nos_do_modelo: v.nos.length,
+        subtarefas: subs,
+        arestas_do_modelo: v.arestas.length,
+      },
+    ];
   }),
 );
 
 // ------------------------------------------------------------------ bundles do protótipo (esbuild em memória)
 async function empacotar(entrada: string, minify = true): Promise<string> {
-  const r = await build({ entryPoints: [entrada], bundle: true, minify, format: 'iife', target: 'es2022', platform: 'browser', write: false, logLevel: 'silent' });
+  const r = await build({
+    entryPoints: [entrada],
+    bundle: true,
+    minify,
+    format: 'iife',
+    target: 'es2022',
+    platform: 'browser',
+    write: false,
+    logLevel: 'silent',
+  });
   return r.outputFiles[0].text;
 }
 const DIR = 'tests/browser/spike/s5';
@@ -98,11 +117,15 @@ async function prepararBundles() {
   const gzWorker = gz(codigoWorker);
   return {
     gzip_nivel: 9,
-    pagina_do_prototipo: { ...tam(codigoPagina), conteudo: 'conversão (inclui `projetar`, que o kit já terá no cliente) + gerador de SVG + ponte com o Worker' },
+    pagina_do_prototipo: {
+      ...tam(codigoPagina),
+      conteudo: 'conversão (inclui `projetar`, que o kit já terá no cliente) + gerador de SVG + ponte com o Worker',
+    },
     worker_dagre_mais_glue: { ...tam(codigoWorker), conteudo: `dagre.min.js (@dagrejs/dagre ${dagreVersao}, inclui graphlib) + glue do layout` },
     total_prototipo_mais_dagre_gzip_bytes: gzPagina + gzWorker,
     total_prototipo_mais_dagre_gzip_kb: kb(gzPagina + gzWorker),
-    total_menos_projetar_nota: 'o total inclui `projetar` (lib/flow-graph/expansao.ts), código que a expansão progressiva já leva ao cliente; veja `partes` para a parte de cada módulo isolada',
+    total_menos_projetar_nota:
+      'o total inclui `projetar` (lib/flow-graph/expansao.ts), código que a expansão progressiva já leva ao cliente; veja `partes` para a parte de cada módulo isolada',
     partes: Object.fromEntries(Object.entries(partes).map(([k, t]) => [k, tam(t)])),
     comparacao: 'mermaid.min.js vendorizado: ver `referencia.mermaid_vendorizado_gzip_kb` em docs/spike-fluxos/s1-s2.json',
   };
@@ -115,7 +138,13 @@ const mediana = (xs: number[]) => {
 };
 const maximo = (xs: number[]) => (xs.length ? Math.max(...xs) : null);
 const r1 = (n: number | null) => (n === null ? null : round(n));
-const resumo = (xs: number[]) => ({ n: xs.length, mediana: r1(mediana(xs)), p95: xs.length ? round(p95(xs)) : null, max: r1(maximo(xs)), amostras: xs.map((x) => round(x, 2)) });
+const resumo = (xs: number[]) => ({
+  n: xs.length,
+  mediana: r1(mediana(xs)),
+  p95: xs.length ? round(p95(xs)) : null,
+  max: r1(maximo(xs)),
+  amostras: xs.map((x) => round(x, 2)),
+});
 
 // ------------------------------------------------------------------ página de medição
 const HTML = '<!doctype html><meta charset="utf-8"><body style="margin:0;background:#fff"><div id="alvo"></div><div id="cena"></div></body>';
@@ -141,21 +170,32 @@ const relatorio: Record<string, any> = {
   requisitos: ['20.13', '19.2'],
   demanda: DEMANDA,
   prototipo: {
-    descricao: 'Renderizador próprio descartável: Modelo_de_Grafo -> projetar -> entrada do dagre (tamanhos estimados por contagem de caracteres) -> layout com @dagrejs/dagre em Web Worker -> SVG gerado como texto pelo kit (clusters de raia e de tarefa, arestas em curva basis com seta, rótulos de aresta, formas por tipo de nó, cor por raia) -> innerHTML',
+    descricao:
+      'Renderizador próprio descartável: Modelo_de_Grafo -> projetar -> entrada do dagre (tamanhos estimados por contagem de caracteres) -> layout com @dagrejs/dagre em Web Worker -> SVG gerado como texto pelo kit (clusters de raia e de tarefa, arestas em curva basis com seta, rótulos de aresta, formas por tipo de nó, cor por raia) -> innerHTML',
     codigo: 'tests/browser/spike/s5/ (fora do build, descartável)',
     dagre: `@dagrejs/dagre ${dagreVersao}, instalado fora do repositório (${'SPIKE_DAGRE_DIR'}); o kit não o declara em package.json`,
-    fora_do_prototipo: 'legenda, interatividade (clique, foco, playbook), reuso de layout entre expansões, medição real de texto, roteamento de aresta com desvio de cluster',
+    fora_do_prototipo:
+      'legenda, interatividade (clique, foco, playbook), reuso de layout entre expansões, medição real de texto, roteamento de aresta com desvio de cluster',
   },
   metodo: {
     cpu_throttling_rate: CPU_RATE,
     execucoes: RUNS,
     execucoes_controle_thread_principal: RUNS_CONTROLE,
     p95: 'nearest-rank sobre as amostras ordenadas',
-    por_execucao: 'contexto novo do navegador por execução, CPU 4x (CDP Emulation.setCPUThrottlingRate); um Worker novo por execução; a primeira renderização (Visão geral) é registrada à parte como `primeira_visao_geral` e as demais ficam a quente',
-    tempo_total: 'performance.now() desde a conversão do Modelo_de_Grafo até depois de `innerHTML` + leitura de offsetHeight (layout síncrono do navegador); `ate_quadro_ms` acrescenta a espera de 2 requestAnimationFrame',
-    fases: ['entrada_ms (projetar + conversão)', 'layout_ms (ida e volta ao Worker, inclui cópia estruturada)', 'layout_no_worker_ms (dentro do Worker)', 'svg_ms (gerar o texto)', 'insercao_ms (innerHTML + layout síncrono)'],
+    por_execucao:
+      'contexto novo do navegador por execução, CPU 4x (CDP Emulation.setCPUThrottlingRate); um Worker novo por execução; a primeira renderização (Visão geral) é registrada à parte como `primeira_visao_geral` e as demais ficam a quente',
+    tempo_total:
+      'performance.now() desde a conversão do Modelo_de_Grafo até depois de `innerHTML` + leitura de offsetHeight (layout síncrono do navegador); `ate_quadro_ms` acrescenta a espera de 2 requestAnimationFrame',
+    fases: [
+      'entrada_ms (projetar + conversão)',
+      'layout_ms (ida e volta ao Worker, inclui cópia estruturada)',
+      'layout_no_worker_ms (dentro do Worker)',
+      'svg_ms (gerar o texto)',
+      'insercao_ms (innerHTML + layout síncrono)',
+    ],
     limites_do_kit_mermaid: { maxTextSize: MERMAID_MAX_TEXT_SIZE, maxEdges: MERMAID_MAX_EDGES },
-    cpu_4x_e_worker: 'ver `calibragem_do_cpu_4x`: o CDP aplica o throttling à thread principal; o Worker pode rodar sem ele. O controle (layout na thread principal) roda 100% sob 4x e dá o teto conservador.',
+    cpu_4x_e_worker:
+      'ver `calibragem_do_cpu_4x`: o CDP aplica o throttling à thread principal; o Worker pode rodar sem ele. O controle (layout na thread principal) roda 100% sob 4x e dá o teto conservador.',
   },
   conjuntos: resumoConjuntos,
 };
@@ -290,8 +330,15 @@ test('S5: tempo total (layout no Worker, SVG e DOM) com CPU 4x', async ({ browse
   const ref = referenciaMermaid();
   const porConjunto: Record<string, unknown> = {};
   for (const c of CONJUNTOS) {
-    const w = agregar(rodadas.map((r) => r.worker), c.id, true) as any;
-    const p = agregar(rodadas.filter((r) => r.principal).map((r) => r.principal as Record<string, Medida>), c.id) as any;
+    const w = agregar(
+      rodadas.map((r) => r.worker),
+      c.id,
+      true,
+    ) as any;
+    const p = agregar(
+      rodadas.filter((r) => r.principal).map((r) => r.principal as Record<string, Medida>),
+      c.id,
+    ) as any;
     const protoP95 = w.total_ms?.p95 ?? null;
     porConjunto[c.id] = {
       worker: w,
@@ -299,7 +346,8 @@ test('S5: tempo total (layout no Worker, SVG e DOM) com CPU 4x', async ({ browse
       mermaid_s1_p95_ms: ref[c.id],
       ganho_sobre_mermaid_x: protoP95 && ref[c.id] ? round(ref[c.id]! / protoP95, 1) : null,
       ganho_sobre_mermaid_controle_x: p.total_ms?.p95 && ref[c.id] ? round(ref[c.id]! / p.total_ms.p95, 1) : null,
-      ganho_sobre_mermaid_worker_estimado_4x_x: w.total_estimado_se_o_worker_fosse_4x_ms?.p95 && ref[c.id] ? round(ref[c.id]! / w.total_estimado_se_o_worker_fosse_4x_ms.p95, 1) : null,
+      ganho_sobre_mermaid_worker_estimado_4x_x:
+        w.total_estimado_se_o_worker_fosse_4x_ms?.p95 && ref[c.id] ? round(ref[c.id]! / w.total_estimado_se_o_worker_fosse_4x_ms.p95, 1) : null,
     };
   }
   relatorio.desempenho = {
@@ -329,7 +377,11 @@ test('S5: o CPU 4x vale para o Worker?', async ({ browser }) => {
         const t0 = performance.now();
         new Function(laco)();
         const principal = performance.now() - t0;
-        const url = URL.createObjectURL(new Blob([`onmessage = () => { const t = performance.now(); (function(){ ${laco} })(); postMessage(performance.now() - t); };`], { type: 'text/javascript' }));
+        const url = URL.createObjectURL(
+          new Blob([`onmessage = () => { const t = performance.now(); (function(){ ${laco} })(); postMessage(performance.now() - t); };`], {
+            type: 'text/javascript',
+          }),
+        );
         const w = new Worker(url);
         const noWorker = await new Promise<number>((res) => {
           w.onmessage = (ev) => res(ev.data);
@@ -345,11 +397,15 @@ test('S5: o CPU 4x vale para o Worker?', async ({ browser }) => {
   const sem = await medir(false);
   const com = await medir(true);
   relatorio.calibragem_do_cpu_4x = {
-    laco_fixo_ms: { sem_throttling: { principal: r1(sem.principal), worker: r1(sem.worker) }, cpu_4x: { principal: r1(com.principal), worker: r1(com.worker) } },
+    laco_fixo_ms: {
+      sem_throttling: { principal: r1(sem.principal), worker: r1(sem.worker) },
+      cpu_4x: { principal: r1(com.principal), worker: r1(com.worker) },
+    },
     razao_principal: round(com.principal / sem.principal, 2),
     razao_worker: round(com.worker / sem.worker, 2),
     worker_sofre_o_throttling: com.worker / sem.worker > 2,
-    leitura: 'razão perto de 4 = o Worker também é desacelerado; perto de 1 = só a thread principal é. Neste caso o `layout_no_worker_ms` do caso Worker subestima um aparelho 4x mais lento, e o controle (layout na thread principal sob 4x) é o teto conservador.',
+    leitura:
+      'razão perto de 4 = o Worker também é desacelerado; perto de 1 = só a thread principal é. Neste caso o `layout_no_worker_ms` do caso Worker subestima um aparelho 4x mais lento, e o controle (layout na thread principal sob 4x) é o teto conservador.',
   };
   fechar(browser.version());
 });
@@ -391,7 +447,7 @@ async function rodarMouse(browser: Browser, modo: 'worker' | 'principal', id: st
     await page.evaluate(
       async ({ worker, g, aq, modo }) => {
         const s5 = (window as any).__s5;
-        const w = (window as any);
+        const w = window as any;
         const alvo = document.getElementById('alvo') as HTMLElement;
         const mk = (c: any) => ({ raias: new Set<string>(c.raias), subtarefas: new Set<string>(), todasSubtarefas: c.todasSubtarefas });
         if (modo === 'worker') {
@@ -489,9 +545,18 @@ test('S5: resposta do mouse durante o render (Worker contra layout na thread pri
       execucoes_ok: execs.length,
       erros,
       moves_por_execucao_mediana: mediana(execs.map((e) => e.moves)),
-      evento_handler_max_ms: { p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.evento_handler_max_ms)) : null), pior: r1(maximo(pick((e) => e.evento_handler_max_ms))) },
-      roundtrip_mouse_max_ms: { p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.roundtrip_max_ms)) : null), pior: r1(maximo(pick((e) => e.roundtrip_max_ms))) },
-      long_task_max_ms: { p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.long_task_max_ms)) : null), pior: r1(maximo(pick((e) => e.long_task_max_ms))) },
+      evento_handler_max_ms: {
+        p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.evento_handler_max_ms)) : null),
+        pior: r1(maximo(pick((e) => e.evento_handler_max_ms))),
+      },
+      roundtrip_mouse_max_ms: {
+        p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.roundtrip_max_ms)) : null),
+        pior: r1(maximo(pick((e) => e.roundtrip_max_ms))),
+      },
+      long_task_max_ms: {
+        p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.long_task_max_ms)) : null),
+        pior: r1(maximo(pick((e) => e.long_task_max_ms))),
+      },
       raf_gap_max_ms: { p95_das_execucoes: r1(execs.length ? p95(pick((e) => e.raf_gap_max_ms)) : null), pior: r1(maximo(pick((e) => e.raf_gap_max_ms))) },
       resposta_do_mouse_pior_momento_ms: { p95_das_execucoes: r1(resposta.length ? p95(resposta) : null), pior: r1(maximo(resposta)) },
       atende_alvo_menor_que_100ms: resposta.length ? p95(resposta) < ALVO_MS : null,
@@ -508,7 +573,14 @@ test('S5: resposta do mouse durante o render (Worker contra layout na thread pri
 });
 
 // ------------------------------------------------------------------ 3. diferença visual contra o Mermaid
-const CONFIG = { startOnLoad: false, securityLevel: 'strict', theme: 'default', maxTextSize: MERMAID_MAX_TEXT_SIZE, maxEdges: MERMAID_MAX_EDGES, flowchart: { useMaxWidth: false } };
+const CONFIG = {
+  startOnLoad: false,
+  securityLevel: 'strict',
+  theme: 'default',
+  maxTextSize: MERMAID_MAX_TEXT_SIZE,
+  maxEdges: MERMAID_MAX_EDGES,
+  flowchart: { useMaxWidth: false },
+};
 
 test('S5: diferença visual contra o Mermaid (contagens, label-overlap, pixels)', async ({ browser }) => {
   test.skip(!!ONLY && ONLY !== 'visual', 'SPIKE_ONLY');
@@ -546,7 +618,10 @@ test('S5: diferença visual contra o Mermaid (contagens, label-overlap, pixels)'
         const nos = Array.from(svg.querySelectorAll('g.node'));
         const clusters = Array.from(svg.querySelectorAll('g.cluster'));
         const arestas = svg.querySelectorAll(alvo === 'mermaid' ? 'path.flowchart-link' : 'path.edge');
-        const rotulos = alvo === 'mermaid' ? Array.from(svg.querySelectorAll('g.edgeLabel')).filter((e) => (e.textContent ?? '').trim() !== '') : Array.from(svg.querySelectorAll('text.edge-label'));
+        const rotulos =
+          alvo === 'mermaid'
+            ? Array.from(svg.querySelectorAll('g.edgeLabel')).filter((e) => (e.textContent ?? '').trim() !== '')
+            : Array.from(svg.querySelectorAll('text.edge-label'));
         const sobreposicoes: string[] = [];
         let clustersMedidos = 0;
         for (const c of clusters) {
@@ -554,7 +629,8 @@ test('S5: diferença visual contra o Mermaid (contagens, label-overlap, pixels)'
           if (!label) continue;
           clustersMedidos++;
           const lr = rect(label);
-          for (const n of nos) if (area(lr, rect(n)) > 0) sobreposicoes.push(`${(label.textContent ?? '').trim().slice(0, 30)} x ${n.id || n.getAttribute('data-id')}`);
+          for (const n of nos)
+            if (area(lr, rect(n)) > 0) sobreposicoes.push(`${(label.textContent ?? '').trim().slice(0, 30)} x ${n.id || n.getAttribute('data-id')}`);
         }
         const vb = svg.viewBox.baseVal;
         const out: any = {
@@ -607,7 +683,10 @@ test('S5: diferença visual contra o Mermaid (contagens, label-overlap, pixels)'
             const cabe = losango ? t.width / f.width + t.height / f.height <= 1 : t.width <= f.width - 2 && t.height <= f.height;
             if (!cabe) {
               excede++;
-              if (excedeEx.length < 5) excedeEx.push(`${n.getAttribute('data-id')}: texto ${Math.round(t.width)}x${Math.round(t.height)} em ${Math.round(f.width)}x${Math.round(f.height)}`);
+              if (excedeEx.length < 5)
+                excedeEx.push(
+                  `${n.getAttribute('data-id')}: texto ${Math.round(t.width)}x${Math.round(t.height)} em ${Math.round(f.width)}x${Math.round(f.height)}`,
+                );
             }
           }
           out.cluster_cobre_no_alheio = { quantidade: clusterCobreNo, exemplos };
@@ -733,7 +812,10 @@ test('S5: diferença visual contra o Mermaid (contagens, label-overlap, pixels)'
           arestas_proprio_sobre_mermaid_pct: rel(m.arestas, p.arestas),
           clusters_proprio_sobre_mermaid_pct: rel(m.clusters, p.clusters),
           rotulos_de_aresta_proprio_sobre_mermaid_pct: rel(m.rotulos_de_aresta, p.rotulos_de_aresta),
-          area_natural_proprio_sobre_mermaid_pct: rel(m.tamanho_natural.largura * m.tamanho_natural.altura, p.tamanho_natural.largura * p.tamanho_natural.altura),
+          area_natural_proprio_sobre_mermaid_pct: rel(
+            m.tamanho_natural.largura * m.tamanho_natural.altura,
+            p.tamanho_natural.largura * p.tamanho_natural.altura,
+          ),
           svg_chars_proprio_sobre_mermaid_pct: rel(m.svg_chars, p.svg_chars),
           elementos_no_svg_proprio_sobre_mermaid_pct: rel(m.elementos_no_svg, p.elementos_no_svg),
         },

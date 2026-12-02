@@ -4,23 +4,7 @@ import type { TabelaRow } from '@lib/schema/tabela';
 import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
 import type { Page } from '@lib/content/site';
 import { visoesDoGuia } from '@lib/flow-mermaid';
-import {
-  type Ctx,
-  anchor,
-  cardList,
-  cardText,
-  dl,
-  diagram,
-  esc,
-  ext,
-  groupBy,
-  inline,
-  label,
-  linkList as listaDeLinks,
-  section,
-  table,
-  val,
-} from './util';
+import { type Ctx, anchor, cardList, cardText, dl, diagram, esc, ext, groupBy, inline, label, linkList as listaDeLinks, section, table, val } from './util';
 import { renderDemand } from './flow';
 import { classificacaoPorPreco, planosDaFerramenta } from './preco';
 
@@ -34,7 +18,20 @@ type Spec = { facts: string[]; rels: string[] };
 /** Fields shown in the fact table and relation lists, per tipo. Every key needs a `f.<key>` UI string. */
 export const SPEC: Record<string, Spec> = {
   ferramenta: {
-    facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'precoUSD', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
+    facts: [
+      'empresa',
+      'formasDeEntrega',
+      'modeloContratacao',
+      'precoUSD',
+      'plataformas',
+      'linguagens',
+      'porte',
+      'segmentos',
+      'restricoes',
+      'fontePreco',
+      'licenca',
+      'dataVerificacao',
+    ],
     rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'algoritmos', 'estruturasDeDados', 'modelos'],
   },
   categoria: { facts: ['grupo', 'excecao', 'guia'], rels: [] },
@@ -44,7 +41,24 @@ export const SPEC: Record<string, Spec> = {
   },
   empresa: { facts: ['setor', 'website', 'sede'], rels: ['ferramentas', 'modelos'] },
   modelo: {
-    facts: ['familia', 'empresa', 'lancamento', 'status', 'idModeloApi', 'contextoTokens', 'saidaMaxTokens', 'modalidadesEntrada', 'modalidadesSaida', 'precoEntradaUSD', 'precoSaidaUSD', 'precoCacheUSD', 'licenca', 'disponibilidade', 'fontePreco', 'dataVerificacao'],
+    facts: [
+      'familia',
+      'empresa',
+      'lancamento',
+      'status',
+      'idModeloApi',
+      'contextoTokens',
+      'saidaMaxTokens',
+      'modalidadesEntrada',
+      'modalidadesSaida',
+      'precoEntradaUSD',
+      'precoSaidaUSD',
+      'precoCacheUSD',
+      'licenca',
+      'disponibilidade',
+      'fontePreco',
+      'dataVerificacao',
+    ],
     rels: ['ferramentas', 'categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'benchmarks'],
   },
   benchmark: {
@@ -67,7 +81,22 @@ export const SPEC: Record<string, Spec> = {
     rels: ['stacks', 'padroes', 'categorias', 'ferramentas', 'casosDeUso', 'certificacoes'],
   },
   certificacao: {
-    facts: ['emissor', 'emissorEmpresa', 'area', 'nivel', 'formato', 'custoUSD', 'validade', 'renovacao', 'preRequisitos', 'oQueComprova', 'paraQuem', 'website', 'status', 'observacoes'],
+    facts: [
+      'emissor',
+      'emissorEmpresa',
+      'area',
+      'nivel',
+      'formato',
+      'custoUSD',
+      'validade',
+      'renovacao',
+      'preRequisitos',
+      'oQueComprova',
+      'paraQuem',
+      'website',
+      'status',
+      'observacoes',
+    ],
     rels: ['ferramentas', 'categorias', 'habilidadesRelacionadas'],
   },
   licenca: { facts: ['spdx', 'tipoLicenca', 'aprovacaoOSI', 'aprovacaoFSF', 'clausulaPatentes', 'website', 'dataVerificacao'], rels: ['ferramentas'] },
@@ -102,15 +131,89 @@ export const SPEC: Record<string, Spec> = {
 
 /** Extra keys rendered by dedicated blocks. Listed so the UI string test covers them. */
 export const EXTRA_FIELD_KEYS = [
-  'exemplo', 'quando_usar', 'quando_evitar', 'tradeoffs', 'consequencias', 'variacoes', 'preCondicoes', 'limitacoes', 'casosDeUso', 'exemplosDeUso',
-  'tempoMelhor', 'tempoMedio', 'tempoPior', 'observacao', 'memoria', 'operacoes', 'propriedades', 'casosDeBorda', 'implementacao',
-  'linguagemReferencia', 'versao', 'bibliotecaPadrao', 'papel', 'categoria', 'obrigatorio', 'lacuna', 'instancias', 'nome', 'descricao',
-  'ferramentas', 'linguagens', 'favorece', 'contra', 'preferir', 'semAlternativa', 'outrosArquetipos', 'quando', 'perguntasDecisao',
-  'passos', 'comoFazerHoje', 'armadilhas', 'validacao', 'preRequisitos', 'verificacao', 'depende', 'comandos', 'versaoTestada',
-  'fonteUrl', 'como_aplicar', 'resultado_esperado', 'etapas', 'itens', 'niveis', 'resultados', 'valor', 'origem', 'fonte',
-  'data', 'modelo', 'unidade', 'nota', 'permissoes', 'compatibilidade', 'fontes', 'tags', 'aliases',
-  'slots', 'condicoes', 'checklist', 'titulo', 'dominio', 'nivelItem', 'maisBarata', 'custoBeneficio', 'qualidadeMaxima',
-  'evidencias', 'detalhe', 'raias', 'responsabilidade', 'orquestradora', 'playbooks', 'perguntas_chave', 'resumo',
+  'exemplo',
+  'quando_usar',
+  'quando_evitar',
+  'tradeoffs',
+  'consequencias',
+  'variacoes',
+  'preCondicoes',
+  'limitacoes',
+  'casosDeUso',
+  'exemplosDeUso',
+  'tempoMelhor',
+  'tempoMedio',
+  'tempoPior',
+  'observacao',
+  'memoria',
+  'operacoes',
+  'propriedades',
+  'casosDeBorda',
+  'implementacao',
+  'linguagemReferencia',
+  'versao',
+  'bibliotecaPadrao',
+  'papel',
+  'categoria',
+  'obrigatorio',
+  'lacuna',
+  'instancias',
+  'nome',
+  'descricao',
+  'ferramentas',
+  'linguagens',
+  'favorece',
+  'contra',
+  'preferir',
+  'semAlternativa',
+  'outrosArquetipos',
+  'quando',
+  'perguntasDecisao',
+  'passos',
+  'comoFazerHoje',
+  'armadilhas',
+  'validacao',
+  'preRequisitos',
+  'verificacao',
+  'depende',
+  'comandos',
+  'versaoTestada',
+  'fonteUrl',
+  'como_aplicar',
+  'resultado_esperado',
+  'etapas',
+  'itens',
+  'niveis',
+  'resultados',
+  'valor',
+  'origem',
+  'fonte',
+  'data',
+  'modelo',
+  'unidade',
+  'nota',
+  'permissoes',
+  'compatibilidade',
+  'fontes',
+  'tags',
+  'aliases',
+  'slots',
+  'condicoes',
+  'checklist',
+  'titulo',
+  'dominio',
+  'nivelItem',
+  'maisBarata',
+  'custoBeneficio',
+  'qualidadeMaxima',
+  'evidencias',
+  'detalhe',
+  'raias',
+  'responsabilidade',
+  'orquestradora',
+  'playbooks',
+  'perguntas_chave',
+  'resumo',
 ];
 
 function head(ctx: Ctx, page: Page): string {
@@ -140,13 +243,10 @@ function relations(ctx: Ctx, d: Record<string, unknown>, keys: string[]): string
 
 function conceitual(ctx: Ctx, d: Record<string, unknown>): string {
   const list = (key: string) => section(label(ctx, key), val(ctx, d[key], key));
-  return (
-    (d.exemplo ? section(label(ctx, 'exemplo'), `<p>${inline(ctx, String(d.exemplo))}</p>`) : '') + list('quando_usar') + list('quando_evitar')
-  );
+  return (d.exemplo ? section(label(ctx, 'exemplo'), `<p>${inline(ctx, String(d.exemplo))}</p>`) : '') + list('quando_usar') + list('quando_evitar');
 }
 
-const normalizarTitulo = (s: string): string =>
-  s.normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
+const normalizarTitulo = (s: string): string => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
 
 /**
  * Notes open their body with `# <nome>`, which repeats the page's <h1> (spec telas-largas, Requirement 4): the first
@@ -251,7 +351,8 @@ function inbound(ctx: Ctx, page: Page): string {
   const items = ctx.index.inbound(page.id).filter((i) => i.page.tipo !== 'skill');
   if (items.length === 0) return '';
   const groups = groupBy(items, (i) => ctx.t(`tipo.${i.page.tipo}`), ctx.locale);
-  const grid = (list: typeof items) => `<ul class="cards link-cards">${list.map((i) => `<li class="card-link">${anchor(ctx, i.page)}${cardText(i.page)}</li>`).join('')}</ul>`;
+  const grid = (list: typeof items) =>
+    `<ul class="cards link-cards">${list.map((i) => `<li class="card-link">${anchor(ctx, i.page)}${cardText(i.page)}</li>`).join('')}</ul>`;
   const inner = groups
     .map(([tipo, list]) => {
       const rest = list.slice(INBOUND_VISIVEIS);
@@ -297,7 +398,10 @@ function relationIds(value: unknown): string[] {
 }
 
 function rowsTable(ctx: Ctx, names: string[]): string {
-  return rowList(ctx, names.flatMap((name) => ctx.rowsByCategory.get(name) ?? []));
+  return rowList(
+    ctx,
+    names.flatMap((name) => ctx.rowsByCategory.get(name) ?? []),
+  );
 }
 
 function rowList(ctx: Ctx, list: TabelaRow[]): string {
@@ -343,7 +447,8 @@ function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo:
     for (const d of lista as Destaque[]) if (filtro(d)) itens.push({ nivel: d.nivel, nome: p.nome, html: anchor(ctx, p), criterio: d.criterio });
   }
   for (const r of ctx.rowById.values()) {
-    for (const d of r.destaques ?? []) if (filtro(d)) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
+    for (const d of r.destaques ?? [])
+      if (filtro(d)) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
   }
   return NIVEL_DO_DESTAQUE.map(([nivel, chave]) => {
     const lis = itens
@@ -367,7 +472,9 @@ function categoria(ctx: Ctx, page: Page): string {
   // The cheapest tools are computed from the plans (spec revisao-editorial-agnostica, R3.3 to R3.5), not listed by hand.
   const tiers = classificacaoPorPreco(ctx, page, names) + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const rows = rowsTable(ctx, names);
-  return facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '');
+  return (
+    facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '')
+  );
 }
 
 function casoDeUso(ctx: Ctx, page: Page): string {
@@ -378,10 +485,14 @@ function casoDeUso(ctx: Ctx, page: Page): string {
       (x) =>
         `<article class="variant"><h3>${esc(x.nome)}</h3>${x.descricao ? `<p>${inline(ctx, String(x.descricao))}</p>` : ''}` +
         dl([
-          [label(ctx, 'funcionalidades'), Array.isArray(x.funcionalidades) ? (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))).join(', ') : ''],
-          ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map(
-            (p): [string, string] => [p.chave, esc(String(p.valor))],
-          ),
+          [
+            label(ctx, 'funcionalidades'),
+            Array.isArray(x.funcionalidades) ? (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))).join(', ') : '',
+          ],
+          ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map((p): [string, string] => [
+            p.chave,
+            esc(String(p.valor)),
+          ]),
         ]) +
         destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao) +
         `</article>`,
@@ -427,7 +538,10 @@ function padrao(ctx: Ctx, page: Page): string {
 function implementacao(ctx: Ctx, d: Record<string, unknown>): string {
   const impl = d.implementacao as Record<string, unknown> | undefined;
   if (!impl) return '';
-  return section(label(ctx, 'implementacao'), dl(['linguagemReferencia', 'versao', 'bibliotecaPadrao', 'casosDeBorda'].map((k) => [label(ctx, k), val(ctx, impl[k], k)] as [string, string])));
+  return section(
+    label(ctx, 'implementacao'),
+    dl(['linguagemReferencia', 'versao', 'bibliotecaPadrao', 'casosDeBorda'].map((k) => [label(ctx, k), val(ctx, impl[k], k)] as [string, string])),
+  );
 }
 
 function algoritmo(ctx: Ctx, page: Page): string {
@@ -501,8 +615,24 @@ function stack(ctx: Ctx, page: Page): string {
   const slots = Array.isArray(d.slots) ? (d.slots as Array<Record<string, unknown>>) : [];
   const tier = (v: unknown) => (Array.isArray(v) && v.length ? `<ul>${(v as string[]).map((x) => `<li>${inline(ctx, x)}</li>`).join('')}</ul>` : '');
   const slotTable = table(
-    [label(ctx, 'papel'), label(ctx, 'categoria'), label(ctx, 'obrigatorio'), label(ctx, 'maisBarata'), label(ctx, 'custoBeneficio'), label(ctx, 'qualidadeMaxima'), label(ctx, 'lacuna')],
-    slots.map((s) => [esc(s.papel), inline(ctx, String(s.categoria)), val(ctx, s.obrigatorio), tier(s.maisBarata), tier(s.custoBeneficio), tier(s.qualidadeMaxima), s.lacuna ? inline(ctx, String(s.lacuna)) : '']),
+    [
+      label(ctx, 'papel'),
+      label(ctx, 'categoria'),
+      label(ctx, 'obrigatorio'),
+      label(ctx, 'maisBarata'),
+      label(ctx, 'custoBeneficio'),
+      label(ctx, 'qualidadeMaxima'),
+      label(ctx, 'lacuna'),
+    ],
+    slots.map((s) => [
+      esc(s.papel),
+      inline(ctx, String(s.categoria)),
+      val(ctx, s.obrigatorio),
+      tier(s.maisBarata),
+      tier(s.custoBeneficio),
+      tier(s.qualidadeMaxima),
+      s.lacuna ? inline(ctx, String(s.lacuna)) : '',
+    ]),
   );
   const cond = (d.condicoes ?? {}) as Record<string, Record<string, unknown>>;
   const condHtml = Object.entries(cond)
@@ -538,7 +668,11 @@ function stack(ctx: Ctx, page: Page): string {
     section(ctx.t('s.conditions'), `<p class="muted">${esc(ctx.t('s.conditions.hint'))}</p>${condHtml}`) +
     section(label(ctx, 'instancias'), instHtml) +
     section(label(ctx, 'outrosArquetipos'), othersHtml) +
-    section(ctx.t('s.setup'), `<p class="muted">${esc(ctx.t('s.setup.hint'))}</p>${own.length ? `<h3>${esc(ctx.t('s.setup.own'))}</h3>${checklistHtml(ctx, own)}` : ''}<h3>${esc(ctx.t('s.setup.base'))}</h3>${checklistHtml(ctx, baseItems)}`, 'setup') +
+    section(
+      ctx.t('s.setup'),
+      `<p class="muted">${esc(ctx.t('s.setup.hint'))}</p>${own.length ? `<h3>${esc(ctx.t('s.setup.own'))}</h3>${checklistHtml(ctx, own)}` : ''}<h3>${esc(ctx.t('s.setup.base'))}</h3>${checklistHtml(ctx, baseItems)}`,
+      'setup',
+    ) +
     relations(ctx, d, SPEC.stack.rels)
   );
 }
@@ -603,7 +737,13 @@ function licenca(ctx: Ctx, page: Page): string {
     list('compatibilidade') +
     list('quando_usar') +
     list('quando_evitar') +
-    (tools.length ? section(label(ctx, 'ferramentas'), `<ul class="cards link-cards">${tools.map((p) => `<li class="card-link">${anchor(ctx, p)}${cardText(p)}</li>`).join('')}</ul>`, 'rel') : '') +
+    (tools.length
+      ? section(
+          label(ctx, 'ferramentas'),
+          `<ul class="cards link-cards">${tools.map((p) => `<li class="card-link">${anchor(ctx, p)}${cardText(p)}</li>`).join('')}</ul>`,
+          'rel',
+        )
+      : '') +
     relations(ctx, d, SPEC.licenca.rels)
   );
 }
@@ -625,8 +765,16 @@ function competencia(ctx: Ctx, page: Page): string {
   const niveis = Array.isArray(d.niveis) ? (d.niveis as Array<Record<string, unknown>>) : [];
   return (
     facts(ctx, d, SPEC.competencia.facts) +
-    section(label(ctx, 'itens'), itens.length ? `<ul class="links">${itens.map((i) => `<li><strong>${esc(i.nome)}</strong>${i.detalhe ? `: ${esc(i.detalhe)}` : ''}</li>`).join('')}</ul>` : '') +
-    section(label(ctx, 'niveis'), niveis.length ? `<ul class="links">${niveis.map((n) => `<li><strong>${esc(n.nivel)}</strong>: ${esc(n.descricao)}</li>`).join('')}</ul>` : '') +
+    section(
+      label(ctx, 'itens'),
+      itens.length
+        ? `<ul class="links">${itens.map((i) => `<li><strong>${esc(i.nome)}</strong>${i.detalhe ? `: ${esc(i.detalhe)}` : ''}</li>`).join('')}</ul>`
+        : '',
+    ) +
+    section(
+      label(ctx, 'niveis'),
+      niveis.length ? `<ul class="links">${niveis.map((n) => `<li><strong>${esc(n.nivel)}</strong>: ${esc(n.descricao)}</li>`).join('')}</ul>` : '',
+    ) +
     relations(ctx, d, SPEC.competencia.rels)
   );
 }

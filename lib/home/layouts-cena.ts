@@ -21,7 +21,14 @@ function pôr(l: Layout, i: number, x: number, y: number, z: number, tam: number
 // ----- Scene 2: one icon per demand ---------------------------------------------------------------------------------
 
 /** `pontos` are normalized (0..1) positions inside a square drawing of the icon. */
-export function layoutIcone(pontos: ReadonlyArray<readonly [number, number]>, centro: readonly [number, number], tamanho: number, n: number, cor: Cor, seed: number): Layout {
+export function layoutIcone(
+  pontos: ReadonlyArray<readonly [number, number]>,
+  centro: readonly [number, number],
+  tamanho: number,
+  n: number,
+  cor: Cor,
+  seed: number,
+): Layout {
   const l = layoutVazio(n);
   const r = semeada(seed);
   const m = Math.min(pontos.length, Math.floor(n * 0.6));
@@ -61,7 +68,11 @@ class Pincel {
   private i = 0;
   /** Multiplies the brightness of what is drawn next; used to fade the parts that are not highlighted. */
   mult = 1;
-  constructor(private readonly l: Layout, private readonly r: () => number, private readonly k: number) {}
+  constructor(
+    private readonly l: Layout,
+    private readonly r: () => number,
+    private readonly k: number,
+  ) {}
   get usado(): number {
     return this.i;
   }
@@ -121,7 +132,16 @@ function desenharCerebro(pc: Pincel, centro: P3, e: number, _nSuperficie: number
   pc.linha(ponto(0.05, 0.92), ponto(0.2, 0.1), 0.07, 0.55, SUPERFICIE, 0.7);
   pc.linha(ponto(0.2, 0.1), ponto(0.05, -0.55), 0.07, 0.55, SUPERFICIE, 0.7);
   // Circuit traces running over the cortex, with a bright node at every bend.
-  const dirs: Array<[number, number]> = [[1, 0], [0, 1], [-1, 0], [0, -1], [1, 1], [-1, 1], [-1, -1], [1, -1]];
+  const dirs: Array<[number, number]> = [
+    [1, 0],
+    [0, 1],
+    [-1, 0],
+    [0, -1],
+    [1, 1],
+    [-1, 1],
+    [-1, -1],
+    [1, -1],
+  ];
   for (let t = 0; t < nTrilhas; t++) {
     let x = (pc.aleatorio() - 0.5) * 2.1;
     let y = (pc.aleatorio() - 0.5) * 1.4;
@@ -165,7 +185,9 @@ function desenharLivro(pc: Pincel, c: P3, e: number, cor: Cor): void {
   pc.linha([c[0], c[1] - 0.55 * e, c[2]], [c[0], c[1] + 0.55 * e, c[2]], 0.08, 0.9, cor, 1);
   // A small neural network rising from the pages.
   const camadas = [3, 4, 3];
-  const nos: P3[][] = camadas.map((n, ci) => Array.from({ length: n }, (_, k) => [c[0] + (ci - 1) * 0.55 * e, c[1] + (0.95 + (k - (n - 1) / 2) * 0.3) * e, c[2] + 0.1] as P3));
+  const nos: P3[][] = camadas.map((n, ci) =>
+    Array.from({ length: n }, (_, k) => [c[0] + (ci - 1) * 0.55 * e, c[1] + (0.95 + (k - (n - 1) / 2) * 0.3) * e, c[2] + 0.1] as P3),
+  );
   for (let ci = 0; ci < nos.length - 1; ci++) {
     nos[ci].forEach((a, idx) => {
       for (const desloc of [0, 1]) pc.linha(a, nos[ci + 1][(idx + desloc) % nos[ci + 1].length], 0.2, 0.45, cor, 0.55);
@@ -221,9 +243,18 @@ export function layoutJornadas(d: DadosJornadas, a: Area, n: number, seed: numbe
   }
   pc.mult = brilho('competencia');
   // Bots (competencies) and digital books with neural nets (one per area).
-  const bots: Array<[number, number]> = [[-3.6, 2.4], [3.8, 2.3], [-4.3, -0.2], [4.5, -0.1]];
+  const bots: Array<[number, number]> = [
+    [-3.6, 2.4],
+    [3.8, 2.3],
+    [-4.3, -0.2],
+    [4.5, -0.1],
+  ];
   for (let k = 0; k < Math.min(d.competencias, bots.length); k++) desenharBot(pc, [cx + bots[k][0], bots[k][1], 0], e * 0.5, [0.6, 0.78, 0.95]);
-  const livros: Array<[AreaCert, number, number]> = [['tecnica', 3.6, -2.9], ['soft-skill', -3.6, -2.9], ['ia', 0.1, 3.9]];
+  const livros: Array<[AreaCert, number, number]> = [
+    ['tecnica', 3.6, -2.9],
+    ['soft-skill', -3.6, -2.9],
+    ['ia', 0.1, 3.9],
+  ];
   pc.mult = brilho('certificacao');
   for (const [area, dx, dy] of livros) desenharLivro(pc, [cx + dx, dy, 0], e * 0.55, hexParaRgb(COR_AREA[area]));
   preencherPoeira(l, pc.usado, seed + 9, [0.4, 0.5, 0.85]);

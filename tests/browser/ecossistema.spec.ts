@@ -3,7 +3,10 @@
 // Frames per second are measured locally, not in CI.
 import { expect, test, type Page } from '@playwright/test';
 
-test.use({ launchOptions: { args: ['--use-angle=swiftshader', '--use-gl=angle', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }, viewport: { width: 1440, height: 900 } });
+test.use({
+  launchOptions: { args: ['--use-angle=swiftshader', '--use-gl=angle', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] },
+  viewport: { width: 1440, height: 900 },
+});
 
 async function abrir(page: Page, caminho = '/pt-BR/ecossistema/') {
   const erros: string[] = [];
@@ -30,7 +33,8 @@ test('abre, mostra a contagem e a legenda', async ({ page }) => {
   const erros = await abrir(page);
   await expect(page.locator('#eco-count')).toContainText(/\d+ de \d+ nós/);
   await expect(page.locator('#eco-legend-list button[data-grupo]')).toHaveCount(5);
-  for (const t of ['ferramenta', 'empresa', 'caso-de-uso', 'categoria', 'modelo']) await expect(page.locator(`#eco-legend-list button[data-tipo="${t}"] svg`)).toHaveCount(1);
+  for (const t of ['ferramenta', 'empresa', 'caso-de-uso', 'categoria', 'modelo'])
+    await expect(page.locator(`#eco-legend-list button[data-tipo="${t}"] svg`)).toHaveCount(1);
   expect(erros).toEqual([]);
 });
 
@@ -69,7 +73,10 @@ test('o foco mostra exatamente os vizinhos do payload', async ({ page, request }
   await page.fill('#eco-q', 'github copilot');
   await page.keyboard.press('Enter');
   await expect(page.locator('#eco-panel')).toBeVisible();
-  const resumo = await page.locator('#eco-panel h3').filter({ hasText: /ligações diretas/ }).textContent();
+  const resumo = await page
+    .locator('#eco-panel h3')
+    .filter({ hasText: /ligações diretas/ })
+    .textContent();
   expect(Number(/(\d+) ligações/.exec(resumo ?? '')?.[1])).toBeLessThanOrEqual(viz.size);
   expect(viz.size).toBeGreaterThan(0);
 });

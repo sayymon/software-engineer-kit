@@ -12,7 +12,8 @@ const pronto = (page: Page) => expect(palco(page)).toHaveAttribute('data-rendere
 const NO = 'svg g.node[data-id][role="button"]:not([data-id^="cluster:"])';
 const zoomTexto = (page: Page) => page.locator('[data-flow-zoom="reset"]').textContent();
 const larguraSvg = async (page: Page) => (await palco(page).locator('svg').first().boundingBox())!.width;
-const rolagem = (page: Page) => palco(page).evaluate((e) => ({ esq: e.scrollLeft, topo: e.scrollTop, maxEsq: e.scrollWidth - e.clientWidth, maxTopo: e.scrollHeight - e.clientHeight }));
+const rolagem = (page: Page) =>
+  palco(page).evaluate((e) => ({ esq: e.scrollLeft, topo: e.scrollTop, maxEsq: e.scrollWidth - e.clientWidth, maxTopo: e.scrollHeight - e.clientHeight }));
 
 /** Opens a page and records the `flow:abrir-no` events (the Modal_de_Playbook listens to them) and the uncaught page errors. */
 async function abrir(page: Page, url: string) {
@@ -204,7 +205,10 @@ test('Ctrl+roda dá zoom e a roda comum não; zoom preserva data-id', async ({ p
   test.setTimeout(180_000);
   const { erros } = await abrir(page, '/pt-BR/flows/feature/#view=completo');
   const urlAntes = page.url();
-  const ids = () => palco(page).locator('svg g.node[data-id]').evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id')));
+  const ids = () =>
+    palco(page)
+      .locator('svg g.node[data-id]')
+      .evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id')));
   const idsAntes = await ids();
   await apontarParaOPalco(page);
   expect(await zoomTexto(page)).toBe('100%');
@@ -213,7 +217,9 @@ test('Ctrl+roda dá zoom e a roda comum não; zoom preserva data-id', async ({ p
   // Plain wheel: the zoom and the svg width stay, and the page or the area scrolls instead.
   const scrollAntes = await page.evaluate(() => window.scrollY + (document.querySelector('[data-flow-stage]') as HTMLElement).scrollTop);
   await page.mouse.wheel(0, 300);
-  await expect.poll(() => page.evaluate(() => window.scrollY + (document.querySelector('[data-flow-stage]') as HTMLElement).scrollTop)).toBeGreaterThan(scrollAntes);
+  await expect
+    .poll(() => page.evaluate(() => window.scrollY + (document.querySelector('[data-flow-stage]') as HTMLElement).scrollTop))
+    .toBeGreaterThan(scrollAntes);
   expect(await zoomTexto(page)).toBe('100%');
   expect(await larguraSvg(page)).toBe(largura0);
 
@@ -291,7 +297,14 @@ test('rótulo acessível descreve os gestos e o palco é focável', async ({ pag
   await page.reload();
   await pronto(page);
   const ref2 = (await palco(page).getAttribute('aria-describedby')) as string;
-  const textoEn = await page.evaluate((ids) => ids.split(' ').map((i) => document.getElementById(i)?.textContent ?? '').join(' '), ref2);
+  const textoEn = await page.evaluate(
+    (ids) =>
+      ids
+        .split(' ')
+        .map((i) => document.getElementById(i)?.textContent ?? '')
+        .join(' '),
+    ref2,
+  );
   expect(textoEn).toMatch(/drag/i);
   expect(textoEn).toMatch(/ctrl/i);
 });

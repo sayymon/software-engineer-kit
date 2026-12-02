@@ -89,10 +89,25 @@ function linhaDeReferencia(doc: Document, ctx: ContextoDoModal, f: FluxoJson, id
   return linha;
 }
 
-function secaoDeNos(doc: Document, ctx: ContextoDoModal, titulo: string, chave: string, ids: string[], extra?: (id: string) => Node | undefined): HTMLElement | undefined {
+function secaoDeNos(
+  doc: Document,
+  ctx: ContextoDoModal,
+  titulo: string,
+  chave: string,
+  ids: string[],
+  extra?: (id: string) => Node | undefined,
+): HTMLElement | undefined {
   const validos = ids.filter((id) => resolverNo(ctx.grafo, id));
   if (validos.length === 0) return undefined;
-  return secao(doc, titulo, chave, lista(doc, validos.map((id) => linhaDeNo(doc, ctx, id, { destacar: false, extra: extra?.(id) }))));
+  return secao(
+    doc,
+    titulo,
+    chave,
+    lista(
+      doc,
+      validos.map((id) => linhaDeNo(doc, ctx, id, { destacar: false, extra: extra?.(id) })),
+    ),
+  );
 }
 
 /** Letters (R, A, C, I) that `papel` has in a RACI. */
@@ -115,7 +130,14 @@ function detalheDoPapel(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item:
   };
   return juntar(
     meta(doc, [[ctx.t('flow.modal.tipo'), ctx.t('flow.modal.papel')]]),
-    secaoDeNos(doc, ctx, ctx.t('flow.modal.atua_em'), 'atua-em', nos.map((n) => n.id), marcas),
+    secaoDeNos(
+      doc,
+      ctx,
+      ctx.t('flow.modal.atua_em'),
+      'atua-em',
+      nos.map((n) => n.id),
+      marcas,
+    ),
     linkCanonico(doc, ctx, papel?.url),
   );
 }
@@ -163,7 +185,10 @@ function detalheDaPergunta(doc: Document, ctx: ContextoDoModal, f: FluxoJson, it
 
 function listaDeReferencias(doc: Document, ctx: ContextoDoModal, f: FluxoJson, ids: string[]): Node {
   if (ids.length === 0) return el(doc, 'p', 'muted', ctx.t('flow.modal.nenhum'));
-  return lista(doc, ids.map((id) => linhaDeReferencia(doc, ctx, f, id)));
+  return lista(
+    doc,
+    ids.map((id) => linhaDeReferencia(doc, ctx, f, id)),
+  );
 }
 
 /** Fills the description, the variable type and the example once the canonical page answers. A failure leaves the rest of the detail as is. */
@@ -238,5 +263,13 @@ export function secaoDeRitos(doc: Document, ctx: ContextoDoModal, f: FluxoJson, 
   const alvo = new Set(ids);
   const ritos = Object.entries(f.ritos ?? {}).filter(([, r]) => r.nos.some((n) => alvo.has(n)));
   if (ritos.length === 0) return undefined;
-  return secao(doc, ctx.t('flow.modal.ritos'), 'ritos', lista(doc, ritos.map(([id, r]) => botaoItem(doc, ctx, 'rito', id, r.nome))));
+  return secao(
+    doc,
+    ctx.t('flow.modal.ritos'),
+    'ritos',
+    lista(
+      doc,
+      ritos.map(([id, r]) => botaoItem(doc, ctx, 'rito', id, r.nome)),
+    ),
+  );
 }

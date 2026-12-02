@@ -3,7 +3,9 @@
 // "Som" button and panel (spec telas-largas, Requirements 5 to 7). The markup is static; site/src/som/painel.ts wires it.
 import { RADIOS } from '../som/radios';
 import { makeT } from '../i18n';
-interface Props { locale: 'pt-BR' | 'en' }
+interface Props {
+  locale: 'pt-BR' | 'en';
+}
 const t = makeT(Astro.props.locale);
 ---
 <div class="som" data-som>

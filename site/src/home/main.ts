@@ -62,14 +62,17 @@ function iniciar(home: HTMLElement): void {
 
   // The stage loads after the first paint, so the first scene is readable before any WebGL code arrives.
   const carregar = () => {
-    void import('./palco').then(async (m) => {
-      palco = await m.criarPalco(home, estado);
-      sujo = true;
-    }).catch((e) => {
-      console.warn('home: palco indisponível, mantendo as seções estáticas', e);
-      document.documentElement.classList.remove('home-imersiva');
-    });
+    void import('./palco')
+      .then(async (m) => {
+        palco = await m.criarPalco(home, estado);
+        sujo = true;
+      })
+      .catch((e) => {
+        console.warn('home: palco indisponível, mantendo as seções estáticas', e);
+        document.documentElement.classList.remove('home-imersiva');
+      });
   };
-  if ('requestIdleCallback' in window) (window as unknown as { requestIdleCallback: (f: () => void, o: { timeout: number }) => void }).requestIdleCallback(carregar, { timeout: 1200 });
+  if ('requestIdleCallback' in window)
+    (window as unknown as { requestIdleCallback: (f: () => void, o: { timeout: number }) => void }).requestIdleCallback(carregar, { timeout: 1200 });
   else setTimeout(carregar, 300);
 }

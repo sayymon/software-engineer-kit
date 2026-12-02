@@ -33,7 +33,11 @@ export function serializar(e: EstadoEcossistema): string {
   if (e.modo === 'ecossistema') add('m', 'eco');
   if (e.foco) add('f', e.foco);
   if (e.profundidade === 2) add('d', '2');
-  if (!mesmasCamadas(e.camadas, ESTADO_PADRAO.camadas)) addLista('l', CAMADAS.filter((c) => e.camadas.has(c)));
+  if (!mesmasCamadas(e.camadas, ESTADO_PADRAO.camadas))
+    addLista(
+      'l',
+      CAMADAS.filter((c) => e.camadas.has(c)),
+    );
   if (e.hubs) add('h', '1');
   if (e.texto) add('q', e.texto);
   for (const nome of Object.keys(e.facetas).sort()) {

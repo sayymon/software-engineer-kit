@@ -86,7 +86,12 @@ function pôr(l: Layout, i: number, x: number, y: number, z: number, tam: number
 // ----- Scene 1: the title as particles ------------------------------------------------------------------------------
 
 /** `pontos` are normalized (0..1) positions inside the title box; `caixa` is that box in world units (center x, y, width, height). */
-export function layoutTitulo(pontos: ReadonlyArray<readonly [number, number]>, caixa: { x: number; y: number; w: number; h: number }, n: number, seed: number): Layout {
+export function layoutTitulo(
+  pontos: ReadonlyArray<readonly [number, number]>,
+  caixa: { x: number; y: number; w: number; h: number },
+  n: number,
+  seed: number,
+): Layout {
   const l = layoutVazio(n);
   const r = semeada(seed);
   const m = Math.min(pontos.length, Math.floor(n * 0.5));
@@ -106,7 +111,7 @@ export function layoutTitulo(pontos: ReadonlyArray<readonly [number, number]>, c
 
 export interface FluxoDados {
   raias: ReadonlyArray<{ id: string; cor: string }>;
-  nos: ReadonlyArray<{ id: string; raia: string; tipo: string; proximo: ReadonlyArray<string>; /** Lane this node calls (call nodes only). */ chama?: string }>;
+  nos: ReadonlyArray<{ id: string; raia: string; tipo: string; proximo: ReadonlyArray<string> /** Lane this node calls (call nodes only). */; chama?: string }>;
 }
 
 /** Edges used for layering: the declared next steps plus, for a call node, the start of the lane it calls. */

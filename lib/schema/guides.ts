@@ -53,13 +53,7 @@ export const GuiaPratico = z.strictObject({
   ...conceitualShape,
   tipo: z.literal('guia-pratico'),
   sigla: z.string().regex(SIGLA_RE),
-  grupo: z.enum([
-    'Configurar o ambiente',
-    'Construir software',
-    'IA aplicada',
-    'Qualidade entrega e operação',
-    'Segurança',
-  ]),
+  grupo: z.enum(['Configurar o ambiente', 'Construir software', 'IA aplicada', 'Qualidade entrega e operação', 'Segurança']),
   objetivo: z.string().optional(),
   preRequisitos: z.array(text).optional(),
   perguntasDecisao: z

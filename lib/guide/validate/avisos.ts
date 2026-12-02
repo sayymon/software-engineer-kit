@@ -95,8 +95,12 @@ export function checarAvisos(doc: Doc): Problema[] {
       for (const a of antecessores.get(d.id) ?? []) for (const s of producao(porId.get(a)!)) disponivel.add(s);
       entradas.forEach((alvo, j) => {
         if (catalogo.has(alvo) && !disponivel.has(alvo)) {
-          aviso('ENTRADA_SEM_PRODUTOR', `decisoes[${i}].entradas[${j}]`,
-            `a entrada '${alvo}' de '${d.id}' não está nas \`entradas\` da raia '${d.raia}' nem nas \`saidas\` de um nó que a antecede na raia`, d.id);
+          aviso(
+            'ENTRADA_SEM_PRODUTOR',
+            `decisoes[${i}].entradas[${j}]`,
+            `a entrada '${alvo}' de '${d.id}' não está nas \`entradas\` da raia '${d.raia}' nem nas \`saidas\` de um nó que a antecede na raia`,
+            d.id,
+          );
         }
       });
     }
@@ -106,8 +110,12 @@ export function checarAvisos(doc: Doc): Problema[] {
       subs.forEach((sub, k) => {
         strs(sub.entradas).forEach((alvo, j) => {
           if (catalogo.has(alvo) && !disponivel.has(alvo)) {
-            aviso('ENTRADA_SEM_PRODUTOR', `decisoes[${i}].subtarefas[${k}].entradas[${j}]`,
-              `a entrada '${alvo}' de '${sub.id}' não está nas \`entradas\` da tarefa '${d.id}' nem nas \`saidas\` de uma subtarefa anterior`, sub.id);
+            aviso(
+              'ENTRADA_SEM_PRODUTOR',
+              `decisoes[${i}].subtarefas[${k}].entradas[${j}]`,
+              `a entrada '${alvo}' de '${sub.id}' não está nas \`entradas\` da tarefa '${d.id}' nem nas \`saidas\` de uma subtarefa anterior`,
+              sub.id,
+            );
           }
         });
         for (const s of strs(sub.saidas)) disponivel.add(s);
@@ -115,14 +123,21 @@ export function checarAvisos(doc: Doc): Problema[] {
       const entregue = new Set<string>(subs.flatMap((sub) => strs(sub.saidas)));
       strs(d.saidas).forEach((alvo, j) => {
         if (!entregue.has(alvo)) {
-          aviso('SAIDA_NAO_ENTREGUE', `decisoes[${i}].saidas[${j}]`, `a saída '${alvo}' da tarefa '${d.id}' não é produzida por nenhuma de suas subtarefas`, d.id);
+          aviso(
+            'SAIDA_NAO_ENTREGUE',
+            `decisoes[${i}].saidas[${j}]`,
+            `a saída '${alvo}' da tarefa '${d.id}' não é produzida por nenhuma de suas subtarefas`,
+            d.id,
+          );
         }
       });
     }
   });
   // ITEM_SEM_USO: artifact or variable that nothing references (entradas, saidas, estado or a `quando` condition).
   const usados = new Set<string>();
-  const usar = (ids: Iterable<string>) => { for (const x of ids) usados.add(x); };
+  const usar = (ids: Iterable<string>) => {
+    for (const x of ids) usados.add(x);
+  };
   for (const r of raias) usar(strs(r.entradas));
   for (const d of decisoes) {
     for (const dono of [d, ...list(d.subtarefas)]) {
@@ -142,8 +157,12 @@ export function checarAvisos(doc: Doc): Problema[] {
   for (const colecao of ['artefatos', 'variaveis'] as const) {
     list(doc[colecao]).forEach((item, i) => {
       if (!usados.has(item.id)) {
-        aviso('ITEM_SEM_USO', `${colecao}[${i}]`,
-          `'${item.id}' não é referenciado por nenhum nó, subtarefa, raia, estado ou condição (some da aba Catálogo)`, item.id);
+        aviso(
+          'ITEM_SEM_USO',
+          `${colecao}[${i}]`,
+          `'${item.id}' não é referenciado por nenhum nó, subtarefa, raia, estado ou condição (some da aba Catálogo)`,
+          item.id,
+        );
       }
     });
   }
@@ -158,9 +177,12 @@ export function checarAvisos(doc: Doc): Problema[] {
     const subs = list(d.subtarefas);
     const entregues = [...strs(d.saidas), ...subs.flatMap((sub) => strs(sub.saidas))];
     if (!entregues.some((x) => artefatos.has(x))) {
-      aviso('TAREFA_SEM_ENTREGAVEL', `decisoes[${i}]`,
+      aviso(
+        'TAREFA_SEM_ENTREGAVEL',
+        `decisoes[${i}]`,
         `a tarefa '${d.id}' não entrega nenhum artefato em \`saidas\` (nem nas subtarefas); toda tarefa precisa de ao menos um artefato (use tipo \`acao\` para algo que se faz sem objeto durável)`,
-        d.id);
+        d.id,
+      );
     }
     subs.forEach((sub, k) => {
       if (!strs(sub.saidas).some((x) => artefatos.has(x))) {
@@ -186,8 +208,12 @@ export function checarCompletude(doc: Doc): Problema[] {
       const falta = Object.hasOwn(lacunas, item.id) ? lacunas[item.id] : undefined;
       // an item with no use at all already gets ITEM_SEM_USO; here only who takes part in the data flow
       if (falta?.length) {
-        aviso('LACUNA_DE_DADOS', `${colecao}[${i}]`,
-          `'${item.id}' está sem ${falta.join(' e sem ')}: declare quem produz e quem consome (entradas, saídas, condição ou destinatários)`, item.id);
+        aviso(
+          'LACUNA_DE_DADOS',
+          `${colecao}[${i}]`,
+          `'${item.id}' está sem ${falta.join(' e sem ')}: declare quem produz e quem consome (entradas, saídas, condição ou destinatários)`,
+          item.id,
+        );
       }
     });
   }

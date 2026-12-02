@@ -133,7 +133,8 @@ function classificarPropriedade(s: JSONSchema): Classe | undefined {
 }
 
 const ehLista = (t: TipoValor) => t.startsWith('lista-');
-const base = (t: TipoValor): 'enum' | 'id' | 'string' => (t === 'enum' || t === 'lista-de-enum' || t === 'booleano' ? 'enum' : t === 'id' || t === 'lista-de-ids' ? 'id' : 'string');
+const base = (t: TipoValor): 'enum' | 'id' | 'string' =>
+  t === 'enum' || t === 'lista-de-enum' || t === 'booleano' ? 'enum' : t === 'id' || t === 'lista-de-ids' ? 'id' : 'string';
 
 function mesclar(a: TipoValor, b: TipoValor): TipoValor {
   if (a === b) return a;
@@ -229,8 +230,10 @@ export function construirIndice(facetas: DefinicaoDeFaceta[], entidades: Entidad
     universo.set(f.campo, uni);
     const fechado = base(f.tipoValor) === 'enum';
     if (mapa.size === 0) descartadas.set(f.campo, 'sem valores nos dados');
-    else if (!fechado && mapa.size > (base(f.tipoValor) === 'id' ? maxIds : maxDistintos)) descartadas.set(f.campo, `mais de ${base(f.tipoValor) === 'id' ? maxIds : maxDistintos} valores distintos`);
-    else if (!fechado && comValor > 1 && mapa.size === comValor && [...mapa.values()].every((s) => s.size === 1)) descartadas.set(f.campo, 'cada valor aparece em uma só Entidade');
+    else if (!fechado && mapa.size > (base(f.tipoValor) === 'id' ? maxIds : maxDistintos))
+      descartadas.set(f.campo, `mais de ${base(f.tipoValor) === 'id' ? maxIds : maxDistintos} valores distintos`);
+    else if (!fechado && comValor > 1 && mapa.size === comValor && [...mapa.values()].every((s) => s.size === 1))
+      descartadas.set(f.campo, 'cada valor aparece em uma só Entidade');
     else valores.set(f.campo, mapa);
   }
   return { valores, universo, descartadas };

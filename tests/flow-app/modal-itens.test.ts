@@ -17,7 +17,16 @@ import en from '../../site/src/i18n/en.json';
 import pt from '../../site/src/i18n/pt-BR.json';
 
 const sub = (id: string, rotulo: string, ordem: number) => ({ id, rotulo, ordem, condicional: false });
-const no = (id: string, raia: string, ordem: number, extra: Record<string, unknown> = {}) => ({ id, tipo: 'tarefa', rotulo: `Nó ${id}`, raia, ordem, temPlaybook: true, subtarefas: [], ...extra });
+const no = (id: string, raia: string, ordem: number, extra: Record<string, unknown> = {}) => ({
+  id,
+  tipo: 'tarefa',
+  rotulo: `Nó ${id}`,
+  raia,
+  ordem,
+  temPlaybook: true,
+  subtarefas: [],
+  ...extra,
+});
 const grafo = {
   versaoContrato: 1 as const,
   demanda: 'd',
@@ -45,15 +54,41 @@ const fluxo = (extra: Partial<FluxoJson> = {}): FluxoJson =>
     playbooks: [{ id: 'pb1', resumo: 'r', perguntas_chave: ['pq1'] }],
     papeis: [{ id: 'pm', nome: 'PM', url: '/p/pm/' }],
     nos: [
-      { id: 'a_t1', tipo: 'tarefa', raia: 'a', raci: { ...vazio, R: ['pm'] }, entradas: [{ id: 'doc', tipo: 'artefato', url: '/a/doc/' }, { id: 'orfao', tipo: 'artefato', url: null }, { id: 'nivel', tipo: 'variavel', url: '/v/nivel/' }],
-        saidas: [], tecnicas: [{ id: 'tec_x', nome: 'Técnica X', url: '/t/x/' }],
-        subtarefas: [{ id: 'a_t1_s1', raci: vazio, entradas: [], saidas: [], tecnicas: [] }] },
-      { id: 'b_t1', tipo: 'tarefa', raia: 'b', raci: { ...vazio, C: ['pm'] }, entradas: [], saidas: [], tecnicas: [{ id: 'tec_x', nome: 'Técnica X', url: '/t/x/' }],
-        subtarefas: [{ id: 'b_t1_s1', raci: vazio, entradas: [], saidas: [], tecnicas: [] }] },
+      {
+        id: 'a_t1',
+        tipo: 'tarefa',
+        raia: 'a',
+        raci: { ...vazio, R: ['pm'] },
+        entradas: [
+          { id: 'doc', tipo: 'artefato', url: '/a/doc/' },
+          { id: 'orfao', tipo: 'artefato', url: null },
+          { id: 'nivel', tipo: 'variavel', url: '/v/nivel/' },
+        ],
+        saidas: [],
+        tecnicas: [{ id: 'tec_x', nome: 'Técnica X', url: '/t/x/' }],
+        subtarefas: [{ id: 'a_t1_s1', raci: vazio, entradas: [], saidas: [], tecnicas: [] }],
+      },
+      {
+        id: 'b_t1',
+        tipo: 'tarefa',
+        raia: 'b',
+        raci: { ...vazio, C: ['pm'] },
+        entradas: [],
+        saidas: [],
+        tecnicas: [{ id: 'tec_x', nome: 'Técnica X', url: '/t/x/' }],
+        subtarefas: [{ id: 'b_t1_s1', raci: vazio, entradas: [], saidas: [], tecnicas: [] }],
+      },
       { id: 'c_t1', tipo: 'tarefa', raia: 'c', raci: vazio, entradas: [], saidas: [], tecnicas: [], subtarefas: [] },
     ],
     dados: {
-      doc: dado({ nome: 'Documento', url: '/a/doc/', tipoArtefato: 'documento', subtipo: 'prd', produzidoPor: ['b_t1_s1', 'rito_x', 'c', 'bug_t9', 'sumido'], consumidoPor: ['a_t1', 'b_t1'] }),
+      doc: dado({
+        nome: 'Documento',
+        url: '/a/doc/',
+        tipoArtefato: 'documento',
+        subtipo: 'prd',
+        produzidoPor: ['b_t1_s1', 'rito_x', 'c', 'bug_t9', 'sumido'],
+        consumidoPor: ['a_t1', 'b_t1'],
+      }),
       orfao: dado({ nome: 'Órfão', url: null, produzidoPor: [], consumidoPor: ['a_t1'], semProdutor: true }),
       nivel: dado({ tipo: 'variavel', nome: 'Nível', url: '/v/nivel/', produzidoPor: ['b_t1'], consumidoPor: ['a_t1'] }),
     },
@@ -237,7 +272,9 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
     dialogo().querySelector<HTMLButtonElement>('button[data-flow-item="papel"]')?.click();
     await tick();
     expect(dialogo().querySelector('h2')?.textContent).toBe('PM');
-    const linhas = [...(secao('atua-em')?.querySelectorAll('li') ?? [])].map((l) => `${l.querySelector('abbr')?.textContent}:${l.querySelector('button')?.textContent}`);
+    const linhas = [...(secao('atua-em')?.querySelectorAll('li') ?? [])].map(
+      (l) => `${l.querySelector('abbr')?.textContent}:${l.querySelector('button')?.textContent}`,
+    );
     expect(linhas).toEqual(['R:Nó a_t1', 'C:Nó b_t1']);
     expect(dialogo().querySelector('a.flow-modal__pagina')?.getAttribute('href')).toBe('/p/pm/');
   });
@@ -286,7 +323,10 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
           pq1: {
             texto: 'Qual a pergunta?',
             respondeCom: [{ id: 'tec_okrs', nome: 'OKRs', url: '/t/okrs/' }],
-            registraEm: [{ id: 'metricas_de_sucesso', nome: 'Métricas de sucesso', url: '/a/metricas/' }, { id: 'sem_pagina', nome: 'Sem página', url: null }],
+            registraEm: [
+              { id: 'metricas_de_sucesso', nome: 'Métricas de sucesso', url: '/a/metricas/' },
+              { id: 'sem_pagina', nome: 'Sem página', url: null },
+            ],
           },
         },
       }),
@@ -312,7 +352,9 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
       t,
       gravar: () => {},
       recuar: () => {},
-      renderizar: criarRenderizadorDeConteudo({ carregar: () => (primeira ? ((primeira = false), Promise.resolve(fluxo())) : new Promise<FluxoJson>((r) => pendentes.push(r))) }),
+      renderizar: criarRenderizadorDeConteudo({
+        carregar: () => (primeira ? ((primeira = false), Promise.resolve(fluxo())) : new Promise<FluxoJson>((r) => pendentes.push(r))),
+      }),
     });
     await abrir('a_t1');
     dialogo().querySelector<HTMLButtonElement>('button[data-flow-item="papel"]')?.click();
@@ -413,7 +455,15 @@ describe('ilha: destacar no Diagrama (Requirements 8.3, 8.4)', () => {
           }
         };
         desenhar(estado);
-        return { async atualizar(e) { desenhar(e); }, focarNo(id) { focos.push(id); }, destruir() {} };
+        return {
+          async atualizar(e) {
+            desenhar(e);
+          },
+          focarNo(id) {
+            focos.push(id);
+          },
+          destruir() {},
+        };
       },
     };
     document.body.innerHTML =
@@ -422,7 +472,13 @@ describe('ilha: destacar no Diagrama (Requirements 8.3, 8.4)', () => {
       '<div data-flow-tabs role="tablist"><button role="tab" id="t0" data-view="geral"></button><button role="tab" id="t1" data-view="raia:b"></button></div>' +
       '<div id="flow-panel" role="tabpanel" data-flow-stage tabindex="0"></div></div></div></article></main>';
     controlador = criarControlador(
-      { carregarGrafo: async () => grafo, carregarFluxo: async () => fluxo(), carregarFatos: async () => lerFatosDaPagina(PAGINA_ARTEFATO), buscarPagina: async () => '', navegar: () => {} },
+      {
+        carregarGrafo: async () => grafo,
+        carregarFluxo: async () => fluxo(),
+        carregarFatos: async () => lerFatosDaPagina(PAGINA_ARTEFATO),
+        buscarPagina: async () => '',
+        navegar: () => {},
+      },
       window,
     );
     await controlador.montar(document.querySelector('[data-island="flow"]') as HTMLElement);
@@ -487,7 +543,8 @@ describe('ilha: destacar no Diagrama (Requirements 8.3, 8.4)', () => {
 describe('textos da interface', () => {
   it('has every modal string, and the page strings the detail reads, in pt-BR and en, and the client receives them', () => {
     const usadas = CHAVES_DO_CLIENTE.filter((k) => k.startsWith('flow.modal.') || k.startsWith('f.'));
-    for (const k of ['flow.modal.destacar', 'flow.modal.produtores', 'flow.modal.consumidores', 'flow.modal.ritos', 'f.exemplo', 'f.variavel_tipo']) expect(usadas).toContain(k);
+    for (const k of ['flow.modal.destacar', 'flow.modal.produtores', 'flow.modal.consumidores', 'flow.modal.ritos', 'f.exemplo', 'f.variavel_tipo'])
+      expect(usadas).toContain(k);
     for (const k of usadas) {
       expect((pt as Record<string, string>)[k], `pt-BR ${k}`).toBeTruthy();
       expect((en as Record<string, string>)[k], `en ${k}`).toBeTruthy();

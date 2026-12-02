@@ -85,7 +85,8 @@ export function siteRoutes(index: SiteIndex): SiteRoute[] {
   };
   // Area homes: `flows` and `journeys` keep their slug (the page is now the Area home); `catalog` is new.
   const areaHomes = new Map<string, Area>(AREAS.map((a) => [AREA_ENTRADA[a], a]));
-  for (const layer of LAYER_PAGES) add(areaHomes.has(layer) ? { slug: layer, kind: 'area', area: areaHomes.get(layer)! } : { slug: layer, kind: 'layer', layer });
+  for (const layer of LAYER_PAGES)
+    add(areaHomes.has(layer) ? { slug: layer, kind: 'area', area: areaHomes.get(layer)! } : { slug: layer, kind: 'layer', layer });
   add({ slug: AREA_ENTRADA.catalog, kind: 'area', area: 'catalog' });
   // Maps index (spec palco-nas-paginas, Requirement 2): kept out of LAYER_PAGES, which feeds the Home and the search.
   add({ slug: 'hubs', kind: 'layer', layer: 'hubs' });

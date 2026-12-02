@@ -62,10 +62,25 @@ describe('filtros', () => {
   });
   it('aresta visível só quando as duas pontas estão visíveis', () => {
     const vis = Uint8Array.from([1, 0, 1]);
-    expect(arestasVisiveis([[0, 1, 0], [0, 2, 0], [1, 2, 0]], vis)).toEqual([1]);
+    expect(
+      arestasVisiveis(
+        [
+          [0, 1, 0],
+          [0, 2, 0],
+          [1, 2, 0],
+        ],
+        vis,
+      ),
+    ).toEqual([1]);
   });
   it('contagem de faceta ignora a própria faceta', () => {
-    const dados: DadosFiltro = { n: 3, texto: ['a', 'b', 'c'], camada: ['nucleo', 'nucleo', 'nucleo'], hub: [false, false, false], facetas: { tipo: [['x'], ['y'], ['y']] } };
+    const dados: DadosFiltro = {
+      n: 3,
+      texto: ['a', 'b', 'c'],
+      camada: ['nucleo', 'nucleo', 'nucleo'],
+      hub: [false, false, false],
+      facetas: { tipo: [['x'], ['y'], ['y']] },
+    };
     const c: CriterioFiltro = { ...CRITERIO_PADRAO, facetas: { tipo: new Set(['x']) } };
     expect(Object.fromEntries(contarFaceta(dados, c, 'tipo'))).toEqual({ x: 1, y: 2 });
   });
@@ -75,7 +90,11 @@ describe('filtros', () => {
 });
 
 describe('foco', () => {
-  const estrela = (k: number) => construirAdjacencia(k + 1, Array.from({ length: k }, (_, i) => [0, i + 1, 0] as const));
+  const estrela = (k: number) =>
+    construirAdjacencia(
+      k + 1,
+      Array.from({ length: k }, (_, i) => [0, i + 1, 0] as const),
+    );
   const op = (extra = {}) => ({ tipoDe: (i: number) => (i % 2 ? 'a' : 'b'), hub: () => false, visivel: () => true, ...extra });
   it('mostra todos os vizinhos até o limite', () => {
     const f = calcularFoco(estrela(100), 0, 1, op());
@@ -117,13 +136,28 @@ describe('estado no hash', () => {
     camadas: fc.subarray([...CAMADAS], { minLength: 1 }).map((a) => new Set(a)),
     hubs: fc.boolean(),
     texto: fc.string({ maxLength: 12 }).map((s) => s.trim()),
-    facetas: fc.dictionary(fc.stringMatching(/^[a-z][a-z0-9]{1,6}$/).filter((k) => !['m', 'f', 'd', 'l', 'h', 'q'].includes(k)), fc.array(fc.string({ minLength: 1, maxLength: 6 }).map((s) => s.trim()).filter(Boolean), { minLength: 1, maxLength: 3 }).map((a) => new Set(a))),
+    facetas: fc.dictionary(
+      fc.stringMatching(/^[a-z][a-z0-9]{1,6}$/).filter((k) => !['m', 'f', 'd', 'l', 'h', 'q'].includes(k)),
+      fc
+        .array(
+          fc
+            .string({ minLength: 1, maxLength: 6 })
+            .map((s) => s.trim())
+            .filter(Boolean),
+          { minLength: 1, maxLength: 3 },
+        )
+        .map((a) => new Set(a)),
+    ),
   });
   it('round-trip para qualquer estado válido', () => {
     fc.assert(
       fc.property(estado, (e) => {
         const volta = ler(serializar(e as EstadoEcossistema));
-        const norm = (x: EstadoEcossistema) => ({ ...x, camadas: [...x.camadas].sort(), facetas: Object.fromEntries(Object.entries(x.facetas).map(([k, v]) => [k, [...v].sort()])) });
+        const norm = (x: EstadoEcossistema) => ({
+          ...x,
+          camadas: [...x.camadas].sort(),
+          facetas: Object.fromEntries(Object.entries(x.facetas).map(([k, v]) => [k, [...v].sort()])),
+        });
         expect(norm(volta)).toEqual(norm(e as EstadoEcossistema));
       }),
     );

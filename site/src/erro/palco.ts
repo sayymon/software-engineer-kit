@@ -43,17 +43,25 @@ export function iniciarPalcoDoErro(h1: HTMLElement): void {
   };
   aplicar();
   let espera = 0;
-  addEventListener('resize', () => {
-    clearTimeout(espera);
-    espera = window.setTimeout(aplicar, 150);
-  }, { passive: true });
+  addEventListener(
+    'resize',
+    () => {
+      clearTimeout(espera);
+      espera = window.setTimeout(aplicar, 150);
+    },
+    { passive: true },
+  );
 
   const ponteiro = { x: 9, y: 9, f: 0, ax: 9, ay: 9, af: 0 };
-  addEventListener('pointermove', (e) => {
-    ponteiro.x = (e.clientX / innerWidth) * 2 - 1;
-    ponteiro.y = -((e.clientY / innerHeight) * 2 - 1);
-    ponteiro.f = 1;
-  }, { passive: true });
+  addEventListener(
+    'pointermove',
+    (e) => {
+      ponteiro.x = (e.clientX / innerWidth) * 2 - 1;
+      ponteiro.y = -((e.clientY / innerHeight) * 2 - 1);
+      ponteiro.f = 1;
+    },
+    { passive: true },
+  );
   document.addEventListener('pointerleave', () => (ponteiro.f = 0));
 
   const t0 = performance.now();

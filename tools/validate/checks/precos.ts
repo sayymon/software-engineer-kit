@@ -49,6 +49,8 @@ export const precos: Check = {
       planos.set(e.produto, e.planos);
     }
     const velhos = planosDesatualizados(planos, new Date());
-    return ok(`${lidos.size} products with structured prices${velhos.length ? `; aviso: ${velhos.length} com plano de mais de 180 dias (npm run relatorio:precos)` : ''}`);
+    return ok(
+      `${lidos.size} products with structured prices${velhos.length ? `; aviso: ${velhos.length} com plano de mais de 180 dias (npm run relatorio:precos)` : ''}`,
+    );
   },
 };

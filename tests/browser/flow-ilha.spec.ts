@@ -22,14 +22,18 @@ test('abre a feature na raia orquestradora, troca de aba e de demanda sem recarr
   await pronto(page);
   await expect(page.locator('[data-island="flow"]')).toHaveAttribute('data-flow-id', 'feature');
   // The flow always starts by the orchestration lane (the owner's rule): the first raia tab, without a hash in the URL.
-  const orq = (await page.locator('[role="tab"]').evaluateAll((bs) => bs.map((b) => (b as HTMLElement).dataset.view))).find((v) => v?.startsWith('raia:')) as string;
+  const orq = (await page.locator('[role="tab"]').evaluateAll((bs) => bs.map((b) => (b as HTMLElement).dataset.view))).find((v) =>
+    v?.startsWith('raia:'),
+  ) as string;
   await expect(aba(page, orq)).toHaveAttribute('aria-selected', 'true');
   await expect(palco(page)).toHaveAttribute('data-view', orq);
   expect(await palco(page).locator('svg [data-id]').count()).toBeGreaterThan(0);
   expect(page.url()).not.toContain('#');
 
   // Seletor: as 12 demandas na ordem do guia.
-  const valores = await page.locator('[data-flow-select] option').evaluateAll((os) => os.map((o) => (o as HTMLOptionElement).value.replace(/\/$/, '').split('/').pop()));
+  const valores = await page
+    .locator('[data-flow-select] option')
+    .evaluateAll((os) => os.map((o) => (o as HTMLOptionElement).value.replace(/\/$/, '').split('/').pop()));
   expect(valores).toEqual(ordem);
   expect(valores).toHaveLength(12);
 

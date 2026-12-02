@@ -46,7 +46,10 @@ export function elosDasTarefas(doc: GuideDoc): AvisoDeElo[] {
       else if (responde.some((t) => !tecnicas.has(t))) aviso('tecnica-fora-da-tarefa', qid);
       else {
         // The steps that use these techniques: the task itself when it lists one of them, and its Subtarefas.
-        const passos = [...(ids(no.tecnicas).some((t) => responde.includes(t)) ? [no] : []), ...subs.filter((s) => ids(s.tecnicas).some((t) => responde.includes(t)))];
+        const passos = [
+          ...(ids(no.tecnicas).some((t) => responde.includes(t)) ? [no] : []),
+          ...subs.filter((s) => ids(s.tecnicas).some((t) => responde.includes(t))),
+        ];
         const comFerramenta = (p: Obj) => ids(p.categorias_ferramenta).length > 0 || (p.sem_ferramenta === true && (p !== no || subs.length === 0));
         if (!passos.some(comFerramenta)) aviso('tecnica-sem-ferramenta', qid);
       }

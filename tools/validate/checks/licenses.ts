@@ -99,7 +99,8 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
     for (const f of fontes) if (!/^https:\/\//.test(f.link)) problems.push(`${where}: source ${f.id} must link with https`);
     const ids = (note.data.fonte_ids as string[] | undefined) ?? [];
     for (const f of fontes) if (!ids.includes(f.id)) problems.push(`${where}: source ${f.id} is missing from fonte_ids`);
-    for (const t of strings(note)) if (HEDGES.test(t) && !t.includes(UNVERIFIED)) problems.push(`${where}: a guess without the "${UNVERIFIED}" marker: "${t.slice(0, 80)}"`);
+    for (const t of strings(note))
+      if (HEDGES.test(t) && !t.includes(UNVERIFIED)) problems.push(`${where}: a guess without the "${UNVERIFIED}" marker: "${t.slice(0, 80)}"`);
   }
   // Decision guide with the visible legal notice, and the kit's own license choice.
   const guide = entities.find((e) => e.id === DECISION_GUIDE_ID);
@@ -107,7 +108,8 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
   else {
     if (!guide.relPath.startsWith(LICENSES_DIR)) problems.push(`${DECISION_GUIDE_ID}: must live under ${LICENSES_DIR}`);
     if (!NOTICE_RE.test(guide.body)) problems.push(`${DECISION_GUIDE_ID}: the visible "Não é aconselhamento jurídico" notice is missing from the body`);
-    if (!/\[\[mit\b/.test(guide.body) || !/\[\[cc_by_4_0\b/.test(guide.body)) problems.push(`${DECISION_GUIDE_ID}: must state that the kit uses MIT for code and CC BY 4.0 for content`);
+    if (!/\[\[mit\b/.test(guide.body) || !/\[\[cc_by_4_0\b/.test(guide.body))
+      problems.push(`${DECISION_GUIDE_ID}: must state that the kit uses MIT for code and CC BY 4.0 for content`);
   }
   // Tools that declare a license must use a known SPDX id.
   const known = new Set(notes.map((n) => String(n.data.spdx)));
@@ -120,7 +122,8 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
 
 export const licenses: Check = {
   name: 'licenses',
-  description: 'license notes are complete: 18 notes, required fields filled, official https url, unverified facts marked, decision guide with the legal notice',
+  description:
+    'license notes are complete: 18 notes, required fields filled, official https url, unverified facts marked, decision guide with the legal notice',
   run(ctx) {
     const { entities } = ctx.source();
     const notes = entities.filter((e) => e.tipo === 'licenca');

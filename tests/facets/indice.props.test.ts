@@ -17,7 +17,11 @@ const MOLDES: Array<{ schema: JSONSchema; facetavel: boolean; valor: fc.Arbitrar
   { schema: { type: 'string', enum: ['a', 'b', 'c'] }, facetavel: true, valor: fc.constantFrom('a', 'b', 'c') },
   { schema: { type: 'boolean' }, facetavel: true, valor: fc.boolean() },
   { schema: { type: 'array', items: { type: 'string', enum: ['x', 'y'] } }, facetavel: true, valor: fc.subarray(['x', 'y']) },
-  { schema: { type: 'array', items: { type: 'string', pattern: WIKI } }, facetavel: true, valor: fc.array(fc.constantFrom('[[k1]]', '[[k2]]', '[[k3|rotulo]]'), { maxLength: 3 }) },
+  {
+    schema: { type: 'array', items: { type: 'string', pattern: WIKI } },
+    facetavel: true,
+    valor: fc.array(fc.constantFrom('[[k1]]', '[[k2]]', '[[k3|rotulo]]'), { maxLength: 3 }),
+  },
   { schema: { type: 'array', items: { type: 'string', pattern: ID } }, facetavel: true, valor: fc.array(fc.constantFrom('r1', 'r2', 'r3'), { maxLength: 3 }) },
   { schema: { type: 'string' }, facetavel: true, valor: fc.constantFrom('go', 'ts', 'py') },
   { schema: { type: 'number' }, facetavel: false, valor: fc.integer() },
@@ -36,13 +40,18 @@ const cenario = fc
     fc.record({
       tipos: fc.constant(tipos),
       // para cada tipo, para cada campo: índice do molde ou -1 (o tipo não tem o campo)
-      mapa: fc.array(fc.array(fc.integer({ min: -1, max: MOLDES.length - 1 }), { minLength: campos.length, maxLength: campos.length }), { minLength: tipos.length, maxLength: tipos.length }),
+      mapa: fc.array(fc.array(fc.integer({ min: -1, max: MOLDES.length - 1 }), { minLength: campos.length, maxLength: campos.length }), {
+        minLength: tipos.length,
+        maxLength: tipos.length,
+      }),
       campos: fc.constant(campos),
       ents: fc.array(fc.record({ t: fc.nat({ max: tipos.length - 1 }), semente: fc.nat() }), { maxLength: 25 }),
     }),
   )
   .chain((c) =>
-    fc.tuple(...c.ents.map((e) => fc.tuple(...c.campos.map((_, i) => fc.option(MOLDES[Math.abs(c.mapa[e.t][i]) % MOLDES.length].valor, { nil: undefined }))))).map((valores) => ({ ...c, valores })),
+    fc
+      .tuple(...c.ents.map((e) => fc.tuple(...c.campos.map((_, i) => fc.option(MOLDES[Math.abs(c.mapa[e.t][i]) % MOLDES.length].valor, { nil: undefined })))))
+      .map((valores) => ({ ...c, valores })),
   );
 
 function montar(c: { tipos: string[]; campos: string[]; mapa: number[][]; ents: Array<{ t: number }>; valores: unknown[][] }) {
@@ -74,7 +83,9 @@ describe('Feature: experiencia-fluxos-catalogo, Property 6: Facetas aplicam-se s
         const facetas = derivarFacetas(schemas);
         expect(facetas.find((f) => f.campo === 'tipo')?.aplicavelA).toEqual([...c.tipos].sort());
         for (const f of facetas.filter((x) => x.campo !== 'tipo')) {
-          const esperado = c.tipos.filter((_, ti) => c.mapa[ti][c.campos.indexOf(f.campo)] >= 0 && MOLDES[c.mapa[ti][c.campos.indexOf(f.campo)]].facetavel).sort();
+          const esperado = c.tipos
+            .filter((_, ti) => c.mapa[ti][c.campos.indexOf(f.campo)] >= 0 && MOLDES[c.mapa[ti][c.campos.indexOf(f.campo)]].facetavel)
+            .sort();
           expect(f.aplicavelA).toEqual(esperado);
         }
         // campo com molde facetável em algum tipo vira Faceta; molde não facetável nunca vira
@@ -97,14 +108,20 @@ describe('Feature: experiencia-fluxos-catalogo, Property 6: Facetas aplicam-se s
         for (const f of facetas) {
           const aplicaveis = new Set(f.aplicavelA);
           const universo = indice.universo.get(f.campo)!;
-          expect([...universo].sort()).toEqual(entidades.filter((e) => aplicaveis.has(e.tipo)).map((e) => e.id).sort());
+          expect([...universo].sort()).toEqual(
+            entidades
+              .filter((e) => aplicaveis.has(e.tipo))
+              .map((e) => e.id)
+              .sort(),
+          );
           const mapa = indice.valores.get(f.campo);
           if (!mapa) continue;
           const comValor = new Set<string>();
-          for (const ids of mapa.values()) for (const id of ids) {
-            expect(aplicaveis.has(tipoDe.get(id)!)).toBe(true);
-            comValor.add(id);
-          }
+          for (const ids of mapa.values())
+            for (const id of ids) {
+              expect(aplicaveis.has(tipoDe.get(id)!)).toBe(true);
+              comValor.add(id);
+            }
           for (const e of entidades) {
             if (!aplicaveis.has(e.tipo)) continue;
             const v = e.data[f.campo];
@@ -166,12 +183,25 @@ describe('derivarFacetas: regras', () => {
       },
       { 'x-translatable': ['resumo'] },
     );
-    expect(campos(s)).toEqual(['alvos:lista-de-enum', 'ativo:booleano', 'dono:id', 'donos:lista-de-ids', 'linguagens:lista-de-strings', 'nivel:enum', 'tipo:enum']);
+    expect(campos(s)).toEqual([
+      'alvos:lista-de-enum',
+      'ativo:booleano',
+      'dono:id',
+      'donos:lista-de-ids',
+      'linguagens:lista-de-strings',
+      'nivel:enum',
+      'tipo:enum',
+    ]);
   });
 
   it('anyOf de referência com texto vira referência; anyOf de número com constante vira enum da constante', () => {
     const s = entidade({
-      empresa: { anyOf: [{ type: 'string', pattern: WIKI }, { type: 'string', minLength: 1 }] },
+      empresa: {
+        anyOf: [
+          { type: 'string', pattern: WIKI },
+          { type: 'string', minLength: 1 },
+        ],
+      },
       preco: { anyOf: [{ type: 'number' }, { type: 'string', const: 'não verificado' }] },
       soNumero: { anyOf: [{ type: 'number' }, { type: 'integer' }] },
     });
@@ -183,14 +213,21 @@ describe('derivarFacetas: regras', () => {
 
   it('ignora schema sem const em `tipo` (não é Entidade) e une os tipos que declaram o mesmo campo', () => {
     const outro: JSONSchema = { type: 'object', properties: { tipo: { type: 'string', const: 'outra' }, nivel: { type: 'string', enum: ['c'] } } };
-    const f = derivarFacetas({ coisa: entidade({ nivel: { type: 'string', enum: ['a'] } }), outra: outro, grafo: { type: 'object', properties: { nivel: { type: 'string', enum: ['z'] } } } });
+    const f = derivarFacetas({
+      coisa: entidade({ nivel: { type: 'string', enum: ['a'] } }),
+      outra: outro,
+      grafo: { type: 'object', properties: { nivel: { type: 'string', enum: ['z'] } } },
+    });
     expect(f.find((x) => x.campo === 'nivel')).toMatchObject({ aplicavelA: ['coisa', 'outra'], valoresDeclarados: ['a', 'c'], rotuloChaveI18n: 'facet.nivel' });
     expect(f.find((x) => x.campo === 'tipo')?.constantes).toEqual({ coisa: 'coisa', outra: 'outra' });
   });
 });
 
 describe('construirIndice: poda por dados', () => {
-  const s = (props: Record<string, JSONSchema>): JSONSchema => ({ type: 'object', properties: { id: { type: 'string' }, tipo: { type: 'string', const: 'coisa' }, ...props } });
+  const s = (props: Record<string, JSONSchema>): JSONSchema => ({
+    type: 'object',
+    properties: { id: { type: 'string' }, tipo: { type: 'string', const: 'coisa' }, ...props },
+  });
   it('descarta vocabulário aberto de valores únicos, frases longas e campos sem valor, e registra o motivo', () => {
     const facetas = derivarFacetas({ coisa: s({ unico: { type: 'string' }, frase: { type: 'string' }, vazio: { type: 'string' }, ok: { type: 'string' } }) });
     const ents: EntidadeFacetavel[] = ['1', '2', '3'].map((n) => ({

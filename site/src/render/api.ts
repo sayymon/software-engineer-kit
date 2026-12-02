@@ -127,7 +127,8 @@ function dadosDoFluxo(
   const condicaoLegivel = (texto: string): string =>
     texto.replace(/\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b/g, (t) => (ctx.index.byId.get(t)?.tipo === 'variavel' ? nome(t) : t.replace(/_/g, ' ')));
   const categoriasDoGuia = new Map<string, Record<string, unknown>>();
-  for (const cf of Array.isArray(doc.categorias_ferramenta) ? doc.categorias_ferramenta : []) if (isMap(cf) && typeof cf.id === 'string') categoriasDoGuia.set(cf.id, cf);
+  for (const cf of Array.isArray(doc.categorias_ferramenta) ? doc.categorias_ferramenta : [])
+    if (isMap(cf) && typeof cf.id === 'string') categoriasDoGuia.set(cf.id, cf);
   /** Editorial picks of a catalog category, in this order: essential, best value, cheapest, top quality. Only notes that exist. */
   const escolhasDoCatalogo = (catId: string): DestinoApi[] => {
     const page = ctx.index.byId.get(catId);
@@ -202,12 +203,23 @@ function dadosDoFluxo(
   const comPapel = new Set(nos.flatMap((n) => Object.values(n.raci).flat()));
   const papeis: PapelApi[] = (Array.isArray(doc.papeis) ? doc.papeis : [])
     .filter((p) => isMap(p) && typeof p.id === 'string' && comPapel.has(p.id))
-    .map((p) => ({ id: String((p as Record<string, unknown>).id), nome: nome(String((p as Record<string, unknown>).id)), url: url(String((p as Record<string, unknown>).id)) }));
+    .map((p) => ({
+      id: String((p as Record<string, unknown>).id),
+      nome: nome(String((p as Record<string, unknown>).id)),
+      url: url(String((p as Record<string, unknown>).id)),
+    }));
   const dados: Record<string, DadoApi> = {};
   for (const id of Object.keys(rastro)) {
     if (!usados.has(id)) continue;
     const r = rastro[id];
-    const dado: DadoApi = { tipo: r.tipo, nome: nome(id), url: url(id), produzidoPor: r.produzido_por, consumidoPor: r.consumido_por, semProdutor: (lacunas[id] ?? []).includes('produtor') };
+    const dado: DadoApi = {
+      tipo: r.tipo,
+      nome: nome(id),
+      url: url(id),
+      produzidoPor: r.produzido_por,
+      consumidoPor: r.consumido_por,
+      semProdutor: (lacunas[id] ?? []).includes('produtor'),
+    };
     const art = artefatos.get(id);
     if (r.tipo === 'artefato' && art) {
       if (typeof art.tipo === 'string') dado.tipoArtefato = art.tipo;
@@ -230,7 +242,7 @@ export type ResumoDaRaia = {
 
 export function resumoDasRaias(ctx: Ctx, demandaId: string): Record<string, ResumoDaRaia> {
   const { nos } = dadosDoFluxo(ctx, demandaId);
-  const raias = (ctx.doc().raias as unknown[] | undefined ?? []).filter(isMap).filter((r) => r.demanda === demandaId);
+  const raias = ((ctx.doc().raias as unknown[] | undefined) ?? []).filter(isMap).filter((r) => r.demanda === demandaId);
   const destino = (id: string): DestinoApi => {
     const page = ctx.index.byId.get(id);
     return { id, nome: page?.nome ?? id, url: page ? ctx.href(page.route) : null };

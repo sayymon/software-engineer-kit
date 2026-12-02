@@ -116,7 +116,13 @@ function secaoColapsada(doc: Document, t: Traduzir, grafo: ModeloDeGrafo, raiaId
     doc,
     'p',
     'muted',
-    t('flow.cluster.label', { nome: raia?.nome ?? raiaId, nos: nos.length, tarefas: nos.filter((n) => n.tipo === 'tarefa').length, gateways: nos.filter((n) => n.tipo === 'bifurcacao').length, subtarefas: nos.reduce((acc, n) => acc + n.subtarefas.length, 0) }),
+    t('flow.cluster.label', {
+      nome: raia?.nome ?? raiaId,
+      nos: nos.length,
+      tarefas: nos.filter((n) => n.tipo === 'tarefa').length,
+      gateways: nos.filter((n) => n.tipo === 'bifurcacao').length,
+      subtarefas: nos.reduce((acc, n) => acc + n.subtarefas.length, 0),
+    }),
   );
   s.appendChild(resumo);
   const b = el(doc, 'button', 'flow-texto__expandir', t('flow.raias.expandir'));

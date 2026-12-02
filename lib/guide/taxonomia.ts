@@ -84,7 +84,24 @@ export const SUBTIPOS: Record<string, Record<string, string>> = {
   },
 };
 
-export const TIPOS = ['documento', 'diagrama', 'teste', 'ambiente', 'acao', 'evidencia', 'sinal', 'dashboard', 'codigo', 'commit', 'pull_request', 'adr', 'biblioteca', 'agente', 'skill', 'script'] as const;
+export const TIPOS = [
+  'documento',
+  'diagrama',
+  'teste',
+  'ambiente',
+  'acao',
+  'evidencia',
+  'sinal',
+  'dashboard',
+  'codigo',
+  'commit',
+  'pull_request',
+  'adr',
+  'biblioteca',
+  'agente',
+  'skill',
+  'script',
+] as const;
 export const TIPOS_LEGADOS = ['dado', 'decisao', 'card', 'comunicacao', 'configuracao'] as const;
 
 /** Display label of a subtipo. Free text (old documents) comes back unchanged. */

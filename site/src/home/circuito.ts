@@ -11,7 +11,16 @@ interface Trilha {
   comprimento: number;
 }
 
-const DIRECOES: Array<[number, number]> = [[1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1], [1, -1]];
+const DIRECOES: Array<[number, number]> = [
+  [1, 0],
+  [1, 1],
+  [0, 1],
+  [-1, 1],
+  [-1, 0],
+  [-1, -1],
+  [0, -1],
+  [1, -1],
+];
 const LARGURA = 58;
 const ALTURA = 32;
 
@@ -45,12 +54,27 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
     const x = Math.round((r() - 0.5) * (LARGURA - 8));
     const y = Math.round((r() - 0.5) * (ALTURA - 6));
     chips.push({ x, y, w, h });
-    const x0 = x - w / 2, x1 = x + w / 2, y0 = y - h / 2, y1 = y + h / 2;
-    segmento([x0, y0], [x1, y0]); segmento([x1, y0], [x1, y1]); segmento([x1, y1], [x0, y1]); segmento([x0, y1], [x0, y0]);
+    const x0 = x - w / 2,
+      x1 = x + w / 2,
+      y0 = y - h / 2,
+      y1 = y + h / 2;
+    segmento([x0, y0], [x1, y0]);
+    segmento([x1, y0], [x1, y1]);
+    segmento([x1, y1], [x0, y1]);
+    segmento([x0, y1], [x0, y0]);
     const m = 0.45;
-    segmento([x0 + m, y0 + m], [x1 - m, y0 + m]); segmento([x1 - m, y0 + m], [x1 - m, y1 - m]); segmento([x1 - m, y1 - m], [x0 + m, y1 - m]); segmento([x0 + m, y1 - m], [x0 + m, y0 + m]);
-    for (let px = x0 + 0.5; px < x1; px += 0.6) { segmento([px, y0], [px, y0 - 0.35]); segmento([px, y1], [px, y1 + 0.35]); }
-    for (let py = y0 + 0.5; py < y1; py += 0.6) { segmento([x0, py], [x0 - 0.35, py]); segmento([x1, py], [x1 + 0.35, py]); }
+    segmento([x0 + m, y0 + m], [x1 - m, y0 + m]);
+    segmento([x1 - m, y0 + m], [x1 - m, y1 - m]);
+    segmento([x1 - m, y1 - m], [x0 + m, y1 - m]);
+    segmento([x0 + m, y1 - m], [x0 + m, y0 + m]);
+    for (let px = x0 + 0.5; px < x1; px += 0.6) {
+      segmento([px, y0], [px, y0 - 0.35]);
+      segmento([px, y1], [px, y1 + 0.35]);
+    }
+    for (let py = y0 + 0.5; py < y1; py += 0.6) {
+      segmento([x0, py], [x0 - 0.35, py]);
+      segmento([x1, py], [x1 + 0.35, py]);
+    }
   }
 
   const grade = (v: number) => Math.round(v * 2) / 2;
@@ -93,8 +117,14 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
 
   // Server racks at the sides: stacked units with LEDs.
   const leds: Array<[number, number]> = [];
-  [[-24, -3], [-20.5, 4], [23, 2], [19.5, -5]].forEach(([x, y]) => {
-    const w = 2.6, unidades = 9;
+  [
+    [-24, -3],
+    [-20.5, 4],
+    [23, 2],
+    [19.5, -5],
+  ].forEach(([x, y]) => {
+    const w = 2.6,
+      unidades = 9;
     for (let u = 0; u < unidades; u++) {
       const yy = y + u * 0.62;
       segmento([x - w / 2, yy], [x + w / 2, yy]);
@@ -113,7 +143,10 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
   placa.position.z = -9;
   grupo.add(placa);
   // A second, farther board gives depth through parallax.
-  const longe = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: 0x6d5bd0, transparent: true, opacity: 0.1, blending: THREE.AdditiveBlending, depthWrite: false }));
+  const longe = new THREE.LineSegments(
+    geo,
+    new THREE.LineBasicMaterial({ color: 0x6d5bd0, transparent: true, opacity: 0.1, blending: THREE.AdditiveBlending, depthWrite: false }),
+  );
   longe.frustumCulled = false;
   longe.position.set(6, 3, -17);
   longe.scale.setScalar(1.7);
@@ -124,13 +157,29 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
   const posPts = new Float32Array(nPts * 3);
   const tamPts = new Float32Array(nPts);
   const alfaPts = new Float32Array(nPts);
-  vias.forEach((v, i) => { posPts.set([v[0], v[1], 0], i * 3); tamPts[i] = 0.55; alfaPts[i] = 0.6; });
-  leds.forEach((v, i) => { const k = vias.length + i; posPts.set([v[0], v[1], 0], k * 3); tamPts[k] = 0.42; alfaPts[k] = 0.9; });
+  vias.forEach((v, i) => {
+    posPts.set([v[0], v[1], 0], i * 3);
+    tamPts[i] = 0.55;
+    alfaPts[i] = 0.6;
+  });
+  leds.forEach((v, i) => {
+    const k = vias.length + i;
+    posPts.set([v[0], v[1], 0], k * 3);
+    tamPts[k] = 0.42;
+    alfaPts[k] = 0.9;
+  });
   const geoPts = new THREE.BufferGeometry();
   geoPts.setAttribute('position', new THREE.BufferAttribute(posPts, 3));
   geoPts.setAttribute('aSize', new THREE.BufferAttribute(tamPts, 1));
   geoPts.setAttribute('aAlpha', new THREE.BufferAttribute(alfaPts, 1));
-  const matPts = new THREE.ShaderMaterial({ vertexShader: VERT_PONTOS, fragmentShader: FRAG_PONTOS, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uCor: { value: new THREE.Color(0x79c0ff) } } });
+  const matPts = new THREE.ShaderMaterial({
+    vertexShader: VERT_PONTOS,
+    fragmentShader: FRAG_PONTOS,
+    transparent: true,
+    depthWrite: false,
+    blending: THREE.AdditiveBlending,
+    uniforms: { uCor: { value: new THREE.Color(0x79c0ff) } },
+  });
   const pontos = new THREE.Points(geoPts, matPts);
   pontos.frustumCulled = false;
   pontos.position.z = -9;
@@ -139,16 +188,31 @@ export function criarCircuito(trilhasMax: number, pulsosMax: number): Circuito {
   // Data packets: a short train of bright squares that runs along a trace.
   const TREM = 4;
   const nPulsos = Math.min(pulsosMax, trilhas.length * 2);
-  const pulsos = Array.from({ length: nPulsos }, (_, i) => ({ trilha: i % trilhas.length, s: r() * trilhas[i % trilhas.length].comprimento, v: 2.2 + r() * 4.2 }));
+  const pulsos = Array.from({ length: nPulsos }, (_, i) => ({
+    trilha: i % trilhas.length,
+    s: r() * trilhas[i % trilhas.length].comprimento,
+    v: 2.2 + r() * 4.2,
+  }));
   const posP = new Float32Array(nPulsos * TREM * 3);
   const tamP = new Float32Array(nPulsos * TREM);
   const alfP = new Float32Array(nPulsos * TREM);
-  for (let i = 0; i < nPulsos; i++) for (let k = 0; k < TREM; k++) { tamP[i * TREM + k] = 0.7 - k * 0.14; alfP[i * TREM + k] = 1 - k * 0.27; }
+  for (let i = 0; i < nPulsos; i++)
+    for (let k = 0; k < TREM; k++) {
+      tamP[i * TREM + k] = 0.7 - k * 0.14;
+      alfP[i * TREM + k] = 1 - k * 0.27;
+    }
   const geoP = new THREE.BufferGeometry();
   geoP.setAttribute('position', new THREE.BufferAttribute(posP, 3));
   geoP.setAttribute('aSize', new THREE.BufferAttribute(tamP, 1));
   geoP.setAttribute('aAlpha', new THREE.BufferAttribute(alfP, 1));
-  const matP = new THREE.ShaderMaterial({ vertexShader: VERT_PONTOS, fragmentShader: FRAG_PONTOS, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uCor: { value: new THREE.Color(0xbfe6ff) } } });
+  const matP = new THREE.ShaderMaterial({
+    vertexShader: VERT_PONTOS,
+    fragmentShader: FRAG_PONTOS,
+    transparent: true,
+    depthWrite: false,
+    blending: THREE.AdditiveBlending,
+    uniforms: { uCor: { value: new THREE.Color(0xbfe6ff) } },
+  });
   const pacotes = new THREE.Points(geoP, matP);
   pacotes.frustumCulled = false;
   pacotes.position.z = -8.9;

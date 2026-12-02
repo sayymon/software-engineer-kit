@@ -83,7 +83,9 @@ test('o Modal segue legível no visual vidro: fundo opaco, artefatos em chips co
   await expect(secao(page, 'saidas')).toBeVisible();
 
   // "Retornos possíveis" right beside the "Saídas".
-  const ordem = await modal(page).locator('[data-flow-secao]').evaluateAll((ss) => ss.map((s) => s.getAttribute('data-flow-secao')));
+  const ordem = await modal(page)
+    .locator('[data-flow-secao]')
+    .evaluateAll((ss) => ss.map((s) => s.getAttribute('data-flow-secao')));
   const posRetornos = ordem.indexOf('retornos');
   expect(posRetornos).toBeGreaterThan(-1);
   expect(ordem[posRetornos - 1]).toBe('saidas');

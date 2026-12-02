@@ -71,7 +71,7 @@ export type FacetaApi = {
   /** Entidades dos tipos aplicáveis, com ou sem valor (universo filtrável da Faceta). */
   universo: number;
   /** Valores e contagem base (sem Filtros ativos), do maior para o menor, depois por valor. */
-  valores: Array<{ valor: string; contagem: number; /** Name of the referenced entity, when the value is an id. */ rotulo?: string }>;
+  valores: Array<{ valor: string; contagem: number /** Name of the referenced entity, when the value is an id. */; rotulo?: string }>;
 };
 export type FacetasApi = {
   locale: string;
@@ -101,7 +101,8 @@ export function faixaDePreco(data: Record<string, unknown>): FaixaDePreco {
 }
 
 const semMarcacao = (t: string): string =>
-  t.replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g, (_m, id: string, r?: string) => r ?? id)
+  t
+    .replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]+))?\]\]/g, (_m, id: string, r?: string) => r ?? id)
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/[*_`]/g, '')
     .trim();
@@ -118,7 +119,9 @@ export function secaoDaNota(corpo: string, titulo: string): string[] {
 
 export function resumoDaNota(data: Record<string, unknown>, corpo: string): string {
   if (typeof data.descricao === 'string' && data.descricao) return semMarcacao(data.descricao);
-  const texto = secaoDaNota(corpo, 'Descrição').map((l) => l.trim()).find((l) => l && !/^[#|>\-`!]/.test(l) && !l.startsWith('**'));
+  const texto = secaoDaNota(corpo, 'Descrição')
+    .map((l) => l.trim())
+    .find((l) => l && !/^[#|>\-`!]/.test(l) && !l.startsWith('**'));
   return texto ? semMarcacao(texto) : '';
 }
 
@@ -176,7 +179,11 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     return link?.id ?? raw.replace(/^tabela:/, '');
   };
   const refsDe = (value: unknown): string[] => (Array.isArray(value) ? value.filter((x): x is string => typeof x === 'string') : []);
-  const normalizarNome = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase();
+  const normalizarNome = (value: string): string =>
+    value
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLocaleLowerCase();
   const atalhosDeFerramenta = (id: string): AtalhoDoCatalogo[] => {
     const page = ctx.index.byId.get(id);
     if (!page) return [];
@@ -198,7 +205,10 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       }
     }
 
-    const stacks = ctx.index.inbound(id).map((entrada) => entrada.page).filter((p) => p.tipo === 'stack');
+    const stacks = ctx.index
+      .inbound(id)
+      .map((entrada) => entrada.page)
+      .filter((p) => p.tipo === 'stack');
     for (const stackPage of stacks) {
       const stack = atalho(stackPage.id, 'stack');
       if (stack) links.push(stack);
@@ -214,9 +224,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     if (raw.startsWith('tabela:')) {
       const row = ctx.rowById?.get(id);
       if (!row) return undefined;
-      const companyPage = row.empresa
-        ? ctx.index.ofTipo('empresa').find((page) => normalizarNome(page.nome) === normalizarNome(row.empresa!))
-        : undefined;
+      const companyPage = row.empresa ? ctx.index.ofTipo('empresa').find((page) => normalizarNome(page.nome) === normalizarNome(row.empresa!)) : undefined;
       const facetas = Object.fromEntries(
         (['categorias', 'plataformas', 'linguagens', 'porte', 'segmentos'] as const)
           .map((campo) => [campo, row[campo]])
@@ -266,7 +274,9 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     if (resumo) item.resumo = resumo.length > 400 ? `${resumo.slice(0, 397)}...` : resumo;
     if (item.tipo === 'ferramenta') {
       const empresa = typeof dados.empresa === 'string' ? referencia(dados.empresa).nome : undefined;
-      const alternativas = secaoDaNota(corpo, 'Alternativas').filter((l) => /^- \[\[[^\]]+\]\]\s*$/.test(l)).map((l) => referencia(l.slice(2).trim()));
+      const alternativas = secaoDaNota(corpo, 'Alternativas')
+        .filter((l) => /^- \[\[[^\]]+\]\]\s*$/.test(l))
+        .map((l) => referencia(l.slice(2).trim()));
       const casosDeUso = refsDe(dados.casosDeUso).map(referencia);
       const funcionalidades = refsDe(dados.funcionalidades).map(referencia);
       item.detalhe = {
@@ -286,7 +296,9 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
         .map((raw) => {
           const id = idDeReferencia(raw);
           const target = ctx.index.resolve(id);
-          return target?.tipo === 'guia-pratico' ? { tipo: 'guia' as AtalhoDoCatalogo['tipo'], id: target.id, nome: target.nome, url: ctx.href(target.route) } : undefined;
+          return target?.tipo === 'guia-pratico'
+            ? { tipo: 'guia' as AtalhoDoCatalogo['tipo'], id: target.id, nome: target.nome, url: ctx.href(target.route) }
+            : undefined;
         })
         .filter((x): x is AtalhoDoCatalogo => !!x);
       item.termosBusca = [item.grupo ?? '', ...item.faixas.maisBarata, ...item.faixas.custoBeneficio, ...item.faixas.qualidadeMaxima]
@@ -295,7 +307,9 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     } else if (item.tipo === 'ferramenta') {
       item.atalhos = atalhosDeFerramenta(item.id);
       const company = item.atalhos.find((x) => x.tipo === 'empresa')?.nome ?? '';
-      const categoryNames = refsDe(dados.categorias).map((raw) => ctx.index.resolve(idDeReferencia(raw))?.nome ?? '').filter(Boolean);
+      const categoryNames = refsDe(dados.categorias)
+        .map((raw) => ctx.index.resolve(idDeReferencia(raw))?.nome ?? '')
+        .filter(Boolean);
       item.termosBusca = [company, ...categoryNames];
     }
   }
@@ -312,8 +326,16 @@ export function facetsJson(ctx: Ctx): FacetasApi {
       .map(([valor, ids]) => {
         const nome = ctx.index.resolve(valor)?.nome;
         return { valor, contagem: ids.size, ...(nome && d.campo !== 'tipo' ? { rotulo: nome } : {}) };
-      }).sort((a, b) => b.contagem - a.contagem || (a.valor < b.valor ? -1 : a.valor > b.valor ? 1 : 0));
-    facetas.push({ campo: d.campo, tipoValor: d.tipoValor, aplicavelA: d.aplicavelA, rotuloChaveI18n: d.rotuloChaveI18n, universo: indice.universo.get(d.campo)?.size ?? 0, valores });
+      })
+      .sort((a, b) => b.contagem - a.contagem || (a.valor < b.valor ? -1 : a.valor > b.valor ? 1 : 0));
+    facetas.push({
+      campo: d.campo,
+      tipoValor: d.tipoValor,
+      aplicavelA: d.aplicavelA,
+      rotuloChaveI18n: d.rotuloChaveI18n,
+      universo: indice.universo.get(d.campo)?.size ?? 0,
+      valores,
+    });
   }
   const ferramentas = entidades.filter((e) => e.tipo === 'ferramenta');
   const contagemPreco = new Map<FaixaDePreco, number>(FAIXAS_DE_PRECO.map((faixa) => [faixa, 0]));
@@ -331,5 +353,11 @@ export function facetsJson(ctx: Ctx): FacetasApi {
   });
   const ordem = (campo: string): number => (FACETAS_DECLARADAS as readonly string[]).indexOf(campo);
   facetas.sort((a, b) => ordem(a.campo) - ordem(b.campo));
-  return { locale: ctx.locale, total: entidades.length, campoDeTipo: 'tipo', facetas, descartadas: Object.fromEntries([...indice.descartadas].sort(([a], [b]) => (a < b ? -1 : 1))) };
+  return {
+    locale: ctx.locale,
+    total: entidades.length,
+    campoDeTipo: 'tipo',
+    facetas,
+    descartadas: Object.fromEntries([...indice.descartadas].sort(([a], [b]) => (a < b ? -1 : 1))),
+  };
 }

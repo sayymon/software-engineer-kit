@@ -30,7 +30,10 @@ const [A, B] = ['feat_ent', 'feat_lev'];
 const nosDa = (raia: string) => grafo.nos.filter((n) => n.raia === raia).map((n) => n.id);
 const aparece = (texto: string, id: string) => new RegExp(`\\b${id}\\b`).test(texto);
 const clusters = (page: Page) => palco(page).locator('svg g.node[data-id^="cluster:"]');
-const idsDosNos = (page: Page) => palco(page).locator('svg g.node[data-id]').evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id') as string));
+const idsDosNos = (page: Page) =>
+  palco(page)
+    .locator('svg g.node[data-id]')
+    .evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id') as string));
 const hash = (page: Page) => new URL(page.url()).hash;
 
 /** Opens the page with `mermaid.render` instrumented; fails the test on an uncaught exception or console error. */
@@ -68,8 +71,17 @@ test('abre na Visão geral: um render, só Clusters_de_Raia, legenda e totais (2
   expect(await cluster.evaluate((e) => e.innerHTML.toLowerCase())).toContain(raia.cor.toLowerCase());
 
   // The aggregated edges say how many edges of the graph they stand for, and the legend is on the drawing.
-  const rotulosDeAresta = (await palco(page).locator('svg .edgeLabel').evaluateAll((es) => es.map((e) => e.textContent ?? ''))).map((s) => s.trim()).filter(Boolean);
-  const contagens = rotulosDeAresta.map((s) => /^×(\d+)$/.exec(s)?.[1]).filter(Boolean).map(Number);
+  const rotulosDeAresta = (
+    await palco(page)
+      .locator('svg .edgeLabel')
+      .evaluateAll((es) => es.map((e) => e.textContent ?? ''))
+  )
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const contagens = rotulosDeAresta
+    .map((s) => /^×(\d+)$/.exec(s)?.[1])
+    .filter(Boolean)
+    .map(Number);
   expect(contagens.length, 'arestas agregadas com ×N').toBeGreaterThan(0);
   expect(Math.min(...contagens)).toBeGreaterThanOrEqual(2);
   expect(contagens.every((n) => texto.includes(`×${n}`))).toBe(true);
@@ -127,8 +139,14 @@ test('expandir uma Raia desenha só o conjunto novo; recolher volta ao cluster s
 });
 
 test('Subtarefas de uma tarefa e o alternador Subtarefas só mexem no que devem (20.5)', async ({ page }) => {
-  const tarefa = grafo.nos.find((n) => n.raia === A && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as { id: string; subtarefas: { id: string }[] };
-  const outra = grafo.nos.find((n) => n.raia === A && n.id !== tarefa.id && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as { id: string; subtarefas: { id: string }[] };
+  const tarefa = grafo.nos.find((n) => n.raia === A && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as {
+    id: string;
+    subtarefas: { id: string }[];
+  };
+  const outra = grafo.nos.find((n) => n.raia === A && n.id !== tarefa.id && (n as unknown as { subtarefas: unknown[] }).subtarefas.length) as unknown as {
+    id: string;
+    subtarefas: { id: string }[];
+  };
   expect(tarefa && outra, 'a raia de teste tem duas tarefas com subtarefas').toBeTruthy();
   const erros = await abrirInstrumentado(page, `${URL_GERAL}&exp=r=${A};s=${tarefa.id}`);
 
@@ -140,7 +158,8 @@ test('Subtarefas de uma tarefa e o alternador Subtarefas só mexem no que devem 
   // The "Subtarefas" toggle (sub=1) expands the Subtarefas of every expanded lane.
   await abrir(page, `${URL_GERAL}&exp=${A}&sub=1`);
   const todas = await idsDosNos(page);
-  for (const n of grafo.nos.filter((x) => x.raia === A)) for (const s of (n as unknown as { subtarefas: { id: string }[] }).subtarefas) expect(todas).toContain(s.id);
+  for (const n of grafo.nos.filter((x) => x.raia === A))
+    for (const s of (n as unknown as { subtarefas: { id: string }[] }).subtarefas) expect(todas).toContain(s.id);
   const outraRaia = grafo.nos.filter((x) => x.raia !== A).flatMap((x) => (x as unknown as { subtarefas: { id: string }[] }).subtarefas.map((s) => s.id));
   expect(todas.filter((id) => outraRaia.includes(id))).toEqual([]);
   expect(erros).toEqual([]);

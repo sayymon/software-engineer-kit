@@ -1,16 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import {
-  BASE_TRANSLATABLE,
-  CONCEITUAL_TRANSLATABLE,
-  baseShape,
-  conceitualShape,
-  httpsUrl,
-  id,
-  numberOrUnverified,
-  text,
-  wikilinks,
-} from './common';
+import { BASE_TRANSLATABLE, CONCEITUAL_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, id, numberOrUnverified, text, wikilinks } from './common';
 
 export const Certificacao = z.strictObject({
   ...baseShape,

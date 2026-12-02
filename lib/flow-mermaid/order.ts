@@ -112,9 +112,7 @@ export function ordemRaias(raias: Map<string, Item>, nos: Map<string, Item>): st
 }
 
 export function demandasBiblioteca(doc: Item): Set<string> {
-  return new Set(
-    (doc.demandas ?? []).filter((d: Item) => d && typeof d === 'object' && d.biblioteca === true).map((d: Item) => String(d.id)),
-  );
+  return new Set((doc.demandas ?? []).filter((d: Item) => d && typeof d === 'object' && d.biblioteca === true).map((d: Item) => String(d.id)));
 }
 
 /** Lanes of the demand plus the library lanes it reaches through `chamada` nodes (transitive closure). */

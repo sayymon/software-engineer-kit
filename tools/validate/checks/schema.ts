@@ -30,7 +30,9 @@ export const schema: Check = {
     let rows = 0;
     if (existsSync(rowDir)) {
       const seen = new Map<string, string>();
-      for (const f of readdirSync(rowDir).filter((x) => x.endsWith('.json')).sort()) {
+      for (const f of readdirSync(rowDir)
+        .filter((x) => x.endsWith('.json'))
+        .sort()) {
         const parsed = TabelaRows.safeParse(JSON.parse(readFileSync(join(rowDir, f), 'utf8')));
         if (!parsed.success) for (const i of parsed.error.issues) problems.push(`content/data/tabela/${f}: ${i.path.join('.')}: ${i.message}`);
         else {

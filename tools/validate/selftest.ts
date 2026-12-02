@@ -83,7 +83,13 @@ const SCENARIOS: Scenario[] = [
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa'),
       'content/data/tabela/x.json': JSON.stringify([
-        { id: 'r', destaques: [{ categoria: 'alfa', nivel: 'essencial', criterio: 'x' }, { categoria: 'alfa', nivel: 'essencial', criterio: 'y' }] },
+        {
+          id: 'r',
+          destaques: [
+            { categoria: 'alfa', nivel: 'essencial', criterio: 'x' },
+            { categoria: 'alfa', nivel: 'essencial', criterio: 'y' },
+          ],
+        },
       ]),
     },
     expect: { destaques: 'fail' },
@@ -215,7 +221,8 @@ export async function selfTest(): Promise<{ passed: number; failures: string[] }
         if (!wanted) continue;
         const result = await check.run(ctx);
         if (result.status === wanted) passed++;
-        else failures.push(`${scenario.name}: ${check.name} returned ${result.status}, expected ${wanted} (${result.problems.join('; ') || result.info || ''})`);
+        else
+          failures.push(`${scenario.name}: ${check.name} returned ${result.status}, expected ${wanted} (${result.problems.join('; ') || result.info || ''})`);
       }
     } finally {
       rmSync(dir, { recursive: true, force: true });

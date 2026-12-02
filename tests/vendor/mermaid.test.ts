@@ -9,7 +9,9 @@ const EXPECTED = 'c0891e4c0413d0710ad193b431d8cbbe9d031636e51c467d11daa4721ba220
 
 describe('vendored Mermaid 12.4.0', () => {
   it('has the pinned sha256', () => {
-    const sum = createHash('sha256').update(readFileSync(join(DIR, 'mermaid.min.js'))).digest('hex');
+    const sum = createHash('sha256')
+      .update(readFileSync(join(DIR, 'mermaid.min.js')))
+      .digest('hex');
     expect(sum).toBe(EXPECTED);
   });
 

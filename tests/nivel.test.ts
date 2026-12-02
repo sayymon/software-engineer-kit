@@ -16,11 +16,7 @@ const empresa = nota('beta_corp', 'empresa', { nome: 'Beta Corp' });
 describe('violacoesDeNivel', () => {
   it('aponta campo, corpo e linha de tabela em nota abstrata, e ignora fontes', () => {
     const cat = nota('cat', 'categoria', { maisBarata: ['[[alfa_tool]]', 'tabela:got'], fontes: [{ titulo: '[[beta_corp]]' }] }, 'Veja [[beta_corp]].');
-    expect(violacoesDeNivel([ferramenta, empresa, cat]).map((v) => `${v.onde} ${v.alvo}`)).toEqual([
-      'campo alfa_tool',
-      'campo tabela:got',
-      'corpo beta_corp',
-    ]);
+    expect(violacoesDeNivel([ferramenta, empresa, cat]).map((v) => `${v.onde} ${v.alvo}`)).toEqual(['campo alfa_tool', 'campo tabela:got', 'corpo beta_corp']);
   });
 
   it('permite empresa em guia, mas não ferramenta', () => {

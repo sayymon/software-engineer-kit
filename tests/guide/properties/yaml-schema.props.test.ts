@@ -54,48 +54,59 @@ function rodarCli(doc: D): number {
 const schemaIssuesEm = (doc: D, prefixo: string) => validateGuide(doc, schema).filter((i) => i.code === 'SCHEMA' && i.path.startsWith(prefixo));
 
 describe('YAML_Fonte e Schema (port de test_yaml_schema_props.py)', () => {
-  it('test_property_1_ida_e_volta_do_yaml_fonte', () => {
-    fc.assert(
-      fc.property(validDocs(), (doc) => {
-        const original = structuredClone(doc);
-        const carregado = loadYaml(dumpYaml(doc));
-        expect(carregado).toEqual(original);
-        expect(doc).toEqual(original); // dumpYaml não altera a entrada
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_1_ida_e_volta_do_yaml_fonte',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), (doc) => {
+          const original = structuredClone(doc);
+          const carregado = loadYaml(dumpYaml(doc));
+          expect(carregado).toEqual(original);
+          expect(doc).toEqual(original); // dumpYaml não altera a entrada
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
-  it('test_property_2_documento_valido_nao_produz_erros', () => {
-    fc.assert(
-      fc.property(validDocs(), (doc) => {
-        expect(validateGuide(doc, schema)).toEqual([]);
-        expect(rodarCli(doc)).toBe(0);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_2_documento_valido_nao_produz_erros',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), (doc) => {
+          expect(validateGuide(doc, schema)).toEqual([]);
+          expect(rodarCli(doc)).toBe(0);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
-  it('test_property_3_campos_obrigatorios_ausentes_rejeitados_com_caminho', () => {
-    // No chained arbitraries: the target is picked by index from independent draws, so the document is generated once.
-    const remocoes = fc.tuple(
-      validDocs(),
-      fc.nat(),
-    );
-    fc.assert(
-      fc.property(remocoes, ([doc, k]) => {
-        fc.pre(doc.categorias_ferramenta.length > 0 || doc.fontes.length > 0 || doc.decisoes.length > 0);
-        const candidatos = Object.entries(CAMPOS).flatMap(([col, campos]) => (doc[col] as D[]).flatMap((_, i) => campos.map((campo) => [col, i, campo] as const)));
-        const [col, i, campo] = candidatos[k % candidatos.length] as readonly [string, number, string];
-        const mutado = structuredClone(doc);
-        delete mutado[col][i][campo];
-        const alvo = `${col}[${i}]`;
-        expect(schemaIssuesEm(mutado, alvo).length, `sem Issue SCHEMA em ${alvo} ao remover ${campo}`).toBeGreaterThan(0);
-        expect(rodarCli(mutado)).not.toBe(0);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_3_campos_obrigatorios_ausentes_rejeitados_com_caminho',
+    () => {
+      // No chained arbitraries: the target is picked by index from independent draws, so the document is generated once.
+      const remocoes = fc.tuple(validDocs(), fc.nat());
+      fc.assert(
+        fc.property(remocoes, ([doc, k]) => {
+          fc.pre(doc.categorias_ferramenta.length > 0 || doc.fontes.length > 0 || doc.decisoes.length > 0);
+          const candidatos = Object.entries(CAMPOS).flatMap(([col, campos]) =>
+            (doc[col] as D[]).flatMap((_, i) => campos.map((campo) => [col, i, campo] as const)),
+          );
+          const [col, i, campo] = candidatos[k % candidatos.length] as readonly [string, number, string];
+          const mutado = structuredClone(doc);
+          delete mutado[col][i][campo];
+          const alvo = `${col}[${i}]`;
+          expect(schemaIssuesEm(mutado, alvo).length, `sem Issue SCHEMA em ${alvo} ao remover ${campo}`).toBeGreaterThan(0);
+          expect(rodarCli(mutado)).not.toBe(0);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   const ENUM_TIPO = ['inicio', 'tarefa', 'bifurcacao', 'chamada', 'fim'];
   const ENUM_STATUS = ['pendente', 'em_revisao', 'revisada'];
@@ -111,30 +122,31 @@ describe('YAML_Fonte e Schema (port de test_yaml_schema_props.py)', () => {
     return [validos[k % validos.length], quase[k % quase.length], livre][modo % 3] as string;
   };
 
-  it('test_property_4_enum_aceito_se_e_somente_se_pertence', () => {
-    const casos = fc.tuple(
-      validDocs(),
-      fc.nat(),
-      fc.nat(),
-      fc.nat(),
-      fc.string({ maxLength: 12 }),
-    );
-    fc.assert(
-      fc.property(casos, ([doc, k, modo, k2, livre]) => {
-        fc.pre(doc.categorias_ferramenta.length > 0 || doc.fontes.length > 0);
-        const candidatos = Object.entries(ALVOS_ENUM).flatMap(([col, alvos]) => (doc[col] as D[]).flatMap((_, i) => alvos.map(([campo, validos]) => [col, i, campo, validos] as const)));
-        const [col, i, campo, validos] = candidatos[k % candidatos.length] as readonly [string, number, string, string[]];
-        const s = valorEnum(validos, modo, k2, livre);
-        const mutado = structuredClone(doc);
-        mutado[col][i][campo] = s;
-        const rejeitado = schemaIssuesEm(mutado, `${col}[${i}].${campo}`).length > 0;
-        expect(rejeitado, `${col}[${i}].${campo}=${JSON.stringify(s)}`).toBe(!validos.includes(s));
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_4_enum_aceito_se_e_somente_se_pertence',
+    () => {
+      const casos = fc.tuple(validDocs(), fc.nat(), fc.nat(), fc.nat(), fc.string({ maxLength: 12 }));
+      fc.assert(
+        fc.property(casos, ([doc, k, modo, k2, livre]) => {
+          fc.pre(doc.categorias_ferramenta.length > 0 || doc.fontes.length > 0);
+          const candidatos = Object.entries(ALVOS_ENUM).flatMap(([col, alvos]) =>
+            (doc[col] as D[]).flatMap((_, i) => alvos.map(([campo, validos]) => [col, i, campo, validos] as const)),
+          );
+          const [col, i, campo, validos] = candidatos[k % candidatos.length] as readonly [string, number, string, string[]];
+          const s = valorEnum(validos, modo, k2, livre);
+          const mutado = structuredClone(doc);
+          mutado[col][i][campo] = s;
+          const rejeitado = schemaIssuesEm(mutado, `${col}[${i}].${campo}`).length > 0;
+          expect(rejeitado, `${col}[${i}].${campo}=${JSON.stringify(s)}`).toBe(!validos.includes(s));
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
-  const diasNoMes = (y: number, m: number) => [31, y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1] as number;
+  const diasNoMes = (y: number, m: number) =>
+    [31, y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1] as number;
   /** Mirrors Python: ASCII `AAAA-MM-DD` that is a real date in datetime.date's range (year 1 to 9999). */
   const ehDataAaaaMmDd = (s: string): boolean => {
     if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(s)) return false;
@@ -144,11 +156,15 @@ describe('YAML_Fonte e Schema (port de test_yaml_schema_props.py)', () => {
     return y >= 1 && m >= 1 && m <= 12 && d >= 1 && d <= diasNoMes(y, m);
   };
   const p = (n: number, w: number) => String(n).padStart(w, '0');
-  const dataReal = fc.tuple(fc.integer({ min: 1, max: 9999 }), fc.integer({ min: 1, max: 12 }), fc.integer({ min: 1, max: 31 })).map(([y, m, d]) => ({ y, m, d: Math.min(d, diasNoMes(y, m)) }));
+  const dataReal = fc
+    .tuple(fc.integer({ min: 1, max: 9999 }), fc.integer({ min: 1, max: 12 }), fc.integer({ min: 1, max: 31 }))
+    .map(([y, m, d]) => ({ y, m, d: Math.min(d, diasNoMes(y, m)) }));
   const arabe = (s: string) => s.replaceAll('0', '\u0660').replaceAll('1', '\u0661');
   const datasQuase = fc.oneof(
     dataReal.map(({ y, m, d }) => `${p(y, 4)}-${p(m, 2)}-${p(d, 2)}`),
-    fc.tuple(fc.integer({ min: 0, max: 9999 }), fc.integer({ min: 0, max: 14 }), fc.integer({ min: 0, max: 33 })).map(([y, m, d]) => `${p(y, 4)}-${p(m, 2)}-${p(d, 2)}`),
+    fc
+      .tuple(fc.integer({ min: 0, max: 9999 }), fc.integer({ min: 0, max: 14 }), fc.integer({ min: 0, max: 33 }))
+      .map(([y, m, d]) => `${p(y, 4)}-${p(m, 2)}-${p(d, 2)}`),
     dataReal.map(({ y, m, d }) => `${p(y, 4)}/${p(m, 2)}/${p(d, 2)}`),
     dataReal.map(({ y, m, d }) => `${p(d, 2)}-${p(m, 2)}-${p(y, 4)}`),
     dataReal.map(({ y, m, d }) => `${p(y, 4)}${p(m, 2)}${p(d, 2)}`),
@@ -160,22 +176,22 @@ describe('YAML_Fonte e Schema (port de test_yaml_schema_props.py)', () => {
     fc.string({ maxLength: 14 }),
   );
 
-  it('test_property_5_proxima_revisao_aceita_apenas_data_valida', () => {
-    const casos = fc.tuple(
-      validDocs(),
-      datasQuase,
-      fc.nat(),
-    );
-    fc.assert(
-      fc.property(casos, ([doc, s, k]) => {
-        fc.pre(doc.fontes.length > 0);
-        const i = k % doc.fontes.length;
-        const mutado = structuredClone(doc);
-        mutado.fontes[i].proxima_revisao = s;
-        const rejeitado = schemaIssuesEm(mutado, `fontes[${i}].proxima_revisao`).length > 0;
-        expect(rejeitado, `proxima_revisao=${JSON.stringify(s)}`).toBe(!ehDataAaaaMmDd(s));
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_5_proxima_revisao_aceita_apenas_data_valida',
+    () => {
+      const casos = fc.tuple(validDocs(), datasQuase, fc.nat());
+      fc.assert(
+        fc.property(casos, ([doc, s, k]) => {
+          fc.pre(doc.fontes.length > 0);
+          const i = k % doc.fontes.length;
+          const mutado = structuredClone(doc);
+          mutado.fontes[i].proxima_revisao = s;
+          const rejeitado = schemaIssuesEm(mutado, `fontes[${i}].proxima_revisao`).length > 0;
+          expect(rejeitado, `proxima_revisao=${JSON.stringify(s)}`).toBe(!ehDataAaaaMmDd(s));
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 });

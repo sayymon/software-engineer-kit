@@ -22,12 +22,11 @@ const TOLERANCIA_PX = 1;
 /** Centre x of every drawn `g.node` that carries the id of a Nó of the graph. */
 async function centros(page: Page, grafo: Grafo): Promise<Map<string, number>> {
   const ids = new Set(grafo.nos.map((n) => n.id));
-  const lidos = await palco(page).evaluate(
-    (stage) =>
-      Array.from(stage.querySelectorAll('g.node[data-id]')).map((n) => {
-        const b = n.getBoundingClientRect();
-        return [n.getAttribute('data-id') as string, b.x + b.width / 2] as [string, number];
-      }),
+  const lidos = await palco(page).evaluate((stage) =>
+    Array.from(stage.querySelectorAll('g.node[data-id]')).map((n) => {
+      const b = n.getBoundingClientRect();
+      return [n.getAttribute('data-id') as string, b.x + b.width / 2] as [string, number];
+    }),
   );
   return new Map(lidos.filter(([id]) => ids.has(id)));
 }
@@ -43,7 +42,7 @@ function transicoesDeSequencia(grafo: Grafo) {
     while (pilha.length) {
       const atual = pilha.pop() as string;
       if (atual === para) return true;
-      for (const prox of seguintes.get(atual) ?? []) if (!visto.has(prox)) (visto.add(prox), pilha.push(prox));
+      for (const prox of seguintes.get(atual) ?? []) if (!visto.has(prox)) visto.add(prox), pilha.push(prox);
     }
     return false;
   };
@@ -94,8 +93,18 @@ for (const demanda of demandas) {
       { nome: 'completo', url: `/pt-BR/flows/${demanda}/#view=completo`, view: 'completo' },
       ...grafo.raias.map((r) => ({ nome: `raia:${r.id}`, url: `/pt-BR/flows/${demanda}/#view=raia:${r.id}`, view: `raia:${r.id}` })),
       { nome: 'geral', url: `/pt-BR/flows/${demanda}/#view=geral`, view: 'geral' },
-      { nome: `geral+exp(${orq.id},${maiores[0].id})`, url: `/pt-BR/flows/${demanda}/#view=geral&exp=${orq.id},${maiores[0].id}`, view: 'geral', expandidas: [orq.id, maiores[0].id] },
-      { nome: `geral+exp(${maiores[0].id},${maiores[1].id})`, url: `/pt-BR/flows/${demanda}/#view=geral&exp=${maiores[0].id},${maiores[1].id}`, view: 'geral', expandidas: [maiores[0].id, maiores[1].id] },
+      {
+        nome: `geral+exp(${orq.id},${maiores[0].id})`,
+        url: `/pt-BR/flows/${demanda}/#view=geral&exp=${orq.id},${maiores[0].id}`,
+        view: 'geral',
+        expandidas: [orq.id, maiores[0].id],
+      },
+      {
+        nome: `geral+exp(${maiores[0].id},${maiores[1].id})`,
+        url: `/pt-BR/flows/${demanda}/#view=geral&exp=${maiores[0].id},${maiores[1].id}`,
+        view: 'geral',
+        expandidas: [maiores[0].id, maiores[1].id],
+      },
     ];
 
     let completo: string[] = [];
@@ -106,7 +115,10 @@ for (const demanda of demandas) {
       for (const r of c.expandidas ?? []) {
         // The lane is drawn as a subgraph with its Nós, not as a collapsed Cluster_de_Raia.
         await expect(palco(page).locator(`svg g.cluster[data-id="${r}"]`), `${c.nome}: raia ${r} não expandiu`).toHaveCount(1);
-        expect(grafo.nos.filter((n) => n.raia === r).every((n) => x.has(n.id)), `${c.nome}: Nó de ${r} não desenhado`).toBe(true);
+        expect(
+          grafo.nos.filter((n) => n.raia === r).every((n) => x.has(n.id)),
+          `${c.nome}: Nó de ${r} não desenhado`,
+        ).toBe(true);
       }
       const { comparados, inversoes } = comparar(sequencia, x);
       expect(inversoes, `${demanda}/${c.nome}: ordem horizontal`).toEqual([]);

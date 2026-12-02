@@ -26,7 +26,13 @@ describe('destaque declarado pela ferramenta', () => {
 
   it('a linha de tabela também declara destaques', () => {
     const linha = {
-      id: 'x', nome: 'X', categorias: ['C'], plataformas: [], linguagens: [], porte: [], segmentos: [],
+      id: 'x',
+      nome: 'X',
+      categorias: ['C'],
+      plataformas: [],
+      linguagens: [],
+      porte: [],
+      segmentos: [],
       preco: { modelo: [], usd: null, status: 'nao-verificado', fonte: null, data: null },
     };
     expect(TabelaRow.safeParse({ ...linha, destaques: [{ ...base, categoria: 'a' }] }).success).toBe(true);

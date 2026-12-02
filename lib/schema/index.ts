@@ -18,14 +18,7 @@ import {
   Tecnica,
 } from './catalog';
 import { DEMANDA_TRANSLATABLE, Demanda } from './flows';
-import {
-  ALGORITMO_TRANSLATABLE,
-  Algoritmo,
-  ESTRUTURA_TRANSLATABLE,
-  EstruturaDeDados,
-  PADRAO_TRANSLATABLE,
-  Padrao,
-} from './fundamentals';
+import { ALGORITMO_TRANSLATABLE, Algoritmo, ESTRUTURA_TRANSLATABLE, EstruturaDeDados, PADRAO_TRANSLATABLE, Padrao } from './fundamentals';
 import { GUIA_PRATICO_TRANSLATABLE, GuiaPratico } from './guides';
 import {
   Artefato,
@@ -246,9 +239,7 @@ function unwrapOptional(schema: z.ZodType): z.ZodType {
 
 export function validateOverlay(tipo: Tipo, input: unknown): ValidationResult<Record<string, unknown>> {
   const parsed = overlaySchema(tipo).safeParse(input);
-  return parsed.success
-    ? { ok: true, data: parsed.data as Record<string, unknown> }
-    : { ok: false, issues: toIssues(parsed.error) };
+  return parsed.success ? { ok: true, data: parsed.data as Record<string, unknown> } : { ok: false, issues: toIssues(parsed.error) };
 }
 
 /** JSON Schema (draft 2020-12) for a type, for editors and non-TS consumers. */

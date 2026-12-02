@@ -194,7 +194,8 @@ async function renderizar(
           r.ms = performance.now() - ini;
           // Over `maxTextSize` Mermaid does not reject: it replaces the diagram by a one-node warning. Record it as a failure.
           const aviso = /Maximum Text size in diagram exceeded/i.test(out.svg);
-          if (aviso) r.erro = 'maxTextSize excedido: o Mermaid não rejeitou o render, trocou o diagrama por um nó de aviso (Maximum Text size in diagram exceeded)';
+          if (aviso)
+            r.erro = 'maxTextSize excedido: o Mermaid não rejeitou o render, trocou o diagrama por um nó de aviso (Maximum Text size in diagram exceeded)';
           if (detalhar) {
             const holder = document.createElement('div');
             holder.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden';
@@ -282,7 +283,13 @@ async function medirCaso(
     const page = await context.newPage();
     try {
       const carga = await prepararPagina(page, motor);
-      const r = await renderizar(page, config, ativos.map((id) => ({ id, texto: porId(id).texto })), i === 0, motor);
+      const r = await renderizar(
+        page,
+        config,
+        ativos.map((id) => ({ id, texto: porId(id).texto })),
+        i === 0,
+        motor,
+      );
       aquecimentos.push(r.aquecimento_ms);
       if (r.aquecimento_erro) for (const id of ativos) por[id].erro = `aquecimento: ${r.aquecimento_erro}`;
       for (const id of ativos) {
@@ -338,7 +345,8 @@ const relatorio: Record<string, any> = {
     cpu_throttling_rate: CPU_RATE,
     execucoes: RUNS,
     p95: 'nearest-rank sobre as amostras ordenadas',
-    por_execucao: 'contexto novo do navegador por execução; uma renderização de aquecimento (diagrama de 2 nós, fora da medida); depois um mermaid.render por conjunto, em sequência',
+    por_execucao:
+      'contexto novo do navegador por execução; uma renderização de aquecimento (diagrama de 2 nós, fora da medida); depois um mermaid.render por conjunto, em sequência',
     tempo: 'performance.now() em volta de `await mermaid.render`, com CPU 4x (CDP Emulation.setCPUThrottlingRate)',
     limites_do_kit: LIMITES_ELEVADOS,
     observacao_svg_e_overlap: 'SVG e label-overlap vêm da primeira execução de cada caso (determinísticos para o mesmo texto e configuração)',
@@ -376,7 +384,8 @@ test.beforeAll(() => {
   relatorio.conjuntos = preparados.map(({ texto: _t, ...resto }) => resto);
   relatorio.referencia = {
     mermaid_vendorizado_gzip_kb: kbArq(VENDOR),
-    mermaid_vendorizado_versao: [...readFileSync(VENDOR, 'utf8').matchAll(/version:"(\d+\.\d+\.\d+)"/g)].map((m) => m[1]).find((v) => v !== '0.0.0') ?? 'desconhecida',
+    mermaid_vendorizado_versao:
+      [...readFileSync(VENDOR, 'utf8').matchAll(/version:"(\d+\.\d+\.\d+)"/g)].map((m) => m[1]).find((v) => v !== '0.0.0') ?? 'desconhecida',
   };
 });
 
@@ -417,8 +426,14 @@ test('S1: um mermaid.render por Conjunto_Expandido e modelo linear', async ({ br
         medido_p95_ms: p.p95,
         razao_medido_sobre_previsto_max: round(p.p95 / (previsao.fixo_ms + previsao.ms_por_no_max * p.nos), 2),
       })),
-      ajuste_por_nos: mqo(pontos.map((p) => p.nos), pontos.map((p) => p.p95)),
-      ajuste_por_caracteres: mqo(pontos.map((p) => p.caracteres), pontos.map((p) => p.p95)),
+      ajuste_por_nos: mqo(
+        pontos.map((p) => p.nos),
+        pontos.map((p) => p.p95),
+      ),
+      ajuste_por_caracteres: mqo(
+        pontos.map((p) => p.caracteres),
+        pontos.map((p) => p.p95),
+      ),
       ms_por_no_entre_pares: pontos.slice(1).map((p, i) => ({
         de: pontos[i].id,
         para: p.id,
@@ -469,8 +484,22 @@ test('S2: layout elk contra dagre (Mermaid ESM) e custo em kB gzip', async ({ br
   const dagre = await medirCaso(browser, 'S2 dagre no Mermaid ESM (controle do ELK)', 'esm', { ...BASE, layout: 'dagre' }, ids);
   const elk = await medirCaso(browser, 'S2 layout: elk (@mermaid-js/layout-elk)', 'esm-elk', { ...BASE, layout: 'elk' }, ids);
   // The heavy case with fewer runs: ELK is expected to be slower and the machine is loaded.
-  const pesadoDagre = await medirCaso(browser, 'S2 dagre ESM, completo com Subtarefas', 'esm', { ...BASE, layout: 'dagre' }, ['completo_subtarefas'], Math.min(RUNS, 3));
-  const pesadoElk = await medirCaso(browser, 'S2 elk, completo com Subtarefas', 'esm-elk', { ...BASE, layout: 'elk' }, ['completo_subtarefas'], Math.min(RUNS, 3));
+  const pesadoDagre = await medirCaso(
+    browser,
+    'S2 dagre ESM, completo com Subtarefas',
+    'esm',
+    { ...BASE, layout: 'dagre' },
+    ['completo_subtarefas'],
+    Math.min(RUNS, 3),
+  );
+  const pesadoElk = await medirCaso(
+    browser,
+    'S2 elk, completo com Subtarefas',
+    'esm-elk',
+    { ...BASE, layout: 'elk' },
+    ['completo_subtarefas'],
+    Math.min(RUNS, 3),
+  );
   relatorio.s2 = {
     ...(relatorio.s2 ?? {}),
     elk: {

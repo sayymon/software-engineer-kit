@@ -27,7 +27,11 @@ describe('gerarGrafo', () => {
     expect(g.demanda).toBe('d');
     expect(g.nomeDemanda).toBe('Demanda D');
     expect(g.raias).toEqual([{ id: 'r', nome: 'Raia R', cor: '#AABBCC', ordem: 0, orquestradora: true }]);
-    expect(g.nos.map((n) => [n.id, n.ordem])).toEqual([['s1', 0], ['t2', 1], ['e1', 2]]);
+    expect(g.nos.map((n) => [n.id, n.ordem])).toEqual([
+      ['s1', 0],
+      ['t2', 1],
+      ['e1', 2],
+    ]);
     expect(g.nos.find((n) => n.id === 't2')?.temPlaybook).toBe(true);
     expect(g.nos.find((n) => n.id === 'e1')).toMatchObject({ retorno: 'ok', temPlaybook: false });
     expect(g.arestas).toEqual([

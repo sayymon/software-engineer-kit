@@ -55,7 +55,12 @@ function groupKey(ctx: Ctx, p: Page): string {
 function groupedList(ctx: Ctx, pages: Page[]): string {
   const groups = groupBy(pages, (p) => groupKey(ctx, p), ctx.locale);
   if (groups.length <= 1) return cardList(ctx, pages);
-  return groups.map(([g, list]) => `<h3 id="g-${esc(g.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">${esc(ctx.t.has(`area.${g}`) ? ctx.t(`area.${g}`) : g || '-')} <span class="count">${list.length}</span></h3>${cardList(ctx, list)}`).join('');
+  return groups
+    .map(
+      ([g, list]) =>
+        `<h3 id="g-${esc(g.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}">${esc(ctx.t.has(`area.${g}`) ? ctx.t(`area.${g}`) : g || '-')} <span class="count">${list.length}</span></h3>${cardList(ctx, list)}`,
+    )
+    .join('');
 }
 
 /** Maps index (spec palco-nas-paginas, Requirement 2): every hub, grouped by the layer it maps, in `ordem`. */
@@ -81,7 +86,10 @@ function renderMapas(ctx: Ctx): string {
 export function renderLayer(ctx: Ctx, layer: SiteLayer): string {
   if (layer === 'hubs') return renderMapas(ctx);
   const secs = sectionsOf(ctx, layer);
-  const hubs = ctx.index.ofTipo('hub').filter((h) => h.entity.data.camada === layer).sort((a, b) => Number(a.entity.data.ordem ?? 0) - Number(b.entity.data.ordem ?? 0));
+  const hubs = ctx.index
+    .ofTipo('hub')
+    .filter((h) => h.entity.data.camada === layer)
+    .sort((a, b) => Number(a.entity.data.ordem ?? 0) - Number(b.entity.data.ordem ?? 0));
   const direct = secs.find((s) => s.dir === layer);
   const sectionLinks = secs.filter((s) => s.dir !== layer);
   const cards = sectionLinks
@@ -95,7 +103,12 @@ export function renderLayer(ctx: Ctx, layer: SiteLayer): string {
     buscaDaLista(ctx) +
     (sectionLinks.length ? section(ctx.t('s.sections'), `<ul class="cards">${cards}</ul>`) : '') +
     (direct ? section(ctx.t('s.all'), groupedList(ctx, direct.pages)) : '') +
-    (layer === 'fundamentals' ? section(ctx.t('layer.licenses'), `<ul class="cards"><li><a href="${esc(ctx.href(LICENSES_SLUG))}">${esc(ctx.t('licenses.title'))}</a><span class="muted">${esc(ctx.t('licenses.lede'))}</span></li></ul>`) : '') +
+    (layer === 'fundamentals'
+      ? section(
+          ctx.t('layer.licenses'),
+          `<ul class="cards"><li><a href="${esc(ctx.href(LICENSES_SLUG))}">${esc(ctx.t('licenses.title'))}</a><span class="muted">${esc(ctx.t('licenses.lede'))}</span></li></ul>`,
+        )
+      : '') +
     (hubs.length ? section(ctx.t('s.maps'), `<ul class="links">${hubs.map((h) => `<li>${anchor(ctx, h)}</li>`).join('')}</ul>`) : '')
   );
 }
@@ -128,7 +141,12 @@ export function renderLicenses(ctx: Ctx): string {
   const guide = ctx.index.byId.get('guia_de_escolha_de_licenca');
   const rows = pages
     .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
-    .map((p) => [anchor(ctx, p), esc(String(p.entity.data.spdx ?? '')), esc(String(p.entity.data.tipoLicenca ?? '')), esc(val(ctx, p.entity.data.aprovacaoOSI) || String(p.entity.data.aprovacaoOSI ?? ''))]);
+    .map((p) => [
+      anchor(ctx, p),
+      esc(String(p.entity.data.spdx ?? '')),
+      esc(String(p.entity.data.tipoLicenca ?? '')),
+      esc(val(ctx, p.entity.data.aprovacaoOSI) || String(p.entity.data.aprovacaoOSI ?? '')),
+    ]);
   return (
     `<header class="entity-head"><p class="eyebrow"><a href="${esc(ctx.href('fundamentals'))}">${esc(ctx.t('layer.fundamentals'))}</a></p><h1>${esc(ctx.t('licenses.title'))}</h1><p class="lede">${esc(ctx.t('licenses.lede'))}</p></header>` +
     licenseNotice(ctx) +
@@ -136,9 +154,7 @@ export function renderLicenses(ctx: Ctx): string {
     `<section class="block"><h2>${esc(ctx.t('licenses.thisKit'))}</h2><p>${esc(ctx.t('footer.license'))}</p></section>` +
     section(
       ctx.t('licenses.list'),
-      rows.length
-        ? table([ctx.t('col.name'), 'SPDX', ctx.t('col.licenseType'), 'OSI'], rows)
-        : `<p class="muted">${esc(ctx.t('licenses.empty'))}</p>`,
+      rows.length ? table([ctx.t('col.name'), 'SPDX', ctx.t('col.licenseType'), 'OSI'], rows) : `<p class="muted">${esc(ctx.t('licenses.empty'))}</p>`,
     )
   );
 }
@@ -162,9 +178,9 @@ function tx(ctx: Ctx, chave: string, ptBr: string, en: string): string {
  */
 function textoDeBusca(d: Record<string, unknown>): string {
   const partes: string[] = [String(d.nome ?? ''), String(d.descricao ?? '')];
-  for (const a of (Array.isArray(d.aliases) ? (d.aliases as unknown[]) : [])) partes.push(String(a));
-  for (const e of (Array.isArray(d.etapas) ? (d.etapas as Array<Record<string, unknown>>) : [])) partes.push(String(e.titulo ?? ''), String(e.descricao ?? ''));
-  for (const i of (Array.isArray(d.itens) ? (d.itens as Array<Record<string, unknown>>) : [])) partes.push(String(i.nome ?? ''), String(i.detalhe ?? ''));
+  for (const a of Array.isArray(d.aliases) ? (d.aliases as unknown[]) : []) partes.push(String(a));
+  for (const e of Array.isArray(d.etapas) ? (d.etapas as Array<Record<string, unknown>>) : []) partes.push(String(e.titulo ?? ''), String(e.descricao ?? ''));
+  for (const i of Array.isArray(d.itens) ? (d.itens as Array<Record<string, unknown>>) : []) partes.push(String(i.nome ?? ''), String(i.detalhe ?? ''));
   for (const k of ['estudo', 'oQueComprova', 'paraQuem']) if (d[k]) partes.push(String(d[k]));
   return normalizarTexto(partes.join('\n'));
 }
@@ -230,7 +246,9 @@ export function renderJourneys(ctx: Ctx): string {
         `<h3>${anchor(ctx, j)}</h3>` +
         (d.descricao ? `<p>${inline(ctx, String(d.descricao))}</p>` : '') +
         (d.perfil ? `<p class="muted">${esc(label(ctx, 'perfil'))}: ${esc(String(d.perfil))}</p>` : '') +
-        (passos ? `<details class="jornada-mais"><summary>${esc(label(ctx, 'etapas'))} <span class="count">${etapas.length}</span></summary><ol class="steps">${passos}</ol></details>` : '') +
+        (passos
+          ? `<details class="jornada-mais"><summary>${esc(label(ctx, 'etapas'))} <span class="count">${etapas.length}</span></summary><ol class="steps">${passos}</ol></details>`
+          : '') +
         relDaEntidade(ctx, d, 'certificacoes') +
         relDaEntidade(ctx, d, 'competencias') +
         `</article>`
@@ -326,7 +344,8 @@ export function renderHome(ctx: Ctx): string {
   const demandaLinks = chipsDeDemanda(ctx);
   // Chips of the scenes (spec home-cenas-e-mapas): the pointer or the focus on a chip draws its icon in particles and shows its
   // caption; the click follows the link. Without JavaScript they are plain links.
-  const svg = (d: string) => `<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
+  const svg = (d: string) =>
+    `<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
   const ICONE: Record<string, string> = {
     fluxos: 'M6 3v12 M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 9a9 9 0 0 1-9 9',
     artefatos: 'M12 3l8 4.5v9L12 21l-8-4.5v-9z M12 12l8-4.5 M12 12v9 M12 12L4 7.5',
@@ -338,12 +357,20 @@ export function renderHome(ctx: Ctx): string {
     certificacao: 'M12 14a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M8.5 13.5L7 21l5-3 5 3-1.5-7.5',
     tresD: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18',
     estante: 'M4 4h16v4H4z M4 10h16v4H4z M4 16h16v4H4z',
-    cerebro: 'M11 4.5a3 3 0 0 0-5 1.5 3 3 0 0 0-2.5 4 3.2 3.2 0 0 0 0 4.5A3 3 0 0 0 6 19a3 3 0 0 0 5 .5z M13 4.5a3 3 0 0 1 5 1.5 3 3 0 0 1 2.5 4 3.2 3.2 0 0 1 0 4.5A3 3 0 0 1 18 19a3 3 0 0 1-5 .5z M7.5 9.5c1 .2 2 1 2.3 2.2 M16.5 9.5c-1 .2-2 1-2.3 2.2 M7 15c1-.4 2.2 0 2.8 1 M17 15c-1-.4-2.2 0-2.8 1',
+    cerebro:
+      'M11 4.5a3 3 0 0 0-5 1.5 3 3 0 0 0-2.5 4 3.2 3.2 0 0 0 0 4.5A3 3 0 0 0 6 19a3 3 0 0 0 5 .5z M13 4.5a3 3 0 0 1 5 1.5 3 3 0 0 1 2.5 4 3.2 3.2 0 0 1 0 4.5A3 3 0 0 1 18 19a3 3 0 0 1-5 .5z M7.5 9.5c1 .2 2 1 2.3 2.2 M16.5 9.5c-1 .2-2 1-2.3 2.2 M7 15c1-.4 2.2 0 2.8 1 M17 15c-1-.4-2.2 0-2.8 1',
     mapa: 'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',
   };
   const COR: Record<string, string> = {
-    fluxos: '#56B4E9', artefatos: '#E69F00', catalogo: '#009E73', fundamentos: '#F0E442', aprendizado: '#CC79A7',
-    jornada: '#CC79A7', competencia: '#56B4E9', certificacao: '#E69F00', tresD: '#7aa8ff',
+    fluxos: '#56B4E9',
+    artefatos: '#E69F00',
+    catalogo: '#009E73',
+    fundamentos: '#F0E442',
+    aprendizado: '#CC79A7',
+    jornada: '#CC79A7',
+    competencia: '#56B4E9',
+    certificacao: '#E69F00',
+    tresD: '#7aa8ff',
   };
   const chip = (href: string, icone: string, cor: string, nome: string, legenda: string, extra = '') =>
     `<li><a href="${esc(href)}" data-chip data-nome="${esc(nome)}" data-legenda="${esc(legenda)}" data-cor="${cor}"${extra}>${svg(icone)}<span>${esc(nome)}</span></a></li>`;
@@ -382,7 +409,10 @@ export function renderHome(ctx: Ctx): string {
   const cena = (id: string, faixa: string, corpo: string, extra = '', atributos = '') =>
     `<section id="cena-${id}" class="cena" data-cena="${id}" style="--faixa:${faixa}" aria-labelledby="titulo-${id}"${atributos}><div class="cena-fixa"><div class="cena-texto">${corpo}</div>${extra}</div></section>`;
   const indicador = ['apresentacao', 'fluxos', 'catalogo', 'jornadas']
-    .map((id, i) => `<li><a href="#cena-${id}" data-cena-link="${id}"${i === 0 ? ' aria-current="true"' : ''}><span class="sr-only">${esc(t(`home.scene.${id}`))}</span></a></li>`)
+    .map(
+      (id, i) =>
+        `<li><a href="#cena-${id}" data-cena-link="${id}"${i === 0 ? ' aria-current="true"' : ''}><span class="sr-only">${esc(t(`home.scene.${id}`))}</span></a></li>`,
+    )
     .join('');
   return (
     `<div class="home" data-home data-base="${esc(ctx.base)}" id="topo">` +

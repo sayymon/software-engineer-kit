@@ -182,7 +182,8 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
     expandir.textContent = t(valor ? 'flow.expandir.sair' : 'flow.expandir');
     expandir.setAttribute('aria-label', t(valor ? 'flow.expandir.sair.rotulo' : 'flow.expandir.rotulo'));
     expandir.setAttribute('aria-pressed', String(valor));
-    if (valor) palco.focus(); // the stage owns the keyboard: Esc leaves the mode
+    if (valor)
+      palco.focus(); // the stage owns the keyboard: Esc leaves the mode
     else expandir.focus();
   };
   const aoExpandirClicar = (): void => definirExpandido(!emTelaExpandida);
@@ -217,8 +218,7 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
     if (!(alvo instanceof Element) || !alvo.closest('.cluster-label')) return null;
     return alvo.closest('g.cluster[data-id]')?.getAttribute('data-id') ?? null;
   };
-  const noDe = (alvo: EventTarget | null): HTMLElement | null =>
-    alvo instanceof Element ? (alvo.closest(SELETOR_NO) as HTMLElement | null) : null;
+  const noDe = (alvo: EventTarget | null): HTMLElement | null => (alvo instanceof Element ? (alvo.closest(SELETOR_NO) as HTMLElement | null) : null);
 
   // --- pointer: click up to 3 px, drag beyond it pans ---
   let gesto: { id: number; x: number; y: number; esq: number; topo: number; noId: string | null; raiaId: string | null; arrastando: boolean } | undefined;
@@ -226,7 +226,16 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
 
   const aoApertar = (ev: PointerEvent): void => {
     if (ev.button !== 0 || gesto) return;
-    gesto = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, esq: palco.scrollLeft, topo: palco.scrollTop, noId: noDe(ev.target)?.dataset.id ?? null, raiaId: rotuloDeRaiaDe(ev.target), arrastando: false };
+    gesto = {
+      id: ev.pointerId,
+      x: ev.clientX,
+      y: ev.clientY,
+      esq: palco.scrollLeft,
+      topo: palco.scrollTop,
+      noId: noDe(ev.target)?.dataset.id ?? null,
+      raiaId: rotuloDeRaiaDe(ev.target),
+      arrastando: false,
+    };
   };
   const aoMover = (ev: PointerEvent): void => {
     if (!gesto || ev.pointerId !== gesto.id) return;

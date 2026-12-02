@@ -8,7 +8,24 @@ import * as THREE from 'three';
 import { corDe } from '@lib/ecossistema/camadas';
 
 /** Catalog types worth showing: concepts, tools and roles people recognize. */
-const TIPOS = ['tecnica', 'ferramenta', 'papel', 'padrao', 'algoritmo', 'estrutura-de-dados', 'stack', 'modelo', 'rito', 'certificacao', 'guia-pratico', 'artefato', 'categoria', 'caso-de-uso', 'abordagem', 'estrategia'];
+const TIPOS = [
+  'tecnica',
+  'ferramenta',
+  'papel',
+  'padrao',
+  'algoritmo',
+  'estrutura-de-dados',
+  'stack',
+  'modelo',
+  'rito',
+  'certificacao',
+  'guia-pratico',
+  'artefato',
+  'categoria',
+  'caso-de-uso',
+  'abordagem',
+  'estrategia',
+];
 /** Share of the terms that stay on screen in scenes 2 to 4. */
 const FRACAO_NAS_OUTRAS_CENAS = 0.4;
 const MARGEM = 30;
@@ -61,7 +78,14 @@ const frac = (v: number) => v - Math.floor(v);
 export type Disposicao = 'faixas' | 'lados' | 'livre';
 
 /** `tipos`: the types drawn (the Fluxos Area draws only its structure, roles and rites). */
-export async function criarTermos(base: string, locale: string, quantidade: number, rotulos: Record<string, string>, disposicao: Disposicao = 'faixas', tipos: readonly string[] = TIPOS): Promise<Termos | null> {
+export async function criarTermos(
+  base: string,
+  locale: string,
+  quantidade: number,
+  rotulos: Record<string, string>,
+  disposicao: Disposicao = 'faixas',
+  tipos: readonly string[] = TIPOS,
+): Promise<Termos | null> {
   let itens: Item[];
   try {
     const r = await fetch(`${base}/${locale}/api/index.json`);
@@ -118,7 +142,17 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
     el.className = 'termo';
     el.tabIndex = -1;
     raiz.append(el);
-    const t: Termo = { el, banda, j, fx: frac(0.5 + j * 0.618034 + r() * 0.05), fy: frac(0.5 + j * 0.754878 + r() * 0.05), fase: r() * 40, prof: 0.55 + r() * 0.6, y: -999, item: proximo() };
+    const t: Termo = {
+      el,
+      banda,
+      j,
+      fx: frac(0.5 + j * 0.618034 + r() * 0.05),
+      fy: frac(0.5 + j * 0.754878 + r() * 0.05),
+      fase: r() * 40,
+      prof: 0.55 + r() * 0.6,
+      y: -999,
+      item: proximo(),
+    };
     preencher(t, t.item);
     return t;
   });
@@ -218,7 +252,7 @@ export async function criarTermos(base: string, locale: string, quantidade: numb
         const x = (x0 + fxGrade * (x1 - x0)) * w + Math.cos(tempo * 0.16 + t.fase) * 10 - camera.position.x * 14;
         const y = t.y + Math.sin(tempo * 0.22 + t.fase * 1.3) * 6 - camera.position.y * 10;
         const presenca = k < reduzidos ? 1 : opacidadeCena0;
-        const op = cabe ? presenca * (0.42 + 0.4 * (t.prof - 0.55) / 0.6) : 0;
+        const op = cabe ? presenca * (0.42 + (0.4 * (t.prof - 0.55)) / 0.6) : 0;
         t.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${t.prof.toFixed(3)})`;
         t.el.style.setProperty('--o', op.toFixed(3));
         t.el.style.pointerEvents = op < 0.05 ? 'none' : 'auto';

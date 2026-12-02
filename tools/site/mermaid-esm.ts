@@ -29,7 +29,12 @@ export function copiarMermaidEsm(root: string, outDir: string): CopiaMermaidEsm 
   const destino = join(outDir, MERMAID_ESM_DIR);
   rmSync(destino, { recursive: true, force: true });
   mkdirSync(join(destino, CHUNKS), { recursive: true });
-  const arquivos = [MERMAID_ESM_ENTRY, ...readdirSync(join(dist, CHUNKS)).filter((f) => f.endsWith('.mjs')).map((f) => `${CHUNKS}/${f}`)];
+  const arquivos = [
+    MERMAID_ESM_ENTRY,
+    ...readdirSync(join(dist, CHUNKS))
+      .filter((f) => f.endsWith('.mjs'))
+      .map((f) => `${CHUNKS}/${f}`),
+  ];
   let bytes = 0;
   for (const rel of arquivos) {
     copyFileSync(join(dist, rel), join(destino, rel));

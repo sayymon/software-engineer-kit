@@ -82,10 +82,18 @@ export function montarEngine(catalogo: CatalogoApi, facetas: FacetasApi): Engine
     };
   });
   const contexto: ContextoDeFiltro = {
-    facetas: facetas.facetas.map((f): DefinicaoDeFaceta => ({ campo: f.campo, tipoValor: f.tipoValor, aplicavelA: f.aplicavelA, rotuloChaveI18n: f.rotuloChaveI18n, valoresDeclarados: [] })),
+    facetas: facetas.facetas.map(
+      (f): DefinicaoDeFaceta => ({
+        campo: f.campo,
+        tipoValor: f.tipoValor,
+        aplicavelA: f.aplicavelA,
+        rotuloChaveI18n: f.rotuloChaveI18n,
+        valoresDeclarados: [],
+      }),
+    ),
     indice,
     ids: catalogo.items.map((i) => i.id),
-      textos: montarTextos(entidades, ['nome', 'descricao', 'exemplo', 'termosExtras']),
+    textos: montarTextos(entidades, ['nome', 'descricao', 'exemplo', 'termosExtras']),
     campoDeTipo: facetas.campoDeTipo,
   };
   return {

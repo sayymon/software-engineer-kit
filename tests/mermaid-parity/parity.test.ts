@@ -8,17 +8,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import {
-  GeracaoError,
-  gerarDiagrama,
-  gerarTodos,
-  guiaParaDoc,
-  nomeArquivo,
-  sanitizarId,
-  visoesDaDemanda,
-  visoesDoGuia,
-  type Item,
-} from '@lib/flow-mermaid';
+import { GeracaoError, gerarDiagrama, gerarTodos, guiaParaDoc, nomeArquivo, sanitizarId, visoesDaDemanda, visoesDoGuia, type Item } from '@lib/flow-mermaid';
 
 const FIX = join(__dirname, '../fixtures/mermaid');
 const read = (rel: string) => readFileSync(join(FIX, rel), 'utf8');

@@ -16,7 +16,21 @@ const rawCount = (list: string) =>
 describe('guide flows', () => {
   it('has the common library plus the 12 demands, in the declared order', () => {
     const d = doc();
-    expect(d.demandas.map((x: Doc) => x.id)).toEqual(['comum', 'feature', 'bug', 'incidente', 'chore', 'seguranca', 'spike', 'divida_tecnica', 'infraestrutura', 'teste_qa', 'documentacao', 'migracao', 'descontinuacao']);
+    expect(d.demandas.map((x: Doc) => x.id)).toEqual([
+      'comum',
+      'feature',
+      'bug',
+      'incidente',
+      'chore',
+      'seguranca',
+      'spike',
+      'divida_tecnica',
+      'infraestrutura',
+      'teste_qa',
+      'documentacao',
+      'migracao',
+      'descontinuacao',
+    ]);
   });
   it('validates against the vendored JSON Schema and the cross-reference rules', () => {
     const d = doc();

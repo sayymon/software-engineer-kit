@@ -8,9 +8,7 @@ import { renderEntity } from '../../render/entity';
 import { renderLayer, renderLicenses, renderJourneys, renderSection } from '../../render/layers';
 import { renderArea, renderFluxos } from '../../render/areas';
 export function getStaticPaths() {
-  return buildLocales().flatMap((locale) =>
-    siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })),
-  );
+  return buildLocales().flatMap((locale) => siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })));
 }
 const locale = Astro.params.locale as 'pt-BR' | 'en';
 const { route } = Astro.props;

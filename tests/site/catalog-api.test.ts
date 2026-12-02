@@ -26,7 +26,13 @@ const facetas = facetsJson(ctx);
 const indexo = indexJson(ctx);
 
 // Engine context rebuilt from the published files only.
-const defs: DefinicaoDeFaceta[] = facetas.facetas.map((f) => ({ campo: f.campo, tipoValor: f.tipoValor, aplicavelA: f.aplicavelA, rotuloChaveI18n: f.rotuloChaveI18n, valoresDeclarados: [] }));
+const defs: DefinicaoDeFaceta[] = facetas.facetas.map((f) => ({
+  campo: f.campo,
+  tipoValor: f.tipoValor,
+  aplicavelA: f.aplicavelA,
+  rotuloChaveI18n: f.rotuloChaveI18n,
+  valoresDeclarados: [],
+}));
 const indice: IndiceDeFacetas = { valores: new Map(), universo: new Map(), descartadas: new Map() };
 for (const f of facetas.facetas) indice.valores.set(f.campo, new Map(f.valores.map((v) => [v.valor, new Set<string>()])));
 for (const item of catalogo.items) for (const [campo, vs] of Object.entries(item.facetas)) for (const v of vs) indice.valores.get(campo)!.get(v)!.add(item.id);
@@ -34,19 +40,29 @@ const ctxFiltro: ContextoDeFiltro = {
   facetas: defs,
   indice,
   ids: catalogo.items.map((i) => i.id),
-  textos: montarTextos(catalogo.items.map((i) => ({ id: i.id, tipo: i.tipo, data: { nome: i.nome, descricao: i.descricao } })), ['nome', 'descricao']),
+  textos: montarTextos(
+    catalogo.items.map((i) => ({ id: i.id, tipo: i.tipo, data: { nome: i.nome, descricao: i.descricao } })),
+    ['nome', 'descricao'],
+  ),
 };
 
 const noCatalogo = new Set(catalogo.items.map((i) => i.id));
 const direto = (pred: (i: (typeof indexo.items)[number]) => boolean) => indexo.items.filter((i) => noCatalogo.has(i.id) && pred(i)).map((i) => i.id);
-const categoriasDe = (id: string): string[] => ((index.byId.get(id)!.entity.data.categorias as unknown[] | undefined) ?? []).map(normalizarValor).filter((x): x is string => !!x);
+const categoriasDe = (id: string): string[] =>
+  ((index.byId.get(id)!.entity.data.categorias as unknown[] | undefined) ?? []).map(normalizarValor).filter((x): x is string => !!x);
 
 describe('api/catalog.json and api/facets.json', () => {
   it('lists the Entities of the Catalogo Area with the fields the list needs', () => {
     const esperado = index.pages.filter((p) => AREA_DE_CAMADA[p.layer] === 'catalog').map((p) => p.id);
     expect(catalogo.items.map((i) => i.id)).toEqual(esperado);
     expect(catalogo.count).toBe(esperado.length);
-    for (const i of catalogo.items) expect(i).toMatchObject({ tipo: expect.any(String), nome: expect.any(String), url: expect.stringMatching(/^\/pt-BR\/.+\/$/), facetas: expect.any(Object) });
+    for (const i of catalogo.items)
+      expect(i).toMatchObject({
+        tipo: expect.any(String),
+        nome: expect.any(String),
+        url: expect.stringMatching(/^\/pt-BR\/.+\/$/),
+        facetas: expect.any(Object),
+      });
     expect(facetas.total).toBe(catalogo.count);
     const preco = facetas.facetas.find((f) => f.campo === 'faixaPreco');
     expect(preco?.rotuloChaveI18n).toBe('facet.faixaPreco');
@@ -87,7 +103,9 @@ describe('api/catalog.json and api/facets.json', () => {
   it('filters like a direct filter: categoria (read from the Entities) and tipo together', () => {
     const categoria = facetas.facetas.find((f) => f.campo === 'categorias')!.valores[0].valor;
     expect(filtrar(ctxFiltro, { facetas: { categorias: [categoria] } }).ids).toEqual(direto((i) => categoriasDe(i.id).includes(categoria)));
-    expect(filtrar(ctxFiltro, { facetas: { categorias: [categoria], tipo: ['ferramenta'] } }).ids).toEqual(direto((i) => i.tipo === 'ferramenta' && categoriasDe(i.id).includes(categoria)));
+    expect(filtrar(ctxFiltro, { facetas: { categorias: [categoria], tipo: ['ferramenta'] } }).ids).toEqual(
+      direto((i) => i.tipo === 'ferramenta' && categoriasDe(i.id).includes(categoria)),
+    );
   });
 
   it('filters like a direct filter: busca, alone and with tipo', () => {
@@ -109,12 +127,18 @@ describe('skills in the catalog', () => {
 
 describe('one tool, one source', () => {
   it('no table row repeats a tool note, by id or by name', () => {
-    const norm = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const norm = (s: string): string =>
+      s
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
     const notas = entities.filter((e) => e.tipo === 'ferramenta');
     const ids = new Set(notas.map((e) => e.id));
     const nomes = new Set(notas.map((e) => norm(String(e.data.nome))));
     const dir = join(root, 'content/data/tabela');
-    const linhas = readdirSync(dir).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Array<{ id: string; nome: string }>);
+    const linhas = readdirSync(dir)
+      .filter((f) => f.endsWith('.json'))
+      .flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Array<{ id: string; nome: string }>);
     expect(linhas.filter((r) => ids.has(r.id) || ids.has(r.id.replace(/-/g, '_')) || nomes.has(norm(r.nome))).map((r) => r.id)).toEqual([]);
   });
 });

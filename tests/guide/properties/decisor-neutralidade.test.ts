@@ -17,7 +17,10 @@ const objetivo = fc.constantFrom(...Object.keys(config.pesos));
 const escalar = fc.oneof(fc.constant(null), fc.boolean(), fc.integer(), fc.double({ noNaN: true }), fc.string());
 const contexto = fc.record(
   {
-    custos: fc.oneof(fc.constant(null), fc.dictionary(fc.constantFrom(...config.opcoes), fc.oneof(fc.constant(null), fc.dictionary(fc.constantFrom('curto', 'medio', 'longo'), escalar)))),
+    custos: fc.oneof(
+      fc.constant(null),
+      fc.dictionary(fc.constantFrom(...config.opcoes), fc.oneof(fc.constant(null), fc.dictionary(fc.constantFrom('curto', 'medio', 'longo'), escalar))),
+    ),
     custo_de_nao_fazer: escalar,
     roi: escalar,
     orcamento: escalar,

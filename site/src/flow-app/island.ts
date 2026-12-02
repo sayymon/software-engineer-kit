@@ -267,7 +267,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       const topo = palco.scrollTop;
       const mesmaView = palco.dataset.view === view;
       // A redraw replaces the svg and drops the focus (Requirement 6.10: closing the modal returns it to a Nó, and Back redraws right after).
-      const focoAntes = doc.activeElement instanceof Element && palco.contains(doc.activeElement) ? doc.activeElement.closest<HTMLElement>('[data-id]')?.dataset.id : undefined;
+      const focoAntes =
+        doc.activeElement instanceof Element && palco.contains(doc.activeElement) ? doc.activeElement.closest<HTMLElement>('[data-id]')?.dataset.id : undefined;
       marcarAba(raiz, view);
       void mostrarVista(raiz, view, raiz.dataset.flowBase ?? '');
       barra.atualizar(estado.exp.raias, !view.startsWith('raia:'), view === VIEW_COMPLETO ? estado.semRaias !== true : undefined);
@@ -388,7 +389,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       }
       voltar.atualizar(historico.podeVoltar);
       void desenhar(proximo).then(() => {
-        if (vivo && (doc.activeElement === doc.body || !doc.activeElement?.isConnected)) abas.querySelector<HTMLElement>('[role="tab"][aria-selected="true"]')?.focus();
+        if (vivo && (doc.activeElement === doc.body || !doc.activeElement?.isConnected))
+          abas.querySelector<HTMLElement>('[role="tab"][aria-selected="true"]')?.focus();
       });
     };
 
@@ -417,7 +419,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       } else raias.add(id);
       mudarExpansao({ view: VIEW_GERAL, raias }, focar);
     };
-    const aoExpandirRaia = (ev: Event): void => alternarRaia((ev as CustomEvent<{ raia: string }>).detail.raia, true, (ev as CustomEvent<{ raia: string }>).detail.raia);
+    const aoExpandirRaia = (ev: Event): void =>
+      alternarRaia((ev as CustomEvent<{ raia: string }>).detail.raia, true, (ev as CustomEvent<{ raia: string }>).detail.raia);
     const aoAbrirRaia = (ev: Event): void => ativarView(`raia:${(ev as CustomEvent<{ raia: string }>).detail.raia}`);
 
     const aoClicar = (ev: Event): void => {
@@ -430,7 +433,15 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       const i = lista.indexOf(ev.target as HTMLElement);
       if (i < 0) return;
       const destino =
-        ev.key === 'ArrowRight' ? (i + 1) % lista.length : ev.key === 'ArrowLeft' ? (i - 1 + lista.length) % lista.length : ev.key === 'Home' ? 0 : ev.key === 'End' ? lista.length - 1 : -1;
+        ev.key === 'ArrowRight'
+          ? (i + 1) % lista.length
+          : ev.key === 'ArrowLeft'
+            ? (i - 1 + lista.length) % lista.length
+            : ev.key === 'Home'
+              ? 0
+              : ev.key === 'End'
+                ? lista.length - 1
+                : -1;
       if (destino < 0) return;
       ev.preventDefault();
       for (const a of lista) a.tabIndex = a === lista[destino] ? 0 : -1;

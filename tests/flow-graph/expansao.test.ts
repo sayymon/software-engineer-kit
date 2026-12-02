@@ -100,8 +100,7 @@ describe('projetar', () => {
 
   it('conserves edges and nodes', () => {
     const v = projetar(grafo, conj(['b']));
-    const total =
-      v.arestas.reduce((s, e) => s + e.quantidade, 0) + v.clusters.reduce((s, c) => s + c.arestasInternas, 0);
+    const total = v.arestas.reduce((s, e) => s + e.quantidade, 0) + v.clusters.reduce((s, c) => s + c.arestasInternas, 0);
     expect(total).toBe(grafo.arestas.length);
     expect(v.nos.length + v.clusters.reduce((s, c) => s + c.totais.nos, 0)).toBe(grafo.nos.length);
   });

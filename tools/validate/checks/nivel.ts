@@ -7,8 +7,17 @@ import { parseWikilinks } from '@lib/wikilinks';
 import { fail, ok, type Check } from '../types';
 
 export const TIPOS_ABSTRATOS: ReadonlySet<string> = new Set([
-  'padrao', 'abordagem', 'estrategia', 'algoritmo', 'estrutura-de-dados', 'tecnica', 'requisito', 'categoria',
-  'caso-de-uso', 'artefato', 'tipo-de-artefato',
+  'padrao',
+  'abordagem',
+  'estrategia',
+  'algoritmo',
+  'estrutura-de-dados',
+  'tecnica',
+  'requisito',
+  'categoria',
+  'caso-de-uso',
+  'artefato',
+  'tipo-de-artefato',
 ]);
 const TIPOS_CONCRETOS: ReadonlySet<string> = new Set(['ferramenta', 'modelo', 'skill', 'empresa', 'stack']);
 /** Guides may name categories and companies, but not tools or model versions. */
@@ -33,10 +42,7 @@ export function violacoesDeNivel(entidades: LoadedEntity[]): Violacao[] {
     if (guia ? GUIAS_ISENTOS.has(e.id) : !TIPOS_ABSTRATOS.has(e.tipo)) continue;
     const vetados = guia ? VETADOS_EM_GUIA : TIPOS_CONCRETOS;
     const { fontes: _fontes, ...campos } = e.data;
-    const partes: Array<[Violacao['onde'], string]> = [
-      ...textos(campos).map((t): ['campo', string] => ['campo', t]),
-      ['corpo', e.body ?? ''],
-    ];
+    const partes: Array<[Violacao['onde'], string]> = [...textos(campos).map((t): ['campo', string] => ['campo', t]), ['corpo', e.body ?? '']];
     const vistos = new Set<string>();
     for (const [onde, texto] of partes) {
       const alvos = parseWikilinks(texto)

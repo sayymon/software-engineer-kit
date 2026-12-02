@@ -2,7 +2,14 @@
 // SPDX-License-Identifier: MIT
 import { AREAS, AREA_ENTRADA, type Area } from '../render/routes';
 import type { T } from '../i18n';
-interface Props { locale: 'pt-BR' | 'en'; base: string; slug: string; area?: Area; t: T; palco?: 'catalogo' | 'nota' | 'lista' | 'jornadas' | 'fluxos' | 'demanda' }
+interface Props {
+  locale: 'pt-BR' | 'en';
+  base: string;
+  slug: string;
+  area?: Area;
+  t: T;
+  palco?: 'catalogo' | 'nota' | 'lista' | 'jornadas' | 'fluxos' | 'demanda';
+}
 const { locale, base, slug, area: current, t, palco } = Astro.props;
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const home = `${base}/${locale}/`;

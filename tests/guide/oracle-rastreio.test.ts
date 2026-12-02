@@ -21,7 +21,11 @@ const expected = readExpected<Record<string, RastreioExpected>>('rastreio.json')
 
 describe('rastreio against the stored oracle output', () => {
   it('stores every case', () => {
-    expect(Object.keys(expected).sort()).toEqual(rastreioDocs().map(([name]) => name).sort());
+    expect(Object.keys(expected).sort()).toEqual(
+      rastreioDocs()
+        .map(([name]) => name)
+        .sort(),
+    );
   });
   it.each(rastreioDocs())('%s', (name, doc) => {
     const py = expected[name];

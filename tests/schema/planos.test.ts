@@ -45,7 +45,10 @@ describe('plano de preço', () => {
     const planos = planosPorProduto(raiz);
     expect([...planos.keys()].sort()).toEqual(['claude-api', 'openrouter']);
     const donos = precosDoModelo(planos, 'm1').map((d) => [d.produto, d.planos[0]!.valorUSD]);
-    expect(donos).toEqual([['claude-api', 3], ['openrouter', 3.3]]);
+    expect(donos).toEqual([
+      ['claude-api', 3],
+      ['openrouter', 3.3],
+    ]);
     expect(precosDoModelo(planos, 'outro')).toEqual([]);
     expect(planosPorProduto(join(raiz, 'vazio')).size).toBe(0);
   });

@@ -61,7 +61,10 @@ export interface ResultadoDoFiltro {
 
 /** Minúsculas e sem acentos. */
 export function normalizarTexto(s: string): string {
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
 }
 
 /** Monta o texto pesquisável de cada Entidade: id e os `campos` de texto presentes em `data`. */

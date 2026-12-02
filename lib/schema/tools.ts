@@ -1,16 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import {
-  BASE_TRANSLATABLE,
-  baseShape,
-  httpsUrl,
-  isoDate,
-  numberOrUnverified,
-  text,
-  wikilink,
-  wikilinkOrRow,
-  wikilinks,
-} from './common';
+import { BASE_TRANSLATABLE, baseShape, httpsUrl, isoDate, numberOrUnverified, text, wikilink, wikilinkOrRow, wikilinks } from './common';
 import { Destaques } from './destaques';
 
 const vocab = z.array(z.string());
@@ -131,14 +121,7 @@ const resultado = z.strictObject({
   modelo: wikilink,
   valor: numberOrUnverified,
   unidade: z.string().optional(),
-  origem: z.enum([
-    'autodeclarado-fornecedor',
-    'tabela-oficial-benchmark',
-    'leaderboard-oficial',
-    'artigo',
-    'terceiro-independente',
-    'não verificado',
-  ]),
+  origem: z.enum(['autodeclarado-fornecedor', 'tabela-oficial-benchmark', 'leaderboard-oficial', 'artigo', 'terceiro-independente', 'não verificado']),
   fonte: z.string(),
   data: z.string(),
   nota: z.string().optional(),
@@ -162,15 +145,7 @@ export const Benchmark = z.strictObject({
   modelosAvaliados: wikilinks.optional(),
   resultados: z.array(resultado).optional(),
 });
-export const BENCHMARK_TRANSLATABLE = [
-  ...BASE_TRANSLATABLE,
-  'avalia',
-  'metodo',
-  'metrica',
-  'escala',
-  'limitacoes',
-  'contaminacao',
-] as const;
+export const BENCHMARK_TRANSLATABLE = [...BASE_TRANSLATABLE, 'avalia', 'metodo', 'metrica', 'escala', 'limitacoes', 'contaminacao'] as const;
 
 export const Funcionalidade = z.strictObject({
   ...baseShape,

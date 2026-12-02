@@ -42,7 +42,8 @@ const grafo = {
   ],
 } as unknown as ModeloDeGrafo;
 
-const t = (chave: string, vars: Record<string, string | number> = {}) => (vars.nome !== undefined ? `${chave}:${vars.nome}:${vars.nos}:${vars.tarefas}:${vars.gateways}:${vars.subtarefas}` : chave);
+const t = (chave: string, vars: Record<string, string | number> = {}) =>
+  vars.nome !== undefined ? `${chave}:${vars.nome}:${vars.nos}:${vars.tarefas}:${vars.gateways}:${vars.subtarefas}` : chave;
 
 const vazio = () => ({ raias: new Set<string>(), subtarefas: new Set<string>(), todasSubtarefas: false });
 const estado = (e: Partial<EstadoDiagrama> = {}): EstadoDiagrama => ({ view: 'geral', expandidas: vazio(), subtarefas: false, ...e });
@@ -65,7 +66,9 @@ describe('htmlDoTexto', () => {
     const doc = document.implementation.createHTMLDocument();
     doc.body.appendChild(htmlDoTexto(doc, grafo, estado(), t));
     expect(doc.querySelectorAll('.flow-texto__raia--colapsada')).toHaveLength(2);
-    expect(doc.querySelector('[data-flow-texto-expandir="r1"]')?.getAttribute('aria-label')).toBe('flow.raias.expandir.rotulo:Raia Um:undefined:undefined:undefined:undefined');
+    expect(doc.querySelector('[data-flow-texto-expandir="r1"]')?.getAttribute('aria-label')).toBe(
+      'flow.raias.expandir.rotulo:Raia Um:undefined:undefined:undefined:undefined',
+    );
     expect(nosDe(doc)).toEqual([]);
   });
 

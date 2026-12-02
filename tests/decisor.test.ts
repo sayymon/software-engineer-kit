@@ -30,8 +30,8 @@ describe('decisor (bloco do guia)', () => {
   });
   it('escapes backslashes and quotes in a non-numeric note like Python repr', () => {
     const notas = flat(3);
-    (notas.construir as Record<string, unknown>).risco = 'a\\b\'c\nd';
-    expect(() => decidir(config, 'reduzir_custo', notas as Notas)).toThrow("não é um número: \"a\\\\b'c\\nd\"");
+    (notas.construir as Record<string, unknown>).risco = "a\\b'c\nd";
+    expect(() => decidir(config, 'reduzir_custo', notas as Notas)).toThrow('não é um número: "a\\\\b\'c\\nd"');
   });
   it('rejects unknown goals and options, missing or out of scale notes with DecisorError', () => {
     expect(() => decidir(config, 'inexistente', flat(3))).toThrow(DecisorError);

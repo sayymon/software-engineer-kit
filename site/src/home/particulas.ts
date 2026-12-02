@@ -85,7 +85,15 @@ export function criarParticulas(n: number, pixelRatio: number): Particulas {
     transparent: true,
     depthWrite: false,
     blending: THREE.AdditiveBlending,
-    uniforms: { uGain: { value: 1 }, uSeg: { value: 0 }, uMix: { value: 0 }, uTime: { value: 0 }, uPx: { value: pixelRatio }, uPointer: { value: new THREE.Vector2(9, 9) }, uPointerForce: { value: 0 } },
+    uniforms: {
+      uGain: { value: 1 },
+      uSeg: { value: 0 },
+      uMix: { value: 0 },
+      uTime: { value: 0 },
+      uPx: { value: pixelRatio },
+      uPointer: { value: new THREE.Vector2(9, 9) },
+      uPointerForce: { value: 0 },
+    },
   });
   const pontos = new THREE.Points(geo, mat);
   pontos.frustumCulled = false;

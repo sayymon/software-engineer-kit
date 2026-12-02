@@ -21,11 +21,17 @@ describe('progresso da cena', () => {
   });
   it('não diminui quando a rolagem aumenta (monotonia)', () => {
     fc.assert(
-      fc.property(fc.integer({ min: 100, max: 8000 }), fc.integer({ min: 200, max: 3000 }), fc.integer({ min: 0, max: 9000 }), fc.integer({ min: 0, max: 500 }), (altura, janela, rolagem, passo) => {
-        const a = progressoDaCena(-rolagem, altura, janela);
-        const b = progressoDaCena(-(rolagem + passo), altura, janela);
-        expect(b).toBeGreaterThanOrEqual(a);
-      }),
+      fc.property(
+        fc.integer({ min: 100, max: 8000 }),
+        fc.integer({ min: 200, max: 3000 }),
+        fc.integer({ min: 0, max: 9000 }),
+        fc.integer({ min: 0, max: 500 }),
+        (altura, janela, rolagem, passo) => {
+          const a = progressoDaCena(-rolagem, altura, janela);
+          const b = progressoDaCena(-(rolagem + passo), altura, janela);
+          expect(b).toBeGreaterThanOrEqual(a);
+        },
+      ),
     );
   });
   it('é independente do tamanho da janela para a mesma fração do percurso', () => {
@@ -71,10 +77,12 @@ describe('morph', () => {
     expect(janelaDeMorph([1, 1, 1, 0.5], 3)).toEqual({ de: 3, para: 3, mistura: 0 });
   });
   it('a mistura nunca diminui com o progresso', () => {
-    fc.assert(fc.property(fc.double({ min: 0, max: 1, noNaN: true }), fc.double({ min: 0, max: 1, noNaN: true }), (a, b) => {
-      const [x, y] = a <= b ? [a, b] : [b, a];
-      expect(janelaDeMorph([y, 0, 0, 0], 0).mistura).toBeGreaterThanOrEqual(janelaDeMorph([x, 0, 0, 0], 0).mistura);
-    }));
+    fc.assert(
+      fc.property(fc.double({ min: 0, max: 1, noNaN: true }), fc.double({ min: 0, max: 1, noNaN: true }), (a, b) => {
+        const [x, y] = a <= b ? [a, b] : [b, a];
+        expect(janelaDeMorph([y, 0, 0, 0], 0).mistura).toBeGreaterThanOrEqual(janelaDeMorph([x, 0, 0, 0], 0).mistura);
+      }),
+    );
     expect(suavizar(0, 1, -1)).toBe(0);
     expect(suavizar(0, 1, 2)).toBe(1);
   });

@@ -74,7 +74,10 @@ const finito = (l: { posicoes: Float32Array; cores: Float32Array }) => {
 
 describe('layouts das cenas', () => {
   const fluxo: FluxoDados = {
-    raias: [{ id: 'a', cor: '#56B4E9' }, { id: 'b', cor: '#E69F00' }],
+    raias: [
+      { id: 'a', cor: '#56B4E9' },
+      { id: 'b', cor: '#E69F00' },
+    ],
     nos: [
       { id: 'n1', raia: 'a', tipo: 'inicio', proximo: ['n2'] },
       { id: 'n2', raia: 'a', tipo: 'tarefa', proximo: ['n3', 'n4'] },
@@ -87,9 +90,17 @@ describe('layouts das cenas', () => {
     expect(c.get('n1')).toBe(0);
     expect(c.get('n2')).toBe(1);
     expect(c.get('n4')!).toBeGreaterThan(c.get('n3')!);
-    const comChamada = camadasDoFluxo([{ id: 'c', raia: 'a', tipo: 'chamada', proximo: ['f'], chama: 'b' }, { id: 'i', raia: 'b', tipo: 'inicio', proximo: ['t'] }, { id: 't', raia: 'b', tipo: 'tarefa', proximo: [] }, { id: 'f', raia: 'a', tipo: 'fim', proximo: [] }]);
+    const comChamada = camadasDoFluxo([
+      { id: 'c', raia: 'a', tipo: 'chamada', proximo: ['f'], chama: 'b' },
+      { id: 'i', raia: 'b', tipo: 'inicio', proximo: ['t'] },
+      { id: 't', raia: 'b', tipo: 'tarefa', proximo: [] },
+      { id: 'f', raia: 'a', tipo: 'fim', proximo: [] },
+    ]);
     expect(comChamada.get('i')!).toBeGreaterThan(comChamada.get('c')!);
-    const ciclo = camadasDoFluxo([{ id: 'x', raia: 'a', tipo: 'tarefa', proximo: ['y'] }, { id: 'y', raia: 'a', tipo: 'tarefa', proximo: ['x'] }]);
+    const ciclo = camadasDoFluxo([
+      { id: 'x', raia: 'a', tipo: 'tarefa', proximo: ['y'] },
+      { id: 'y', raia: 'a', tipo: 'tarefa', proximo: ['x'] },
+    ]);
     for (const v of ciclo.values()) expect(Number.isFinite(v)).toBe(true);
     expect(Math.max(...ciclo.values())).toBeLessThanOrEqual(1);
   });
@@ -109,7 +120,10 @@ describe('layouts das cenas', () => {
     expect(grandes).toBeGreaterThanOrEqual(299);
   });
   it('as jornadas colocam cada certificação em uma das áreas e níveis', () => {
-    const certs = Array.from({ length: 45 }, (_, i) => ({ area: (['tecnica', 'soft-skill', 'ia'] as const)[i % 3], nivel: (['fundamental', 'associado', 'profissional', 'especialista'] as const)[i % 4] }));
+    const certs = Array.from({ length: 45 }, (_, i) => ({
+      area: (['tecnica', 'soft-skill', 'ia'] as const)[i % 3],
+      nivel: (['fundamental', 'associado', 'profissional', 'especialista'] as const)[i % 4],
+    }));
     for (const n of [900, 1600, 2400]) {
       const l = layoutJornadas({ jornadas: 6, competencias: 4, certificacoes: certs }, area, n, 2);
       finito(l);

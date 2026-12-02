@@ -5,7 +5,9 @@ import { expect, test, type Page } from '@playwright/test';
 function errosDe(page: Page): string[] {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
-  page.on('console', (m) => { if (m.type() === 'error' && !/404/.test(m.text())) erros.push(m.text()); });
+  page.on('console', (m) => {
+    if (m.type() === 'error' && !/404/.test(m.text())) erros.push(m.text());
+  });
   return erros;
 }
 const semRolagemX = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);

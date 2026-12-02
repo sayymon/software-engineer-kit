@@ -26,7 +26,10 @@ export const links: Check = {
       for (const f of readdirSync(rowDir).filter((x) => x.endsWith('.json'))) {
         for (const r of JSON.parse(readFileSync(join(rowDir, f), 'utf8')) as Array<{ id: string; casosDeUso?: string[]; padroes?: string[] }>) {
           rows.add(r.id);
-          for (const [campo, tipo] of [['casosDeUso', 'caso-de-uso'], ['padroes', 'padrao']] as const) {
+          for (const [campo, tipo] of [
+            ['casosDeUso', 'caso-de-uso'],
+            ['padroes', 'padrao'],
+          ] as const) {
             for (const alvo of r[campo] ?? []) {
               if (tipoDe.get(alvo) !== tipo) problems.push(`content/data/tabela/${f} row ${r.id}: ${campo} "${alvo}" is not a ${tipo} note`);
             }

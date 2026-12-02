@@ -476,7 +476,10 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
         secaoDoModal(t('catalog.usecases'), item?.detalhe?.casosDeUso),
         secaoDoModal(t('catalog.features'), item?.detalhe?.funcionalidades),
         secaoDoModal(t('catalog.alternatives'), item?.detalhe?.alternativas),
-        secaoDoModal(t('catalog.shortcuts.label'), (item?.atalhos ?? opcao?.atalhos)?.filter((x) => x.tipo !== 'empresa')),
+        secaoDoModal(
+          t('catalog.shortcuts.label'),
+          (item?.atalhos ?? opcao?.atalhos)?.filter((x) => x.tipo !== 'empresa'),
+        ),
       ])
         if (s) partes.push(s);
       const facetas = opcao?.facetas ?? item?.facetas;
@@ -710,7 +713,9 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
     /** Category view: the list goes inside "Demais ferramentas" and the use cases of its items get a fold of their own. */
     function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
       // What already appears in a tier is not repeated under "Demais".
-      const nasFaixas = new Set(categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : []);
+      const nasFaixas = new Set(
+        categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : [],
+      );
       const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
       const tipoDe = (id: string): string => engine.itens.get(id)?.tipo ?? '';
       const ferramentas = ids.filter((id) => tipoDe(id) === 'ferramenta');
@@ -726,8 +731,16 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
         alvo.titulo.textContent = `${t(chave)} (${lista_.length})`;
         alvo.ul.replaceChildren(...(categoria ? lista_ : []).map((id) => itemLi(engine.itens.get(id)!)));
       };
-      preencher(guias, 'catalog.guides', ids.filter((id) => tipoDe(id) === 'guia-pratico'));
-      preencher(outros, 'catalog.otherContent', ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))));
+      preencher(
+        guias,
+        'catalog.guides',
+        ids.filter((id) => tipoDe(id) === 'guia-pratico'),
+      );
+      preencher(
+        outros,
+        'catalog.otherContent',
+        ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))),
+      );
       const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
       if (categoria)
         for (const id of todos) {
@@ -837,7 +850,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
     };
     buscaEl.addEventListener('input', aoBuscar);
 
-      const aoLimpar = (): void => {
+    const aoLimpar = (): void => {
       if (!vivo) return;
       buscaEl.value = '';
       aplicados.length = 0;

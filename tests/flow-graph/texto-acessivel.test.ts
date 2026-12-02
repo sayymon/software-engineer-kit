@@ -52,7 +52,8 @@ describe('textoAcessivelHtml (feature)', () => {
   it('renders one heading and ordered list per lane, and every node label', () => {
     expect(html.match(/<h3>/g)?.length).toBe(g.raias.length);
     expect(html.match(/<ol>/g)?.length).toBe(g.raias.length);
-    for (const n of g.nos) expect(html).toContain(`<strong>${n.rotulo.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</strong>`);
+    for (const n of g.nos)
+      expect(html).toContain(`<strong>${n.rotulo.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</strong>`);
   });
 
   it('escapes content', () => {

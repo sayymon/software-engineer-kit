@@ -29,7 +29,6 @@ export const realDoc = (): D => {
   return JSON.parse(JSON.stringify(cached));
 };
 
-
 /** TypeScript validator output in the oracle row shape, in emission order. */
 export const tsRows = (doc: D, flags: Flags = {}): IssueRow[] =>
   validateGuide(doc, schema, { ...flags }).map((i) => ({ code: i.code, nivel: i.nivel, path: i.path, item_id: i.itemId ?? null, message: i.message }));

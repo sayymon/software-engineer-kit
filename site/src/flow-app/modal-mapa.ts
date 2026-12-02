@@ -35,14 +35,26 @@ const naoMapeado = (doc: Document, ctx: ContextoDoModal): HTMLElement => el(doc,
 function categoria(doc: Document, ctx: ContextoDoModal, c: CategoriaApi): HTMLElement {
   const linha = el(doc, 'span', 'flow-mapa__categoria');
   linha.append(link(doc, c));
-  if (c.ferramentas?.length) linha.append(': ', separados(doc, c.ferramentas.map((f) => link(doc, f))));
+  if (c.ferramentas?.length)
+    linha.append(
+      ': ',
+      separados(
+        doc,
+        c.ferramentas.map((f) => link(doc, f)),
+      ),
+    );
   if (c.catalogo?.url) linha.append(' (', link(doc, { ...c.catalogo, nome: ctx.t('flow.mapa.ver_catalogo') }, 'flow-mapa__catalogo'), ')');
   return linha;
 }
 
 /** Tool categories the map shows: the ones of the question rows and of the Subtarefa cards. */
 export function categoriasNoMapa(f: FluxoJson, pb: PlaybookJson | undefined, api: NoApi): Set<string> {
-  const deLinhas = (pb?.perguntas_chave ?? []).flatMap((id) => categoriasDasTecnicas(api, (f.perguntas?.[id]?.respondeCom ?? []).map((t) => t.id)));
+  const deLinhas = (pb?.perguntas_chave ?? []).flatMap((id) =>
+    categoriasDasTecnicas(
+      api,
+      (f.perguntas?.[id]?.respondeCom ?? []).map((t) => t.id),
+    ),
+  );
   return new Set([...deLinhas, ...api.subtarefas.flatMap((s) => s.categorias ?? [])].map((c) => c.id));
 }
 
@@ -85,14 +97,49 @@ function tabelaDePerguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb
     const q = f.perguntas?.[id];
     const tecnicas = q?.respondeCom ?? [];
     const registra = q?.registraEm ?? [];
-    const categorias = categoriasDasTecnicas(api, tecnicas.map((t) => t.id));
+    const categorias = categoriasDasTecnicas(
+      api,
+      tecnicas.map((t) => t.id),
+    );
     const tr = el(doc, 'tr');
     tr.dataset.pergunta = id;
     tr.append(
       celula(doc, colunas[0], botaoItem(doc, ctx, 'pergunta', id, limpar(q?.texto ?? id))),
-      celula(doc, colunas[1], tecnicas.length ? separados(doc, tecnicas.map((t) => botaoItem(doc, ctx, 'tecnica', t.id, t.nome))) : naoMapeado(doc, ctx)),
-      celula(doc, colunas[2], registra.length ? separados(doc, registra.map((a) => botaoItem(doc, ctx, 'artefato', a.id, a.nome))) : naoMapeado(doc, ctx)),
-      celula(doc, colunas[3], categorias.length ? juntos(doc, categorias.map((c) => categoria(doc, ctx, c))) : semFerramentaDasTecnicas(api, tecnicas.map((t) => t.id)) ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta')) : naoMapeado(doc, ctx)),
+      celula(
+        doc,
+        colunas[1],
+        tecnicas.length
+          ? separados(
+              doc,
+              tecnicas.map((t) => botaoItem(doc, ctx, 'tecnica', t.id, t.nome)),
+            )
+          : naoMapeado(doc, ctx),
+      ),
+      celula(
+        doc,
+        colunas[2],
+        registra.length
+          ? separados(
+              doc,
+              registra.map((a) => botaoItem(doc, ctx, 'artefato', a.id, a.nome)),
+            )
+          : naoMapeado(doc, ctx),
+      ),
+      celula(
+        doc,
+        colunas[3],
+        categorias.length
+          ? juntos(
+              doc,
+              categorias.map((c) => categoria(doc, ctx, c)),
+            )
+          : semFerramentaDasTecnicas(
+                api,
+                tecnicas.map((t) => t.id),
+              )
+            ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta'))
+            : naoMapeado(doc, ctx),
+      ),
     );
     corpo.appendChild(tr);
   }
@@ -114,11 +161,28 @@ function cartaoDeSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, s:
   };
   linha(ctx.t('flow.mapa.quando'), doc.createTextNode(s.quando ? limpar(s.quando) : ctx.t('flow.mapa.sempre')));
   if (s.raci.R.length) linha(ctx.t('flow.mapa.quem'), doc.createTextNode(s.raci.R.map((p) => nomeDoPapel(f, p)).join(', ')));
-  if (s.tecnicas.length) linha(ctx.t('flow.mapa.tecnicas'), separados(doc, s.tecnicas.map((t) => botaoItem(doc, ctx, 'tecnica', t.id, t.nome))));
+  if (s.tecnicas.length)
+    linha(
+      ctx.t('flow.mapa.tecnicas'),
+      separados(
+        doc,
+        s.tecnicas.map((t) => botaoItem(doc, ctx, 'tecnica', t.id, t.nome)),
+      ),
+    );
   const saidas = s.saidas.filter((d) => d.tipo === 'artefato');
-  if (saidas.length) linha(ctx.t('flow.mapa.entrega'), separados(doc, saidas.map((d) => botaoItem(doc, ctx, 'artefato', d.id, f.dados[d.id]?.nome ?? d.id))));
+  if (saidas.length)
+    linha(
+      ctx.t('flow.mapa.entrega'),
+      separados(
+        doc,
+        saidas.map((d) => botaoItem(doc, ctx, 'artefato', d.id, f.dados[d.id]?.nome ?? d.id)),
+      ),
+    );
   const ferramentas = s.categorias?.length
-    ? juntos(doc, s.categorias.map((c) => categoria(doc, ctx, c)))
+    ? juntos(
+        doc,
+        s.categorias.map((c) => categoria(doc, ctx, c)),
+      )
     : s.semFerramenta
       ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta'))
       : naoMapeado(doc, ctx);
@@ -131,7 +195,8 @@ function cartaoDeSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, s:
 export function mapaDaTarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb: PlaybookJson | undefined, api: NoApi | undefined): HTMLElement[] {
   if (!api) return [];
   const partes: HTMLElement[] = [];
-  if (pb?.perguntas_chave?.length) partes.push(secao(doc, ctx.t('flow.mapa.titulo'), 'mapa', el(doc, 'p', 'muted', ctx.t('flow.mapa.dica')), tabelaDePerguntas(doc, ctx, f, pb, api)));
+  if (pb?.perguntas_chave?.length)
+    partes.push(secao(doc, ctx.t('flow.mapa.titulo'), 'mapa', el(doc, 'p', 'muted', ctx.t('flow.mapa.dica')), tabelaDePerguntas(doc, ctx, f, pb, api)));
   if (api.subtarefas.length) {
     const grade = el(doc, 'div', 'flow-mapa__subtarefas');
     for (const s of api.subtarefas) grade.appendChild(cartaoDeSubtarefa(doc, ctx, f, s));

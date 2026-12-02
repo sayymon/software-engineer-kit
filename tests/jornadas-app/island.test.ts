@@ -54,8 +54,7 @@ async function montarIlha(): Promise<HTMLElement> {
   return raiz;
 }
 
-const visiveis = (): string[] =>
-  [...document.querySelectorAll<HTMLElement>('[data-jornadas-item]')].filter((i) => !i.hidden).map((i) => i.textContent ?? '');
+const visiveis = (): string[] => [...document.querySelectorAll<HTMLElement>('[data-jornadas-item]')].filter((i) => !i.hidden).map((i) => i.textContent ?? '');
 
 const contador = (secao: string): string => document.querySelector(`[data-jornadas-secao="${secao}"] [data-jornadas-count]`)!.textContent ?? '';
 const vazioDa = (secao: string): HTMLElement => document.querySelector(`[data-jornadas-secao="${secao}"] [data-jornadas-vazio]`)!;
@@ -85,11 +84,7 @@ describe('montagem', () => {
     expect(raiz.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.hidden).toBe(true);
     for (const s of ['jornadas', 'competencias', 'certificacoes']) expect(vazioDa(s).hidden).toBe(true);
     // The two selects offer the values the page knows (Requirement 12.5).
-    expect([...raiz.querySelectorAll('[data-jornadas-select="emissor"] option')].map((o) => o.textContent)).toEqual([
-      'Todos os emissores',
-      'AWS',
-      'Scrum.org',
-    ]);
+    expect([...raiz.querySelectorAll('[data-jornadas-select="emissor"] option')].map((o) => o.textContent)).toEqual(['Todos os emissores', 'AWS', 'Scrum.org']);
     expect([...raiz.querySelectorAll('[data-jornadas-select="area"] option')].map((o) => o.textContent)).toEqual(['Todas as áreas', 'Era IA', 'Fundamentos']);
   });
 
@@ -110,7 +105,8 @@ describe('montagem', () => {
     expect(visiveis()).toHaveLength(7);
     expect(contador('jornadas')).toBe('2 itens');
     expect(contador('certificacoes')).toBe('3 itens');
-    for (const s of ['jornadas', 'competencias', 'certificacoes']) expect(document.querySelector(`[data-jornadas-secao="${s}"] [data-jornadas-vazio]`)).toBeNull();
+    for (const s of ['jornadas', 'competencias', 'certificacoes'])
+      expect(document.querySelector(`[data-jornadas-secao="${s}"] [data-jornadas-vazio]`)).toBeNull();
   });
 });
 

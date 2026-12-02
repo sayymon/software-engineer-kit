@@ -4,7 +4,7 @@ import { agruparPorPreco, classificar, type ItemClassificado } from '@lib/conten
 import { anchor, dl, ext, esc, section, type Ctx } from './util';
 import type { Page } from '@lib/content/site';
 
-export type Linha = { nome: string; html: string; /** `[[id]]` for a note, `tabela:id` for a table row. */ ref: string };
+export type Linha = { nome: string; html: string /** `[[id]]` for a note, `tabela:id` for a table row. */; ref: string };
 
 const usd = (v: number) => `US$ ${v}`;
 
@@ -24,7 +24,10 @@ export function itensDaCategoria(ctx: Ctx, page: Page, nomes: string[]): Array<I
     if (vistos.has(r.id)) continue;
     vistos.add(r.id);
     const legado = r.preco.status === 'verificado' ? { verificado: true, usd: r.preco.usd } : undefined;
-    itens.push({ item: { nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), ref: `tabela:${r.id}` }, preco: classificar(ctx.planos?.get(r.id), legado) });
+    itens.push({
+      item: { nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), ref: `tabela:${r.id}` },
+      preco: classificar(ctx.planos?.get(r.id), legado),
+    });
   }
   return itens;
 }
@@ -50,7 +53,11 @@ export function classificacaoPorPreco(ctx: Ctx, page: Page, nomes: string[]): st
     grupo(ctx.t('s.preco.gratuito'), lista(g.gratuito), g.gratuito.length) +
     grupo(
       ctx.t('s.preco.gratuitoComPago'),
-      lista(g.gratuitoComPago, (i) => ` <span class="muted">(${esc(ctx.t('s.preco.pagoAPartir', { preco: usd(i.preco.menor!.valorUSD), unidade: ctx.t(`unidade.${i.preco.menor!.unidade}`) }))})</span>`),
+      lista(
+        g.gratuitoComPago,
+        (i) =>
+          ` <span class="muted">(${esc(ctx.t('s.preco.pagoAPartir', { preco: usd(i.preco.menor!.valorUSD), unidade: ctx.t(`unidade.${i.preco.menor!.unidade}`) }))})</span>`,
+      ),
       g.gratuitoComPago.length,
     ) +
     pagos +
@@ -94,9 +101,10 @@ export function faixasDaCategoria(ctx: Ctx, page: Page): Faixas {
     for (const d of Array.isArray(destaques) ? (destaques as Array<{ categoria?: string; nivel?: string }>) : [])
       if (d.categoria === page.id && d.nivel && d.nivel in NIVEL_DA_FAIXA) out[NIVEL_DA_FAIXA[d.nivel as keyof typeof NIVEL_DA_FAIXA]].push(ref);
   };
-  for (const p of [...ctx.index.ofTipo('ferramenta'), ...ctx.index.ofTipo('modelo')]) declara(`[[${p.id}]]`, (p.entity.data as { destaques?: unknown }).destaques);
+  for (const p of [...ctx.index.ofTipo('ferramenta'), ...ctx.index.ofTipo('modelo')])
+    declara(`[[${p.id}]]`, (p.entity.data as { destaques?: unknown }).destaques);
   // Table rows are listed by the category names; a row may highlight a category it does not list, so every row is checked.
-  for (const r of (ctx.rowById?.values() ?? [])) declara(`tabela:${r.id}`, r.destaques);
+  for (const r of ctx.rowById?.values() ?? []) declara(`tabela:${r.id}`, r.destaques);
   const nomes = [page.nome, ...(Array.isArray(page.entity.data.aliases) ? (page.entity.data.aliases as string[]) : [])];
   for (const k of ['essenciais', 'custoBeneficio', 'qualidadeMaxima'] as const) out[k] = [...new Set(out[k])].sort();
   // Cheapest: free first, then the lowest price of the unit most tools are quoted in. Never mixes units.

@@ -129,9 +129,7 @@ function arestasDoGrafo(ctx: Contexto): ArestaDoGrafo[] {
       }
     }
   }
-  const manter = proximo.filter(
-    (a) => !cobertos.has(JSON.stringify([a.origem, a.destino])) || (ctx.nos.get(a.origem) as Item).tipo !== 'chamada',
-  );
+  const manter = proximo.filter((a) => !cobertos.has(JSON.stringify([a.origem, a.destino])) || (ctx.nos.get(a.origem) as Item).tipo !== 'chamada');
   const vistas = new Set<string>();
   const saida: ArestaDoGrafo[] = [];
   for (const a of [...manter, ...extras]) {

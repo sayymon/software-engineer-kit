@@ -26,7 +26,10 @@ const shared: Shared = (g.__kit ??= { repo: new FsContentRepository(contentRoot)
 
 /** Locales this build produces. `KIT_LOCALES=pt-BR` builds a single locale. */
 export function buildLocales(): Locale[] {
-  const wanted = (process.env.KIT_LOCALES ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+  const wanted = (process.env.KIT_LOCALES ?? '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
   const list = wanted.length ? LOCALES.filter((l) => wanted.includes(l)) : [...LOCALES];
   if (list.length === 0) throw new Error(`KIT_LOCALES has no known locale: ${process.env.KIT_LOCALES}`);
   return list;

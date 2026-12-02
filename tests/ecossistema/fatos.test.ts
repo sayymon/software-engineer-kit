@@ -23,6 +23,7 @@ describe('fatos por tipo', () => {
     }
   });
   it('ids dos fatos existem no índice', () => {
-    for (const f of fatos.values()) for (const lista of Object.values(f.itens)) for (const fato of lista) for (const id of fato.ids ?? []) expect(index.byId.has(id), id).toBe(true);
+    for (const f of fatos.values())
+      for (const lista of Object.values(f.itens)) for (const fato of lista) for (const id of fato.ids ?? []) expect(index.byId.has(id), id).toBe(true);
   });
 });

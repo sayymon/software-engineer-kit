@@ -11,9 +11,25 @@ const esperado = JSON.parse(readFileSync(join(__dirname, 'expected/parity.json')
 
 // Key order of the merged document before the cut (comum.yaml, then the demand files).
 const ORDEM_ANTES = [
-  'versao', 'artefatos', 'variaveis', 'papeis', 'requisitos', 'abordagens', 'tecnicas', 'padroes', 'estrategias',
-  'categorias_ferramenta', 'fontes', 'decisor_construir_comprar_assinar', 'demandas', 'raias', 'decisoes', 'playbooks',
-  'perguntas', 'ritos', 'celulas',
+  'versao',
+  'artefatos',
+  'variaveis',
+  'papeis',
+  'requisitos',
+  'abordagens',
+  'tecnicas',
+  'padroes',
+  'estrategias',
+  'categorias_ferramenta',
+  'fontes',
+  'decisor_construir_comprar_assinar',
+  'demandas',
+  'raias',
+  'decisoes',
+  'playbooks',
+  'perguntas',
+  'ritos',
+  'celulas',
 ];
 
 describe('real guide cut into catalogos/', () => {

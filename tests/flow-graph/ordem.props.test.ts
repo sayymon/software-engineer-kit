@@ -14,9 +14,7 @@ describe('Property 3: ordem relativa estável dentro da Raia', () => {
   const verificar = (doc: D, demanda: string, embaralhar: (xs: unknown[]) => unknown[] = (xs) => xs) => {
     const g = gerarGrafo(doc, demanda);
     const ctx = raiasDoContexto(doc, demanda);
-    const nosYaml = new Map(
-      (doc.decisoes as D[]).filter((d) => ctx.has(String(d.raia))).map((d) => [String(d.id), d] as [string, D]),
-    );
+    const nosYaml = new Map((doc.decisoes as D[]).filter((d) => ctx.has(String(d.raia))).map((d) => [String(d.id), d] as [string, D]));
 
     for (const raia of g.raias) {
       const idsDaRaia = [...nosYaml].filter(([, n]) => n.raia === raia.id).map(([id]) => id);
@@ -34,7 +32,10 @@ describe('Property 3: ordem relativa estável dentro da Raia', () => {
       fc.property(casos(), fc.infiniteStream(fc.nat()), ({ doc, demanda }, aleatorios) => {
         const it = aleatorios[Symbol.iterator]();
         const embaralhar = (xs: unknown[]) =>
-          [...xs].map((x) => [x, it.next().value as number] as const).sort((a, b) => a[1] - b[1]).map(([x]) => x);
+          [...xs]
+            .map((x) => [x, it.next().value as number] as const)
+            .sort((a, b) => a[1] - b[1])
+            .map(([x]) => x);
         verificar(doc, demanda, embaralhar);
       }),
       { numRuns: NUM_RUNS },

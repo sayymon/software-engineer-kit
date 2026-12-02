@@ -34,9 +34,7 @@ describe('ModeloDeGrafo (lib/schema/grafo.ts)', () => {
   it('rejeita versão de contrato errada, tipo de nó e cor inválidos e campo extra', () => {
     expect(ModeloDeGrafo.safeParse({ ...grafoMinimo, versaoContrato: 2 }).success).toBe(false);
     expect(ModeloDeGrafo.safeParse({ ...grafoMinimo, nos: [{ ...grafoMinimo.nos[0], tipo: 'x' }] }).success).toBe(false);
-    expect(
-      ModeloDeGrafo.safeParse({ ...grafoMinimo, raias: [{ ...grafoMinimo.raias[0], cor: 'azul' }] }).success,
-    ).toBe(false);
+    expect(ModeloDeGrafo.safeParse({ ...grafoMinimo, raias: [{ ...grafoMinimo.raias[0], cor: 'azul' }] }).success).toBe(false);
     expect(ModeloDeGrafo.safeParse({ ...grafoMinimo, extra: 1 }).success).toBe(false);
     const { arestas: _omitido, ...semArestas } = grafoMinimo;
     expect(ModeloDeGrafo.safeParse(semArestas).success).toBe(false);

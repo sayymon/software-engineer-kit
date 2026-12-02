@@ -35,11 +35,14 @@ const DEMANDA = 'feature';
 const RUNS = Number(process.env.SPIKE_RUNS ?? RUNS_PADRAO);
 const VENDOR = 'site/dist/vendor/mermaid/mermaid.min.js';
 const GOLDEN = 'tests/fixtures/mermaid/golden';
-const ESM_DIR_CANDIDATOS = [process.env.SPIKE_ESM_DIR, process.env.SPIKE_ELK_DIR, join(os.tmpdir(), 'spike-esm'), join(os.tmpdir(), 'spike-elk')].filter(Boolean) as string[];
+const ESM_DIR_CANDIDATOS = [process.env.SPIKE_ESM_DIR, process.env.SPIKE_ELK_DIR, join(os.tmpdir(), 'spike-esm'), join(os.tmpdir(), 'spike-elk')].filter(
+  Boolean,
+) as string[];
 const ESM_DIR = ESM_DIR_CANDIDATOS.map((d) => join(d, 'node_modules', 'mermaid', 'dist')).find((d) => existsSync(join(d, 'mermaid.esm.min.mjs')));
 
 if (!existsSync(VENDOR)) throw new Error('site/dist ausente: rode KIT_LOCALES=pt-BR npm run build');
-if (!ESM_DIR) throw new Error(`mermaid ESM ausente: instale mermaid@11.17.2 fora do repositório (veja o cabeçalho). Procurado em: ${ESM_DIR_CANDIDATOS.join(', ')}`);
+if (!ESM_DIR)
+  throw new Error(`mermaid ESM ausente: instale mermaid@11.17.2 fora do repositório (veja o cabeçalho). Procurado em: ${ESM_DIR_CANDIDATOS.join(', ')}`);
 const VERSAO_ESM = JSON.parse(readFileSync(join(ESM_DIR, '..', 'package.json'), 'utf8')).version as string;
 const VERSAO_VENDOR = [...readFileSync(VENDOR, 'utf8').matchAll(/version:"(\d+\.\d+\.\d+)"/g)].map((m) => m[1]).find((v) => v !== '0.0.0') ?? 'desconhecida';
 
@@ -63,7 +66,12 @@ const SEMENTE = 1;
 const CONFIG = { ...CONFIG_BASE, handDrawnSeed: SEMENTE };
 
 // ------------------------------------------------------------------ servidor próprio (gzip nível 9, porta livre)
-const MIME: Record<string, string> = { '.html': 'text/html; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json' };
+const MIME: Record<string, string> = {
+  '.html': 'text/html; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.json': 'application/json',
+};
 const PAGINAS: Record<string, string> = {
   '/s6/esm.html': '<!doctype html><meta charset="utf-8"><body></body>',
   '/s6/iife.html': '<!doctype html><meta charset="utf-8"><body></body>',
@@ -91,7 +99,12 @@ function iniciarServidor(): Promise<Server> {
     const bruto = corpo ?? (arq ? readFileSync(arq) : undefined);
     if (!arq || !bruto) return void res.writeHead(404).end('not found');
     const comprimido = gz(arq, bruto);
-    res.writeHead(200, { 'content-type': MIME[extname(arq)] ?? 'application/octet-stream', 'content-encoding': 'gzip', 'content-length': comprimido.length, 'cache-control': 'no-store' });
+    res.writeHead(200, {
+      'content-type': MIME[extname(arq)] ?? 'application/octet-stream',
+      'content-encoding': 'gzip',
+      'content-length': comprimido.length,
+      'cache-control': 'no-store',
+    });
     res.end(comprimido);
   });
   return new Promise((ok) => server.listen(0, '127.0.0.1', () => ok(server)));
@@ -102,7 +115,13 @@ const mediana = (xs: number[]) => {
   const s = [...xs].sort((a, b) => a - b);
   return s.length ? s[Math.floor((s.length - 1) / 2)] : null;
 };
-const resumo = (xs: number[]) => ({ n: xs.length, mediana: xs.length ? round(mediana(xs) as number) : null, p95: xs.length ? round(p95(xs)) : null, max: xs.length ? round(Math.max(...xs)) : null, amostras: xs.map((x) => round(x, 1)) });
+const resumo = (xs: number[]) => ({
+  n: xs.length,
+  mediana: xs.length ? round(mediana(xs) as number) : null,
+  p95: xs.length ? round(p95(xs)) : null,
+  max: xs.length ? round(Math.max(...xs)) : null,
+  amostras: xs.map((x) => round(x, 1)),
+});
 const kb = (b: number) => round(b / 1024, 2);
 
 // ------------------------------------------------------------------ rede (CDP Network): transferido, não só o corpo
@@ -166,7 +185,14 @@ async function renderizarEMedir(page: Page, id: string, texto: string) {
         const lr = rect(label);
         for (const n of nodes) if (area(lr, rect(n)) > 0) overlaps.push(`${(label.textContent ?? '').trim().slice(0, 40)} x ${n.id}`);
       });
-      const r = { svg: out.svg as string, nos: nodes.length, clusters, arestas: holder.querySelectorAll('path.flowchart-link').length, sobreposicoes: overlaps.length, exemplos: overlaps.slice(0, 5) };
+      const r = {
+        svg: out.svg as string,
+        nos: nodes.length,
+        clusters,
+        arestas: holder.querySelectorAll('path.flowchart-link').length,
+        sobreposicoes: overlaps.length,
+        exemplos: overlaps.slice(0, 5),
+      };
       holder.remove();
       return r;
     },
@@ -213,7 +239,8 @@ async function execucaoEsm(browser: Browser, origem: string) {
   const aposRender = rede.tudo().length;
   const todas = rede.tudo();
   const r = {
-    t_core, t_render,
+    t_core,
+    t_render,
     core: todas.slice(paginaBase, aposCore),
     sob_demanda: todas.slice(aposCore, aposRender),
   };
@@ -283,9 +310,13 @@ test('S6: Mermaid ESM dividido contra o bundle único (SVG, rede, label-overlap)
       esm_contra_bundle_identico: semSementeEsm[t.id].svg === semSementeBundle[t.id].svg,
     }));
     const comSementeRepetido = await svgs(browser, origem, 'esm', CONFIG, true);
-    const estabilidade = TEXTOS.map((t) => ({ id: t.id, esm_com_semente_duas_vezes_identico: comSementeRepetido[t.id].svg === comSementeRepetido[`${t.id}#2`].svg }));
+    const estabilidade = TEXTOS.map((t) => ({
+      id: t.id,
+      esm_com_semente_duas_vezes_identico: comSementeRepetido[t.id].svg === comSementeRepetido[`${t.id}#2`].svg,
+    }));
     const identidade = TEXTOS.map((t) => {
-      const a = esm[t.id], b = bundle[t.id];
+      const a = esm[t.id],
+        b = bundle[t.id];
       const identico = a.svg === b.svg;
       const identicoNormalizado = normalizar(a.svg) === normalizar(b.svg);
       return {
@@ -316,7 +347,9 @@ test('S6: Mermaid ESM dividido contra o bundle único (SVG, rede, label-overlap)
       es
         .map((e) => ({ arquivo: nome(e.url), corpo_gzip_kb: kb(e.corpo_gzip_bytes), transferido_kb: kb(e.transferido_bytes) }))
         .sort((a, b) => b.corpo_gzip_kb - a.corpo_gzip_kb);
-    const nucleo = soma(e0.core), demanda = soma(e0.sob_demanda), total = soma([...e0.core, ...e0.sob_demanda]);
+    const nucleo = soma(e0.core),
+      demanda = soma(e0.sob_demanda),
+      total = soma([...e0.core, ...e0.sob_demanda]);
     const bundleCarga = soma(runsIife[0].carga);
     const diagramaRede = (r: (typeof runsEsm)[number]) => r.t_core + r.t_render;
     const bundleRede = (r: (typeof runsIife)[number]) => r.t_load + r.t_render;
@@ -333,19 +366,23 @@ test('S6: Mermaid ESM dividido contra o bundle único (SVG, rede, label-overlap)
       demanda: DEMANDA,
       versoes: { mermaid_esm: VERSAO_ESM, mermaid_bundle_vendorizado: VERSAO_VENDOR },
       metodo: {
-        servidor: 'servidor estático próprio do spec em porta livre (127.0.0.1), resposta com Content-Encoding gzip nível 9, cache-control no-store (carga fria a cada execução); não é tests/browser/serve.ts (fixo em site/dist, sem compressão)',
+        servidor:
+          'servidor estático próprio do spec em porta livre (127.0.0.1), resposta com Content-Encoding gzip nível 9, cache-control no-store (carga fria a cada execução); não é tests/browser/serve.ts (fixo em site/dist, sem compressão)',
         esm: `pacote mermaid@${VERSAO_ESM} (dist/mermaid.esm.min.mjs + dist/chunks/mermaid.esm.min/*), instalado fora do repositório; package.json do kit intocado`,
         bundle_unico: 'site/dist/vendor/mermaid/mermaid.min.js, servido pelo mesmo servidor e com a mesma compressão',
         rede: 'CDP Network: corpo_gzip = Content-Length da resposta (bytes de corpo enviados em gzip); transferido = encodedDataLength do loadingFinished (corpo mais cabeçalhos)',
-        fases_esm: 'core = import() do mermaid.esm.min.mjs e seus chunks estáticos; sob_demanda = o que o primeiro mermaid.render da Visão geral busca por import() (diagrama flowchart, dagre, layout, renderizador)',
+        fases_esm:
+          'core = import() do mermaid.esm.min.mjs e seus chunks estáticos; sob_demanda = o que o primeiro mermaid.render da Visão geral busca por import() (diagrama flowchart, dagre, layout, renderizador)',
         fases_bundle: 'carga = mermaid.min.js inteiro; o primeiro render não busca mais nada',
         execucoes: RUNS,
         cpu_throttling_rate: CPU_RATE,
         contexto_novo_por_execucao: true,
         configuracao_mermaid: CONFIG,
         configuracao_dos_tempos_e_da_rede: 'a mesma CONFIG (com semente) nos dois motores',
-        comparacao_de_svg: 'mesmo texto, mesmo id de render (`s6-<id>`), mesma configuração, Chromium sem throttling; comparação byte a byte da string do SVG retornada por mermaid.render. Sem normalização de ids: os ids derivam do id de render e do texto. A única fonte de diferença é o rough.js, que sorteia a semente dos contornos dos nós; por isso a configuração fixa `handDrawnSeed` (nos dois motores), em vez de mexer no SVG. `controle_sem_semente` mostra que, sem a semente, nem o bundle é idêntico a ele mesmo. `svg_identico_com_espacos_normalizados` só colapsa espaços em branco',
-        label_overlap: 'mesmo oráculo de tests/browser/label-overlap.spec.ts (g.node cobrindo o rótulo de um g.cluster), aplicado ao SVG renderizado pelo ESM e pelo bundle',
+        comparacao_de_svg:
+          'mesmo texto, mesmo id de render (`s6-<id>`), mesma configuração, Chromium sem throttling; comparação byte a byte da string do SVG retornada por mermaid.render. Sem normalização de ids: os ids derivam do id de render e do texto. A única fonte de diferença é o rough.js, que sorteia a semente dos contornos dos nós; por isso a configuração fixa `handDrawnSeed` (nos dois motores), em vez de mexer no SVG. `controle_sem_semente` mostra que, sem a semente, nem o bundle é idêntico a ele mesmo. `svg_identico_com_espacos_normalizados` só colapsa espaços em branco',
+        label_overlap:
+          'mesmo oráculo de tests/browser/label-overlap.spec.ts (g.node cobrindo o rótulo de um g.cluster), aplicado ao SVG renderizado pelo ESM e pelo bundle',
       },
       svg_identidade: identidade,
       controle_sem_semente: { descricao: 'sem handDrawnSeed (aleatório por render): mostra por que a semente é fixada', resultado: controle },
@@ -372,7 +409,8 @@ test('S6: Mermaid ESM dividido contra o bundle único (SVG, rede, label-overlap)
         bundle_carga_do_script: resumo(runsIife.map((r) => r.t_load)),
         bundle_primeiro_render_visao_geral: resumo(runsIife.map((r) => r.t_render)),
         bundle_total_ate_primeiro_diagrama: resumo(runsIife.map(bundleRede)),
-        observacao: 'rede em loopback (latência quase zero): o tempo mostra custo de parse e execução, não de download; use a coluna de kB para estimar a rede real',
+        observacao:
+          'rede em loopback (latência quase zero): o tempo mostra custo de parse e execução, não de download; use a coluna de kB para estimar a rede real',
       },
       resumo: {
         svg_identico_nos_3_conjuntos: identicos,

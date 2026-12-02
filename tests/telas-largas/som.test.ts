@@ -108,7 +108,14 @@ describe('painel de som', () => {
   });
 
   it('works without storage', () => {
-    vi.stubGlobal('localStorage', { getItem: () => { throw new Error('bloqueado'); }, setItem: () => { throw new Error('bloqueado'); } });
+    vi.stubGlobal('localStorage', {
+      getItem: () => {
+        throw new Error('bloqueado');
+      },
+      setItem: () => {
+        throw new Error('bloqueado');
+      },
+    });
     expect(() => montarPainelDeSom(raiz())).not.toThrow();
     q(`[data-som-radio="${RADIOS[0]!.id}"]`).click();
     expect(q('[data-som-rotulo]').textContent).toBe('Som');

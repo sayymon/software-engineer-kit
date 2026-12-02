@@ -4,7 +4,15 @@ import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
-import { construirIndice, derivarFacetas, normalizarValor, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas, type JSONSchema } from '@lib/facets';
+import {
+  construirIndice,
+  derivarFacetas,
+  normalizarValor,
+  type DefinicaoDeFaceta,
+  type EntidadeFacetavel,
+  type IndiceDeFacetas,
+  type JSONSchema,
+} from '@lib/facets';
 import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro, type FiltroDeFacetas } from '@lib/facets/filtrar';
 import { lerSchemasJson } from '@lib/facets/load';
 
@@ -71,7 +79,8 @@ const selecaoArb = fc.record({
 });
 
 /** Oráculo: filtragem direta sobre os dados, sem usar o índice para casar valores. */
-const TEXTO_PADRAO = (e: EntidadeFacetavel) => [e.id, ...['nome', 'descricao', 'exemplo'].map((c) => e.data[c]).filter((v): v is string => typeof v === 'string')].join('\n');
+const TEXTO_PADRAO = (e: EntidadeFacetavel) =>
+  [e.id, ...['nome', 'descricao', 'exemplo'].map((c) => e.data[c]).filter((v): v is string => typeof v === 'string')].join('\n');
 function oraculo(ctx: ContextoDeFiltro, entidades: EntidadeFacetavel[], filtro: FiltroDeFacetas): string[] {
   const ativas = new Map(ctx.facetas.filter((f) => ctx.indice.valores.has(f.campo)).map((f) => [f.campo, f]));
   const tipos = new Set(ctx.indice.valores.has('tipo') ? (filtro.facetas.tipo ?? []) : []);
@@ -116,7 +125,11 @@ describe('Feature: experiencia-fluxos-catalogo, Property 7: Filtro combinado é 
         const ctx = contexto(entidades);
         const esperado = filtrar(ctx, selecao);
         const bits = ruido[Symbol.iterator]();
-        const baralhar = <T,>(xs: T[]): T[] => xs.map((x) => [bits.next().value as boolean, x] as const).sort((a, b) => Number(a[0]) - Number(b[0])).map(([, x]) => x);
+        const baralhar = <T>(xs: T[]): T[] =>
+          xs
+            .map((x) => [bits.next().value as boolean, x] as const)
+            .sort((a, b) => Number(a[0]) - Number(b[0]))
+            .map(([, x]) => x);
         const outra: Record<string, string[]> = {};
         for (const campo of baralhar(Object.keys(selecao.facetas))) {
           const vs = selecao.facetas[campo as keyof typeof selecao.facetas] as string[];
@@ -132,16 +145,21 @@ describe('Feature: experiencia-fluxos-catalogo, Property 7: Filtro combinado é 
 
   it('aplicar uma Faceta e depois outra é a interseção dos resultados quando os tipos não mudam a aplicabilidade (Requirement 11.4)', () => {
     fc.assert(
-      fc.property(fc.array(entidadeArb, { maxLength: 30 }), fc.subarray(VALORES_POR_CAMPO.nivel), fc.subarray(VALORES_POR_CAMPO.alvos), (brutas, nivel, alvos) => {
-        const entidades = montarEntidades(brutas as never);
-        const ctx = contexto(entidades);
-        const ab = filtrar(ctx, { facetas: { nivel, alvos } }).ids;
-        const ba = filtrar(ctx, { facetas: { alvos, nivel } }).ids;
-        const soA = new Set(filtrar(ctx, { facetas: { nivel } }).ids);
-        const soB = filtrar(ctx, { facetas: { alvos } }).ids;
-        expect(ab).toEqual(ba);
-        expect(ab).toEqual(soB.filter((id) => soA.has(id)));
-      }),
+      fc.property(
+        fc.array(entidadeArb, { maxLength: 30 }),
+        fc.subarray(VALORES_POR_CAMPO.nivel),
+        fc.subarray(VALORES_POR_CAMPO.alvos),
+        (brutas, nivel, alvos) => {
+          const entidades = montarEntidades(brutas as never);
+          const ctx = contexto(entidades);
+          const ab = filtrar(ctx, { facetas: { nivel, alvos } }).ids;
+          const ba = filtrar(ctx, { facetas: { alvos, nivel } }).ids;
+          const soA = new Set(filtrar(ctx, { facetas: { nivel } }).ids);
+          const soB = filtrar(ctx, { facetas: { alvos } }).ids;
+          expect(ab).toEqual(ba);
+          expect(ab).toEqual(soB.filter((id) => soA.has(id)));
+        },
+      ),
       { numRuns: NUM_RUNS },
     );
   });
@@ -238,7 +256,11 @@ describe('filtrar: exemplos', () => {
     expect(filtrar(c, { facetas: {}, busca: 'P1' }).ids).toEqual(['p1']);
     expect(filtrar(c, { facetas: { nivel: ['b'] }, busca: 'acao' }).ids).toEqual([]);
     expect(filtrar(c, { facetas: {}, busca: '   ' }).ids).toHaveLength(6);
-    expect(filtrar(c, { facetas: { nivel: ['a'] }, busca: 'ter' }).contagens.get('nivel')!.get('a')).toBe(1);
+    expect(
+      filtrar(c, { facetas: { nivel: ['a'] }, busca: 'ter' })
+        .contagens.get('nivel')!
+        .get('a'),
+    ).toBe(1);
   });
 
   it('Faceta desconhecida ou descartada é ignorada e valor desconhecido não casa ninguém', () => {
@@ -266,7 +288,8 @@ describe('Entidades reais do repositório', () => {
       expect(r.ids).toEqual(oraculo(ctx, entities, filtro));
       for (const [campo, m] of r.contagens) {
         // amostra de até 6 valores por Faceta: o oráculo percorre todas as Entidades a cada valor
-        for (const [v, n] of [...m].filter((_, i) => i % Math.ceil(m.size / 6) === 0)) expect(n, `${campo}=${v}`).toBe(oraculo(ctx, entities, { ...filtro, facetas: { ...filtro.facetas, [campo]: [v] } }).length);
+        for (const [v, n] of [...m].filter((_, i) => i % Math.ceil(m.size / 6) === 0))
+          expect(n, `${campo}=${v}`).toBe(oraculo(ctx, entities, { ...filtro, facetas: { ...filtro.facetas, [campo]: [v] } }).length);
       }
     }
   });

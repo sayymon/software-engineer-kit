@@ -20,13 +20,26 @@ export function checarTaxonomia(doc: Doc, aviso: Aviso): void {
     const tipoNovo = truthy(tipo) && (TIPOS as readonly string[]).includes(tipo as string);
     const comSubtipos = truthy(tipo) && has(SUBTIPOS, tipo as string);
     if (truthy(tipo) && !tipoNovo) {
-      aviso('TIPO_LEGADO', `artefatos[${i}].tipo`,
-        `'${art.id}' usa o tipo legado '${tipo}'; use a taxonomia nova (card, comunicação e configuração são subtipos de ação; dado é documento)`, art.id);
+      aviso(
+        'TIPO_LEGADO',
+        `artefatos[${i}].tipo`,
+        `'${art.id}' usa o tipo legado '${tipo}'; use a taxonomia nova (card, comunicação e configuração são subtipos de ação; dado é documento)`,
+        art.id,
+      );
     } else if (comSubtipos && !truthy(subtipo)) {
-      aviso('SUBTIPO_AUSENTE', `artefatos[${i}]`, `'${art.id}' é do tipo '${tipo}' e não declara \`subtipo\` (${Object.keys(SUBTIPOS[tipo as string]).join(', ')})`, art.id);
+      aviso(
+        'SUBTIPO_AUSENTE',
+        `artefatos[${i}]`,
+        `'${art.id}' é do tipo '${tipo}' e não declara \`subtipo\` (${Object.keys(SUBTIPOS[tipo as string]).join(', ')})`,
+        art.id,
+      );
     } else if (comSubtipos && !has(SUBTIPOS[tipo as string], String(subtipo))) {
-      aviso('SUBTIPO_INVALIDO', `artefatos[${i}].subtipo`,
-        `o subtipo '${subtipo}' de '${art.id}' não existe no tipo '${tipo}' (${Object.keys(SUBTIPOS[tipo as string]).join(', ')})`, art.id);
+      aviso(
+        'SUBTIPO_INVALIDO',
+        `artefatos[${i}].subtipo`,
+        `o subtipo '${subtipo}' de '${art.id}' não existe no tipo '${tipo}' (${Object.keys(SUBTIPOS[tipo as string]).join(', ')})`,
+        art.id,
+      );
     } else if (truthy(tipo) && !comSubtipos && truthy(subtipo)) {
       aviso('SUBTIPO_INVALIDO', `artefatos[${i}].subtipo`, `o tipo '${tipo}' de '${art.id}' não tem subtipos`, art.id);
     }

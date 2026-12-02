@@ -50,7 +50,10 @@ function pyStr(v: unknown): string {
 export function rastrearDados(doc: unknown): Record<string, RastroDado> {
   const data = dados(doc);
   const catalogo = new Map<string, { tipo: 'artefato' | 'variavel'; nome: unknown; produzido: Set<string>; consumido: Set<string> }>();
-  for (const [colecao, tipo] of [['variaveis', 'variavel'], ['artefatos', 'artefato']] as const) {
+  for (const [colecao, tipo] of [
+    ['variaveis', 'variavel'],
+    ['artefatos', 'artefato'],
+  ] as const) {
     for (const item of lista(data[colecao])) {
       const id = idDe(item);
       if (id !== null) {
@@ -157,7 +160,10 @@ export function usosEmCondicoes(doc: unknown): Record<string, UsoEmCondicao[]> {
     varrer(no);
     for (const sub of eMapa(no) ? lista(no.subtarefas) : []) varrer(sub, true);
   }
-  for (const [colecao, origem] of [['ritos', 'rito'], ['perguntas', 'pergunta']] as const) {
+  for (const [colecao, origem] of [
+    ['ritos', 'rito'],
+    ['perguntas', 'pergunta'],
+  ] as const) {
     for (const item of lista(data[colecao])) {
       const id = idDe(item);
       if (id !== null) registrar(id, (item as Doc).quando, origem);
@@ -172,9 +178,7 @@ export function usosEmCondicoes(doc: unknown): Record<string, UsoEmCondicao[]> {
   }
   const saida: Record<string, UsoEmCondicao[]> = {};
   for (const v of [...achados.keys()].sort(porChave)) {
-    saida[v] = [...achados.get(v)!]
-      .sort((a, b) => cmpKey(chaveNatural(a[1].dono), chaveNatural(b[1].dono)) || a[0] - b[0])
-      .map(([, x]) => x);
+    saida[v] = [...achados.get(v)!].sort((a, b) => cmpKey(chaveNatural(a[1].dono), chaveNatural(b[1].dono)) || a[0] - b[0]).map(([, x]) => x);
   }
   return saida;
 }
@@ -185,10 +189,14 @@ export function lacunasDeDados(doc: unknown): Record<string, string[]> {
   const rastro = rastrearDados(doc);
   const emCondicao = new Set(Object.keys(usosEmCondicoes(doc)));
   const comDestino = new Set<unknown>(
-    lista(data.artefatos).filter((a) => eMapa(a) && eComunicacao(a) && lista(a.destinatarios).length > 0).map((a) => (a as Doc).id),
+    lista(data.artefatos)
+      .filter((a) => eMapa(a) && eComunicacao(a) && lista(a.destinatarios).length > 0)
+      .map((a) => (a as Doc).id),
   );
   const comInicial = new Set<unknown>(
-    lista(data.variaveis).filter((v) => eMapa(v) && v.inicial !== undefined && v.inicial !== null && v.inicial !== '').map((v) => (v as Doc).id),
+    lista(data.variaveis)
+      .filter((v) => eMapa(v) && v.inicial !== undefined && v.inicial !== null && v.inicial !== '')
+      .map((v) => (v as Doc).id),
   );
   const saida: Record<string, string[]> = {};
   for (const [id, info] of Object.entries(rastro)) {

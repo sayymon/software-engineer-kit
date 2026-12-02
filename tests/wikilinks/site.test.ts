@@ -13,7 +13,13 @@ function entity(id: string, tipo: string, relPath: string, data: Record<string, 
 }
 
 describe('site index (synthetic)', () => {
-  const a = entity('a', 'ferramenta', 'tools/catalog/a.md', { categorias: ['[[c|Cat]]'] }, 'Veja [[b|Bee]] e [[b#Seção Um|seção]].\n\n```\n[[nao_existe]]\n```');
+  const a = entity(
+    'a',
+    'ferramenta',
+    'tools/catalog/a.md',
+    { categorias: ['[[c|Cat]]'] },
+    'Veja [[b|Bee]] e [[b#Seção Um|seção]].\n\n```\n[[nao_existe]]\n```',
+  );
   const b = entity('b', 'ferramenta', 'tools/catalog/b.md', {}, '# Seção Um\n\ntexto');
   const c = entity('c', 'categoria', 'tools/categories/c.md', { guia_ids: ['antigo'] });
   const index = new SiteIndex('pt-BR', [a, b, c]);
@@ -62,7 +68,10 @@ describe('site index (real content)', () => {
     let rendered = 0;
     for (const page of index.pages) {
       const unresolved = parseWikilinks(page.entity.body).filter((l) => !index.resolve(l.id));
-      expect(unresolved.map((l) => l.raw), page.entity.relPath).toEqual([]);
+      expect(
+        unresolved.map((l) => l.raw),
+        page.entity.relPath,
+      ).toEqual([]);
       rendered += 1;
     }
     expect(rendered).toBeGreaterThan(1400);

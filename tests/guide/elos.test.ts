@@ -30,7 +30,9 @@ describe('elos da tarefa', () => {
 
   it('a step without tool category nor sem_ferramenta', () => {
     const t = { subtarefas: [{ id: 'x_t1_st1', tecnicas: [{ tecnica: 'tec_a' }], categorias_ferramenta: ['cf_x'] }, { id: 'x_t1_st2' }] };
-    expect(elosDasTarefas(guia(t, { responde_com: ['tec_a'], registra_em: ['art'] }))).toEqual([{ demanda: 'x', tarefa: 'x_t1', tipo: 'passo-sem-ferramenta', item: 'x_t1_st2' }]);
+    expect(elosDasTarefas(guia(t, { responde_com: ['tec_a'], registra_em: ['art'] }))).toEqual([
+      { demanda: 'x', tarefa: 'x_t1', tipo: 'passo-sem-ferramenta', item: 'x_t1_st2' },
+    ]);
   });
 
   it('a technique only on steps that say nothing about tools', () => {

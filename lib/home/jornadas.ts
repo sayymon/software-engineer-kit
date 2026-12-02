@@ -34,7 +34,13 @@ export function construirJornadas(index: SiteIndex, href: (route: string) => str
   const jornadas = ordenar(
     index.ofTipo('jornada').map((p) => {
       dentro.add(p.id);
-      return { id: p.id, nome: p.nome, perfil: typeof p.entity.data.perfil === 'string' ? p.entity.data.perfil : undefined, etapas: Array.isArray(p.entity.data.etapas) ? p.entity.data.etapas.length : 0, url: href(p.route) };
+      return {
+        id: p.id,
+        nome: p.nome,
+        perfil: typeof p.entity.data.perfil === 'string' ? p.entity.data.perfil : undefined,
+        etapas: Array.isArray(p.entity.data.etapas) ? p.entity.data.etapas.length : 0,
+        url: href(p.route),
+      };
     }),
   );
   const competencias = ordenar(

@@ -255,7 +255,9 @@ async function iniciar(host: HTMLElement): Promise<void> {
         b.type = 'button';
         b.className = 'eco-btn';
         b.setAttribute('aria-expanded', String(g.expandido));
-        b.textContent = g.expandido ? tr('eco.hideGroup', { type: tipoRotulo(g.tipo) }) : tr('eco.showGroup', { n: g.membros.length, type: tipoRotulo(g.tipo) });
+        b.textContent = g.expandido
+          ? tr('eco.hideGroup', { type: tipoRotulo(g.tipo) })
+          : tr('eco.showGroup', { n: g.membros.length, type: tipoRotulo(g.tipo) });
         b.onclick = () => {
           if (g.expandido) expandidos.delete(g.tipo);
           else expandidos.add(g.tipo);
@@ -276,7 +278,8 @@ async function iniciar(host: HTMLElement): Promise<void> {
       }
     } else {
       const porTipo = new Map<string, number[]>();
-      for (const k of f.vizinhos) (porTipo.get(modelo.tipos[modelo.tipoDoNo[k]]) ?? porTipo.set(modelo.tipos[modelo.tipoDoNo[k]], []).get(modelo.tipos[modelo.tipoDoNo[k]])!).push(k);
+      for (const k of f.vizinhos)
+        (porTipo.get(modelo.tipos[modelo.tipoDoNo[k]]) ?? porTipo.set(modelo.tipos[modelo.tipoDoNo[k]], []).get(modelo.tipos[modelo.tipoDoNo[k]])!).push(k);
       for (const [t, lista] of [...porTipo.entries()].sort((a, b) => b[1].length - a[1].length)) {
         const det = document.createElement('details');
         det.open = lista.length <= 12;
@@ -451,8 +454,10 @@ async function iniciar(host: HTMLElement): Promise<void> {
     const porTipo = contarFaceta(modelo.filtro, criterio(), 'tipo');
     for (const el of legenda.querySelectorAll<HTMLElement>('[data-cont]')) el.textContent = String(porGrupo.get(el.dataset.cont ?? '') ?? 0);
     for (const el of legenda.querySelectorAll<HTMLElement>('[data-cont-tipo]')) el.textContent = String(porTipo.get(el.dataset.contTipo ?? '') ?? 0);
-    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-grupo]')) b.setAttribute('aria-pressed', String(estado.facetas.grupo?.has(b.dataset.grupo ?? '') ?? false));
-    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-tipo]')) b.setAttribute('aria-pressed', String(estado.facetas.tipo?.has(b.dataset.tipo ?? '') ?? false));
+    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-grupo]'))
+      b.setAttribute('aria-pressed', String(estado.facetas.grupo?.has(b.dataset.grupo ?? '') ?? false));
+    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-tipo]'))
+      b.setAttribute('aria-pressed', String(estado.facetas.tipo?.has(b.dataset.tipo ?? '') ?? false));
   }
 
   // ---- toolbar ----
@@ -483,7 +488,7 @@ async function iniciar(host: HTMLElement): Promise<void> {
   const giro = $<HTMLInputElement>('eco-rotate');
   giro.onchange = () => renderer.definirRotacaoAutomatica(giro.checked);
   renderer.definirRotacaoAutomatica(giro.checked);
-  $('eco-recenter').onclick = () => renderer.enquadrar(emFoco ? modelo.porId.get(estado.foco ?? '') ?? 'tudo' : 'tudo', { animar: true });
+  $('eco-recenter').onclick = () => renderer.enquadrar(emFoco ? (modelo.porId.get(estado.foco ?? '') ?? 'tudo') : 'tudo', { animar: true });
   $('eco-back').onclick = () => {
     const anterior = historico.pop();
     const i = anterior ? modelo.porId.get(anterior) : undefined;
@@ -517,7 +522,10 @@ async function iniciar(host: HTMLElement): Promise<void> {
       if (p < 0) continue;
       achados.push({ i, r: (p === 0 ? 0 : 1000) - modelo.grau[i] });
     }
-    return achados.sort((a, b) => a.r - b.r).slice(0, 8).map((a) => a.i);
+    return achados
+      .sort((a, b) => a.r - b.r)
+      .slice(0, 8)
+      .map((a) => a.i);
   }
   function mostrarResultados(): void {
     const lista = resultadosDaBusca(busca.value);

@@ -35,13 +35,10 @@ describe('limites do Mermaid (Expandir_tudo das 12 Demandas)', () => {
     expect(medidas).toHaveLength(24);
   });
 
-  it.each(medidas.map((m) => [`${m.id}${m.subtarefas ? ' com subtarefas' : ''}`, m] as const))(
-    '%s stays below maxTextSize and maxEdges',
-    (_nome, m) => {
-      expect(m.caracteres).toBeLessThan(MERMAID_MAX_TEXT_SIZE);
-      expect(m.arestas).toBeLessThan(MERMAID_MAX_EDGES);
-    },
-  );
+  it.each(medidas.map((m) => [`${m.id}${m.subtarefas ? ' com subtarefas' : ''}`, m] as const))('%s stays below maxTextSize and maxEdges', (_nome, m) => {
+    expect(m.caracteres).toBeLessThan(MERMAID_MAX_TEXT_SIZE);
+    expect(m.arestas).toBeLessThan(MERMAID_MAX_EDGES);
+  });
 
   it('keeps at least 2x margin over the largest text and edge count with subtasks', () => {
     const com = medidas.filter((m) => m.subtarefas);

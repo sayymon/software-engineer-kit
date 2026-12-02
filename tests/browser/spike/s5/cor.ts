@@ -2,7 +2,15 @@
 // Spike S5. Minimal color helpers (same formulas as lib/flow-mermaid/index.ts: clarear, escurecer, corTexto).
 const rgb = (c: string): [number, number, number] => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
 const hex = (r: number, g: number, b: number): string =>
-  '#' + [r, g, b].map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('').toUpperCase();
+  '#' +
+  [r, g, b]
+    .map((v) =>
+      Math.max(0, Math.min(255, Math.round(v)))
+        .toString(16)
+        .padStart(2, '0'),
+    )
+    .join('')
+    .toUpperCase();
 
 export const clarear = (cor: string, f: number): string => {
   const [r, g, b] = rgb(cor);

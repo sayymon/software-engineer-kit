@@ -27,7 +27,16 @@ const docsRaias = (): fc.Arbitrary<D> =>
       const raias: D[] = [];
       const decisoes: D[] = [];
       for (let i = 0; i < n; i++) {
-        raias.push({ id: `r${i}`, nome: tx() || 'r', demanda: 'd1', responsabilidade: tx(), cor: c[i], orquestradora: i === 0, status: 'rascunho', publico: false });
+        raias.push({
+          id: `r${i}`,
+          nome: tx() || 'r',
+          demanda: 'd1',
+          responsabilidade: tx(),
+          cor: c[i],
+          orquestradora: i === 0,
+          status: 'rascunho',
+          publico: false,
+        });
       }
       for (let i = 1; i < n; i++) {
         const r = `r${i}`;
@@ -40,7 +49,16 @@ const docsRaias = (): fc.Arbitrary<D> =>
       const destinos = [...Array.from({ length: n - 1 }, (_, i) => `r0_c${i + 1}`), 'r0_e1'];
       decisoes.push({ id: 'r0_s1', raia: 'r0', tipo: 'inicio', rotulo: tx(), condicao: '', proximo: [{ para: destinos[0], condicao: '' }], estado: {} });
       for (let i = 1; i < n; i++) {
-        decisoes.push({ id: `r0_c${i}`, raia: 'r0', tipo: 'chamada', raia_chamada: `r${i}`, rotulo: tx(), condicao: '', proximo: [{ para: destinos[i], condicao: 'ok' }], estado: {} });
+        decisoes.push({
+          id: `r0_c${i}`,
+          raia: 'r0',
+          tipo: 'chamada',
+          raia_chamada: `r${i}`,
+          rotulo: tx(),
+          condicao: '',
+          proximo: [{ para: destinos[i], condicao: 'ok' }],
+          estado: {},
+        });
       }
       decisoes.push({ id: 'r0_e1', raia: 'r0', tipo: 'fim', retorno: 'pronto', rotulo: tx(), condicao: '', proximo: [], estado: {} });
       return { versao: 1, demandas: [{ id: 'd1', nome: tx() || 'd', sigla: 'd1', publico: false }], raias, decisoes, playbooks: [] };
@@ -49,105 +67,129 @@ const docsRaias = (): fc.Arbitrary<D> =>
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 describe('geradores (port de test_geradores_props.py)', () => {
-  it('test_estrutura_do_diagrama', () => {
-    fc.assert(
-      fc.property(docsRaias(), (doc) => {
-        for (const [nome, diag] of gerarTodos(doc)) {
-          const t = diag.texto;
-          const linhas = t.split(/\r?\n|\r/);
-          expect(linhas[0]).toBe('flowchart LR');
-          expect(t).toContain('subgraph z_LEG["Legenda"]');
-          const subs = linhas.flatMap((ln, i) => (ln.trim().startsWith('subgraph ') ? [i] : []));
-          expect(subs.every((i) => (linhas[i + 1] ?? '').trim() === 'direction LR')).toBe(true);
-          expect(subs.length).toBe(linhas.filter((ln) => ln.trim() === 'end').length);
-          if (nome.endsWith('.completo.mmd')) expect(subs.length).toBe(1 + doc.raias.length);
-          expect(temTravessao(t)).toBe(false);
-          expect(t.includes('…') || t.includes('...')).toBe(false);
-          for (const sid of Object.keys(diag.mapaIds)) expect(t).toMatch(new RegExp(`^\\s*${esc(sid)}[\\[\\(\\{]`, 'm'));
-        }
-      }),
-      params(60),
-    );
-  }, TIMEOUT);
-
-  it('test_rotulos_nao_quebram_a_sintaxe', () => {
-    fc.assert(
-      fc.property(docsRaias(), (doc) => {
-        const t = gerarDiagrama(doc, 'd1', 'completo').texto;
-        const pedacos = t.split(/\r?\n|\r/).flatMap((ln) => ln.split(' ~~~ '));
-        for (const ln of pedacos) {
-          if (/^\s*\w+(\(\[|\[\[|\[|\{)"/.test(ln)) {
-            const resto = ln.trim().split('"').slice(1).join('"');
-            const interno = resto.slice(0, resto.lastIndexOf('"'));
-            expect(interno.includes('"') || interno.includes('<script')).toBe(false);
-            expect(interno).not.toMatch(/<(?!\/?(b|i|small|br\/?)>)/);
+  it(
+    'test_estrutura_do_diagrama',
+    () => {
+      fc.assert(
+        fc.property(docsRaias(), (doc) => {
+          for (const [nome, diag] of gerarTodos(doc)) {
+            const t = diag.texto;
+            const linhas = t.split(/\r?\n|\r/);
+            expect(linhas[0]).toBe('flowchart LR');
+            expect(t).toContain('subgraph z_LEG["Legenda"]');
+            const subs = linhas.flatMap((ln, i) => (ln.trim().startsWith('subgraph ') ? [i] : []));
+            expect(subs.every((i) => (linhas[i + 1] ?? '').trim() === 'direction LR')).toBe(true);
+            expect(subs.length).toBe(linhas.filter((ln) => ln.trim() === 'end').length);
+            if (nome.endsWith('.completo.mmd')) expect(subs.length).toBe(1 + doc.raias.length);
+            expect(temTravessao(t)).toBe(false);
+            expect(t.includes('…') || t.includes('...')).toBe(false);
+            for (const sid of Object.keys(diag.mapaIds)) expect(t).toMatch(new RegExp(`^\\s*${esc(sid)}[\\[\\(\\{]`, 'm'));
           }
-        }
-      }),
-      params(60),
-    );
-  }, TIMEOUT);
+        }),
+        params(60),
+      );
+    },
+    TIMEOUT,
+  );
 
-  it('test_cor_da_chamada_e_da_raia_chamada', () => {
-    fc.assert(
-      fc.property(docsRaias(), (doc) => {
-        const t = gerarDiagrama(doc, 'd1', 'visao').texto;
-        const cor = Object.fromEntries(doc.raias.map((r: D) => [r.id, String(r.cor).toUpperCase()]));
-        for (const d of doc.decisoes as D[]) {
-          if (d.tipo !== 'chamada') continue;
-          const classe = [...t.matchAll(/^\s*class ([\w,]+) (\w+)$/gm)].find((m) => (m[1] as string).split(',').includes(d.id))?.[2] as string;
-          expect(classe).toBeDefined();
-          const definicao = (t.match(new RegExp(`^\\s*classDef ${classe} (.+)$`, 'm')) as RegExpMatchArray)[1] as string;
-          const atrs = Object.fromEntries(definicao.split(',').map((p) => [p.slice(0, p.indexOf(':')), p.slice(p.indexOf(':') + 1)]));
-          expect(atrs.fill).toBe(cor[d.raia_chamada]);
-          expect(atrs.stroke).toBe(cor[d.raia]);
-          expect(atrs.color).toBe(corTexto(atrs.fill as string));
-        }
-      }),
-      params(40),
-    );
-  }, TIMEOUT);
+  it(
+    'test_rotulos_nao_quebram_a_sintaxe',
+    () => {
+      fc.assert(
+        fc.property(docsRaias(), (doc) => {
+          const t = gerarDiagrama(doc, 'd1', 'completo').texto;
+          const pedacos = t.split(/\r?\n|\r/).flatMap((ln) => ln.split(' ~~~ '));
+          for (const ln of pedacos) {
+            if (/^\s*\w+(\(\[|\[\[|\[|\{)"/.test(ln)) {
+              const resto = ln.trim().split('"').slice(1).join('"');
+              const interno = resto.slice(0, resto.lastIndexOf('"'));
+              expect(interno.includes('"') || interno.includes('<script')).toBe(false);
+              expect(interno).not.toMatch(/<(?!\/?(b|i|small|br\/?)>)/);
+            }
+          }
+        }),
+        params(60),
+      );
+    },
+    TIMEOUT,
+  );
 
-  it('test_determinismo', () => {
-    fc.assert(
-      fc.property(docsRaias(), (doc) => {
-        const textosDe = (d: D) => Object.fromEntries([...gerarTodos(d)].map(([k, v]) => [k, v.texto]));
-        const a = textosDe(doc);
-        const inv = { ...doc, decisoes: [...doc.decisoes].reverse(), raias: [...doc.raias].reverse() };
-        expect(textosDe(inv)).toEqual(a);
-      }),
-      params(40),
-    );
-  }, TIMEOUT);
+  it(
+    'test_cor_da_chamada_e_da_raia_chamada',
+    () => {
+      fc.assert(
+        fc.property(docsRaias(), (doc) => {
+          const t = gerarDiagrama(doc, 'd1', 'visao').texto;
+          const cor = Object.fromEntries(doc.raias.map((r: D) => [r.id, String(r.cor).toUpperCase()]));
+          for (const d of doc.decisoes as D[]) {
+            if (d.tipo !== 'chamada') continue;
+            const classe = [...t.matchAll(/^\s*class ([\w,]+) (\w+)$/gm)].find((m) => (m[1] as string).split(',').includes(d.id))?.[2] as string;
+            expect(classe).toBeDefined();
+            const definicao = (t.match(new RegExp(`^\\s*classDef ${classe} (.+)$`, 'm')) as RegExpMatchArray)[1] as string;
+            const atrs = Object.fromEntries(definicao.split(',').map((p) => [p.slice(0, p.indexOf(':')), p.slice(p.indexOf(':') + 1)]));
+            expect(atrs.fill).toBe(cor[d.raia_chamada]);
+            expect(atrs.stroke).toBe(cor[d.raia]);
+            expect(atrs.color).toBe(corTexto(atrs.fill as string));
+          }
+        }),
+        params(40),
+      );
+    },
+    TIMEOUT,
+  );
+
+  it(
+    'test_determinismo',
+    () => {
+      fc.assert(
+        fc.property(docsRaias(), (doc) => {
+          const textosDe = (d: D) => Object.fromEntries([...gerarTodos(d)].map(([k, v]) => [k, v.texto]));
+          const a = textosDe(doc);
+          const inv = { ...doc, decisoes: [...doc.decisoes].reverse(), raias: [...doc.raias].reverse() };
+          expect(textosDe(inv)).toEqual(a);
+        }),
+        params(40),
+      );
+    },
+    TIMEOUT,
+  );
 
   // No TypeScript HTML generator exists (Python gerar_html has no counterpart in lib/ or tools/), so these cannot be ported.
   it.skip('test_html_com_todos_os_ids_e_sem_rede (sem contraparte TS: gerar_html)', () => {});
   it.skip('test_html_legenda_unica_cor_e_navegacao (sem contraparte TS: gerar_html)', () => {});
 
-  it('test_sanitizar_id_injetivo', () => {
-    fc.assert(
-      fc.property(fc.uniqueArray(fc.string({ maxLength: 12 }), { minLength: 2, maxLength: 8 }), (ids) => {
-        const saidas = ids.map(sanitizarId);
-        expect(new Set(saidas).size).toBe(ids.length);
-        expect(saidas.every((s) => /^[A-Za-z][A-Za-z0-9_]*$/.test(s))).toBe(true);
-      }),
-      params(300),
-    );
-  }, TIMEOUT);
+  it(
+    'test_sanitizar_id_injetivo',
+    () => {
+      fc.assert(
+        fc.property(fc.uniqueArray(fc.string({ maxLength: 12 }), { minLength: 2, maxLength: 8 }), (ids) => {
+          const saidas = ids.map(sanitizarId);
+          expect(new Set(saidas).size).toBe(ids.length);
+          expect(saidas.every((s) => /^[A-Za-z][A-Za-z0-9_]*$/.test(s))).toBe(true);
+        }),
+        params(300),
+      );
+    },
+    TIMEOUT,
+  );
 
   // The Python property also checks gerar_html; only the diagram half has a TypeScript counterpart and is ported here.
-  it('test_documentos_validos_geram_diagramas_e_html (somente a parte de diagramas)', () => {
-    fc.assert(
-      fc.property(validDocs(), (doc) => {
-        const diagramas = gerarTodos(doc);
-        expect(diagramas.size).toBeGreaterThan(0);
-        expect([...gerarTodos(doc).keys()]).toEqual([...diagramas.keys()]);
-        for (const d of diagramas.values()) {
-          expect(d.texto.startsWith('flowchart LR\n')).toBe(true);
-          expect(temTravessao(d.texto)).toBe(false);
-        }
-      }),
-      params(40),
-    );
-  }, TIMEOUT);
+  it(
+    'test_documentos_validos_geram_diagramas_e_html (somente a parte de diagramas)',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), (doc) => {
+          const diagramas = gerarTodos(doc);
+          expect(diagramas.size).toBeGreaterThan(0);
+          expect([...gerarTodos(doc).keys()]).toEqual([...diagramas.keys()]);
+          for (const d of diagramas.values()) {
+            expect(d.texto.startsWith('flowchart LR\n')).toBe(true);
+            expect(temTravessao(d.texto)).toBe(false);
+          }
+        }),
+        params(40),
+      );
+    },
+    TIMEOUT,
+  );
 });

@@ -15,7 +15,9 @@ export const duplicates: Check = {
     const problems: string[] = [];
     for (const e of entities) {
       if (e.derived && LABELS_MAY_REPEAT.has(e.tipo)) continue;
-      const key = `${e.tipo}:${normalize(String(e.data.nome ?? '')).replace(/\s+/g, ' ').trim()}`;
+      const key = `${e.tipo}:${normalize(String(e.data.nome ?? ''))
+        .replace(/\s+/g, ' ')
+        .trim()}`;
       const first = seen.get(key);
       if (first) problems.push(`${relative(ctx.root, e.file)}: title of ${e.tipo} "${e.data.nome}" repeats ${first}`);
       else seen.set(key, relative(ctx.root, e.file));

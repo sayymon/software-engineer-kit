@@ -8,7 +8,9 @@ import { expect, test, type Page } from '@playwright/test';
 async function abrir(page: Page, url = '/pt-BR/journeys/') {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
-  page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  page.on('console', (m) => {
+    if (m.type() === 'error') erros.push(m.text());
+  });
   await page.goto(url);
   await page.locator('[data-jornadas-controls]').waitFor();
   return erros;

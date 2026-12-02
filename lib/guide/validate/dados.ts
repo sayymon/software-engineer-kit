@@ -28,7 +28,9 @@ export function pyRepr(v: unknown): string {
     return aspas + (aspas === "'" ? esc.replace(/'/g, "\\'") : esc) + aspas;
   }
   if (Array.isArray(v)) return `[${v.map(pyRepr).join(', ')}]`;
-  return `{${Object.entries(v as Record<string, unknown>).map(([k, x]) => `${pyRepr(k)}: ${pyRepr(x)}`).join(', ')}}`;
+  return `{${Object.entries(v as Record<string, unknown>)
+    .map(([k, x]) => `${pyRepr(k)}: ${pyRepr(x)}`)
+    .join(', ')}}`;
 }
 
 /** Python `repr()` of a float (a whole number prints with `.0`, e.g. 1.0). */
@@ -111,7 +113,12 @@ export function checarLigacoes(doc: Doc, ids: Record<string, Set<string>>, broke
       const alvoDecisao = porId.get(alvo);
       if (alvoDecisao === undefined) broken(`${base}.para`, alvo, 'decisoes', d.id);
       if (demandaOk && demandaDe(d) === destino) {
-        add('LIGACAO_INCONSISTENTE', `${base}.demanda_destino`, `ligação de '${d.id}' aponta para a própria demanda '${destino}'; use \`proximo\` para o fluxo interno`, d.id);
+        add(
+          'LIGACAO_INCONSISTENTE',
+          `${base}.demanda_destino`,
+          `ligação de '${d.id}' aponta para a própria demanda '${destino}'; use \`proximo\` para o fluxo interno`,
+          d.id,
+        );
       }
       if (demandaOk && alvoDecisao !== undefined) {
         const demandaAlvo = demandaDe(alvoDecisao);
@@ -167,7 +174,12 @@ export function checarDados(doc: Doc, add: AddIssue): void {
       });
     }
     if (d.subtarefas != null && d.tipo !== 'tarefa') {
-      add('SUBTAREFA_EM_NAO_TAREFA', `decisoes[${i}].subtarefas`, `'${d.id}' é do tipo '${d.tipo}' mas declara \`subtarefas\`; só nós 'tarefa' têm subtarefas`, d.id);
+      add(
+        'SUBTAREFA_EM_NAO_TAREFA',
+        `decisoes[${i}].subtarefas`,
+        `'${d.id}' é do tipo '${d.tipo}' mas declara \`subtarefas\`; só nós 'tarefa' têm subtarefas`,
+        d.id,
+      );
     }
     list(d.subtarefas).forEach((sub, k) => {
       if ('papel' in sub && !papeis.has(sub.papel)) broken(`decisoes[${i}].subtarefas[${k}].papel`, sub.papel, 'papeis', sub.id);
@@ -177,7 +189,12 @@ export function checarDados(doc: Doc, add: AddIssue): void {
         });
       }
       if (!new RegExp(`^${escapeRegex(String(d.id))}_st[1-9][0-9]*$`).test(String(sub.id))) {
-        add('SUBTAREFA_ID_PADRAO', `decisoes[${i}].subtarefas[${k}].id`, `o id da subtarefa '${sub.id}' deve ter a forma '${d.id}_st<n>' (n inteiro a partir de 1)`, sub.id);
+        add(
+          'SUBTAREFA_ID_PADRAO',
+          `decisoes[${i}].subtarefas[${k}].id`,
+          `o id da subtarefa '${sub.id}' deve ter a forma '${d.id}_st<n>' (n inteiro a partir de 1)`,
+          sub.id,
+        );
       }
     });
   });
@@ -214,7 +231,10 @@ export function checarDados(doc: Doc, add: AddIssue): void {
 
   const perguntas = new Set<string>();
   const ritosIds = new Set<string>();
-  for (const [colecao, vistos] of [['perguntas', perguntas], ['ritos', ritosIds]] as const) {
+  for (const [colecao, vistos] of [
+    ['perguntas', perguntas],
+    ['ritos', ritosIds],
+  ] as const) {
     list(doc[colecao]).forEach((item, i) => {
       if (vistos.has(item.id)) add('ID_DUPLICADO', `${colecao}[${i}].id`, `id '${item.id}' duplicado em ${colecao}`, item.id);
       vistos.add(item.id);
@@ -241,7 +261,8 @@ export function checarDados(doc: Doc, add: AddIssue): void {
   list(doc.perguntas).forEach((pq, i) => {
     const base = `perguntas[${i}]`;
     strs(pq.depende_de).forEach((alvo, j) => {
-      if (!nosESubs.has(alvo) && !tecnicas.has(alvo) && !ritosIds.has(alvo)) broken(`${base}.depende_de[${j}]`, alvo, 'decisoes, subtarefas, tecnicas ou ritos', pq.id);
+      if (!nosESubs.has(alvo) && !tecnicas.has(alvo) && !ritosIds.has(alvo))
+        broken(`${base}.depende_de[${j}]`, alvo, 'decisoes, subtarefas, tecnicas ou ritos', pq.id);
     });
     raciRefs(pq, base);
     if (pq.quando) condicao(pq.quando, `${base}.quando`, pq.id);
@@ -268,7 +289,8 @@ export function checarDados(doc: Doc, add: AddIssue): void {
   list(doc.artefatos).forEach((art, i) => {
     const vistos = new Set<string>();
     list(art.variantes).forEach((v, k) => {
-      if (vistos.has(v.nome)) add('VARIANTE_DUPLICADA', `artefatos[${i}].variantes[${k}].nome`, `o artefato '${art.id}' repete o nome de variante '${v.nome}'`, art.id);
+      if (vistos.has(v.nome))
+        add('VARIANTE_DUPLICADA', `artefatos[${i}].variantes[${k}].nome`, `o artefato '${art.id}' repete o nome de variante '${v.nome}'`, art.id);
       vistos.add(v.nome);
       if (v.quando) condicao(v.quando, `artefatos[${i}].variantes[${k}].quando`, art.id);
     });

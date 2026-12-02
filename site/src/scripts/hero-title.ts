@@ -128,7 +128,14 @@ function iniciar(titulo: HTMLElement): void {
   gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   const U = (n: string) => gl.getUniformLocation(prog, n);
   const uTexel = U('uTexel');
-  const uTex = U('uTex'), uAspect = U('uAspect'), uTime = U('uTime'), uPower = U('uPower'), uMouse = U('uMouse'), uVel = U('uVel'), uRip = U('uRip'), uAccent = U('uAccent');
+  const uTex = U('uTex'),
+    uAspect = U('uAspect'),
+    uTime = U('uTime'),
+    uPower = U('uPower'),
+    uMouse = U('uMouse'),
+    uVel = U('uVel'),
+    uRip = U('uRip'),
+    uAccent = U('uAccent');
   const tex = gl.createTexture();
   gl.bindTexture(gl.TEXTURE_2D, tex);
   gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
@@ -142,7 +149,9 @@ function iniciar(titulo: HTMLElement): void {
   gl.uniform1i(uTex, 0);
 
   const texto = (titulo.textContent ?? '').replace(/\s+/g, ' ').trim();
-  let largura = 1, altura = 1, dpr = 1;
+  let largura = 1,
+    altura = 1,
+    dpr = 1;
   const ripples = new Float32Array(24).fill(0);
   for (let i = 0; i < 8; i++) ripples[i * 3 + 2] = -1;
   let proximo = 0;
@@ -202,7 +211,15 @@ function iniciar(titulo: HTMLElement): void {
   titulo.classList.add('is-webgl');
   desenhar();
 
-  let poder = 0, alvoPoder = 0, mx = 0.5, my = 0.5, vx = 0, vy = 0, ultimoX = -1e9, ultimoY = -1e9, tempoRip = 0;
+  let poder = 0,
+    alvoPoder = 0,
+    mx = 0.5,
+    my = 0.5,
+    vx = 0,
+    vy = 0,
+    ultimoX = -1e9,
+    ultimoY = -1e9,
+    tempoRip = 0;
   const t0 = performance.now();
   const agora = () => (performance.now() - t0) / 1000;
   const solta = (x: number, y: number, forca: number) => {
@@ -212,31 +229,39 @@ function iniciar(titulo: HTMLElement): void {
     ripples[proximo * 3 + 2] = t - (1 - forca) * 0.0;
     proximo = (proximo + 1) % 8;
   };
-  window.addEventListener('pointermove', (e) => {
-    const r = canvas.getBoundingClientRect();
-    const margem = 120;
-    const dentro = e.clientX > r.left - margem && e.clientX < r.right + margem && e.clientY > r.top - margem && e.clientY < r.bottom + margem;
-    alvoPoder = dentro ? 1 : 0;
-    if (!dentro) return;
-    const nx = (e.clientX - r.left) / r.width;
-    const ny = 1 - (e.clientY - r.top) / r.height;
-    vx = (nx - mx) * 0.6 + vx * 0.4;
-    vy = (ny - my) * 0.6 + vy * 0.4;
-    mx = nx;
-    my = ny;
-    const d = Math.hypot(e.clientX - ultimoX, e.clientY - ultimoY);
-    if (d > 36 && agora() - tempoRip > 0.07) {
-      solta(nx, ny, 1);
-      ultimoX = e.clientX;
-      ultimoY = e.clientY;
-      tempoRip = agora();
-    }
-  }, { passive: true });
-  window.addEventListener('pointerdown', (e) => {
-    const r = canvas.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
-    solta((e.clientX - r.left) / r.width, 1 - (e.clientY - r.top) / r.height, 1);
-  }, { passive: true });
+  window.addEventListener(
+    'pointermove',
+    (e) => {
+      const r = canvas.getBoundingClientRect();
+      const margem = 120;
+      const dentro = e.clientX > r.left - margem && e.clientX < r.right + margem && e.clientY > r.top - margem && e.clientY < r.bottom + margem;
+      alvoPoder = dentro ? 1 : 0;
+      if (!dentro) return;
+      const nx = (e.clientX - r.left) / r.width;
+      const ny = 1 - (e.clientY - r.top) / r.height;
+      vx = (nx - mx) * 0.6 + vx * 0.4;
+      vy = (ny - my) * 0.6 + vy * 0.4;
+      mx = nx;
+      my = ny;
+      const d = Math.hypot(e.clientX - ultimoX, e.clientY - ultimoY);
+      if (d > 36 && agora() - tempoRip > 0.07) {
+        solta(nx, ny, 1);
+        ultimoX = e.clientX;
+        ultimoY = e.clientY;
+        tempoRip = agora();
+      }
+    },
+    { passive: true },
+  );
+  window.addEventListener(
+    'pointerdown',
+    (e) => {
+      const r = canvas.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+      solta((e.clientX - r.left) / r.width, 1 - (e.clientY - r.top) / r.height, 1);
+    },
+    { passive: true },
+  );
   document.addEventListener('pointerleave', () => (alvoPoder = 0));
 
   let visivel = true;
