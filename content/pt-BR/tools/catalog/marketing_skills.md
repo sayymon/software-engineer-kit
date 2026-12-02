@@ -46,7 +46,7 @@ destaques:
 - **Website:** https://github.com/coreyhaines31/marketingskills
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/coreyhaines31/marketingskills
 ## Descrição
@@ -62,7 +62,7 @@ Skills de marketing para agentes: CRO, copywriting, SEO, analytics e growth.
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - SEO Skills
 - Claude Blog
@@ -73,7 +73,7 @@ Skills de marketing para agentes: CRO, copywriting, SEO, analytics e growth.
 - eCommerce Skills
 - Social Media Research Skills
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/coreyhaines31/marketingskills
 ## Relacionamentos
 - **Empresa:** [[marketing_skills_comunidade|Marketing Skills (comunidade)]]

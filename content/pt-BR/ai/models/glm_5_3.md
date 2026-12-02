@@ -55,9 +55,9 @@ tags:
 - **ID na API:** glm-5.3
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo principal da Z.ai para programação, com ganho de 50% sobre o GLM-5.2 no benchmark interno de código e contexto de 1M tokens. Aceita só texto na entrada.
+Modelo principal da Z.ai para programação, com ganho de 50% sobre o [[glm_5_2|GLM-5.2]] no benchmark interno de código e contexto de 1M tokens. Aceita só texto na entrada.
 
-Pode ser usado como modelo dentro do Claude Code conforme a documentação da Z.ai. Cache de armazenamento gratuito por tempo limitado.
+Pode ser usado como modelo dentro do [[claude_code|Claude Code]] conforme a documentação da Z.ai. Cache de armazenamento gratuito por tempo limitado.
 ## Especificações
 - **Janela de contexto:** 1.000.000 tokens
 - **Saída máxima:** 128.000 tokens
@@ -70,10 +70,10 @@ Pode ser usado como modelo dentro do Claude Code conforme a documentação da Z.
 - **Cache:** US$ 0,26
 - **Fonte:** https://docs.z.ai/guides/overview/pricing (verificado em 2026-11-20)
 ## Quando Utilizar
-- Agente de código com custo muito menor que os modelos americanos de topo
-- Uso dentro do Claude Code, Cline e OpenCode via API compatível
+- [[agente_codigo|Agente de código]] com custo muito menor que os modelos americanos de topo
+- Uso dentro do [[claude_code|Claude Code]], Cline e [[opencode|OpenCode]] via API compatível
 ### Quando NÃO utilizar
-- Entrada de imagem (o modelo é só texto; use GLM-5.3-Flash)
+- Entrada de imagem (o modelo é só texto; use [[glm_5_3_flash|GLM-5.3-Flash]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]]

@@ -51,11 +51,11 @@ tags:
 - **Repositório oficial:** https://github.com/skylot/jadx
 - **Preço (USD):** gratuito, Apache-2.0, lido em 2026-11-29
 ## Descrição
-Descompilador de Dex para Java, para examinar aplicativos Android.
+Descompilador de Dex para [[java|Java]], para examinar aplicativos Android.
 ## Quando Utilizar
 - Ler o código de um APK que você tem autorização para examinar.
 ### Quando NÃO utilizar
-- Quando o alvo é um binário nativo: use o Ghidra.
+- Quando o alvo é um binário nativo: use o [[ghidra|Ghidra]].
 ## Restrições e Especificações
 - o código recuperado não é o original e pode ter falhas de descompilação
 ## Alternativas e complementos

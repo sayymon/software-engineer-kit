@@ -82,11 +82,11 @@ Plataforma de entrega de software com CI, CD, flags e custos.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[woodpecker_ci|Woodpecker CI]]
-- Jenkins
+- [[jenkins|Jenkins]]
 - Drone CI
 - [[github_actions|GitHub Actions]]
 - CircleCI
-- Argo CD
+- [[argo_cd|Argo CD]]
 - Buildkite
 - Octopus Deploy
 ## Custo e Contratação

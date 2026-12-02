@@ -77,10 +77,10 @@ Testes em milhares de dispositivos e navegadores reais na nuvem.
 ## Alternativas
 - [[playwright|Playwright]]
 - Selenium
-- Grafana k6
+- [[k6|Grafana k6]]
 - [[cypress|Cypress (ferramenta)]]
-- Testcontainers
-- Locust
+- [[testcontainers|Testcontainers]]
+- [[locust|Locust]]
 - Applitools
 - mabl
 ## Custo e Contratação

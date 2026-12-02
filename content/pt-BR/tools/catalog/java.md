@@ -81,9 +81,9 @@ O que o JDK dá sem instalar nada:
 - Fora do embutido: build multi-módulo e ciclo de vida ficam com [[maven|Maven]] no kit.
 ## Ciclo no kit
 - **Testes:** [[junit5|JUnit 5]] em [[frameworks_testes|Frameworks de testes]].
-- **Build, lint e formatação:** [[maven|Maven]] em [[build_lint_formatacao|Build, lint e formatação]].
-- **ORM e acesso a dados:** [[hibernate_orm|Hibernate ORM]] em [[orm_acesso_dados|ORM e acesso a dados]].
-- **Frameworks de backend:** [[spring_boot|Spring Boot]] e [[vertx|Vert.x]] em [[frameworks_backend|Frameworks de backend]].
+- **[[build_lint_formatacao|Build, lint e formatação]]:** [[maven|Maven]] em [[build_lint_formatacao|Build, lint e formatação]].
+- **[[orm_acesso_dados|ORM e acesso a dados]]:** [[hibernate_orm|Hibernate ORM]] em [[orm_acesso_dados|ORM e acesso a dados]].
+- **[[frameworks_backend|Frameworks de backend]]:** [[spring_boot|Spring Boot]] e [[vertx|Vert.x]] em [[frameworks_backend|Frameworks de backend]].
 - **Cliente HTTP:** [[okhttp|OkHttp]] em [[clientes_http_api|Clientes HTTP e API]].
 - **Serialização JSON:** [[jackson|Jackson]].
 - **Logs:** [[logback|Logback]] em [[logs_estruturados|Logs estruturados]].
@@ -95,14 +95,14 @@ O que o JDK dá sem instalar nada:
 ## Restrições e Especificações
 - verbosidade e boilerplate maiores que linguagens modernas, mesmo com records e var
 - JVM tradicional tem custo de startup e aquecimento JIT relevante para CLIs e serverless; os projetos Leyden (melhor startup e warmup) e CRaC do OpenJDK atacam exatamente isso
-- heap da JVM consome mais memória que runtimes nativos como Go e Rust
+- heap da JVM consome mais memória que runtimes nativos como Go e [[rust|Rust]]
 ## Alternativas
 - [[kotlin|Kotlin]] - modernidade de linguagem sobre a mesma JVM e o mesmo ecossistema
 - [[csharp|C#]] - análogo corporativo na plataforma .NET
 - [[go|Go]] - binários estáticos e startup rápida
 - [[python|Python]] - produtividade em scripts e dados
 ## Custo e Contratação
-- Gratuito; OpenJDK sob GPLv2 com Classpath Exception (rodapé legal do openjdk.org lido em 2026-11-27; SPDX: GPL-2.0-only WITH Classpath-exception-2.0, com nota atômica GPL-2.0 no kit). Binários comerciais da Oracle existem para suporte, mas não são requisito para uso.
+- Gratuito; OpenJDK sob GPLv2 com Classpath Exception (rodapé legal do openjdk.org lido em 2026-11-27; SPDX: GPL-2.0-only WITH Classpath-exception-2.0, com nota atômica GPL-2.0 no kit). Binários comerciais da [[oracle|Oracle]] existem para suporte, mas não são requisito para uso.
 - **Fonte:** https://openjdk.org/
 ## Relacionamentos
 - **Empresa:** [[oracle|Oracle]]

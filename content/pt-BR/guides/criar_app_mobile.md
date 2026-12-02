@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
-      ferramentas:
-        - "[[airtable|Airtable]]"
-        - "[[retool|Retool]]"
-        - tabela:microsoft-power-apps
   - id: mob_ctx_s0
     raia: mob_ctx
     tipo: inicio
@@ -499,10 +495,6 @@ grupo: Construir software
 stacks:
   - "[[mobile_backend_gerenciado|App mobile com backend gerenciado]]"
   - "[[web_fullstack_js_ts|Aplicação web full-stack em JavaScript e TypeScript]]"
-ferramentas:
-  - "[[airtable|Airtable]]"
-  - "[[retool|Retool]]"
-  - tabela:microsoft-power-apps
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"

@@ -57,10 +57,10 @@ destaques:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/diesel-rs/diesel
 ## Descrição
-ORM e query builder completo para Rust.
+ORM e query builder completo para [[rust|Rust]].
 ## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
-- ORM completo Rust: escolha quando o projeto quer mapeamento objeto-relacional com abstrações de custo zero e consultas verificadas em compile-time.
+- ORM completo [[rust|Rust]]: escolha quando o projeto quer mapeamento objeto-relacional com abstrações de custo zero e consultas verificadas em compile-time.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
 ## Compatibilidade e Plataformas

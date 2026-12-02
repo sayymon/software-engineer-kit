@@ -51,14 +51,14 @@ tags:
 ---
 # Mistral Large 4
 ## Informações Básicas
-- **Família:** Mistral
+- **Família:** [[mistral|Mistral]]
 - **Empresa:** [[mistral_ai|Mistral AI]]
 - **Lançamento:** 2026-10-06
 - **Status:** ativo
 - **ID na API:** mistral-large-4
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Flagship da Mistral (MoE de 1T parâmetros, 49B ativos) com raciocínio sempre ativo e 1M de contexto. Prévia na API em 2026-10-06 e pesos publicados em 2026-10-29. Dados vêm de imprensa e do anúncio oficial.
+Flagship da [[mistral|Mistral]] (MoE de 1T parâmetros, 49B ativos) com raciocínio sempre ativo e 1M de contexto. Prévia na API em 2026-10-06 e pesos publicados em 2026-10-29. Dados vêm de imprensa e do anúncio oficial.
 
 A página oficial de preços retornou HTTP 403 neste ambiente e veículos independentes divergem (de US$ 0,70 a US$ 1,36 de entrada), por isso o preço permanece não verificado.
 ## Especificações

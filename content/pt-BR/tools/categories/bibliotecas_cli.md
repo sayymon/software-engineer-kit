@@ -25,7 +25,7 @@ tags:
 Bibliotecas para construir interfaces de linha de comando com parsing de argumentos, flags e subcomandos.
 ## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
-- Cada linguagem tem sua biblioteca; use o filtro Linguagem. Ferramentas de build ficam em Build, lint e formatação.
+- Cada linguagem tem sua biblioteca; use o filtro Linguagem. Ferramentas de build ficam em [[build_lint_formatacao|Build, lint e formatação]].
 - A faixa de qualidade máxima fica vazia: não há tier premium em bibliotecas de CLI; a escolha é pela linguagem do projeto.
 ## Faixas
 - **Mais barata:** [[cobra|Cobra]]

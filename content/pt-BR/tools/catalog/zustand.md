@@ -54,7 +54,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pmndrs/zustand
 ## Descrição
-Estado global minimalista para React.
+[[state|Estado]] global minimalista para [[react|React]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[estado_dados_cliente|Estado e dados no cliente]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

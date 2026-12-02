@@ -66,7 +66,7 @@ Forja Git self-hosted leve, fork comunitário do Gitea.
 - Gitea
 - Codeberg
 - [[github|GitHub (ferramenta)]]
-- GitLab
+- [[gitlab|GitLab]]
 - Bitbucket
 - [[github_enterprise|GitHub Enterprise]]
 - Azure DevOps

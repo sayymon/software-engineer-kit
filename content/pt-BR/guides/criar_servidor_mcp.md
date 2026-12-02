@@ -226,10 +226,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[registro_gateway_mcp|Registro e gateway de MCP]]"
-      ferramentas:
-        - "[[smithery|Smithery]]"
-        - "[[mcp_registry|MCP Registry]]"
-        - tabela:docker-mcp-catalog
   - id: mcp_orq_e4
     raia: mcp_orq
     tipo: fim
@@ -264,10 +260,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[registro_gateway_mcp|Registro e gateway de MCP]]"
-      ferramentas:
-        - "[[kong_ai_gateway|Kong AI Gateway]]"
-        - tabela:agentcore-gateway
-        - tabela:portkey
   - id: mcp_ctx_s0
     raia: mcp_ctx
     tipo: inicio
@@ -539,13 +531,6 @@ grupo: IA aplicada
 stacks:
   - "[[servidor_mcp|Servidor MCP]]"
   - "[[api_serverless_edge|API serverless e edge]]"
-ferramentas:
-  - "[[smithery|Smithery]]"
-  - "[[mcp_registry|MCP Registry]]"
-  - tabela:docker-mcp-catalog
-  - "[[kong_ai_gateway|Kong AI Gateway]]"
-  - tabela:agentcore-gateway
-  - tabela:portkey
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[construcao_de_agentes|Construção de agentes]]"

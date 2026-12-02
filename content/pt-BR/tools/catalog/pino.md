@@ -59,7 +59,7 @@ destaques:
 ## Descrição
 Logger JSON de baixo overhead para Node.js: eventos estruturados com child loggers, redaction e processamento de logs em worker threads (transports).
 ## Quando Utilizar
-- Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para JavaScript e TypeScript; filtre pela linguagem do projeto no kit.
+- Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para [[javascript|JavaScript]] e [[typescript|TypeScript]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Overhead baixo em produção: os docs do projeto recomendam enviar, formatar e processar logs em processo separado (worker thread) para não travar o event loop do Node.js.
 ### Quando NÃO utilizar

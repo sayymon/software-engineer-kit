@@ -45,7 +45,7 @@ destaques:
 - **Website:** https://github.com/googleworkspace/cli
 - **Categorias:** [[skills_documentos_escritorio|Skills de documentos e escritório]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/googleworkspace/cli
 ## Descrição
@@ -61,7 +61,7 @@ CLI única para Drive, Gmail, Agenda, Planilhas e Docs, usável por agentes com 
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** escritorio-produtividade
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[frontend_slides|Frontend Slides]]
 - Skywork Skills
@@ -72,7 +72,7 @@ CLI única para Drive, Gmail, Agenda, Planilhas e Docs, usável por agentes com 
 - OpenAI Skills
 - Notion Skills
 ## Custo e Contratação
-- Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/googleworkspace/cli
 ## Relacionamentos
 - **Empresa:** [[google|Google]]

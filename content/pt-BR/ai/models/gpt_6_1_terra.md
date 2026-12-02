@@ -119,7 +119,7 @@ destaques:
 - **ID na API:** gpt-6.1-terra
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo rápido e eficiente da OpenAI para raciocínio visual, uso de computador preciso e redação clara e natural.
+Modelo rápido e eficiente da [[openai|OpenAI]] para raciocínio visual, uso de computador preciso e redação clara e natural.
 ## Especificações
 - **Janela de contexto:** 1.050.000 tokens
 - **Saída máxima:** 128.000 tokens

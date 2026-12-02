@@ -117,7 +117,7 @@ destaques:
 - **Tipos:** Framework de dados para aplicações LLM (foco em RAG)
 - **Empresa/Fabricante:** [[llamaindex_inc|LlamaIndex Inc]] (Jerry Liu)
 - **Website:** https://www.llamaindex.ai
-- **Categorias:** Orquestração de LLM, RAG, Framework de agentes
+- **Categorias:** [[orquestracao_llm|Orquestração de LLM]], RAG, [[framework_agentes|Framework de agentes]]
 - **Modelo de contratação:** open-source (framework); LlamaCloud pago por créditos
 - **Preço (USD):** Framework gratuito (MIT); LlamaCloud Free (10.000 créditos/mês), Starter $50/mês, Pro $500/mês
 - **Data de verificação:** 2026-11-20
@@ -156,7 +156,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, cli, api, cloud (LlamaCloud)
 - **Integra com:** [[chromadb|ChromaDB]], [[pgvector|pgvector]], [[pinecone|Pinecone]] (vector stores), [[openai|OpenAI]], [[ollama|Ollama]] (modelos e embeddings)
-- **Requisitos:** Python ou TypeScript; chave de API do provider de LLM
+- **Requisitos:** [[python|Python]] ou [[typescript|TypeScript]]; chave de API do provider de LLM
 
 ## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
@@ -207,7 +207,7 @@ print(query_engine.query("O que e RAG?"))
 - **Fonte:** https://www.llamaindex.ai/pricing (verificado em 2026-11-20)
 
 ## Conhecimentos Necessários
-- Python - Intermediário
+- [[python|Python]] - Intermediário
 - [[rag|RAG]] - Básico
 - [[geracao_de_embeddings|Embeddings]] - Básico
 

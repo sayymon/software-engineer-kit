@@ -272,10 +272,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[cms|CMS]]"
-      ferramentas:
-        - "[[webflow|Webflow]]"
-        - "[[contentful|Contentful]]"
-        - tabela:ghost
   - id: sit_orq_e5
     raia: sit_orq
     tipo: fim
@@ -310,10 +306,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 4
       categoria: "[[ecommerce_lojas|E-commerce e lojas]]"
-      ferramentas:
-        - "[[shopify|Shopify]]"
-        - tabela:nuvemshop
-        - tabela:bigcommerce
   - id: sit_orq_c9
     raia: sit_orq
     tipo: chamada
@@ -357,11 +349,6 @@ nos:
           risco: 3
       stack: "[[site_conteudo_estatico|Site de conteúdo estático]]"
       categoria: "[[bibliotecas_3d_webgl|Bibliotecas 3D e WebGL]]"
-      ferramentas:
-        - "[[threejs|three.js]]"
-        - "[[three_d_force_graph|3d-force-graph]]"
-        - "[[mesh3d_gallery|mesh3d gallery]]"
-        - "[[threejsai|Three.js AI]]"
   - id: sit_ctx_s0
     raia: sit_ctx
     tipo: inicio
@@ -728,20 +715,6 @@ stacks:
   - "[[site_conteudo_estatico|Site de conteúdo estático]]"
   - "[[web_fullstack_js_ts|Aplicação web full-stack em JavaScript e TypeScript]]"
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
-ferramentas:
-  - "[[webflow|Webflow]]"
-  - "[[contentful|Contentful]]"
-  - tabela:ghost
-  - "[[shopify|Shopify]]"
-  - tabela:nuvemshop
-  - tabela:bigcommerce
-  - "[[threejs|three.js]]"
-  - "[[three_d_force_graph|3d-force-graph]]"
-  - "[[mesh3d_gallery|mesh3d gallery]]"
-  - "[[threejsai|Three.js AI]]"
-  - "[[lusion|Lusion]]"
-  - "[[hubtown|Hubtown]]"
-  - "[[onemorethink|One More Think]]"
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[blog_e_newsletter|Blog e newsletter]]"

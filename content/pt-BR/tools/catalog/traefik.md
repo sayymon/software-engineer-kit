@@ -57,7 +57,7 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/traefik/traefik
 ## Descrição
-Proxy reverso e gateway nativo de contêineres com descoberta automática de serviços.
+[[proxy|Proxy]] reverso e gateway nativo de contêineres com descoberta automática de serviços.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[gateway_api_service_mesh|Gateway de API e service mesh]].
 - Escolha quando o ambiente é orientado a contêineres e o roteamento deve se configurar sozinho a partir do orquestrador.
@@ -78,7 +78,7 @@ Proxy reverso e gateway nativo de contêineres com descoberta automática de ser
 - Tyk
 - [[istio|Istio]]
 - Linkerd
-- Amazon API Gateway
+- [[amazon_api_gateway|Amazon API Gateway]]
 ## Custo e Contratação
 - Gratuito, licença MIT (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/traefik/traefik

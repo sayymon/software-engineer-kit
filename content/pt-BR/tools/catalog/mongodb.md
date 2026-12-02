@@ -57,7 +57,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mongodb/mongo
 ## Descrição
-Banco de documentos mais usado do mercado, com licença SSPL no servidor.
+[[banco_documentos|Banco de documentos]] mais usado do mercado, com licença SSPL no servidor.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[banco_documentos|Banco de documentos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

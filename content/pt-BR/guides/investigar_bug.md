@@ -118,10 +118,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[observabilidade_apm|Observabilidade e APM]]"
-      ferramentas:
-        - "[[opentelemetry|OpenTelemetry]]"
-        - "[[prometheus|Prometheus]]"
-        - tabela:signoz
   - id: dbg_orq_e2
     raia: dbg_orq
     tipo: fim
@@ -156,10 +152,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[observabilidade_apm|Observabilidade e APM]]"
-      ferramentas:
-        - "[[grafana_cloud|Grafana Cloud]]"
-        - "[[sentry|Sentry]]"
-        - tabela:better-stack
   - id: dbg_ctx_s0
     raia: dbg_ctx
     tipo: inicio
@@ -393,13 +385,6 @@ grupo: Qualidade entrega e operação
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
-ferramentas:
-  - "[[opentelemetry|OpenTelemetry]]"
-  - "[[prometheus|Prometheus]]"
-  - tabela:signoz
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[sentry|Sentry]]"
-  - tabela:better-stack
 casosDeUso:
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"

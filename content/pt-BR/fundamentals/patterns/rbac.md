@@ -63,13 +63,12 @@ Padrão de autorização que agrupa permissões em papéis e atribui esses papé
 | Modelo | Unidade da decisão | Administração e auditabilidade | Granularidade e crescimento das regras |
 | --- | --- | --- | --- |
 | RBAC | Papel atribuído ao sujeito e permissões desse papel | Administração e auditoria claras por função, com revisão das atribuições | Granularidade intermediária; muitos papéis e exceções podem causar explosão de papéis |
-| ABAC | Atributos do sujeito, recurso, ação e contexto avaliados por uma política | Exige governança das fontes, validade e proprietários dos atributos; a decisão precisa registrar os atributos usados | Alta granularidade contextual; políticas e combinações de atributos aumentam o custo de teste e operação |
-| Access Control List (ACL) | Entrada de permissão ou negação para sujeito ou grupo em um recurso | Auditoria direta por recurso e sujeito, mas alterações em massa exigem sincronização e revisão | Granularidade por recurso; listas crescem com a quantidade de sujeitos, grupos e recursos |
+| [[abac|ABAC]] | Atributos do sujeito, recurso, ação e contexto avaliados por uma política | Exige governança das fontes, validade e proprietários dos atributos; a decisão precisa registrar os atributos usados | Alta granularidade contextual; políticas e combinações de atributos aumentam o custo de teste e operação |
+| [[access_control_list|Access Control List (ACL)]] | Entrada de permissão ou negação para sujeito ou grupo em um recurso | Auditoria direta por recurso e sujeito, mas alterações em massa exigem sincronização e revisão | Granularidade por recurso; listas crescem com a quantidade de sujeitos, grupos e recursos |
 
-Os modelos podem ser compostos. Por exemplo, RBAC pode estabelecer o conjunto base de permissões, ABAC pode aplicar restrições contextuais e uma ACL pode registrar uma exceção por recurso. Essa composição aumenta a expressividade, mas também exige definir precedência, negações e uma trilha de auditoria única.
+Os modelos podem ser compostos. Por exemplo, RBAC pode estabelecer o conjunto base de permissões, [[abac|ABAC]] pode aplicar restrições contextuais e uma ACL pode registrar uma exceção por recurso. Essa composição aumenta a expressividade, mas também exige definir precedência, negações e uma trilha de auditoria única.
 
 ## Relacionamentos
 - **ABAC:** use autorização baseada em atributos quando a decisão depender do sujeito, recurso, ação ou contexto, em vez de papéis estáveis.
-- **Access Control List:** [[access_control_list|Access Control List (ACL)]] detalha permissões por recurso, sujeito ou grupo, com custo operacional proporcional ao número de entradas.
-- **Middleware:** [[middleware|Middleware]] pode aplicar a decisão de autorização; [[chain_of_responsibility|Chain of Responsibility]] pode compor a interceptação da requisição, mas nenhum dos dois substitui a decisão de autorização.
-- **Ferramenta:** [[casbin|Casbin]] implementa modelos RBAC e ABAC.
+- **[[access_control_list|Access Control List]]:** [[access_control_list|Access Control List (ACL)]] detalha permissões por recurso, sujeito ou grupo, com custo operacional proporcional ao número de entradas.
+- **[[middleware|Middleware]]:** [[middleware|Middleware]] pode aplicar a decisão de autorização; [[chain_of_responsibility|Chain of Responsibility]] pode compor a interceptação da requisição, mas nenhum dos dois substitui a decisão de autorização.

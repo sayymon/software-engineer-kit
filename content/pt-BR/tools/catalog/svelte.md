@@ -73,8 +73,8 @@ Compilador de componentes com pouca sobrecarga em tempo de execução.
 - SolidJS
 - Astro
 - [[react|React]]
-- Vue.js
-- Next.js
+- [[vue|Vue.js]]
+- [[nextjs|Next.js]]
 - [[angular|Angular]]
 - Nuxt
 - SvelteKit

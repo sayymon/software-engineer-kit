@@ -70,7 +70,7 @@ Framework progressivo de interfaces com curva de aprendizado suave: adota de bib
 - Adoção incremental: começa como biblioteca em uma página e escala para framework completo com Vue Router e Pinia.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.
-- Quando o time já domina outro modelo de componentes do ecossistema React ou Angular.
+- Quando o time já domina outro modelo de componentes do ecossistema [[react|React]] ou [[angular|Angular]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** web, cli
 - **Linguagens:** javascript, typescript

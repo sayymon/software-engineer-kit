@@ -79,7 +79,7 @@ O que o runtime dá sem instalar nada:
 - Fora do embutido: lint e formatação ficam com [[eslint|ESLint]] e [[prettier|Prettier]] no kit.
 ## Ciclo no kit
 - **Testes:** [[vitest|Vitest]] em [[frameworks_testes|Frameworks de testes]].
-- **Build, lint e formatação:** [[eslint|ESLint]] e [[prettier|Prettier]] em [[build_lint_formatacao|Build, lint e formatação]].
+- **[[build_lint_formatacao|Build, lint e formatação]]:** [[eslint|ESLint]] e [[prettier|Prettier]] em [[build_lint_formatacao|Build, lint e formatação]].
 - **Framework de backend:** [[express|Express]] em [[frameworks_backend|Frameworks de backend]].
 - **Cliente HTTP:** [[axios|Axios]] em [[clientes_http_api|Clientes HTTP e API]].
 ## Compatibilidade e Plataformas

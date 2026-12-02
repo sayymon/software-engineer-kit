@@ -57,7 +57,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pricing
 ## Descrição
-Maior plataforma de hospedagem Git com Actions, PRs e Copilot integrados.
+Maior plataforma de hospedagem Git com Actions, PRs e [[github_copilot|Copilot]] integrados.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[controle_versao_colaboracao|Controle de versão e colaboração]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -74,7 +74,7 @@ Maior plataforma de hospedagem Git com Actions, PRs e Copilot integrados.
 - [[forgejo|Forgejo]]
 - Gitea
 - Codeberg
-- GitLab
+- [[gitlab|GitLab]]
 - Bitbucket
 - [[github_enterprise|GitHub Enterprise]]
 - Azure DevOps

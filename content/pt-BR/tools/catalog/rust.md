@@ -58,7 +58,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://www.rust-lang.org
 ## Descrição
-Linguagem de sistemas com foco em performance e segurança de memória sem coletor de lixo: o site oficial destaca que roda sem runtime ou GC e que o sistema de tipos com o modelo de ownership garante memory-safety e thread-safety, eliminando classes de bugs em tempo de compilação. Projeto mantido pelo Rust Team com apoio da Rust Foundation; a página oficial indicava a versão estável 1.100.0 na leitura de 2026-11-27.
+Linguagem de sistemas com foco em performance e segurança de memória sem coletor de lixo: o site oficial destaca que roda sem runtime ou GC e que o sistema de tipos com o modelo de ownership garante memory-safety e thread-safety, eliminando classes de bugs em tempo de compilação. Projeto mantido pelo Rust Team com apoio da [[rust_foundation|Rust Foundation]]; a página oficial indicava a versão estável 1.100.0 na leitura de 2026-11-27.
 ## Quando Utilizar
 - Serviços e componentes onde performance e pegada de memória previsível mandam: sem GC e sem runtime, serve cargas críticas e dispositivos embarcados.
 - Quando eliminar em tempo de compilação classes de bug de memória e concorrência vale o investimento de aprendizado: o borrow checker transforma erro de execução em erro de compilação.
@@ -83,11 +83,11 @@ Linguagem de sistemas com foco em performance e segurança de memória sem colet
 - **clippy:** linter oficial de idiomatismo.
 ## Ciclo no kit
 - **Build e testes:** [[cargo|Cargo]].
-- **ORM e acesso a dados:** [[sqlx|sqlx]] e [[diesel|Diesel]].
+- **[[orm_acesso_dados|ORM e acesso a dados]]:** [[sqlx|sqlx]] e [[diesel|Diesel]].
 - **Backend:** [[axum|axum]] e [[actix_web|Actix Web]].
 - **Cliente HTTP:** [[reqwest|reqwest]].
 - **Serialização:** [[serde|Serde]].
-- **Logs estruturados:** [[tracing_rust|tracing]].
+- **[[logs_estruturados|Logs estruturados]]:** [[tracing_rust|tracing]].
 - **CLIs:** [[clap|clap]].
 ## Alternativas
 - [[go|Go]]

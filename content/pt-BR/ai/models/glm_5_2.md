@@ -54,7 +54,7 @@ tags:
 ## Descrição
 Geração anterior da Z.ai para tarefas de longo horizonte, com 1M de contexto utilizável e bom desempenho em contexto de projeto inteiro.
 
-Mesmo preço do GLM-5.3 na página oficial.
+Mesmo preço do [[glm_5_3|GLM-5.3]] na página oficial.
 ## Especificações
 - **Janela de contexto:** 1.000.000 tokens
 - **Saída máxima:** não verificado tokens
@@ -69,7 +69,7 @@ Mesmo preço do GLM-5.3 na página oficial.
 ## Quando Utilizar
 - Manter integrações já estáveis
 ### Quando NÃO utilizar
-- Projetos novos (prefira GLM-5.3)
+- Projetos novos (prefira [[glm_5_3|GLM-5.3]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[programacao_em_par|Programação em par]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]]

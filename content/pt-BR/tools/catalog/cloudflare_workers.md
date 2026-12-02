@@ -55,7 +55,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://developers.cloudflare.com/workers/platform/pricing/
 ## Descrição
-Funções na borda da Cloudflare com plano gratuito generoso.
+Funções na borda da [[cloudflare|Cloudflare]] com plano gratuito generoso.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[serverless_edge|Serverless e edge]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

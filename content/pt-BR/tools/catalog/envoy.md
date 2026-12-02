@@ -93,7 +93,7 @@ Proxy L4 e L7 que sustenta service meshes e gateways modernos.
 - Tyk
 - [[istio|Istio]]
 - Linkerd
-- Amazon API Gateway
+- [[amazon_api_gateway|Amazon API Gateway]]
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/envoyproxy/envoy

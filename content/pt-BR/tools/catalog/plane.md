@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/makeplane/plane
 ## Descrição
-Gestão de projetos open source, alternativa ao Jira e ao Linear.
+[[gestao_projetos|Gestão de projetos]] open source, alternativa ao [[jira|Jira]] e ao [[linear|Linear]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[gestao_projetos|Gestão de projetos]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

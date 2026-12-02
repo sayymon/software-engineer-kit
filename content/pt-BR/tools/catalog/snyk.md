@@ -109,7 +109,7 @@ Plataforma comercial de segurança de código (SAST, SCA, container, IaC, DAST e
 - [[gitleaks|Gitleaks (ferramenta)]]
 - Checkmarx
 - Sonatype
-- Semgrep OSS
+- [[semgrep_oss|Semgrep OSS]]
 ## Custo e Contratação
 - Free $0/mês (até 5 projetos, limites de testes por produto); Team a partir de $25/mês (times de até 10 desenvolvedores, cobrança mensal); Enterprise sob consulta, cobrado por créditos (1 crédito = $1); mantenedores de open source podem aplicar para uso gratuito
 - CLI oficial open-source, licença Apache-2.0 (repositório oficial lido em 2026-11-27); a plataforma SaaS é comercial

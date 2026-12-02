@@ -72,7 +72,7 @@ Tutoriais de projetos completos organizados por linguagem.
 ## Alternativas
 - [[developer_roadmap|Developer Roadmap]]
 - Coding Interview University
-- The Algorithms (Python)
+- The Algorithms ([[python|Python]])
 - Build Your Own X
 - 30 Seconds of Code
 - [[javascript_algorithms|JavaScript Algorithms]]

@@ -70,7 +70,7 @@ Agregador e gateway de MCP self-hosted com namespaces.
 - Docker MCP Gateway
 - [[composio|Composio]]
 - IBM ContextForge
-- MCP Router
+- MCP [[routing_llm|Router]]
 - [[kong_ai_gateway|Kong AI Gateway]]
 - Portkey
 - Amazon Bedrock AgentCore Gateway

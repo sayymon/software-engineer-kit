@@ -70,7 +70,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Repositório oficial de Agent Skills da Anthropic.
+Repositório oficial de Agent Skills da [[anthropic|Anthropic]].
 Referência para skills de documento, de interface e de construção de outras skills. As skills já catalogadas aparecem na seção Skills desta página, com papéis, tarefas e licença de cada uma.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_codigo_revisao|Skills de código e revisão]].
@@ -83,7 +83,7 @@ Referência para skills de documento, de interface e de construção de outras s
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software, escritorio-produtividade, design-criativo
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]] ou Kiro) antes de instalar
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[superpowers|Superpowers]]

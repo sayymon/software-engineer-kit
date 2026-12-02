@@ -80,3 +80,13 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 - 2436 entradas de `custoBeneficio` e `qualidadeMaxima` do caso de uso e de suas variações viraram `destaques` com `casoDeUso` e `variacao`, com critério "não verificado" (DT-13). Nenhuma perdida. `maisBarata` segue calculada na tarefa 9.
 - O check `destaques` confere que a variação existe no caso de uso.
 - A página do caso de uso mostra os destaques por caso e por variação; a lista de quem o declara está em "Referenciado por". `faixasPadrao` e as faixas das variações continuam nos arquivos até a tarefa 10, que passa a remover também as dos casos de uso.
+
+## Resultado da tarefa 6 (2026-12-01)
+
+Achado que muda o plano: das cerca de 2860 referências de abstratos e guias a itens concretos que estavam no corpo, **2800 estão em seções geradas que repetem campos** (`Variações` 1176, `Recomendações` 594, `Faixas padrão do caso` 464 e `Faixas` das categorias 577). Elas saem na tarefa 10 junto com as faixas. O que sobrava de texto escrito à mão era pouco e foi tratado aqui.
+
+- **Guias:** as 35 guias sem exceção perderam `ferramentas` (no topo e nos nós, 522 linhas). Cada nó continua citando a categoria; as ferramentas vêm dos destaques e da lista de quem declara a categoria. As evidências de `escolher_modelo_ia` e `escrever_prompt` que citavam versões específicas de modelos com preço (29 linhas) saíram, e o critério e as lacunas genéricas ficaram. `auditar_cves_dependencias` segue isenta.
+- **Padrão `rbac`:** a linha que citava o Casbin saiu, porque o Casbin já declara o padrão.
+- **Categorias com texto escrito à mão:** `modelo_decisao` perdeu a tabela de comparação com preços e empresas e ganhou "Como comparar" e "Como escolher" por critério. Três frases que só existiam na tabela (pioneiro do Jev, 400 perguntas do GPT-6 Luna, qualidade baixa do Laya em agentes) foram para as notas dos modelos. `linguagens_programacao` e `referencias_sites_3d` perderam as listas de âncoras e entradas, que as ferramentas já declaram.
+- **Nomes sem link:** `npm run relatorio:nivel -- --ligar` (com `--seco` para só contar) liga a primeira menção de cada nome permitido fora de código, links, URLs e títulos. Em duas passadas, revisadas por amostragem, reduziu os candidatos de 1725 para 900; saltam o nome que abre um item de lista seguido de palavra maiúscula ("Redis MCP", "Adobe Acrobat Sign") ou que continua com ponto ("Builder.io"). Os que sobram são menções repetidas, nomes colados a outro nome de produto e os das seções geradas.
+- Referências fora do nível: 6620 antes, 6408 agora, quase todas nos campos de faixas e nas seções geradas da tarefa 10.

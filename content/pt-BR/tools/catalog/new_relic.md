@@ -100,10 +100,10 @@ Observabilidade com cobrança por dados ingeridos e por usuário.
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 100 GB de ingestão/mês; excedente US$ 0,40 por GB)
 ## Alternativas
 - [[opentelemetry|OpenTelemetry]]
-- Prometheus
+- [[prometheus|Prometheus]]
 - SigNoz
 - [[grafana_cloud|Grafana Cloud]]
-- Sentry
+- [[sentry|Sentry]]
 - Better Stack
 - [[datadog|Datadog]]
 - Dynatrace

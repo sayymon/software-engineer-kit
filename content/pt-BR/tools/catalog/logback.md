@@ -61,14 +61,14 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://logback.qos.ch/
 ## Descrição
-Framework de logging para Java em três módulos (core, classic e access): o logback-classic implementa nativamente a API SLF4J e sucede o log4j 1.x.
+Framework de logging para [[java|Java]] em três módulos (core, classic e access): o logback-classic implementa nativamente a API SLF4J e sucede o log4j 1.x.
 ## Quando Utilizar
-- Referência da faixa de melhor custo-benefício em [[logs_estruturados|Logs estruturados]] para Java; filtre pela linguagem do projeto no kit.
+- Referência da faixa de melhor custo-benefício em [[logs_estruturados|Logs estruturados]] para [[java|Java]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Backend nativo da SLF4J: o código grava contra a API e a troca de framework de logging acontece na configuração, sem mudar as chamadas.
 ### Quando NÃO utilizar
 - Quando a política de licenças exige licença única permissiva: a dupla EPL-2.0/LGPL-2.1 do projeto pode ser barrada.
-- Quando suporte dedicado, SLA ou recursos corporativos forem requisito (a QOS.ch vende suporte comercial à parte).
+- Quando suporte dedicado, SLA ou recursos corporativos forem requisito (a [[qos_ch|QOS.ch]] vende suporte comercial à parte).
 ## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli
 - **Linguagens:** java

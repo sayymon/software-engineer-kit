@@ -53,10 +53,10 @@ tags:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/launchbadge/sqlx
 ## Descrição
-Biblioteca Rust de SQL assíncrono com verificação das consultas em compile-time.
+Biblioteca [[rust|Rust]] de SQL assíncrono com verificação das consultas em compile-time.
 ## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
-- SQL assíncrono com verificação em compile-time: escolha quando o serviço Rust quer SQL direto, sem ORM completo, com as macros verificando as consultas contra o banco em compile-time.
+- SQL assíncrono com verificação em compile-time: escolha quando o serviço [[rust|Rust]] quer SQL direto, sem ORM completo, com as macros verificando as consultas contra o banco em compile-time.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
 ## Compatibilidade e Plataformas

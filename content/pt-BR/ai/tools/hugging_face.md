@@ -113,7 +113,7 @@ destaques:
 - **Tipos:** Plataforma/repositório de modelos e datasets de IA
 - **Empresa/Fabricante:** [[hugging_face_inc|Hugging Face Inc]]
 - **Website:** https://huggingface.co
-- **Categorias:** Repositório de modelos, Framework de ML, Inferência local
+- **Categorias:** [[repositorio_modelos|Repositório de modelos]], [[ml_framework|Framework de ML]], [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** free, subscription (PRO), per-seat (Team/Enterprise), api-pay-per-token (Inference), enterprise
 - **Preço (USD):** Free $0; PRO $9/mês; Team $20/usuário/mês; Enterprise $50/usuário/mês; compute (Endpoints/Spaces GPU) por uso
 - **Data de verificação:** 2026-11-20
@@ -121,7 +121,7 @@ destaques:
 - **Fundação:** 2016, Nova York
 
 ## Descrição
-Maior plataforma e repositório de modelos e datasets de IA open source do mundo, o "GitHub dos modelos de IA". Oferece Hub de modelos, Spaces (demos interativas), datasets, Inference Providers e bibliotecas como Transformers, Diffusers e Tokenizers.
+Maior plataforma e repositório de modelos e datasets de IA open source do mundo, o "[[github|GitHub]] dos modelos de IA". Oferece Hub de modelos, Spaces (demos interativas), datasets, Inference Providers e bibliotecas como Transformers, Diffusers e Tokenizers.
 
 ## Para Que Serve
 Descobrir, compartilhar, testar e deployar modelos de IA open source. Serve tanto para consumir modelos prontos quanto para publicar os seus.
@@ -155,7 +155,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, web, api, cloud
 - **Integra com:** [[langchain|LangChain]] (embeddings e LLMs), [[ollama|Ollama]] (modelos GGUF do Hub), Gradio (Spaces), [[pytorch|PyTorch]] (backend), vLLM (serving)
-- **Requisitos:** Python; conta HF para upload/token
+- **Requisitos:** [[python|Python]]; conta HF para upload/token
 
 ## Restrições e Especificações
 - **Context window / limites:** depende do modelo escolhido.
@@ -211,7 +211,7 @@ dataset = load_dataset("squad")
 - **Fonte:** https://huggingface.co/pricing (verificado em 2026-11-20)
 
 ## Conhecimentos Necessários
-- Python - Básico a intermediário
+- [[python|Python]] - Básico a intermediário
 - Machine Learning - Básico (modelos, tokenização)
 - [[pytorch|PyTorch]] - Básico (para fine-tuning)
 

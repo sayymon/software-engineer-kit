@@ -49,7 +49,7 @@ tags:
 ---
 # Claude Opus 5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-07-24
 - **Status:** legado

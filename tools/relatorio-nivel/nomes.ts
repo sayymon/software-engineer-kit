@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Names and aliases of notes that appear in prose without a link. Heuristic: whole word, case sensitive, four
 // characters or more, and only names that identify a single note.
+import { readFileSync, writeFileSync } from 'node:fs';
 import type { LoadedEntity } from '../../lib/content';
 import { parseWikilinks } from '../../lib/wikilinks';
 import { TIPOS_ABSTRATOS } from '../validate/checks/nivel';
@@ -48,6 +49,69 @@ export function nomesSemLink(entidades: LoadedEntity[]): NomeSemLink[] {
       vistos.add(alvo.id);
       out.push({ origem: e.id, tipo: e.tipo, nome: m, alvo: alvo.id, tipoAlvo: alvo.tipo, permitido: permite(e.tipo, alvo.tipo) });
     }
+  }
+  return out;
+}
+
+/** Ranges of the body where a name must not become a link: code, links, URLs and headings. */
+function protegidos(corpo: string): Array<[number, number]> {
+  const faixas: Array<[number, number]> = [];
+  const padroes = [
+    /^(```|~~~)[\s\S]*?^\1[ \t]*$/gm,
+    /`[^`\n]+`/g,
+    /!?\[\[[^\]\n]*\]\]/g,
+    /\[[^\]\n]*\]\([^)\n]*\)/g,
+    /https?:\/\/\S+/g,
+    /^#.*$/gm,
+  ];
+  for (const re of padroes) for (const m of corpo.matchAll(re)) faixas.push([m.index!, m.index! + m[0].length]);
+  return faixas;
+}
+
+/**
+ * Turns the first mention of each allowed name into a link, in the body of each note (spec revisao-editorial-agnostica,
+ * R4.2). Names the level does not allow stay as text: they are rewritten by hand (R4.3). Returns the files changed.
+ */
+export function ligarNomes(entidades: LoadedEntity[], gravar: boolean): Array<{ arquivo: string; ligados: number }> {
+  const permitidos = new Map<string, NomeSemLink[]>();
+  for (const n of nomesSemLink(entidades)) {
+    if (n.permitido) (permitidos.get(n.origem) ?? permitidos.set(n.origem, []).get(n.origem)!).push(n);
+  }
+  const nomes = new Map<string, { id: string }>();
+  const porId = new Map(entidades.map((e) => [e.id, e]));
+  const out: Array<{ arquivo: string; ligados: number }> = [];
+  for (const [origem, lista] of permitidos) {
+    const e = porId.get(origem);
+    if (!e || e.derived || !e.file) continue;
+    const texto = readFileSync(e.file, 'utf8');
+    const m = /^---\n[\s\S]*?\n---\n/.exec(texto);
+    if (!m) continue;
+    const cabecalho = m[0];
+    const corpo = texto.slice(cabecalho.length);
+    const faixas = protegidos(corpo);
+    const dentro = (i: number) => faixas.some(([a, b]) => i >= a && i < b);
+    const trocas: Array<{ de: number; ate: number; novo: string }> = [];
+    for (const n of lista) {
+      const re = new RegExp(`(?<![\\p{L}\\p{N}_-])${n.nome.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}_-])(?!\\.[\\p{L}\\p{N}])`, 'gu');
+      for (const x of corpo.matchAll(re)) {
+        if (dentro(x.index!)) continue;
+        // "- Redis MCP", "- Adobe Acrobat Sign": the name opens a longer product name, so it is not a mention.
+        const inicioDaLinha = corpo.lastIndexOf('\n', x.index! - 1) + 1;
+        const abreItem = /^\s*(?:[-*]|\d+\.)\s+$/.test(corpo.slice(inicioDaLinha, x.index!));
+        if (abreItem && /^ [A-Z0-9]/.test(corpo.slice(x.index! + n.nome.length, x.index! + n.nome.length + 2))) continue;
+        trocas.push({ de: x.index!, ate: x.index! + n.nome.length, novo: `[[${n.alvo}|${n.nome}]]` });
+        break;
+      }
+    }
+    nomes.clear();
+    trocas.sort((a, b) => a.de - b.de);
+    // Overlapping matches ("Google Cloud" and "Google"): keep the first one found.
+    const uteis = trocas.filter((t, i) => i === 0 || t.de >= trocas[i - 1]!.ate);
+    if (uteis.length === 0) continue;
+    let novoCorpo = corpo;
+    for (const t of [...uteis].reverse()) novoCorpo = novoCorpo.slice(0, t.de) + t.novo + novoCorpo.slice(t.ate);
+    if (gravar) writeFileSync(e.file, cabecalho + novoCorpo);
+    out.push({ arquivo: e.file, ligados: uteis.length });
   }
   return out;
 }

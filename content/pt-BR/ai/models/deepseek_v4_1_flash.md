@@ -57,7 +57,7 @@ tags:
 ---
 # DeepSeek V4.1 Flash
 ## Informações Básicas
-- **Família:** DeepSeek
+- **Família:** [[deepseek|DeepSeek]]
 - **Empresa:** [[deepseek_ai|DeepSeek AI]]
 - **Lançamento:** 2026-09-10
 - **Status:** ativo

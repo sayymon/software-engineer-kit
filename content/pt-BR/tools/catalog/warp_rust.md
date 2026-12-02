@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/seanmonstar/warp
 ## Descrição
-Framework web Rust baseado em filtros componíveis.
+Framework web [[rust|Rust]] baseado em filtros componíveis.
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
@@ -69,7 +69,7 @@ Framework web Rust baseado em filtros componíveis.
 - Rocket
 - Poem
 - [[axum|axum]]
-- Actix Web
+- [[actix_web|Actix Web]]
 - Loco
 - [[tokio|Tokio]]
 - tonic

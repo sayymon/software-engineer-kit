@@ -63,7 +63,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/taskforcesh/bullmq
 ## Descrição
-Filas sobre Redis para Node.js.
+Filas sobre [[redis|Redis]] para Node.js.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[filas_jobs_background|Filas e jobs em background]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

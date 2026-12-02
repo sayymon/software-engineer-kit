@@ -48,11 +48,11 @@ destaques:
 - **Website:** https://github.com/elevenlabs/skills
 - **Categorias:** [[skills_design_criatividade|Skills de design e criatividade]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/elevenlabs/skills
 ## Descrição
-Coleção oficial de skills para construir com a API de voz e áudio da ElevenLabs.
+Coleção oficial de skills para construir com a API de voz e áudio da [[elevenlabs|ElevenLabs]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_design_criatividade|Skills de design e criatividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -64,7 +64,7 @@ Coleção oficial de skills para construir com a API de voz e áudio da ElevenLa
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** design-criativo, midia-criadores
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 - a skill é gratuita; o serviço que ela chama cobra à parte (preço do serviço: não verificado em 2026-11-22)
 ## Alternativas
 - [[ui_ux_pro_max|UI UX Pro Max]]
@@ -76,7 +76,7 @@ Coleção oficial de skills para construir com a API de voz e áudio da ElevenLa
 - HeyGen Skills
 - Open Design
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/elevenlabs/skills
 ## Relacionamentos
 - **Empresa:** [[elevenlabs_inc|ElevenLabs Inc]]

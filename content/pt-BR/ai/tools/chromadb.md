@@ -66,7 +66,7 @@ tags:
 - **Tipos:** Vector database open source
 - **Empresa/Fabricante:** [[chroma|Chroma]] (open source)
 - **Website:** https://www.trychroma.com
-- **Categorias:** Vector store, RAG
+- **Categorias:** [[vector_store|Vector store]], RAG
 - **Modelo de contratação:** open-source / free (local); Chroma Cloud com cobrança por uso
 - **Preço (USD):** Open source gratuito; Chroma Cloud (hosted) cobrado por uso
 - **Data de verificação:** 2026-11-20
@@ -106,7 +106,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, self-hosted, cloud (Chroma Cloud)
 - **Integra com:** [[langchain|LangChain]] (vector store nativo), [[llamaindex|LlamaIndex]], [[openai|OpenAI]] (embeddings), [[ollama|Ollama]] (embeddings locais)
-- **Requisitos:** Python; pip install
+- **Requisitos:** [[python|Python]]; pip install
 
 ## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites práticos de memória/disco local.
@@ -156,7 +156,7 @@ results = collection.query(query_texts=["linguagem de programacao"], n_results=2
 - **Fonte:** https://www.trychroma.com/pricing (verificado em 2026-11-20)
 
 ## Conhecimentos Necessários
-- Python - Básico
+- [[python|Python]] - Básico
 - [[geracao_de_embeddings|Embeddings]] - Básico (conceito)
 - [[rag|RAG]] - Básico (entender o fluxo)
 

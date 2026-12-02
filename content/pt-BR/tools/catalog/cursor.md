@@ -127,7 +127,7 @@ destaques:
 - **Tipos:** Software
 - **Empresa/Fabricante:** [[anysphere|Anysphere]]
 - **Website:** https://cursor.com
-- **Categorias:** IDE com IA, Agente de código
+- **Categorias:** [[ide_ia|IDE com IA]], [[agente_codigo|Agente de código]]
 - **Modelo de contratação:** free, subscription, per-seat, enterprise
 - **Preço (USD):** Free; Plus $8/mês; Premium $30/mês; Super $100/mês; Ultra $200/mês; Teams a partir de $30/usuário/mês; Enterprise sob consulta
 - **Data de verificação:** 2026-11-20
@@ -135,7 +135,7 @@ destaques:
 - **Versão Atual:** aplicativo desktop com atualização contínua
 
 ## Descrição
-Cursor é uma IDE com IA baseada no VS Code, desenvolvida pela Anysphere. Combina autocomplete (Tab), chat no editor, edição de codebase por agente e revisão de código, lendo o contexto do projeto para implementar mudanças em vários arquivos. Desde a integração com a X Subscription (outubro de 2026), os planos pagos passam a trazer modelos Grok nativos e perks da X, enquanto modelos de terceiros (Claude, GPT) ficam disponíveis ao preço de lista de API, cobrados por uso separadamente.
+Cursor é uma [[ide_ia|IDE com IA]] baseada no VS Code, desenvolvida pela [[anysphere|Anysphere]]. Combina autocomplete (Tab), chat no editor, edição de codebase por agente e revisão de código, lendo o contexto do projeto para implementar mudanças em vários arquivos. Desde a integração com a X Subscription (outubro de 2026), os planos pagos passam a trazer modelos [[grok|Grok]] nativos e perks da X, enquanto modelos de terceiros ([[claude|Claude]], GPT) ficam disponíveis ao preço de lista de API, cobrados por uso separadamente.
 
 ## Para Que Serve
 Oferecer uma IDE dedicada com IA de ponta integrada, acelerando escrita, refatoração e revisão de código com contexto de todo o repositório.
@@ -152,7 +152,7 @@ Use quando a preferência é uma IDE completa e dedicada, com agente de código 
 Dica de contexto: no prompt principal, adicione o `tasks.md` para melhorar o contexto do agente.
 
 ### Quando NÃO utilizar
-- Quando o fluxo já vive no GitHub e basta sugestão em linha: considere [[github_copilot|GitHub Copilot]].
+- Quando o fluxo já vive no [[github|GitHub]] e basta sugestão em linha: considere [[github_copilot|GitHub Copilot]].
 - Quando a preferência é um agente autônomo de terminal: considere [[claude_code|Claude-Code]].
 - Quando a metodologia desejada é spec-driven com hooks: considere [[kiro_ide|Kiro-IDE]].
 
@@ -173,10 +173,10 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Residência de dados / privacidade:** código enviado aos serviços de IA; controles de privacidade e retenção nos planos Teams e Enterprise
 - **Offline:** não
 - **ToS / licença:** uso sob os termos do Cursor
-- **Outras restrições:** o plano Plus inclui apenas modelos Grok; modelos de terceiros são cobrados por uso à parte
+- **Outras restrições:** o plano Plus inclui apenas modelos [[grok|Grok]]; modelos de terceiros são cobrados por uso à parte
 
 ## Alternativas
-- [[github_copilot|GitHub Copilot]] - assistente integrado ao GitHub e a vários editores
+- [[github_copilot|GitHub Copilot]] - assistente integrado ao [[github|GitHub]] e a vários editores
 - [[kiro_ide|Kiro-IDE]] - IDE agêntica com spec-driven development e hooks
 - [[claude_code|Claude-Code]] - agente de código em CLI
 
@@ -193,7 +193,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - [[hub_ai|Inteligência Artificial]] - base conceitual
 
 ## Integra com
-- [[claude|Claude]] - modelos Anthropic ao preço de API
+- [[claude|Claude]] - modelos [[anthropic|Anthropic]] ao preço de API
 - [[chatgpt|ChatGPT]] - modelos OpenAI GPT ao preço de API
 - [[grok|Grok]] - modelos xAI nativos nos planos pagos
 
@@ -243,4 +243,4 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Notas
 - No prompt principal, adicionar o `tasks.md` melhora o contexto do agente.
 - Uso principal em macOS.
-- Atenção ao consumo: modelos de terceiros (Claude, GPT) são cobrados por uso além do plano.
+- Atenção ao consumo: modelos de terceiros ([[claude|Claude]], GPT) são cobrados por uso além do plano.

@@ -82,9 +82,9 @@ Cliente HTTP padrão no Android e JVM.
 - got
 - [[axios|Axios]]
 - Requests
-- HTTPX
+- [[httpx|HTTPX]]
 - Retrofit
-- reqwest
+- [[reqwest|reqwest]]
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/square/okhttp

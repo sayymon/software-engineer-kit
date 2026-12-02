@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/seanmonstar/reqwest
 ## Descrição
-Cliente HTTP ergonômico e completo para Rust.
+Cliente HTTP ergonômico e completo para [[rust|Rust]].
 ## Quando Utilizar
 - Opção da faixa qualidade máxima em [[clientes_http_api|Clientes HTTP e API]].
 - Cliente HTTP Rust sobre [[tokio|Tokio]], com clientes assíncrono e bloqueante e HTTPS via rustls por padrão.

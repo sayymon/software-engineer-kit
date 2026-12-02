@@ -65,7 +65,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Aplicativo do Google para controlar dispositivos Nest e compatíveis com Matter.
+Aplicativo do [[google|Google]] para controlar dispositivos Nest e compatíveis com Matter.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[casa_inteligente|Casa inteligente]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

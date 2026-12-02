@@ -52,14 +52,14 @@ tags:
 ---
 # Mistral Medium 3.5
 ## Informações Básicas
-- **Família:** Mistral
+- **Família:** [[mistral|Mistral]]
 - **Empresa:** [[mistral_ai|Mistral AI]]
 - **Lançamento:** 2026-04
 - **Status:** legado
 - **ID na API:** mistral-medium-3.5
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo intermediário da Mistral (versão 26.04), marcado como depreciado a partir de 2026-10-31 e com desligamento previsto para 2027-04-30, segundo relato independente.
+Modelo intermediário da [[mistral|Mistral]] (versão 26.04), marcado como depreciado a partir de 2026-10-31 e com desligamento previsto para 2027-04-30, segundo relato independente.
 
 Status de depreciação e valores vêm de fontes independentes; a página oficial não pôde ser consultada.
 ## Especificações

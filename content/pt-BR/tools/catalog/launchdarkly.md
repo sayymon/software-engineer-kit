@@ -76,7 +76,7 @@ Feature flags líder para entrega contínua corporativa.
 - ConfigCat
 - DevCycle
 - Optimizely
-- Split by Harness
+- Split by [[harness|Harness]]
 ## Custo e Contratação
 - US$ 0 por plano gratuito (plano Free, página oficial consultada em 2026-11-21)
 - **Fonte:** https://launchdarkly.com/pricing/

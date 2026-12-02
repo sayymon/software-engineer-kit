@@ -55,28 +55,28 @@ tags:
 ---
 # Laya Router
 ## Informações Básicas
-- **Tipos:** Biblioteca open source para rodar o modelo Laya localmente
+- **Tipos:** Biblioteca open source para rodar o modelo [[laya|Laya]] localmente
 - **Empresa/Fabricante:** [[laya_comunidade|Laya (comunidade)]]
 - **Website:** https://laya-ai.com
-- **Categorias:** Modelo de decisão, Inferência local
+- **Categorias:** [[modelo_decisao|Modelo de decisão]], [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** open source (Apache 2.0)
 - **Preço (USD):** US$ 0 (custo só de infraestrutura)
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://laya-ai.com/
 ## Descrição
-Pacote Python (`pip install laya`) com um Router que escolhe o checkpoint do [[laya|Laya]] conforme idioma e tipo de saída. Há portes para Node.js e TypeScript via ONNX Runtime, Rust e Windows (DirectML), e um plugin para Claude Code.
+Pacote [[python|Python]] (`pip install laya`) com um [[routing_llm|Router]] que escolhe o checkpoint do [[laya|Laya]] conforme idioma e tipo de saída. Há portes para Node.js e [[typescript|TypeScript]] via ONNX Runtime, [[rust|Rust]] e Windows (DirectML), e um plugin para [[claude_code|Claude Code]].
 ## Para Que Serve
 Decisões tipadas sem enviar dados para fora e sem custo por chamada.
 ### Casos de Uso
 1. Triagem de tickets por departamento e urgência
-2. Guardrails e gates de segurança simples
+2. [[guardrails_llm|Guardrails]] e gates de segurança simples
 3. Classificação de intenção multilíngue
 ## Quando Utilizar
 - Privacidade total dos dados
 - Volume alto com orçamento zero
 - Testar o padrão no seu notebook
 ### Quando NÃO utilizar
-- Agentes que escolhem ferramentas: [[cloudflare_workers_ai|Cloudflare Workers AI]] com Clef-flash ou [[jev_api|Jev API]]
+- Agentes que escolhem ferramentas: [[cloudflare_workers_ai|Cloudflare Workers AI]] com [[clef_flash|Clef-flash]] ou [[jev_api|Jev API]]
 - Textos longos ou multimodais
 ## Categorias e Funcionalidades
 - **Categorias:** [[modelo_decisao|Modelo de decisão]], [[inferencia_local|Inferência local]]
@@ -86,7 +86,7 @@ Decisões tipadas sem enviar dados para fora e sem custo por chamada.
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, linux, macos, windows, self-hosted
-- **Integra com:** ONNX Runtime, Claude Code (plugin da comunidade)
+- **Integra com:** ONNX Runtime, [[claude_code|Claude Code]] (plugin da comunidade)
 - **Requisitos:** Python 3; CPU basta, GPU acelera
 ## Restrições e Especificações
 - **Limites:** 512 a 1.024 tokens de contexto
@@ -94,7 +94,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Offline:** sim
 - **Outras:** projeto de comunidade com evolução rápida; confira a API no repositório
 ## Alternativas
-- [[cloudflare_workers_ai|Cloudflare Workers AI]] - Clef com pesos abertos e qualidade maior
+- [[cloudflare_workers_ai|Cloudflare Workers AI]] - [[clef|Clef]] com pesos abertos e qualidade maior
 - [[ollama|Ollama]] - LLMs locais com saída estruturada
 ### Vantagens sobre alternativas
 - Custo zero por chamada

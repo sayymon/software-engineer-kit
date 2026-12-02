@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Execução remota, estado e governança do Terraform como serviço.
+Execução remota, estado e governança do [[terraform|Terraform]] como serviço.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[infraestrutura_como_codigo|Infraestrutura como código]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

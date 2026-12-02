@@ -128,7 +128,7 @@ destaques:
 - **Tipos:** Serviço, Plataforma, Biblioteca (família de modelos e assistente)
 - **Empresa/Fabricante:** [[mistral_ai|Mistral AI]] (empresa francesa)
 - **Website:** https://mistral.ai
-- **Categorias:** Modelo fundacional / LLM, Assistente de chat
+- **Categorias:** [[modelo_fundacional|Modelo fundacional]] / LLM, [[assistente_chat|Assistente de chat]]
 - **Modelo de contratação:** free, subscription, api-pay-per-token, open-source, enterprise
 - **Preço (USD):** App Free $0; Pro $14,99/mês; Team $24,99/usuário/mês; API pay-per-token; modelos abertos sem custo de licença
 - **Data de verificação:** 2026-11-20
@@ -180,10 +180,10 @@ Famílias e variantes citadas sem nota atômica própria:
 - Mistral Large 3: Uso geral de produção
 - Magistral Medium: Raciocínio dedicado
 
-> Verificação (2026-11-20): planos de consumo (Free, Pro $14,99, Team $24,99/usuário) corroborados por fontes de 2026. O preço por token do Mistral Large 4 **diverge entre fontes** ($0,70/$2,10 vs $1,36/$4,18) e o nome do app aparece como Le Chat ou Vibe: marcados como **não verificado**. Confirme em https://mistral.ai/pricing.
+> Verificação (2026-11-20): planos de consumo (Free, Pro $14,99, Team $24,99/usuário) corroborados por fontes de 2026. O preço por token do [[mistral_large_4|Mistral Large 4]] **diverge entre fontes** ($0,70/$2,10 vs $1,36/$4,18) e o nome do app aparece como Le Chat ou Vibe: marcados como **não verificado**. Confirme em https://mistral.ai/pricing.
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** web, iOS, Android, API, Python, self-hosted, cloud
+- **Plataformas:** web, iOS, Android, API, [[python|Python]], self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos abertos), [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[langfuse|LangFuse]] e [[promptfoo|Promptfoo]] (observabilidade e evals)
 - **Requisitos:** conta Mistral e chave de API; GPU para self-host dos modelos abertos
 
@@ -208,7 +208,7 @@ Famílias e variantes citadas sem nota atômica própria:
 ### Desvantagens
 - Topo de raciocínio abaixo dos flagships proprietários líderes
 - Preço do modelo de topo pouco estável entre fontes
-- Ecossistema de integrações menor que o da OpenAI
+- Ecossistema de integrações menor que o da [[openai|OpenAI]]
 
 ## Custo e Contratação
 

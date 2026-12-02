@@ -57,9 +57,9 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/tokio-rs/tracing
 ## Descrição
-Framework de instrumentação e diagnóstico estruturado para Rust: spans e eventos com contexto, mantido pelo projeto Tokio e independente do runtime tokio.
+Framework de instrumentação e diagnóstico estruturado para [[rust|Rust]]: spans e eventos com contexto, mantido pelo projeto [[tokio|Tokio]] e independente do runtime tokio.
 ## Quando Utilizar
-- Referência da faixa de melhor custo-benefício em [[logs_estruturados|Logs estruturados]] para Rust; filtre pela linguagem do projeto no kit.
+- Referência da faixa de melhor custo-benefício em [[logs_estruturados|Logs estruturados]] para [[rust|Rust]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Spans com contexto: a macro #[instrument] anota funções (inclusive async) e o tracing-subscriber coleta, filtra e formata a saída.
 ### Quando NÃO utilizar

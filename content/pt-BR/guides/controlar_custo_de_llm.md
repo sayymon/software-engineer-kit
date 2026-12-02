@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[evals_observabilidade|Evals e observabilidade]]"
-      ferramentas:
-        - "[[langfuse|LangFuse]]"
-        - tabela:datadog-llm-observability
-        - tabela:braintrust
   - id: cus_ctx_s0
     raia: cus_ctx
     tipo: inicio
@@ -485,10 +481,6 @@ grupo: IA aplicada
 stacks:
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
   - "[[inferencia_llm_autohospedada|Inferência de LLM auto-hospedada]]"
-ferramentas:
-  - "[[langfuse|LangFuse]]"
-  - tabela:datadog-llm-observability
-  - tabela:braintrust
 casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"

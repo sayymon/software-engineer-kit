@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/scikit-learn/scikit-learn
 ## Descrição
-Aprendizado de máquina clássico para Python.
+Aprendizado de máquina clássico para [[python|Python]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_ml|Frameworks de ML e deep learning]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

@@ -28,7 +28,7 @@ tags:
 ---
 # Banco de grafos
 ## Descrição
-Bancos que guardam entidades e relações como grafo, base de recomendação, detecção de fraude e GraphRAG.
+Bancos que guardam entidades e relações como grafo, base de recomendação, detecção de fraude e [[graphrag|GraphRAG]].
 ## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.

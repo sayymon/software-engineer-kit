@@ -46,7 +46,7 @@ destaques:
 - **Website:** https://github.com/aws/agent-toolkit-for-aws
 - **Categorias:** [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/aws/agent-toolkit-for-aws
 ## Descrição
@@ -62,7 +62,7 @@ Conjunto oficial da AWS com servidores MCP, skills e plugins para agentes constr
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[devops_security_agent_skills|DevOps Security Agent Skills]]
 - Terraform Skill
@@ -73,7 +73,7 @@ Conjunto oficial da AWS com servidores MCP, skills e plugins para agentes constr
 - AWS Agent Plugins
 - Microsoft Azure Skills
 ## Custo e Contratação
-- Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/aws/agent-toolkit-for-aws
 ## Relacionamentos
 - **Empresa:** [[amazon_web_services|Amazon Web Services]]

@@ -84,7 +84,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/spring-projects/spring-boot
 ## Descrição
-Padrão de fato para serviços Java com configuração automática.
+Padrão de fato para serviços [[java|Java]] com configuração automática.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_backend|Frameworks de backend]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -100,9 +100,9 @@ Padrão de fato para serviços Java com configuração automática.
 ## Alternativas
 - [[javalin|Javalin]]
 - Ktor
-- Eclipse Vert.x
-- Quarkus
-- Micronaut
+- [[vertx|Eclipse Vert.x]]
+- [[quarkus|Quarkus]]
+- [[micronaut|Micronaut]]
 - [[spring_cloud|Spring Cloud]]
 - Spring Framework
 - Helidon

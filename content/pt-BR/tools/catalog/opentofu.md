@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/opentofu/opentofu
 ## Descrição
-Fork open source do Terraform mantido pela Linux Foundation.
+Fork open source do [[terraform|Terraform]] mantido pela [[linux_foundation|Linux Foundation]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[infraestrutura_como_codigo|Infraestrutura como código]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

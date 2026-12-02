@@ -24,12 +24,6 @@ Sites e catálogos para estudar interfaces imersivas, experiências 3D no navega
 ## Como aparece nas ferramentas
 - Grupo do kit: Sites úteis.
 - As faixas de preço ficam vazias: as entradas desta categoria são gratuitas ou têm preço não verificado, e o critério de escolha é o objetivo (referência visual, catálogo de exemplos ou biblioteca).
-## Entradas
-- [[lusion|Lusion]]
-- [[hubtown|Hubtown]]
-- [[onemorethink|One More Think]]
-- [[threejsai|Three.js AI]]
-- [[mesh3d_gallery|mesh3d gallery]]
 ## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
 - **Guia:** [[criar_site|Como criar um site]]

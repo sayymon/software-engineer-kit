@@ -58,7 +58,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/dask/dask
 ## Descrição
-Computação paralela e distribuída para Python.
+Computação paralela e distribuída para [[python|Python]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[frameworks_analise_dados|Frameworks de análise de dados]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

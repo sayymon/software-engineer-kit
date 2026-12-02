@@ -63,17 +63,17 @@ destaques:
 
 ## Informações Básicas
 - **Tipos:** Framework de testes, Utilitário CLI
-- **Empresa/Fabricante:** [[promptfoo_inc|Promptfoo Inc]] (parte da OpenAI desde março de 2026)
+- **Empresa/Fabricante:** [[promptfoo_inc|Promptfoo Inc]] (parte da [[openai|OpenAI]] desde março de 2026)
 - **Website:** https://promptfoo.dev
-- **Categorias:** Evals e observabilidade
+- **Categorias:** [[evals_observabilidade|Evals e observabilidade]]
 - **Modelo de contratação:** open-source (MIT) / free (Community), enterprise (cloud/on-premise)
 - **Preço (USD):** Community gratuito (open source); Enterprise e On-Premise com preço sob consulta
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://promptfoo.dev/pricing
-- **Linguagens:** JavaScript/TypeScript, CLI universal
+- **Linguagens:** [[javascript|JavaScript]]/[[typescript|TypeScript]], CLI universal
 
 ## Descrição
-Framework de testes automatizados para prompts e modelos de IA. Permite comparar múltiplos prompts contra múltiplos modelos com assertions automáticas. É o "Jest/Vitest da engenharia de prompt" e inclui red teaming de segurança. Open source MIT, mantido pela OpenAI desde a aquisição em março de 2026.
+Framework de testes automatizados para prompts e modelos de IA. Permite comparar múltiplos prompts contra múltiplos modelos com assertions automáticas. É o "[[jest|Jest]]/[[vitest|Vitest]] da engenharia de prompt" e inclui red teaming de segurança. Open source MIT, mantido pela [[openai|OpenAI]] desde a aquisição em março de 2026.
 
 ## Para Que Serve
 Garantir que mudanças em prompts não quebrem a qualidade das respostas. Testar antes de deployar, comparar modelos e detectar regressões.
@@ -104,7 +104,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** cli, javascript, self-hosted, cloud
-- **Integra com:** [[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], qualquer provider; GitHub Actions (CI/CD); [[langchain|LangChain]] e [[langgraph|LangGraph]] (providers customizados); [[ollama|Ollama]] (modelos locais)
+- **Integra com:** [[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], qualquer provider; [[github_actions|GitHub Actions]] (CI/CD); [[langchain|LangChain]] e [[langgraph|LangGraph]] (providers customizados); [[ollama|Ollama]] (modelos locais)
 - **Requisitos:** Node.js; chaves de API dos providers testados
 
 ## Restrições e Especificações
@@ -158,7 +158,7 @@ npx promptfoo view
 
 ## Alternativas
 - Eval manual - não escala, não é reproduzível
-- LangSmith Eval - acoplado ao ecossistema LangChain
+- LangSmith Eval - acoplado ao ecossistema [[langchain|LangChain]]
 - Ragas - focado em RAG evaluation
 - DeepEval - similar, Python-first
 
@@ -167,7 +167,7 @@ npx promptfoo view
 - Model-agnostic (testa qualquer provider)
 - Red teaming nativo (testes de segurança)
 - Dashboard visual para comparação
-- CI/CD ready (GitHub Actions)
+- CI/CD ready ([[github_actions|GitHub Actions]])
 
 ### Desvantagens
 - Config YAML pode ficar verbosa em cenários complexos
@@ -195,7 +195,7 @@ npx promptfoo view
 ## Relacionamentos
 - **Contexto:** Engenharia de AI, Avaliacao e Evals
 - **Empresa:** [[promptfoo_inc|Promptfoo Inc]]
-- **Equivalente tradicional:** Jest/Vitest (testes de prompts)
+- **Equivalente tradicional:** [[jest|Jest]]/[[vitest|Vitest]] (testes de prompts)
 - **Usado em:** CI/CD de prompts, comparação de modelos
 - **Integra com:** [[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], [[ollama|Ollama]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

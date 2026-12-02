@@ -118,10 +118,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[revisao_codigo_pr|Revisão de código e PR]]"
-      ferramentas:
-        - "[[qodo_pr_agent|Qodo PR-Agent]]"
-        - tabela:reviewdog
-        - tabela:danger-js
   - id: rev_orq_e2
     raia: rev_orq
     tipo: fim
@@ -156,10 +152,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[revisao_codigo_pr|Revisão de código e PR]]"
-      ferramentas:
-        - "[[github_copilot|GitHub Copilot]]"
-        - tabela:coderabbit
-        - tabela:sourcery
   - id: rev_ctx_s0
     raia: rev_ctx
     tipo: inicio
@@ -393,13 +385,6 @@ aliases:
 grupo: Qualidade entrega e operação
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - "[[qodo_pr_agent|Qodo PR-Agent]]"
-  - tabela:reviewdog
-  - tabela:danger-js
-  - "[[github_copilot|GitHub Copilot]]"
-  - tabela:coderabbit
-  - tabela:sourcery
 casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"

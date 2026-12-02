@@ -56,22 +56,22 @@ tags:
 ---
 # Cloudflare Workers AI
 ## Informações Básicas
-- **Tipos:** Plataforma serverless de inferência da Cloudflare
+- **Tipos:** Plataforma serverless de inferência da [[cloudflare|Cloudflare]]
 - **Empresa/Fabricante:** [[cloudflare|Cloudflare]]
 - **Website:** https://developers.cloudflare.com/workers-ai/
-- **Categorias:** Modelo de decisão, Inferência local
+- **Categorias:** [[modelo_decisao|Modelo de decisão]], [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** cota gratuita diária e pagamento por uso
-- **Preço (USD):** Clef-flash US$ 0,038 por 1M tokens de entrada; Clef e Clef-omni não verificados
+- **Preço (USD):** Clef-flash US$ 0,038 por 1M tokens de entrada; [[clef|Clef]] e [[clef_omni|Clef-omni]] não verificados
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
 ## Descrição
-Inferência serverless na rede da Cloudflare, chamada via `env.AI.run` em Workers ou por API. Hospeda a família [[clef|Clef]] de modelos de decisão de pesos abertos, compatível com a API do Jev, e oferece fine-tuning por reforço com seus dados.
+Inferência serverless na rede da [[cloudflare|Cloudflare]], chamada via `env.AI.run` em Workers ou por API. Hospeda a família [[clef|Clef]] de modelos de decisão de pesos abertos, compatível com a API do Jev, e oferece fine-tuning por reforço com seus dados.
 ## Para Que Serve
 Rodar modelos de decisão perto do usuário, com baixa latência e opção de levar os mesmos pesos para hospedagem própria.
 ### Casos de Uso
 1. Classificação de domínios e conteúdo
-2. Roteamento e escolha de ferramentas em agentes
-3. Inspeção de imagem, áudio e vídeo com Clef-omni
+2. [[routing_llm|Roteamento]] e escolha de ferramentas em agentes
+3. Inspeção de imagem, áudio e vídeo com [[clef_omni|Clef-omni]]
 ## Quando Utilizar
 - Menor preço hospedado da categoria
 - Querer sair do fornecedor depois sem mudar o modelo (pesos abertos)
@@ -87,10 +87,10 @@ Rodar modelos de decisão perto do usuário, com baixa latência e opção de le
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** api, javascript, cloud
-- **Integra com:** Cloudflare Workers, Browser Run, [[hugging_face|Hugging Face]] (pesos)
+- **Integra com:** [[cloudflare_workers|Cloudflare Workers]], Browser Run, [[hugging_face|Hugging Face]] (pesos)
 - **Requisitos:** conta Cloudflare e token de API em cofre
 ## Restrições e Especificações
-- **Limites:** contexto de 64k na família Clef
+- **Limites:** contexto de 64k na família [[clef|Clef]]
 - **Residência de dados / privacidade:** rede global da Cloudflare; pesos abertos permitem rodar no seu ambiente
 - **Offline:** sim, baixando os pesos Apache 2.0
 - **Outras:** preço do Clef e do Clef-omni não confirmado em página oficial
@@ -98,7 +98,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - [[jev_api|Jev API]] - pioneira, menor preço em texto
 - [[laya_router|Laya Router]] - open source menor, só local
 ### Vantagens sobre alternativas
-- Menor preço hospedado (Clef-flash)
+- Menor preço hospedado ([[clef_flash|Clef-flash]])
 - Pesos abertos Apache 2.0
 - API compatível com o Jev
 ### Desvantagens

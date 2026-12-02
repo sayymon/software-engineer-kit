@@ -59,9 +59,9 @@ tags:
 - **ID na API:** gpt-oss-120b
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Modelo de pesos abertos mais poderoso da OpenAI, que cabe em uma GPU H100. Serve para rodar localmente ou em infraestrutura própria.
+Modelo de pesos abertos mais poderoso da [[openai|OpenAI]], que cabe em uma GPU H100. Serve para rodar localmente ou em infraestrutura própria.
 
-O custo depende do provedor ou do hardware; a página oficial de preços da OpenAI não lista tarifa para este modelo. Licença Apache-2.0 conforme anúncio público da OpenAI.
+O custo depende do provedor ou do hardware; a página oficial de preços da [[openai|OpenAI]] não lista tarifa para este modelo. Licença Apache-2.0 conforme anúncio público da OpenAI.
 ## Especificações
 - **Janela de contexto:** 131.072 tokens
 - **Saída máxima:** 131.072 tokens

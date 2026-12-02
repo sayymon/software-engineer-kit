@@ -76,7 +76,7 @@ Engine de containers sem daemon e compatível com Docker.
 - OrbStack
 - [[kubernetes|Kubernetes (ferramenta)]]
 - [[amazon_eks|Amazon EKS]]
-- Google Kubernetes Engine
+- [[google|Google]] Kubernetes Engine
 - Red Hat OpenShift
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

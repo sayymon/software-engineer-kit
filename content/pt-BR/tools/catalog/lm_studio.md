@@ -66,7 +66,7 @@ tags:
 - **Tipos:** Aplicativo desktop para rodar LLMs localmente
 - **Empresa/Fabricante:** [[element_labs|Element Labs]]
 - **Website:** https://lmstudio.ai
-- **Categorias:** Inferência local
+- **Categorias:** [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** free (uso pessoal e comercial)
 - **Preço (USD):** Gratuito; único custo é o hardware local
 - **Data de verificação:** 2026-11-20
@@ -74,9 +74,9 @@ tags:
 - **Licença:** closed source, gratuito para uso pessoal e comercial (desde jul/2025)
 
 ## Descrição
-Aplicativo desktop para descobrir, baixar e rodar modelos de IA de peso aberto localmente, com interface gráfica, explorador do [[hugging_face|Hugging Face]] integrado e servidor de API local compatível com o formato OpenAI. Baixa diversos modelos para usar em projetos próprios, com foco em facilidade de uso.
+Aplicativo desktop para descobrir, baixar e rodar modelos de IA de peso aberto localmente, com interface gráfica, explorador do [[hugging_face|Hugging Face]] integrado e servidor de API local compatível com o formato [[openai|OpenAI]]. Baixa diversos modelos para usar em projetos próprios, com foco em facilidade de uso.
 
-O formato GGUF é um formato de arquivo para modelos de IA quantizados, pensado para inferência eficiente em CPU e GPU (padrão do llama.cpp). É o formato principal que o LM Studio usa para rodar modelos localmente, junto do MLX da Apple.
+O formato GGUF é um formato de arquivo para modelos de IA quantizados, pensado para inferência eficiente em CPU e GPU (padrão do llama.cpp). É o formato principal que o LM Studio usa para rodar modelos localmente, junto do MLX da [[apple|Apple]].
 
 ## Para Que Serve
 Rodar modelos de linguagem na própria máquina por uma interface gráfica amigável, sem linha de comando, com privacidade total e sem custo por token.
@@ -85,7 +85,7 @@ Rodar modelos de linguagem na própria máquina por uma interface gráfica amig�
 1. Rodar LLMs locais com interface gráfica
 2. Inferência privada sem enviar dados para terceiros
 3. Testar e comparar modelos open-weight em GGUF ou MLX
-4. Servir um endpoint local compatível com OpenAI para apps próprios
+4. Servir um endpoint local compatível com [[openai|OpenAI]] para apps próprios
 
 ## Quando Utilizar
 - Quando quer rodar LLMs local com GUI amigável, sem CLI
@@ -149,7 +149,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Relacionamentos
 - **Contexto:** Ferramentas
 - **Empresa:** [[element_labs|Element Labs]]
-- **Usado em:** Inferência local, testes de modelos open-weight
+- **Usado em:** [[inferencia_local|Inferência local]], testes de modelos open-weight
 - **Alternativas:** [[ollama|Ollama]], [[hugging_face|Hugging Face]]
 - **Integra com:** [[hugging_face|Hugging Face]], [[langchain|LangChain]], [[llamaindex|LlamaIndex]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

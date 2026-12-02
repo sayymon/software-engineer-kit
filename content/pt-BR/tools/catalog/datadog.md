@@ -101,10 +101,10 @@ Plataforma completa de observabilidade, segurança e APM.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[opentelemetry|OpenTelemetry]]
-- Prometheus
+- [[prometheus|Prometheus]]
 - SigNoz
 - [[grafana_cloud|Grafana Cloud]]
-- Sentry
+- [[sentry|Sentry]]
 - Better Stack
 - [[new_relic|New Relic (ferramenta)]]
 - Dynatrace

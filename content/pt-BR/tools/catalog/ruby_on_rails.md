@@ -60,7 +60,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/rails/rails
 ## Descrição
-Framework Ruby full-stack com convenções e alta produtividade.
+Framework [[ruby|Ruby]] full-stack com convenções e alta produtividade.
 ## Quando Utilizar
 - Opção da faixa qualidade máxima em [[frameworks_backend|Frameworks de backend]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

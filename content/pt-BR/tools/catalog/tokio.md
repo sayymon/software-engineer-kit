@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/tokio-rs/tokio
 ## Descrição
-Runtime assíncrono padrão do ecossistema Rust.
+Runtime assíncrono padrão do ecossistema [[rust|Rust]].
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
@@ -70,7 +70,7 @@ Runtime assíncrono padrão do ecossistema Rust.
 - Rocket
 - Poem
 - [[axum|axum]]
-- Actix Web
+- [[actix_web|Actix Web]]
 - Loco
 - tonic
 - Leptos

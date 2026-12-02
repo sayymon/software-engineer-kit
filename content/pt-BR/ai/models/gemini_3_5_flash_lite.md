@@ -54,14 +54,14 @@ tags:
 ---
 # Gemini 3.5 Flash-Lite
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-07-21
 - **Status:** ativo
 - **ID na API:** gemini-3.5-flash-lite
 - **Disponibilidade:** api
 ## Descrição
-Modelo 3.5 mais rápido e barato da Google, para execução de alto volume.
+Modelo 3.5 mais rápido e barato da [[google|Google]], para execução de alto volume.
 ## Especificações
 - **Janela de contexto:** 1.048.576 tokens
 - **Saída máxima:** 65.536 tokens

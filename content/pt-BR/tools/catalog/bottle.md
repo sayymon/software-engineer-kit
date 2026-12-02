@@ -51,7 +51,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/bottlepy/bottle
 ## Descrição
-Microframework Python em um único arquivo.
+Microframework [[python|Python]] em um único arquivo.
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.

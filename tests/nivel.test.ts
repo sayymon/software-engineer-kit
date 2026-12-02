@@ -1,7 +1,10 @@
 // SPDX-License-Identifier: MIT
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { LoadedEntity } from '../lib/content';
-import { nomesSemLink } from '../tools/relatorio-nivel/nomes';
+import { ligarNomes, nomesSemLink } from '../tools/relatorio-nivel/nomes';
 import { violacoesDeNivel } from '../tools/validate/checks/nivel';
 
 const nota = (id: string, tipo: string, data: Record<string, unknown> = {}, body = '') =>
@@ -37,5 +40,32 @@ describe('nomesSemLink', () => {
     expect(nomesSemLink([ferramenta, solto, limpo])).toEqual([
       { origem: 'p', tipo: 'padrao', nome: 'Alfa Tool', alvo: 'alfa_tool', tipoAlvo: 'ferramenta', permitido: false },
     ]);
+  });
+});
+
+describe('ligar nomes', () => {
+  const montar = (corpo: string) => {
+    const dir = mkdtempSync(join(tmpdir(), 'ligar-'));
+    const arquivo = join(dir, 'a.md');
+    writeFileSync(arquivo, `---\nid: a\ntipo: ferramenta\nnome: A\n---\n${corpo}\n`);
+    const e = (id: string, tipo: string, nome: string, file = ''): LoadedEntity =>
+      ({ id, tipo, data: { nome }, body: id === 'a' ? corpo : '', file, relPath: '', locale: 'pt-BR', fallback: false, stale: false }) as LoadedEntity;
+    return { arquivo, entidades: [e('a', 'ferramenta', 'A', arquivo), e('locust', 'ferramenta', 'Locust'), e('redis', 'ferramenta', 'Redis')] };
+  };
+
+  it('liga a primeira menção e deixa código, links e nomes de produto maiores', () => {
+    const { arquivo, entidades } = montar('Use Locust e depois Locust.\n- Redis MCP\n`Locust` e [Locust](https://x.dev)\n## Locust');
+    ligarNomes(entidades, true);
+    const texto = readFileSync(arquivo, 'utf8');
+    expect(texto).toContain('Use [[locust|Locust]] e depois Locust.');
+    expect(texto).toContain('- Redis MCP');
+    expect(texto).toContain('`Locust` e [Locust](https://x.dev)');
+    expect(texto).toContain('## Locust');
+  });
+
+  it('com --seco não grava', () => {
+    const { arquivo, entidades } = montar('Use Locust.');
+    expect(ligarNomes(entidades, false)).toHaveLength(1);
+    expect(readFileSync(arquivo, 'utf8')).not.toContain('[[locust');
   });
 });

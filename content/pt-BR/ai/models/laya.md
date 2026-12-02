@@ -64,12 +64,12 @@ destaques:
 - **Empresa:** [[laya_comunidade|Laya (comunidade)]]
 - **Lançamento:** setembro de 2026
 - **Status:** ativo
-- **ID na API:** laya
+- **ID na API:** [[laya_router|laya]]
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Modelo de decisão open source e self-hosted, compatível com o formato do Jev (choice, score, noul). É um encoder pequeno (ModernBERT-large de 421M ou mmBERT-base de 322M parâmetros) que responde numa passada em milissegundos, em mais de 100 idiomas na versão multilíngue. Tem portes para Node.js (ONNX Runtime), Rust e Windows (DirectML), e plugin para Claude Code.
+[[modelo_decisao|Modelo de decisão]] open source e self-hosted, compatível com o formato do Jev (choice, score, noul). É um encoder pequeno (ModernBERT-large de 421M ou mmBERT-base de 322M parâmetros) que responde numa passada em milissegundos, em mais de 100 idiomas na versão multilíngue. Tem portes para Node.js (ONNX Runtime), [[rust|Rust]] e Windows (DirectML), e plugin para [[claude_code|Claude Code]]. A qualidade é baixa em tarefas de agente.
 ## Especificações
-- **Janela de contexto:** 512 tokens (laya) e 1.024 tokens (laya-multilingual, laya-typed-decisions)
+- **Janela de contexto:** 512 tokens ([[laya_router|laya]]) e 1.024 tokens (laya-multilingual, laya-typed-decisions)
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)
 - **Modalidades de entrada:** texto
 - **Modalidades de saída:** decisão tipada (escolha, nota, probabilidade)
@@ -85,7 +85,7 @@ Modelo de decisão open source e self-hosted, compatível com o formato do Jev (
 - Triagem simples de intenção ou urgência com custo zero por chamada
 - Prototipar o padrão de modelo de decisão localmente antes de contratar uma API
 ### Quando NÃO utilizar
-- Escolha de ferramentas e tarefas difíceis: no benchmark da Cloudflare marcou 38% em BFCL e 12% em When2Call, contra 95% e 81% do Jev
+- Escolha de ferramentas e tarefas difíceis: no benchmark da [[cloudflare|Cloudflare]] marcou 38% em BFCL e 12% em When2Call, contra 95% e 81% do Jev
 - Entradas longas: o contexto é de 512 a 1.024 tokens
 - Imagem, áudio ou vídeo
 ## Casos de uso e funcionalidades

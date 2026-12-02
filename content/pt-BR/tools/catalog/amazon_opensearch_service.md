@@ -76,7 +76,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-OpenSearch gerenciado da AWS.
+[[opensearch|OpenSearch]] gerenciado da AWS.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[busca_analitico|Busca e analítico]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

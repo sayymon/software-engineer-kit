@@ -80,7 +80,7 @@ Apresentações colaborativas no navegador.
 - Beautiful.ai
 - [[microsoft_powerpoint|Microsoft PowerPoint]]
 - Pitch
-- Adobe Express
+- [[adobe|Adobe]] [[express|Express]]
 ## Custo e Contratação
 - não verificado (página oficial: https://workspace.google.com/pricing)
 - **Fonte:** não verificado

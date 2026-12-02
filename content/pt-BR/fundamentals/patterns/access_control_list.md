@@ -61,6 +61,6 @@ Access Control List é um modelo de autorização que registra permissões ou ne
 
 ## Relacionamentos
 
-- **RBAC:** [[rbac|RBAC]] centraliza permissões em papéis; uma ACL detalha o acesso por recurso.
-- **ABAC:** [[abac|ABAC]] calcula a decisão a partir de atributos e contexto, enquanto a ACL consulta entradas associadas ao recurso.
+- **[[rbac|RBAC]]:** [[rbac|RBAC]] centraliza permissões em papéis; uma ACL detalha o acesso por recurso.
+- **[[abac|ABAC]]:** [[abac|ABAC]] calcula a decisão a partir de atributos e contexto, enquanto a ACL consulta entradas associadas ao recurso.
 - **Enforcement:** [[middleware|Middleware]] pode consultar ou aplicar a lista, mas não é o modelo de autorização.

@@ -78,10 +78,10 @@ Padrão aberto de instrumentação de traces, métricas e logs.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Prometheus
+- [[prometheus|Prometheus]]
 - SigNoz
 - [[grafana_cloud|Grafana Cloud]]
-- Sentry
+- [[sentry|Sentry]]
 - Better Stack
 - [[datadog|Datadog]]
 - [[new_relic|New Relic (ferramenta)]]

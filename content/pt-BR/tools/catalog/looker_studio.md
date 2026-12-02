@@ -78,7 +78,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://lookerstudio.google.com
 ## Descrição
-Dashboards gratuitos do Google conectados a várias fontes.
+Dashboards gratuitos do [[google|Google]] conectados a várias fontes.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[bi_dashboards|BI e dashboards]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

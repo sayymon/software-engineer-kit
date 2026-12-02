@@ -104,18 +104,18 @@ destaques:
 ---
 # LangGraph
 
-Conceito, State/Nodes/Edges, padrões (ReAct, Supervisor, Plan-and-Execute, Human-in-the-loop) e exemplos em [[langgraph|LangGraph (conceito e padroes)]]. Esta nota é a ficha de ferramenta do mapa.
+Conceito, [[state|State]]/Nodes/Edges, padrões ([[react_agente|ReAct]], Supervisor, [[plan_and_execute|Plan-and-Execute]], Human-in-the-loop) e exemplos em [[langgraph|LangGraph (conceito e padroes)]]. Esta nota é a ficha de ferramenta do mapa.
 
 ## Informações Básicas
 - **Tipos:** Framework, Biblioteca
 - **Empresa/Fabricante:** [[langchain_inc|LangChain Inc]]
 - **Website:** https://langchain-ai.github.io/langgraph/
-- **Categorias:** Framework de agentes, Orquestração de LLM
+- **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
 - **Modelo de contratação:** open-source (framework); LangGraph Platform managed é pago
 - **Preço (USD):** Framework gratuito (self-hosted); LangGraph Platform por uso; LangSmith com free tier + planos pagos
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.langchain.com/pricing
-- **Linguagens:** Python, JavaScript/TypeScript
+- **Linguagens:** [[python|Python]], [[javascript|JavaScript]]/[[typescript|TypeScript]]
 
 ## Descrição
 Framework para construir agentes e workflows complexos usando grafos de estado. Cada nó do grafo é um passo, cada edge é uma transição (condicional ou não), e o estado é compartilhado entre todos os nós.
@@ -124,8 +124,8 @@ Framework para construir agentes e workflows complexos usando grafos de estado. 
 Construir agentes que precisam de fluxos não-lineares: decisões, loops, paralelismo, checkpoints e human-in-the-loop. É o framework quando [[langchain|LangChain]] simples (chains lineares) não basta.
 
 ### Casos de Uso
-1. Agentes ReAct com loop de raciocínio + ação
-2. Sistemas multiagentes com supervisor
+1. Agentes [[react_agente|ReAct]] com loop de raciocínio + ação
+2. [[multi_agent|Sistemas multiagentes]] com supervisor
 3. Workflows com aprovação humana (human-in-the-loop)
 4. Pipelines RAG com refinamento iterativo
 5. Geração de código com autocorreção
@@ -135,7 +135,7 @@ Construir agentes que precisam de fluxos não-lineares: decisões, loops, parale
 - Precisa de loops (agente tenta, avalia, tenta de novo)
 - Precisa persistir estado (checkpoints, resume)
 - Precisa de paralelismo (múltiplos nós ao mesmo tempo)
-- Multiagente com controle fino de orquestração
+- [[multi_agent|Multiagente]] com controle fino de orquestração
 
 ### Quando NÃO utilizar
 - Chain linear simples (A→B→C): use [[langchain|LangChain]] direto
@@ -150,8 +150,8 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, self-hosted, cloud (LangGraph Platform)
-- **Integra com:** LangSmith (tracing nativo), [[langfuse|LangFuse]] (callbacks), qualquer LLM ([[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], local), vector DBs, APIs externas
-- **Requisitos:** Python ou JavaScript; chave de API do provider
+- **Integra com:** LangSmith ([[tracing_rust|tracing]] nativo), [[langfuse|LangFuse]] (callbacks), qualquer LLM ([[openai|OpenAI]], [[claude|Claude AI]], [[gemini|Gemini]], local), vector DBs, APIs externas
+- **Requisitos:** [[python|Python]] ou [[javascript|JavaScript]]; chave de API do provider
 
 ## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
@@ -185,12 +185,12 @@ graph.set_entry_point("agent")
 app = graph.compile()
 ```
 
-Padrões completos (ReAct, Supervisor, Plan-and-Execute) em [[langgraph|LangGraph (conceito e padroes)]].
+Padrões completos (ReAct, Supervisor, [[plan_and_execute|Plan-and-Execute]]) em [[langgraph|LangGraph (conceito e padroes)]].
 
 ## Alternativas
 - [[crewai|CrewAI]] - mais simples, menos controle, foco em roles
-- [[adk_agent_development_kit|ADK]] - Google, mais opinativo, deploy fácil
-- [[autogen|AutoGen]] - conversação entre agentes (Microsoft)
+- [[adk_agent_development_kit|ADK]] - [[google|Google]], mais opinativo, deploy fácil
+- [[autogen|AutoGen]] - conversação entre agentes ([[microsoft|Microsoft]])
 - [[langchain|LangChain]] - mesmo ecossistema, para chains lineares
 
 ### Vantagens sobre alternativas
@@ -198,10 +198,10 @@ Padrões completos (ReAct, Supervisor, Plan-and-Execute) em [[langgraph|LangGrap
 - Checkpoints e persistência de estado
 - Human-in-the-loop nativo
 - Paralelismo de nós
-- Ecossistema LangChain (tools, memory, integrações)
+- Ecossistema [[langchain|LangChain]] (tools, memory, integrações)
 
 ### Desvantagens
-- Curva de aprendizado maior que CrewAI/ADK
+- Curva de aprendizado maior que [[crewai|CrewAI]]/ADK
 - Verboso para casos simples
 - Debugging complexo sem LangSmith
 

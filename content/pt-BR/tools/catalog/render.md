@@ -82,7 +82,7 @@ PaaS com web services, bancos, jobs e plano gratuito.
 ## Restrições e Especificações
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano Hobby gratuito mais computação)
 ## Alternativas
-- Coolify
+- [[coolify|Coolify]]
 - Dokku
 - CapRover
 - Railway

@@ -74,7 +74,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Varredura de código, segredos e dependências integrada ao GitHub.
+Varredura de código, segredos e dependências integrada ao [[github|GitHub]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[seguranca_codigo|Segurança de código]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -89,10 +89,10 @@ Varredura de código, segredos e dependências integrada ao GitHub.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[gitleaks|Gitleaks (ferramenta)]]
-- Trivy
-- Semgrep OSS
-- Snyk
-- SonarQube
+- [[trivy|Trivy]]
+- [[semgrep_oss|Semgrep OSS]]
+- [[snyk|Snyk]]
+- [[sonarqube|SonarQube]]
 - [[veracode|Veracode]]
 - Checkmarx
 - Sonatype

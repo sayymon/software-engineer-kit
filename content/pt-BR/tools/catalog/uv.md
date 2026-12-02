@@ -58,7 +58,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/astral-sh/uv
 ## Descrição
-Gerenciador de pacotes e ambientes Python extremamente rápido.
+Gerenciador de pacotes e ambientes [[python|Python]] extremamente rápido.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[pacotes_ambientes_execucao|Pacotes e ambientes de execução]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

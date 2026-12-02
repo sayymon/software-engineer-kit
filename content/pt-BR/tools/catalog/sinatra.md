@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sinatra/sinatra
 ## Descrição
-Microframework Ruby para apps e APIs pequenas.
+Microframework [[ruby|Ruby]] para apps e APIs pequenas.
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.

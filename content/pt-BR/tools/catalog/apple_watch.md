@@ -60,7 +60,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Relógio inteligente da Apple com saúde, treino e integração com iPhone.
+Relógio inteligente da [[apple|Apple]] com saúde, treino e integração com iPhone.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[wearables_oculos|Wearables e óculos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

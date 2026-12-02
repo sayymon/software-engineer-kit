@@ -72,8 +72,8 @@ Template SaaS gratuito com pagamentos, auth e IA.
 - [[create_t3_app|create-t3-app]]
 - Full Stack FastAPI Template
 - Next.js SaaS Starter
-- Bulletproof React
-- Cookiecutter Django
+- Bulletproof [[react|React]]
+- Cookiecutter [[django|Django]]
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/wasp-lang/open-saas

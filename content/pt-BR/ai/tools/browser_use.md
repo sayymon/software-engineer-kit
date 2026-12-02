@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/browser-use/browser-use
 ## Descrição
-Biblioteca Python de código aberto que deixa agentes de IA controlarem o navegador.
+Biblioteca [[python|Python]] de código aberto que deixa agentes de IA controlarem o navegador.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[agentes_computador_navegador|Agentes que usam computador e navegador]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

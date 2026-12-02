@@ -63,7 +63,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Plataforma de backend do Google com auth, banco, hosting e mensageria.
+Plataforma de backend do [[google|Google]] com auth, banco, hosting e mensageria.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[baas_backend_pronto|BaaS e backend pronto]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

@@ -49,7 +49,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pricing
 ## Descrição
-Plano corporativo do GitHub com SSO, auditoria e controles de segurança.
+Plano corporativo do [[github|GitHub]] com SSO, auditoria e controles de segurança.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[controle_versao_colaboracao|Controle de versão e colaboração]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -67,7 +67,7 @@ Plano corporativo do GitHub com SSO, auditoria e controles de segurança.
 - Gitea
 - Codeberg
 - [[github|GitHub (ferramenta)]]
-- GitLab
+- [[gitlab|GitLab]]
 - Bitbucket
 - Azure DevOps
 - Perforce Helix Core

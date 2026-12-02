@@ -75,7 +75,7 @@ destaques:
 - **ID na API:** gpt-6-luna
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo mais eficiente da família GPT-6, para tarefas focadas e de alto volume. Também é o modelo da Decisions API (respostas tipadas rápidas).
+Modelo mais eficiente da família GPT-6, para tarefas focadas e de alto volume. Também é o modelo da [[openai_decisions_api|Decisions API]] (respostas tipadas rápidas). Aceita até 400 perguntas por chamada.
 ## Especificações
 - **Janela de contexto:** 1.050.000 tokens
 - **Saída máxima:** 128.000 tokens
@@ -89,7 +89,7 @@ Modelo mais eficiente da família GPT-6, para tarefas focadas e de alto volume. 
 - **Fonte:** https://developers.openai.com/api/docs/pricing (verificado em 2026-11-20)
 ## Quando Utilizar
 - Classificação, extração e roteamento em volume
-- Respostas tipadas rápidas na Decisions API
+- Respostas tipadas rápidas na [[openai_decisions_api|Decisions API]]
 - Etapas baratas de pipelines
 ### Quando NÃO utilizar
 - Raciocínio e programação difíceis

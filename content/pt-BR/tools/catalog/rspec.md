@@ -62,9 +62,9 @@ destaques:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/rspec/rspec
 ## Descrição
-Framework de testes comportamentais para Ruby.
+Framework de testes comportamentais para [[ruby|Ruby]].
 ## Quando Utilizar
-- Outra opção na faixa melhor custo-benefício em [[frameworks_testes|Frameworks de testes]]; referência de testes para Ruby na matriz do kit.
+- Outra opção na faixa melhor custo-benefício em [[frameworks_testes|Frameworks de testes]]; referência de testes para [[ruby|Ruby]] na matriz do kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o projeto não é Ruby: filtre [[frameworks_testes|Frameworks de testes]] pela linguagem do projeto no kit.

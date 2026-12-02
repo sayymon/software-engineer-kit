@@ -63,7 +63,7 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/nats-io/nats-server
 ## Descrição
-Infraestrutura open source de conectividade e dados para sistemas distribuídos, da nuvem à borda: mensageria pub/sub e request/reply, streaming persistente com JetStream, key-value e descoberta de serviços em um único binário sem dependências externas, com milhões de mensagens por segundo, latências sub-milissegundo e uso típico de menos de 20 MB de RAM. Projeto graduado da Cloud Native Computing Foundation, com clientes oficiais para mais de 10 linguagens e 30+ mantidos pela comunidade (site oficial lido em 2026-11-27).
+Infraestrutura open source de conectividade e dados para sistemas distribuídos, da nuvem à borda: mensageria pub/sub e request/reply, streaming persistente com JetStream, key-value e descoberta de serviços em um único binário sem dependências externas, com milhões de mensagens por segundo, latências sub-milissegundo e uso típico de menos de 20 MB de RAM. Projeto graduado da [[cloud_native_computing_foundation|Cloud Native Computing Foundation]], com clientes oficiais para mais de 10 linguagens e 30+ mantidos pela comunidade (site oficial lido em 2026-11-27).
 ## Quando Utilizar
 - Outra opção na faixa mais barata em [[mensageria_streaming|Mensageria e streaming]].
 - Mensageria leve na borda, em clusters e entre nuvens: leaf nodes e superclusters estendem a topologia sem downtime nem redesign.
@@ -85,7 +85,7 @@ Infraestrutura open source de conectividade e dados para sistemas distribuídos,
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Redpanda
-- Google Pub/Sub
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Azure Event Hubs
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial e página oficial About lidos em 2026-11-27)

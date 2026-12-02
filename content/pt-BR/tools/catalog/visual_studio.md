@@ -55,7 +55,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-IDE completa da Microsoft para .NET, C++ e desenvolvimento no Windows, com edição Community gratuita.
+IDE completa da [[microsoft|Microsoft]] para .NET, C++ e desenvolvimento no Windows, com edição Community gratuita.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

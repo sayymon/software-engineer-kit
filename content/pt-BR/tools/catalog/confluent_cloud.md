@@ -74,7 +74,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.confluent.io/confluent-cloud/pricing/
 ## Descrição
-Kafka gerenciado com conectores e governança.
+[[apache_kafka|Kafka]] gerenciado com conectores e governança.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -89,10 +89,10 @@ Kafka gerenciado com conectores e governança.
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês)
 ## Alternativas
 - [[rabbitmq|RabbitMQ]]
-- NATS
-- Apache Kafka
+- [[nats|NATS]]
+- [[apache_kafka|Apache Kafka]]
 - [[amazon_sqs|Amazon SQS]]
-- Google Pub/Sub
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Redpanda
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Azure Event Hubs

@@ -82,7 +82,7 @@ Extração de campos de documentos com modelos pré-treinados.
 - Docling
 - [[ocrmypdf|OCRmyPDF]]
 - Unstructured
-- LlamaParse
+- [[llamaindex|LlamaParse]]
 - Google Document AI
 - Amazon Textract
 ## Custo e Contratação

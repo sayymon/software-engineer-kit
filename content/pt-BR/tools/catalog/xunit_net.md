@@ -80,12 +80,12 @@ Framework de testes moderno para .NET.
 - sem restrições relevantes registradas
 ## Alternativas
 - [[pytest|pytest]]
-- Vitest
-- JUnit 5
+- [[vitest|Vitest]]
+- [[junit5|JUnit 5]]
 - [[jest|Jest]]
-- RSpec
-- PHPUnit
-- Kotest
+- [[rspec|RSpec]]
+- [[phpunit|PHPUnit]]
+- [[kotest|Kotest]]
 - Hypothesis
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

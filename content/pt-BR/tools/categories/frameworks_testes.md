@@ -33,7 +33,7 @@ tags:
 Frameworks de teste unitário e de propriedades.
 ## Como aparece nas ferramentas
 - Grupo do kit: Frameworks por camada.
-- Cada linguagem tem seu runner; use o filtro Linguagem. Testes E2E e de carga ficam em Testes e QA.
+- Cada linguagem tem seu runner; use o filtro Linguagem. Testes E2E e de carga ficam em [[testes_qa|Testes e QA]].
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência. As demais ferramentas da camada ficam em outras opções.
 ## Faixas
 - **Mais barata:** [[pytest|pytest]], [[vitest|Vitest]], [[junit5|JUnit 5]]

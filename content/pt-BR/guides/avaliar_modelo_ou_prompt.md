@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[evals_observabilidade|Evals e observabilidade]]"
-      ferramentas:
-        - "[[langfuse|LangFuse]]"
-        - tabela:braintrust
-        - tabela:langsmith
   - id: evl_ctx_s0
     raia: evl_ctx
     tipo: inicio
@@ -486,10 +482,6 @@ grupo: IA aplicada
 stacks:
   - "[[app_rag_producao|App RAG de produção]]"
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
-ferramentas:
-  - "[[langfuse|LangFuse]]"
-  - tabela:braintrust
-  - tabela:langsmith
 casosDeUso:
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"

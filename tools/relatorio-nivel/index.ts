@@ -1,14 +1,19 @@
 // SPDX-License-Identifier: MIT
-// npm run relatorio:nivel [-- --json]
+// npm run relatorio:nivel [-- --json | --ligar [--seco]]
 // Lists references that break the level rule and names of notes written without a link (candidates, reviewed by hand).
 import { fileURLToPath } from 'node:url';
 import { createContext } from '../validate/context';
 import { violacoesDeNivel } from '../validate/checks/nivel';
-import { nomesSemLink } from './nomes';
+import { ligarNomes, nomesSemLink } from './nomes';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const entidades = createContext(root).source().entities;
 const violacoes = violacoesDeNivel(entidades);
+if (process.argv.includes('--ligar')) {
+  const feitos = ligarNomes(entidades, !process.argv.includes('--seco'));
+  console.log(`${feitos.reduce((a, f) => a + f.ligados, 0)} nome(s) ligados em ${feitos.length} nota(s)`);
+  process.exit(0);
+}
 const nomes = nomesSemLink(entidades);
 
 if (process.argv.includes('--json')) {

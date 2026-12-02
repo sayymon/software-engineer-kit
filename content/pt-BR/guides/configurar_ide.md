@@ -228,9 +228,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ide_ia|IDE com IA]]"
-      ferramentas:
-        - "[[visual_studio_code|Visual Studio Code]]"
-        - "[[github_copilot|GitHub Copilot]]"
   - id: ide_orq_e3
     raia: ide_orq
     tipo: fim
@@ -265,10 +262,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ide_ia|IDE com IA]]"
-      ferramentas:
-        - "[[visual_studio_code|Visual Studio Code]]"
-        - tabela:continue-dev
-        - tabela:llama-cpp
   - id: ide_orq_e4
     raia: ide_orq
     tipo: fim
@@ -303,9 +296,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ide_ia|IDE com IA]]"
-      ferramentas:
-        - "[[visual_studio_code|Visual Studio Code]]"
-        - "[[eslint|ESLint]]"
   - id: ide_ctx_s0
     raia: ide_ctx
     tipo: inicio
@@ -597,12 +587,6 @@ grupo: Configurar o ambiente
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
-ferramentas:
-  - "[[visual_studio_code|Visual Studio Code]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - tabela:continue-dev
-  - tabela:llama-cpp
-  - "[[eslint|ESLint]]"
 casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"

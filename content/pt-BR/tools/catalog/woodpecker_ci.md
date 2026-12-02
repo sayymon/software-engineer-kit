@@ -67,11 +67,11 @@ CI/CD self-hosted leve baseado em containers.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Jenkins
+- [[jenkins|Jenkins]]
 - Drone CI
 - [[github_actions|GitHub Actions]]
 - CircleCI
-- Argo CD
+- [[argo_cd|Argo CD]]
 - [[harness|Harness]]
 - Buildkite
 - Octopus Deploy

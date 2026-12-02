@@ -30,7 +30,7 @@ tags:
 Bibliotecas de log estruturado por linguagem: eventos como dados, prontos para busca e correlação.
 ## Como aparece nas ferramentas
 - Grupo do kit: Bibliotecas.
-- Cada linguagem tem sua biblioteca; use o filtro Linguagem. Plataformas de agregação e observabilidade ficam em Observabilidade e APM.
+- Cada linguagem tem sua biblioteca; use o filtro Linguagem. Plataformas de agregação e observabilidade ficam em [[observabilidade_apm|Observabilidade e APM]].
 - A faixa de qualidade máxima fica vazia: todas as opções são gratuitas e a escolha é pela linguagem, não pela faixa.
 ## Faixas
 - **Mais barata:** [[structlog|structlog]], [[pino|pino]], [[zap|zap]]

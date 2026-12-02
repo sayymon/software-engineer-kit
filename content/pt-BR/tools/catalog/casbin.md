@@ -74,7 +74,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/casbin/casbin
 ## Descrição
-Controle de acesso com modelos RBAC e ABAC em várias linguagens.
+Controle de acesso com modelos [[rbac|RBAC]] e [[abac|ABAC]] em várias linguagens.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

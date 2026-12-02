@@ -51,7 +51,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/nocodb/nocodb
 ## Descrição
-Planilha-banco open source sobre bancos SQL, alternativa ao Airtable.
+Planilha-banco open source sobre bancos SQL, alternativa ao [[airtable|Airtable]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[formularios_bancos_no_code|Formulários e bancos no-code]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

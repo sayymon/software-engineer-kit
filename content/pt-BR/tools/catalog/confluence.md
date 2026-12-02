@@ -98,7 +98,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Wiki corporativa integrada ao Jira.
+Wiki corporativa integrada ao [[jira|Jira]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[wiki_base_conhecimento|Wiki e base de conhecimento]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

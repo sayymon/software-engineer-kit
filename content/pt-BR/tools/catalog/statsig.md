@@ -57,7 +57,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.statsig.com/pricing
 ## Descrição
-Feature flags e experimentação com plano gratuito generoso.
+[[feature_flags_experimentacao|Feature flags e experimentação]] com plano gratuito generoso.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[feature_flags_experimentacao|Feature flags e experimentação]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -78,7 +78,7 @@ Feature flags e experimentação com plano gratuito generoso.
 - DevCycle
 - [[launchdarkly|LaunchDarkly]]
 - Optimizely
-- Split by Harness
+- Split by [[harness|Harness]]
 ## Custo e Contratação
 - US$ 150 por mês (plano Pro, página oficial consultada em 2026-11-21)
 - **Fonte:** https://www.statsig.com/pricing

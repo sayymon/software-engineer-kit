@@ -47,14 +47,14 @@ tags:
 ---
 # Claude Mythos 5.2
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-11-09
 - **Status:** ativo
 - **ID na API:** claude-mythos-5-2
 - **Disponibilidade:** api
 ## Descrição
-Mesmas capacidades do Claude Fable 5.2, oferecidas apenas a organizações verificadas pelos programas de verificação da Anthropic (como o Cyber Verification Program).
+Mesmas capacidades do [[claude_fable_5_2|Claude Fable 5.2]], oferecidas apenas a organizações verificadas pelos programas de verificação da [[anthropic|Anthropic]] (como o Cyber Verification Program).
 
 Acesso limitado: depende de aprovação no programa de verificação. A coluna de ferramentas aponta para o hub Claude AI porque não há nota de ferramenta própria.
 ## Especificações
@@ -74,7 +74,7 @@ Acesso limitado: depende de aprovação no programa de verificação. A coluna d
 - Pesquisa de vulnerabilidades em ambiente autorizado
 ### Quando NÃO utilizar
 - Contas sem verificação (o acesso é limitado)
-- Uso geral, onde o Claude Fable 5.2 atende sem exigir verificação
+- Uso geral, onde o [[claude_fable_5_2|Claude Fable 5.2]] atende sem exigir verificação
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]], [[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]], [[analise_de_documentos_e_imagens|Análise de documentos e imagens]]
 - **Funcionalidades:** [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]], [[uso_de_computador|Uso de computador]]

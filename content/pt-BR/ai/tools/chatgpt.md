@@ -332,7 +332,7 @@ destaques:
 - **Tipos:** Serviço, Plataforma (assistente de chat sobre modelos GPT)
 - **Empresa/Fabricante:** [[openai|OpenAI]]
 - **Website:** https://chatgpt.com
-- **Categorias:** Assistente de chat, Modelo fundacional / LLM
+- **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]] / LLM
 - **Modelo de contratação:** free, subscription, api-pay-per-token, enterprise
 - **Preço (USD):** Free $0; Go $8/mês; Plus $20/mês; Pro $100 a $200/mês; Business por assento; Enterprise sob consulta; API pay-per-token
 - **Data de verificação:** 2026-11-20
@@ -340,7 +340,7 @@ destaques:
 - **Playground da API:** https://platform.openai.com/playground/chat
 
 ## Descrição
-Assistente de chat da OpenAI construído sobre a família de modelos GPT. Combina geração de texto, raciocínio, código, visão, voz, busca na web e geração de imagem em uma interface única (web, apps e API). Serve tanto como produto de assinatura (ChatGPT) quanto como plataforma de desenvolvimento via API pay-per-token.
+[[assistente_chat|Assistente de chat]] da [[openai|OpenAI]] construído sobre a família de modelos GPT. Combina geração de texto, raciocínio, código, visão, voz, busca na web e geração de imagem em uma interface única (web, apps e API). Serve tanto como produto de assinatura (ChatGPT) quanto como plataforma de desenvolvimento via API pay-per-token.
 
 A escolha do modelo é o que define custo e qualidade: modelos de raciocínio profundo entregam mais em tarefas difíceis a um custo maior, enquanto modelos "mini" e "nano" atendem volume e latência baixa por uma fração do preço.
 
@@ -376,7 +376,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Modelos OpenAI por caso de uso
 
-Visão orientada a capacidade. A OpenAI organiza a oferta em famílias (flagship multimodal, raciocínio, mini/nano econômicos, embeddings, imagem e áudio). A escolha certa equilibra qualidade, latência e custo por token.
+Visão orientada a capacidade. A [[openai|OpenAI]] organiza a oferta em famílias (flagship multimodal, raciocínio, mini/nano econômicos, embeddings, imagem e áudio). A escolha certa equilibra qualidade, latência e custo por token.
 
 Modelos desta ferramenta, uma nota atômica por modelo (especificações, preço e papel de cada um ficam na nota do modelo):
 - [[gpt_5_4_mini|GPT-5.4 mini]]
@@ -398,7 +398,7 @@ Famílias e variantes citadas sem nota atômica própria:
 - Nano: Tarefas simples em escala, pré-filtros
 - Embeddings (text-embedding-3 small/large): [[pgvector|pgvector]], [[chromadb|ChromaDB]], busca semântica
 - Imagem (GPT Image / DALL·E 3): Criativos, mockups, ilustrações
-- Áudio (Whisper, TTS, Realtime): Transcrição, voz, assistentes por voz
+- Áudio ([[whisper|Whisper]], TTS, Realtime): Transcrição, voz, assistentes por voz
 
 Regras práticas de escolha:
 - **Raciocínio vs rápido/barato:** use a série de raciocínio quando o erro é caro; use mini/nano quando volume e latência mandam.
@@ -406,7 +406,7 @@ Regras práticas de escolha:
 - **Multimodal:** flagship com visão/voz para imagem e áudio nativos.
 - **Embeddings/áudio/imagem:** modelos dedicados, cobrados à parte do chat.
 
-> Verificação (2026-11-20): a estrutura de planos foi confirmada na página oficial (Free, Go, Plus, Business, Enterprise, por usuário/mês). As **versões mais recentes de modelo e os preços por token da API não foram confirmados em página oficial nesta data** (as tabelas da OpenAI são renderizadas via JavaScript e não retornaram valores). Fontes secundárias de 2026 indicam famílias GPT-5.x/GPT-6 e valores da ordem de poucos dólares por 1M de tokens, porém esses números estão **não verificados**. Confirme em https://openai.com/api/pricing antes de decisões de custo.
+> Verificação (2026-11-20): a estrutura de planos foi confirmada na página oficial (Free, Go, Plus, Business, Enterprise, por usuário/mês). As **versões mais recentes de modelo e os preços por token da API não foram confirmados em página oficial nesta data** (as tabelas da OpenAI são renderizadas via [[javascript|JavaScript]] e não retornaram valores). Fontes secundárias de 2026 indicam famílias GPT-5.x/GPT-6 e valores da ordem de poucos dólares por 1M de tokens, porém esses números estão **não verificados**. Confirme em https://openai.com/api/pricing antes de decisões de custo.
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** web, iOS, Android, macOS, Windows, API
@@ -438,7 +438,7 @@ Playground do chat: https://platform.openai.com/playground/chat
 
 ## Alternativas
 - [[claude|Claude AI]] - forte em escrita e raciocínio longo, context grande
-- [[gemini|Gemini]] - multimodal, context window muito grande, ecossistema Google
+- [[gemini|Gemini]] - multimodal, context window muito grande, ecossistema [[google|Google]]
 - [[perplexity|Perplexity]] - foco em pesquisa com citações
 - [[ollama|Ollama]] - alternativa local e privada
 

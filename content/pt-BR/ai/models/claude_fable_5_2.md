@@ -51,16 +51,16 @@ tags:
 ---
 # Claude Fable 5.2
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-11-09
 - **Status:** ativo
 - **ID na API:** claude-fable-5-2
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo de maior capacidade da Anthropic disponível ao público, voltado a raciocínio exigente e trabalho agêntico de longa duração (sessões de horas, pesquisa em várias etapas, análise até um documento, planilha ou apresentação pronta).
+Modelo de maior capacidade da [[anthropic|Anthropic]] disponível ao público, voltado a raciocínio exigente e trabalho agêntico de longa duração (sessões de horas, pesquisa em várias etapas, análise até um documento, planilha ou apresentação pronta).
 
-Disponível na Claude API, Amazon Bedrock, Google Cloud e Microsoft Foundry. Desde o Claude 4.7 o tokenizador gera cerca de 30% mais tokens para o mesmo texto, o que afeta o custo real.
+Disponível na Claude API, Amazon Bedrock, [[google_cloud|Google Cloud]] e [[microsoft_foundry|Microsoft Foundry]]. Desde o Claude 4.7 o tokenizador gera cerca de 30% mais tokens para o mesmo texto, o que afeta o custo real.
 ## Especificações
 - **Janela de contexto:** 1.000.000 tokens
 - **Saída máxima:** 128.000 tokens

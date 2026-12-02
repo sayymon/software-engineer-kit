@@ -49,7 +49,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/microsoft/PowerToys
 ## Descrição
-Utilitários da Microsoft para Windows: FancyZones, busca de comandos, renomeação em massa.
+Utilitários da [[microsoft|Microsoft]] para Windows: FancyZones, busca de comandos, renomeação em massa.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[windows_dev_produtividade|Windows para dev e produtividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

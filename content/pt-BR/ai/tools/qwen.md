@@ -85,14 +85,14 @@ tags:
 - **Tipos:** Serviço, Biblioteca (família de modelos abertos e API)
 - **Empresa/Fabricante:** [[alibaba|Alibaba]]
 - **Website:** https://qwen.ai
-- **Categorias:** Modelo fundacional / LLM
+- **Categorias:** [[modelo_fundacional|Modelo fundacional]] / LLM
 - **Modelo de contratação:** free (chat), api-pay-per-token (DashScope), open-source (Apache 2.0), enterprise
 - **Preço (USD):** Chat gratuito; pesos abertos sem custo de licença; API a partir de cerca de $0,05/1M de entrada (Qwen-Turbo)
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://www.alibabacloud.com/en/product/modelstudio
 
 ## Descrição
-Qwen é a família de modelos da [[alibaba|Alibaba]], uma das maiores e mais completas coleções open source disponíveis. A série Qwen3 (lançada em 2026) traz muitas variantes, da menor (sub-1B) à maior (centenas de bilhões de parâmetros), sob licença Apache 2.0, permitindo fine-tuning e deploy comercial livres. Há também modelos de topo (linha Max) oferecidos via API. Roda local (via [[ollama|Ollama]], [[lm_studio|LM Studio]]) ou pela API DashScope do Alibaba Cloud.
+Qwen é a família de modelos da [[alibaba|Alibaba]], uma das maiores e mais completas coleções open source disponíveis. A série Qwen3 (lançada em 2026) traz muitas variantes, da menor (sub-1B) à maior (centenas de bilhões de parâmetros), sob licença Apache 2.0, permitindo fine-tuning e deploy comercial livres. Há também modelos de topo (linha Max) oferecidos via API. Roda local (via [[ollama|Ollama]], [[lm_studio|LM Studio]]) ou pela API DashScope do [[alibaba|Alibaba]] Cloud.
 
 ## Para Que Serve
 Oferecer um LLM aberto, versátil e self-hostable em muitos tamanhos: chat, código, geração de conteúdo, agentes e inferência privada, com liberdade de licença Apache 2.0 nas variantes abertas.
@@ -141,7 +141,7 @@ Famílias e variantes citadas sem nota atômica própria:
 > Verificação (2026-11-20): a série Qwen3 sob Apache 2.0 e a existência da linha Max via API são corroboradas por fontes de 2026. Os preços por token vêm de agregadores e variam por variante e por via (DashScope): estão em parte **não verificados**. Confirme em https://www.alibabacloud.com/en/product/modelstudio e https://qwen.ai.
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** Linux, macOS, Windows, API (DashScope), Python, self-hosted, cloud
+- **Plataformas:** Linux, macOS, Windows, API (DashScope), [[python|Python]], self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos abertos), [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[promptfoo|Promptfoo]] (evals)
 - **Requisitos:** GPU/CPU conforme a variante; conta Alibaba Cloud para a API
 

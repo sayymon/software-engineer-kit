@@ -56,7 +56,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.digitalocean.com/pricing/droplets
 ## Descrição
-Droplets, Kubernetes e bancos gerenciados com preço previsível.
+Droplets, [[kubernetes|Kubernetes]] e bancos gerenciados com preço previsível.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[vps_nuvem_baixo_custo|VPS e nuvem de baixo custo]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

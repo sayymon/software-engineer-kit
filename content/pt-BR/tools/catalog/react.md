@@ -85,8 +85,8 @@ Biblioteca de interfaces com maior ecossistema do mercado.
 - [[svelte|Svelte]]
 - SolidJS
 - Astro
-- Vue.js
-- Next.js
+- [[vue|Vue.js]]
+- [[nextjs|Next.js]]
 - [[angular|Angular]]
 - Nuxt
 - SvelteKit

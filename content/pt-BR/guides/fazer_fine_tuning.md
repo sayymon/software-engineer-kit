@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ml_framework|Framework de ML]]"
-      ferramentas:
-        - tabela:aws-sagemaker
-        - tabela:google-vertex-ai
-        - "[[hugging_face|Hugging Face]]"
   - id: fin_ctx_s0
     raia: fin_ctx
     tipo: inicio
@@ -478,10 +474,6 @@ grupo: IA aplicada
 stacks:
   - "[[treino_finetuning_modelo|Treino e fine-tuning de modelo]]"
   - "[[inferencia_llm_autohospedada|Inferência de LLM auto-hospedada]]"
-ferramentas:
-  - tabela:aws-sagemaker
-  - tabela:google-vertex-ai
-  - "[[hugging_face|Hugging Face]]"
 casosDeUso:
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
   - "[[inferencia_privada_local|Inferência privada local]]"

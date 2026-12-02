@@ -85,7 +85,7 @@ destaques:
 - **Empresa/Fabricante:** [[napkin_ai|Napkin AI]]
 - **Website:** https://www.napkin.ai
 - **App:** https://app.napkin.ai/
-- **Categorias:** Geração de imagem, Visualização com IA
+- **Categorias:** Geração de imagem, [[visualizacao_ia|Visualização com IA]]
 - **Modelo de contratação:** free, subscription (Plus), per-seat (Pro/Team)
 - **Preço (USD):** Free $0 (500 créditos/semana); Plus a partir de $9/usuário/mês (anual); Pro $22/usuário/mês
 - **Data de verificação:** 2026-11-20
@@ -94,13 +94,13 @@ destaques:
 ## Descrição
 Ferramenta que transforma texto em visuais editáveis: infográficos, diagramas, fluxogramas e gráficos. Cola-se o texto, aciona-se o "Napkinify" e escolhe-se o visual. Útil para explicar conceitos e comparações de forma rápida.
 
-Exemplo: gerar um infográfico comparando Java e Kotlin.
+Exemplo: gerar um infográfico comparando [[java|Java]] e [[kotlin|Kotlin]].
 
 ## Para Que Serve
 Converter texto em visuais claros para apresentações, documentação e conteúdo didático, sem precisar de ferramenta de design.
 
 ### Casos de Uso
-1. Infográficos de comparação (ex.: Java vs Kotlin)
+1. Infográficos de comparação (ex.: [[java|Java]] vs [[kotlin|Kotlin]])
 2. Diagramas e fluxogramas a partir de texto
 3. Visuais para apresentações e posts
 4. Material didático e explicações rápidas

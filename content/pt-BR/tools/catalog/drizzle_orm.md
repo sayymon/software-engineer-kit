@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/drizzle-team/drizzle-orm
 ## Descrição
-ORM TypeScript leve com SQL tipado.
+ORM [[typescript|TypeScript]] leve com SQL tipado.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[orm_acesso_dados|ORM e acesso a dados]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
@@ -69,10 +69,10 @@ ORM TypeScript leve com SQL tipado.
 - Kysely
 - Knex.js
 - [[prisma|Prisma]]
-- SQLAlchemy
+- [[sqlalchemy|SQLAlchemy]]
 - TypeORM
 - [[hibernate_orm|Hibernate ORM]]
-- GORM
+- [[gorm|GORM]]
 - Sequelize
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

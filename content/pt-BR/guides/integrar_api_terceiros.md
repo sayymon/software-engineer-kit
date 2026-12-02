@@ -233,10 +233,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[automacao_nocode|Automação e no-code]]"
-      ferramentas:
-        - "[[n8n|n8n]]"
-        - tabela:make
-        - tabela:zapier
   - id: itp_orq_e4
     raia: itp_orq
     tipo: fim
@@ -271,10 +267,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 2
       categoria: "[[clientes_http_api|Clientes HTTP e API]]"
-      ferramentas:
-        - "[[axios|Axios]]"
-        - "[[okhttp|OkHttp]]"
-        - "[[httpx|HTTPX]]"
   - id: itp_ctx_s0
     raia: itp_ctx
     tipo: inicio
@@ -547,13 +539,6 @@ grupo: Construir software
 stacks:
   - "[[automacao_integracoes|Automação e integrações orquestradas]]"
   - "[[api_transacional_eventos|API transacional com eventos]]"
-ferramentas:
-  - "[[n8n|n8n]]"
-  - tabela:make
-  - tabela:zapier
-  - "[[axios|Axios]]"
-  - "[[okhttp|OkHttp]]"
-  - "[[httpx|HTTPX]]"
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[automacao_de_processos|Automação de processos]]"

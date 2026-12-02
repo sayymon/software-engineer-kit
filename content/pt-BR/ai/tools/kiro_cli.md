@@ -69,11 +69,11 @@ tags:
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** não verificado
 ## Descrição
-Agente de código da AWS que roda no terminal, com specs, steering, hooks, MCP, subagentes, skills e modo headless para CI/CD. A CLI 3.0 usa o mesmo agent harness do Kiro IDE e do Kiro Web.
+[[agente_codigo|Agente de código]] da AWS que roda no terminal, com specs, steering, hooks, MCP, subagentes, skills e modo headless para CI/CD. A CLI 3.0 usa o mesmo agent harness do [[kiro_ide|Kiro IDE]] e do Kiro Web.
 ## Quando Utilizar
 - Fluxos no terminal e automação em CI/CD com `kiro --print` e autenticação por chave de API.
 - Equipes que já usam steering, hooks e powers do [[kiro_ide|Kiro IDE]] e querem o mesmo comportamento fora da IDE.
-- Editores compatíveis com ACP (JetBrains, Eclipse, Zed) que precisam do agente Kiro.
+- Editores compatíveis com ACP ([[jetbrains|JetBrains]], Eclipse, Zed) que precisam do agente Kiro.
 ### Quando NÃO utilizar
 - Quando a interface gráfica de specs do [[kiro_ide|Kiro IDE]] é o fluxo principal.
 - Quando o plano e o custo por crédito precisam estar confirmados antes da adoção (preço da CLI: não verificado).
@@ -87,7 +87,7 @@ Agente de código da AWS que roda no terminal, com specs, steering, hooks, MCP, 
 - instalação documentada para macOS e Linux
 - requer conta Kiro ou chave de API para uso headless
 ## Alternativas
-- Claude Code
+- [[claude_code|Claude Code]]
 - Gemini CLI
 - OpenAI Codex CLI
 - Amazon Q Developer

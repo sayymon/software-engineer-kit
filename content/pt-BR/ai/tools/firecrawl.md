@@ -117,7 +117,7 @@ destaques:
 - **Tipos:** Serviço de web scraping otimizado para IA
 - **Empresa/Fabricante:** [[firecrawl_inc|Firecrawl Inc]] (originada na Mendable)
 - **Website:** https://firecrawl.dev
-- **Categorias:** Web scraping, Pesquisa e busca, RAG
+- **Categorias:** Web scraping, [[pesquisa_busca|Pesquisa e busca]], RAG
 - **Modelo de contratação:** free, subscription, open-source (self-host)
 - **Preço (USD):** Free 1000 créditos/mês; Hobby $19/mês; Standard $99/mês; Growth $399/mês; Scale $749/mês (planos anuais mais baratos); self-host gratuito
 - **Data de verificação:** 2026-11-20
@@ -125,7 +125,7 @@ destaques:
 - **Licença:** open source (self-host) + SaaS
 
 ## Descrição
-Ferramenta de web scraping projetada para pipelines de IA e RAG. Extrai conteúdo de páginas web e retorna em Markdown limpo, pronto para LLMs. Lida com JavaScript rendering, limpeza de HTML e extração estruturada.
+Ferramenta de web scraping projetada para pipelines de IA e RAG. Extrai conteúdo de páginas web e retorna em Markdown limpo, pronto para LLMs. Lida com [[javascript|JavaScript]] rendering, limpeza de HTML e extração estruturada.
 
 ## Para Que Serve
 Extrair conteúdo de websites de forma limpa e estruturada para alimentar bases de conhecimento, pipelines de RAG e treinamento de modelos.
@@ -140,7 +140,7 @@ Extrair conteúdo de websites de forma limpa e estruturada para alimentar bases 
 - Quando precisa extrair conteúdo web para RAG
 - Quando quer Markdown limpo sem HTML/CSS/JS residual
 - Quando precisa crawlear sites inteiros recursivamente
-- Quando a página requer JavaScript rendering
+- Quando a página requer [[javascript|JavaScript]] rendering
 
 ### Quando NÃO utilizar
 - Quando precisa de scraping em escala massiva (milhões de páginas)
@@ -186,15 +186,15 @@ crawl_result = app.crawl_url("https://docs.example.com", params={"limit": 100, "
 
 ## Alternativas
 - Jina Reader - API simples de extração (r.jina.ai)
-- Crawl4AI - open source, self-hosted
-- Beautiful Soup - scraping manual em Python (mais trabalho)
+- [[crawl4ai|Crawl4AI]] - open source, self-hosted
+- Beautiful Soup - scraping manual em [[python|Python]] (mais trabalho)
 - [[playwright|Playwright]] - browser automation (mais baixo nível)
 
 ### Vantagens sobre alternativas
 - Output otimizado para IA (Markdown limpo)
 - Crawl recursivo com configuração mínima
 - Lida com JavaScript rendering automaticamente
-- SDK simples em Python e Node
+- SDK simples em [[python|Python]] e Node
 
 ### Desvantagens
 - Free tier limitado em número de páginas
@@ -227,6 +227,6 @@ crawl_result = app.crawl_url("https://docs.example.com", params={"limit": 100, "
 - **Contexto:** Ferramentas
 - **Empresa:** [[firecrawl_inc|Firecrawl Inc]]
 - **Usado em:** Pipelines de RAG, ingestão de conhecimento
-- **Alternativas:** Jina Reader, Crawl4AI, Beautiful Soup
+- **Alternativas:** Jina Reader, [[crawl4ai|Crawl4AI]], Beautiful Soup
 - **Integra com:** [[langchain|LangChain]], [[llamaindex|LlamaIndex]], [[pgvector|pgvector]], [[chromadb|ChromaDB]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

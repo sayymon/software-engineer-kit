@@ -53,9 +53,9 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/hynek/structlog
 ## Descrição
-Biblioteca de logging estruturado para Python centrada em funções e dicionários, com renderização pronta em JSON, logfmt e console colorido.
+Biblioteca de logging estruturado para [[python|Python]] centrada em funções e dicionários, com renderização pronta em JSON, logfmt e console colorido.
 ## Quando Utilizar
-- Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para Python; filtre pela linguagem do projeto no kit.
+- Referência da faixa mais barata em [[logs_estruturados|Logs estruturados]] para [[python|Python]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Integrável com o logging da biblioteca padrão: o structlog pode cuidar da saída ou encaminhar os eventos ao módulo logging existente.
 ### Quando NÃO utilizar
