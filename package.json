@@ -18,6 +18,7 @@
     "linkback": "tsx tools/private/run.ts tools/linkback/linkback.ts",
     "relatorio:nivel": "tsx tools/relatorio-nivel/index.ts",
     "specs": "tsx tools/specs/indice.ts",
+    "ids:lock": "tsx tools/ids/lock.ts",
     "precos:organizar": "tsx tools/precos/organizar.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",

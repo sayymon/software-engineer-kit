@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { appendToLock, checkIds, checkLock, lockFromFrozen } from '@lib/ids';
+import { appendToLock, checkIds, checkLock, lockFromFrozen, unlockedIds } from '@lib/ids';
 
 describe('checkIds', () => {
   it('accepts unique snake_case ids', () => {
@@ -32,6 +32,12 @@ describe('id lock', () => {
   it('fails when a locked id, guide or step disappears', () => {
     const kinds = checkLock(lock, { ids: ['criar_api'], guides: { criar_api: ['ctx.a'] } }).map((p) => p.kind);
     expect(kinds).toEqual(['locked-missing', 'locked-step-missing', 'locked-guide-missing']);
+  });
+
+  it('lists ids and steps that are not locked yet', () => {
+    const problemas = unlockedIds(lock, { ids: ['criar_api', 'criar_site', 'novo'], guides: { criar_api: ['ctx.a', 'prep.b', 'exec.novo'] } });
+    expect(problemas.map((p) => `${p.kind} ${p.id}`)).toEqual(['unlocked novo', 'unlocked-step criar_api/exec.novo']);
+    expect(unlockedIds(lock, { ids: ['criar_api'], guides: {} })).toEqual([]);
   });
 
   it('appendToLock never removes', () => {
