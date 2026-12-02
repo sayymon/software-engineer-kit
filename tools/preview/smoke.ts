@@ -3,7 +3,7 @@
 // built locale, checks the Mermaid asset, the en fallback marker, the search index files, the static API and every
 // internal link of the built HTML. Exits non-zero on any failure.
 // Env: KIT_OUT_DIR (default ./dist, relative to site/), KIT_LOCALES, SITE_BASE.
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { dirname, join, resolve } from 'node:path';
@@ -206,15 +206,28 @@ async function main() {
   const repo = new FsContentRepository(join(root, 'content'));
   const port = await freePort();
   const origin = `http://127.0.0.1:${port}`;
-  const server = spawn(process.execPath, [join(root, 'node_modules/astro/bin/astro.mjs'), 'preview', '--root', join(root, 'site'), '--host', '127.0.0.1', '--port', String(port)], {
+  const astro = join(root, 'node_modules/astro/bin/astro.mjs');
+  const env = { ...process.env, KIT_ROOT: root, KIT_OUT_DIR: `./${outName}`, ASTRO_TELEMETRY_DISABLED: '1' };
+  // Astro 7 keeps the preview server running in the background with a lock file per site root, so killing the spawned
+  // process is not enough (DT-02). `astro preview stop` ends the server of this checkout only: before starting, it
+  // clears a leftover from an interrupted run; at the end, it stops ours.
+  const pararPreview = () => spawnSync(process.execPath, [astro, 'preview', 'stop', '--root', join(root, 'site')], { cwd: root, env, stdio: 'ignore' });
+  pararPreview();
+  const server = spawn(process.execPath, [astro, 'preview', '--root', join(root, 'site'), '--host', '127.0.0.1', '--port', String(port)], {
     cwd: root,
-    env: { ...process.env, KIT_ROOT: root, KIT_OUT_DIR: `./${outName}`, ASTRO_TELEMETRY_DISABLED: '1' },
+    env,
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   let serverLog = '';
   server.stdout.on('data', (d) => (serverLog += String(d)));
   server.stderr.on('data', (d) => (serverLog += String(d)));
-  const stop = () => server.kill('SIGTERM');
+  let parado = false;
+  const stop = () => {
+    if (parado) return;
+    parado = true;
+    server.kill('SIGTERM');
+    pararPreview();
+  };
   process.on('exit', stop);
 
   try {

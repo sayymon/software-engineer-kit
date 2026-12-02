@@ -12,18 +12,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
 - **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
 
-### DT-02 · O smoke deixa um `astro preview` rodando
-- **Prioridade:** média
-- **Observado em:** 2026-11-29
-- **Evidência:** `tools/preview/smoke.ts` encerra com `server.kill('SIGTERM')`, mas o Astro 7 deixa o servidor de preview rodando em segundo plano, numa porta aleatória e com um arquivo de trava. O próximo `astro preview` ou `npm run smoke` falha com "Preview server already running".
-- **Proposta:** chamar `astro preview stop --root site` no fim do smoke, ou passar `--ignore-lock` e encerrar o processo que o Astro informa.
-
-### DT-03 · `npm run preview` encerra antes de ficar pronto
-- **Prioridade:** média
-- **Observado em:** 2026-11-29
-- **Evidência:** `npm run preview` responde "Preview server process exited before becoming ready". Funciona com `KIT_ROOT=$PWD node node_modules/astro/bin/astro.mjs preview --root $PWD/site --host 127.0.0.1 --port <porta>`, que é como o smoke chama. Não foi isolado qual dos três (`KIT_ROOT`, `--root` absoluto ou `--host`) falta.
-- **Proposta:** isolar a causa e corrigir o script `preview` em `package.json`.
-
 ### DT-05 · Teste instável: "clicar em um termo abre a página dele"
 - **Prioridade:** média
 - **Observado em:** 2026-11-29
@@ -120,6 +108,20 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Proposta:** link `…/ecossistema/#f=<id>` no cabeçalho da nota e da demanda, só para ids que existem no payload do Ecossistema.
 
 ## Pagas
+
+### DT-03 · `npm run preview` encerra antes de ficar pronto
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `npm run preview` responde "Preview server process exited before becoming ready". Funciona com `KIT_ROOT=$PWD node node_modules/astro/bin/astro.mjs preview --root $PWD/site --host 127.0.0.1 --port <porta>`, que é como o smoke chama. Não foi isolado qual dos três (`KIT_ROOT`, `--root` absoluto ou `--host`) falta.
+- **Proposta:** isolar a causa e corrigir o script `preview` em `package.json`.
+- **Paga em:** 2026-12-02, fase 1 da spec `arquitetura-e-organizacao`: a causa era o `--root` relativo, que o processo de fundo do Astro 7 resolve a partir de outra pasta. `npm run preview` passa o caminho absoluto (`tools/preview/abrir.ts`), e `npm run preview:stop` encerra o servidor.
+
+### DT-02 · O smoke deixa um `astro preview` rodando
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `tools/preview/smoke.ts` encerra com `server.kill('SIGTERM')`, mas o Astro 7 deixa o servidor de preview rodando em segundo plano, numa porta aleatória e com um arquivo de trava. O próximo `astro preview` ou `npm run smoke` falha com "Preview server already running".
+- **Proposta:** chamar `astro preview stop --root site` no fim do smoke, ou passar `--ignore-lock` e encerrar o processo que o Astro informa.
+- **Paga em:** 2026-12-02, fase 1 da spec `arquitetura-e-organizacao`: o smoke chama `astro preview stop` antes de subir e ao terminar, então dois smokes seguidos passam sem processo sobrando.
 
 ### DT-04 · Erros de tipo no `tsc` do site
 - **Prioridade:** média
