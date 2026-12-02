@@ -43,7 +43,7 @@ tags:
 - **Website:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
 - **Categorias:** [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
 ## Descrição
@@ -59,7 +59,7 @@ Base de conhecimento pronta para agentes com mais de 80 skills de DevOps, segura
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra, seguranca
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - Terraform Skill
 - Golive Skill
@@ -70,7 +70,7 @@ Base de conhecimento pronta para agentes com mais de 80 skills de DevOps, segura
 - AWS Agent Plugins
 - Microsoft Azure Skills
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/BagelHole/DevOps-Security-Agent-Skills
 ## Relacionamentos
 - **Empresa:** [[bagelhole_comunidade|BagelHole (comunidade)]]

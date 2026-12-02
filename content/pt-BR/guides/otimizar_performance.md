@@ -125,10 +125,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[testes_carga_desempenho|Testes de carga e desempenho]]"
-      ferramentas:
-        - "[[k6|Grafana k6]]"
-        - "[[apache_jmeter|Apache JMeter]]"
-        - "[[locust|Locust]]"
   - id: prf_orq_e2
     raia: prf_orq
     tipo: fim
@@ -163,10 +159,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[observabilidade_apm|Observabilidade e APM]]"
-      ferramentas:
-        - "[[grafana_cloud|Grafana Cloud]]"
-        - "[[sentry|Sentry]]"
-        - tabela:dynatrace
   - id: prf_ctx_s0
     raia: prf_ctx
     tipo: inicio
@@ -401,13 +393,6 @@ grupo: Qualidade entrega e operação
 stacks:
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
   - "[[api_transacional_eventos|API transacional com eventos]]"
-ferramentas:
-  - "[[k6|Grafana k6]]"
-  - "[[apache_jmeter|Apache JMeter]]"
-  - "[[locust|Locust]]"
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[sentry|Sentry]]"
-  - tabela:dynatrace
 casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"

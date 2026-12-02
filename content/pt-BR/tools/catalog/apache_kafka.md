@@ -78,7 +78,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/apache/kafka
 ## Descrição
-Plataforma de streaming de eventos distribuída e open source, usada por milhares de empresas para pipelines de dados de alto desempenho, streaming analytics, integração de dados e aplicações críticas. Projeto da Apache Software Foundation que escala para até mil brokers, trilhões de mensagens por dia e petabytes de dados, com processamento de streams embutido (Kafka Streams), conectoria via Kafka Connect e latências da ordem de 2 ms (site oficial lido em 2026-11-27).
+Plataforma de streaming de eventos distribuída e open source, usada por milhares de empresas para pipelines de dados de alto desempenho, streaming analytics, integração de dados e aplicações críticas. Projeto da [[apache_software_foundation|Apache Software Foundation]] que escala para até mil brokers, trilhões de mensagens por dia e petabytes de dados, com processamento de streams embutido (Kafka Streams), conectoria via Kafka Connect e latências da ordem de 2 ms (site oficial lido em 2026-11-27).
 ## Quando Utilizar
 - Referência nos essenciais em [[mensageria_streaming|Mensageria e streaming]].
 - Streaming de eventos durável com ordenação garantida, zero perda de mensagens e processamento exactly-once em pipelines críticos.
@@ -101,7 +101,7 @@ Plataforma de streaming de eventos distribuída e open source, usada por milhare
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]
 - Redpanda
-- Google Pub/Sub
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Azure Event Hubs
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo LICENSE do repositório oficial lido em 2026-11-27)

@@ -60,13 +60,13 @@ destaques:
 - **Website:** https://konghq.com/products/kong-gateway
 - **Categorias:** [[gateway_api_service_mesh|Gateway de API e service mesh]]
 - **Modelo de contratação:** open-source, free, enterprise
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/Kong/kong
 ## Descrição
-Gateway de API open source com ecossistema de plugins para autenticação, limite de taxa e observabilidade, e edição enterprise.
+[[api_gateway|Gateway de API]] open source com ecossistema de plugins para autenticação, limite de taxa e observabilidade, e edição enterprise.
 ## Quando Utilizar
-- Referência da faixa custo-benefício em Gateway de API e service mesh.
+- Referência da faixa custo-benefício em [[gateway_api_service_mesh|Gateway de API e service mesh]].
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
 ## Compatibilidade e Plataformas
@@ -77,11 +77,11 @@ Gateway de API open source com ecossistema de plugins para autenticação, limit
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Traefik
-- Envoy
+- [[traefik|Traefik]]
+- [[envoy|Envoy]]
 - Apache APISIX
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/Kong/kong
 ## Relacionamentos
 - **Empresa:** [[kong_inc|Kong Inc]]

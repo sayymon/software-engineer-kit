@@ -70,8 +70,8 @@ Coleção oficial de modelos de .gitignore.
 - Full Stack FastAPI Template
 - Next.js SaaS Starter
 - [[open_saas|Open SaaS]]
-- Bulletproof React
-- Cookiecutter Django
+- Bulletproof [[react|React]]
+- Cookiecutter [[django|Django]]
 ## Custo e Contratação
 - Gratuito, licença Creative Commons (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/github/gitignore

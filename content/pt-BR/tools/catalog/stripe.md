@@ -86,7 +86,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Pagamentos online com API de referência e mais de 135 moedas.
+[[pagamentos|Pagamentos]] online com API de referência e mais de 135 moedas.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[pagamentos|Pagamentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

@@ -46,11 +46,11 @@ tags:
 - **Data de verificação:** 2026-11-24
 - **Fonte do preço:** não verificado
 ## Descrição
-Catálogo de exemplos e demos de three.js com links ao vivo e ao código no GitHub.
+Catálogo de exemplos e demos de [[threejs|three.js]] com links ao vivo e ao código no [[github|GitHub]].
 ## O que oferece
-Título observado em 2026-11-24: "Three.js Examples & Demos: 570+ Projects, Updated Daily". A descrição cita exemplos selecionados à mão com links ao vivo e código no GitHub, cobrindo WebGPU, shaders GLSL, jogos e sites 3D.
+Título observado em 2026-11-24: "Three.js Examples & Demos: 570+ Projects, Updated Daily". A descrição cita exemplos selecionados à mão com links ao vivo e código no [[github|GitHub]], cobrindo WebGPU, shaders GLSL, jogos e sites 3D.
 ## Quando Utilizar
-- Procurar exemplos de three.js por tema, com código aberto para estudo.
+- Procurar exemplos de [[threejs|three.js]] por tema, com código aberto para estudo.
 - Mapear técnicas antes de escolher a abordagem de um site 3D.
 ### Quando NÃO utilizar
 - Copiar código de um exemplo sem ler a licença do repositório de origem.

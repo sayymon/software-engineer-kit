@@ -51,14 +51,14 @@ tags:
 ---
 # DeepSeek V4 Pro
 ## Informações Básicas
-- **Família:** DeepSeek
+- **Família:** [[deepseek|DeepSeek]]
 - **Empresa:** [[deepseek_ai|DeepSeek AI]]
 - **Lançamento:** 2026-04-24
 - **Status:** ativo
 - **ID na API:** deepseek-v4-pro
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo principal da geração V4 (1,6T parâmetros, 49B ativos), de pesos abertos e contexto de 1M tokens, com modo de raciocínio. A data vem do model card oficial da DeepSeek.
+Modelo principal da geração V4 (1,6T parâmetros, 49B ativos), de pesos abertos e contexto de 1M tokens, com modo de raciocínio. A data vem do model card oficial da [[deepseek|DeepSeek]].
 
 A página oficial de preços respondeu HTTP 403 neste ambiente. Veículos independentes citam US$ 1,32 de entrada e US$ 3,96 de saída em horário de pico (metade fora do pico), mas o valor não foi confirmado em fonte oficial.
 ## Especificações

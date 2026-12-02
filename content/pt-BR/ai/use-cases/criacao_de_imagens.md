@@ -133,7 +133,7 @@ Gerar ilustrações, fotos e peças visuais a partir de descrições.
 - [[midjourney|Midjourney]] - Estética marcante e controle de estilo
 - [[stable_diffusion|Stable Diffusion]] - Pesos abertos e execução local com controle total
 - [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]] - Boa aderência ao prompt e texto legível na imagem
-- [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]] - Edição de imagem por conversa
+- [[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]] - [[edicao_imagem|Edição de imagem]] por conversa
 ## Variações
 - **Arte conceitual e ilustração** (`imagem-arte-conceitual`): Cenas e personagens com estilo próprio para jogos, livros e campanhas. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Uso final: Jogos, livros e campanhas; Estilo: Próprio, com direção de arte consistente.
 - **Imagem de produto para loja** (`imagem-produto-ecommerce`): Fotos de produto com fundo limpo, cenários e variações para catálogo. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Mais barata: [[gimp|GIMP]], Krita, Photopea. Custo-benefício: [[canva|Canva]], Adobe Firefly, remove.bg. Qualidade máxima: [[adobe_photoshop|Adobe Photoshop]], Topaz Photo, Magnific. Por que difere do caso: Muda o Uso final para catálogo de loja: o foco é recorte, fundo limpo e retoque fiel ao produto real. Parâmetros: Uso final: Catálogo de loja; Estilo: Fundo limpo e cenários realistas; Proporção: 1:1 (não verificado).

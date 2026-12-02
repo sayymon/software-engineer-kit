@@ -325,10 +325,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[automacao_nocode|Automação e no-code]]"
-      ferramentas:
-        - "[[n8n|n8n]]"
-        - tabela:make
-        - tabela:zapier
   - id: age_ctx_s0
     raia: age_ctx
     tipo: inicio
@@ -728,10 +724,6 @@ grupo: IA aplicada
 stacks:
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - "[[n8n|n8n]]"
-  - tabela:make
-  - tabela:zapier
 casosDeUso:
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[sistemas_multiagentes|Sistemas multiagentes]]"

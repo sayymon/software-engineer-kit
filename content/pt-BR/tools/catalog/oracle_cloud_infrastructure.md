@@ -62,7 +62,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.oracle.com/cloud/free/
 ## Descrição
-Nuvem da Oracle com camada Always Free e preço de computação baixo.
+Nuvem da [[oracle|Oracle]] com camada Always Free e preço de computação baixo.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[nuvem_publica_generalista|Nuvem pública generalista]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

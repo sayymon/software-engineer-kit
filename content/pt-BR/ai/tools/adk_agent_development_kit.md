@@ -87,15 +87,15 @@ Conceito, arquitetura e exemplos aprofundados em [[adk_agent_development_kit|ADK
 - **Tipos:** Framework, Plataforma
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://google.github.io/adk-docs/
-- **Categorias:** Framework de agentes, Orquestração de LLM
-- **Modelo de contratação:** open-source (framework), api-pay-per-token (Gemini), enterprise (Vertex AI)
+- **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
+- **Modelo de contratação:** open-source (framework), api-pay-per-token ([[gemini|Gemini]]), enterprise (Vertex AI)
 - **Preço (USD):** Framework gratuito (open source); Gemini API pay-per-token; deploy no Vertex AI pago por uso
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://google.github.io/adk-docs/ (framework) e https://ai.google.dev/pricing (Gemini)
-- **Linguagens:** Python
+- **Linguagens:** [[python|Python]]
 
 ## Descrição
-Kit de desenvolvimento de agentes do Google. Opinativo e produtivo, com convenções claras para criar, testar e deployar agentes com integração nativa ao ecossistema Google (Gemini, Vertex AI, Google Cloud).
+Kit de desenvolvimento de agentes do [[google|Google]]. Opinativo e produtivo, com convenções claras para criar, testar e deployar agentes com integração nativa ao ecossistema [[google|Google]] (Gemini, Vertex AI, [[google_cloud|Google Cloud]]).
 
 ## Para Que Serve
 Criar agentes de forma rápida e estruturada com o ecossistema Google. Ideal para quem já usa [[gemini|Gemini]] e GCP e quer produtividade máxima sem montar infra própria.
@@ -127,8 +127,8 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, cli, api, cloud (Vertex AI)
-- **Integra com:** [[gemini|Gemini]] (nativo), Google Search/Maps/Calendar (tools), Vertex AI Agent Builder (deploy), Cloud Functions (tools serverless), BigQuery (dados), [[langfuse|LangFuse]] (via API)
-- **Requisitos:** Python; conta Google Cloud para deploy
+- **Integra com:** [[gemini|Gemini]] (nativo), Google Search/Maps/Calendar (tools), Vertex AI Agent [[builder|Builder]] (deploy), Cloud Functions (tools serverless), BigQuery (dados), [[langfuse|LangFuse]] (via API)
+- **Requisitos:** [[python|Python]]; conta [[google_cloud|Google Cloud]] para deploy
 
 ## Restrições e Especificações
 - **Context window / limites:** herdados do modelo Gemini escolhido.
@@ -185,7 +185,7 @@ adk test                 # Testes automatizados
 
 ### Desvantagens
 - Lock-in com Google/Gemini
-- Menos flexível que LangGraph para fluxos complexos
+- Menos flexível que [[langgraph|LangGraph]] para fluxos complexos
 - Ecossistema mais jovem (menos exemplos, comunidade menor)
 - Sem grafos de estado ou checkpoints nativos
 

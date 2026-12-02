@@ -71,10 +71,10 @@ Cliente HTTP pequeno sobre fetch.
 - got
 - [[axios|Axios]]
 - Requests
-- HTTPX
+- [[httpx|HTTPX]]
 - [[okhttp|OkHttp]]
 - Retrofit
-- reqwest
+- [[reqwest|reqwest]]
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/sindresorhus/ky

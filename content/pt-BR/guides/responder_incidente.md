@@ -125,8 +125,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[status_incidentes|Status e incidentes]]"
-      ferramentas:
-        - tabela:uptimerobot
   - id: rsp_orq_e2
     raia: rsp_orq
     tipo: fim
@@ -161,10 +159,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[status_incidentes|Status e incidentes]]"
-      ferramentas:
-        - tabela:pagerduty
-        - tabela:incident-io
-        - "[[atlassian_statuspage|Atlassian Statuspage]]"
   - id: rsp_ctx_s0
     raia: rsp_ctx
     tipo: inicio
@@ -398,11 +392,6 @@ aliases:
 grupo: Qualidade entrega e operação
 stacks:
   - "[[api_transacional_eventos|API transacional com eventos]]"
-ferramentas:
-  - tabela:uptimerobot
-  - tabela:pagerduty
-  - tabela:incident-io
-  - "[[atlassian_statuspage|Atlassian Statuspage]]"
 casosDeUso:
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"

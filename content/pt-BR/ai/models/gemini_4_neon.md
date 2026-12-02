@@ -104,7 +104,7 @@ destaques:
 ---
 # Gemini 4 Neon
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-11-18
 - **Status:** ativo

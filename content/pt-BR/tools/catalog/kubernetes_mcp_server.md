@@ -51,7 +51,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/containers/kubernetes-mcp-server
 ## Descrição
-Opera recursos do Kubernetes e OpenShift por MCP.
+Opera recursos do [[kubernetes|Kubernetes]] e OpenShift por MCP.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_nuvem_infraestrutura|MCP de nuvem e infraestrutura]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

@@ -70,7 +70,7 @@ destaques:
 - **ID na API:** gpt-6.2-sol
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo de uso diário da OpenAI, do código a agentes em escala, com preço de um quarto do Astra.
+Modelo de uso diário da [[openai|OpenAI]], do código a agentes em escala, com preço de um quarto do Astra.
 
 Preço de entrada dobra acima de 272 mil tokens de contexto.
 ## Especificações

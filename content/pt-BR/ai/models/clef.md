@@ -79,7 +79,7 @@ destaques:
 - **ID na API:** @cf/cloudflare/clef
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo de decisão de pesos abertos da Cloudflare (27B), compatível com a API do Jev e licenciado em Apache 2.0 no Hugging Face. Hospedado no Workers AI e ajustável com a plataforma de fine-tuning por reforço da Cloudflare. O mais preciso da família: lidera BANKING77 (94,2) e CLINC150 (97,4) na tabela da Cloudflare. Latência: cerca de 209 ms de mediana (fonte de apoio).
+[[modelo_decisao|Modelo de decisão]] de pesos abertos da [[cloudflare|Cloudflare]] (27B), compatível com a API do Jev e licenciado em Apache 2.0 no [[hugging_face|Hugging Face]]. Hospedado no [[cloudflare_workers_ai|Workers AI]] e ajustável com a plataforma de fine-tuning por reforço da [[cloudflare|Cloudflare]]. O mais preciso da família: lidera BANKING77 (94,2) e CLINC150 (97,4) na tabela da Cloudflare. Latência: cerca de 209 ms de mediana (fonte de apoio).
 ## Especificações
 - **Janela de contexto:** 64k tokens (valor do anúncio da família Clef)
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)
@@ -114,4 +114,4 @@ Modelo de decisão de pesos abertos da Cloudflare (27B), compatível com a API d
 - **Índice:** Modelos de IA
 ## Fontes
 - Família Clef e licença: https://blog.cloudflare.com/clef-decision-models/
-- Clef-omni e preço do Clef-flash: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
+- [[clef_omni|Clef-omni]] e preço do [[clef_flash|Clef-flash]]: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/

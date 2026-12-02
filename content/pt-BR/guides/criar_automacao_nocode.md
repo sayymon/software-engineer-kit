@@ -169,10 +169,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[automacao_nocode|Automação e no-code]]"
-      ferramentas:
-        - tabela:zapier
-        - tabela:make
-        - tabela:power-automate
   - id: noc_orq_e3
     raia: noc_orq
     tipo: fim
@@ -207,10 +203,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[filas_jobs_background|Filas e jobs em background]]"
-      ferramentas:
-        - "[[bullmq|BullMQ]]"
-        - "[[temporal|Temporal]]"
-        - tabela:celery
   - id: noc_ctx_s0
     raia: noc_ctx
     tipo: inicio
@@ -460,13 +452,6 @@ aliases:
 grupo: Construir software
 stacks:
   - "[[automacao_integracoes|Automação e integrações orquestradas]]"
-ferramentas:
-  - tabela:zapier
-  - tabela:make
-  - tabela:power-automate
-  - "[[bullmq|BullMQ]]"
-  - "[[temporal|Temporal]]"
-  - tabela:celery
 casosDeUso:
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[automacao_de_processos|Automação de processos]]"

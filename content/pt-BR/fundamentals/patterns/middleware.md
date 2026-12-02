@@ -57,7 +57,7 @@ guia_ids:
 ---
 # Middleware
 
-Middleware é um mecanismo de pipeline e enforcement. Ele pode autenticar, consultar uma política RBAC, ABAC ou ACL e interromper a requisição quando a decisão for negar. A política de autorização continua sendo responsabilidade do modelo ou serviço de autorização; Middleware não é uma alternativa a esses modelos.
+Middleware é um mecanismo de pipeline e enforcement. Ele pode autenticar, consultar uma política [[rbac|RBAC]], [[abac|ABAC]] ou ACL e interromper a requisição quando a decisão for negar. A política de autorização continua sendo responsabilidade do modelo ou serviço de autorização; Middleware não é uma alternativa a esses modelos.
 
 **Conteúdo completo:** [[middleware|Middleware]]
 

@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Gerenciador de tarefas premiado para Apple, com compra única por plataforma.
+Gerenciador de tarefas premiado para [[apple|Apple]], com compra única por plataforma.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ios_dev_produtividade|iOS para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

@@ -74,7 +74,7 @@ Feature flags e testes A/B open source.
 - DevCycle
 - [[launchdarkly|LaunchDarkly]]
 - Optimizely
-- Split by Harness
+- Split by [[harness|Harness]]
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/growthbook/growthbook

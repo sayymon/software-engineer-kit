@@ -74,7 +74,7 @@ destaques:
 - **ID na API:** gemini-decision-1
 - **Disponibilidade:** api
 ## Descrição
-Modelo de decisão multimodal do Google, servido pela Decisions API do Gemini (v1beta). Avalia até 1.000 perguntas tipadas (noul, choice com 2 a 255 opções, score com 2 a 255 níveis) contra uma entrada compartilhada, numa única passada, e devolve probabilidade e confiança de 0 a 1 por resposta. A entrada compartilhada é cobrada uma vez por requisição, independente do número de perguntas. O Google cita latência de 150 a 250 ms ponta a ponta e o melhor erro de calibração da categoria (ECE 0,025, autodeclarado).
+[[modelo_decisao|Modelo de decisão]] multimodal do [[google|Google]], servido pela [[openai_decisions_api|Decisions API]] do [[gemini|Gemini]] (v1beta). Avalia até 1.000 perguntas tipadas (noul, choice com 2 a 255 opções, score com 2 a 255 níveis) contra uma entrada compartilhada, numa única passada, e devolve probabilidade e confiança de 0 a 1 por resposta. A entrada compartilhada é cobrada uma vez por requisição, independente do número de perguntas. O [[google|Google]] cita latência de 150 a 250 ms ponta a ponta e o melhor erro de calibração da categoria (ECE 0,025, autodeclarado).
 ## Especificações
 - **Janela de contexto:** 262.144 tokens somando a entrada compartilhada e todas as perguntas
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)

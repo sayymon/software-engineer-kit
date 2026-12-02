@@ -53,7 +53,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Aplicativo da Apple para automatizar tarefas com blocos visuais no iPhone, iPad e Mac.
+Aplicativo da [[apple|Apple]] para automatizar tarefas com blocos visuais no iPhone, iPad e Mac.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[ios_dev_produtividade|iOS para dev e produtividade]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

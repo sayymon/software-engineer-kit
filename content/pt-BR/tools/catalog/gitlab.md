@@ -70,7 +70,7 @@ Plataforma DevSecOps que reúne hospedagem Git, gestão de projeto, CI/CD embuti
 - Rodar self-managed sem custo de licença: o plano Free self-managed é gratuito e o core do produto é open source (MIT).
 ### Quando NÃO utilizar
 - Quando o repositório já vive em outra plataforma e só falta CI/CD: [[jenkins|Jenkins]] ou [[woodpecker_ci|Woodpecker CI]] atendem sem migrar a plataforma inteira.
-- Quando a entrega alvo é GitOps declarativo em Kubernetes: [[argo_cd|Argo CD]] cobre o deploy dirigido pelo Git sem adotar a suíte completa.
+- Quando a entrega alvo é GitOps declarativo em [[kubernetes|Kubernetes]]: [[argo_cd|Argo CD]] cobre o deploy dirigido pelo Git sem adotar a suíte completa.
 - Quando os recursos corporativos e o suporte com SLA são imprescindíveis no plano de entrada: ficam em planos pagos (Premium ou superior).
 ## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted, cli

@@ -83,7 +83,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Assinatura eletrônica global mais conhecida.
+[[assinatura_eletronica|Assinatura eletrônica]] global mais conhecida.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[assinatura_eletronica|Assinatura eletrônica]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

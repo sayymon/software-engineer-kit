@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pointfreeco/swift-composable-architecture
 ## Descrição
-Arquitetura unidirecional testável para apps Swift.
+Arquitetura unidirecional testável para apps [[swift|Swift]].
 ## Quando Utilizar
 - Outra opção em [[frameworks_mobile|Frameworks de mobile]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
@@ -67,7 +67,7 @@ Arquitetura unidirecional testável para apps Swift.
 - sem restrições relevantes registradas
 ## Alternativas
 - [[kotlin|Kotlin]]
-- Swift
+- [[swift|Swift]]
 - Jetpack Compose
 - [[swiftui|SwiftUI]]
 - Android Studio

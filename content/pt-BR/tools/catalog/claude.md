@@ -348,14 +348,14 @@ destaques:
 - **Tipos:** Serviço, Plataforma (assistente de chat sobre a família de modelos Claude)
 - **Empresa/Fabricante:** [[anthropic|Anthropic]]
 - **Website:** https://claude.ai
-- **Categorias:** Assistente de chat, Modelo fundacional / LLM
+- **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]] / LLM
 - **Modelo de contratação:** free, subscription, api-pay-per-token, enterprise
 - **Preço (USD):** Free $0; Pro $20/mês ($17/mês no anual); Max $100/mês; Ultra $200/mês; Team por assento; Enterprise sob consulta; API pay-per-token
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://claude.com/pricing e https://platform.claude.com/docs/en/about-claude/pricing
 
 ## Descrição
-Claude é o assistente de chat da [[anthropic|Anthropic]], construído sobre a família de modelos Claude. A Anthropic foi fundada por ex-funcionários da OpenAI, com foco em segurança e em modelos fortes para escrita, raciocínio longo e trabalho agêntico de código. Claude combina geração de texto, raciocínio, código, leitura de imagens (visão), uso de ferramentas (tool use) e busca na web, disponível na web, em apps desktop e mobile, e via API pay-per-token.
+Claude é o assistente de chat da [[anthropic|Anthropic]], construído sobre a família de modelos Claude. A [[anthropic|Anthropic]] foi fundada por ex-funcionários da [[openai|OpenAI]], com foco em segurança e em modelos fortes para escrita, raciocínio longo e trabalho agêntico de código. Claude combina geração de texto, raciocínio, código, leitura de imagens (visão), uso de ferramentas (tool use) e busca na web, disponível na web, em apps desktop e mobile, e via API pay-per-token.
 
 A escolha do modelo define custo e qualidade: os modelos de topo entregam raciocínio profundo e trabalho agêntico de longo horizonte a um custo maior, enquanto os modelos rápidos atendem alto volume e baixa latência por uma fração do preço.
 
@@ -382,7 +382,7 @@ Resolver tarefas de linguagem de ponta a ponta com ênfase em escrita de qualida
 - Quando o requisito é inferência 100% local e privada: prefira [[ollama|Ollama]] com modelos abertos como [[llama|Llama]] ou [[qwen|Qwen]].
 - Quando precisa de geração nativa de imagem ou vídeo: Claude não gera imagem; compare com [[gemini|Gemini]] ou [[chatgpt|ChatGPT]].
 - Quando o volume é enorme e trivial e o custo por token manda: um modelo rápido ou aberto resolve mais barato (ex.: [[deepseek|DeepSeek]]).
-- Quando precisa de embeddings de primeira parte: a Anthropic recomenda provedores externos para embeddings.
+- Quando precisa de embeddings de primeira parte: a [[anthropic|Anthropic]] recomenda provedores externos para embeddings.
 
 ## Categorias e Funcionalidades
 - **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]]
@@ -419,8 +419,8 @@ Regras práticas de escolha:
 > Verificação (2026-11-20): planos de assinatura e preços por token de Haiku 5.5, Sonnet 5.5 e Opus 5.5 confirmados em https://platform.claude.com/docs/en/about-claude/pricing e corroborados por múltiplas fontes de outubro de 2026. A versão e o preço exatos do modelo de topo (Fable) divergem entre fontes (5.1 a $10/$50 vs 5.2 a $8/$40), portanto estão marcados como **não verificado**: confirme na página oficial antes de decisões de custo.
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** web, iOS, Android, macOS, Windows, API, CLI (via Claude Code)
-- **Integra com:** [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[langfuse|LangFuse]] (observabilidade), [[promptfoo|Promptfoo]] (evals), [[claude_code|Claude Code]] (agente de código no terminal), MCP (Model Context Protocol, padrão criado pela Anthropic)
+- **Plataformas:** web, iOS, Android, macOS, Windows, API, CLI (via [[claude_code|Claude Code]])
+- **Integra com:** [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[langfuse|LangFuse]] (observabilidade), [[promptfoo|Promptfoo]] (evals), [[claude_code|Claude Code]] (agente de código no terminal), MCP ([[model_context_protocol|Model Context Protocol]], padrão criado pela Anthropic)
 - **Requisitos:** conta Anthropic; chave de API para uso programático
 
 ## Restrições e Especificações
@@ -432,7 +432,7 @@ Regras práticas de escolha:
 
 ## Alternativas
 - [[chatgpt|ChatGPT]] - ecossistema de API mais amplo (imagem, áudio, embeddings), modelos de raciocínio de ponta
-- [[gemini|Gemini]] - multimodal nativo, ecossistema Google, planos de consumo mais baratos
+- [[gemini|Gemini]] - multimodal nativo, ecossistema [[google|Google]], planos de consumo mais baratos
 - [[grok|Grok]] - integração com X e dados em tempo real
 - [[deepseek|DeepSeek]] - raciocínio forte a custo muito baixo
 - [[ollama|Ollama]] - alternativa local e privada com modelos abertos
@@ -490,5 +490,5 @@ Regras práticas de escolha:
 
 ## Notas
 - A conta de custo é dominada pela escolha de modelo: padronize Haiku/Sonnet para volume e reserve Opus/Fable para o que exige raciocínio profundo.
-- A Anthropic criou o MCP (Model Context Protocol), hoje adotado por várias ferramentas do mapa; útil para conectar Claude a fontes de dados e ferramentas.
+- A Anthropic criou o MCP ([[model_context_protocol|Model Context Protocol]]), hoje adotado por várias ferramentas do mapa; útil para conectar Claude a fontes de dados e ferramentas.
 - API Key movida para arquivo local `sensitive-data.md` (não versionado). Nunca inserir a chave em notas versionadas.

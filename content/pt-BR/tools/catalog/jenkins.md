@@ -52,14 +52,14 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/jenkinsci/jenkins
 ## Descrição
-Servidor de automação open source self-hosted para CI/CD, com mais de 2.300 plugins mantidos pela comunidade que integram praticamente qualquer ferramenta da cadeia de integração e entrega contínua. Programa self-contained baseado em Java, com pacotes para Windows, Linux, macOS e outros Unix, distribuição de trabalho entre múltiplas máquinas e configuração por interface web (site oficial lido em 2026-11-27).
+Servidor de automação open source self-hosted para CI/CD, com mais de 2.300 plugins mantidos pela comunidade que integram praticamente qualquer ferramenta da cadeia de integração e entrega contínua. Programa self-contained baseado em [[java|Java]], com pacotes para Windows, Linux, macOS e outros Unix, distribuição de trabalho entre múltiplas máquinas e configuração por interface web (site oficial lido em 2026-11-27).
 ## Quando Utilizar
 - Outra opção na faixa mais barata em [[ci_cd_deploy|CI-CD e deploy]].
 - Automatizar build, teste e deploy self-hosted sem custo de licença e com liberdade total de extensão via plugins.
 - Distribuir execuções entre múltiplas máquinas para acelerar builds, testes e deploys em várias plataformas.
 ### Quando NÃO utilizar
 - Quando o time quer CI/CD gerenciado sem infraestrutura própria: [[github_actions|GitHub Actions]] ou [[gitlab|GitLab]] eliminam o custo operacional do servidor.
-- Quando a entrega alvo é GitOps declarativo em Kubernetes: [[argo_cd|Argo CD]] modela o deploy pelo estado no Git, sem scripts imperativos.
+- Quando a entrega alvo é GitOps declarativo em [[kubernetes|Kubernetes]]: [[argo_cd|Argo CD]] modela o deploy pelo estado no Git, sem scripts imperativos.
 ## Compatibilidade e Plataformas
 - **Plataformas:** web, self-hosted
 - **Linguagens:** agnostica

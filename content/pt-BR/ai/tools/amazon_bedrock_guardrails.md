@@ -63,7 +63,7 @@ destaques:
 ## Descrição
 Políticas gerenciadas de conteúdo, tópicos negados, filtros de dados sensíveis e checagem de fundamentação para modelos e aplicações no Amazon Bedrock.
 ## Quando Utilizar
-- Referência da faixa qualidade máxima em Guardrails e segurança de LLM.
+- Referência da faixa qualidade máxima em [[guardrails_seguranca_llm|Guardrails e segurança de LLM]].
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
 ## Compatibilidade e Plataformas
@@ -75,7 +75,7 @@ Políticas gerenciadas de conteúdo, tópicos negados, filtros de dados sensíve
 - sem restrições relevantes registradas
 ## Alternativas
 - Guardrails AI
-- NeMo Guardrails
+- NeMo [[guardrails_llm|Guardrails]]
 - LLM Guard
 ## Custo e Contratação
 - Preço ainda não confirmado na página oficial

@@ -53,7 +53,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Cria e edita designs do Canva por MCP.
+Cria e edita designs do [[canva|Canva]] por MCP.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_design|MCP de design]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

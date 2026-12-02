@@ -71,11 +71,11 @@ Detecta segredos em repositórios e históricos Git.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Trivy
-- Semgrep OSS
+- [[trivy|Trivy]]
+- [[semgrep_oss|Semgrep OSS]]
 - [[github_advanced_security|GitHub Advanced Security]]
-- Snyk
-- SonarQube
+- [[snyk|Snyk]]
+- [[sonarqube|SonarQube]]
 - [[veracode|Veracode]]
 - Checkmarx
 - Sonatype

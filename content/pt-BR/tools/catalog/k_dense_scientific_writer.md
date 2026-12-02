@@ -42,7 +42,7 @@ tags:
 - **Website:** https://github.com/K-Dense-AI/claude-scientific-writer
 - **Categorias:** [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/K-Dense-AI/claude-scientific-writer
 ## Descrição
@@ -58,7 +58,7 @@ Skill de redação científica de propósito geral.
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** pesquisa-conhecimento
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - NotebookLM Py
 - GPT Researcher
@@ -69,7 +69,7 @@ Skill de redação científica de propósito geral.
 - Anthropic Financial Services
 - Parallel Agent Skills
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/K-Dense-AI/claude-scientific-writer
 ## Relacionamentos
 - **Empresa:** [[k_dense_ai|K-Dense AI]]

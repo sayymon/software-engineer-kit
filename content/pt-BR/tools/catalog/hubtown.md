@@ -53,7 +53,7 @@ Página oficial da empresa. Título observado em 2026-11-24: "Hubtown Limited | 
 ### Quando NÃO utilizar
 - Como exemplo técnico de WebGL antes de confirmar a técnica usada (não verificado).
 ## Itens a confirmar
-- Uso de WebGL ou three.js: não verificado
+- Uso de WebGL ou [[threejs|three.js]]: não verificado
 - Aspectos visuais e de movimento: não verificado (avaliação visual pendente)
 ## Relacionamentos
 - **Categorias:** [[referencias_sites_3d|Referências de sites 3D e WebGL]]

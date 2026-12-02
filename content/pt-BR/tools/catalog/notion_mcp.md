@@ -55,7 +55,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/makenotion/notion-mcp-server
 ## Descrição
-Servidor MCP oficial para páginas e bancos do Notion.
+Servidor MCP oficial para páginas e bancos do [[notion|Notion]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[mcp_produtividade_documentos|MCP de produtividade e documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

@@ -136,7 +136,7 @@ destaques:
 ---
 # Claude Sonnet 5.5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-09-28
 - **Status:** ativo

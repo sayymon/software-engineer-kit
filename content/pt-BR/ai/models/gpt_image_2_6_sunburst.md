@@ -110,7 +110,7 @@ Modelo de imagem sem janela de contexto publicada. Os campos de preço usam entr
 - Imagens detalhadas, edição e infográficos
 - Materiais de marketing e protótipos visuais
 ### Quando NÃO utilizar
-- Vídeo (use Gemini Omni ou Runway)
+- Vídeo (use Gemini Omni ou [[runway|Runway]])
 - Volume muito alto com orçamento curto (use a variante Flare)
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[criacao_de_imagens|Criação de imagens]], [[geracao_de_conteudo|Geração de conteúdo]]

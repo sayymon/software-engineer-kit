@@ -53,14 +53,14 @@ tags:
 ---
 # Llama 4 Maverick
 ## Informações Básicas
-- **Família:** Llama
+- **Família:** [[llama|Llama]]
 - **Empresa:** [[meta_ai|Meta AI]]
 - **Lançamento:** 2025-04-05
 - **Status:** ativo
 - **ID na API:** llama-4-maverick
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Modelo aberto multimodal de mistura de especialistas (17B ativos por token) da última geração Llama, lançada em abril de 2025.
+Modelo aberto multimodal de mistura de especialistas (17B ativos por token) da última geração [[llama|Llama]], lançada em abril de 2025.
 
 Contexto de 1M tokens segundo a divulgação pública da Meta; sem tarifa oficial: o custo depende do provedor ou do hardware. A Meta encerrou a linha Llama em favor da família Muse em abril de 2026.
 ## Especificações

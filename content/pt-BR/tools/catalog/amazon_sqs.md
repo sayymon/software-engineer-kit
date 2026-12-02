@@ -94,9 +94,9 @@ Fila gerenciada da AWS com camada gratuita mensal.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[rabbitmq|RabbitMQ]]
-- NATS
-- Apache Kafka
-- Google Pub/Sub
+- [[nats|NATS]]
+- [[apache_kafka|Apache Kafka]]
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Redpanda
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]

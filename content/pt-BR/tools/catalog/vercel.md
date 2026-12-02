@@ -72,7 +72,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://vercel.com/pricing
 ## Descrição
-PaaS focado em frontend, Next.js e funções na borda.
+PaaS focado em frontend, [[nextjs|Next.js]] e funções na borda.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[paas_aplicacoes|PaaS de aplicações]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -86,7 +86,7 @@ PaaS focado em frontend, Next.js e funções na borda.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Coolify
+- [[coolify|Coolify]]
 - Dokku
 - CapRover
 - [[render|Render]]

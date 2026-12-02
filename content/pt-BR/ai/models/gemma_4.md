@@ -74,7 +74,7 @@ destaques:
 - **ID na API:** gemma-4
 - **Disponibilidade:** pesos-abertos, api
 ## Descrição
-Modelo aberto leve da Google, construído com a mesma tecnologia dos modelos Gemini. A Gemini API o oferece sem custo no free tier.
+Modelo aberto leve da [[google|Google]], construído com a mesma tecnologia dos modelos [[gemini|Gemini]]. A Gemini API o oferece sem custo no free tier.
 
 Na Gemini API o free tier é gratuito e o tier pago não está disponível; a licença e as modalidades exatas constam no model card oficial do Gemma 4, não confirmado aqui.
 ## Especificações

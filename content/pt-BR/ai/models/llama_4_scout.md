@@ -54,14 +54,14 @@ tags:
 ---
 # Llama 4 Scout
 ## Informações Básicas
-- **Família:** Llama
+- **Família:** [[llama|Llama]]
 - **Empresa:** [[meta_ai|Meta AI]]
 - **Lançamento:** 2025-04-05
 - **Status:** ativo
 - **ID na API:** llama-4-scout
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Modelo aberto da geração Llama 4 com janela de 10 milhões de tokens, o maior contexto aberto da época do lançamento.
+Modelo aberto da geração [[llama|Llama 4]] com janela de 10 milhões de tokens, o maior contexto aberto da época do lançamento.
 
 Contexto de 10M tokens segundo a divulgação pública da Meta; sem tarifa oficial de API.
 ## Especificações

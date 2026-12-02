@@ -150,7 +150,7 @@ destaques:
 - **Tipos:** Plataforma de automação de workflows (no-code / low-code)
 - **Empresa/Fabricante:** n8n GmbH
 - **Website:** https://n8n.io
-- **Categorias:** Automação / no-code, MCP e integrações
+- **Categorias:** Automação / no-code, [[mcp_integracoes|MCP e integrações]]
 - **Modelo de contratação:** free (Community self-hosted), subscription (Cloud), enterprise
 - **Preço (USD):** Community self-hosted gratuita; Cloud Starter $20/mês (anual), Pro $50/mês (anual); Business self-hosted a partir de $800/mês
 - **Data de verificação:** 2026-11-20

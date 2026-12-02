@@ -73,8 +73,8 @@ Toolkit reativo e poliglota para a JVM.
 - [[spring_boot|Spring Boot]]
 - [[javalin|Javalin]]
 - Ktor
-- Quarkus
-- Micronaut
+- [[quarkus|Quarkus]]
+- [[micronaut|Micronaut]]
 - Helidon
 ## Custo e Contratação
 - Gratuito, licenças EPL-2.0 e Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)

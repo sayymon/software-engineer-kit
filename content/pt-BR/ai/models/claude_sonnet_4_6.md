@@ -61,7 +61,7 @@ tags:
 ---
 # Claude Sonnet 4.6
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-02-17
 - **Status:** legado

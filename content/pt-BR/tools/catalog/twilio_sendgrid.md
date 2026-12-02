@@ -70,7 +70,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-E-mail transacional e marketing em grande escala.
+[[email_transacional_marketing|E-mail transacional e marketing]] em grande escala.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[email_transacional_marketing|E-mail transacional e marketing]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

@@ -129,14 +129,14 @@ destaques:
 ---
 # Claude Opus 5.5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-09-22
 - **Status:** ativo
 - **ID na API:** claude-opus-5-5
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Ponto de partida recomendado pela Anthropic para a maioria das cargas: agentes de programação de várias horas, refatoração em grande escala, engenharia de sistemas complexos e fluxos com forte componente visual.
+Ponto de partida recomendado pela [[anthropic|Anthropic]] para a maioria das cargas: agentes de programação de várias horas, refatoração em grande escala, engenharia de sistemas complexos e fluxos com forte componente visual.
 
 Cache de leitura custa 5% do preço de entrada neste modelo. Desde o Claude 4.7 o tokenizador gera cerca de 30% mais tokens para o mesmo texto, o que afeta o custo real.
 ## Especificações
@@ -151,7 +151,7 @@ Cache de leitura custa 5% do preço de entrada neste modelo. Desde o Claude 4.7 
 - **Cache:** US$ 0,20
 - **Fonte:** https://platform.claude.com/docs/en/about-claude/pricing (verificado em 2026-11-20)
 ## Quando Utilizar
-- Agente de código que trabalha por horas em repositórios grandes
+- [[agente_codigo|Agente de código]] que trabalha por horas em repositórios grandes
 - Refatoração ampla e engenharia de sistemas
 - Trabalho de conhecimento com documentos e imagens
 ### Quando NÃO utilizar

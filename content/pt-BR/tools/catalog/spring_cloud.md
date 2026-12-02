@@ -76,10 +76,10 @@ Padrões de microsserviços para o ecossistema Spring.
 ## Alternativas
 - [[javalin|Javalin]]
 - Ktor
-- Eclipse Vert.x
+- [[vertx|Eclipse Vert.x]]
 - [[spring_boot|Spring Boot]]
-- Quarkus
-- Micronaut
+- [[quarkus|Quarkus]]
+- [[micronaut|Micronaut]]
 - Spring Framework
 - Helidon
 ## Custo e Contratação

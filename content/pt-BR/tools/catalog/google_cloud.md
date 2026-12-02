@@ -67,7 +67,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Nuvem do Google, forte em dados, IA e Kubernetes.
+Nuvem do [[google|Google]], forte em dados, IA e [[kubernetes|Kubernetes]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[nuvem_publica_generalista|Nuvem pública generalista]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

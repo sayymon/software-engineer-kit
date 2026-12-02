@@ -57,12 +57,12 @@ destaques:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/serde-rs/serde
 ## Descrição
-Framework de serialização e desserialização de estruturas de dados em Rust via derive, sem reflexão em tempo de execução.
+Framework de serialização e desserialização de estruturas de dados em [[rust|Rust]] via derive, sem reflexão em tempo de execução.
 ## Quando Utilizar
 - Opção da faixa qualidade máxima em [[validacao_schemas|Validação e schemas]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
-- Derive de serialização e desserialização: structs e enums Rust ganham os traits Serialize e Deserialize com uma linha de derive, sem reflexão em tempo de execução.
-- Base do ecossistema Rust: [[axum|axum]] e reqwest usam serde na borda HTTP; serde_json e os demais formatos assumem serde como camada comum.
+- Derive de serialização e desserialização: structs e enums [[rust|Rust]] ganham os traits Serialize e Deserialize com uma linha de derive, sem reflexão em tempo de execução.
+- Base do ecossistema Rust: [[axum|axum]] e [[reqwest|reqwest]] usam serde na borda HTTP; serde_json e os demais formatos assumem serde como camada comum.
 ### Quando NÃO utilizar
 - Quando o orçamento é restrito e as faixas mais baratas já resolvem o problema.
 - Quando falta validar regras de negócio na entrada: serde cuida da forma dos dados, não de invariantes de domínio; complemente com validação explícita.

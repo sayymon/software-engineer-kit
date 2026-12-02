@@ -52,13 +52,13 @@ tags:
 - **Website:** https://quarkus.io
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Modelo de contratação:** open-source, free
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/quarkusio/quarkus
 ## Descrição
-Framework Java nativo de nuvem com inicialização rápida e baixo consumo de memória, modo dev com recarga viva e compilação nativa opcional.
+Framework [[java|Java]] nativo de nuvem com inicialização rápida e baixo consumo de memória, modo dev com recarga viva e compilação nativa opcional.
 ## Quando Utilizar
-- Microsserviços e funções serverless em Java com tempo de partida curto.
+- [[microservices|Microsserviços]] e funções serverless em [[java|Java]] com tempo de partida curto.
 - Equipes Java que querem Jakarta EE e MicroProfile com experiência de desenvolvimento moderna.
 ### Quando NÃO utilizar
 - Quando o time já domina [[spring_boot|Spring Boot]] e a migração não paga o custo.
@@ -69,15 +69,15 @@ Framework Java nativo de nuvem com inicialização rápida e baixo consumo de me
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
 ## Restrições e Especificações
-- foco em Java e Kotlin
+- foco em Java e [[kotlin|Kotlin]]
 - builds nativos exigem GraalVM ou Mandrel
 ## Alternativas
 - [[spring_boot|Spring Boot]]
-- Micronaut
+- [[micronaut|Micronaut]]
 - Helidon
-- Eclipse Vert.x
+- [[vertx|Eclipse Vert.x]]
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/quarkusio/quarkus
 ## Documentação
 - https://quarkus.io/guides/

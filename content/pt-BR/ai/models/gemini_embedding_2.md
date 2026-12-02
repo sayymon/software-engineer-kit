@@ -90,7 +90,7 @@ destaques:
 - **ID na API:** gemini-embedding-2
 - **Disponibilidade:** api
 ## Descrição
-Primeiro modelo de embeddings multimodal da Google: mapeia texto, imagem, vídeo, áudio e PDF para um espaço vetorial único (128 a 3072 dimensões).
+Primeiro modelo de embeddings multimodal da [[google|Google]]: mapeia texto, imagem, vídeo, áudio e PDF para um espaço vetorial único (128 a 3072 dimensões).
 
 Entrada de texto a US$ 0,20 por 1M tokens; imagem a US$ 0,45 (US$ 0,00012 por imagem); áudio a US$ 6,50; vídeo a US$ 12,00. No free tier é gratuito.
 ## Especificações
@@ -109,7 +109,7 @@ Entrada de texto a US$ 0,20 por 1M tokens; imagem a US$ 0,45 (US$ 0,00012 por im
 - Busca semântica sobre acervos mistos (texto, imagem, áudio, PDF)
 - RAG multimodal
 ### Quando NÃO utilizar
-- Apenas texto e custo mínimo (compare com text-embedding-3-large)
+- Apenas texto e custo mínimo (compare com [[text_embedding_3_large|text-embedding-3-large]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[geracao_de_embeddings_para_busca|Geração de embeddings para busca]], [[busca_semantica_em_acervos|Busca semântica em acervos]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]
 - **Funcionalidades:** [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]], [[multimodal|Multimodal]]

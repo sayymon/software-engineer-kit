@@ -68,7 +68,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mermaid-js/mermaid
 ## Descrição
-Diagramas como código em Markdown, renderizados no GitHub e no Obsidian.
+Diagramas como código em Markdown, renderizados no [[github|GitHub]] e no [[obsidian|Obsidian]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[documentacao_diagramas|Documentação e diagramas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

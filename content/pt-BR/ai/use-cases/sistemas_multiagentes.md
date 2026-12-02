@@ -127,7 +127,7 @@ Coordenar vários agentes especializados em uma tarefa maior.
 - [[checkpoints_de_estado|Checkpoints de estado]] - Gravação do estado de uma execução para retomar, repetir ou depurar.
 ## Recomendações
 - [[crewai|CrewAI]] - Define papéis, tarefas e colaboração entre agentes
-- [[langgraph|LangGraph]] - Estado compartilhado e retomada de execuções
+- [[langgraph|LangGraph]] - [[state|Estado]] compartilhado e retomada de execuções
 - [[adk_agent_development_kit|ADK]] - Agentes hierárquicos com deploy gerenciado
 - [[claude_opus_5_5|Claude Opus 5.5]] - Coordenação de tarefas longas e complexas
 - [[claude_haiku_5_5|Claude Haiku 5.5]] - Subagentes rápidos e baratos para trabalho paralelo

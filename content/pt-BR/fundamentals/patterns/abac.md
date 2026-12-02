@@ -60,6 +60,6 @@ Modelo de autorização que avalia atributos do sujeito, do recurso, da ação e
 
 ## Relacionamentos
 
-- **RBAC:** [[rbac|RBAC]] agrupa permissões por papéis estáveis; ABAC é adequado quando a decisão depende de atributos e contexto.
-- **Access Control List:** [[access_control_list|Access Control List]] associa permissões a sujeitos ou grupos por recurso.
+- **[[rbac|RBAC]]:** [[rbac|RBAC]] agrupa permissões por papéis estáveis; ABAC é adequado quando a decisão depende de atributos e contexto.
+- **[[access_control_list|Access Control List]]:** [[access_control_list|Access Control List]] associa permissões a sujeitos ou grupos por recurso.
 - **Enforcement:** [[middleware|Middleware]] pode aplicar a decisão da política, mas não é o modelo de autorização.

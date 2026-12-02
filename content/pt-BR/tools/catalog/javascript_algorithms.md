@@ -56,7 +56,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/trekhleb/javascript-algorithms
 ## Descrição
-Algoritmos e estruturas de dados em JavaScript com explicações.
+Algoritmos e estruturas de dados em [[javascript|JavaScript]] com explicações.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[roadmaps_aprendizado|Roadmaps e aprendizado]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -72,7 +72,7 @@ Algoritmos e estruturas de dados em JavaScript com explicações.
 ## Alternativas
 - [[developer_roadmap|Developer Roadmap]]
 - Coding Interview University
-- The Algorithms (Python)
+- The Algorithms ([[python|Python]])
 - [[project_based_learning|Project Based Learning]]
 - Build Your Own X
 - 30 Seconds of Code

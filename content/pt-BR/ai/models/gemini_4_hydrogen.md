@@ -56,7 +56,7 @@ tags:
 ---
 # Gemini 4 Hydrogen
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-11-12
 - **Status:** ativo

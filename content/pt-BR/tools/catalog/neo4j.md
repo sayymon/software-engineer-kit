@@ -65,14 +65,14 @@ destaques:
 - **Website:** https://neo4j.com/
 - **Categorias:** [[banco_grafos|Banco de grafos]]
 - **Modelo de contratação:** open-source, free, enterprise
-- **Preço (USD):** Gratuito, licença GPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença GPL-3.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/neo4j/neo4j
 ## Descrição
-Banco de grafos mais usado, com a linguagem Cypher, índices vetoriais e ecossistema para GraphRAG.
+[[banco_grafos|Banco de grafos]] mais usado, com a linguagem Cypher, índices vetoriais e ecossistema para [[graphrag|GraphRAG]].
 ## Quando Utilizar
 - Dados com muitas relações (conhecimento, recomendação, fraude).
-- GraphRAG: recuperação sobre grafo de conhecimento.
+- [[graphrag|GraphRAG]]: recuperação sobre grafo de conhecimento.
 ### Quando NÃO utilizar
 - Quando as consultas são tabulares e o relacional resolve.
 ## Compatibilidade e Plataformas
@@ -88,7 +88,7 @@ Banco de grafos mais usado, com a linguagem Cypher, índices vetoriais e ecossis
 - Amazon Neptune
 - JanusGraph
 ## Custo e Contratação
-- Gratuito, licença GPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença GPL-3.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/neo4j/neo4j
 ## Documentação
 - https://neo4j.com/docs/

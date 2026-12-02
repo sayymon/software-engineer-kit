@@ -57,7 +57,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/electron/electron
 ## Descrição
-Apps desktop multiplataforma com JavaScript, HTML e CSS embutindo Chromium e Node.js; usado por VS Code, Slack e Figma.
+Apps desktop multiplataforma com [[javascript|JavaScript]], HTML e CSS embutindo Chromium e Node.js; usado por VS Code, [[slack|Slack]] e [[figma|Figma]].
 ## Quando Utilizar
 - Outra opção na faixa mais barata em [[frameworks_desktop|Frameworks de desktop]]; opção essencial da camada.
 - Escolha quando a web é a stack do time: a mesma base de código roda nos três sistemas com os pacotes do npm.

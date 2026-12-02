@@ -81,14 +81,14 @@ destaques:
 - **Empresa/Fabricante:** [[openai|OpenAI]]
 - **Website:** https://github.com/openai/whisper
 - **Categorias:** Geração e transcrição de áudio
-- **Modelo de contratação:** open-source (MIT) local; API da OpenAI paga por minuto
+- **Modelo de contratação:** open-source (MIT) local; API da [[openai|OpenAI]] paga por minuto
 - **Preço (USD):** Modelo gratuito para rodar local; API hospedada whisper-1 a $0.006/min
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://openai.com/api/pricing/
 - **Licença:** MIT (modelo)
 
 ## Descrição
-Modelo open source de reconhecimento de fala treinado em grande volume de áudio multilíngue. Transcreve áudio em texto e traduz fala para inglês. Pode rodar localmente (CPU ou GPU) ou ser consumido pela API hospedada da OpenAI (whisper-1), além de inspirar os modelos de transcrição mais novos da OpenAI.
+Modelo open source de reconhecimento de fala treinado em grande volume de áudio multilíngue. Transcreve áudio em texto e traduz fala para inglês. Pode rodar localmente (CPU ou GPU) ou ser consumido pela API hospedada da [[openai|OpenAI]] (whisper-1), além de inspirar os modelos de transcrição mais novos da OpenAI.
 
 ## Para Que Serve
 Transcrever áudio em texto e traduzir fala para inglês, local ou via API, como base para legendas, buscas em áudio e pipelines que começam com voz.
@@ -120,8 +120,8 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, cli, api, self-hosted, windows, macos, linux
-- **Integra com:** [[openai|OpenAI]] (API whisper-1), pipelines Python; saída de texto alimenta [[langchain|LangChain]] e [[llamaindex|LlamaIndex]]
-- **Requisitos:** Python e ffmpeg para rodar local; GPU para tempo real; ou chave de API da OpenAI
+- **Integra com:** [[openai|OpenAI]] (API whisper-1), pipelines [[python|Python]]; saída de texto alimenta [[langchain|LangChain]] e [[llamaindex|LlamaIndex]]
+- **Requisitos:** [[python|Python]] e ffmpeg para rodar local; GPU para tempo real; ou chave de API da OpenAI
 
 ## Restrições e Especificações
 - **Context window / limites:** processa áudio em janelas; sem limite fixo de duração ao rodar local.

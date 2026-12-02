@@ -69,7 +69,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/flutter/flutter
 ## Descrição
-Toolkit de UI multiplataforma em Dart com renderização própria.
+Toolkit de UI multiplataforma em [[dart|Dart]] com renderização própria.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_mobile|Frameworks de mobile]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -89,7 +89,7 @@ Toolkit de UI multiplataforma em Dart com renderização própria.
 - React Native
 - Expo
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
-- dotNET MAUI
+- [[dotnet_maui|dotNET MAUI]]
 - Compose Multiplatform
 ## Custo e Contratação
 - Gratuito, licença BSD (arquivo de licença do repositório lido em 2026-11-21)

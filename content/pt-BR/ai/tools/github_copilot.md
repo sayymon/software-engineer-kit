@@ -157,9 +157,9 @@ destaques:
 
 ## Informações Básicas
 - **Tipos:** Software, Serviço
-- **Empresa/Fabricante:** [[github_inc|GitHub Inc]] (parte da Microsoft)
+- **Empresa/Fabricante:** [[github_inc|GitHub Inc]] (parte da [[microsoft|Microsoft]])
 - **Website:** https://github.com/features/copilot
-- **Categorias:** Agente de código, Autocomplete de código
+- **Categorias:** [[agente_codigo|Agente de código]], Autocomplete de código
 - **Modelo de contratação:** free, subscription, per-seat, enterprise
 - **Preço (USD):** Free; Pro $10/mês; Pro+ $39/mês; Max $100/mês; Business $19/usuário/mês; Enterprise $39/usuário/mês
 - **Data de verificação:** 2026-11-20
@@ -167,7 +167,7 @@ destaques:
 - **Versão Atual:** Serviço contínuo (sem versionamento fixo)
 
 ## Descrição
-GitHub Copilot é o assistente de código da GitHub integrado a editores e ao próprio GitHub. Começou como autocomplete em linha e evoluiu para agente de código (agent mode), com chat, revisão de código (code review), Copilot CLI e execução de tarefas na nuvem. Funciona dentro do editor que a pessoa já usa, acelerando escrita, explicação e correção de código a partir do contexto do arquivo e do repositório.
+GitHub Copilot é o assistente de código da [[github|GitHub]] integrado a editores e ao próprio GitHub. Começou como autocomplete em linha e evoluiu para agente de código (agent mode), com chat, revisão de código (code review), Copilot CLI e execução de tarefas na nuvem. Funciona dentro do editor que a pessoa já usa, acelerando escrita, explicação e correção de código a partir do contexto do arquivo e do repositório.
 
 Desde junho de 2026 a cobrança combina assinatura com créditos medidos (GitHub AI Credits) para recursos de agente, chat e revisão.
 
@@ -181,7 +181,7 @@ Acelerar a escrita de código no editor, com sugestões em linha e um agente que
 4. Automação de tarefas de desenvolvimento com o agent mode e o Copilot CLI
 
 ## Quando Utilizar
-Use quando o fluxo principal já acontece no VS Code, JetBrains, Visual Studio ou no GitHub, e o ganho vem de sugestões rápidas e contextuais sem sair do editor. É forte para quem já vive no ecossistema GitHub, quer revisão integrada aos pull requests e prefere um plano de entrada barato (Pro $10/mês) ou o tier Free para uso leve.
+Use quando o fluxo principal já acontece no VS Code, [[jetbrains|JetBrains]], [[visual_studio|Visual Studio]] ou no GitHub, e o ganho vem de sugestões rápidas e contextuais sem sair do editor. É forte para quem já vive no ecossistema GitHub, quer revisão integrada aos pull requests e prefere um plano de entrada barato (Pro $10/mês) ou o tier Free para uso leve.
 
 ### Quando NÃO utilizar
 - Quando o trabalho pede um agente autônomo de terminal com controle total da codebase: considere [[claude_code|Claude-Code]].
@@ -196,8 +196,8 @@ Use quando o fluxo principal já acontece no VS Code, JetBrains, Visual Studio o
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** VS Code, JetBrains, Visual Studio, CLI, web (GitHub.com), macOS, Windows, Linux
-- **Integra com:** [[chatgpt|ChatGPT]] (modelos OpenAI GPT), [[claude|Claude]] (modelos Anthropic), [[gemini|Gemini]] (modelos Google) como modelos selecionáveis; servidores MCP no agent mode
+- **Plataformas:** VS Code, [[jetbrains|JetBrains]], [[visual_studio|Visual Studio]], CLI, web (GitHub.com), macOS, Windows, Linux
+- **Integra com:** [[chatgpt|ChatGPT]] (modelos OpenAI GPT), [[claude|Claude]] (modelos [[anthropic|Anthropic]]), [[gemini|Gemini]] (modelos [[google|Google]]) como modelos selecionáveis; servidores MCP no agent mode
 - **Requisitos:** conta GitHub e extensão ou cliente compatível
 
 ## Restrições e Especificações
@@ -226,8 +226,8 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Integra com
 - [[chatgpt|ChatGPT]] - modelos OpenAI GPT como opção de modelo
-- [[claude|Claude]] - modelos Anthropic como opção de modelo
-- [[gemini|Gemini]] - modelos Google como opção de modelo
+- [[claude|Claude]] - modelos [[anthropic|Anthropic]] como opção de modelo
+- [[gemini|Gemini]] - modelos [[google|Google]] como opção de modelo
 
 ## Limitações
 ### Limitações Técnicas
@@ -267,7 +267,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Relacionamentos
 - **Contexto:** Ferramentas
-- **Empresa:** [[github_inc|GitHub Inc]], Microsoft
+- **Empresa:** [[github_inc|GitHub Inc]], [[microsoft|Microsoft]]
 - **Alternativas:** [[claude_code|Claude-Code]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]
 - **Integra com:** [[chatgpt|ChatGPT]], [[claude|Claude]], [[gemini|Gemini]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

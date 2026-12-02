@@ -261,14 +261,6 @@ aliases:
   - Engenharia reversa na prática
 grupo: Segurança
 stacks: []
-ferramentas:
-  - '[[ghidra|Ghidra]]'
-  - '[[jadx|jadx]]'
-  - '[[frida|Frida]]'
-  - '[[rea|REA]]'
-  - '[[craft_anything|Craft Anything]]'
-  - '[[bla|BLA]]'
-  - '[[lasik|LASIK]]'
 casosDeUso:
   - '[[engenharia_reversa_de_software|Engenharia reversa de software]]'
 variacoes:

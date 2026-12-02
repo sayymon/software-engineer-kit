@@ -12,7 +12,7 @@ Um PR por fase.
 - [x] 3. Prova de conceito com linhas de tabela no "Referenciado por" _(R2.3)_
 - [x] 4. Algoritmos, estruturas de dados e padrões _(R2)_
 - [x] 5. Casos de uso: ferramentas, modelos e linhas declaram o caso de uso; o nível por caso de uso e por variação vira destaque _(R2)_
-- [ ] 6. Revisão do texto de abstratos e guias; links nos nomes permitidos _(R4.2, R4.3, R5.1)_
+- [x] 6. Revisão do texto de abstratos e guias; links nos nomes permitidos (o restante está nas seções geradas do corpo, que saem na tarefa 10) _(R4.2, R4.3, R5.1)_
 
 ## Fase 3: preço
 - [ ] 7. Campo `planos` e migração do que já está verificado _(R3.2)_

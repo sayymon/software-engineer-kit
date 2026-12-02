@@ -70,7 +70,7 @@ destaques:
 - **ID na API:** microsoft-decision-1.1
 - **Disponibilidade:** api
 ## Descrição
-Modelo de decisão da Microsoft, disponível no Microsoft Foundry, no OpenRouter e na Vercel. A versão 1.1 tem base Gemma 4 26B A4B (mixture of experts), roda num motor de inferência próprio, aceita imagens e, segundo a Microsoft, é mais de duas vezes mais rápida que a versão 1. Escolhe entre ações permitidas e devolve confiança calibrada para o software adiar quando a incerteza é alta. Também funciona como juiz em avaliações do Foundry (preview).
+[[modelo_decisao|Modelo de decisão]] da [[microsoft|Microsoft]], disponível no [[microsoft_foundry|Microsoft Foundry]], no OpenRouter e na [[vercel|Vercel]]. A versão 1.1 tem base Gemma 4 26B A4B (mixture of experts), roda num motor de inferência próprio, aceita imagens e, segundo a Microsoft, é mais de duas vezes mais rápida que a versão 1. Escolhe entre ações permitidas e devolve confiança calibrada para o software adiar quando a incerteza é alta. Também funciona como juiz em avaliações do Foundry (preview).
 ## Especificações
 - **Janela de contexto:** não verificado para a 1.1 (a versão 1 tinha 32.768 tokens, só texto)
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)
@@ -86,7 +86,7 @@ Modelo de decisão da Microsoft, disponível no Microsoft Foundry, no OpenRouter
 ## Quando Utilizar
 - Você já está no Azure e quer decisões com governança corporativa
 - Juiz barato em avaliações: a Microsoft mediu 0,59 s e US$ 0,12 por 1.000 chamadas contra US$ 0,70 a 34,39 de juízes de chat
-- Roteamento, priorização e verificação em produção enterprise (GA)
+- [[routing_llm|Roteamento]], priorização e verificação em produção enterprise (GA)
 ### Quando NÃO utilizar
 - Entrada com áudio, vídeo ou PDF: use [[gemini_decision_1|Gemini Decision 1]] ou [[clef_omni|Clef-omni]]
 - Necessidade de rodar local: use [[clef|Clef]] ou [[laya|Laya]]

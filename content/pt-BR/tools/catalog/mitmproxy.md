@@ -45,7 +45,7 @@ tags:
 - **Website:** https://mitmproxy.org
 - **Preço (USD):** gratuito; MIT, lido em 2026-11-30
 ## Descrição
-Proxy interativo de interceptação HTTP com TLS, para teste e depuração.
+[[proxy|Proxy]] interativo de interceptação HTTP com TLS, para teste e depuração.
 ## Contramedida
 Valide certificados e não confie no cliente.
 ## Quando NÃO utilizar

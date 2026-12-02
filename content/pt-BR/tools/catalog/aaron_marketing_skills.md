@@ -46,7 +46,7 @@ destaques:
 - **Website:** https://github.com/aaron-he-zhu/aaron-marketing-skills
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/aaron-he-zhu/aaron-marketing-skills
 ## Descrição
@@ -62,18 +62,18 @@ Cento e vinte skills de marketing como equipe de IA, em plugin ou skills portát
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[marketing_skills|Marketing Skills]]
 - SEO Skills
 - Claude Blog
 - Wondel.ai Skills
-- Kostja94 Marketing Skills
+- Kostja94 [[marketing_skills|Marketing Skills]]
 - [[claude_skills_library|Claude Skills Library]]
 - eCommerce Skills
 - Social Media Research Skills
 ## Custo e Contratação
-- Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/aaron-he-zhu/aaron-marketing-skills
 ## Relacionamentos
 - **Empresa:** [[aaron_marketing_skills_comunidade|Aaron Marketing Skills (comunidade)]]

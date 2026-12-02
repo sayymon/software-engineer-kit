@@ -185,10 +185,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[inferencia_local|Inferência local]]"
-      ferramentas:
-        - "[[gemma_4|Gemma 4]]"
-        - "[[llama_4_maverick|Llama 4 Maverick]]"
-        - "[[llama_4_scout|Llama 4 Scout]]"
       perfil:
         dados_sensiveis: true
         orcamento: baixo
@@ -198,12 +194,7 @@ nos:
         acesso: pesos-abertos
       evidencias:
         - "criterio: 12 de 60 modelos do kit atendem ao perfil (funcao raciocinio, orcamento baixo, dados sensiveis sim, contexto minimo 0, latencia normal); benchmark principal: não verificado"
-        - "[[gemma_4|Gemma 4]] (mais barato): precoEntradaUSD=0; precoSaidaUSD=0; contextoTokens=não verificado; licenca=não verificado; disponibilidade=pesos-abertos+api; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "[[llama_4_maverick|Llama 4 Maverick]] (custo-beneficio): precoEntradaUSD=não verificado; precoSaidaUSD=não verificado; contextoTokens=1000000; licenca=Llama 4 Community License; disponibilidade=pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); fontePreco=https://www.llama.com/; dataVerificacao=2026-11-20"
-        - "[[llama_4_scout|Llama 4 Scout]] (qualidade maxima): precoEntradaUSD=não verificado; precoSaidaUSD=não verificado; contextoTokens=10000000; licenca=Llama 4 Community License; disponibilidade=pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); fontePreco=https://www.llama.com/; dataVerificacao=2026-11-20"
         - "lacuna: nenhum candidato tem pontuacao verificada em Humanity's Last Exam, GPQA Diamond, ARC-AGI-2, FrontierMath, AIME 2025; a faixa qualidade maxima usa contexto e numero de funcionalidades como proxy"
-        - "lacuna: [[llama_4_maverick|Llama 4 Maverick]]: precoSaidaUSD não verificado"
-        - "lacuna: [[llama_4_scout|Llama 4 Scout]]: precoSaidaUSD não verificado"
   - id: mdl_orq_e2
     raia: mdl_orq
     tipo: fim
@@ -238,10 +229,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_fundacional|Modelo fundacional]]"
-      ferramentas:
-        - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
-        - "[[claude_opus_5_5|Claude Opus 5.5]]"
       perfil:
         dados_sensiveis: false
         orcamento: alto
@@ -251,10 +238,6 @@ nos:
         acesso: api
       evidencias:
         - "criterio: 16 de 60 modelos do kit atendem ao perfil (funcao raciocinio, orcamento alto, dados sensiveis nao, contexto minimo 0, latencia normal); benchmark principal: Humanity's Last Exam"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]] (mais barato): precoEntradaUSD=0.15; precoSaidaUSD=0.5; contextoTokens=1000000; licenca=não verificado; disponibilidade=api+pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=não verificado; fontePreco=https://docs.z.ai/guides/overview/pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]] (custo-beneficio): precoEntradaUSD=2; precoSaidaUSD=12; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=51.4 % (com busca e código) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark GPQA Diamond=94.3 % (sem ferramentas) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark ARC-AGI-2=77.1 % (ARC Prize Verified) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark FrontierMath=36.9 % (Tier 1 a 3) (fonte https://openai.com/index/introducing-gpt-5-5/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "[[claude_opus_5_5|Claude Opus 5.5]] (qualidade maxima): precoEntradaUSD=4; precoSaidaUSD=20; contextoTokens=1000000; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=67.7 % (com ferramentas) (fonte https://www.anthropic.com/news/claude-opus-5-5, 2026-11-22); fontePreco=https://platform.claude.com/docs/en/about-claude/pricing; dataVerificacao=2026-11-20"
-        - "lacuna: [[glm_5_3_flash|GLM-5.3-Flash]]: benchmark Humanity's Last Exam não verificado"
   - id: mdl_orq_e3
     raia: mdl_orq
     tipo: fim
@@ -289,10 +272,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_fundacional|Modelo fundacional]]"
-      ferramentas:
-        - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-        - "[[gemini_4_hydrogen|Gemini 4 Hydrogen]]"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
       perfil:
         dados_sensiveis: false
         orcamento: alto
@@ -303,10 +282,6 @@ nos:
         exige_benchmark: true
       evidencias:
         - "criterio: 11 de 60 modelos do kit atendem ao perfil (funcao codigo, orcamento alto, dados sensiveis nao, contexto minimo 0, latencia normal); benchmark principal: Terminal-Bench 2.0"
-        - "[[gemini_3_8_flash|Gemini 3.8 Flash]] (mais barato): precoEntradaUSD=0.75; precoSaidaUSD=3.75; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Geração de código (presente); benchmark Terminal-Bench 2.0=não verificado; fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_4_hydrogen|Gemini 4 Hydrogen]] (custo-beneficio): precoEntradaUSD=1.5; precoSaidaUSD=7.5; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Geração de código (presente); benchmark Terminal-Bench 2.0=57 % (versão 4.1, ajustada contra trapaça) (fonte https://deepmind.google/models/model-cards/gemini-4-hydrogen/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]] (qualidade maxima): precoEntradaUSD=2; precoSaidaUSD=12; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Geração de código (presente); benchmark Terminal-Bench 2.0=68.5 % (versão 2.0, Terminus-2) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark SWE-bench Verified=80.6 % (tentativa única) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "lacuna: [[gemini_3_8_flash|Gemini 3.8 Flash]]: benchmark Terminal-Bench 2.0 não verificado"
   - id: mdl_orq_e4
     raia: mdl_orq
     tipo: fim
@@ -341,10 +316,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_fundacional|Modelo fundacional]]"
-      ferramentas:
-        - "[[qwen3_8_flash|Qwen3.8-Flash]]"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-        - "[[gpt_6_luna|GPT-6 Luna]]"
       perfil:
         dados_sensiveis: false
         orcamento: baixo
@@ -354,9 +325,6 @@ nos:
         acesso: api
       evidencias:
         - "criterio: 4 de 60 modelos do kit atendem ao perfil (funcao tool_use, orcamento baixo, dados sensiveis nao, contexto minimo 0, latencia baixa); benchmark principal: não verificado"
-        - "[[qwen3_8_flash|Qwen3.8-Flash]] (mais barato): precoEntradaUSD=0.15; precoSaidaUSD=0.47; contextoTokens=1000000; licenca=Proprietária; disponibilidade=api; modalidadesEntrada=texto+imagem; funcionalidade exigida=Tool use (presente); fontePreco=https://www.alibabacloud.com/help/en/model-studio/model-pricing; dataVerificacao=2026-11-20"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]] (custo-beneficio): precoEntradaUSD=0.15; precoSaidaUSD=0.5; contextoTokens=1000000; licenca=não verificado; disponibilidade=api+pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Tool use (presente); fontePreco=https://docs.z.ai/guides/overview/pricing; dataVerificacao=2026-11-20"
-        - "[[gpt_6_luna|GPT-6 Luna]] (qualidade maxima): precoEntradaUSD=0.1; precoSaidaUSD=0.5; contextoTokens=1050000; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem; funcionalidade exigida=Tool use (presente); fontePreco=https://developers.openai.com/api/docs/pricing; dataVerificacao=2026-11-20"
         - "lacuna: nenhum candidato tem pontuacao verificada em tau2-bench, BFCL, API-Bank; a faixa qualidade maxima usa contexto e numero de funcionalidades como proxy"
   - id: mdl_orq_e5
     raia: mdl_orq
@@ -392,10 +360,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_fundacional|Modelo fundacional]]"
-      ferramentas:
-        - "[[qwen3_8_flash|Qwen3.8-Flash]]"
-        - "[[qwen4_max|Qwen4-Max]]"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
       perfil:
         dados_sensiveis: false
         orcamento: medio
@@ -405,11 +369,6 @@ nos:
         acesso: api
       evidencias:
         - "criterio: 16 de 60 modelos do kit atendem ao perfil (funcao multimodal, orcamento medio, dados sensiveis nao, contexto minimo 1000000, latencia normal); benchmark principal: MMMU"
-        - "[[qwen3_8_flash|Qwen3.8-Flash]] (mais barato): precoEntradaUSD=0.15; precoSaidaUSD=0.47; contextoTokens=1000000; licenca=Proprietária; disponibilidade=api; modalidadesEntrada=texto+imagem; funcionalidade exigida=Multimodal (presente); benchmark MMMU=não verificado; fontePreco=https://www.alibabacloud.com/help/en/model-studio/model-pricing; dataVerificacao=2026-11-20"
-        - "[[qwen4_max|Qwen4-Max]] (custo-beneficio): precoEntradaUSD=1.5; precoSaidaUSD=4.5; contextoTokens=1000000; licenca=Proprietária; disponibilidade=api; modalidadesEntrada=texto+imagem+video; funcionalidade exigida=Multimodal (presente); benchmark MMMU=não verificado; fontePreco=https://www.alibabacloud.com/help/en/model-studio/model-pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]] (qualidade maxima): precoEntradaUSD=2; precoSaidaUSD=12; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Multimodal (presente); benchmark MMMU=80.5 % (MMMU-Pro, sem ferramentas) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "lacuna: [[qwen3_8_flash|Qwen3.8-Flash]]: benchmark MMMU não verificado"
-        - "lacuna: [[qwen4_max|Qwen4-Max]]: benchmark MMMU não verificado"
   - id: mdl_orq_e6
     raia: mdl_orq
     tipo: fim
@@ -444,10 +403,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_decisao|Modelo de decisão]]"
-      ferramentas:
-        - "[[clef_flash|Clef-flash]]"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
       perfil:
         dados_sensiveis: false
         orcamento: medio
@@ -458,10 +413,6 @@ nos:
         gate: true
       evidencias:
         - "criterio: 12 de 60 modelos do kit atendem ao perfil (funcao raciocinio, orcamento medio, dados sensiveis nao, contexto minimo 0, latencia normal); benchmark principal: Humanity's Last Exam"
-        - "[[clef_flash|Clef-flash]] (portao de decisao): precoEntradaUSD=0.038; contextoTokens=64000; licenca=Apache-2.0; categoria=Modelo de decisão; fontePreco=https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]] (mais barato): precoEntradaUSD=0.15; precoSaidaUSD=0.5; contextoTokens=1000000; licenca=não verificado; disponibilidade=api+pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=não verificado; fontePreco=https://docs.z.ai/guides/overview/pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]] (qualidade maxima): precoEntradaUSD=2; precoSaidaUSD=12; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=51.4 % (com busca e código) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark GPQA Diamond=94.3 % (sem ferramentas) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark ARC-AGI-2=77.1 % (ARC Prize Verified) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark FrontierMath=36.9 % (Tier 1 a 3) (fonte https://openai.com/index/introducing-gpt-5-5/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "lacuna: [[glm_5_3_flash|GLM-5.3-Flash]]: benchmark Humanity's Last Exam não verificado"
   - id: mdl_ctx_s0
     raia: mdl_ctx
     tipo: inicio
@@ -780,19 +731,6 @@ grupo: IA aplicada
 stacks:
   - "[[inferencia_llm_autohospedada|Inferência de LLM auto-hospedada]]"
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - "[[gemma_4|Gemma 4]]"
-  - "[[llama_4_maverick|Llama 4 Maverick]]"
-  - "[[llama_4_scout|Llama 4 Scout]]"
-  - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-  - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[gemini_4_hydrogen|Gemini 4 Hydrogen]]"
-  - "[[qwen3_8_flash|Qwen3.8-Flash]]"
-  - "[[gpt_6_luna|GPT-6 Luna]]"
-  - "[[qwen4_max|Qwen4-Max]]"
-  - "[[clef_flash|Clef-flash]]"
 casosDeUso:
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[inferencia_privada_local|Inferência privada local]]"

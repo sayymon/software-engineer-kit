@@ -60,7 +60,7 @@ destaques:
 ORM oficial do .NET, com LINQ, change tracking e migrações.
 ## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
-- ORM oficial .NET: escolha quando o projeto quer consultas LINQ, change tracking e migrações de schema com suporte de primeira parte da Microsoft.
+- ORM oficial .NET: escolha quando o projeto quer consultas LINQ, change tracking e migrações de schema com suporte de primeira parte da [[microsoft|Microsoft]].
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
 ## Compatibilidade e Plataformas

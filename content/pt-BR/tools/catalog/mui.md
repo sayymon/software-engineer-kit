@@ -63,7 +63,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mui/material-ui
 ## Descrição
-Componentes React no padrão Material Design, com edições pagas.
+Componentes [[react|React]] no padrão Material Design, com edições pagas.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[ui_componentes_web|UI e componentes web]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

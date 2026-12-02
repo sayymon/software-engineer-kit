@@ -74,7 +74,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Assinatura com todas as IDEs da JetBrains (IntelliJ, PyCharm, WebStorm e outras).
+Assinatura com todas as IDEs da [[jetbrains|JetBrains]] (IntelliJ, PyCharm, WebStorm e outras).
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[windows_dev_produtividade|Windows para dev e produtividade]]; qualidade máxima em [[macos_dev_produtividade|macOS para dev e produtividade]]; qualidade máxima em [[linux_dev_produtividade|Linux para dev e produtividade]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

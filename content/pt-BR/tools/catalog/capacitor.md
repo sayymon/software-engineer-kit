@@ -73,7 +73,7 @@ Empacota apps web como apps nativos com acesso a APIs do dispositivo.
 - React Native
 - Expo
 - [[kotlin_multiplatform|Kotlin Multiplatform]]
-- dotNET MAUI
+- [[dotnet_maui|dotNET MAUI]]
 - Compose Multiplatform
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)

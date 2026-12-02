@@ -343,9 +343,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[agente_codigo|Agente de código]]"
-      ferramentas:
-        - "[[kiro_cli|Kiro CLI]]"
-        - "[[kiro_ide|Kiro-IDE]]"
   - id: cag_orq_e3
     raia: cag_orq
     tipo: fim
@@ -380,8 +377,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[agente_codigo|Agente de código]]"
-      ferramentas:
-        - tabela:openai-codex
   - id: cag_orq_e4
     raia: cag_orq
     tipo: fim
@@ -416,8 +411,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[agente_codigo|Agente de código]]"
-      ferramentas:
-        - tabela:gemini-cli
   - id: cag_orq_e5
     raia: cag_orq
     tipo: fim
@@ -452,8 +445,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[agente_codigo|Agente de código]]"
-      ferramentas:
-        - "[[claude_code|Claude-Code]]"
   - id: cag_ctx_s0
     raia: cag_ctx
     tipo: inicio
@@ -852,12 +843,6 @@ grupo: Configurar o ambiente
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
-ferramentas:
-  - "[[kiro_cli|Kiro CLI]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-  - tabela:openai-codex
-  - tabela:gemini-cli
-  - "[[claude_code|Claude-Code]]"
 casosDeUso:
   - "[[programacao_em_par|Programação em par]]"
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"

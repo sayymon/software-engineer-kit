@@ -87,7 +87,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Stack Grafana hospedada com Loki, Tempo e Prometheus e plano gratuito.
+Stack Grafana hospedada com Loki, Tempo e [[prometheus|Prometheus]] e plano gratuito.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[observabilidade_apm|Observabilidade e APM]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -102,9 +102,9 @@ Stack Grafana hospedada com Loki, Tempo e Prometheus e plano gratuito.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[opentelemetry|OpenTelemetry]]
-- Prometheus
+- [[prometheus|Prometheus]]
 - SigNoz
-- Sentry
+- [[sentry|Sentry]]
 - Better Stack
 - [[datadog|Datadog]]
 - [[new_relic|New Relic (ferramenta)]]

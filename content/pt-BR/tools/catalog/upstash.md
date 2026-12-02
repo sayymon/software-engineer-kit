@@ -53,7 +53,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://upstash.com/pricing/redis
 ## Descrição
-Redis e Kafka serverless com cobrança por requisição.
+[[redis|Redis]] e [[apache_kafka|Kafka]] serverless com cobrança por requisição.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[chave_valor_cache|Chave-valor e cache]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

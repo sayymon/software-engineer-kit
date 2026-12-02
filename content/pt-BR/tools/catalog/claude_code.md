@@ -162,11 +162,11 @@ destaques:
 - **Data de Aquisição:** 14/03/2026
 - **Última Atualização:** 14/03/2026
 - **Relevância Atual:** Sim
-- **Desenvolvedor:** Anthropic
+- **Desenvolvedor:** [[anthropic|Anthropic]]
 
 ## Descrição
 
-Claude Code é a interface CLI (Command Line Interface) oficial da Anthropic que permite interagir com o modelo Claude diretamente do terminal ou integrado a editores de código. Diferente de outras ferramentas de IA que são apenas assistentes de código, o Claude Code atua como um agente completo capaz de ler, escrever, executar comandos e navegar em codebases complexas.
+Claude Code é a interface CLI (Command Line Interface) oficial da [[anthropic|Anthropic]] que permite interagir com o modelo [[claude|Claude]] diretamente do terminal ou integrado a editores de código. Diferente de outras ferramentas de IA que são apenas assistentes de código, o Claude Code atua como um agente completo capaz de ler, escrever, executar comandos e navegar em codebases complexas.
 
 ### O que é Claude Code?
 
@@ -213,8 +213,8 @@ Claude Code é um agente de desenvolvimento que:
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** CLI (terminal), macOS, Linux, Windows, integração com VS Code e JetBrains
-- **Integra com:** [[claude|Claude]] (modelos Opus, Sonnet e Haiku), servidores MCP (Model Context Protocol), editores com terminal integrado
+- **Plataformas:** CLI (terminal), macOS, Linux, Windows, integração com VS Code e [[jetbrains|JetBrains]]
+- **Integra com:** [[claude|Claude]] (modelos Opus, Sonnet e Haiku), servidores MCP ([[model_context_protocol|Model Context Protocol]]), editores com terminal integrado
 - **Requisitos:** conta paga da Claude (Pro, Max, Team ou Enterprise) ou chave de API via Anthropic Console
 
 ## Restrições e Especificações
@@ -407,7 +407,7 @@ Pressione caps lock para ditar, depois pressione novamente para finalizar.
 - Quer ferramenta leve
 - Orçamento limitado
 
-**Use Kiro IDE quando**:
+**Use [[kiro_ide|Kiro IDE]] quando**:
 - Projeto complexo que precisa de specs
 - Time precisa de documentação formal
 - Quer IDE completa com IA
@@ -537,7 +537,7 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 ### Ferramentas Relacionadas
 - [[kiro_ide|Kiro-IDE]] - IDE agêntica da AWS (comparação)
 - [[github_copilot|GitHub Copilot]] - Autocomplete com IA
-- [[cursor|Cursor]] - IDE com IA
+- [[cursor|Cursor]] - [[ide_ia|IDE com IA]]
 - VS Code - Editor popular
 
 ### Tecnologias Relacionadas
@@ -545,8 +545,8 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 - [[hub_ai_tools|Mapa de Ferramentas de IA]] - mapa de escolha de ferramentas de IA
 - AI Agents - Conceitos de agentes
 - LLM - Large Language Models
-- Python - Para scripts e integrações
-- TypeScript - Para desenvolvimento
+- [[python|Python]] - Para scripts e integrações
+- [[typescript|TypeScript]] - Para desenvolvimento
 
 ## Notas Importantes
 
@@ -595,7 +595,7 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 
 ### Documentação Oficial
 - Documentação do Claude Code
-- GitHub da Anthropic
+- [[github|GitHub]] da Anthropic
 - Release notes e updates
 
 ### Comunidade
@@ -605,12 +605,12 @@ Atalhos, comandos e convenções estão no guia [[configurar_code_agents|Como co
 
 ### Comparações
 - [[kiro_ide|Kiro-IDE]] - Comparação detalhada
-- GitHub Copilot vs Claude Code
-- Cursor vs Claude Code
+- [[github_copilot|GitHub Copilot]] vs Claude Code
+- [[cursor|Cursor]] vs Claude Code
 
 ## Comparação Rápida: Claude Code vs Kiro
 
-| Aspecto | Claude Code | Kiro IDE |
+| Aspecto | Claude Code | [[kiro_ide|Kiro IDE]] |
 |---------|-------------|----------|
 | **Tipo** | CLI/Agente | IDE Completa |
 | **Interface** | Terminal | Visual (VS Code) |

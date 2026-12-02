@@ -55,9 +55,9 @@ tags:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/vitest-dev/vitest
 ## Descrição
-Runner de testes rápido compatível com Jest, sobre Vite.
+Runner de testes rápido compatível com [[jest|Jest]], sobre Vite.
 ## Quando Utilizar
-- Outra opção na faixa mais barata em [[frameworks_testes|Frameworks de testes]]; referência de testes para JavaScript e TypeScript na matriz do kit.
+- Outra opção na faixa mais barata em [[frameworks_testes|Frameworks de testes]]; referência de testes para [[javascript|JavaScript]] e [[typescript|TypeScript]] na matriz do kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o time já está consolidado em [[jest|Jest]] e o ganho de velocidade não compensa a migração.

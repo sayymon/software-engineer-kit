@@ -132,10 +132,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[containers_orquestracao|Containers e orquestração]]"
-      ferramentas:
-        - "[[podman|Podman]]"
-        - tabela:k3s
-        - "[[helm|Helm]]"
   - id: dep_orq_e2
     raia: dep_orq
     tipo: fim
@@ -170,10 +166,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[paas_aplicacoes|PaaS de aplicações]]"
-      ferramentas:
-        - "[[render|Render]]"
-        - tabela:railway
-        - tabela:flyio
   - id: dep_ctx_s0
     raia: dep_ctx
     tipo: inicio
@@ -403,13 +395,6 @@ stacks:
   - "[[api_serverless_edge|API serverless e edge]]"
   - "[[site_conteudo_estatico|Site de conteúdo estático]]"
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
-ferramentas:
-  - "[[podman|Podman]]"
-  - tabela:k3s
-  - "[[helm|Helm]]"
-  - "[[render|Render]]"
-  - tabela:railway
-  - tabela:flyio
 casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"

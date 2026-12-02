@@ -56,7 +56,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/github/awesome-copilot
 ## Descrição
-Instruções, prompts e agentes da comunidade para GitHub Copilot.
+Instruções, prompts e agentes da comunidade para [[github_copilot|GitHub Copilot]].
 Vale como fonte de instruções e agentes para adaptar ao seu repositório. Leia cada item antes de instalar. Nenhuma skill desta coleção foi catalogada ainda.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_codigo_revisao|Skills de código e revisão]].
@@ -69,7 +69,7 @@ Vale como fonte de instruções e agentes para adaptar ao seu repositório. Leia
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]] ou Kiro) antes de instalar
 ## Alternativas
 - [[superpowers|Superpowers]]
 - wshobson-agents

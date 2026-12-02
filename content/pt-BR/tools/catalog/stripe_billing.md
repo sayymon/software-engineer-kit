@@ -67,7 +67,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Assinaturas, faturas e cobrança por uso da Stripe.
+Assinaturas, faturas e cobrança por uso da [[stripe|Stripe]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

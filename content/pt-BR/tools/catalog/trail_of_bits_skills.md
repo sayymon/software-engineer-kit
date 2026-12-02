@@ -51,11 +51,11 @@ destaques:
 - **Website:** https://github.com/trailofbits/skills
 - **Categorias:** [[skills_seguranca|Skills de segurança]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença CC BY-SA 4.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença CC BY-SA 4.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/trailofbits/skills
 ## Descrição
-Skills de pesquisa de segurança, detecção de vulnerabilidades e auditoria da Trail of Bits.
+Skills de pesquisa de segurança, detecção de vulnerabilidades e auditoria da [[trail_of_bits|Trail of Bits]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[skills_seguranca|Skills de segurança]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -67,7 +67,7 @@ Skills de pesquisa de segurança, detecção de vulnerabilidades e auditoria da 
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** seguranca
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[ctf_skills|CTF Skills]]
 - Snyk Studio Recipes
@@ -78,7 +78,7 @@ Skills de pesquisa de segurança, detecção de vulnerabilidades e auditoria da 
 - OpenAI Codex Security
 - Cisco Skill Scanner
 ## Custo e Contratação
-- Gratuito, licença CC BY-SA 4.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença CC BY-SA 4.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/trailofbits/skills
 ## Relacionamentos
 - **Empresa:** [[trail_of_bits|Trail of Bits]]

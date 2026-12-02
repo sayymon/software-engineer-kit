@@ -54,7 +54,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pandas-dev/pandas
 ## Descrição
-Estrutura de DataFrame padrão para análise de dados em Python.
+Estrutura de DataFrame padrão para análise de dados em [[python|Python]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_analise_dados|Frameworks de análise de dados]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

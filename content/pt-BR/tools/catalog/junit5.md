@@ -65,7 +65,7 @@ destaques:
 ## Descrição
 Padrão de testes unitários na JVM.
 ## Quando Utilizar
-- Outra opção na faixa mais barata em [[frameworks_testes|Frameworks de testes]]; referência de testes para Java na matriz do kit.
+- Outra opção na faixa mais barata em [[frameworks_testes|Frameworks de testes]]; referência de testes para [[java|Java]] na matriz do kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando o projeto não roda na JVM: filtre [[frameworks_testes|Frameworks de testes]] pela linguagem do projeto no kit.

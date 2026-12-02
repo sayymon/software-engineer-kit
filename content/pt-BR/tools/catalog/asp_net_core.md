@@ -68,7 +68,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/dotnet/aspnetcore
 ## Descrição
-Framework web multiplataforma e de alto desempenho da Microsoft.
+Framework web multiplataforma e de alto desempenho da [[microsoft|Microsoft]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_backend|Frameworks de backend]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -85,7 +85,7 @@ Framework web multiplataforma e de alto desempenho da Microsoft.
 - [[fastendpoints|FastEndpoints]]
 - Carter
 - ServiceStack
-- Entity Framework Core
+- [[entity_framework_core|Entity Framework Core]]
 - SignalR
 - [[orleans|Orleans]]
 - Dapr

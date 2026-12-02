@@ -70,7 +70,7 @@ Framework de atores distribuídos para .NET.
 - Carter
 - ServiceStack
 - [[asp_net_core|ASP.NET Core]]
-- Entity Framework Core
+- [[entity_framework_core|Entity Framework Core]]
 - SignalR
 - Dapr
 - MassTransit

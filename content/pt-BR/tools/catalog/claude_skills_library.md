@@ -47,7 +47,7 @@ destaques:
 - **Website:** https://github.com/alirezarezvani/claude-skills
 - **Categorias:** [[skills_marketing_conteudo|Skills de marketing e conteúdo]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/alirezarezvani/claude-skills
 ## Descrição
@@ -64,18 +64,18 @@ Biblioteca grande, em que o trabalho é selecionar: instale só o que uma tarefa
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** marketing-agencias, software-saas
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[marketing_skills|Marketing Skills]]
 - SEO Skills
 - Claude Blog
 - [[aaron_marketing_skills|Aaron Marketing Skills]]
 - Wondel.ai Skills
-- Kostja94 Marketing Skills
+- Kostja94 [[marketing_skills|Marketing Skills]]
 - eCommerce Skills
 - Social Media Research Skills
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/alirezarezvani/claude-skills
 ## Relacionamentos
 - **Empresa:** [[claude_skills_library_comunidade|Claude Skills Library (comunidade)]]

@@ -79,7 +79,7 @@ Conceito, formas de trabalhar (sequencial, hierárquica, assíncrona), memória 
 - **Tipos:** Framework para sistemas multiagentes
 - **Empresa/Fabricante:** [[crewai_inc|CrewAI Inc]] (João Moura)
 - **Website:** https://www.crewai.com
-- **Categorias:** Framework de agentes, Orquestração de LLM
+- **Categorias:** [[framework_agentes|Framework de agentes]], [[orquestracao_llm|Orquestração de LLM]]
 - **Modelo de contratação:** open-source (framework MIT), free (tier cloud), enterprise (plataforma AMP)
 - **Preço (USD):** Framework gratuito; CrewAI AMP com tier free (50 execuções/mês) e Enterprise sob consulta
 - **Data de verificação:** 2026-11-20
@@ -119,7 +119,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, cli, cloud (CrewAI AMP), self-hosted
 - **Integra com:** [[openai|OpenAI]] (LLM padrão), [[ollama|Ollama]] (modelos locais), [[langchain|LangChain]] (tools e integrações), Serper API (search)
-- **Requisitos:** Python; chave de API do provider de LLM
+- **Requisitos:** [[python|Python]]; chave de API do provider de LLM
 
 ## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
@@ -153,8 +153,8 @@ Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|C
 
 ## Alternativas
 - [[langgraph|LangGraph]] - mais controle, mais complexo (grafos de estado)
-- [[adk_agent_development_kit|ADK]] - Google, deploy fácil no Vertex AI
-- [[autogen|AutoGen]] - framework multiagentes da Microsoft
+- [[adk_agent_development_kit|ADK]] - [[google|Google]], deploy fácil no Vertex AI
+- [[autogen|AutoGen]] - framework multiagentes da [[microsoft|Microsoft]]
 - Agency Swarm - multiagentes com hierarquia
 
 ### Vantagens sobre alternativas
@@ -164,21 +164,21 @@ Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|C
 - Boa documentação e exemplos
 
 ### Desvantagens
-- Menos controle que LangGraph sobre fluxo de execução
+- Menos controle que [[langgraph|LangGraph]] sobre fluxo de execução
 - Difícil debugar quando agentes entram em loop
 - Output pode ser imprevisível com muitos agentes
-- Menos maduro que LangChain/LangGraph
+- Menos maduro que [[langchain|LangChain]]/[[langgraph|LangGraph]]
 
 ## Custo e Contratação
 
 ### Planos (USD)
 - **Open Source:** gratuito, licença MIT (rode você mesmo)
-- **CrewAI AMP (cloud):** tier free com 50 execuções/mês; Enterprise sob consulta (SSO, RBAC, PII redaction, deploy em VPC)
+- **CrewAI AMP (cloud):** tier free com 50 execuções/mês; Enterprise sob consulta (SSO, [[rbac|RBAC]], PII redaction, deploy em VPC)
 - **Referência:** listagem AWS Marketplace cita contrato Basic por volta de $99/mês (não é preço público do site oficial)
 - **Fonte:** https://crewai.com/pricing (verificado em 2026-11-20)
 
 ## Conhecimentos Necessários
-- Python - Básico a intermediário
+- [[python|Python]] - Básico a intermediário
 - LLMs - Básico (prompts, roles)
 - AI Agents - Básico (agentes com tools)
 
@@ -191,7 +191,7 @@ Exemplos completos (memória, guardrails, processos hierárquicos) em [[crewai|C
 - **Contexto:** Ferramentas
 - **Conceito:** [[crewai|CrewAI (conceito e exemplos)]]
 - **Empresa:** [[crewai_inc|CrewAI Inc]]
-- **Usado em:** Sistemas multiagentes, automações
+- **Usado em:** [[multi_agent|Sistemas multiagentes]], automações
 - **Alternativas:** [[langgraph|LangGraph]], [[adk_agent_development_kit|ADK]], [[autogen|AutoGen]]
 - **Integra com:** [[langchain|LangChain]], [[openai|OpenAI]], [[ollama|Ollama]]
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]

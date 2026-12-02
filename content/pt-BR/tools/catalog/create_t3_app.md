@@ -52,7 +52,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/t3-oss/create-t3-app
 ## Descrição
-Starter full-stack TypeScript com Next.js, tRPC e Tailwind.
+Starter full-stack [[typescript|TypeScript]] com [[nextjs|Next.js]], tRPC e Tailwind.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[templates_boilerplates|Templates e boilerplates]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -72,8 +72,8 @@ Starter full-stack TypeScript com Next.js, tRPC e Tailwind.
 - Full Stack FastAPI Template
 - Next.js SaaS Starter
 - [[open_saas|Open SaaS]]
-- Bulletproof React
-- Cookiecutter Django
+- Bulletproof [[react|React]]
+- Cookiecutter [[django|Django]]
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/t3-oss/create-t3-app

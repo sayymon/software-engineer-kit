@@ -61,10 +61,10 @@ destaques:
 - **Data de verificação:** 2026-11-26
 - **Fonte do preço:** https://github.com/sqlalchemy/sqlalchemy
 ## Descrição
-Toolkit SQL e ORM de referência do Python.
+Toolkit SQL e ORM de referência do [[python|Python]].
 ## Quando Utilizar
 - Outra opção em [[orm_acesso_dados|ORM e acesso a dados]]; filtre pela linguagem do projeto no kit.
-- ORM Python: escolha quando o projeto quer o poder e a flexibilidade completos do SQL, com um ORM por cima de um toolkit relacional maduro (SQLAlchemy Core).
+- ORM [[python|Python]]: escolha quando o projeto quer o poder e a flexibilidade completos do SQL, com um ORM por cima de um toolkit relacional maduro (SQLAlchemy Core).
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
 ## Compatibilidade e Plataformas

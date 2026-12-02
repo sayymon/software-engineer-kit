@@ -46,12 +46,12 @@ destaques:
 - **Website:** https://github.com/anthropics/claude-plugins-official
 - **Categorias:** [[colecoes_registros_skills|Coleções e registros de skills]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/anthropics/claude-plugins-official
 ## Descrição
-Diretório oficial, mantido pela Anthropic, de plugins de qualidade para o Claude Code.
-Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, hooks e MCPs, então revise o que ele executa. Nenhuma skill desta coleção foi catalogada ainda.
+Diretório oficial, mantido pela [[anthropic|Anthropic]], de plugins de qualidade para o [[claude_code|Claude Code]].
+Ponto de partida para plugins do [[claude_code|Claude Code]]. Um plugin pode trazer comandos, hooks e MCPs, então revise o que ele executa. Nenhuma skill desta coleção foi catalogada ainda.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[colecoes_registros_skills|Coleções e registros de skills]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -63,7 +63,7 @@ Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, ho
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível (Claude Code, [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[awesome_claude_skills|Awesome Claude Skills]]
 - SkillsMP
@@ -74,7 +74,7 @@ Ponto de partida para plugins do Claude Code. Um plugin pode trazer comandos, ho
 - Agent Skills Specification
 - [[anthropic_skills|Anthropic Skills]]
 ## Custo e Contratação
-- Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/anthropics/claude-plugins-official
 ## Relacionamentos
 - **Empresa:** [[anthropic|Anthropic]]

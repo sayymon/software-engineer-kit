@@ -63,7 +63,7 @@ destaques:
 ## Descrição
 Plataforma de detecção e remediação de segredos em repositórios, CI/CD e contêineres, com monitoramento de segredos públicos e CLI ggshield para hooks de commit.
 ## Quando Utilizar
-- Equipes que querem painel, fluxos de remediação e integração com Slack e Jira.
+- Equipes que querem painel, fluxos de remediação e integração com [[slack|Slack]] e [[jira|Jira]].
 - Times pequenos (até 25 devs) que cabem no plano gratuito.
 ### Quando NÃO utilizar
 - Quando a varredura pontual em CI com ferramenta open source basta: [[trufflehog|TruffleHog]] atende.
@@ -77,8 +77,8 @@ Plataforma de detecção e remediação de segredos em repositórios, CI/CD e co
 - Growth e Enterprise sem preço público
 ## Alternativas
 - [[trufflehog|TruffleHog]]
-- Gitleaks
-- GitHub Advanced Security
+- [[gitleaks|Gitleaks]]
+- [[github_advanced_security|GitHub Advanced Security]]
 ## Custo e Contratação
 - Plano gratuito com até 25 desenvolvedores (página de preços lida em 2026-11-23); planos Growth e Enterprise sob consulta (não verificado)
 - **Fonte:** https://www.gitguardian.com/pricing

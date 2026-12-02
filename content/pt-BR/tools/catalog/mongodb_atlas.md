@@ -53,7 +53,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.mongodb.com/pricing
 ## Descrição
-MongoDB gerenciado em várias nuvens, com busca e vetores.
+[[mongodb|MongoDB]] gerenciado em várias nuvens, com busca e vetores.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[banco_documentos|Banco de documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

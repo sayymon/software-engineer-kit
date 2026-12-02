@@ -68,7 +68,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.apple.com/home-app/
 ## Descrição
-Plataforma de casa inteligente da Apple, com Siri e Matter.
+Plataforma de casa inteligente da [[apple|Apple]], com Siri e Matter.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[casa_inteligente|Casa inteligente]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

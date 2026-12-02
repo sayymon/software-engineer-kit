@@ -56,18 +56,18 @@ tags:
 - **Tipos:** Endpoint da Gemini Developer API (v1beta) para decisões tipadas
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://ai.google.dev
-- **Categorias:** Modelo de decisão
+- **Categorias:** [[modelo_decisao|Modelo de decisão]]
 - **Modelo de contratação:** gratuito no AI Studio para prototipar; pago por token de entrada
 - **Preço (USD):** grátis no tier gratuito; US$ 0,10 por 1M tokens de entrada no pago
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://ai.google.dev/gemini-api/docs/pricing
 ## Descrição
-Decisions API da Gemini Developer API, lançada em 2026-11-11 com o [[gemini_decision_1|Gemini Decision 1]]. Aceita texto, imagem, áudio, vídeo e PDF numa passada e até 1.000 perguntas tipadas por chamada. Requer o SDK google-genai 3.2 ou superior. Suporte anunciado em OpenRouter, LangChain, Vercel AI SDK, LiteLLM, Pydantic AI e OpenCode; no Google Cloud está como em breve.
+[[openai_decisions_api|Decisions API]] da Gemini Developer API, lançada em 2026-11-11 com o [[gemini_decision_1|Gemini Decision 1]]. Aceita texto, imagem, áudio, vídeo e PDF numa passada e até 1.000 perguntas tipadas por chamada. Requer o SDK google-genai 3.2 ou superior. Suporte anunciado em OpenRouter, [[langchain|LangChain]], Vercel AI SDK, LiteLLM, Pydantic AI e [[opencode|OpenCode]]; no [[google_cloud|Google Cloud]] está como em breve.
 ## Para Que Serve
 Decisões calibradas sobre qualquer modalidade sem transcrever ou extrair texto antes.
 ### Casos de Uso
 1. Moderação de imagem, áudio e vídeo
-2. Roteamento de consultas entre níveis de modelo (o Google usa assim no Gemini Notebook)
+2. [[routing_llm|Roteamento]] de consultas entre níveis de modelo (o [[google|Google]] usa assim no [[notebooklm|Gemini Notebook]])
 3. Checagem de políticas em agentes
 ## Quando Utilizar
 - Entrada multimodal
@@ -100,7 +100,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Melhor calibração autodeclarada
 - Tier gratuito
 ### Desvantagens
-- Mais caro que Jev e Clef-flash
+- Mais caro que Jev e [[clef_flash|Clef-flash]]
 - Sem cache nem batch
 ## Custo e Contratação
 ### Planos (USD)

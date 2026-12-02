@@ -118,10 +118,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[observabilidade_apm|Observabilidade e APM]]"
-      ferramentas:
-        - "[[opentelemetry|OpenTelemetry]]"
-        - "[[prometheus|Prometheus]]"
-        - tabela:signoz
   - id: obs_orq_e2
     raia: obs_orq
     tipo: fim
@@ -156,10 +152,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[observabilidade_apm|Observabilidade e APM]]"
-      ferramentas:
-        - "[[grafana_cloud|Grafana Cloud]]"
-        - "[[sentry|Sentry]]"
-        - tabela:better-stack
   - id: obs_ctx_s0
     raia: obs_ctx
     tipo: inicio
@@ -392,13 +384,6 @@ aliases:
 grupo: Qualidade entrega e operação
 stacks:
   - "[[api_transacional_eventos|API transacional com eventos]]"
-ferramentas:
-  - "[[opentelemetry|OpenTelemetry]]"
-  - "[[prometheus|Prometheus]]"
-  - tabela:signoz
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[sentry|Sentry]]"
-  - tabela:better-stack
 casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes:

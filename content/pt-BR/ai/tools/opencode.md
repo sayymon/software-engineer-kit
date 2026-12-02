@@ -66,7 +66,7 @@ tags:
 - **Licença:** MIT
 - **Data de verificação:** 2026-11-28
 ## Descrição
-Agente de código aberto que roda no terminal e funciona com modelos de vários provedores. Lê as instruções do projeto em `AGENTS.md`, aceita agentes definidos em arquivos e conecta ferramentas por MCP. Neste repositório, os agentes por papel são gerados em `.opencode/agents/`, e o OpenCode pede confirmação antes de editar arquivos e rodar comandos.
+[[agente_codigo|Agente de código]] aberto que roda no terminal e funciona com modelos de vários provedores. Lê as instruções do projeto em `AGENTS.md`, aceita agentes definidos em arquivos e conecta ferramentas por MCP. Neste repositório, os agentes por papel são gerados em `.opencode/agents/`, e o OpenCode pede confirmação antes de editar arquivos e rodar comandos.
 ## Quando Utilizar
 - Quando o time quer um agente de terminal de código aberto e livre para trocar de provedor de modelo.
 - Quando as instruções do projeto já estão em `AGENTS.md` e precisam servir a mais de um agente.

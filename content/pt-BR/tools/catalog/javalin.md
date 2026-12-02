@@ -53,7 +53,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/javalin/javalin
 ## Descrição
-Framework web leve para Java e Kotlin.
+Framework web leve para [[java|Java]] e [[kotlin|Kotlin]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_backend|Frameworks de backend]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
@@ -68,10 +68,10 @@ Framework web leve para Java e Kotlin.
 - sem restrições relevantes registradas
 ## Alternativas
 - Ktor
-- Eclipse Vert.x
+- [[vertx|Eclipse Vert.x]]
 - [[spring_boot|Spring Boot]]
-- Quarkus
-- Micronaut
+- [[quarkus|Quarkus]]
+- [[micronaut|Micronaut]]
 - [[spring_cloud|Spring Cloud]]
 - Spring Framework
 - Helidon

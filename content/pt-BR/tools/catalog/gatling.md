@@ -53,14 +53,14 @@ destaques:
 - **Website:** https://gatling.io/
 - **Categorias:** [[testes_carga_desempenho|Testes de carga e desempenho]]
 - **Modelo de contratação:** open-source, free, enterprise
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/gatling/gatling
 ## Descrição
-Ferramenta de teste de carga com cenários como código em Java, Kotlin, Scala, JavaScript ou TypeScript e relatórios HTML detalhados.
+Ferramenta de teste de carga com cenários como código em [[java|Java]], [[kotlin|Kotlin]], Scala, [[javascript|JavaScript]] ou [[typescript|TypeScript]] e relatórios HTML detalhados.
 ## Quando Utilizar
 - Cenários de carga versionados e revisados como código.
-- Equipes JVM ou JavaScript que querem relatórios prontos por execução.
+- Equipes JVM ou [[javascript|JavaScript]] que querem relatórios prontos por execução.
 ### Quando NÃO utilizar
 - Quando a equipe prefere interface gráfica e plugins amplos: [[apache_jmeter|Apache JMeter]] atende.
 ## Compatibilidade e Plataformas
@@ -72,11 +72,11 @@ Ferramenta de teste de carga com cenários como código em Java, Kotlin, Scala, 
 - execução distribuída e relatórios compartilhados ficam na edição Gatling Enterprise (preço não verificado)
 ## Alternativas
 - [[apache_jmeter|Apache JMeter]]
-- Grafana k6
-- Locust
+- [[k6|Grafana k6]]
+- [[locust|Locust]]
 - Artillery
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/gatling/gatling
 ## Documentação
 - https://docs.gatling.io/

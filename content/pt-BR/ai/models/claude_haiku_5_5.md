@@ -73,14 +73,14 @@ destaques:
 ---
 # Claude Haiku 5.5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-10-07
 - **Status:** ativo
 - **ID na API:** claude-haiku-5-5
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo mais rápido da Anthropic, pensado para tarefas de alto volume e sensíveis a latência, como classificação, extração e roteamento.
+Modelo mais rápido da [[anthropic|Anthropic]], pensado para tarefas de alto volume e sensíveis a latência, como classificação, extração e roteamento.
 
 Preço acima vale para prompts de até 100 mil tokens; acima disso a página oficial lista US$ 0,50 de entrada, US$ 2,50 de saída e US$ 0,05 de cache. Desde o Claude 4.7 o tokenizador gera cerca de 30% mais tokens para o mesmo texto, o que afeta o custo real.
 ## Especificações

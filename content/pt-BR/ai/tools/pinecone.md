@@ -115,7 +115,7 @@ destaques:
 - **Tipos:** Vector database gerenciado (managed cloud)
 - **Empresa/Fabricante:** [[pinecone_systems_inc|Pinecone Systems Inc]]
 - **Website:** https://www.pinecone.io
-- **Categorias:** Vector store, RAG
+- **Categorias:** [[vector_store|Vector store]], RAG
 - **Modelo de contratação:** free (Starter), subscription com cobrança por uso, enterprise
 - **Preço (USD):** Starter gratuito (2GB); plano pago com mínimo mensal a partir de $50 mais uso; Enterprise a partir de $500/mês
 - **Data de verificação:** 2026-11-20

@@ -55,9 +55,9 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://docs.astral.sh/ruff/
 ## Descrição
-Linter e formatador de código Python escrito em Rust, com mais de 900 regras embutidas e paridade declarada com Flake8, isort e Black.
+Linter e formatador de código [[python|Python]] escrito em [[rust|Rust]], com mais de 900 regras embutidas e paridade declarada com Flake8, isort e Black.
 ## Quando Utilizar
-- Lint e formatação de Python em uma única ferramenta, no lugar da pilha Flake8 + isort + Black.
+- Lint e formatação de [[python|Python]] em uma única ferramenta, no lugar da pilha Flake8 + isort + Black.
 - Bases de código grandes onde velocidade importa: a documentação oficial declara 10-100x mais rápido que linters e formatadores existentes.
 - Pipelines de CI que rodam lint e formatação a cada mudança, sem custo de licença.
 ### Quando NÃO utilizar

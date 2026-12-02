@@ -83,8 +83,8 @@ Framework completo com injeção de dependência e tooling oficial.
 - SolidJS
 - Astro
 - [[react|React]]
-- Vue.js
-- Next.js
+- [[vue|Vue.js]]
+- [[nextjs|Next.js]]
 - Nuxt
 - SvelteKit
 ## Custo e Contratação

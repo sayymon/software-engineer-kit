@@ -109,7 +109,7 @@ Ambiente local de containers e Compose para Mac, Windows e Linux.
 - OrbStack
 - [[kubernetes|Kubernetes (ferramenta)]]
 - [[amazon_eks|Amazon EKS]]
-- Google Kubernetes Engine
+- [[google|Google]] Kubernetes Engine
 - Red Hat OpenShift
 ## Custo e Contratação
 - US$ 9 por usuário/mês (cobrança anual; US$ 11 no mensal) (plano Pro, página oficial consultada em 2026-11-21)

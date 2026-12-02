@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/sinclairzx81/typebox
 ## Descrição
-Schemas JSON Schema com tipos TypeScript.
+Schemas [[structured_output|JSON Schema]] com tipos [[typescript|TypeScript]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[validacao_schemas|Validação e schemas]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

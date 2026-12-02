@@ -142,9 +142,9 @@ Responder perguntas com base em documentos e dados próprios, com fontes.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
 ## Recomendações
 - [[llamaindex|LlamaIndex]] - Conectores e pipelines completos de indexação e consulta
-- [[pinecone|Pinecone]] - Vector store gerenciado com escala
+- [[pinecone|Pinecone]] - [[vector_store|Vector store]] gerenciado com escala
 - [[pgvector|pgvector]] - Vetores dentro do PostgreSQL já usado
-- [[chromadb|ChromaDB]] - Vector store simples para desenvolvimento e produção leve
+- [[chromadb|ChromaDB]] - [[vector_store|Vector store]] simples para desenvolvimento e produção leve
 - [[text_embedding_3_large|text-embedding-3-large]] - Embeddings de alta qualidade via API
 - [[gemini_3_8_flash|Gemini 3.8 Flash]] - Geração fundamentada em trechos recuperados com custo baixo
 ## Variações

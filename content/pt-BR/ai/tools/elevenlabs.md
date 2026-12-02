@@ -176,7 +176,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Alternativas
 - [[whisper|Whisper]] - foco em transcrição (speech to text), open source
-- [[chatgpt|ChatGPT]] - TTS da OpenAI e áudio integrado
+- [[chatgpt|ChatGPT]] - TTS da [[openai|OpenAI]] e áudio integrado
 - PlayHT e Cartesia - outras plataformas de voz por IA
 
 ### Vantagens sobre alternativas

@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
-      ferramentas:
-        - tabela:fivetran
-        - tabela:airbyte
-        - tabela:databricks
   - id: pip_ctx_s0
     raia: pip_ctx
     tipo: inicio
@@ -491,10 +487,6 @@ grupo: Construir software
 stacks:
   - "[[pipeline_dados_streaming|Pipeline de dados em streaming]]"
   - "[[pipeline_dados_batch|Pipeline de dados batch]]"
-ferramentas:
-  - tabela:fivetran
-  - tabela:airbyte
-  - tabela:databricks
 casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
 variacoes:

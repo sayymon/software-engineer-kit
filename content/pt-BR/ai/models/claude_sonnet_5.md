@@ -52,7 +52,7 @@ tags:
 ---
 # Claude Sonnet 5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-06-30
 - **Status:** legado

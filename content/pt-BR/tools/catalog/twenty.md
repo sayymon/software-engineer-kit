@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/twentyhq/twenty
 ## Descrição
-CRM open source moderno, alternativa ao Salesforce.
+CRM open source moderno, alternativa ao [[salesforce|Salesforce]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[crm|CRM]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

@@ -61,7 +61,7 @@ Cobre o processo de trabalho do agente: desenhar, planejar, executar, depurar, v
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** desenvolvimento-software
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]] ou Kiro) antes de instalar
 ## Alternativas
 - wshobson-agents
 - Claude Code Templates

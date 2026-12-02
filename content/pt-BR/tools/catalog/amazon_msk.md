@@ -69,7 +69,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/msk/pricing/
 ## Descrição
-Kafka gerenciado da AWS.
+[[apache_kafka|Kafka]] gerenciado da AWS.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mensageria_streaming|Mensageria e streaming]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -84,10 +84,10 @@ Kafka gerenciado da AWS.
 - precoUSD é a tarifa de hora (broker kafka.m7g.large), não um valor mensal
 ## Alternativas
 - [[rabbitmq|RabbitMQ]]
-- NATS
-- Apache Kafka
+- [[nats|NATS]]
+- [[apache_kafka|Apache Kafka]]
 - [[amazon_sqs|Amazon SQS]]
-- Google Pub/Sub
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Redpanda
 - [[confluent_cloud|Confluent Cloud]]
 - Azure Event Hubs

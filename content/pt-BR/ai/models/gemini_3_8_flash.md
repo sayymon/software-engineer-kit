@@ -133,7 +133,7 @@ destaques:
 ---
 # Gemini 3.8 Flash
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-09-02
 - **Status:** ativo

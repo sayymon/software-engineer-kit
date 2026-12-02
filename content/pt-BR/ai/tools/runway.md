@@ -162,7 +162,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Outras restrições:** plano gratuito dá créditos únicos (não recorrentes).
 
 ## Alternativas
-- [[chatgpt|ChatGPT]] - Sora (geração de vídeo da OpenAI) integrada
+- [[chatgpt|ChatGPT]] - Sora (geração de vídeo da [[openai|OpenAI]]) integrada
 - [[gemini|Gemini]] - geração de vídeo com Veo
 - [[midjourney|Midjourney]] - imagem e vídeo curto a partir de imagem
 - Pika e Kling - outros geradores de vídeo por IA

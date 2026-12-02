@@ -102,7 +102,7 @@ Conceito, LCEL, integrações por provider e exemplos de código em [[langchain|
 - **Tipos:** Framework de orquestração de LLMs
 - **Empresa/Fabricante:** [[langchain_inc|LangChain Inc]] (Harrison Chase)
 - **Website:** https://www.langchain.com
-- **Categorias:** Orquestração de LLM, Framework de agentes, RAG
+- **Categorias:** [[orquestracao_llm|Orquestração de LLM]], [[framework_agentes|Framework de agentes]], RAG
 - **Modelo de contratação:** open-source (framework); LangSmith tem planos pagos à parte
 - **Preço (USD):** Framework gratuito (MIT). LangSmith com free tier e planos pagos
 - **Data de verificação:** 2026-11-20
@@ -144,7 +144,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, self-hosted
 - **Integra com:** [[openai|OpenAI]], [[chromadb|ChromaDB]], [[pgvector|pgvector]], [[pinecone|Pinecone]], [[ollama|Ollama]], [[firecrawl|Firecrawl]], [[langfuse|LangFuse]] (callbacks)
-- **Requisitos:** Python ou JavaScript; chave de API do provider
+- **Requisitos:** [[python|Python]] ou [[javascript|JavaScript]]; chave de API do provider
 
 ## Restrições e Especificações
 - **Context window / limites:** herdados do modelo escolhido.
@@ -176,7 +176,7 @@ Exemplos de RAG, integrações por provider e execução local em [[langchain|La
 
 ## Alternativas
 - [[llamaindex|LlamaIndex]] - foco maior em data indexing e RAG
-- Semantic Kernel - framework da Microsoft (.NET/Python)
+- Semantic Kernel - framework da [[microsoft|Microsoft]] (.NET/[[python|Python]])
 - Haystack - framework de NLP/RAG (deepset)
 - [[langgraph|LangGraph]] - mesmo ecossistema, para fluxos com estado
 
@@ -184,7 +184,7 @@ Exemplos de RAG, integrações por provider e execução local em [[langchain|La
 - Maior ecossistema e comunidade
 - Centenas de integrações (tools e loaders)
 - Documentação extensa
-- Ecossistema completo (LangGraph, LangSmith, LangServe)
+- Ecossistema completo ([[langgraph|LangGraph]], LangSmith, LangServe)
 
 ### Desvantagens
 - Abstrações mudam frequentemente

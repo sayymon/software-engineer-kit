@@ -121,7 +121,7 @@ Preço de saída usa a imagem (US$ 30,00 por 1M tokens, cerca de US$ 0,0336 por 
 - **Categorias:** [[modelo_fundacional|Modelo fundacional]], [[geracao_imagem|Ferramentas de geração de imagem]]
 ## Alternativas
 - [[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]] - alternativa de outro fornecedor
-- Midjourney
+- [[midjourney|Midjourney]]
 ## Relacionamentos
 - **Empresa:** [[google|Google]]
 - **Ferramentas:** [[gemini|Gemini]]

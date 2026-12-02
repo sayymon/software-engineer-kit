@@ -73,7 +73,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Suporte e atendimento em escala corporativa.
+[[suporte_atendimento|Suporte e atendimento]] em escala corporativa.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[suporte_atendimento|Suporte e atendimento]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

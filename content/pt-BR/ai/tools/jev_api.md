@@ -58,19 +58,19 @@ tags:
 - **Tipos:** Serviço de API e console para o modelo de decisão [[jev|Jev]]
 - **Empresa/Fabricante:** [[typesafe_ai|TypeSafe AI]]
 - **Website:** https://typesafe.ai (console em https://console.typesafe.ai)
-- **Categorias:** Modelo de decisão
+- **Categorias:** [[modelo_decisao|Modelo de decisão]]
 - **Modelo de contratação:** API paga por token de entrada; enterprise sob consulta
 - **Preço (USD):** US$ 0,042 por 1M tokens de entrada; saída gratuita; sem mensalidade
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://docs.typesafe.ai/models.md
 ## Descrição
-Plataforma da TypeSafe AI que expõe o [[jev|Jev]] pelo endpoint `POST /v1/systemone`. Cada requisição leva um estado e várias perguntas tipadas (Choice, Score, Noul, Box), avaliadas em paralelo numa única chamada. Tem SDKs Python e JavaScript, integração alpha com o Microsoft Agent Framework e acesso via Vercel AI Gateway.
+Plataforma da [[typesafe_ai|TypeSafe AI]] que expõe o [[jev|Jev]] pelo endpoint `POST /v1/systemone`. Cada requisição leva um estado e várias perguntas tipadas (Choice, Score, Noul, Box), avaliadas em paralelo numa única chamada. Tem SDKs Python e [[javascript|JavaScript]], integração alpha com o Microsoft Agent Framework e acesso via Vercel AI Gateway.
 ## Para Que Serve
 Colocar decisões de IA dentro do código como se fossem uma função tipada: classificar, pontuar, rotear e verificar, com confiança para decidir quando agir e quando pedir revisão.
 ### Casos de Uso
 1. Triagem de tickets por time e urgência
 2. Moderação e checagem de saídas de outro modelo (cascata barata antes de um LLM caro)
-3. Roteamento de ferramentas em agentes com opções fechadas
+3. [[routing_llm|Roteamento]] de ferramentas em agentes com opções fechadas
 4. Pontuação de passagens recuperadas em RAG antes de enviá-las ao modelo gerador
 ## Quando Utilizar
 - Quando a resposta cabe num conjunto fechado e o código vai consumir o resultado

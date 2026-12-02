@@ -77,7 +77,7 @@ Janela de 1.050.000 tokens (a página do modelo registra corte de conhecimento e
 ## Quando Utilizar
 - Integrações já validadas na família GPT-5.6
 ### Quando NÃO utilizar
-- Projetos novos (prefira GPT-6.2 Sol)
+- Projetos novos (prefira [[gpt_6_2_sol|GPT-6.2 Sol]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[construcao_de_agentes|Construção de agentes]], [[geracao_de_conteudo|Geração de conteúdo]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[saida_estruturada|Saída estruturada]], [[contexto_longo|Contexto longo]]

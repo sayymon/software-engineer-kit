@@ -60,7 +60,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Sistema do Google para relógios, com Gemini e apps de terceiros.
+Sistema do [[google|Google]] para relógios, com [[gemini|Gemini]] e apps de terceiros.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[wearables_oculos|Wearables e óculos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
