@@ -98,7 +98,7 @@ export function montarPainelDeSom(raiz: HTMLElement): void {
 
   botao.addEventListener('click', () => {
     if (!tocando && pref.fonte && painel.hidden) void tocar(pref.fonte);
-    abrir(painel.hidden);
+    abrir(painel.hidden !== false);
   });
   botaoAmbiente.addEventListener('click', () => void (tocando === 'ambiente' ? pararEDesmarcar() : tocar('ambiente')));
   for (const r of radios) r.addEventListener('click', () => void tocar(`radio:${r.dataset.somRadio}`));

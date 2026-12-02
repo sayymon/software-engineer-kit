@@ -123,7 +123,7 @@ async function montarIlha(): Promise<HTMLElement> {
 const abrirFaceta = (raiz: HTMLElement, campo: string): void => {
   const dimensao = raiz.querySelector<HTMLInputElement>(`[data-catalog-filter-field="${campo}"]`)!;
   if (!dimensao.checked) dimensao.click();
-  const det = raiz.querySelector<HTMLElement>(`details[data-campo="${campo}"]`)!;
+  const det = raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"]`)!;
   det.open = true;
   det.dispatchEvent(new Event('toggle'));
 };
@@ -142,8 +142,8 @@ describe('montagem', () => {
     expect(raiz.dataset.catalogTotal).toBe('5');
     expect(idsDaLista(raiz)).toEqual(['git', 'docker', 'mit', 'padrao_ci', 'generica']);
     expect(raiz.querySelector('[data-catalog-count]')!.textContent).toBe('5 de 5');
-    expect(raiz.querySelector('[data-catalog-clear]')!.hidden).toBe(true);
-    expect(raiz.querySelector('[data-catalog-empty]')!.hidden).toBe(true);
+    expect(raiz.querySelector<HTMLElement>('[data-catalog-clear]')!.hidden).toBe(true);
+    expect(raiz.querySelector<HTMLElement>('[data-catalog-empty]')!.hidden).toBe(true);
     for (const g of document.querySelectorAll('section.area-group')) expect((g as HTMLElement).hidden).toBe(true);
     expect(raiz.querySelectorAll('details[data-campo]').length).toBe(0); // dimensões começam disponíveis no multiselect, sem valores abertos
     expect(raiz.querySelectorAll('[data-catalog-filter-field]').length).toBe(2);
@@ -212,7 +212,7 @@ describe('Facetas', () => {
     expect(window.location.hash).toBe('#linguagens=ts');
     expect(idsDaLista(raiz)).toEqual(['git']);
     expect(raiz.querySelector('[data-catalog-count]')!.textContent).toBe('1 de 5');
-    expect(raiz.querySelector('[data-catalog-clear]')!.hidden).toBe(false);
+    expect(raiz.querySelector<HTMLElement>('[data-catalog-clear]')!.hidden).toBe(false);
     marcar(raiz, 'linguagens', 'py'); // OU dentro da Faceta
     expect(idsDaLista(raiz)).toEqual(['git', 'docker']);
     abrirFaceta(raiz, 'tipo');
@@ -330,7 +330,7 @@ describe('limpar e estado vazio', () => {
     expect(buscaEl.value).toBe('');
     expect(raiz.querySelector<HTMLInputElement>('input[data-valor="ts"]')!.checked).toBe(false);
     expect(raiz.querySelector('[data-catalog-count]')!.textContent).toBe('5 de 5');
-    expect(raiz.querySelector('[data-catalog-empty]')!.hidden).toBe(true);
+    expect(raiz.querySelector<HTMLElement>('[data-catalog-empty]')!.hidden).toBe(true);
   });
 
   it('nenhum item mostra a mensagem e sugere remover o último Filtro aplicado', async () => {
@@ -388,7 +388,7 @@ describe('histórico', () => {
   });
 });
 
-const linguagensSummary = (raiz: HTMLElement, campo: string): string => raiz.querySelector<HTMLElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
+const linguagensSummary = (raiz: HTMLElement, campo: string): string => raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
 
 describe('tela inicial com essenciais', () => {
   it('sem busca nem Filtro mostra só os essenciais; ao buscar mostra todo o resultado', async () => {

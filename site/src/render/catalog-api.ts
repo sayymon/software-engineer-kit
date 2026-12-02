@@ -283,7 +283,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
         .map((raw) => {
           const id = idDeReferencia(raw);
           const target = ctx.index.resolve(id);
-          return target?.tipo === 'guia-pratico' ? { tipo: 'guia' as const, id: target.id, nome: target.nome, url: ctx.href(target.route) } : undefined;
+          return target?.tipo === 'guia-pratico' ? { tipo: 'guia' as AtalhoDoCatalogo['tipo'], id: target.id, nome: target.nome, url: ctx.href(target.route) } : undefined;
         })
         .filter((x): x is AtalhoDoCatalogo => !!x);
       item.termosBusca = [item.grupo ?? '', ...item.faixas.maisBarata, ...item.faixas.custoBeneficio, ...item.faixas.qualidadeMaxima]

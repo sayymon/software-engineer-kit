@@ -50,8 +50,8 @@ const dependenciasPadrao: DependenciasDaIlha = {
     // pushState só aceita same-origin (o navegador rejeita esquemas e origens cruzadas),
     // então o texto do DOM nunca vira um URL interpretável: sem location.assign.
     try {
-      win.history.pushState(null, '', url);
-      win.location.reload();
+      window.history.pushState(null, '', url);
+      window.location.reload();
     } catch {
       /* rota inválida: mantém a página atual em vez de quebrar a recuperação */
     }
