@@ -1,0 +1,11 @@
+{
+  "produto": "vite",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vitejs/vite",
+      "data": "2026-11-23"
+    }
+  ]
+}

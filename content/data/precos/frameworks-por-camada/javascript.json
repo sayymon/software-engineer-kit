@@ -1,0 +1,11 @@
+{
+  "produto": "javascript",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.ecma-international.org/publications-and-standards/standards/ecma-262/",
+      "data": "2026-11-27"
+    }
+  ]
+}

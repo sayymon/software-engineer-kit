@@ -1,0 +1,14 @@
+{
+  "produto": "fathom-video",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "observacao": "a partir de; plano gratuito disponível",
+      "fonte": "https://fathom.video/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

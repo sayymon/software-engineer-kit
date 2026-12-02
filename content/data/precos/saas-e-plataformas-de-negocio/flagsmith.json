@@ -1,0 +1,11 @@
+{
+  "produto": "flagsmith",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Flagsmith/flagsmith",
+      "data": "2026-11-21"
+    }
+  ]
+}

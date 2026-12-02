@@ -1,0 +1,12 @@
+{
+  "produto": "auth0",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 35,
+      "unidade": "mes",
+      "fonte": "https://auth0.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

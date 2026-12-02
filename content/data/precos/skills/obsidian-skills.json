@@ -1,0 +1,11 @@
+{
+  "produto": "obsidian-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/obsidianmd/obsidian-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

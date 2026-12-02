@@ -1,0 +1,11 @@
+{
+  "produto": "new_relic",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://newrelic.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

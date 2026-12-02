@@ -1,0 +1,11 @@
+{
+  "produto": "eza",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/eza-community/eza",
+      "data": "2026-11-23"
+    }
+  ]
+}

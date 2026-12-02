@@ -1,0 +1,11 @@
+{
+  "produto": "elastic-agent-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/elastic/agent-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

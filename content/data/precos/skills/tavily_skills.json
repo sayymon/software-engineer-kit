@@ -1,0 +1,11 @@
+{
+  "produto": "tavily_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tavily-ai/skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "nix",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/NixOS/nix",
+      "data": "2026-11-21"
+    }
+  ]
+}

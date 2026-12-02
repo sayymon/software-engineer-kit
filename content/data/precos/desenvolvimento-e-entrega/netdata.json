@@ -1,0 +1,11 @@
+{
+  "produto": "netdata",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/netdata/netdata",
+      "data": "2026-11-23"
+    }
+  ]
+}

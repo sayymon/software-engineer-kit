@@ -1,0 +1,11 @@
+{
+  "produto": "httpx",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/encode/httpx",
+      "data": "2026-11-27"
+    }
+  ]
+}

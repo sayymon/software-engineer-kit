@@ -1,0 +1,11 @@
+{
+  "produto": "confluent_cloud",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.confluent.io/confluent-cloud/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

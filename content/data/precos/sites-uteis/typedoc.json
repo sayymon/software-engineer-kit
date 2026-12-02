@@ -1,0 +1,11 @@
+{
+  "produto": "typedoc",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/TypeStrong/typedoc",
+      "data": "2026-11-23"
+    }
+  ]
+}

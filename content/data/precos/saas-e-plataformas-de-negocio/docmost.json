@@ -1,0 +1,11 @@
+{
+  "produto": "docmost",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/docmost/docmost",
+      "data": "2026-11-21"
+    }
+  ]
+}

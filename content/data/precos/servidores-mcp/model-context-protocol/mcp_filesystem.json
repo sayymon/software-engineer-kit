@@ -1,0 +1,11 @@
+{
+  "produto": "mcp_filesystem",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/modelcontextprotocol/servers",
+      "data": "2026-11-21"
+    }
+  ]
+}

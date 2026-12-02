@@ -1,0 +1,13 @@
+{
+  "produto": "maxio",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 599,
+      "unidade": "mes",
+      "observacao": "até US$ 100 mil em faturamento mensal",
+      "fonte": "https://www.maxio.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

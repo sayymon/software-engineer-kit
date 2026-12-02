@@ -1,0 +1,11 @@
+{
+  "produto": "looker_studio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://lookerstudio.google.com",
+      "data": "2026-11-21"
+    }
+  ]
+}

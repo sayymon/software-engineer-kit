@@ -1,0 +1,11 @@
+{
+  "produto": "aws-cdk",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/aws/aws-cdk",
+      "data": "2026-11-21"
+    }
+  ]
+}

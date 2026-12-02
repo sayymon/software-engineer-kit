@@ -1,0 +1,11 @@
+{
+  "produto": "matomo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/matomo-org/matomo",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "uptime_kuma",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/louislam/uptime-kuma",
+      "data": "2026-11-21"
+    }
+  ]
+}

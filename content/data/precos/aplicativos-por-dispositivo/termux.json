@@ -1,0 +1,11 @@
+{
+  "produto": "termux",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/termux/termux-app",
+      "data": "2026-11-21"
+    }
+  ]
+}

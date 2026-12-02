@@ -1,0 +1,29 @@
+{
+  "produto": "jev_api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "jev",
+      "cobranca": "por-uso",
+      "valorUSD": 0.042,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.typesafe.ai/models.md",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "saída",
+      "modelo": "jev",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.typesafe.ai/models.md",
+      "data": "2026-11-21"
+    },
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://docs.typesafe.ai/models.md",
+      "data": "2026-11-21"
+    }
+  ]
+}

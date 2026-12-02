@@ -1,0 +1,11 @@
+{
+  "produto": "javafx",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/openjdk/jfx",
+      "data": "2026-11-27"
+    }
+  ]
+}

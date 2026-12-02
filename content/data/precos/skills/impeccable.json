@@ -1,0 +1,11 @@
+{
+  "produto": "impeccable",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pbakaus/impeccable",
+      "data": "2026-11-22"
+    }
+  ]
+}

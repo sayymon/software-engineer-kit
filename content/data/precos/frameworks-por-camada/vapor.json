@@ -1,0 +1,11 @@
+{
+  "produto": "vapor",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vapor/vapor",
+      "data": "2026-11-27"
+    }
+  ]
+}

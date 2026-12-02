@@ -1,0 +1,11 @@
+{
+  "produto": "kong_gateway",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Kong/kong",
+      "data": "2026-11-22"
+    }
+  ]
+}

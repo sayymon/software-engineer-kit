@@ -1,0 +1,11 @@
+{
+  "produto": "meltano",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/meltano/meltano",
+      "data": "2026-11-23"
+    }
+  ]
+}

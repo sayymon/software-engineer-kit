@@ -1,0 +1,11 @@
+{
+  "produto": "zellij",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zellij-org/zellij",
+      "data": "2026-11-23"
+    }
+  ]
+}

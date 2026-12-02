@@ -1,0 +1,11 @@
+{
+  "produto": "jsfiddle",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://jsfiddle.net",
+      "data": "2026-11-21"
+    }
+  ]
+}

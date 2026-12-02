@@ -1,0 +1,11 @@
+{
+  "produto": "nvidia-tensorrt-llm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/NVIDIA/TensorRT-LLM",
+      "data": "2026-11-21"
+    }
+  ]
+}

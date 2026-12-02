@@ -1,0 +1,11 @@
+{
+  "produto": "prestashop",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/PrestaShop/PrestaShop",
+      "data": "2026-11-21"
+    }
+  ]
+}

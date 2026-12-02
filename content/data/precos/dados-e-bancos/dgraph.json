@@ -1,0 +1,11 @@
+{
+  "produto": "dgraph",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dgraph-io/dgraph",
+      "data": "2026-11-23"
+    }
+  ]
+}

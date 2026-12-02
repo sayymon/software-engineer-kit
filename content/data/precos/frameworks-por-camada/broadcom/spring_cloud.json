@@ -1,0 +1,11 @@
+{
+  "produto": "spring_cloud",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spring-cloud/spring-cloud-release",
+      "data": "2026-11-21"
+    }
+  ]
+}

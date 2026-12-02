@@ -1,0 +1,11 @@
+{
+  "produto": "dokku",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dokku/dokku",
+      "data": "2026-11-21"
+    }
+  ]
+}

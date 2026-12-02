@@ -1,0 +1,11 @@
+{
+  "produto": "devops_security_agent_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

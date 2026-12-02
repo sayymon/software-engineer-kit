@@ -1,0 +1,11 @@
+{
+  "produto": "leptos",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/leptos-rs/leptos",
+      "data": "2026-11-21"
+    }
+  ]
+}

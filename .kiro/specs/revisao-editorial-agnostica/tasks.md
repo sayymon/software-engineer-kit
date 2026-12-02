@@ -15,7 +15,7 @@ Um PR por fase.
 - [x] 6. Revisão do texto de abstratos e guias; links nos nomes permitidos (o restante está nas seções geradas do corpo, que saem na tarefa 10) _(R4.2, R4.3, R5.1)_
 
 ## Fase 3: preço
-- [ ] 7. Campo `planos` e migração do que já está verificado _(R3.2)_
+- [x] 7. Planos em arquivos de preço e migração do que já está verificado _(R3.2)_
 - [x] 8. Destaques declarados pela ferramenta, com critério, migrados das faixas atuais (categorias; os casos de uso reusam o mecanismo na tarefa 5) _(R3.6 a R3.8)_
 - [ ] 9. Classificação no catálogo _(R3.3 a R3.5)_
 

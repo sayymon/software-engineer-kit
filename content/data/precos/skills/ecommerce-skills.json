@@ -1,0 +1,11 @@
+{
+  "produto": "ecommerce-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nexscope-ai/eCommerce-Skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

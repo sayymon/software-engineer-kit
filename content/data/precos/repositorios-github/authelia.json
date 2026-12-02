@@ -1,0 +1,11 @@
+{
+  "produto": "authelia",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/authelia/authelia",
+      "data": "2026-11-23"
+    }
+  ]
+}

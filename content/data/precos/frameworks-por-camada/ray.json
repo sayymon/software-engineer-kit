@@ -1,0 +1,11 @@
+{
+  "produto": "ray",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ray-project/ray",
+      "data": "2026-11-21"
+    }
+  ]
+}

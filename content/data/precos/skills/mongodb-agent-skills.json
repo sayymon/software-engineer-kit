@@ -1,0 +1,11 @@
+{
+  "produto": "mongodb-agent-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mongodb/agent-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

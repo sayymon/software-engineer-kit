@@ -1,0 +1,11 @@
+{
+  "produto": "mcpo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/open-webui/mcpo",
+      "data": "2026-11-21"
+    }
+  ]
+}

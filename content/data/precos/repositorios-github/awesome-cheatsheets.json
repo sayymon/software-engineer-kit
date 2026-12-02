@@ -1,0 +1,11 @@
+{
+  "produto": "awesome-cheatsheets",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/LeCoupa/awesome-cheatsheets",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -81,6 +81,8 @@ Linter e formatador de código [[python|Python]] escrito em [[rust|Rust]], com m
 - **Fonte:** https://docs.astral.sh/ruff/
 ## Documentação
 - https://docs.astral.sh/ruff/
+## Fundamentos que apoia
+- [[analise_estatica_e_formatacao|Análise estática e formatação]]
 ## Relacionamentos
 - **Empresa:** [[astral|Astral]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]

@@ -1,0 +1,11 @@
+{
+  "produto": "jest",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jestjs/jest",
+      "data": "2026-11-21"
+    }
+  ]
+}

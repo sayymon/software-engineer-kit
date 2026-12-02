@@ -1,0 +1,13 @@
+{
+  "produto": "redis-cloud",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://redis.io/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

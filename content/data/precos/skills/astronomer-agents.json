@@ -1,0 +1,11 @@
+{
+  "produto": "astronomer-agents",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/astronomer/agents",
+      "data": "2026-11-22"
+    }
+  ]
+}

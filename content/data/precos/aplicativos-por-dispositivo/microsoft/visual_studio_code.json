@@ -1,0 +1,11 @@
+{
+  "produto": "visual_studio_code",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://code.visualstudio.com/license",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "maestro",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mobile-dev-inc/Maestro",
+      "data": "2026-11-23"
+    }
+  ]
+}

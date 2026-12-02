@@ -1,0 +1,11 @@
+{
+  "produto": "spring-ai",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spring-projects/spring-ai",
+      "data": "2026-11-23"
+    }
+  ]
+}

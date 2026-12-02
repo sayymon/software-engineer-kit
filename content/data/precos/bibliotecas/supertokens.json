@@ -1,0 +1,11 @@
+{
+  "produto": "supertokens",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/supertokens/supertokens-core",
+      "data": "2026-11-21"
+    }
+  ]
+}

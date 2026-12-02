@@ -1,0 +1,11 @@
+{
+  "produto": "ublock_origin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/gorhill/uBlock",
+      "data": "2026-11-21"
+    }
+  ]
+}

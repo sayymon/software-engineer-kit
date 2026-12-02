@@ -1,0 +1,13 @@
+{
+  "produto": "heroku",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "observacao": "dyno Eco",
+      "fonte": "https://www.heroku.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

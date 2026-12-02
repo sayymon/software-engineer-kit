@@ -1,0 +1,11 @@
+{
+  "produto": "claude-code-templates",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/davila7/claude-code-templates",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "wan-video",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Wan-Video/Wan2.1",
+      "data": "2026-11-21"
+    }
+  ]
+}

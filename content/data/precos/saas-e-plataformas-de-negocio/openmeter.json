@@ -1,0 +1,11 @@
+{
+  "produto": "openmeter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/openmeterio/openmeter",
+      "data": "2026-11-21"
+    }
+  ]
+}

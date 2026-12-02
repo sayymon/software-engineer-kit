@@ -1,0 +1,11 @@
+{
+  "produto": "cobra",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spf13/cobra",
+      "data": "2026-11-27"
+    }
+  ]
+}

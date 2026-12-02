@@ -1,0 +1,11 @@
+{
+  "produto": "ollama",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://ollama.com",
+      "data": "2026-11-20"
+    }
+  ]
+}

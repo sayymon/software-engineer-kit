@@ -1,0 +1,13 @@
+{
+  "produto": "pipedrive",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 14,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://www.pipedrive.com/en/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

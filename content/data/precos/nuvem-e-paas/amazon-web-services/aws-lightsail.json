@@ -1,0 +1,12 @@
+{
+  "produto": "aws-lightsail",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "fonte": "https://aws.amazon.com/lightsail/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

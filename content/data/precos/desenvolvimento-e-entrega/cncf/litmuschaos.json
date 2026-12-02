@@ -1,0 +1,11 @@
+{
+  "produto": "litmuschaos",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/litmuschaos/litmus",
+      "data": "2026-11-23"
+    }
+  ]
+}

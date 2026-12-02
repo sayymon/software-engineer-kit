@@ -1,0 +1,11 @@
+{
+  "produto": "drizzle_orm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/drizzle-team/drizzle-orm",
+      "data": "2026-11-21"
+    }
+  ]
+}

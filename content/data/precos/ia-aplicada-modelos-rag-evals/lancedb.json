@@ -1,0 +1,11 @@
+{
+  "produto": "lancedb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/lancedb/lancedb",
+      "data": "2026-11-21"
+    }
+  ]
+}

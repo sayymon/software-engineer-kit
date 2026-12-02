@@ -1,0 +1,11 @@
+{
+  "produto": "ory-kratos",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ory/kratos",
+      "data": "2026-11-21"
+    }
+  ]
+}

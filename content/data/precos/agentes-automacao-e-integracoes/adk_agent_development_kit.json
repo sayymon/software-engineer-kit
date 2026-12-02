@@ -1,0 +1,11 @@
+{
+  "produto": "adk_agent_development_kit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://google.github.io/adk-docs/",
+      "data": "2026-11-20"
+    }
+  ]
+}

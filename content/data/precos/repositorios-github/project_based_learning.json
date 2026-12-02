@@ -1,0 +1,11 @@
+{
+  "produto": "project_based_learning",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/practical-tutorials/project-based-learning",
+      "data": "2026-11-21"
+    }
+  ]
+}

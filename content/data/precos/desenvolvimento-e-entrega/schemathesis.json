@@ -1,0 +1,11 @@
+{
+  "produto": "schemathesis",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/schemathesis/schemathesis",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "kilo-code",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Kilo-Org/kilocode",
+      "data": "2026-11-23"
+    }
+  ]
+}

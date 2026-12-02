@@ -1,0 +1,11 @@
+{
+  "produto": "poetry",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/python-poetry/poetry",
+      "data": "2026-11-23"
+    }
+  ]
+}

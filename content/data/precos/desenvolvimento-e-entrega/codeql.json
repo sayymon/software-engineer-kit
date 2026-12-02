@@ -1,0 +1,11 @@
+{
+  "produto": "codeql",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/github/codeql",
+      "data": "2026-11-23"
+    }
+  ]
+}

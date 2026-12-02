@@ -1,0 +1,11 @@
+{
+  "produto": "couchdb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/couchdb",
+      "data": "2026-11-21"
+    }
+  ]
+}

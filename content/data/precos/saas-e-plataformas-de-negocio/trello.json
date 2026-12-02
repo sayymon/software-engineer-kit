@@ -1,0 +1,13 @@
+{
+  "produto": "trello",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual; US$ 6 no mensal",
+      "fonte": "https://trello.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

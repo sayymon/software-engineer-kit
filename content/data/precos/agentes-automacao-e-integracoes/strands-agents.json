@@ -1,0 +1,11 @@
+{
+  "produto": "strands-agents",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/strands-agents/harness-sdk",
+      "data": "2026-11-23"
+    }
+  ]
+}

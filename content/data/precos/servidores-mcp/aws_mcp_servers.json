@@ -1,0 +1,11 @@
+{
+  "produto": "aws_mcp_servers",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/awslabs/mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "gemini_decisions_api",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://ai.google.dev/gemini-api/docs/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

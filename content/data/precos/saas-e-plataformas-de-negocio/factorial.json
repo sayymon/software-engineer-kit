@@ -1,0 +1,13 @@
+{
+  "produto": "factorial",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "fonte": "https://factorialhr.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "turso",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tursodatabase/libsql",
+      "data": "2026-11-23"
+    }
+  ]
+}

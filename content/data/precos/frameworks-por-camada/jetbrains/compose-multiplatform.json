@@ -1,0 +1,11 @@
+{
+  "produto": "compose-multiplatform",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/JetBrains/compose-multiplatform",
+      "data": "2026-11-21"
+    }
+  ]
+}

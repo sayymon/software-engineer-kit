@@ -1,0 +1,13 @@
+{
+  "produto": "qodo-merge",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "mes",
+      "observacao": "plano Pro Team",
+      "fonte": "https://www.qodo.ai/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

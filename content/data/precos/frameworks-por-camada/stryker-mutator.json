@@ -1,0 +1,11 @@
+{
+  "produto": "stryker-mutator",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/stryker-mutator/stryker-js",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "stoplight",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 44,
+      "unidade": "mes",
+      "observacao": "a página também exibe US$ 56",
+      "fonte": "https://stoplight.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

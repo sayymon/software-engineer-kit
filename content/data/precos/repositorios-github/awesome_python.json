@@ -1,0 +1,11 @@
+{
+  "produto": "awesome_python",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vinta/awesome-python",
+      "data": "2026-11-21"
+    }
+  ]
+}

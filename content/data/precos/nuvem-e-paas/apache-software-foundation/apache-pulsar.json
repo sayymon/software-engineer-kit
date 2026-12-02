@@ -1,0 +1,11 @@
+{
+  "produto": "apache-pulsar",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/pulsar",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "koog",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/JetBrains/koog",
+      "data": "2026-11-23"
+    }
+  ]
+}

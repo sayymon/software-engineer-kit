@@ -1,0 +1,11 @@
+{
+  "produto": "frontend_slides",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zarazhangrui/frontend-slides",
+      "data": "2026-11-22"
+    }
+  ]
+}

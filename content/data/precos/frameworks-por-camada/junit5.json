@@ -1,0 +1,11 @@
+{
+  "produto": "junit5",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/junit-team/junit5",
+      "data": "2026-11-26"
+    }
+  ]
+}

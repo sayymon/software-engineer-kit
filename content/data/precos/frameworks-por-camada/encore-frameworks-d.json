@@ -1,0 +1,11 @@
+{
+  "produto": "encore-frameworks-d",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/encoredev/encore",
+      "data": "2026-11-23"
+    }
+  ]
+}

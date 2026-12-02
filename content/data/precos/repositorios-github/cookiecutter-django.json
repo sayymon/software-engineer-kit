@@ -1,0 +1,11 @@
+{
+  "produto": "cookiecutter-django",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/cookiecutter/cookiecutter-django",
+      "data": "2026-11-21"
+    }
+  ]
+}

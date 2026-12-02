@@ -1,0 +1,11 @@
+{
+  "produto": "signoz",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/SigNoz/signoz",
+      "data": "2026-11-21"
+    }
+  ]
+}

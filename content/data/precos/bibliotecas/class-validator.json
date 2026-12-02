@@ -1,0 +1,11 @@
+{
+  "produto": "class-validator",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/typestack/class-validator",
+      "data": "2026-11-21"
+    }
+  ]
+}

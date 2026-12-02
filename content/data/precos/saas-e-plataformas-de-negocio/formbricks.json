@@ -1,0 +1,11 @@
+{
+  "produto": "formbricks",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/formbricks/formbricks",
+      "data": "2026-11-21"
+    }
+  ]
+}

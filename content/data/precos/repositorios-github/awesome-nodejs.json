@@ -1,0 +1,11 @@
+{
+  "produto": "awesome-nodejs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sindresorhus/awesome-nodejs",
+      "data": "2026-11-21"
+    }
+  ]
+}

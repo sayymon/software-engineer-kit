@@ -1,0 +1,11 @@
+{
+  "produto": "keras",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/keras-team/keras",
+      "data": "2026-11-21"
+    }
+  ]
+}

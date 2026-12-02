@@ -1,0 +1,11 @@
+{
+  "produto": "stripe-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/stripe/ai",
+      "data": "2026-11-23"
+    }
+  ]
+}

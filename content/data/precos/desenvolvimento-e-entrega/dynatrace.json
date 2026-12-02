@@ -1,0 +1,12 @@
+{
+  "produto": "dynatrace",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 7,
+      "unidade": "mes",
+      "fonte": "https://www.dynatrace.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

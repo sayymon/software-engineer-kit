@@ -1,0 +1,11 @@
+{
+  "produto": "contextforge",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/IBM/mcp-context-forge",
+      "data": "2026-11-21"
+    }
+  ]
+}

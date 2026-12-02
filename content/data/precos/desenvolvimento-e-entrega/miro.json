@@ -1,0 +1,13 @@
+{
+  "produto": "miro",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://miro.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

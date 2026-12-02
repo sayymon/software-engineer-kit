@@ -1,0 +1,11 @@
+{
+  "produto": "qwen-code",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/QwenLM/qwen-code",
+      "data": "2026-11-23"
+    }
+  ]
+}

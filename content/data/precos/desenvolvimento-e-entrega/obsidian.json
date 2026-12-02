@@ -1,0 +1,11 @@
+{
+  "produto": "obsidian",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://obsidian.md/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

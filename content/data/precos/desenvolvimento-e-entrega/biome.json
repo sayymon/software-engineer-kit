@@ -1,0 +1,11 @@
+{
+  "produto": "biome",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://biomejs.dev/",
+      "data": "2026-11-27"
+    }
+  ]
+}

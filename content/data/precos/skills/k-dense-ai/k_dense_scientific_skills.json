@@ -1,0 +1,11 @@
+{
+  "produto": "k_dense_scientific_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

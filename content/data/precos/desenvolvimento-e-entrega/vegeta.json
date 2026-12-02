@@ -1,0 +1,11 @@
+{
+  "produto": "vegeta",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tsenart/vegeta",
+      "data": "2026-11-23"
+    }
+  ]
+}

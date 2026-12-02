@@ -1,0 +1,11 @@
+{
+  "produto": "prefect",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/PrefectHQ/prefect",
+      "data": "2026-11-21"
+    }
+  ]
+}

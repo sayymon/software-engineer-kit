@@ -85,6 +85,8 @@ Toolchain para web que faz lint, formatação e organização de imports em uma 
 - **Fonte:** https://biomejs.dev/
 ## Documentação
 - https://biomejs.dev/guides/getting-started
+## Fundamentos que apoia
+- [[analise_estatica_e_formatacao|Análise estática e formatação]]
 ## Relacionamentos
 - **Empresa:** [[biome_comunidade|Biome (comunidade)]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]

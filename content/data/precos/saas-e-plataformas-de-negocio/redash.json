@@ -1,0 +1,11 @@
+{
+  "produto": "redash",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/getredash/redash",
+      "data": "2026-11-23"
+    }
+  ]
+}

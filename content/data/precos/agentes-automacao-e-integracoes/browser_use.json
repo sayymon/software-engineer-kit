@@ -1,0 +1,11 @@
+{
+  "produto": "browser_use",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/browser-use/browser-use",
+      "data": "2026-11-21"
+    }
+  ]
+}

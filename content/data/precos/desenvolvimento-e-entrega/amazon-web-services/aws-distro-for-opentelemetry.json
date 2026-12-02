@@ -1,0 +1,11 @@
+{
+  "produto": "aws-distro-for-opentelemetry",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/aws-observability/aws-otel-collector",
+      "data": "2026-11-23"
+    }
+  ]
+}

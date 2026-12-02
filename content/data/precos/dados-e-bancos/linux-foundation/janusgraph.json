@@ -1,0 +1,11 @@
+{
+  "produto": "janusgraph",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/JanusGraph/janusgraph",
+      "data": "2026-11-23"
+    }
+  ]
+}

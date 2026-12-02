@@ -1,0 +1,11 @@
+{
+  "produto": "haystack",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/deepset-ai/haystack",
+      "data": "2026-11-21"
+    }
+  ]
+}

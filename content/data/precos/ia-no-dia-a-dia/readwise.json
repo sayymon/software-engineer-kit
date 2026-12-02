@@ -1,0 +1,13 @@
+{
+  "produto": "readwise",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 9.99,
+      "unidade": "mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://readwise.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

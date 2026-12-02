@@ -1,0 +1,11 @@
+{
+  "produto": "browserbase_mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/browserbase/mcp-server-browserbase",
+      "data": "2026-11-21"
+    }
+  ]
+}

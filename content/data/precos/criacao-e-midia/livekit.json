@@ -1,0 +1,11 @@
+{
+  "produto": "livekit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/livekit/livekit",
+      "data": "2026-11-23"
+    }
+  ]
+}

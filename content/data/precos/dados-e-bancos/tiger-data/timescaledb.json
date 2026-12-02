@@ -1,0 +1,11 @@
+{
+  "produto": "timescaledb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/timescale/timescaledb",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "redgate-sql-toolbelt",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 117.5,
+      "unidade": "usuario-mes",
+      "observacao": "US$ 1.410 por usuário/ano",
+      "fonte": "https://www.red-gate.com/products/sql-toolbelt-essentials/",
+      "data": "2026-11-21"
+    }
+  ]
+}

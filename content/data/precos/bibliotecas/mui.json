@@ -1,0 +1,11 @@
+{
+  "produto": "mui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mui/material-ui",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "claude-blog",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/AgriciDaniel/claude-blog",
+      "data": "2026-11-22"
+    }
+  ]
+}

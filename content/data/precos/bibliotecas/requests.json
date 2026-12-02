@@ -1,0 +1,11 @@
+{
+  "produto": "requests",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/psf/requests",
+      "data": "2026-11-21"
+    }
+  ]
+}

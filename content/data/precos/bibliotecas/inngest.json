@@ -1,0 +1,11 @@
+{
+  "produto": "inngest",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/inngest/inngest",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "flutter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/flutter/flutter",
+      "data": "2026-11-21"
+    }
+  ]
+}

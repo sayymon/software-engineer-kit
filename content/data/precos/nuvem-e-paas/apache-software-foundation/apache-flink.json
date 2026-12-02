@@ -1,0 +1,11 @@
+{
+  "produto": "apache-flink",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/flink",
+      "data": "2026-11-23"
+    }
+  ]
+}

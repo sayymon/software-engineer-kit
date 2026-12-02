@@ -1,0 +1,11 @@
+{
+  "produto": "kafka-connect",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/kafka",
+      "data": "2026-11-22"
+    }
+  ]
+}
