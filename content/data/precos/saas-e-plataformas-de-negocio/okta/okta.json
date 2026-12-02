@@ -1,0 +1,23 @@
+{
+  "produto": "okta",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 6,
+      "unidade": "usuario-mes",
+      "observacao": "Workforce Identity; preço da página",
+      "fonte": "https://www.okta.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Essentials",
+      "cobranca": "assinatura",
+      "valorUSD": 17,
+      "unidade": "usuario-mes",
+      "observacao": "Workforce Identity; preço da página; Professional e Enterprise sob consulta",
+      "fonte": "https://www.okta.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "produto": "braintrust",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "10 créditos Braintrust por mês",
+      "fonte": "https://www.braintrust.dev/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 249,
+      "unidade": "mes",
+      "observacao": "100 créditos Braintrust por mês",
+      "fonte": "https://www.braintrust.dev/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

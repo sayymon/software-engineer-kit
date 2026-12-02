@@ -89,3 +89,8 @@
 - APIs oficiais: AWS Price List e Azure Retail Prices deram 11 produtos de nuvem, cada um com uma dimensão representativa (região e dimensão na `observacao`). OpenRouter e semelhantes não entraram: o preço é de roteamento e varia por provedor.
 - Lote de SaaS lido nas páginas oficiais: `zapier`, `apify`, `gitbook`, `codacy`, `ngrok`, `browserbase`, `checkly`, `chromatic`, `cartesia`, `airbyte`, `mastra`, `hex`, `help-scout`, `planetscale`, `glitchtip` e `baserow`.
 - Cobertura: 1055 de 1455 (72,5%). A meta de 80% não foi atingida; a automação e a atualização contínua ficam na DT-21.
+
+## Releitura dos 12 migrados (2026-12-02)
+
+- Relidos nas páginas oficiais: `composio` (Pro de US$ 29 virou Standard de US$ 18 por assento, marcado como em breve), `firecrawl` (planos anuais mudaram: Hobby 16, Standard 83, Growth 333; o Scale saiu), `langfuse`, `pinecone` (entrou o plano Builder, US$ 20), `runway`, `suno` (Premier e Platinum entraram) e `elevenlabs` (Free, Starter, Creator e Pro confirmados; Scale e Business mantêm a nota de 2026-11-20).
+- Seguem com o valor de 2026-11-20 porque a página respondeu 403: `grok`, `midjourney`, `mistral`, `napkin` e `perplexity`. A `observacao` de cada um já diz isso.

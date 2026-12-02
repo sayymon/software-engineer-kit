@@ -45,8 +45,6 @@ export type Grupos<T> = {
   gratuitoComPago: Array<ItemClassificado<T>>;
   /** Paid items grouped by unit, each group ordered from cheapest. The first of a group is the cheapest of that unit. */
   pago: Array<{ unidade: string; itens: Array<ItemClassificado<T>> }>;
-  /** Paid, but the price has no unit (legacy field): shown, never ordered. */
-  semUnidade: Array<ItemClassificado<T>>;
   naoVerificado: Array<ItemClassificado<T>>;
 };
 
@@ -56,11 +54,10 @@ export function agruparPorPreco<T>(itens: Array<ItemClassificado<T>>, nome: (i: 
   const gratuitoComPago = itens.filter((i) => i.preco.classe === 'gratuito-com-pago').sort(porNome);
   const naoVerificado = itens.filter((i) => i.preco.classe === 'nao-verificado').sort(porNome);
   const pagos = itens.filter((i) => i.preco.classe === 'pago');
-  const semUnidade = pagos.filter((i) => !i.preco.menor).sort(porNome);
   const porUnidade = new Map<string, Array<ItemClassificado<T>>>();
   for (const i of pagos) if (i.preco.menor) (porUnidade.get(i.preco.menor.unidade) ?? porUnidade.set(i.preco.menor.unidade, []).get(i.preco.menor.unidade)!).push(i);
   const pago = [...porUnidade.entries()]
     .map(([unidade, lista]) => ({ unidade, itens: lista.sort((a, b) => compararPreco(a.preco, b.preco)! || porNome(a, b)) }))
     .sort((a, b) => b.itens.length - a.itens.length || a.unidade.localeCompare(b.unidade));
-  return { gratuito, gratuitoComPago, pago, semUnidade, naoVerificado };
+  return { gratuito, gratuitoComPago, pago, naoVerificado };
 }
