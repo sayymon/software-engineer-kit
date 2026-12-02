@@ -2,6 +2,7 @@
 // HTML helpers shared by the page renderers. Everything that comes from content goes through `esc`.
 import type { SiteIndex, Page } from '@lib/content/site';
 import { parseWikilinks } from '@lib/wikilinks';
+import type { Plano } from '@lib/schema/planos';
 import type { TabelaRow } from '@lib/schema/tabela';
 import type { Doc } from '@lib/flows';
 import type { T } from '../i18n';
@@ -16,6 +17,8 @@ export type Ctx = {
   rowsByCategory: Map<string, TabelaRow[]>;
   /** Rows by the id of each use case or pattern they declare. */
   rowsByRef: Map<string, TabelaRow[]>;
+  /** Structured plans by product id (`content/data/precos`). */
+  planos: Map<string, Plano[]>;
   /** Link target for a route path (without locale), e.g. `tools/catalog/git`. */
   href: (route: string) => string;
   data: <T>(name: string) => T;

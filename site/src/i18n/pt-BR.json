@@ -893,5 +893,21 @@
   "flow.zoom.ajustar.rotulo": "Ajustar o diagrama inteiro à tela",
   "flow.modal.vizinhos": "Passos vizinhos",
   "flow.modal.anterior": "← Anterior",
-  "flow.modal.proximo": "Próximo →"
+  "flow.modal.proximo": "Próximo →",
+  "s.porPreco": "Ferramentas por preço",
+  "s.porPreco.hint": "Calculado dos planos cadastrados. Só valores da mesma unidade são comparados.",
+  "s.preco.gratuito": "Gratuitas",
+  "s.preco.pagoPor": "Pagas, por {unidade}",
+  "s.preco.pagoSemUnidade": "Pagas, sem unidade comparável",
+  "s.preco.naoVerificado": "Preço não verificado",
+  "s.preco.menor": "menor preço",
+  "unidade.mes": "mês",
+  "unidade.ano": "ano",
+  "unidade.usuario-mes": "usuário por mês",
+  "unidade.usuario-ano": "usuário por ano",
+  "unidade.hora": "hora",
+  "unidade.gb": "GB",
+  "unidade.tb": "TB",
+  "unidade.1m-tokens": "1 milhão de tokens",
+  "unidade.licenca": "licença"
 }

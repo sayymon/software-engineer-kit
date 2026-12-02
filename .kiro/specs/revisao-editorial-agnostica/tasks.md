@@ -17,7 +17,7 @@ Um PR por fase.
 ## Fase 3: preço
 - [x] 7. Planos em arquivos de preço e migração do que já está verificado _(R3.2)_
 - [x] 8. Destaques declarados pela ferramenta, com critério, migrados das faixas atuais (categorias; os casos de uso reusam o mecanismo na tarefa 5) _(R3.6 a R3.8)_
-- [ ] 9. Classificação no catálogo _(R3.3 a R3.5)_
+- [x] 9. Classificação no catálogo (página de categoria; as faixas e o catálogo interativo seguem até a tarefa 10) _(R3.3 a R3.5)_
 
 ## Fase 4: remoção
 - [ ] 10. Remover faixas das categorias e seções repetidas do corpo _(R3.1, R4.4)_

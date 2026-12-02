@@ -22,6 +22,7 @@ import {
   val,
 } from './util';
 import { renderDemand } from './flow';
+import { classificacaoPorPreco } from './preco';
 
 /** Inside a full note every list of links is a grid of cards. */
 const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);
@@ -360,8 +361,9 @@ const blocoDeVariacao = (titulo: string, lista: string) => `<h4>${esc(titulo)}</
 
 function categoria(ctx: Ctx, page: Page): string {
   const d = page.entity.data;
-  const tiers = section(label(ctx, 'maisBarata'), linkList(ctx, d.maisBarata), 'rel') + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const names = [page.nome, ...(Array.isArray(d.aliases) ? (d.aliases as string[]) : [])];
+  // The cheapest tools are computed from the plans (spec revisao-editorial-agnostica, R3.3 to R3.5), not listed by hand.
+  const tiers = classificacaoPorPreco(ctx, page, names) + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const rows = rowsTable(ctx, names);
   return facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '');
 }
