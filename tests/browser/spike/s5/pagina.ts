@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Spike S5. Page side of the prototype: conversion, layout (Worker or main thread), SVG generation and DOM insertion, with timing.
-import type { ConjuntoExpandido } from '../../../../lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '../../../../lib/schema/grafo';
+import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import { montarEntrada } from './entrada';
 import { gerarSvg } from './svg';
 import type { EntradaLayout, ResultadoLayout } from './tipos';

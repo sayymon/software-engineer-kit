@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // spec palco-nas-paginas, Requirement 6: the Fluxos Area opens with the flows scene of the Home.
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { SiteIndex, readData } from '../../lib/content/site';
+import { loadContent } from '@lib/content';
+import { SiteIndex, readData } from '@lib/content/site';
 import { chipsDeDemanda, renderFluxos } from '../../site/src/render/areas';
 import type { Ctx } from '../../site/src/render/util';
 import { makeT } from '../../site/src/i18n';

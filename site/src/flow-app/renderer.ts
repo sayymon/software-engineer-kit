@@ -2,8 +2,8 @@
 // Renderizador / Perspectiva contract of the flow page (Requirement 19.2, 19.3). The page talks only to these interfaces:
 // a new Perspectiva (the 3D one, in a later spec) implements `Renderizador` and joins the open registry `PERSPECTIVAS`
 // without touching `lib/flow-graph` or the Astro page.
-import type { ConjuntoExpandido } from '../../../lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
+import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import type { CacheDeSvg } from './expansao';
 import { renderizadorMermaid } from './perspectives/mermaid';
 import { renderizadorTexto } from './perspectives/texto';

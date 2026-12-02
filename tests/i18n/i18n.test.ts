@@ -2,9 +2,9 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { TIPOS } from '../../lib/schema';
-import { SITE_LAYERS } from '../../lib/content/site';
+import { loadContent } from '@lib/content';
+import { TIPOS } from '@lib/schema';
+import { SITE_LAYERS } from '@lib/content/site';
 import en from '../../site/src/i18n/en.json';
 import ptBR from '../../site/src/i18n/pt-BR.json';
 import { makeT } from '../../site/src/i18n';

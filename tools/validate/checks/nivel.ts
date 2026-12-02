@@ -2,8 +2,8 @@
 // Reference direction (spec revisao-editorial-agnostica, R1): abstract notes and guides must not point to concrete ones.
 // Error mode since the end of the migration (task 11): an abstract note or guide that links to a concrete one fails.
 // Plain-text names are not checked here; they stay in the report: `npm run relatorio:nivel`.
-import type { LoadedEntity } from '../../../lib/content';
-import { parseWikilinks } from '../../../lib/wikilinks';
+import type { LoadedEntity } from '@lib/content';
+import { parseWikilinks } from '@lib/wikilinks';
 import { fail, ok, type Check } from '../types';
 
 export const TIPOS_ABSTRATOS: ReadonlySet<string> = new Set([

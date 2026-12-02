@@ -12,12 +12,12 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [x] 0.5 Área `arquitetura` em `tests/areas.ts` com o teste do índice. _Requirement 7_
 
 ### Fase 1: regras checadas
-- [ ] 1.1 Corrigir os erros de `tsc` (DT-04) e adicionar o check `tipos` ao `validate`. _Requirement 2_
-- [ ] 1.2 Biome (decisão do dono 4): configuração, commit só de formatação em `.git-blame-ignore-revs`, job no CI. _Requirement 2_
-- [ ] 1.3 Imports de `lib` só por `@lib/` (hoje `flow-app/` usa caminho relativo), com a regra no linter. _Requirement 2_
+- [x] 1.1 Corrigir os erros de `tsc` (DT-04) e adicionar o check `tipos` ao `validate`. _Requirement 2_
+- [ ] 1.2 Biome (decisão do dono 4): configuração, commit só de formatação em `.git-blame-ignore-revs`, job no CI. _Requirement 2_ (parte 1 de 3 feita: Biome 2.6.8 com biome.json, npm run format e npm run lint; falta o PR só de formatação e depois o job no CI com .git-blame-ignore-revs e os 54 erros de lint)
+- [x] 1.3 Imports de `lib` só por `@lib/` (hoje `flow-app/` usa caminho relativo), com a regra no linter. _Requirement 2_ (273 imports em 130 arquivos; a regra é um teste da área arquitetura)
 - [ ] 1.4 `dependency-cruiser` com as regras do design, em modo relatório, e check `deps` no `validate`. _Requirement 2_
-- [ ] 1.5 Pagar a DT-02 e a DT-03 (preview e smoke em sequência) e movê-las para "Pagas". _Requirement 2_
-- [ ] 1.6 Lock de ids obrigatório: o check `ids-lock` falha com id fora do lock e `npm run ids:lock` acrescenta os que faltam. _Requirement 2_
+- [x] 1.5 Pagar a DT-02 e a DT-03 (preview e smoke em sequência) e movê-las para "Pagas". _Requirement 2_
+- [x] 1.6 Lock de ids obrigatório: o check `ids-lock` falha com id fora do lock e `npm run ids:lock` acrescenta os que faltam. _Requirement 2_
 
 ### Fase 2: HTML seguro por padrão
 - [ ] 2.1 `html`, `raw` e `juntar` com testes (escape de texto e atributo, valores vazios, listas, origem do `raw`). _Requirement 3_

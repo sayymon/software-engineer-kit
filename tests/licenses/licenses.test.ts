@@ -2,8 +2,8 @@
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { loadContent, type LoadedEntity } from '../../lib/content';
-import { validateEntity } from '../../lib/schema';
+import { loadContent, type LoadedEntity } from '@lib/content';
+import { validateEntity } from '@lib/schema';
 import { EXPECTED_LICENSES, checkLicenses } from '../../tools/validate/checks/licenses';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));

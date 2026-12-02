@@ -2,10 +2,10 @@
 // spec fluxo-de-demanda, Requirement 4: the "Linha da demanda" (timeline), the branch strategy and the task diagrams come from the guide.
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
-import { gerarDiagramaDaTarefa, gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '../../lib/flow-mermaid/vistas';
-import { mostrarIdNoRotulo, gerarDiagramaDoGrafo } from '../../lib/flow-mermaid';
-import { gerarGrafo } from '../../lib/flow-graph';
+import { guideDir, loadGuideDoc } from '@lib/guide';
+import { gerarDiagramaDaTarefa, gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flow-mermaid/vistas';
+import { mostrarIdNoRotulo, gerarDiagramaDoGrafo } from '@lib/flow-mermaid';
+import { gerarGrafo } from '@lib/flow-graph';
 
 const doc = loadGuideDoc(guideDir(resolve('content'))) as Record<string, any>;
 const demandas: string[] = doc.demandas.filter((d: any) => d.biblioteca !== true).map((d: any) => d.id);

@@ -9,7 +9,11 @@ export type IdLock = {
   guides: Record<string, string[]>;
 };
 
-export type IdProblem = { kind: 'invalid' | 'duplicate' | 'locked-missing' | 'locked-step-missing' | 'locked-guide-missing'; id: string; detail: string };
+export type IdProblem = {
+  kind: 'invalid' | 'duplicate' | 'locked-missing' | 'locked-step-missing' | 'locked-guide-missing' | 'unlocked' | 'unlocked-step';
+  id: string;
+  detail: string;
+};
 
 /** Ids must match the contract regex and be globally unique (the file name equals the id). */
 export function checkIds(records: IdRecord[]): IdProblem[] {
@@ -43,6 +47,26 @@ export function checkLock(lock: IdLock, current: { ids: Iterable<string>; guides
     const present = new Set(now);
     for (const step of steps) {
       if (!present.has(step)) problems.push({ kind: 'locked-step-missing', id: `${guide}/${step}`, detail: 'locked step id is not present' });
+    }
+  }
+  return problems;
+}
+
+/**
+ * Ids present in content but not frozen yet (spec arquitetura-e-organizacao, task 1.6): entity ids missing from
+ * `lock.entities` and guide step ids missing from `lock.guides`. A new note must be locked in the same change that adds
+ * it, so its id (and URL) is protected from the first release.
+ */
+export function unlockedIds(lock: IdLock, current: { ids: Iterable<string>; guides: Record<string, string[]> }): IdProblem[] {
+  const problems: IdProblem[] = [];
+  const locked = new Set(lock.entities);
+  for (const id of current.ids) {
+    if (!locked.has(id)) problems.push({ kind: 'unlocked', id, detail: 'id is not in content/ids.lock.json: run npm run ids:lock' });
+  }
+  for (const [guide, steps] of Object.entries(current.guides)) {
+    const lockedSteps = new Set(lock.guides[guide] ?? []);
+    for (const step of steps) {
+      if (!lockedSteps.has(step)) problems.push({ kind: 'unlocked-step', id: `${guide}/${step}`, detail: 'step id is not in content/ids.lock.json: run npm run ids:lock' });
     }
   }
   return problems;

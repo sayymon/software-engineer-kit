@@ -18,7 +18,7 @@ import type { FacetaDoCatalogo, ModeloDoCatalogo } from './contexto';
 /** Filter names of saved links that were renamed (spec atributos-e-filtros, Requirement 3.5). */
 const NOMES_ANTIGOS: Record<string, string> = { tipos: 'formasDeEntrega' };
 
-export type ModeloDoEstado = Pick<ModeloDoCatalogo, 'campoDeTipo' | 'facetas'> & { facetas: readonly Pick<FacetaDoCatalogo, 'campo' | 'valores'>[] };
+export type ModeloDoEstado = Pick<ModeloDoCatalogo, 'campoDeTipo'> & { facetas: readonly Pick<FacetaDoCatalogo, 'campo' | 'valores'>[] };
 export type FacetaParaEstado = Pick<FacetaDoCatalogo, 'campo' | 'valores'>;
 
 /** The normalized state: `normalizarEstado`/`lerEstado`/`atualizarEstado` always return it, with `facetas` present. */

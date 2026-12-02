@@ -2,10 +2,10 @@
 // Requirement 20.10: the Mermaid text of Expandir_tudo (set with every lane), with and without subtasks, of every real
 // demand stays below the `maxTextSize` and `maxEdges` the kit configures (lib/flow-mermaid/limites.ts).
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '../../lib/flow-graph';
-import type { ConjuntoExpandido } from '../../lib/flow-graph/expansao';
-import { gerarDiagramaExpandido } from '../../lib/flow-mermaid';
-import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '../../lib/flow-mermaid/limites';
+import { gerarGrafo } from '@lib/flow-graph';
+import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import { gerarDiagramaExpandido } from '@lib/flow-mermaid';
+import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flow-mermaid/limites';
 import { demandasComRaias, guiaReal } from './geradores';
 
 /** Edge count as Mermaid sees it: arrow tokens outside quoted labels, on edge lines (never class/style/click lines). */

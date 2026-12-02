@@ -5,7 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LOCALES } from '../../lib/content';
+import { LOCALES } from '@lib/content';
 import { MERMAID_ESM_DIR, copiarMermaidEsm } from './mermaid-esm';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { TabelaRow } from '../../lib/schema/tabela';
+import { TabelaRow } from '@lib/schema/tabela';
 
 const linha = {
   id: 'x', nome: 'X', categorias: ['C'], plataformas: [], linguagens: [], porte: [], segmentos: [],

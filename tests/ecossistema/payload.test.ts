@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import { gzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { construirAdjacencia } from '../../lib/ecossistema/adjacencia';
-import { camadaDe } from '../../lib/ecossistema/camadas';
-import { PayloadSchema, ShardSchema, construirPayload, construirShards } from '../../lib/ecossistema/payload';
+import { construirAdjacencia } from '@lib/ecossistema/adjacencia';
+import { camadaDe } from '@lib/ecossistema/camadas';
+import { PayloadSchema, ShardSchema, construirPayload, construirShards } from '@lib/ecossistema/payload';
 import { index } from './dados';
 
 const t0 = Date.now();

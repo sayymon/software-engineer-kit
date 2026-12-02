@@ -2,8 +2,8 @@
 import { globSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { checkDoc, validateAgainstSchema, type Doc } from '../../lib/flows';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
+import { checkDoc, validateAgainstSchema, type Doc } from '@lib/flows';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { guideProblems } from '../../tools/validate/checks/flows';
 const root = new URL('../../', import.meta.url).pathname;
 const schema = JSON.parse(readFileSync(`${root}schema/flows.schema.json`, 'utf8')) as object;

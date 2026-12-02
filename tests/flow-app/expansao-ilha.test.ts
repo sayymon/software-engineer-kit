@@ -4,7 +4,7 @@
 // writes `exp=` to the URL, keeps zoom and scroll, and the "Raias" bar offers the keyboard path (expand/collapse, Abrir raia, all).
 // The Perspectiva is a stand-in that records the states it is asked to draw (Mermaid is covered in renderer.test.ts and in Playwright).
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
 import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA } from '../../site/src/flow-app/interaction';
 import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';

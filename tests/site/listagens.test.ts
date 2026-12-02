@@ -3,8 +3,8 @@
 // Catalogo; the maps index route; and the 404 page built at the root of dist.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { SiteIndex, readData } from '../../lib/content/site';
+import { loadContent } from '@lib/content';
+import { SiteIndex, readData } from '@lib/content/site';
 import { siteRoutes } from '../../site/src/render/routes';
 import { renderLayer, renderSection } from '../../site/src/render/layers';
 import type { Ctx } from '../../site/src/render/util';

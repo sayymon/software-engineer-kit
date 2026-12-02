@@ -64,7 +64,7 @@ interface FiltroAplicado {
 
 const chaveDo = (a: FiltroAplicado): string => (a.busca !== undefined ? `q:${a.busca}` : `${a.campo}:${a.valor}`);
 
-export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = window): ControladorDoCatalogo {
+export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & typeof globalThis = window): ControladorDoCatalogo {
   const doc = win.document;
   let montada: { destruir(): void } | undefined;
 
@@ -811,7 +811,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
       if (!mudou) return;
       if (marcado) aplicados.push({ campo, valor });
       else retirarDaPilha({ campo, valor });
-      const facetas: Record<string, string[]> = { ...atual.facetas };
+      const facetas: Record<string, readonly string[]> = { ...atual.facetas };
       if (atuais.size) facetas[campo] = [...atuais];
       else delete facetas[campo];
       desenhar(atualizarEstado(modelo, { facetas }, 'push', win));
@@ -820,7 +820,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window = wi
     // Busca (Decisão B1: substring over id, nome, descricao and exemplo, case- and accent-insensitive). The first
     // keystroke and the clearing push (Back steps over them); refining a busca replaces the current entry, so Back
     // returns to before the busca started instead of walking through every keystroke.
-    let tempo: ReturnType<typeof win.setTimeout> = 0;
+    let tempo = 0;
     const atraso = config.atrasoDaBusca ?? ATRASO_PADRAO;
     const aoBuscar = (): void => {
       clearTimeout(tempo);

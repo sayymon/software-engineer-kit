@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo, textoAcessivel } from '../../lib/flow-graph';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
+import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { makeT } from '../../site/src/i18n';
 import { textoAcessivelHtml } from '../../site/src/render/flow';
 import type { Ctx } from '../../site/src/render/util';

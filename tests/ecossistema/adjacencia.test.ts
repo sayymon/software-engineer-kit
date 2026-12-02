@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { construirAdjacencia, vizinhanca } from '../../lib/ecossistema/adjacencia';
+import { construirAdjacencia, vizinhanca } from '@lib/ecossistema/adjacencia';
 
 const grafo = fc.integer({ min: 2, max: 40 }).chain((n) =>
   fc.record({

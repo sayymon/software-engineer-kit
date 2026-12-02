@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { SiteIndex } from '../../lib/content/site';
-import { gerarGrafo } from '../../lib/flow-graph';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
-import { rastrearDados } from '../../lib/guide/rastreio';
+import { loadContent } from '@lib/content';
+import { SiteIndex } from '@lib/content/site';
+import { gerarGrafo } from '@lib/flow-graph';
+import { guideDir, loadGuideDoc } from '@lib/guide';
+import { rastrearDados } from '@lib/guide/rastreio';
 import { flowJson } from '../../site/src/render/api';
 import type { Ctx } from '../../site/src/render/util';
 

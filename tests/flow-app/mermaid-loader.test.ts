@@ -4,7 +4,7 @@
 // checked against the real Mermaid in tests/browser/mermaid-carga.spec.ts.
 import fc from 'fast-check';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '../../lib/flow-mermaid/limites';
+import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flow-mermaid/limites';
 import {
   MERMAID_HAND_DRAWN_SEED,
   type MermaidApi,

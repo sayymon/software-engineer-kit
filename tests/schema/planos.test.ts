@@ -3,8 +3,8 @@ import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { planosPorProduto, precosDoModelo } from '../../lib/content/site';
-import { Plano, PrecosProduto } from '../../lib/schema/planos';
+import { planosPorProduto, precosDoModelo } from '@lib/content/site';
+import { Plano, PrecosProduto } from '@lib/schema/planos';
 
 const base = { fonte: 'https://exemplo.dev/precos', data: '2026-11-21' };
 

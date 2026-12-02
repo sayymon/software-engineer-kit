@@ -24,10 +24,10 @@ import type { AddressInfo } from 'node:net';
 import os from 'node:os';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { gerarGrafo } from '../../../lib/flow-graph';
-import { gerarDiagramaExpandido } from '../../../lib/flow-mermaid';
-import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '../../../lib/flow-mermaid/limites';
-import { guideDir, loadGuideDoc } from '../../../lib/guide';
+import { gerarGrafo } from '@lib/flow-graph';
+import { gerarDiagramaExpandido } from '@lib/flow-mermaid';
+import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flow-mermaid/limites';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, p95, round, throttleCpu } from '../helpers/medicao';
 
 const SAIDA = 'docs/spike-fluxos/s6.json';

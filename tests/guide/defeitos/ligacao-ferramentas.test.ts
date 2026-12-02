@@ -3,10 +3,10 @@
 // CATEGORIA_FERRAMENTA_DUPLICADA and GUIA_PRATICO_DUPLICADO (aviso, run with `avisos`) and the completeness rule
 // SEM_FERRAMENTA_OU_GUIA (aviso, run with `avisos` + `completude`, only for demands in DEMANDAS_COM_LIGACAO_OBRIGATORIA).
 import { describe, expect, it } from 'vitest';
-import { checarLigacaoObrigatoria, DEMANDAS_COM_LIGACAO_OBRIGATORIA } from '../../../lib/guide/validate/ferramentas';
-import type { Problema } from '../../../lib/guide/validate';
+import { checarLigacaoObrigatoria, DEMANDAS_COM_LIGACAO_OBRIGATORIA } from '@lib/guide/validate/ferramentas';
+import type { Problema } from '@lib/guide/validate';
 import { realDoc, schema, type D } from '../support/expected';
-import { validateGuide } from '../../../lib/guide/validate';
+import { validateGuide } from '@lib/guide/validate';
 
 const CODES = ['CATEGORIA_FERRAMENTA_DUPLICADA', 'GUIA_PRATICO_DUPLICADO', 'SEM_FERRAMENTA_OU_GUIA'];
 const mine = (l: Problema[]) => l.filter((p) => CODES.includes(p.code));

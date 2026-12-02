@@ -13,11 +13,11 @@ import {
   ordemRaias,
   ordenarNatural,
   raiasDoContexto,
-} from '../../lib/flow-mermaid/order';
-import type { Diagrama, Item } from '../../lib/flow-mermaid/types';
+} from '@lib/flow-mermaid/order';
+import type { Diagrama, Item } from '@lib/flow-mermaid/types';
 
-export type { Diagrama, Item } from '../../lib/flow-mermaid/types';
-export { chaveNatural, ordemFluxo, ordemRaias, ordenarNatural } from '../../lib/flow-mermaid/order';
+export type { Diagrama, Item } from '@lib/flow-mermaid/types';
+export { chaveNatural, ordemFluxo, ordemRaias, ordenarNatural } from '@lib/flow-mermaid/order';
 
 export const VISAO = 'visao';
 export const COMPLETO = 'completo';

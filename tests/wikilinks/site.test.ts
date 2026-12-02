@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { FsContentRepository, type LoadedEntity } from '../../lib/content';
-import { BrokenLinkError, SiteIndex, slugify } from '../../lib/content/site';
-import { parseWikilinks } from '../../lib/wikilinks';
+import { FsContentRepository, type LoadedEntity } from '@lib/content';
+import { BrokenLinkError, SiteIndex, slugify } from '@lib/content/site';
+import { parseWikilinks } from '@lib/wikilinks';
 
 const repo = new FsContentRepository(join(__dirname, '..', '..', 'content'));
 const href = (route: string) => `/pt-BR/${route}/`;
