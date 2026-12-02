@@ -80,3 +80,5 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 - 2436 entradas de `custoBeneficio` e `qualidadeMaxima` do caso de uso e de suas variações viraram `destaques` com `casoDeUso` e `variacao`, com critério "não verificado" (DT-13). Nenhuma perdida. `maisBarata` segue calculada na tarefa 9.
 - O check `destaques` confere que a variação existe no caso de uso.
 - A página do caso de uso mostra os destaques por caso e por variação; a lista de quem o declara está em "Referenciado por". `faixasPadrao` e as faixas das variações continuam nos arquivos até a tarefa 10, que passa a remover também as dos casos de uso.
+
+Decisão de 2026-12-01: a página mostra o critério do destaque só quando ele foi verificado. "não verificado" fica oculto, porque se repetiria em todos os itens. A pendência continua listada pelo `validate` (DT-13).
