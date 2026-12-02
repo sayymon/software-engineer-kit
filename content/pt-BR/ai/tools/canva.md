@@ -54,6 +54,16 @@ tags:
   - apresentacoes-slides
   - edicao-imagem
   - infograficos-diagramas
+destaques:
+  - categoria: apresentacoes_slides
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: edicao_imagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: infograficos_diagramas
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Canva
 ## Informações Básicas

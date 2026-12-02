@@ -33,7 +33,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Pair programming no terminal com commits automáticos no Git."
+    "nota": "Pair programming no terminal com commits automáticos no Git.",
+    "destaques": [
+      {
+        "categoria": "agente_codigo",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cline",
@@ -105,7 +112,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Agente de código da OpenAI para terminal, com código aberto."
+    "nota": "Agente de código da OpenAI para terminal, com código aberto.",
+    "destaques": [
+      {
+        "categoria": "agente_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "gemini-cli",
@@ -141,7 +155,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Agente de código do Google para terminal, com código aberto."
+    "nota": "Agente de código do Google para terminal, com código aberto.",
+    "destaques": [
+      {
+        "categoria": "agente_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zed",
@@ -253,7 +274,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE com agente de código integrado e plano gratuito."
+    "nota": "IDE com agente de código integrado e plano gratuito.",
+    "destaques": [
+      {
+        "categoria": "ide_ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "jetbrains-junie",
@@ -288,7 +316,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Agente de código integrado às IDEs JetBrains."
+    "nota": "Agente de código integrado às IDEs JetBrains.",
+    "destaques": [
+      {
+        "categoria": "ide_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-antigravity",
@@ -325,7 +360,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "IDE do Google orientada a agentes."
+    "nota": "IDE do Google orientada a agentes.",
+    "destaques": [
+      {
+        "categoria": "ide_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "activepieces",
@@ -471,7 +513,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação visual com cenários e muitos conectores."
+    "nota": "Automação visual com cenários e muitos conectores.",
+    "destaques": [
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "pipedream",
@@ -506,7 +555,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação com código e gatilhos de API."
+    "nota": "Automação com código e gatilhos de API.",
+    "destaques": [
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zapier",
@@ -541,7 +597,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Referência em automação no-code com milhares de apps."
+    "nota": "Referência em automação no-code com milhares de apps.",
+    "destaques": [
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "power-automate",
@@ -577,7 +645,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação integrada ao Microsoft 365 e a RPA."
+    "nota": "Automação integrada ao Microsoft 365 e a RPA.",
+    "destaques": [
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "workato",
@@ -612,7 +687,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação e integração para grandes empresas."
+    "nota": "Automação e integração para grandes empresas.",
+    "destaques": [
+      {
+        "categoria": "automacao_nocode",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ragas",
@@ -728,6 +810,13 @@
     "nota": "Observabilidade e evals de LLM com OpenTelemetry.",
     "padroes": [
       "llm_as_judge"
+    ],
+    "destaques": [
+      {
+        "categoria": "evals_observabilidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -763,7 +852,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de evals, logs e experimentos de IA."
+    "nota": "Plataforma de evals, logs e experimentos de IA.",
+    "destaques": [
+      {
+        "categoria": "evals_observabilidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "langsmith",
@@ -802,6 +898,13 @@
     "padroes": [
       "evaluator_optimizer",
       "llm_as_judge"
+    ],
+    "destaques": [
+      {
+        "categoria": "evals_observabilidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -837,7 +940,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Observabilidade de LLM dentro do Datadog."
+    "nota": "Observabilidade de LLM dentro do Datadog.",
+    "destaques": [
+      {
+        "categoria": "evals_observabilidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "qdrant",
@@ -880,6 +990,13 @@
     "padroes": [
       "busca_hibrida_reranking",
       "rag"
+    ],
+    "destaques": [
+      {
+        "categoria": "vector_store",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -918,6 +1035,13 @@
     "nota": "Reranking que melhora a precisão da busca em RAG.",
     "padroes": [
       "busca_hibrida_reranking"
+    ],
+    "destaques": [
+      {
+        "categoria": "rag_categoria",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -961,6 +1085,18 @@
     "padroes": [
       "busca_hibrida_reranking",
       "rag"
+    ],
+    "destaques": [
+      {
+        "categoria": "rag_categoria",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "vector_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -1002,6 +1138,13 @@
     "nota": "Banco vetorial para escala de bilhões de vetores.",
     "padroes": [
       "busca_hibrida_reranking"
+    ],
+    "destaques": [
+      {
+        "categoria": "vector_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -1039,7 +1182,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Banco vetorial embutido, sem servidor."
+    "nota": "Banco vetorial embutido, sem servidor.",
+    "destaques": [
+      {
+        "categoria": "vector_store",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vertex-ai-vector-search",
@@ -1075,7 +1225,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca vetorial gerenciada do Google Cloud."
+    "nota": "Busca vetorial gerenciada do Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "vector_store",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "flux",
@@ -1150,7 +1307,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Interface em nós para fluxos de imagem e vídeo locais."
+    "nota": "Interface em nós para fluxos de imagem e vídeo locais.",
+    "destaques": [
+      {
+        "categoria": "geracao_imagem",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ideogram",
@@ -1186,7 +1350,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Geração de imagem forte em texto dentro da imagem."
+    "nota": "Geração de imagem forte em texto dentro da imagem.",
+    "destaques": [
+      {
+        "categoria": "geracao_imagem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "recraft",
@@ -1221,7 +1392,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Geração de imagem e vetores para design."
+    "nota": "Geração de imagem e vetores para design.",
+    "destaques": [
+      {
+        "categoria": "geracao_imagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "wan-video",
@@ -1364,7 +1542,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Vídeo generativo com efeitos criativos."
+    "nota": "Vídeo generativo com efeitos criativos.",
+    "destaques": [
+      {
+        "categoria": "geracao_video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "luma-dream-machine",
@@ -1400,7 +1585,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Vídeo generativo a partir de texto e imagem."
+    "nota": "Vídeo generativo a partir de texto e imagem.",
+    "destaques": [
+      {
+        "categoria": "geracao_video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openai-sora",
@@ -1435,7 +1627,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Vídeo generativo da OpenAI."
+    "nota": "Vídeo generativo da OpenAI.",
+    "destaques": [
+      {
+        "categoria": "geracao_video",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "kling",
@@ -1470,7 +1669,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Vídeo generativo com boa fidelidade de movimento."
+    "nota": "Vídeo generativo com boa fidelidade de movimento.",
+    "destaques": [
+      {
+        "categoria": "geracao_video",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "apify",
@@ -1506,7 +1712,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de scrapers prontos e execução em nuvem."
+    "nota": "Plataforma de scrapers prontos e execução em nuvem.",
+    "destaques": [
+      {
+        "categoria": "web_scraping",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "jina-reader",
@@ -1542,7 +1755,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Converte uma URL em Markdown para LLM."
+    "nota": "Converte uma URL em Markdown para LLM.",
+    "destaques": [
+      {
+        "categoria": "web_scraping",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "bright-data",
@@ -1578,7 +1798,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Dados da web com proxies e scrapers gerenciados."
+    "nota": "Dados da web com proxies e scrapers gerenciados.",
+    "destaques": [
+      {
+        "categoria": "web_scraping",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "zyte",
@@ -1613,7 +1840,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de extração com antibloqueio."
+    "nota": "API de extração com antibloqueio.",
+    "destaques": [
+      {
+        "categoria": "web_scraping",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "browserbase",
@@ -1649,7 +1883,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Navegadores na nuvem para agentes."
+    "nota": "Navegadores na nuvem para agentes.",
+    "destaques": [
+      {
+        "categoria": "web_scraping",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "piper-tts",
@@ -1758,7 +1999,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Transcrição e voz em tempo real por API."
+    "nota": "Transcrição e voz em tempo real por API.",
+    "destaques": [
+      {
+        "categoria": "geracao_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "assemblyai",
@@ -1793,7 +2041,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Transcrição por API com recursos de áudio inteligente."
+    "nota": "Transcrição por API com recursos de áudio inteligente.",
+    "destaques": [
+      {
+        "categoria": "geracao_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-ai-speech",
@@ -1829,7 +2084,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Fala para texto e texto para fala no Azure."
+    "nota": "Fala para texto e texto para fala no Azure.",
+    "destaques": [
+      {
+        "categoria": "geracao_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "cartesia",
@@ -1864,7 +2126,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Voz sintética de baixa latência."
+    "nota": "Voz sintética de baixa latência.",
+    "destaques": [
+      {
+        "categoria": "geracao_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "aws-sagemaker",
@@ -1899,7 +2168,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma gerenciada de treino e implantação de ML."
+    "nota": "Plataforma gerenciada de treino e implantação de ML.",
+    "destaques": [
+      {
+        "categoria": "ml_framework",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-vertex-ai",
@@ -1934,7 +2210,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Plataforma de ML e IA generativa do Google Cloud."
+    "nota": "Plataforma de ML e IA generativa do Google Cloud.",
+    "destaques": [
+      {
+        "categoria": "ml_framework",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openai-agents-sdk",
@@ -1978,6 +2261,18 @@
       "orchestrator_workers",
       "react_agente",
       "tool_use"
+    ],
+    "destaques": [
+      {
+        "categoria": "framework_agentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "framework_agentes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2014,7 +2309,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "SDK com o mesmo laço de agente do Claude Code."
+    "nota": "SDK com o mesmo laço de agente do Claude Code.",
+    "destaques": [
+      {
+        "categoria": "framework_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-agent-framework",
@@ -2050,7 +2352,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework de agentes em Python e .NET."
+    "nota": "Framework de agentes em Python e .NET.",
+    "destaques": [
+      {
+        "categoria": "framework_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "amazon-bedrock-agentcore",
@@ -2085,7 +2394,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Infraestrutura gerenciada para agentes em produção."
+    "nota": "Infraestrutura gerenciada para agentes em produção.",
+    "destaques": [
+      {
+        "categoria": "framework_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "llama-cpp",
@@ -2124,7 +2440,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Inferência local eficiente em CPU e GPU."
+    "nota": "Inferência local eficiente em CPU e GPU.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "jan",
@@ -2162,7 +2485,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Aplicativo desktop para rodar modelos locais."
+    "nota": "Aplicativo desktop para rodar modelos locais.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "gpt4all",
@@ -2200,7 +2530,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Aplicativo local simples com documentos privados."
+    "nota": "Aplicativo local simples com documentos privados.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "open-webui",
@@ -2237,7 +2574,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Interface web self-hosted para modelos locais e APIs."
+    "nota": "Interface web self-hosted para modelos locais e APIs.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "vllm",
@@ -2274,7 +2618,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Servidor de inferência de alta vazão."
+    "nota": "Servidor de inferência de alta vazão.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "inferencia_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "sglang",
@@ -2311,7 +2667,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Servidor de inferência rápido para LLM e multimodal."
+    "nota": "Servidor de inferência rápido para LLM e multimodal.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "nvidia-tensorrt-llm",
@@ -2348,7 +2711,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Inferência otimizada para GPUs NVIDIA."
+    "nota": "Inferência otimizada para GPUs NVIDIA.",
+    "destaques": [
+      {
+        "categoria": "inferencia_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mcp-reference-servers",
@@ -2385,7 +2755,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Implementações oficiais de exemplo do protocolo MCP."
+    "nota": "Implementações oficiais de exemplo do protocolo MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_integracoes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "mcpo",
@@ -2458,7 +2835,14 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Biblioteca Python para criar servidores MCP."
+    "nota": "Biblioteca Python para criar servidores MCP.",
+    "destaques": [
+      {
+        "categoria": "mcp_integracoes",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "docker-mcp-toolkit",
@@ -2495,7 +2879,14 @@
     "segmentos": [
       "devops-infra"
     ],
-    "nota": "Catálogo e execução de servidores MCP em contêineres."
+    "nota": "Catálogo e execução de servidores MCP em contêineres.",
+    "destaques": [
+      {
+        "categoria": "mcp_integracoes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "litellm",
@@ -2538,6 +2929,13 @@
       "parallelization_llm",
       "routing_llm",
       "semantic_caching"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2621,6 +3019,13 @@
       "llm_as_judge",
       "prompt_chaining",
       "reflection"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2660,6 +3065,13 @@
     "nota": "SDK de orquestração para .NET, Python e Java.",
     "padroes": [
       "prompt_chaining"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2701,6 +3113,13 @@
       "prompt_chaining",
       "structured_output",
       "tool_use"
+    ],
+    "destaques": [
+      {
+        "categoria": "orquestracao_llm",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -2811,7 +3230,19 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de busca pensada para agentes."
+    "nota": "API de busca pensada para agentes.",
+    "destaques": [
+      {
+        "categoria": "pesquisa_busca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "categoria": "pesquisa_busca",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "exa",
@@ -2846,7 +3277,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca semântica por API para agentes."
+    "nota": "Busca semântica por API para agentes.",
+    "destaques": [
+      {
+        "categoria": "pesquisa_busca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "serpapi",
@@ -2881,7 +3319,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Resultados estruturados de buscadores por API."
+    "nota": "Resultados estruturados de buscadores por API.",
+    "destaques": [
+      {
+        "categoria": "pesquisa_busca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "brave-search-api",
@@ -2916,7 +3361,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "API de busca com índice próprio."
+    "nota": "API de busca com índice próprio.",
+    "destaques": [
+      {
+        "categoria": "pesquisa_busca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "ollama-library",
@@ -2953,7 +3405,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo de modelos prontos para rodar localmente."
+    "nota": "Catálogo de modelos prontos para rodar localmente.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "essencial",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "modelscope",
@@ -3025,7 +3484,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo de modelos com notebooks para testar."
+    "nota": "Catálogo de modelos com notebooks para testar.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "replicate",
@@ -3061,7 +3527,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Executa modelos abertos por API, cobrando por uso."
+    "nota": "Executa modelos abertos por API, cobrando por uso.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "openrouter",
@@ -3101,6 +3574,13 @@
     "padroes": [
       "model_cascade",
       "routing_llm"
+    ],
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      }
     ]
   },
   {
@@ -3137,7 +3617,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo gerenciado de modelos na AWS."
+    "nota": "Catálogo gerenciado de modelos na AWS.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "azure-ai-foundry-catalog",
@@ -3173,7 +3660,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo de modelos com implantação gerenciada no Azure."
+    "nota": "Catálogo de modelos com implantação gerenciada no Azure.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "google-vertex-model-garden",
@@ -3209,7 +3703,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Catálogo de modelos do Google e de terceiros."
+    "nota": "Catálogo de modelos do Google e de terceiros.",
+    "destaques": [
+      {
+        "categoria": "repositorio_modelos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "microsoft-visio",
@@ -3245,7 +3746,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Diagramas corporativos integrados ao Microsoft 365."
+    "nota": "Diagramas corporativos integrados ao Microsoft 365.",
+    "destaques": [
+      {
+        "categoria": "visualizacao_ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      }
+    ]
   },
   {
     "id": "anthropic-api",

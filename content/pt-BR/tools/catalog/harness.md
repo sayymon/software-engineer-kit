@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ci-cd-deploy
+destaques:
+  - categoria: ci_cd_deploy
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Harness
 ## Informações Básicas

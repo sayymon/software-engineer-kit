@@ -37,6 +37,10 @@ licenca:
 tags:
   - ferramenta
   - registro-gateway-mcp
+destaques:
+  - categoria: registro_gateway_mcp
+    nivel: essencial
+    criterio: não verificado
 ---
 # MCP Registry
 ## Informações Básicas

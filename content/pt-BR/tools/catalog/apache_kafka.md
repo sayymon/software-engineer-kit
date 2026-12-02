@@ -59,6 +59,10 @@ licenca:
 tags:
   - ferramenta
   - mensageria-streaming
+destaques:
+  - categoria: mensageria_streaming
+    nivel: essencial
+    criterio: não verificado
 ---
 # Apache Kafka
 ## Informações Básicas

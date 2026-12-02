@@ -44,6 +44,10 @@ licenca:
 tags:
   - ferramenta
   - validacao-schemas
+destaques:
+  - categoria: validacao_schemas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Zod
 ## Informações Básicas

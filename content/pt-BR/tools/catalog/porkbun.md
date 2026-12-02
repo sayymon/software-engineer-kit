@@ -36,6 +36,10 @@ fontePreco: https://porkbun.com/products/domains
 tags:
   - ferramenta
   - dns-dominios
+destaques:
+  - categoria: dns_dominios
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Porkbun
 ## Informações Básicas

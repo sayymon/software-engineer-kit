@@ -39,6 +39,13 @@ licenca:
 tags:
   - ferramenta
   - pacotes-ambientes-execucao
+destaques:
+  - categoria: pacotes_ambientes_execucao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: pacotes_ambientes_execucao
+    nivel: essencial
+    criterio: não verificado
 ---
 # uv
 ## Informações Básicas

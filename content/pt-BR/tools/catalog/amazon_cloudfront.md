@@ -38,6 +38,10 @@ fontePreco: https://aws.amazon.com/cloudfront/pricing/
 tags:
   - ferramenta
   - objetos-cdn
+destaques:
+  - categoria: objetos_cdn
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon CloudFront
 ## Informações Básicas

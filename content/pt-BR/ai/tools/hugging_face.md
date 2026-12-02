@@ -81,6 +81,16 @@ tags:
   - modelos
   - datasets
   - open-source
+destaques:
+  - categoria: ml_framework
+    nivel: essencial
+    criterio: não verificado
+  - categoria: ml_framework
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: repositorio_modelos
+    nivel: essencial
+    criterio: não verificado
 ---
 # Hugging Face
 

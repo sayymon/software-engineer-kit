@@ -37,6 +37,10 @@ fontePreco: https://upstash.com/pricing/redis
 tags:
   - ferramenta
   - chave-valor-cache
+destaques:
+  - categoria: chave_valor_cache
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Upstash
 ## Informações Básicas

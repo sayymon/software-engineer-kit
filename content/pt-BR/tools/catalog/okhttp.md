@@ -43,6 +43,10 @@ licenca:
 tags:
   - ferramenta
   - clientes-http-api
+destaques:
+  - categoria: clientes_http_api
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # OkHttp
 ## Informações Básicas

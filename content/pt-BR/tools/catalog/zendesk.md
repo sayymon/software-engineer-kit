@@ -35,6 +35,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - suporte-atendimento
+destaques:
+  - categoria: suporte_atendimento
+    nivel: essencial
+    criterio: não verificado
+  - categoria: suporte_atendimento
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Zendesk
 ## Informações Básicas

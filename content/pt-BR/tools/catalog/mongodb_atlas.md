@@ -37,6 +37,10 @@ fontePreco: https://www.mongodb.com/pricing
 tags:
   - ferramenta
   - banco-documentos
+destaques:
+  - categoria: banco_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # MongoDB Atlas
 ## Informações Básicas

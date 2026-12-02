@@ -39,6 +39,19 @@ fontePreco: https://www.warp.dev/pricing
 tags:
   - ferramenta
   - terminal-produtividade-local
+destaques:
+  - categoria: linux_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: macos_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: terminal_produtividade_local
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: windows_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Warp
 ## Informações Básicas

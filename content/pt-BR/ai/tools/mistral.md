@@ -71,6 +71,10 @@ tags:
   - llm
   - open-source
   - assistente
+destaques:
+  - categoria: apps_ia_celular
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Mistral
 

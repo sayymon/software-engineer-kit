@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - serverless-edge
+destaques:
+  - categoria: serverless_edge
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Fastly Compute
 ## Informações Básicas

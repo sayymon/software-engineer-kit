@@ -36,6 +36,10 @@ fontePreco: https://aws.amazon.com/quicksight/pricing/
 tags:
   - ferramenta
   - bi-dashboards
+destaques:
+  - categoria: bi_dashboards
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon QuickSight (ferramenta)
 ## Informações Básicas

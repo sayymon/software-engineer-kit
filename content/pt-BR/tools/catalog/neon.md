@@ -37,6 +37,10 @@ fontePreco: https://neon.com/pricing
 tags:
   - ferramenta
   - banco-relacional
+destaques:
+  - categoria: banco_relacional
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Neon
 ## Informações Básicas

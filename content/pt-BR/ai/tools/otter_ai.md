@@ -44,6 +44,10 @@ tags:
   - ferramenta
   - ia
   - reunioes-transcricao
+destaques:
+  - categoria: reunioes_transcricao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Otter.ai
 ## Informações Básicas

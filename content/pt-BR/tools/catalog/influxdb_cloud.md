@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - serie-temporal
+destaques:
+  - categoria: serie_temporal
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # InfluxDB Cloud
 ## Informações Básicas

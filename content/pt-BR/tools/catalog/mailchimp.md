@@ -39,6 +39,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - automacao-marketing
+destaques:
+  - categoria: automacao_marketing
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: automacao_marketing
+    nivel: essencial
+    criterio: não verificado
 ---
 # Mailchimp
 ## Informações Básicas

@@ -44,6 +44,10 @@ tags:
   - ferramenta
   - linguagem
   - java
+destaques:
+  - categoria: linguagens_programacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Java
 ## Informações Básicas

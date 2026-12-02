@@ -48,6 +48,10 @@ tags:
   - ia
   - geracao-imagem
   - midjourney
+destaques:
+  - categoria: geracao_imagem
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Midjourney
 

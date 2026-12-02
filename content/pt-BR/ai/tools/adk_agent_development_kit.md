@@ -62,6 +62,10 @@ tags:
   - adk
   - google
   - gemini
+destaques:
+  - categoria: framework_agentes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # ADK - Agent Development Kit
 

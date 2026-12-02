@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - desktop
+destaques:
+  - categoria: frameworks_desktop
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # JavaFX (OpenJFX)
 ## Informações Básicas

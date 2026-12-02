@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - macos-utilitarios
+destaques:
+  - categoria: macos_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Alfred
 ## Informações Básicas

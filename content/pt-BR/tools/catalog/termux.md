@@ -34,6 +34,10 @@ fontePreco: https://github.com/termux/termux-app
 tags:
   - ferramenta
   - android-dev-produtividade
+destaques:
+  - categoria: android_dev_produtividade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Termux
 ## Informações Básicas

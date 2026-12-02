@@ -40,6 +40,16 @@ fontePreco: https://github.com/flutter/flutter
 tags:
   - ferramenta
   - mobile-multiplataforma
+destaques:
+  - categoria: frameworks_desktop
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_mobile
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_mobile
+    nivel: essencial
+    criterio: não verificado
 ---
 # Flutter
 ## Informações Básicas

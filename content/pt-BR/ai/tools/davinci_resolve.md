@@ -40,6 +40,10 @@ tags:
   - ferramenta
   - ia
   - edicao-video
+destaques:
+  - categoria: edicao_video
+    nivel: essencial
+    criterio: não verificado
 ---
 # DaVinci Resolve
 ## Informações Básicas

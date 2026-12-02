@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - wearables-oculos
+destaques:
+  - categoria: wearables_oculos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Wear OS
 ## Informações Básicas

@@ -37,6 +37,10 @@ fontePreco: https://linear.app/pricing
 tags:
   - ferramenta
   - gestao-projetos
+destaques:
+  - categoria: gestao_projetos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Linear
 ## Informações Básicas

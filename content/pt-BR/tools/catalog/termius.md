@@ -39,6 +39,13 @@ tags:
   - ferramenta
   - android-dev-produtividade
   - ios-dev-produtividade
+destaques:
+  - categoria: android_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: ios_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Termius
 ## Informações Básicas

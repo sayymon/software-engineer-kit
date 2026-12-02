@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - migracao-administracao-banco
+destaques:
+  - categoria: migracao_administracao_banco
+    nivel: essencial
+    criterio: não verificado
 ---
 # DBeaver Community
 ## Informações Básicas

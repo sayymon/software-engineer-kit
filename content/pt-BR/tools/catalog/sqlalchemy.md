@@ -42,6 +42,13 @@ licenca:
 tags:
   - ferramenta
   - orm-acesso-dados
+destaques:
+  - categoria: orm_acesso_dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: orm_acesso_dados
+    nivel: essencial
+    criterio: não verificado
 ---
 # SQLAlchemy
 ## Informações Básicas

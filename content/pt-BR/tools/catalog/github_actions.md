@@ -37,6 +37,13 @@ fontePreco: https://docs.github.com/billing/managing-billing-for-your-products/m
 tags:
   - ferramenta
   - ci-cd-deploy
+destaques:
+  - categoria: ci_cd_deploy
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ci_cd_deploy
+    nivel: essencial
+    criterio: não verificado
 ---
 # GitHub Actions
 ## Informações Básicas

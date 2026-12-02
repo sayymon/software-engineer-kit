@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - ui-componentes-web
+destaques:
+  - categoria: ui_componentes_web
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # MUI
 ## Informações Básicas

@@ -37,6 +37,10 @@ fontePreco: https://www.browserstack.com/pricing
 tags:
   - ferramenta
   - testes-qa
+destaques:
+  - categoria: testes_qa
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # BrowserStack
 ## Informações Básicas

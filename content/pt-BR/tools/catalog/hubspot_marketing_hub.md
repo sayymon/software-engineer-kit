@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - automacao-marketing
+destaques:
+  - categoria: automacao_marketing
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # HubSpot Marketing Hub
 ## Informações Básicas

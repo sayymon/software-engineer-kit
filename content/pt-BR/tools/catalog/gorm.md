@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - orm-acesso-dados
+destaques:
+  - categoria: orm_acesso_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GORM
 ## Informações Básicas

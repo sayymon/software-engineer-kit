@@ -34,6 +34,13 @@ fontePreco: https://github.com/joelparkerhenderson/architecture-decision-record
 tags:
   - ferramenta
   - system-design-arquitetura
+destaques:
+  - categoria: system_design_arquitetura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: system_design_arquitetura
+    nivel: essencial
+    criterio: não verificado
 ---
 # Architecture Decision Record
 ## Informações Básicas

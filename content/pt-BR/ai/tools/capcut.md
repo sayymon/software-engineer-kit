@@ -43,6 +43,10 @@ tags:
   - ferramenta
   - ia
   - edicao-video
+destaques:
+  - categoria: edicao_video
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # CapCut
 ## Informações Básicas

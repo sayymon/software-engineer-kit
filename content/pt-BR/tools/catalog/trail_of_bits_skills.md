@@ -35,6 +35,10 @@ fontePreco: https://github.com/trailofbits/skills
 tags:
   - ferramenta
   - skills-seguranca
+destaques:
+  - categoria: skills_seguranca
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Trail of Bits Skills
 ## Informações Básicas

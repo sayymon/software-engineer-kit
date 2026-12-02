@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - build
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Cargo
 ## Informações Básicas

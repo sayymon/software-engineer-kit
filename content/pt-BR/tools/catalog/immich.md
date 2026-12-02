@@ -39,6 +39,10 @@ fontePreco: https://github.com/immich-app/immich
 tags:
   - ferramenta
   - aplicativos-self-hosted
+destaques:
+  - categoria: aplicativos_self_hosted
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Immich
 ## Informações Básicas

@@ -43,6 +43,10 @@ licenca:
 tags:
   - ferramenta
   - serie-temporal
+destaques:
+  - categoria: serie_temporal
+    nivel: essencial
+    criterio: não verificado
 ---
 # TimescaleDB
 ## Informações Básicas

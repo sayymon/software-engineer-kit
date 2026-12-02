@@ -35,6 +35,10 @@ fontePreco: https://github.com/flatpak/flatpak
 tags:
   - ferramenta
   - linux-utilitarios
+destaques:
+  - categoria: linux_utilitarios
+    nivel: essencial
+    criterio: não verificado
 ---
 # Flatpak
 ## Informações Básicas

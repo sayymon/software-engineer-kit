@@ -33,6 +33,10 @@ fontePreco: https://github.com/googleworkspace/cli
 tags:
   - ferramenta
   - skills-documentos-escritorio
+destaques:
+  - categoria: skills_documentos_escritorio
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Google Workspace CLI
 ## Informações Básicas

@@ -62,6 +62,16 @@ tags:
   - ia
   - ide-ia
   - agente-codigo
+destaques:
+  - categoria: agente_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ide_ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ide_ia
+    nivel: essencial
+    criterio: não verificado
 ---
 # Cursor
 

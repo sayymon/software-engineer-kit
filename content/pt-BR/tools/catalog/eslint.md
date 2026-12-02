@@ -44,6 +44,10 @@ tags:
   - lint
   - javascript
   - typescript
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: essencial
+    criterio: não verificado
 ---
 # ESLint
 ## Informações Básicas

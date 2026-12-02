@@ -68,6 +68,19 @@ tags:
   - langgraph
   - grafos
   - workflows
+destaques:
+  - categoria: framework_agentes
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: framework_agentes
+    nivel: essencial
+    criterio: não verificado
+  - categoria: orquestracao_llm
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: prompts_agentes_repos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # LangGraph
 

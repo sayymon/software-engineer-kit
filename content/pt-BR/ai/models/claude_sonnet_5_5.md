@@ -59,6 +59,13 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: modelo_fundacional
+    nivel: essencial
+    criterio: não verificado
 ---
 # Claude Sonnet 5.5
 ## Informações Básicas

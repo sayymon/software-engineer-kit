@@ -58,6 +58,13 @@ tags:
   - audio
   - whisper
   - open-source
+destaques:
+  - categoria: geracao_audio
+    nivel: essencial
+    criterio: não verificado
+  - categoria: reunioes_transcricao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Whisper
 

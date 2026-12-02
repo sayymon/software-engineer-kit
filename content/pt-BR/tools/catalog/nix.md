@@ -37,6 +37,10 @@ fontePreco: https://github.com/NixOS/nix
 tags:
   - ferramenta
   - pacotes-ambientes-execucao
+destaques:
+  - categoria: pacotes_ambientes_execucao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Nix
 ## Informações Básicas

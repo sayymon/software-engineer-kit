@@ -39,6 +39,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - casa-inteligente
+destaques:
+  - categoria: casa_inteligente
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Google Home
 ## Informações Básicas

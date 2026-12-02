@@ -42,6 +42,10 @@ tags:
   - ferramenta
   - linguagem
   - backend-rust
+destaques:
+  - categoria: linguagens_programacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Rust
 ## Informações Básicas

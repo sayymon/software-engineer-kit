@@ -36,6 +36,10 @@ fontePreco: https://www.okta.com/pricing/
 tags:
   - ferramenta
   - autenticacao-identidade
+destaques:
+  - categoria: autenticacao_identidade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Okta Workforce Identity
 ## Informações Básicas

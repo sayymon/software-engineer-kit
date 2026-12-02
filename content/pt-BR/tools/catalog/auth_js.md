@@ -39,6 +39,10 @@ fontePreco: https://github.com/nextauthjs/next-auth
 tags:
   - ferramenta
   - autenticacao-autorizacao-libs
+destaques:
+  - categoria: autenticacao_autorizacao_libs
+    nivel: essencial
+    criterio: não verificado
 ---
 # Auth.js
 ## Informações Básicas

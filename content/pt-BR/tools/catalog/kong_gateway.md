@@ -48,6 +48,10 @@ fontePreco: https://github.com/Kong/kong
 tags:
   - ferramenta
   - gateway-api
+destaques:
+  - categoria: gateway_api_service_mesh
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Kong Gateway
 ## Informações Básicas

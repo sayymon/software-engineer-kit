@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - backend-swift
+destaques:
+  - categoria: frameworks_backend
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Vapor
 ## Informações Básicas

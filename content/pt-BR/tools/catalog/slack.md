@@ -42,6 +42,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - comunicacao-equipe
+destaques:
+  - categoria: comunicacao_equipe
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: comunicacao_equipe
+    nivel: essencial
+    criterio: não verificado
 ---
 # Slack
 ## Informações Básicas

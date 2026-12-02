@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - containers-orquestracao
+destaques:
+  - categoria: containers_orquestracao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Helm
 ## Informações Básicas

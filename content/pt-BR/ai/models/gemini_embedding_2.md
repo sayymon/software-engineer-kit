@@ -48,6 +48,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: rag_categoria
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Gemini Embedding 2
 ## Informações Básicas

@@ -52,6 +52,10 @@ fontePreco: https://github.com/postgres/postgres
 tags:
   - ferramenta
   - banco-relacional
+destaques:
+  - categoria: banco_relacional
+    nivel: essencial
+    criterio: não verificado
 ---
 # PostgreSQL
 ## Informações Básicas

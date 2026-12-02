@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - comunidade-perguntas-respostas
+destaques:
+  - categoria: comunidade_perguntas_respostas
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Hacker News
 ## Informações Básicas

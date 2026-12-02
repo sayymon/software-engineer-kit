@@ -39,6 +39,10 @@ tags:
   - ferramenta
   - ia
   - agentes-computador-navegador
+destaques:
+  - categoria: agentes_computador_navegador
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Manus
 ## Informações Básicas

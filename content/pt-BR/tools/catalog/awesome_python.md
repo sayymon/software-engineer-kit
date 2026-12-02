@@ -33,6 +33,10 @@ fontePreco: https://github.com/vinta/awesome-python
 tags:
   - ferramenta
   - listas-curadas-awesome
+destaques:
+  - categoria: listas_curadas_awesome
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Awesome Python
 ## Informações Básicas

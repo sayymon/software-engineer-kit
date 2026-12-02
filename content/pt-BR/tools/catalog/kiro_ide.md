@@ -69,6 +69,13 @@ tags:
   - agente-codigo
   - kiro
   - aws
+destaques:
+  - categoria: agente_codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ide_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Kiro IDE
 

@@ -55,6 +55,10 @@ tags:
   - geracao-imagem
   - stable-diffusion
   - open-source
+destaques:
+  - categoria: geracao_imagem
+    nivel: essencial
+    criterio: não verificado
 ---
 # Stable Diffusion
 

@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - mobile-multiplataforma
+destaques:
+  - categoria: frameworks_mobile
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Kotlin Multiplatform
 ## Informações Básicas

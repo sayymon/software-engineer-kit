@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - clientes-http-api
+destaques:
+  - categoria: clientes_http_api
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: clientes_http_api
+    nivel: essencial
+    criterio: não verificado
 ---
 # Axios
 ## Informações Básicas

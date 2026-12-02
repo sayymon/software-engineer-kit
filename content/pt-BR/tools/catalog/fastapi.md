@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - web-python
+destaques:
+  - categoria: frameworks_backend
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_backend
+    nivel: essencial
+    criterio: não verificado
 ---
 # FastAPI
 ## Informações Básicas

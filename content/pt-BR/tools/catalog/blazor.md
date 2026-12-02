@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - frontend-web
+destaques:
+  - categoria: frameworks_frontend_web
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Blazor
 ## Informações Básicas

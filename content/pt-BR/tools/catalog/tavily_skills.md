@@ -35,6 +35,10 @@ fontePreco: https://github.com/tavily-ai/skills
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento
+destaques:
+  - categoria: skills_pesquisa_conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Tavily Skills
 ## Informações Básicas

@@ -40,6 +40,19 @@ tags:
   - ferramenta
   - linux-dev-produtividade
   - windows-dev-produtividade
+destaques:
+  - categoria: ide_ia
+    nivel: essencial
+    criterio: não verificado
+  - categoria: linux_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: linux_dev_produtividade
+    nivel: essencial
+    criterio: não verificado
+  - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Visual Studio Code
 ## Informações Básicas

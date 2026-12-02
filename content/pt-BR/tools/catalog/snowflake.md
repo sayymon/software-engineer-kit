@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - warehouse-lakehouse
+destaques:
+  - categoria: warehouse_lakehouse
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Snowflake
 ## Informações Básicas

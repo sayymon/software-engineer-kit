@@ -55,6 +55,25 @@ fontePreco: https://www.notion.com/pricing
 tags:
   - ferramenta
   - wiki-base-conhecimento
+destaques:
+  - categoria: android_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: escrita_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: estudo_base_conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ios_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: wiki_base_conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: wiki_base_conhecimento
+    nivel: essencial
+    criterio: não verificado
 ---
 # Notion
 ## Informações Básicas

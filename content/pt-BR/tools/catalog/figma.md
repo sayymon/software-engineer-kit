@@ -39,6 +39,19 @@ fontePreco: https://www.figma.com/pricing/
 tags:
   - ferramenta
   - design-para-codigo
+destaques:
+  - categoria: design_para_codigo
+    nivel: essencial
+    criterio: não verificado
+  - categoria: design_para_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: infograficos_diagramas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: visualizacao_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Figma
 ## Informações Básicas

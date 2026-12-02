@@ -39,6 +39,13 @@ licenca:
 tags:
   - ferramenta
   - ui-componentes-web
+destaques:
+  - categoria: ui_componentes_web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ui_componentes_web
+    nivel: essencial
+    criterio: não verificado
 ---
 # Tailwind CSS
 ## Informações Básicas

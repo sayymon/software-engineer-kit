@@ -42,6 +42,10 @@ tags:
   - ferramenta
   - linguagem
   - backend-go
+destaques:
+  - categoria: linguagens_programacao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Go
 ## Informações Básicas

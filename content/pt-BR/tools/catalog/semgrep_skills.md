@@ -36,6 +36,13 @@ fontePreco: https://github.com/semgrep/skills
 tags:
   - ferramenta
   - skills-seguranca
+destaques:
+  - categoria: skills_seguranca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: skills_seguranca
+    nivel: essencial
+    criterio: não verificado
 ---
 # Semgrep Skills
 ## Informações Básicas

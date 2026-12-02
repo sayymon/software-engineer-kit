@@ -44,6 +44,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: geracao_imagem
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-Image-2.6 Sunburst
 ## Informações Básicas

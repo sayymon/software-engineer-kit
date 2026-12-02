@@ -63,6 +63,10 @@ tags:
   - resumo
   - notebooklm
   - google
+destaques:
+  - categoria: estudo_base_conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # NotebookLM
 

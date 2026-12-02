@@ -33,6 +33,10 @@ fontePreco: https://theresanaiforthat.com
 tags:
   - ferramenta
   - descoberta-ferramentas
+destaques:
+  - categoria: descoberta_ferramentas
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # There's An AI For That
 ## Informações Básicas

@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-produtividade-documentos
+destaques:
+  - categoria: mcp_produtividade_documentos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Notion MCP
 ## Informações Básicas

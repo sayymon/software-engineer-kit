@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - precos-custos-nuvem-ia
+destaques:
+  - categoria: precos_custos_nuvem_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # AWS Pricing Calculator
 ## Informações Básicas

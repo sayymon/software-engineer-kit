@@ -63,6 +63,10 @@ tags:
   - local
   - modelos
   - runtime
+destaques:
+  - categoria: inferencia_local
+    nivel: essencial
+    criterio: não verificado
 ---
 # Ollama
 

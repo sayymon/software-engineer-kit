@@ -61,6 +61,16 @@ licenca:
 tags:
   - ferramenta
   - filas-jobs-background
+destaques:
+  - categoria: filas_jobs_background
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: orquestracao_workflows_sagas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: orquestracao_workflows_sagas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Temporal
 ## Informações Básicas

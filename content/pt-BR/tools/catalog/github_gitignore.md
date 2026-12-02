@@ -34,6 +34,10 @@ fontePreco: https://github.com/github/gitignore
 tags:
   - ferramenta
   - templates-boilerplates
+destaques:
+  - categoria: templates_boilerplates
+    nivel: essencial
+    criterio: não verificado
 ---
 # github-gitignore
 ## Informações Básicas

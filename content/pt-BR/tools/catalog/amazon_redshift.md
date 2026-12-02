@@ -34,6 +34,10 @@ fontePreco: https://aws.amazon.com/redshift/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse
+destaques:
+  - categoria: warehouse_lakehouse
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon Redshift (ferramenta)
 ## Informações Básicas

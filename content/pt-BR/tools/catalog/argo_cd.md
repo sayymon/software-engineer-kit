@@ -40,6 +40,13 @@ licenca:
 tags:
   - ferramenta
   - ci-cd-deploy
+destaques:
+  - categoria: ci_cd_deploy
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: ci_cd_deploy
+    nivel: essencial
+    criterio: não verificado
 ---
 # Argo CD
 ## Informações Básicas

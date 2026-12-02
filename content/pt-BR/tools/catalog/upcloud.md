@@ -37,6 +37,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - vps-nuvem-baixo-custo
+destaques:
+  - categoria: vps_nuvem_baixo_custo
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # UpCloud
 ## Informações Básicas

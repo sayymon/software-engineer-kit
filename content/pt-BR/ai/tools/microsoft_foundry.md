@@ -51,6 +51,10 @@ tags:
   - ferramenta
   - ia
   - classificacao
+destaques:
+  - categoria: evals_observabilidade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Microsoft Foundry
 ## Informações Básicas

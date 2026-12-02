@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - testes-carga
+destaques:
+  - categoria: testes_qa
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Locust
 ## Informações Básicas

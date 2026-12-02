@@ -35,6 +35,10 @@ licenca:
 tags:
   - ferramenta
   - listas-curadas-awesome
+destaques:
+  - categoria: listas_curadas_awesome
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Awesome MCP Servers
 ## Informações Básicas

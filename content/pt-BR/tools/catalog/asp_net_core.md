@@ -48,6 +48,10 @@ licenca:
 tags:
   - ferramenta
   - backend-dotnet
+destaques:
+  - categoria: frameworks_backend
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # ASP.NET Core
 ## Informações Básicas

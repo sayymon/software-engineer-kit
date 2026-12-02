@@ -63,6 +63,19 @@ tags:
   - automacao-nocode
   - n8n
   - workflows
+destaques:
+  - categoria: aplicativos_self_hosted
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: automacao_nocode
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: automacao_nocode
+    nivel: essencial
+    criterio: não verificado
+  - categoria: mcp_integracoes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # n8n
 

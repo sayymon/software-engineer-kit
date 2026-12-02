@@ -42,6 +42,13 @@ licenca:
 tags:
   - ferramenta
   - logs-estruturados
+destaques:
+  - categoria: logs_estruturados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: logs_estruturados
+    nivel: essencial
+    criterio: não verificado
 ---
 # Logback
 ## Informações Básicas

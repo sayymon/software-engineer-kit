@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - estado-dados-cliente
+destaques:
+  - categoria: estado_dados_cliente
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # RxJS
 ## Informações Básicas

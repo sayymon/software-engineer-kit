@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - casa-inteligente
+destaques:
+  - categoria: casa_inteligente
+    nivel: essencial
+    criterio: não verificado
 ---
 # Home Assistant
 ## Informações Básicas

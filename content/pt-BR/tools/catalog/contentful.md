@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - cms
+destaques:
+  - categoria: cms
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Contentful
 ## Informações Básicas

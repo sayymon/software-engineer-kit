@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-produtividade-documentos
+destaques:
+  - categoria: mcp_produtividade_documentos
+    nivel: essencial
+    criterio: não verificado
 ---
 # MCP Fetch
 ## Informações Básicas

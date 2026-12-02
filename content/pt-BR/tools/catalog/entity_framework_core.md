@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - orm-acesso-dados
+destaques:
+  - categoria: orm_acesso_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Entity Framework Core
 ## Informações Básicas

@@ -37,6 +37,10 @@ fontePreco: https://github.com/microsoft/autogen
 tags:
   - ferramenta
   - prompts-agentes-repos
+destaques:
+  - categoria: prompts_agentes_repos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # AutoGen
 ## Informações Básicas

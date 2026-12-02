@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - testes-por-linguagem
+destaques:
+  - categoria: frameworks_testes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # RSpec
 ## Informações Básicas

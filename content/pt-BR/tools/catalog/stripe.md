@@ -38,6 +38,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - pagamentos
+destaques:
+  - categoria: pagamentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: pagamentos
+    nivel: essencial
+    criterio: não verificado
 ---
 # Stripe
 ## Informações Básicas

@@ -38,6 +38,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - baas-backend-pronto
+destaques:
+  - categoria: baas_backend_pronto
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # AWS Amplify
 ## Informações Básicas

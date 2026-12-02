@@ -41,6 +41,10 @@ tags:
   - ferramenta
   - ia
   - apresentacoes-slides
+destaques:
+  - categoria: apresentacoes_slides
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Microsoft PowerPoint
 ## Informações Básicas

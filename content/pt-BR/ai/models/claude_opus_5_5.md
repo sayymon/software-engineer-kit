@@ -65,6 +65,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Claude Opus 5.5
 ## Informações Básicas

@@ -53,6 +53,10 @@ tags:
   - evals
   - prompts
   - qualidade
+destaques:
+  - categoria: evals_observabilidade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Promptfoo
 

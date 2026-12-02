@@ -39,6 +39,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - senhas-segredos
+destaques:
+  - categoria: senhas_segredos
+    nivel: essencial
+    criterio: não verificado
+  - categoria: senhas_segredos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # HashiCorp Vault
 ## Informações Básicas

@@ -38,6 +38,13 @@ fontePreco: https://www.confluent.io/confluent-cloud/pricing/
 tags:
   - ferramenta
   - mensageria-streaming
+destaques:
+  - categoria: captura_mudancas_event_store
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: mensageria_streaming
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Confluent Cloud
 ## Informações Básicas

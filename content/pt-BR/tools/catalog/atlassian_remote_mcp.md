@@ -37,6 +37,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - mcp-produtividade-documentos
+destaques:
+  - categoria: mcp_integracoes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: mcp_produtividade_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Atlassian Remote MCP
 ## Informações Básicas

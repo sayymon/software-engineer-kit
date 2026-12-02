@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - ios-dev-produtividade
+destaques:
+  - categoria: ios_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Things
 ## Informações Básicas

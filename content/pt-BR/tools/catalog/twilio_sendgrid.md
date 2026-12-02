@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - email-transacional-marketing
+destaques:
+  - categoria: email_transacional_marketing
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Twilio SendGrid
 ## Informações Básicas

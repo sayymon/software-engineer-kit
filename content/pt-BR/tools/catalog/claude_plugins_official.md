@@ -34,6 +34,10 @@ fontePreco: https://github.com/anthropics/claude-plugins-official
 tags:
   - ferramenta
   - colecoes-registros-skills
+destaques:
+  - categoria: colecoes_registros_skills
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Claude Plugins Official
 ## Informações Básicas

@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - analytics-produto-web
+destaques:
+  - categoria: analytics_produto_web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: analytics_produto_web
+    nivel: essencial
+    criterio: não verificado
 ---
 # PostHog
 ## Informações Básicas

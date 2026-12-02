@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - infraestrutura-como-codigo
+destaques:
+  - categoria: infraestrutura_como_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # HCP Terraform
 ## Informações Básicas

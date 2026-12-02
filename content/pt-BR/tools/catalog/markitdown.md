@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - extracao-conversao-documentos
+destaques:
+  - categoria: extracao_conversao_documentos
+    nivel: essencial
+    criterio: não verificado
 ---
 # MarkItDown
 ## Informações Básicas

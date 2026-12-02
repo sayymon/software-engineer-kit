@@ -67,6 +67,10 @@ tags:
   - agentes
   - chains
   - rag
+destaques:
+  - categoria: rag_categoria
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # LangChain
 

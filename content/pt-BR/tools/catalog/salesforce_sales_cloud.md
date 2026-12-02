@@ -36,6 +36,10 @@ fontePreco: https://www.salesforce.com/sales/pricing/
 tags:
   - ferramenta
   - crm
+destaques:
+  - categoria: crm
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Salesforce Sales Cloud
 ## Informações Básicas

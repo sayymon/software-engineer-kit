@@ -35,6 +35,10 @@ fontePreco: https://retool.com/pricing
 tags:
   - ferramenta
   - formularios-bancos-no-code
+destaques:
+  - categoria: formularios_bancos_no_code
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Retool
 ## Informações Básicas

@@ -40,6 +40,10 @@ tags:
   - ferramenta
   - ia
   - edicao-imagem
+destaques:
+  - categoria: edicao_imagem
+    nivel: essencial
+    criterio: não verificado
 ---
 # GIMP
 ## Informações Básicas

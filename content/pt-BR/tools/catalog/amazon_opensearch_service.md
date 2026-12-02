@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - busca-analitico
+destaques:
+  - categoria: busca_analitico
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon OpenSearch Service (ferramenta)
 ## Informações Básicas

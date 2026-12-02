@@ -34,6 +34,10 @@ fontePreco: https://www.voidtools.com/faq/
 tags:
   - ferramenta
   - windows-utilitarios
+destaques:
+  - categoria: windows_utilitarios
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Everything
 ## Informações Básicas

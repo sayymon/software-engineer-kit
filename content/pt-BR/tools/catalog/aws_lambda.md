@@ -42,6 +42,13 @@ fontePreco: https://aws.amazon.com/lambda/pricing/
 tags:
   - ferramenta
   - serverless-edge
+destaques:
+  - categoria: serverless_edge
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: serverless_edge
+    nivel: essencial
+    criterio: não verificado
 ---
 # AWS Lambda (ferramenta)
 ## Informações Básicas

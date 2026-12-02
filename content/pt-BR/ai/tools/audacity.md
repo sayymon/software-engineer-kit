@@ -40,6 +40,10 @@ tags:
   - ferramenta
   - ia
   - musica-audio
+destaques:
+  - categoria: musica_audio
+    nivel: essencial
+    criterio: não verificado
 ---
 # Audacity
 ## Informações Básicas

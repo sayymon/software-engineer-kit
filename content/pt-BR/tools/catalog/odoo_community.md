@@ -40,6 +40,10 @@ fontePreco: https://github.com/odoo/odoo
 tags:
   - ferramenta
   - erp
+destaques:
+  - categoria: erp
+    nivel: essencial
+    criterio: não verificado
 ---
 # Odoo Community
 ## Informações Básicas

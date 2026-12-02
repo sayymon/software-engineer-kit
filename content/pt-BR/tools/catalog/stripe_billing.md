@@ -40,6 +40,13 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - cobranca-assinaturas-billing
+destaques:
+  - categoria: cobranca_assinaturas_billing
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: cobranca_assinaturas_billing
+    nivel: essencial
+    criterio: não verificado
 ---
 # Stripe Billing
 ## Informações Básicas

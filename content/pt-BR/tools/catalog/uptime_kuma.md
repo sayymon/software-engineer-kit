@@ -38,6 +38,10 @@ licenca:
 tags:
   - ferramenta
   - aplicativos-self-hosted
+destaques:
+  - categoria: aplicativos_self_hosted
+    nivel: essencial
+    criterio: não verificado
 ---
 # Uptime Kuma
 ## Informações Básicas

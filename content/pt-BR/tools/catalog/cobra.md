@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - bibliotecas-cli
+destaques:
+  - categoria: bibliotecas_cli
+    nivel: essencial
+    criterio: não verificado
 ---
 # Cobra
 ## Informações Básicas

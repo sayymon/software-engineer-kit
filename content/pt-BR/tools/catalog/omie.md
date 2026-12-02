@@ -39,6 +39,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - erp
+destaques:
+  - categoria: erp
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Omie
 ## Informações Básicas

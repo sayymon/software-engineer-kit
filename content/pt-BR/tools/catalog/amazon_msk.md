@@ -35,6 +35,10 @@ fontePreco: https://aws.amazon.com/msk/pricing/
 tags:
   - ferramenta
   - mensageria-streaming
+destaques:
+  - categoria: mensageria_streaming
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon MSK (ferramenta)
 ## Informações Básicas

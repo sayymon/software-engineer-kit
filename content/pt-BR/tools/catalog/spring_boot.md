@@ -61,6 +61,13 @@ licenca:
 tags:
   - ferramenta
   - backend-java-kotlin
+destaques:
+  - categoria: frameworks_backend
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: frameworks_backend
+    nivel: essencial
+    criterio: não verificado
 ---
 # Spring Boot
 ## Informações Básicas

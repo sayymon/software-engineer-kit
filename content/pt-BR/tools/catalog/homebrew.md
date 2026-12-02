@@ -36,6 +36,10 @@ fontePreco: https://github.com/Homebrew/brew
 tags:
   - ferramenta
   - macos-dev-produtividade
+destaques:
+  - categoria: macos_dev_produtividade
+    nivel: essencial
+    criterio: não verificado
 ---
 # Homebrew
 ## Informações Básicas

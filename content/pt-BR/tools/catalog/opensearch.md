@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - busca-analitico
+destaques:
+  - categoria: busca_analitico
+    nivel: essencial
+    criterio: não verificado
 ---
 # OpenSearch
 ## Informações Básicas

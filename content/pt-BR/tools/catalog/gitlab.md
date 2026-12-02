@@ -47,6 +47,10 @@ tags:
   - ferramenta
   - ci-cd-deploy
   - gitlab
+destaques:
+  - categoria: controle_versao_colaboracao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # GitLab
 ## Informações Básicas

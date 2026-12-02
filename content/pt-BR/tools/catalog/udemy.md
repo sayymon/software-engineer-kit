@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - aprendizado-cursos
+destaques:
+  - categoria: aprendizado_cursos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Udemy (ferramenta)
 ## Informações Básicas

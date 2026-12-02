@@ -40,6 +40,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - assinatura-eletronica
+destaques:
+  - categoria: assinatura_eletronica
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # ZapSign
 ## Informações Básicas

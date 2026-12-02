@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - mobile-nativo
+destaques:
+  - categoria: linguagens_programacao
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Kotlin
 ## Informações Básicas

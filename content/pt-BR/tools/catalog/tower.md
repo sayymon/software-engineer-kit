@@ -35,6 +35,10 @@ fontePreco: https://www.git-tower.com/pricing
 tags:
   - ferramenta
   - macos-dev-produtividade
+destaques:
+  - categoria: macos_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Tower
 ## Informações Básicas

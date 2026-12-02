@@ -35,6 +35,10 @@ fontePreco: https://instatus.com/pricing
 tags:
   - ferramenta
   - status-incidentes
+destaques:
+  - categoria: status_incidentes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Instatus
 ## Informações Básicas

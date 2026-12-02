@@ -49,6 +49,10 @@ tags:
   - modelo
   - ia
   - classificacao
+destaques:
+  - categoria: modelo_decisao
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Clef-omni
 ## Informações Básicas

@@ -37,6 +37,10 @@ fontePreco: https://developer.apple.com/xcode/
 tags:
   - ferramenta
   - mobile-nativo
+destaques:
+  - categoria: frameworks_mobile
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # SwiftUI
 ## Informações Básicas

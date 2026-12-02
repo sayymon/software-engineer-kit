@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - documentacao-referencia
+destaques:
+  - categoria: documentacao_referencia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Can I use
 ## Informações Básicas

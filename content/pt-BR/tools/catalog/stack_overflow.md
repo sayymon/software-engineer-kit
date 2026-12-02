@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - comunidade-perguntas-respostas
+destaques:
+  - categoria: comunidade_perguntas_respostas
+    nivel: essencial
+    criterio: não verificado
 ---
 # Stack Overflow
 ## Informações Básicas

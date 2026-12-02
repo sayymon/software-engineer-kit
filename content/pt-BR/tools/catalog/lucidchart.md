@@ -40,6 +40,16 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - documentacao-diagramas
+destaques:
+  - categoria: documentacao_diagramas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: infograficos_diagramas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - categoria: visualizacao_ia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Lucidchart
 ## Informações Básicas

@@ -39,6 +39,16 @@ licenca:
 tags:
   - ferramenta
   - mcp-codigo-repositorio
+destaques:
+  - categoria: mcp_codigo_repositorio
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: mcp_codigo_repositorio
+    nivel: essencial
+    criterio: não verificado
+  - categoria: mcp_integracoes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GitHub MCP Server
 ## Informações Básicas

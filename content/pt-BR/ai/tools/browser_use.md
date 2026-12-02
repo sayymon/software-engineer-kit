@@ -42,6 +42,10 @@ tags:
   - ferramenta
   - ia
   - agentes-computador-navegador
+destaques:
+  - categoria: agentes_computador_navegador
+    nivel: essencial
+    criterio: não verificado
 ---
 # Browser Use
 ## Informações Básicas

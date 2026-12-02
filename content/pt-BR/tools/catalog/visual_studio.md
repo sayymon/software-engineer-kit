@@ -35,6 +35,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - windows-dev-produtividade
+destaques:
+  - categoria: windows_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Visual Studio
 ## Informações Básicas

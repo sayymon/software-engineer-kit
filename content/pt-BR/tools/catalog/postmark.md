@@ -37,6 +37,10 @@ fontePreco: https://postmarkapp.com/pricing
 tags:
   - ferramenta
   - email-transacional-marketing
+destaques:
+  - categoria: email_transacional_marketing
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Postmark
 ## Informações Básicas

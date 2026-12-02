@@ -41,6 +41,10 @@ licenca:
 tags:
   - ferramenta
   - desktop
+destaques:
+  - categoria: frameworks_desktop
+    nivel: essencial
+    criterio: não verificado
 ---
 # Electron
 ## Informações Básicas

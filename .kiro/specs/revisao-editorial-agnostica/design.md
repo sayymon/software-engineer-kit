@@ -64,3 +64,10 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 - Migrados 1019 produtos: 696 linhas verificadas, 318 ferramentas gratuitas e 42 modelos (entrada, saída e cache por 1M tokens).
 - Fora da migração, por falta de dado e não por erro: 16 linhas com unidade fora da lista; 71 notas com `precoUSD` maior que 0 e sem unidade; 28 notas gratuitas sem `fontePreco`; um modelo (`microsoft_decision_1_1`) com saída 0 e o resto não verificado, que parece marcador. Esses seguem com o campo antigo.
 - Ainda sem dados: assinaturas por produto (Claude Code Pro e Max, por exemplo) e o mesmo modelo em agregadores como o OpenRouter. O formato já comporta; falta pesquisar.
+
+## Resultado da tarefa 8 (2026-12-01)
+
+- `lib/schema/destaques.ts`: `destaques` na ferramenta, no modelo e na linha de tabela. Cada item tem `nivel` (`essencial`, `custo-beneficio`, `qualidade-maxima`), `criterio` obrigatório, `justificativa` opcional e exatamente um alvo: `categoria` ou `casoDeUso` (com `variacao` opcional). O alvo de caso de uso já existe no schema e será usado na tarefa 5, sem mudar o mecanismo.
+- Migradas 1169 entradas das faixas `essenciais`, `custoBeneficio` e `qualidadeMaxima` (180 notas de ferramenta, 77 linhas, 20 modelos entre elas), todas com critério "não verificado". Provado por conjunto: 1169 antes, 1169 depois, nenhum perdido ou sobrando. `maisBarata` não migra: será calculada pelos planos (tarefa 9).
+- Check `destaques`: alvo existente e do tipo certo, sem repetição, e a contagem dos que ainda têm critério "não verificado" aparece como aviso (DT-13), sem falhar. Sem critério, o schema já falha (R3.7).
+- A página da categoria monta "Essenciais", "Melhor custo-benefício" e "Qualidade máxima" a partir do que as ferramentas declaram, com o critério ao lado. As listas antigas continuam nos arquivos das categorias e no catálogo interativo até a tarefa 10.

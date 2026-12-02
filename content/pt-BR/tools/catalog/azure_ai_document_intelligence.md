@@ -33,6 +33,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - extracao-conversao-documentos
+destaques:
+  - categoria: extracao_conversao_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Azure AI Document Intelligence
 ## Informações Básicas

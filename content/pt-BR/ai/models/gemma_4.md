@@ -48,6 +48,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: essencial
+    criterio: não verificado
 ---
 # Gemma 4
 ## Informações Básicas

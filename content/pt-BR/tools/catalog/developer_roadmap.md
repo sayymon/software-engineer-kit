@@ -34,6 +34,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - roadmaps-aprendizado
+destaques:
+  - categoria: roadmaps_aprendizado
+    nivel: essencial
+    criterio: não verificado
 ---
 # Developer Roadmap
 ## Informações Básicas

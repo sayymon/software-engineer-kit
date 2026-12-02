@@ -34,6 +34,10 @@ fontePreco: https://github.com/cloudflare/skills
 tags:
   - ferramenta
   - skills-devops-infraestrutura
+destaques:
+  - categoria: skills_devops_infraestrutura
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Cloudflare Skills
 ## Informações Básicas

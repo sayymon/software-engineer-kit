@@ -34,6 +34,10 @@ fontePreco: https://konghq.com/pricing
 tags:
   - ferramenta
   - registro-gateway-mcp
+destaques:
+  - categoria: registro_gateway_mcp
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Kong AI Gateway
 ## Informações Básicas

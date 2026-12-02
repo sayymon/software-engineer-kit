@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - precos-custos-nuvem-ia
+destaques:
+  - categoria: precos_custos_nuvem_ia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Instances (Vantage)
 ## Informações Básicas

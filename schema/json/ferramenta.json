@@ -171,6 +171,47 @@
         "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
       }
     },
+    "destaques": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "categoria": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_.-]*$"
+          },
+          "casoDeUso": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_.-]*$"
+          },
+          "variacao": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nivel": {
+            "type": "string",
+            "enum": [
+              "essencial",
+              "custo-beneficio",
+              "qualidade-maxima"
+            ]
+          },
+          "criterio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "justificativa": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "nivel",
+          "criterio"
+        ],
+        "additionalProperties": false
+      }
+    },
     "modelos": {
       "type": "array",
       "items": {

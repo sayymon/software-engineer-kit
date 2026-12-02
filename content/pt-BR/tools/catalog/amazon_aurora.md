@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - banco-relacional
+destaques:
+  - categoria: banco_relacional
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Amazon Aurora (ferramenta)
 ## Informações Básicas

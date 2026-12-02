@@ -42,6 +42,10 @@ licenca:
 tags:
   - ferramenta
   - formatacao
+destaques:
+  - categoria: build_lint_formatacao
+    nivel: essencial
+    criterio: não verificado
 ---
 # Prettier
 ## Informações Básicas

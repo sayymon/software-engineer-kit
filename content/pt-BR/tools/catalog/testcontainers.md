@@ -45,6 +45,13 @@ licenca:
 tags:
   - ferramenta
   - testes-qa
+destaques:
+  - categoria: testes_qa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: testes_qa
+    nivel: essencial
+    criterio: não verificado
 ---
 # Testcontainers
 ## Informações Básicas

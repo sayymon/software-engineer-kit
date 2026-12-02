@@ -41,6 +41,13 @@ licenca:
 tags:
   - ferramenta
   - bibliotecas-cli
+destaques:
+  - categoria: bibliotecas_cli
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: bibliotecas_cli
+    nivel: essencial
+    criterio: não verificado
 ---
 # clap
 ## Informações Básicas

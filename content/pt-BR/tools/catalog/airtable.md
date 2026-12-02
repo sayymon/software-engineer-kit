@@ -42,6 +42,16 @@ fontePreco: https://airtable.com/pricing
 tags:
   - ferramenta
   - formularios-bancos-no-code
+destaques:
+  - categoria: formularios_bancos_no_code
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: formularios_bancos_no_code
+    nivel: essencial
+    criterio: não verificado
+  - categoria: planilhas_analise_dados
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Airtable
 ## Informações Básicas

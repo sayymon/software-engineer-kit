@@ -51,6 +51,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Gemini 4 Neon
 ## Informações Básicas

@@ -53,6 +53,13 @@ licenca:
 tags:
   - ferramenta
   - gateway-api
+destaques:
+  - categoria: gateway_api_service_mesh
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: gateway_api_service_mesh
+    nivel: essencial
+    criterio: não verificado
 ---
 # Envoy
 ## Informações Básicas

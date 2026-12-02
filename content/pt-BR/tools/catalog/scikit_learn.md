@@ -39,6 +39,13 @@ fontePreco: https://github.com/scikit-learn/scikit-learn
 tags:
   - ferramenta
   - ml-deep-learning
+destaques:
+  - categoria: frameworks_ml
+    nivel: essencial
+    criterio: não verificado
+  - categoria: ml_framework
+    nivel: essencial
+    criterio: não verificado
 ---
 # scikit-learn
 ## Informações Básicas

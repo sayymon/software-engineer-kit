@@ -57,6 +57,10 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - categoria: modelo_fundacional
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gemini 3.8 Flash
 ## Informações Básicas

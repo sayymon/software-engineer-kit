@@ -40,6 +40,10 @@ licenca:
 tags:
   - ferramenta
   - dados-analise-python
+destaques:
+  - categoria: frameworks_analise_dados
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Polars
 ## Informações Básicas

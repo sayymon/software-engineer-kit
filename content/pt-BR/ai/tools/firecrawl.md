@@ -56,6 +56,13 @@ tags:
   - rag
   - firecrawl
   - markdown
+destaques:
+  - categoria: pesquisa_busca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - categoria: web_scraping
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Firecrawl
 

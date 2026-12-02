@@ -36,6 +36,10 @@ fontePreco: não verificado
 tags:
   - ferramenta
   - email-transacional-marketing
+destaques:
+  - categoria: email_transacional_marketing
+    nivel: essencial
+    criterio: não verificado
 ---
 # Amazon SES
 ## Informações Básicas

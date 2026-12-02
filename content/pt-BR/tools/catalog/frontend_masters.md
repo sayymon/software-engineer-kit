@@ -33,6 +33,10 @@ fontePreco: https://master.dev/join/
 tags:
   - ferramenta
   - aprendizado-cursos
+destaques:
+  - categoria: aprendizado_cursos
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Frontend Masters
 ## Informações Básicas

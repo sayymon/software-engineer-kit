@@ -39,6 +39,10 @@ licenca:
 tags:
   - ferramenta
   - mcp-navegador-testes
+destaques:
+  - categoria: mcp_navegador_testes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Bright Data MCP
 ## Informações Básicas
