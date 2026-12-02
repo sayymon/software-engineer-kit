@@ -26,6 +26,7 @@ export const UNIDADES_DE_PRECO = [
   '1m-requisicoes',
   'credito',
   'workspace-mes',
+  'minuto',
 ] as const;
 
 export const Cobranca = z.enum(COBRANCAS);
@@ -39,7 +40,10 @@ export const Plano = z
   .strictObject({
     nome: z.string().min(1).optional(),
     /** Id of the model note this price applies to. Omitted when the plan covers the whole product. */
-    modelo: z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii').optional(),
+    modelo: z
+      .string()
+      .regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii')
+      .optional(),
     cobranca: Cobranca,
     /** USD per `unidade`. Always 0 for `gratuito`. */
     valorUSD: z.number().min(0),

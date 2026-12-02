@@ -52,3 +52,11 @@
 - Prova de sem perda: para os 95, o valor do campo antigo é o menor plano pago (ou 0 quando só há gratuito) e a fonte é a mesma. 0 divergências.
 - Os campos antigos continuam nas notas. O catálogo (`faixaPreco`, `preco` na API) e a lista de fatos ainda leem `precoUSD`; tirar o campo antes disso mudaria a API. A remoção e o check de divergência ficam na tarefa 7, junto com a troca da leitura.
 - `npm run precos:organizar` moveu arquivos de empresas que passaram a ter dois produtos.
+
+## Resultado da tarefa 4 (parcial)
+
+- Em 2026-12-02 as páginas oficiais de DeepSeek, xAI, Mistral e Moonshot responderam HTTP 403 (o mesmo bloqueio de 2026-11-20). O mantenedor autorizou fontes de apoio.
+- Gravados com fonte de apoio e `observacao` explícita: `grok_4_7` (entrada 2, saída 6, cache 0,5; `costperprompt.com`), `mistral_medium_3_5` (1,5 e 7,5) e `mistral_small_4` (0,15 e 0,6; `aiapiprices.com`). Os valores coincidem com o que a busca trouxe em várias fontes de apoio. Produtos novos na tabela: `xai-api` e `mistral-api`.
+- `gpt_transcribe`: US$ 0,0045 por minuto, na página oficial da OpenAI (`developers.openai.com/api/docs/pricing`), unidade nova `minuto`.
+- Ficam "não verificados": `kimi_k3` (a página de apoio diz entrada 0,192 e saída 16, a busca diz 3 e 15), `deepseek_*` (valores conflitantes entre pico e fora do pico), `mistral_large_4` (preço promocional em preview), `grok_4_6` (sem preço na fonte), `gpt_oss_120b` e `whisper_large_v3` (não nomeados na página da OpenAI), e os modelos de pesos abertos que dependem de provedores (Llama, Qwen, Muse).
+- Regra aplicada: só entra valor em que a fonte lida e as demais concordam. A fonte de apoio não é a do fabricante, então o plano diz isso e deve ser confirmado quando a página oficial abrir.
