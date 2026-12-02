@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-25 (PR #8).
+
 ## Introduction
 
 Esta spec cobre a etapa 2 de 3 da migração do guia de engenharia para o kit. A etapa 1 (PR #7) trouxe o YAML do guia para `content/guide/` como fonte única e manteve o validador Python como oráculo temporário em `tools/guide-oracle/`, rodando no job de CI `guide-oracle`. Hoje 15 das 44 regras do validador estão portadas para TypeScript, 2 estão parciais e 27 existem só no Python (`docs/guide-rules-parity.md`).

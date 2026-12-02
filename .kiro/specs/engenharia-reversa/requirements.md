@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-30 (PR #18).
+
 ## Introduction
 
 O kit não cobre engenharia reversa: não há categoria, conceito nem guia, e só `ctf_skills` cita o tema. Os agentes de código passaram a fazer essa análise (REA, Craft Anything), e já existe defesa contra eles (BLA) e remoção dessa defesa (LASIK). Esta spec entrega o ciclo: fundamentos, técnicas, ferramentas, casos de uso e um guia prático.

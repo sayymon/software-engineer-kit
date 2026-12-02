@@ -4,7 +4,7 @@
 
 Deixar a organização do repositório clara para quem chega (pessoa ou agente): pastas por domínio, componentes reutilizáveis visíveis, documentação atual e classificada, specs e backlog refletindo o que já foi entregue, e regras de arquitetura checadas pela máquina em vez da disciplina.
 
-Estado: aprovada em 2026-12-01, com as quatro decisões do dono.
+Estado: ativa. Aprovada em 2026-12-01 com as quatro decisões do dono.
 
 ## Diagnóstico (2026-12-01, `main` em `423cf9c`, v2.2.0)
 
@@ -57,7 +57,7 @@ Specs e backlog (tarefas abertas que já existem no código):
 ## Requisitos
 
 ### 1. Specs e backlog refletem o estado real
-- THE cada spec SHALL declarar um estado na linha `Estado:` do `requirements.md`: `concluída`, `ativa`, `pausada`, `superada` (aponta para a que a substitui) ou `abandonada` (com o motivo).
+- THE cada spec SHALL declarar um estado na linha `Estado:` do `requirements.md`: `ativa`, `rascunho`, `pausada`, `concluída`, `superada` (aponta para a que a substitui) ou `abandonada` (com o motivo).
 - THE tarefas já entregues SHALL ficar marcadas `[x]` com a evidência (commit, PR ou arquivo). Tarefas que não fazem mais sentido SHALL ficar riscadas com o motivo, sem apagar o histórico.
 - THE repositório SHALL ter um índice das specs (`.kiro/specs/README.md`) gerado a partir das specs, com estado e progresso, e o `validate` SHALL falhar quando o índice estiver desatualizado.
 - THE `docs/backlog/` SHALL deixar de existir: cada item vira tarefa de uma spec, spec nova em rascunho, documento de `docs/` ou sai do repositório, com a decisão registrada no índice.

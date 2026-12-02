@@ -1,5 +1,7 @@
 # Requirements: testes por área
 
+Estado: concluída em 2026-11-29 (PR #17).
+
 ## Objetivo
 
 Rodar só os testes da parte do site que mudou, com a mesma confiança da suíte completa. Hoje `npm test` (Vitest) leva cerca de 35 s e `npm run test:browser` (Playwright) não chega a começar: os specs de `tests/browser/spike/` exigem pacotes instalados fora do repositório. A suíte de navegador sem eles leva cerca de 3 min, e `performance.spec.ts` regrava `docs/spike-fluxos/baseline.json` a cada execução.

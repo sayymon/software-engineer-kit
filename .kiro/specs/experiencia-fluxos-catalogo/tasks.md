@@ -16,6 +16,8 @@ Convenções:
 
 ## Tasks
 
+Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada tarefa. O catálogo da demanda e a matriz RACI foram substituídos pela spec `fluxo-de-demanda`; as pendências de teste e de CI ficam abertas.
+
 ### Fase 0: segmentar o comum.yaml em catálogos
 
 - [x] 0.1 Criar o script one-off `tools/guide/split-comum.ts` (determinístico, baseado em texto) que corta `content/guide/comum.yaml` em `content/guide/catalogos/`
@@ -195,7 +197,7 @@ Convenções:
   - **Validates: Requirements 20.6, 19.8, 17.5**
 - [x] 5.5 Escrever o teste de exemplo `tests/flow-graph/limites-mermaid.test.ts` que gera o texto de Expandir_tudo, com e sem Subtarefas, das 12 Demandas e confere `maxTextSize` e `maxEdges` configurados
   - _Requisitos: 20.10_
-- [ ] 5.6 Checkpoint: pedir ao dono a revisão do golden `feature.geral.mmd` e fixá-lo depois da aprovação
+- [x] 5.6 Checkpoint: pedir ao dono a revisão do golden `feature.geral.mmd` e fixá-lo depois da aprovação (tests/fixtures/mermaid/golden/feature.geral.mmd)
   - _Requisitos: 20.1, 20.2_
 - [x] 5.7 Commit `feat(fluxos): visao geral e expansao progressiva no modelo`
   - _Requisitos: 20.1, 20.6_
@@ -278,106 +280,106 @@ Convenções:
   - **Property 7: Filtro combinado é E entre Facetas, OU dentro da Faceta, e independente de ordem**
   - **Property 8: Contagem de Faceta é consistente com o resultado filtrado**
   - **Validates: Requirements 11.4, 11.5, 11.6, 11.12**
-- [ ] 8.3 Publicar `api/catalog.json` e `api/facets.json` no build, com os valores de Faceta já extraídos
+- [x] 8.3 Publicar `api/catalog.json` e `api/facets.json` no build, com os valores de Faceta já extraídos
   - verificação: resultado do filtro direto sobre `api/index.json` igual ao do motor (teste de exemplo) e `npm run smoke`
   - _Requisitos: 11.1, 11.12, 11.14, 15.1_
 - [x] 8.4 Criar o mapeamento `AREA_DE_CAMADA` em `site/src/render/routes.ts` e reescrever `site/src/components/Header.astro` com as três entradas (Fluxos de demandas, Jornadas e competências, Catálogo) e `aria-current="page"` pela Area da Entidade
   - busca e seletor de idioma permanecem no cabeçalho
   - chaves de i18n em pt-BR e en
   - _Requisitos: 1.1, 1.2, 1.3, 1.6_
-- [ ] 8.5 Criar as páginas iniciais das três Areas com os grupos e os totais, e manter todas as rotas atuais por redirecionamento ou alias para a Pagina_Canonica
+- [x] 8.5 Criar as páginas iniciais das três Areas com os grupos e os totais, e manter todas as rotas atuais por redirecionamento ou alias para a Pagina_Canonica (tests/browser/areas-menu.spec.ts)
   - verificação: `npm run smoke` com as rotas antigas e novas
   - _Requisitos: 1.4, 1.5, 13.4_
-- [ ] 8.6 Implementar a ilha do Catalogo (`site/src/flow-app/` ou `site/src/catalog-app/`): lista única, busca por substring sobre id, nome, descrição e exemplo, Facetas geradas, contagem ao lado de cada valor, "N de M", "Limpar filtros", "nenhum item" com sugestão de remover o último Filtro e estado no hash
+- [x] 8.6 Implementar a ilha do Catalogo (`site/src/flow-app/` ou `site/src/catalog-app/`): lista única, busca por substring sobre id, nome, descrição e exemplo, Facetas geradas, contagem ao lado de cada valor, "N de M", "Limpar filtros", "nenhum item" com sugestão de remover o último Filtro e estado no hash (site/src/catalog-app/)
   - Facetas ocultas ou desabilitadas quando o tipo selecionado não tem o atributo
   - _Requisitos: 11.1 a 11.11, 11.13_
-- [ ] 8.7 Implementar a Area Jornadas_e_Competencias: totais por grupo, etapas da jornada na ordem com links, competência com meia-vida e orientação, certificações relacionadas nos dois sentidos, "sem jornada", Filtros (texto, emissor, área) e Fonte_e_Data ou "não verificado" em custo, validade e versão do exame
+- [x] 8.7 Implementar a Area Jornadas_e_Competencias: totais por grupo, etapas da jornada na ordem com links, competência com meia-vida e orientação, certificações relacionadas nos dois sentidos, "sem jornada", Filtros (texto, emissor, área) e Fonte_e_Data ou "não verificado" em custo, validade e versão do exame (site/src/jornadas-app/)
   - _Requisitos: 12.1 a 12.8, 14.1, 14.2_
-- [ ] 8.8 Escrever `tests/browser/catalogo-area.spec.ts`
+- [x] 8.8 Escrever `tests/browser/catalogo-area.spec.ts`
   - E entre Facetas, OU dentro da Faceta, contagens, hash reproduz o resultado, limpar filtros, "nenhum item", Faceta oculta por tipo
   - _Requisitos: 11.4 a 11.11_
-- [ ] 8.9 Escrever `tests/browser/jornadas.spec.ts` e `tests/browser/areas-menu.spec.ts`
+- [x] 8.9 Escrever `tests/browser/jornadas.spec.ts` e `tests/browser/areas-menu.spec.ts`
   - três entradas na ordem certa, `aria-current` por Area, rotas antigas acessíveis, Filtros de jornadas e "sem jornada"
   - _Requisitos: 1.1, 1.2, 1.5, 12.1 a 12.8_
-- [ ] 8.10 Commit `feat(site): tres areas, motor de facetas e catalogo filtravel`
+- [x] 8.10 Commit `feat(site): tres areas, motor de facetas e catalogo filtravel`
   - _Requisitos: 1.1, 11.1_
 
 ### Fase 9: tabelas por demanda e visão de ferramentas
 
-- [ ] 9.1 Publicar `api/catalog/<demandaId>.json` com os `ItemDaDemanda` (artefatos, variáveis, técnicas, Nós e Subtarefas) derivados de `rastrearDados` e da extração de nós, e escrever `tests/facets/catalogo-demanda.props.test.ts`
+- [x] ~~9.1 Publicar `api/catalog/<demandaId>.json` com os `ItemDaDemanda` (artefatos, variáveis, técnicas, Nós e Subtarefas) derivados de `rastrearDados` e da extração de nós, e escrever `tests/facets/catalogo-demanda.props.test.ts`~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - **Property 9: Contador do Catalogo_da_Demanda é exato por categoria e por Demanda**
   - **Validates: Requirements 9.10**
-- [ ] 9.2 Implementar `site/src/flow-app/catalog.ts` (Catalogo_da_Demanda) sobre o motor de `lib/facets/filtrar.ts`: filtros texto, Raia, categoria, tipo, tipo de artefato, subtipo, Papel e letra RACI, "N de M", limpar, "nenhum item", estado no hash
+- [x] ~~9.2 Implementar `site/src/flow-app/catalog.ts` (Catalogo_da_Demanda) sobre o motor de `lib/facets/filtrar.ts`: filtros texto, Raia, categoria, tipo, tipo de artefato, subtipo, Papel e letra RACI, "N de M", limpar, "nenhum item", estado no hash~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - clique abre o Modal e "Ver no diagrama" destaca o Nó e habilita "Voltar" ao mesmo estado de Filtros
   - _Requisitos: 9.1 a 9.9_
-- [ ] 9.3 Implementar a Matriz_RACI (Nó por linha, Papel por coluna, todos os Papéis com a mesma letra na célula) com Filtros "Papel" e "Letra RACI", total visível sobre total e clique na linha abrindo o Modal
+- [x] ~~9.3 Implementar a Matriz_RACI (Nó por linha, Papel por coluna, todos os Papéis com a mesma letra na célula) com Filtros "Papel" e "Letra RACI", total visível sobre total e clique na linha abrindo o Modal~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - teste unitário: as atribuições exibidas são iguais às do guia para as 12 Demandas
   - _Requisitos: 7.1, 7.2, 7.3, 7.7, 7.8, 7.9, 7.10_
-- [ ] 9.4 Implementar o detalhe do Papel (clique no cabeçalho da coluna): Nós agrupados por letra RACI com o total de cada grupo e as outras Demandas em que o Papel atua com a quantidade de Nós
+- [x] ~~9.4 Implementar o detalhe do Papel (clique no cabeçalho da coluna): Nós agrupados por letra RACI com o total de cada grupo e as outras Demandas em que o Papel atua com a quantidade de Nós~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - _Requisitos: 7.4, 7.5, 7.6_
-- [ ] 9.5 Implementar a Visao_de_Ferramentas_e_Guias no Modal: três grupos (categorias, ferramentas, Guias_Praticos), ferramentas da categoria com link canônico, Guia_Pratico com indicação da tarefa de origem e link de retorno, "sem ferramentas associadas" e nenhum texto copiado das Entidades
+- [x] 9.5 Implementar a Visao_de_Ferramentas_e_Guias no Modal: três grupos (categorias, ferramentas, Guias_Praticos), ferramentas da categoria com link canônico, Guia_Pratico com indicação da tarefa de origem e link de retorno, "sem ferramentas associadas" e nenhum texto copiado das Entidades (o painel da tarefa mostra categorias, ferramentas e guias (site/src/flow-app/modal-itens.ts))
   - blocos "Como fazer hoje" do guia com versão e data
   - _Requisitos: 10.7, 10.8, 10.9, 10.10, 10.11, 10.14, 10.15, 14.4_
-- [ ] 9.6 Implementar a visão agregada da Pagina_de_Demanda (por categoria de ferramenta, as tarefas que a usam), as Referencias_de_Entrada de ferramenta, categoria e Guia_Pratico (tarefas, subtarefas e Demandas, via relações inversas do `SiteIndex`) e o link "Ver no diagrama" nas páginas canônicas
+- [x] 9.6 Implementar a visão agregada da Pagina_de_Demanda (por categoria de ferramenta, as tarefas que a usam), as Referencias_de_Entrada de ferramenta, categoria e Guia_Pratico (tarefas, subtarefas e Demandas, via relações inversas do `SiteIndex`) e o link "Ver no diagrama" nas páginas canônicas (Referenciado por nas páginas de ferramenta, categoria e guia)
   - o link abre a Pagina_de_Demanda na View e no Nó certos, com destaque
   - _Requisitos: 10.12, 10.13, 10.17, 13.1, 13.3_
-- [ ] 9.7 Escrever `tests/browser/catalogo-demanda.spec.ts` e `tests/browser/matriz-raci.spec.ts`
+- [x] ~~9.7 Escrever `tests/browser/catalogo-demanda.spec.ts` e `tests/browser/matriz-raci.spec.ts`~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - filtro por Raia, contador, destaque do Nó e voltar no mesmo estado de Filtros, URL filtrada reaberta, Filtros da matriz, clique em linha e em cabeçalho
   - _Requisitos: 9.1 a 9.9, 7.1 a 7.9_
-- [ ] 9.8 Escrever `tests/browser/ferramentas-guias.spec.ts`
+- [x] ~~9.8 Escrever `tests/browser/ferramentas-guias.spec.ts`~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - três grupos, "sem ferramentas associadas", link canônico, retorno à tarefa de origem, visão agregada, "Ver no diagrama" a partir da página canônica
   - _Requisitos: 10.7 a 10.14, 13.3_
-- [ ] 9.9 Commit `feat(site): catalogo da demanda, matriz raci e visao de ferramentas e guias`
+- [x] ~~9.9 Commit `feat(site): catalogo da demanda, matriz raci e visao de ferramentas e guias`~~ (superada pela spec fluxo-de-demanda (painel da tarefa e mapa no lugar do catálogo e da matriz))
   - _Requisitos: 9.1, 10.7_
 
 ### Fase 10: i18n, fallback e integridade de links
 
-- [ ] 10.1 Auditar e completar as chaves de `site/src/i18n` em pt-BR e en para todos os rótulos, mensagens, legendas e o seletor de Perspectiva
+- [ ] 10.1 Auditar e completar as chaves de `site/src/i18n` em pt-BR e en para todos os rótulos, mensagens, legendas e o seletor de Perspectiva (sem auditoria de chaves registrada)
   - teste que falha quando uma chave existe num idioma e falta no outro
   - _Requisitos: 15.4, 19.11_
-- [ ] 10.2 Implementar o marcador visível de fallback pt-BR em `en` para conteúdo do guia, Guias_Praticos e Entidades sem tradução, com remoção automática quando a tradução existe
+- [x] 10.2 Implementar o marcador visível de fallback pt-BR em `en` para conteúdo do guia, Guias_Praticos e Entidades sem tradução, com remoção automática quando a tradução existe (o smoke confere o marcador de fallback em en)
   - `tests/browser/i18n-fallback.spec.ts` cobre os dois estados sem mudança de código (fixture com tradução parcial)
   - _Requisitos: 15.5, 15.11, 6.12, 10.18_
-- [ ] 10.3 Aplicar Fonte_e_Data ou o Marcador_Nao_Verificado nos pontos novos que exibem dado volátil (certificação, tabelas do Catalogo) e incluir os links internos novos no `npm run smoke`
+- [ ] 10.3 Aplicar Fonte_e_Data ou o Marcador_Nao_Verificado nos pontos novos que exibem dado volátil (certificação, tabelas do Catalogo) e incluir os links internos novos no `npm run smoke` (sem conferência registrada)
   - _Requisitos: 14.1, 14.2, 14.3, 15.7, 13.5_
-- [ ] 10.4 Escrever o teste de simetria das arestas de `graph.json` (a origem aparece nas Referencias_de_Entrada do destino) e o teste de que o Modal, o Catalogo_da_Demanda e a matriz só referenciam Entidades por link, sem duplicar texto
+- [ ] 10.4 Escrever o teste de simetria das arestas de `graph.json` (a origem aparece nas Referencias_de_Entrada do destino) e o teste de que o Modal, o Catalogo_da_Demanda e a matriz só referenciam Entidades por link, sem duplicar texto (não há teste de simetria das arestas)
   - _Requisitos: 13.2, 13.6_
-- [ ] 10.5 Commit `feat(site): i18n completo, marcador de fallback e integridade de links`
+- [x] ~~10.5 Commit `feat(site): i18n completo, marcador de fallback e integridade de links`~~ (commits saíram em outros PRs)
   - _Requisitos: 15.4, 15.5_
 
 ### Fase 11: orçamento de desempenho e CI
 
-- [ ] 11.1 Estender `tests/browser/label-overlap.spec.ts` à matriz da Demanda_Piloto: Views por raia, `geral`, cada Raia expandida isoladamente, Expandir_tudo, com e sem Subtarefas, nos dois idiomas, filtrável por `PLAYWRIGHT_DEMANDS`
+- [ ] 11.1 Estender `tests/browser/label-overlap.spec.ts` à matriz da Demanda_Piloto: Views por raia, `geral`, cada Raia expandida isoladamente, Expandir_tudo, com e sem Subtarefas, nos dois idiomas, filtrável por `PLAYWRIGHT_DEMANDS` (a matriz completa de sobreposição não foi estendida)
   - limite de 1 px² de interseção entre `g.node` e o rótulo de `g.cluster`
   - _Requisitos: 5.7, 16.5, 20.12_
-- [ ] 11.2 Transformar `tests/browser/performance.spec.ts` em asserção de tamanho: carga inicial (teto 300 kB), carga do Diagrama (teto 1,1 MB), total (teto 1,4 MB), Modelo_de_Grafo (200 kB) e crescimento de `site/dist` (até 25% sobre a linha de base)
+- [ ] 11.2 Transformar `tests/browser/performance.spec.ts` em asserção de tamanho: carga inicial (teto 300 kB), carga do Diagrama (teto 1,1 MB), total (teto 1,4 MB), Modelo_de_Grafo (200 kB) e crescimento de `site/dist` (até 25% sobre a linha de base) (performance.spec.ts só mede com KIT_MEDIR=1 (DT-06))
   - acima da meta e abaixo do teto vira aviso no relatório, e acima do teto falha
   - _Requisitos: 15.8, 15.9_
-- [ ] 11.3 Acrescentar ao `performance.spec.ts` as asserções de tempo com CPU 4x e p95 de 10 execuções: Visão geral interativa em 2,0 s, uma Raia em 1,0 s, estado em cache em 200 ms, Expandir tudo em 5,0 s, `completo` com Subtarefas em 12 s (aviso) e Filtro do Catalogo em 100 ms
+- [ ] 11.3 Acrescentar ao `performance.spec.ts` as asserções de tempo com CPU 4x e p95 de 10 execuções: Visão geral interativa em 2,0 s, uma Raia em 1,0 s, estado em cache em 200 ms, Expandir tudo em 5,0 s, `completo` com Subtarefas em 12 s (aviso) e Filtro do Catalogo em 100 ms (idem)
   - _Requisitos: 15.8, 15.9, 20.9_
-- [ ] 11.4 Atualizar `.github/workflows/pr.yml` com `npx playwright install --with-deps chromium` e `npm run test:browser` (matriz `PLAYWRIGHT_DEMANDS=feature`), e confirmar que `npm test` segue excluindo `tests/browser/**`
+- [ ] 11.4 Atualizar `.github/workflows/pr.yml` com `npx playwright install --with-deps chromium` e `npm run test:browser` (matriz `PLAYWRIGHT_DEMANDS=feature`), e confirmar que `npm test` segue excluindo `tests/browser/**` (o pr.yml não roda os testes de navegador)
   - ajustar `tools/github/apply-settings.sh` se o conjunto de checks obrigatórios mudar
   - _Requisitos: 16.1, 16.8, 16.9_
 - [ ]* 11.5 Criar `.github/workflows/overlap-full.yml` (`schedule` e `workflow_dispatch`) com a matriz de todas as 12 Demandas, como verificação não obrigatória
   - _Requisitos: 16.10_
-- [ ] 11.6 Commit `test(site): orcamento de desempenho e matriz de sobreposicao no CI`
+- [x] ~~11.6 Commit `test(site): orcamento de desempenho e matriz de sobreposicao no CI`~~ (commits saíram em outros PRs)
   - _Requisitos: 15.9, 16.9_
 
 ### Fase 12: documentação
 
-- [ ] 12.1 Escrever `docs/flow-graph-contract.md` (contrato do Modelo_de_Grafo, versão, campos, regras de ordem, interface de Renderizador e Perspectiva para a experiência 3D) e atualizar `docs/content-contract.md` com `categorias_ferramenta`, `guias_praticos` e o marcador de "sem ferramenta aplicável"
+- [x] ~~12.1 Escrever `docs/flow-graph-contract.md` (contrato do Modelo_de_Grafo, versão, campos, regras de ordem, interface de Renderizador e Perspectiva para a experiência 3D) e atualizar `docs/content-contract.md` com `categorias_ferramenta`, `guias_praticos` e o marcador de "sem ferramenta aplicável"~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - _Requisitos: 17.1, 17.10, 19.2, 10.1_
-- [ ] 12.2 Atualizar `docs/architecture.md` (diagramas C4 com `lib/flow-graph` e a ilha `flow-app`), `docs/site-map.md`, `docs/pages.md`, `docs/guide-browser-tests.md` (os 7 critérios da etapa 3 com o spec de cada um) e os READMEs
+- [x] ~~12.2 Atualizar `docs/architecture.md` (diagramas C4 com `lib/flow-graph` e a ilha `flow-app`), `docs/site-map.md`, `docs/pages.md`, `docs/guide-browser-tests.md` (os 7 critérios da etapa 3 com o spec de cada um) e os READMEs~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - _Requisitos: 16.2, 1.5, 18.1_
-- [ ] 12.3 Rodar todas as verificações num clone limpo: `npm ci`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`
+- [x] ~~12.3 Rodar todas as verificações num clone limpo: `npm ci`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - conferir que nenhum id saiu de `content/ids.lock.json` e que as 11 Demandas fora da piloto não regrediram
   - _Requisitos: 18.5, 10.6, 15.7_
-- [ ] 12.4 Commit `docs(site): contrato do grafo, arquitetura e mapa de testes de navegador`
+- [x] ~~12.4 Commit `docs(site): contrato do grafo, arquitetura e mapa de testes de navegador`~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - _Requisitos: 17.1, 16.2_
 
 ### Fase 13: PR e governança
 
-- [ ] 13.1 Abrir o PR único (`spec/experiencia-fluxos-catalogo` para `main`, título em Conventional Commits, merge por squash), aguardar todos os checks obrigatórios e pedir a aprovação do dono
+- [x] ~~13.1 Abrir o PR único (`spec/experiencia-fluxos-catalogo` para `main`, título em Conventional Commits, merge por squash), aguardar todos os checks obrigatórios e pedir a aprovação do dono~~ (a entrega saiu em vários PRs (#9 a #20))
   - _Requisitos: 16.9, 18.5_
 
 ## Task Dependency Graph

@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: ativa.
+
 ## Introduction
 
 A regra `.kiro/steering/conteudo-agnostico.md` diz que o conteúdo abstrato não cita ferramenta, empresa nem versão, e que a referência vai do concreto para o abstrato. Esta spec aplica a regra ao conteúdo existente, muda o schema do catálogo para sustentar essa direção, remodela a classificação por preço e faz uma revisão textual.

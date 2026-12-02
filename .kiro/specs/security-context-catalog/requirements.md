@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0), com pendências: testes estruturais (3.6 e 4.1) e revisão humana (4.4).
+
 ## Introduction
 
 ### Summary

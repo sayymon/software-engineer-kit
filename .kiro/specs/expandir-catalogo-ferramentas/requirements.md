@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #10, v1.0.0).
+
 ## Introduction
 
 Esta spec expande o catálogo de ferramentas do kit para corrigir a assimetria de ecossistemas percebida pela pessoa que usa o kit: procurar Java ou Rust hoje encontra frameworks isolados, sem ciclo de ferramentas ao redor, sem nota de linguagem e sem stack. A revisão holística que motivou esta spec mediu o catálogo em novembro de 2026 e encontrou:

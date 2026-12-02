@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0).
+
 ## Introduction
 
 Esta spec adiciona RBAC ao Kit em duas camadas relacionadas: como fundamento reutilizável em `content/pt-BR/fundamentals/patterns/rbac.md` e como técnica de guia com o ID `tec_rbac` em `content/guide/catalogos/tecnicas.yaml`. A técnica também será ligada explicitamente ao fluxo de Segurança, usando o formato de relação já adotado em `content/guide/demandas/seguranca.yaml`. A entrega deve seguir os precedentes de autorização já representados pelo catálogo, pelo padrão de middleware e pelo uso de ABAC em `casbin.md`, sem alterar áreas não relacionadas.

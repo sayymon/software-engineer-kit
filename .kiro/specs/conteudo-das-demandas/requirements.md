@@ -1,5 +1,7 @@
 # Conteúdo das células e dos playbooks das 9 demandas novas
 
+Estado: rascunho em 2026-12-01, vindo do backlog (Fase 4 do guia). Começa pela medição do item 1.
+
 ## Contexto
 
 A Fase 4 da spec do guia calibrou o conteúdo das células (demanda por requisito) e dos playbooks dos nós em três demandas: `feature`, `bug` e `incidente`. O guia hoje tem 12 demandas e 48 células (12 demandas por 4 requisitos). As 9 demandas restantes (`chore`, `seguranca`, `spike`, `divida_tecnica`, `infraestrutura`, `teste_qa`, `documentacao`, `migracao`, `descontinuacao`) seguem sem o checkpoint de calibração e sem resposta sobre o molde de conteúdo.

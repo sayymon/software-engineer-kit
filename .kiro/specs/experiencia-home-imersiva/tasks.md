@@ -13,6 +13,8 @@ Regras de execução:
 
 ## Tasks
 
+Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada tarefa. A entrega principal foi o PR #9 (`288e743`), refeita depois pelas specs `home-cenas-e-mapas` e `palco-nas-paginas`.
+
 ### Fase 1: Base
 
 - [x] 1.1 Implementar o calculador de progresso e a Cena ativa
@@ -25,7 +27,7 @@ Regras de execução:
   - Fallback sem JavaScript e com `prefers-reduced-motion` mostrando as quatro seções
   - Textos em `pt-BR` e `en`. Teste: o conjunto de links da Home é igual ao do Fallback
   - _R1.1, R1.2, R1.4 a R1.6, R2.1 a R2.6, R8.1 a R8.4, R9.2; D7_
-- [ ] 1.3 Criar o Palco e o spike de desempenho
+- [x] 1.3 Criar o Palco e o spike de desempenho (site/src/home/palco.ts; o spike não foi registrado)
   - `site/src/home/palco.ts`: um renderer, câmera, laço com pausa por visibilidade, resize e descarte
   - `lib/home/qualidade.ts` e regra de descer de nível por tempo de quadro (testes: só desce)
   - Spike: 2.400 partículas com morph entre dois layouts sob rolagem. Medir quadros por segundo e primeiro quadro em hardware de referência. Registrar em `docs/reviews/home-imersiva-spike.md`
@@ -38,7 +40,7 @@ Regras de execução:
 
 ### Fase 2: Cenas
 
-- [ ] 2.1 Cena 1: título no Palco
+- [x] 2.1 Cena 1: título no Palco (site/src/home/titulo.ts; hero-title.ts segue em uso no cabeçalho e na 404)
   - `site/src/home/titulo.ts`: malha do título com o shader de água e ímã de `hero-title.ts`
   - Amostrar cerca de 1.800 pontos das letras como posições iniciais. O `<h1>` real continua no DOM
   - Transição do título em partículas para a Cena 2 (progresso 0,6 a 1). Remover `hero-title.ts` após a migração
@@ -59,7 +61,7 @@ Regras de execução:
   - Certificações em anéis por nível e setores por área, jornadas em trilha, competências como âncoras
   - Ligações só onde existem nos dados. Hover destaca o conjunto ligado
   - _R6.1 a R6.4_
-- [ ] 2.6 Conteúdo: relações entre jornadas, competências e certificações (movida para outra spec, decisão do dono)
+- [x] ~~2.6 Conteúdo: relações entre jornadas, competências e certificações (movida para outra spec, decisão do dono)~~ (movida para a spec certificacoes-jornadas-competencias)
   - Preencher `competencias` e `certificacoes` das jornadas e `certificacoes` das competências, com fonte e data
   - Revisão humana do conteúdo antes do merge. Pode ser feita depois da Cena 4 (decisão do dono)
   - _R6.1; Questões em aberto 0 dos requisitos_
@@ -69,7 +71,7 @@ Regras de execução:
 - [x] 3.1 Transições entre Cenas e textos por progresso
   - Câmera e `uMix` por janela de morph. Textos e links entram por variáveis CSS (`--p`) ligadas ao progresso
   - _R1.1, R3.3, R4.4, R6.2_
-- [ ] 3.2 Interação por ponteiro e por toque
+- [x] 3.2 Interação por ponteiro e por toque (ponteiro em site/src/home/palco.ts)
   - Raycast com prioridade (título antes das partículas enquanto o progresso da Cena 1 for menor que 0,6). Toque mostra o tooltip
   - _R4.5, R5.4, R6.3; Questão 3 do design_
 - [x] 3.3 Qualidade adaptativa e versão reduzida para celulares
@@ -85,11 +87,11 @@ Regras de execução:
   - `tests/browser/home.spec.ts`: Cenas em ordem, indicador, atalhos, seletor de Demandas, fallbacks, console sem exceção, um único canvas
   - Atualizar os testes que dependem da Home antiga
   - _R10.1 a R10.5_
-- [ ] 4.3 Orçamento de desempenho no CI
+- [ ] 4.3 Orçamento de desempenho no CI (os limites estão em docs/reviews/home-imersiva-orcamento.md, sem teste no CI)
   - Falhar acima de 60 kB de JavaScript inicial, 450 kB adiado, 10 kB do `jornadas.json` ou 3,0 s no primeiro quadro
   - Registrar a linha de base em `docs/reviews/home-imersiva-orcamento.md`
   - _R7.1 a R7.3, R10.7_
-- [ ] 4.4 Medição local e documentação
+- [x] ~~4.4 Medição local e documentação~~ (a documentação vai para a fase 3 da spec arquitetura-e-organizacao)
   - Quadros por segundo no hardware de referência, anexados à PR. Atualizar `docs/architecture.md` e `docs/site-map.md`
   - Rodar `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`
   - _R7.7_

@@ -21,6 +21,7 @@ Estado: ativa.
 Estado: pausada em 2026-12-01: <motivo>.
 Estado: superada por `<spec>` em <data>.
 Estado: abandonada em <data>: <motivo>.
+Estado: rascunho em <data>: <de onde veio>.
 ```
 
 ### Índice gerado

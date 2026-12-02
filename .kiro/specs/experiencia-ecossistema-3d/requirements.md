@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-27 (PR #9), com pendências: "Ver no ecossistema" nas páginas (5.5), orçamento completo no CI (6.2) e medição de quadros (6.3).
+
 ## Introduction
 
 Esta spec define o **Ecossistema 3D**: um grafo único, imersivo e navegável em 3D que representa o catálogo do kit como um ecossistema. Cada entidade é um nó e cada relação é uma aresta. O Ecossistema é um **modo de visualização do Catálogo**, ao lado da lista filtrável, e usa a Perspectiva `3d` já prevista na spec `experiencia-fluxos-catalogo` (Decisões 5 e 9, Requirement 17 e 19).

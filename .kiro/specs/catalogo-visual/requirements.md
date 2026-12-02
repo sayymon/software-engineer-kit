@@ -1,5 +1,7 @@
 # Requirements: experiência de decisão no Catálogo
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0).
+
 ## Objetivo
 
 Transformar a Área Catálogo numa superfície escura de descoberta e decisão, alinhada ao palco do index, mantendo a API estática, o motor de facetas e as páginas canônicas existentes.
