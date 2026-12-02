@@ -1,0 +1,11 @@
+{
+  "produto": "gatling",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/gatling/gatling",
+      "data": "2026-11-23"
+    }
+  ]
+}

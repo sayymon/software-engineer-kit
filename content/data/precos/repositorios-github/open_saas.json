@@ -1,0 +1,11 @@
+{
+  "produto": "open_saas",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/wasp-lang/open-saas",
+      "data": "2026-11-21"
+    }
+  ]
+}

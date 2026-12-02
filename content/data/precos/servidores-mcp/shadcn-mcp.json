@@ -1,0 +1,11 @@
+{
+  "produto": "shadcn-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/shadcn-ui/ui",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "meilisearch",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/meilisearch/meilisearch",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "snyk-studio-recipes",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/snyk/studio-recipes",
+      "data": "2026-11-22"
+    }
+  ]
+}

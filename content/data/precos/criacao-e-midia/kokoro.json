@@ -1,0 +1,11 @@
+{
+  "produto": "kokoro",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/hexgrad/kokoro",
+      "data": "2026-11-21"
+    }
+  ]
+}

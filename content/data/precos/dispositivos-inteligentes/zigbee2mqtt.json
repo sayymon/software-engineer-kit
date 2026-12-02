@@ -1,0 +1,11 @@
+{
+  "produto": "zigbee2mqtt",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Koenkk/zigbee2mqtt",
+      "data": "2026-11-23"
+    }
+  ]
+}

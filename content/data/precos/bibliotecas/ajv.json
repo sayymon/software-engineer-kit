@@ -1,0 +1,11 @@
+{
+  "produto": "ajv",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ajv-validator/ajv",
+      "data": "2026-11-21"
+    }
+  ]
+}

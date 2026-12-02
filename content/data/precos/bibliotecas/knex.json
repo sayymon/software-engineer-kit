@@ -1,0 +1,11 @@
+{
+  "produto": "knex",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/knex/knex",
+      "data": "2026-11-21"
+    }
+  ]
+}

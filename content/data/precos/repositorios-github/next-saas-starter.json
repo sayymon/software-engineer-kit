@@ -1,0 +1,11 @@
+{
+  "produto": "next-saas-starter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nextjs/saas-starter",
+      "data": "2026-11-21"
+    }
+  ]
+}

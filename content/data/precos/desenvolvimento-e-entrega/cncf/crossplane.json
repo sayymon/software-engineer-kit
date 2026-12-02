@@ -1,0 +1,11 @@
+{
+  "produto": "crossplane",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/crossplane/crossplane",
+      "data": "2026-11-23"
+    }
+  ]
+}

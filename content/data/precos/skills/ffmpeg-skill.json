@@ -1,0 +1,11 @@
+{
+  "produto": "ffmpeg-skill",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kajisho5/ffmpeg-skill",
+      "data": "2026-11-22"
+    }
+  ]
+}

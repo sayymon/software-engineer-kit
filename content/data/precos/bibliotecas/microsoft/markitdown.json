@@ -1,0 +1,11 @@
+{
+  "produto": "markitdown",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/microsoft/markitdown",
+      "data": "2026-11-21"
+    }
+  ]
+}

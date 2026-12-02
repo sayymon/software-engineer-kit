@@ -1,0 +1,11 @@
+{
+  "produto": "gemini-cli",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/google-gemini/gemini-cli",
+      "data": "2026-11-21"
+    }
+  ]
+}

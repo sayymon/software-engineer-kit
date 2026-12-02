@@ -1,0 +1,11 @@
+{
+  "produto": "envoy",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/envoyproxy/envoy",
+      "data": "2026-11-27"
+    }
+  ]
+}

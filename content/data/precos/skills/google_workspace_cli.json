@@ -1,0 +1,11 @@
+{
+  "produto": "google_workspace_cli",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/googleworkspace/cli",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "produto": "laya_router",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "laya",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://laya-ai.com/",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "saída",
+      "modelo": "laya",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://laya-ai.com/",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "cache",
+      "modelo": "laya",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://laya-ai.com/",
+      "data": "2026-11-21"
+    },
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://laya-ai.com/",
+      "data": "2026-11-21"
+    }
+  ]
+}

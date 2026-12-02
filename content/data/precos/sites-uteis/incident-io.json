@@ -1,0 +1,12 @@
+{
+  "produto": "incident-io",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "usuario-mes",
+      "fonte": "https://incident.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

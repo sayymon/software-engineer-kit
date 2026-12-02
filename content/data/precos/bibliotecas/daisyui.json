@@ -1,0 +1,11 @@
+{
+  "produto": "daisyui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/saadeghi/daisyui",
+      "data": "2026-11-21"
+    }
+  ]
+}

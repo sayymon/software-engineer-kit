@@ -1,0 +1,11 @@
+{
+  "produto": "freescout",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/freescout-help-desk/freescout",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "php",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.php.net/license/",
+      "data": "2026-11-27"
+    }
+  ]
+}

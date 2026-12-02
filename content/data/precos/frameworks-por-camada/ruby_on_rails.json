@@ -1,0 +1,11 @@
+{
+  "produto": "ruby_on_rails",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rails/rails",
+      "data": "2026-11-21"
+    }
+  ]
+}

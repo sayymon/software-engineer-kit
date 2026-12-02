@@ -1,0 +1,11 @@
+{
+  "produto": "cs50",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://cs50.harvard.edu/x/",
+      "data": "2026-11-21"
+    }
+  ]
+}

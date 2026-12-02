@@ -1,0 +1,11 @@
+{
+  "produto": "7zip",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.7-zip.org/license.txt",
+      "data": "2026-11-21"
+    }
+  ]
+}

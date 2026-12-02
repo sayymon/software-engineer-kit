@@ -1,0 +1,11 @@
+{
+  "produto": "jooby",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jooby-project/jooby",
+      "data": "2026-11-23"
+    }
+  ]
+}

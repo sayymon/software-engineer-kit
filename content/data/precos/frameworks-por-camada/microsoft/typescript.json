@@ -1,0 +1,11 @@
+{
+  "produto": "typescript",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.typescriptlang.org/",
+      "data": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "opencode",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://opencode.ai/docs/go/",
+      "data": "2026-11-28"
+    }
+  ]
+}

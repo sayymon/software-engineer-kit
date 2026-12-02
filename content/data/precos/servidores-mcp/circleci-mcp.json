@@ -1,0 +1,11 @@
+{
+  "produto": "circleci-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/CircleCI-Public/mcp-server-circleci",
+      "data": "2026-11-21"
+    }
+  ]
+}

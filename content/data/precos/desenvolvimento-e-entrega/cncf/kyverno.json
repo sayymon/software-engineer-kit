@@ -1,0 +1,11 @@
+{
+  "produto": "kyverno",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kyverno/kyverno",
+      "data": "2026-11-23"
+    }
+  ]
+}

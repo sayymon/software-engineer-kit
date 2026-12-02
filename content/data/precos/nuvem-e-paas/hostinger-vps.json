@@ -1,0 +1,13 @@
+{
+  "produto": "hostinger-vps",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 6.49,
+      "unidade": "mes",
+      "observacao": "preço promocional; regular US$ 19,49",
+      "fonte": "https://www.hostinger.com/vps-hosting",
+      "data": "2026-11-21"
+    }
+  ]
+}

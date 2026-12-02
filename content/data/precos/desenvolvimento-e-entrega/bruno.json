@@ -1,0 +1,11 @@
+{
+  "produto": "bruno",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/usebruno/bruno",
+      "data": "2026-11-21"
+    }
+  ]
+}

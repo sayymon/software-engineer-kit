@@ -1,0 +1,11 @@
+{
+  "produto": "vimium",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/philc/vimium",
+      "data": "2026-11-21"
+    }
+  ]
+}

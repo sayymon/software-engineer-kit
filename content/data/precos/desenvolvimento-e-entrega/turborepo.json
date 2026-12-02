@@ -1,0 +1,11 @@
+{
+  "produto": "turborepo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vercel/turborepo",
+      "data": "2026-11-23"
+    }
+  ]
+}

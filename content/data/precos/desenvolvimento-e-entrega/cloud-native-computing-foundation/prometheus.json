@@ -1,0 +1,11 @@
+{
+  "produto": "prometheus",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/prometheus/prometheus",
+      "data": "2026-11-27"
+    }
+  ]
+}

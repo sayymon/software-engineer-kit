@@ -1,0 +1,11 @@
+{
+  "produto": "radix-ui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/radix-ui/primitives",
+      "data": "2026-11-21"
+    }
+  ]
+}

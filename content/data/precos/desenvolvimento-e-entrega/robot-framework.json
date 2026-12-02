@@ -1,0 +1,11 @@
+{
+  "produto": "robot-framework",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/robotframework/robotframework",
+      "data": "2026-11-23"
+    }
+  ]
+}

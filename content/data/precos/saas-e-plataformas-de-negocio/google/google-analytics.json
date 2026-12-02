@@ -1,0 +1,11 @@
+{
+  "produto": "google-analytics",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://marketingplatform.google.com/about/analytics/",
+      "data": "2026-11-21"
+    }
+  ]
+}

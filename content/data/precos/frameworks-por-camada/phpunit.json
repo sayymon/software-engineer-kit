@@ -1,0 +1,11 @@
+{
+  "produto": "phpunit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sebastianbergmann/phpunit",
+      "data": "2026-11-26"
+    }
+  ]
+}

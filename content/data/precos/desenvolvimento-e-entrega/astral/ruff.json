@@ -1,0 +1,11 @@
+{
+  "produto": "ruff",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://docs.astral.sh/ruff/",
+      "data": "2026-11-27"
+    }
+  ]
+}

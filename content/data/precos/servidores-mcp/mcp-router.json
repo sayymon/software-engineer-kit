@@ -1,0 +1,11 @@
+{
+  "produto": "mcp-router",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mcp-router/mcp-router",
+      "data": "2026-11-21"
+    }
+  ]
+}

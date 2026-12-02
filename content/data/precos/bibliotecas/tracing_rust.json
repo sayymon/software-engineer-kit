@@ -1,0 +1,11 @@
+{
+  "produto": "tracing_rust",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tokio-rs/tracing",
+      "data": "2026-11-27"
+    }
+  ]
+}

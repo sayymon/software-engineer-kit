@@ -1,0 +1,12 @@
+{
+  "produto": "coderabbit",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 24,
+      "unidade": "usuario-mes",
+      "fonte": "https://www.coderabbit.ai/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

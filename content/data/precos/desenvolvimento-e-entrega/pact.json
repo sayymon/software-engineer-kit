@@ -1,0 +1,11 @@
+{
+  "produto": "pact",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pact-foundation/pact-specification",
+      "data": "2026-11-23"
+    }
+  ]
+}

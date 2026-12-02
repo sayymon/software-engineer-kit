@@ -1,0 +1,11 @@
+{
+  "produto": "wshobson-agents",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/wshobson/agents",
+      "data": "2026-11-21"
+    }
+  ]
+}

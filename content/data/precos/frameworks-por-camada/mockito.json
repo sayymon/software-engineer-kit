@@ -1,0 +1,11 @@
+{
+  "produto": "mockito",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mockito/mockito",
+      "data": "2026-11-23"
+    }
+  ]
+}

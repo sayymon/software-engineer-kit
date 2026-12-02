@@ -1,0 +1,11 @@
+{
+  "produto": "nuxt",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nuxt/nuxt",
+      "data": "2026-11-21"
+    }
+  ]
+}

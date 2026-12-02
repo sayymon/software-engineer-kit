@@ -1,0 +1,11 @@
+{
+  "produto": "nvidia-skillspector",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/NVIDIA/SkillSpector",
+      "data": "2026-11-22"
+    }
+  ]
+}

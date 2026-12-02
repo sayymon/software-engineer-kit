@@ -1,0 +1,12 @@
+{
+  "produto": "servicestack",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 299,
+      "unidade": "usuario-ano",
+      "fonte": "https://servicestack.net/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

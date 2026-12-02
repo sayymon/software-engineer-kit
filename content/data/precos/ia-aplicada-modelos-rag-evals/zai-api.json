@@ -1,0 +1,86 @@
+{
+  "produto": "zai-api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "glm_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 1.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "glm_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 4.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "glm_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 0.26,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "glm_5_3",
+      "cobranca": "por-uso",
+      "valorUSD": 1.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "glm_5_3",
+      "cobranca": "por-uso",
+      "valorUSD": 4.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "glm_5_3",
+      "cobranca": "por-uso",
+      "valorUSD": 0.26,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "glm_5_3_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.15,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "glm_5_3_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "glm_5_3_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.03,
+      "unidade": "1m-tokens",
+      "fonte": "https://docs.z.ai/guides/overview/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

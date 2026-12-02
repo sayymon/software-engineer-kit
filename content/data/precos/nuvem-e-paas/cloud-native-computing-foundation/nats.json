@@ -1,0 +1,11 @@
+{
+  "produto": "nats",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nats-io/nats-server",
+      "data": "2026-11-27"
+    }
+  ]
+}

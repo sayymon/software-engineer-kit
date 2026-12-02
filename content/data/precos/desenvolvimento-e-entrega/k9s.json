@@ -1,0 +1,11 @@
+{
+  "produto": "k9s",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/derailed/k9s",
+      "data": "2026-11-23"
+    }
+  ]
+}

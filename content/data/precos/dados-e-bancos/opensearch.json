@@ -1,0 +1,11 @@
+{
+  "produto": "opensearch",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/opensearch-project/OpenSearch",
+      "data": "2026-11-21"
+    }
+  ]
+}

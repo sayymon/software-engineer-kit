@@ -1,0 +1,11 @@
+{
+  "produto": "tekton",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tektoncd/pipeline",
+      "data": "2026-11-23"
+    }
+  ]
+}

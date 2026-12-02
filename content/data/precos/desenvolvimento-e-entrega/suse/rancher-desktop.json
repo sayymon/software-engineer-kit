@@ -1,0 +1,11 @@
+{
+  "produto": "rancher-desktop",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/rancher-sandbox/rancher-desktop",
+      "data": "2026-11-21"
+    }
+  ]
+}

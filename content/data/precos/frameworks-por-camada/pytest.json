@@ -1,0 +1,11 @@
+{
+  "produto": "pytest",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pytest-dev/pytest",
+      "data": "2026-11-21"
+    }
+  ]
+}

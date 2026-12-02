@@ -1,0 +1,11 @@
+{
+  "produto": "vitest",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vitest-dev/vitest",
+      "data": "2026-11-26"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "joi",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/hapijs/joi",
+      "data": "2026-11-21"
+    }
+  ]
+}

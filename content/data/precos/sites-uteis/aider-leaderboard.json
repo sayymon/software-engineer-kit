@@ -1,0 +1,11 @@
+{
+  "produto": "aider-leaderboard",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://aider.chat/docs/leaderboards/",
+      "data": "2026-11-21"
+    }
+  ]
+}

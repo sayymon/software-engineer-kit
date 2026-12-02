@@ -1,0 +1,12 @@
+{
+  "produto": "whimsical",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "fonte": "https://whimsical.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

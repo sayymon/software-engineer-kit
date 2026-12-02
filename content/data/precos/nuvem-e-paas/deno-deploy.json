@@ -1,0 +1,12 @@
+{
+  "produto": "deno-deploy",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "fonte": "https://deno.com/deploy/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

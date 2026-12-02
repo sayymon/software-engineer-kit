@@ -1,0 +1,11 @@
+{
+  "produto": "ocrmypdf",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ocrmypdf/OCRmyPDF",
+      "data": "2026-11-21"
+    }
+  ]
+}

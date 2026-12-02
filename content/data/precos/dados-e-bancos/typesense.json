@@ -1,0 +1,11 @@
+{
+  "produto": "typesense",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/typesense/typesense",
+      "data": "2026-11-21"
+    }
+  ]
+}

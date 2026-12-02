@@ -1,0 +1,11 @@
+{
+  "produto": "smolagents",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/huggingface/smolagents",
+      "data": "2026-11-21"
+    }
+  ]
+}

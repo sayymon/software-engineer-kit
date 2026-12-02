@@ -1,0 +1,11 @@
+{
+  "produto": "kubernetes",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kubernetes/kubernetes",
+      "data": "2026-11-21"
+    }
+  ]
+}

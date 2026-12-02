@@ -1,0 +1,11 @@
+{
+  "produto": "testcontainers",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/testcontainers/testcontainers-java",
+      "data": "2026-11-27"
+    }
+  ]
+}

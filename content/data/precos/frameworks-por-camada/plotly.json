@@ -1,0 +1,11 @@
+{
+  "produto": "plotly",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/plotly/plotly.py",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "openrouter-rankings",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://openrouter.ai/rankings",
+      "data": "2026-11-21"
+    }
+  ]
+}

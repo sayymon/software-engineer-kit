@@ -1,0 +1,11 @@
+{
+  "produto": "mem0",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mem0ai/mem0",
+      "data": "2026-11-23"
+    }
+  ]
+}

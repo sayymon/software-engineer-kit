@@ -1,0 +1,11 @@
+{
+  "produto": "google-workspace-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

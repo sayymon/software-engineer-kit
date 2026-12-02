@@ -1,0 +1,11 @@
+{
+  "produto": "spring_security",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spring-projects/spring-security",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "javascript_algorithms",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/trekhleb/javascript-algorithms",
+      "data": "2026-11-21"
+    }
+  ]
+}

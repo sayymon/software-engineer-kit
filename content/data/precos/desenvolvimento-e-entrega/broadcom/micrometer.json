@@ -1,0 +1,11 @@
+{
+  "produto": "micrometer",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/micrometer-metrics/micrometer",
+      "data": "2026-11-23"
+    }
+  ]
+}

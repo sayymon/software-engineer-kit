@@ -1,0 +1,12 @@
+{
+  "produto": "framer",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "fonte": "https://www.framer.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

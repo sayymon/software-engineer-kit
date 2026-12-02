@@ -1,0 +1,11 @@
+{
+  "produto": "swr",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vercel/swr",
+      "data": "2026-11-21"
+    }
+  ]
+}

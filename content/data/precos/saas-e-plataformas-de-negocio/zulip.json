@@ -1,0 +1,11 @@
+{
+  "produto": "zulip",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zulip/zulip",
+      "data": "2026-11-21"
+    }
+  ]
+}

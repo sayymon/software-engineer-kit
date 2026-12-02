@@ -1,0 +1,11 @@
+{
+  "produto": "cosign",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sigstore/cosign",
+      "data": "2026-11-23"
+    }
+  ]
+}

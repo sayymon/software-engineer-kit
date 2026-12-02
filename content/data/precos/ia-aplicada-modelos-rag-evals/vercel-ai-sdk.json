@@ -1,0 +1,11 @@
+{
+  "produto": "vercel-ai-sdk",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vercel/ai",
+      "data": "2026-11-21"
+    }
+  ]
+}

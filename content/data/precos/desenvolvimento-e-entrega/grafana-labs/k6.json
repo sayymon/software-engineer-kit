@@ -1,0 +1,11 @@
+{
+  "produto": "k6",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grafana/k6",
+      "data": "2026-11-27"
+    }
+  ]
+}

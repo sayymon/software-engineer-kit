@@ -1,0 +1,11 @@
+{
+  "produto": "nginx",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nginx/nginx",
+      "data": "2026-11-27"
+    }
+  ]
+}

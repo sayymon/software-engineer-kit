@@ -1,0 +1,266 @@
+{
+  "produto": "openai-api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "gpt_5_4_mini",
+      "cobranca": "por-uso",
+      "valorUSD": 0.75,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_5_4_mini",
+      "cobranca": "por-uso",
+      "valorUSD": 4.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_5_4_mini",
+      "cobranca": "por-uso",
+      "valorUSD": 0.075,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 30,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_5_6_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 4,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_5_6_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 20,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_5_6_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 0.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_6_1_terra",
+      "cobranca": "por-uso",
+      "valorUSD": 1,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_6_1_terra",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_6_1_terra",
+      "cobranca": "por-uso",
+      "valorUSD": 0.05,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_6_2_astra",
+      "cobranca": "por-uso",
+      "valorUSD": 8,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_6_2_astra",
+      "cobranca": "por-uso",
+      "valorUSD": 40,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_6_2_astra",
+      "cobranca": "por-uso",
+      "valorUSD": 0.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_6_2_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_6_2_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 10,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_6_2_sol",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_6_luna",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_6_luna",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_6_luna",
+      "cobranca": "por-uso",
+      "valorUSD": 0.01,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_image_2_6_sunburst",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_image_2_6_sunburst",
+      "cobranca": "por-uso",
+      "valorUSD": 30,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_image_2_6_sunburst",
+      "cobranca": "por-uso",
+      "valorUSD": 1.25,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "gpt_realtime_2_1",
+      "cobranca": "por-uso",
+      "valorUSD": 4,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "gpt_realtime_2_1",
+      "cobranca": "por-uso",
+      "valorUSD": 24,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "gpt_realtime_2_1",
+      "cobranca": "por-uso",
+      "valorUSD": 0.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "text_embedding_3_large",
+      "cobranca": "por-uso",
+      "valorUSD": 0.13,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "text_embedding_3_large",
+      "cobranca": "por-uso",
+      "valorUSD": 0,
+      "unidade": "1m-tokens",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "polars",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pola-rs/polars",
+      "data": "2026-11-21"
+    }
+  ]
+}

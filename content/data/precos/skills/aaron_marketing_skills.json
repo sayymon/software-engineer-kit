@@ -1,0 +1,11 @@
+{
+  "produto": "aaron_marketing_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

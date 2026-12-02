@@ -1,0 +1,11 @@
+{
+  "produto": "chi",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/go-chi/chi",
+      "data": "2026-11-21"
+    }
+  ]
+}

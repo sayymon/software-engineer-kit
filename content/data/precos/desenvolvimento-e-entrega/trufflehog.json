@@ -1,0 +1,11 @@
+{
+  "produto": "trufflehog",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/trufflesecurity/trufflehog",
+      "data": "2026-11-23"
+    }
+  ]
+}

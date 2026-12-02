@@ -1,0 +1,11 @@
+{
+  "produto": "capacitor",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ionic-team/capacitor",
+      "data": "2026-11-21"
+    }
+  ]
+}

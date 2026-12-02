@@ -1,0 +1,11 @@
+{
+  "produto": "cloudflare_dns",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.cloudflare.com/plans/",
+      "data": "2026-11-21"
+    }
+  ]
+}

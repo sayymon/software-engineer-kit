@@ -1,0 +1,11 @@
+{
+  "produto": "traefik",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/traefik/traefik",
+      "data": "2026-11-27"
+    }
+  ]
+}

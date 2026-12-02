@@ -15,6 +15,7 @@
     "migrate": "tsx tools/private/run.ts tools/migrate/index.ts",
     "linkback": "tsx tools/private/run.ts tools/linkback/linkback.ts",
     "relatorio:nivel": "tsx tools/relatorio-nivel/index.ts",
+    "precos:organizar": "tsx tools/precos/organizar.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",
     "build:en": "tsx tools/site/build.ts en",
@@ -28,7 +29,7 @@
     "skills:restore": "npx skills experimental_install --frozen-lockfile --agent claude-code kiro-cli opencode"
   },
   "dependencies": {
-    "3d-force-graph": "1.80.2",
+    "3d-force-graph": "1.80.3",
     "ajv": "^8.20.0",
     "astro": "^7.4.13",
     "gray-matter": "^4.0.3",
@@ -44,7 +45,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/three": "0.187.0",
     "d3-force-3d": "3.0.6",
     "fast-check": "4.11.0",
@@ -52,6 +53,6 @@
     "mermaid": "12.4.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }

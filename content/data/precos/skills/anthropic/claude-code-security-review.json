@@ -1,0 +1,11 @@
+{
+  "produto": "claude-code-security-review",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/anthropics/claude-code-security-review",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "openiddict",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/openiddict/openiddict-core",
+      "data": "2026-11-21"
+    }
+  ]
+}

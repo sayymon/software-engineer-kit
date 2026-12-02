@@ -1,0 +1,11 @@
+{
+  "produto": "keila",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pentacent/keila",
+      "data": "2026-11-21"
+    }
+  ]
+}

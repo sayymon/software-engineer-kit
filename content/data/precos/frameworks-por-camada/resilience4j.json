@@ -1,0 +1,11 @@
+{
+  "produto": "resilience4j",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/resilience4j/resilience4j",
+      "data": "2026-11-22"
+    }
+  ]
+}

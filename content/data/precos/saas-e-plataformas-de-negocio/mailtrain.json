@@ -1,0 +1,11 @@
+{
+  "produto": "mailtrain",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Mailtrain-org/mailtrain",
+      "data": "2026-11-21"
+    }
+  ]
+}

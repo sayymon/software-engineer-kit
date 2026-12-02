@@ -1,0 +1,11 @@
+{
+  "produto": "axon-framework",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/AxonFramework/AxonFramework",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "apple_casa_homekit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.apple.com/home-app/",
+      "data": "2026-11-21"
+    }
+  ]
+}

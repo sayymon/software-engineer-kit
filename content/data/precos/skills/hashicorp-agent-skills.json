@@ -1,0 +1,11 @@
+{
+  "produto": "hashicorp-agent-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/hashicorp/agent-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}
