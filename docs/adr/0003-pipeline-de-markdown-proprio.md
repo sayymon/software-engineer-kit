@@ -6,7 +6,7 @@
 
 ## Contexto
 
-As notas do kit nasceram num vault pessoal do Obsidian, escritas em Markdown com wikilinks. O kit tornou essas notas independentes do vault: o link passou a apontar para um id estável (`[[id]]`, travado no `content/ids.lock.json`), não para o nome de um arquivo. A forma `[[Título]]` ficou só como entrada de migração (`lib/schema/common.ts`). Hoje são 1.714 notas em Markdown e as entidades que nascem do YAML do guia, no mesmo espaço de ids, ligadas por 21.294 wikilinks.
+As notas do kit nasceram num repositório de notas pessoal, no Obsidian, escritas em Markdown com wikilinks. O kit tornou essas notas independentes desse repositório: o link passou a apontar para um id estável (`[[id]]`, travado no `content/ids.lock.json`), não para o nome de um arquivo. A forma `[[Título]]` ficou só como entrada de migração (`lib/schema/common.ts`). Hoje são 1.714 notas em Markdown e as entidades que nascem do YAML do guia, no mesmo espaço de ids, ligadas por 21.294 wikilinks.
 
 O mesmo conteúdo é lido pelo site e fora dele: pelo `validate`, pela CLI do guia, pelos relatórios e pelos testes. O conteúdo nasce em pt-BR, e cada idioma pode ter uma tradução por cima (overlay) que só substitui os campos traduzíveis.
 
