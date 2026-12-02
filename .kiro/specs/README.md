@@ -4,21 +4,21 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (2)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
 | [arquitetura-e-organizacao](arquitetura-e-organizacao/) | Aprovada em 2026-12-01 com as quatro decisões do dono. |
+| [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (5)
+## Rascunho (4)
 
 | Spec | Detalhe |
 |---|---|
 | [conteudo-das-demandas](conteudo-das-demandas/) | em 2026-12-01, vindo do backlog (Fase 4 do guia). Começa pela medição do item 1. |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
-| [precos-refinados](precos-refinados/) | em 2026-12-02, decisões do dono registradas no design (D8). Começa pela tarefa 1. |
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
 
 ## Pausada (2)
@@ -28,7 +28,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
 | [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
-## Concluída (18)
+## Concluída (19)
 
 | Spec | Detalhe |
 |---|---|
@@ -45,6 +45,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [nucleo-do-engenheiro](nucleo-do-engenheiro/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [palco-nas-paginas](palco-nas-paginas/) | em 2026-11-29 (PR #17). |
 | [porte-guia-typescript](porte-guia-typescript/) | em 2026-11-25 (PR #8). |
+| [precos-refinados](precos-refinados/) | em 2026-12-02 (PRs #50 a #65). Segue na spec precos-automatizados. |
 | [rbac](rbac/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [security-context-catalog](security-context-catalog/) | em 2026-11-28 (PR #12, v2.0.0). Testes estruturais e revisão humana movidos para a dívida DT-18. |
 | [seguranca-ofensiva-e-confiavel](seguranca-ofensiva-e-confiavel/) | em 2026-11-30 (PR #19). |

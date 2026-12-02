@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: rascunho em 2026-12-02, decisões do dono registradas no design (D8). Começa pela tarefa 1.
+Estado: concluída em 2026-12-02 (PRs #50 a #65). Segue na spec precos-automatizados.
 
 ## Introduction
 

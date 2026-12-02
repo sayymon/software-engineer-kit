@@ -22,6 +22,7 @@
     "specs": "tsx tools/specs/indice.ts",
     "ids:lock": "tsx tools/ids/lock.ts",
     "precos:organizar": "tsx tools/precos/organizar.ts",
+    "precos:frescor": "tsx tools/precos/frescor.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",
     "build:en": "tsx tools/site/build.ts en",

@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: aprovada pelo dono em 2026-12-02 (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`.
+Estado: ativa desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`.
 
 ## Introduction
 

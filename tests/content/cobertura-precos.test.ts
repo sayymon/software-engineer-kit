@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { cobertura, contarReferencias, planosDesatualizados } from '@lib/content/cobertura-precos';
+import { cobertura, contarReferencias, frescorPorSegmento, planosDesatualizados } from '@lib/content/cobertura-precos';
 import type { Plano } from '@lib/schema/planos';
 import type { LoadedEntity } from '@lib/content';
 
@@ -46,5 +46,18 @@ describe('cobertura de precos', () => {
   it('aponta planos com mais de 180 dias', () => {
     const lista = new Map([['velho', [plano('2026-01-01'), plano('2026-11-01')]], ['novo', [plano('2026-11-01')]]]);
     expect(planosDesatualizados(lista, new Date('2026-12-02'))).toEqual([{ produto: 'velho', data: '2026-01-01' }]);
+  });
+
+  it('agrupa o frescor por segmento nas faixas de 90, 180 e 365 dias', () => {
+    const l = [
+      { id: 'a', tipo: 'ferramenta', segmento: 's1', estado: 'com-plano', referencias: 1 },
+      { id: 'b', tipo: 'ferramenta', segmento: 's1', estado: 'com-plano', referencias: 5 },
+      { id: 'c', tipo: 'ferramenta', segmento: 's2', estado: 'com-plano', referencias: 2 },
+    ] as Parameters<typeof frescorPorSegmento>[0];
+    const mapa = new Map([['a', [plano('2026-08-01')]], ['b', [plano('2025-10-01')]], ['c', [plano('2026-11-30')]]]);
+    const r = frescorPorSegmento(l, mapa, new Date('2026-12-02'));
+    expect(r).toHaveLength(1);
+    expect(r[0]).toMatchObject({ segmento: 's1', acima90: 2, acima180: 1, acima365: 1 });
+    expect(r[0]!.produtos.map((p) => p.produto)).toEqual(['b', 'a']);
   });
 });
