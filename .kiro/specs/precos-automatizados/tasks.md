@@ -6,4 +6,5 @@
 - [ ] 4. `precos:propor` para SaaS: extração, descarte por moeda e promoção, proposta fora de `content/` _(R2)_
 - [ ] 5. Check `precos` lista notas novas sem plano e sem motivo _(R3)_
 - [ ] 6. Atualização dos planos vencidos reusando 3 e 4, com conferência _(R4.2)_
-- [ ] 7. Fontes de apoio (modelos e licença do GitHub) no importador, sempre marcadas _(R5)_
+- [ ] 7. Consulta de sinais (ComparEdge e PricePulse) e workflow agendado que abre PR em rascunho _(R6, R7)_
+- [ ] 8. Fontes de apoio (modelos e licença do GitHub) no importador, sempre marcadas _(R5)_

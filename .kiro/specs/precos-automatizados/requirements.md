@@ -39,5 +39,15 @@ Medida em 2026-12-02 na `main`:
 1. THE fonte de apoio (OpenRouter, models.dev, LiteLLM, licença do GitHub) SHALL ser aceita, sempre marcada na `observacao`, para modelos e para produtos de código aberto sem camada paga.
 2. THE preço de roteamento do OpenRouter SHALL NOT ser tratado como preço do fabricante de um modelo de pesos abertos.
 
-### Requirement 6: Escopo da contagem
+### Requirement 6: Agregadores como sinal, não como fonte
+1. THE agregador de preços (ComparEdge, PricePulse, SaaS Price Watch e semelhantes) SHALL servir para descobrir produtos novos e para sinalizar que um preço mudou, e SHALL NOT ser a fonte do valor gravado.
+2. WHEN um agregador sinalizar mudança ou produto novo, THE rotina SHALL abrir a pesquisa na página oficial (R2) e SHALL registrar o sinal na proposta.
+3. THE uso de cada agregador SHALL respeitar a licença dele; dado marcado "restrito" ou "só para exibição" NÃO SHALL ser copiado para `content/` (CC BY 4.0).
+
+### Requirement 7: Rotina agendada no GitHub
+1. THE workflow agendado (cron) SHALL rodar o relatório de frescor e a consulta aos sinais, e SHALL abrir um PR em rascunho com as propostas, nunca fazer merge.
+2. IF um importador ou a proposta falhar para um produto, THEN THE PR SHALL listar o produto e o motivo.
+3. THE workflow SHALL usar só o `GITHUB_TOKEN` da própria execução; chaves de terceiros (se houver) SHALL vir de segredos do repositório.
+
+### Requirement 8: Escopo da contagem
 1. THE lista de itens fora da contagem (segmentos e ids) SHALL ficar em um só lugar e SHALL ser citada no relatório.
