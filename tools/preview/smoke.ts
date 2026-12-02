@@ -8,8 +8,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { FsContentRepository, LOCALES, type Locale } from '../../lib/content';
-import { SiteIndex } from '../../lib/content/site';
+import { FsContentRepository, LOCALES, type Locale } from '@lib/content';
+import { SiteIndex } from '@lib/content/site';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outName = (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '');

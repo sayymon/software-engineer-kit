@@ -3,7 +3,7 @@
 // Redraw queue, SVG cache and progress indicator of the Diagrama (Requirements 20.9, 20.10, 15.8). `mermaid.render` is a
 // controllable fake: each call returns a promise the test resolves or rejects by hand.
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import type { ModeloDeGrafo } from '../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import {
   CacheDeSvg,
   cederQuadroPadrao,

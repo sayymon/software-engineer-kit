@@ -3,8 +3,8 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '../../lib/flow-graph';
-import { gerarDiagrama, gerarDiagramaDoGrafo, nomeArquivo, visoesDaDemanda, type Item } from '../../lib/flow-mermaid';
+import { gerarGrafo } from '@lib/flow-graph';
+import { gerarDiagrama, gerarDiagramaDoGrafo, nomeArquivo, visoesDaDemanda, type Item } from '@lib/flow-mermaid';
 import { gerarDiagrama as gerarDiagramaAntigo, visoesDaDemanda as visoesAntigas } from './oraculo-antigo';
 import { casos, casosAleatorios } from './geradores';
 

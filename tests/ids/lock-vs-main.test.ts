@@ -3,7 +3,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { IdLock } from '../../lib/ids';
+import type { IdLock } from '@lib/ids';
 
 const root = new URL('../../', import.meta.url).pathname;
 

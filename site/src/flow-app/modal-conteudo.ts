@@ -8,7 +8,7 @@
 // Every guide string reaches the DOM through `textContent`, never `innerHTML`.
 // Related items (role, technique, artefact, variable, rito, key question) are buttons wired to `ctx.abrirItem`; their detail (modal-itens.ts)
 // is pushed on the Historico_do_Modal. Each Nó also offers "Destacar no Diagrama" (Requirement 8.3).
-import type { NoDoGrafo, SubtarefaGrafo } from '../../../lib/schema/grafo';
+import type { NoDoGrafo, SubtarefaGrafo } from '@lib/schema/grafo';
 import type { LetrasRaci, NoApi, RefDado, RefTecnica, SubtarefaApi } from '../render/api';
 import type { DecisaoJson, FatosDaPagina, FluxoJson, PlaybookJson } from './loader';
 import { resolverNo, TIPO_NO, type ContextoDoModal, type RenderizarConteudo } from './modal';

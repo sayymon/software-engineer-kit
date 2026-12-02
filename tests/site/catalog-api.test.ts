@@ -4,12 +4,12 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { SiteIndex } from '../../lib/content/site';
-import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '../../lib/facets';
-import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '../../lib/facets/filtrar';
+import { loadContent } from '@lib/content';
+import { SiteIndex } from '@lib/content/site';
+import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '@lib/facets';
+import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '@lib/facets/filtrar';
 import { indexJson } from '../../site/src/render/api';
-import { FACETAS_DECLARADAS } from '../../lib/facets/declaradas';
+import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
 import pt from '../../site/src/i18n/pt-BR.json';
 import en from '../../site/src/i18n/en.json';
 import { catalogJson, facetsJson } from '../../site/src/render/catalog-api';

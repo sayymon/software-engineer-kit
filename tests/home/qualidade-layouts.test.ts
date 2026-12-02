@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { layoutEspiral, preencherPoeira, layoutVazio } from '../../lib/home/layouts';
-import { AvaliadorDeQuadros, CONFIG, JANELA_DE_QUADROS, NIVEIS, nivelInicial } from '../../lib/home/qualidade';
+import { layoutEspiral, preencherPoeira, layoutVazio } from '@lib/home/layouts';
+import { AvaliadorDeQuadros, CONFIG, JANELA_DE_QUADROS, NIVEIS, nivelInicial } from '@lib/home/qualidade';
 
 describe('qualidade', () => {
   it('celular e máquina fraca começam no nível médio, desktop no alto', () => {
@@ -59,8 +59,8 @@ describe('layouts', () => {
   });
 });
 
-import { camadasDoFluxo, layoutCatalogo, layoutFluxo, layoutTitulo, hexParaRgb, type Area, type FluxoDados } from '../../lib/home/layouts';
-import { layoutIcone, layoutJornadas } from '../../lib/home/layouts-cena';
+import { camadasDoFluxo, layoutCatalogo, layoutFluxo, layoutTitulo, hexParaRgb, type Area, type FluxoDados } from '@lib/home/layouts';
+import { layoutIcone, layoutJornadas } from '@lib/home/layouts-cena';
 
 const area: Area = { largura: 19, altura: 12, desloc: 0.2 };
 const finito = (l: { posicoes: Float32Array; cores: Float32Array }) => {

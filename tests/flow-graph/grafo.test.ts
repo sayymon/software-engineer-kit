@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { contexto } from '../../lib/flow-graph/contexto';
-import { GrafoInvalidoError, gerarGrafo, gerarGrafos } from '../../lib/flow-graph';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
-import { ModeloDeGrafo } from '../../lib/schema/grafo';
+import { contexto } from '@lib/flow-graph/contexto';
+import { GrafoInvalidoError, gerarGrafo, gerarGrafos } from '@lib/flow-graph';
+import { guideDir, loadGuideDoc } from '@lib/guide';
+import { ModeloDeGrafo } from '@lib/schema/grafo';
 
 const root = new URL('../../', import.meta.url).pathname;
 const doc = loadGuideDoc(guideDir(`${root}content`));

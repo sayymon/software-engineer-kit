@@ -3,7 +3,7 @@
 // Modal_de_Playbook shell (Requirements 6.5, 6.6, 6.7, 6.9, 6.10, 6.11). jsdom has no `showModal`: the module falls back to the `open`
 // attribute, and one test installs a minimal `showModal`/`close` to prove the native path is the one taken when it exists.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import type { ModeloDeGrafo } from '../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
 import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
 import { PERSPECTIVAS, type Renderizador } from '../../site/src/flow-app/renderer';

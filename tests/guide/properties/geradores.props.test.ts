@@ -5,7 +5,7 @@
 // Determinism: fixed seed, bounded numRuns, and shrinking capped (endOnFailure) so memory stays bounded.
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { corTexto, gerarDiagrama, gerarTodos, sanitizarId } from '../../../lib/flow-mermaid';
+import { corTexto, gerarDiagrama, gerarTodos, sanitizarId } from '@lib/flow-mermaid';
 import { type D, validDocs } from './geradores';
 
 const TRAVESSOES = '\u2012\u2013\u2014\u2015\u2212';

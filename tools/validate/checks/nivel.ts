@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Reference direction (spec revisao-editorial-agnostica, R1): abstract notes and guides must not point to concrete ones.
 // Warning mode: reports counts and never fails until the migration ends. Full report: `npm run relatorio:nivel`.
-import type { LoadedEntity } from '../../../lib/content';
-import { parseWikilinks } from '../../../lib/wikilinks';
+import type { LoadedEntity } from '@lib/content';
+import { parseWikilinks } from '@lib/wikilinks';
 import { ok, type Check } from '../types';
 
 export const TIPOS_ABSTRATOS: ReadonlySet<string> = new Set([

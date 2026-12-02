@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-import type { LoadedEntity } from '../../../lib/content';
-import { UNVERIFIED } from '../../../lib/schema/licenca';
+import type { LoadedEntity } from '@lib/content';
+import { UNVERIFIED } from '@lib/schema/licenca';
 import { fail, na, ok, type Check } from '../types';
 
 /** The license notes the kit must carry: note id to the exact SPDX identifier from spdx.org. */

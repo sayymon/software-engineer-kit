@@ -5,7 +5,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { ARQUIVOS_DE_CATALOGO, GuideLoadError, hasGuide, loadGuideDoc, loadGuideFiles } from '../../lib/guide/load';
+import { ARQUIVOS_DE_CATALOGO, GuideLoadError, hasGuide, loadGuideDoc, loadGuideFiles } from '@lib/guide/load';
 
 const dirs: string[] = [];
 const novaPasta = () => {

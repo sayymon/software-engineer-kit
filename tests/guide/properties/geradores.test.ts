@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { validateGuide } from '../../../lib/guide/validate';
+import { validateGuide } from '@lib/guide/validate';
 import { MUTATIONS, blocklists, docText, hostileText, invalidDocs, noteTexts, validDocs } from './geradores';
 
 const root = new URL('../../../', import.meta.url).pathname;

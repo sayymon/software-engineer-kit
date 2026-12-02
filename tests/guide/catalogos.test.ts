@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { ARQUIVOS_DE_CATALOGO, loadGuideDoc } from '../../lib/guide/load';
+import { ARQUIVOS_DE_CATALOGO, loadGuideDoc } from '@lib/guide/load';
 import { collectionHashes } from './cases/parity';
 
 const GUIA = join(__dirname, '../../content/guide');

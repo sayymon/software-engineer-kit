@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { Destaque } from '../../lib/schema/destaques';
-import { TabelaRow } from '../../lib/schema/tabela';
+import { Destaque } from '@lib/schema/destaques';
+import { TabelaRow } from '@lib/schema/tabela';
 
 const base = { nivel: 'essencial', criterio: 'não verificado' };
 

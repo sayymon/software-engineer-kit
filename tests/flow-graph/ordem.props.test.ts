@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '../../lib/flow-graph';
-import { ordemFluxo, raiasDoContexto } from '../../lib/flow-mermaid/order';
+import { gerarGrafo } from '@lib/flow-graph';
+import { ordemFluxo, raiasDoContexto } from '@lib/flow-mermaid/order';
 import { casos, demandasComRaias, guiaReal } from './geradores';
 import type { D } from '../guide/properties/geradores';
 

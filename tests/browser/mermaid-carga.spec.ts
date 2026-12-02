@@ -10,9 +10,9 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { gerarGrafo } from '../../lib/flow-graph';
-import { gerarDiagramaExpandido } from '../../lib/flow-mermaid';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
+import { gerarGrafo } from '@lib/flow-graph';
+import { gerarDiagramaExpandido } from '@lib/flow-mermaid';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { configMermaid, ehSvgDeLimiteExcedido, urlEsm } from '../../site/src/flow-app/mermaid-loader';
 
 const RAIZ = resolve('site/dist');

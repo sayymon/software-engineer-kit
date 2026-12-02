@@ -7,7 +7,7 @@
 //  - `raia:<id>` draws only that lane: a Nó of another lane changes the View to `raia:<its lane>`;
 //  - a Subtarefa is drawn only when the subtasks are on: in `geral` and `completo` its task is added to `exp.subtarefas`; in a lane View
 //    (the toggle is global there) the highlight falls on the task that owns it, which is always drawn.
-import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import { resolverNo } from './modal';
 import { viewInicial, type EstadoDoFragmento } from './state';
 

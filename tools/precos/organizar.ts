@@ -4,8 +4,8 @@
 import { mkdirSync, readFileSync, readdirSync, renameSync, rmdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { arquivosDePrecos, tabelaRows } from '../../lib/content/site';
-import { caminhosEsperados, produtosDoCatalogo } from '../../lib/content/precos-layout';
+import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));

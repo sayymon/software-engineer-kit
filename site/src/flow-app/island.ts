@@ -7,7 +7,7 @@
 // The View opens on the orchestration lane (`viewInicial`); an explicit `geral` (the Visão geral) only comes from the URL, from a
 // tab or from Back. `visao` (old name of the Visão geral) is an alias.
 import { mostrarVista } from './vistas';
-import type { ModeloDeGrafo } from '../../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
 import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao, PERSPECTIVA_TEXTO } from './interaction';

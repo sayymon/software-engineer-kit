@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Decisor cases (real guide config plus ties, errors, scale violations, with and without financial context).
 // Used by the regression test.
-import { configDoGuia } from '../../../lib/decisor';
-import { guideDir, loadGuideDoc } from '../../../lib/guide';
+import { configDoGuia } from '@lib/decisor';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { root } from '../support/expected';
 const config = configDoGuia(loadGuideDoc(guideDir(`${root}content`)));
 export type Caso = { config: typeof config; objetivo: string; notas: Record<string, Record<string, unknown>>; contexto?: unknown };

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { arquivosDePrecos, tabelaRows } from '../../../lib/content/site';
-import { caminhosEsperados, produtosDoCatalogo } from '../../../lib/content/precos-layout';
-import { PrecosProduto } from '../../../lib/schema/planos';
+import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
+import { PrecosProduto } from '@lib/schema/planos';
 import { fail, na, ok, type Check } from '../types';
 
 export const precos: Check = {

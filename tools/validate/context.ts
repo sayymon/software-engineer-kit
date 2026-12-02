@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { LOCALES, SOURCE_LOCALE, loadContent, walkContent, type LoadResult } from '../../lib/content';
+import { LOCALES, SOURCE_LOCALE, loadContent, walkContent, type LoadResult } from '@lib/content';
 import type { Context } from './types';
 
 export function createContext(root: string, extra: Record<string, string> = {}): Context {

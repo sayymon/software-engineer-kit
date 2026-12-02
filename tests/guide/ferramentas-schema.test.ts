@@ -3,8 +3,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
-import { validateSchema } from '../../lib/guide/validate/schema';
+import { guideDir, loadGuideDoc } from '@lib/guide';
+import { validateSchema } from '@lib/guide/validate/schema';
 import type { D } from './support/expected';
 
 const root = new URL('../../', import.meta.url).pathname;
