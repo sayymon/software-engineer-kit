@@ -1,0 +1,21 @@
+{
+  "produto": "browserbase",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.browserbase.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Developer",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "25 navegadores simultâneos e 100 horas de navegador incluídas",
+      "fonte": "https://www.browserbase.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

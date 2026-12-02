@@ -1,0 +1,14 @@
+{
+  "produto": "airbyte",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "a partir de; 5 créditos incluídos; pacotes de créditos maiores a partir de US$ 189 por mês",
+      "fonte": "https://airbyte.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

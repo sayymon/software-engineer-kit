@@ -1,0 +1,31 @@
+{
+  "produto": "zapier",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "100 tarefas por mês",
+      "fonte": "https://zapier.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Professional",
+      "cobranca": "assinatura",
+      "valorUSD": 19.99,
+      "unidade": "mes",
+      "observacao": "a partir de; 750 tarefas por mês",
+      "fonte": "https://zapier.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 69,
+      "unidade": "mes",
+      "observacao": "a partir de; 2.000 tarefas por mês",
+      "fonte": "https://zapier.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

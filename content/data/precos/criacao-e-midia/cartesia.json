@@ -1,0 +1,40 @@
+{
+  "produto": "cartesia",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "20 mil créditos por mês",
+      "fonte": "https://cartesia.ai/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "observacao": "100 mil créditos por mês",
+      "fonte": "https://cartesia.ai/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Startup",
+      "cobranca": "assinatura",
+      "valorUSD": 49,
+      "unidade": "mes",
+      "observacao": "1,25 milhão de créditos por mês",
+      "fonte": "https://cartesia.ai/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Scale",
+      "cobranca": "assinatura",
+      "valorUSD": 299,
+      "unidade": "mes",
+      "observacao": "8 milhões de créditos por mês",
+      "fonte": "https://cartesia.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
