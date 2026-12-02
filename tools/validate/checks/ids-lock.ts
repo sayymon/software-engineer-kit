@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { checkLock, type IdLock } from '../../../lib/ids';
+import { checkLock, type IdLock } from '@lib/ids';
 import { fail, na, ok, type Check } from '../types';
 
 export const idsLock: Check = {

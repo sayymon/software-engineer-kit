@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { construirAdjacencia } from '../../lib/ecossistema/adjacencia';
-import { CAMADAS, type Camada } from '../../lib/ecossistema/camadas';
-import { ESTADO_PADRAO, ler, serializar, type EstadoEcossistema } from '../../lib/ecossistema/estado';
-import { CRITERIO_PADRAO, arestasVisiveis, contarFaceta, filtrarNos, normalizar, type CriterioFiltro, type DadosFiltro } from '../../lib/ecossistema/filtro';
-import { arranjoEmCasca, calcularFoco, raioDaCasca } from '../../lib/ecossistema/foco';
+import { construirAdjacencia } from '@lib/ecossistema/adjacencia';
+import { CAMADAS, type Camada } from '@lib/ecossistema/camadas';
+import { ESTADO_PADRAO, ler, serializar, type EstadoEcossistema } from '@lib/ecossistema/estado';
+import { CRITERIO_PADRAO, arestasVisiveis, contarFaceta, filtrarNos, normalizar, type CriterioFiltro, type DadosFiltro } from '@lib/ecossistema/filtro';
+import { arranjoEmCasca, calcularFoco, raioDaCasca } from '@lib/ecossistema/foco';
 
 const TIPOS = ['ferramenta', 'categoria', 'tecnica', 'tarefa'];
 const dadosAleatorios = fc.integer({ min: 1, max: 30 }).chain((n) =>

@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+/// <reference path="./d3-force-3d.d.ts" />
 // Build-time 3D layout. Deterministic: fixed seed, fixed number of steps, integer output. The client never simulates.
 import { forceLink, forceManyBody, forceSimulation, forceX, forceY, forceZ, type SimNode } from 'd3-force-3d';
 import type { Adjacencia } from './adjacencia';

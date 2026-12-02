@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // One valid and one invalid fixture per entity type. The test fails when a type has no fixture.
-import type { Tipo } from '../../lib/schema';
+import type { Tipo } from '@lib/schema';
 
 const fonte = {
   id: 'fonte_oficial',

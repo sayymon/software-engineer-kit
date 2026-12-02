@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import fc from 'fast-check';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import YAML from 'yaml';
-import { validateGuide } from '../../../lib/guide/validate';
+import { validateGuide } from '@lib/guide/validate';
 import { main } from '../../../tools/guide/cli';
 import { type D, validDocs } from './geradores';
 

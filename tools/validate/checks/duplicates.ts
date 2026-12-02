@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { relative } from 'node:path';
-import { normalize } from '../../../lib/terms';
+import { normalize } from '@lib/terms';
 import { fail, na, ok, type Check } from '../types';
 
 /** Guide items whose labels repeat across demands by design (the same step in many flows). Their ids are unique and checked by `ids`. */

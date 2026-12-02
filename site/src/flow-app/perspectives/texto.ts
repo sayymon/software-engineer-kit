@@ -3,8 +3,8 @@
 // its transitions, derived from `textoAcessivel`. The same View rules of the Mermaid one: `raia:<id>` shows one lane, `completo`
 // every lane, and the Visão geral shows the expanded lanes in full and a summary with an "Expandir" button for each collapsed one.
 // Every Nó and Subtarefa is a `data-id` button: the click opens the Modal_de_Playbook through the same event the Diagrama uses.
-import { textoAcessivel, type RaiaTexto } from '../../../../lib/flow-graph';
-import type { ModeloDeGrafo, NoDoGrafo } from '../../../../lib/schema/grafo';
+import { textoAcessivel, type RaiaTexto } from '@lib/flow-graph';
+import type { ModeloDeGrafo, NoDoGrafo } from '@lib/schema/grafo';
 import { EVENTO_EXPANDIR_RAIA } from '../interaction';
 import { el } from '../modal-dom';
 import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../renderer';

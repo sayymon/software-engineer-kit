@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { basename, extname, relative } from 'node:path';
-import { checkIds } from '../../../lib/ids';
-import { SOURCE_LOCALE, parseFile } from '../../../lib/content';
+import { checkIds } from '@lib/ids';
+import { SOURCE_LOCALE, parseFile } from '@lib/content';
 import { fail, na, ok, type Check } from '../types';
 
 export const ids: Check = {

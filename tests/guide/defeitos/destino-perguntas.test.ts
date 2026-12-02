@@ -3,11 +3,11 @@
 // artifacts where the answer is recorded (`registra_em`). An unknown id is a REF_QUEBRADA; a question of a listed demand with
 // neither field is the warning PERGUNTA_SEM_DESTINO (run with `avisos` + `completude`).
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../../lib/content';
-import { deriveGuideEntities, guideDir, loadGuideFiles } from '../../../lib/guide';
-import type { Problema } from '../../../lib/guide/validate';
-import { validateGuide } from '../../../lib/guide/validate';
-import { checarDestinoDasPerguntas, DEMANDAS_COM_DESTINO_OBRIGATORIO } from '../../../lib/guide/validate/perguntas';
+import { loadContent } from '@lib/content';
+import { deriveGuideEntities, guideDir, loadGuideFiles } from '@lib/guide';
+import type { Problema } from '@lib/guide/validate';
+import { validateGuide } from '@lib/guide/validate';
+import { checarDestinoDasPerguntas, DEMANDAS_COM_DESTINO_OBRIGATORIO } from '@lib/guide/validate/perguntas';
 import { realDoc, schema, type D } from '../support/expected';
 
 const root = new URL('../../../', import.meta.url).pathname;

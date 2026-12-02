@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { SOURCE_LOCALE, parseFile } from '../../../lib/content';
-import { TabelaRows } from '../../../lib/schema/tabela';
-import { TIPOS, validateEntity, validateOverlay, type Tipo } from '../../../lib/schema';
+import { SOURCE_LOCALE, parseFile } from '@lib/content';
+import { TabelaRows } from '@lib/schema/tabela';
+import { TIPOS, validateEntity, validateOverlay, type Tipo } from '@lib/schema';
 import { fail, na, ok, type Check } from '../types';
 
 export const schema: Check = {

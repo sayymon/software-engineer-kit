@@ -2,7 +2,7 @@
 // fast-check generators for the Modelo_de_Grafo property tests. Documents come from `validDocs()` (random valid guides)
 // and from the 12 real demands of the guide; each case is a [document, demand id] pair of a non-library demand with lanes.
 import fc from 'fast-check';
-import { guideDir, loadGuideDoc } from '../../lib/guide';
+import { guideDir, loadGuideDoc } from '@lib/guide';
 import { validDocs, type D } from '../guide/properties/geradores';
 
 export type Caso = { origem: 'aleatorio' | 'real'; doc: D; demanda: string };

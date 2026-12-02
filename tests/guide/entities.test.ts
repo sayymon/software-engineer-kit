@@ -1,18 +1,18 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '../../lib/content';
-import { SiteIndex } from '../../lib/content/site';
-import { ANCHOR_TIPOS, guideDir, loadGuideDoc } from '../../lib/guide';
-import { TIPOS, validateEntity } from '../../lib/schema';
+import { loadContent } from '@lib/content';
+import { SiteIndex } from '@lib/content/site';
+import { ANCHOR_TIPOS, guideDir, loadGuideDoc } from '@lib/guide';
+import { TIPOS, validateEntity } from '@lib/schema';
 const root = new URL('../../', import.meta.url).pathname;
 const { entities, problems } = loadContent(`${root}content`, 'pt-BR');
 const derived = entities.filter((e) => e.derived);
 const count = (tipo: string) => derived.filter((e) => e.tipo === tipo).length;
 /** Guide techniques merged into a kit note through `guia_ids`: they have no derived entity. */
-const techniqueAliases = (doc: { tecnicas: Array<{ id: string }> }) => {
+const techniqueAliases = (doc: { tecnicas?: Array<{ id: string }> }) => {
   const aliased = new Set(entities.filter((e) => !e.derived).flatMap((e) => (e.data.guia_ids as string[] | undefined) ?? []));
-  return doc.tecnicas.filter((t) => aliased.has(t.id)).length;
+  return (doc.tecnicas ?? []).filter((t) => aliased.has(t.id)).length;
 };
 describe('entities derived from the guide YAML', () => {
   it('loads without problems', () => {

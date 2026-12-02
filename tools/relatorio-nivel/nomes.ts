@@ -2,8 +2,8 @@
 // Names and aliases of notes that appear in prose without a link. Heuristic: whole word, case sensitive, four
 // characters or more, and only names that identify a single note.
 import { readFileSync, writeFileSync } from 'node:fs';
-import type { LoadedEntity } from '../../lib/content';
-import { parseWikilinks } from '../../lib/wikilinks';
+import type { LoadedEntity } from '@lib/content';
+import { parseWikilinks } from '@lib/wikilinks';
 import { TIPOS_ABSTRATOS } from '../validate/checks/nivel';
 
 const TIPOS_ALVO = new Set(['ferramenta', 'modelo', 'empresa', 'categoria', 'padrao', 'abordagem']);

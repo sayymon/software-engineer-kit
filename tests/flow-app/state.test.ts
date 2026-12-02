@@ -12,7 +12,7 @@ import {
   serializarEstado,
   viewInicial,
 } from '../../site/src/flow-app/state';
-import type { ModeloDeGrafo } from '../../lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/schema/grafo';
 
 const no = (id: string, raia: string, tipo = 'tarefa') => ({ id, tipo, rotulo: id, raia, ordem: 0, subtarefas: [], temPlaybook: false });
 const grafo = {

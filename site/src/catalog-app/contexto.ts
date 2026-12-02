@@ -36,6 +36,8 @@ export interface EngineDoCatalogo {
   nomesDeValores: Map<string, string>;
   /** Everything `filtrar` needs: definitions, inverted index, ids in published order and the searchable texts. */
   contexto: ContextoDeFiltro;
+  /** Published order of every Entidade of the Area (the filter engine returns its subsets in this order). */
+  ids: string[];
   /** id -> item of api/catalog.json. */
   itens: Map<string, ItemDoCatalogo>;
   modelo: ModeloDoCatalogo;

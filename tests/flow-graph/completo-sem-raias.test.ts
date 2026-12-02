@@ -4,9 +4,9 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '../../lib/flow-graph';
-import type { ConjuntoExpandido } from '../../lib/flow-graph/expansao';
-import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, type Item } from '../../lib/flow-mermaid';
+import { gerarGrafo } from '@lib/flow-graph';
+import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, type Item } from '@lib/flow-mermaid';
 
 const FIX = join(__dirname, '../fixtures/mermaid');
 const guide: Item = JSON.parse(readFileSync(join(FIX, 'guide.doc.json'), 'utf8'));

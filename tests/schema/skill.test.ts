@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import type { LoadedEntity } from '../../lib/content';
-import { validateEntity } from '../../lib/schema';
+import type { LoadedEntity } from '@lib/content';
+import { validateEntity } from '@lib/schema';
 import { checkSkills } from '../../tools/validate/checks/skills';
 
 const skillData = (extra: Record<string, unknown> = {}) => ({
