@@ -1,0 +1,85 @@
+{
+  "produto": "gemini",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "preço lido em 2026-11-20; limites lidos em 2026-12-02",
+      "inclui": [
+        {
+          "chave": "armazenamento",
+          "valor": "15 GB"
+        }
+      ],
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Google AI Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 4.99,
+      "unidade": "mes",
+      "observacao": "preço lido em 2026-11-20; limites lidos em 2026-12-02",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "2x o plano gratuito"
+        },
+        {
+          "chave": "armazenamento",
+          "valor": "400 GB"
+        },
+        {
+          "chave": "créditos do Flow",
+          "valor": "200"
+        }
+      ],
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Google AI Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 19.99,
+      "unidade": "mes",
+      "observacao": "preço lido em 2026-11-20; limites lidos em 2026-12-02",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "4x o plano gratuito"
+        },
+        {
+          "chave": "armazenamento",
+          "valor": "5 TB"
+        },
+        {
+          "chave": "créditos do Flow",
+          "valor": "1.000"
+        }
+      ],
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Google AI Ultra",
+      "cobranca": "assinatura",
+      "valorUSD": 99.99,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "preço lido em 2026-11-20 (até US$ 199,99 com uso 20x); limites lidos em 2026-12-02",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "5x o AI Pro, ou 20x na faixa maior"
+        },
+        {
+          "chave": "armazenamento",
+          "valor": "a partir de 20 TB"
+        }
+      ],
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-11-20"
+    }
+  ]
+}

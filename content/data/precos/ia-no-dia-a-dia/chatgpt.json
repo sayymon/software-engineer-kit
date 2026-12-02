@@ -1,0 +1,41 @@
+{
+  "produto": "chatgpt",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não exibe valores em texto",
+      "fonte": "https://openai.com/chatgpt/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Go",
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "mes",
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não exibe valores em texto",
+      "fonte": "https://openai.com/chatgpt/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não exibe valores em texto",
+      "fonte": "https://openai.com/chatgpt/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não exibe valores em texto; três faixas de uso, de US$ 100 a US$ 200",
+      "fonte": "https://openai.com/chatgpt/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

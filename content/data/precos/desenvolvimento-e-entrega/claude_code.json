@@ -1,0 +1,133 @@
+{
+  "produto": "claude_code",
+  "planos": [
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "US$ 17 por mês no plano anual",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "mais que o Free"
+        },
+        {
+          "chave": "claude code",
+          "valor": "sim"
+        },
+        {
+          "chave": "opus",
+          "valor": "sim"
+        },
+        {
+          "chave": "créditos de uso",
+          "valor": "sim"
+        }
+      ],
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Max",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "mes",
+      "observacao": "só cobrança mensal",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "5x o Pro, a cada 5 horas e por semana"
+        },
+        {
+          "chave": "créditos de API",
+          "valor": "US$ 100 por mês"
+        },
+        {
+          "chave": "claude code",
+          "valor": "sim"
+        },
+        {
+          "chave": "acesso prioritário",
+          "valor": "em horários de pico"
+        }
+      ],
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Ultra",
+      "cobranca": "assinatura",
+      "valorUSD": 200,
+      "unidade": "mes",
+      "observacao": "só cobrança mensal",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "10x o Pro por semana, sem limite de 5 horas (contas verificadas)"
+        },
+        {
+          "chave": "créditos de API",
+          "valor": "US$ 200 por mês"
+        },
+        {
+          "chave": "claude code",
+          "valor": "sim"
+        }
+      ],
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team padrão",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "usuario-mes",
+      "observacao": "US$ 20 por assento no plano anual; equipes de 2 a 150",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "mais que o Pro"
+        },
+        {
+          "chave": "claude code",
+          "valor": "sim"
+        }
+      ],
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team premium",
+      "cobranca": "assinatura",
+      "valorUSD": 125,
+      "unidade": "usuario-mes",
+      "observacao": "US$ 100 por assento no plano anual",
+      "inclui": [
+        {
+          "chave": "uso",
+          "valor": "5x o assento padrão"
+        },
+        {
+          "chave": "créditos de API",
+          "valor": "até US$ 500 por mês, em conjunto"
+        },
+        {
+          "chave": "claude code",
+          "valor": "sim"
+        }
+      ],
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "usuario-mes",
+      "observacao": "mais uso a preço de API; mínimo de 20 assentos; cobrança anual",
+      "fonte": "https://claude.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
