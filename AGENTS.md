@@ -31,6 +31,7 @@ npm run smoke        # smoke test do build
 npm run test:browser # Playwright (todas as áreas; medição só com KIT_MEDIR=1)
 npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem área, lista as áreas
 npm run guide        # CLI do guia
+npm run specs        # regenera o índice das specs (.kiro/specs/README.md)
 npm run precos:organizar  # move os arquivos de content/data/precos para o lugar que o layout manda
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto
@@ -50,7 +51,7 @@ npm run skills:restore # restaura as versões fixadas no skills-lock.json
 - Segurança: siga `.kiro/steering/appsec-rules.md` (espelhado em `.claude/rules/`). O gate `.appsec/` roda a cada escrita.
 - Testes: rode a área que você mudou (`npm run test:area -- <área>`, mapa em `tests/areas.ts`). Teste novo entra numa área do mapa, senão `tests/areas.test.ts` falha. A suíte completa roda antes do PR.
 - Dívida técnica encontrada e não paga vai para `docs/dividas-tecnicas.md`, com data e evidência.
-- Trabalho novo segue spec primeiro: `.kiro/specs/<nome>/` com requirements, design e tasks revisados antes do código.
+- Trabalho novo segue spec primeiro: `.kiro/specs/<nome>/` com requirements, design e tasks revisados antes do código. Cada spec declara a linha `Estado:` no `requirements.md`, e o índice `.kiro/specs/README.md` é gerado por `npm run specs`.
 
 ## Agentes por papel
 

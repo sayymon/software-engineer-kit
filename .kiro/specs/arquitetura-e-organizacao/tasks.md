@@ -5,11 +5,11 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 ## Tasks
 
 ### Fase 0: specs e backlog no estado real (só documentação)
-- [ ] 0.1 Conferir tarefa a tarefa as specs com tarefas abertas contra a `main` e marcar `[x]` com a evidência, ou riscar com o motivo (`superada por`, `não se aplica`). _Requirement 1_
-- [ ] 0.2 Linha `Estado:` em todas as specs, com a proposta do design confirmada pelo dono. _Requirement 1_
-- [ ] 0.3 `tools/specs/indice.ts`, `npm run specs`, `.kiro/specs/README.md` e o check `specs` no `validate`. _Requirement 1_
-- [ ] 0.4 Esvaziar `docs/backlog/`: specs em rascunho `decisor-no-site` e `conteudo-das-demandas`, o README do guia vira a tarefa 3.4, o rascunho do post vai para a spec em rascunho `monetizacao-e-divulgacao`, pausada (decisão do dono 2). _Requirement 1_
-- [ ] 0.5 Área `arquitetura` em `tests/areas.ts` com o teste do índice. _Requirement 7_
+- [x] 0.1 Conferir tarefa a tarefa as specs com tarefas abertas contra a `main` e marcar `[x]` com a evidência, ou riscar com o motivo (`superada por`, `não se aplica`). _Requirement 1_
+- [x] 0.2 Linha `Estado:` em todas as specs, com a proposta do design confirmada pelo dono. _Requirement 1_ (proposta aplicada, aguardando a confirmação do dono no PR)
+- [x] 0.3 `tools/specs/indice.ts`, `npm run specs`, `.kiro/specs/README.md` e o check `specs` no `validate`. _Requirement 1_
+- [x] 0.4 Esvaziar `docs/backlog/`: specs em rascunho `decisor-no-site` e `conteudo-das-demandas`, o README do guia vira a tarefa 3.4, o rascunho do post vai para a spec em rascunho `monetizacao-e-divulgacao`, pausada (decisão do dono 2). _Requirement 1_ (o texto original do README do guia está em guia-de-engenharia-origem.md)
+- [x] 0.5 Área `arquitetura` em `tests/areas.ts` com o teste do índice. _Requirement 7_
 
 ### Fase 1: regras checadas
 - [ ] 1.1 Corrigir os erros de `tsc` (DT-04) e adicionar o check `tipos` ao `validate`. _Requirement 2_
@@ -17,6 +17,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [ ] 1.3 Imports de `lib` só por `@lib/` (hoje `flow-app/` usa caminho relativo), com a regra no linter. _Requirement 2_
 - [ ] 1.4 `dependency-cruiser` com as regras do design, em modo relatório, e check `deps` no `validate`. _Requirement 2_
 - [ ] 1.5 Pagar a DT-02 e a DT-03 (preview e smoke em sequência) e movê-las para "Pagas". _Requirement 2_
+- [ ] 1.6 Lock de ids obrigatório: o check `ids-lock` falha com id fora do lock e `npm run ids:lock` acrescenta os que faltam. _Requirement 2_
 
 ### Fase 2: HTML seguro por padrão
 - [ ] 2.1 `html`, `raw` e `juntar` com testes (escape de texto e atributo, valores vazios, listas, origem do `raw`). _Requirement 3_

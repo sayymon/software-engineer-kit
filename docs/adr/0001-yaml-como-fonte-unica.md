@@ -38,7 +38,7 @@ A migração anterior convertia o guia em arquivos de catálogo do kit (`content
 - Itens aposentados, com o motivo:
   - Fase 5 do guia (notas atômicas no repositório de notas pessoal): o kit substitui essas notas, e as páginas já listam as relações inversas.
   - Fases 6.1 a 6.3 (verificador de termos e versão pública): o kit já é público e tem o check `terms` com `config/public-terms.txt` no CI.
-- Itens que seguem como backlog em `docs/backlog/`: checkpoint 3.12 (Decisor no HTML), Fase 4 (células e playbooks das 9 demandas novas), Fases 6.4 a 6.6 (rascunho do post) e Fase 7 (README do guia).
+- Itens que seguiram como backlog viraram specs em 2026-12-01: checkpoint 3.12 em `.kiro/specs/decisor-no-site`, Fase 4 em `.kiro/specs/conteudo-das-demandas`, Fases 6.4 a 6.6 em `.kiro/specs/monetizacao-e-divulgacao` e Fase 7 na tarefa 3.4 de `.kiro/specs/arquitetura-e-organizacao`.
 
 ## Etapas
 

@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-29 (PRs #13, #14 e #17).
+
 ## Introduction
 
 As notas do kit têm 155 campos de front matter em 1.594 arquivos, e o Catálogo gera um filtro para quase todo campo: são 72 dimensões, mais 89 descartadas pelos dados. Há nomes parecidos com sentidos diferentes, o mesmo conceito com dois nomes e campos internos oferecidos como filtro. Esta spec convenciona os atributos, aplica a convenção nas notas e reduz os filtros a uma lista declarada.

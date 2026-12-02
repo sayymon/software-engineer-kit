@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0). Testes estruturais e revisão humana movidos para a dívida DT-18.
+
 ## Introduction
 
 ### Summary

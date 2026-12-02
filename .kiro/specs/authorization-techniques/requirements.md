@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0).
+
 ## Introduction
 
 Esta spec completa o conteúdo de autorização e enforcement do Kit a partir do RBAC existente. O objetivo é representar ABAC e ACL como modelos de autorização, e Middleware como mecanismo de integração/enforcement que pode aplicar uma decisão de autorização. A spec também conecta esses conceitos ao contexto do fluxo de Segurança sem duplicar o padrão existente `anti_corruption_layer`, cujo alias ACL pertence a outro domínio.

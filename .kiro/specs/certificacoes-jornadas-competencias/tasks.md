@@ -12,6 +12,8 @@ Convenções:
 
 ## Tasks
 
+Conferido em 2026-12-01 contra a `main` (`ad65ade`): nada entregue. Não existem `jornada_seguranca`, `competencia_seguranca`, `hub_journeys`, os campos `jornadasRelacionadas` e `competenciasRelacionadas`, nem as 10 certificações novas (o kit segue com 45).
+
 ### Fase 1: schema de certificação
 
 - [ ] 1.1 Extender o Zod de `certificacao` em `lib/schema` com `jornadasRelacionadas` e `competenciasRelacionadas` (arrays de link, opcionais, padrão vazio) e rodar `npm run schema:gen`

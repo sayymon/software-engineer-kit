@@ -95,6 +95,36 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run schema:gen` na `main` acrescenta `diagrama` em `schema/json/{decisao,demanda,no,tarefa}.json` (campo da v2.1.0).
 - **Proposta:** regenerar e criar um teste que compare o gerado com o versionado.
 
+### DT-15 · Testes de navegador fora do CI
+- **Prioridade:** alta
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 11.1, 11.4 e 11.5 de `experiencia-fluxos-catalogo`)
+- **Evidência:** `.github/workflows/pr.yml` roda `validate`, `npm test`, `build` e `smoke`, mas não `npm run test:browser`. Os 201 testes de navegador só rodam quando alguém os executa localmente antes do PR. A matriz de sobreposição de rótulos de todas as demandas (`label-overlap.spec.ts`) também não roda agendada.
+- **Proposta:** job de Playwright no `pr.yml` (`npx playwright install --with-deps chromium` e `npm run test:browser`), obrigatório para o merge; com a DT-01, rodar só as áreas afetadas. A matriz completa de sobreposição em um workflow agendado, não obrigatório.
+
+### DT-16 · Orçamentos de desempenho sem asserção no CI
+- **Prioridade:** média
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefa 4.3 de `experiencia-home-imersiva`, 6.2 e 6.3 de `experiencia-ecossistema-3d`, 11.2 e 11.3 de `experiencia-fluxos-catalogo`)
+- **Evidência:** os limites estão escritos (`docs/reviews/home-imersiva-orcamento.md`: 60 kB de JavaScript inicial, 450 kB adiado, 10 kB de `jornadas.json`, 3,0 s no primeiro quadro), mas só o payload principal do Ecossistema tem teste (`tests/browser/ecossistema.spec.ts`). `performance.spec.ts` só mede com `KIT_MEDIR=1` (DT-06). Não há medição de quadros por segundo registrada.
+- **Proposta:** asserções de tamanho (gzip) da home, do Ecossistema e dos Fluxos num teste que roda no CI; tempo e quadros por segundo seguem como medição manual registrada em `docs/`.
+
+### DT-17 · Integridade de i18n e de arestas sem teste
+- **Prioridade:** média
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 10.1, 10.3 e 10.4 de `experiencia-fluxos-catalogo`)
+- **Evidência:** não há teste que compare as chaves de `site/src/i18n/pt-BR.json` e `en.json`, nem teste de simetria das arestas de `api/graph.json` (a origem aparece em "Referenciado por" do destino). Dado volátil novo (certificação, tabelas do Catálogo) não tem conferência de fonte e data.
+- **Proposta:** teste unitário de paridade das chaves de i18n e teste de simetria das arestas sobre o build.
+
+### DT-18 · Catálogo de segurança sem testes estruturais nem revisão humana
+- **Prioridade:** média
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 3.6, 4.1 e 4.4 de `security-context-catalog`)
+- **Evidência:** as quatro listas OWASP (`fundamentals/patterns/owasp_*`) têm 10 itens cada, mas nada testa a completude das tabelas, a tag primária única, as fontes e datas, nem que RBAC aponta para `[[middleware]]` e não para `[[chain_of_responsibility|Middleware]]`. A revisão humana do conteúdo não foi registrada.
+- **Proposta:** teste estrutural das notas de segurança (área de conteúdo) e uma revisão humana registrada em `docs/reviews/`.
+
+### DT-19 · Notas sem atalho para o Ecossistema 3D
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefa 5.5 de `experiencia-ecossistema-3d`)
+- **Evidência:** a página `/ecossistema/` abre pelo menu e aceita foco pelo endereço (`#f=<id>`, `lib/ecossistema/estado.ts`), mas as páginas de nota e de demanda não têm o link "Ver no ecossistema" que abre o grafo já centrado nelas.
+- **Proposta:** link `…/ecossistema/#f=<id>` no cabeçalho da nota e da demanda, só para ids que existem no payload do Ecossistema.
+
 ## Pagas
 
 Nenhuma ainda.

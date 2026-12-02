@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: pausada em 2026-12-01: nenhuma tarefa começou.
+
 ## Introduction
 
 Esta spec conecta a camada de certificações às camadas de jornadas e competências, e fecha as lacunas de segurança na oferta de certificações. A revisão que a motivou mediu, em novembro de 2026:

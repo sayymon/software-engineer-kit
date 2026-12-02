@@ -15,6 +15,7 @@
     "migrate": "tsx tools/private/run.ts tools/migrate/index.ts",
     "linkback": "tsx tools/private/run.ts tools/linkback/linkback.ts",
     "relatorio:nivel": "tsx tools/relatorio-nivel/index.ts",
+    "specs": "tsx tools/specs/indice.ts",
     "precos:organizar": "tsx tools/precos/organizar.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",

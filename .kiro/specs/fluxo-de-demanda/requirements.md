@@ -4,7 +4,7 @@
 
 Dar à página de cada demanda (`/pt-BR/flows/<demanda>/`) o palco escuro do site, tornar a leitura das raias mais clara e mostrar, dentro de cada tarefa, como as perguntas-chave, as técnicas, os artefatos e as categorias de ferramenta se ligam. Usar os diagramas do Mermaid 12 onde eles explicam melhor que o fluxograma.
 
-Estado: aprovado em 2026-11-29 com todos os diagramas do Requisito 4 e a revisão dos elos das 12 demandas.
+Estado: concluída em 2026-11-30 (PR #20, v2.1.0). Aprovada em 2026-11-29 com todos os diagramas do Requisito 4 e a revisão dos elos das 12 demandas.
 
 ## Diagnóstico (2026-11-29)
 

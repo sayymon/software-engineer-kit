@@ -1,5 +1,7 @@
 # Requirements: palco escuro nas listagens, mapas, jornadas e 404
 
+Estado: concluída em 2026-11-29 (PR #17).
+
 ## Objetivo
 
 Levar o padrão visual do Catálogo (palco escuro, circuito ao fundo, cartões) às páginas que ainda usam o visual antigo: as listagens de categoria, o índice de mapas, a Área Jornadas e a página de erro. Rotas existentes não mudam.

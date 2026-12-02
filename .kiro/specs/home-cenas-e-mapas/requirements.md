@@ -1,5 +1,7 @@
 # Requirements: cenas da home e mapas do kit
 
+Estado: concluída em 2026-11-29 (PR #17).
+
 ## Objetivo
 
 Deixar as três cenas da home (fluxos, catálogo, jornadas) com o mesmo comportamento da Área Fluxos: passar o ponteiro num chip muda a animação, clicar leva direto à página. E trocar "Camadas do kit" por uma seção de mapas do kit.

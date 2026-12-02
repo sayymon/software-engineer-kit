@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz RACI superados por `fluxo-de-demanda`. Pendências movidas para as dívidas DT-15 (navegador no CI), DT-16 (desempenho) e DT-17 (i18n e arestas).
+
 ## Introduction
 
 Esta spec define a apresentação e a experiência do site do kit, a partir da visão de fluxo por demanda e da correlação dela com as ferramentas. Ela é a etapa 3 da migração do guia (as etapas 1 e 2 trouxeram o YAML para `content/guide/` e a toolchain Node e TypeScript; ver `docs/architecture.md`).

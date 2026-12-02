@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-28 (PR #12, v2.0.0).
+
 ## Introduction
 
 Esta spec entrega o núcleo do kit para quem desenvolve: em cada raia que um engenheiro de software percorre, o kit diz com que ferramenta trabalhar, qual guia prático seguir, como preparar a IDE e os agentes de código, e o que cada pergunta-chave precisa produzir.

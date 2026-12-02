@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-27 (PR #9) e refeita por `home-cenas-e-mapas`. O orçamento no CI foi para a dívida DT-16.
+
 ## Introduction
 
 Esta spec define a **página inicial imersiva** do kit: uma sequência de quatro cenas em tela cheia, desenhadas em WebGL sobre uma rolagem normal, que apresenta o kit, os fluxos por demanda, o catálogo e as jornadas e competências. A referência de experiência é o site do Hubtown (https://hubtown.co.in/), que combina seções fixas, uma cena 3D que reage ao scroll e textos que entram em sequência. A análise do código do Hubtown indica Nuxt, GSAP com ScrollTrigger, Lenis e Three.js. O kit mantém o Astro e usa o Three.js que já existe no projeto.

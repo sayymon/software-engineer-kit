@@ -4,7 +4,7 @@
 
 Aproveitar telas largas (acima de 1920 px, até ultrawide de 3440 px) com texto e layout que crescem junto com a tela, corrigir problemas de leitura vistos nas notas e dar ao site um som ambiente opcional, gerado no navegador ou tocado de uma rádio do YouTube.
 
-Estado: aprovado em 2026-11-30 com tipografia fluida, som gerado + rádio e as três melhorias visuais.
+Estado: concluída em 2026-12-01 (PR #25, v2.2.0). Aprovada em 2026-11-30 com tipografia fluida, som gerado + rádio e as três melhorias visuais.
 
 ## Diagnóstico (2026-11-30, capturas em 2000, 2560 e 3440 px)
 

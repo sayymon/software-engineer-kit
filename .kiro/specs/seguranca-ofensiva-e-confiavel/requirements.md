@@ -1,5 +1,7 @@
 # Requirements Document
 
+Estado: concluída em 2026-11-30 (PR #19).
+
 ## Revisão de 2026-11-29 (prevalece sobre o texto original)
 
 ### O que já existe na `main`

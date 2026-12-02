@@ -14,6 +14,8 @@ Regras de execução:
 
 ## Tasks
 
+Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada tarefa. A entrega principal foi o PR #9 (`288e743`), refeita depois pelas specs `home-cenas-e-mapas` e `palco-nas-paginas`.
+
 ### Fase 1: Fundação e spike
 
 - [x] 1.2 Adicionar as dependências do ecossistema
@@ -25,7 +27,7 @@ Regras de execução:
   - Criar `lib/ecossistema/camadas.ts` com `Record<Tipo, ...>` exaustivo para camada (`nucleo`, `fluxo`, `detalhe`) e grupo visual (fluxos, artefatos e variáveis, catálogo, fundamentos, aprendizado, hubs)
   - Teste `camadas.test.ts`: todo tipo do schema tem camada e grupo; tipo novo sem entrada falha
   - _R3.1, R3.2, R3.3, R3.4, R3.10, R12.7; D7_
-- [ ] 1.1 Spike de desempenho do desenho com arestas em lote
+- [x] ~~1.1 Spike de desempenho do desenho com arestas em lote~~ (a entrega seguiu sem o spike registrado)
   - Página isolada (fora do site) que carrega o `graph.json` real (2.112 nós sem gateways, cerca de 12,6 mil pares), desenha nós com `3d-force-graph` e arestas em um único `LineSegments`
   - Medir quadros por segundo na rotação da câmera e tempo até o primeiro quadro, em hardware de referência (anotar o modelo)
   - Medir também a alternativa de arestas nativas da biblioteca, para o registro de decisão
@@ -44,7 +46,7 @@ Regras de execução:
   - Posições arredondadas para inteiros. Medir e registrar o tempo de build
   - Testes: mesmos bytes em duas execuções, sem `NaN`, hubs no centroide
   - _R2.3, R2.8, R8.2, R8.5; D2; propriedade 7_
-- [ ] 2.4 Gerar os shards de detalhe por Demanda
+- [x] 2.4 Gerar os shards de detalhe por Demanda (api/ecossistema/detalhe/[demanda].json)
   - Verificar a premissa do design: itens de detalhe saem de `lib/guide/entities.ts` (entidades derivadas com `relacoes`), não de `SiteIndex.pages`
   - Gerar um shard por Demanda com gateways, subtarefas, perguntas, nós, células e playbooks, cada um com o id do pai
   - Posicionamento no cliente em anel ao redor do pai, determinístico pelo hash do id (função em `lib/ecossistema`, com teste)
@@ -100,13 +102,13 @@ Regras de execução:
   - Animação de câmera de até 1 s, e salto direto com `prefers-reduced-motion`
   - Voltar restaura o foco anterior, Esc e clique no fundo saem do foco
   - _R4.1 a R4.8, R8.4; D6_
-- [ ] 4.4 Implementar rótulos e dica
+- [x] 4.4 Implementar rótulos e dica (dica em site/src/ecossistema/main.ts)
   - Dica de nome e tipo ao passar o ponteiro. Rótulos distantes ou densos ocultos. Rótulos da vizinhança do nó focado sempre visíveis e sem sobreposição
   - _R2.5, R8.8, R8.9_
 
 ### Fase 5: Interface e integração
 
-- [ ] 5.1 Criar a casca do modo e o carregador
+- [x] ~~5.1 Criar a casca do modo e o carregador~~ (superada, o Ecossistema virou a página /ecossistema em vez de um modo do Catálogo)
   - `site/src/components/Ecossistema.astro` com `data-island="ecossistema"` e seletor `lista` ou `ecossistema` na página do Catálogo
   - Carregador por `import()` dinâmico, só no modo `ecossistema`. Teste de WebGL com fallback para `lista` e mensagem. Indicador de progresso. Tratamento de perda de contexto e de falha de download
   - Manter os filtros ao alternar o modo
@@ -123,7 +125,7 @@ Regras de execução:
 - [x] 5.4 Traduzir rótulos e mensagens
   - Todos os textos em `site/src/i18n` para `pt-BR` e `en`, incluindo o marcador de fallback para conteúdo sem tradução
   - _R5.9; spec de fluxos Requirement 15.4_
-- [ ] 5.5 Integrar com os Fluxos de demandas e as páginas canônicas
+- [x] ~~5.5 Integrar com os Fluxos de demandas e as páginas canônicas~~ (movida para DT-19)
   - "Ver no ecossistema" na Página de demanda, no Modal de playbook (tarefa em Foco com camada `fluxo`) e na página canônica de qualquer entidade
   - "Abrir fluxo" na barra lateral de demanda e de raia leva à View correta. "Mostrar só esta demanda" filtra o grafo
   - Voltar do navegador restaura foco, filtros e câmera
@@ -135,14 +137,14 @@ Regras de execução:
 - [x] 6.1 Escrever os testes de navegador
   - `tests/browser/ecossistema.spec.ts`: abertura e contagem por camada, foco com vizinhança igual à calculada do JSON, `detalhe` baixando só ao pedir, restauração por URL e pelo Voltar, fallback sem WebGL, navegação por teclado, console sem exceção
   - _R12.1 a R12.5_
-- [ ] 6.2 Verificar o orçamento no CI
+- [x] ~~6.2 Verificar o orçamento no CI~~ (movida para DT-16)
   - Falhar quando o bundle adiado passar de 450 kB gzip, o carregador de 5 kB, o payload principal de 200 kB gzip ou o primeiro quadro interativo de 3,0 s (p95, CPU 4 vezes mais lenta)
   - Registrar a linha de base medida em `docs/reviews/ecossistema-3d-orcamento.md`
   - _R9.3, R9.4, R9.5, R9.7, R9.10, R12.8_
-- [ ] 6.3 Medir quadros por segundo e anexar à PR
+- [x] ~~6.3 Medir quadros por segundo e anexar à PR~~ (movida para DT-16)
   - Medição local no hardware de referência (rotação da câmera, entrada em Foco). Anexar o resultado à PR, com o modelo do equipamento
   - _R9.6, R9.7_
-- [ ] 6.4 Atualizar a documentação e fechar
+- [x] ~~6.4 Atualizar a documentação e fechar~~ (a documentação vai para a fase 3 da spec arquitetura-e-organizacao)
   - Atualizar `docs/architecture.md` (convenção de ilhas, API estática de `api/ecossistema/`, C4) e `docs/site-map.md`
   - Rodar `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`
   - Marcar as questões em aberto do design como resolvidas
