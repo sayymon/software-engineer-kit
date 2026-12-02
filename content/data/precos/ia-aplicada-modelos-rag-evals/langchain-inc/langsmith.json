@@ -1,0 +1,22 @@
+{
+  "produto": "langsmith",
+  "planos": [
+    {
+      "nome": "Developer",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "por assento; até 5 mil traces base por mês, depois pagamento por uso",
+      "fonte": "https://www.langchain.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 39,
+      "unidade": "usuario-mes",
+      "observacao": "por assento por mês, mais pagamento por uso; até 10 mil traces base por mês",
+      "fonte": "https://www.langchain.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
