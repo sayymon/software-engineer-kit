@@ -156,7 +156,7 @@ docs/
                 decisor-conflito.md
 ```
 
-ADRs a escrever, curtos e com data da decisão original (achada no `git log`):
+ADRs a escrever, curtos e com data da decisão original (achada no `git log`). Cada ADR é escrito com o dono: o agente pergunta o contexto e as opções, mede o que der para medir, o dono escreve a Decisão e o agente revisa. Modelo: [0010](../../../docs/adr/0010-biome-como-formatador-e-linter.md).
 
 | ADR | Decisão |
 |---|---|
@@ -168,6 +168,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`):
 | 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main` |
 | 0008 | Pastas por domínio no site e `lib/` só com o domínio (esta spec) |
 | 0009 | Estratégia de i18n: `en` só na interface até a spec de internacionalização; nomes técnicos em inglês e de domínio em português até lá, com a migração para inglês feita junto com o dono |
+| 0010 | Biome como formatador e linter (escrito em 2026-12-02, com o dono) |
 
 `AGENTS.md`, os READMEs e os steering são atualizados para os caminhos novos. Um teste da área `arquitetura` resolve todo link relativo de Markdown em `docs/`, `.kiro/`, `AGENTS.md` e `README*.md`.
 

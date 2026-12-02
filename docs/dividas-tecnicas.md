@@ -115,6 +115,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
 - **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
 
+### DT-23 · Comentários `eslint-disable` sem ESLint
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-02, ADR 0010
+- **Evidência:** 17 comentários `eslint-disable` em `lib`, `site/src`, `tools` e `tests` (14 de `@typescript-eslint/no-explicit-any`, 2 de `no-control-regex`, 1 de `no-explicit-any` na linha seguinte). O kit nunca teve ESLint, então eles não fazem efeito e confundem quem lê.
+- **Proposta:** remover os de `no-explicit-any` (a regra está desligada no Biome) e trocar os de `no-control-regex` por `biome-ignore` com o motivo, quando já não existir.
+
 ## Pagas
 
 ### DT-22 · Grupo `semUnidade` da classificação de preço sem uso
