@@ -1,0 +1,14 @@
+{
+  "produto": "azure-event-hubs",
+  "planos": [
+    {
+      "nome": "Standard (unidade de vazão)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.03,
+      "unidade": "hora",
+      "observacao": "por unidade de vazão por hora; API de preços de varejo oficial da Azure; região eastus, medidor representativo; outras regiões e medidores diferem",
+      "fonte": "https://prices.azure.com/api/retail/prices",
+      "data": "2026-12-02"
+    }
+  ]
+}

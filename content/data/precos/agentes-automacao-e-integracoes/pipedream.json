@@ -1,0 +1,21 @@
+{
+  "produto": "pipedream",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://pipedream.com/pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Startup",
+      "cobranca": "assinatura",
+      "valorUSD": 99,
+      "unidade": "mes",
+      "observacao": "no plano anual (US$ 150 no mensal); 100 usuários externos incluídos, depois US$ 2 por usuário",
+      "fonte": "https://pipedream.com/pricing/",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "produto": "amazon-sns",
+  "planos": [
+    {
+      "nome": "Requisições da API",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de requisições além do primeiro milhão gratuito por mês; API de preços oficial; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonSNS/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}

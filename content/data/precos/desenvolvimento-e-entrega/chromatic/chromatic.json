@@ -1,0 +1,31 @@
+{
+  "produto": "chromatic",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "5.000 snapshots cobrados por mês",
+      "fonte": "https://www.chromatic.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 179,
+      "unidade": "mes",
+      "observacao": "35.000 snapshots por mês; snapshot extra a US$ 0,008",
+      "fonte": "https://www.chromatic.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 399,
+      "unidade": "mes",
+      "observacao": "85.000 snapshots por mês",
+      "fonte": "https://www.chromatic.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

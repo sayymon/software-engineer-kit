@@ -1,0 +1,31 @@
+{
+  "produto": "loom",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "25 vídeos",
+      "fonte": "https://www.loom.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 18,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual",
+      "fonte": "https://www.loom.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Business + AI",
+      "cobranca": "assinatura",
+      "valorUSD": 24,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual",
+      "fonte": "https://www.loom.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

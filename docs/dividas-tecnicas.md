@@ -109,13 +109,26 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run deps` aponta 5 avisos `sem-ciclo-de-tipo`. Quatro em `site/src/flow-app`: `renderer.ts` importa `perspectives/mermaid.ts`, `perspectives/texto.ts` e `expansao.ts`, que importam de volta os tipos `EstadoDiagrama`, `InstanciaRenderizador` e `Renderizador`. Um em `lib/guide`: `index.ts` reexporta `rastreio.ts`, que usa `validate/dados.ts`, que importa o tipo `GuideDoc` de `index.ts`. Nenhum existe em tempo de execução.
 - **Proposta:** mover os tipos compartilhados para um arquivo próprio (`flow-app/tipos.ts` e `lib/guide/tipos.ts`) e passar `sem-ciclo-de-tipo` para erro. Cabe na Fase 4.
 
-### DT-21 · Comentários `eslint-disable` sem ESLint
+### DT-21 · Preço e atualização de planos sem rotina automática
+- **Prioridade:** média
+- **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
+- **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
+- **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
+
+### DT-23 · Comentários `eslint-disable` sem ESLint
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-02, ADR 0010
 - **Evidência:** 17 comentários `eslint-disable` em `lib`, `site/src`, `tools` e `tests` (14 de `@typescript-eslint/no-explicit-any`, 2 de `no-control-regex`, 1 de `no-explicit-any` na linha seguinte). O kit nunca teve ESLint, então eles não fazem efeito e confundem quem lê.
 - **Proposta:** remover os de `no-explicit-any` (a regra está desligada no Biome) e trocar os de `no-control-regex` por `biome-ignore` com o motivo, quando já não existir.
 
 ## Pagas
+
+### DT-22 · Grupo `semUnidade` da classificação de preço sem uso
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-02, tarefa 7 da spec `precos-refinados`
+- **Evidência:** `lib/content/classificacao-preco.ts` ainda agrupa itens "pago sem unidade", mas a classe `pago` só nasce com unidade desde que o campo antigo saiu.
+- **Proposta:** remover o grupo, a chave de texto da página de categoria e o teste.
+- **Paga em:** 2026-12-02, PR do lote 4 da spec `precos-refinados`.
 
 ### DT-15 · Testes de navegador fora do CI
 - **Prioridade:** alta

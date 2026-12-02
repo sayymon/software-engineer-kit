@@ -5,36 +5,36 @@
       "nome": "Free",
       "cobranca": "gratuito",
       "valorUSD": 0,
-      "observacao": "créditos únicos, não recorrentes; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "125 créditos únicos",
       "fonte": "https://runwayml.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Standard",
       "cobranca": "assinatura",
       "valorUSD": 15,
       "unidade": "mes",
-      "observacao": "US$ 12 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "US$ 12 no plano anual; 625 créditos por mês",
       "fonte": "https://runwayml.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Pro",
       "cobranca": "assinatura",
       "valorUSD": 35,
       "unidade": "mes",
-      "observacao": "US$ 28 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "US$ 28 no plano anual; 2.250 créditos por mês",
       "fonte": "https://runwayml.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Max",
       "cobranca": "assinatura",
       "valorUSD": 95,
       "unidade": "mes",
-      "observacao": "US$ 76 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "US$ 76 no plano anual; 9.500 créditos por mês",
       "fonte": "https://runwayml.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     }
   ]
 }

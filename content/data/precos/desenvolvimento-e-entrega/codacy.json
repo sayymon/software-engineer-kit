@@ -1,0 +1,21 @@
+{
+  "produto": "codacy",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.codacy.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 18,
+      "unidade": "usuario-mes",
+      "observacao": "a partir de, no plano anual (US$ 21 no mensal)",
+      "fonte": "https://www.codacy.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

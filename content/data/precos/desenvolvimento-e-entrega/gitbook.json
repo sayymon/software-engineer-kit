@@ -1,0 +1,31 @@
+{
+  "produto": "gitbook",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "para indivíduos",
+      "fonte": "https://www.gitbook.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Essential",
+      "cobranca": "assinatura",
+      "valorUSD": 65,
+      "unidade": "mes",
+      "observacao": "por site por mês no plano anual (US$ 79 no mensal), mais US$ 12 por usuário adicional",
+      "fonte": "https://www.gitbook.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Ultimate",
+      "cobranca": "assinatura",
+      "valorUSD": 249,
+      "unidade": "mes",
+      "observacao": "por site por mês no plano anual (US$ 299 no mensal), mais US$ 12 por usuário adicional",
+      "fonte": "https://www.gitbook.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

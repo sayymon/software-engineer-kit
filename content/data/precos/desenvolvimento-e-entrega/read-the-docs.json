@@ -1,0 +1,32 @@
+{
+  "produto": "read-the-docs",
+  "planos": [
+    {
+      "nome": "Basic",
+      "cobranca": "assinatura",
+      "valorUSD": 50,
+      "unidade": "mes",
+      "observacao": "cobrança mensal",
+      "fonte": "https://about.readthedocs.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Advanced",
+      "cobranca": "assinatura",
+      "valorUSD": 150,
+      "unidade": "mes",
+      "observacao": "cobrança mensal",
+      "fonte": "https://about.readthedocs.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 250,
+      "unidade": "mes",
+      "observacao": "cobrança mensal; o Enterprise parte de US$ 10.000 por ano",
+      "fonte": "https://about.readthedocs.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

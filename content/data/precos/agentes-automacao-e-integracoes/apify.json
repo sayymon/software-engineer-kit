@@ -1,0 +1,40 @@
+{
+  "produto": "apify",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "US$ 5 de crédito mensal; uso além disso por unidade de computação",
+      "fonte": "https://apify.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "mes",
+      "observacao": "mais pagamento por uso; cobrança mensal",
+      "fonte": "https://apify.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Scale",
+      "cobranca": "assinatura",
+      "valorUSD": 199,
+      "unidade": "mes",
+      "observacao": "mais pagamento por uso; cobrança mensal",
+      "fonte": "https://apify.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 999,
+      "unidade": "mes",
+      "observacao": "mais pagamento por uso; cobrança mensal",
+      "fonte": "https://apify.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "produto": "help-scout",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual (US$ 30 no mensal)",
+      "fonte": "https://www.helpscout.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 45,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual (US$ 54 no mensal)",
+      "fonte": "https://www.helpscout.com/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 75,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual (US$ 90 no mensal)",
+      "fonte": "https://www.helpscout.com/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

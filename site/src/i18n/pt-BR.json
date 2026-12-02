@@ -898,7 +898,6 @@
   "s.porPreco.hint": "Calculado dos planos cadastrados. Só valores da mesma unidade são comparados.",
   "s.preco.gratuito": "Gratuitas",
   "s.preco.pagoPor": "Pagas, por {unidade}",
-  "s.preco.pagoSemUnidade": "Pagas, sem unidade comparável",
   "s.preco.naoVerificado": "Preço não verificado",
   "s.preco.gratuitoComPago": "Gratuitas, com camada paga",
   "s.preco.pagoAPartir": "pago a partir de {preco} por {unidade}",

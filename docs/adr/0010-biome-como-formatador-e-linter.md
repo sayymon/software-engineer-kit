@@ -40,5 +40,5 @@ O argumento de peso é a superfície de dependências (2 pacotes contra 98), nã
 - Um commit só de formatação (#47, 215 arquivos, `site/dist` idêntico byte a byte) está no `.git-blame-ignore-revs`, para o `git blame` mostrar o autor real de cada linha.
 - As regras recomendadas valem, menos as que contrariam idiomas do projeto: `noAssignInExpressions` (`(x ??= []).push()`) e `useIterableCallbackReturn` (`forEach((x) => set.add(x))`), além de `noNonNullAssertion`, `useTemplate` e `noExplicitAny`. Uso proposital de uma regra ligada leva `biome-ignore` com o motivo.
 - Custo aceito: sem regras que usam os tipos (como `no-floating-promises` do typescript-eslint). O `tsc` (check `tipos`) cobre parte disso. Se o Biome ganhar essas regras, elas entram por um ADR novo ou por ajuste da configuração.
-- Os 17 comentários `eslint-disable` herdados não fazem efeito e devem virar `biome-ignore` ou ser removidos (DT-21).
+- Os 17 comentários `eslint-disable` herdados não fazem efeito e devem virar `biome-ignore` ou ser removidos (DT-23).
 - 96 avisos (a maioria variáveis e imports sem uso) seguem abertos e aparecem como anotação nos PRs.

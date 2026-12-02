@@ -1,0 +1,31 @@
+{
+  "produto": "baserow",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "3.000 linhas por workspace",
+      "fonte": "https://baserow.io/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Premium",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual (US$ 12 no mensal)",
+      "fonte": "https://baserow.io/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Advanced",
+      "cobranca": "assinatura",
+      "valorUSD": 18,
+      "unidade": "usuario-mes",
+      "observacao": "no plano anual (US$ 22 no mensal)",
+      "fonte": "https://baserow.io/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
