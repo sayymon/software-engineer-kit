@@ -1,0 +1,11 @@
+{
+  "produto": "excalidraw",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/excalidraw/excalidraw",
+      "data": "2026-11-21"
+    }
+  ]
+}

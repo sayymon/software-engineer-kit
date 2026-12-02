@@ -1,0 +1,11 @@
+{
+  "produto": "qwen",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.alibabacloud.com/en/product/modelstudio",
+      "data": "2026-11-20"
+    }
+  ]
+}

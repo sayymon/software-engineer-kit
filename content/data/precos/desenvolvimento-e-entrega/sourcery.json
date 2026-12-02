@@ -1,0 +1,13 @@
+{
+  "produto": "sourcery",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://www.sourcery.ai/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

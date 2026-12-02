@@ -1,0 +1,12 @@
+{
+  "produto": "goodnotes",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 11.99,
+      "unidade": "ano",
+      "fonte": "https://www.goodnotes.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

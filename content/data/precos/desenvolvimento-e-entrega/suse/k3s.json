@@ -1,0 +1,11 @@
+{
+  "produto": "k3s",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/k3s-io/k3s",
+      "data": "2026-11-21"
+    }
+  ]
+}

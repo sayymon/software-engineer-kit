@@ -1,0 +1,11 @@
+{
+  "produto": "pydantic",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pydantic/pydantic",
+      "data": "2026-11-21"
+    }
+  ]
+}

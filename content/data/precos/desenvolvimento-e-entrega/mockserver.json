@@ -1,0 +1,11 @@
+{
+  "produto": "mockserver",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mock-server/mockserver-monorepo",
+      "data": "2026-11-23"
+    }
+  ]
+}

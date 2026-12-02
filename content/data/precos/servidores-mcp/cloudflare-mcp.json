@@ -1,0 +1,11 @@
+{
+  "produto": "cloudflare-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "data": "2026-11-21"
+    }
+  ]
+}

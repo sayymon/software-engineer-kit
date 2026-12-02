@@ -1,0 +1,68 @@
+{
+  "produto": "alibaba-model-studio",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "qwen3_7_plus",
+      "cobranca": "por-uso",
+      "valorUSD": 0.4,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "qwen3_7_plus",
+      "cobranca": "por-uso",
+      "valorUSD": 1.6,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "qwen3_8_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.15,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "qwen3_8_flash",
+      "cobranca": "por-uso",
+      "valorUSD": 0.47,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "qwen4_max",
+      "cobranca": "por-uso",
+      "valorUSD": 1.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "qwen4_max",
+      "cobranca": "por-uso",
+      "valorUSD": 4.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "qwen4_max",
+      "cobranca": "por-uso",
+      "valorUSD": 0.075,
+      "unidade": "1m-tokens",
+      "fonte": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

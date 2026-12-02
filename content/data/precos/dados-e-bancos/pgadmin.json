@@ -1,0 +1,11 @@
+{
+  "produto": "pgadmin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/pgadmin-org/pgadmin4",
+      "data": "2026-11-23"
+    }
+  ]
+}

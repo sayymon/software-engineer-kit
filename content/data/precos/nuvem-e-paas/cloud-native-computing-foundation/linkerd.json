@@ -1,0 +1,11 @@
+{
+  "produto": "linkerd",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/linkerd/linkerd2",
+      "data": "2026-11-22"
+    }
+  ]
+}

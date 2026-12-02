@@ -1,0 +1,11 @@
+{
+  "produto": "github_mcp_server",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/github/github-mcp-server",
+      "data": "2026-11-21"
+    }
+  ]
+}

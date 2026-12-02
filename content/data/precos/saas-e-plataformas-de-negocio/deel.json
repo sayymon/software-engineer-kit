@@ -1,0 +1,13 @@
+{
+  "produto": "deel",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 14,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "fonte": "https://www.deel.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "cognee",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/topoteretes/cognee",
+      "data": "2026-11-23"
+    }
+  ]
+}

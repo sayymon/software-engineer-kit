@@ -1,0 +1,11 @@
+{
+  "produto": "locust",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/locustio/locust",
+      "data": "2026-11-27"
+    }
+  ]
+}

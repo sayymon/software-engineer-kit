@@ -1,0 +1,11 @@
+{
+  "produto": "mantine",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mantinedev/mantine",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "woocommerce",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/woocommerce/woocommerce",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "slidev",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/slidevjs/slidev",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "awesome_system_design_resources",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ashishps1/awesome-system-design-resources",
+      "data": "2026-11-21"
+    }
+  ]
+}

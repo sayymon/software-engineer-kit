@@ -1,0 +1,11 @@
+{
+  "produto": "datahub",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/datahub-project/datahub",
+      "data": "2026-11-23"
+    }
+  ]
+}

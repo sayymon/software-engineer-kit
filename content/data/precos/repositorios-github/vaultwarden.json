@@ -1,0 +1,11 @@
+{
+  "produto": "vaultwarden",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dani-garcia/vaultwarden",
+      "data": "2026-11-21"
+    }
+  ]
+}

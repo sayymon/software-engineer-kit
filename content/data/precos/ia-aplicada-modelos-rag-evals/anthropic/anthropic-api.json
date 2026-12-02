@@ -1,0 +1,275 @@
+{
+  "produto": "anthropic-api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "claude_fable_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 8,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_fable_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 40,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_fable_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_haiku_4_5",
+      "cobranca": "por-uso",
+      "valorUSD": 1,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_haiku_4_5",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_haiku_4_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_haiku_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_haiku_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_haiku_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.01,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_mythos_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 8,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_mythos_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 40,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_mythos_5_2",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_opus_4_8",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_opus_4_8",
+      "cobranca": "por-uso",
+      "valorUSD": 25,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_opus_4_8",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_opus_5",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_opus_5",
+      "cobranca": "por-uso",
+      "valorUSD": 25,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_opus_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.5,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_opus_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 4,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_opus_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 20,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_opus_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_sonnet_4_6",
+      "cobranca": "por-uso",
+      "valorUSD": 3,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_sonnet_4_6",
+      "cobranca": "por-uso",
+      "valorUSD": 15,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_sonnet_4_6",
+      "cobranca": "por-uso",
+      "valorUSD": 0.3,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_sonnet_5",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_sonnet_5",
+      "cobranca": "por-uso",
+      "valorUSD": 10,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_sonnet_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "claude_sonnet_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "saída",
+      "modelo": "claude_sonnet_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 10,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "cache",
+      "modelo": "claude_sonnet_5_5",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "1m-tokens",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

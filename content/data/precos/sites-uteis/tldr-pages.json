@@ -1,0 +1,11 @@
+{
+  "produto": "tldr-pages",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tldr-pages/tldr",
+      "data": "2026-11-21"
+    }
+  ]
+}

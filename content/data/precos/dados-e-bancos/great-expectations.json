@@ -1,0 +1,11 @@
+{
+  "produto": "great-expectations",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/fivetran/great_expectations",
+      "data": "2026-11-23"
+    }
+  ]
+}

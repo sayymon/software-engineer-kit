@@ -1,0 +1,11 @@
+{
+  "produto": "c4-plantuml",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/plantuml-stdlib/C4-PlantUML",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "echo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/labstack/echo",
+      "data": "2026-11-21"
+    }
+  ]
+}

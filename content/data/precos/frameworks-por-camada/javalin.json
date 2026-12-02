@@ -1,0 +1,11 @@
+{
+  "produto": "javalin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/javalin/javalin",
+      "data": "2026-11-21"
+    }
+  ]
+}

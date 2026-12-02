@@ -1,0 +1,11 @@
+{
+  "produto": "infracost",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/infracost/infracost",
+      "data": "2026-11-21"
+    }
+  ]
+}

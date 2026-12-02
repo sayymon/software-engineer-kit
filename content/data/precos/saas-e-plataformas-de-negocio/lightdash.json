@@ -1,0 +1,11 @@
+{
+  "produto": "lightdash",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/lightdash/lightdash",
+      "data": "2026-11-23"
+    }
+  ]
+}

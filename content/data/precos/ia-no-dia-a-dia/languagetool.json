@@ -1,0 +1,11 @@
+{
+  "produto": "languagetool",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/languagetool-org/languagetool",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "oracle_cloud_infrastructure",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.oracle.com/cloud/free/",
+      "data": "2026-11-21"
+    }
+  ]
+}

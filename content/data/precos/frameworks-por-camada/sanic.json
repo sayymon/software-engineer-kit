@@ -1,0 +1,11 @@
+{
+  "produto": "sanic",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sanic-org/sanic",
+      "data": "2026-11-21"
+    }
+  ]
+}

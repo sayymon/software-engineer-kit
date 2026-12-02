@@ -1,0 +1,11 @@
+{
+  "produto": "aws",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://aws.amazon.com/free/",
+      "data": "2026-11-21"
+    }
+  ]
+}

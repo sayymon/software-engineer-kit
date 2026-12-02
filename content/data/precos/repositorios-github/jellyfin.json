@@ -1,0 +1,11 @@
+{
+  "produto": "jellyfin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jellyfin/jellyfin",
+      "data": "2026-11-23"
+    }
+  ]
+}

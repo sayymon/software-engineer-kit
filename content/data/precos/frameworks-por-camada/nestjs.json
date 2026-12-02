@@ -1,0 +1,11 @@
+{
+  "produto": "nestjs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nestjs/nest",
+      "data": "2026-11-21"
+    }
+  ]
+}

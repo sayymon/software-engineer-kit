@@ -1,0 +1,11 @@
+{
+  "produto": "vector",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vectordotdev/vector",
+      "data": "2026-11-23"
+    }
+  ]
+}

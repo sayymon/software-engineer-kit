@@ -1,0 +1,11 @@
+{
+  "produto": "github_actions",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions",
+      "data": "2026-11-21"
+    }
+  ]
+}

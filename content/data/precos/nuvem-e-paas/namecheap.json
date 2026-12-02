@@ -1,0 +1,13 @@
+{
+  "produto": "namecheap",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 8.98,
+      "unidade": "ano",
+      "observacao": "registro de domínio .com",
+      "fonte": "https://www.namecheap.com/domains/",
+      "data": "2026-11-21"
+    }
+  ]
+}

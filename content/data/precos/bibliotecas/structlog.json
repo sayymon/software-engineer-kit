@@ -1,0 +1,11 @@
+{
+  "produto": "structlog",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/hynek/structlog",
+      "data": "2026-11-27"
+    }
+  ]
+}

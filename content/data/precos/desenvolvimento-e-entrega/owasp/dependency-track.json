@@ -1,0 +1,11 @@
+{
+  "produto": "dependency-track",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/DependencyTrack/dependency-track",
+      "data": "2026-11-23"
+    }
+  ]
+}

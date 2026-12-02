@@ -1,0 +1,11 @@
+{
+  "produto": "nunit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nunit/nunit",
+      "data": "2026-11-23"
+    }
+  ]
+}

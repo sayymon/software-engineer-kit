@@ -1,0 +1,11 @@
+{
+  "produto": "http4k",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/http4k/http4k",
+      "data": "2026-11-23"
+    }
+  ]
+}

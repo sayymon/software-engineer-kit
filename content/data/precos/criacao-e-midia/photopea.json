@@ -1,0 +1,11 @@
+{
+  "produto": "photopea",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.photopea.com/",
+      "data": "2026-11-21"
+    }
+  ]
+}

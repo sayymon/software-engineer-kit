@@ -1,0 +1,11 @@
+{
+  "produto": "mockoon",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mockoon/mockoon",
+      "data": "2026-11-23"
+    }
+  ]
+}

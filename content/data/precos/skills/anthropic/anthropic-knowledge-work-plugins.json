@@ -1,0 +1,11 @@
+{
+  "produto": "anthropic-knowledge-work-plugins",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/anthropics/knowledge-work-plugins",
+      "data": "2026-11-22"
+    }
+  ]
+}

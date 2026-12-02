@@ -1,0 +1,11 @@
+{
+  "produto": "onlook",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/onlook-dev/onlook",
+      "data": "2026-11-21"
+    }
+  ]
+}

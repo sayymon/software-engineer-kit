@@ -1,0 +1,11 @@
+{
+  "produto": "perplexity-comet",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.perplexity.ai/comet",
+      "data": "2026-11-21"
+    }
+  ]
+}

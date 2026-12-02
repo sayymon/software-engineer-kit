@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Site index over loaded entities: routes, wikilink resolution, Markdown rendering, inverse relations and the graph.
 // The site reads content only through this module and `ContentRepository`.
-import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import rehypeStringify from 'rehype-stringify';
 import remarkGfm from 'remark-gfm';
@@ -13,6 +13,7 @@ import { ANCHOR_TIPOS } from '../guide/entities';
 import { routePath } from '../routes';
 import { linkTarget, parseWikilinks, replaceWikilinks } from '../wikilinks';
 import type { TabelaRow } from '../schema/tabela';
+import type { Plano, PrecosProduto } from '../schema/planos';
 
 /** Top-level folder of a content path is the layer. */
 export const SITE_LAYERS = ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys', 'hubs'] as const;
@@ -282,6 +283,41 @@ export function tabelaRows(contentRoot: string): TabelaRow[] {
     rows.push(...(JSON.parse(readFileSync(join(dir, f), 'utf8')) as TabelaRow[]));
   }
   return rows;
+}
+
+/** Price files, as paths relative to `content/data/precos`, at any depth. */
+export function arquivosDePrecos(contentRoot: string): string[] {
+  const base = join(contentRoot, 'data', 'precos');
+  const out: string[] = [];
+  const andar = (dir: string, rel: string) => {
+    for (const nome of readdirSync(dir).sort()) {
+      const cheio = join(dir, nome);
+      if (statSync(cheio).isDirectory()) andar(cheio, rel ? `${rel}/${nome}` : nome);
+      else if (nome.endsWith('.json')) out.push(rel ? `${rel}/${nome}` : nome);
+    }
+  };
+  if (existsSync(base)) andar(base, '');
+  return out;
+}
+
+/** Structured prices by product id, from `content/data/precos/**` (spec revisao-editorial-agnostica, D5). */
+export function planosPorProduto(contentRoot: string): Map<string, Plano[]> {
+  const out = new Map<string, Plano[]>();
+  for (const rel of arquivosDePrecos(contentRoot)) {
+    const e = JSON.parse(readFileSync(join(contentRoot, 'data', 'precos', rel), 'utf8')) as PrecosProduto;
+    out.set(e.produto, e.planos);
+  }
+  return out;
+}
+
+/** Every product that charges for a model, with the plans that name it. */
+export function precosDoModelo(planos: Map<string, Plano[]>, modelo: string): Array<{ produto: string; planos: Plano[] }> {
+  const out: Array<{ produto: string; planos: Plano[] }> = [];
+  for (const [produto, lista] of planos) {
+    const meus = lista.filter((p) => p.modelo === modelo);
+    if (meus.length) out.push({ produto, planos: meus });
+  }
+  return out;
 }
 
 export function readData<T = unknown>(contentRoot: string, name: string): T {

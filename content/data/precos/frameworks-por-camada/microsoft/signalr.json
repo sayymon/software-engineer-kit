@@ -1,0 +1,11 @@
+{
+  "produto": "signalr",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dotnet/aspnetcore",
+      "data": "2026-11-21"
+    }
+  ]
+}

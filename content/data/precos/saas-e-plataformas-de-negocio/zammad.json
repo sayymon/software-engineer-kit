@@ -1,0 +1,11 @@
+{
+  "produto": "zammad",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zammad/zammad",
+      "data": "2026-11-21"
+    }
+  ]
+}

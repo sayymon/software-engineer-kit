@@ -1,0 +1,11 @@
+{
+  "produto": "supabase-repo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/supabase/supabase",
+      "data": "2026-11-21"
+    }
+  ]
+}

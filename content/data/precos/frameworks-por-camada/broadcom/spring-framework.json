@@ -1,0 +1,11 @@
+{
+  "produto": "spring-framework",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spring-projects/spring-framework",
+      "data": "2026-11-21"
+    }
+  ]
+}

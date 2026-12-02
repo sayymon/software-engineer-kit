@@ -1,0 +1,13 @@
+{
+  "produto": "todoist",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual; plano gratuito disponível",
+      "fonte": "https://www.todoist.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

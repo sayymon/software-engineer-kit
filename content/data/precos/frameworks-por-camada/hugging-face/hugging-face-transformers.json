@@ -1,0 +1,11 @@
+{
+  "produto": "hugging-face-transformers",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/huggingface/transformers",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "istio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/istio/istio",
+      "data": "2026-11-27"
+    }
+  ]
+}

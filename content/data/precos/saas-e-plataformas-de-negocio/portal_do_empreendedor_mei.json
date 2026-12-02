@@ -1,0 +1,11 @@
+{
+  "produto": "portal_do_empreendedor_mei",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor",
+      "data": "2026-11-21"
+    }
+  ]
+}

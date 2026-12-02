@@ -1,0 +1,11 @@
+{
+  "produto": "okhttp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/square/okhttp",
+      "data": "2026-11-21"
+    }
+  ]
+}

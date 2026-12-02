@@ -1,0 +1,11 @@
+{
+  "produto": "nextjs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vercel/next.js",
+      "data": "2026-11-27"
+    }
+  ]
+}

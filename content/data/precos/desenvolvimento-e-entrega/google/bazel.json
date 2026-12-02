@@ -1,0 +1,11 @@
+{
+  "produto": "bazel",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/bazelbuild/bazel",
+      "data": "2026-11-23"
+    }
+  ]
+}

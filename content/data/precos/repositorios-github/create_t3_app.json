@@ -1,0 +1,11 @@
+{
+  "produto": "create_t3_app",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/t3-oss/create-t3-app",
+      "data": "2026-11-21"
+    }
+  ]
+}

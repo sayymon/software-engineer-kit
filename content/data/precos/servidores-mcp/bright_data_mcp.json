@@ -1,0 +1,11 @@
+{
+  "produto": "bright_data_mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/brightdata/brightdata-mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "rust",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.rust-lang.org/",
+      "data": "2026-11-27"
+    }
+  ]
+}

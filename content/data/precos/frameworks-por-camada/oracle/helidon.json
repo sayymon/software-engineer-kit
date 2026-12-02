@@ -1,0 +1,11 @@
+{
+  "produto": "helidon",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/helidon-io/helidon",
+      "data": "2026-11-21"
+    }
+  ]
+}

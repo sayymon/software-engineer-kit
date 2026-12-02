@@ -1,0 +1,12 @@
+{
+  "produto": "customer-io",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "mes",
+      "fonte": "https://customer.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

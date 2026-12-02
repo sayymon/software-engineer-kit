@@ -1,0 +1,11 @@
+{
+  "produto": "stable_diffusion",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://stability.ai/license",
+      "data": "2026-11-20"
+    }
+  ]
+}

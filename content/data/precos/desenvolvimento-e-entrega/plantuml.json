@@ -1,0 +1,11 @@
+{
+  "produto": "plantuml",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/plantuml/plantuml",
+      "data": "2026-11-23"
+    }
+  ]
+}

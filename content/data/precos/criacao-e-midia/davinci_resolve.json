@@ -1,0 +1,11 @@
+{
+  "produto": "davinci_resolve",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "data": "2026-11-21"
+    }
+  ]
+}

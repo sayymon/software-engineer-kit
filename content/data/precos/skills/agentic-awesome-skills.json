@@ -1,0 +1,11 @@
+{
+  "produto": "agentic-awesome-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sickn33/agentic-awesome-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

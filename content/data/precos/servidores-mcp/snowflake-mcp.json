@@ -1,0 +1,11 @@
+{
+  "produto": "snowflake-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Snowflake-Labs/mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

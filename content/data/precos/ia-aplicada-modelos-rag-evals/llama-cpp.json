@@ -1,0 +1,11 @@
+{
+  "produto": "llama-cpp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ggml-org/llama.cpp",
+      "data": "2026-11-21"
+    }
+  ]
+}

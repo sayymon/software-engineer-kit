@@ -1,0 +1,12 @@
+{
+  "produto": "tally",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 24,
+      "unidade": "mes",
+      "fonte": "https://tally.so/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

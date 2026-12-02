@@ -1,0 +1,11 @@
+{
+  "produto": "hono",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/honojs/hono",
+      "data": "2026-11-21"
+    }
+  ]
+}

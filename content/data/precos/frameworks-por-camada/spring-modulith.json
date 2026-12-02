@@ -1,0 +1,11 @@
+{
+  "produto": "spring-modulith",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/spring-projects/spring-modulith",
+      "data": "2026-11-22"
+    }
+  ]
+}

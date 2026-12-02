@@ -1,0 +1,11 @@
+{
+  "produto": "dev-to",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://dev.to",
+      "data": "2026-11-21"
+    }
+  ]
+}

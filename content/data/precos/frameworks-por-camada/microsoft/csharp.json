@@ -1,0 +1,11 @@
+{
+  "produto": "csharp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://dotnet.microsoft.com/en-us/languages/csharp",
+      "data": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "sqlite",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.sqlite.org/copyright.html",
+      "data": "2026-11-21"
+    }
+  ]
+}

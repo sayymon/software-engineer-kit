@@ -1,0 +1,13 @@
+{
+  "produto": "final-cut-pro",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 12.99,
+      "unidade": "mes",
+      "observacao": "assinatura para iPad, após teste",
+      "fonte": "https://www.apple.com/final-cut-pro/",
+      "data": "2026-11-21"
+    }
+  ]
+}

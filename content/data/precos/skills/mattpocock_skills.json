@@ -1,0 +1,11 @@
+{
+  "produto": "mattpocock_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mattpocock/skills/blob/main/LICENSE",
+      "data": "2026-11-28"
+    }
+  ]
+}

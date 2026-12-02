@@ -1,0 +1,11 @@
+{
+  "produto": "symfony",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/symfony/symfony",
+      "data": "2026-11-21"
+    }
+  ]
+}

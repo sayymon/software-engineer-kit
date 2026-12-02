@@ -1,0 +1,11 @@
+{
+  "produto": "llama",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.llama.com/",
+      "data": "2026-11-20"
+    }
+  ]
+}

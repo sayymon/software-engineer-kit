@@ -1,0 +1,13 @@
+{
+  "produto": "spacelift",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 399,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://spacelift.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "react",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/facebook/react",
+      "data": "2026-11-21"
+    }
+  ]
+}

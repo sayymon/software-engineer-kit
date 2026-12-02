@@ -1,0 +1,11 @@
+{
+  "produto": "git",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://git-scm.com/about",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "langchain4j",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/langchain4j/langchain4j",
+      "data": "2026-11-23"
+    }
+  ]
+}

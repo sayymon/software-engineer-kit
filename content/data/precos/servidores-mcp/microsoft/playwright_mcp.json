@@ -1,0 +1,11 @@
+{
+  "produto": "playwright_mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/microsoft/playwright-mcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

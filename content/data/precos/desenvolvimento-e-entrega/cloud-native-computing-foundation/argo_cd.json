@@ -1,0 +1,11 @@
+{
+  "produto": "argo_cd",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/argoproj/argo-cd",
+      "data": "2026-11-27"
+    }
+  ]
+}

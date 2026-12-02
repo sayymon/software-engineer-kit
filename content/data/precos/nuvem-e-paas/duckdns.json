@@ -1,0 +1,11 @@
+{
+  "produto": "duckdns",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.duckdns.org",
+      "data": "2026-11-21"
+    }
+  ]
+}

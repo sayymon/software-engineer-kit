@@ -1,0 +1,11 @@
+{
+  "produto": "ltx-video",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Lightricks/LTX-Video",
+      "data": "2026-11-21"
+    }
+  ]
+}

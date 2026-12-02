@@ -1,0 +1,11 @@
+{
+  "produto": "agent-skills-specification",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/agentskills/agentskills",
+      "data": "2026-11-22"
+    }
+  ]
+}

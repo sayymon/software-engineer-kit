@@ -1,0 +1,11 @@
+{
+  "produto": "awesome-llm-apps",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "data": "2026-11-21"
+    }
+  ]
+}

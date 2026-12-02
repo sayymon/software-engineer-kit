@@ -1,0 +1,11 @@
+{
+  "produto": "voltagent-awesome-agent-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/VoltAgent/awesome-agent-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

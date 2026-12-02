@@ -1,0 +1,11 @@
+{
+  "produto": "beekeeper-studio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/beekeeper-studio/beekeeper-studio",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "dbeaver_community",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dbeaver/dbeaver",
+      "data": "2026-11-21"
+    }
+  ]
+}
