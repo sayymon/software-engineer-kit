@@ -376,7 +376,10 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     const irParaRaia = (id: string): void => {
       const view = `raia:${id}`;
       const corrente = lerDaUrl(grafo, win);
-      if (view === viewDe(grafo, corrente)) return modal.fechar(); // already there: the normal close undoes the `no=` push
+      if (view === viewDe(grafo, corrente)) {
+        modal.fechar(); // already there: the normal close undoes the `no=` push
+        return;
+      }
       const nosso = modal.fecharParaNavegar();
       const exp = { raias: new Set<string>(), subtarefas: new Set<string>(), todasSubtarefas: corrente.exp.todasSubtarefas };
       let proximo: EstadoDoFragmento;

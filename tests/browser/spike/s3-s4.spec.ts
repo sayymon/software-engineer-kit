@@ -299,12 +299,12 @@ async function rodarS3(browser: Browser, modo: ModoS3, id: string) {
             f.srcdoc =
               '<!doctype html><meta charset="utf-8"><body><script>' +
               codigo +
-              '<\/script><script>' +
+              '</script><script>' +
               'addEventListener("message", async (ev) => { const d = ev.data; if (d.tipo !== "render") return;' +
               ' try { mermaid.initialize(d.config); const t = performance.now(); const out = await mermaid.render("sbx-" + d.n, d.texto);' +
               ' parent.postMessage({ tipo: "fim", id: d.id, ms: performance.now() - t, bytes: out.svg.length }, "*"); }' +
               ' catch (e) { parent.postMessage({ tipo: "erro", id: d.id, erro: String((e && e.message) || e) }, "*"); } });' +
-              'parent.postMessage({ tipo: "pronto", origem: String(location.origin), mermaid: typeof mermaid }, "*");<\/script>';
+              'parent.postMessage({ tipo: "pronto", origem: String(location.origin), mermaid: typeof mermaid }, "*");</script>';
             addEventListener('message', (ev) => {
               if (ev.data?.tipo === 'pronto') resolve();
             });

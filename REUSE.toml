@@ -54,6 +54,7 @@ path = [
   "biome.json",
   ".dependency-cruiser.cjs",
   ".gitleaksignore",
+  ".git-blame-ignore-revs",
   "vitest.config.ts",
   "playwright.config.ts",
   "THIRD-PARTY-NOTICES.md",

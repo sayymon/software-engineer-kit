@@ -82,7 +82,7 @@ describe('propriedade 9: o orçamento não é critério do Decisor', () => {
     const portao = porId.get('com_dcs_g1');
     const pontua = porId.get('com_dcs_t2');
     expect(portao?.tipo).toBe('bifurcacao');
-    const destinos = (portao?.proximo as Array<{ para: string }>).map((p) => p.para);
+    const destinos = (portao!.proximo as Array<{ para: string }>).map((p) => p.para);
     expect(destinos).toContain('com_dcs_t2');
     const saida = porId.get(destinos.find((d) => d !== 'com_dcs_t2') as string);
     expect(saida?.tipo).toBe('fim');

@@ -110,7 +110,10 @@ describe('guide rastrear', () => {
     const copia = structuredClone(real) as any; // eslint-disable-line @typescript-eslint/no-explicit-any
     const semProdutor = (x: any): void => {
       // eslint-disable-line @typescript-eslint/no-explicit-any
-      if (Array.isArray(x)) return x.forEach(semProdutor);
+      if (Array.isArray(x)) {
+        x.forEach(semProdutor);
+        return;
+      }
       if (x === null || typeof x !== 'object') return;
       if (Array.isArray(x.saidas)) x.saidas = x.saidas.filter((id: string) => id !== alvo.id);
       Object.values(x).forEach(semProdutor);

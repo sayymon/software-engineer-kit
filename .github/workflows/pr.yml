@@ -23,6 +23,8 @@ jobs:
           node-version: 22.23.4
           cache: npm
       - run: npm ci
+      # Format and lint (Biome): errors fail, warnings only annotate the PR.
+      - run: npx biome ci --reporter=github .
       - run: npm run validate
       - run: npm test
       - run: npm run build

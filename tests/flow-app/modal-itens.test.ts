@@ -178,7 +178,7 @@ describe('artefato e variável (Requirements 8.2, 8.5, 8.7, 13.2)', () => {
     await abrir('a_t1');
     botao('Documento').click();
     await tick();
-    const prod = [...(secao('produtores')?.querySelectorAll('li') ?? [])];
+    const prod = [...(secao('produtores')!.querySelectorAll('li') ?? [])];
     expect(prod).toHaveLength(5);
     expect(prod[0]?.querySelector('button[data-flow-item="no"]')?.textContent).toBe('Subtarefa de B');
     expect(prod[0]?.textContent).toContain('(Raia B)');
@@ -192,7 +192,7 @@ describe('artefato e variável (Requirements 8.2, 8.5, 8.7, 13.2)', () => {
     const cons = [...(secao('consumidores')?.querySelectorAll('li') ?? [])];
     expect(cons.map((l) => l.querySelector('button[data-flow-item]')?.textContent)).toEqual(['Nó a_t1', 'Nó b_t1']);
     // The lane producer opens its View through the host.
-    (prod[2]?.querySelector('button[data-flow-abrir-raia]') as HTMLButtonElement).click();
+    (prod[2]!.querySelector('button[data-flow-abrir-raia]') as HTMLButtonElement).click();
     expect(raiasAbertas).toEqual(['c']);
   });
 
@@ -200,7 +200,7 @@ describe('artefato e variável (Requirements 8.2, 8.5, 8.7, 13.2)', () => {
     await abrir('a_t1');
     botao('Documento').click();
     await tick();
-    (secao('produtores')?.querySelector('button[data-flow-item="no"]') as HTMLButtonElement).click();
+    (secao('produtores')!.querySelector('button[data-flow-item="no"]') as HTMLButtonElement).click();
     await tick();
     expect(pilha()).toEqual(['no:a_t1', 'artefato:doc', 'no:b_t1_s1']);
     expect(dialogo().querySelector('h2')?.textContent).toBe('Subtarefa de B');
@@ -234,7 +234,7 @@ describe('artefato e variável (Requirements 8.2, 8.5, 8.7, 13.2)', () => {
     botao('Órfão').click();
     await tick();
     expect(dialogo().querySelector('[data-sem-produtor]')?.textContent).toBe('sem produtor');
-    expect(secao('produtores')?.querySelector('.muted')?.textContent).toBe('nenhum');
+    expect(secao('produtores')!.querySelector('.muted')?.textContent).toBe('nenhum');
     expect(dialogo().querySelector('a.flow-modal__pagina')).toBeNull(); // no page: no link
   });
 
@@ -291,7 +291,7 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
   it('rito: listed on the Nó that hosts it, opens with where it happens and the canonical link', async () => {
     await abrir('a_t1');
     expect(secao('ritos')?.textContent).toContain('Rito X');
-    (secao('ritos')?.querySelector('button') as HTMLButtonElement).click();
+    (secao('ritos')!.querySelector('button') as HTMLButtonElement).click();
     await tick();
     expect(dialogo().querySelector('h2')?.textContent).toBe('Rito X');
     expect([...(secao('acontece-em')?.querySelectorAll<HTMLElement>('button[data-flow-item]') ?? [])].map((b) => b.dataset.id)).toEqual(['a_t1', 'a_t1_s1']);

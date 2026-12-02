@@ -35,7 +35,7 @@ export const AREA_DE_TIPO: Record<string, Area> = {
 
 /** Area of an entity page, by tipo (default Catalogo). */
 export function areaDePagina(page: { tipo: string }): Area {
-  return Object.prototype.hasOwnProperty.call(AREA_DE_TIPO, page.tipo) ? AREA_DE_TIPO[page.tipo] : 'catalog';
+  return Object.hasOwn(AREA_DE_TIPO, page.tipo) ? AREA_DE_TIPO[page.tipo] : 'catalog';
 }
 
 /**
@@ -70,7 +70,7 @@ export function areaDeRota(index: SiteIndex, slug: string): Area | undefined {
   for (const a of AREAS) if (AREA_ENTRADA[a] === slug) return a;
   const inDir = index.pages.find((p) => p.route.split('/').slice(0, -1).join('/') === slug);
   if (inDir) return areaDePagina(inDir);
-  return Object.prototype.hasOwnProperty.call(AREA_DE_CAMADA, slug) ? AREA_DE_CAMADA[slug as SiteLayer] : undefined;
+  return Object.hasOwn(AREA_DE_CAMADA, slug) ? AREA_DE_CAMADA[slug as SiteLayer] : undefined;
 }
 
 export const LICENSES_SLUG = 'fundamentals/licenses';

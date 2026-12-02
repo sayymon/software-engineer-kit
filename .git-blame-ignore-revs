@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Commits que só mudam forma, ignorados pelo git blame (GitHub usa este arquivo sozinho).
+# Local: git config blame.ignoreRevsFile .git-blame-ignore-revs
+# style: formatação do código com o Biome (#47)
+1eec1453c84935d6845f5ec3e4ee1715b5ecc439

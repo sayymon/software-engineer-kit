@@ -13,9 +13,9 @@ export const httpsUrl = z.string().regex(/^https:\/\/\S+$/, 'url must start with
 export const numberOrUnverified = z.union([z.number(), z.literal('não verificado')]);
 
 /** `[[id]]`, `[[id|label]]`, `[[id#section]]` (kit form) or `[[Title]]` (title form, migration input). */
-export const wikilink = z.string().regex(/^\[\[[^\[\]\n]+\]\]$/, 'expected a [[wikilink]]');
+export const wikilink = z.string().regex(/^\[\[[^[\]\n]+\]\]$/, 'expected a [[wikilink]]');
 /** `[[Nota]]` or `tabela:<id>` (a row of the tool tables). */
-export const wikilinkOrRow = z.string().regex(/^(\[\[[^\[\]\n]+\]\]|tabela:[a-z0-9_-]+)$/, 'expected [[wikilink]] or tabela:<id>');
+export const wikilinkOrRow = z.string().regex(/^(\[\[[^[\]\n]+\]\]|tabela:[a-z0-9_-]+)$/, 'expected [[wikilink]] or tabela:<id>');
 export const wikilinks = z.array(wikilink);
 
 /** Source shape from the guide `Fonte`. No extra keys are allowed. */

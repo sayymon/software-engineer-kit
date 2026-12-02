@@ -56,6 +56,7 @@ export function subtarefasDoNo(no: Item): Item[] {
 const RE_TRAVESSAO_ESPACADO = /\s+[\u2012-\u2015\u2212]\s+/g;
 const RE_TRAVESSAO = /[\u2012-\u2015\u2212]/g;
 // eslint-disable-next-line no-control-regex
+// biome-ignore lint/suspicious/noControlCharactersInRegex: strips control characters on purpose (they break Mermaid labels)
 const RE_CONTROLE = /[\x00-\x08\x0b-\x1f\x7f\u2028\u2029\u0085]/g;
 
 /** Replaces dashes with a comma (spaced) or a hyphen (attached). */
