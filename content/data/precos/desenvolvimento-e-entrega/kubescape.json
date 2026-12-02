@@ -1,0 +1,12 @@
+{
+  "produto": "kubescape",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kubescape/kubescape",
+      "data": "2026-12-02",
+      "observacao": "Apache-2.0; plataforma gerenciada a parte"
+    }
+  ]
+}

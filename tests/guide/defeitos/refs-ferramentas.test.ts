@@ -22,7 +22,8 @@ const fresh = (): GuideFile[] => loadGuideFiles(guideDir(contentRoot)).map((f) =
 /** Plants a category in the catalog and returns the first task with a subtask (and that subtask). */
 function planta(files: GuideFile[]) {
   const ferramentas = files.find((f) => f.name.endsWith('ferramentas.yaml'))!;
-  (ferramentas.data.categorias_ferramenta ??= []).push({
+  ferramentas.data.categorias_ferramenta ??= [];
+  ferramentas.data.categorias_ferramenta.push({
     id: CATEGORIA,
     nome: 'Categoria plantada',
     custo: 'baixo',

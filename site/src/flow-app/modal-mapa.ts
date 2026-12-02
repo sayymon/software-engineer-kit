@@ -18,7 +18,9 @@ function link(doc: Document, d: DestinoApi, classe = 'flow-modal__destino'): HTM
 
 function separados(doc: Document, partes: Node[]): DocumentFragment {
   const f = doc.createDocumentFragment();
-  partes.forEach((p, i) => f.append(...(i ? [', ', p] : [p])));
+  partes.forEach((p, i) => {
+    f.append(...(i ? [', ', p] : [p]));
+  });
   return f;
 }
 

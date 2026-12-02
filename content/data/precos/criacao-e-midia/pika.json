@@ -1,0 +1,20 @@
+{
+  "produto": "pika",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://pika.art/pricing",
+      "data": "2026-12-02",
+      "observacao": "plano gratuito sem credito mensal"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://pika.art/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

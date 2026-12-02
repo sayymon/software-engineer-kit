@@ -33,7 +33,9 @@ export function checarLigacaoDuplicada(doc: Doc, aviso: Aviso): void {
   };
   list(doc.decisoes).forEach((d, i) => {
     checa(d, `decisoes[${i}]`);
-    list(d.subtarefas).forEach((sub, k) => checa(sub, `decisoes[${i}].subtarefas[${k}]`));
+    list(d.subtarefas).forEach((sub, k) => {
+      checa(sub, `decisoes[${i}].subtarefas[${k}]`);
+    });
   });
 }
 

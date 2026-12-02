@@ -2,11 +2,19 @@
   "produto": "airbyte",
   "planos": [
     {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/airbytehq/airbyte",
+      "data": "2026-12-02",
+      "observacao": "auto-hospedado; Elastic-2.0"
+    },
+    {
       "nome": "Standard",
       "cobranca": "assinatura",
       "valorUSD": 20,
       "unidade": "mes",
-      "observacao": "a partir de; 5 créditos incluídos; pacotes de créditos maiores a partir de US$ 189 por mês",
+      "aPartirDe": true,
+      "observacao": "a partir de; 5 créditos incluídos; pacotes maiores a partir de US$ 189 por mês",
       "fonte": "https://airbyte.com/pricing",
       "data": "2026-12-02"
     }

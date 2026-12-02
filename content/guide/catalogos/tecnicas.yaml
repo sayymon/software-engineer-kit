@@ -1798,6 +1798,601 @@ tecnicas:
     publico: false
     exemplo: 'Versão 4.12.0: funcionalidade nova compatível; 5.0.0 só com quebra de contrato.'
 
+  - id: tec_property_based_testing
+    nome: Teste baseado em propriedades
+    descricao: 'Gera entradas a partir de propriedades que valem para todo o domínio e, ao falhar, reduz a entrada ao menor contraexemplo.'
+    quando_usar:
+    - Regras com espaço de entrada amplo, como parsers, serialização e cálculo
+    - Complemento a exemplos concretos em código crítico
+    quando_evitar:
+    - Requisito com um único exemplo e domínio estreito
+    - Caso com efeito externo caro e difícil de isolar
+    exemplo: Para toda lista, ordenar duas vezes devolve o mesmo resultado; para todo valor válido, serializar e desserializar devolve equivalente.
+    como_aplicar:
+    - Defina propriedades, invariantes e ida e volta
+    - Escolha geradores que cubram o domínio real
+    - Rode muitas iterações e preserve a semente que falhou
+    - Converta o contraexemplo em teste de regressão
+    resultado_esperado: Propriedades verificadas com contraexemplo mínimo e semente reproduzível.
+    status: rascunho
+    publico: false
+  - id: tec_mutation_testing
+    nome: Teste de mutação
+    descricao: 'Altera o código de propósito e verifica se a suíte falha, medindo a força do oráculo em vez da cobertura.'
+    quando_usar:
+    - Suíte crítica em que cobertura alta não garante confiança
+    - Revisão de testes que passam sempre ou parecem frágeis
+    quando_evitar:
+    - Código com efeito externo lento e caro em toda execução
+    - Base grande sem priorização por risco
+    exemplo: Trocar maior por maior ou igual em uma regra de desconto; se nenhum teste falha, falta caso de fronteira.
+    como_aplicar:
+    - Escolha o escopo por risco, não o repositório inteiro
+    - Gere mutantes e rode a suíte
+    - Revise os mutantes sobreviventes
+    - Adicione ou ajuste testes e defina limite por área
+    resultado_esperado: Mutantes sobreviventes triados e suíte que falha quando a regra muda.
+    status: rascunho
+    publico: false
+  - id: tec_fuzzing
+    nome: Fuzzing
+    descricao: 'Envia entradas inválidas ou mutações de entradas válidas para encontrar travamento, exceção não tratada, consumo excessivo e falha de segurança.'
+    quando_usar:
+    - Parsers, protocolos, uploads e APIs expostas
+    - Código nativo ou componente que recebe dado não confiável
+    quando_evitar:
+    - Ambiente sem isolamento e sem limite de recurso
+    - Como substituto de validação de entrada ou de revisão de segurança
+    exemplo: Enviar arquivos truncados e mutações de um documento válido ao parser e observar se ele falha de forma segura.
+    como_aplicar:
+    - Escolha alvo, corpus inicial e oráculo de falha
+    - Rode com limite de tempo, memória e isolamento
+    - Reproduza e trie cada achado
+    - Converta o achado em teste de regressão
+    resultado_esperado: Corpus, falhas reproduzíveis e correções com teste.
+    status: rascunho
+    publico: false
+  - id: tec_chaos_engineering
+    nome: Chaos engineering
+    descricao: 'Introduz falhas controladas em ambiente semelhante à produção para validar hipótese de resiliência com raio de impacto limitado.'
+    quando_usar:
+    - Sistemas distribuídos com dependências e failover
+    - Antes de pico sazonal ou mudança de arquitetura
+    quando_evitar:
+    - Produção sem autorização, observabilidade ou rollback
+    - Sistema simples em que o experimento não ensina nada
+    exemplo: Derrubar uma réplica e verificar se o tráfego migra sem erro perceptível para o usuário.
+    como_aplicar:
+    - Escreva a hipótese e a métrica de sucesso
+    - Escolha o menor experimento e limite o raio
+    - Avise, execute com botão de parada e compare com a linha de base
+    - Registre o resultado e corrija a falha encontrada
+    resultado_esperado: Hipótese confirmada ou refutada, com evidência e ação.
+    status: rascunho
+    publico: false
+  - id: tec_profiling_e_flame_graph
+    nome: Profiling e flame graph
+    descricao: 'Mede onde o tempo, a CPU ou a memória são gastos em execução e agrega as pilhas para mostrar o caminho quente.'
+    quando_usar:
+    - Lentidão sem causa clara ou regressão de desempenho
+    - Antes e depois de uma otimização
+    quando_evitar:
+    - Micro-otimização sem carga representativa
+    - Perfil coletado em ambiente que não reproduz o problema
+    exemplo: Uma rota lenta mostra a maior parte do tempo em serialização e uma fração menor na consulta ao banco.
+    como_aplicar:
+    - Reproduza a carga e colete o perfil
+    - Agregue por pilha e identifique o caminho quente
+    - Meça a mudança com a mesma carga
+    - Repita para confirmar o ganho
+    resultado_esperado: Gargalo priorizado com medida antes e depois.
+    status: rascunho
+    publico: false
+  - id: tec_trunk_based_development
+    nome: Desenvolvimento em tronco
+    descricao: 'Integra mudanças pequenas na linha principal com frequência e usa sinalizador para esconder trabalho incompleto.'
+    quando_usar:
+    - Times com integração, teste e implantação automatizados
+    - Redução de conflito e de integração tardia
+    quando_evitar:
+    - Sem integração confiável e sem teste rápido
+    - Como desculpa para publicar trabalho incompleto sem proteção
+    exemplo: Branch de no máximo um dia, merge na linha principal e sinalizador desligado até a funcionalidade estar pronta.
+    como_aplicar:
+    - Faça branches curtos e commits pequenos
+    - Mantenha a linha principal integrável
+    - Proteja o trabalho incompleto com sinalizador
+    - Remova o sinalizador depois da liberação
+    resultado_esperado: Linha principal sempre integrável e liberações frequentes.
+    status: rascunho
+    publico: false
+  - id: tec_commits_convencionais
+    nome: Commits convencionais
+    descricao: 'Formato de mensagem que comunica tipo, escopo e impacto da mudança e permite changelog e versionamento automáticos.'
+    quando_usar:
+    - Repositório com release, changelog e consumidores
+    - Time que quer histórico legível e rastreável
+    quando_evitar:
+    - Repositório descartável ou spike sem histórico
+    - Como substituto de descrição de pull request
+    exemplo: 'feat(catalogo): adiciona filtro por linguagem e fix(api): corrige timeout da fila.'
+    como_aplicar:
+    - Defina os tipos e os escopos aceitos
+    - Valide a mensagem no hook ou na integração
+    - Gere changelog a partir do histórico
+    - Conecte a mudança ao versionamento semântico
+    resultado_esperado: Histórico consistente e release rastreável.
+    status: rascunho
+    publico: false
+  - id: tec_atestacao_de_cadeia_de_suprimentos
+    nome: Atestação de cadeia de suprimentos
+    descricao: 'Produz prova de origem e integridade do artefato: quem construiu, de qual commit, com quais dependências e se houve alteração.'
+    quando_usar:
+    - Distribuição de binário, imagem ou pacote
+    - Resposta a CVE e exigência de compliance
+    quando_evitar:
+    - Como substituto de SBOM ou de varredura de vulnerabilidade
+    - Projeto local sem artefato distribuído
+    exemplo: Imagem publicada com atestação que liga o digest ao commit e ao pipeline que a produziu.
+    como_aplicar:
+    - Gere SBOM e proveniência no pipeline
+    - Assine e verifique o artefato na adoção
+    - Falhe fechado quando a verificação não bater
+    - Guarde a evidência e revise a política
+    resultado_esperado: Artefato verificável e política de adoção aplicada.
+    status: rascunho
+    publico: false
+  - id: tec_gestao_de_superficie_de_ataque
+    nome: Gestão de superfície de ataque
+    descricao: 'Mantém inventário contínuo do que está exposto, com dono e prioridade de risco, em vez de descobrir a exposição no incidente.'
+    quando_usar:
+    - Crescimento de sombra de TI e integrações fora do core
+    - Fusão, aquisição ou mudança de exposição externa
+    quando_evitar:
+    - Como varredura sem dono e sem autorização
+    - Para substituir modelagem de ameaças e revisão de arquitetura
+    exemplo: Subdomínio esquecido com painel antigo entra no inventário, recebe dono e é desativado.
+    como_aplicar:
+    - Descubra ativos e confirme propriedade
+    - Classifique por dado, exposição e criticidade
+    - Atribua dono e prazo de correção
+    - Monitore regressão e reavalie periodicamente
+    resultado_esperado: Inventário com dono e exposição reduzida.
+    status: rascunho
+    publico: false
+  - id: tec_contrato_de_dados
+    nome: Contrato de dados
+    descricao: 'Acordo explícito sobre schema, semântica, qualidade e evolução do dado entre quem produz e quem consome.'
+    quando_usar:
+    - Pipeline, API de dados ou lakehouse com mais de um consumidor
+    - Dado que alimenta decisão, cobrança ou relatório externo
+    quando_evitar:
+    - Dado de uso único e descartável
+    - Contrato sem dono e sem validação automática
+    exemplo: Campo de status com valores acordados, dono, prazo de compatibilidade e teste de schema no pipeline.
+    como_aplicar:
+    - Identifique produtor, consumidores e dono
+    - Defina schema, semântica e regra de qualidade
+    - Versione e valide no pipeline
+    - Anuncie quebra e mantenha janela de compatibilidade
+    resultado_esperado: Contrato versionado, validado e com dono.
+    status: rascunho
+    publico: false
+  - id: tec_platform_engineering
+    nome: Platform engineering
+    descricao: 'Trata a plataforma interna como produto, com caminho padrão, autoatendimento, documentação e métrica de experiência.'
+    quando_usar:
+    - Fricção de entrega e onboarding em vários times
+    - Padronização necessária sem virar fila de aprovação
+    quando_evitar:
+    - Sem demanda real ou sem dono de produto
+    - Como comitê central que decide tudo
+    exemplo: Template de serviço com pipeline, observabilidade e segurança prontos em um comando.
+    como_aplicar:
+    - Mapeie a jornada e o gargalo que mais dói
+    - Construa o menor caminho padrão de ponta a ponta
+    - Meça adoção, tempo de onboarding e resultado
+    - Itere com quem usa a plataforma
+    resultado_esperado: Tempo de entrega menor e autonomia com guardrails.
+    status: rascunho
+    publico: false
+  - id: tec_metricas_dora_e_fluxo
+    nome: Métricas de entrega e fluxo
+    descricao: 'Quatro métricas de entrega e métricas de fluxo para achar a restrição do sistema e acompanhar tendência, sem virar ranking entre times.'
+    quando_usar:
+    - Melhoria de entrega, plataforma ou previsibilidade
+    - Diagnóstico de fila, trabalho em progresso e retrabalho
+    quando_evitar:
+    - Comparação entre times como competição
+    - Meta sem contexto, sem ação e sem tendência
+    exemplo: O tempo de mudança sobe enquanto o trabalho em progresso cresce; reduzir o limite de trabalho em progresso destrava a fila.
+    como_aplicar:
+    - Defina as métricas e a fonte automática
+    - Acompanhe tendência, não um número isolado
+    - Identifique a restrição e experimente uma mudança
+    - Revise o efeito no ciclo seguinte
+    resultado_esperado: Tendência visível e uma melhoria por ciclo.
+    status: rascunho
+    publico: false
+  - id: tec_testing_trophy
+    nome: Testing trophy
+    descricao: 'Distribui o esforço de teste com mais integração e menos unidade que a pirâmide, priorizando confiança no comportamento real.'
+    quando_usar:
+    - Aplicação com interface e integração relevante
+    - Time que escreve muita unidade sem confiança no conjunto
+    quando_evitar:
+    - Regra de domínio complexa que exige teste de unidade rápido e isolado
+    - Como justificativa para abandonar teste de unidade
+    exemplo: Um fluxo de cadastro ganha teste de integração com banco real em memória e um teste de unidade para a regra de validação.
+    como_aplicar:
+    - Mapeie o risco de cada camada
+    - Prefira teste de integração no limite do módulo
+    - Mantenha unidade para regra pura e casos de borda
+    - Meça confiança e tempo de feedback, não quantidade
+    resultado_esperado: Suíte que pega falha de integração sem ficar lenta demais.
+    status: rascunho
+    publico: false
+  - id: tec_atdd
+    nome: ATDD
+    descricao: 'Acceptance Test-Driven Development: negócio, desenvolvimento e QA escrevem juntos o critério de aceite executável antes de implementar.'
+    quando_usar:
+    - Funcionalidade com regra de negócio clara e impacto de usuário
+    - Time que precisa alinhar entendimento antes do código
+    quando_evitar:
+    - Descoberta aberta em que o critério ainda não existe
+    - Como substituto de conversa com quem usa o produto
+    exemplo: O critério de desconto progressivo vira cenário executável antes da primeira linha de implementação.
+    como_aplicar:
+    - Escreva o cenário com exemplo concreto
+    - Automatize o critério no nível de aceite
+    - Implemente até o cenário passar
+    - Revise o cenário quando a regra mudar
+    resultado_esperado: Critério de aceite executável e entendimento compartilhado antes do código.
+    status: rascunho
+    publico: false
+  - id: tec_risk_based_testing
+    nome: Teste baseado em risco
+    descricao: 'Prioriza o esforço de teste pelo impacto e pela probabilidade de falha, em vez de cobrir tudo com a mesma profundidade.'
+    quando_usar:
+    - Tempo curto e muitas áreas para testar
+    - Mudança em fluxo crítico com histórico de defeito
+    quando_evitar:
+    - Como desculpa para não testar área de alto impacto
+    - Quando o risco não pode ser estimado e a cobertura precisa ser ampla
+    exemplo: Pagamento e autenticação recebem teste de ponta a ponta; texto institucional fica com revisão visual.
+    como_aplicar:
+    - Liste impacto e probabilidade por área
+    - Classifique em alto, médio e baixo
+    - Distribua o esforço e registre o que ficou fora
+    - Reavalie após incidente ou mudança
+    resultado_esperado: Cobertura proporcional ao risco, com lacuna explícita.
+    status: rascunho
+    publico: false
+  - id: tec_equivalence_partitioning
+    nome: Partição de equivalência
+    descricao: 'Agrupa entradas que devem produzir o mesmo comportamento e testa uma representante de cada grupo.'
+    quando_usar:
+    - Validação de faixa, formato ou categoria
+    - Campo com muitas entradas possíveis
+    quando_evitar:
+    - Comportamento que varia dentro do grupo
+    - Quando a combinação entre campos é o risco principal
+    exemplo: Idade válida de 18 a 65 testa 17, 18, 65 e 66, não todos os números.
+    como_aplicar:
+    - Identifique as classes válidas e inválidas
+    - Escolha uma entrada representativa por classe
+    - Inclua o caso de limite quando existir
+    - Registre a classe coberta por cada teste
+    resultado_esperado: Menos casos com cobertura explícita das classes.
+    status: rascunho
+    publico: false
+  - id: tec_boundary_value_analysis
+    nome: Análise de valor de fronteira
+    descricao: 'Testa o limite de uma faixa e os valores vizinhos, onde a regra costuma mudar de comportamento.'
+    quando_usar:
+    - Faixa numérica, data, tamanho ou quantidade
+    - Regra com maior ou igual, menor ou maior
+    quando_evitar:
+    - Domínio sem limite definido
+    - Quando já existe teste de propriedade cobrindo a faixa
+    exemplo: Limite de 10 itens testa 9, 10 e 11; data final testa o dia anterior, o dia e o dia seguinte.
+    como_aplicar:
+    - Identifique cada limite
+    - Teste o valor do limite e os vizinhos
+    - Cubra o lado válido e o inválido
+    - Combine com partição de equivalência
+    resultado_esperado: Defeito de fronteira detectado antes da produção.
+    status: rascunho
+    publico: false
+  - id: tec_pairwise_testing
+    nome: Teste pairwise
+    descricao: 'Combina pares de parâmetros para reduzir o número de casos e ainda cobrir a interação mais provável.'
+    quando_usar:
+    - Muitos parâmetros com várias opções
+    - Combinação completa inviável pelo custo
+    quando_evitar:
+    - Interação de três ou mais fatores é o risco principal
+    - Quando cada combinação tem regra própria
+    exemplo: Navegador, sistema e idioma geram dezenas de combinações; o conjunto pairwise cobre todos os pares.
+    como_aplicar:
+    - Liste parâmetros e valores
+    - Gere o conjunto pairwise
+    - Inclua casos de negócio obrigatórios
+    - Registre o que não foi coberto
+    resultado_esperado: Cobertura de pares com custo controlado.
+    status: rascunho
+    publico: false
+  - id: tec_soak_testing
+    nome: Teste de soak
+    descricao: 'Mantém carga moderada por um período longo para encontrar vazamento, degradação e falha que só aparece com o tempo.'
+    quando_usar:
+    - Serviço contínuo com memória, conexão ou fila
+    - Antes de evento de longa duração
+    quando_evitar:
+    - Janela curta que não representa o uso
+    - Como substituto de teste de pico
+    exemplo: Uma hora de carga constante revela memória que cresce sem liberar e conexão que não volta ao pool.
+    como_aplicar:
+    - Defina carga e duração representativas
+    - Monitore memória, conexão, fila e latência
+    - Compare início e fim
+    - Investigue tendência, não só erro
+    resultado_esperado: Vazamento ou degradação identificado com evidência.
+    status: rascunho
+    publico: false
+  - id: tec_spike_testing
+    nome: Teste de pico
+    descricao: 'Aplica aumento súbito de carga para validar elasticidade, fila, timeout e recuperação.'
+    quando_usar:
+    - Campanha, evento ou horário de pico previsível
+    - Serviço com escala automática
+    quando_evitar:
+    - Sem observabilidade e sem controle de carga
+    - Em produção sem autorização e rollback
+    exemplo: A carga triplica em um minuto; o teste mostra se a fila absorve, se o limite de taxa segura e se o serviço volta.
+    como_aplicar:
+    - Defina o pico e a duração
+    - Monitore erro, latência, fila e escala
+    - Verifique a recuperação depois do pico
+    - Ajuste limite e capacidade
+    resultado_esperado: Comportamento no pico conhecido e protegido.
+    status: rascunho
+    publico: false
+  - id: tec_blue_green
+    nome: Blue-green
+    descricao: 'Mantém dois ambientes equivalentes e troca o tráfego de um para o outro, com rollback rápido.'
+    quando_usar:
+    - Serviço com deploy frequente e necessidade de reversão rápida
+    - Mudança de versão com banco compatível
+    quando_evitar:
+    - Estado ou dado que não pode ser duplicado
+    - Quando a troca de tráfego não é instantânea
+    exemplo: A versão nova sobe no ambiente verde, recebe uma fração do tráfego e assume tudo após validação.
+    como_aplicar:
+    - Prepare os dois ambientes
+    - Valide a versão nova isolada
+    - Troque o tráfego de forma controlada
+    - Mantenha o ambiente antigo para rollback
+    resultado_esperado: Liberação com reversão rápida e risco controlado.
+    status: rascunho
+    publico: false
+  - id: tec_rolling_deploy
+    nome: Rolling deploy
+    descricao: 'Substitui instâncias aos poucos, mantendo parte da capacidade antiga enquanto a nova entra.'
+    quando_usar:
+    - Serviço stateless com várias instâncias
+    - Cluster que suporta atualização gradual
+    quando_evitar:
+    - Versão incompatível com a anterior
+    - Serviço com estado local que não pode ser perdido
+    exemplo: Uma instância nova entra, passa no teste de saúde e só então a antiga sai.
+    como_aplicar:
+    - Defina tamanho do lote e pausa
+    - Use teste de saúde e prontidão
+    - Monitore erro durante a troca
+    - Pare e reverta se a taxa subir
+    resultado_esperado: Atualização sem queda perceptível.
+    status: rascunho
+    publico: false
+  - id: tec_shadow_traffic
+    nome: Shadow traffic
+    descricao: 'Duplica o tráfego real para a versão nova sem devolver a resposta ao usuário, para comparar comportamento e desempenho.'
+    quando_usar:
+    - Validar versão nova com tráfego real
+    - Comparar performance e resultado antes de liberar
+    quando_evitar:
+    - Operação com efeito colateral, como cobrança ou envio
+    - Quando o custo de duplicar a carga é proibitivo
+    exemplo: A versão nova recebe cópia da requisição de busca, mas a resposta é descartada e comparada com a atual.
+    como_aplicar:
+    - Garanta que a cópia não produza efeito
+    - Compare resposta, erro e latência
+    - Limite volume e custo
+    - Decida com base na diferença
+    resultado_esperado: Versão nova validada com tráfego real e sem risco ao usuário.
+    status: rascunho
+    publico: false
+  - id: tec_dark_launch
+    nome: Dark launch
+    descricao: 'Entrega o código desligado por sinalizador e ativa a funcionalidade de forma gradual para o público.'
+    quando_usar:
+    - Funcionalidade grande que precisa entrar em produção sem aparecer
+    - Liberação gradual por público ou região
+    quando_evitar:
+    - Sinalizador sem dono, prazo e remoção
+    - Como substituto de teste da funcionalidade
+    exemplo: O código novo sobe desligado; a equipe ativa para 1% dos usuários e acompanha erro e conversão.
+    como_aplicar:
+    - Separe deploy de liberação
+    - Ative por porcentagem ou público
+    - Monitore métrica de produto e erro
+    - Remova o sinalizador após estabilizar
+    resultado_esperado: Liberação controlada e reversível.
+    status: rascunho
+    publico: false
+  - id: tec_release_train
+    nome: Release train
+    descricao: 'Estabelece uma cadência fixa de liberação, e o escopo entra se estiver pronto ou espera a próxima janela.'
+    quando_usar:
+    - Muitos times entregando no mesmo produto
+    - Produto com janela de homologação e comunicação
+    quando_evitar:
+    - Correção urgente que não pode esperar a janela
+    - Como desculpa para escopo grande e integração tardia
+    exemplo: Toda quinta-feira sai uma versão; o que não passou no critério entra na quinta seguinte.
+    como_aplicar:
+    - Defina a cadência e o critério de entrada
+    - Comunique a janela e o congelamento
+    - Integre e valide antes da data
+    - Trate urgência por fluxo separado
+    resultado_esperado: Liberação previsível com escopo claro.
+    status: rascunho
+    publico: false
+  - id: tec_tech_radar
+    nome: Tech radar
+    descricao: 'Classifica tecnologias em adotar, testar, avaliar e evitar, com movimento e justificativa ao longo do tempo.'
+    quando_usar:
+    - Decisão de stack e padronização entre times
+    - Revisão periódica de tecnologia adotada
+    quando_evitar:
+    - Radar sem dono e sem revisão
+    - Como lista de desejo sem critério de adoção
+    exemplo: Uma biblioteca entra em testar, ganha evidência em um projeto e passa para adotar no ciclo seguinte.
+    como_aplicar:
+    - Defina anéis e critério de entrada
+    - Registre justificativa e data
+    - Revise com quem usa
+    - Comunique mudança e impacto
+    resultado_esperado: Decisão tecnológica visível e revisável.
+    status: rascunho
+    publico: false
+  - id: tec_architecture_fitness
+    nome: Fitness function
+    descricao: 'Teste automatizado que verifica um atributo da arquitetura, como acoplamento, dependência, latência ou conformidade.'
+    quando_usar:
+    - Arquitetura que precisa manter uma propriedade ao longo do tempo
+    - Regra de dependência entre módulos ou camadas
+    quando_evitar:
+    - Métrica sem ação e sem dono
+    - Como substituto de revisão de arquitetura
+    exemplo: Um teste falha quando um módulo de domínio passa a importar infraestrutura.
+    como_aplicar:
+    - Escolha o atributo e o limite
+    - Automatize a verificação
+    - Rode no pipeline
+    - Revise o limite quando a arquitetura evoluir
+    resultado_esperado: Propriedade arquitetural protegida por teste.
+    status: rascunho
+    publico: false
+  - id: tec_evolutionary_architecture
+    nome: Arquitetura evolutiva
+    descricao: 'Projeta a arquitetura para mudar em passos pequenos, guiada por fitness functions e evidência de uso.'
+    quando_usar:
+    - Domínio e escala ainda incertos
+    - Sistema que precisa trocar componente sem reescrever tudo
+    quando_evitar:
+    - Como desculpa para não decidir nada
+    - Quando a mudança exige janela e migração coordenada
+    exemplo: A fronteira do módulo é definida agora e a extração para serviço fica para quando a escala justificar.
+    como_aplicar:
+    - Defina fronteiras e contratos
+    - Meça o atributo que precisa ser preservado
+    - Faça mudança incremental
+    - Reavalie a decisão com dado
+    resultado_esperado: Arquitetura que evolui sem big bang.
+    status: rascunho
+    publico: false
+  - id: tec_rice
+    nome: RICE
+    descricao: 'Prioriza por alcance, impacto, confiança e esforço, com pontuação explícita e premissas visíveis.'
+    quando_usar:
+    - Backlog com muitos itens e recurso limitado
+    - Comparação entre oportunidades de tamanhos diferentes
+    quando_evitar:
+    - Quando o dado é inventado para justificar preferência
+    - Como única voz em decisão estratégica
+    exemplo: Alcance de 2 mil usuários, impacto alto, confiança média e esforço de duas semanas geram uma pontuação comparável.
+    como_aplicar:
+    - Estime alcance e impacto
+    - Registre a confiança e a fonte
+    - Estime esforço
+    - Compare e revise após entrega
+    resultado_esperado: Prioridade comparável e premissa explícita.
+    status: rascunho
+    publico: false
+  - id: tec_story_mapping
+    nome: Story mapping
+    descricao: 'Organiza histórias ao longo da jornada do usuário e corta fatias de release que entregam valor de ponta a ponta.'
+    quando_usar:
+    - Produto com jornada e várias etapas
+    - Planejamento de release que precisa cortar escopo
+    quando_evitar:
+    - Lista de tarefas sem jornada
+    - Como substituto de conversa com usuário
+    exemplo: A jornada de compra é mapeada da busca ao pós-venda; a primeira fatia entrega busca, carrinho e pagamento.
+    como_aplicar:
+    - Desenhe a jornada em etapas
+    - Liste histórias sob cada etapa
+    - Corte fatias verticais
+    - Priorize a fatia que entrega valor
+    resultado_esperado: Release com escopo coerente e valor de ponta a ponta.
+    status: rascunho
+    publico: false
+  - id: tec_opportunity_solution_tree
+    nome: Árvore de oportunidade e solução
+    descricao: 'Conecta resultado desejado, oportunidade, solução e experimento, para não começar pela solução.'
+    quando_usar:
+    - Descoberta de produto com objetivo claro
+    - Muitas ideias e pouca evidência
+    quando_evitar:
+    - Quando a solução já foi decidida por contrato ou regulação
+    - Como diagrama sem teste
+    exemplo: O resultado é reduzir abandono; a oportunidade é dúvida no frete; a solução é calcular antes do cadastro; o experimento mede o efeito.
+    como_aplicar:
+    - Declare o resultado
+    - Liste oportunidades com evidência
+    - Gere soluções para a oportunidade
+    - Teste a mais barata
+    resultado_esperado: Solução conectada a resultado e oportunidade.
+    status: rascunho
+    publico: false
+  - id: tec_guardrail_metrics
+    nome: Métricas de guardrail
+    descricao: 'Define indicadores que não podem piorar durante experimento ou liberação, além da métrica principal.'
+    quando_usar:
+    - Teste A/B e liberação gradual
+    - Mudança que pode trocar conversão por erro ou latência
+    quando_evitar:
+    - Guardrail sem limite e sem alerta
+    - Métrica que não reflete risco real
+    exemplo: A métrica principal é conversão; guardrails são erro, latência e reclamação de suporte.
+    como_aplicar:
+    - Escolha poucos guardrails
+    - Defina limite e janela
+    - Monitore junto da métrica principal
+    - Pare o experimento se o guardrail estourar
+    resultado_esperado: Ganho sem degradar o que não podia piorar.
+    status: rascunho
+    publico: false
+  - id: tec_data_lineage
+    nome: Linhagem de dados
+    descricao: 'Rastreia origem, transformação e consumo do dado, para responder impacto, qualidade e origem de uma métrica.'
+    quando_usar:
+    - Dado que alimenta decisão, cobrança ou relatório externo
+    - Mudança de schema ou de pipeline
+    quando_evitar:
+    - Linhagem sem dono e sem atualização
+    - Como substituto de contrato de dados
+    exemplo: Uma coluna renomeada mostra os painéis e pipelines afetados antes da mudança.
+    como_aplicar:
+    - Registre fonte, transformação e destino
+    - Conecte ao catálogo e ao contrato
+    - Atualize na mudança
+    - Use para análise de impacto
+    resultado_esperado: Impacto de mudança visível antes de quebrar consumo.
+    status: rascunho
+    publico: false
+
 padroes: []
 
 estrategias: []

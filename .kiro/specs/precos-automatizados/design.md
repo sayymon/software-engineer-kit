@@ -37,6 +37,23 @@
 | ToolCompare (`toolcompare.net/data`) | descrito como JSON público sem chave, 512 produtos, CC BY 4.0, com URL, data e a frase lida por plano | não medida | em 2026-12-02 o domínio responde "Parked Domain" (Hostinger) e não serve o dataset; a licença CC BY 4.0 seria compatível com o nosso conteúdo. Reavaliar se voltar |
 | VerifiedPricing (`verifiedpricing.com/developers`) | exige chave de conta, acesso antecipado e termos de agente | não medida | leituras automáticas das páginas dos fornecedores, "nenhuma verificada por humano"; registros revisados por pessoa existem, mas à parte |
 
+## Medição do VerifiedPricing (2026-12-02, com chave)
+
+- Acesso: `https://verifiedpricing.com/api/v1`, `Authorization: Bearer`, 1.000 consultas por dia e 10.000 por mês, 1 unidade por busca, o mesmo orçamento para REST e MCP. Disparos em paralelo recebem `global_rate_limit` (429): a rotina precisa ser serial, com pausa e recuo.
+- Cobertura: 20 de 375 produtos sem plano aparecem (5%). Desses, só 6 têm valor em dólar (`datadog`, `firebase`, `grafana_cloud`, `snowflake`, `bigcommerce`, `activecampaign`); 11 vêm em euro (capturados da Finlândia, em outubro de 2026), e os demais sem valor (`heap`, `servicenow`, `adp`).
+- Acerto onde há dólar: `zapier` (19,99, 0 e 69) e `okta` (6, 14 e 17) batem com as páginas oficiais; `langfuse` volta vazio. As observações trazem valor e período, mas quase nunca o nome do plano, e têm de 2 meses de idade.
+- Termos: permitem navegar, comparar, citar e compartilhar com a URL de origem e a data junto.
+- Decisão: segue como sinal (D8). Serve para descobrir produtos e checar valores já lidos, não como fonte de gravação.
+
+## Teste do Playwright (2026-12-02, 12 páginas)
+
+Chromium com `locale en-US`, fuso de Nova York e `Accept-Language` em inglês, lendo o texto da página renderizada.
+
+- Leram preço em dólar: `datadog` (Pro 15 e Enterprise 23 por host por mês, o que bate com o VerifiedPricing), `midjourney` (Basic 10, Standard 30, Pro 60, Mega 120, a página que dava 403 no `urllib`), `hubspot` (Starter a partir de 7 por assento, vários hubs), `contentful` (Free 0, Lite 300 por mês) e `slack` (mostra preço cheio e preço promocional lado a lado, ainda ambíguo).
+- Moeda errada: `stripe`, `docusign`, `canva` e `activecampaign` seguem em reais, porque o país é decidido pelo IP, não pelo navegador. Falta testar parâmetro de moeda ou rota por país em cada site.
+- Sem texto de preço: `heap` e `hetzner`. Bloqueio: `mistral` (403).
+- Leitura útil: 5 de 12 (cerca de 40%), contra 65 de 329 (20%) da sonda sem navegador. Ainda exige conferência humana (R2.3).
+
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.

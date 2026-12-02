@@ -79,7 +79,10 @@ const PAGINAS: Record<string, string> = {
 const cacheGzip = new Map<string, Buffer>();
 const gz = (arq: string, corpo: Buffer) => {
   let g = cacheGzip.get(arq);
-  if (!g) cacheGzip.set(arq, (g = gzipSync(corpo, { level: 9 })));
+  if (!g) {
+    g = gzipSync(corpo, { level: 9 });
+    cacheGzip.set(arq, g);
+  }
   return g;
 };
 function resolverArquivo(caminho: string): string | undefined {

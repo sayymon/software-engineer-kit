@@ -4,7 +4,7 @@
 import type { Page } from '@lib/content/site';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
-import { type Ctx, esc, inline, label, section, table, dl, val } from './util';
+import { type Ctx, esc, label, section, table, dl, val } from './util';
 import { resumoDasRaias, type DestinoApi } from './api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flow-mermaid/vistas';
 

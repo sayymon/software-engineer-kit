@@ -33,7 +33,7 @@ describe('guide entities in the site index', () => {
   });
   it('places guide techniques in the fundamentals layer under techniques', () => {
     const t = index.ofTipo('tecnica').filter((p) => p.entity.derived);
-    expect(t.length).toBe(124);
+    expect(t.length).toBe(157);
     for (const p of t) expect(p.route).toBe(`fundamentals/techniques/${p.id}`);
   });
 });

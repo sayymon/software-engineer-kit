@@ -196,7 +196,9 @@ function iniciar(titulo: HTMLElement): void {
     g.addColorStop(0.55, cor('--color-accent', '#1f5fd1'));
     g.addColorStop(1, '#cc79a7');
     c.fillStyle = g;
-    linhas.forEach((l, i) => c.fillText(l, pad, pad + alturaLinha * (i + 0.5)));
+    linhas.forEach((l, i) => {
+      c.fillText(l, pad, pad + alturaLinha * (i + 0.5));
+    });
     gl!.viewport(0, 0, canvas.width, canvas.height);
     gl!.bindTexture(gl!.TEXTURE_2D, tex);
     gl!.texImage2D(gl!.TEXTURE_2D, 0, gl!.RGBA, gl!.RGBA, gl!.UNSIGNED_BYTE, t);

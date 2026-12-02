@@ -99,7 +99,7 @@ slots:
     maisBarata:
       - tabela:llm-guard
     custoBeneficio:
-      - tabela:llama-guard
+      - "[[llama_guard|Llama Guard]]"
     qualidadeMaxima:
       - tabela:lakera-guard
     lacuna: ""
@@ -495,7 +495,7 @@ ferramentas:
   - "[[grafana_cloud|Grafana Cloud]]"
   - "[[datadog|Datadog]]"
   - tabela:llm-guard
-  - tabela:llama-guard
+  - "[[llama_guard|Llama Guard]]"
   - tabela:lakera-guard
   - "[[promptfoo|Promptfoo]]"
   - "[[langfuse|LangFuse]]"

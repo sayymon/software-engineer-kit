@@ -110,7 +110,9 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   const seen = new Set<string>();
   for (const [raia, list] of starts) {
     const queue = [...new Set(list)].sort();
-    queue.forEach((x) => seen.add(x));
+    queue.forEach((x) => {
+      seen.add(x);
+    });
     while (queue.length) {
       const cur = queue.shift() as string;
       for (const t of (nodeById.get(cur)?.proximo as Doc[]) ?? []) {
@@ -130,9 +132,11 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   // Lane structure.
   const nodesOf = new Map<string, Array<[number, Doc]>>();
   for (const r of raiaById.keys()) nodesOf.set(r, []);
-  decisoes.forEach((d, i) => nodesOf.get(d.raia)?.push([i, d]));
-  raias.forEach((r, ri) => {
-    if (raiaById.get(r.id) !== r) return;
+  decisoes.forEach((d, i) => {
+    nodesOf.get(d.raia)?.push([i, d]);
+  });
+  for (const [ri, r] of raias.entries()) {
+    if (raiaById.get(r.id) !== r) continue;
     const nodes = nodesOf.get(r.id) ?? [];
     const inicios = nodes.filter(([, d]) => d.tipo === 'inicio');
     if (inicios.length === 0) add('RAIA_SEM_INICIO', `raias[${ri}]`, `a raia '${r.id}' não tem nó 'inicio'; o esperado é exatamente 1`);
@@ -155,7 +159,7 @@ export function checkDoc(doc: Doc): FlowIssue[] {
         );
       else returns.set(d.retorno, d.id);
     }
-  });
+  }
   decisoes.forEach((d, i) => {
     if (!raiaById.has(d.raia)) return;
     (d.proximo as Doc[]).forEach((t, j) => {
@@ -172,24 +176,31 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   const calls = new Map<string, Set<string>>();
   for (const r of raiaById.keys()) calls.set(r, new Set());
   const calledLanes = new Set<string>();
-  decisoes.forEach((d, i) => {
+  for (const [i, d] of decisoes.entries()) {
     const origin = raiaById.get(d.raia);
     const targetId = d.raia_chamada as string | undefined;
     if (d.tipo !== 'chamada') {
       if (targetId !== undefined) add('CHAMADA_INVALIDA', `decisoes[${i}].raia_chamada`, `'${d.id}' não é do tipo 'chamada' mas declara \`raia_chamada\``);
-      return;
+      continue;
     }
-    if (targetId === undefined) return void add('CHAMADA_INVALIDA', `decisoes[${i}]`, `o nó 'chamada' '${d.id}' não declara \`raia_chamada\``);
+    if (targetId === undefined) {
+      add('CHAMADA_INVALIDA', `decisoes[${i}]`, `o nó 'chamada' '${d.id}' não declara \`raia_chamada\``);
+      continue;
+    }
     const target = raiaById.get(targetId);
-    if (!target || !origin) return;
+    if (!target || !origin) continue;
     calledLanes.add(targetId);
-    if (targetId === d.raia) return void add('CHAMADA_INVALIDA', `decisoes[${i}].raia_chamada`, `'${d.id}' chama a própria raia '${targetId}'`);
+    if (targetId === d.raia) {
+      add('CHAMADA_INVALIDA', `decisoes[${i}].raia_chamada`, `'${d.id}' chama a própria raia '${targetId}'`);
+      continue;
+    }
     if (target.demanda !== origin.demanda && !libs.has(target.demanda)) {
-      return void add(
+      add(
         'CHAMADA_INVALIDA',
         `decisoes[${i}].raia_chamada`,
         `'${d.id}' chama a raia '${targetId}' da demanda '${target.demanda}'; \`chamada\` só liga raias da mesma demanda ('${origin.demanda}') ou de uma biblioteca; entre demandas use \`ligacoes\``,
       );
+      continue;
     }
     calls.get(d.raia)?.add(targetId);
     const returns = new Set((nodesOf.get(targetId) ?? []).filter(([, x]) => x.tipo === 'fim' && x.retorno).map(([, x]) => x.retorno as string));
@@ -205,7 +216,7 @@ export function checkDoc(doc: Doc): FlowIssue[] {
       if (repeated.length) parts.push(`repetidas ${pyRepr(repeated)}`);
       add('RETORNOS_INCOMPATIVEIS', `decisoes[${i}].proximo`, `as saídas de '${d.id}' não casam com os retornos da raia '${targetId}': ${parts.join('; ')}`);
     }
-  });
+  }
   const reach = (from: string): Set<string> => {
     const out = new Set<string>();
     const stack = [...(calls.get(from) ?? [])];
@@ -223,7 +234,9 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   });
   // Orchestrator per demand and orphan lanes.
   const byDemand = new Map<string, number[]>();
-  raias.forEach((r, ri) => byDemand.set(r.demanda, [...(byDemand.get(r.demanda) ?? []), ri]));
+  raias.forEach((r, ri) => {
+    byDemand.set(r.demanda, [...(byDemand.get(r.demanda) ?? []), ri]);
+  });
   for (const [dem, indices] of byDemand) {
     const orqs = indices.filter((ri) => raias[ri].orquestradora === true);
     if (libs.has(dem)) {

@@ -4,8 +4,9 @@
     {
       "cobranca": "gratuito",
       "valorUSD": 0,
-      "fonte": "https://github.com/pact-foundation/pact-specification",
-      "data": "2026-11-23"
+      "fonte": "https://github.com/pact-foundation/pact-js",
+      "data": "2026-12-02",
+      "observacao": "MIT; servico gerenciado a parte"
     }
   ]
 }

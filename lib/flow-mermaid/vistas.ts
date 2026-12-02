@@ -84,7 +84,9 @@ export function gerarDiagramaDaTarefa(no: Item, nomeDoPapel: (id: string) => str
   if (d.tipo === 'agentflow') {
     const passos = (Array.isArray(d.passos) ? d.passos : []).filter(isMap);
     const linhas = ['agentflow-beta TB', `  flow agente["${texto(nomeDoPapel(String(d.agente)))}"]`];
-    passos.forEach((p, i) => linhas.push(`    p${i}["${texto(p.rotulo)}"]@{ shape: ${p.forma === 'output' ? 'task' : p.forma} }`));
+    passos.forEach((p, i) => {
+      linhas.push(`    p${i}["${texto(p.rotulo)}"]@{ shape: ${p.forma === 'output' ? 'task' : p.forma} }`);
+    });
     if (passos.length > 1) linhas.push(`    ${passos.map((_p, i) => `p${i}`).join(' --> ')}`);
     linhas.push('  end');
     return linhas.join('\n');

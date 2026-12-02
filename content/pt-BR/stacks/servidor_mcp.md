@@ -90,7 +90,7 @@ slots:
     categoria: "[[frameworks_backend|Frameworks de backend]]"
     obrigatorio: true
     maisBarata:
-      - tabela:hono
+      - "[[hono|Hono]]"
     custoBeneficio:
       - "[[fastapi|FastAPI]]"
     qualidadeMaxima: []
@@ -496,7 +496,7 @@ ferramentas:
   - "[[zod|Zod]]"
   - "[[pydantic|Pydantic]]"
   - "[[typebox|TypeBox]]"
-  - tabela:hono
+  - "[[hono|Hono]]"
   - "[[fastapi|FastAPI]]"
   - tabela:httpie
   - "[[insomnia|Insomnia]]"

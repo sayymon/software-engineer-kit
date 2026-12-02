@@ -1,0 +1,12 @@
+{
+  "produto": "mkdocs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mkdocs/mkdocs",
+      "data": "2026-12-02",
+      "observacao": "BSD-2-Clause"
+    }
+  ]
+}

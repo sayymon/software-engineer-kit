@@ -38,7 +38,9 @@ export function amostrarTitulo(h1: HTMLElement, maximo = 1800): Array<[number, n
   g.font = fam;
   g.textBaseline = 'middle';
   g.fillStyle = '#fff';
-  linhas.forEach((l, i) => g.fillText(l, 0, linha * (i + 0.5)));
+  linhas.forEach((l, i) => {
+    g.fillText(l, 0, linha * (i + 0.5));
+  });
   const dados = g.getImageData(0, 0, w, h).data;
   const candidatos: Array<[number, number]> = [];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (dados[(y * w + x) * 4 + 3] > 140) candidatos.push([x / w, y / h]);

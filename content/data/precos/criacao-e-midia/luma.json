@@ -1,0 +1,13 @@
+{
+  "produto": "luma",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://lumalabs.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

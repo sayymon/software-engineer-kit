@@ -1,0 +1,12 @@
+{
+  "produto": "loki",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grafana/loki",
+      "data": "2026-12-02",
+      "observacao": "AGPL-3.0; servico gerenciado a parte"
+    }
+  ]
+}
