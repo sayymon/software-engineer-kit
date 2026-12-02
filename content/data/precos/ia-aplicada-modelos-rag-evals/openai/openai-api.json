@@ -261,6 +261,15 @@
       "unidade": "1m-tokens",
       "fonte": "https://developers.openai.com/api/docs/pricing",
       "data": "2026-11-20"
+    },
+    {
+      "nome": "transcrição",
+      "modelo": "gpt_transcribe",
+      "cobranca": "por-uso",
+      "valorUSD": 0.0045,
+      "unidade": "minuto",
+      "fonte": "https://developers.openai.com/api/docs/pricing",
+      "data": "2026-12-02"
     }
   ]
 }
