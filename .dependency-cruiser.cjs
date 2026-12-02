@@ -34,6 +34,13 @@ module.exports = {
       to: { path: '^lib/', dependencyTypes: ['local'] },
     },
     {
+      name: 'sem-framework-de-ui',
+      comment: 'Islands are plain TypeScript, without a UI framework (ADR 0002). A framework only comes in through a new ADR.',
+      severity: 'error',
+      from: { path: '^(lib|site)/' },
+      to: { path: '^(node_modules/)?(react|react-dom|preact|vue|svelte|solid-js|@angular/[^/]+|@astrojs/(react|preact|vue|svelte|solid-js))(/|$)' },
+    },
+    {
       name: 'sem-ciclo',
       comment: 'No import cycle that exists at run time.',
       severity: 'error',
