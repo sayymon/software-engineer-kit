@@ -60,3 +60,12 @@
 - `gpt_transcribe`: US$ 0,0045 por minuto, na página oficial da OpenAI (`developers.openai.com/api/docs/pricing`), unidade nova `minuto`.
 - Ficam "não verificados": `kimi_k3` (a página de apoio diz entrada 0,192 e saída 16, a busca diz 3 e 15), `deepseek_*` (valores conflitantes entre pico e fora do pico), `mistral_large_4` (preço promocional em preview), `grok_4_6` (sem preço na fonte), `gpt_oss_120b` e `whisper_large_v3` (não nomeados na página da OpenAI), e os modelos de pesos abertos que dependem de provedores (Llama, Qwen, Muse).
 - Regra aplicada: só entra valor em que a fonte lida e as demais concordam. A fonte de apoio não é a do fabricante, então o plano diz isso e deve ser confirmado quando a página oficial abrir.
+
+## Resultado da tarefa 5
+
+- Sete assinaturas ganharam planos: `claude` e `claude_code` (Free, Pro, Max, Ultra, Team padrão e premium, Enterprise; `claude_code` sem o Free, que não inclui Claude Code), `github_copilot` (Free, Pro, Pro+, Max, Business, Enterprise), `kiro_ide` (Free, Pro, Pro+, Pro Max, Power, Teams), `gemini`, `chatgpt` e `cursor`.
+- Primeiro uso de `inclui`, só com número publicado: uso em múltiplos do Pro, créditos de API por mês, completions, créditos de IA, créditos do Kiro por mês, armazenamento.
+- Lidos nas páginas oficiais em 2026-12-02: Claude, Copilot (Free a Max) e Kiro. Gemini: limites lidos em 2026-12-02, preços em dólar das notas (a página sai em reais).
+- Não legível em 2026-12-02, planos montados do que as notas registravam em 2026-11-20 e dito na `observacao`: `cursor` (a página redireciona para outro domínio), `chatgpt` (os valores não aparecem no texto), `github_copilot` Business e Enterprise (a página não traz).
+- Fora: `kiro_cli` (a página não expõe os planos da CLI) e os agregadores (OpenRouter e semelhantes), que passam para a tarefa 6.
+- Para a tarefa 7: o campo antigo da nota é um valor representativo, não o menor plano. `chatgpt` tem `precoUSD: 20` (Plus) e o menor plano pago é o Go a US$ 8. O check de divergência deve comparar com algum plano pago do produto, ou a remoção do campo vem antes.

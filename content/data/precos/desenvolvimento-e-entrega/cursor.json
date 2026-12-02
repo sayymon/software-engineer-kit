@@ -1,0 +1,54 @@
+{
+  "produto": "cursor",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "a página de 2026-12-02 redireciona para outro domínio; valores lidos em 2026-11-20",
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "mes",
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Premium",
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "mes",
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Super",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "mes",
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Ultra",
+      "cobranca": "assinatura",
+      "valorUSD": 200,
+      "unidade": "mes",
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Teams",
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "fonte": "https://cursor.com/en/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

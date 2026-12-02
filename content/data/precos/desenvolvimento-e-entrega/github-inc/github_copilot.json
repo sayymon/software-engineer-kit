@@ -1,0 +1,94 @@
+{
+  "produto": "github_copilot",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "inclui": [
+        {
+          "chave": "completions",
+          "valor": "2.000 por mês"
+        },
+        {
+          "chave": "chat e agente",
+          "valor": "uso limitado"
+        }
+      ],
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "inclui": [
+        {
+          "chave": "completions",
+          "valor": "ilimitadas"
+        },
+        {
+          "chave": "créditos de IA",
+          "valor": "US$ 15 por mês"
+        }
+      ],
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro+",
+      "cobranca": "assinatura",
+      "valorUSD": 39,
+      "unidade": "usuario-mes",
+      "inclui": [
+        {
+          "chave": "créditos de IA",
+          "valor": "US$ 70 por mês"
+        },
+        {
+          "chave": "uso incluído",
+          "valor": "4x ou mais que o Pro"
+        }
+      ],
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Max",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "usuario-mes",
+      "inclui": [
+        {
+          "chave": "créditos de IA",
+          "valor": "US$ 200 por mês"
+        },
+        {
+          "chave": "uso incluído",
+          "valor": "2,9x ou mais que o Pro+"
+        }
+      ],
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "usuario-mes",
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não traz Business nem Enterprise",
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 39,
+      "unidade": "usuario-mes",
+      "observacao": "preço lido em 2026-11-20; a página de 2026-12-02 não traz Business nem Enterprise",
+      "fonte": "https://github.com/features/copilot/plans",
+      "data": "2026-11-20"
+    }
+  ]
+}
