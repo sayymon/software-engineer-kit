@@ -10,6 +10,8 @@
   },
   "scripts": {
     "validate": "tsx tools/validate/index.ts",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
     "test": "vitest run",
     "schema:gen": "tsx tools/schema/generate.ts",
     "migrate": "tsx tools/private/run.ts tools/migrate/index.ts",
@@ -45,6 +47,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.6.8",
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
     "@types/three": "0.187.0",
