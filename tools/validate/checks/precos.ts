@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
-import { planosDesatualizados } from '@lib/content/cobertura-precos';
+import { cobertura, planosDesatualizados } from '@lib/content/cobertura-precos';
 import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
 import { PrecosProduto, type Plano } from '@lib/schema/planos';
 import { fail, na, ok, type Check } from '../types';
@@ -42,6 +42,20 @@ export const precos: Check = {
       if (certo && certo !== rel) problems.push(`content/data/precos/${rel}: move to ${certo} (npm run precos:organizar)`);
     }
     if (problems.length) return fail(problems);
+    // A new tool or row must come with a plan or a registered reason (spec precos-automatizados, R3.2). The list keeps the legacy.
+    const semPlano = join(ctx.root, 'tools/precos/sem-plano.json');
+    if (existsSync(semPlano)) {
+      const registro = (JSON.parse(readFileSync(semPlano, 'utf8')) as { ids: Record<string, string> }).ids;
+      const planosLidos = new Map<string, Plano[]>();
+      for (const rel of arquivosDePrecos(ctx.contentRoot)) {
+        const e = JSON.parse(readFileSync(join(dir, rel), 'utf8')) as PrecosProduto;
+        planosLidos.set(e.produto, e.planos);
+      }
+      const abertos = new Set(cobertura(entities, linhas, planosLidos).filter((l) => l.estado === 'nao-verificado').map((l) => l.id));
+      for (const id of abertos) if (!(id in registro)) problems.push(`${id}: sem plano e sem motivo; crie content/data/precos/**/${id}.json ou registre o motivo em tools/precos/sem-plano.json`);
+      for (const id of Object.keys(registro)) if (!abertos.has(id)) problems.push(`tools/precos/sem-plano.json: ${id} já tem plano ou saiu da contagem; remova da lista`);
+      if (problems.length) return fail(problems);
+    }
     // Stale prices warn without failing: they ask for a review, not a block (spec precos-refinados, D5).
     const planos = new Map<string, Plano[]>();
     for (const rel of arquivosDePrecos(ctx.contentRoot)) {
