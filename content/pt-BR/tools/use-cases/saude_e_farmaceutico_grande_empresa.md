@@ -10,7 +10,9 @@ categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
 criteriosDesempate:
   - custo

@@ -9,7 +9,7 @@ empresa: "[[bruno_software|Bruno Software]]"
 aliases:
   - Bruno
 categorias:
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []
 casosDeUso:
   - "[[documentacao_de_software|Documentação de software]]"
@@ -41,7 +41,7 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - testes-documentacao-apis
+  - clientes-http-api
 ---
 # Bruno
 ## Informações Básicas

@@ -15,13 +15,19 @@ publico: false
 fontes: []
 categorias:
   - "[[mcp_integracoes|MCP e integrações]]"
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[registro_gateway_mcp|Registros e catálogos de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"
   - "[[validacao_schemas|Validação e schemas]]"
   - "[[frameworks_backend|Frameworks de backend]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[clientes_http_api|Clientes HTTP e API]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
 aliases:
   - MCP server
   - Servidor de ferramentas para agentes

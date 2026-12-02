@@ -42,7 +42,8 @@ fontes:
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
 familia: distribuido-arquitetura
 subfamilia: Estilo arquitetural
 problema: Integrações por chamadas síncronas em cadeia criam acoplamento, falhas em cascata e dificuldade de adicionar novos consumidores.

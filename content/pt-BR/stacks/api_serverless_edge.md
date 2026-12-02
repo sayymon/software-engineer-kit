@@ -14,11 +14,13 @@ status: rascunho
 publico: false
 fontes: []
 categorias:
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[serverless_edge|Serverless]]"
+  - "[[edge_computing|Edge computing]]"
   - "[[frameworks_backend|Frameworks de backend]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[chave_valor_cache|Chave-valor e cache]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[ci_cd_deploy|CI-CD e deploy]]"

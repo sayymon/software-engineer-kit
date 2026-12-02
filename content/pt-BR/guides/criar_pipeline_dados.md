@@ -478,7 +478,8 @@ categorias:
   - "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
 aliases:
   - Criar um pipeline de dados

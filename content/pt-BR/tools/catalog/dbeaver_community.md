@@ -9,7 +9,7 @@ empresa: "[[dbeaver_corp|DBeaver Corp]]"
 aliases:
   - DBeaver Community
 categorias:
-  - "[[migracao_administracao_banco|Migração e administração de banco]]"
+  - "[[clientes_administracao_banco|Clientes e administração de banco]]"
 funcionalidades: []
 casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
@@ -40,9 +40,9 @@ licenca:
   - Apache-2.0
 tags:
   - ferramenta
-  - migracao-administracao-banco
+  - clientes-e-administracao-de-banco
 destaques:
-  - categoria: migracao_administracao_banco
+  - categoria: clientes_administracao_banco
     nivel: essencial
     criterio: não verificado
 ---

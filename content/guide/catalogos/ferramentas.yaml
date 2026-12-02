@@ -67,7 +67,7 @@ categorias_ferramenta:
     publico: false
   - id: cf_analise_de_uso_do_produto
     nome: Análise de uso do produto
-    categoria_catalogo: analytics_produto_web
+    categoria_catalogo: analytics_de_produto
     descricao: Mede como as pessoas usam o produto, em funis, retenção e eventos, para validar se a feature entrega o resultado esperado.
     custo: medio
     beneficio: medio

@@ -447,7 +447,9 @@ padroes:
   - "[[anti_corruption_layer|Anti-Corruption Layer]]"
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[skills_seguranca|Skills de segurança]]"
   - "[[ci_cd_deploy|CI-CD e deploy]]"
 aliases:

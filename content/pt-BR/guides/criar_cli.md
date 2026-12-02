@@ -485,7 +485,8 @@ padroes:
   - "[[facade|Facade (GoF)]]"
 categorias:
   - "[[terminal_produtividade_local|Terminal e produtividade local]]"
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[pacotes_ambientes_execucao|Gerenciadores de pacotes]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
   - "[[build_lint_formatacao|Build, lint e formatação]]"
   - "[[testes_qa|Testes e QA]]"
   - "[[ci_cd_deploy|CI-CD e deploy]]"

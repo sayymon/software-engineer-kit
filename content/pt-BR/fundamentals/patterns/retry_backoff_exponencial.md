@@ -42,7 +42,8 @@ fontes:
     proxima_revisao: 2027-11-22
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
 familia: distribuido-arquitetura
 subfamilia: Resiliência
 problema: Falhas transitórias de rede e de dependências desaparecem sozinhas, mas retries imediatos e sincronizados aumentam a carga justamente quando o serviço está sobrecarregado.

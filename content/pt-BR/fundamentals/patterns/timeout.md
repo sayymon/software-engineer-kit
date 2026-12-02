@@ -39,7 +39,8 @@ fontes:
     proxima_revisao: 2027-11-22
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
 familia: distribuido-arquitetura
 subfamilia: Resiliência
 problema: Sem limite de espera, uma dependência lenta prende recursos do chamador indefinidamente e transforma lentidão em indisponibilidade.

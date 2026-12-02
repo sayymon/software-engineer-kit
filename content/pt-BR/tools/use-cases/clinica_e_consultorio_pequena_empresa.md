@@ -10,7 +10,9 @@ categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[crm|CRM]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[inferencia_local|Inferência local]]"
 criteriosDesempate:
   - custo

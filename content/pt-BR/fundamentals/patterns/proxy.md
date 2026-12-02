@@ -34,7 +34,8 @@ fontes:
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
 familia: gof
 subfamilia: Estrutural
 problema: É preciso controlar ou adiar o acesso a um objeto (caro, remoto ou protegido) sem que o cliente perceba a diferença.

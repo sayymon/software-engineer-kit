@@ -8,7 +8,7 @@ empresa: "[[asdf_comunidade|asdf (comunidade)]]"
 aliases:
   - asdf
 categorias:
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -38,7 +38,7 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - pacotes-ambientes-execucao
+  - ambientes-e-runtimes
 ---
 # asdf (ferramenta)
 ## Informações Básicas

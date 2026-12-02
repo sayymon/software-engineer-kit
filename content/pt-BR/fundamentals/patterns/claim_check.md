@@ -33,7 +33,8 @@ fontes:
     proxima_revisao: 2027-11-22
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
 familia: distribuido-arquitetura
 subfamilia: Mensageria
 problema: Mensagens grandes superam o limite do broker, aumentam a latência e o custo, e sobrecarregam a rede para consumidores que só precisam de metadados.

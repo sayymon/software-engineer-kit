@@ -11,7 +11,8 @@ categorias:
   - "[[erp|ERP]]"
   - "[[crm|CRM]]"
   - "[[pagamentos|Pagamentos]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
   - "[[bi_dashboards|BI e dashboards]]"
 criteriosDesempate:
   - custo

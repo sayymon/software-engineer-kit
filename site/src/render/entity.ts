@@ -22,6 +22,7 @@ import {
   val,
 } from './util';
 import { renderDemand } from './flow';
+import { classificacaoPorPreco } from './preco';
 
 /** Inside a full note every list of links is a grid of cards. */
 const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);
@@ -348,8 +349,9 @@ function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo:
       .filter((i) => i.nivel === nivel)
       .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
       .map((i) => {
-        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? ctx.t('unverified') : i.criterio;
-        return `<li>${i.html} <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(criterio)})</span></li>`;
+        // The criterion is shown only when someone verified it: "não verificado" would repeat on every item.
+        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? '' : ` <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(i.criterio)})</span>`;
+        return `<li>${i.html}${criterio}</li>`;
       });
     return lis.length ? bloco(label(ctx, chave), `<ul class="links">${lis.join('')}</ul>`) : '';
   }).join('');
@@ -360,8 +362,9 @@ const blocoDeVariacao = (titulo: string, lista: string) => `<h4>${esc(titulo)}</
 
 function categoria(ctx: Ctx, page: Page): string {
   const d = page.entity.data;
-  const tiers = section(label(ctx, 'maisBarata'), linkList(ctx, d.maisBarata), 'rel') + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const names = [page.nome, ...(Array.isArray(d.aliases) ? (d.aliases as string[]) : [])];
+  // The cheapest tools are computed from the plans (spec revisao-editorial-agnostica, R3.3 to R3.5), not listed by hand.
+  const tiers = classificacaoPorPreco(ctx, page, names) + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
   const rows = rowsTable(ctx, names);
   return facts(ctx, d, SPEC.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '');
 }

@@ -40,7 +40,8 @@ fontes:
     status_revisao: revisada
     proxima_revisao: 2027-11-22
 categorias:
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
 familia: distribuido-arquitetura
 subfamilia: Integração e borda

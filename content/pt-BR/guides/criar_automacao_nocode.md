@@ -444,7 +444,9 @@ categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
 aliases:
   - Criar uma automação no-code

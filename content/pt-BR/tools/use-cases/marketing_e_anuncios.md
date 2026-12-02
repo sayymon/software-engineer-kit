@@ -14,7 +14,8 @@ categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[automacao_marketing|Automação de marketing]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
   - "[[cms|CMS]]"
 criteriosDesempate:
   - custo

@@ -9,7 +9,7 @@ empresa: "[[postman_inc|Postman Inc]]"
 aliases:
   - Postman
 categorias:
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []
 casosDeUso:
   - "[[documentacao_de_software|Documentação de software]]"
@@ -38,12 +38,12 @@ dataVerificacao: 2026-11-21
 fontePreco: https://www.postman.com/pricing/
 tags:
   - ferramenta
-  - testes-documentacao-apis
+  - clientes-http-api
 destaques:
-  - categoria: testes_documentacao_apis
+  - categoria: clientes_http_api
     nivel: essencial
     criterio: não verificado
-  - categoria: testes_documentacao_apis
+  - categoria: clientes_http_api
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: documentacao_de_software

@@ -11,7 +11,8 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

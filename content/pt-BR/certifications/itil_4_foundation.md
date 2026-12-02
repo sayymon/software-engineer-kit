@@ -22,7 +22,8 @@ observacoes: 536 USD é o preço do pacote de exame com voucher e material (a p�
 ferramentas: []
 categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
-  - "[[status_incidentes|Status e incidentes]]"
+  - "[[status_incidentes|Status e monitoramento de disponibilidade]]"
+  - "[[gestao_incidentes_on_call|Gestão de incidentes e on-call]]"
 habilidadesRelacionadas: []
 tags:
   - certificacao

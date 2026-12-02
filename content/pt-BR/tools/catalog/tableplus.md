@@ -9,7 +9,7 @@ empresa: "[[tableplus_inc|TablePlus Inc]]"
 aliases:
   - TablePlus
 categorias:
-  - "[[migracao_administracao_banco|Migração e administração de banco]]"
+  - "[[clientes_administracao_banco|Clientes e administração de banco]]"
 funcionalidades: []
 casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
@@ -37,9 +37,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://tableplus.com/pricing
 tags:
   - ferramenta
-  - migracao-administracao-banco
+  - clientes-e-administracao-de-banco
 destaques:
-  - categoria: migracao_administracao_banco
+  - categoria: clientes_administracao_banco
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: migracao_e_modernizacao_de_codigo

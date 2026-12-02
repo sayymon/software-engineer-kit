@@ -25,7 +25,8 @@ ferramentas:
   - "[[aws_lambda|AWS Lambda (ferramenta)]]"
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[serverless_edge|Serverless]]"
+  - "[[edge_computing|Edge computing]]"
 habilidadesRelacionadas: []
 tags:
   - certificacao

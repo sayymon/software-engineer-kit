@@ -660,7 +660,9 @@ categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
   - "[[revisao_codigo_pr|Revisão de código e PR]]"
   - "[[seguranca_codigo|Segurança de código]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
 aliases:
   - Configurar o ambiente Git e GitHub
   - Autenticar no GitHub com HTTPS ou SSH

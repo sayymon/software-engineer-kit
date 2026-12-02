@@ -9,7 +9,8 @@ funcionalidadesNecessarias: []
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[serie_temporal|Série temporal]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"

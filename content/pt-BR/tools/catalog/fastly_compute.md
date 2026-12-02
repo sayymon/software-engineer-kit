@@ -9,7 +9,7 @@ empresa: "[[fastly_inc|Fastly Inc]]"
 aliases:
   - Fastly Compute
 categorias:
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[edge_computing|Edge computing]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -35,9 +35,9 @@ dataVerificacao: 2026-11-21
 fontePreco: não verificado
 tags:
   - ferramenta
-  - serverless-edge
+  - edge-computing
 destaques:
-  - categoria: serverless_edge
+  - categoria: edge_computing
     nivel: qualidade-maxima
     criterio: não verificado
 ---

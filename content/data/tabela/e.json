@@ -674,7 +674,7 @@
     "id": "alembic",
     "nome": "Alembic",
     "categorias": [
-      "Migração e administração de banco"
+      "Migração de esquema de banco"
     ],
     "empresa": "SQLAlchemy",
     "url": "https://alembic.sqlalchemy.org/",
@@ -1991,7 +1991,7 @@
     "id": "wiremock",
     "nome": "WireMock",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "WireMock",
     "url": "https://wiremock.org/",
@@ -2031,7 +2031,7 @@
     "id": "pact",
     "nome": "Pact",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "SmartBear",
     "url": "https://pact.io/",
@@ -2070,7 +2070,7 @@
     "id": "mockserver",
     "nome": "MockServer",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "MockServer",
     "url": "https://www.mock-server.com/",
@@ -2109,7 +2109,7 @@
     "id": "mockoon",
     "nome": "Mockoon",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "Mockoon",
     "url": "https://mockoon.com/",
@@ -2149,7 +2149,7 @@
     "id": "prism",
     "nome": "Prism",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "Stoplight",
     "url": "https://stoplight.io/open-source/prism",
@@ -2188,7 +2188,7 @@
     "id": "schemathesis",
     "nome": "Schemathesis",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "Schemathesis",
     "url": "https://schemathesis.io/",
@@ -2227,7 +2227,7 @@
     "id": "karate",
     "nome": "Karate",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Testes e mocks de APIs"
     ],
     "empresa": "Karate Labs",
     "url": "https://www.karatelabs.io/",
@@ -2804,7 +2804,7 @@
     "nome": "detect-secrets",
     "categorias": [
       "Segurança de código",
-      "Gerenciador de senhas e segredos"
+      "Detecção de segredos vazados"
     ],
     "empresa": "Yelp",
     "url": "https://github.com/Yelp/detect-secrets",
@@ -2846,7 +2846,7 @@
     "id": "sops",
     "nome": "SOPS",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "Mozilla",
     "url": "https://getsops.io/",
@@ -2896,7 +2896,7 @@
     "id": "sealed-secrets",
     "nome": "Sealed Secrets",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "Bitnami",
     "url": "https://github.com/bitnami-labs/sealed-secrets",
@@ -2934,7 +2934,7 @@
     "id": "external-secrets-operator",
     "nome": "External Secrets Operator",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "CNCF",
     "url": "https://external-secrets.io/",
@@ -3212,7 +3212,7 @@
     "id": "gitbook",
     "nome": "GitBook",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "GitBook",
     "url": "https://www.gitbook.com/",
@@ -3248,7 +3248,7 @@
     "id": "vitepress",
     "nome": "VitePress",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "VitePress",
     "url": "https://vitepress.dev/",
@@ -3288,7 +3288,7 @@
     "id": "starlight",
     "nome": "Starlight",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "Astro",
     "url": "https://starlight.astro.build/",
@@ -3328,7 +3328,7 @@
     "id": "nextra",
     "nome": "Nextra",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "Nextra",
     "url": "https://nextra.site/",
@@ -3368,7 +3368,7 @@
     "id": "sphinx",
     "nome": "Sphinx",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "Sphinx",
     "url": "https://www.sphinx-doc.org/",
@@ -3407,7 +3407,7 @@
     "id": "read-the-docs",
     "nome": "Read the Docs",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "Read the Docs",
     "url": "https://about.readthedocs.com/",
@@ -3599,7 +3599,7 @@
     "id": "plantuml",
     "nome": "PlantUML",
     "categorias": [
-      "Documentação e diagramas"
+      "Diagramas"
     ],
     "empresa": "PlantUML",
     "url": "https://plantuml.com/",
@@ -3638,7 +3638,7 @@
     "id": "d2",
     "nome": "D2",
     "categorias": [
-      "Documentação e diagramas"
+      "Diagramas"
     ],
     "empresa": "Terrastruct",
     "url": "https://d2lang.com/",
@@ -6059,7 +6059,7 @@
     "id": "poetry",
     "nome": "Poetry",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Gerenciadores de pacotes"
     ],
     "empresa": "Poetry",
     "url": "https://python-poetry.org/",
@@ -6098,7 +6098,7 @@
     "id": "deno",
     "nome": "Deno",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Ambientes e runtimes"
     ],
     "empresa": "Deno",
     "url": "https://deno.com/",
@@ -7534,7 +7534,7 @@
     "id": "elasticsearch",
     "nome": "Elasticsearch",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Elastic",
     "url": "https://www.elastic.co/elasticsearch",
@@ -7581,7 +7581,7 @@
     "id": "apache-solr",
     "nome": "Apache Solr",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://solr.apache.org/",
@@ -7621,7 +7621,7 @@
     "id": "apache-pinot",
     "nome": "Apache Pinot",
     "categorias": [
-      "Busca e analítico"
+      "Banco analítico (OLAP)"
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://pinot.apache.org/",
@@ -7659,7 +7659,7 @@
     "id": "apache-druid",
     "nome": "Apache Druid",
     "categorias": [
-      "Busca e analítico"
+      "Banco analítico (OLAP)"
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://druid.apache.org/",
@@ -7697,7 +7697,7 @@
     "id": "starrocks",
     "nome": "StarRocks",
     "categorias": [
-      "Busca e analítico"
+      "Banco analítico (OLAP)"
     ],
     "empresa": "StarRocks",
     "url": "https://www.starrocks.io/",
@@ -10119,7 +10119,7 @@
     "id": "pgadmin",
     "nome": "pgAdmin",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "pgAdmin",
     "url": "https://www.pgadmin.org/",
@@ -10159,7 +10159,7 @@
     "id": "redis-insight",
     "nome": "Redis Insight",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "Redis",
     "url": "https://redis.io/insight/",
@@ -10197,7 +10197,7 @@
     "id": "mongodb-compass",
     "nome": "MongoDB Compass",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "MongoDB",
     "url": "https://www.mongodb.com/products/tools/compass",
@@ -10235,7 +10235,7 @@
     "id": "ngrok",
     "nome": "ngrok",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Depuração de rede e túneis"
     ],
     "empresa": "ngrok",
     "url": "https://ngrok.com/",
@@ -11224,7 +11224,7 @@
     "id": "rootly",
     "nome": "Rootly",
     "categorias": [
-      "Status e incidentes"
+      "Gestão de incidentes e on-call"
     ],
     "empresa": "Rootly",
     "url": "https://rootly.com/",
@@ -11272,7 +11272,7 @@
     "id": "firehydrant",
     "nome": "FireHydrant",
     "categorias": [
-      "Status e incidentes"
+      "Gestão de incidentes e on-call"
     ],
     "empresa": "FireHydrant",
     "url": "https://firehydrant.com/",
@@ -11986,7 +11986,7 @@
     "id": "isdown",
     "nome": "IsDown",
     "categorias": [
-      "Status e incidentes"
+      "Status e monitoramento de disponibilidade"
     ],
     "empresa": "IsDown",
     "url": "https://isdown.app/",
@@ -12022,7 +12022,7 @@
     "id": "vantage",
     "nome": "Vantage",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Custos de nuvem"
     ],
     "empresa": "Vantage",
     "url": "https://www.vantage.sh/",

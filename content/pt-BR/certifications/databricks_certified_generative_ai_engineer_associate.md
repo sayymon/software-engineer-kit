@@ -22,7 +22,8 @@ observacoes: Preço 200 USD por tentativa, validade de 2 anos lidos na página o
 ferramentas: []
 categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[prompts_agentes_repos|Repositórios de prompts]]"
+  - "[[framework_agentes|Framework de agentes]]"
 habilidadesRelacionadas: []
 tags:
   - certificacao

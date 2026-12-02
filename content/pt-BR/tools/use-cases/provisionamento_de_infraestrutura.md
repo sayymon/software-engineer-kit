@@ -13,7 +13,8 @@ funcionalidadesNecessarias:
 categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
-  - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"
+  - "[[precos_custos_nuvem_ia|Custos de nuvem]]"
+  - "[[precos_de_modelos_ia|Preços de modelos de IA]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

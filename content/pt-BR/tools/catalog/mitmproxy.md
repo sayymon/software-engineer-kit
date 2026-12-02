@@ -10,7 +10,7 @@ aliases:
 website: https://mitmproxy.org
 categorias:
 - '[[web_scraping_proxies|Coleta web e proxies]]'
-- '[[testes_documentacao_apis|Testes e documentação de APIs]]'
+- '[[depuracao_de_rede|Depuração de rede e túneis]]'
 funcionalidades: []
 casosDeUso: []
 modelos: []

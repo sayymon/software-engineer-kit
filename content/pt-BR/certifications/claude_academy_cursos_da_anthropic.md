@@ -24,7 +24,8 @@ ferramentas:
   - "[[anthropic_skills|Anthropic Skills]]"
 categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[prompts_agentes_repos|Repositórios de prompts]]"
+  - "[[framework_agentes|Framework de agentes]]"
 habilidadesRelacionadas: []
 tags:
   - certificacao

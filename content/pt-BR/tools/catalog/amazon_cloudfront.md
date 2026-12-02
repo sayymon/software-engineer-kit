@@ -9,7 +9,7 @@ empresa: "[[amazon_web_services|Amazon Web Services]]"
 aliases:
   - Amazon CloudFront
 categorias:
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
 funcionalidades: []
 casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
@@ -37,9 +37,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/cloudfront/pricing/
 tags:
   - ferramenta
-  - objetos-cdn
+  - cdn
 destaques:
-  - categoria: objetos_cdn
+  - categoria: cdn_distribuicao_conteudo
     nivel: qualidade-maxima
     criterio: não verificado
 ---

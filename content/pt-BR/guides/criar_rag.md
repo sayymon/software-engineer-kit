@@ -501,7 +501,8 @@ categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[vector_store|Vector store]]"
   - "[[extracao_conversao_documentos|Extração e conversão de documentos]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
 aliases:

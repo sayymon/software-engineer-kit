@@ -9,7 +9,7 @@ empresa: "[[mermaid_comunidade|Mermaid (comunidade)]]"
 aliases:
   - Mermaid
 categorias:
-  - "[[documentacao_diagramas|Documentação e diagramas]]"
+  - "[[diagramas|Diagramas]]"
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
   - "[[visualizacao_ia|Visualização com IA]]"
 funcionalidades: []
@@ -45,9 +45,9 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - documentacao-diagramas
+  - diagramas
 destaques:
-  - categoria: documentacao_diagramas
+  - categoria: diagramas
     nivel: essencial
     criterio: não verificado
   - categoria: infograficos_diagramas

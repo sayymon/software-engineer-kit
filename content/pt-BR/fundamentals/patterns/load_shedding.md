@@ -39,7 +39,8 @@ fontes:
     status_revisao: revisada
     proxima_revisao: 2027-11-22
 categorias:
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
 familia: distribuido-arquitetura
 subfamilia: Resiliência
