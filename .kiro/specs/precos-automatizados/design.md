@@ -34,7 +34,8 @@
 | PricePulse | sem chave, `api/companies?changed=true` e `feed.xml` | 40 a 90 empresas, contagem inconsistente entre páginas | útil como sinal de mudança |
 | SaaS Price Watch | JSON público estático | pequena | só descoberta |
 | SaaS Price Pulse, SaaS Price DB | API em lista de espera ou não confirmada | não medida | fora por ora |
-| ToolCompare, VerifiedPricing | não localizadas na busca | n/d | citadas pelo Perplexity, sem confirmação |
+| ToolCompare (`toolcompare.net/data`) | descrito como JSON público sem chave, 512 produtos, CC BY 4.0, com URL, data e a frase lida por plano | não medida | em 2026-12-02 o domínio responde "Parked Domain" (Hostinger) e não serve o dataset; a licença CC BY 4.0 seria compatível com o nosso conteúdo. Reavaliar se voltar |
+| VerifiedPricing (`verifiedpricing.com/developers`) | exige chave de conta, acesso antecipado e termos de agente | não medida | leituras automáticas das páginas dos fornecedores, "nenhuma verificada por humano"; registros revisados por pessoa existem, mas à parte |
 
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
