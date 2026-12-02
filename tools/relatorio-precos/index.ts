@@ -3,8 +3,8 @@
 // Price coverage by segment, the products to research first (most referenced without plans) and stale plans.
 import { fileURLToPath } from 'node:url';
 import { createContext } from '../validate/context';
-import { cobertura, planosDesatualizados } from '../../lib/content/cobertura-precos';
-import { planosPorProduto, tabelaRows } from '../../lib/content/site';
+import { cobertura, planosDesatualizados } from '@lib/content/cobertura-precos';
+import { planosPorProduto, tabelaRows } from '@lib/content/site';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const ctx = createContext(root);

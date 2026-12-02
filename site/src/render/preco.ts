@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Price classification block of a category page: computed from the structured plans, never declared by hand.
 import { agruparPorPreco, classificar, type ItemClassificado } from '@lib/content/classificacao-preco';
-import { anchor, ext, esc, section, type Ctx } from './util';
+import { anchor, dl, ext, esc, section, type Ctx } from './util';
 import type { Page } from '@lib/content/site';
 
 export type Linha = { nome: string; html: string; /** `[[id]]` for a note, `tabela:id` for a table row. */ ref: string };
@@ -48,10 +48,32 @@ export function classificacaoPorPreco(ctx: Ctx, page: Page, nomes: string[]): st
     .join('');
   const corpo =
     grupo(ctx.t('s.preco.gratuito'), lista(g.gratuito), g.gratuito.length) +
+    grupo(
+      ctx.t('s.preco.gratuitoComPago'),
+      lista(g.gratuitoComPago, (i) => ` <span class="muted">(${esc(ctx.t('s.preco.pagoAPartir', { preco: usd(i.preco.menor!.valorUSD), unidade: ctx.t(`unidade.${i.preco.menor!.unidade}`) }))})</span>`),
+      g.gratuitoComPago.length,
+    ) +
     pagos +
     grupo(ctx.t('s.preco.pagoSemUnidade'), lista(g.semUnidade), g.semUnidade.length) +
     grupo(ctx.t('s.preco.naoVerificado'), lista(g.naoVerificado), g.naoVerificado.length);
   return section(ctx.t('s.porPreco'), `<p class="muted">${esc(ctx.t('s.porPreco.hint'))}</p>${corpo}`, 'rel');
+}
+
+/** Plans of one product, as published on its official page: price, qualifier, what it includes and the source with date. */
+export function planosDaFerramenta(ctx: Ctx, id: string): string {
+  const planos = ctx.planos?.get(id) ?? [];
+  if (planos.length === 0) return '';
+  const itens = planos.map((p) => {
+    const preco =
+      p.cobranca === 'gratuito'
+        ? ctx.t('s.plano.gratuito')
+        : `${p.aPartirDe ? `${ctx.t('s.plano.aPartirDe')} ` : ''}${usd(p.valorUSD)} / ${ctx.t(`unidade.${p.unidade}`)}`;
+    const titulo = [p.nome, p.modelo].filter(Boolean).join(' · ');
+    const inclui = p.inclui?.length ? dl(p.inclui.map((i) => [i.chave, esc(i.valor)] as [string, string])) : '';
+    const rodape = `<span class="muted">${esc(ctx.t('s.plano.fonte'))}: ${ext(p.fonte)} (${esc(p.data)})</span>`;
+    return `<li><strong>${esc(titulo || preco)}</strong>${titulo ? ` ${esc(preco)}` : ''}${p.observacao ? ` <span class="muted">${esc(p.observacao)}</span>` : ''}${inclui}${rodape}</li>`;
+  });
+  return section(ctx.t('s.planos'), `<p class="muted">${esc(ctx.t('s.planos.hint'))}</p><ul>${itens.join('')}</ul>`, 'planos');
 }
 
 export type Faixas = { essenciais: string[]; custoBeneficio: string[]; maisBarata: string[]; qualidadeMaxima: string[] };
@@ -79,7 +101,7 @@ export function faixasDaCategoria(ctx: Ctx, page: Page): Faixas {
   for (const k of ['essenciais', 'custoBeneficio', 'qualidadeMaxima'] as const) out[k] = [...new Set(out[k])].sort();
   // Cheapest: free first, then the lowest price of the unit most tools are quoted in. Never mixes units.
   const g = agruparPorPreco(itensDaCategoria(ctx, page, nomes), (l) => l.nome);
-  out.maisBarata = [...g.gratuito, ...(g.pago[0]?.itens ?? [])].slice(0, 3).map((i) => i.item.ref);
+  out.maisBarata = [...g.gratuito, ...g.gratuitoComPago, ...(g.pago[0]?.itens ?? [])].slice(0, 3).map((i) => i.item.ref);
   porCtx.set(page.id, out);
   return out;
 }

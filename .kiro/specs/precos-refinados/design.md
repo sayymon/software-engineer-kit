@@ -35,3 +35,11 @@
 - A lista de prioridade confirma o foco: `claude_code` (81 referências), `github` (51), `github_copilot` (44), `cursor` (43), `chatgpt` (39), `claude` (36), `hugging_face` (35), `gemini` (33), depois `kiro_cli`, `anthropic_skills`, `n_1password`, `datadog`, `google_cloud` e `harness`.
 - O check `precos` avisa quando um plano passa de 180 dias, sem falhar. Hoje nenhum passa.
 
+## Resultado da tarefa 2
+
+- `Plano.inclui`: lista opcional de `{ chave, valor }`, sem comparação automática (D4, D8). Item incompleto ou lista vazia é recusado.
+- Classe `gratuito-com-pago`: produto com plano gratuito e pelo menos um plano pago com unidade. Guarda o menor plano pago. A categoria mostra o grupo "Gratuitas, com camada paga" com "pago a partir de".
+- Plano pago com valor 0 não vira "menor plano pago": é lacuna de dado, não preço. Hoje atinge `laya_router` e `cloudflare_workers_ai`, que ficam como gratuitos até a tarefa 4 corrigir os valores.
+- A faixa "mais baratas" da categoria passa a listar gratuitas, depois gratuitas com camada paga, depois a menor da unidade mais comum.
+- Página da ferramenta ganhou a seção "Planos" (nome, preço, observação, `inclui`, fonte e data). Antes os planos não apareciam na página.
+- `tools/relatorio-precos` passou a importar por `@lib` (regra de `tests/arquitetura`).

@@ -22,6 +22,10 @@ export const UNIDADES_DE_PRECO = [
 export const Cobranca = z.enum(COBRANCAS);
 export const UnidadeDePreco = z.enum(UNIDADES_DE_PRECO);
 
+/** What a plan includes, as filterable pairs such as `{ chave: 'requisicoes', valor: '50 por mês' }`. Never compared automatically. */
+export const Inclui = z.strictObject({ chave: z.string().min(1), valor: z.string().min(1) });
+export type Inclui = z.infer<typeof Inclui>;
+
 export const Plano = z
   .strictObject({
     nome: z.string().min(1).optional(),
@@ -35,6 +39,7 @@ export const Plano = z
     aPartirDe: z.boolean().optional(),
     /** Qualifier the closed fields cannot carry, such as "cobrança anual". */
     observacao: z.string().min(1).optional(),
+    inclui: z.array(Inclui).min(1).optional(),
     fonte: httpsUrl,
     data: isoDate,
   })
