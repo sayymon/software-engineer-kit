@@ -1,0 +1,14 @@
+{
+  "produto": "sonarcloud",
+  "planos": [
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 34,
+      "unidade": "mes",
+      "observacao": "a partir de, para até 100 mil linhas de código",
+      "fonte": "https://www.sonarsource.com/products/sonarcloud/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

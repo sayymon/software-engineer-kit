@@ -58,7 +58,6 @@ export function classificacaoPorPreco(ctx: Ctx, page: Page, nomes: string[]): st
       g.gratuitoComPago.length,
     ) +
     pagos +
-    grupo(ctx.t('s.preco.pagoSemUnidade'), lista(g.semUnidade), g.semUnidade.length) +
     grupo(ctx.t('s.preco.naoVerificado'), lista(g.naoVerificado), g.naoVerificado.length);
   return section(ctx.t('s.porPreco'), `<p class="muted">${esc(ctx.t('s.porPreco.hint'))}</p>${corpo}`, 'rel');
 }

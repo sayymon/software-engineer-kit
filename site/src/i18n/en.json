@@ -898,7 +898,6 @@
   "s.porPreco.hint": "Computed from the registered plans. Only values in the same unit are compared.",
   "s.preco.gratuito": "Free",
   "s.preco.pagoPor": "Paid, per {unidade}",
-  "s.preco.pagoSemUnidade": "Paid, no comparable unit",
   "s.preco.naoVerificado": "Price not verified",
   "s.preco.gratuitoComPago": "Free, with a paid tier",
   "s.preco.pagoAPartir": "paid from {preco} per {unidade}",
