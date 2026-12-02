@@ -1,0 +1,14 @@
+{
+  "produto": "aws-step-functions",
+  "planos": [
+    {
+      "nome": "Fluxo padrão",
+      "cobranca": "por-uso",
+      "valorUSD": 25,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de transições de estado (US$ 0,000025 cada); primeiras 4.000 por mês gratuitas; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonStates/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}
