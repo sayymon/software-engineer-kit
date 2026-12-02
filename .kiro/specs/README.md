@@ -11,7 +11,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [arquitetura-e-organizacao](arquitetura-e-organizacao/) | Aprovada em 2026-12-01 com as quatro decisões do dono. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (4)
+## Rascunho (5)
 
 | Spec | Detalhe |
 |---|---|
@@ -19,6 +19,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
 | [precos-refinados](precos-refinados/) | em 2026-12-02, decisões do dono registradas no design (D8). Começa pela tarefa 1. |
+| [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
 
 ## Pausada (2)
 
