@@ -1,0 +1,23 @@
+{
+  "produto": "github_advanced_security",
+  "planos": [
+    {
+      "nome": "Secret Protection",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "usuario-mes",
+      "observacao": "por committer ativo por mês; complemento pago do GitHub",
+      "fonte": "https://github.com/security/plans",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Code Security",
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "usuario-mes",
+      "observacao": "por committer ativo por mês; complemento pago do GitHub",
+      "fonte": "https://github.com/security/plans",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -76,3 +76,9 @@
 - Ficam "não verificados": `datadog` (a página monta os preços por JavaScript e o texto lido mistura produtos, sem leitura segura) e `google_cloud` (cobrança por SKU, sem plano único).
 - Cobertura: 1170 para 1174 produtos com plano (o relatório mostra 1174 com plano e 520 não verificados).
 - `npm run validate` falha no check `manifest` também na `main` (entidades sem entrada no manifesto), fora do escopo desta tarefa.
+
+## Resultado da tarefa 6 (lote 2 e parada)
+
+- Gravados em 2026-12-02 das páginas oficiais: `confluence` (Free até 10 usuários, Standard 5,78 e Premium 11,16 por usuário por mês) e `github_advanced_security` (Secret Protection 19 e Code Security 30 por committer ativo por mês, na unidade `usuario-mes`).
+- Fora por falta de leitura segura: `slack` (preço com desconto e preço cheio misturados na página), `grafana_cloud` (cobrança por uso), `hcp_terraform` (HTTP 429), `canva` (página sem texto de preço), `datadog` e `google_cloud` (ver lote 1). Os modelos do topo (`llama_4_maverick`, `qwen3_8_27b`, `deepseek_v4_pro`, `gpt_oss_120b`) dependem de provedores ou têm valores conflitantes.
+- Parada pelo critério do mantenedor (D8): o que resta no topo do relatório não rende com página oficial legível. Cobertura final: 1188 com plano, 518 não verificados.
