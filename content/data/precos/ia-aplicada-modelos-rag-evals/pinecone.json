@@ -1,0 +1,31 @@
+{
+  "produto": "pinecone",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.pinecone.io/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 50,
+      "unidade": "mes",
+      "observacao": "mínimo mensal mais uso; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.pinecone.io/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 500,
+      "unidade": "mes",
+      "observacao": "a partir de, mínimo mensal; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.pinecone.io/pricing/",
+      "data": "2026-11-20"
+    }
+  ]
+}

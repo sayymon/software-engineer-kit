@@ -433,7 +433,7 @@ export function ecossistemaShards(ctx: Ctx) {
   return construirShards(ctx.index);
 }
 export function ecossistemaFatos(ctx: Ctx) {
-  return construirFatos(ctx.index);
+  return construirFatos(ctx.index, ctx.planos);
 }
 
 /** Journeys, competencies and certifications for the immersive Home. */

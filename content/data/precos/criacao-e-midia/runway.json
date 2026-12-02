@@ -1,0 +1,40 @@
+{
+  "produto": "runway",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "créditos únicos, não recorrentes; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://runwayml.com/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "mes",
+      "observacao": "US$ 12 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://runwayml.com/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 35,
+      "unidade": "mes",
+      "observacao": "US$ 28 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://runwayml.com/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Max",
+      "cobranca": "assinatura",
+      "valorUSD": 95,
+      "unidade": "mes",
+      "observacao": "US$ 76 no anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://runwayml.com/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}
