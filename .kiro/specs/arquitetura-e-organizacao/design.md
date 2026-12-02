@@ -160,7 +160,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`). C
 
 | ADR | Decisão |
 |---|---|
-| 0002 | Astro estático com ilhas (`data-island`) |
+| 0002 | Astro estático com ilhas (`data-island`) (escrito em 2026-12-02, com o dono, com a regra `sem-framework-de-ui`) |
 | 0003 | Pipeline de Markdown próprio em vez de content collections |
 | 0004 | Mermaid vendorizado e carregado só onde há diagrama |
 | 0005 | API estática como contrato para agentes, com schema versionado |
