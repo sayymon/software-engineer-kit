@@ -162,7 +162,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`). C
 |---|---|
 | 0002 | Astro estático com ilhas (`data-island`) (escrito em 2026-12-02, com o dono, com a regra `sem-framework-de-ui`) |
 | 0003 | Pipeline de Markdown próprio em vez de content collections (escrito em 2026-12-02, com o dono) |
-| 0004 | Mermaid vendorizado e carregado só onde há diagrama |
+| 0004 | Mermaid servido pelo próprio site e carregado só onde há diagrama (escrito em 2026-12-02, com o dono; título atualizado, porque a build ESM dos fluxos não é vendorizada) |
 | 0005 | API estática como contrato para agentes, com schema versionado |
 | 0006 | Testes por área (`tests/areas.ts`) |
 | 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main` |

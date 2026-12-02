@@ -121,6 +121,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** 17 comentários `eslint-disable` em `lib`, `site/src`, `tools` e `tests` (14 de `@typescript-eslint/no-explicit-any`, 2 de `no-control-regex`, 1 de `no-explicit-any` na linha seguinte). O kit nunca teve ESLint, então eles não fazem efeito e confundem quem lê.
 - **Proposta:** remover os de `no-explicit-any` (a regra está desligada no Biome) e trocar os de `no-control-regex` por `biome-ignore` com o motivo, quando já não existir.
 
+### DT-24 · Duas formas de carregar o Mermaid
+- **Prioridade:** média
+- **Observado em:** 2026-12-02, ADR 0004
+- **Evidência:** as 12 páginas de fluxo carregam a build ESM dividida (entrada de 11,7 kB gzip e os pedaços sob demanda). As 48 páginas com diagrama estático (`site/src/components/Diagram.astro`: 11 de padrões, guias e outras) carregam o arquivo único vendorizado, de 1,66 MB gzip, que cresceu 70% na subida para o Mermaid 12. São duas cópias da mesma versão para manter, travadas por sha256 (`tests/vendor/mermaid.test.ts`).
+- **Proposta:** levar o `Diagram.astro` ao carregador ESM dos fluxos (`site/src/flow-app/mermaid-loader.ts`), com o mesmo SVG, `securityLevel: 'strict'` e o `<pre>` sem JavaScript. Depois, medir e decidir se o arquivo único segue como reserva ou sai do repositório. A spec `renderizador-de-diagramas` pode tornar esta dívida desnecessária.
+
 ## Pagas
 
 ### DT-22 · Grupo `semUnidade` da classificação de preço sem uso
