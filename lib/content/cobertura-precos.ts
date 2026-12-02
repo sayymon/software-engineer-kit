@@ -76,3 +76,24 @@ export function planosDesatualizados(planos: Map<string, Plano[]>, hoje: Date, d
   }
   return out;
 }
+
+export type FaixaDeFrescor = { acima90: number; acima180: number; acima365: number };
+export type FrescorDoSegmento = FaixaDeFrescor & { segmento: string; produtos: Array<{ produto: string; data: string; referencias: number }> };
+
+/** Plans older than 90, 180 and 365 days at `hoje`, by segment, most referenced products first (spec precos-automatizados, R4.1). */
+export function frescorPorSegmento(linhas: LinhaDeCobertura[], planos: Map<string, Plano[]>, hoje: Date): FrescorDoSegmento[] {
+  const porId = new Map(linhas.map((l) => [l.id, l]));
+  const out = new Map<string, FrescorDoSegmento>();
+  for (const { produto, data } of planosDesatualizados(planos, hoje, 90)) {
+    const l = porId.get(produto);
+    if (!l) continue;
+    const idade = (hoje.getTime() - Date.parse(data)) / 86_400_000;
+    const seg = out.get(l.segmento) ?? out.set(l.segmento, { segmento: l.segmento, acima90: 0, acima180: 0, acima365: 0, produtos: [] }).get(l.segmento)!;
+    seg.acima90++;
+    if (idade > 180) seg.acima180++;
+    if (idade > 365) seg.acima365++;
+    seg.produtos.push({ produto, data, referencias: l.referencias });
+  }
+  for (const s of out.values()) s.produtos.sort((a, b) => b.referencias - a.referencias || a.data.localeCompare(b.data));
+  return [...out.values()].sort((a, b) => a.segmento.localeCompare(b.segmento));
+}

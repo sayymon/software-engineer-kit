@@ -3,7 +3,7 @@
 // Price coverage by segment, the products to research first (most referenced without plans) and stale plans.
 import { fileURLToPath } from 'node:url';
 import { createContext } from '../validate/context';
-import { cobertura, planosDesatualizados } from '@lib/content/cobertura-precos';
+import { IDS_SEM_PRECO, SEGMENTOS_SEM_PRECO, cobertura, planosDesatualizados } from '@lib/content/cobertura-precos';
 import { planosPorProduto, tabelaRows } from '@lib/content/site';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -23,6 +23,7 @@ if (process.argv.includes('--json')) {
   }
   const total = (e: string) => linhas.filter((l) => l.estado === e).length;
   console.log(`Produtos: ${linhas.length} | com plano ${total('com-plano')} | não verificado ${total('nao-verificado')}`);
+  console.log(`Fora da contagem: segmentos ${[...SEGMENTOS_SEM_PRECO].join(', ')}; ids ${[...IDS_SEM_PRECO].join(', ')}`);
   console.log('\nPor segmento (com plano / não verificado)');
   for (const [s, c] of [...por].sort((a, b) => a[0].localeCompare(b[0]))) console.log(`  ${s.padEnd(40)} ${c['com-plano']} / ${c['nao-verificado']}`);
   console.log('\nPrioridade: mais referenciados sem plano');
