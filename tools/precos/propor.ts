@@ -1,0 +1,111 @@
+// SPDX-License-Identifier: MIT
+// npm run precos:propor -- <id>... | --top N [--navegador] [--saida <pasta>]
+// Reads the official pricing page of products without a plan and writes a PROPOSAL (never a plan) outside `content/`
+// (spec precos-automatizados, R2 and D4). A person turns a proposal into a plan file after checking the page.
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { cobertura } from '@lib/content/cobertura-precos';
+import { montarProposta, type Proposta } from '@lib/content/propor-precos';
+import { planosPorProduto, tabelaRows } from '@lib/content/site';
+import { createContext } from '../validate/context';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const args = process.argv.slice(2);
+const navegador = args.includes('--navegador');
+const iTop = args.indexOf('--top');
+const top = iTop >= 0 ? Number(args[iTop + 1]) : 0;
+const iSaida = args.indexOf('--saida');
+const saida = iSaida >= 0 ? args[iSaida + 1]! : join(root, 'private/propostas-precos');
+const pedidos = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--top' && args[i - 1] !== '--saida');
+
+const ctx = createContext(root);
+const linhasDaTabela = tabelaRows(ctx.contentRoot);
+const planos = planosPorProduto(ctx.contentRoot);
+const estado = cobertura(ctx.source().entities, linhasDaTabela, planos);
+
+/** Site of a product: the table row url, or the `Website:` line of its note. */
+function siteDe(id: string): string | undefined {
+  const linha = linhasDaTabela.find((r) => r.id === id);
+  if (linha?.url) return linha.url;
+  const nota = ctx.source().entities.find((e) => e.id === id);
+  return /\*\*Website:\*\*\s*(https?:\/\/\S+)/.exec(nota?.body ?? '')?.[1];
+}
+
+const alvos = pedidos.length
+  ? pedidos
+  : estado
+      .filter((l) => l.estado === 'nao-verificado' && l.tipo !== 'modelo')
+      .sort((a, b) => b.referencias - a.referencias)
+      .slice(0, top || 20)
+      .map((l) => l.id);
+
+function candidatos(site: string): string[] {
+  const base = new URL(site);
+  const raiz = `${base.protocol}//${base.host}`;
+  const dado = base.pathname.toLowerCase().includes('pric') ? [site] : [];
+  return [...dado, `${raiz}/pricing`, `${raiz}/pricing/`, `${raiz}/plans`, `${raiz}/en-us/pricing`];
+}
+
+type Leitura = { texto: string | null; http: number; url: string };
+async function lerSimples(urls: string[]): Promise<Leitura> {
+  let ultimo: Leitura = { texto: null, http: 0, url: urls[0]! };
+  for (const url of urls) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.9' }, signal: AbortSignal.timeout(20000) });
+      ultimo = { texto: r.ok ? (await r.text()).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ') : null, http: r.status, url };
+      if (ultimo.texto) return ultimo;
+    } catch {
+      ultimo = { texto: null, http: 0, url };
+    }
+  }
+  return ultimo;
+}
+
+const { chromium } = navegador ? await import('@playwright/test') : { chromium: undefined };
+const browser = chromium ? await chromium.launch() : undefined;
+const contexto = await browser?.newContext({
+  locale: 'en-US',
+  timezoneId: 'America/New_York',
+  extraHTTPHeaders: { 'Accept-Language': 'en-US,en;q=0.9' },
+  userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36',
+});
+
+async function lerComNavegador(urls: string[]): Promise<Leitura> {
+  let ultimo: Leitura = { texto: null, http: 0, url: urls[0]! };
+  for (const url of urls) {
+    const pagina = await contexto!.newPage();
+    try {
+      const r = await pagina.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      await pagina.waitForTimeout(3500);
+      ultimo = { texto: r && r.status() < 400 ? await pagina.innerText('body') : null, http: r?.status() ?? 0, url };
+      if (ultimo.texto) {
+        await pagina.close();
+        return ultimo;
+      }
+    } catch {
+      ultimo = { texto: null, http: 0, url };
+    }
+    await pagina.close();
+  }
+  return ultimo;
+}
+
+mkdirSync(saida, { recursive: true });
+const data = new Date().toISOString().slice(0, 10);
+const resumo = new Map<string, number>();
+for (const id of alvos) {
+  const site = siteDe(id);
+  let proposta: Proposta;
+  if (!site) proposta = { produto: id, url: '', data, moedaPredominante: null, candidatos: [], descartados: { naoDolar: 0 }, status: 'erro' };
+  else {
+    const leitura = navegador ? await lerComNavegador(candidatos(site)) : await lerSimples(candidatos(site));
+    proposta = montarProposta(id, leitura.url, data, leitura.texto, leitura.http);
+  }
+  resumo.set(proposta.status, (resumo.get(proposta.status) ?? 0) + 1);
+  writeFileSync(join(saida, `${id}.json`), `${JSON.stringify(proposta, null, 2)}\n`);
+  console.log(`${proposta.status.padEnd(13)} ${id.padEnd(32)} ${proposta.candidatos.length} candidatos em dólar${proposta.descartados.naoDolar ? `, ${proposta.descartados.naoDolar} em outra moeda` : ''}`);
+  await new Promise((r) => setTimeout(r, 1000));
+}
+await browser?.close();
+console.log(`\n${[...resumo].map(([k, v]) => `${k}: ${v}`).join(' | ')}\nPropostas em ${saida}. Nada em content/ foi alterado.`);

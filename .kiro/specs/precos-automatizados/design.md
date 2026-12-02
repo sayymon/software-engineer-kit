@@ -54,6 +54,12 @@ Chromium com `locale en-US`, fuso de Nova York e `Accept-Language` em inglês, l
 - Sem texto de preço: `heap` e `hetzner`. Bloqueio: `mistral` (403).
 - Leitura útil: 5 de 12 (cerca de 40%), contra 65 de 329 (20%) da sonda sem navegador. Ainda exige conferência humana (R2.3).
 
+## Resultado do `precos:propor --navegador` (2026-12-02, 40 mais referenciados sem plano)
+
+- 19 com candidatos em dólar (47%), 5 em moeda errada (`canva`, `activecampaign`, `enotas`, `mailchimp`, `stripe`), 10 sem texto de preço (a maioria de serviços AWS, onde o importador de API é o caminho certo), 3 bloqueadas (`contabilizei`, `adobe_photoshop`, `adobe_premiere_pro`) e 3 com erro de rede.
+- "Candidato" não é plano: traz valor, moeda, período, nome provável e a marca de promoção, e uma pessoa confere na página antes de gravar. Páginas com muitos valores (`grafana_cloud`, `fastly_compute`, 40 candidatos) pedem a leitura do trecho.
+- As propostas ficam em `private/propostas-precos/` (fora do git, D4). O comando não escreve em `content/`.
+
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.
