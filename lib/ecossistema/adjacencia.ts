@@ -26,7 +26,10 @@ export function construirAdjacencia(n: number, arestas: ReadonlyArray<ArestaIdx>
     sets[t].add(s);
     const key = s < t ? s * n + t : t * n + s;
     let ks = kindsDoPar.get(key);
-    if (!ks) kindsDoPar.set(key, (ks = new Set()));
+    if (!ks) {
+      ks = new Set();
+      kindsDoPar.set(key, ks);
+    }
     ks.add(k);
   }
   const lista: number[][] = sets.map((s) => [...s].sort((a, b) => a - b));

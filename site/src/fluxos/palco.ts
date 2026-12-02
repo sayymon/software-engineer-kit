@@ -93,7 +93,9 @@ export function iniciarPalcoDosFluxos(): void {
   );
 
   const mostrar = (a: HTMLAnchorElement): void => {
-    chips.forEach((x) => x.classList.toggle('em-foco', x === a));
+    chips.forEach((x) => {
+      x.classList.toggle('em-foco', x === a);
+    });
     irPara(a.dataset.demanda ?? '');
     if (!legenda) return;
     legenda.hidden = false;

@@ -50,12 +50,12 @@ slots:
     obrigatorio: true
     maisBarata:
       - "[[opencode|OpenCode]]"
-      - tabela:aider
+      - "[[aider|Aider]]"
     custoBeneficio:
       - "[[github_copilot|GitHub Copilot]]"
     qualidadeMaxima:
       - "[[claude_code|Claude-Code]]"
-      - tabela:openai-codex
+      - "[[codex_cli|Codex CLI]]"
     lacuna: ""
   - id: revisao
     papel: Revisão automatizada de PR
@@ -469,9 +469,9 @@ ferramentas:
   - "[[kiro_ide|Kiro-IDE]]"
   - tabela:jetbrains-junie
   - "[[opencode|OpenCode]]"
-  - tabela:aider
+  - "[[aider|Aider]]"
   - "[[claude_code|Claude-Code]]"
-  - tabela:openai-codex
+  - "[[codex_cli|Codex CLI]]"
   - "[[qodo_pr_agent|Qodo PR-Agent]]"
   - tabela:coderabbit
   - "[[greptile|Greptile]]"

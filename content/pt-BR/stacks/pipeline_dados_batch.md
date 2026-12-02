@@ -49,7 +49,7 @@ slots:
       - tabela:dagster
     custoBeneficio:
       - "[[dbt_core|dbt Core]]"
-      - tabela:airbyte
+      - "[[airbyte|Airbyte]]"
     qualidadeMaxima:
       - tabela:fivetran
       - tabela:databricks
@@ -108,7 +108,7 @@ slots:
     maisBarata:
       - "[[debezium|Debezium]]"
     custoBeneficio:
-      - tabela:airbyte
+      - "[[airbyte|Airbyte]]"
     qualidadeMaxima:
       - tabela:aws-dms
     lacuna: ""
@@ -453,7 +453,7 @@ ferramentas:
   - tabela:apache-airflow
   - tabela:dagster
   - "[[dbt_core|dbt Core]]"
-  - tabela:airbyte
+  - "[[airbyte|Airbyte]]"
   - tabela:fivetran
   - tabela:databricks
   - "[[clickhouse|ClickHouse]]"

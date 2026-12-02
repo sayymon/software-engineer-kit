@@ -353,7 +353,13 @@ describe('papel, técnica, rito e pergunta (Requirements 6.5, 6.8)', () => {
       gravar: () => {},
       recuar: () => {},
       renderizar: criarRenderizadorDeConteudo({
-        carregar: () => (primeira ? ((primeira = false), Promise.resolve(fluxo())) : new Promise<FluxoJson>((r) => pendentes.push(r))),
+        carregar: () => {
+          if (primeira) {
+            primeira = false;
+            return Promise.resolve(fluxo());
+          }
+          return new Promise<FluxoJson>((r) => pendentes.push(r));
+        },
       }),
     });
     await abrir('a_t1');

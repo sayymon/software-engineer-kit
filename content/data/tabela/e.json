@@ -1468,34 +1468,6 @@
     "nota": "Servidor de mocks HTTP para testes de integração."
   },
   {
-    "id": "pact",
-    "nome": "Pact",
-    "categorias": [
-      "Testes e mocks de APIs"
-    ],
-    "empresa": "SmartBear",
-    "url": "https://pact.io/",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "desenvolvimento-software"
-    ],
-    "nota": "Testes de contrato entre consumidores e provedores de APIs."
-  },
-  {
     "id": "mockserver",
     "nome": "MockServer",
     "categorias": [
@@ -2131,44 +2103,6 @@
     "nota": "Segredos Kubernetes criptografados que podem ir ao Git."
   },
   {
-    "id": "external-secrets-operator",
-    "nome": "External Secrets Operator",
-    "categorias": [
-      "Gerenciamento de segredos e chaves"
-    ],
-    "empresa": "CNCF",
-    "url": "https://external-secrets.io/",
-    "plataformas": [
-      "linux",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "Sincroniza segredos de cofres externos para Kubernetes.",
-    "casosDeUso": [
-      "gestao_de_segredos_e_credenciais"
-    ],
-    "destaques": [
-      {
-        "casoDeUso": "gestao_de_segredos_e_credenciais",
-        "variacao": "segredos-rotacao",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ]
-  },
-  {
     "id": "falco",
     "nome": "Falco",
     "categorias": [
@@ -2444,34 +2378,6 @@
     "nota": "Sites de documentação com Next.js."
   },
   {
-    "id": "sphinx",
-    "nome": "Sphinx",
-    "categorias": [
-      "Documentação"
-    ],
-    "empresa": "Sphinx",
-    "url": "https://www.sphinx-doc.org/",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "desenvolvimento-software"
-    ],
-    "nota": "Gerador de documentação em reStructuredText e Markdown."
-  },
-  {
     "id": "read-the-docs",
     "nome": "Read the Docs",
     "categorias": [
@@ -2728,60 +2634,6 @@
         "criterio": "não verificado"
       }
     ]
-  },
-  {
-    "id": "grafana-loki",
-    "nome": "Grafana Loki",
-    "categorias": [
-      "Observabilidade e APM"
-    ],
-    "empresa": "Grafana Labs",
-    "url": "https://grafana.com/oss/loki/",
-    "plataformas": [
-      "linux",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "Armazenamento de logs indexado por rótulos."
-  },
-  {
-    "id": "grafana-tempo",
-    "nome": "Grafana Tempo",
-    "categorias": [
-      "Observabilidade e APM"
-    ],
-    "empresa": "Grafana Labs",
-    "url": "https://grafana.com/oss/tempo/",
-    "plataformas": [
-      "linux",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "Backend de traces distribuídos."
   },
   {
     "id": "grafana-alloy",
@@ -3598,33 +3450,6 @@
       "devops-infra"
     ],
     "nota": "Motor de workflows em contêineres para Kubernetes."
-  },
-  {
-    "id": "flux-ci-cd-e-depl",
-    "nome": "Flux",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "CNCF",
-    "url": "https://fluxcd.io/",
-    "plataformas": [
-      "linux",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "GitOps contínuo para Kubernetes."
   },
   {
     "id": "tekton",
@@ -5639,33 +5464,6 @@
     "nota": "Banco analítico MPP com consultas rápidas sobre lakehouse."
   },
   {
-    "id": "apache-iceberg",
-    "nome": "Apache Iceberg",
-    "categorias": [
-      "Data warehouse e lakehouse"
-    ],
-    "empresa": "Apache Software Foundation",
-    "url": "https://iceberg.apache.org/",
-    "plataformas": [
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "java",
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "dados-analytics"
-    ],
-    "nota": "Formato de tabela aberto para lakehouse."
-  },
-  {
     "id": "delta-lake",
     "nome": "Delta Lake",
     "categorias": [
@@ -5690,32 +5488,6 @@
       "dados-analytics"
     ],
     "nota": "Camada de armazenamento transacional para lakehouse."
-  },
-  {
-    "id": "apache-hudi",
-    "nome": "Apache Hudi",
-    "categorias": [
-      "Data warehouse e lakehouse"
-    ],
-    "empresa": "Apache Software Foundation",
-    "url": "https://hudi.apache.org/",
-    "plataformas": [
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "java"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "dados-analytics"
-    ],
-    "nota": "Formato de tabela com upserts e processamento incremental."
   },
   {
     "id": "dagster",
@@ -7769,34 +7541,6 @@
     "nota": "Gravação de tela e transmissão ao vivo."
   },
   {
-    "id": "blender",
-    "nome": "Blender",
-    "categorias": [
-      "Edição de vídeo"
-    ],
-    "empresa": "Blender Foundation",
-    "url": "https://www.blender.org/",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "desktop"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "design-criativo"
-    ],
-    "nota": "Suíte 3D com modelagem, animação e edição de vídeo."
-  },
-  {
     "id": "inkscape",
     "nome": "Inkscape",
     "categorias": [
@@ -8785,5 +8529,32 @@
       "devops-infra"
     ],
     "nota": "Visibilidade e otimização de custos de nuvem."
+  },
+  {
+    "id": "flux-ci-cd-e-depl",
+    "nome": "Flux",
+    "categorias": [
+      "CI-CD e deploy"
+    ],
+    "empresa": "CNCF",
+    "url": "https://fluxcd.io/",
+    "plataformas": [
+      "linux",
+      "cli",
+      "self-hosted"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "devops-infra"
+    ],
+    "nota": "GitOps contínuo para Kubernetes."
   }
 ]

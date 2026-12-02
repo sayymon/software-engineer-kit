@@ -83,12 +83,12 @@ Derived entities are not files. Their `relPath` is virtual (for example `flows/t
 | `variavel` | `variaveis` | 83 | `flows/variaveis/<id>` |
 | `papel` | `papeis` | 16 | `flows/papeis/<id>` |
 | `rito` | `ritos` | 16 | `flows/ritos/<id>` |
-| `tecnica` | `tecnicas` (Fundamentos, family "Técnicas de engenharia") | 124 | `fundamentals/techniques/<id>` |
+| `tecnica` | `tecnicas` (Fundamentos, family "Técnicas de engenharia") | 157 | `fundamentals/techniques/<id>` |
 | `requisito` | `requisitos` | 4 | `flows/catalog/<id>` |
 | `tipo-de-artefato` | `lib/guide/taxonomia.ts` (16 tipos plus 5 legacy) | 21 | `flows/tipos-de-artefato/<id>` |
 | `abordagem`, `estrategia`, `categoria-ferramenta`, `fonte-guia`, `padrao-guia` | `abordagens`, `estrategias`, `categorias_ferramenta`, `fontes`, `padroes` | 0 | none yet |
 
-The counts are asserted in `tests/guide/entities.test.ts`. Three guide techniques (`tec_circuit_breaker`, `tec_multi_agent`, `tec_rate_limiting`) are aliases of kit notes through `guia_ids`, so they have no derived entity (127 techniques minus 3 aliases gives 124).
+The counts are asserted in `tests/guide/entities.test.ts`. Three guide techniques (`tec_circuit_breaker`, `tec_multi_agent`, `tec_rate_limiting`) are aliases of kit notes through `guia_ids`, so they have no derived entity (160 techniques minus 3 aliases gives 157).
 
 Guide field names that clash with the entity `tipo` are renamed in the derived entity: `no_tipo` (nodes), `artefato_tipo`, `variavel_tipo` and `fonte_tipo`.
 

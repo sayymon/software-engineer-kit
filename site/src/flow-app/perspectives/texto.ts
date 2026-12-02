@@ -23,7 +23,7 @@ function raiasAbertas(grafo: ModeloDeGrafo, estado: EstadoDiagrama): Set<string>
 }
 
 /** True when the state draws the Subtarefas of `no`: the global toggle, or the per-task expansion of the Visão geral. */
-function mostraSubtarefas(grafo: ModeloDeGrafo, estado: EstadoDiagrama, no: NoDoGrafo): boolean {
+function mostraSubtarefas(_grafo: ModeloDeGrafo, estado: EstadoDiagrama, no: NoDoGrafo): boolean {
   return estado.subtarefas || estado.expandidas.subtarefas.has(no.id);
 }
 

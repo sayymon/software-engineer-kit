@@ -69,7 +69,7 @@ slots:
     categoria: "[[frameworks_backend|Frameworks de backend]]"
     obrigatorio: true
     maisBarata:
-      - tabela:hono
+      - "[[hono|Hono]]"
       - "[[express|Express]]"
     custoBeneficio:
       - tabela:nestjs
@@ -489,7 +489,7 @@ ferramentas:
   - "[[react|React]]"
   - "[[nextjs|Next.js]]"
   - "[[angular|Angular]]"
-  - tabela:hono
+  - "[[hono|Hono]]"
   - "[[express|Express]]"
   - tabela:nestjs
   - "[[fastify|Fastify]]"

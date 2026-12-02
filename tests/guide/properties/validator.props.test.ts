@@ -80,7 +80,10 @@ const grafos = (): fc.Arbitrary<D> =>
     const draw = <T>(arb: fc.Arbitrary<T>) => gen(() => arb);
     const doc: D = structuredClone(original);
     const idsPorRaia: Record<string, string[]> = {};
-    for (const d of doc.decisoes) (idsPorRaia[d.raia] ??= []).push(d.id);
+    for (const d of doc.decisoes) {
+      if (!idsPorRaia[d.raia]) idsPorRaia[d.raia] = [];
+      idsPorRaia[d.raia].push(d.id);
+    }
     for (const d of doc.decisoes) {
       const ids = idsPorRaia[d.raia];
       const tipo = draw(fc.constantFrom('inicio', 'tarefa', 'bifurcacao', 'fim'));

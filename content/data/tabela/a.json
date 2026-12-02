@@ -329,39 +329,6 @@
     "nota": "Hospedagem Git gratuita e sem fins lucrativos para projetos open source."
   },
   {
-    "id": "bitbucket",
-    "nome": "Bitbucket",
-    "categorias": [
-      "Controle de versão e colaboração"
-    ],
-    "empresa": "Atlassian",
-    "url": "https://bitbucket.org",
-    "plataformas": [
-      "web",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Hospedagem Git integrada ao Jira e ao ecossistema Atlassian.",
-    "destaques": [
-      {
-        "categoria": "controle_versao_colaboracao",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ]
-  },
-  {
     "id": "azure-devops",
     "nome": "Azure DevOps",
     "categorias": [
@@ -448,112 +415,6 @@
       "geral"
     ],
     "nota": "CI/CD open source baseado em containers e pipelines em YAML.",
-    "casosDeUso": [
-      "pipelines_de_ci_e_cd",
-      "software_b2b_media_empresa"
-    ]
-  },
-  {
-    "id": "circleci",
-    "nome": "CircleCI",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "CircleCI Inc",
-    "url": "https://circleci.com",
-    "plataformas": [
-      "web",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "CI/CD hospedado com execução rápida e paralelismo.",
-    "destaques": [
-      {
-        "categoria": "ci_cd_deploy",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "pipelines_de_ci_e_cd",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "pipelines_de_ci_e_cd",
-        "variacao": "cicd-deploy-gitops",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "software_b2b_media_empresa",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ],
-    "casosDeUso": [
-      "pipelines_de_ci_e_cd",
-      "software_b2b_media_empresa"
-    ]
-  },
-  {
-    "id": "buildkite",
-    "nome": "Buildkite",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "Buildkite Pty Ltd",
-    "url": "https://buildkite.com",
-    "plataformas": [
-      "web",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Pipelines com agentes na sua infraestrutura e orquestração hospedada.",
-    "destaques": [
-      {
-        "categoria": "ci_cd_deploy",
-        "nivel": "qualidade-maxima",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "pipelines_de_ci_e_cd",
-        "nivel": "qualidade-maxima",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "pipelines_de_ci_e_cd",
-        "variacao": "cicd-deploy-gitops",
-        "nivel": "qualidade-maxima",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "software_b2b_media_empresa",
-        "nivel": "qualidade-maxima",
-        "criterio": "não verificado"
-      }
-    ],
     "casosDeUso": [
       "pipelines_de_ci_e_cd",
       "software_b2b_media_empresa"
@@ -1813,81 +1674,6 @@
     ]
   },
   {
-    "id": "docusaurus",
-    "nome": "Docusaurus",
-    "categorias": [
-      "Documentação"
-    ],
-    "empresa": "Meta AI",
-    "url": "https://docusaurus.io",
-    "plataformas": [
-      "web",
-      "windows",
-      "macos",
-      "linux"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Gerador de sites de documentação com React e Markdown.",
-    "destaques": [
-      {
-        "categoria": "documentacao_diagramas",
-        "nivel": "essencial",
-        "criterio": "não verificado"
-      }
-    ],
-    "casosDeUso": [
-      "arquitetura_e_system_design",
-      "documentacao_de_software",
-      "infograficos_e_diagramas",
-      "visualizacao_de_dados"
-    ]
-  },
-  {
-    "id": "mkdocs",
-    "nome": "MkDocs",
-    "categorias": [
-      "Documentação"
-    ],
-    "empresa": "MkDocs (comunidade)",
-    "url": "https://www.mkdocs.org",
-    "plataformas": [
-      "web",
-      "windows",
-      "macos",
-      "linux"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Gerador de sites de documentação a partir de Markdown.",
-    "casosDeUso": [
-      "arquitetura_e_system_design",
-      "documentacao_de_software",
-      "infograficos_e_diagramas",
-      "visualizacao_de_dados"
-    ]
-  },
-  {
     "id": "drawio",
     "nome": "draw.io",
     "categorias": [
@@ -2981,41 +2767,6 @@
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
-    ]
-  },
-  {
-    "id": "hono",
-    "nome": "Hono",
-    "categorias": [
-      "Frameworks de backend"
-    ],
-    "empresa": "Hono (comunidade)",
-    "url": "https://hono.dev",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "javascript",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework ultrarrápido para edge, Node, Bun e Deno.",
-    "padroes": [
-      "backend_for_frontend"
-    ],
-    "casosDeUso": [
-      "startup_saas_inicial_pequena_empresa"
     ]
   },
   {

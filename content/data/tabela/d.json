@@ -436,42 +436,6 @@
     ]
   },
   {
-    "id": "llama-guard",
-    "nome": "Llama Guard",
-    "categorias": [
-      "Guardrails e segurança de LLM"
-    ],
-    "empresa": "Meta",
-    "url": "https://github.com/meta-llama/PurpleLlama",
-    "plataformas": [
-      "api",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "seguranca"
-    ],
-    "nota": "Modelo de moderação de entrada e saída da família PurpleLlama.",
-    "padroes": [
-      "guardrails_llm"
-    ],
-    "destaques": [
-      {
-        "categoria": "guardrails_seguranca_llm",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ]
-  },
-  {
     "id": "openai-moderation",
     "nome": "OpenAI Moderation API",
     "categorias": [
@@ -710,52 +674,6 @@
     "destaques": [
       {
         "categoria": "event_store",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ]
-  },
-  {
-    "id": "airbyte",
-    "nome": "Airbyte",
-    "categorias": [
-      "Captura de mudanças (CDC)",
-      "Pipelines e orquestração de dados"
-    ],
-    "empresa": "Airbyte",
-    "url": "https://airbyte.com",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "python",
-      "java"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "dados-analytics"
-    ],
-    "nota": "Plataforma de integração de dados com conectores e replicação incremental.",
-    "padroes": [
-      "change_data_capture"
-    ],
-    "destaques": [
-      {
-        "categoria": "captura_mudancas_event_store",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "categoria": "pipelines_orquestracao_dados",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }

@@ -1,0 +1,20 @@
+{
+  "produto": "tripo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.tripo3d.ai/pricing",
+      "data": "2026-12-02",
+      "observacao": "modelos publicos e sem uso comercial"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://www.tripo3d.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

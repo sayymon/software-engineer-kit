@@ -132,7 +132,7 @@ async function prepararPagina(page: Page, motor: Motor) {
     const [, , fase, ...resto] = caminho.split('/');
     const base = fase === 'esm' ? ELK_MERMAID : fase === 'elk' ? ELK_PKG : undefined;
     const arquivo = base ? resolve(base, resto.join('/')) : undefined;
-    if (!base || !arquivo || !arquivo.startsWith(base) || !existsSync(arquivo)) return route.fulfill({ status: 404, body: 'not found' });
+    if (!base || !arquivo?.startsWith(base) || !existsSync(arquivo)) return route.fulfill({ status: 404, body: 'not found' });
     const body = readFileSync(arquivo);
     const g = carga[fase as Fase];
     g.arquivos += 1;

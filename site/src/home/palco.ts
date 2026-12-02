@@ -99,7 +99,9 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
   }
   function aplicarLayouts(): void {
     layouts = construirLayouts();
-    layouts.forEach((l, i) => particulas.definirLayout(i as 0 | 1 | 2 | 3, l));
+    layouts.forEach((l, i) => {
+      particulas.definirLayout(i as 0 | 1 | 2 | 3, l);
+    });
   }
 
   function redimensionar(): void {
@@ -158,7 +160,9 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     const legenda = raiz.querySelector<HTMLElement>('.flow-legenda');
     const mostrar = (a: HTMLAnchorElement): void => {
       if (!document.documentElement.classList.contains('home-imersiva')) return;
-      chips.forEach((x) => x.classList.toggle('em-foco', x === a));
+      chips.forEach((x) => {
+        x.classList.toggle('em-foco', x === a);
+      });
       if (doFim) {
         focoDoFim = a;
         noFim = true;

@@ -226,7 +226,10 @@ export class Renderer3D implements EcossistemaRenderer {
     const estrelas = 1800;
     const pos = new Float32Array(estrelas * 3);
     let s = 7;
-    const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    const rnd = () => {
+      s = (s * 16807) % 2147483647;
+      return s / 2147483647;
+    };
     for (let k = 0; k < estrelas; k++) {
       const r = 1500 + rnd() * 2200;
       const th = rnd() * Math.PI * 2;

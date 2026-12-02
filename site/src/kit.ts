@@ -22,7 +22,8 @@ type Shared = {
   docs: Map<Locale, Doc>;
 };
 const g = globalThis as unknown as { __kit?: Shared };
-const shared: Shared = (g.__kit ??= { repo: new FsContentRepository(contentRoot), indexes: new Map(), data: new Map(), docs: new Map() });
+if (!g.__kit) g.__kit = { repo: new FsContentRepository(contentRoot), indexes: new Map(), data: new Map(), docs: new Map() };
+const shared: Shared = g.__kit;
 
 /** Locales this build produces. `KIT_LOCALES=pt-BR` builds a single locale. */
 export function buildLocales(): Locale[] {
@@ -52,11 +53,13 @@ export function siteIndex(locale: Locale): SiteIndex {
 }
 
 export function planos() {
-  return (shared.planos ??= planosPorProduto(contentRoot));
+  if (!shared.planos) shared.planos = planosPorProduto(contentRoot);
+  return shared.planos;
 }
 
 export function rows(): TabelaRow[] {
-  return (shared.rows ??= tabelaRows(contentRoot));
+  if (!shared.rows) shared.rows = tabelaRows(contentRoot);
+  return shared.rows;
 }
 
 export function data<T>(name: string): T {

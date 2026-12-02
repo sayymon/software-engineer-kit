@@ -27,6 +27,7 @@ Ponto de entrada de segurança do kit: cenários de ataque, fundamentos de defes
 - [[prompt_injection|Prompt injection]]
 - [[webhook_forjado|Webhook forjado ou repetido]]
 ## Fundamentos de defesa
+- [[aplicacoes_perifericas|Aplicações periféricas]]
 - [[defense_in_depth|Defesa em profundidade]]
 - [[zero_trust|Confiança zero]]
 - [[fail_secure|Falhar fechado]]

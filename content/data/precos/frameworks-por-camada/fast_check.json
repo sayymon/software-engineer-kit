@@ -1,0 +1,12 @@
+{
+  "produto": "fast_check",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dubzzz/fast-check",
+      "data": "2026-12-02",
+      "observacao": "MIT"
+    }
+  ]
+}

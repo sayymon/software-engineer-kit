@@ -1,0 +1,12 @@
+{
+  "produto": "act",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nektos/act",
+      "data": "2026-12-02",
+      "observacao": "MIT"
+    }
+  ]
+}

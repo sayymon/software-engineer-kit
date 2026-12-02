@@ -1,0 +1,20 @@
+{
+  "produto": "ideogram",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://ideogram.ai/pricing",
+      "data": "2026-12-02",
+      "observacao": "credito semanal limitado e imagem publica"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://ideogram.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

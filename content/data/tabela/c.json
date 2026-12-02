@@ -2609,53 +2609,6 @@
     ]
   },
   {
-    "id": "udio",
-    "nome": "Udio",
-    "categorias": [
-      "Música e áudio"
-    ],
-    "empresa": "Udio Inc",
-    "url": "https://www.udio.com",
-    "plataformas": [
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Geração de músicas por IA a partir de texto e estilos.",
-    "destaques": [
-      {
-        "categoria": "musica_audio",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
-        "variacao": "criador-podcast-musica",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "musica_e_trilha_sonora",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ],
-    "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
-      "musica_e_trilha_sonora"
-    ]
-  },
-  {
     "id": "adobe-podcast",
     "nome": "Adobe Podcast",
     "categorias": [
@@ -3446,79 +3399,6 @@
       "criacao_de_apresentacoes",
       "curso_e_infoproduto",
       "logo_e_identidade_visual"
-    ]
-  },
-  {
-    "id": "gamma",
-    "nome": "Gamma",
-    "categorias": [
-      "Apresentações e slides"
-    ],
-    "empresa": "Gamma Tech",
-    "url": "https://gamma.app",
-    "plataformas": [
-      "web"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Apresentações, documentos e sites gerados por IA.",
-    "destaques": [
-      {
-        "categoria": "apresentacoes_slides",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "criacao_de_apresentacoes",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "criacao_de_apresentacoes",
-        "variacao": "slides-aula-palestra",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "criacao_de_apresentacoes",
-        "variacao": "slides-codigo",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "curso_e_infoproduto",
-        "variacao": "curso-materiais",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "logo_e_identidade_visual",
-        "variacao": "manual-de-marca",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      },
-      {
-        "casoDeUso": "producao_de_video",
-        "variacao": "video-apresentacao",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ],
-    "casosDeUso": [
-      "criacao_de_apresentacoes",
-      "curso_e_infoproduto",
-      "logo_e_identidade_visual",
-      "producao_de_video"
     ]
   },
   {

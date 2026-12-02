@@ -30,7 +30,10 @@ const ANCORAS: Record<Area, readonly [number, number, number]> = {
 export function lcg(seed = 42): () => number {
   let s = seed % 2147483647;
   if (s <= 0) s += 2147483646;
-  return () => (s = (s * 16807) % 2147483647) / 2147483647;
+  return () => {
+    s = (s * 16807) % 2147483647;
+    return s / 2147483647;
+  };
 }
 
 export function calcularLayout(entrada: EntradaLayout): Int32Array {

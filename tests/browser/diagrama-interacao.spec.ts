@@ -67,7 +67,7 @@ async function centroDoNo(page: Page) {
     .evaluateAll((nos) => {
       const esq = (nos[0]?.closest('[data-flow-stage]') as HTMLElement | null)?.getBoundingClientRect().left ?? 0;
       const i = nos.findIndex((n) => n.getBoundingClientRect().left - esq > 250);
-      return i < 0 ? 0 : i;
+      return Math.max(i, 0);
     });
   const no = palco(page).locator(NO).nth(indice);
   await no.scrollIntoViewIfNeeded();

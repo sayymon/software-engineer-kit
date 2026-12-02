@@ -65,7 +65,7 @@ slots:
       - "[[debezium|Debezium]]"
       - tabela:kafka-connect
     custoBeneficio:
-      - tabela:airbyte
+      - "[[airbyte|Airbyte]]"
     qualidadeMaxima:
       - tabela:aws-dms
     lacuna: ""
@@ -436,7 +436,7 @@ ferramentas:
   - tabela:amazon-kinesis
   - "[[debezium|Debezium]]"
   - tabela:kafka-connect
-  - tabela:airbyte
+  - "[[airbyte|Airbyte]]"
   - tabela:aws-dms
   - "[[timescaledb|TimescaleDB]]"
   - tabela:victoriametrics

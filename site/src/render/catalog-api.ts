@@ -160,7 +160,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     for (const [valor, ids] of valores)
       for (const id of ids) {
         const f = porId.get(id) ?? porId.set(id, {}).get(id)!;
-        (f[campo] ??= []).push(valor);
+        f[campo] = [...(f[campo] ?? []), valor];
       }
   const facetasPorId = new Map<string, Record<string, string[]>>();
   const items = entidades.map((e): ItemDoCatalogo => {
@@ -206,7 +206,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     const categorias = refsDe(dados.categorias).map(idDeReferencia);
     for (const categoriaId of categorias) {
       const categoria = ctx.index.resolve(categoriaId);
-      if (!categoria || categoria.tipo !== 'categoria') continue;
+      if (categoria?.tipo !== 'categoria') continue;
       for (const guiaId of refsDe(categoria.entity.data.guia)) {
         const id = idDeReferencia(guiaId);
         const pageDeGuia = ctx.index.resolve(id);

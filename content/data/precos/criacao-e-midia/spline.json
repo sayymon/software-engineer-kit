@@ -1,0 +1,20 @@
+{
+  "produto": "spline",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://spline.design/pricing",
+      "data": "2026-12-02",
+      "observacao": "arquivos limitados e marca d'agua na exportacao web"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://spline.design/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
