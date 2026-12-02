@@ -27,3 +27,11 @@
 ## Riscos
 - Preço de página oficial muda e algumas páginas exigem login ou cotação. Esses casos ficam "sob consulta" ou "não verificado".
 - Volume: cerca de 500 produtos sem plano. O relatório de prioridade define onde o esforço rende mais.
+
+## Resultado da tarefa 1
+
+- `lib/content/cobertura-precos.ts`: `cobertura` (estado de cada ferramenta, modelo e linha: com plano, só campo antigo ou não verificado, com o segmento e o número de notas que o citam), `contarReferencias` e `planosDesatualizados`.
+- `npm run relatorio:precos`: totais, cobertura por segmento e os 40 produtos mais referenciados sem plano. Medido em 2026-12-02: 1704 produtos, 1061 com plano, 115 só com campo antigo, 528 não verificados.
+- A lista de prioridade confirma o foco: `claude_code` (81 referências), `github` (51), `github_copilot` (44), `cursor` (43), `chatgpt` (39), `claude` (36), `hugging_face` (35), `gemini` (33), depois `kiro_cli`, `anthropic_skills`, `n_1password`, `datadog`, `google_cloud` e `harness`.
+- O check `precos` avisa quando um plano passa de 180 dias, sem falhar. Hoje nenhum passa.
+

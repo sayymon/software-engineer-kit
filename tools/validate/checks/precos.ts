@@ -2,8 +2,9 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { arquivosDePrecos, tabelaRows } from '../../../lib/content/site';
+import { planosDesatualizados } from '../../../lib/content/cobertura-precos';
 import { caminhosEsperados, produtosDoCatalogo } from '../../../lib/content/precos-layout';
-import { PrecosProduto } from '../../../lib/schema/planos';
+import { PrecosProduto, type Plano } from '../../../lib/schema/planos';
 import { fail, na, ok, type Check } from '../types';
 
 export const precos: Check = {
@@ -40,6 +41,14 @@ export const precos: Check = {
       const certo = esperados.get(produto);
       if (certo && certo !== rel) problems.push(`content/data/precos/${rel}: move to ${certo} (npm run precos:organizar)`);
     }
-    return problems.length ? fail(problems) : ok(`${lidos.size} products with structured prices`);
+    if (problems.length) return fail(problems);
+    // Stale prices warn without failing: they ask for a review, not a block (spec precos-refinados, D5).
+    const planos = new Map<string, Plano[]>();
+    for (const rel of arquivosDePrecos(ctx.contentRoot)) {
+      const e = JSON.parse(readFileSync(join(dir, rel), 'utf8')) as PrecosProduto;
+      planos.set(e.produto, e.planos);
+    }
+    const velhos = planosDesatualizados(planos, new Date());
+    return ok(`${lidos.size} products with structured prices${velhos.length ? `; aviso: ${velhos.length} com plano de mais de 180 dias (npm run relatorio:precos)` : ''}`);
   },
 };

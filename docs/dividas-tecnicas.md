@@ -80,6 +80,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
 - **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
 - **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
+- **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
 - **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
 
 ### DT-13 · Destaques das ferramentas sem critério definido
