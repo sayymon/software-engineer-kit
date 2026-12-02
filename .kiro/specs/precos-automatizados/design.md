@@ -37,6 +37,14 @@
 | ToolCompare (`toolcompare.net/data`) | descrito como JSON público sem chave, 512 produtos, CC BY 4.0, com URL, data e a frase lida por plano | não medida | em 2026-12-02 o domínio responde "Parked Domain" (Hostinger) e não serve o dataset; a licença CC BY 4.0 seria compatível com o nosso conteúdo. Reavaliar se voltar |
 | VerifiedPricing (`verifiedpricing.com/developers`) | exige chave de conta, acesso antecipado e termos de agente | não medida | leituras automáticas das páginas dos fornecedores, "nenhuma verificada por humano"; registros revisados por pessoa existem, mas à parte |
 
+## Medição do VerifiedPricing (2026-12-02, com chave)
+
+- Acesso: `https://verifiedpricing.com/api/v1`, `Authorization: Bearer`, 1.000 consultas por dia e 10.000 por mês, 1 unidade por busca, o mesmo orçamento para REST e MCP. Disparos em paralelo recebem `global_rate_limit` (429): a rotina precisa ser serial, com pausa e recuo.
+- Cobertura: 20 de 375 produtos sem plano aparecem (5%). Desses, só 6 têm valor em dólar (`datadog`, `firebase`, `grafana_cloud`, `snowflake`, `bigcommerce`, `activecampaign`); 11 vêm em euro (capturados da Finlândia, em outubro de 2026), e os demais sem valor (`heap`, `servicenow`, `adp`).
+- Acerto onde há dólar: `zapier` (19,99, 0 e 69) e `okta` (6, 14 e 17) batem com as páginas oficiais; `langfuse` volta vazio. As observações trazem valor e período, mas quase nunca o nome do plano, e têm de 2 meses de idade.
+- Termos: permitem navegar, comparar, citar e compartilhar com a URL de origem e a data junto.
+- Decisão: segue como sinal (D8). Serve para descobrir produtos e checar valores já lidos, não como fonte de gravação.
+
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.
