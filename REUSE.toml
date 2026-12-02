@@ -53,6 +53,7 @@ path = [
   "tsconfig.json",
   "biome.json",
   ".dependency-cruiser.cjs",
+  ".gitleaksignore",
   "vitest.config.ts",
   "playwright.config.ts",
   "THIRD-PARTY-NOTICES.md",
