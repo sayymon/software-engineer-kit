@@ -22,7 +22,7 @@ import {
   val,
 } from './util';
 import { renderDemand } from './flow';
-import { classificacaoPorPreco } from './preco';
+import { classificacaoPorPreco, planosDaFerramenta } from './preco';
 
 /** Inside a full note every list of links is a grid of cards. */
 const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);
@@ -314,6 +314,7 @@ function ferramenta(ctx: Ctx, page: Page): string {
   const alt = alternatives(ctx, page);
   return (
     facts(ctx, d, SPEC.ferramenta.facts) +
+    planosDaFerramenta(ctx, page.id) +
     relations(ctx, d, SPEC.ferramenta.rels) +
     section(ctx.t('s.alternatives'), alt.length ? `<p class="muted">${esc(ctx.t('s.alternatives.hint'))}</p>${cardList(ctx, alt, false)}` : '')
   );
