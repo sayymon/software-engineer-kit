@@ -110,3 +110,10 @@ Achado que muda o plano: das cerca de 2860 referências de abstratos e guias a i
 - Fica de fora: os slots das stacks (`lib/schema/stacks.ts`) mantêm suas faixas, porque a stack é conteúdo concreto e pode citar ferramentas.
 - Efeito medido: referências fora do nível passaram de 6408 para 2 (`npm run relatorio:nivel`).
 
+## Resultado da tarefa 11 (modo erro e regra)
+
+- O check `nivel` passou de aviso a erro: falha quando item abstrato ou guia aponta, por wikilink ou `tabela:`, para item concreto (guia isento: `auditar_cves_dependencias`). Cada falha diz a origem, o alvo e que a relação deve ser declarada na nota concreta. O `estilo` já falhava. Dois cenários novos no autoteste do validate.
+- As 2 referências que sobraram (lista "Entradas" de `bibliotecas_3d_webgl`) saíram: as ferramentas já declaram a categoria e aparecem em "Referenciado por".
+- Nomes em texto simples continuam no relatório (`npm run relatorio:nivel`), não no check: restam 34 menções de categorias e casos de uso, em sua maioria linguagens e plataformas que dão nome à categoria, aceitas como exceção na regra.
+- `.kiro/steering/conteudo-agnostico.md` reescrito com a classificação, a direção das referências, destaques, preço calculado, exceções e como a regra é conferida.
+

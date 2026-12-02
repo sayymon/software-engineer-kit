@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 // Reference direction (spec revisao-editorial-agnostica, R1): abstract notes and guides must not point to concrete ones.
-// Warning mode: reports counts and never fails until the migration ends. Full report: `npm run relatorio:nivel`.
+// Error mode since the end of the migration (task 11): an abstract note or guide that links to a concrete one fails.
+// Plain-text names are not checked here; they stay in the report: `npm run relatorio:nivel`.
 import type { LoadedEntity } from '../../../lib/content';
 import { parseWikilinks } from '../../../lib/wikilinks';
-import { ok, type Check } from '../types';
+import { fail, ok, type Check } from '../types';
 
 export const TIPOS_ABSTRATOS: ReadonlySet<string> = new Set([
   'padrao', 'abordagem', 'estrategia', 'algoritmo', 'estrutura-de-dados', 'tecnica', 'requisito', 'categoria',
@@ -55,10 +56,13 @@ export function violacoesDeNivel(entidades: LoadedEntity[]): Violacao[] {
 
 export const nivel: Check = {
   name: 'nivel',
-  description: 'abstract notes and guides do not point to concrete notes (warning only)',
+  description: 'abstract notes and guides do not point to concrete notes',
   run(ctx) {
     const v = violacoesDeNivel(ctx.source().entities);
-    const notas = new Set(v.map((x) => x.origem)).size;
-    return ok(v.length ? `aviso: ${v.length} referência(s) em ${notas} nota(s); npm run relatorio:nivel` : 'nenhuma referência');
+    if (v.length === 0) return ok('nenhuma referência');
+    return fail(
+      v.map((x) => `${x.origem} (${x.tipo}, ${x.onde}) aponta para ${x.alvo}: declare a relação na nota concreta`),
+      'npm run relatorio:nivel',
+    );
   },
 };
