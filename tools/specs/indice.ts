@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Index of the specs (spec arquitetura-e-organizacao, Requirement 1): reads the `Estado:` line of each
-// requirements.md and counts the tasks of tasks.md, and writes .kiro/specs/README.md. `npm run specs` regenerates it;
+// requirements.md and writes .kiro/specs/README.md; the task progress of tasks.md goes to the terminal only. `npm run specs` regenerates it;
 // the `specs` check of `npm run validate` fails when the file differs from what this module generates.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -72,29 +72,43 @@ export function problemasDasSpecs(specs: Spec[], root: string): string[] {
 /** Table cell text: the backslash is escaped first, then the pipe, so neither breaks the Markdown table. */
 export const celula = (texto: string): string => texto.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
 
-function progresso(t: Tarefas | undefined): string {
+/** Done over planned tasks; struck ones are reported apart. */
+export function progresso(t: Tarefas | undefined): string {
   if (!t) return 'sem tasks.md';
   const total = t.feitas + t.abertas;
   return `${t.feitas}/${total}${t.riscadas ? ` (${t.riscadas} fora do plano)` : ''}`;
 }
 
+/**
+ * The committed index carries only the state and its detail, which change rarely. Task progress changes with every
+ * checked task, so it is printed by `npm run specs` and never written to the file: two branches that check tasks of
+ * the same spec would otherwise always conflict on README.md.
+ */
 export function gerarIndice(specs: Spec[]): string {
   const linhas = [
     '# Specs',
     '',
-    'Índice gerado por `npm run specs` a partir da linha `Estado:` de cada `requirements.md` e das tarefas de cada `tasks.md`. Não edite à mão: o `npm run validate` falha quando este arquivo não bate com as specs.',
+    'Índice gerado por `npm run specs` a partir da linha `Estado:` de cada `requirements.md`. Não edite à mão: o `npm run validate` falha quando este arquivo não bate com as specs. O progresso das tarefas aparece no terminal ao rodar `npm run specs`.',
     '',
-    `Estados: ${ESTADOS.map((e) => `\`${e}\``).join(', ')}. Tarefa riscada (\`- [x] ~~...~~\`) saiu do plano e não conta no progresso.`,
+    `Estados: ${ESTADOS.map((e) => `\`${e}\``).join(', ')}.`,
     '',
   ];
   for (const estado of ESTADOS) {
     const doEstado = specs.filter((s) => s.estado === estado);
     if (doEstado.length === 0) continue;
-    linhas.push(`## ${estado[0]!.toUpperCase()}${estado.slice(1)} (${doEstado.length})`, '', '| Spec | Tarefas | Detalhe |', '|---|---|---|');
-    for (const s of doEstado) linhas.push(`| [${s.nome}](${s.nome}/) | ${progresso(s.tarefas)} | ${celula(s.detalhe)} |`);
+    linhas.push(`## ${estado[0]!.toUpperCase()}${estado.slice(1)} (${doEstado.length})`, '', '| Spec | Detalhe |', '|---|---|');
+    for (const s of doEstado) linhas.push(`| [${s.nome}](${s.nome}/) | ${celula(s.detalhe)} |`);
     linhas.push('');
   }
   return linhas.join('\n');
+}
+
+/** Terminal report: one line per spec with state and task progress (a struck task left the plan and does not count). */
+export function relatorioDeProgresso(specs: Spec[]): string {
+  const largura = Math.max(...specs.map((s) => s.nome.length));
+  return specs
+    .map((s) => `${s.nome.padEnd(largura)}  ${(s.estado ?? '?').padEnd(10)}  ${progresso(s.tarefas)}`)
+    .join('\n');
 }
 
 function main(): void {
@@ -103,7 +117,8 @@ function main(): void {
   const problemas = problemasDasSpecs(specs, root);
   for (const p of problemas) console.error(p);
   writeFileSync(join(root, PASTA_DAS_SPECS, ARQUIVO_DO_INDICE), gerarIndice(specs));
-  console.log(`specs: ${specs.length} no índice${problemas.length ? `, ${problemas.length} problema(s)` : ''}`);
+  console.log(relatorioDeProgresso(specs));
+  console.log(`\nspecs: ${specs.length} no índice${problemas.length ? `, ${problemas.length} problema(s)` : ''}`);
   if (problemas.length) process.exitCode = 1;
 }
 

@@ -25,10 +25,7 @@ Estado: rascunho em <data>: <de onde veio>.
 ```
 
 ### Índice gerado
-`tools/specs/indice.ts` lê `.kiro/specs/*/requirements.md` (estado) e `tasks.md` (contagem de `[x]` e `[ ]`, ignorando as riscadas `~~`) e escreve `.kiro/specs/README.md`:
-
-| Spec | Estado | Progresso | Última mudança |
-|---|---|---|---|
+`tools/specs/indice.ts` lê a linha `Estado:` de cada `.kiro/specs/*/requirements.md` e escreve `.kiro/specs/README.md`, agrupado por estado, com o detalhe de cada spec. O progresso das tarefas (`[x]` sobre o total, riscadas à parte) sai só no terminal: se fosse para o arquivo, todo PR que marca uma tarefa teria de regenerá-lo, e dois PRs em paralelo sempre conflitariam nele (decisão de 2026-12-01, depois do primeiro CI do PR #35).
 
 `npm run specs` regenera; o check `specs` do `validate` gera em memória e falha se o arquivo for diferente, ou se uma spec não tiver `Estado:`.
 

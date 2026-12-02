@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { celula, contarTarefas, gerarIndice, lerEstado, lerSpecs, problemasDasSpecs } from '../../tools/specs/indice';
+import { celula, contarTarefas, gerarIndice, lerEstado, lerSpecs, problemasDasSpecs, relatorioDeProgresso } from '../../tools/specs/indice';
 import { specs as checkDasSpecs } from '../../tools/validate/checks/specs';
 import { createContext } from '../../tools/validate/context';
 
@@ -52,11 +52,20 @@ describe('índice', () => {
     gama: { requirements: '# G\n\nsem linha\n' },
   });
 
-  it('groups by state in the declared order and shows the progress', () => {
+  it('groups by state in the declared order, without task progress', () => {
     const texto = gerarIndice(lerSpecs(root));
     expect(texto.indexOf('## Pausada (1)')).toBeLessThan(texto.indexOf('## Concluída (1)'));
-    expect(texto).toContain('| [alfa](alfa/) | 1/1 (1 fora do plano) | em 2026-11-01 (PR #1). |');
-    expect(texto).toContain('| [beta](beta/) | 0/1 | em 2026-12-01: sem pessoa. |');
+    expect(texto).toContain('| [alfa](alfa/) | em 2026-11-01 (PR #1). |');
+    expect(texto).toContain('| [beta](beta/) | em 2026-12-01: sem pessoa. |');
+    expect(texto).not.toContain('fora do plano');
+  });
+
+  it('checking a task does not change the committed index; the report shows the progress', () => {
+    const antes = gerarIndice(lerSpecs(root));
+    writeFileSync(join(root, '.kiro/specs/beta/tasks.md'), '- [x] 1 a\n');
+    expect(gerarIndice(lerSpecs(root))).toBe(antes);
+    expect(relatorioDeProgresso(lerSpecs(root))).toMatch(/alfa\s+concluída\s+1\/1 \(1 fora do plano\)/);
+    expect(relatorioDeProgresso(lerSpecs(root))).toMatch(/beta\s+pausada\s+1\/1/);
   });
 
   it('flags a spec without a state line', () => {
