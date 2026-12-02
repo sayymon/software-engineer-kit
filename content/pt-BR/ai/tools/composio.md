@@ -10,7 +10,7 @@ aliases:
   - Composio
 categorias:
   - "[[mcp_integracoes|MCP e integrações]]"
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
 padroes:
   - "[[tool_use|Tool Use]]"
 funcionalidades:
@@ -58,7 +58,7 @@ destaques:
   - categoria: mcp_integracoes
     nivel: custo-beneficio
     criterio: não verificado
-  - categoria: registro_gateway_mcp
+  - categoria: gateway_mcp
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: automacao_de_processos

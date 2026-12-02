@@ -12,7 +12,8 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[agente_codigo|Agente de código]]"
-  - "[[migracao_administracao_banco|Migração e administração de banco]]"
+  - "[[migracao_administracao_banco|Migração de esquema de banco]]"
+  - "[[clientes_administracao_banco|Clientes e administração de banco]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 criteriosDesempate:

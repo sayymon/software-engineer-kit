@@ -1,10 +1,10 @@
 ---
 id: objetos_cdn
 tipo: categoria
-nome: Armazenamento de objetos e CDN
+nome: "Armazenamento de objetos"
 aliases: []
-descricao: Armazenamento de arquivos por API e distribuição de conteúdo em rede global.
-slug: objetos-cdn
+descricao: "Armazenamento de arquivos e objetos por API, com durabilidade e preço por GB."
+slug: armazenamento-de-objetos
 grupo: Nuvem e PaaS
 maisBarata:
   - "[[cloudflare_r2|Cloudflare R2]]"
@@ -12,12 +12,8 @@ maisBarata:
   - tabela:minio
 custoBeneficio:
   - "[[amazon_s3|Amazon S3 (ferramenta)]]"
-  - tabela:bunny-net
   - tabela:wasabi
-qualidadeMaxima:
-  - "[[amazon_cloudfront|Amazon CloudFront]]"
-  - tabela:akamai-cdn
-  - tabela:fastly-cdn
+qualidadeMaxima: []
 essenciais:
   - "[[amazon_s3|Amazon S3 (ferramenta)]]"
   - tabela:minio
@@ -27,15 +23,11 @@ tags:
   - categoria
   - ferramenta
 ---
-# Armazenamento de objetos e CDN
+# Armazenamento de objetos
 ## Descrição
-Armazenamento de arquivos por API e distribuição de conteúdo em rede global.
+Armazenamento de arquivos e objetos por API, com durabilidade e preço por GB.
 ## Como aparece nas ferramentas
 - Grupo do kit: Nuvem e PaaS.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## Faixas
-- **Mais barata:** [[cloudflare_r2|Cloudflare R2]], Backblaze B2, MinIO
-- **Melhor custo-benefício:** [[amazon_s3|Amazon S3 (ferramenta)]], Bunny.net, Wasabi
-- **Qualidade máxima:** [[amazon_cloudfront|Amazon CloudFront]], Akamai CDN, Fastly CDN
 ## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

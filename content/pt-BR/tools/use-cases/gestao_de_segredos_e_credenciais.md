@@ -11,7 +11,9 @@ funcionalidadesNecessarias:
   - "[[busca_semantica|Busca semântica]]"
   - "[[deploy_gerenciado|Deploy gerenciado]]"
 categorias:
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"
   - "[[seguranca_codigo|Segurança de código]]"
 criteriosDesempate:

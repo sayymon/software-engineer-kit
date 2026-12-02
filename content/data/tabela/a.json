@@ -1798,7 +1798,7 @@
     "id": "hoppscotch",
     "nome": "Hoppscotch",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Clientes HTTP e API"
     ],
     "empresa": "Hoppscotch Inc",
     "url": "https://hoppscotch.io",
@@ -1841,7 +1841,7 @@
     "id": "httpie",
     "nome": "HTTPie",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Clientes HTTP e API"
     ],
     "empresa": "HTTPie Inc",
     "url": "https://httpie.io",
@@ -1884,7 +1884,7 @@
     "id": "stoplight",
     "nome": "Stoplight",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Documentação e referência de APIs"
     ],
     "empresa": "SmartBear Software",
     "url": "https://stoplight.io",
@@ -1919,7 +1919,7 @@
     "nota": "Design e documentação de APIs com OpenAPI.",
     "destaques": [
       {
-        "categoria": "testes_documentacao_apis",
+        "categoria": "documentacao_referencia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -1951,7 +1951,7 @@
     "id": "redocly",
     "nome": "Redocly",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Documentação e referência de APIs"
     ],
     "empresa": "Redocly Inc",
     "url": "https://redocly.com",
@@ -1986,7 +1986,7 @@
     "nota": "Documentação de APIs a partir de OpenAPI com portal de desenvolvedor.",
     "destaques": [
       {
-        "categoria": "testes_documentacao_apis",
+        "categoria": "documentacao_referencia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2018,7 +2018,7 @@
     "id": "swaggerhub",
     "nome": "SwaggerHub",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Documentação e referência de APIs"
     ],
     "empresa": "SmartBear Software",
     "url": "https://swagger.io/tools/swaggerhub/",
@@ -2051,7 +2051,7 @@
     "nota": "Design e documentação de APIs OpenAPI em equipe.",
     "destaques": [
       {
-        "categoria": "testes_documentacao_apis",
+        "categoria": "documentacao_referencia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -2219,7 +2219,7 @@
     "id": "docusaurus",
     "nome": "Docusaurus",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "Meta AI",
     "url": "https://docusaurus.io",
@@ -2271,7 +2271,7 @@
     "id": "mkdocs",
     "nome": "MkDocs",
     "categorias": [
-      "Documentação e diagramas"
+      "Documentação"
     ],
     "empresa": "MkDocs (comunidade)",
     "url": "https://www.mkdocs.org",
@@ -2316,7 +2316,7 @@
     "id": "drawio",
     "nome": "draw.io",
     "categorias": [
-      "Documentação e diagramas",
+      "Diagramas",
       "Infográficos e diagramas visuais"
     ],
     "empresa": "JGraph Ltd",
@@ -2353,7 +2353,7 @@
     "nota": "Diagramas gratuitos no navegador e no desktop.",
     "destaques": [
       {
-        "categoria": "documentacao_diagramas",
+        "categoria": "diagramas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2398,7 +2398,7 @@
     "id": "miro",
     "nome": "Miro",
     "categorias": [
-      "Documentação e diagramas",
+      "Diagramas",
       "Infográficos e diagramas visuais"
     ],
     "empresa": "Miro Inc",
@@ -2434,7 +2434,7 @@
     "nota": "Quadro branco colaborativo para workshops e arquitetura.",
     "destaques": [
       {
-        "categoria": "documentacao_diagramas",
+        "categoria": "diagramas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -2511,7 +2511,7 @@
     "id": "whimsical",
     "nome": "Whimsical",
     "categorias": [
-      "Documentação e diagramas",
+      "Diagramas",
       "Infográficos e diagramas visuais"
     ],
     "empresa": "Whimsical Inc",
@@ -2547,7 +2547,7 @@
     "nota": "Fluxogramas, wireframes e mapas mentais rápidos.",
     "destaques": [
       {
-        "categoria": "documentacao_diagramas",
+        "categoria": "diagramas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -3243,7 +3243,7 @@
     "id": "nvm",
     "nome": "nvm",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Ambientes e runtimes"
     ],
     "empresa": "nvm (comunidade)",
     "url": "https://github.com/nvm-sh/nvm",
@@ -3282,7 +3282,7 @@
     "id": "pnpm",
     "nome": "pnpm",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Gerenciadores de pacotes"
     ],
     "empresa": "pnpm (comunidade)",
     "url": "https://pnpm.io",
@@ -3334,7 +3334,8 @@
     "id": "bun",
     "nome": "Bun",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Gerenciadores de pacotes",
+      "Ambientes e runtimes"
     ],
     "empresa": "Oven",
     "url": "https://bun.sh",
@@ -3381,7 +3382,7 @@
     "id": "devbox",
     "nome": "Devbox",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Ambientes e runtimes"
     ],
     "empresa": "Jetify",
     "url": "https://www.jetify.com/devbox",
@@ -3417,7 +3418,7 @@
     "nota": "Ambientes de desenvolvimento isolados sobre Nix, sem aprender Nix.",
     "destaques": [
       {
-        "categoria": "pacotes_ambientes_execucao",
+        "categoria": "ambientes_e_runtimes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -3427,7 +3428,7 @@
     "id": "github-codespaces",
     "nome": "GitHub Codespaces",
     "categorias": [
-      "Pacotes e ambientes de execução"
+      "Ambientes e runtimes"
     ],
     "empresa": "GitHub Inc",
     "url": "https://github.com/features/codespaces",
@@ -3461,7 +3462,7 @@
     "nota": "Ambientes de desenvolvimento na nuvem configurados por devcontainer.",
     "destaques": [
       {
-        "categoria": "pacotes_ambientes_execucao",
+        "categoria": "ambientes_e_runtimes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -9870,7 +9871,7 @@
     "id": "prompt-engineering-guide",
     "nome": "Prompt Engineering Guide",
     "categorias": [
-      "Prompts e agentes"
+      "Repositórios de prompts"
     ],
     "empresa": "DAIR.AI",
     "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
@@ -9913,7 +9914,7 @@
     "id": "system-prompts-ai-tools",
     "nome": "System Prompts and Models of AI Tools",
     "categorias": [
-      "Prompts e agentes"
+      "Repositórios de prompts"
     ],
     "empresa": "System Prompts and Models of AI Tools (comunidade)",
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
@@ -9949,7 +9950,7 @@
     "id": "openai-agents-python",
     "nome": "OpenAI Agents SDK",
     "categorias": [
-      "Prompts e agentes"
+      "Framework de agentes"
     ],
     "empresa": "OpenAI",
     "url": "https://github.com/openai/openai-agents-python",
@@ -9982,7 +9983,7 @@
     "nota": "SDK Python leve para construir agentes com ferramentas e handoffs.",
     "destaques": [
       {
-        "categoria": "prompts_agentes_repos",
+        "categoria": "framework_agentes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -9995,7 +9996,7 @@
     "id": "smolagents",
     "nome": "smolagents",
     "categorias": [
-      "Prompts e agentes"
+      "Framework de agentes"
     ],
     "empresa": "Hugging Face Inc",
     "url": "https://github.com/huggingface/smolagents",
@@ -10028,7 +10029,7 @@
     "nota": "Biblioteca minimalista de agentes que escrevem código.",
     "destaques": [
       {
-        "categoria": "prompts_agentes_repos",
+        "categoria": "framework_agentes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -10663,7 +10664,7 @@
     "id": "mcp-so",
     "nome": "MCP.so",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Registros e catálogos de MCP"
     ],
     "empresa": "MCP.so (comunidade)",
     "url": "https://mcp.so",
@@ -10698,7 +10699,7 @@
     "id": "pulsemcp",
     "nome": "PulseMCP",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Registros e catálogos de MCP"
     ],
     "empresa": "PulseMCP (comunidade)",
     "url": "https://www.pulsemcp.com",
@@ -10733,7 +10734,7 @@
     "id": "glama",
     "nome": "Glama",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Registros e catálogos de MCP"
     ],
     "empresa": "Glama AI",
     "url": "https://glama.ai/mcp/servers",
@@ -10768,7 +10769,7 @@
     "id": "docker-mcp-catalog",
     "nome": "Docker MCP Catalog",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Registros e catálogos de MCP"
     ],
     "empresa": "Docker Inc",
     "url": "https://hub.docker.com/mcp",
@@ -10803,7 +10804,7 @@
     "id": "github-mcp-registry",
     "nome": "GitHub MCP Registry",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Registros e catálogos de MCP"
     ],
     "empresa": "GitHub Inc",
     "url": "https://github.com/mcp",
@@ -12431,7 +12432,7 @@
     "id": "mcp-proxy",
     "nome": "mcp-proxy",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "mcp-proxy (comunidade)",
     "url": "https://github.com/sparfenyuk/mcp-proxy",
@@ -12472,7 +12473,7 @@
     "id": "docker-mcp-gateway",
     "nome": "Docker MCP Gateway",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "Docker Inc",
     "url": "https://github.com/docker/mcp-gateway",
@@ -12513,7 +12514,7 @@
     "id": "contextforge",
     "nome": "IBM ContextForge",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "IBM",
     "url": "https://github.com/IBM/mcp-context-forge",
@@ -12548,7 +12549,7 @@
     "nota": "Gateway e registro de MCP e A2A com governança.",
     "destaques": [
       {
-        "categoria": "registro_gateway_mcp",
+        "categoria": "gateway_mcp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -12567,7 +12568,7 @@
     "id": "mcp-router",
     "nome": "MCP Router",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "MCP Router (comunidade)",
     "url": "https://github.com/mcp-router/mcp-router",
@@ -12601,7 +12602,7 @@
     "nota": "App desktop que unifica e gerencia servidores MCP.",
     "destaques": [
       {
-        "categoria": "registro_gateway_mcp",
+        "categoria": "gateway_mcp",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -12620,7 +12621,7 @@
     "id": "portkey",
     "nome": "Portkey",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "Portkey AI",
     "url": "https://portkey.ai",
@@ -12664,7 +12665,7 @@
         "criterio": "não verificado"
       },
       {
-        "categoria": "registro_gateway_mcp",
+        "categoria": "gateway_mcp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -12697,7 +12698,7 @@
     "id": "agentcore-gateway",
     "nome": "Amazon Bedrock AgentCore Gateway",
     "categorias": [
-      "Registro e gateway de MCP"
+      "Gateways e proxies de MCP"
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/bedrock/agentcore/",
@@ -12729,7 +12730,7 @@
     "nota": "Gateway gerenciado que expõe APIs e funções como ferramentas MCP.",
     "destaques": [
       {
-        "categoria": "registro_gateway_mcp",
+        "categoria": "gateway_mcp",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -13835,7 +13836,7 @@
     "id": "openrouter-models",
     "nome": "OpenRouter Models",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Preços de modelos de IA"
     ],
     "empresa": "OpenRouter Inc",
     "url": "https://openrouter.ai/models",
@@ -13875,7 +13876,7 @@
     "id": "pricepertoken",
     "nome": "Price Per Token",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Preços de modelos de IA"
     ],
     "empresa": "Price Per Token (comunidade)",
     "url": "https://pricepertoken.com",
@@ -13915,7 +13916,7 @@
     "id": "infracost",
     "nome": "Infracost",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Custos de nuvem"
     ],
     "empresa": "Infracost Inc",
     "url": "https://www.infracost.io",
@@ -13980,7 +13981,7 @@
     "id": "opencost",
     "nome": "OpenCost",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Custos de nuvem"
     ],
     "empresa": "Cloud Native Computing Foundation",
     "url": "https://www.opencost.io",
@@ -14040,7 +14041,7 @@
     "id": "azure-pricing-calculator",
     "nome": "Azure Pricing Calculator",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Custos de nuvem"
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/pricing/calculator/",
@@ -14099,7 +14100,7 @@
     "id": "gcp-pricing-calculator",
     "nome": "Google Cloud Pricing Calculator",
     "categorias": [
-      "Preços e custos de nuvem e IA"
+      "Custos de nuvem"
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/products/calculator",
@@ -14158,7 +14159,7 @@
     "id": "isitdownrightnow",
     "nome": "IsItDownRightNow",
     "categorias": [
-      "Status e incidentes"
+      "Status e monitoramento de disponibilidade"
     ],
     "empresa": "IsItDownRightNow (comunidade)",
     "url": "https://www.isitdownrightnow.com",
@@ -14196,7 +14197,7 @@
     "id": "down-for-everyone",
     "nome": "Down For Everyone Or Just Me",
     "categorias": [
-      "Status e incidentes"
+      "Status e monitoramento de disponibilidade"
     ],
     "empresa": "Down For Everyone Or Just Me (comunidade)",
     "url": "https://downforeveryoneorjustme.com",
@@ -14234,7 +14235,7 @@
     "id": "uptimerobot",
     "nome": "UptimeRobot",
     "categorias": [
-      "Status e incidentes"
+      "Status e monitoramento de disponibilidade"
     ],
     "empresa": "Uptime Robot Ltd",
     "url": "https://uptimerobot.com",
@@ -14289,7 +14290,7 @@
     "id": "hetrixtools",
     "nome": "HetrixTools",
     "categorias": [
-      "Status e incidentes"
+      "Status e monitoramento de disponibilidade"
     ],
     "empresa": "HetrixTools Ltd",
     "url": "https://hetrixtools.com",
@@ -14339,7 +14340,7 @@
     "id": "incident-io",
     "nome": "incident.io",
     "categorias": [
-      "Status e incidentes"
+      "Gestão de incidentes e on-call"
     ],
     "empresa": "incident.io Ltd",
     "url": "https://incident.io",
@@ -14371,7 +14372,7 @@
     "nota": "Gestão de incidentes e on-call integrada ao Slack.",
     "destaques": [
       {
-        "categoria": "status_incidentes",
+        "categoria": "gestao_incidentes_on_call",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -14395,7 +14396,7 @@
     "id": "pagerduty",
     "nome": "PagerDuty",
     "categorias": [
-      "Status e incidentes"
+      "Gestão de incidentes e on-call"
     ],
     "empresa": "PagerDuty Inc",
     "url": "https://www.pagerduty.com",
@@ -14427,12 +14428,12 @@
     "nota": "Plataforma de resposta a incidentes e on-call.",
     "destaques": [
       {
-        "categoria": "status_incidentes",
+        "categoria": "gestao_incidentes_on_call",
         "nivel": "essencial",
         "criterio": "não verificado"
       },
       {
-        "categoria": "status_incidentes",
+        "categoria": "gestao_incidentes_on_call",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },

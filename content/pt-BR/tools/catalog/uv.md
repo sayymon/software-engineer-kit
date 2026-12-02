@@ -8,7 +8,8 @@ empresa: "[[astral|Astral]]"
 aliases:
   - uv
 categorias:
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[pacotes_ambientes_execucao|Gerenciadores de pacotes]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -38,7 +39,8 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - pacotes-ambientes-execucao
+  - gerenciadores-de-pacotes
+  - ambientes-e-runtimes
 destaques:
   - categoria: pacotes_ambientes_execucao
     nivel: custo-beneficio

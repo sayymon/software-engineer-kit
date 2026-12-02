@@ -9,7 +9,7 @@ empresa: "[[posthog_inc|PostHog Inc]]"
 aliases:
   - PostHog
 categorias:
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
 funcionalidades: []
 casosDeUso:
   - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
@@ -42,12 +42,12 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - analytics-produto-web
+  - analytics-de-produto
 destaques:
-  - categoria: analytics_produto_web
+  - categoria: analytics_de_produto
     nivel: custo-beneficio
     criterio: não verificado
-  - categoria: analytics_produto_web
+  - categoria: analytics_de_produto
     nivel: essencial
     criterio: não verificado
   - casoDeUso: gestao_de_redes_sociais

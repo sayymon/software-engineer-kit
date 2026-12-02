@@ -9,7 +9,7 @@ empresa: "[[hashicorp|HashiCorp]]"
 aliases:
   - HashiCorp Vault
 categorias:
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
 funcionalidades: []
 casosDeUso:
   - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
@@ -40,12 +40,12 @@ dataVerificacao: 2026-11-21
 fontePreco: não verificado
 tags:
   - ferramenta
-  - senhas-segredos
+  - gerenciamento-de-segredos-e-chaves
 destaques:
-  - categoria: senhas_segredos
+  - categoria: gerenciamento_de_segredos
     nivel: essencial
     criterio: não verificado
-  - categoria: senhas_segredos
+  - categoria: gerenciamento_de_segredos
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: gestao_de_segredos_e_credenciais

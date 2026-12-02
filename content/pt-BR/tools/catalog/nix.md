@@ -8,7 +8,7 @@ empresa: "[[nixos_foundation|NixOS Foundation]]"
 aliases:
   - Nix
 categorias:
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -36,9 +36,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://github.com/NixOS/nix
 tags:
   - ferramenta
-  - pacotes-ambientes-execucao
+  - ambientes-e-runtimes
 destaques:
-  - categoria: pacotes_ambientes_execucao
+  - categoria: ambientes_e_runtimes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

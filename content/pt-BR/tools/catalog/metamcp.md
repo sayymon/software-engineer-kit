@@ -9,7 +9,7 @@ empresa: "[[metamcp_comunidade|MetaMCP (comunidade)]]"
 aliases:
   - MetaMCP
 categorias:
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
 funcionalidades: []
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
@@ -39,7 +39,7 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - registro-gateway-mcp
+  - gateways-e-proxies-de-mcp
 ---
 # MetaMCP
 ## Informações Básicas

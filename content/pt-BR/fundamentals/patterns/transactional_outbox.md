@@ -40,7 +40,8 @@ fontes:
     proxima_revisao: 2027-11-22
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
   - "[[system_design_arquitetura|System design e arquitetura]]"
 familia: distribuido-arquitetura
 subfamilia: Consistência e dados

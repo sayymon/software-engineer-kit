@@ -42,7 +42,8 @@ categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[banco_relacional|Banco relacional]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
 familia: distribuido-arquitetura
 subfamilia: Consistência e dados
 problema: Um único modelo atende mal leituras complexas e escritas com regras de negócio, e as duas cargas têm perfis de escala diferentes.

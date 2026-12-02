@@ -9,7 +9,7 @@ aliases:
   - TruffleHog
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"

@@ -9,7 +9,7 @@ empresa: "[[kong_inc|Kong Inc]]"
 aliases:
   - Kong AI Gateway
 categorias:
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
 funcionalidades: []
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
@@ -34,9 +34,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://konghq.com/pricing
 tags:
   - ferramenta
-  - registro-gateway-mcp
+  - gateways-e-proxies-de-mcp
 destaques:
-  - categoria: registro_gateway_mcp
+  - categoria: gateway_mcp
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: integracao_de_apis_e_webhooks

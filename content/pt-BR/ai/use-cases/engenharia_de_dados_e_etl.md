@@ -16,7 +16,8 @@ categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[validacao_schemas|Validação e schemas]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
   - "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
 criteriosDesempate:
   - custo

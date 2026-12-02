@@ -9,7 +9,9 @@ funcionalidadesNecessarias: []
 categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[assistente_chat|Assistente de chat]]"
 criteriosDesempate:
   - custo

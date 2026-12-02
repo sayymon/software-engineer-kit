@@ -15,7 +15,8 @@ categorias:
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[automacao_nocode|Automação e no-code]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

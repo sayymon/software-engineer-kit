@@ -10,8 +10,10 @@ categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[erp|ERP]]"
   - "[[crm|CRM]]"
-  - "[[busca_analitico|Busca e analítico]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
 criteriosDesempate:
   - custo

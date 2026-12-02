@@ -26,7 +26,8 @@ categorias:
   - "[[repositorio_modelos|Repositório de modelos]]"
   - "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
   - "[[frameworks_analise_dados|Frameworks de análise de dados]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
 aliases:

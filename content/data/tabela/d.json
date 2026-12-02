@@ -3,7 +3,7 @@
     "id": "apache-apisix",
     "nome": "Apache APISIX",
     "categorias": [
-      "Gateway de API e service mesh"
+      "Gateway de API"
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://apisix.apache.org",
@@ -47,7 +47,7 @@
     "id": "linkerd",
     "nome": "Linkerd",
     "categorias": [
-      "Gateway de API e service mesh"
+      "Service mesh"
     ],
     "empresa": "Cloud Native Computing Foundation",
     "url": "https://linkerd.io",
@@ -87,7 +87,7 @@
     ],
     "destaques": [
       {
-        "categoria": "gateway_api_service_mesh",
+        "categoria": "malha_de_servicos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -97,7 +97,7 @@
     "id": "tyk",
     "nome": "Tyk",
     "categorias": [
-      "Gateway de API e service mesh"
+      "Gateway de API"
     ],
     "empresa": "Tyk Technologies",
     "url": "https://tyk.io",
@@ -785,7 +785,7 @@
     "id": "marten",
     "nome": "Marten",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Event store"
     ],
     "empresa": "JasperFx",
     "url": "https://martendb.io",
@@ -828,7 +828,7 @@
     "id": "kafka-connect",
     "nome": "Kafka Connect",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Captura de mudanças (CDC)"
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://kafka.apache.org/documentation/#connect",
@@ -873,7 +873,7 @@
     "id": "kurrent-eventstoredb",
     "nome": "Kurrent (EventStoreDB)",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Event store"
     ],
     "empresa": "Kurrent",
     "url": "https://www.kurrent.io",
@@ -917,7 +917,7 @@
     ],
     "destaques": [
       {
-        "categoria": "captura_mudancas_event_store",
+        "categoria": "event_store",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -927,7 +927,7 @@
     "id": "airbyte",
     "nome": "Airbyte",
     "categorias": [
-      "Captura de mudanças e event store",
+      "Captura de mudanças (CDC)",
       "Pipelines e orquestração de dados"
     ],
     "empresa": "Airbyte",
@@ -983,7 +983,7 @@
     "id": "axon-server",
     "nome": "Axon Server",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Event store"
     ],
     "empresa": "AxonIQ",
     "url": "https://www.axoniq.io/products/axon-server",
@@ -1023,7 +1023,7 @@
     ],
     "destaques": [
       {
-        "categoria": "captura_mudancas_event_store",
+        "categoria": "event_store",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -1033,7 +1033,7 @@
     "id": "aws-dms",
     "nome": "AWS Database Migration Service",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Captura de mudanças (CDC)"
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/dms/",
@@ -1079,7 +1079,7 @@
     "id": "striim",
     "nome": "Striim",
     "categorias": [
-      "Captura de mudanças e event store"
+      "Captura de mudanças (CDC)"
     ],
     "empresa": "Striim",
     "url": "https://www.striim.com",

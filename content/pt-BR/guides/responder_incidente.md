@@ -382,7 +382,8 @@ padroes:
   - "[[load_shedding|Load Shedding]]"
   - "[[bulkhead|Bulkhead]]"
 categorias:
-  - "[[status_incidentes|Status e incidentes]]"
+  - "[[status_incidentes|Status e monitoramento de disponibilidade]]"
+  - "[[gestao_incidentes_on_call|Gestão de incidentes e on-call]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"
   - "[[agente_codigo|Agente de código]]"

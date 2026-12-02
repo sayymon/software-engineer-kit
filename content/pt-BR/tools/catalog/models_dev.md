@@ -9,7 +9,7 @@ empresa: "[[models_dev_comunidade|models.dev (comunidade)]]"
 aliases:
   - models.dev
 categorias:
-  - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"
+  - "[[precos_de_modelos_ia|Preços de modelos de IA]]"
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
@@ -39,9 +39,9 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - precos-custos-nuvem-ia
+  - precos-de-modelos-de-ia
 destaques:
-  - categoria: precos_custos_nuvem_ia
+  - categoria: precos_de_modelos_ia
     nivel: essencial
     criterio: não verificado
 ---

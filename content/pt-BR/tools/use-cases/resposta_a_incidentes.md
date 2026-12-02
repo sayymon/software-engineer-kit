@@ -12,7 +12,8 @@ funcionalidadesNecessarias:
   - "[[automacao_de_workflow|Automação de workflow]]"
 categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
-  - "[[status_incidentes|Status e incidentes]]"
+  - "[[status_incidentes|Status e monitoramento de disponibilidade]]"
+  - "[[gestao_incidentes_on_call|Gestão de incidentes e on-call]]"
   - "[[agente_codigo|Agente de código]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
 criteriosDesempate:

@@ -796,7 +796,7 @@
     "id": "meilisearch",
     "nome": "Meilisearch",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Meili SAS",
     "url": "https://www.meilisearch.com",
@@ -842,7 +842,7 @@
     "id": "typesense",
     "nome": "Typesense",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Typesense Inc",
     "url": "https://typesense.org",
@@ -888,7 +888,7 @@
     "id": "elastic-cloud",
     "nome": "Elastic Cloud",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Elastic NV",
     "url": "https://www.elastic.co/cloud",
@@ -970,7 +970,7 @@
     "id": "clickhouse-cloud",
     "nome": "ClickHouse Cloud",
     "categorias": [
-      "Busca e analítico"
+      "Banco analítico (OLAP)"
     ],
     "empresa": "ClickHouse Inc",
     "url": "https://clickhouse.com/cloud",
@@ -1005,7 +1005,7 @@
     "nota": "ClickHouse gerenciado para analítico em tempo real.",
     "destaques": [
       {
-        "categoria": "busca_analitico",
+        "categoria": "analitico_olap",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -1052,7 +1052,7 @@
     "id": "azure-ai-search",
     "nome": "Azure AI Search",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/ai-services/ai-search",
@@ -1169,7 +1169,7 @@
     "id": "google-vertex-ai-search",
     "nome": "Google Vertex AI Search",
     "categorias": [
-      "Busca e analítico"
+      "Busca"
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/enterprise-search",
@@ -1633,7 +1633,7 @@
     "id": "flyway",
     "nome": "Flyway",
     "categorias": [
-      "Migração e administração de banco"
+      "Migração de esquema de banco"
     ],
     "empresa": "Redgate",
     "url": "https://www.red-gate.com/products/flyway/",
@@ -1682,7 +1682,7 @@
     "id": "datagrip",
     "nome": "DataGrip",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/datagrip/",
@@ -1717,7 +1717,7 @@
     "nota": "IDE de banco de dados da JetBrains com autocomplete avançado.",
     "destaques": [
       {
-        "categoria": "migracao_administracao_banco",
+        "categoria": "clientes_administracao_banco",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -1736,7 +1736,7 @@
     "id": "beekeeper-studio",
     "nome": "Beekeeper Studio",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "Beekeeper Studio Inc",
     "url": "https://www.beekeeperstudio.io",
@@ -1772,7 +1772,7 @@
     "nota": "Cliente SQL multiplataforma com edição simples e versão paga.",
     "destaques": [
       {
-        "categoria": "migracao_administracao_banco",
+        "categoria": "clientes_administracao_banco",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -1791,7 +1791,7 @@
     "id": "dbvisualizer",
     "nome": "DbVisualizer",
     "categorias": [
-      "Migração e administração de banco"
+      "Clientes e administração de banco"
     ],
     "empresa": "DbVis Software",
     "url": "https://www.dbvis.com",
@@ -1826,7 +1826,7 @@
     "nota": "Cliente de banco universal com plano gratuito e versão Pro.",
     "destaques": [
       {
-        "categoria": "migracao_administracao_banco",
+        "categoria": "clientes_administracao_banco",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -1845,7 +1845,8 @@
     "id": "redgate-sql-toolbelt",
     "nome": "Redgate SQL Toolbelt",
     "categorias": [
-      "Migração e administração de banco"
+      "Migração de esquema de banco",
+      "Clientes e administração de banco"
     ],
     "empresa": "Redgate",
     "url": "https://www.red-gate.com/products/sql-toolbelt-essentials/",
@@ -2413,7 +2414,7 @@
     "id": "deno-deploy",
     "nome": "Deno Deploy",
     "categorias": [
-      "Serverless e edge"
+      "Edge computing"
     ],
     "empresa": "Deno Land Inc",
     "url": "https://deno.com/deploy",
@@ -2451,7 +2452,7 @@
     "id": "bunny-edge-scripting",
     "nome": "Bunny Edge Scripting",
     "categorias": [
-      "Serverless e edge"
+      "Edge computing"
     ],
     "empresa": "Bunny.net",
     "url": "https://bunny.net/edge-scripting/",
@@ -2489,7 +2490,7 @@
     "id": "google-cloud-run",
     "nome": "Google Cloud Run",
     "categorias": [
-      "Serverless e edge"
+      "Serverless"
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/run",
@@ -2533,7 +2534,7 @@
     "id": "azure-functions",
     "nome": "Azure Functions",
     "categorias": [
-      "Serverless e edge"
+      "Serverless"
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/functions",
@@ -2581,7 +2582,7 @@
     "id": "akamai-edgeworkers",
     "nome": "Akamai EdgeWorkers",
     "categorias": [
-      "Serverless e edge"
+      "Edge computing"
     ],
     "empresa": "Akamai",
     "url": "https://www.akamai.com/products/edgeworkers",
@@ -2612,7 +2613,7 @@
     "nota": "Código na borda da maior CDN do mundo.",
     "destaques": [
       {
-        "categoria": "serverless_edge",
+        "categoria": "edge_computing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -2622,7 +2623,7 @@
     "id": "lambda-edge",
     "nome": "Lambda@Edge",
     "categorias": [
-      "Serverless e edge"
+      "Edge computing"
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/lambda/edge/",
@@ -2655,7 +2656,7 @@
     "nota": "Funções executadas nos pontos da CloudFront.",
     "destaques": [
       {
-        "categoria": "serverless_edge",
+        "categoria": "edge_computing",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -2665,7 +2666,7 @@
     "id": "backblaze-b2",
     "nome": "Backblaze B2",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "Armazenamento de objetos"
     ],
     "empresa": "Backblaze Inc",
     "url": "https://www.backblaze.com/cloud-storage",
@@ -2706,7 +2707,7 @@
     "id": "minio",
     "nome": "MinIO",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "Armazenamento de objetos"
     ],
     "empresa": "MinIO Inc",
     "url": "https://min.io",
@@ -2755,7 +2756,7 @@
     "id": "bunny-net",
     "nome": "Bunny.net",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "CDN"
     ],
     "empresa": "BunnyWay",
     "url": "https://bunny.net",
@@ -2790,7 +2791,7 @@
     "nota": "CDN e armazenamento com preço baixo por GB.",
     "destaques": [
       {
-        "categoria": "objetos_cdn",
+        "categoria": "cdn_distribuicao_conteudo",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -2800,7 +2801,7 @@
     "id": "wasabi",
     "nome": "Wasabi",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "Armazenamento de objetos"
     ],
     "empresa": "Wasabi Technologies",
     "url": "https://wasabi.com",
@@ -2854,7 +2855,7 @@
     "id": "akamai-cdn",
     "nome": "Akamai CDN",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "CDN"
     ],
     "empresa": "Akamai",
     "url": "https://www.akamai.com/products/content-delivery-network",
@@ -2886,7 +2887,7 @@
     "nota": "CDN de maior capacidade, usada em escala empresarial.",
     "destaques": [
       {
-        "categoria": "objetos_cdn",
+        "categoria": "cdn_distribuicao_conteudo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -2896,7 +2897,7 @@
     "id": "fastly-cdn",
     "nome": "Fastly CDN",
     "categorias": [
-      "Armazenamento de objetos e CDN"
+      "CDN"
     ],
     "empresa": "Fastly Inc",
     "url": "https://www.fastly.com/products/cdn",
@@ -2929,7 +2930,7 @@
     "nota": "CDN com configuração em tempo real e cache programável.",
     "destaques": [
       {
-        "categoria": "objetos_cdn",
+        "categoria": "cdn_distribuicao_conteudo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -6791,7 +6792,7 @@
     "id": "plausible",
     "nome": "Plausible",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics web"
     ],
     "empresa": "Plausible Insights",
     "url": "https://plausible.io",
@@ -6833,7 +6834,7 @@
     "id": "matomo",
     "nome": "Matomo",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics web"
     ],
     "empresa": "InnoCraft",
     "url": "https://matomo.org",
@@ -6876,7 +6877,7 @@
     "id": "google-analytics",
     "nome": "Google Analytics",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics web"
     ],
     "empresa": "Google",
     "url": "https://marketingplatform.google.com/about/analytics/",
@@ -6941,7 +6942,7 @@
     "id": "fathom",
     "nome": "Fathom Analytics",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics web"
     ],
     "empresa": "Conva Ventures",
     "url": "https://usefathom.com",
@@ -7001,7 +7002,7 @@
     "id": "mixpanel",
     "nome": "Mixpanel",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics de produto"
     ],
     "empresa": "Mixpanel Inc",
     "url": "https://mixpanel.com",
@@ -7035,7 +7036,7 @@
     "nota": "Analytics orientado a eventos com plano gratuito.",
     "destaques": [
       {
-        "categoria": "analytics_produto_web",
+        "categoria": "analytics_de_produto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -7061,7 +7062,7 @@
     "id": "heap",
     "nome": "Heap",
     "categorias": [
-      "Analytics de produto e web"
+      "Analytics de produto"
     ],
     "empresa": "Contentsquare",
     "url": "https://www.heap.io",
@@ -7093,7 +7094,7 @@
     "nota": "Captura automática de eventos de produto.",
     "destaques": [
       {
-        "categoria": "analytics_produto_web",
+        "categoria": "analytics_de_produto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -8193,7 +8194,7 @@
     "id": "keepassxc",
     "nome": "KeePassXC",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciador de senhas"
     ],
     "empresa": "KeePassXC (comunidade)",
     "url": "https://keepassxc.org",
@@ -8234,7 +8235,7 @@
     "id": "infisical",
     "nome": "Infisical",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "Infisical Inc",
     "url": "https://infisical.com",
@@ -8277,7 +8278,7 @@
     "id": "proton-pass",
     "nome": "Proton Pass",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciador de senhas"
     ],
     "empresa": "Proton AG",
     "url": "https://proton.me/pass",
@@ -8347,7 +8348,7 @@
     "id": "doppler",
     "nome": "Doppler",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "Doppler Inc",
     "url": "https://www.doppler.com",
@@ -8381,7 +8382,7 @@
     "nota": "Gestão de segredos centralizada para times de engenharia.",
     "destaques": [
       {
-        "categoria": "senhas_segredos",
+        "categoria": "gerenciamento_de_segredos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -8405,7 +8406,7 @@
     "id": "cyberark",
     "nome": "CyberArk Secrets Manager",
     "categorias": [
-      "Gerenciador de senhas e segredos"
+      "Gerenciamento de segredos e chaves"
     ],
     "empresa": "CyberArk",
     "url": "https://www.cyberark.com",
@@ -8441,7 +8442,7 @@
     "nota": "Gestão de acesso privilegiado e segredos em grandes empresas.",
     "destaques": [
       {
-        "categoria": "senhas_segredos",
+        "categoria": "gerenciamento_de_segredos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },

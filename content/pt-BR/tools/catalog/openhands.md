@@ -8,7 +8,7 @@ empresa: "[[all_hands_ai|All Hands AI]]"
 aliases:
   - OpenHands
 categorias:
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[framework_agentes|Framework de agentes]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -35,9 +35,9 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - prompts-agentes-repos
+  - framework-agentes
 destaques:
-  - categoria: prompts_agentes_repos
+  - categoria: framework_agentes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

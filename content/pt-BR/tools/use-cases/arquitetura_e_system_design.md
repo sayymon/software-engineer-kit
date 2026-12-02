@@ -12,13 +12,17 @@ funcionalidadesNecessarias:
   - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
-  - "[[documentacao_diagramas|Documentação e diagramas]]"
+  - "[[documentacao_diagramas|Documentação]]"
+  - "[[diagramas|Diagramas]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[precos_custos_nuvem_ia|Custos de nuvem]]"
+  - "[[precos_de_modelos_ia|Preços de modelos de IA]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

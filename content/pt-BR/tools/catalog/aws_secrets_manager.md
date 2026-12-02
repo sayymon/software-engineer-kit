@@ -9,7 +9,7 @@ empresa: "[[amazon_web_services|Amazon Web Services]]"
 aliases:
   - AWS Secrets Manager
 categorias:
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[seguranca_nuvem|Segurança de nuvem]]"
 funcionalidades: []
 casosDeUso:
@@ -38,9 +38,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://aws.amazon.com/secrets-manager/pricing/
 tags:
   - ferramenta
-  - senhas-segredos
+  - gerenciamento-de-segredos-e-chaves
 destaques:
-  - categoria: senhas_segredos
+  - categoria: gerenciamento_de_segredos
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: gestao_de_segredos_e_credenciais

@@ -23,10 +23,12 @@ fontes:
 categorias:
   - "[[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[frameworks_analise_dados|Frameworks de análise de dados]]"
   - "[[bi_dashboards|BI e dashboards]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
 aliases:

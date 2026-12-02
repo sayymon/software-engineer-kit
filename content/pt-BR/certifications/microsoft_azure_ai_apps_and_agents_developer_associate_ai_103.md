@@ -23,7 +23,8 @@ observacoes: Substitui o AI-102 (Azure AI Engineer Associate), cuja página ofic
 ferramentas: []
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[prompts_agentes_repos|Repositórios de prompts]]"
+  - "[[framework_agentes|Framework de agentes]]"
 habilidadesRelacionadas: []
 tags:
   - certificacao

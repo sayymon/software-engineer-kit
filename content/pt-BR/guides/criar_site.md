@@ -702,9 +702,11 @@ categorias:
   - "[[cms|CMS]]"
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[dns_dominios|DNS e domínios]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
   - "[[bibliotecas_3d_webgl|Bibliotecas 3D e WebGL]]"
   - "[[referencias_sites_3d|Referências de sites 3D e WebGL]]"
 aliases:

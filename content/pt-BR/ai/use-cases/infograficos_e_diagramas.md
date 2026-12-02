@@ -11,7 +11,8 @@ funcionalidadesNecessarias:
   - "[[geracao_de_imagem|Geração de imagem]]"
 categorias:
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
-  - "[[documentacao_diagramas|Documentação e diagramas]]"
+  - "[[documentacao_diagramas|Documentação]]"
+  - "[[diagramas|Diagramas]]"
   - "[[visualizacao_ia|Visualização com IA]]"
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
 criteriosDesempate:

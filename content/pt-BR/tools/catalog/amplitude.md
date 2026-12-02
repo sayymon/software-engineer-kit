@@ -9,7 +9,7 @@ empresa: "[[amplitude_inc|Amplitude Inc]]"
 aliases:
   - Amplitude
 categorias:
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
@@ -35,9 +35,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://amplitude.com/pricing
 tags:
   - ferramenta
-  - analytics-produto-web
+  - analytics-de-produto
 destaques:
-  - categoria: analytics_produto_web
+  - categoria: analytics_de_produto
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: gestao_de_redes_sociais

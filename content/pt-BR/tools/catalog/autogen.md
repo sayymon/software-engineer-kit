@@ -8,7 +8,7 @@ empresa: "[[microsoft|Microsoft]]"
 aliases:
   - AutoGen
 categorias:
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[framework_agentes|Framework de agentes]]"
 padroes:
   - "[[multi_agent|Multi-Agent]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
@@ -39,9 +39,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://github.com/microsoft/autogen
 tags:
   - ferramenta
-  - prompts-agentes-repos
+  - framework-agentes
 destaques:
-  - categoria: prompts_agentes_repos
+  - categoria: framework_agentes
     nivel: custo-beneficio
     criterio: não verificado
 ---

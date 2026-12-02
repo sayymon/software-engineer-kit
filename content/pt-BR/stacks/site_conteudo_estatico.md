@@ -23,10 +23,12 @@ fontes:
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
   - "[[cms|CMS]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[dns_dominios|DNS e domínios]]"
   - "[[paas_aplicacoes|PaaS de aplicações]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
   - "[[ci_cd_deploy|CI-CD e deploy]]"
 aliases:
   - Site estático

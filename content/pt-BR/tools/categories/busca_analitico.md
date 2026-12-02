@@ -1,10 +1,10 @@
 ---
 id: busca_analitico
 tipo: categoria
-nome: Busca e analítico
+nome: "Busca"
 aliases: []
-descricao: Motores de busca textual, filtros e consultas analíticas em tempo real.
-slug: busca-analitico
+descricao: "Motores de busca e indexação de texto."
+slug: busca
 grupo: Dados e bancos
 maisBarata:
   - "[[opensearch|OpenSearch]]"
@@ -13,7 +13,6 @@ maisBarata:
 custoBeneficio:
   - "[[algolia|Algolia]]"
   - tabela:elastic-cloud
-  - tabela:clickhouse-cloud
 qualidadeMaxima:
   - "[[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]]"
   - tabela:azure-ai-search
@@ -27,15 +26,11 @@ tags:
   - categoria
   - ferramenta
 ---
-# Busca e analítico
+# Busca
 ## Descrição
-Motores de busca textual, filtros e consultas analíticas em tempo real.
+Motores de busca e indexação de texto.
 ## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## Faixas
-- **Mais barata:** [[opensearch|OpenSearch]], Meilisearch, Typesense
-- **Melhor custo-benefício:** [[algolia|Algolia]], Elastic Cloud, ClickHouse Cloud
-- **Qualidade máxima:** [[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]], Azure AI Search, Google Vertex AI Search
 ## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]
