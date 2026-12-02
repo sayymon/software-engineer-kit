@@ -9,7 +9,8 @@ funcionalidadesNecessarias: []
 categorias:
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[cms|CMS]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[edicao_video|Edição de vídeo]]"
   - "[[edicao_imagem|Edição de imagem]]"

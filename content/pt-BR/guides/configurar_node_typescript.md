@@ -576,7 +576,8 @@ padroes:
   - "[[monolito_modular|Monolito Modular]]"
   - "[[backend_for_frontend|Backend for Frontend]]"
 categorias:
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[pacotes_ambientes_execucao|Gerenciadores de pacotes]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
   - "[[build_lint_formatacao|Build, lint e formatação]]"
   - "[[frameworks_testes|Frameworks de testes]]"
   - "[[validacao_schemas|Validação e schemas]]"

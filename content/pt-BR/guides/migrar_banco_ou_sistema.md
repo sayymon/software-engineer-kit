@@ -382,7 +382,8 @@ padroes:
   - "[[change_data_capture|Change Data Capture]]"
   - "[[database_per_service|Database per Service]]"
 categorias:
-  - "[[migracao_administracao_banco|Migração e administração de banco]]"
+  - "[[migracao_administracao_banco|Migração de esquema de banco]]"
+  - "[[clientes_administracao_banco|Clientes e administração de banco]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[agente_codigo|Agente de código]]"

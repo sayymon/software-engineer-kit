@@ -833,8 +833,10 @@ padroes:
 categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[mcp_integracoes|MCP e integrações]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[prompts_agentes_repos|Repositórios de prompts]]"
+  - "[[framework_agentes|Framework de agentes]]"
+  - "[[registro_gateway_mcp|Registros e catálogos de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
 aliases:
   - Configurar agentes de código

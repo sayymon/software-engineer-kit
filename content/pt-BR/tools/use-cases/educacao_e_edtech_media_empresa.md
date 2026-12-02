@@ -9,7 +9,8 @@ funcionalidadesNecessarias: []
 categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
-  - "[[analytics_produto_web|Analytics de produto e web]]"
+  - "[[analytics_produto_web|Analytics web]]"
+  - "[[analytics_de_produto|Analytics de produto]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
 criteriosDesempate:

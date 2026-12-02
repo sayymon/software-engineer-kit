@@ -4154,7 +4154,22 @@
     "web_scraping_proxies",
     "sca_resposta_cve",
     "labs_ctf",
-    "auditar_cves_dependencias"
+    "auditar_cves_dependencias",
+    "precos_de_modelos_ia",
+    "gestao_incidentes_on_call",
+    "event_store",
+    "analitico_olap",
+    "edge_computing",
+    "analytics_de_produto",
+    "ambientes_e_runtimes",
+    "clientes_administracao_banco",
+    "gateway_mcp",
+    "depuracao_de_rede",
+    "malha_de_servicos",
+    "cdn_distribuicao_conteudo",
+    "deteccao_de_segredos",
+    "diagramas",
+    "gerenciamento_de_segredos"
   ],
   "guides": {
     "criar_api": [

@@ -551,7 +551,8 @@ padroes:
   - "[[llm_as_judge|LLM-as-Judge]]"
   - "[[routing_llm|Routing]]"
 categorias:
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
+  - "[[prompts_agentes_repos|Repositórios de prompts]]"
+  - "[[framework_agentes|Framework de agentes]]"
   - "[[evals_observabilidade|Evals e observabilidade]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
   - "[[modelo_fundacional|Modelo fundacional]]"

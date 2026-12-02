@@ -11,8 +11,12 @@ funcionalidadesNecessarias:
   - "[[geracao_de_infografico|Geração de infográfico]]"
   - "[[raciocinio|Raciocínio]]"
 categorias:
-  - "[[documentacao_diagramas|Documentação e diagramas]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[documentacao_diagramas|Documentação]]"
+  - "[[diagramas|Diagramas]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[clientes_http_api|Clientes HTTP e API]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
 criteriosDesempate:
   - custo

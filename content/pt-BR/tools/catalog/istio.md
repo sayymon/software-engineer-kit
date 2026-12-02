@@ -9,7 +9,7 @@ aliases:
   - Istio
 website: https://istio.io
 categorias:
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[malha_de_servicos|Service mesh]]"
 padroes:
   - "[[bulkhead|Bulkhead]]"
   - "[[circuit_breaker|Circuit Breaker]]"
@@ -50,7 +50,7 @@ tags:
   - ferramenta
   - gateway-api
 destaques:
-  - categoria: gateway_api_service_mesh
+  - categoria: malha_de_servicos
     nivel: qualidade-maxima
     criterio: não verificado
 ---

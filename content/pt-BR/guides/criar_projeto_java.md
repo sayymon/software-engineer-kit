@@ -754,7 +754,8 @@ padroes:
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
   - "[[build_lint_formatacao|Build, lint e formatação]]"
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[pacotes_ambientes_execucao|Gerenciadores de pacotes]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
   - "[[orm_acesso_dados|ORM e acesso a dados]]"
   - "[[frameworks_testes|Frameworks de testes]]"
 aliases:

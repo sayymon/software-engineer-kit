@@ -15,9 +15,11 @@ publico: false
 fontes: []
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
+  - "[[captura_mudancas_event_store|Captura de mudanças (CDC)]]"
+  - "[[event_store|Event store]]"
   - "[[serie_temporal|Série temporal]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
 aliases:

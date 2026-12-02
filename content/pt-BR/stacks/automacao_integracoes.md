@@ -18,9 +18,14 @@ categorias:
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[clientes_http_api|Clientes HTTP e API]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
 aliases:
   - Automação de processos

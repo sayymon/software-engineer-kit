@@ -49,7 +49,7 @@
     "id": "curl",
     "nome": "curl",
     "categorias": [
-      "Testes e documentação de APIs"
+      "Clientes HTTP e API"
     ],
     "empresa": "curl project",
     "url": "https://curl.se/",
@@ -85,7 +85,7 @@
     "nota": "Cliente de linha de comando para chamar APIs e transferir dados por HTTP e outros protocolos.",
     "destaques": [
       {
-        "categoria": "testes_documentacao_apis",
+        "categoria": "clientes_http_api",
         "nivel": "essencial",
         "criterio": "não verificado"
       }

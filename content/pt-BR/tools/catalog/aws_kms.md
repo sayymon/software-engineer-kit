@@ -10,7 +10,7 @@ aliases:
 website: https://aws.amazon.com/kms/
 categorias:
 - '[[seguranca_nuvem|Segurança de nuvem]]'
-- '[[senhas_segredos|Gerenciador de senhas e segredos]]'
+- '[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]'
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"

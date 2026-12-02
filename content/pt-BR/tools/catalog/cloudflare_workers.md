@@ -9,7 +9,7 @@ empresa: "[[cloudflare|Cloudflare]]"
 aliases:
   - Cloudflare Workers
 categorias:
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[edge_computing|Edge computing]]"
 funcionalidades: []
 casosDeUso: []
 modelos: []
@@ -38,9 +38,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://developers.cloudflare.com/workers/platform/pricing/
 tags:
   - ferramenta
-  - serverless-edge
+  - edge-computing
 destaques:
-  - categoria: serverless_edge
+  - categoria: edge_computing
     nivel: essencial
     criterio: não verificado
 ---

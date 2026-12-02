@@ -10,7 +10,7 @@ aliases:
 website: https://www.wireshark.org
 categorias:
 - '[[seguranca_ofensiva|Segurança ofensiva]]'
-- '[[testes_documentacao_apis|Testes e documentação de APIs]]'
+- '[[depuracao_de_rede|Depuração de rede e túneis]]'
 funcionalidades: []
 casosDeUso: []
 modelos: []

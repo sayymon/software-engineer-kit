@@ -7,7 +7,9 @@ aliases:
 descricao: Proteger contas, autenticação em dois fatores e navegação com ferramentas abertas e confiáveis em todos os dispositivos.
 funcionalidadesNecessarias: []
 categorias:
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[extensoes_navegador|Extensões de navegador]]"
   - "[[ios_utilitarios|iOS utilitários]]"
   - "[[android_utilitarios|Android utilitários]]"

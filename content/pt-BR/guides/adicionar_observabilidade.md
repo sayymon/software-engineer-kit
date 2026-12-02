@@ -375,7 +375,8 @@ padroes:
   - "[[observer|Observer (GoF)]]"
 categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
-  - "[[status_incidentes|Status e incidentes]]"
+  - "[[status_incidentes|Status e monitoramento de disponibilidade]]"
+  - "[[gestao_incidentes_on_call|Gestão de incidentes e on-call]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
 aliases:

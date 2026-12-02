@@ -12,10 +12,13 @@ funcionalidadesNecessarias:
   - "[[mcp|MCP]]"
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[mcp_integracoes|MCP e integrações]]"
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[registro_gateway_mcp|Registros e catálogos de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

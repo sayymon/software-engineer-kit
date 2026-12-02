@@ -9,7 +9,7 @@ empresa: "[[readme_inc|ReadMe Inc]]"
 aliases:
   - ReadMe
 categorias:
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
 funcionalidades: []
 casosDeUso:
   - "[[documentacao_de_software|Documentação de software]]"
@@ -38,9 +38,9 @@ dataVerificacao: 2026-11-21
 fontePreco: https://readme.com/pricing
 tags:
   - ferramenta
-  - testes-documentacao-apis
+  - documentacao-referencia
 destaques:
-  - categoria: testes_documentacao_apis
+  - categoria: documentacao_referencia
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: documentacao_de_software

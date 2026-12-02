@@ -8,7 +8,8 @@ descricao: Coletar dados de campo e máquinas, armazenar grandes volumes, analis
 funcionalidadesNecessarias: []
 categorias:
   - "[[serie_temporal|Série temporal]]"
-  - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
+  - "[[objetos_cdn|Armazenamento de objetos]]"
+  - "[[cdn_distribuicao_conteudo|CDN]]"
   - "[[erp|ERP]]"
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[frameworks_mobile|Frameworks de mobile]]"

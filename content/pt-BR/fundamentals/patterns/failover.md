@@ -41,7 +41,8 @@ fontes:
     status_revisao: revisada
     proxima_revisao: 2027-11-22
 categorias:
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
 familia: distribuido-arquitetura

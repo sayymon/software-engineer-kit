@@ -516,7 +516,9 @@ padroes:
   - "[[human_in_the_loop|Human-in-the-Loop]]"
 categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[mcp_navegador_testes|MCP de navegador e testes]]"
   - "[[agentes_computador_navegador|Agentes que usam computador e navegador]]"
   - "[[testes_qa|Testes e QA]]"

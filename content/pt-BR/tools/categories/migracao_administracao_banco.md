@@ -1,41 +1,30 @@
 ---
 id: migracao_administracao_banco
 tipo: categoria
-nome: Migração e administração de banco
+nome: "Migração de esquema de banco"
 aliases: []
-descricao: Clientes SQL, administração visual e versionamento de esquema de banco.
-slug: migracao-administracao-banco
+descricao: "Controle de versões e migrações de esquema."
+slug: migracao-de-esquema-de-banco
 grupo: Dados e bancos
 maisBarata:
-  - "[[dbeaver_community|DBeaver Community]]"
   - "[[liquibase|Liquibase (ferramenta)]]"
   - tabela:flyway
-custoBeneficio:
-  - "[[tableplus|TablePlus]]"
-  - tabela:datagrip
-  - tabela:beekeeper-studio
+custoBeneficio: []
 qualidadeMaxima:
-  - "[[navicat_premium|Navicat Premium]]"
-  - tabela:dbvisualizer
   - tabela:redgate-sql-toolbelt
 essenciais:
   - tabela:flyway
-  - "[[dbeaver_community|DBeaver Community]]"
 excecao: ""
 guia: []
 tags:
   - categoria
   - ferramenta
 ---
-# Migração e administração de banco
+# Migração de esquema de banco
 ## Descrição
-Clientes SQL, administração visual e versionamento de esquema de banco.
+Controle de versões e migrações de esquema.
 ## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria.
-## Faixas
-- **Mais barata:** [[dbeaver_community|DBeaver Community]], [[liquibase|Liquibase (ferramenta)]], Flyway
-- **Melhor custo-benefício:** [[tableplus|TablePlus]], DataGrip, Beekeeper Studio
-- **Qualidade máxima:** [[navicat_premium|Navicat Premium]], DbVisualizer, Redgate SQL Toolbelt
 ## Relacionamentos
 - **Mapa:** [[hub_tools|Mapa de Ferramentas de Engenharia]]

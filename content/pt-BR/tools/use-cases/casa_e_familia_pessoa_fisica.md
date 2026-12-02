@@ -10,7 +10,9 @@ categorias:
   - "[[casa_inteligente|Casa inteligente]]"
   - "[[carro|Carro conectado]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

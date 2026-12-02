@@ -10,7 +10,9 @@ categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
 criteriosDesempate:

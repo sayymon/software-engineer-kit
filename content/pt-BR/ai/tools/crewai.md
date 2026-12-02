@@ -12,7 +12,6 @@ aliases:
 categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
 padroes:
   - "[[multi_agent|Multi-Agent]]"
   - "[[orchestrator_workers|Orchestrator-Workers]]"
@@ -63,7 +62,7 @@ tags:
   - roles
   - tasks
 destaques:
-  - categoria: prompts_agentes_repos
+  - categoria: framework_agentes
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: construcao_de_agentes

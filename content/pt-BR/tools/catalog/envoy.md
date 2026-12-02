@@ -9,7 +9,8 @@ aliases:
   - Envoy
 website: https://www.envoyproxy.io
 categorias:
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
 padroes:
   - "[[api_gateway|API Gateway]]"
   - "[[bulkhead|Bulkhead]]"

@@ -40,7 +40,8 @@ fontes:
     proxima_revisao: 2027-11-22
 categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
 familia: distribuido-arquitetura
 subfamilia: Integração e borda
 problema: Cada serviço, em várias linguagens, precisa reimplementar funções transversais, o que gera inconsistência e duplicação.

@@ -9,11 +9,13 @@ funcionalidadesNecessarias: []
 categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
-  - "[[busca_analitico|Busca e analítico]]"
+  - "[[busca_analitico|Busca]]"
+  - "[[analitico_olap|Banco analítico (OLAP)]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[banco_relacional|Banco relacional]]"
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[serverless_edge|Serverless]]"
+  - "[[edge_computing|Edge computing]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

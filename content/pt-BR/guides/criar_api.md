@@ -590,11 +590,14 @@ padroes:
   - "[[transactional_outbox|Transactional Outbox]]"
 categorias:
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
-  - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
+  - "[[gateway_api_service_mesh|Gateway de API]]"
+  - "[[malha_de_servicos|Service mesh]]"
   - "[[frameworks_backend|Frameworks de backend]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[clientes_http_api|Clientes HTTP e API]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
   - "[[documentacao_referencia|Documentação e referência de APIs]]"
 aliases:
   - Criar uma API

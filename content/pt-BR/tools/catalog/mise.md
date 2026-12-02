@@ -8,7 +8,7 @@ empresa: "[[mise_comunidade|mise (comunidade)]]"
 aliases:
   - mise
 categorias:
-  - "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
+  - "[[ambientes_e_runtimes|Ambientes e runtimes]]"
   - "[[linux_dev_produtividade|Linux para dev e produtividade]]"
 funcionalidades: []
 casosDeUso:
@@ -40,7 +40,7 @@ licenca:
   - MIT
 tags:
   - ferramenta
-  - pacotes-ambientes-execucao
+  - ambientes-e-runtimes
 destaques:
   - categoria: linux_dev_produtividade
     nivel: custo-beneficio

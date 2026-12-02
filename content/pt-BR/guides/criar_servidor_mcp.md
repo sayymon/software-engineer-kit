@@ -518,10 +518,12 @@ padroes:
   - "[[api_gateway|API Gateway (padrão)]]"
   - "[[human_in_the_loop|Human-in-the-Loop]]"
 categorias:
-  - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
+  - "[[registro_gateway_mcp|Registros e catálogos de MCP]]"
+  - "[[gateway_mcp|Gateways e proxies de MCP]]"
   - "[[mcp_integracoes|MCP e integrações]]"
   - "[[frameworks_backend|Frameworks de backend]]"
-  - "[[serverless_edge|Serverless e edge]]"
+  - "[[serverless_edge|Serverless]]"
+  - "[[edge_computing|Edge computing]]"
   - "[[autenticacao_autorizacao_libs|Autenticação e autorização]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
 aliases:

@@ -528,8 +528,12 @@ padroes:
 categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[clientes_http_api|Clientes HTTP e API]]"
-  - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
-  - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
+  - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
+  - "[[depuracao_de_rede|Depuração de rede e túneis]]"
+  - "[[documentacao_referencia|Documentação e referência de APIs]]"
+  - "[[senhas_segredos|Gerenciador de senhas]]"
+  - "[[deteccao_de_segredos|Detecção de segredos vazados]]"
+  - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
 aliases:

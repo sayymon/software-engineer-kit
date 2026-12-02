@@ -11,7 +11,6 @@ aliases:
 categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
-  - "[[prompts_agentes_repos|Prompts e agentes]]"
 padroes:
   - "[[agent_memory|Agent Memory]]"
   - "[[agentic_rag|Agentic RAG]]"
@@ -80,7 +79,7 @@ destaques:
   - categoria: orquestracao_llm
     nivel: qualidade-maxima
     criterio: não verificado
-  - categoria: prompts_agentes_repos
+  - categoria: framework_agentes
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: agentes_autonomos_de_longa_duracao
