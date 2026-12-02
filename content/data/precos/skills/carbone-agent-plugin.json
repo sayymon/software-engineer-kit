@@ -1,0 +1,11 @@
+{
+  "produto": "carbone-agent-plugin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/carboneio/carbone-agent-plugin",
+      "data": "2026-11-22"
+    }
+  ]
+}

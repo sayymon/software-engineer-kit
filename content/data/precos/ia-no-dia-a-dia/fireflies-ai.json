@@ -1,0 +1,13 @@
+{
+  "produto": "fireflies-ai",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual; US$ 18 no mensal",
+      "fonte": "https://fireflies.ai/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

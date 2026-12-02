@@ -1,0 +1,11 @@
+{
+  "produto": "fiber",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/gofiber/fiber",
+      "data": "2026-11-21"
+    }
+  ]
+}

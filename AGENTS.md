@@ -31,6 +31,7 @@ npm run smoke        # smoke test do build
 npm run test:browser # Playwright (todas as áreas; medição só com KIT_MEDIR=1)
 npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem área, lista as áreas
 npm run guide        # CLI do guia
+npm run precos:organizar  # move os arquivos de content/data/precos para o lugar que o layout manda
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto
 npm run skills:restore # restaura as versões fixadas no skills-lock.json

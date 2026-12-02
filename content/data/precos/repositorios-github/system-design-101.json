@@ -1,0 +1,11 @@
+{
+  "produto": "system-design-101",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ByteByteGoHq/system-design-101",
+      "data": "2026-11-21"
+    }
+  ]
+}

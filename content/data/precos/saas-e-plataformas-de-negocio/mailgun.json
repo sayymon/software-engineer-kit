@@ -1,0 +1,12 @@
+{
+  "produto": "mailgun",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "mes",
+      "fonte": "https://www.mailgun.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

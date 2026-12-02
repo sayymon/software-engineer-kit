@@ -1,0 +1,11 @@
+{
+  "produto": "etcd",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/etcd-io/etcd",
+      "data": "2026-11-22"
+    }
+  ]
+}

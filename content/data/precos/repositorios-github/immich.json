@@ -1,0 +1,11 @@
+{
+  "produto": "immich",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/immich-app/immich",
+      "data": "2026-11-21"
+    }
+  ]
+}

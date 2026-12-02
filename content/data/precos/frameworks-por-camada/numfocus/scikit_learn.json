@@ -1,0 +1,11 @@
+{
+  "produto": "scikit_learn",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/scikit-learn/scikit-learn",
+      "data": "2026-11-21"
+    }
+  ]
+}

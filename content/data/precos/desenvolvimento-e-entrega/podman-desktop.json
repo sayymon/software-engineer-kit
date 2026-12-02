@@ -1,0 +1,11 @@
+{
+  "produto": "podman-desktop",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/podman-desktop/podman-desktop",
+      "data": "2026-11-23"
+    }
+  ]
+}

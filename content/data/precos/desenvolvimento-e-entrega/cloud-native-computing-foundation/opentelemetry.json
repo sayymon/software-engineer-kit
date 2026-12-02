@@ -1,0 +1,11 @@
+{
+  "produto": "opentelemetry",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/open-telemetry/opentelemetry-collector",
+      "data": "2026-11-21"
+    }
+  ]
+}

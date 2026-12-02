@@ -1,0 +1,11 @@
+{
+  "produto": "docling",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/docling-project/docling",
+      "data": "2026-11-21"
+    }
+  ]
+}

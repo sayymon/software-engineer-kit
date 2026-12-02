@@ -1,0 +1,11 @@
+{
+  "produto": "audacity",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/audacity/audacity",
+      "data": "2026-11-21"
+    }
+  ]
+}

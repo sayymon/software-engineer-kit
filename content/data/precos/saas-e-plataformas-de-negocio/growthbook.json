@@ -1,0 +1,11 @@
+{
+  "produto": "growthbook",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/growthbook/growthbook",
+      "data": "2026-11-21"
+    }
+  ]
+}

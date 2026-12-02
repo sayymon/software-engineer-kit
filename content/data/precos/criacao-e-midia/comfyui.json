@@ -1,0 +1,11 @@
+{
+  "produto": "comfyui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/comfyanonymous/ComfyUI",
+      "data": "2026-11-21"
+    }
+  ]
+}

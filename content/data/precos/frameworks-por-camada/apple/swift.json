@@ -1,0 +1,11 @@
+{
+  "produto": "swift",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.swift.org/legal/license.html",
+      "data": "2026-11-27"
+    }
+  ]
+}

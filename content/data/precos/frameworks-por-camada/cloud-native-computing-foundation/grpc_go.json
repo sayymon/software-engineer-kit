@@ -1,0 +1,11 @@
+{
+  "produto": "grpc_go",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grpc/grpc-go",
+      "data": "2026-11-21"
+    }
+  ]
+}

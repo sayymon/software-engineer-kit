@@ -1,0 +1,11 @@
+{
+  "produto": "mybatis",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mybatis/mybatis-3",
+      "data": "2026-11-23"
+    }
+  ]
+}

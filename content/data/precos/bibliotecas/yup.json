@@ -1,0 +1,11 @@
+{
+  "produto": "yup",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jquense/yup",
+      "data": "2026-11-21"
+    }
+  ]
+}

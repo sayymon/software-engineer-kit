@@ -1,0 +1,11 @@
+{
+  "produto": "ctf_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ljagiello/ctf-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "docuseal",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/docusealco/docuseal",
+      "data": "2026-11-21"
+    }
+  ]
+}

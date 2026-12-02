@@ -1,0 +1,11 @@
+{
+  "produto": "neon-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/neondatabase/mcp-server-neon",
+      "data": "2026-11-21"
+    }
+  ]
+}

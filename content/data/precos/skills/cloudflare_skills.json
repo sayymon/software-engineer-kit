@@ -1,0 +1,11 @@
+{
+  "produto": "cloudflare_skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/cloudflare/skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

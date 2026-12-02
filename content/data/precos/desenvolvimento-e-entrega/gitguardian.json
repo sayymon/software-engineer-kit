@@ -1,0 +1,11 @@
+{
+  "produto": "gitguardian",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.gitguardian.com/pricing",
+      "data": "2026-11-23"
+    }
+  ]
+}

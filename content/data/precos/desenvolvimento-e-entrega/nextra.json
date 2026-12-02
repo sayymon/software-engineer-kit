@@ -1,0 +1,11 @@
+{
+  "produto": "nextra",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/shuding/nextra",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "solidjs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/solidjs/solid",
+      "data": "2026-11-21"
+    }
+  ]
+}

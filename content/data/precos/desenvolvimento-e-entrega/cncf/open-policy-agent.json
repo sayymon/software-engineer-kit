@@ -1,0 +1,11 @@
+{
+  "produto": "open-policy-agent",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/open-policy-agent/opa",
+      "data": "2026-11-23"
+    }
+  ]
+}

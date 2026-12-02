@@ -1,0 +1,13 @@
+{
+  "produto": "bunny-net",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 0.01,
+      "unidade": "gb",
+      "observacao": "CDN Standard, Europa e América do Norte",
+      "fonte": "https://bunny.net/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

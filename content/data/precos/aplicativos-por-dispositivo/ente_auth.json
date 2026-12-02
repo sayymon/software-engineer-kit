@@ -1,0 +1,11 @@
+{
+  "produto": "ente_auth",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ente-io/ente",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "fastmcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jlowin/fastmcp",
+      "data": "2026-11-21"
+    }
+  ]
+}

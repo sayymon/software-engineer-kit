@@ -1,0 +1,11 @@
+{
+  "produto": "cakephp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/cakephp/cakephp",
+      "data": "2026-11-21"
+    }
+  ]
+}

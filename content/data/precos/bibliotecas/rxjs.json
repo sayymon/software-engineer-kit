@@ -1,0 +1,11 @@
+{
+  "produto": "rxjs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/ReactiveX/rxjs",
+      "data": "2026-11-21"
+    }
+  ]
+}

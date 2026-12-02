@@ -1,0 +1,11 @@
+{
+  "produto": "infisical",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Infisical/infisical",
+      "data": "2026-11-21"
+    }
+  ]
+}

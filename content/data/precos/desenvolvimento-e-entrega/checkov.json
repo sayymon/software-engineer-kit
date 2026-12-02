@@ -1,0 +1,11 @@
+{
+  "produto": "checkov",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/bridgecrewio/checkov",
+      "data": "2026-11-23"
+    }
+  ]
+}

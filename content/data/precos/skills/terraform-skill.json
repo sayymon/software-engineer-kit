@@ -1,0 +1,11 @@
+{
+  "produto": "terraform-skill",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/antonbabenko/terraform-skill",
+      "data": "2026-11-22"
+    }
+  ]
+}

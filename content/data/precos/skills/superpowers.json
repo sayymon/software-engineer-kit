@@ -1,0 +1,11 @@
+{
+  "produto": "superpowers",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/obra/superpowers",
+      "data": "2026-11-21"
+    }
+  ]
+}

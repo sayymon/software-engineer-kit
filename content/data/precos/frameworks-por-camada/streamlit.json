@@ -1,0 +1,11 @@
+{
+  "produto": "streamlit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/streamlit/streamlit",
+      "data": "2026-11-23"
+    }
+  ]
+}

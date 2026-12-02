@@ -1,0 +1,11 @@
+{
+  "produto": "shotcut",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mltframework/shotcut",
+      "data": "2026-11-21"
+    }
+  ]
+}

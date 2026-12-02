@@ -1,0 +1,11 @@
+{
+  "produto": "system_design_primer",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/donnemartin/system-design-primer",
+      "data": "2026-11-21"
+    }
+  ]
+}

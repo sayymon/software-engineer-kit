@@ -1,0 +1,11 @@
+{
+  "produto": "azure-pricing-calculator",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://azure.microsoft.com/pricing/calculator/",
+      "data": "2026-11-21"
+    }
+  ]
+}

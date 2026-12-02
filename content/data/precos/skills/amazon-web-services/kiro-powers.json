@@ -1,0 +1,11 @@
+{
+  "produto": "kiro-powers",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

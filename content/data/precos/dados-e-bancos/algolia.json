@@ -1,0 +1,11 @@
+{
+  "produto": "algolia",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.algolia.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

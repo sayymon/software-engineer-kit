@@ -1,0 +1,11 @@
+{
+  "produto": "microsoft-azure-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/microsoft/azure-skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

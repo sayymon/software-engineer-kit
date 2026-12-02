@@ -1,0 +1,11 @@
+{
+  "produto": "a-shell",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/holzschu/a-shell",
+      "data": "2026-11-21"
+    }
+  ]
+}

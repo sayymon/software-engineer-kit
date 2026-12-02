@@ -1,0 +1,11 @@
+{
+  "produto": "ui_ux_pro_max",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "data": "2026-11-22"
+    }
+  ]
+}

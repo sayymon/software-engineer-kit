@@ -1,0 +1,11 @@
+{
+  "produto": "hanami",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/hanami/hanami",
+      "data": "2026-11-21"
+    }
+  ]
+}

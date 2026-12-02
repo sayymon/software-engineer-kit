@@ -1,0 +1,11 @@
+{
+  "produto": "wondel-ai-skills",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/wondelai/skills",
+      "data": "2026-11-22"
+    }
+  ]
+}

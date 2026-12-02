@@ -1,0 +1,11 @@
+{
+  "produto": "rocket-chat",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/RocketChat/Rocket.Chat",
+      "data": "2026-11-21"
+    }
+  ]
+}

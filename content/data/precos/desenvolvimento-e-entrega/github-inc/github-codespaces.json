@@ -1,0 +1,13 @@
+{
+  "produto": "github-codespaces",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 0.18,
+      "unidade": "hora",
+      "observacao": "máquina de 2 núcleos",
+      "fonte": "https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces",
+      "data": "2026-11-21"
+    }
+  ]
+}

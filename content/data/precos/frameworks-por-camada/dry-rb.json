@@ -1,0 +1,11 @@
+{
+  "produto": "dry-rb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dry-rb/dry-validation",
+      "data": "2026-11-21"
+    }
+  ]
+}

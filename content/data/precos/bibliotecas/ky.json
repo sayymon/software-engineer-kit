@@ -1,0 +1,11 @@
+{
+  "produto": "ky",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sindresorhus/ky",
+      "data": "2026-11-21"
+    }
+  ]
+}

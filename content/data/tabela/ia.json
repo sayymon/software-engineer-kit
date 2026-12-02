@@ -3754,5 +3754,180 @@
         "criterio": "não verificado"
       }
     ]
+  },
+  {
+    "id": "anthropic-api",
+    "nome": "Claude API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "Anthropic",
+    "url": "https://platform.claude.com",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "openai-api",
+    "nome": "OpenAI API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "OpenAI",
+    "url": "https://developers.openai.com",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "gemini-api",
+    "nome": "Gemini API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "Google",
+    "url": "https://ai.google.dev",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "zai-api",
+    "nome": "Z.ai API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "Zhipu AI (Z.ai)",
+    "url": "https://docs.z.ai",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "alibaba-model-studio",
+    "nome": "Alibaba Cloud Model Studio",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "Alibaba",
+    "url": "https://www.alibabacloud.com/help/en/model-studio",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
   }
 ]

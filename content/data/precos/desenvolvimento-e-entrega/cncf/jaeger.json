@@ -1,0 +1,11 @@
+{
+  "produto": "jaeger",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jaegertracing/jaeger",
+      "data": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "owasp-zap",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/zaproxy/zaproxy",
+      "data": "2026-11-23"
+    }
+  ]
+}

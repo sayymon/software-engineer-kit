@@ -1,0 +1,11 @@
+{
+  "produto": "vercel-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://vercel.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

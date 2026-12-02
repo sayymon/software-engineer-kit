@@ -1,0 +1,11 @@
+{
+  "produto": "laminas",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/laminas/laminas-mvc",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "joplin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/laurent22/joplin",
+      "data": "2026-11-21"
+    }
+  ]
+}

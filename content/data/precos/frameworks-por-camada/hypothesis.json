@@ -1,0 +1,11 @@
+{
+  "produto": "hypothesis",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/HypothesisWorks/hypothesis",
+      "data": "2026-11-21"
+    }
+  ]
+}

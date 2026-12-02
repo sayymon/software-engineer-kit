@@ -1,0 +1,11 @@
+{
+  "produto": "lightgbm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/microsoft/LightGBM",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "conductor",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/conductor-oss/conductor",
+      "data": "2026-11-22"
+    }
+  ]
+}

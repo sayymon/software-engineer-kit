@@ -1,0 +1,11 @@
+{
+  "produto": "django-rest-framework",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/encode/django-rest-framework",
+      "data": "2026-11-21"
+    }
+  ]
+}

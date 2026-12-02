@@ -1,0 +1,11 @@
+{
+  "produto": "the-algorithms",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/TheAlgorithms/Python",
+      "data": "2026-11-21"
+    }
+  ]
+}

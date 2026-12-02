@@ -1,0 +1,11 @@
+{
+  "produto": "wezterm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/wezterm/wezterm",
+      "data": "2026-11-21"
+    }
+  ]
+}

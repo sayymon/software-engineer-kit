@@ -1,0 +1,11 @@
+{
+  "produto": "django",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/django/django",
+      "data": "2026-11-21"
+    }
+  ]
+}

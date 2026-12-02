@@ -1,0 +1,11 @@
+{
+  "produto": "quarkus",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/quarkusio/quarkus",
+      "data": "2026-11-23"
+    }
+  ]
+}

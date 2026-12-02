@@ -81,6 +81,8 @@ Linter e formatador de código Python escrito em Rust, com mais de 900 regras em
 - **Fonte:** https://docs.astral.sh/ruff/
 ## Documentação
 - https://docs.astral.sh/ruff/
+## Fundamentos que apoia
+- [[analise_estatica_e_formatacao|Análise estática e formatação]]
 ## Relacionamentos
 - **Empresa:** [[astral|Astral]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]

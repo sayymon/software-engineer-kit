@@ -1,0 +1,11 @@
+{
+  "produto": "openai-agents-sdk",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/openai/openai-agents-python",
+      "data": "2026-11-21"
+    }
+  ]
+}

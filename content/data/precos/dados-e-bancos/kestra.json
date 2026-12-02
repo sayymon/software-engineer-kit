@@ -1,0 +1,11 @@
+{
+  "produto": "kestra",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kestra-io/kestra",
+      "data": "2026-11-23"
+    }
+  ]
+}

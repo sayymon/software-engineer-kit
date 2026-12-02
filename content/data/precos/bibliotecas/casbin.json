@@ -1,0 +1,11 @@
+{
+  "produto": "casbin",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/casbin/casbin",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "k_dense_scientific_writer",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/K-Dense-AI/claude-scientific-writer",
+      "data": "2026-11-22"
+    }
+  ]
+}

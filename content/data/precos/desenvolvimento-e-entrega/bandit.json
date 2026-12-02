@@ -1,0 +1,11 @@
+{
+  "produto": "bandit",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/PyCQA/bandit",
+      "data": "2026-11-23"
+    }
+  ]
+}

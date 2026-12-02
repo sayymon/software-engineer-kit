@@ -1,0 +1,11 @@
+{
+  "produto": "codeigniter",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/codeigniter4/CodeIgniter4",
+      "data": "2026-11-21"
+    }
+  ]
+}

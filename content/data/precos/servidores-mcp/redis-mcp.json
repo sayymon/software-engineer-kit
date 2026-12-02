@@ -1,0 +1,11 @@
+{
+  "produto": "redis-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/redis/mcp-redis",
+      "data": "2026-11-21"
+    }
+  ]
+}

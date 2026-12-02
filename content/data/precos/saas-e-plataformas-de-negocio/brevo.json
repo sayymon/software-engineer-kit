@@ -1,0 +1,12 @@
+{
+  "produto": "brevo",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "mes",
+      "fonte": "https://www.brevo.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

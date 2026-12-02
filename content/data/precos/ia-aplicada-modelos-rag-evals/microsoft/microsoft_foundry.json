@@ -1,0 +1,11 @@
+{
+  "produto": "microsoft_foundry",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+      "data": "2026-11-21"
+    }
+  ]
+}

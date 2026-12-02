@@ -1,0 +1,11 @@
+{
+  "produto": "prettier",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://prettier.io/",
+      "data": "2026-11-27"
+    }
+  ]
+}

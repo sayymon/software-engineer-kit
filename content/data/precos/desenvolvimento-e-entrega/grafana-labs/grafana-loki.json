@@ -1,0 +1,11 @@
+{
+  "produto": "grafana-loki",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grafana/loki",
+      "data": "2026-11-23"
+    }
+  ]
+}

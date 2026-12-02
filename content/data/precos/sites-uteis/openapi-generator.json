@@ -1,0 +1,11 @@
+{
+  "produto": "openapi-generator",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/OpenAPITools/openapi-generator",
+      "data": "2026-11-23"
+    }
+  ]
+}

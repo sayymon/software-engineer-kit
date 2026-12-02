@@ -1,0 +1,14 @@
+{
+  "produto": "better-stack",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "a partir de; a página também exibe US$ 34",
+      "fonte": "https://betterstack.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

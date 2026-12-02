@@ -1,0 +1,11 @@
+{
+  "produto": "artillery",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/artilleryio/artillery",
+      "data": "2026-11-23"
+    }
+  ]
+}

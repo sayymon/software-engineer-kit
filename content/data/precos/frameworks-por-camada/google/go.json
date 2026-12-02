@@ -1,0 +1,11 @@
+{
+  "produto": "go",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://go.dev/",
+      "data": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "coding-interview-university",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jwasham/coding-interview-university",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "notebooklm",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://notebooklm.google/",
+      "data": "2026-11-20"
+    }
+  ]
+}

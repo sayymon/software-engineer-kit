@@ -1,0 +1,11 @@
+{
+  "produto": "swiftui",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://developer.apple.com/xcode/",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "sourcegraph",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 16000,
+      "unidade": "ano",
+      "observacao": "contrato mínimo",
+      "fonte": "https://sourcegraph.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

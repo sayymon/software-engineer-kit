@@ -1,0 +1,11 @@
+{
+  "produto": "f_droid",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://gitlab.com/fdroid/fdroidclient",
+      "data": "2026-11-21"
+    }
+  ]
+}

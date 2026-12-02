@@ -1,0 +1,11 @@
+{
+  "produto": "starship",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/starship/starship",
+      "data": "2026-11-23"
+    }
+  ]
+}

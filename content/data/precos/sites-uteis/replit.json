@@ -1,0 +1,12 @@
+{
+  "produto": "replit",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "fonte": "https://replit.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "flux",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/black-forest-labs/flux",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "mautic",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mautic/mautic",
+      "data": "2026-11-21"
+    }
+  ]
+}

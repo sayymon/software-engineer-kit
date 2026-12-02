@@ -1,0 +1,11 @@
+{
+  "produto": "free-programming-books",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/EbookFoundation/free-programming-books",
+      "data": "2026-11-21"
+    }
+  ]
+}

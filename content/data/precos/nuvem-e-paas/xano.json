@@ -1,0 +1,13 @@
+{
+  "produto": "xano",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 85,
+      "unidade": "mes",
+      "observacao": "cobrança anual; US$ 99 no mensal",
+      "fonte": "https://www.xano.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

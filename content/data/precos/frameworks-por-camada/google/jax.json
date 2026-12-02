@@ -1,0 +1,11 @@
+{
+  "produto": "jax",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/jax-ml/jax",
+      "data": "2026-11-21"
+    }
+  ]
+}

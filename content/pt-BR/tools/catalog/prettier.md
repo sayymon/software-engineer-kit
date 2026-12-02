@@ -84,6 +84,8 @@ Formatador de código opinativo e multi-linguagem: suporta JavaScript, TypeScrip
 - **Fonte:** https://prettier.io/
 ## Documentação
 - https://prettier.io/docs/
+## Fundamentos que apoia
+- [[analise_estatica_e_formatacao|Análise estática e formatação]]
 ## Relacionamentos
 - **Empresa:** [[prettier_comunidade|Prettier (comunidade)]]
 - **Categorias:** [[build_lint_formatacao|Build, lint e formatação]]

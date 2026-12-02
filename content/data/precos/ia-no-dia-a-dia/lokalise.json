@@ -1,0 +1,13 @@
+{
+  "produto": "lokalise",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 149,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://lokalise.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

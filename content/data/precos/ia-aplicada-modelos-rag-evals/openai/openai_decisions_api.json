@@ -1,0 +1,11 @@
+{
+  "produto": "openai_decisions_api",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877",
+      "data": "2026-11-21"
+    }
+  ]
+}

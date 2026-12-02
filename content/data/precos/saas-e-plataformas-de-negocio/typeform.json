@@ -1,0 +1,13 @@
+{
+  "produto": "typeform",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "mes",
+      "observacao": "cobrança anual; US$ 29 no mensal",
+      "fonte": "https://www.typeform.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

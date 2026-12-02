@@ -1,0 +1,11 @@
+{
+  "produto": "electron",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/electron/electron",
+      "data": "2026-11-27"
+    }
+  ]
+}

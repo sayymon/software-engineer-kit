@@ -1,0 +1,11 @@
+{
+  "produto": "opencost",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/opencost/opencost",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "kysely",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/kysely-org/kysely",
+      "data": "2026-11-21"
+    }
+  ]
+}

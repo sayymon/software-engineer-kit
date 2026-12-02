@@ -1,0 +1,11 @@
+{
+  "produto": "nocodb",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/nocodb/nocodb",
+      "data": "2026-11-21"
+    }
+  ]
+}

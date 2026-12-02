@@ -1,0 +1,11 @@
+{
+  "produto": "tilt",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/tilt-dev/tilt",
+      "data": "2026-11-23"
+    }
+  ]
+}

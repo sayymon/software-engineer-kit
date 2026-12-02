@@ -1,0 +1,11 @@
+{
+  "produto": "skyvern",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Skyvern-AI/skyvern",
+      "data": "2026-11-21"
+    }
+  ]
+}

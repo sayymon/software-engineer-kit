@@ -1,0 +1,11 @@
+{
+  "produto": "xunit_net",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/xunit/xunit",
+      "data": "2026-11-21"
+    }
+  ]
+}

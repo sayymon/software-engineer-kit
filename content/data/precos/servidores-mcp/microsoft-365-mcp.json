@@ -1,0 +1,11 @@
+{
+  "produto": "microsoft-365-mcp",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/Softeria/ms-365-mcp-server",
+      "data": "2026-11-21"
+    }
+  ]
+}
