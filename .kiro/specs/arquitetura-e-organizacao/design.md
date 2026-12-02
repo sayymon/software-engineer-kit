@@ -165,7 +165,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`). C
 | 0004 | Mermaid servido pelo próprio site e carregado só onde há diagrama (escrito em 2026-12-02, com o dono; título atualizado, porque a build ESM dos fluxos não é vendorizada) |
 | 0005 | API estática como contrato, com schema versionado e a versão anterior publicada até a próxima versão maior (escrito em 2026-12-02, revisado pelo dono) |
 | 0006 | Testes por área (`tests/areas.ts`) (escrito em 2026-12-02, revisado pelo dono) |
-| 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main` |
+| 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main`, testes de navegador na verificação e critério de versão (escrito em 2026-12-02, revisado pelo dono) |
 | 0008 | Código organizado por contexto: `flows`, `catalog`, `journeys` e `common` em `lib/` e `site/src/` (escrito em 2026-12-02, com o dono; substitui o alvo por áreas de tela da seção 4) |
 | 0009 | Estratégia de i18n: `en` só na interface até a spec de internacionalização; nomes técnicos em inglês e de domínio em português até lá, com a migração para inglês feita junto com o dono |
 | 0010 | Biome como formatador e linter (escrito em 2026-12-02, com o dono) |
