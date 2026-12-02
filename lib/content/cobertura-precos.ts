@@ -1,0 +1,73 @@
+// SPDX-License-Identifier: MIT
+// Price coverage of the catalog (spec precos-refinados, R5): which products have structured plans, which keep
+// only the legacy field, which are unverified, how often each is referenced, and which plans are stale.
+import { parseWikilinks } from '../wikilinks';
+import type { Plano } from '../schema/planos';
+import { produtosDoCatalogo } from './precos-layout';
+import type { LoadedEntity } from './index';
+
+export type EstadoDePreco = 'com-plano' | 'so-campo-antigo' | 'nao-verificado';
+export type LinhaDeCobertura = {
+  id: string;
+  tipo: 'ferramenta' | 'modelo' | 'linha';
+  segmento: string;
+  estado: EstadoDePreco;
+  /** Notes that link to the product, or to the table row with `tabela:<id>`. */
+  referencias: number;
+};
+
+type LinhaDaTabela = { id: string; categorias?: string[]; empresa?: string; preco: { status: string } };
+
+function textos(valor: unknown, out: string[] = []): string[] {
+  if (typeof valor === 'string') out.push(valor);
+  else if (Array.isArray(valor)) for (const v of valor) textos(v, out);
+  else if (valor && typeof valor === 'object') for (const v of Object.values(valor)) textos(v, out);
+  return out;
+}
+
+/** How many other notes mention each id, by wikilink or `tabela:` reference. */
+export function contarReferencias(entidades: LoadedEntity[]): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const e of entidades) {
+    const alvos = new Set<string>();
+    for (const t of [...textos(e.data), e.body ?? '']) {
+      for (const l of parseWikilinks(t)) alvos.add(l.id);
+      const m = /^tabela:(\S+)$/.exec(t);
+      if (m) alvos.add(m[1]!);
+    }
+    alvos.delete(e.id);
+    for (const a of alvos) out.set(a, (out.get(a) ?? 0) + 1);
+  }
+  return out;
+}
+
+export function cobertura(entidades: LoadedEntity[], linhas: LinhaDaTabela[], planos: Map<string, Plano[]>): LinhaDeCobertura[] {
+  const catalogo = produtosDoCatalogo(entidades, linhas);
+  const refs = contarReferencias(entidades);
+  const comModelo = new Set<string>();
+  for (const lista of planos.values()) for (const p of lista) if (p.modelo) comModelo.add(p.modelo);
+  const out: LinhaDeCobertura[] = [];
+  for (const e of entidades) {
+    if (e.tipo === 'ferramenta') {
+      const antigo = typeof e.data.precoUSD === 'number';
+      out.push({ id: e.id, tipo: 'ferramenta', segmento: catalogo.get(e.id)?.segmento ?? 'outros', estado: planos.has(e.id) ? 'com-plano' : antigo ? 'so-campo-antigo' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
+    } else if (e.tipo === 'modelo') {
+      out.push({ id: e.id, tipo: 'modelo', segmento: 'modelos', estado: comModelo.has(e.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
+    }
+  }
+  for (const r of linhas) {
+    out.push({ id: r.id, tipo: 'linha', segmento: catalogo.get(r.id)?.segmento ?? 'outros', estado: planos.has(r.id) ? 'com-plano' : r.preco.status === 'verificado' ? 'so-campo-antigo' : 'nao-verificado', referencias: refs.get(r.id) ?? 0 });
+  }
+  return out;
+}
+
+/** Plans whose date is older than `dias` days at `hoje`. */
+export function planosDesatualizados(planos: Map<string, Plano[]>, hoje: Date, dias = 180): Array<{ produto: string; data: string }> {
+  const limite = hoje.getTime() - dias * 86_400_000;
+  const out: Array<{ produto: string; data: string }> = [];
+  for (const [produto, lista] of planos) {
+    const velha = lista.map((p) => p.data).filter((d) => Date.parse(d) < limite).sort()[0];
+    if (velha) out.push({ produto, data: velha });
+  }
+  return out;
+}
