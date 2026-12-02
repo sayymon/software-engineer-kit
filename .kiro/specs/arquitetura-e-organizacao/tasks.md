@@ -35,6 +35,8 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [ ] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
 
 ### Fase 4: pastas por domínio (sem branch de feature aberta)
+
+> Alvo revisto pelo ADR 0008 (2026-12-02): contextos `flows`, `catalog` e `journeys` mais `common` em `lib/` e `site/src/`, no lugar de `site/src/areas/<área de tela>`. A seção 4 do design é atualizada na tarefa 4.1. O conteúdo e as URLs seguem depois, pelo ADR 0011.
 - [ ] 4.1 Levantar o mapa de componentes (`docs/arquitetura/componentes.md`) do estado atual e confirmar o alvo com o dono, incluindo a regra de nomes (decisão do dono 1). _Requirement 4_
 - [ ] 4.2 Build de referência e criação de `site/src/shared/` (template, i18n, estilos de base, componentes comuns, `kit.ts`, base do palco). _Requirement 4_
 - [ ] 4.3 Mover uma área por commit (som, busca, jornadas, ecossistema, catálogo, home, nota, fluxos), trazendo a lógica que hoje está em `lib/`, com `index.ts` e comparação do build. _Requirement 4_
