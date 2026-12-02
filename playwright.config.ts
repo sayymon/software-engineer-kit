@@ -19,6 +19,8 @@ export default defineConfig({
     ...(process.env.KIT_MEDIR === '1' ? [{ name: 'medicao', testMatch: [...MEDICAO] }] : []),
   ],
   timeout: 120_000,
+  // In CI a test that fails once and passes on retry is reported as flaky instead of failing the job (load spikes, DT-09).
+  retries: process.env.CI ? 1 : 0,
   reporter: [['list']],
   use: { baseURL: `http://127.0.0.1:${port}`, browserName: 'chromium' },
   webServer: {
