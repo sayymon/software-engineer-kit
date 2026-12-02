@@ -81,6 +81,8 @@ Os casos de uso classificam ferramentas por faixa em `faixasPadrao` e em cada va
 - O check `destaques` confere que a variação existe no caso de uso.
 - A página do caso de uso mostra os destaques por caso e por variação; a lista de quem o declara está em "Referenciado por". `faixasPadrao` e as faixas das variações continuam nos arquivos até a tarefa 10, que passa a remover também as dos casos de uso.
 
+Decisão de 2026-12-01: a página mostra o critério do destaque só quando ele foi verificado. "não verificado" fica oculto, porque se repetiria em todos os itens. A pendência continua listada pelo `validate` (DT-13).
+
 ## Resultado da tarefa 6 (2026-12-01)
 
 Achado que muda o plano: das cerca de 2860 referências de abstratos e guias a itens concretos que estavam no corpo, **2800 estão em seções geradas que repetem campos** (`Variações` 1176, `Recomendações` 594, `Faixas padrão do caso` 464 e `Faixas` das categorias 577). Elas saem na tarefa 10 junto com as faixas. O que sobrava de texto escrito à mão era pouco e foi tratado aqui.

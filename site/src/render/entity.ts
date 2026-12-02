@@ -348,8 +348,9 @@ function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo:
       .filter((i) => i.nivel === nivel)
       .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
       .map((i) => {
-        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? ctx.t('unverified') : i.criterio;
-        return `<li>${i.html} <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(criterio)})</span></li>`;
+        // The criterion is shown only when someone verified it: "não verificado" would repeat on every item.
+        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? '' : ` <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(i.criterio)})</span>`;
+        return `<li>${i.html}${criterio}</li>`;
       });
     return lis.length ? bloco(label(ctx, chave), `<ul class="links">${lis.join('')}</ul>`) : '';
   }).join('');
