@@ -6,17 +6,6 @@ aliases: []
 descricao: "Calculadoras e ferramentas de custo de infraestrutura em nuvem."
 slug: custos-de-nuvem
 grupo: Sites úteis
-maisBarata: []
-custoBeneficio:
-  - "[[instances_vantage|Instances (Vantage)]]"
-  - tabela:infracost
-  - tabela:opencost
-qualidadeMaxima:
-  - "[[aws_pricing_calculator|AWS Pricing Calculator]]"
-  - tabela:azure-pricing-calculator
-  - tabela:gcp-pricing-calculator
-essenciais:
-  - tabela:infracost
 excecao: ""
 guia: []
 tags:

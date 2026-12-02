@@ -6,14 +6,6 @@ aliases: []
 descricao: "Controle de versões e migrações de esquema."
 slug: migracao-de-esquema-de-banco
 grupo: Dados e bancos
-maisBarata:
-  - "[[liquibase|Liquibase (ferramenta)]]"
-  - tabela:flyway
-custoBeneficio: []
-qualidadeMaxima:
-  - tabela:redgate-sql-toolbelt
-essenciais:
-  - tabela:flyway
 excecao: ""
 guia: []
 tags:

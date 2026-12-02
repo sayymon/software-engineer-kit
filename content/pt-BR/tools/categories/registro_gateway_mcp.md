@@ -6,11 +6,6 @@ aliases: []
 descricao: "Catálogos e registros para descobrir servidores MCP."
 slug: registros-e-catalogos-de-mcp
 grupo: Servidores MCP
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais:
-  - "[[mcp_registry|MCP Registry]]"
 excecao: ""
 guia: []
 tags:

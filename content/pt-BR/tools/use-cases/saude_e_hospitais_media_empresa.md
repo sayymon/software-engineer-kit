@@ -28,19 +28,6 @@ nicho: hospitais, laboratórios e operadoras regionais
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[ovhcloud|OVHcloud]]"
-    - tabela:scaleway
-    - tabela:ibm-cloud
-  custoBeneficio:
-    - "[[oracle_cloud_infrastructure|Oracle Cloud Infrastructure]]"
-    - tabela:alibaba-cloud
-    - tabela:tencent-cloud
-  qualidadeMaxima:
-    - "[[aws|AWS (ferramenta)]]"
-    - tabela:microsoft-azure
-    - "[[google_cloud|Google Cloud (ferramenta)]]"
 variacoes:
   - id: hospital-nuvem-dados
     nome: Nuvem e dados clínicos
@@ -48,7 +35,6 @@ variacoes:
     funcionalidades:
       - "[[saida_estruturada|Saída estruturada]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Hospital de médio porte
@@ -65,20 +51,6 @@ variacoes:
     funcionalidades:
       - "[[saida_estruturada|Saída estruturada]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[docuseal|DocuSeal]]"
-      - tabela:documenso
-      - tabela:opensign
-    custoBeneficio:
-      - "[[zapsign|ZapSign]]"
-      - tabela:d4sign
-      - tabela:autentique
-    qualidadeMaxima:
-      - "[[docusign|DocuSign]]"
-      - tabela:adobe-sign
-      - tabela:clicksign
-    justificativaFerramentas: "Muda Volume típico para centenas de documentos assinados por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -107,20 +79,6 @@ Hospedar sistemas de saúde com segurança, identidade centralizada, segredos pr
 - [[senhas_segredos|Gerenciador de senhas e segredos]] - segredos de aplicações
 - [[bi_dashboards|BI e dashboards]] - indicadores assistenciais
 - [[assinatura_eletronica|Assinatura eletrônica]] - laudos e termos
-## Recomendações
-- [[aws|AWS (ferramenta)]] - nuvem ampla com programas de conformidade
-- [[postgresql|PostgreSQL]] - banco relacional gratuito e consolidado
-- [[keycloak|Keycloak]] - identidade centralizada e aberta
-- [[hashicorp_vault|HashiCorp Vault]] - gestão de segredos
-- [[metabase|Metabase]] - painéis simples para a gestão
-## Variações
-- **Nuvem e dados clínicos** (`hospital-nuvem-dados`): [[banco_relacional|Banco relacional]], identidade e auditoria. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Hospital de médio porte; Regulação aplicável: LGPD para dados de saúde (não verificado); Volume típico: Milhares de internações por ano.
-- **Assinatura e indicadores** (`hospital-assinatura-indicadores`): Termos assinados e painéis de ocupação. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[docuseal|DocuSeal]], Documenso, OpenSign. Custo-benefício: [[zapsign|ZapSign]], D4Sign, Autentique. Qualidade máxima: [[docusign|DocuSign]], Adobe Acrobat Sign, Clicksign. Por que difere do caso: Muda Volume típico para centenas de documentos assinados por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Hospital de médio porte; Regulação aplicável: Resolução do CFM sobre prontuário e LGPD (não verificado); Volume típico: Centenas de documentos assinados por dia.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[ovhcloud|OVHcloud]], Scaleway, IBM Cloud
-- **Custo-benefício:** [[oracle_cloud_infrastructure|Oracle Cloud Infrastructure]], Alibaba Cloud, Tencent Cloud
-- **Qualidade máxima:** [[aws|AWS (ferramenta)]], Microsoft Azure, [[google_cloud|Google Cloud (ferramenta)]]
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

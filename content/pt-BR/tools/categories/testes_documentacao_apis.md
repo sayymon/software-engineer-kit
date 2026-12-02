@@ -6,10 +6,6 @@ aliases: []
 descricao: "Testes de contrato e de API, e mocks de serviços."
 slug: testes-e-mocks-de-apis
 grupo: Desenvolvimento e entrega
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: ""
 guia: []
 tags:

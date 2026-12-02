@@ -6,18 +6,6 @@ aliases: []
 descricao: "Páginas de status e monitoramento externo de disponibilidade."
 slug: status-e-monitoramento-de-disponibilidade
 grupo: Sites úteis
-maisBarata:
-  - "[[downdetector|Downdetector]]"
-  - tabela:isitdownrightnow
-  - tabela:down-for-everyone
-custoBeneficio:
-  - "[[instatus|Instatus]]"
-  - tabela:uptimerobot
-  - tabela:hetrixtools
-qualidadeMaxima:
-  - "[[atlassian_statuspage|Atlassian Statuspage]]"
-essenciais:
-  - tabela:uptimerobot
 excecao: ""
 guia: []
 tags:

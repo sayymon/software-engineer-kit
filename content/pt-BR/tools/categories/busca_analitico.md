@@ -6,20 +6,6 @@ aliases: []
 descricao: "Motores de busca e indexação de texto."
 slug: busca
 grupo: Dados e bancos
-maisBarata:
-  - "[[opensearch|OpenSearch]]"
-  - tabela:meilisearch
-  - tabela:typesense
-custoBeneficio:
-  - "[[algolia|Algolia]]"
-  - tabela:elastic-cloud
-qualidadeMaxima:
-  - "[[amazon_opensearch_service|Amazon OpenSearch Service (ferramenta)]]"
-  - tabela:azure-ai-search
-  - tabela:google-vertex-ai-search
-essenciais:
-  - "[[opensearch|OpenSearch]]"
-  - tabela:elasticsearch
 excecao: ""
 guia: []
 tags:

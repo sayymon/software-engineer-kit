@@ -6,15 +6,6 @@ aliases: []
 descricao: "Instalação e resolução de dependências de linguagens."
 slug: gerenciadores-de-pacotes
 grupo: Desenvolvimento e entrega
-maisBarata: []
-custoBeneficio:
-  - "[[uv|uv]]"
-  - tabela:pnpm
-  - tabela:bun
-qualidadeMaxima: []
-essenciais:
-  - "[[uv|uv]]"
-  - tabela:pnpm
 excecao: ""
 guia: []
 tags:

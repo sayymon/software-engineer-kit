@@ -6,14 +6,6 @@ aliases: []
 descricao: "Funções e contêineres sob demanda, sem servidor para administrar."
 slug: serverless
 grupo: Nuvem e PaaS
-maisBarata: []
-custoBeneficio:
-  - "[[aws_lambda|AWS Lambda (ferramenta)]]"
-  - tabela:google-cloud-run
-  - tabela:azure-functions
-qualidadeMaxima: []
-essenciais:
-  - "[[aws_lambda|AWS Lambda (ferramenta)]]"
 excecao: ""
 guia: []
 tags:

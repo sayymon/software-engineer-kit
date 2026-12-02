@@ -6,11 +6,6 @@ aliases: []
 descricao: "Bancos colunares para consultas analíticas em tempo real sobre grandes volumes."
 slug: banco-analitico-olap
 grupo: Dados e bancos
-maisBarata: []
-custoBeneficio:
-  - tabela:clickhouse-cloud
-qualidadeMaxima: []
-essenciais: []
 excecao: ""
 guia: []
 tags:

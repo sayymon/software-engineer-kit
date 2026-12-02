@@ -6,10 +6,6 @@ aliases: []
 descricao: Bibliotecas JavaScript para renderizar cenas 3D e grafos 3D no navegador com WebGL.
 slug: bibliotecas-3d-webgl
 grupo: Bibliotecas
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: ''
 guia: []
 publico: false

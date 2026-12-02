@@ -101,3 +101,12 @@ Achado que muda o plano: das cerca de 2860 referências de abstratos e guias a i
 - Limite conhecido: as 71 notas com `precoUSD` maior que 0 e sem unidade caem em "pagas, sem unidade comparável" até haver pesquisa de preço.
 - O catálogo interativo (`catalog-api.ts`, `island.ts`) ainda lê as faixas das categorias; migra na tarefa 10.
 
+## Resultado da tarefa 10 (remoção das faixas e das seções repetidas)
+
+- 307 arquivos de categoria e de caso de uso: saíram `maisBarata`, `custoBeneficio`, `qualidadeMaxima` e `essenciais` (categorias), `faixasPadrao` e as faixas de cada variação (casos de uso), mais `herdaFerramentas` e `justificativaFerramentas` das variações (a primeira perdeu o sentido; a segunda era texto padrão sobre ferramentas). O YAML restante é idêntico ao anterior (comparado por arquivo).
+- Seções do corpo removidas: `Faixas` (137), `Recomendações` (115), `Variações` (116) e `Faixas padrão do caso` (115). A página do caso de uso passou a mostrar funcionalidades e parâmetros de cada variação a partir do front matter.
+- Schema: `Categoria` e `CasoDeUso` perderam os campos; `schema/json` regenerado.
+- Catálogo e API: `faixasDaCategoria` (`site/src/render/preco.ts`) monta os níveis a partir dos destaques que as ferramentas declaram e calcula a mais barata pelos planos (gratuitas primeiro, depois o menor preço da unidade mais comum, no máximo 3). `catalog-api.ts`, `api.ts` e a página de categoria usam essa função; o cliente (`island.ts`) não mudou.
+- Fica de fora: os slots das stacks (`lib/schema/stacks.ts`) mantêm suas faixas, porque a stack é conteúdo concreto e pode citar ferramentas.
+- Efeito medido: referências fora do nível passaram de 6408 para 2 (`npm run relatorio:nivel`).
+

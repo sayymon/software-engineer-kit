@@ -6,10 +6,6 @@ aliases: []
 descricao: Rastreamento, extração e interceptação de tráfego web.
 slug: coleta-web-proxies
 grupo: Desenvolvimento e entrega
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: Faixas em aberto até a decisão da revisão editorial sobre categorias agnósticas. As ferramentas declaram a categoria e aparecem na página.
 guia: []
 tags:

@@ -6,18 +6,6 @@ aliases: []
 descricao: "Interfaces gráficas para consultar, modelar e administrar bancos."
 slug: clientes-e-administracao-de-banco
 grupo: Dados e bancos
-maisBarata:
-  - "[[dbeaver_community|DBeaver Community]]"
-custoBeneficio:
-  - "[[tableplus|TablePlus]]"
-  - tabela:datagrip
-  - tabela:beekeeper-studio
-qualidadeMaxima:
-  - "[[navicat_premium|Navicat Premium]]"
-  - tabela:dbvisualizer
-  - tabela:redgate-sql-toolbelt
-essenciais:
-  - "[[dbeaver_community|DBeaver Community]]"
 excecao: ""
 guia: []
 tags:
