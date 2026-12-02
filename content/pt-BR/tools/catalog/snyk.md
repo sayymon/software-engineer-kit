@@ -22,7 +22,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 25
 plataformas:
   - cli
   - web
@@ -39,7 +38,6 @@ restricoes:
   - "plano Free com 5 projetos e limites de testes por produto (ex.: Snyk Code 100 testes/mês)"
   - plano Enterprise cobrado por créditos pré-pagos (1 crédito = $1) com consumo por capacidade
 dataVerificacao: 2026-11-27
-fontePreco: https://snyk.io/plans/
 licenca:
   - Apache-2.0
 tags:

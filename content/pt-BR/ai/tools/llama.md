@@ -36,7 +36,6 @@ modeloContratacao:
   - open-source
   - free
   - api-pay-per-token
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -59,7 +58,6 @@ restricoes:
   - custo de inferencia depende do seu hardware ou provedor
   - pesos abertos; qualidade de resposta depende da variante e do tamanho
 dataVerificacao: 2026-11-20
-fontePreco: https://www.llama.com/
 tags:
   - ferramenta
   - ia

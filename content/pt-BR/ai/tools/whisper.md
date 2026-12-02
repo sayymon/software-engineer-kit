@@ -36,7 +36,6 @@ modeloContratacao:
   - open-source
   - free
   - api-pay-per-token
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -58,7 +57,6 @@ restricoes:
   - API hospedada whisper-1 a $0.006/min, depreciada em ago/2026 e com saida prevista para fev/2027
   - modelos de transcricao mais novos da OpenAI de $0.003 a $0.017/min
 dataVerificacao: 2026-11-20
-fontePreco: https://openai.com/api/pricing/
 tags:
   - ferramenta
   - ia

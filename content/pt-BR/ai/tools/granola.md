@@ -23,7 +23,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - macos
   - windows
@@ -41,7 +40,6 @@ restricoes:
   - Gravar reuniões exige consentimento dos participantes e conformidade com a LGPD ou o GDPR
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

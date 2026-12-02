@@ -20,7 +20,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - a edição enterprise tem preço sob consulta (não verificado)
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/trufflesecurity/trufflehog
 tags:
   - ferramenta
   - seguranca

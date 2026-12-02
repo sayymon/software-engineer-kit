@@ -27,7 +27,6 @@ modeloContratacao:
   - free
   - subscription
   - per-seat
-precoUSD: 9
 plataformas:
   - web
 linguagens:
@@ -45,7 +44,6 @@ restricoes:
   - exports PPT/SVG somente em plano pago
   - creditos nao reembolsaveis apos uso
 dataVerificacao: 2026-11-20
-fontePreco: https://www.napkin.ai/pricing/
 tags:
   - ferramenta
   - ia

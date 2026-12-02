@@ -20,7 +20,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - Qualidade varia por par de idiomas, revise traduções de contratos e textos técnicos
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/LibreTranslate/LibreTranslate
 tags:
   - ferramenta
   - ia

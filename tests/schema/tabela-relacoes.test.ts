@@ -10,7 +10,6 @@ const linha = {
   linguagens: [],
   porte: [],
   segmentos: [],
-  preco: { modelo: [], usd: null, status: 'nao-verificado', fonte: null, data: null },
 };
 
 describe('linha de tabela', () => {

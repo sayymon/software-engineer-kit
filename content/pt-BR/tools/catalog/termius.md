@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - android
   - ios
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - Disponível somente no Android, confira a versão mínima do sistema na loja
 dataVerificacao: 2026-11-21
-fontePreco: https://termius.com/pricing
 tags:
   - ferramenta
   - android-dev-produtividade

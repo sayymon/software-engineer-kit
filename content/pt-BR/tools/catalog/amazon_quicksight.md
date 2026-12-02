@@ -20,7 +20,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 3
 plataformas:
   - web
   - self-hosted
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de leitor/mês, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/quicksight/pricing/
 tags:
   - ferramenta
   - bi-dashboards

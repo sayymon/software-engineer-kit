@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - desserialização polimórfica (default typing) permite instanciar classes arbitrárias do classpath, vetor de ataque de gadgets; restringir com whitelist de subtipos (validador de tipos polimórficos) e manter o databind atualizado
 dataVerificacao: 2026-11-26
-fontePreco: https://github.com/FasterXML/jackson
 licenca:
   - Apache-2.0
 tags:

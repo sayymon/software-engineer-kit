@@ -21,7 +21,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 29
 plataformas:
   - web
   - self-hosted
@@ -40,7 +39,6 @@ restricoes:
   - plano Ultimate com preço sob consulta, sem valor público
   - funcionalidades de IA do GitLab Duo cobradas à parte via add-on GitLab Credits
 dataVerificacao: 2026-11-27
-fontePreco: https://about.gitlab.com/pricing/
 licenca:
   - MIT
 tags:

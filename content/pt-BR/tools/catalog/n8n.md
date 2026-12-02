@@ -36,7 +36,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 20
 plataformas:
   - web
   - self-hosted
@@ -58,7 +57,6 @@ restricoes:
   - Business self-hosted a partir de $800/mes
   - precos de Cloud exibidos em EUR em algumas paginas
 dataVerificacao: 2026-11-20
-fontePreco: https://n8n.io/pricing/
 tags:
   - ferramenta
   - ia

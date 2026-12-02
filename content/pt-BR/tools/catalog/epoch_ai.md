@@ -15,7 +15,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - web
 linguagens:
@@ -30,7 +29,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://epoch.ai/data
 tags:
   - ferramenta
   - ranking-modelos-ia

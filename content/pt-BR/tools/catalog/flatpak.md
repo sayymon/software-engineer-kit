@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - Disponibilidade varia por distribuição, confira o pacote da sua distro
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/flatpak/flatpak
 tags:
   - ferramenta
   - linux-utilitarios

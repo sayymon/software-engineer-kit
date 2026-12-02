@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - cli
   - cloud
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - "licença Business Source License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/hashicorp/terraform
 tags:
   - ferramenta
   - infraestrutura-como-codigo

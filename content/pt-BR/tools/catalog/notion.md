@@ -36,7 +36,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - web
   - self-hosted
@@ -54,7 +53,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.notion.com/pricing
 tags:
   - ferramenta
   - wiki-base-conhecimento

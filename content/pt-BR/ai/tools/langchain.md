@@ -44,7 +44,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - self-hosted
 linguagens:
@@ -62,7 +61,6 @@ restricoes:
   - overhead de abstracao para casos simples
   - stack trace longo em erros
 dataVerificacao: 2026-11-20
-fontePreco: https://www.langchain.com/pricing
 tags:
   - ferramenta
   - ia

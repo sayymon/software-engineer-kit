@@ -30,7 +30,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: não verificado
 plataformas:
   - macos
   - linux
@@ -49,7 +48,6 @@ restricoes:
   - instalação documentada para macOS e Linux
   - requer conta Kiro ou chave de API para uso headless
 dataVerificacao: 2026-11-23
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

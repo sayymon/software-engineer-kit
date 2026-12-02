@@ -25,7 +25,6 @@ modelos:
 modeloContratacao:
   - api-pay-per-token
   - enterprise
-precoUSD: 0
 plataformas:
   - api
   - cloud
@@ -46,7 +45,6 @@ restricoes:
   - sem streaming nem geração de texto livre
   - tools só com argumentos fechados (enum, literal, booleano)
 dataVerificacao: 2026-11-21
-fontePreco: https://docs.typesafe.ai/models.md
 tags:
   - ferramenta
   - ia

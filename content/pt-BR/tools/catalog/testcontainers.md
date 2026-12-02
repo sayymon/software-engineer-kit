@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -39,7 +38,6 @@ segmentos:
 restricoes:
   - "exige um runtime de containers (ex.: Docker) em execução na máquina que roda os testes"
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/testcontainers/testcontainers-java
 licenca:
   - MIT
 tags:

@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - macos
@@ -39,7 +38,6 @@ restricoes:
   - teste o build protegido antes de publicar
   - 'há forks com README copiado: use o repositório oficial'
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/qybaihe/bla
 licenca:
   - MIT
 tags:

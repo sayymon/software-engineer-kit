@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - web
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.gov.br/empresas-e-negocios/pt-br/empreendedor
 tags:
   - ferramenta
   - fiscal-contabilidade-brasil

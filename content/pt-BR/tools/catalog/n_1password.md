@@ -30,7 +30,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 2.99
 plataformas:
   - web
   - windows
@@ -52,7 +51,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://1password.com/pricing/password-manager
 tags:
   - ferramenta
   - senhas-segredos

@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - Ferramenta embutida no toolchain padrão do Rust, instalada junto com o compilador; não é uma decisão de adoção separada
 dataVerificacao: 2026-11-26
-fontePreco: https://github.com/rust-lang/cargo
 licenca:
   - MIT
   - Apache-2.0

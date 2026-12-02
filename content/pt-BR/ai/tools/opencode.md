@@ -31,7 +31,6 @@ modeloContratacao:
   - free
   - subscription
   - api-pay-per-token
-precoUSD: 0
 plataformas:
   - cli
 linguagens:
@@ -49,7 +48,6 @@ restricoes:
 licenca:
   - MIT
 dataVerificacao: 2026-11-28
-fontePreco: https://opencode.ai/docs/go/
 tags:
   - ferramenta
   - ia

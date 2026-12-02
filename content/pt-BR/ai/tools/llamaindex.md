@@ -42,7 +42,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -62,7 +61,6 @@ restricoes:
   - 1.000 creditos = $1.25
   - custos de LLM e embeddings cobrados a parte pelo provider
 dataVerificacao: 2026-11-20
-fontePreco: https://www.llamaindex.ai/pricing
 tags:
   - ferramenta
   - ia

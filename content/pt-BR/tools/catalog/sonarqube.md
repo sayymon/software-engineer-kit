@@ -22,7 +22,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 34
 plataformas:
   - cli
   - web
@@ -39,7 +38,6 @@ restricoes:
   - planos pagos cobrados por linhas de código (LOC), não por usuário
   - análise de branch e de pull request só nas edições comerciais; a Community Build não inclui
 dataVerificacao: 2026-11-27
-fontePreco: https://www.sonarsource.com/plans-and-pricing/
 licenca:
   - LGPL-3.0-only
 tags:

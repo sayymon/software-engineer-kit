@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 1
 plataformas:
   - web
   - cli
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de crédito (sem taxa por usuário), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://www.greptile.com/pricing
 tags:
   - ferramenta
   - revisao-codigo-pr

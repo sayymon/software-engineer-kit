@@ -23,7 +23,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - web
 linguagens:
@@ -42,7 +41,6 @@ restricoes:
   - sem modo offline
   - uso comercial regido pelo ToS
 dataVerificacao: 2026-11-20
-fontePreco: https://www.midjourney.com/pricing
 tags:
   - ferramenta
   - ia

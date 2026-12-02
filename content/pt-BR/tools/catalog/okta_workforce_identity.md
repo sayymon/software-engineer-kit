@@ -20,7 +20,6 @@ modelos: []
 modeloContratacao:
   - per-seat
   - enterprise
-precoUSD: 6
 plataformas:
   - web
   - self-hosted
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.okta.com/pricing/
 tags:
   - ferramenta
   - autenticacao-identidade

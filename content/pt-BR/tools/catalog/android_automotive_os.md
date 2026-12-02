@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: não verificado
 plataformas:
   - carro
 linguagens:
@@ -33,7 +32,6 @@ restricoes:
   - Compatibilidade depende da marca, do modelo e do ano do carro
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - carro

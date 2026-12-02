@@ -16,7 +16,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: não verificado
 plataformas:
   - cli
   - vscode
@@ -35,7 +34,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - skills-codigo-revisao

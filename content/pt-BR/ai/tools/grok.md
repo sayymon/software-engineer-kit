@@ -53,7 +53,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 8
 plataformas:
   - web
   - ios
@@ -75,7 +74,6 @@ restricoes:
   - sem modo offline
   - preco de API tiered por tamanho de prompt (acima de 200k dobra)
 dataVerificacao: 2026-11-20
-fontePreco: https://x.ai/pricing
 tags:
   - ferramenta
   - ia

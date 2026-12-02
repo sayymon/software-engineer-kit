@@ -41,7 +41,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - enterprise
-precoUSD: 0
 plataformas:
   - self-hosted
   - cloud
@@ -61,7 +60,6 @@ restricoes:
   - LangGraph Platform (managed) e pago
   - debug complexo sem LangSmith
 dataVerificacao: 2026-11-20
-fontePreco: https://www.langchain.com/pricing
 tags:
   - ferramenta
   - ia

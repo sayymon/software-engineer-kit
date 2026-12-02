@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
 - subscription
-precoUSD: não verificado
 plataformas:
 - web
 linguagens:
@@ -30,7 +29,6 @@ segmentos:
 restricoes:
 - use somente em sistemas próprios ou com autorização escrita
 dataVerificacao: '2026-11-30'
-fontePreco: https://tryhackme.com
 licenca: []
 tags:
 - ferramenta

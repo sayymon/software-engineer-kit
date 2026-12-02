@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - requer Python 3.9 ou superior (documentação oficial consultada em 2026-11-27)
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/encode/httpx
 licenca:
   - BSD-3-Clause
 tags:

@@ -33,7 +33,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - cli
   - cloud
@@ -53,7 +52,6 @@ restricoes:
   - custo de tokens alto quando agentes conversam entre si
   - debug limitado na versao open source
 dataVerificacao: 2026-11-20
-fontePreco: https://crewai.com/pricing
 tags:
   - ferramenta
   - ia

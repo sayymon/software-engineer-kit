@@ -55,7 +55,6 @@ modeloContratacao:
   - free
   - api-pay-per-token
   - open-source
-precoUSD: 0
 plataformas:
   - web
   - api
@@ -76,7 +75,6 @@ restricoes:
   - sem modo offline no chat
   - pesos abertos (MIT) nas versoes V3/R1 e V4 conforme fonte
 dataVerificacao: 2026-11-20
-fontePreco: https://api-docs.deepseek.com/quick_start/pricing
 tags:
   - ferramenta
   - ia

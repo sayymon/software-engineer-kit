@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - android
   - ios
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - "sem suporte a Linux desktop: alvos oficiais são Android, iOS, macOS e Windows"
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/dotnet/maui
 licenca:
   - MIT
 tags:

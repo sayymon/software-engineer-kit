@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - casa
   - self-hosted
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/home-assistant/core
 licenca:
   - Apache-2.0
 tags:

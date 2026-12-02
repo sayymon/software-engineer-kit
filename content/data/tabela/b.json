@@ -7,17 +7,6 @@
     ],
     "empresa": "MariaDB Foundation",
     "url": "https://mariadb.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/MariaDB/server",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -50,17 +39,6 @@
     ],
     "empresa": "SQLite Consortium",
     "url": "https://www.sqlite.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://www.sqlite.org/copyright.html",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -102,16 +80,6 @@
     ],
     "empresa": "PlanetScale Inc",
     "url": "https://planetscale.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -161,16 +129,6 @@
     ],
     "empresa": "Cockroach Labs",
     "url": "https://www.cockroachlabs.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0.092,
-      "unidade": "vCPU por hora",
-      "status": "verificado",
-      "fonte": "https://www.cockroachlabs.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -221,16 +179,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/spanner",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -279,16 +227,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/azure-sql/database",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -337,17 +275,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://couchdb.apache.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/couchdb",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -376,17 +303,6 @@
     ],
     "empresa": "FerretDB (comunidade)",
     "url": "https://www.ferretdb.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/FerretDB/FerretDB",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -415,16 +331,6 @@
     ],
     "empresa": "Google",
     "url": "https://firebase.google.com/products/firestore",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -461,16 +367,6 @@
     ],
     "empresa": "Couchbase Inc",
     "url": "https://www.couchbase.com/products/capella/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0.15,
-      "unidade": "nó por hora (a partir de)",
-      "status": "verificado",
-      "fonte": "https://www.couchbase.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -504,16 +400,6 @@
     ],
     "empresa": "Hibernating Rhinos",
     "url": "https://ravendb.net",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -549,17 +435,6 @@
     ],
     "empresa": "Linux Foundation",
     "url": "https://valkey.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/valkey-io/valkey",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -588,16 +463,6 @@
     ],
     "empresa": "DragonflyDB Ltd",
     "url": "https://www.dragonflydb.io",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dragonflydb/dragonfly",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -626,16 +491,6 @@
     ],
     "empresa": "Redis Ltd",
     "url": "https://redis.io/cloud/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 5,
-      "unidade": "mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://redis.io/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -671,16 +526,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/elasticache/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -714,16 +559,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/managed-redis",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -757,16 +592,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/memorystore",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -800,17 +625,6 @@
     ],
     "empresa": "Meili SAS",
     "url": "https://www.meilisearch.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/meilisearch/meilisearch",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -846,17 +660,6 @@
     ],
     "empresa": "Typesense Inc",
     "url": "https://typesense.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/typesense/typesense",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -892,16 +695,6 @@
     ],
     "empresa": "Elastic NV",
     "url": "https://www.elastic.co/cloud",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -974,16 +767,6 @@
     ],
     "empresa": "ClickHouse Inc",
     "url": "https://clickhouse.com/cloud",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1056,16 +839,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/ai-services/ai-search",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1173,16 +946,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/enterprise-search",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1253,17 +1016,6 @@
     ],
     "empresa": "VictoriaMetrics Inc",
     "url": "https://victoriametrics.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/VictoriaMetrics/VictoriaMetrics",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1296,17 +1048,6 @@
     ],
     "empresa": "QuestDB Ltd",
     "url": "https://questdb.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/questdb/questdb",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1339,16 +1080,6 @@
     ],
     "empresa": "Tiger Data",
     "url": "https://www.timescale.com/cloud",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 30,
-      "unidade": "mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://www.timescale.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1398,16 +1129,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/bigtable",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1454,16 +1175,6 @@
     ],
     "empresa": "KX Systems",
     "url": "https://kx.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -1510,17 +1221,6 @@
     ],
     "empresa": "Trino Software Foundation",
     "url": "https://trino.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/trinodb/trino",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -1555,16 +1255,6 @@
     ],
     "empresa": "Databricks Inc",
     "url": "https://www.databricks.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -1637,17 +1327,6 @@
     ],
     "empresa": "Redgate",
     "url": "https://www.red-gate.com/products/flyway/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/flyway/flyway",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1686,16 +1365,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/datagrip/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1740,17 +1409,6 @@
     ],
     "empresa": "Beekeeper Studio Inc",
     "url": "https://www.beekeeperstudio.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/beekeeper-studio/beekeeper-studio",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1795,16 +1453,6 @@
     ],
     "empresa": "DbVis Software",
     "url": "https://www.dbvis.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 199,
-      "unidade": "usuário (primeiro ano)",
-      "status": "verificado",
-      "fonte": "https://www.dbvis.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1850,16 +1498,6 @@
     ],
     "empresa": "Redgate",
     "url": "https://www.red-gate.com/products/sql-toolbelt-essentials/",
-    "preco": {
-      "modelo": [
-        "per-seat"
-      ],
-      "usd": 117.5,
-      "unidade": "usuário/mês (US$ 1.410 por usuário/ano)",
-      "status": "verificado",
-      "fonte": "https://www.red-gate.com/products/sql-toolbelt-essentials/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1902,16 +1540,6 @@
     ],
     "empresa": "Scaleway SAS",
     "url": "https://www.scaleway.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -1944,16 +1572,6 @@
     ],
     "empresa": "IBM",
     "url": "https://www.ibm.com/cloud",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -1984,16 +1602,6 @@
     ],
     "empresa": "Alibaba",
     "url": "https://www.alibabacloud.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -2042,16 +1650,6 @@
     ],
     "empresa": "Tencent",
     "url": "https://www.tencentcloud.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -2100,17 +1698,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -2164,16 +1751,6 @@
     ],
     "empresa": "Contabo GmbH",
     "url": "https://contabo.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2202,16 +1779,6 @@
     ],
     "empresa": "Hostinger",
     "url": "https://www.hostinger.com/vps-hosting",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 6.49,
-      "unidade": "mês (preço promocional; regular US$ 19,49)",
-      "status": "verificado",
-      "fonte": "https://www.hostinger.com/vps-hosting",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2240,16 +1807,6 @@
     ],
     "empresa": "Vultr",
     "url": "https://www.vultr.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2285,16 +1842,6 @@
     ],
     "empresa": "Akamai",
     "url": "https://www.linode.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2330,16 +1877,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/lightsail/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 5,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://aws.amazon.com/lightsail/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2375,16 +1912,6 @@
     ],
     "empresa": "Latitude.sh",
     "url": "https://www.latitude.sh",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "linux",
@@ -2418,16 +1945,6 @@
     ],
     "empresa": "Deno Land Inc",
     "url": "https://deno.com/deploy",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 20,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://deno.com/deploy/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2456,16 +1973,6 @@
     ],
     "empresa": "Bunny.net",
     "url": "https://bunny.net/edge-scripting/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2494,16 +2001,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/run",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2538,16 +2035,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/functions",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2586,16 +2073,6 @@
     ],
     "empresa": "Akamai",
     "url": "https://www.akamai.com/products/edgeworkers",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2627,16 +2104,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/lambda/edge/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "cli",
@@ -2670,16 +2137,6 @@
     ],
     "empresa": "Backblaze Inc",
     "url": "https://www.backblaze.com/cloud-storage",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api",
@@ -2711,17 +2168,6 @@
     ],
     "empresa": "MinIO Inc",
     "url": "https://min.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/minio/minio",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "linux",
@@ -2760,16 +2206,6 @@
     ],
     "empresa": "BunnyWay",
     "url": "https://bunny.net",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0.01,
-      "unidade": "GB (CDN Standard, Europa e América do Norte)",
-      "status": "verificado",
-      "fonte": "https://bunny.net/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api",
@@ -2805,16 +2241,6 @@
     ],
     "empresa": "Wasabi Technologies",
     "url": "https://wasabi.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 7.99,
-      "unidade": "TB por mês",
-      "status": "verificado",
-      "fonte": "https://wasabi.com/cloud-storage-pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api",
@@ -2859,16 +2285,6 @@
     ],
     "empresa": "Akamai",
     "url": "https://www.akamai.com/products/content-delivery-network",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api",
@@ -2901,16 +2317,6 @@
     ],
     "empresa": "Fastly Inc",
     "url": "https://www.fastly.com/products/cdn",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api",
@@ -2944,16 +2350,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/pubsub",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -3020,16 +2416,6 @@
     ],
     "empresa": "Redpanda Data",
     "url": "https://www.redpanda.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -3097,16 +2483,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/event-hubs",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -3168,16 +2544,6 @@
     ],
     "empresa": "DuckDNS",
     "url": "https://www.duckdns.org",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://www.duckdns.org",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3203,16 +2569,6 @@
     ],
     "empresa": "Hurricane Electric",
     "url": "https://dns.he.net",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://dns.he.net",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3240,16 +2596,6 @@
     ],
     "empresa": "Namecheap Inc",
     "url": "https://www.namecheap.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 8.98,
-      "unidade": "ano (registro de domínio .com)",
-      "status": "verificado",
-      "fonte": "https://www.namecheap.com/domains/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3284,16 +2630,6 @@
     ],
     "empresa": "Cloudflare",
     "url": "https://www.cloudflare.com/products/registrar/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3328,16 +2664,6 @@
     ],
     "empresa": "IBM",
     "url": "https://ns1.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": 108,
-      "unidade": "mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://ns1.com/products/managed-dns",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3370,16 +2696,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/dns",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -3412,17 +2728,6 @@
     ],
     "empresa": "Dokku (comunidade)",
     "url": "https://dokku.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dokku/dokku",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "linux",
@@ -3455,17 +2760,6 @@
     ],
     "empresa": "CapRover (comunidade)",
     "url": "https://caprover.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/caprover/caprover",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "web",
@@ -3498,16 +2792,6 @@
     ],
     "empresa": "Railway Corp",
     "url": "https://railway.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano Free; uso cobrado",
-      "status": "verificado",
-      "fonte": "https://railway.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -3566,16 +2850,6 @@
     ],
     "empresa": "Fly.io",
     "url": "https://fly.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 2.19,
-      "unidade": "30 dias (menor máquina)",
-      "status": "verificado",
-      "fonte": "https://fly.io/docs/about/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -3634,16 +2908,6 @@
     ],
     "empresa": "Salesforce",
     "url": "https://www.heroku.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 5,
-      "unidade": "mês (dyno Eco)",
-      "status": "verificado",
-      "fonte": "https://www.heroku.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -3702,16 +2966,6 @@
     ],
     "empresa": "Platform.sh",
     "url": "https://platform.sh",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -3768,17 +3022,6 @@
     ],
     "empresa": "Appwrite Ltd",
     "url": "https://appwrite.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/appwrite/appwrite",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -3811,17 +3054,6 @@
     ],
     "empresa": "Nhost AB",
     "url": "https://nhost.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/nhost/nhost",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -3854,16 +3086,6 @@
     ],
     "empresa": "Convex Inc",
     "url": "https://www.convex.dev",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano Starter gratuito; Professional a US$ 25 por desenvolvedor/mês",
-      "status": "verificado",
-      "fonte": "https://www.convex.dev/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -3909,16 +3131,6 @@
     ],
     "empresa": "Hasura Inc",
     "url": "https://hasura.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano DDN Free; excedente cobrado por uso",
-      "status": "verificado",
-      "fonte": "https://hasura.io/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -3964,16 +3176,6 @@
     ],
     "empresa": "Xano Inc",
     "url": "https://www.xano.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 85,
-      "unidade": "mês (cobrança anual; US$ 99 no mensal)",
-      "status": "verificado",
-      "fonte": "https://www.xano.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -4019,17 +3221,6 @@
     ],
     "empresa": "authentik Security",
     "url": "https://goauthentik.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/goauthentik/authentik",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -4063,16 +3254,6 @@
     ],
     "empresa": "Okta",
     "url": "https://auth0.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 35,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://auth0.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -4142,16 +3323,6 @@
     ],
     "empresa": "Google",
     "url": "https://firebase.google.com/products/auth",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -4216,17 +3387,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/security/business/identity-access/microsoft-entra-id",
-    "preco": {
-      "modelo": [
-        "per-seat",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -4289,16 +3449,6 @@
     ],
     "empresa": "Ping Identity",
     "url": "https://www.pingidentity.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -4360,16 +3510,6 @@
     ],
     "empresa": "PagSeguro",
     "url": "https://pagseguro.uol.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4403,16 +3543,6 @@
     ],
     "empresa": "Asaas Gestão Financeira",
     "url": "https://www.asaas.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4445,16 +3575,6 @@
     ],
     "empresa": "PayPal Holdings",
     "url": "https://www.paypal.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4535,16 +3655,6 @@
     ],
     "empresa": "Paddle.com",
     "url": "https://www.paddle.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4624,16 +3734,6 @@
     ],
     "empresa": "PayPal Holdings",
     "url": "https://www.braintreepayments.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4713,16 +3813,6 @@
     ],
     "empresa": "Checkout.com",
     "url": "https://www.checkout.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -4801,16 +3891,6 @@
     ],
     "empresa": "Resend Inc",
     "url": "https://resend.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -4847,17 +3927,6 @@
     ],
     "empresa": "listmonk (comunidade)",
     "url": "https://listmonk.app",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/knadh/listmonk",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "web",
@@ -4891,16 +3960,6 @@
     ],
     "empresa": "Sendinblue SAS",
     "url": "https://www.brevo.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 9,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://www.brevo.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -4965,16 +4024,6 @@
     ],
     "empresa": "MailerLite",
     "url": "https://www.mailersend.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -5039,16 +4088,6 @@
     ],
     "empresa": "Sinch",
     "url": "https://www.mailgun.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 15,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://www.mailgun.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -5113,16 +4152,6 @@
     ],
     "empresa": "Customer.io",
     "url": "https://customer.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 100,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://customer.io/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -5185,17 +4214,6 @@
     ],
     "empresa": "Zulip (comunidade)",
     "url": "https://zulip.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zulip/zulip",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5230,17 +4248,6 @@
     ],
     "empresa": "Rocket.Chat Technologies",
     "url": "https://www.rocket.chat",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/RocketChat/Rocket.Chat",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5275,16 +4282,6 @@
     ],
     "empresa": "Discord Inc",
     "url": "https://discord.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://discord.com/nitro",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5336,16 +4333,6 @@
     ],
     "empresa": "Zoom Communications",
     "url": "https://zoom.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5406,16 +4393,6 @@
     ],
     "empresa": "Google",
     "url": "https://workspace.google.com",
-    "preco": {
-      "modelo": [
-        "per-seat"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5496,16 +4473,6 @@
     ],
     "empresa": "Cisco",
     "url": "https://www.webex.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano gratuito",
-      "status": "verificado",
-      "fonte": "https://www.webex.com/pricing/index.html",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5564,17 +4531,6 @@
     ],
     "empresa": "Kaleidos",
     "url": "https://taiga.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/taigaio/taiga-back",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5608,17 +4564,6 @@
     ],
     "empresa": "OpenProject GmbH",
     "url": "https://www.openproject.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/opf/openproject",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5652,16 +4597,6 @@
     ],
     "empresa": "Mango Technologies",
     "url": "https://clickup.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 9,
-      "unidade": "usuário/mês (cobrança anual; US$ 12 regular)",
-      "status": "verificado",
-      "fonte": "https://clickup.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5719,16 +4654,6 @@
     ],
     "empresa": "Atlassian",
     "url": "https://trello.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 5,
-      "unidade": "usuário/mês (cobrança anual; US$ 6 no mensal)",
-      "status": "verificado",
-      "fonte": "https://trello.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5792,16 +4717,6 @@
     ],
     "empresa": "Asana Inc",
     "url": "https://asana.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 10.99,
-      "unidade": "usuário/mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://asana.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5859,16 +4774,6 @@
     ],
     "empresa": "monday.com Ltd",
     "url": "https://monday.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5926,16 +4831,6 @@
     ],
     "empresa": "General Outline Inc",
     "url": "https://www.getoutline.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/outline/outline",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -5973,17 +4868,6 @@
     ],
     "empresa": "Docmost (comunidade)",
     "url": "https://docmost.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/docmost/docmost",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6021,16 +4905,6 @@
     ],
     "empresa": "Slite SAS",
     "url": "https://slite.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 10,
-      "unidade": "usuário/mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://slite.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6123,16 +4997,6 @@
     ],
     "empresa": "Coda Project Inc",
     "url": "https://coda.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6219,16 +5083,6 @@
     ],
     "empresa": "Guru Technologies",
     "url": "https://www.getguru.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6313,16 +5167,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/microsoft-365/sharepoint/collaboration",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6413,17 +5257,6 @@
     ],
     "empresa": "Zammad GmbH",
     "url": "https://zammad.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zammad/zammad",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6458,17 +5291,6 @@
     ],
     "empresa": "FreeScout (comunidade)",
     "url": "https://freescout.net",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/freescout-help-desk/freescout",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6503,16 +5325,6 @@
     ],
     "empresa": "Help Scout PBC",
     "url": "https://www.helpscout.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6577,16 +5389,6 @@
     ],
     "empresa": "Crisp IM",
     "url": "https://crisp.chat",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 45,
-      "unidade": "mês por workspace",
-      "status": "verificado",
-      "fonte": "https://crisp.chat/en/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6651,16 +5453,6 @@
     ],
     "empresa": "Intercom Inc",
     "url": "https://www.intercom.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 29,
-      "unidade": "assento/mês",
-      "status": "verificado",
-      "fonte": "https://www.intercom.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6725,16 +5517,6 @@
     ],
     "empresa": "ServiceNow Inc",
     "url": "https://www.servicenow.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6796,17 +5578,6 @@
     ],
     "empresa": "Plausible Insights",
     "url": "https://plausible.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/plausible/analytics",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6838,17 +5609,6 @@
     ],
     "empresa": "InnoCraft",
     "url": "https://matomo.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/matomo-org/matomo",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6881,16 +5641,6 @@
     ],
     "empresa": "Google",
     "url": "https://marketingplatform.google.com/about/analytics/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://marketingplatform.google.com/about/analytics/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -6946,16 +5696,6 @@
     ],
     "empresa": "Conva Ventures",
     "url": "https://usefathom.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 15,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://usefathom.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7006,16 +5746,6 @@
     ],
     "empresa": "Mixpanel Inc",
     "url": "https://mixpanel.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano com início em US$ 0",
-      "status": "verificado",
-      "fonte": "https://mixpanel.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7066,16 +5796,6 @@
     ],
     "empresa": "Contentsquare",
     "url": "https://www.heap.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7124,17 +5844,6 @@
     ],
     "empresa": "Flagsmith Ltd",
     "url": "https://www.flagsmith.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Flagsmith/flagsmith",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7172,17 +5881,6 @@
     ],
     "empresa": "Flipt Inc",
     "url": "https://www.flipt.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/flipt-io/flipt",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7213,16 +5911,6 @@
     ],
     "empresa": "ConfigCat Kft",
     "url": "https://configcat.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7266,16 +5954,6 @@
     ],
     "empresa": "Taplytics",
     "url": "https://www.devcycle.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano gratuito",
-      "status": "verificado",
-      "fonte": "https://www.devcycle.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7319,16 +5997,6 @@
     ],
     "empresa": "Optimizely Inc",
     "url": "https://www.optimizely.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7369,16 +6037,6 @@
     ],
     "empresa": "Harness Inc",
     "url": "https://www.split.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7420,17 +6078,6 @@
     ],
     "empresa": "Documenso Inc",
     "url": "https://documenso.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/documenso/documenso",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7468,17 +6115,6 @@
     ],
     "empresa": "OpenSign Labs",
     "url": "https://www.opensignlabs.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/OpenSignLabs/OpenSign",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7516,16 +6152,6 @@
     ],
     "empresa": "D4Sign",
     "url": "https://d4sign.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7603,16 +6229,6 @@
     ],
     "empresa": "Autentique",
     "url": "https://www.autentique.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7691,16 +6307,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://www.adobe.com/acrobat/business/sign.html",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7778,16 +6384,6 @@
     ],
     "empresa": "Clicksign",
     "url": "https://www.clicksign.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -7866,17 +6462,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://superset.apache.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/superset",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7912,17 +6497,6 @@
     ],
     "empresa": "Evidence Dev",
     "url": "https://evidence.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/evidence-dev/evidence",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -7957,16 +6531,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/power-platform/products/power-bi",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8042,16 +6606,6 @@
     ],
     "empresa": "Sigma Computing Inc",
     "url": "https://www.sigmacomputing.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8120,16 +6674,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/looker",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8198,17 +6742,6 @@
     ],
     "empresa": "KeePassXC (comunidade)",
     "url": "https://keepassxc.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/keepassxreboot/keepassxc",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -8239,17 +6772,6 @@
     ],
     "empresa": "Infisical Inc",
     "url": "https://infisical.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Infisical/infisical",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -8282,16 +6804,6 @@
     ],
     "empresa": "Proton AG",
     "url": "https://proton.me/pass",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -8352,16 +6864,6 @@
     ],
     "empresa": "Doppler Inc",
     "url": "https://www.doppler.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "gratuito para 3 usuários; US$ 8/mês por usuário adicional",
-      "status": "verificado",
-      "fonte": "https://www.doppler.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -8410,16 +6912,6 @@
     ],
     "empresa": "CyberArk",
     "url": "https://www.cyberark.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -8482,17 +6974,6 @@
     ],
     "empresa": "Frappe Technologies",
     "url": "https://erpnext.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/frappe/erpnext",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8527,17 +7008,6 @@
     ],
     "empresa": "Dolibarr Foundation",
     "url": "https://www.dolibarr.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Dolibarr/dolibarr",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8571,16 +7041,6 @@
     ],
     "empresa": "Bling Tecnologia",
     "url": "https://www.bling.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8645,16 +7105,6 @@
     ],
     "empresa": "Conta Azul",
     "url": "https://contaazul.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8721,16 +7171,6 @@
     ],
     "empresa": "Oracle",
     "url": "https://www.netsuite.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8803,16 +7243,6 @@
     ],
     "empresa": "TOTVS",
     "url": "https://www.totvs.com/protheus/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -8880,17 +7310,6 @@
     ],
     "empresa": "SalesAgility",
     "url": "https://suitecrm.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/salesagility/SuiteCRM",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -8924,17 +7343,6 @@
     ],
     "empresa": "EspoCRM",
     "url": "https://www.espocrm.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/espocrm/espocrm",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -8968,16 +7376,6 @@
     ],
     "empresa": "Pipedrive OÜ",
     "url": "https://www.pipedrive.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 14,
-      "unidade": "assento/mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://www.pipedrive.com/en/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -9034,16 +7432,6 @@
     ],
     "empresa": "TOTVS RD Station",
     "url": "https://www.rdstation.com/crm/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -9099,17 +7487,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/dynamics-365/products/sales",
-    "preco": {
-      "modelo": [
-        "per-seat",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -9164,16 +7541,6 @@
     ],
     "empresa": "SAP SE",
     "url": "https://www.sap.com/products/crm/sales-cloud.html",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -9227,17 +7594,6 @@
     ],
     "empresa": "Automattic",
     "url": "https://woocommerce.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/woocommerce/woocommerce",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9272,17 +7628,6 @@
     ],
     "empresa": "PrestaShop SA",
     "url": "https://prestashop.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/PrestaShop/PrestaShop",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9317,16 +7662,6 @@
     ],
     "empresa": "Nuvemshop",
     "url": "https://www.nuvemshop.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9387,16 +7722,6 @@
     ],
     "empresa": "BigCommerce Holdings",
     "url": "https://www.bigcommerce.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9457,16 +7782,6 @@
     ],
     "empresa": "Salesforce",
     "url": "https://www.salesforce.com/commerce/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9525,16 +7840,6 @@
     ],
     "empresa": "VTEX",
     "url": "https://vtex.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -9594,17 +7899,6 @@
     ],
     "empresa": "Ghost Foundation",
     "url": "https://ghost.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/TryGhost/Ghost",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9636,17 +7930,6 @@
     ],
     "empresa": "Strapi SAS",
     "url": "https://strapi.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/strapi/strapi",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9679,16 +7962,6 @@
     ],
     "empresa": "Sanity AS",
     "url": "https://www.sanity.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano gratuito; Growth a US$ 15 por assento/mês",
-      "status": "verificado",
-      "fonte": "https://www.sanity.io/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9745,16 +8018,6 @@
     ],
     "empresa": "Monospace Inc",
     "url": "https://directus.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 89,
-      "unidade": "mês (cobrança anual; US$ 99 no mensal)",
-      "status": "verificado",
-      "fonte": "https://directus.io/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9810,16 +8073,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://business.adobe.com/products/experience-manager/adobe-experience-manager.html",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9872,16 +8125,6 @@
     ],
     "empresa": "Contentstack Inc",
     "url": "https://www.contentstack.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "plano gratuito; Build a US$ 29/mês",
-      "status": "verificado",
-      "fonte": "https://www.contentstack.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -9935,16 +8178,6 @@
     ],
     "empresa": "Governo Federal do Brasil",
     "url": "https://www.gov.br/nfse/pt-br",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -9980,16 +8213,6 @@
     ],
     "empresa": "Receita Federal",
     "url": "https://cav.receita.fazenda.gov.br",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -10019,16 +8242,6 @@
     ],
     "empresa": "Nibo",
     "url": "https://www.nibo.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -10076,16 +8289,6 @@
     ],
     "empresa": "Arquivei",
     "url": "https://arquivei.com.br",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -10133,16 +8336,6 @@
     ],
     "empresa": "Sovos Compliance",
     "url": "https://sovos.com/br/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -10189,17 +8382,6 @@
     ],
     "empresa": "Frappe Technologies",
     "url": "https://frappe.io/hr",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/frappe/hrms",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10229,17 +8411,6 @@
     ],
     "empresa": "Jorani (comunidade)",
     "url": "https://jorani.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/bbalet/jorani",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10268,16 +8439,6 @@
     ],
     "empresa": "Factorial HR",
     "url": "https://factorialhr.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 8,
-      "unidade": "usuário/mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://factorialhr.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10319,16 +8480,6 @@
     ],
     "empresa": "Deel Inc",
     "url": "https://www.deel.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 14,
-      "unidade": "trabalhador/mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://www.deel.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10371,16 +8522,6 @@
     ],
     "empresa": "SAP SE",
     "url": "https://www.sap.com/products/hcm.html",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10421,16 +8562,6 @@
     ],
     "empresa": "ADP Inc",
     "url": "https://www.adp.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -10472,17 +8603,6 @@
     ],
     "empresa": "Mailtrain (comunidade)",
     "url": "https://mailtrain.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Mailtrain-org/mailtrain",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -10514,16 +8634,6 @@
     ],
     "empresa": "ActiveCampaign LLC",
     "url": "https://www.activecampaign.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -10579,16 +8689,6 @@
     ],
     "empresa": "TOTVS RD Station",
     "url": "https://www.rdstation.com/produtos/marketing/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -10642,16 +8742,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://business.adobe.com/products/marketo/adobe-marketo.html",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -10704,16 +8794,6 @@
     ],
     "empresa": "Salesforce",
     "url": "https://www.salesforce.com/marketing/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -10766,17 +8846,6 @@
     ],
     "empresa": "Kill Bill LLC",
     "url": "https://killbill.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/killbill/killbill",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -10808,17 +8877,6 @@
     ],
     "empresa": "OpenMeter Inc",
     "url": "https://openmeter.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openmeterio/openmeter",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -10850,16 +8908,6 @@
     ],
     "empresa": "Chargebee Inc",
     "url": "https://www.chargebee.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -10910,16 +8958,6 @@
     ],
     "empresa": "Recurly Inc",
     "url": "https://recurly.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 249,
-      "unidade": "mês mais 0,9% do volume de cobrança",
-      "status": "verificado",
-      "fonte": "https://recurly.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -10970,16 +9008,6 @@
     ],
     "empresa": "Maxio LLC",
     "url": "https://www.maxio.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 599,
-      "unidade": "mês (até US$ 100 mil em faturamento mensal)",
-      "status": "verificado",
-      "fonte": "https://www.maxio.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -11027,16 +9055,6 @@
     ],
     "empresa": "Metronome Inc",
     "url": "https://metronome.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api",
@@ -11085,17 +9103,6 @@
     ],
     "empresa": "Baserow BV",
     "url": "https://baserow.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -11129,17 +9136,6 @@
     ],
     "empresa": "Formbricks GmbH",
     "url": "https://formbricks.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/formbricks/formbricks",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -11173,16 +9169,6 @@
     ],
     "empresa": "Tally BV",
     "url": "https://tally.so",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 24,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://tally.so/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -11241,16 +9227,6 @@
     ],
     "empresa": "Typeform SL",
     "url": "https://www.typeform.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 25,
-      "unidade": "mês (cobrança anual; US$ 29 no mensal)",
-      "status": "verificado",
-      "fonte": "https://www.typeform.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -11309,16 +9285,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/power-platform/products/power-apps",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",
@@ -11375,16 +9341,6 @@
     ],
     "empresa": "OutSystems",
     "url": "https://www.outsystems.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted",

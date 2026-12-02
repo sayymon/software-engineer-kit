@@ -17,7 +17,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: não verificado
 plataformas:
   - web
   - cli
@@ -35,7 +34,6 @@ restricoes:
   - preço oficial não verificado
   - recursos de IA medidos em créditos
 dataVerificacao: 2026-11-23
-fontePreco: não verificado
 tags:
   - ferramenta
   - documentacao

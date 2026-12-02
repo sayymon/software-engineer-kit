@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - cloud
   - api
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Free; plano pago a partir de US$ 15/mês por distribuição)
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/cloudfront/pricing/
 tags:
   - ferramenta
   - cdn

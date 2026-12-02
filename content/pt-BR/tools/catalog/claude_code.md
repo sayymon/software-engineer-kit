@@ -53,7 +53,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 20
 plataformas:
   - cli
   - macos
@@ -77,7 +76,6 @@ restricoes:
   - sem modo offline
   - limites de uso por plano
 dataVerificacao: 2026-11-20
-fontePreco: https://claude.com/pricing
 tags:
   - ferramenta
   - ia

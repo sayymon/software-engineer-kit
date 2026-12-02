@@ -33,7 +33,6 @@ modeloContratacao:
   - free
   - subscription
   - open-source
-precoUSD: 19
 plataformas:
   - api
   - cloud
@@ -54,7 +53,6 @@ restricoes:
   - latencia maior por JavaScript rendering
   - creditos nao acumulam nos planos menores
 dataVerificacao: 2026-11-20
-fontePreco: https://firecrawl.dev/pricing
 tags:
   - ferramenta
   - ia

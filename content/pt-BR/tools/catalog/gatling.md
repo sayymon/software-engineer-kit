@@ -18,7 +18,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - execução distribuída e relatórios compartilhados ficam na edição Gatling Enterprise (preço não verificado)
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/gatling/gatling
 tags:
   - ferramenta
   - testes-carga

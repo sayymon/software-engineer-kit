@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - android
   - ios
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/dart-lang/sdk/blob/main/LICENSE
 licenca:
   - BSD-3-Clause
 tags:

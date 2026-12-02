@@ -29,7 +29,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - macos
   - linux
@@ -52,7 +51,6 @@ restricoes:
   - "custo de uso (créditos Kiro) dos bots: não verificado"
   - informação pública limitada sobre planos específicos do Crew
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/kirodotdev/KiroCrew
 tags:
   - ferramenta
   - ia

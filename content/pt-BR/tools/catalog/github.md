@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 4
 plataformas:
   - web
   - cli
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/pricing
 tags:
   - ferramenta
   - controle-versao-colaboracao

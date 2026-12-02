@@ -27,7 +27,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - cli
   - self-hosted
@@ -46,7 +45,6 @@ restricoes:
   - assertions llm-rubric tem custo de tokens
   - voce paga os tokens dos providers testados
 dataVerificacao: 2026-11-20
-fontePreco: https://promptfoo.dev/pricing
 tags:
   - ferramenta
   - ia

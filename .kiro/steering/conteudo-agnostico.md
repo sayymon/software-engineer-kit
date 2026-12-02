@@ -17,7 +17,7 @@ Um guia cujo assunto é um produto pode descrever os recursos necessários dele,
 2. Nota abstrata não cita versão específica de linguagem, biblioteca, protocolo ou produto.
 3. A direção da referência é do concreto para o abstrato: a nota atômica (ferramenta, serviço, modelo, skill) aponta para o fundamento, o padrão, a técnica, a categoria ou o caso de uso. A página do abstrato mostra quem aponta em "Referenciado por".
 4. Categorias e casos de uso não listam ferramentas nem modelos. Quem declara a relação é a ferramenta ou o modelo, em `categorias` e `casosDeUso`. O destaque "essencial", "custo-benefício" ou "qualidade máxima" também é declarado por ela, em `destaques`, com o critério usado.
-5. Preço fica em `content/data/precos`, por produto, com plano, unidade, fonte e data. A categoria não guarda "mais barata": o site calcula pelos planos, comparando só a mesma unidade.
+5. Preço fica em `content/data/precos`, por produto, com plano, unidade, fonte e data. A categoria não guarda "mais barata": o site calcula pelos planos, comparando só a mesma unidade. Notas e linhas de tabela não têm campo de preço (`precoUSD`, `fontePreco` e `preco` foram removidos): o esquema recusa o campo.
 6. Conteúdo específico de uma stack ou provedor vai em nota própria (stack, guia por stack ou ferramenta).
 7. Texto de `content/` sem travessões e sem emojis.
 

@@ -15,7 +15,6 @@ modelos: []
 modeloContratacao:
 - open-source
 - free
-precoUSD: 0
 plataformas:
 - web
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
 - sem restrições relevantes registradas
 dataVerificacao: '2026-11-24'
-fontePreco: https://github.com/mrdoob/three.js
 licenca:
 - MIT
 publico: false

@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - cli
   - vscode
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
 dataVerificacao: 2026-11-22
-fontePreco: https://github.com/K-Dense-AI/scientific-agent-skills
 tags:
   - ferramenta
   - skills-dados-analytics

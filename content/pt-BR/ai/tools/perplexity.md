@@ -52,7 +52,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 20
 plataformas:
   - web
   - ios
@@ -75,7 +74,6 @@ restricoes:
   - sem modo offline
   - API Sonar cobrada a parte
 dataVerificacao: 2026-11-20
-fontePreco: https://www.perplexity.ai/pro
 tags:
   - ferramenta
   - ia

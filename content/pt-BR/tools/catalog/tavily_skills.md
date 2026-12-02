@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - cli
   - vscode
@@ -31,7 +30,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
   - "a skill é gratuita; o serviço que ela chama cobra à parte (preço do serviço: não verificado em 2026-11-22)"
 dataVerificacao: 2026-11-22
-fontePreco: https://github.com/tavily-ai/skills
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento

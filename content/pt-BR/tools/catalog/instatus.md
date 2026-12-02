@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 20
 plataformas:
   - web
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://instatus.com/pricing
 tags:
   - ferramenta
   - status-incidentes

@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito até 50 mil usuários)
 dataVerificacao: 2026-11-21
-fontePreco: https://clerk.com/pricing
 tags:
   - ferramenta
   - autenticacao-identidade

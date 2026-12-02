@@ -82,7 +82,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 20
 plataformas:
   - web
   - ios
@@ -105,7 +104,6 @@ restricoes:
   - limites de uso (mensagens/creditos) por plano
   - preco de API por token muda com frequencia
 dataVerificacao: 2026-11-20
-fontePreco: https://openai.com/chatgpt/pricing
 tags:
   - ferramenta
   - ia

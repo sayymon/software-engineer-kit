@@ -21,7 +21,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - windows
   - macos
@@ -42,7 +41,6 @@ restricoes:
   - Envio de dados sensíveis a serviços de IA exige revisão da política de privacidade do plano
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

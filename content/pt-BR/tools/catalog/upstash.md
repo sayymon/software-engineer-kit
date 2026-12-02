@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.2
 plataformas:
   - cloud
   - self-hosted
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de 100 mil comandos (pay as you go; plano gratuito disponível), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://upstash.com/pricing/redis
 tags:
   - ferramenta
   - chave-valor-cache

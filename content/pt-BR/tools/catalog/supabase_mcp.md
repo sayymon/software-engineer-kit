@@ -15,7 +15,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -32,7 +31,6 @@ restricoes:
   - requer cliente compatível com MCP
   - use credenciais somente leitura em bases reais
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/supabase-community/supabase-mcp
 licenca:
   - Apache-2.0
 tags:

@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - extensao-navegador
 linguagens:
@@ -32,7 +31,6 @@ segmentos:
 restricoes:
   - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/gorhill/uBlock
 tags:
   - ferramenta
   - extensoes-navegador

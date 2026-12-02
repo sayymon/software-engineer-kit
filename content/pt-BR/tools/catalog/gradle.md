@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - Develocity (cache remoto e scans) é produto pago separado (preço não verificado)
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/gradle/gradle
 tags:
   - ferramenta
   - build

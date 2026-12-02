@@ -25,7 +25,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 16
 plataformas:
   - web
 linguagens:
@@ -41,7 +40,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.figma.com/pricing/
 tags:
   - ferramenta
   - design-para-codigo

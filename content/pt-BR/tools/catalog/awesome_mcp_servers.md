@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - web
 linguagens:
@@ -29,7 +28,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/punkpeye/awesome-mcp-servers
 licenca:
   - MIT
 tags:

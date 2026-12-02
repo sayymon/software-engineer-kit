@@ -7,17 +7,6 @@
     ],
     "empresa": "IBM",
     "url": "https://openliberty.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/OpenLiberty/open-liberty",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -49,17 +38,6 @@
     ],
     "empresa": "Red Hat",
     "url": "https://www.wildfly.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/wildfly/wildfly",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -88,17 +66,6 @@
     ],
     "empresa": "Payara Services",
     "url": "https://www.payara.fish/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/payara/Payara",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -127,17 +94,6 @@
     ],
     "empresa": "Dropwizard",
     "url": "https://www.dropwizard.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dropwizard/dropwizard",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -169,17 +125,6 @@
     ],
     "empresa": "Jooby",
     "url": "https://jooby.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jooby-project/jooby",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -209,17 +154,6 @@
     ],
     "empresa": "http4k",
     "url": "https://www.http4k.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/http4k/http4k",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -248,17 +182,6 @@
     ],
     "empresa": "Lightbend",
     "url": "https://www.playframework.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/playframework/playframework",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -287,17 +210,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://tomcat.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/tomcat",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -326,17 +238,6 @@
     ],
     "empresa": "Eclipse Foundation",
     "url": "https://jetty.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jetty/jetty.project",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -365,17 +266,6 @@
     ],
     "empresa": "Encore",
     "url": "https://encore.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/encoredev/encore",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -405,16 +295,6 @@
     ],
     "empresa": "Data Geekery",
     "url": "https://www.jooq.org/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -444,17 +324,6 @@
     ],
     "empresa": "MyBatis",
     "url": "https://mybatis.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mybatis/mybatis-3",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -483,17 +352,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://github.com/JetBrains/Exposed",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/JetBrains/Exposed",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -522,17 +380,6 @@
     ],
     "empresa": "Dapper",
     "url": "https://github.com/DapperLib/Dapper",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/DapperLib/Dapper",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -561,17 +408,6 @@
     ],
     "empresa": "SeaQL",
     "url": "https://www.sea-ql.org/SeaORM/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/SeaQL/sea-orm",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -600,17 +436,6 @@
     ],
     "empresa": "sqlc",
     "url": "https://sqlc.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sqlc-dev/sqlc",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -639,17 +464,6 @@
     ],
     "empresa": "Ent",
     "url": "https://entgo.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ent/ent",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -678,17 +492,6 @@
     ],
     "empresa": "SQLAlchemy",
     "url": "https://alembic.sqlalchemy.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sqlalchemy/alembic",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -717,17 +520,6 @@
     ],
     "empresa": "Project Lombok",
     "url": "https://projectlombok.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/projectlombok/lombok",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -759,17 +551,6 @@
     ],
     "empresa": "MapStruct",
     "url": "https://mapstruct.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mapstruct/mapstruct",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -798,17 +579,6 @@
     ],
     "empresa": "Google",
     "url": "https://github.com/google/guice",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/google/guice",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -840,17 +610,6 @@
     ],
     "empresa": "Google",
     "url": "https://dagger.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/google/dagger",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -883,17 +642,6 @@
     ],
     "empresa": "Broadcom",
     "url": "https://micrometer.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/micrometer-metrics/micrometer",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -923,17 +671,6 @@
     ],
     "empresa": "LangChain4j",
     "url": "https://docs.langchain4j.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/langchain4j/langchain4j",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -968,17 +705,6 @@
     ],
     "empresa": "Broadcom",
     "url": "https://spring.io/projects/spring-ai",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/spring-projects/spring-ai",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1013,17 +739,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://docs.koog.ai/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/JetBrains/koog",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1056,17 +771,6 @@
     ],
     "empresa": "Embabel",
     "url": "https://embabel.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/embabel/embabel-agent",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1099,17 +803,6 @@
     ],
     "empresa": "JUnit",
     "url": "https://junit.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/junit-team/junit-framework",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1139,17 +832,6 @@
     ],
     "empresa": "Mockito",
     "url": "https://site.mockito.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mockito/mockito",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1179,17 +861,6 @@
     ],
     "empresa": "AssertJ",
     "url": "https://assertj.github.io/doc/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/assertj/assertj",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1218,17 +889,6 @@
     ],
     "empresa": "REST Assured",
     "url": "https://rest-assured.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rest-assured/rest-assured",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1258,17 +918,6 @@
     ],
     "empresa": "SmartBear",
     "url": "https://cucumber.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/cucumber/cucumber-jvm",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1297,17 +946,6 @@
     ],
     "empresa": ".NET Foundation",
     "url": "https://nunit.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/nunit/nunit",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1336,17 +974,6 @@
     ],
     "empresa": "PIT",
     "url": "https://pitest.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/hcoles/pitest",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1375,17 +1002,6 @@
     ],
     "empresa": "Stryker",
     "url": "https://stryker-mutator.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/stryker-mutator/stryker-js",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1415,17 +1031,6 @@
     ],
     "empresa": "Robot Framework Foundation",
     "url": "https://robotframework.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/robotframework/robotframework",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1454,17 +1059,6 @@
     ],
     "empresa": "OpenJS Foundation",
     "url": "https://appium.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/appium/appium",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1493,17 +1087,6 @@
     ],
     "empresa": "mobile.dev",
     "url": "https://maestro.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mobile-dev-inc/Maestro",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1532,17 +1115,6 @@
     ],
     "empresa": "Wix",
     "url": "https://wix.github.io/Detox/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/wix/Detox",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1572,17 +1144,6 @@
     ],
     "empresa": "OpenJS Foundation",
     "url": "https://webdriver.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/webdriverio/webdriverio",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1612,17 +1173,6 @@
     ],
     "empresa": "Google",
     "url": "https://pptr.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/puppeteer/puppeteer",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1652,17 +1202,6 @@
     ],
     "empresa": "Qameta Software",
     "url": "https://allurereport.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/allure-framework/allure2",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1691,17 +1230,6 @@
     ],
     "empresa": "Shopify",
     "url": "https://github.com/Shopify/toxiproxy",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Shopify/toxiproxy",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1730,17 +1258,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://chaos-mesh.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/chaos-mesh/chaos-mesh",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -1768,17 +1285,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://litmuschaos.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/litmuschaos/litmus",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -1806,17 +1312,6 @@
     ],
     "empresa": "Sentry",
     "url": "https://about.codecov.io/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -1844,17 +1339,6 @@
     ],
     "empresa": "BrowserStack",
     "url": "https://percy.io/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -1882,17 +1366,6 @@
     ],
     "empresa": "Chromatic",
     "url": "https://www.chromatic.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -1921,17 +1394,6 @@
     ],
     "empresa": "LambdaTest",
     "url": "https://www.lambdatest.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -1958,17 +1420,6 @@
     ],
     "empresa": "Sauce Labs",
     "url": "https://saucelabs.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -1995,17 +1446,6 @@
     ],
     "empresa": "WireMock",
     "url": "https://wiremock.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/wiremock/wiremock",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2035,17 +1475,6 @@
     ],
     "empresa": "SmartBear",
     "url": "https://pact.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/pact-foundation/pact-specification",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2074,17 +1503,6 @@
     ],
     "empresa": "MockServer",
     "url": "https://www.mock-server.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mock-server/mockserver-monorepo",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2113,17 +1531,6 @@
     ],
     "empresa": "Mockoon",
     "url": "https://mockoon.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mockoon/mockoon",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2153,17 +1560,6 @@
     ],
     "empresa": "Stoplight",
     "url": "https://stoplight.io/open-source/prism",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/stoplightio/prism",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2192,17 +1588,6 @@
     ],
     "empresa": "Schemathesis",
     "url": "https://schemathesis.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/schemathesis/schemathesis",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2231,17 +1616,6 @@
     ],
     "empresa": "Karate Labs",
     "url": "https://www.karatelabs.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/karatelabs/karate",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2270,17 +1644,6 @@
     ],
     "empresa": "Vegeta",
     "url": "https://github.com/tsenart/vegeta",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/tsenart/vegeta",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2309,17 +1672,6 @@
     ],
     "empresa": "Artillery",
     "url": "https://www.artillery.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/artilleryio/artillery",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2356,17 +1708,6 @@
     ],
     "empresa": "Perforce",
     "url": "https://www.blazemeter.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -2400,16 +1741,6 @@
     ],
     "empresa": "OpenText",
     "url": "https://www.opentext.com/products/loadrunner-professional",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "linux",
@@ -2444,16 +1775,6 @@
     ],
     "empresa": "Tricentis",
     "url": "https://www.tricentis.com/products/performance-testing-neoload",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "linux",
@@ -2488,17 +1809,6 @@
     ],
     "empresa": "Gatling Corp",
     "url": "https://gatling.io/enterprise",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -2526,17 +1836,6 @@
     ],
     "empresa": "Prisma Cloud",
     "url": "https://www.checkov.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/bridgecrewio/checkov",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2565,17 +1864,6 @@
     ],
     "empresa": "GitHub",
     "url": "https://codeql.github.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/github/codeql",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2604,17 +1892,6 @@
     ],
     "empresa": "OWASP",
     "url": "https://www.zaproxy.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zaproxy/zaproxy",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2643,17 +1920,6 @@
     ],
     "empresa": "SonarSource",
     "url": "https://www.sonarsource.com/products/sonarcloud/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -2680,17 +1946,6 @@
     ],
     "empresa": "Sigstore",
     "url": "https://github.com/sigstore/cosign",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sigstore/cosign",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2719,17 +1974,6 @@
     ],
     "empresa": "PyCQA",
     "url": "https://bandit.readthedocs.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/PyCQA/bandit",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2758,17 +2002,6 @@
     ],
     "empresa": "OWASP",
     "url": "https://dependencytrack.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/DependencyTrack/dependency-track",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -2808,17 +2041,6 @@
     ],
     "empresa": "Yelp",
     "url": "https://github.com/Yelp/detect-secrets",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Yelp/detect-secrets",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2850,17 +2072,6 @@
     ],
     "empresa": "Mozilla",
     "url": "https://getsops.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/getsops/sops",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -2900,17 +2111,6 @@
     ],
     "empresa": "Bitnami",
     "url": "https://github.com/bitnami-labs/sealed-secrets",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/bitnami/sealed-secrets",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -2938,17 +2138,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://external-secrets.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/external-secrets/external-secrets",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -2987,17 +2176,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://falco.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/falcosecurity/falco",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3025,17 +2203,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://kyverno.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kyverno/kyverno",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3063,17 +2230,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://www.openpolicyagent.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/open-policy-agent/opa",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3102,17 +2258,6 @@
     ],
     "empresa": "Ory",
     "url": "https://www.ory.sh/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ory/kratos",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3141,17 +2286,6 @@
     ],
     "empresa": "AuthZed",
     "url": "https://authzed.com/spicedb",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/authzed/spicedb",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3179,17 +2313,6 @@
     ],
     "empresa": "Okta",
     "url": "https://www.okta.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -3216,17 +2339,6 @@
     ],
     "empresa": "GitBook",
     "url": "https://www.gitbook.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -3252,17 +2364,6 @@
     ],
     "empresa": "VitePress",
     "url": "https://vitepress.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vuejs/vitepress",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3292,17 +2393,6 @@
     ],
     "empresa": "Astro",
     "url": "https://starlight.astro.build/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/withastro/starlight",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3332,17 +2422,6 @@
     ],
     "empresa": "Nextra",
     "url": "https://nextra.site/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/shuding/nextra",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3372,17 +2451,6 @@
     ],
     "empresa": "Sphinx",
     "url": "https://www.sphinx-doc.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sphinx-doc/sphinx",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3411,17 +2479,6 @@
     ],
     "empresa": "Read the Docs",
     "url": "https://about.readthedocs.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -3448,17 +2505,6 @@
     ],
     "empresa": "SmartBear",
     "url": "https://swagger.io/tools/swagger-ui/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/swagger-api/swagger-ui",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3487,17 +2533,6 @@
     ],
     "empresa": "OpenAPI Generator",
     "url": "https://openapi-generator.tech/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/OpenAPITools/openapi-generator",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3526,17 +2561,6 @@
     ],
     "empresa": "Scalar",
     "url": "https://scalar.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/scalar/scalar",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -3564,17 +2588,6 @@
     ],
     "empresa": "Spotify",
     "url": "https://backstage.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/backstage/backstage",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3603,17 +2616,6 @@
     ],
     "empresa": "PlantUML",
     "url": "https://plantuml.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/plantuml/plantuml",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3642,17 +2644,6 @@
     ],
     "empresa": "Terrastruct",
     "url": "https://d2lang.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/d2lang/d2",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3681,17 +2672,6 @@
     ],
     "empresa": "TypeDoc",
     "url": "https://typedoc.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/TypeStrong/typedoc",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3720,17 +2700,6 @@
     ],
     "empresa": "Grafana Labs",
     "url": "https://grafana.com/oss/grafana/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/grafana",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3768,17 +2737,6 @@
     ],
     "empresa": "Grafana Labs",
     "url": "https://grafana.com/oss/loki/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/loki",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3806,17 +2764,6 @@
     ],
     "empresa": "Grafana Labs",
     "url": "https://grafana.com/oss/tempo/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/tempo",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3844,17 +2791,6 @@
     ],
     "empresa": "Grafana Labs",
     "url": "https://grafana.com/docs/alloy/latest/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/alloy",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -3883,17 +2819,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://www.jaegertracing.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jaegertracing/jaeger",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3921,17 +2846,6 @@
     ],
     "empresa": "OpenZipkin",
     "url": "https://zipkin.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openzipkin/zipkin",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -3959,18 +2873,6 @@
     ],
     "empresa": "Honeycomb",
     "url": "https://www.honeycomb.io/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -3997,17 +2899,6 @@
     ],
     "empresa": "Cisco",
     "url": "https://www.splunk.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud",
@@ -4035,16 +2926,6 @@
     ],
     "empresa": "GlitchTip",
     "url": "https://glitchtip.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4072,17 +2953,6 @@
     ],
     "empresa": "Netdata",
     "url": "https://www.netdata.cloud/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/netdata/netdata",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4112,17 +2982,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://thanos.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/thanos-io/thanos",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4150,17 +3009,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://fluentbit.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/fluent/fluent-bit",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4189,17 +3037,6 @@
     ],
     "empresa": "Datadog",
     "url": "https://vector.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vectordotdev/vector",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4228,16 +3065,6 @@
     ],
     "empresa": "Elastic",
     "url": "https://www.elastic.co/kibana",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4268,16 +3095,6 @@
     ],
     "empresa": "Graylog",
     "url": "https://graylog.org/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4305,17 +3122,6 @@
     ],
     "empresa": "Grafana Labs",
     "url": "https://grafana.com/oss/pyroscope/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/grafana/pyroscope",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4343,17 +3149,6 @@
     ],
     "empresa": "Healthchecks.io",
     "url": "https://healthchecks.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/healthchecks/healthchecks",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4382,17 +3177,6 @@
     ],
     "empresa": "Checkly",
     "url": "https://www.checklyhq.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cli",
@@ -4421,17 +3205,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://www.crossplane.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/crossplane/crossplane",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4459,16 +3232,6 @@
     ],
     "empresa": "HashiCorp",
     "url": "https://developer.hashicorp.com/packer",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4508,17 +3271,6 @@
     ],
     "empresa": "HashiCorp",
     "url": "https://developer.hashicorp.com/vagrant",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/hashicorp/vagrant",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4547,17 +3299,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://learn.microsoft.com/azure/azure-resource-manager/bicep/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Azure/bicep",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4586,17 +3327,6 @@
     ],
     "empresa": "Progress",
     "url": "https://www.chef.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/chef/chef",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4628,17 +3358,6 @@
     ],
     "empresa": "Perforce",
     "url": "https://www.puppet.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/puppetlabs/puppet",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4678,17 +3397,6 @@
     ],
     "empresa": "Broadcom",
     "url": "https://saltproject.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/saltstack/salt",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4720,17 +3428,6 @@
     ],
     "empresa": "Atlantis",
     "url": "https://www.runatlantis.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/runatlantis/atlantis",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4759,17 +3456,6 @@
     ],
     "empresa": "SST",
     "url": "https://sst.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/anomalyco/sst",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4809,16 +3495,6 @@
     ],
     "empresa": "Serverless Inc",
     "url": "https://www.serverless.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4848,16 +3524,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/cloudformation/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -4886,17 +3552,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/serverless/sam/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/aws/serverless-application-model",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -4925,17 +3580,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://argoproj.github.io/workflows/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/argoproj/argo-workflows",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -4963,17 +3607,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://fluxcd.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/fluxcd/flux2",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5001,17 +3634,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://tekton.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/tektoncd/pipeline",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5039,17 +3661,6 @@
     ],
     "empresa": "Harness",
     "url": "https://www.drone.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/harness/harness",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5077,17 +3688,6 @@
     ],
     "empresa": "37signals",
     "url": "https://kamal-deploy.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/basecamp/kamal",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5116,16 +3716,6 @@
     ],
     "empresa": "Dokploy",
     "url": "https://dokploy.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5154,17 +3744,6 @@
     ],
     "empresa": "Google",
     "url": "https://skaffold.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/GoogleContainerTools/skaffold",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5193,17 +3772,6 @@
     ],
     "empresa": "Tilt",
     "url": "https://tilt.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/tilt-dev/tilt",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5232,17 +3800,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/codecatalyst/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5271,16 +3828,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/codepipeline/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5309,16 +3856,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/codebuild/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5347,16 +3884,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/apprunner/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5385,17 +3912,6 @@
     ],
     "empresa": "Kubernetes",
     "url": "https://kustomize.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kubernetes-sigs/kustomize",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5424,17 +3940,6 @@
     ],
     "empresa": "k9s",
     "url": "https://k9scli.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/derailed/k9s",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5463,17 +3968,6 @@
     ],
     "empresa": "SUSE",
     "url": "https://www.rancher.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rancher/rancher",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5502,17 +3996,6 @@
     ],
     "empresa": "Kubernetes",
     "url": "https://minikube.sigs.k8s.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kubernetes/minikube",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5541,17 +4024,6 @@
     ],
     "empresa": "Kubernetes",
     "url": "https://kind.sigs.k8s.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kubernetes-sigs/kind",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5580,17 +4052,6 @@
     ],
     "empresa": "Podman",
     "url": "https://podman-desktop.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/podman-desktop/podman-desktop",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5619,17 +4080,6 @@
     ],
     "empresa": "Docker",
     "url": "https://docs.docker.com/compose/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/docker/compose",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5658,17 +4108,6 @@
     ],
     "empresa": "Colima",
     "url": "https://github.com/abiosoft/colima",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/abiosoft/colima",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "macos",
       "linux",
@@ -5696,17 +4135,6 @@
     ],
     "empresa": "CNCF",
     "url": "https://cilium.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/cilium/cilium",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -5734,16 +4162,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/ecs/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5772,16 +4190,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/fargate/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -5810,17 +4218,6 @@
     ],
     "empresa": "VoidZero",
     "url": "https://vite.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vitejs/vite",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5850,17 +4247,6 @@
     ],
     "empresa": "OpenJS Foundation",
     "url": "https://webpack.js.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/webpack/webpack",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5890,17 +4276,6 @@
     ],
     "empresa": "esbuild",
     "url": "https://esbuild.github.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/evanw/esbuild",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5930,17 +4305,6 @@
     ],
     "empresa": "Vercel",
     "url": "https://turborepo.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vercel/turborepo",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -5970,17 +4334,6 @@
     ],
     "empresa": "Nrwl",
     "url": "https://nx.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/nrwl/nx",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6017,17 +4370,6 @@
     ],
     "empresa": "Google",
     "url": "https://bazel.build/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/bazelbuild/bazel",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6063,17 +4405,6 @@
     ],
     "empresa": "Poetry",
     "url": "https://python-poetry.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/python-poetry/poetry",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6102,17 +4433,6 @@
     ],
     "empresa": "Deno",
     "url": "https://deno.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/denoland/deno",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6142,17 +4462,6 @@
     ],
     "empresa": "Checkstyle",
     "url": "https://checkstyle.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/checkstyle/checkstyle",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6181,17 +4490,6 @@
     ],
     "empresa": "SpotBugs",
     "url": "https://spotbugs.github.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/spotbugs/spotbugs",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6220,16 +4518,6 @@
     ],
     "empresa": "PMD",
     "url": "https://pmd.github.io/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6258,17 +4546,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/q/developer/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "vscode",
       "jetbrains",
@@ -6297,16 +4574,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/xray/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6335,17 +4602,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws-otel.github.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/aws-observability/aws-otel-collector",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6374,16 +4630,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/kinesis/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6415,16 +4661,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/amazon-mq/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6456,17 +4692,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://flink.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/flink",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6501,17 +4726,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://activemq.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/activemq",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6544,17 +4758,6 @@
     ],
     "empresa": "ZeroMQ",
     "url": "https://zeromq.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zeromq/libzmq",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6583,16 +4786,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/service-bus",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6624,16 +4817,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/glue/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6662,16 +4845,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/bedrock/knowledge-bases/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6704,16 +4877,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/kendra/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6745,17 +4908,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://strandsagents.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/strands-agents/harness-sdk",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6793,16 +4945,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/ec2/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6831,16 +4973,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/rds/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6869,16 +5001,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/appsync/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -6907,17 +5029,6 @@
     ],
     "empresa": "Oracle",
     "url": "https://www.mysql.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mysql/mysql-server",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -6947,16 +5058,6 @@
     ],
     "empresa": "Memgraph",
     "url": "https://memgraph.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -6994,17 +5095,6 @@
     ],
     "empresa": "Linux Foundation",
     "url": "https://janusgraph.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/JanusGraph/janusgraph",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7032,17 +5122,6 @@
     ],
     "empresa": "Vesoft",
     "url": "https://www.nebula-graph.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vesoft-inc/nebula",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7073,17 +5152,6 @@
     ],
     "empresa": "Hypermode",
     "url": "https://dgraph.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dgraph-io/dgraph",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7111,16 +5179,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/neptune/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -7159,18 +5217,6 @@
     ],
     "empresa": "Neo4j",
     "url": "https://neo4j.com/product/auradb/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "web",
@@ -7205,17 +5251,6 @@
     ],
     "empresa": "TigerGraph",
     "url": "https://www.tigergraph.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -7250,16 +5285,6 @@
     ],
     "empresa": "ArangoDB",
     "url": "https://arangodb.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7294,17 +5319,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://cassandra.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/cassandra",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7335,16 +5349,6 @@
     ],
     "empresa": "ScyllaDB",
     "url": "https://www.scylladb.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7376,17 +5380,6 @@
     ],
     "empresa": "PingCAP",
     "url": "https://www.pingcap.com/tidb/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/pingcap/tidb",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7418,16 +5411,6 @@
     ],
     "empresa": "Yugabyte",
     "url": "https://www.yugabyte.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7459,17 +5442,6 @@
     ],
     "empresa": "Turso",
     "url": "https://turso.tech/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/tursodatabase/libsql",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cli",
       "cloud",
@@ -7497,17 +5469,6 @@
     ],
     "empresa": "InfluxData",
     "url": "https://www.influxdata.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/influxdata/influxdb",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7538,16 +5499,6 @@
     ],
     "empresa": "Elastic",
     "url": "https://www.elastic.co/elasticsearch",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7585,17 +5536,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://solr.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/solr",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7625,17 +5565,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://pinot.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/pinot",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7663,17 +5592,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://druid.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/druid",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7701,17 +5619,6 @@
     ],
     "empresa": "StarRocks",
     "url": "https://www.starrocks.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/StarRocks/starrocks",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -7739,17 +5646,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://iceberg.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/iceberg",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -7777,17 +5673,6 @@
     ],
     "empresa": "Linux Foundation",
     "url": "https://delta.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/delta-io/delta",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -7814,17 +5699,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://hudi.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/hudi",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -7851,17 +5725,6 @@
     ],
     "empresa": "Dagster Labs",
     "url": "https://dagster.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/dagster-io/dagster",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7890,17 +5753,6 @@
     ],
     "empresa": "Meltano",
     "url": "https://meltano.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/meltano/meltano",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7929,17 +5781,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://beam.apache.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/beam",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -7976,18 +5817,6 @@
     ],
     "empresa": "Fivetran",
     "url": "https://www.fivetran.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -8021,17 +5850,6 @@
     ],
     "empresa": "Kestra",
     "url": "https://kestra.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/kestra-io/kestra",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -8060,17 +5878,6 @@
     ],
     "empresa": "GX",
     "url": "https://greatexpectations.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/fivetran/great_expectations",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8099,17 +5906,6 @@
     ],
     "empresa": "Acryl Data",
     "url": "https://datahub.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/datahub-project/datahub",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -8138,17 +5934,6 @@
     ],
     "empresa": "Linux Foundation",
     "url": "https://openlineage.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/OpenLineage/OpenLineage",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8177,17 +5962,6 @@
     ],
     "empresa": "Lightdash",
     "url": "https://www.lightdash.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/lightdash/lightdash",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -8216,17 +5990,6 @@
     ],
     "empresa": "Redash",
     "url": "https://redash.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/getredash/redash",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -8255,16 +6018,6 @@
     ],
     "empresa": "Cube",
     "url": "https://cube.dev/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8294,17 +6047,6 @@
     ],
     "empresa": "Project Jupyter",
     "url": "https://jupyter.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jupyterlab/jupyterlab",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8340,17 +6082,6 @@
     ],
     "empresa": "Snowflake",
     "url": "https://streamlit.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/streamlit/streamlit",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8379,17 +6110,6 @@
     ],
     "empresa": "Hugging Face",
     "url": "https://www.gradio.app/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/gradio-app/gradio",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8418,16 +6138,6 @@
     ],
     "empresa": "Mastra",
     "url": "https://mastra.ai/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8460,17 +6170,6 @@
     ],
     "empresa": "Pydantic",
     "url": "https://ai.pydantic.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/pydantic/pydantic-ai",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8503,17 +6202,6 @@
     ],
     "empresa": "Mem0",
     "url": "https://mem0.ai/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mem0ai/mem0",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8546,17 +6234,6 @@
     ],
     "empresa": "Letta",
     "url": "https://www.letta.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/letta-ai/letta",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8588,17 +6265,6 @@
     ],
     "empresa": "Zep",
     "url": "https://github.com/getzep/graphiti",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/getzep/graphiti",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8631,17 +6297,6 @@
     ],
     "empresa": "Topoteretes",
     "url": "https://www.cognee.ai/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/topoteretes/cognee",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8674,16 +6329,6 @@
     ],
     "empresa": "LangGenius",
     "url": "https://dify.ai/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8717,17 +6362,6 @@
     ],
     "empresa": "DataStax",
     "url": "https://www.langflow.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/langflow-ai/langflow",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8756,17 +6390,6 @@
     ],
     "empresa": "Hugging Face",
     "url": "https://huggingface.co/docs/transformers",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/huggingface/transformers",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8795,17 +6418,6 @@
     ],
     "empresa": "Databricks",
     "url": "https://mlflow.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mlflow/mlflow",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8834,17 +6446,6 @@
     ],
     "empresa": "Unsloth",
     "url": "https://unsloth.ai/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/unslothai/unsloth",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "windows",
@@ -8872,17 +6473,6 @@
     ],
     "empresa": "BentoML",
     "url": "https://www.bentoml.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/bentoml/BentoML",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8911,17 +6501,6 @@
     ],
     "empresa": "LocalAI",
     "url": "https://localai.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mudler/LocalAI",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8952,17 +6531,6 @@
     ],
     "empresa": "Mintplex Labs",
     "url": "https://anythingllm.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Mintplex-Labs/anything-llm",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -8992,18 +6560,6 @@
     ],
     "empresa": "Groq",
     "url": "https://groq.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "api-pay-per-token",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "api",
       "web"
@@ -9030,17 +6586,6 @@
     ],
     "empresa": "Together AI",
     "url": "https://www.together.ai/",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "api",
       "web"
@@ -9067,18 +6612,6 @@
     ],
     "empresa": "Modal Labs",
     "url": "https://modal.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "api-pay-per-token",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "api",
       "cloud",
@@ -9106,17 +6639,6 @@
     ],
     "empresa": "Kilo Code",
     "url": "https://kilo.ai/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Kilo-Org/kilocode",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "vscode",
       "jetbrains",
@@ -9144,17 +6666,6 @@
     ],
     "empresa": "Block",
     "url": "https://block.github.io/goose/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/aaif-goose/goose",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "macos",
       "linux",
@@ -9184,17 +6695,6 @@
     ],
     "empresa": "Alibaba",
     "url": "https://github.com/QwenLM/qwen-code",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/QwenLM/qwen-code",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9223,16 +6723,6 @@
     ],
     "empresa": "Charm",
     "url": "https://github.com/charmbracelet/crush",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9261,17 +6751,6 @@
     ],
     "empresa": "Tabnine",
     "url": "https://www.tabnine.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "vscode",
       "jetbrains",
@@ -9299,17 +6778,6 @@
     ],
     "empresa": "Google",
     "url": "https://jules.google/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -9336,17 +6804,6 @@
     ],
     "empresa": "Cognition",
     "url": "https://devin.ai/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -9373,18 +6830,6 @@
     ],
     "empresa": "Qodo",
     "url": "https://www.qodo.ai/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "vscode",
       "jetbrains",
@@ -9413,17 +6858,6 @@
     ],
     "empresa": "Codacy",
     "url": "https://www.codacy.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -9450,17 +6884,6 @@
     ],
     "empresa": "Stripe",
     "url": "https://docs.stripe.com/mcp",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/stripe/ai",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9490,17 +6913,6 @@
     ],
     "empresa": "Brave",
     "url": "https://github.com/brave/brave-search-mcp-server",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/brave/brave-search-mcp-server",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9529,17 +6941,6 @@
     ],
     "empresa": "Alacritty",
     "url": "https://alacritty.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/alacritty/alacritty",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9569,17 +6970,6 @@
     ],
     "empresa": "Zellij",
     "url": "https://zellij.dev/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zellij-org/zellij",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9608,17 +6998,6 @@
     ],
     "empresa": "Starship",
     "url": "https://starship.rs/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/starship/starship",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9647,17 +7026,6 @@
     ],
     "empresa": "zoxide",
     "url": "https://github.com/ajeetdsouza/zoxide",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ajeetdsouza/zoxide",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9686,17 +7054,6 @@
     ],
     "empresa": "jq",
     "url": "https://jqlang.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jqlang/jq",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9732,17 +7089,6 @@
     ],
     "empresa": "Mike Farah",
     "url": "https://github.com/mikefarah/yq",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mikefarah/yq",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9771,17 +7117,6 @@
     ],
     "empresa": "bat",
     "url": "https://github.com/sharkdp/bat",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sharkdp/bat",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9810,17 +7145,6 @@
     ],
     "empresa": "eza",
     "url": "https://eza.rocks/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/eza-community/eza",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9849,17 +7173,6 @@
     ],
     "empresa": "btop",
     "url": "https://github.com/aristocratos/btop",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/aristocratos/btop",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9888,17 +7201,6 @@
     ],
     "empresa": "Oh My Zsh",
     "url": "https://ohmyz.sh/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ohmyzsh/ohmyzsh",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9926,17 +7228,6 @@
     ],
     "empresa": "Helix",
     "url": "https://helix-editor.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/helix-editor/helix",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -9965,17 +7256,6 @@
     ],
     "empresa": "Vim",
     "url": "https://www.vim.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vim/vim",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10004,17 +7284,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/idea/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10044,17 +7313,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/pycharm/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10083,17 +7341,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/webstorm/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10123,17 +7370,6 @@
     ],
     "empresa": "pgAdmin",
     "url": "https://www.pgadmin.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/pgadmin-org/pgadmin4",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10163,16 +7399,6 @@
     ],
     "empresa": "Redis",
     "url": "https://redis.io/insight/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10201,16 +7427,6 @@
     ],
     "empresa": "MongoDB",
     "url": "https://www.mongodb.com/products/tools/compass",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10239,17 +7455,6 @@
     ],
     "empresa": "ngrok",
     "url": "https://ngrok.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10279,17 +7484,6 @@
     ],
     "empresa": "Jellyfin",
     "url": "https://jellyfin.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jellyfin/jellyfin",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10320,16 +7514,6 @@
     ],
     "empresa": "Pi-hole",
     "url": "https://pi-hole.net/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -10358,17 +7542,6 @@
     ],
     "empresa": "AdGuard",
     "url": "https://adguard.com/adguard-home.html",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/AdguardTeam/AdGuardHome",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10399,17 +7572,6 @@
     ],
     "empresa": "Authelia",
     "url": "https://www.authelia.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/authelia/authelia",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -10438,16 +7600,6 @@
     ],
     "empresa": "Open Home Foundation",
     "url": "https://esphome.io/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10477,17 +7629,6 @@
     ],
     "empresa": "Zigbee2MQTT",
     "url": "https://www.zigbee2mqtt.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Koenkk/zigbee2mqtt",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -10516,17 +7657,6 @@
     ],
     "empresa": "Restic",
     "url": "https://restic.net/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/restic/restic",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10555,17 +7685,6 @@
     ],
     "empresa": "rclone",
     "url": "https://rclone.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rclone/rclone",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10594,17 +7713,6 @@
     ],
     "empresa": "FFmpeg",
     "url": "https://ffmpeg.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/FFmpeg/FFmpeg",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10640,17 +7748,6 @@
     ],
     "empresa": "OBS Project",
     "url": "https://obsproject.com/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/obsproject/obs-studio",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10679,17 +7776,6 @@
     ],
     "empresa": "Blender Foundation",
     "url": "https://www.blender.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/blender/blender",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10718,16 +7804,6 @@
     ],
     "empresa": "Inkscape",
     "url": "https://inkscape.org/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -10756,17 +7832,6 @@
     ],
     "empresa": "LiveKit",
     "url": "https://livekit.io/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/livekit/livekit",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "cli",
@@ -10796,16 +7861,6 @@
     ],
     "empresa": "Cockos",
     "url": "https://www.reaper.fm/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10851,17 +7906,6 @@
     ],
     "empresa": "Avid",
     "url": "https://www.avid.com/pro-tools",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10912,16 +7956,6 @@
     ],
     "empresa": "Image-Line",
     "url": "https://www.image-line.com/fl-studio",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -10960,17 +7994,6 @@
     ],
     "empresa": "Ardour",
     "url": "https://ardour.org/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Ardour/ardour",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -11002,16 +8025,6 @@
     ],
     "empresa": "Freesound",
     "url": "https://freesound.org/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11040,17 +8053,6 @@
     ],
     "empresa": "Kits",
     "url": "https://www.kits.ai/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "api"
@@ -11088,16 +8090,6 @@
     ],
     "empresa": "Dreamtonics",
     "url": "https://dreamtonics.com/synthesizerv/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -11137,16 +8129,6 @@
     ],
     "empresa": "Yamaha",
     "url": "https://www.vocaloid.com/en/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -11185,17 +8167,6 @@
     ],
     "empresa": "RVC Project",
     "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -11228,17 +8199,6 @@
     ],
     "empresa": "Rootly",
     "url": "https://rootly.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -11276,17 +8236,6 @@
     ],
     "empresa": "FireHydrant",
     "url": "https://firehydrant.com/",
-    "preco": {
-      "modelo": [
-        "subscription",
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web",
       "cloud"
@@ -11313,16 +8262,6 @@
     ],
     "empresa": "Kaggle",
     "url": "https://www.kaggle.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11348,17 +8287,6 @@
     ],
     "empresa": "Coursera",
     "url": "https://www.coursera.org/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11384,16 +8312,6 @@
     ],
     "empresa": "Pluralsight",
     "url": "https://www.pluralsight.com/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11419,17 +8337,6 @@
     ],
     "empresa": "ByteByteGo",
     "url": "https://bytebytego.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11455,17 +8362,6 @@
     ],
     "empresa": "LeetCode",
     "url": "https://leetcode.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11491,17 +8387,6 @@
     ],
     "empresa": "HackerRank",
     "url": "https://www.hackerrank.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11527,16 +8412,6 @@
     ],
     "empresa": "Advent of Code",
     "url": "https://adventofcode.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11562,17 +8437,6 @@
     ],
     "empresa": "Codewars",
     "url": "https://www.codewars.com/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11598,16 +8462,6 @@
     ],
     "empresa": "roadmap.sh",
     "url": "https://roadmap.sh/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11633,16 +8487,6 @@
     ],
     "empresa": "arXiv",
     "url": "https://arxiv.org/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11668,16 +8512,6 @@
     ],
     "empresa": "Libraries.io",
     "url": "https://libraries.io/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11703,16 +8537,6 @@
     ],
     "empresa": "LibHunt",
     "url": "https://www.libhunt.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11738,16 +8562,6 @@
     ],
     "empresa": "npm trends",
     "url": "https://npmtrends.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11773,16 +8587,6 @@
     ],
     "empresa": "Bundlephobia",
     "url": "https://bundlephobia.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11808,16 +8612,6 @@
     ],
     "empresa": "CyberChef",
     "url": "https://gchq.github.io/CyberChef/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11843,16 +8637,6 @@
     ],
     "empresa": "JWT.io",
     "url": "https://jwt.io/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11885,16 +8669,6 @@
     ],
     "empresa": "Crontab guru",
     "url": "https://crontab.guru/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11920,16 +8694,6 @@
     ],
     "empresa": "Shields.io",
     "url": "https://shields.io/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11955,16 +8719,6 @@
     ],
     "empresa": "Big-O Cheat Sheet",
     "url": "https://www.bigocheatsheet.com/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -11990,17 +8744,6 @@
     ],
     "empresa": "IsDown",
     "url": "https://isdown.app/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],
@@ -12026,17 +8769,6 @@
     ],
     "empresa": "Vantage",
     "url": "https://www.vantage.sh/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-23"
-    },
     "plataformas": [
       "web"
     ],

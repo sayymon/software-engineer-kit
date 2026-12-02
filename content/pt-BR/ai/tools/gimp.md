@@ -23,7 +23,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -40,7 +39,6 @@ segmentos:
 restricoes:
   - Recursos de IA generativa usam créditos ou limites mensais em vários planos
 dataVerificacao: 2026-11-21
-fontePreco: https://gitlab.gnome.org/GNOME/gimp
 tags:
   - ferramenta
   - ia

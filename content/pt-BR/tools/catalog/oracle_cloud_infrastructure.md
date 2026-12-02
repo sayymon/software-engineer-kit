@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - cloud
   - web
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (camada Always Free; excedente cobrado por uso)
 dataVerificacao: 2026-11-21
-fontePreco: https://www.oracle.com/cloud/free/
 tags:
   - ferramenta
   - nuvem-publica-generalista

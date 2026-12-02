@@ -65,7 +65,7 @@ export function inline(ctx: Ctx, s: string): string {
   return out + esc(s.slice(cursor));
 }
 
-const MONEY = new Set(['precoUSD', 'precoEntradaUSD', 'precoSaidaUSD', 'precoCacheUSD', 'custoUSD']);
+const MONEY = new Set(['precoEntradaUSD', 'precoSaidaUSD', 'precoCacheUSD', 'custoUSD']);
 
 /** Generic value renderer: scalars, lists, and nested objects as definition lists. */
 export function val(ctx: Ctx, value: unknown, key = ''): string {

@@ -32,11 +32,9 @@ describe('classificacao por preco', () => {
     expect(classificar([pago(30, 'mes'), pago(10, 'mes'), pago(1, 'ano')]).menor).toEqual({ valorUSD: 10, unidade: 'mes' });
   });
 
-  it('cai no campo antigo so quando nao ha plano', () => {
-    expect(classificar(undefined, { verificado: true, usd: 0 }).classe).toBe('gratuito');
-    expect(classificar(undefined, { verificado: true, usd: 12, unidade: 'mês' })).toEqual({ classe: 'pago', menor: { valorUSD: 12, unidade: 'mês' } });
-    expect(classificar(undefined, { verificado: false, usd: 5 }).classe).toBe('nao-verificado');
-    expect(classificar([pago(7, 'mes')], { verificado: true, usd: 0 }).menor?.valorUSD).toBe(7);
+  it('sem plano, o produto fica nao verificado', () => {
+    expect(classificar(undefined).classe).toBe('nao-verificado');
+    expect(classificar([]).classe).toBe('nao-verificado');
   });
 
   it('nao compara valores de unidades diferentes', () => {
@@ -52,12 +50,11 @@ describe('classificacao por preco', () => {
       { item: 'h', preco: classificar([pago(2, 'hora', 'por-uso')]) },
       { item: 'f', preco: classificar([gratis]) },
       { item: 'n', preco: classificar(undefined) },
-      { item: 'l', preco: classificar(undefined, { verificado: true, usd: 4 }) },
     ];
     const g = agruparPorPreco(itens, (x) => x);
     expect(g.gratuito.map((i) => i.item)).toEqual(['f']);
     expect(g.naoVerificado.map((i) => i.item)).toEqual(['n']);
-    expect(g.semUnidade.map((i) => i.item)).toEqual(['l']);
+    expect(g.semUnidade).toEqual([]);
     expect(g.pago.map((u) => [u.unidade, u.itens.map((i) => i.item)])).toEqual([['mes', ['a', 'c']], ['hora', ['h']]]);
   });
 

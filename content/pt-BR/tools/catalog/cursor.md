@@ -37,7 +37,6 @@ modeloContratacao:
   - subscription
   - per-seat
   - enterprise
-precoUSD: 8
 plataformas:
   - macos
   - windows
@@ -57,7 +56,6 @@ restricoes:
   - plano Plus inclui apenas modelos Grok
   - sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://cursor.com/en/pricing
 tags:
   - ferramenta
   - ia
