@@ -1,0 +1,22 @@
+{
+  "produto": "honeycomb",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "até 20 milhões de eventos",
+      "fonte": "https://www.honeycomb.io/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 150,
+      "unidade": "mes",
+      "observacao": "a partir de, por 50 milhões de eventos",
+      "fonte": "https://www.honeycomb.io/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

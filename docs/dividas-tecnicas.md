@@ -115,13 +115,14 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
 - **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
 
+## Pagas
+
 ### DT-22 · Grupo `semUnidade` da classificação de preço sem uso
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-02, tarefa 7 da spec `precos-refinados`
 - **Evidência:** `lib/content/classificacao-preco.ts` ainda agrupa itens "pago sem unidade", mas a classe `pago` só nasce com unidade desde que o campo antigo saiu.
 - **Proposta:** remover o grupo, a chave de texto da página de categoria e o teste.
-
-## Pagas
+- **Paga em:** 2026-12-02, PR do lote 4 da spec `precos-refinados`.
 
 ### DT-15 · Testes de navegador fora do CI
 - **Prioridade:** alta

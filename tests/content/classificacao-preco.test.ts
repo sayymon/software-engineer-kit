@@ -54,7 +54,6 @@ describe('classificacao por preco', () => {
     const g = agruparPorPreco(itens, (x) => x);
     expect(g.gratuito.map((i) => i.item)).toEqual(['f']);
     expect(g.naoVerificado.map((i) => i.item)).toEqual(['n']);
-    expect(g.semUnidade).toEqual([]);
     expect(g.pago.map((u) => [u.unidade, u.itens.map((i) => i.item)])).toEqual([['mes', ['a', 'c']], ['hora', ['h']]]);
   });
 
