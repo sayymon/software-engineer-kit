@@ -6,8 +6,11 @@ import type { Plano } from '../schema/planos';
 import { produtosDoCatalogo } from './precos-layout';
 import type { LoadedEntity } from './index';
 
-/** Segments whose items are not priced products (skills and GitHub repositories): out of the coverage count, not researched. */
-export const SEGMENTOS_SEM_PRECO = new Set(['skills', 'repositorios-github']);
+/** Segments whose items are not priced products (skills, GitHub repositories and useful sites): out of the coverage count, not researched. */
+export const SEGMENTOS_SEM_PRECO = new Set(['skills', 'repositorios-github', 'sites-uteis']);
+
+/** Hardware, embedded systems and OS features: a purchase or a built-in, not a software plan. Apps and platforms with plans stay in. */
+export const IDS_SEM_PRECO = new Set(['apple_watch', 'ray-ban-meta', 'apple-vision-pro', 'control4', 'wear_os', 'android_automotive_os', 'apple-carplay', 'fitbit', 'whoop']);
 
 export type EstadoDePreco = 'com-plano' | 'nao-verificado';
 export type LinhaDeCobertura = {
@@ -60,7 +63,7 @@ export function cobertura(entidades: LoadedEntity[], linhas: LinhaDaTabela[], pl
   for (const r of linhas) {
     out.push({ id: r.id, tipo: 'linha', segmento: catalogo.get(r.id)?.segmento ?? 'outros', estado: planos.has(r.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(r.id) ?? 0 });
   }
-  return out.filter((l) => !SEGMENTOS_SEM_PRECO.has(l.segmento));
+  return out.filter((l) => !SEGMENTOS_SEM_PRECO.has(l.segmento) && !IDS_SEM_PRECO.has(l.id));
 }
 
 /** Plans whose date is older than `dias` days at `hoje`. */
