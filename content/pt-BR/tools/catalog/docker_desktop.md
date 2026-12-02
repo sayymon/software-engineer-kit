@@ -22,7 +22,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 9
 plataformas:
   - linux
   - macos
@@ -40,7 +39,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.docker.com/pricing/
 tags:
   - ferramenta
   - containers-orquestracao

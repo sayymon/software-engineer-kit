@@ -25,7 +25,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -42,7 +41,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/open-telemetry/opentelemetry-collector
 licenca:
   - Apache-2.0
 tags:

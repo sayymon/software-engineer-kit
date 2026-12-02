@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - macos
   - linux
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - Requer macOS, confira a versão mínima de cada aplicativo
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/Homebrew/brew
 tags:
   - ferramenta
   - macos-dev-produtividade

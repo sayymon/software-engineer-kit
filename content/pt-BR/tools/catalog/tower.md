@@ -15,7 +15,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 69
 plataformas:
   - macos
   - windows
@@ -32,7 +31,6 @@ restricoes:
   - Requer macOS, confira a versão mínima de cada aplicativo
   - precoUSD é a tarifa de usuário/ano, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://www.git-tower.com/pricing
 tags:
   - ferramenta
   - macos-dev-produtividade

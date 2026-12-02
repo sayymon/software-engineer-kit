@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: não verificado
 plataformas:
   - web
   - android
@@ -37,7 +36,6 @@ restricoes:
   - Exportação sem marca d'água e recursos de IA variam por plano
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -39,7 +38,6 @@ segmentos:
 restricoes:
   - 'executa código dentro do processo observado: use ambiente isolado'
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/frida/frida
 licenca: []
 tags:
   - ferramenta

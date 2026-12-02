@@ -21,7 +21,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -39,7 +38,6 @@ restricoes:
   - Exportação em alta resolução e recursos de IA variam por plano
   - plano gratuito verificado; consumo acima do incluído é cobrado (versão gratuita; Studio é licença de US$ 236 (pagamento único))
 dataVerificacao: 2026-11-21
-fontePreco: https://www.blackmagicdesign.com/products/davinciresolve
 tags:
   - ferramenta
   - ia

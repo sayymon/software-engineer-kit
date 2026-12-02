@@ -23,7 +23,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 26
 plataformas:
   - web
   - self-hosted
@@ -42,7 +41,6 @@ restricoes:
   - uso acima da cota cobrado por evento (pay-as-you-go) nos planos pagos
   - código do servidor source-available (FSL-1.1-Apache-2.0), sem aprovação OSI
 dataVerificacao: 2026-11-27
-fontePreco: https://sentry.io/pricing/
 licenca:
   - FSL-1.1-ALv2
 tags:

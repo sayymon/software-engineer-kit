@@ -20,7 +20,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
-fontePreco: https://code.visualstudio.com/license
 tags:
   - ferramenta
   - linux-dev-produtividade

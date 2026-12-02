@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -34,7 +33,6 @@ restricoes:
   - requer cliente compatível com MCP
   - exige conta ou token da ferramenta de design
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/GLips/Figma-Context-MCP
 licenca:
   - MIT
 tags:

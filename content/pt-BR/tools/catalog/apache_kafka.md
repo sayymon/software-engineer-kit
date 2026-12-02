@@ -38,7 +38,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cloud
   - self-hosted
@@ -56,7 +55,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/apache/kafka
 licenca:
   - Apache-2.0
 tags:

@@ -29,7 +29,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -47,7 +46,6 @@ segmentos:
 restricoes:
   - Envio de dados sensíveis a serviços de IA exige revisão da política de privacidade do plano
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/LibreOffice/core
 tags:
   - ferramenta
   - ia

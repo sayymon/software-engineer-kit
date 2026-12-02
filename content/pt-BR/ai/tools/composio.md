@@ -28,7 +28,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 29
 plataformas:
   - api
   - cloud
@@ -47,7 +46,6 @@ restricoes:
   - Pro $29/mes com credito de uso e cobranca por chamada acima disso
   - servico gerenciado com OAuth gerenciado, sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://composio.dev/pricing
 tags:
   - ferramenta
   - ia

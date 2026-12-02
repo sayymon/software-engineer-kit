@@ -20,7 +20,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - cloud
   - self-hosted
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com 10 mil buscas por mês; excedente cobrado)
 dataVerificacao: 2026-11-21
-fontePreco: https://www.algolia.com/pricing/
 tags:
   - ferramenta
   - busca-analitico

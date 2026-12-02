@@ -31,7 +31,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - self-hosted
   - cloud
@@ -49,7 +48,6 @@ restricoes:
   - requer tuning de indices para datasets grandes
   - menos features especializadas (sem hybrid search nativo robusto)
 dataVerificacao: 2026-11-20
-fontePreco: https://github.com/pgvector/pgvector
 tags:
   - ferramenta
   - ia

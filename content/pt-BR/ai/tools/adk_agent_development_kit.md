@@ -36,7 +36,6 @@ modeloContratacao:
   - open-source
   - api-pay-per-token
   - enterprise
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -56,7 +55,6 @@ restricoes:
   - sem grafos de estado/checkpoints nativos
   - comunidade menor que LangChain
 dataVerificacao: 2026-11-20
-fontePreco: https://google.github.io/adk-docs/
 tags:
   - ferramenta
   - ia

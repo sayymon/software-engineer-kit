@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.5
 plataformas:
   - web
   - api
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de zona hospedada por mês, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/route53/pricing/
 tags:
   - ferramenta
   - dns-dominios

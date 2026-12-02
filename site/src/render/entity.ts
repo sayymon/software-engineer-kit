@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: one renderer per tipo, built from the front matter (structure) and the Markdown body (prose).
+import { classificar } from '@lib/content/classificacao-preco';
 import type { TabelaRow } from '@lib/schema/tabela';
 import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
 import type { Page } from '@lib/content/site';
@@ -22,13 +23,11 @@ export const SPEC: Record<string, Spec> = {
       'empresa',
       'formasDeEntrega',
       'modeloContratacao',
-      'precoUSD',
       'plataformas',
       'linguagens',
       'porte',
       'segmentos',
       'restricoes',
-      'fontePreco',
       'licenca',
       'dataVerificacao',
     ],
@@ -406,7 +405,8 @@ function rowsTable(ctx: Ctx, names: string[]): string {
 
 function rowList(ctx: Ctx, list: TabelaRow[]): string {
   const rows = [...new Map(list.map((r) => [r.id, r])).values()].map((r) => {
-    const price = r.preco.status === 'verificado' ? `US$ ${esc(r.preco.usd)} (${esc(r.preco.unidade)})` : esc(ctx.t('unverified'));
+    const c = classificar(ctx.planos?.get(r.id));
+    const price = c.classe === 'gratuito' ? 'US$ 0' : c.menor ? `US$ ${esc(c.menor.valorUSD)} (${esc(ctx.t(`unidade.${c.menor.unidade}`))})` : esc(ctx.t('unverified'));
     return [r.url ? ext(r.url, r.nome) : esc(r.nome), esc(r.empresa ?? ''), price, esc(r.plataformas.join(', '))];
   });
   rows.sort((a, b) => a[0].localeCompare(b[0], ctx.locale));

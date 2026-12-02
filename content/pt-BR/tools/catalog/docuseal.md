@@ -22,7 +22,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - api
@@ -41,7 +40,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/docusealco/docuseal
 tags:
   - ferramenta
   - assinatura-eletronica

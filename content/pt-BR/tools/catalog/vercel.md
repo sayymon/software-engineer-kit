@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 20
 plataformas:
   - web
   - cli
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://vercel.com/pricing
 tags:
   - ferramenta
   - paas-aplicacoes

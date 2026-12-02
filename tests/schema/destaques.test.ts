@@ -33,7 +33,6 @@ describe('destaque declarado pela ferramenta', () => {
       linguagens: [],
       porte: [],
       segmentos: [],
-      preco: { modelo: [], usd: null, status: 'nao-verificado', fonte: null, data: null },
     };
     expect(TabelaRow.safeParse({ ...linha, destaques: [{ ...base, categoria: 'a' }] }).success).toBe(true);
     expect(TabelaRow.safeParse({ ...linha, destaques: [{ nivel: 'essencial', categoria: 'a' }] }).success).toBe(false);

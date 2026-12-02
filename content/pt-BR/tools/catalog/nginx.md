@@ -24,7 +24,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -43,7 +42,6 @@ segmentos:
 restricoes:
   - implementação para Windows em estágio de prova de conceito, recomendada apenas para desenvolvimento e testes
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/nginx/nginx
 licenca:
   - BSD-2-Clause
 tags:

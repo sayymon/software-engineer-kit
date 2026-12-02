@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.1
 plataformas:
   - cloud
 linguagens:
@@ -32,7 +31,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de cluster por hora, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/eks/pricing/
 tags:
   - ferramenta
   - containers-orquestracao

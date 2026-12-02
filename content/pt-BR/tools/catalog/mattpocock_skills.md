@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
 linguagens:
@@ -34,7 +33,6 @@ restricoes:
 licenca:
   - MIT
 dataVerificacao: 2026-11-28
-fontePreco: https://github.com/mattpocock/skills/blob/main/LICENSE
 tags:
   - ferramenta
   - skills-codigo-revisao

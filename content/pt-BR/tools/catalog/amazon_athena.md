@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 5
 plataformas:
   - cloud
   - web
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de TB escaneado, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/athena/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse

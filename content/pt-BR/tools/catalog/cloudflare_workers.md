@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 5
 plataformas:
   - cloud
   - cli
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://developers.cloudflare.com/workers/platform/pricing/
 tags:
   - ferramenta
   - edge-computing

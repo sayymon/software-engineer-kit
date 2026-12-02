@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.204
 plataformas:
   - cloud
   - self-hosted
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de hora (broker kafka.m7g.large), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/msk/pricing/
 tags:
   - ferramenta
   - mensageria-streaming

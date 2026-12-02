@@ -22,7 +22,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -39,7 +38,6 @@ segmentos:
 restricoes:
   - Uso comercial de faixas geradas por IA depende do plano e dos termos de cada serviço
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/audacity/audacity
 tags:
   - ferramenta
   - ia

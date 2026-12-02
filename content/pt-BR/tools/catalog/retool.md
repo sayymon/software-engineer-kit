@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - web
   - self-hosted
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de builder/mês (cobrança anual), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://retool.com/pricing
 tags:
   - ferramenta
   - formularios-bancos-no-code

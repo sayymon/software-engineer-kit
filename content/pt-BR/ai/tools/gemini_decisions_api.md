@@ -25,7 +25,6 @@ modelos:
 modeloContratacao:
   - free
   - api-pay-per-token
-precoUSD: 0
 plataformas:
   - api
   - cloud
@@ -45,7 +44,6 @@ restricoes:
   - sem cache e sem Batch API
   - sem pesos abertos
 dataVerificacao: 2026-11-21
-fontePreco: https://ai.google.dev/gemini-api/docs/pricing
 tags:
   - ferramenta
   - ia

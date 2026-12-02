@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -33,7 +32,6 @@ restricoes:
   - requer cliente compatível com MCP
   - automação de navegador exige Node.js e navegador instalado
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/browserbase/mcp-server-browserbase
 licenca:
   - Apache-2.0
 tags:

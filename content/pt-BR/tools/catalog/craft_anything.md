@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - macos
   - windows
@@ -41,7 +40,6 @@ restricoes:
   - o modo Clean room não é um sandbox do sistema operacional
   - o agente de código roda com as suas permissões
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/storytold/craft-anything
 licenca:
   - MIT
   - Apache-2.0

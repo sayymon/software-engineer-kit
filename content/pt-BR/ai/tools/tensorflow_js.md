@@ -24,7 +24,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -42,7 +41,6 @@ restricoes:
   - modelos grandes pesam no browser
   - gerenciamento manual de memoria de tensores (dispose)
 dataVerificacao: 2026-11-20
-fontePreco: https://www.tensorflow.org/js
 tags:
   - ferramenta
   - ia

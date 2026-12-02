@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - enterprise
-precoUSD: não verificado
 plataformas:
   - web
   - self-hosted
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - rh-folha

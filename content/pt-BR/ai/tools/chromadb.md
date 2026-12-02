@@ -32,7 +32,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - self-hosted
   - cloud
@@ -51,7 +50,6 @@ restricoes:
   - sem features enterprise (auth, backup, replicacao) na versao local
   - performance limitada com milhoes de vetores
 dataVerificacao: 2026-11-20
-fontePreco: https://www.trychroma.com/pricing
 tags:
   - ferramenta
   - ia

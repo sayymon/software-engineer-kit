@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: não verificado
 plataformas:
   - web
   - cli
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - precos-custos-nuvem-ia

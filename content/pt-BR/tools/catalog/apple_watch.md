@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - wearable
   - ios
@@ -34,7 +33,6 @@ restricoes:
   - Preço do aparelho e assinaturas de serviço são cobrados à parte, compatibilidade varia por celular
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - wearables-oculos

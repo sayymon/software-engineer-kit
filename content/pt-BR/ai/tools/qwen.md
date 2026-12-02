@@ -47,7 +47,6 @@ modeloContratacao:
   - api-pay-per-token
   - open-source
   - enterprise
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -70,7 +69,6 @@ restricoes:
   - custo de inferencia local depende do hardware
   - context ate 1M tokens em modelos de topo
 dataVerificacao: 2026-11-20
-fontePreco: https://www.alibabacloud.com/en/product/modelstudio
 tags:
   - ferramenta
   - ia

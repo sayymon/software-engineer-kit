@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -38,7 +37,6 @@ restricoes:
   - transformação apenas (a carga fica em outra ferramenta)
   - dbt Cloud é produto pago separado (preço não verificado)
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/dbt-labs/dbt
 tags:
   - ferramenta
   - dados

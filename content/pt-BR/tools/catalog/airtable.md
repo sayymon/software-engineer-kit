@@ -22,7 +22,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 20
 plataformas:
   - web
   - self-hosted
@@ -40,7 +39,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://airtable.com/pricing
 tags:
   - ferramenta
   - formularios-bancos-no-code

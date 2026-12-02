@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - Requer Windows 10 ou 11, confira os requisitos de cada edição
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/microsoft/PowerToys
 licenca:
   - MIT
 tags:

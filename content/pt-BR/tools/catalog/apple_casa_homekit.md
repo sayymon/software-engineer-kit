@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - casa
   - ios
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
 dataVerificacao: 2026-11-21
-fontePreco: https://www.apple.com/home-app/
 tags:
   - ferramenta
   - casa-inteligente

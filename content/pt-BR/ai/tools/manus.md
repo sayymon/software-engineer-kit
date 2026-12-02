@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - web
 linguagens:
@@ -35,7 +34,6 @@ restricoes:
   - Agentes agem em seu nome, revise permissões, credenciais e ações irreversíveis antes de liberar
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

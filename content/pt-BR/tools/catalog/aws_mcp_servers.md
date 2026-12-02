@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -35,7 +34,6 @@ restricoes:
   - requer cliente compatível com MCP
   - restrinja permissões das credenciais de nuvem ao mínimo
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/awslabs/mcp
 licenca:
   - Apache-2.0
 tags:

@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
 - open-source
 - free
-precoUSD: 0
 plataformas:
 - cli
 linguagens:
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
 - use somente em sistemas próprios ou com autorização escrita
 dataVerificacao: '2026-11-30'
-fontePreco: https://github.com/unclecode/crawl4ai
 licenca:
 - Apache-2.0
 tags:

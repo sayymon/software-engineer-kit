@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - enterprise
-precoUSD: não verificado
 plataformas:
   - windows
   - macos
@@ -37,7 +36,6 @@ restricoes:
   - licença comercial com preço não verificado nas páginas oficiais; confirme antes de contratar
   - na via open source a licença primária é LGPL-3.0 e algumas partes são GPL-3.0 apenas
 dataVerificacao: 2026-11-27
-fontePreco: não verificado
 licenca:
   - GPL-3.0-only
   - LGPL-3.0-only

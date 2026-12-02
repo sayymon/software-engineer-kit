@@ -26,7 +26,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -46,7 +45,6 @@ segmentos:
 restricoes:
   - a edição Community é GPLv3; recursos de cluster e segurança avançada ficam na edição Enterprise (preço não verificado)
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/neo4j/neo4j
 tags:
   - ferramenta
   - banco-grafos

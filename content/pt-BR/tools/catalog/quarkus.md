@@ -20,7 +20,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -40,7 +39,6 @@ restricoes:
   - foco em Java e Kotlin
   - builds nativos exigem GraalVM ou Mandrel
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/quarkusio/quarkus
 tags:
   - ferramenta
   - backend-java-kotlin

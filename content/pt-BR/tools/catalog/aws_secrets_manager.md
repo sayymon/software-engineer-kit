@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.4
 plataformas:
   - cloud
   - api
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de segredo por mês, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/secrets-manager/pricing/
 tags:
   - ferramenta
   - gerenciamento-de-segredos-e-chaves

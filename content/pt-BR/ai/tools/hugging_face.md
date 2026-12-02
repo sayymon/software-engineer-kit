@@ -56,7 +56,6 @@ modeloContratacao:
   - per-seat
   - api-pay-per-token
   - enterprise
-precoUSD: 9
 plataformas:
   - web
   - api
@@ -76,7 +75,6 @@ restricoes:
   - qualidade varia entre modelos da comunidade
   - fine-tuning exige conhecimento de ML
 dataVerificacao: 2026-11-20
-fontePreco: https://huggingface.co/pricing
 tags:
   - ferramenta
   - ia

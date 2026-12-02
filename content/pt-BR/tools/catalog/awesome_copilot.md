@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - cli
   - vscode
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor ou Kiro) antes de instalar
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/github/awesome-copilot
 licenca:
   - MIT
 tags:

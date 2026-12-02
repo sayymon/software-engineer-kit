@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - Formatador opinativo com poucas opções de configuração por design (filosofia documentada no site oficial)
 dataVerificacao: 2026-11-27
-fontePreco: https://prettier.io/
 licenca:
   - MIT
 tags:

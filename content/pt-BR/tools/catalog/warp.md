@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 20
 plataformas:
   - macos
   - linux
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.warp.dev/pricing
 tags:
   - ferramenta
   - terminal-produtividade-local

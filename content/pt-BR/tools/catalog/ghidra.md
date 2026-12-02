@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - trate amostras suspeitas em ambiente isolado
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/NationalSecurityAgency/ghidra
 licenca:
   - Apache-2.0
 tags:

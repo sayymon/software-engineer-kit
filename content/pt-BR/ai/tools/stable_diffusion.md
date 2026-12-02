@@ -27,7 +27,6 @@ modeloContratacao:
   - free
   - api-pay-per-token
   - enterprise
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -51,7 +50,6 @@ restricoes:
   - API cobra por credito (1 credito = $0.01)
   - responsabilidade sobre o conteudo gerado regida pelo ToS
 dataVerificacao: 2026-11-20
-fontePreco: https://stability.ai/license
 tags:
   - ferramenta
   - ia

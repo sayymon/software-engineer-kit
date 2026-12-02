@@ -22,7 +22,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -39,7 +38,6 @@ segmentos:
 restricoes:
   - foco em métricas de séries temporais e alertas; logs e traces ficam para as outras ferramentas da categoria
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/prometheus/prometheus
 licenca:
   - Apache-2.0
 tags:

@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 16000
 plataformas:
   - cli
   - api
@@ -30,7 +29,6 @@ restricoes:
   - confirme o transporte (stdio ou HTTP) na documentação do servidor
   - precoUSD é a tarifa de ano (contrato mínimo), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://sourcegraph.com/pricing
 tags:
   - ferramenta
   - mcp-codigo-repositorio

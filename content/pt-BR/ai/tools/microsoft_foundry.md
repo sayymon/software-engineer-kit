@@ -30,7 +30,6 @@ modelos:
 modeloContratacao:
   - api-pay-per-token
   - enterprise
-precoUSD: 0
 plataformas:
   - api
   - cloud
@@ -48,7 +47,6 @@ restricoes:
   - requer assinatura Azure
   - juiz de avaliação em preview, sem SLA
 dataVerificacao: 2026-11-21
-fontePreco: https://commandline.microsoft.com/microsoft-decision-model-ga/
 tags:
   - ferramenta
   - ia

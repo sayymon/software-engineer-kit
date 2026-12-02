@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - "licença Sustainable Use License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/nocodb/nocodb
 tags:
   - ferramenta
   - formularios-bancos-no-code

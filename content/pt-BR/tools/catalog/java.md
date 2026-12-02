@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -37,7 +36,6 @@ restricoes:
   - "JVM tradicional tem custo de startup e aquecimento JIT relevante para CLIs e serverless; os projetos Leyden (melhor startup e warmup) e CRaC do OpenJDK atacam exatamente isso"
   - "heap da JVM consome mais memória que runtimes nativos como Go e Rust"
 dataVerificacao: 2026-11-27
-fontePreco: https://openjdk.org/
 licenca:
   - GPL-2.0-only
 tags:

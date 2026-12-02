@@ -21,7 +21,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - cloud
   - self-hosted
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Basic a US$ 0/mês; Standard a partir de ~US$ 385/mês)
 dataVerificacao: 2026-11-21
-fontePreco: https://www.confluent.io/confluent-cloud/pricing/
 tags:
   - ferramenta
   - mensageria-streaming

@@ -41,7 +41,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 0
 plataformas:
   - web
   - ios
@@ -61,7 +60,6 @@ restricoes:
   - Plus vem via assinaturas Google AI (nao se compra isolado)
   - sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://notebooklm.google/
 tags:
   - ferramenta
   - ia

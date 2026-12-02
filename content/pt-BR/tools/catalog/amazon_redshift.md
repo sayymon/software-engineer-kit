@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.543
 plataformas:
   - cloud
   - web
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de hora (provisionado, a partir de), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/redshift/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse

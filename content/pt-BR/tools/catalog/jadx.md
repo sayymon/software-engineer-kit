@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - o código recuperado não é o original e pode ter falhas de descompilação
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/skylot/jadx
 licenca:
   - Apache-2.0
 tags:
