@@ -29,6 +29,6 @@ O Mermaid é servido pelo próprio site, sem CDN, com a versão travada: 12.4.0 
 
 - Nenhuma conexão a terceiros para desenhar diagramas: sem origem externa no ar, sem terceiro vendo quem visita, e a versão só muda por um PR que atualiza o pacote, o arquivo e o hash juntos.
 - Página sem diagrama não paga nada pelo Mermaid. Página de fluxo baixa a entrada de 11,7 kB gzip e os pedaços sob demanda (medido no build de 2026-12-02).
-- Custo: as 48 páginas com diagrama estático baixam o arquivo único de 1,66 MB gzip, que cresceu 70% na subida para o Mermaid 12, e há duas cópias da mesma versão para manter (DT-22).
+- Custo: as 48 páginas com diagrama estático baixam o arquivo único de 1,66 MB gzip, que cresceu 70% na subida para o Mermaid 12, e há duas cópias da mesma versão para manter (DT-24).
 - Custo: a build ESM exige servidor HTTP, porque `import()` não funciona por `file://`. Abrir o site por arquivo não é requisito.
 - Direção futura, decidida pelo dono em 2026-12-02: um renderizador próprio (layout dagre e SVG do kit) no lugar do Mermaid, com todos os diagramas clicáveis, não só os dos fluxos. Ele nasce na spec `renderizador-de-diagramas` e, quando entrar, um ADR novo substitui este.
