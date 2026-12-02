@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: concluída em 2026-11-27 (PR #9) e refeita por `home-cenas-e-mapas`. Pendência: orçamento de desempenho no CI (4.3).
+Estado: concluída em 2026-11-27 (PR #9) e refeita por `home-cenas-e-mapas`. O orçamento no CI foi para a dívida DT-16.
 
 ## Introduction
 

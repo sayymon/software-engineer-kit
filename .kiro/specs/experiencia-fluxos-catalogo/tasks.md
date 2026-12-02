@@ -334,33 +334,33 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 
 ### Fase 10: i18n, fallback e integridade de links
 
-- [ ] 10.1 Auditar e completar as chaves de `site/src/i18n` em pt-BR e en para todos os rótulos, mensagens, legendas e o seletor de Perspectiva (sem auditoria de chaves registrada)
+- [x] ~~10.1 Auditar e completar as chaves de `site/src/i18n` em pt-BR e en para todos os rótulos, mensagens, legendas e o seletor de Perspectiva~~ (movida para DT-17)
   - teste que falha quando uma chave existe num idioma e falta no outro
   - _Requisitos: 15.4, 19.11_
 - [x] 10.2 Implementar o marcador visível de fallback pt-BR em `en` para conteúdo do guia, Guias_Praticos e Entidades sem tradução, com remoção automática quando a tradução existe (o smoke confere o marcador de fallback em en)
   - `tests/browser/i18n-fallback.spec.ts` cobre os dois estados sem mudança de código (fixture com tradução parcial)
   - _Requisitos: 15.5, 15.11, 6.12, 10.18_
-- [ ] 10.3 Aplicar Fonte_e_Data ou o Marcador_Nao_Verificado nos pontos novos que exibem dado volátil (certificação, tabelas do Catalogo) e incluir os links internos novos no `npm run smoke` (sem conferência registrada)
+- [x] ~~10.3 Aplicar Fonte_e_Data ou o Marcador_Nao_Verificado nos pontos novos que exibem dado volátil (certificação, tabelas do Catalogo) e incluir os links internos novos no `npm run smoke`~~ (movida para DT-17)
   - _Requisitos: 14.1, 14.2, 14.3, 15.7, 13.5_
-- [ ] 10.4 Escrever o teste de simetria das arestas de `graph.json` (a origem aparece nas Referencias_de_Entrada do destino) e o teste de que o Modal, o Catalogo_da_Demanda e a matriz só referenciam Entidades por link, sem duplicar texto (não há teste de simetria das arestas)
+- [x] ~~10.4 Escrever o teste de simetria das arestas de `graph.json` (a origem aparece nas Referencias_de_Entrada do destino) e o teste de que o Modal, o Catalogo_da_Demanda e a matriz só referenciam Entidades por link, sem duplicar texto~~ (movida para DT-17)
   - _Requisitos: 13.2, 13.6_
 - [x] ~~10.5 Commit `feat(site): i18n completo, marcador de fallback e integridade de links`~~ (commits saíram em outros PRs)
   - _Requisitos: 15.4, 15.5_
 
 ### Fase 11: orçamento de desempenho e CI
 
-- [ ] 11.1 Estender `tests/browser/label-overlap.spec.ts` à matriz da Demanda_Piloto: Views por raia, `geral`, cada Raia expandida isoladamente, Expandir_tudo, com e sem Subtarefas, nos dois idiomas, filtrável por `PLAYWRIGHT_DEMANDS` (a matriz completa de sobreposição não foi estendida)
+- [x] ~~11.1 Estender `tests/browser/label-overlap.spec.ts` à matriz da Demanda_Piloto: Views por raia, `geral`, cada Raia expandida isoladamente, Expandir_tudo, com e sem Subtarefas, nos dois idiomas, filtrável por `PLAYWRIGHT_DEMANDS`~~ (movida para DT-15)
   - limite de 1 px² de interseção entre `g.node` e o rótulo de `g.cluster`
   - _Requisitos: 5.7, 16.5, 20.12_
-- [ ] 11.2 Transformar `tests/browser/performance.spec.ts` em asserção de tamanho: carga inicial (teto 300 kB), carga do Diagrama (teto 1,1 MB), total (teto 1,4 MB), Modelo_de_Grafo (200 kB) e crescimento de `site/dist` (até 25% sobre a linha de base) (performance.spec.ts só mede com KIT_MEDIR=1 (DT-06))
+- [x] ~~11.2 Transformar `tests/browser/performance.spec.ts` em asserção de tamanho: carga inicial (teto 300 kB), carga do Diagrama (teto 1,1 MB), total (teto 1,4 MB), Modelo_de_Grafo (200 kB) e crescimento de `site/dist` (até 25% sobre a linha de base)~~ (movida para DT-16)
   - acima da meta e abaixo do teto vira aviso no relatório, e acima do teto falha
   - _Requisitos: 15.8, 15.9_
-- [ ] 11.3 Acrescentar ao `performance.spec.ts` as asserções de tempo com CPU 4x e p95 de 10 execuções: Visão geral interativa em 2,0 s, uma Raia em 1,0 s, estado em cache em 200 ms, Expandir tudo em 5,0 s, `completo` com Subtarefas em 12 s (aviso) e Filtro do Catalogo em 100 ms (idem)
+- [x] ~~11.3 Acrescentar ao `performance.spec.ts` as asserções de tempo com CPU 4x e p95 de 10 execuções: Visão geral interativa em 2,0 s, uma Raia em 1,0 s, estado em cache em 200 ms, Expandir tudo em 5,0 s, `completo` com Subtarefas em 12 s (aviso) e Filtro do Catalogo em 100 ms~~ (movida para DT-16)
   - _Requisitos: 15.8, 15.9, 20.9_
-- [ ] 11.4 Atualizar `.github/workflows/pr.yml` com `npx playwright install --with-deps chromium` e `npm run test:browser` (matriz `PLAYWRIGHT_DEMANDS=feature`), e confirmar que `npm test` segue excluindo `tests/browser/**` (o pr.yml não roda os testes de navegador)
+- [x] ~~11.4 Atualizar `.github/workflows/pr.yml` com `npx playwright install --with-deps chromium` e `npm run test:browser` (matriz `PLAYWRIGHT_DEMANDS=feature`), e confirmar que `npm test` segue excluindo `tests/browser/**`~~ (movida para DT-15)
   - ajustar `tools/github/apply-settings.sh` se o conjunto de checks obrigatórios mudar
   - _Requisitos: 16.1, 16.8, 16.9_
-- [ ]* 11.5 Criar `.github/workflows/overlap-full.yml` (`schedule` e `workflow_dispatch`) com a matriz de todas as 12 Demandas, como verificação não obrigatória
+- [x] ~~11.5 Criar `.github/workflows/overlap-full.yml` (`schedule` e `workflow_dispatch`) com a matriz de todas as 12 Demandas, como verificação não obrigatória~~ (movida para DT-15)
   - _Requisitos: 16.10_
 - [x] ~~11.6 Commit `test(site): orcamento de desempenho e matriz de sobreposicao no CI`~~ (commits saíram em outros PRs)
   - _Requisitos: 15.9, 16.9_

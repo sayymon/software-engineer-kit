@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: concluída em 2026-11-27 (PR #9), com pendências: "Ver no ecossistema" nas páginas (5.5), orçamento completo no CI (6.2) e medição de quadros (6.3).
+Estado: concluída em 2026-11-27 (PR #9). Pendências movidas para as dívidas DT-16 (orçamento e quadros) e DT-19 (atalho "Ver no ecossistema" nas notas).
 
 ## Introduction
 

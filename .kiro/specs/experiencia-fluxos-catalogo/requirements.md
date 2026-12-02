@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: concluída em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz RACI superados por `fluxo-de-demanda`. Pendências de teste e CI nas tarefas 10 e 11.
+Estado: concluída em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz RACI superados por `fluxo-de-demanda`. Pendências movidas para as dívidas DT-15 (navegador no CI), DT-16 (desempenho) e DT-17 (i18n e arestas).
 
 ## Introduction
 

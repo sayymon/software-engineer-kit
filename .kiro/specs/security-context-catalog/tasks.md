@@ -37,15 +37,15 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): o conteúdo entrou no v2.0.
 - [x] 3.3 Catalogar todos os itens oficiais da OWASP Top 10 for LLM Applications da edição confirmada em matriz com `id_oficial`, `titulo_oficial`, `defesa_ids` ou justificativa de não mapeamento
 - [x] 3.4 Catalogar todos os itens oficiais da OWASP Mobile Top 10 da edição confirmada em matriz com `id_oficial`, `titulo_oficial`, `defesa_ids` ou justificativa de não mapeamento
 - [x] 3.5 Atualizar referências mínimas na demanda `seguranca`, preservando estados, raias, artefatos, papéis e semântica
-- [ ] 3.6 Corrigir a relação de enforcement de RBAC para `[[middleware|Middleware]]`; afirmar em teste estrutural que `[[chain_of_responsibility|Middleware]]` não aparece, que a relação de composição, se existente, é `[[chain_of_responsibility|Chain of Responsibility]]`, e que RBAC, ABAC, ACL, `anti_corruption_layer` e Middleware permanecem semanticamente inalterados (a relação de RBAC já aponta para [[middleware]]; falta o teste estrutural)
+- [x] ~~3.6 Corrigir a relação de enforcement de RBAC para `[[middleware|Middleware]]`; afirmar em teste estrutural que `[[chain_of_responsibility|Middleware]]` não aparece, que a relação de composição, se existente, é `[[chain_of_responsibility|Chain of Responsibility]]`, e que RBAC, ABAC, ACL, `anti_corruption_layer` e Middleware permanecem semanticamente inalterados~~ (movida para DT-18)
 - [x] 3.7 Criar overlay `en` somente se o inventário confirmar que a convenção exige sua presença para os arquivos alterados
 
 ### Fase 4: validação e revisão
 
-- [ ] 4.1 Executar verificações determinísticas de IDs, exatamente uma tag primária por nota, matrizes completas, URLs e edições OWASP, datas, campos compatíveis de `fontes`, relações e ausência de payloads; afirmar que RBAC contém `[[middleware|Middleware]]`, não contém `[[chain_of_responsibility|Middleware]]` e preserva o alvo `Chain of Responsibility` quando aplicável (nenhum teste determinístico do catálogo de segurança em tests/)
+- [x] ~~4.1 Executar verificações determinísticas de IDs, exatamente uma tag primária por nota, matrizes completas, URLs e edições OWASP, datas, campos compatíveis de `fontes`, relações e ausência de payloads; afirmar que RBAC contém `[[middleware|Middleware]]`, não contém `[[chain_of_responsibility|Middleware]]` e preserva o alvo `Chain of Responsibility` quando aplicável~~ (movida para DT-18)
 - [x] 4.2 Executar testes focados de schema, índice, links, demanda, relações e termos públicos, corrigindo apenas problemas introduzidos pela entrega
 - [x] 4.3 Executar `npm run validate` e registrar resultado e eventuais falhas preexistentes fora do escopo
-- [ ] 4.4 Fazer revisão humana de escopo, edições OWASP confirmadas, fontes primárias, completude das matrizes, precisão técnica, tradução, relações e segurança editorial (revisão humana não registrada)
+- [x] ~~4.4 Fazer revisão humana de escopo, edições OWASP confirmadas, fontes primárias, completude das matrizes, precisão técnica, tradução, relações e segurança editorial~~ (movida para DT-18)
 - [x] ~~4.5 Parar para revisão final do mantenedor antes de publicação, build ou qualquer alteração fora do escopo~~ (superada, o conteúdo foi publicado no v2.0.0)
 
 ## Task Dependency Graph

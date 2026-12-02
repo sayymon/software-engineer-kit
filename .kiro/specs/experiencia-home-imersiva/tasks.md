@@ -87,7 +87,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - `tests/browser/home.spec.ts`: Cenas em ordem, indicador, atalhos, seletor de Demandas, fallbacks, console sem exceção, um único canvas
   - Atualizar os testes que dependem da Home antiga
   - _R10.1 a R10.5_
-- [ ] 4.3 Orçamento de desempenho no CI (os limites estão em docs/reviews/home-imersiva-orcamento.md, sem teste no CI)
+- [x] ~~4.3 Orçamento de desempenho no CI~~ (movida para DT-16)
   - Falhar acima de 60 kB de JavaScript inicial, 450 kB adiado, 10 kB do `jornadas.json` ou 3,0 s no primeiro quadro
   - Registrar a linha de base em `docs/reviews/home-imersiva-orcamento.md`
   - _R7.1 a R7.3, R10.7_

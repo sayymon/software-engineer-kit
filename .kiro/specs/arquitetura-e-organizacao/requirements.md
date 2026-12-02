@@ -70,6 +70,7 @@ Specs e backlog (tarefas abertas que já existem no código):
   - código que roda no navegador não importa `node:*`;
   - uma área do site só importa de outra área pela API pública dela (`index.ts`);
   - imports de `lib` usam `@lib/`, nunca caminho relativo.
+- THE check `ids-lock` SHALL falhar quando uma entidade (nota do kit ou entidade derivada do guia) não estiver em `content/ids.lock.json`, e um comando SHALL acrescentar os ids que faltam. Apelidos (`guia_ids`) não entram. Hoje o lock só impede remoção (decisão do dono em 2026-12-01).
 - THE `npm run preview` e o `npm run smoke` SHALL funcionar em sequência na mesma worktree sem processo sobrando (paga a DT-02 e a DT-03).
 
 ### 3. HTML seguro por padrão

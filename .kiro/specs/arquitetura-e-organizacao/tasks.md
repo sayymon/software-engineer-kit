@@ -17,6 +17,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [ ] 1.3 Imports de `lib` só por `@lib/` (hoje `flow-app/` usa caminho relativo), com a regra no linter. _Requirement 2_
 - [ ] 1.4 `dependency-cruiser` com as regras do design, em modo relatório, e check `deps` no `validate`. _Requirement 2_
 - [ ] 1.5 Pagar a DT-02 e a DT-03 (preview e smoke em sequência) e movê-las para "Pagas". _Requirement 2_
+- [ ] 1.6 Lock de ids obrigatório: o check `ids-lock` falha com id fora do lock e `npm run ids:lock` acrescenta os que faltam. _Requirement 2_
 
 ### Fase 2: HTML seguro por padrão
 - [ ] 2.1 `html`, `raw` e `juntar` com testes (escape de texto e atributo, valores vazios, listas, origem do `raw`). _Requirement 3_

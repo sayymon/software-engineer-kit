@@ -125,7 +125,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 - [x] 5.4 Traduzir rótulos e mensagens
   - Todos os textos em `site/src/i18n` para `pt-BR` e `en`, incluindo o marcador de fallback para conteúdo sem tradução
   - _R5.9; spec de fluxos Requirement 15.4_
-- [ ] 5.5 Integrar com os Fluxos de demandas e as páginas canônicas (não há "Ver no ecossistema" nas páginas de demanda nem nas canônicas)
+- [x] ~~5.5 Integrar com os Fluxos de demandas e as páginas canônicas~~ (movida para DT-19)
   - "Ver no ecossistema" na Página de demanda, no Modal de playbook (tarefa em Foco com camada `fluxo`) e na página canônica de qualquer entidade
   - "Abrir fluxo" na barra lateral de demanda e de raia leva à View correta. "Mostrar só esta demanda" filtra o grafo
   - Voltar do navegador restaura foco, filtros e câmera
@@ -137,11 +137,11 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 - [x] 6.1 Escrever os testes de navegador
   - `tests/browser/ecossistema.spec.ts`: abertura e contagem por camada, foco com vizinhança igual à calculada do JSON, `detalhe` baixando só ao pedir, restauração por URL e pelo Voltar, fallback sem WebGL, navegação por teclado, console sem exceção
   - _R12.1 a R12.5_
-- [ ] 6.2 Verificar o orçamento no CI (só o payload principal tem teste de orçamento (tests/browser/ecossistema.spec.ts))
+- [x] ~~6.2 Verificar o orçamento no CI~~ (movida para DT-16)
   - Falhar quando o bundle adiado passar de 450 kB gzip, o carregador de 5 kB, o payload principal de 200 kB gzip ou o primeiro quadro interativo de 3,0 s (p95, CPU 4 vezes mais lenta)
   - Registrar a linha de base medida em `docs/reviews/ecossistema-3d-orcamento.md`
   - _R9.3, R9.4, R9.5, R9.7, R9.10, R12.8_
-- [ ] 6.3 Medir quadros por segundo e anexar à PR (sem medição registrada)
+- [x] ~~6.3 Medir quadros por segundo e anexar à PR~~ (movida para DT-16)
   - Medição local no hardware de referência (rotação da câmera, entrada em Foco). Anexar o resultado à PR, com o modelo do equipamento
   - _R9.6, R9.7_
 - [x] ~~6.4 Atualizar a documentação e fechar~~ (a documentação vai para a fase 3 da spec arquitetura-e-organizacao)
