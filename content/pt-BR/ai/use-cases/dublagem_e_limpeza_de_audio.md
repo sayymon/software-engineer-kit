@@ -29,19 +29,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[audio_e_voz|Áudio e voz]]"
-faixasPadrao:
-  maisBarata:
-    - "[[whisper|Whisper]]"
-    - tabela:piper-tts
-    - tabela:kokoro
-  custoBeneficio:
-    - "[[elevenlabs|ElevenLabs]]"
-    - tabela:deepgram
-    - tabela:assemblyai
-  qualidadeMaxima:
-    - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
-    - tabela:azure-ai-speech
-    - tabela:cartesia
 variacoes:
   - id: dublagem-multilingue
     nome: Dublagem em outro idioma
@@ -49,7 +36,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_audio|Geração de áudio]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: true
     parametros:
       - chave: Etapa do áudio
         valor: Tradução e voz
@@ -63,20 +49,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_audio|Geração de áudio]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[audacity|Audacity]]"
-      - tabela:ocenaudio
-      - tabela:adobe-podcast
-    custoBeneficio:
-      - tabela:descript
-      - "[[elevenlabs|ElevenLabs]]"
-      - "[[capcut|CapCut]]"
-    qualidadeMaxima:
-      - tabela:logic-pro
-      - tabela:ableton-live
-      - "[[adobe_premiere_pro|Adobe Premiere Pro]]"
-    justificativaFerramentas: "Muda a Etapa do áudio para restauração: pede redução de ruído e eco, não geração de voz."
     excecao: ""
     parametros:
       - chave: Etapa do áudio
@@ -91,20 +63,6 @@ variacoes:
     funcionalidades:
       - "[[transcricao_de_audio|Transcrição de áudio]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[whisper|Whisper]]"
-      - tabela:fathom-video
-      - tabela:tldv
-    custoBeneficio:
-      - "[[otter_ai|Otter.ai]]"
-      - tabela:fireflies-ai
-      - tabela:read-ai
-    qualidadeMaxima:
-      - "[[granola|Granola]]"
-      - tabela:avoma
-      - tabela:rev
-    justificativaFerramentas: "Muda a Etapa do áudio para transcrição: o critério é precisão de tempo e idioma."
     excecao: ""
     parametros:
       - chave: Etapa do áudio
@@ -122,7 +80,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_audio|Geração de áudio]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: true
     parametros:
       - chave: Etapa do áudio
         valor: Modelo de voz
@@ -139,20 +96,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_audio|Geração de áudio]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[audacity|Audacity]]"
-      - tabela:ocenaudio
-      - tabela:lmms
-    custoBeneficio:
-      - tabela:adobe-podcast
-      - tabela:descript
-      - tabela:logic-pro
-    qualidadeMaxima:
-      - tabela:ableton-live
-      - "[[adobe_premiere_pro|Adobe Premiere Pro]]"
-      - tabela:final-cut-pro
-    justificativaFerramentas: "Muda a Etapa do áudio para finalização: pede medição de loudness e equalização para publicação."
     excecao: ""
     parametros:
       - chave: Etapa do áudio
@@ -182,24 +125,6 @@ Limpar ruído, dublar e traduzir fala preservando a voz original.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[geracao_de_audio|Geração de áudio]] - Síntese de fala, música e efeitos sonoros.
 - [[transcricao_de_audio|Transcrição de áudio]] - Conversão de fala em texto, com tempo e identificação de falantes quando disponível.
-## Recomendações
-- [[elevenlabs|ElevenLabs]] - Faixa custo-benefício em [[geracao_audio|Ferramentas de áudio e voz]].
-- [[suno|Suno]] - Faixa custo-benefício em [[musica_audio|Música e áudio]].
-- [[otter_ai|Otter.ai]] - Faixa custo-benefício em [[reunioes_transcricao|Reuniões e transcrição]].
-- [[granola|Granola]] - Faixa qualidade máxima em [[reunioes_transcricao|Reuniões e transcrição]].
-- [[whisper|Whisper]] - Faixa mais barata em [[geracao_audio|Ferramentas de áudio e voz]].
-- [[gpt_realtime_2_1|GPT-Realtime-2.1]] - Modelo da faixa qualidade máxima em [[geracao_audio|Ferramentas de áudio e voz]].
-## Variações
-- **Dublagem em outro idioma** (`dublagem-multilingue`): Tradução e voz sintética mantendo timbre e ritmo. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Etapa do áudio: Tradução e voz; Entregável: Faixa em outro idioma com timbre e ritmo mantidos.
-- **Remoção de ruído e eco** (`limpeza-ruido`): Voz limpa em gravações de ambiente difícil. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[audacity|Audacity]], ocenaudio, Adobe Podcast. Custo-benefício: Descript, [[elevenlabs|ElevenLabs]], [[capcut|CapCut]]. Qualidade máxima: Logic Pro, Ableton Live, [[adobe_premiere_pro|Adobe Premiere Pro]]. Por que difere do caso: Muda a Etapa do áudio para restauração: pede redução de ruído e eco, não geração de voz. Parâmetros: Etapa do áudio: Restauração; Entregável: Voz limpa de ruído e eco.
-- **Legendas sincronizadas** (`legendas-sincronizadas`): Transcrição com tempo e tradução para legenda. Funcionalidades: [[transcricao_de_audio|Transcrição de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[whisper|Whisper]], Fathom (reuniões), tl;dv. Custo-benefício: [[otter_ai|Otter.ai]], Fireflies.ai, Read AI. Qualidade máxima: [[granola|Granola]], Avoma, Rev. Por que difere do caso: Muda a Etapa do áudio para transcrição: o critério é precisão de tempo e idioma. Parâmetros: Etapa do áudio: Transcrição; Entregável: Legenda com tempo e tradução; Formato de arquivo: SRT ou VTT (não verificado).
-- **Voz própria sintética** (`clonagem-voz-autorizada`): Modelo da própria voz para narrar com autorização. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Etapa do áudio: Modelo de voz; Entregável: Voz própria sintética para narrar; Requisitos específicos: Consentimento documentado do titular da voz.
-- **Masterização de voz** (`masterizacao-voz`): Nível, equalização e padrão de loudness para publicação. Funcionalidades: [[geracao_de_audio|Geração de áudio]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[audacity|Audacity]], ocenaudio, LMMS. Custo-benefício: Adobe Podcast, Descript, Logic Pro. Qualidade máxima: Ableton Live, [[adobe_premiere_pro|Adobe Premiere Pro]], Final Cut Pro. Por que difere do caso: Muda a Etapa do áudio para finalização: pede medição de loudness e equalização para publicação. Parâmetros: Etapa do áudio: Finalização; Entregável: Voz com nível, equalização e loudness para publicação; Loudness de referência: -14 LUFS integrado no Spotify; Pico real máximo: Abaixo de -1 dB TP no Spotify.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[whisper|Whisper]], Piper, Kokoro TTS
-- **Custo-benefício:** [[elevenlabs|ElevenLabs]], Deepgram, AssemblyAI
-- **Qualidade máxima:** [[gpt_realtime_2_1|GPT-Realtime-2.1]], Azure AI Speech, Cartesia
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

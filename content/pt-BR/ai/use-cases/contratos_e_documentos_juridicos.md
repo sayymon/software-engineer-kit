@@ -31,19 +31,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[escrita_e_documentos_macro|Escrita e documentos (macro)]]"
-faixasPadrao:
-  maisBarata:
-    - "[[libreoffice|LibreOffice]]"
-    - tabela:google-docs
-    - tabela:languagetool
-  custoBeneficio:
-    - "[[grammarly|Grammarly]]"
-    - "[[notion|Notion]]"
-    - tabela:microsoft-word
-  qualidadeMaxima:
-    - "[[claude|Claude AI]]"
-    - "[[chatgpt|ChatGPT]]"
-    - tabela:microsoft-365-copilot
 variacoes:
   - id: contrato-minuta
     nome: Minuta de contrato
@@ -51,7 +38,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_texto|Geração de texto]]"
       - "[[saida_estruturada|Saída estruturada]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Escritório ou pequena empresa
@@ -68,20 +54,6 @@ variacoes:
     funcionalidades:
       - "[[raciocinio|Raciocínio]]"
       - "[[contexto_longo|Contexto longo]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[gemma_4|Gemma 4]]"
-      - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
-      - "[[qwen3_8_flash|Qwen3.8-Flash]]"
-    custoBeneficio:
-      - "[[gpt_6_1_terra|GPT-6.1 Terra]]"
-      - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-      - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-    qualidadeMaxima:
-      - "[[claude_opus_5_5|Claude Opus 5.5]]"
-      - "[[gpt_6_2_astra|GPT-6.2 Astra]]"
-      - "[[gemini_4_neon|Gemini 4 Neon]]"
-    justificativaFerramentas: "Muda Volume típico para centenas de contratos por trimestre: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -99,20 +71,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[docuseal|DocuSeal]]"
-      - tabela:documenso
-      - tabela:opensign
-    custoBeneficio:
-      - "[[zapsign|ZapSign]]"
-      - tabela:d4sign
-      - tabela:autentique
-    qualidadeMaxima:
-      - "[[docusign|DocuSign]]"
-      - tabela:adobe-sign
-      - tabela:clicksign
-    justificativaFerramentas: "Muda Volume típico para milhares de assinaturas por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -130,20 +88,6 @@ variacoes:
     funcionalidades:
       - "[[saida_estruturada|Saída estruturada]]"
       - "[[contexto_longo|Contexto longo]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[markitdown|MarkItDown]]"
-      - tabela:pandoc
-      - tabela:docling
-    custoBeneficio:
-      - "[[ocrmypdf|OCRmyPDF]]"
-      - tabela:unstructured
-      - tabela:llamaparse
-    qualidadeMaxima:
-      - "[[azure_ai_document_intelligence|Azure AI Document Intelligence]]"
-      - tabela:google-document-ai
-      - tabela:aws-textract
-    justificativaFerramentas: "Muda Volume típico para milhares de contratos em lote: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -161,20 +105,6 @@ variacoes:
     funcionalidades:
       - "[[raciocinio|Raciocínio]]"
       - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[pgvector|pgvector]]"
-      - "[[chromadb|ChromaDB]]"
-      - tabela:qdrant
-    custoBeneficio:
-      - "[[llamaindex|LlamaIndex]]"
-      - "[[langchain|LangChain]]"
-      - tabela:weaviate
-    qualidadeMaxima:
-      - "[[pinecone|Pinecone]]"
-      - "[[gemini_embedding_2|Gemini Embedding 2]]"
-      - tabela:cohere-rerank
-    justificativaFerramentas: "Muda Volume típico para centenas de contratos por revisão: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -202,26 +132,6 @@ Redigir, revisar e assinar contratos e documentos jurídicos com apoio de IA.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
-## Recomendações
-- [[grammarly|Grammarly]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
-- [[notion|Notion]] - Faixa custo-benefício em [[escrita_documentos|Escrita e documentos]].
-- [[zapsign|ZapSign]] - Faixa custo-benefício em [[assinatura_eletronica|Assinatura eletrônica]].
-- [[ocrmypdf|OCRmyPDF]] - Faixa custo-benefício em [[extracao_conversao_documentos|Extração e conversão de documentos]].
-- [[llamaindex|LlamaIndex]] - Faixa custo-benefício em [[rag_categoria|Ferramentas de RAG]].
-- [[gpt_6_1_terra|GPT-6.1 Terra]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
-- [[gemini_3_8_flash|Gemini 3.8 Flash]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
-- [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Modelo da faixa custo-benefício em [[modelo_fundacional|Modelo fundacional]].
-## Variações
-- **Minuta de contrato** (`contrato-minuta`): Primeira versão a partir de modelo e dados das partes. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[saida_estruturada|Saída estruturada]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Escritório ou pequena empresa; Regulação aplicável: Código Civil (não verificado); Volume típico: Dezenas de minutas por mês.
-- **Revisão de cláusulas** (`contrato-revisao-clausulas`): Pontos de risco, ausências e divergências entre versões. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Mais barata: [[gemma_4|Gemma 4]], [[claude_haiku_5_5|Claude Haiku 5.5]], [[qwen3_8_flash|Qwen3.8-Flash]]. Custo-benefício: [[gpt_6_1_terra|GPT-6.1 Terra]], [[gemini_3_8_flash|Gemini 3.8 Flash]], [[claude_sonnet_5_5|Claude Sonnet 5.5]]. Qualidade máxima: [[claude_opus_5_5|Claude Opus 5.5]], [[gpt_6_2_astra|GPT-6.2 Astra]], [[gemini_4_neon|Gemini 4 Neon]]. Por que difere do caso: Muda Volume típico para centenas de contratos por trimestre: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Departamento jurídico de médio porte; Regulação aplicável: LGPD e cláusulas contratuais (não verificado); Volume típico: Centenas de contratos por trimestre.
-- **[[assinatura_eletronica|Assinatura eletrônica]]** (`contrato-assinatura`): Coleta de assinaturas com trilha de auditoria. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[docuseal|DocuSeal]], Documenso, OpenSign. Custo-benefício: [[zapsign|ZapSign]], D4Sign, Autentique. Qualidade máxima: [[docusign|DocuSign]], Adobe Acrobat Sign, Clicksign. Por que difere do caso: Muda Volume típico para milhares de assinaturas por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pequena e média empresa; Regulação aplicável: Lei 14.063/2020 sobre assinaturas eletrônicas (não verificado); Volume típico: Milhares de assinaturas por mês.
-- **Extração de dados do contrato** (`contrato-extracao-dados`): Datas, valores e obrigações em planilha para gestão. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[contexto_longo|Contexto longo]]. Mais barata: [[markitdown|MarkItDown]], Pandoc, Docling. Custo-benefício: [[ocrmypdf|OCRmyPDF]], Unstructured, LlamaParse. Qualidade máxima: [[azure_ai_document_intelligence|Azure AI Document Intelligence]], Google Document AI, Amazon Textract. Por que difere do caso: Muda Volume típico para milhares de contratos em lote: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Grande empresa com carteira de contratos; Regulação aplicável: LGPD (não verificado); Volume típico: Milhares de contratos em lote.
-- **Checagem de conformidade** (`contrato-conformidade`): Comparação com política interna e LGPD. Funcionalidades: [[raciocinio|Raciocínio]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]. Mais barata: [[pgvector|pgvector]], [[chromadb|ChromaDB]], Qdrant. Custo-benefício: [[llamaindex|LlamaIndex]], [[langchain|LangChain]], Weaviate. Qualidade máxima: [[pinecone|Pinecone]], [[gemini_embedding_2|Gemini Embedding 2]], Cohere Rerank. Por que difere do caso: Muda Volume típico para centenas de contratos por revisão: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa regulada; Regulação aplicável: LGPD e políticas internas (não verificado); Volume típico: Centenas de contratos por revisão.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[libreoffice|LibreOffice]], Google Docs, LanguageTool
-- **Custo-benefício:** [[grammarly|Grammarly]], [[notion|Notion]], Microsoft Word
-- **Qualidade máxima:** [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft 365 Copilot
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

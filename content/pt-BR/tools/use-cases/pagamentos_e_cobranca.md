@@ -33,19 +33,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[negocio_e_operacao|Negócio e operação]]"
-faixasPadrao:
-  maisBarata:
-    - "[[mercado_pago|Mercado Pago]]"
-    - tabela:pagbank
-    - tabela:asaas
-  custoBeneficio:
-    - "[[stripe|Stripe]]"
-    - tabela:paypal
-    - tabela:paddle
-  qualidadeMaxima:
-    - "[[adyen|Adyen]]"
-    - tabela:braintree
-    - tabela:checkout-com
 variacoes:
   - id: pag-gateway-cartao-pix
     nome: Gateway de cartão e Pix
@@ -53,7 +40,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Empresa que vende online
@@ -70,20 +56,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[lago|Lago]]"
-      - tabela:killbill
-      - tabela:openmeter
-    custoBeneficio:
-      - "[[stripe_billing|Stripe Billing]]"
-      - tabela:chargebee
-      - tabela:recurly
-    qualidadeMaxima:
-      - "[[zuora|Zuora]]"
-      - tabela:maxio
-      - tabela:metronome
-    justificativaFerramentas: "Muda Volume típico para milhares de renovações por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -101,20 +73,6 @@ variacoes:
     funcionalidades:
       - "[[saida_estruturada|Saída estruturada]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[libreoffice|LibreOffice]]"
-      - tabela:google-sheets
-      - "[[google_colab|Google Colab (ferramenta)]]"
-    custoBeneficio:
-      - "[[microsoft_excel|Microsoft Excel]]"
-      - tabela:julius-ai
-      - "[[airtable|Airtable]]"
-    qualidadeMaxima:
-      - "[[chatgpt|ChatGPT]]"
-      - "[[claude|Claude AI]]"
-      - tabela:hex
-    justificativaFerramentas: "Muda Volume típico para milhares de recebíveis por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -132,20 +90,6 @@ variacoes:
     funcionalidades:
       - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
       - "[[raciocinio|Raciocínio]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[mercado_pago|Mercado Pago]]"
-      - tabela:asaas
-      - tabela:pagbank
-    custoBeneficio:
-      - "[[stripe|Stripe]]"
-      - tabela:braintree
-      - tabela:paypal
-    qualidadeMaxima:
-      - "[[adyen|Adyen]]"
-      - tabela:checkout-com
-      - tabela:paddle
-    justificativaFerramentas: "Muda Volume típico para dezenas de disputas por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -163,20 +107,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[portal_do_empreendedor_mei|Portal do Empreendedor MEI]]"
-      - tabela:emissor-nacional-nfse
-      - tabela:receita-federal-ecac
-    custoBeneficio:
-      - "[[contabilizei|Contabilizei]]"
-      - tabela:nibo
-      - "[[enotas|eNotas (ferramenta)]]"
-    qualidadeMaxima:
-      - "[[focus_nfe|Focus NFe]]"
-      - tabela:arquivei
-      - tabela:sovos-brasil
-    justificativaFerramentas: "Muda Volume típico para uma nota por pedido: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -204,23 +134,6 @@ Receber, conciliar e cobrar de clientes com meios de pagamento e assinaturas.
 - [[saida_estruturada|Saída estruturada]] - Respostas que seguem um esquema, como JSON validado, para uso direto por programas.
 - [[geracao_de_texto|Geração de texto]] - Produção de texto livre ou orientado por instruções, de rascunhos a respostas longas.
 - [[avaliacao_de_qualidade|Avaliação de qualidade]] - Medição da qualidade das respostas com testes, métricas e juízes automáticos.
-## Recomendações
-- [[stripe|Stripe]] - Faixa custo-benefício em [[pagamentos|Pagamentos]].
-- [[stripe_billing|Stripe Billing]] - Faixa custo-benefício em [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]].
-- [[microsoft_excel|Microsoft Excel]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
-- [[airtable|Airtable]] - Faixa custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
-- [[github_advanced_security|GitHub Advanced Security]] - Faixa custo-benefício em [[seguranca_codigo|Segurança de código]].
-## Variações
-- **Gateway de cartão e Pix** (`pag-gateway-cartao-pix`): Aceite de pagamentos online. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Empresa que vende online; Regulação aplicável: Regras do Pix e do arranjo de pagamentos do Banco Central (não verificado); Volume típico: Milhares de transações por dia.
-- **Assinaturas e recorrência** (`pag-assinaturas-recorrencia`): Planos, trial e cancelamento. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[lago|Lago]], Kill Bill, OpenMeter. Custo-benefício: [[stripe_billing|Stripe Billing]], Chargebee, Recurly. Qualidade máxima: [[zuora|Zuora]], Maxio, Metronome. Por que difere do caso: Muda Volume típico para milhares de renovações por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Empresa de assinaturas; Regulação aplicável: Código de Defesa do Consumidor (não verificado); Volume típico: Milhares de renovações por mês.
-- **Conciliação financeira** (`pag-conciliacao`): Cruzar recebíveis e extratos. Funcionalidades: [[saida_estruturada|Saída estruturada]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[libreoffice|LibreOffice]], Google Sheets, [[google_colab|Google Colab (ferramenta)]]. Custo-benefício: [[microsoft_excel|Microsoft Excel]], Julius AI, [[airtable|Airtable]]. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Hex. Por que difere do caso: Muda Volume típico para milhares de recebíveis por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Financeiro de média empresa; Regulação aplicável: Nenhuma específica; Volume típico: Milhares de recebíveis por mês.
-- **Antifraude e segurança** (`pag-antifraude-seguranca`): Riscos e disputas. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[raciocinio|Raciocínio]]. Mais barata: [[mercado_pago|Mercado Pago]], Asaas, PagBank PagSeguro. Custo-benefício: [[stripe|Stripe]], Braintree, PayPal. Qualidade máxima: [[adyen|Adyen]], Checkout.com, Paddle. Por que difere do caso: Muda Volume típico para dezenas de disputas por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Operação com risco de chargeback; Regulação aplicável: LGPD e regras das bandeiras (não verificado); Volume típico: Dezenas de disputas por semana.
-- **Notas fiscais da venda** (`pag-notas-fiscais`): Emissão automática por pedido. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Mais barata: [[portal_do_empreendedor_mei|Portal do Empreendedor MEI]], Emissor Nacional de NFS-e, Centro Virtual de Atendimento e-CAC. Custo-benefício: [[contabilizei|Contabilizei]], Nibo, [[enotas|eNotas (ferramenta)]]. Qualidade máxima: [[focus_nfe|Focus NFe]], Arquivei, Sovos Brasil. Por que difere do caso: Muda Volume típico para uma nota por pedido: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: MEI e pequena empresa; Regulação aplicável: Legislação de NF-e e NFS-e (não verificado); Volume típico: Uma nota por pedido.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[mercado_pago|Mercado Pago]], PagBank PagSeguro, Asaas
-- **Custo-benefício:** [[stripe|Stripe]], PayPal, Paddle
-- **Qualidade máxima:** [[adyen|Adyen]], Braintree, Checkout.com
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

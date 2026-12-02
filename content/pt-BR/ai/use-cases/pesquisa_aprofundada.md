@@ -28,19 +28,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[pesquisa_e_conhecimento|Pesquisa e conhecimento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[notebooklm|NotebookLM]]"
-    - tabela:searxng
-    - tabela:duckduckgo
-  custoBeneficio:
-    - "[[perplexity|Perplexity]]"
-    - "[[firecrawl|Firecrawl]]"
-    - tabela:tavily
-  qualidadeMaxima:
-    - tabela:exa
-    - tabela:serpapi
-    - tabela:brave-search-api
 variacoes:
   - id: pesquisa-mercado-concorrencia
     nome: Pesquisa de mercado e concorrência
@@ -49,7 +36,6 @@ variacoes:
       - "[[busca_na_web|Busca na web]]"
       - "[[raciocinio|Raciocínio]]"
       - "[[contexto_longo|Contexto longo]]"
-    herdaFerramentas: true
     parametros:
       - chave: Ambiente de execução
         valor: Assistente de pesquisa com busca na web
@@ -67,20 +53,6 @@ variacoes:
       - "[[busca_na_web|Busca na web]]"
       - "[[contexto_longo|Contexto longo]]"
       - "[[raciocinio|Raciocínio]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[notebooklm|NotebookLM]]"
-      - tabela:searxng
-      - tabela:gpt-researcher
-    custoBeneficio:
-      - "[[perplexity|Perplexity]]"
-      - tabela:exa
-      - tabela:brave-search-api
-    qualidadeMaxima:
-      - tabela:tavily
-      - "[[claude|Claude AI]]"
-      - "[[academic_research_skills|Academic Research Skills]]"
-    justificativaFerramentas: "Muda Tipo de fonte para artigos revisados por pares: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Ambiente de execução
@@ -98,20 +70,6 @@ variacoes:
     funcionalidades:
       - "[[busca_na_web|Busca na web]]"
       - "[[raciocinio|Raciocínio]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[deepseek|DeepSeek]]"
-      - "[[qwen|Qwen]]"
-      - "[[mistral|Mistral]]"
-    custoBeneficio:
-      - "[[gemini|Gemini]]"
-      - "[[grok|Grok]]"
-      - "[[perplexity|Perplexity]]"
-    qualidadeMaxima:
-      - "[[claude|Claude AI]]"
-      - "[[chatgpt|ChatGPT]]"
-      - tabela:microsoft-copilot
-    justificativaFerramentas: "Muda Tipo de fonte para documentação oficial e repositórios: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Ambiente de execução
@@ -137,21 +95,6 @@ Investigar um tema em várias fontes e entregar um relatório com referências.
 - [[busca_na_web|Busca na web]] - Consulta à web em tempo real, com resposta fundamentada em fontes.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
 - [[contexto_longo|Contexto longo]] - Janela de contexto grande o bastante para ler bases de código, contratos e longos históricos de uma vez.
-## Recomendações
-- [[perplexity|Perplexity]] - Respostas com fontes e navegação em várias etapas
-- [[chatgpt|ChatGPT]] - Modo de pesquisa profunda com relatório estruturado
-- [[notebooklm|NotebookLM]] - Pesquisa ancorada em fontes enviadas pela pessoa
-- [[claude_opus_5_5|Claude Opus 5.5]] - Raciocínio forte para sintetizar muitas fontes
-- [[gemini_4_carbon|Gemini 4 Carbon]] - Contexto grande para cruzar muitos documentos
-## Variações
-- **Pesquisa de mercado e concorrência** (`pesquisa-mercado-concorrencia`): Relatório com fontes sobre produtos, preços e posicionamento. Funcionalidades: [[busca_na_web|Busca na web]], [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Assistente de pesquisa com busca na web; Escala típica: Dezenas de fontes por relatório; Tipo de fonte: Sites de produto, preço e notícia.
-- **Pesquisa acadêmica** (`pesquisa-academica`): Revisão de literatura com papers citados e lacunas de evidência. Funcionalidades: [[busca_na_web|Busca na web]], [[contexto_longo|Contexto longo]], [[raciocinio|Raciocínio]]. Mais barata: [[notebooklm|NotebookLM]], SearXNG, GPT Researcher. Custo-benefício: [[perplexity|Perplexity]], Exa, Brave Search API. Qualidade máxima: Tavily, [[claude|Claude AI]], [[academic_research_skills|Academic Research Skills]]. Por que difere do caso: Muda Tipo de fonte para artigos revisados por pares: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Assistente com leitura de artigos; Escala típica: Dezenas de papers por revisão; Tipo de fonte: Artigos revisados por pares.
-- **Pesquisa técnica para decisão** (`pesquisa-tecnica-decisao`): Comparação de tecnologias com prós, contras e fontes oficiais. Funcionalidades: [[busca_na_web|Busca na web]], [[raciocinio|Raciocínio]]. Mais barata: [[deepseek|DeepSeek]], [[qwen|Qwen]], [[mistral|Mistral]]. Custo-benefício: [[gemini|Gemini]], [[grok|Grok]], [[perplexity|Perplexity]]. Qualidade máxima: [[claude|Claude AI]], [[chatgpt|ChatGPT]], Microsoft Copilot. Por que difere do caso: Muda Tipo de fonte para documentação oficial e repositórios: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Chat com busca e leitura de documentação; Escala típica: Poucas tecnologias comparadas; Tipo de fonte: Documentação oficial e repositórios.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[notebooklm|NotebookLM]], SearXNG, DuckDuckGo
-- **Custo-benefício:** [[perplexity|Perplexity]], [[firecrawl|Firecrawl]], Tavily
-- **Qualidade máxima:** Exa, SerpApi, Brave Search API
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

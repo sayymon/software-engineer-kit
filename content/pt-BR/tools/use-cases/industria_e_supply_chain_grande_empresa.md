@@ -27,19 +27,6 @@ nicho: grandes indústrias e cadeias de suprimento
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[odoo_community|Odoo Community]]"
-    - tabela:erpnext
-    - tabela:dolibarr
-  custoBeneficio:
-    - "[[omie|Omie]]"
-    - tabela:bling
-    - tabela:conta-azul
-  qualidadeMaxima:
-    - "[[sap_s_4hana|SAP S-4HANA]]"
-    - tabela:oracle-netsuite
-    - tabela:totvs-protheus
 variacoes:
   - id: supply-erp-global
     nome: ERP global e RH
@@ -47,7 +34,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Indústria global de grande porte
@@ -64,20 +50,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[saida_estruturada|Saída estruturada]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[clickhouse|ClickHouse]]"
-      - tabela:duckdb
-      - tabela:trino
-    custoBeneficio:
-      - "[[motherduck|MotherDuck]]"
-      - "[[google_bigquery|Google BigQuery]]"
-      - "[[amazon_athena|Amazon Athena]]"
-    qualidadeMaxima:
-      - "[[snowflake|Snowflake]]"
-      - tabela:databricks
-      - "[[amazon_redshift|Amazon Redshift (ferramenta)]]"
-    justificativaFerramentas: "Muda Volume típico para milhões de eventos de telemetria por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -106,20 +78,6 @@ Conectar planta, fornecedores e finanças com ERP corporativo, dados de sensores
 - [[bi_dashboards|BI e dashboards]] - visão executiva
 - [[rh_folha|RH e folha]] - gestão de pessoas global
 - [[mensageria_streaming|Mensageria e streaming]] - integração entre sistemas
-## Recomendações
-- [[sap_s_4hana|SAP S-4HANA]] - ERP corporativo para manufatura
-- [[azure_data_explorer|Azure Data Explorer]] - análise de séries temporais em escala
-- [[snowflake|Snowflake]] - data warehouse corporativo
-- [[tableau|Tableau]] - visualização para a diretoria
-- [[workday_hcm|Workday HCM]] - RH corporativo global
-## Variações
-- **ERP global e RH** (`supply-erp-global`): ERP, folha e integração entre unidades. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Indústria global de grande porte; Regulação aplicável: Legislação fiscal de cada país e LGPD (não verificado); Volume típico: Milhares de colaboradores no ERP.
-- **Analítica e telemetria** (`supply-analitica-telemetria`): Séries temporais, data warehouse e BI. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[clickhouse|ClickHouse]], DuckDB, Trino. Custo-benefício: [[motherduck|MotherDuck]], [[google_bigquery|Google BigQuery]], [[amazon_athena|Amazon Athena]]. Qualidade máxima: [[snowflake|Snowflake]], Databricks, [[amazon_redshift|Amazon Redshift (ferramenta)]]. Por que difere do caso: Muda Volume típico para milhões de eventos de telemetria por dia: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Indústria global de grande porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhões de eventos de telemetria por dia.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[odoo_community|Odoo Community]], ERPNext, Dolibarr
-- **Custo-benefício:** [[omie|Omie]], Bling, Conta Azul
-- **Qualidade máxima:** [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

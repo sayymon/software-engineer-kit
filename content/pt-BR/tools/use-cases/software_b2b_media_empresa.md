@@ -27,19 +27,6 @@ nicho: empresas de software que vendem para empresas
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[woodpecker_ci|Woodpecker CI]]"
-    - "[[jenkins|Jenkins]]"
-    - tabela:drone
-  custoBeneficio:
-    - "[[github_actions|GitHub Actions]]"
-    - tabela:circleci
-    - "[[argo_cd|Argo CD]]"
-  qualidadeMaxima:
-    - "[[harness|Harness]]"
-    - tabela:buildkite
-    - tabela:octopus-deploy
 variacoes:
   - id: b2b-entrega-continua
     nome: Entrega contínua
@@ -47,7 +34,6 @@ variacoes:
     funcionalidades:
       - "[[automacao_de_workflow|Automação de workflow]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Software house B2B de médio porte
@@ -64,20 +50,6 @@ variacoes:
     funcionalidades:
       - "[[tracing|Tracing]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[opentelemetry|OpenTelemetry]]"
-      - "[[prometheus|Prometheus]]"
-      - tabela:signoz
-    custoBeneficio:
-      - "[[grafana_cloud|Grafana Cloud]]"
-      - "[[sentry|Sentry]]"
-      - tabela:better-stack
-    qualidadeMaxima:
-      - "[[datadog|Datadog]]"
-      - "[[new_relic|New Relic (ferramenta)]]"
-      - tabela:dynatrace
-    justificativaFerramentas: "Muda Volume típico para milhares de eventos de cobrança por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -107,20 +79,6 @@ Entregar produto B2B com pipeline de entrega, containers, feature flags, cobran�
 - [[feature_flags_experimentacao|Feature flags e experimentação]] - liberação gradual
 - [[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]] - planos e faturas
 - [[suporte_atendimento|Suporte e atendimento]] - chamados dos clientes
-## Recomendações
-- [[github|GitHub (ferramenta)]] - plataforma padrão de colaboração em código
-- [[github_actions|GitHub Actions]] - CI-CD integrado ao repositório
-- [[kubernetes|Kubernetes (ferramenta)]] - orquestração de containers de referência
-- [[growthbook|GrowthBook]] - feature flags e testes A/B open source
-- [[stripe_billing|Stripe Billing]] - cobrança recorrente por plano
-## Variações
-- **Entrega contínua** (`b2b-entrega-continua`): Versionamento, CI-CD e contêineres. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Software house B2B de médio porte; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de deploys por dia.
-- **Operação e cobrança** (`b2b-operacao-cobranca`): Observabilidade, flags, billing e suporte. Funcionalidades: [[tracing|Tracing]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[opentelemetry|OpenTelemetry]], Prometheus, SigNoz. Custo-benefício: [[grafana_cloud|Grafana Cloud]], Sentry, Better Stack. Qualidade máxima: [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace. Por que difere do caso: Muda Volume típico para milhares de eventos de cobrança por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Software house B2B de médio porte; Regulação aplicável: LGPD e contratos com clientes empresariais (não verificado); Volume típico: Milhares de eventos de cobrança por mês.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[woodpecker_ci|Woodpecker CI]], Jenkins, Drone CI
-- **Custo-benefício:** [[github_actions|GitHub Actions]], CircleCI, Argo CD
-- **Qualidade máxima:** [[harness|Harness]], Buildkite, Octopus Deploy
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

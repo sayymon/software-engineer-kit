@@ -17,4 +17,4 @@ Padrões, fundamentos (abordagens, estratégias, algoritmos, estruturas de dados
 - Nota cujo assunto é uma referência com edição (por exemplo, uma lista OWASP) nomeia a edição.
 
 ## Em aberto
-Os campos de faixas e essenciais das categorias e os campos `ferramentas` já existentes são tratados pela spec `revisao-editorial-agnostica`. Não acrescente itens novos a eles em notas abstratas.
+As categorias e os casos de uso não listam ferramentas: a ferramenta declara `categorias`, `casosDeUso` e `destaques`, e o preço vem de `content/data/precos`. Os campos `ferramentas` que sobram em notas abstratas são tratados pela spec `revisao-editorial-agnostica`. Não acrescente itens novos a eles.

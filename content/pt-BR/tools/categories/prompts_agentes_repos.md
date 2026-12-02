@@ -6,14 +6,6 @@ aliases: []
 descricao: "Coleções de prompts e guias de engenharia de prompt."
 slug: repositorios-de-prompts
 grupo: Repositórios GitHub
-maisBarata:
-  - "[[awesome_chatgpt_prompts|Awesome ChatGPT Prompts]]"
-  - tabela:prompt-engineering-guide
-  - tabela:system-prompts-ai-tools
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais:
-  - tabela:prompt-engineering-guide
 excecao: ""
 guia: []
 tags:

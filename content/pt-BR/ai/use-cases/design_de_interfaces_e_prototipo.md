@@ -31,19 +31,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[design_e_imagem|Design e imagem]]"
-faixasPadrao:
-  maisBarata:
-    - "[[penpot|Penpot]]"
-    - tabela:onlook
-    - tabela:storybook
-  custoBeneficio:
-    - "[[v0|v0]]"
-    - tabela:lovable
-    - tabela:bolt
-  qualidadeMaxima:
-    - "[[figma|Figma]]"
-    - tabela:framer
-    - tabela:builder-io
 variacoes:
   - id: ui-wireframe
     nome: Wireframe rápido
@@ -51,7 +38,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_imagem|Geração de imagem]]"
       - "[[multimodal|Multimodal]]"
-    herdaFerramentas: true
     parametros:
       - chave: Etapa do design
         valor: Exploração
@@ -68,7 +54,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_imagem|Geração de imagem]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: true
     parametros:
       - chave: Etapa do design
         valor: Validação
@@ -85,20 +70,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_imagem|Geração de imagem]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[shadcn_ui|shadcn-ui]]"
-      - tabela:daisyui
-      - tabela:headless-ui
-    custoBeneficio:
-      - "[[tailwind_css|Tailwind CSS]]"
-      - tabela:radix-ui
-      - tabela:mantine
-    qualidadeMaxima:
-      - "[[mui|MUI]]"
-      - tabela:ant-design
-      - tabela:chakra-ui
-    justificativaFerramentas: "Muda a Etapa do design para sistematização: a escolha vem de bibliotecas de componentes e tokens."
     excecao: ""
     parametros:
       - chave: Etapa do design
@@ -116,20 +87,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[multimodal|Multimodal]]"
-    herdaFerramentas: false
-    maisBarata:
-      - tabela:storybook
-      - "[[figma_context_mcp|Figma Context MCP]]"
-      - tabela:shadcn-mcp
-    custoBeneficio:
-      - "[[figma_dev_mode_mcp|Figma Dev Mode MCP]]"
-      - tabela:builder-io
-      - "[[v0|v0]]"
-    qualidadeMaxima:
-      - "[[figma|Figma]]"
-      - tabela:framer-mcp
-      - tabela:storybook-mcp
-    justificativaFerramentas: "Muda a Etapa do design para implementação: o critério é ler o arquivo de design e gerar componentes via MCP."
     excecao: ""
     parametros:
       - chave: Etapa do design
@@ -147,20 +104,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_texto|Geração de texto]]"
       - "[[transcricao_de_audio|Transcrição de áudio]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[whisper|Whisper]]"
-      - tabela:fathom-video
-      - tabela:tldv
-    custoBeneficio:
-      - "[[otter_ai|Otter.ai]]"
-      - tabela:fireflies-ai
-      - tabela:read-ai
-    qualidadeMaxima:
-      - "[[granola|Granola]]"
-      - tabela:avoma
-      - tabela:rev
-    justificativaFerramentas: "Muda a Etapa do design para pesquisa: entrevistas pedem transcrição e síntese, não ferramenta de desenho."
     excecao: ""
     parametros:
       - chave: Etapa do design
@@ -185,23 +128,6 @@ Desenhar interfaces, protótipos navegáveis e design systems com apoio de IA.
 - [[multimodal|Multimodal]] - Entendimento de mais de um tipo de entrada, como texto, imagem, áudio, vídeo e PDF.
 - [[geracao_de_codigo|Geração de código]] - Criação de código novo a partir de descrições, exemplos ou testes.
 - [[transcricao_de_audio|Transcrição de áudio]] - Conversão de fala em texto, com tempo e identificação de falantes quando disponível.
-## Recomendações
-- [[v0|v0]] - Faixa custo-benefício em [[design_para_codigo|Design para código]].
-- [[tailwind_css|Tailwind CSS]] - Faixa custo-benefício em [[ui_componentes_web|UI e componentes web]].
-- [[otter_ai|Otter.ai]] - Faixa custo-benefício em [[reunioes_transcricao|Reuniões e transcrição]].
-- [[figma|Figma]] - Faixa qualidade máxima em [[design_para_codigo|Design para código]].
-- [[mui|MUI]] - Faixa qualidade máxima em [[ui_componentes_web|UI e componentes web]].
-## Variações
-- **Wireframe rápido** (`ui-wireframe`): Esboço de telas por prompt ou desenho à mão. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[multimodal|Multimodal]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Etapa do design: Exploração; Entregável: Esboço de telas por prompt ou desenho à mão; Fidelidade: Baixa.
-- **Protótipo navegável** (`ui-prototipo-navegavel`): Fluxos clicáveis para teste com usuários. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Etapa do design: Validação; Entregável: Fluxo clicável para teste com usuários; Fidelidade: Média a alta.
-- **Design system** (`ui-design-system`): Tokens, componentes e documentação de uso. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[shadcn_ui|shadcn-ui]], daisyUI, Headless UI. Custo-benefício: [[tailwind_css|Tailwind CSS]], Radix UI, Mantine. Qualidade máxima: [[mui|MUI]], Ant Design, Chakra UI. Por que difere do caso: Muda a Etapa do design para sistematização: a escolha vem de bibliotecas de componentes e tokens. Parâmetros: Etapa do design: Sistematização; Entregável: Tokens, componentes e documentação de uso; Linguagem ou runtime: TypeScript com React.
-- **Entrega para desenvolvimento** (`ui-handoff-codigo`): Do arquivo de design ao código de componentes. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[multimodal|Multimodal]]. Mais barata: Storybook, [[figma_context_mcp|Figma Context MCP]], shadcn MCP. Custo-benefício: [[figma_dev_mode_mcp|Figma Dev Mode MCP]], Builder.io, [[v0|v0]]. Qualidade máxima: [[figma|Figma]], Framer MCP, Storybook MCP. Por que difere do caso: Muda a Etapa do design para implementação: o critério é ler o arquivo de design e gerar componentes via MCP. Parâmetros: Etapa do design: Implementação; Entregável: Componentes de código gerados do arquivo de design; Linguagem ou runtime: TypeScript com React.
-- **Pesquisa com usuários** (`ui-pesquisa-usuario`): Roteiro, síntese de entrevistas e achados priorizados. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[transcricao_de_audio|Transcrição de áudio]]. Mais barata: [[whisper|Whisper]], Fathom (reuniões), tl;dv. Custo-benefício: [[otter_ai|Otter.ai]], Fireflies.ai, Read AI. Qualidade máxima: [[granola|Granola]], Avoma, Rev. Por que difere do caso: Muda a Etapa do design para pesquisa: entrevistas pedem transcrição e síntese, não ferramenta de desenho. Parâmetros: Etapa do design: Pesquisa; Entregável: Roteiro, síntese de entrevistas e achados priorizados.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[penpot|Penpot]], Onlook, Storybook
-- **Custo-benefício:** [[v0|v0]], Lovable, Bolt
-- **Qualidade máxima:** [[figma|Figma]], Framer, Builder.io
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

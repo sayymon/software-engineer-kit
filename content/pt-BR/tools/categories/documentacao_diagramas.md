@@ -6,14 +6,6 @@ aliases: []
 descricao: "Sites de documentação, wikis e bases de conhecimento."
 slug: documentacao
 grupo: Desenvolvimento e entrega
-maisBarata:
-  - tabela:docusaurus
-  - tabela:mkdocs
-custoBeneficio:
-  - "[[obsidian|Obsidian (ferramenta)]]"
-qualidadeMaxima: []
-essenciais:
-  - tabela:docusaurus
 excecao: ""
 guia: []
 tags:

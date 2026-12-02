@@ -49,10 +49,6 @@ export const Categoria = z.strictObject({
   tipo: z.literal('categoria'),
   slug: kebab,
   grupo: text,
-  maisBarata: z.array(wikilinkOrRow).max(3).optional(),
-  custoBeneficio: z.array(wikilinkOrRow).max(3).optional(),
-  qualidadeMaxima: z.array(wikilinkOrRow).max(3).optional(),
-  essenciais: z.array(wikilinkOrRow).max(3).optional(),
   excecao: z.string().optional(),
   guia: z.array(z.string()).optional(),
 });
@@ -69,11 +65,6 @@ const variacao = z.strictObject({
   nome: text,
   descricao: z.string().optional(),
   funcionalidades: wikilinks.optional(),
-  herdaFerramentas: z.boolean(),
-  maisBarata: z.array(wikilinkOrRow).optional(),
-  custoBeneficio: z.array(wikilinkOrRow).optional(),
-  qualidadeMaxima: z.array(wikilinkOrRow).optional(),
-  justificativaFerramentas: z.string().optional(),
   excecao: z.string().optional(),
   parametros: z.array(parametro).optional(),
   verificadoEm: isoDate.optional(),
@@ -93,13 +84,6 @@ export const CasoDeUso = z.strictObject({
   porte: vocab.optional(),
   segmentos: vocab.optional(),
   nicho: z.string().optional(),
-  faixasPadrao: z
-    .strictObject({
-      maisBarata: z.array(wikilinkOrRow).optional(),
-      custoBeneficio: z.array(wikilinkOrRow).optional(),
-      qualidadeMaxima: z.array(wikilinkOrRow).optional(),
-    })
-    .optional(),
   variacoes: z.array(variacao).optional(),
 });
 export const CASO_DE_USO_TRANSLATABLE = [...BASE_TRANSLATABLE, 'nicho'] as const;

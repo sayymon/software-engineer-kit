@@ -6,13 +6,6 @@ aliases: []
 descricao: "Resposta a incidentes, escalas de plantão e comunicação durante a falha."
 slug: gestao-de-incidentes-e-on-call
 grupo: Sites úteis
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima:
-  - tabela:incident-io
-  - tabela:pagerduty
-essenciais:
-  - tabela:pagerduty
 excecao: ""
 guia: []
 tags:

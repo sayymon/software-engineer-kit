@@ -6,10 +6,6 @@ aliases: []
 descricao: Sites e catálogos para estudar interfaces imersivas, experiências 3D no navegador e exemplos de WebGL e three.js.
 slug: referencias-sites-3d
 grupo: Sites úteis
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: ''
 guia: []
 publico: false

@@ -6,10 +6,6 @@ aliases: []
 descricao: Serviços de provedores de nuvem para identidade, chaves, proteção de borda, detecção e auditoria.
 slug: seguranca-nuvem
 grupo: Desenvolvimento e entrega
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: Serviços complementares cobrados por uso, com preço não verificado. Não há faixa comparável entre eles.
 guia: []
 tags:

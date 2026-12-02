@@ -25,19 +25,6 @@ nicho: manufatura e automação industrial
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[timescaledb|TimescaleDB]]"
-    - tabela:victoriametrics
-    - tabela:questdb
-  custoBeneficio:
-    - "[[influxdb_cloud|InfluxDB Cloud]]"
-    - tabela:timescale-cloud
-    - "[[amazon_timestream|Amazon Timestream (ferramenta)]]"
-  qualidadeMaxima:
-    - "[[azure_data_explorer|Azure Data Explorer]]"
-    - tabela:google-cloud-bigtable
-    - tabela:kdb-insights
 variacoes:
   - id: industria-telemetria-chao-fabrica
     nome: Telemetria do chão de fábrica
@@ -45,7 +32,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Indústria de médio porte
@@ -62,20 +48,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[saida_estruturada|Saída estruturada]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[odoo_community|Odoo Community]]"
-      - tabela:erpnext
-      - tabela:dolibarr
-    custoBeneficio:
-      - "[[omie|Omie]]"
-      - tabela:bling
-      - tabela:conta-azul
-    qualidadeMaxima:
-      - "[[sap_s_4hana|SAP S-4HANA]]"
-      - tabela:oracle-netsuite
-      - tabela:totvs-protheus
-    justificativaFerramentas: "Muda Volume típico para dezenas de indicadores por turno: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -103,20 +75,6 @@ Coletar dados de máquinas, acompanhar produção e integrar o chão de fábrica
 - [[bi_dashboards|BI e dashboards]] - indicadores de produção
 - [[observabilidade_apm|Observabilidade e APM]] - alertas de falhas
 - [[aplicativos_self_hosted|Aplicativos self-hosted]] - serviços próprios na rede da fábrica
-## Recomendações
-- [[influxdb_cloud|InfluxDB Cloud]] - série temporal gerenciada
-- [[timescaledb|TimescaleDB]] - série temporal sobre SQL
-- [[odoo_community|Odoo Community]] - ERP modular para manufatura
-- [[grafana_cloud|Grafana Cloud]] - painéis e alertas de operação
-- [[metabase|Metabase]] - relatórios gerenciais simples
-## Variações
-- **Telemetria do chão de fábrica** (`industria-telemetria-chao-fabrica`): Séries temporais de máquinas e alertas. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Indústria de médio porte; Regulação aplicável: Nenhuma específica; Volume típico: Milhares de sensores no chão de fábrica.
-- **ERP e indicadores** (`industria-erp-indicadores`): Produção integrada ao ERP e painéis de OEE. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[saida_estruturada|Saída estruturada]]. Mais barata: [[odoo_community|Odoo Community]], ERPNext, Dolibarr. Custo-benefício: [[omie|Omie]], Bling, Conta Azul. Qualidade máxima: [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus. Por que difere do caso: Muda Volume típico para dezenas de indicadores por turno: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Indústria de médio porte; Regulação aplicável: Legislação fiscal e contábil brasileira (não verificado); Volume típico: Dezenas de indicadores por turno.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[timescaledb|TimescaleDB]], VictoriaMetrics, QuestDB
-- **Custo-benefício:** [[influxdb_cloud|InfluxDB Cloud]], Timescale Cloud, [[amazon_timestream|Amazon Timestream (ferramenta)]]
-- **Qualidade máxima:** [[azure_data_explorer|Azure Data Explorer]], Google Cloud Bigtable, KX kdb Insights
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

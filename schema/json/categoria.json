@@ -116,38 +116,6 @@
       "type": "string",
       "minLength": 1
     },
-    "maisBarata": {
-      "maxItems": 3,
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-      }
-    },
-    "custoBeneficio": {
-      "maxItems": 3,
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-      }
-    },
-    "qualidadeMaxima": {
-      "maxItems": 3,
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-      }
-    },
-    "essenciais": {
-      "maxItems": 3,
-      "type": "array",
-      "items": {
-        "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-      }
-    },
     "excecao": {
       "type": "string"
     },

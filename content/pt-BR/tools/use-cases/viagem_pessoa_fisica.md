@@ -25,19 +25,6 @@ nicho: planejamento e deslocamento
 nivel: caso
 eixo: cenario
 macro: "[[vida_pessoal|Vida pessoal]]"
-faixasPadrao:
-  maisBarata:
-    - "[[gemini|Gemini]]"
-    - "[[deepseek|DeepSeek]]"
-    - tabela:pocketpal-ai
-  custoBeneficio:
-    - "[[chatgpt|ChatGPT]]"
-    - "[[perplexity|Perplexity]]"
-    - tabela:microsoft-copilot
-  qualidadeMaxima:
-    - "[[claude|Claude AI]]"
-    - "[[grok|Grok]]"
-    - "[[mistral|Mistral]]"
 variacoes:
   - id: viagem-planejamento-roteiro
     nome: Planejamento de roteiro
@@ -45,7 +32,6 @@ variacoes:
     funcionalidades:
       - "[[busca_na_web|Busca na web]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Viajante individual ou família
@@ -62,20 +48,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_texto|Geração de texto]]"
       - "[[voz_em_tempo_real|Voz em tempo real]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[libretranslate|LibreTranslate]]"
-      - tabela:google-translate
-      - tabela:argos-translate
-    custoBeneficio:
-      - "[[deepl|DeepL]]"
-      - tabela:duolingo
-      - tabela:speak
-    qualidadeMaxima:
-      - "[[chatgpt|ChatGPT]]"
-      - "[[claude|Claude AI]]"
-      - tabela:lokalise
-    justificativaFerramentas: "Muda Volume típico para conversas diárias em outro idioma durante a viagem: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -103,20 +75,6 @@ Planejar roteiros, traduzir idiomas, navegar de carro e manter documentos seguro
 - [[android_utilitarios|Android utilitários]] - mapas offline e utilidades no Android
 - [[ios_utilitarios|iOS utilitários]] - utilidades no iPhone
 - [[carro|Carro conectado]] - navegação e música no carro
-## Recomendações
-- [[perplexity|Perplexity]] - pesquisa com fontes para roteiros
-- [[deepl|DeepL]] - tradução de qualidade para textos
-- [[libretranslate|LibreTranslate]] - tradução open source, inclusive offline
-- [[android_auto|Android Auto]] - navegação no painel do carro
-- [[bitwarden|Bitwarden]] - documentos e senhas acessíveis em qualquer lugar
-## Variações
-- **Planejamento de roteiro** (`viagem-planejamento-roteiro`): Pesquisa, comparação e itinerário com busca na web. Funcionalidades: [[busca_na_web|Busca na web]], [[geracao_de_texto|Geração de texto]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Viajante individual ou família; Regulação aplicável: Nenhuma específica; Volume típico: Um roteiro por viagem.
-- **Idiomas e deslocamento** (`viagem-idiomas-deslocamento`): Tradução offline e navegação no carro. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[voz_em_tempo_real|Voz em tempo real]]. Mais barata: [[libretranslate|LibreTranslate]], Google Tradutor, Argos Translate. Custo-benefício: [[deepl|DeepL]], Duolingo, Speak. Qualidade máxima: [[chatgpt|ChatGPT]], [[claude|Claude AI]], Lokalise. Por que difere do caso: Muda Volume típico para conversas diárias em outro idioma durante a viagem: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Viajante individual ou família; Regulação aplicável: Nenhuma específica; Volume típico: Conversas diárias em outro idioma durante a viagem.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[gemini|Gemini]], [[deepseek|DeepSeek]], PocketPal AI
-- **Custo-benefício:** [[chatgpt|ChatGPT]], [[perplexity|Perplexity]], Microsoft Copilot
-- **Qualidade máxima:** [[claude|Claude AI]], [[grok|Grok]], [[mistral|Mistral]]
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
