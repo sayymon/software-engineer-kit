@@ -64,6 +64,11 @@ export const AREAS_DE_TESTE = {
     unit: ['tests/telas-largas/'],
     browser: ['telas-largas.spec.ts'],
   },
+  arquitetura: {
+    descricao: 'Organização do repositório: índice das specs e regras de arquitetura',
+    unit: ['tests/arquitetura/'],
+    browser: [],
+  },
   navegacao: {
     descricao: 'Menu das Áreas, rotas, listagens, mapas e 404',
     unit: ['tests/site/areas.test.ts', 'tests/site/rotas.test.ts', 'tests/site/listagens.test.ts', 'tests/site/notas-diagrama.test.ts'],
