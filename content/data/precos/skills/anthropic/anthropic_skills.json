@@ -1,0 +1,13 @@
+{
+  "produto": "anthropic_skills",
+  "planos": [
+    {
+      "nome": "Incluído nos planos do Claude",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "sem cobrança própria: as skills estão nos planos Free, Pro, Max, Ultra, Team e Enterprise do Claude, com a execução de código ligada; o preço é o do plano",
+      "fonte": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+      "data": "2026-12-02"
+    }
+  ]
+}

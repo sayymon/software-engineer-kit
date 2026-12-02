@@ -1,0 +1,36 @@
+{
+  "produto": "jira",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "inclui": [
+        {
+          "chave": "usuários",
+          "valor": "até 10"
+        }
+      ],
+      "fonte": "https://www.atlassian.com/software/jira/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 8.48,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança mensal por usuário; o Enterprise é sob consulta",
+      "fonte": "https://www.atlassian.com/software/jira/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Premium",
+      "cobranca": "assinatura",
+      "valorUSD": 15.56,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança mensal por usuário; o Enterprise é sob consulta",
+      "fonte": "https://www.atlassian.com/software/jira/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

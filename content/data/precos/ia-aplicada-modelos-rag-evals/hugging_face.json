@@ -1,0 +1,37 @@
+{
+  "produto": "hugging_face",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://huggingface.co/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "PRO",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "mes",
+      "fonte": "https://huggingface.co/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "usuario-mes",
+      "fonte": "https://huggingface.co/pricing",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 500,
+      "unidade": "usuario-mes",
+      "observacao": "valor de partida; fechado com vendas",
+      "fonte": "https://huggingface.co/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

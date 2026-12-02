@@ -1,0 +1,114 @@
+{
+  "produto": "kiro_cli",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "50 por mês"
+        },
+        {
+          "chave": "modelos",
+          "valor": "pesos abertos e Claude Sonnet 4.5"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02",
+      "observacao": "mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "usuario-mes",
+      "observacao": "crédito adicional a US$ 0,04; mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam",
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "1.000 por mês"
+        },
+        {
+          "chave": "modelos",
+          "valor": "premium"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro+",
+      "cobranca": "assinatura",
+      "valorUSD": 40,
+      "unidade": "usuario-mes",
+      "observacao": "crédito adicional a US$ 0,04; mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam",
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "2.000 por mês"
+        },
+        {
+          "chave": "modelos",
+          "valor": "premium"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Pro Max",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "usuario-mes",
+      "observacao": "crédito adicional a US$ 0,04; mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam",
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "5.000 por mês"
+        },
+        {
+          "chave": "modelos",
+          "valor": "premium"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Power",
+      "cobranca": "assinatura",
+      "valorUSD": 200,
+      "unidade": "usuario-mes",
+      "observacao": "crédito adicional a US$ 0,04; mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam",
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "10.000 por mês"
+        },
+        {
+          "chave": "modelos",
+          "valor": "premium"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Teams",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "usuario-mes",
+      "observacao": "pool de créditos para 2 ou mais; crédito adicional a US$ 0,04; mesma assinatura do Kiro IDE; a página oficial lista o Kiro CLI entre as ferramentas que a usam",
+      "inclui": [
+        {
+          "chave": "créditos",
+          "valor": "500 por assento por mês"
+        }
+      ],
+      "fonte": "https://kiro.dev/pricing/",
+      "data": "2026-12-02"
+    }
+  ]
+}
