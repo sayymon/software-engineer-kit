@@ -166,7 +166,8 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`):
 | 0005 | API estática como contrato para agentes, com schema versionado |
 | 0006 | Testes por área (`tests/areas.ts`) |
 | 0007 | Release por tag `vX.Y.Z` com guarda de dono e `main` |
-| 0008 | Pastas por domínio no site e `lib/` só com o domínio (esta spec) |
+| 0008 | Código organizado por contexto: `flows`, `catalog`, `journeys` e `common` em `lib/` e `site/src/` (escrito em 2026-12-02, com o dono; substitui o alvo por áreas de tela da seção 4) |
+| 0011 | Conteúdo e URLs seguem a navegação, com redirecionamento das URLs antigas (escrito em 2026-12-02, com o dono; spec própria depois da Fase 4) |
 | 0009 | Estratégia de i18n: `en` só na interface até a spec de internacionalização; nomes técnicos em inglês e de domínio em português até lá, com a migração para inglês feita junto com o dono |
 
 `AGENTS.md`, os READMEs e os steering são atualizados para os caminhos novos. Um teste da área `arquitetura` resolve todo link relativo de Markdown em `docs/`, `.kiro/`, `AGENTS.md` e `README*.md`.
