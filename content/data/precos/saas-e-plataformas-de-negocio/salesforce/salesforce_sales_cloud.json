@@ -1,0 +1,13 @@
+{
+  "produto": "salesforce_sales_cloud",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "usuario-mes",
+      "fonte": "https://www.salesforce.com/sales/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

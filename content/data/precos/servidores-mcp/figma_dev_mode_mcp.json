@@ -1,0 +1,14 @@
+{
+  "produto": "figma_dev_mode_mcp",
+  "planos": [
+    {
+      "nome": "Dev seat",
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "usuario-mes",
+      "observacao": "assento Dev",
+      "fonte": "https://www.figma.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

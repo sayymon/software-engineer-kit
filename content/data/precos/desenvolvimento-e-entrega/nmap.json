@@ -1,0 +1,11 @@
+{
+  "produto": "nmap",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://nmap.org",
+      "data": "2026-11-30"
+    }
+  ]
+}

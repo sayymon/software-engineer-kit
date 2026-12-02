@@ -1,0 +1,14 @@
+{
+  "produto": "browserstack",
+  "planos": [
+    {
+      "nome": "Live",
+      "cobranca": "assinatura",
+      "valorUSD": 12.5,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://www.browserstack.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

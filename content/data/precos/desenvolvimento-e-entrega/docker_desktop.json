@@ -1,0 +1,14 @@
+{
+  "produto": "docker_desktop",
+  "planos": [
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual; US$ 11 no mensal",
+      "fonte": "https://www.docker.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

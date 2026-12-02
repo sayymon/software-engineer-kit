@@ -1,0 +1,11 @@
+{
+  "produto": "syft",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/anchore/syft",
+      "data": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "cloudflare_workers",
+  "planos": [
+    {
+      "nome": "Workers Paid",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "mes",
+      "fonte": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

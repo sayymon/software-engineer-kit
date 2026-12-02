@@ -1,0 +1,15 @@
+{
+  "produto": "kong_ai_gateway",
+  "planos": [
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "mais consumo",
+      "fonte": "https://konghq.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

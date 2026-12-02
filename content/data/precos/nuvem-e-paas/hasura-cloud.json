@@ -1,0 +1,13 @@
+{
+  "produto": "hasura-cloud",
+  "planos": [
+    {
+      "nome": "DDN Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "excedente cobrado por uso",
+      "fonte": "https://hasura.io/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

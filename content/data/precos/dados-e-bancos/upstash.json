@@ -1,0 +1,20 @@
+{
+  "produto": "upstash",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://upstash.com/pricing/redis",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Pay as You Go",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "100k-comandos",
+      "fonte": "https://upstash.com/pricing/redis",
+      "data": "2026-11-21"
+    }
+  ]
+}

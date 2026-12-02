@@ -1,0 +1,11 @@
+{
+  "produto": "threejs",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/mrdoob/three.js",
+      "data": "2026-11-24"
+    }
+  ]
+}

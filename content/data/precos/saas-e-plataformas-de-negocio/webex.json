@@ -1,0 +1,12 @@
+{
+  "produto": "webex",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.webex.com/pricing/index.html",
+      "data": "2026-11-21"
+    }
+  ]
+}

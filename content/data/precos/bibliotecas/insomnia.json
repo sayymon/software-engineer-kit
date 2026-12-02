@@ -1,0 +1,13 @@
+{
+  "produto": "insomnia",
+  "planos": [
+    {
+      "nome": "Individual",
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "usuario-mes",
+      "fonte": "https://insomnia.rest/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

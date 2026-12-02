@@ -1,0 +1,14 @@
+{
+  "produto": "instatus",
+  "planos": [
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://instatus.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

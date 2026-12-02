@@ -1,0 +1,11 @@
+{
+  "produto": "hashcat",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://hashcat.net/hashcat/",
+      "data": "2026-11-30"
+    }
+  ]
+}

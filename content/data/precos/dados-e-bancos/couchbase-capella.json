@@ -1,0 +1,14 @@
+{
+  "produto": "couchbase-capella",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 0.15,
+      "unidade": "hora",
+      "aPartirDe": true,
+      "observacao": "por nó",
+      "fonte": "https://www.couchbase.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

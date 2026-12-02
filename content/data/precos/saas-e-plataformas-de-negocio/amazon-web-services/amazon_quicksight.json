@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_quicksight",
+  "planos": [
+    {
+      "nome": "Reader",
+      "cobranca": "assinatura",
+      "valorUSD": 3,
+      "unidade": "usuario-mes",
+      "observacao": "por leitor",
+      "fonte": "https://aws.amazon.com/quicksight/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "produto": "cockroachdb",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 0.092,
+      "unidade": "vcpu-hora",
+      "fonte": "https://www.cockroachlabs.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "produto": "sentry",
+  "planos": [
+    {
+      "nome": "Developer",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "1 usuário",
+      "fonte": "https://sentry.io/pricing/",
+      "data": "2026-11-27"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 26,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "cobrança anual",
+      "fonte": "https://sentry.io/pricing/",
+      "data": "2026-11-27"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 80,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "cobrança anual",
+      "fonte": "https://sentry.io/pricing/",
+      "data": "2026-11-27"
+    }
+  ]
+}

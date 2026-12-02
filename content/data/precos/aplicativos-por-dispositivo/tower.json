@@ -1,0 +1,13 @@
+{
+  "produto": "tower",
+  "planos": [
+    {
+      "nome": "Basic",
+      "cobranca": "assinatura",
+      "valorUSD": 69,
+      "unidade": "usuario-ano",
+      "fonte": "https://www.git-tower.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

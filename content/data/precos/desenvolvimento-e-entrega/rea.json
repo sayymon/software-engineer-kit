@@ -1,0 +1,11 @@
+{
+  "produto": "rea",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/morluto/rea",
+      "data": "2026-11-29"
+    }
+  ]
+}

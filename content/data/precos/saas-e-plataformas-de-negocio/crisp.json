@@ -1,0 +1,12 @@
+{
+  "produto": "crisp",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 45,
+      "unidade": "workspace-mes",
+      "fonte": "https://crisp.chat/en/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

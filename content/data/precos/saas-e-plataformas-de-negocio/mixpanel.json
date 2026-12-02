@@ -1,0 +1,13 @@
+{
+  "produto": "mixpanel",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "plano com início em US$ 0",
+      "fonte": "https://mixpanel.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

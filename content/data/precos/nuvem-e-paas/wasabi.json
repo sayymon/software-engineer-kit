@@ -1,0 +1,13 @@
+{
+  "produto": "wasabi",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 7.99,
+      "unidade": "tb",
+      "observacao": "por TB por mês",
+      "fonte": "https://wasabi.com/cloud-storage-pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

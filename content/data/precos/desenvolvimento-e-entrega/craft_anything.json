@@ -1,0 +1,11 @@
+{
+  "produto": "craft_anything",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/storytold/craft-anything",
+      "data": "2026-11-29"
+    }
+  ]
+}

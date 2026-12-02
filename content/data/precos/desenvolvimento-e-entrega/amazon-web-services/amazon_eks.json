@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_eks",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "hora",
+      "observacao": "por cluster por hora",
+      "fonte": "https://aws.amazon.com/eks/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

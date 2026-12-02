@@ -1,0 +1,14 @@
+{
+  "produto": "retool",
+  "planos": [
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "observacao": "por builder, cobrança anual",
+      "fonte": "https://retool.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

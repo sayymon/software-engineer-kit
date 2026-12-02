@@ -1,0 +1,13 @@
+{
+  "produto": "tableplus",
+  "planos": [
+    {
+      "nome": "Basic",
+      "cobranca": "pagamento-unico",
+      "valorUSD": 99,
+      "unidade": "licenca",
+      "fonte": "https://tableplus.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

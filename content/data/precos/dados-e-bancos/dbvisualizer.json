@@ -1,0 +1,13 @@
+{
+  "produto": "dbvisualizer",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 199,
+      "unidade": "usuario-ano",
+      "observacao": "primeiro ano",
+      "fonte": "https://www.dbvis.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "produto": "contentstack",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.contentstack.com/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Build",
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "mes",
+      "fonte": "https://www.contentstack.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

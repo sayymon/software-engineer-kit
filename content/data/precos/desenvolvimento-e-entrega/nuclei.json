@@ -1,0 +1,11 @@
+{
+  "produto": "nuclei",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/projectdiscovery/nuclei",
+      "data": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "frida",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/frida/frida",
+      "data": "2026-11-29"
+    }
+  ]
+}

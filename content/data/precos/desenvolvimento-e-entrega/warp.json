@@ -1,0 +1,13 @@
+{
+  "produto": "warp",
+  "planos": [
+    {
+      "nome": "Build",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "fonte": "https://www.warp.dev/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

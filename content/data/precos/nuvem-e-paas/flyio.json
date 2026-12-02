@@ -1,0 +1,13 @@
+{
+  "produto": "flyio",
+  "planos": [
+    {
+      "cobranca": "por-uso",
+      "valorUSD": 2.19,
+      "unidade": "30-dias",
+      "observacao": "menor máquina",
+      "fonte": "https://fly.io/docs/about/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

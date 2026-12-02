@@ -917,5 +917,13 @@
   "unidade.gb": "GB",
   "unidade.tb": "TB",
   "unidade.1m-tokens": "1 million tokens",
-  "unidade.licenca": "license"
+  "unidade.licenca": "license",
+  "unidade.vcpu-hora": "vCPU per hour",
+  "unidade.30-dias": "30 days",
+  "unidade.zona-mes": "zone per month",
+  "unidade.segredo-mes": "secret per month",
+  "unidade.100k-comandos": "100 thousand commands",
+  "unidade.1m-requisicoes": "1 million requests",
+  "unidade.credito": "credit",
+  "unidade.workspace-mes": "workspace per month"
 }

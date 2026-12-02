@@ -1,0 +1,14 @@
+{
+  "produto": "postman",
+  "planos": [
+    {
+      "nome": "Solo",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://www.postman.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

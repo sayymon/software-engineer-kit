@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_msk",
+  "planos": [
+    {
+      "nome": "Provisioned",
+      "cobranca": "por-uso",
+      "valorUSD": 0.204,
+      "unidade": "hora",
+      "observacao": "por hora, broker kafka.m7g.large",
+      "fonte": "https://aws.amazon.com/msk/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

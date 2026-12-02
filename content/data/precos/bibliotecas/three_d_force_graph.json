@@ -1,0 +1,11 @@
+{
+  "produto": "three_d_force_graph",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/vasturiano/3d-force-graph",
+      "data": "2026-11-24"
+    }
+  ]
+}

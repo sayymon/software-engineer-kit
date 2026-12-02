@@ -1,0 +1,22 @@
+{
+  "produto": "doppler",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito para 3 usuários",
+      "fonte": "https://www.doppler.com/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "usuario-mes",
+      "observacao": "por usuário adicional",
+      "fonte": "https://www.doppler.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

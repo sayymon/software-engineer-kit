@@ -1,0 +1,11 @@
+{
+  "produto": "jadx",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/skylot/jadx",
+      "data": "2026-11-29"
+    }
+  ]
+}

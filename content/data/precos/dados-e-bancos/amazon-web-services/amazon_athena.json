@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_athena",
+  "planos": [
+    {
+      "nome": "On-demand",
+      "cobranca": "por-uso",
+      "valorUSD": 5,
+      "unidade": "tb",
+      "observacao": "por TB escaneado",
+      "fonte": "https://aws.amazon.com/athena/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

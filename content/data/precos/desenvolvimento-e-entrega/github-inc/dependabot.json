@@ -1,0 +1,11 @@
+{
+  "produto": "dependabot",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/dependabot/dependabot-core",
+      "data": "2026-11-30"
+    }
+  ]
+}

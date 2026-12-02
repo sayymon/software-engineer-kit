@@ -1,0 +1,14 @@
+{
+  "produto": "freshdesk",
+  "planos": [
+    {
+      "nome": "Entrada",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "usuario-mes",
+      "observacao": "por agente, cobrança anual",
+      "fonte": "https://www.freshworks.com/freshdesk/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

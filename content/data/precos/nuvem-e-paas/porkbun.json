@@ -1,0 +1,14 @@
+{
+  "produto": "porkbun",
+  "planos": [
+    {
+      "nome": "Registro",
+      "cobranca": "assinatura",
+      "valorUSD": 11.81,
+      "unidade": "ano",
+      "observacao": "domínio .com",
+      "fonte": "https://porkbun.com/products/domains",
+      "data": "2026-11-21"
+    }
+  ]
+}
