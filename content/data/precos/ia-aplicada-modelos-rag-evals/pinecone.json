@@ -5,27 +5,35 @@
       "nome": "Starter",
       "cobranca": "gratuito",
       "valorUSD": 0,
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
       "fonte": "https://www.pinecone.io/pricing/",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "Builder",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "preço fixo mensal",
+      "fonte": "https://www.pinecone.io/pricing/",
+      "data": "2026-12-02"
     },
     {
       "nome": "Standard",
       "cobranca": "assinatura",
       "valorUSD": 50,
       "unidade": "mes",
-      "observacao": "mínimo mensal mais uso; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "mínimo mensal de uso; acima disso, pagamento por uso",
       "fonte": "https://www.pinecone.io/pricing/",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Enterprise",
       "cobranca": "assinatura",
       "valorUSD": 500,
       "unidade": "mes",
-      "observacao": "a partir de, mínimo mensal; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "mínimo mensal de uso",
       "fonte": "https://www.pinecone.io/pricing/",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     }
   ]
 }

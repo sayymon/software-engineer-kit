@@ -5,45 +5,36 @@
       "nome": "Free",
       "cobranca": "gratuito",
       "valorUSD": 0,
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "1.000 créditos por mês",
       "fonte": "https://firecrawl.dev/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Hobby",
       "cobranca": "assinatura",
-      "valorUSD": 19,
+      "valorUSD": 16,
       "unidade": "mes",
-      "observacao": "planos anuais mais baratos; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "no plano anual; 5.000 créditos por mês",
       "fonte": "https://firecrawl.dev/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Standard",
       "cobranca": "assinatura",
-      "valorUSD": 99,
+      "valorUSD": 83,
       "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "no plano anual; 100 mil créditos por mês",
       "fonte": "https://firecrawl.dev/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Growth",
       "cobranca": "assinatura",
-      "valorUSD": 399,
+      "valorUSD": 333,
       "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "no plano anual; 500 mil créditos por mês",
       "fonte": "https://firecrawl.dev/pricing",
-      "data": "2026-11-20"
-    },
-    {
-      "nome": "Scale",
-      "cobranca": "assinatura",
-      "valorUSD": 749,
-      "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
-      "fonte": "https://firecrawl.dev/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     }
   ]
 }

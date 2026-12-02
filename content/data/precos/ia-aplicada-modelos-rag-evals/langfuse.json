@@ -5,36 +5,34 @@
       "nome": "Hobby",
       "cobranca": "gratuito",
       "valorUSD": 0,
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
       "fonte": "https://langfuse.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Core",
       "cobranca": "assinatura",
       "valorUSD": 29,
       "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "100 mil unidades por mês; adicionais a US$ 8 por 100 mil",
       "fonte": "https://langfuse.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Pro",
       "cobranca": "assinatura",
       "valorUSD": 199,
       "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "observacao": "100 mil unidades por mês; adicionais a US$ 8 por 100 mil",
       "fonte": "https://langfuse.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     },
     {
       "nome": "Enterprise",
       "cobranca": "assinatura",
       "valorUSD": 2499,
       "unidade": "mes",
-      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
       "fonte": "https://langfuse.com/pricing",
-      "data": "2026-11-20"
+      "data": "2026-12-02"
     }
   ]
 }
