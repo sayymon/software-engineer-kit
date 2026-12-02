@@ -1,0 +1,11 @@
+{
+  "produto": "osv_scanner",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/google/osv-scanner",
+      "data": "2026-11-30"
+    }
+  ]
+}

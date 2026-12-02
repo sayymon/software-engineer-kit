@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_route_53",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 0.5,
+      "unidade": "zona-mes",
+      "observacao": "por zona hospedada",
+      "fonte": "https://aws.amazon.com/route53/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

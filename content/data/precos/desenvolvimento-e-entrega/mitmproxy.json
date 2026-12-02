@@ -1,0 +1,11 @@
+{
+  "produto": "mitmproxy",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://mitmproxy.org",
+      "data": "2026-11-30"
+    }
+  ]
+}

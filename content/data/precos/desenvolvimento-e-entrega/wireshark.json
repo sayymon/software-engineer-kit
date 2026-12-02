@@ -1,0 +1,11 @@
+{
+  "produto": "wireshark",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.wireshark.org",
+      "data": "2026-11-30"
+    }
+  ]
+}

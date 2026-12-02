@@ -1,0 +1,21 @@
+{
+  "produto": "sanity",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.sanity.io/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Growth",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "usuario-mes",
+      "observacao": "por assento",
+      "fonte": "https://www.sanity.io/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

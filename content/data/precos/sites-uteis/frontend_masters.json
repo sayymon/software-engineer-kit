@@ -1,0 +1,13 @@
+{
+  "produto": "frontend_masters",
+  "planos": [
+    {
+      "nome": "Individual",
+      "cobranca": "assinatura",
+      "valorUSD": 39,
+      "unidade": "mes",
+      "fonte": "https://master.dev/join/",
+      "data": "2026-11-21"
+    }
+  ]
+}

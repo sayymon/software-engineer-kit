@@ -1,0 +1,13 @@
+{
+  "produto": "recurly",
+  "planos": [
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 249,
+      "unidade": "mes",
+      "observacao": "mais 0,9% do volume de cobrança",
+      "fonte": "https://recurly.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

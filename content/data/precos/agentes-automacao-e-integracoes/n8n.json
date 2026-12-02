@@ -1,0 +1,39 @@
+{
+  "produto": "n8n",
+  "planos": [
+    {
+      "nome": "Community self-hosted",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://n8n.io/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Cloud Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://n8n.io/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Cloud Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 50,
+      "unidade": "mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://n8n.io/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Business self-hosted",
+      "cobranca": "assinatura",
+      "valorUSD": 800,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://n8n.io/pricing/",
+      "data": "2026-11-20"
+    }
+  ]
+}

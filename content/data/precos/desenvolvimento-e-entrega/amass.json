@@ -1,0 +1,11 @@
+{
+  "produto": "amass",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/owasp-amass/amass",
+      "data": "2026-11-30"
+    }
+  ]
+}

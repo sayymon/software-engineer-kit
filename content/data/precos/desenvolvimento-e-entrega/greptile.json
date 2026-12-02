@@ -1,0 +1,14 @@
+{
+  "produto": "greptile",
+  "planos": [
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 1,
+      "unidade": "credito",
+      "observacao": "sem taxa por usuário",
+      "fonte": "https://www.greptile.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "railway",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "uso excedente cobrado",
+      "fonte": "https://railway.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "produto": "scrapy",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://scrapy.org",
+      "data": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "produto": "cloudflare_r2",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "por-uso",
+      "valorUSD": 0.015,
+      "unidade": "gb",
+      "observacao": "por GB por mês, armazenamento padrão",
+      "fonte": "https://developers.cloudflare.com/r2/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

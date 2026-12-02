@@ -1,0 +1,13 @@
+{
+  "produto": "aws_lambda",
+  "planos": [
+    {
+      "nome": "On-demand",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-requisicoes",
+      "fonte": "https://aws.amazon.com/lambda/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

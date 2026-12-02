@@ -1,0 +1,13 @@
+{
+  "produto": "github_enterprise",
+  "planos": [
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 21,
+      "unidade": "usuario-mes",
+      "fonte": "https://github.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

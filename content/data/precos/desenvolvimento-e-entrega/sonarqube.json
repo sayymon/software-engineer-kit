@@ -1,0 +1,23 @@
+{
+  "produto": "sonarqube",
+  "planos": [
+    {
+      "nome": "Community Build",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "LGPL-3.0",
+      "fonte": "https://www.sonarsource.com/plans-and-pricing/",
+      "data": "2026-11-27"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 34,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "até 100k LOC",
+      "fonte": "https://www.sonarsource.com/plans-and-pricing/",
+      "data": "2026-11-27"
+    }
+  ]
+}

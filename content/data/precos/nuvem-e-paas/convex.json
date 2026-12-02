@@ -1,0 +1,21 @@
+{
+  "produto": "convex",
+  "planos": [
+    {
+      "nome": "Starter",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.convex.dev/pricing",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Professional",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "usuario-mes",
+      "observacao": "por desenvolvedor",
+      "fonte": "https://www.convex.dev/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

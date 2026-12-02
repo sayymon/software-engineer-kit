@@ -1,0 +1,11 @@
+{
+  "produto": "recon_ng",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/lanmaster53/recon-ng",
+      "data": "2026-11-30"
+    }
+  ]
+}

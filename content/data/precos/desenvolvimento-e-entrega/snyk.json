@@ -1,0 +1,22 @@
+{
+  "produto": "snyk",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://snyk.io/plans/",
+      "data": "2026-11-27"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "times de até 10 desenvolvedores",
+      "fonte": "https://snyk.io/plans/",
+      "data": "2026-11-27"
+    }
+  ]
+}

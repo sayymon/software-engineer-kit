@@ -1,0 +1,13 @@
+{
+  "produto": "digitalocean",
+  "planos": [
+    {
+      "nome": "Droplet 512 MiB",
+      "cobranca": "assinatura",
+      "valorUSD": 4,
+      "unidade": "mes",
+      "fonte": "https://www.digitalocean.com/pricing/droplets",
+      "data": "2026-11-21"
+    }
+  ]
+}

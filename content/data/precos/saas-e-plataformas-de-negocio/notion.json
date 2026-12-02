@@ -1,0 +1,14 @@
+{
+  "produto": "notion",
+  "planos": [
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "observacao": "por membro",
+      "fonte": "https://www.notion.com/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}

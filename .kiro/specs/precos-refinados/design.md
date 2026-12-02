@@ -43,3 +43,12 @@
 - A faixa "mais baratas" da categoria passa a listar gratuitas, depois gratuitas com camada paga, depois a menor da unidade mais comum.
 - Página da ferramenta ganhou a seção "Planos" (nome, preço, observação, `inclui`, fonte e data). Antes os planos não apareciam na página.
 - `tools/relatorio-precos` passou a importar por `@lib` (regra de `tests/arquitetura`).
+
+## Resultado da tarefa 3
+
+- 95 produtos ganharam plano estruturado a partir do que as notas e linhas já registravam, sem pesquisa nova: 51 notas pagas (41 de uma linha, 5 com várias camadas: `gitlab`, `n8n`, `sentry`, `snyk`, `sonarqube`), 16 linhas de tabela e 28 notas gratuitas com fonte.
+- O número de notas pagas sem unidade foi 55, não 71: a medida da linha de base contava também as multi-plano. Ficaram para a tarefa 5 as quatro assinaturas de IA (`claude`, `claude_code`, `cursor`, `kiro_ide`), que pedem `inclui` pesquisado.
+- Unidades novas (D3), cada uma só compara com ela mesma: `vcpu-hora`, `30-dias`, `zona-mes`, `segredo-mes`, `100k-comandos`, `1m-requisicoes`, `credito`, `workspace-mes`. O que cabia na lista usou a unidade existente e a `observacao` (por exemplo `por cluster por hora`).
+- Prova de sem perda: para os 95, o valor do campo antigo é o menor plano pago (ou 0 quando só há gratuito) e a fonte é a mesma. 0 divergências.
+- Os campos antigos continuam nas notas. O catálogo (`faixaPreco`, `preco` na API) e a lista de fatos ainda leem `precoUSD`; tirar o campo antes disso mudaria a API. A remoção e o check de divergência ficam na tarefa 7, junto com a troca da leitura.
+- `npm run precos:organizar` moveu arquivos de empresas que passaram a ter dois produtos.

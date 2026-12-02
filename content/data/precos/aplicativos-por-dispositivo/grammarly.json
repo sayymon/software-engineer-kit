@@ -1,0 +1,20 @@
+{
+  "produto": "grammarly",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.grammarly.com/plans",
+      "data": "2026-11-21"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "mes",
+      "fonte": "https://www.grammarly.com/plans",
+      "data": "2026-11-21"
+    }
+  ]
+}

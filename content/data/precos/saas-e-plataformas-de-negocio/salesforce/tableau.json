@@ -1,0 +1,14 @@
+{
+  "produto": "tableau",
+  "planos": [
+    {
+      "nome": "Viewer",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual",
+      "fonte": "https://www.tableau.com/pricing/teams-orgs",
+      "data": "2026-11-21"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "produto": "figma",
+  "planos": [
+    {
+      "nome": "Professional",
+      "cobranca": "assinatura",
+      "valorUSD": 16,
+      "unidade": "usuario-mes",
+      "observacao": "assento completo",
+      "fonte": "https://www.figma.com/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

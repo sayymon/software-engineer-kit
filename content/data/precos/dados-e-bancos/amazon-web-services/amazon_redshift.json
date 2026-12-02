@@ -1,0 +1,15 @@
+{
+  "produto": "amazon_redshift",
+  "planos": [
+    {
+      "nome": "Provisioned",
+      "cobranca": "por-uso",
+      "valorUSD": 0.543,
+      "unidade": "hora",
+      "aPartirDe": true,
+      "observacao": "provisionado",
+      "fonte": "https://aws.amazon.com/redshift/pricing/",
+      "data": "2026-11-21"
+    }
+  ]
+}

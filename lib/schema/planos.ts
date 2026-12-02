@@ -17,6 +17,15 @@ export const UNIDADES_DE_PRECO = [
   'tb',
   '1m-tokens',
   'licenca',
+  // Units added for prices that do not fit the ones above (spec precos-refinados, D3). Each compares only with itself.
+  'vcpu-hora',
+  '30-dias',
+  'zona-mes',
+  'segredo-mes',
+  '100k-comandos',
+  '1m-requisicoes',
+  'credito',
+  'workspace-mes',
 ] as const;
 
 export const Cobranca = z.enum(COBRANCAS);

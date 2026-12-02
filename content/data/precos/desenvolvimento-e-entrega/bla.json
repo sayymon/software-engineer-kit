@@ -1,0 +1,11 @@
+{
+  "produto": "bla",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/qybaihe/bla",
+      "data": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "produto": "linear",
+  "planos": [
+    {
+      "nome": "Basic",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "fonte": "https://linear.app/pricing",
+      "data": "2026-11-21"
+    }
+  ]
+}
