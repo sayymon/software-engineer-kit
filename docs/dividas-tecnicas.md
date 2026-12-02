@@ -109,6 +109,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run deps` aponta 5 avisos `sem-ciclo-de-tipo`. Quatro em `site/src/flow-app`: `renderer.ts` importa `perspectives/mermaid.ts`, `perspectives/texto.ts` e `expansao.ts`, que importam de volta os tipos `EstadoDiagrama`, `InstanciaRenderizador` e `Renderizador`. Um em `lib/guide`: `index.ts` reexporta `rastreio.ts`, que usa `validate/dados.ts`, que importa o tipo `GuideDoc` de `index.ts`. Nenhum existe em tempo de execução.
 - **Proposta:** mover os tipos compartilhados para um arquivo próprio (`flow-app/tipos.ts` e `lib/guide/tipos.ts`) e passar `sem-ciclo-de-tipo` para erro. Cabe na Fase 4.
 
+### DT-21 · Comentários `eslint-disable` sem ESLint
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-02, ADR 0010
+- **Evidência:** 17 comentários `eslint-disable` em `lib`, `site/src`, `tools` e `tests` (14 de `@typescript-eslint/no-explicit-any`, 2 de `no-control-regex`, 1 de `no-explicit-any` na linha seguinte). O kit nunca teve ESLint, então eles não fazem efeito e confundem quem lê.
+- **Proposta:** remover os de `no-explicit-any` (a regra está desligada no Biome) e trocar os de `no-control-regex` por `biome-ignore` com o motivo, quando já não existir.
+
 ## Pagas
 
 ### DT-15 · Testes de navegador fora do CI
