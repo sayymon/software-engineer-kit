@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - carro
   - android
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - Compatibilidade depende da marca, do modelo e do ano do carro
 dataVerificacao: 2026-11-21
-fontePreco: https://www.android.com/auto/
 tags:
   - ferramenta
   - carro

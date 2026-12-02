@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - cli
   - api
@@ -35,7 +34,6 @@ restricoes:
   - exige autenticação OAuth ou token da ferramenta de destino
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - mcp-produtividade-documentos

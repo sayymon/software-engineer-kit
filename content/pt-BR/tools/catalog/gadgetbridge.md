@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - wearable
   - android
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - Preço do aparelho e assinaturas de serviço são cobrados à parte, compatibilidade varia por celular
 dataVerificacao: 2026-11-21
-fontePreco: https://codeberg.org/Freeyourgadget/Gadgetbridge
 tags:
   - ferramenta
   - wearables-oculos

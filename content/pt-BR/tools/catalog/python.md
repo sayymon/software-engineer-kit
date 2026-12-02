@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -38,7 +37,6 @@ restricoes:
   - "runtime interpretado: em cenários CPU-bound o custo de computação por requisição tende a superar o de linguagens compiladas"
   - "distribuição de aplicações como binário standalone continua sendo atrito (ambientes, dependências e empacotamento)"
 dataVerificacao: 2026-11-27
-fontePreco: https://www.python.org/
 licenca:
   - Python-2.0
 tags:

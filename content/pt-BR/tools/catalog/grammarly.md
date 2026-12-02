@@ -22,7 +22,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 12
 plataformas:
   - web
   - extensao-navegador
@@ -42,7 +41,6 @@ segmentos:
 restricoes:
   - Disponibilidade varia por navegador (Chrome, Firefox, Edge, Safari), confira a loja de cada um
 dataVerificacao: 2026-11-21
-fontePreco: https://www.grammarly.com/plans
 tags:
   - ferramenta
   - escrita-documentos

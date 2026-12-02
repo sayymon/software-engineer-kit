@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
 - free
-precoUSD: não verificado
 plataformas:
 - web
 linguagens:
@@ -29,7 +28,6 @@ segmentos:
 restricoes:
 - preço e termos de uso não verificado; confirme antes de reutilizar o material
 dataVerificacao: '2026-11-24'
-fontePreco: não verificado
 publico: false
 tags:
 - ferramenta

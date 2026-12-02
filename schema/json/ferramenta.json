@@ -225,17 +225,6 @@
         "type": "string"
       }
     },
-    "precoUSD": {
-      "anyOf": [
-        {
-          "type": "number"
-        },
-        {
-          "type": "string",
-          "const": "não verificado"
-        }
-      ]
-    },
     "plataformas": {
       "type": "array",
       "items": {
@@ -265,9 +254,6 @@
       "items": {
         "type": "string"
       }
-    },
-    "fontePreco": {
-      "type": "string"
     },
     "licenca": {
       "type": "array",

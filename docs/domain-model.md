@@ -152,7 +152,6 @@ classDiagram
 ```mermaid
 classDiagram
   class Ferramenta {
-    +precoUSD
     +linguagens
     +plataformas
     +licenca

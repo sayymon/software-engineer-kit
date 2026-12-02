@@ -20,7 +20,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 0
 plataformas:
   - web
   - cli
@@ -39,7 +38,6 @@ restricoes:
   - plano gratuito limitado a 25 desenvolvedores e 10 mil chamadas de API por mês
   - Growth e Enterprise sem preço público
 dataVerificacao: 2026-11-23
-fontePreco: https://www.gitguardian.com/pricing
 tags:
   - ferramenta
   - seguranca

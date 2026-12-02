@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: não verificado
 plataformas:
   - macos
 linguagens:
@@ -31,7 +30,6 @@ restricoes:
   - Requer macOS, confira a versão mínima de cada aplicativo
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - macos-utilitarios

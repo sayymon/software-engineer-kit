@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/usebruno/bruno
 licenca:
   - MIT
 tags:

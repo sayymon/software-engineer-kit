@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - "app embute Chromium e Node.js: binário e consumo de memória tipicamente maiores que toolkits nativos"
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/electron/electron
 licenca:
   - MIT
 tags:

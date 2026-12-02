@@ -7,17 +7,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://apisix.apache.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/apisix",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -51,17 +40,6 @@
     ],
     "empresa": "Cloud Native Computing Foundation",
     "url": "https://linkerd.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/linkerd/linkerd2",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -101,16 +79,6 @@
     ],
     "empresa": "Tyk Technologies",
     "url": "https://tyk.io",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -150,17 +118,6 @@
     ],
     "empresa": "Orkes",
     "url": "https://conductor-oss.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/conductor-oss/conductor",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -197,16 +154,6 @@
     ],
     "empresa": "Camunda",
     "url": "https://camunda.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "self-hosted",
@@ -246,17 +193,6 @@
     ],
     "empresa": "AxonIQ",
     "url": "https://www.axoniq.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/AxonFramework/AxonFramework",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -298,16 +234,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/step-functions/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -345,16 +271,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://learn.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -394,16 +310,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/workflows",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -437,17 +343,6 @@
     ],
     "empresa": "Guardrails AI",
     "url": "https://www.guardrailsai.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/guardrails-ai/guardrails",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -486,16 +381,6 @@
     ],
     "empresa": "NVIDIA",
     "url": "https://github.com/NVIDIA-NeMo/Guardrails",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -527,17 +412,6 @@
     ],
     "empresa": "Protect AI",
     "url": "https://github.com/protectai/llm-guard",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/protectai/llm-guard",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -569,16 +443,6 @@
     ],
     "empresa": "Meta",
     "url": "https://github.com/meta-llama/PurpleLlama",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "api",
       "self-hosted"
@@ -615,16 +479,6 @@
     ],
     "empresa": "OpenAI",
     "url": "https://platform.openai.com/docs/guides/moderation",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "api"
     ],
@@ -657,16 +511,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/security-command-center/docs/model-armor-overview",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -700,16 +544,6 @@
     ],
     "empresa": "Lakera",
     "url": "https://www.lakera.ai",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "api",
       "cloud"
@@ -746,16 +580,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -789,17 +613,6 @@
     ],
     "empresa": "JasperFx",
     "url": "https://martendb.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/JasperFx/marten",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -832,17 +645,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://kafka.apache.org/documentation/#connect",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/kafka",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -877,16 +679,6 @@
     ],
     "empresa": "Kurrent",
     "url": "https://www.kurrent.io",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -932,16 +724,6 @@
     ],
     "empresa": "Airbyte",
     "url": "https://airbyte.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -987,16 +769,6 @@
     ],
     "empresa": "AxonIQ",
     "url": "https://www.axoniq.io/products/axon-server",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1037,16 +809,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/dms/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -1083,16 +845,6 @@
     ],
     "empresa": "Striim",
     "url": "https://www.striim.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "self-hosted"
@@ -1129,17 +881,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://pulsar.apache.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/pulsar",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1178,16 +919,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/sns/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -1221,16 +952,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/eventbridge/",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -1263,17 +984,6 @@
     ],
     "empresa": "Memcached",
     "url": "https://memcached.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/memcached/memcached",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1313,17 +1023,6 @@
     ],
     "empresa": "Cloud Native Computing Foundation",
     "url": "https://etcd.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/etcd-io/etcd",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1356,17 +1055,6 @@
     ],
     "empresa": "Apache Software Foundation",
     "url": "https://zookeeper.apache.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/apache/zookeeper",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1399,17 +1087,6 @@
     ],
     "empresa": "Cloud Native Computing Foundation",
     "url": "https://vitess.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vitessio/vitess",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1443,17 +1120,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.citusdata.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/citusdata/citus",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1486,17 +1152,6 @@
     ],
     "empresa": "Resilience4j",
     "url": "https://resilience4j.readme.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/resilience4j/resilience4j",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1534,17 +1189,6 @@
     ],
     "empresa": "Polly Project",
     "url": "https://www.pollydocs.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/App-vNext/Polly",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1579,17 +1223,6 @@
     ],
     "empresa": "TNG Technology Consulting",
     "url": "https://www.archunit.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/TNG/ArchUnit",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1624,17 +1257,6 @@
     ],
     "empresa": "VMware",
     "url": "https://spring.io/projects/spring-modulith",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/spring-projects/spring-modulith",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1667,17 +1289,6 @@
     ],
     "empresa": "Instructor",
     "url": "https://python.useinstructor.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/567-labs/instructor",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1710,17 +1321,6 @@
     ],
     "empresa": "Zilliz",
     "url": "https://github.com/zilliztech/GPTCache",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zilliztech/GPTCache",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1752,17 +1352,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://microsoft.github.io/graphrag/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/microsoft/graphrag",
-      "data": "2026-11-22"
-    },
     "plataformas": [
       "linux",
       "macos",

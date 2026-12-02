@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.015
 plataformas:
   - cloud
   - api
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de GB por mês (armazenamento padrão), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://developers.cloudflare.com/r2/pricing/
 tags:
   - ferramenta
   - objetos-cdn

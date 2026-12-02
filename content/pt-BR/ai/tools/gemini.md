@@ -71,7 +71,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 4.99
 plataformas:
   - web
   - ios
@@ -94,7 +93,6 @@ restricoes:
   - lineup e precos mudam com frequencia
   - integracao profunda com o ecossistema Google
 dataVerificacao: 2026-11-20
-fontePreco: https://gemini.google/subscriptions/
 tags:
   - ferramenta
   - ia

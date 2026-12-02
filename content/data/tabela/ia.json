@@ -7,17 +7,6 @@
     ],
     "empresa": "Aider (comunidade)",
     "url": "https://github.com/Aider-AI/aider",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Aider-AI/aider",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -61,17 +50,6 @@
     ],
     "empresa": "Cline (comunidade)",
     "url": "https://github.com/cline/cline",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/cline/cline",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "vscode"
     ],
@@ -108,17 +86,6 @@
     ],
     "empresa": "OpenAI",
     "url": "https://github.com/openai/codex",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openai/codex",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -223,17 +190,6 @@
     ],
     "empresa": "Google",
     "url": "https://github.com/google-gemini/gemini-cli",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/google-gemini/gemini-cli",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -326,17 +282,6 @@
     ],
     "empresa": "Zed Industries",
     "url": "https://github.com/zed-industries/zed",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/zed-industries/zed",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos",
       "linux",
@@ -369,17 +314,6 @@
     ],
     "empresa": "Continue (comunidade)",
     "url": "https://github.com/continuedev/continue",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/continuedev/continue",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "vscode",
       "jetbrains"
@@ -411,16 +345,6 @@
     ],
     "empresa": "Cognition",
     "url": "https://windsurf.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -491,16 +415,6 @@
     ],
     "empresa": "JetBrains",
     "url": "https://www.jetbrains.com/junie/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "jetbrains"
     ],
@@ -569,16 +483,6 @@
     ],
     "empresa": "Google",
     "url": "https://antigravity.google",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -648,17 +552,6 @@
     ],
     "empresa": "Activepieces (comunidade)",
     "url": "https://github.com/activepieces/activepieces",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/activepieces/activepieces",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -699,17 +592,6 @@
     ],
     "empresa": "OpenJS Foundation",
     "url": "https://github.com/node-red/node-red",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/node-red/node-red",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -750,17 +632,6 @@
     ],
     "empresa": "Windmill Labs",
     "url": "https://github.com/windmill-labs/windmill",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/windmill-labs/windmill",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -801,16 +672,6 @@
     ],
     "empresa": "Celonis",
     "url": "https://www.make.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -927,16 +788,6 @@
     ],
     "empresa": "Workday",
     "url": "https://pipedream.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1059,16 +910,6 @@
     ],
     "empresa": "Zapier",
     "url": "https://zapier.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1196,16 +1037,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/power-platform/products/power-automate",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows"
@@ -1323,16 +1154,6 @@
     ],
     "empresa": "Workato",
     "url": "https://www.workato.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1449,17 +1270,6 @@
     ],
     "empresa": "Ragas (comunidade)",
     "url": "https://github.com/explodinggradients/ragas",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/explodinggradients/ragas",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -1495,17 +1305,6 @@
     ],
     "empresa": "Confident AI",
     "url": "https://github.com/confident-ai/deepeval",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/confident-ai/deepeval",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -1537,17 +1336,6 @@
     ],
     "empresa": "Arize AI",
     "url": "https://github.com/Arize-ai/phoenix",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Arize-ai/phoenix",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -1624,16 +1412,6 @@
     ],
     "empresa": "Braintrust",
     "url": "https://www.braintrust.dev",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1706,16 +1484,6 @@
     ],
     "empresa": "LangChain Inc",
     "url": "https://www.langchain.com/langsmith",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1792,16 +1560,6 @@
     ],
     "empresa": "Datadog",
     "url": "https://www.datadoghq.com/product/llm-observability/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -1875,17 +1633,6 @@
     ],
     "empresa": "Qdrant",
     "url": "https://github.com/qdrant/qdrant",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/qdrant/qdrant",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "cloud",
@@ -1940,16 +1687,6 @@
     ],
     "empresa": "Cohere",
     "url": "https://cohere.com/rerank",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -2034,17 +1771,6 @@
     ],
     "empresa": "Weaviate",
     "url": "https://github.com/weaviate/weaviate",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "cloud",
@@ -2156,17 +1882,6 @@
     ],
     "empresa": "Zilliz",
     "url": "https://github.com/milvus-io/milvus",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/milvus-io/milvus",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "cloud",
@@ -2233,17 +1948,6 @@
     ],
     "empresa": "LanceDB",
     "url": "https://github.com/lancedb/lancedb",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/lancedb/lancedb",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -2312,16 +2016,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/vertex-ai/docs/vector-search/overview",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -2390,17 +2084,6 @@
     ],
     "empresa": "Black Forest Labs",
     "url": "https://github.com/black-forest-labs/flux",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/black-forest-labs/flux",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "api"
@@ -2434,17 +2117,6 @@
     ],
     "empresa": "Comfy Org",
     "url": "https://github.com/comfyanonymous/ComfyUI",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/comfyanonymous/ComfyUI",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -2486,16 +2158,6 @@
     ],
     "empresa": "Ideogram",
     "url": "https://ideogram.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "ios"
@@ -2581,16 +2243,6 @@
     ],
     "empresa": "Recraft",
     "url": "https://www.recraft.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2687,17 +2339,6 @@
     ],
     "empresa": "Alibaba",
     "url": "https://github.com/Wan-Video/Wan2.1",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Wan-Video/Wan2.1",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted"
     ],
@@ -2726,17 +2367,6 @@
     ],
     "empresa": "Tencent",
     "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted"
     ],
@@ -2762,17 +2392,6 @@
     ],
     "empresa": "Lightricks",
     "url": "https://github.com/Lightricks/LTX-Video",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Lightricks/LTX-Video",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted"
     ],
@@ -2801,16 +2420,6 @@
     ],
     "empresa": "Pika Labs",
     "url": "https://pika.art",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2858,16 +2467,6 @@
     ],
     "empresa": "Luma AI",
     "url": "https://lumalabs.ai/dream-machine",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "ios"
@@ -2910,16 +2509,6 @@
     ],
     "empresa": "OpenAI",
     "url": "https://openai.com/sora/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2967,16 +2556,6 @@
     ],
     "empresa": "Kuaishou",
     "url": "https://klingai.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -3018,16 +2597,6 @@
     ],
     "empresa": "Apify",
     "url": "https://apify.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -3094,17 +2663,6 @@
     ],
     "empresa": "Jina AI",
     "url": "https://jina.ai/reader/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -3165,16 +2723,6 @@
     ],
     "empresa": "Bright Data",
     "url": "https://brightdata.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -3241,16 +2789,6 @@
     ],
     "empresa": "Zyte",
     "url": "https://www.zyte.com/zyte-api/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -3310,16 +2848,6 @@
     ],
     "empresa": "Browserbase",
     "url": "https://www.browserbase.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -3380,17 +2908,6 @@
     ],
     "empresa": "Rhasspy",
     "url": "https://github.com/rhasspy/piper",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rhasspy/piper",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -3425,17 +2942,6 @@
     ],
     "empresa": "Hexgrad",
     "url": "https://github.com/hexgrad/kokoro",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/hexgrad/kokoro",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -3469,16 +2975,6 @@
     ],
     "empresa": "Deepgram",
     "url": "https://deepgram.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -3551,16 +3047,6 @@
     ],
     "empresa": "AssemblyAI",
     "url": "https://www.assemblyai.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -3633,16 +3119,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://azure.microsoft.com/products/ai-services/ai-speech",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -3729,16 +3205,6 @@
     ],
     "empresa": "Cartesia",
     "url": "https://cartesia.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -3817,16 +3283,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/sagemaker/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud"
     ],
@@ -3875,16 +3331,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/vertex-ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud"
     ],
@@ -3933,17 +3379,6 @@
     ],
     "empresa": "OpenAI",
     "url": "https://github.com/openai/openai-agents-python",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openai/openai-agents-python",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -4010,17 +3445,6 @@
     ],
     "empresa": "Anthropic",
     "url": "https://github.com/anthropics/claude-agent-sdk-python",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/anthropics/claude-agent-sdk-python",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -4080,17 +3504,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://github.com/microsoft/agent-framework",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -4144,16 +3557,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/bedrock/agentcore/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud"
     ],
@@ -4207,17 +3610,6 @@
     ],
     "empresa": "ggml (comunidade)",
     "url": "https://github.com/ggml-org/llama.cpp",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ggml-org/llama.cpp",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "windows",
@@ -4258,17 +3650,6 @@
     ],
     "empresa": "Jan (comunidade)",
     "url": "https://github.com/janhq/jan",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/janhq/jan",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -4331,17 +3712,6 @@
     ],
     "empresa": "Nomic",
     "url": "https://github.com/nomic-ai/gpt4all",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/nomic-ai/gpt4all",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -4398,17 +3768,6 @@
     ],
     "empresa": "Open WebUI (comunidade)",
     "url": "https://github.com/open-webui/open-webui",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/open-webui/open-webui",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "self-hosted"
@@ -4476,17 +3835,6 @@
     ],
     "empresa": "vLLM (comunidade)",
     "url": "https://github.com/vllm-project/vllm",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vllm-project/vllm",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "self-hosted"
@@ -4559,17 +3907,6 @@
     ],
     "empresa": "SGLang (comunidade)",
     "url": "https://github.com/sgl-project/sglang",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sgl-project/sglang",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "self-hosted"
@@ -4637,17 +3974,6 @@
     ],
     "empresa": "NVIDIA",
     "url": "https://github.com/NVIDIA/TensorRT-LLM",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/NVIDIA/TensorRT-LLM",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "self-hosted"
@@ -4715,17 +4041,6 @@
     ],
     "empresa": "Model Context Protocol",
     "url": "https://github.com/modelcontextprotocol/servers",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/modelcontextprotocol/servers",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -4763,17 +4078,6 @@
     ],
     "empresa": "Open WebUI (comunidade)",
     "url": "https://github.com/open-webui/mcpo",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/open-webui/mcpo",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -4804,17 +4108,6 @@
     ],
     "empresa": "Prefect",
     "url": "https://github.com/jlowin/fastmcp",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jlowin/fastmcp",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -4851,17 +4144,6 @@
     ],
     "empresa": "Docker",
     "url": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "desktop",
       "cli"
@@ -4911,17 +4193,6 @@
     ],
     "empresa": "BerriAI",
     "url": "https://github.com/BerriAI/litellm",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/BerriAI/litellm",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -4965,17 +4236,6 @@
     ],
     "empresa": "deepset",
     "url": "https://github.com/deepset-ai/haystack",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/deepset-ai/haystack",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -5010,17 +4270,6 @@
     ],
     "empresa": "Stanford NLP",
     "url": "https://github.com/stanfordnlp/dspy",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/stanfordnlp/dspy",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -5075,17 +4324,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://github.com/microsoft/semantic-kernel",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/microsoft/semantic-kernel",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -5137,17 +4375,6 @@
     ],
     "empresa": "Vercel",
     "url": "https://github.com/vercel/ai",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/vercel/ai",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli"
     ],
@@ -5201,17 +4428,6 @@
     ],
     "empresa": "SearXNG (comunidade)",
     "url": "https://github.com/searxng/searxng",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/searxng/searxng",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "self-hosted",
       "web"
@@ -5246,17 +4462,6 @@
     ],
     "empresa": "DuckDuckGo",
     "url": "https://duckduckgo.com",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "ios",
@@ -5292,16 +4497,6 @@
     ],
     "empresa": "Tavily",
     "url": "https://tavily.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -5394,16 +4589,6 @@
     ],
     "empresa": "Exa",
     "url": "https://exa.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -5491,16 +4676,6 @@
     ],
     "empresa": "SerpApi",
     "url": "https://serpapi.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -5575,16 +4750,6 @@
     ],
     "empresa": "Brave",
     "url": "https://brave.com/search/api/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api"
     ],
@@ -5665,17 +4830,6 @@
     ],
     "empresa": "Ollama",
     "url": "https://ollama.com/library",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "cli"
@@ -5713,17 +4867,6 @@
     ],
     "empresa": "Alibaba",
     "url": "https://modelscope.cn",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -5753,17 +4896,6 @@
     ],
     "empresa": "Google",
     "url": "https://www.kaggle.com/models",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -5812,16 +4944,6 @@
     ],
     "empresa": "Replicate",
     "url": "https://replicate.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api",
       "web"
@@ -5876,16 +4998,6 @@
     ],
     "empresa": "OpenRouter",
     "url": "https://openrouter.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "api",
       "web"
@@ -5944,16 +5056,6 @@
     ],
     "empresa": "Amazon Web Services",
     "url": "https://aws.amazon.com/bedrock/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "api"
@@ -6008,16 +5110,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://ai.azure.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web"
@@ -6067,16 +5159,6 @@
     ],
     "empresa": "Google",
     "url": "https://cloud.google.com/model-garden",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cloud",
       "web"
@@ -6126,16 +5208,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/microsoft-365/visio/flowchart-software",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows"
@@ -6191,16 +5263,6 @@
     ],
     "empresa": "Anthropic",
     "url": "https://platform.claude.com",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6226,16 +5288,6 @@
     ],
     "empresa": "OpenAI",
     "url": "https://developers.openai.com",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6261,16 +5313,6 @@
     ],
     "empresa": "Google",
     "url": "https://ai.google.dev",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6296,16 +5338,6 @@
     ],
     "empresa": "Zhipu AI (Z.ai)",
     "url": "https://docs.z.ai",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6331,16 +5363,6 @@
     ],
     "empresa": "Alibaba",
     "url": "https://www.alibabacloud.com/help/en/model-studio",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6366,16 +5388,6 @@
     ],
     "empresa": "xAI",
     "url": "https://docs.x.ai",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],
@@ -6401,16 +5413,6 @@
     ],
     "empresa": "Mistral AI",
     "url": "https://docs.mistral.ai",
-    "preco": {
-      "modelo": [
-        "api-pay-per-token"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": null
-    },
     "plataformas": [
       "api"
     ],

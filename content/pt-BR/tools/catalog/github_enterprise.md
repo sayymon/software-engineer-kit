@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - per-seat
   - enterprise
-precoUSD: 21
 plataformas:
   - web
   - self-hosted
@@ -29,7 +28,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/pricing
 tags:
   - ferramenta
   - controle-versao-colaboracao

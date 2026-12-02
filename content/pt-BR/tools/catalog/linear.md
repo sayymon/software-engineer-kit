@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - web
   - android
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://linear.app/pricing
 tags:
   - ferramenta
   - gestao-projetos

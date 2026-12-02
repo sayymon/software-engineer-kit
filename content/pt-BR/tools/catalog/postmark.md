@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 15
 plataformas:
   - web
   - api
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://postmarkapp.com/pricing
 tags:
   - ferramenta
   - email-transacional-marketing

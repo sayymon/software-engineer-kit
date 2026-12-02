@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/LICENSE
 tags:
   - ferramenta
   - controle-versao-colaboracao

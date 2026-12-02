@@ -56,7 +56,6 @@ modeloContratacao:
   - api-pay-per-token
   - open-source
   - enterprise
-precoUSD: 14.99
 plataformas:
   - web
   - ios
@@ -79,7 +78,6 @@ restricoes:
   - sem modo offline no app
   - custo de inferencia local depende do hardware
 dataVerificacao: 2026-11-20
-fontePreco: https://mistral.ai/pricing
 tags:
   - ferramenta
   - ia

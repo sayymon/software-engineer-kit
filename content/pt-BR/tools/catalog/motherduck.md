@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - cloud
   - web
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Lite gratuito; Business a US$ 250 por organização/mês)
 dataVerificacao: 2026-11-21
-fontePreco: https://motherduck.com/product/pricing/
 tags:
   - ferramenta
   - warehouse-lakehouse

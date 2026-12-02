@@ -29,7 +29,6 @@ modelos:
 modeloContratacao:
   - free
   - api-pay-per-token
-precoUSD: 0
 plataformas:
   - api
   - cloud
@@ -48,7 +47,6 @@ restricoes:
   - mídia convertida em tokens de entrada
   - saída sem cobrança
 dataVerificacao: 2026-11-21
-fontePreco: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
 tags:
   - ferramenta
   - ia

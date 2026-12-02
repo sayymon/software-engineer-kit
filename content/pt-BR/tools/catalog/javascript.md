@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - linux
@@ -38,7 +37,6 @@ restricoes:
   - "event loop single-threaded por runtime: CPU-bound bloqueia a thread principal e exige worker threads ou processos"
   - "sem runtime único oficial: Node.js, Deno e Bun divergem em APIs, recursos e ciclos de release"
 dataVerificacao: 2026-11-27
-fontePreco: https://www.ecma-international.org/publications-and-standards/standards/ecma-262/
 licenca: []
 tags:
   - ferramenta

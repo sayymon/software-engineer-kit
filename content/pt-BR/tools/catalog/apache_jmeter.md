@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -38,7 +37,6 @@ restricoes:
   - interface gráfica pesada; para grandes cargas use o modo CLI e geradores distribuídos
   - scripts em XML (.jmx) são difíceis de revisar em pull requests
 dataVerificacao: 2026-11-23
-fontePreco: https://github.com/apache/jmeter
 tags:
   - ferramenta
   - testes-carga

@@ -22,7 +22,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - per-seat
-precoUSD: 15
 plataformas:
   - web
   - self-hosted
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.tableau.com/pricing/teams-orgs
 tags:
   - ferramenta
   - bi-dashboards

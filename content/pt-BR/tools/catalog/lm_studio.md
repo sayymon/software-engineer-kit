@@ -30,7 +30,6 @@ modelos:
   - "[[gpt_oss_120b|gpt-oss-120b]]"
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - macos
   - windows
@@ -52,7 +51,6 @@ restricoes:
   - requer hardware local (RAM/VRAM) conforme o modelo
   - roda modelos open-weight em GGUF e MLX
 dataVerificacao: 2026-11-20
-fontePreco: https://lmstudio.ai/
 tags:
   - ferramenta
   - ia

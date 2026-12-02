@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - "licença Functional Source License: código disponível, mas fora da definição de código aberto da OSI"
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/liquibase/liquibase
 tags:
   - ferramenta
   - migracao-administracao-banco

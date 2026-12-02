@@ -6,7 +6,7 @@ import type { Plano } from '../schema/planos';
 import { produtosDoCatalogo } from './precos-layout';
 import type { LoadedEntity } from './index';
 
-export type EstadoDePreco = 'com-plano' | 'so-campo-antigo' | 'nao-verificado';
+export type EstadoDePreco = 'com-plano' | 'nao-verificado';
 export type LinhaDeCobertura = {
   id: string;
   tipo: 'ferramenta' | 'modelo' | 'linha';
@@ -16,7 +16,7 @@ export type LinhaDeCobertura = {
   referencias: number;
 };
 
-type LinhaDaTabela = { id: string; categorias?: string[]; empresa?: string; preco: { status: string } };
+type LinhaDaTabela = { id: string; categorias?: string[]; empresa?: string };
 
 function textos(valor: unknown, out: string[] = []): string[] {
   if (typeof valor === 'string') out.push(valor);
@@ -49,14 +49,13 @@ export function cobertura(entidades: LoadedEntity[], linhas: LinhaDaTabela[], pl
   const out: LinhaDeCobertura[] = [];
   for (const e of entidades) {
     if (e.tipo === 'ferramenta') {
-      const antigo = typeof e.data.precoUSD === 'number';
-      out.push({ id: e.id, tipo: 'ferramenta', segmento: catalogo.get(e.id)?.segmento ?? 'outros', estado: planos.has(e.id) ? 'com-plano' : antigo ? 'so-campo-antigo' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
+      out.push({ id: e.id, tipo: 'ferramenta', segmento: catalogo.get(e.id)?.segmento ?? 'outros', estado: planos.has(e.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
     } else if (e.tipo === 'modelo') {
       out.push({ id: e.id, tipo: 'modelo', segmento: 'modelos', estado: comModelo.has(e.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
     }
   }
   for (const r of linhas) {
-    out.push({ id: r.id, tipo: 'linha', segmento: catalogo.get(r.id)?.segmento ?? 'outros', estado: planos.has(r.id) ? 'com-plano' : r.preco.status === 'verificado' ? 'so-campo-antigo' : 'nao-verificado', referencias: refs.get(r.id) ?? 0 });
+    out.push({ id: r.id, tipo: 'linha', segmento: catalogo.get(r.id)?.segmento ?? 'outros', estado: planos.has(r.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(r.id) ?? 0 });
   }
   return out;
 }

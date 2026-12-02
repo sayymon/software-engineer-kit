@@ -21,7 +21,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - Agentes agem em seu nome, revise permissões, credenciais e ações irreversíveis antes de liberar
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/browser-use/browser-use
 licenca:
   - MIT
 tags:

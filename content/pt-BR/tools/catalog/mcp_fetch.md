@@ -15,7 +15,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - api
@@ -33,7 +32,6 @@ restricoes:
   - requer cliente compatível com MCP
   - exige autenticação OAuth ou token da ferramenta de destino
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/modelcontextprotocol/servers
 licenca:
   - Apache-2.0
 tags:

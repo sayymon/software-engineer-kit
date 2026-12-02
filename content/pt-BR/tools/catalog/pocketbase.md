@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - self-hosted
   - linux
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/pocketbase/pocketbase
 licenca:
   - MIT
 tags:

@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - web
   - cli
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Hobby gratuito mais computação)
 dataVerificacao: 2026-11-21
-fontePreco: https://render.com/pricing
 tags:
   - ferramenta
   - paas-aplicacoes

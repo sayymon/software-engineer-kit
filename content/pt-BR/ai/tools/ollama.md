@@ -37,7 +37,6 @@ modelos:
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - macos
   - windows
@@ -60,7 +59,6 @@ restricoes:
   - nao escala para producao com carga
   - performance depende do hardware local
 dataVerificacao: 2026-11-20
-fontePreco: https://ollama.com
 tags:
   - ferramenta
   - ia

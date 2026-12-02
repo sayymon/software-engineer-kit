@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-26
-fontePreco: https://github.com/serde-rs/serde
 licenca:
   - MIT
   - Apache-2.0

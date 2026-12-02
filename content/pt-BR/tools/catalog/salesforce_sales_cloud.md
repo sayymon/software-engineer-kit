@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
   - per-seat
   - enterprise
-precoUSD: 25
 plataformas:
   - web
   - android
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.salesforce.com/sales/pricing/
 tags:
   - ferramenta
   - crm

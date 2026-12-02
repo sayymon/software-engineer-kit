@@ -11,7 +11,7 @@ const nota = (id: string, tipo: string, data: Record<string, unknown> = {}, body
 describe('cobertura de precos', () => {
   const entidades = [
     nota('com', 'ferramenta'),
-    nota('antigo', 'ferramenta', { precoUSD: 9 }),
+    nota('antigo', 'ferramenta'),
     nota('sem', 'ferramenta'),
     nota('m1', 'modelo'),
     nota('m2', 'modelo'),
@@ -19,8 +19,8 @@ describe('cobertura de precos', () => {
     nota('outra', 'guia-pratico', { ferramentas: ['[[antigo]]', 'tabela:linha1'] }),
   ];
   const linhas = [
-    { id: 'linha1', preco: { status: 'verificado' } },
-    { id: 'linha2', preco: { status: 'nao-verificado' } },
+    { id: 'linha1' },
+    { id: 'linha2' },
   ];
   const planos = new Map([['com', [plano('2026-11-01')]], ['api', [plano('2026-11-01', 'm1')]]]);
   const c = cobertura(entidades, linhas, planos);
@@ -28,11 +28,11 @@ describe('cobertura de precos', () => {
 
   it('classifica o estado do preço de ferramenta, modelo e linha', () => {
     expect(de('com').estado).toBe('com-plano');
-    expect(de('antigo').estado).toBe('so-campo-antigo');
+    expect(de('antigo').estado).toBe('nao-verificado');
     expect(de('sem').estado).toBe('nao-verificado');
     expect(de('m1').estado).toBe('com-plano');
     expect(de('m2').estado).toBe('nao-verificado');
-    expect(de('linha1').estado).toBe('so-campo-antigo');
+    expect(de('linha1').estado).toBe('nao-verificado');
     expect(de('linha2').estado).toBe('nao-verificado');
   });
 

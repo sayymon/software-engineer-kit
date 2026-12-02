@@ -42,7 +42,6 @@ modeloContratacao:
   - free
   - subscription
   - enterprise
-precoUSD: 20
 plataformas:
   - macos
   - windows
@@ -62,7 +61,6 @@ restricoes:
   - modelos diferentes consomem creditos em taxas diferentes
   - sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://kiro.dev/pricing/
 tags:
   - ferramenta
   - ia

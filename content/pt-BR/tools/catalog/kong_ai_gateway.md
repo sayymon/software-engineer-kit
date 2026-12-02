@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 25
 plataformas:
   - self-hosted
   - cloud
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://konghq.com/pricing
 tags:
   - ferramenta
   - gateways-e-proxies-de-mcp

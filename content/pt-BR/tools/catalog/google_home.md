@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: não verificado
 plataformas:
   - casa
   - android
@@ -35,7 +34,6 @@ restricoes:
   - Compatibilidade depende de protocolo (Matter, Zigbee, Z-Wave, Wi-Fi) e do fabricante dos dispositivos
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - casa-inteligente

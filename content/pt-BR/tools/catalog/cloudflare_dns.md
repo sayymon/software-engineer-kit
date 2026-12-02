@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - web
   - api
@@ -32,7 +31,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.cloudflare.com/plans/
 tags:
   - ferramenta
   - dns-dominios

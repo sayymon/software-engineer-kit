@@ -20,7 +20,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - web
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/aquasecurity/trivy
 licenca:
   - Apache-2.0
 tags:

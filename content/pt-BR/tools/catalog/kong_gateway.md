@@ -24,7 +24,6 @@ modeloContratacao:
   - open-source
   - free
   - enterprise
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -44,7 +43,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-22
-fontePreco: https://github.com/Kong/kong
 tags:
   - ferramenta
   - gateway-api

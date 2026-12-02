@@ -27,7 +27,6 @@ modeloContratacao:
   - open-source
   - subscription
   - enterprise
-precoUSD: 29
 plataformas:
   - api
   - self-hosted
@@ -47,7 +46,6 @@ restricoes:
   - UI pode ficar lenta com muitos traces
   - retencao de dados varia por plano
 dataVerificacao: 2026-11-20
-fontePreco: https://langfuse.com/pricing
 tags:
   - ferramenta
   - ia

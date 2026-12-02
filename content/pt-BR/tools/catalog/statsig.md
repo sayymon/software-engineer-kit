@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 150
 plataformas:
   - web
   - self-hosted
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.statsig.com/pricing
 tags:
   - ferramenta
   - feature-flags-experimentacao

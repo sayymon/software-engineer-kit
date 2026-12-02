@@ -8,17 +8,6 @@
     ],
     "empresa": "Joplin (comunidade)",
     "url": "https://joplinapp.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/laurent22/joplin",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -54,16 +43,6 @@
     ],
     "empresa": "GitHub Inc",
     "url": "https://github.com/mobile",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios"
@@ -101,16 +80,6 @@
     ],
     "empresa": "Doist",
     "url": "https://todoist.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 5,
-      "unidade": "usuário/mês (cobrança anual; plano gratuito disponível)",
-      "status": "verificado",
-      "fonte": "https://www.todoist.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -174,16 +143,6 @@
     ],
     "empresa": "João Dias",
     "url": "https://tasker.joaoapps.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android"
     ],
@@ -225,17 +184,6 @@
     ],
     "empresa": "Aegis Authenticator (comunidade)",
     "url": "https://getaegis.app",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/beemdevelopment/Aegis",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android"
     ],
@@ -266,17 +214,6 @@
     ],
     "empresa": "Syncthing (comunidade)",
     "url": "https://syncthing.net",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/syncthing/syncthing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "windows",
@@ -320,16 +257,6 @@
     ],
     "empresa": "Tailscale Inc",
     "url": "https://tailscale.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 8,
-      "unidade": "usuário/mês (plano gratuito para uso pessoal)",
-      "status": "verificado",
-      "fonte": "https://tailscale.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -419,16 +346,6 @@
     ],
     "empresa": "AdGuard Software",
     "url": "https://adguard.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -502,16 +419,6 @@
     ],
     "empresa": "Proton AG",
     "url": "https://protonvpn.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -606,16 +513,6 @@
     ],
     "empresa": "NeatBytes",
     "url": "https://neatbytes.com/solidexplorer/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android"
     ],
@@ -664,17 +561,6 @@
     ],
     "empresa": "a-Shell (comunidade)",
     "url": "https://holzschu.github.io/a-Shell_iOS/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/holzschu/a-shell",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "ios"
     ],
@@ -703,16 +589,6 @@
     ],
     "empresa": "Anders Borum",
     "url": "https://workingcopy.app",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "ios"
     ],
@@ -759,17 +635,6 @@
     ],
     "empresa": "Signal Foundation",
     "url": "https://signal.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/signalapp/Signal-iOS",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "ios",
       "android",
@@ -812,16 +677,6 @@
     ],
     "empresa": "Readdle",
     "url": "https://pdfexpert.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos",
       "ios"
@@ -869,16 +724,6 @@
     ],
     "empresa": "Goodnotes Limited",
     "url": "https://www.goodnotes.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 11.99,
-      "unidade": "ano",
-      "status": "verificado",
-      "fonte": "https://www.goodnotes.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "ios",
       "android",
@@ -924,17 +769,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://github.com/microsoft/terminal",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/microsoft/terminal",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows"
     ],
@@ -970,17 +804,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://learn.microsoft.com/windows/wsl/",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/microsoft/WSL",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows"
     ],
@@ -1016,17 +839,6 @@
     ],
     "empresa": "Igor Pavlov",
     "url": "https://www.7-zip.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://www.7-zip.org/license.txt",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows"
     ],
@@ -1062,17 +874,6 @@
     ],
     "empresa": "SumatraPDF (comunidade)",
     "url": "https://www.sumatrapdfreader.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/sumatrapdfreader/sumatrapdf",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows"
     ],
@@ -1101,16 +902,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://www.adobe.com/acrobat.html",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -1156,17 +947,6 @@
     ],
     "empresa": "Rectangle (comunidade)",
     "url": "https://rectangleapp.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/rxhanson/Rectangle",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos"
     ],
@@ -1195,16 +975,6 @@
     ],
     "empresa": "FreeMacSoft",
     "url": "https://freemacsoft.net/appcleaner/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos"
     ],
@@ -1230,17 +1000,6 @@
     ],
     "empresa": "IINA (comunidade)",
     "url": "https://iina.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/iina/iina",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos"
     ],
@@ -1266,16 +1025,6 @@
     ],
     "empresa": "MTW Labs",
     "url": "https://cleanshot.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 35,
-      "unidade": "licença (pagamento único)",
-      "status": "verificado",
-      "fonte": "https://cleanshot.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos"
     ],
@@ -1308,16 +1057,6 @@
     ],
     "empresa": "MacPaw",
     "url": "https://setapp.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 14.99,
-      "unidade": "mês (Mac, cobrança mensal, mais imposto)",
-      "status": "verificado",
-      "fonte": "https://setapp.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos",
       "ios"
@@ -1351,17 +1090,6 @@
     ],
     "empresa": "lazygit (comunidade)",
     "url": "https://github.com/jesseduffield/lazygit",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/jesseduffield/lazygit",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "macos",
@@ -1393,17 +1121,6 @@
     ],
     "empresa": "Distrobox (comunidade)",
     "url": "https://distrobox.it",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/89luca89/distrobox",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux"
     ],
@@ -1432,17 +1149,6 @@
     ],
     "empresa": "Timeshift (comunidade)",
     "url": "https://github.com/linuxmint/timeshift",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux"
     ],
@@ -1475,17 +1181,6 @@
     ],
     "empresa": "KDE",
     "url": "https://kdeconnect.kde.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://invent.kde.org/network/kdeconnect-kde/-/raw/master/LICENSES/GPL-2.0-only.txt",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "android",
@@ -1521,16 +1216,6 @@
     ],
     "empresa": "Mullvad VPN AB",
     "url": "https://mullvad.net",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "linux",
       "windows",
@@ -1576,17 +1261,6 @@
     ],
     "empresa": "Vimium (comunidade)",
     "url": "https://vimium.github.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/philc/vimium",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "extensao-navegador"
     ],
@@ -1612,17 +1286,6 @@
     ],
     "empresa": "Meta",
     "url": "https://react.dev/learn/react-developer-tools",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/facebook/react",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "extensao-navegador"
     ],
@@ -1655,16 +1318,6 @@
     ],
     "empresa": "Jan Biniok",
     "url": "https://www.tampermonkey.net",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "extensao-navegador"
     ],
@@ -1697,16 +1350,6 @@
     ],
     "empresa": "Wappalyzer",
     "url": "https://www.wappalyzer.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 250,
-      "unidade": "mês",
-      "status": "verificado",
-      "fonte": "https://www.wappalyzer.com/pricing/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "extensao-navegador"
     ],
@@ -1739,16 +1382,6 @@
     ],
     "empresa": "Atlassian",
     "url": "https://www.loom.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "extensao-navegador",
@@ -1795,17 +1428,6 @@
     ],
     "empresa": "PocketPal AI (comunidade)",
     "url": "https://github.com/a-ghorbani/pocketpal-ai",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/a-ghorbani/pocketpal-ai",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios"
@@ -1841,17 +1463,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://copilot.microsoft.com",
-    "preco": {
-      "modelo": [
-        "free",
-        "subscription"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://copilot.microsoft.com",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "android",
       "ios",
@@ -2043,17 +1654,6 @@
     ],
     "empresa": "KDE",
     "url": "https://krita.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/KDE/krita",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -2090,16 +1690,6 @@
     ],
     "empresa": "Photopea",
     "url": "https://www.photopea.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://www.photopea.com/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2142,16 +1732,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://firefly.adobe.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -2300,16 +1880,6 @@
     ],
     "empresa": "Canva Pty",
     "url": "https://www.remove.bg",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -2392,16 +1962,6 @@
     ],
     "empresa": "Topaz Labs",
     "url": "https://www.topazlabs.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos"
@@ -2490,16 +2050,6 @@
     ],
     "empresa": "Freepik",
     "url": "https://magnific.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2588,17 +2138,6 @@
     ],
     "empresa": "KDE",
     "url": "https://kdenlive.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/KDE/kdenlive",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -2634,17 +2173,6 @@
     ],
     "empresa": "Shotcut (comunidade)",
     "url": "https://shotcut.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/mltframework/shotcut",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -2680,16 +2208,6 @@
     ],
     "empresa": "Descript Inc",
     "url": "https://www.descript.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 16,
-      "unidade": "pessoa/mês (cobrança anual; US$ 24 no mensal)",
-      "status": "verificado",
-      "fonte": "https://www.descript.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -2821,16 +2339,6 @@
     ],
     "empresa": "VEED Ltd",
     "url": "https://www.veed.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -2923,16 +2431,6 @@
     ],
     "empresa": "Apple",
     "url": "https://www.apple.com/final-cut-pro/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 12.99,
-      "unidade": "mês (assinatura para iPad, após teste)",
-      "status": "verificado",
-      "fonte": "https://www.apple.com/final-cut-pro/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos",
       "ios"
@@ -3039,17 +2537,6 @@
     ],
     "empresa": "LMMS (comunidade)",
     "url": "https://lmms.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/LMMS/lmms",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -3082,16 +2569,6 @@
     ],
     "empresa": "Ocenaudio",
     "url": "https://www.ocenaudio.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -3139,16 +2616,6 @@
     ],
     "empresa": "Udio Inc",
     "url": "https://www.udio.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -3196,16 +2663,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://podcast.adobe.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -3272,16 +2729,6 @@
     ],
     "empresa": "Apple",
     "url": "https://www.apple.com/logic-pro/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 12.99,
-      "unidade": "mês (assinatura para iPad, após teste)",
-      "status": "verificado",
-      "fonte": "https://www.apple.com/logic-pro/",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "macos",
       "ios"
@@ -3367,16 +2814,6 @@
     ],
     "empresa": "Ableton AG",
     "url": "https://www.ableton.com/live/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos"
@@ -3456,16 +2893,6 @@
     ],
     "empresa": "Google",
     "url": "https://workspace.google.com/products/sheets/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -3509,16 +2936,6 @@
     ],
     "empresa": "Julius Inc",
     "url": "https://julius.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -3600,16 +3017,6 @@
     ],
     "empresa": "Hex Technologies",
     "url": "https://hex.tech",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -3696,16 +3103,6 @@
     ],
     "empresa": "Google",
     "url": "https://workspace.google.com/products/docs/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -3754,17 +3151,6 @@
     ],
     "empresa": "LanguageTooler GmbH",
     "url": "https://languagetool.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/languagetool-org/languagetool",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "extensao-navegador",
@@ -3808,16 +3194,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/microsoft-365/word",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -3898,16 +3274,6 @@
     ],
     "empresa": "Microsoft",
     "url": "https://www.microsoft.com/microsoft-365/copilot",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -4018,17 +3384,6 @@
     ],
     "empresa": "Marp (comunidade)",
     "url": "https://marp.app",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/marp-team/marp",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "vscode",
       "cli",
@@ -4069,17 +3424,6 @@
     ],
     "empresa": "Slidev (comunidade)",
     "url": "https://sli.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/slidevjs/slidev",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "web"
@@ -4112,16 +3456,6 @@
     ],
     "empresa": "Gamma Tech",
     "url": "https://gamma.app",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -4195,16 +3529,6 @@
     ],
     "empresa": "Beautiful.ai",
     "url": "https://www.beautiful.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -4277,16 +3601,6 @@
     ],
     "empresa": "Pitch Software",
     "url": "https://pitch.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -4362,16 +3676,6 @@
     ],
     "empresa": "Adobe",
     "url": "https://www.adobe.com/express/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -4485,16 +3789,6 @@
     ],
     "empresa": "Fathom Video",
     "url": "https://fathom.video",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 15,
-      "unidade": "usuário/mês (a partir de; plano gratuito disponível)",
-      "status": "verificado",
-      "fonte": "https://fathom.video/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -4532,16 +3826,6 @@
     ],
     "empresa": "tl;dv",
     "url": "https://tldv.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "extensao-navegador"
@@ -4578,16 +3862,6 @@
     ],
     "empresa": "Fireflies.ai Corp",
     "url": "https://fireflies.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 10,
-      "unidade": "assento/mês (cobrança anual; US$ 18 no mensal)",
-      "status": "verificado",
-      "fonte": "https://fireflies.ai/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -4675,16 +3949,6 @@
     ],
     "empresa": "Read AI Inc",
     "url": "https://www.read.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -4772,16 +4036,6 @@
     ],
     "empresa": "Avoma Inc",
     "url": "https://www.avoma.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -4868,16 +4122,6 @@
     ],
     "empresa": "Rev.com",
     "url": "https://www.rev.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -4973,16 +4217,6 @@
     ],
     "empresa": "Google",
     "url": "https://translate.google.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5025,17 +4259,6 @@
     ],
     "empresa": "Argos Translate (comunidade)",
     "url": "https://www.argosopentech.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/argosopentech/argos-translate",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "self-hosted"
@@ -5068,16 +4291,6 @@
     ],
     "empresa": "Duolingo Inc",
     "url": "https://www.duolingo.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5135,16 +4348,6 @@
     ],
     "empresa": "Speak Labs",
     "url": "https://www.speak.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "ios",
       "android"
@@ -5213,16 +4416,6 @@
     ],
     "empresa": "Lokalise Inc",
     "url": "https://lokalise.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 149,
-      "unidade": "mês (a partir de)",
-      "status": "verificado",
-      "fonte": "https://lokalise.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "api"
@@ -5277,17 +4470,6 @@
     ],
     "empresa": "Logseq (comunidade)",
     "url": "https://logseq.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/logseq/logseq",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -5323,17 +4505,6 @@
     ],
     "empresa": "Anki (comunidade)",
     "url": "https://apps.ankiweb.net",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/ankitects/anki",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -5376,16 +4547,6 @@
     ],
     "empresa": "RemNote Inc",
     "url": "https://www.remnote.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 8,
-      "unidade": "mês (cobrança anual; US$ 96 por ano)",
-      "status": "verificado",
-      "fonte": "https://www.remnote.com/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "windows",
@@ -5449,16 +4610,6 @@
     ],
     "empresa": "Readwise Inc",
     "url": "https://readwise.io",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": 9.99,
-      "unidade": "mês (cobrança anual)",
-      "status": "verificado",
-      "fonte": "https://readwise.io/pricing",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "android",
@@ -5520,16 +4671,6 @@
     ],
     "empresa": "Mem Labs",
     "url": "https://get.mem.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web",
       "ios",
@@ -5598,17 +4739,6 @@
     ],
     "empresa": "Skyvern AI",
     "url": "https://www.skyvern.com",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/Skyvern-AI/skyvern",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "api",
@@ -5642,17 +4772,6 @@
     ],
     "empresa": "Browserbase",
     "url": "https://www.stagehand.dev",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/browserbase/stagehand",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "cli",
       "api",
@@ -5692,16 +4811,6 @@
     ],
     "empresa": "Perplexity AI",
     "url": "https://www.perplexity.ai/comet",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://www.perplexity.ai/comet",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "windows",
       "macos",
@@ -5760,16 +4869,6 @@
     ],
     "empresa": "Genspark AI",
     "url": "https://www.genspark.ai",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "web"
     ],
@@ -5825,17 +4924,6 @@
     ],
     "empresa": "openHAB Foundation",
     "url": "https://www.openhab.org",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/openhab/openhab-core",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa",
       "self-hosted",
@@ -5868,17 +4956,6 @@
     ],
     "empresa": "Homebridge (comunidade)",
     "url": "https://homebridge.io",
-    "preco": {
-      "modelo": [
-        "open-source",
-        "free"
-      ],
-      "usd": 0,
-      "unidade": "gratuito",
-      "status": "verificado",
-      "fonte": "https://github.com/homebridge/homebridge",
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa",
       "self-hosted"
@@ -5909,16 +4986,6 @@
     ],
     "empresa": "Amazon",
     "url": "https://alexa.amazon.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa",
       "android",
@@ -5973,16 +5040,6 @@
     ],
     "empresa": "Tuya Inc",
     "url": "https://www.tuya.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa",
       "android",
@@ -6031,16 +5088,6 @@
     ],
     "empresa": "Samsung",
     "url": "https://www.smartthings.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa",
       "android",
@@ -6095,16 +5142,6 @@
     ],
     "empresa": "Snap One",
     "url": "https://www.control4.com",
-    "preco": {
-      "modelo": [
-        "enterprise"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "casa"
     ],
@@ -6150,16 +5187,6 @@
     ],
     "empresa": "Apple",
     "url": "https://www.apple.com/ios/carplay/",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "ios"
@@ -6189,16 +5216,6 @@
     ],
     "empresa": "Google",
     "url": "https://www.waze.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "android",
@@ -6237,16 +5254,6 @@
     ],
     "empresa": "ABRP",
     "url": "https://abetterrouteplanner.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "web",
@@ -6296,16 +5303,6 @@
     ],
     "empresa": "EVgo",
     "url": "https://www.plugshare.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "web",
@@ -6355,16 +5352,6 @@
     ],
     "empresa": "Tesla Inc",
     "url": "https://www.tesla.com/support/tesla-app",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "android",
@@ -6419,16 +5406,6 @@
     ],
     "empresa": "Carly Solutions",
     "url": "https://www.mycarly.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "carro",
       "android",
@@ -6477,16 +5454,6 @@
     ],
     "empresa": "Google",
     "url": "https://developer.android.com/health-and-fitness/guides/health-connect",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable",
       "android"
@@ -6524,16 +5491,6 @@
     ],
     "empresa": "Garmin",
     "url": "https://connect.garmin.com",
-    "preco": {
-      "modelo": [
-        "free"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable",
       "android",
@@ -6566,16 +5523,6 @@
     ],
     "empresa": "Google",
     "url": "https://www.fitbit.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable",
       "android",
@@ -6624,16 +5571,6 @@
     ],
     "empresa": "Meta",
     "url": "https://www.meta.com/ai-glasses/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable",
       "android",
@@ -6688,16 +5625,6 @@
     ],
     "empresa": "Apple",
     "url": "https://www.apple.com/apple-vision-pro/",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable"
     ],
@@ -6756,16 +5683,6 @@
     ],
     "empresa": "Whoop Inc",
     "url": "https://www.whoop.com",
-    "preco": {
-      "modelo": [
-        "subscription"
-      ],
-      "usd": null,
-      "unidade": null,
-      "status": "nao-verificado",
-      "fonte": null,
-      "data": "2026-11-21"
-    },
     "plataformas": [
       "wearable",
       "android",

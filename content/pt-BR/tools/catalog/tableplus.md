@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 99
 plataformas:
   - windows
   - macos
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de licença (pagamento único), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://tableplus.com/pricing
 tags:
   - ferramenta
   - clientes-e-administracao-de-banco

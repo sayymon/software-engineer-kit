@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - ios
   - android
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - Disponível somente no iOS e iPadOS, confira a versão mínima do sistema na App Store
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/ente-io/ente
 tags:
   - ferramenta
   - ios-utilitarios

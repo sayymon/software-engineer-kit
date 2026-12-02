@@ -40,7 +40,6 @@ modeloContratacao:
   - subscription
   - per-seat
   - enterprise
-precoUSD: 10
 plataformas:
   - vscode
   - jetbrains
@@ -64,7 +63,6 @@ restricoes:
   - modelos premium consomem mais credits
   - sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://github.com/features/copilot/plans
 tags:
   - ferramenta
   - ia

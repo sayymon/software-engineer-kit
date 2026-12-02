@@ -22,13 +22,11 @@ export const Ferramenta = z.strictObject({
   destaques: Destaques.optional(),
   modelos: wikilinks.optional(),
   modeloContratacao: vocab.optional(),
-  precoUSD: numberOrUnverified.optional(),
   plataformas: vocab.optional(),
   linguagens: vocab.optional(),
   porte: vocab.optional(),
   segmentos: vocab.optional(),
   restricoes: vocab.optional(),
-  fontePreco: z.string().optional(),
   /** SPDX ids of the licenses confirmed from an official source (see the `licenca` notes). Empty when unknown. */
   licenca: z.array(text).optional(),
 });

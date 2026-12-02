@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
 - subscription
-precoUSD: não verificado
 plataformas:
 - cloud
 - web
@@ -35,7 +34,6 @@ restricoes:
 - 'preço por uso: consulte a página oficial'
 - específico da AWS
 dataVerificacao: '2026-11-29'
-fontePreco: https://aws.amazon.com/kms/
 tags:
 - ferramenta
 - seguranca

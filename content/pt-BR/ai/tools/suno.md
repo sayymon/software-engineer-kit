@@ -19,7 +19,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 10
 plataformas:
   - web
   - android
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - Uso comercial de faixas geradas por IA depende do plano e dos termos de cada serviço
 dataVerificacao: 2026-11-21
-fontePreco: https://suno.com/pricing
 tags:
   - ferramenta
   - ia

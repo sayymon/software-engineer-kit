@@ -32,7 +32,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 15
 plataformas:
   - web
   - api
@@ -52,7 +51,6 @@ restricoes:
   - sem modo offline
   - uso comercial regido pelo ToS
 dataVerificacao: 2026-11-20
-fontePreco: https://runwayml.com/pricing
 tags:
   - ferramenta
   - ia

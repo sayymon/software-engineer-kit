@@ -33,7 +33,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 50
 plataformas:
   - api
   - cloud
@@ -52,7 +51,6 @@ restricoes:
   - planos pagos cobram minimo mensal mais uso (storage, reads, writes)
   - nomes de plano e minimos mudam; confirmar na pagina oficial
 dataVerificacao: 2026-11-20
-fontePreco: https://www.pinecone.io/pricing/
 tags:
   - ferramenta
   - ia

@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.2
 plataformas:
   - cloud
   - cli
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de milhão de requisições, não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/lambda/pricing/
 tags:
   - ferramenta
   - serverless-edge

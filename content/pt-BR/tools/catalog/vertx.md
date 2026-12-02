@@ -17,7 +17,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/eclipse-vertx/vert.x
 licenca:
   - EPL-2.0
   - Apache-2.0

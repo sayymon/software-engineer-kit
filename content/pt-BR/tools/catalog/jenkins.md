@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - servidor self-hosted gerenciado pela própria equipe, com instalação, upgrades e manutenção de plugins sob responsabilidade do time
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/jenkinsci/jenkins
 licenca:
   - MIT
 tags:

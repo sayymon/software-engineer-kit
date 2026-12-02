@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0.011
 plataformas:
   - cloud
   - self-hosted
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de hora (plano Flex, teto de US$ 30 por mês), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://www.mongodb.com/pricing
 tags:
   - ferramenta
   - banco-documentos

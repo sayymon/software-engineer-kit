@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -38,7 +37,6 @@ segmentos:
 restricoes:
   - "interface renderizada no WebView nativo do sistema: o comportamento visual varia entre Windows, macOS e Linux"
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/tauri-apps/tauri
 licenca:
   - MIT
   - Apache-2.0

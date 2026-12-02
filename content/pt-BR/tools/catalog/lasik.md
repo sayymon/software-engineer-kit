@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - macos
@@ -40,7 +39,6 @@ restricoes:
   - uso autorizado apenas
   - cobertura medida pelo próprio projeto (não verificado)
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/pktq/lasik
 licenca:
   - MIT
 tags:

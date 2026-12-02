@@ -15,7 +15,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - cli
   - vscode
@@ -33,7 +32,6 @@ restricoes:
   - confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
   - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
 dataVerificacao: 2026-11-22
-fontePreco: https://github.com/Imbad0202/academic-research-skills
 tags:
   - ferramenta
   - skills-pesquisa-conhecimento

@@ -24,7 +24,6 @@ modelos:
 modeloContratacao:
   - api-pay-per-token
   - enterprise
-precoUSD: 0
 plataformas:
   - api
   - cloud
@@ -44,7 +43,6 @@ restricoes:
   - até 400 perguntas por requisição
   - sem geração de texto
 dataVerificacao: 2026-11-21
-fontePreco: https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877
 tags:
   - ferramenta
   - ia

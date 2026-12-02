@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 4
 plataformas:
   - cloud
   - linux
@@ -33,7 +32,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.digitalocean.com/pricing/droplets
 tags:
   - ferramenta
   - vps-nuvem-baixo-custo

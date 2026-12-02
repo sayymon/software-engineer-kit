@@ -84,7 +84,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 20
 plataformas:
   - web
   - ios
@@ -109,7 +108,6 @@ restricoes:
   - saida maxima de 128k tokens por resposta na API
   - precos de API por token mudam com frequencia
 dataVerificacao: 2026-11-20
-fontePreco: https://claude.com/pricing
 tags:
   - ferramenta
   - ia

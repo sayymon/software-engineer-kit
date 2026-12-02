@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 39
 plataformas:
   - web
 linguagens:
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://master.dev/join/
 tags:
   - ferramenta
   - aprendizado-cursos

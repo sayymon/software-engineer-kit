@@ -16,7 +16,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 0
 plataformas:
   - web
   - self-hosted
@@ -31,7 +30,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito)
 dataVerificacao: 2026-11-21
-fontePreco: https://launchdarkly.com/pricing/
 tags:
   - ferramenta
   - feature-flags-experimentacao

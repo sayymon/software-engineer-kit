@@ -32,7 +32,6 @@ modeloContratacao:
   - subscription
   - api-pay-per-token
   - enterprise
-precoUSD: 6
 plataformas:
   - web
   - api
@@ -51,7 +50,6 @@ restricoes:
   - clonagem de voz exige consentimento conforme ToS
   - sem modo offline
 dataVerificacao: 2026-11-20
-fontePreco: https://elevenlabs.io/pricing
 tags:
   - ferramenta
   - ia

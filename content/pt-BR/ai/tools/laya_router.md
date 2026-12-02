@@ -25,7 +25,6 @@ modelos:
   - "[[laya|Laya]]"
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -47,7 +46,6 @@ restricoes:
   - só texto
   - qualidade baixa em tarefas de agente
 dataVerificacao: 2026-11-21
-fontePreco: https://laya-ai.com/
 tags:
   - ferramenta
   - ia

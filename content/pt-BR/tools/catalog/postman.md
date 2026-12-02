@@ -17,7 +17,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 9
 plataformas:
   - windows
   - macos
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://www.postman.com/pricing/
 tags:
   - ferramenta
   - clientes-http-api

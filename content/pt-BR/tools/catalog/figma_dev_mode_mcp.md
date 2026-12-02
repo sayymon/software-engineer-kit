@@ -15,7 +15,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 12
 plataformas:
   - cli
   - api
@@ -33,7 +32,6 @@ restricoes:
   - requer cliente compatível com MCP
   - exige conta ou token da ferramenta de design
 dataVerificacao: 2026-11-21
-fontePreco: https://www.figma.com/pricing/
 tags:
   - ferramenta
   - mcp-design

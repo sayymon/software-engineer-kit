@@ -18,7 +18,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 19
 plataformas:
   - web
   - self-hosted
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de agente/mês (cobrança anual), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://www.freshworks.com/freshdesk/pricing/
 tags:
   - ferramenta
   - suporte-atendimento

@@ -15,7 +15,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - subscription
-precoUSD: 11.81
 plataformas:
   - web
   - api
@@ -32,7 +31,6 @@ segmentos:
 restricoes:
   - precoUSD é a tarifa de ano (domínio .com), não um valor mensal
 dataVerificacao: 2026-11-21
-fontePreco: https://porkbun.com/products/domains
 tags:
   - ferramenta
   - dns-dominios

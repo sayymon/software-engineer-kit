@@ -22,7 +22,6 @@ modelos: []
 modeloContratacao:
   - api-pay-per-token
   - enterprise
-precoUSD: não verificado
 plataformas:
   - api
   - cloud
@@ -39,7 +38,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-22
-fontePreco: não verificado
 tags:
   - ferramenta
   - ia

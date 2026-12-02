@@ -20,7 +20,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - self-hosted
   - web
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/coollabsio/coolify
 licenca:
   - Apache-2.0
 tags:

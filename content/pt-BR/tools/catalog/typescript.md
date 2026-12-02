@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - linux
   - macos
@@ -37,7 +36,6 @@ restricoes:
   - "por padrão, erros de tipagem não impedem a emissão do JavaScript compilado"
   - "camada de configuração (tsconfig) e integração com bundlers exigem maturidade do time"
 dataVerificacao: 2026-11-27
-fontePreco: https://www.typescriptlang.org/
 licenca:
   - Apache-2.0
 tags:

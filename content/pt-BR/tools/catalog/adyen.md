@@ -23,7 +23,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - enterprise
-precoUSD: não verificado
 plataformas:
   - web
   - api
@@ -37,7 +36,6 @@ segmentos:
 restricoes:
   - preço não verificado nas páginas oficiais; confirme antes de contratar
 dataVerificacao: 2026-11-21
-fontePreco: não verificado
 tags:
   - ferramenta
   - pagamentos

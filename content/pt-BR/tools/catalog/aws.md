@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - subscription
   - enterprise
-precoUSD: 0
 plataformas:
   - cloud
   - web
@@ -36,7 +35,6 @@ segmentos:
 restricoes:
   - plano gratuito verificado; consumo acima do incluído é cobrado (plano Free com créditos; uso cobrado por serviço)
 dataVerificacao: 2026-11-21
-fontePreco: https://aws.amazon.com/free/
 tags:
   - ferramenta
   - nuvem-publica-generalista

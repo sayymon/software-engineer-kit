@@ -18,7 +18,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - cli
   - macos
@@ -38,7 +37,6 @@ restricoes:
   - análise nativa usa Hopper, Ghidra, IDA ou Kuna, cada um com a própria licença
   - 'instale só pelas fontes oficiais: o README avisa que nomes parecidos não são oficiais'
 dataVerificacao: '2026-11-29'
-fontePreco: https://github.com/morluto/rea
 licenca:
   - MIT
 tags:

@@ -16,7 +16,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - windows
   - macos
@@ -35,7 +34,6 @@ segmentos:
 restricoes:
   - "licença GPL-2.0 com Classpath Exception: distribuições seguem a GPL-2.0, com a exceção permitindo ligar módulos independentes de licença arbitrária"
 dataVerificacao: 2026-11-27
-fontePreco: https://github.com/openjdk/jfx
 licenca:
   - GPL-2.0-only
 tags:

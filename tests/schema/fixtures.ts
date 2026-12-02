@@ -34,7 +34,7 @@ const nos = [
 ];
 
 export const valid: Record<Tipo, Record<string, unknown>> = {
-  ferramenta: { id: 'vscode', tipo: 'ferramenta', nome: 'VS Code', precoUSD: 0, plataformas: ['desktop'], licenca: ['MIT'] },
+  ferramenta: { id: 'vscode', tipo: 'ferramenta', nome: 'VS Code', plataformas: ['desktop'], licenca: ['MIT'] },
   categoria: { id: 'editor_de_codigo', tipo: 'categoria', nome: 'Editor de codigo', slug: 'editor-de-codigo', grupo: 'Desenvolvimento' },
   'caso-de-uso': { id: 'programacao_em_par', tipo: 'caso-de-uso', nome: 'Programacao em par', nivel: 'caso', eixo: 'tarefa' },
   empresa: { id: 'acme_software', tipo: 'empresa', nome: 'Acme Software', website: 'https://example.org' },

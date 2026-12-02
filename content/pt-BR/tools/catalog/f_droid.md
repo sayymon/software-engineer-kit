@@ -19,7 +19,6 @@ modelos: []
 modeloContratacao:
   - open-source
   - free
-precoUSD: 0
 plataformas:
   - android
 linguagens:
@@ -34,7 +33,6 @@ segmentos:
 restricoes:
   - Disponível somente no Android, confira a versão mínima do sistema na loja
 dataVerificacao: 2026-11-21
-fontePreco: https://gitlab.com/fdroid/fdroidclient
 tags:
   - ferramenta
   - android-utilitarios

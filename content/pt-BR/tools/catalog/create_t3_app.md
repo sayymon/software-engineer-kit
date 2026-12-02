@@ -14,7 +14,6 @@ casosDeUso: []
 modelos: []
 modeloContratacao:
   - open-source
-precoUSD: 0
 plataformas:
   - web
   - cli
@@ -30,7 +29,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://github.com/t3-oss/create-t3-app
 licenca:
   - MIT
 tags:

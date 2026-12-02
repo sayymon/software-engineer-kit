@@ -31,7 +31,6 @@ casosDeUso:
 modelos: []
 modeloContratacao:
   - free
-precoUSD: 0
 plataformas:
   - macos
   - windows
@@ -50,7 +49,6 @@ segmentos:
 restricoes:
   - sem restrições relevantes registradas
 dataVerificacao: 2026-11-21
-fontePreco: https://obsidian.md/pricing
 tags:
   - ferramenta
   - documentacao-diagramas
