@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: MIT
+# Achados do gitleaks revisados e aceitos como falso positivo. Um por linha: <commit>:<arquivo>:<regra>:<linha>.
+# Texto de i18n "unidade.segredo-mes": "secret per month" (unidade de preço), não é credencial (#45).
+50796af4bfdd452acf5ec7cbc721dd4317528ed3:site/src/i18n/en.json:generic-api-key:924
