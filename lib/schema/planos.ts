@@ -26,6 +26,7 @@ export const UNIDADES_DE_PRECO = [
   '1m-requisicoes',
   'credito',
   'workspace-mes',
+  'minuto',
 ] as const;
 
 export const Cobranca = z.enum(COBRANCAS);

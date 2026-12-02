@@ -6357,5 +6357,75 @@
       "geral"
     ],
     "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "xai-api",
+    "nome": "xAI API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "xAI",
+    "url": "https://docs.x.ai",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
+  },
+  {
+    "id": "mistral-api",
+    "nome": "Mistral API",
+    "categorias": [
+      "Modelo fundacional"
+    ],
+    "empresa": "Mistral AI",
+    "url": "https://docs.mistral.ai",
+    "preco": {
+      "modelo": [
+        "api-pay-per-token"
+      ],
+      "usd": null,
+      "unidade": null,
+      "status": "nao-verificado",
+      "fonte": null,
+      "data": null
+    },
+    "plataformas": [
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "API do fabricante para os próprios modelos, cobrada por tokens."
   }
 ]

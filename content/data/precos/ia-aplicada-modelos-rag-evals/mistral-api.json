@@ -1,0 +1,45 @@
+{
+  "produto": "mistral-api",
+  "planos": [
+    {
+      "nome": "entrada",
+      "modelo": "mistral_medium_3_5",
+      "cobranca": "por-uso",
+      "valorUSD": 1.5,
+      "unidade": "1m-tokens",
+      "observacao": "fonte de apoio: página oficial inacessível (HTTP 403) em 2026-12-02; confirmar na página do fabricante",
+      "fonte": "https://aiapiprices.com/mistral-api-pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "saída",
+      "modelo": "mistral_medium_3_5",
+      "cobranca": "por-uso",
+      "valorUSD": 7.5,
+      "unidade": "1m-tokens",
+      "observacao": "fonte de apoio: página oficial inacessível (HTTP 403) em 2026-12-02; confirmar na página do fabricante",
+      "fonte": "https://aiapiprices.com/mistral-api-pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "entrada",
+      "modelo": "mistral_small_4",
+      "cobranca": "por-uso",
+      "valorUSD": 0.15,
+      "unidade": "1m-tokens",
+      "observacao": "fonte de apoio: página oficial inacessível (HTTP 403) em 2026-12-02; confirmar na página do fabricante",
+      "fonte": "https://aiapiprices.com/mistral-api-pricing/",
+      "data": "2026-12-02"
+    },
+    {
+      "nome": "saída",
+      "modelo": "mistral_small_4",
+      "cobranca": "por-uso",
+      "valorUSD": 0.6,
+      "unidade": "1m-tokens",
+      "observacao": "fonte de apoio: página oficial inacessível (HTTP 403) em 2026-12-02; confirmar na página do fabricante",
+      "fonte": "https://aiapiprices.com/mistral-api-pricing/",
+      "data": "2026-12-02"
+    }
+  ]
+}
