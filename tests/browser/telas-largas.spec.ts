@@ -7,7 +7,11 @@ const fonteDaRaiz = (page: Page) => page.evaluate(() => parseFloat(getComputedSt
 const semRolagemX = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
 test('a fonte da raiz fica em 16 px até 1920 px e chega a 22 px em 3440 px', async ({ page }) => {
-  for (const [largura, px] of [[1440, 16], [1920, 16], [3440, 22]] as const) {
+  for (const [largura, px] of [
+    [1440, 16],
+    [1920, 16],
+    [3440, 22],
+  ] as const) {
     await page.setViewportSize({ width: largura, height: 1000 });
     await page.goto(NOTA);
     expect(await fonteDaRaiz(page)).toBeCloseTo(px, 0);
@@ -32,7 +36,10 @@ test('em tela larga a nota tem índice lateral fixo e listas longas em colunas',
   expect(caixa.x).toBeGreaterThan(corpo.x + corpo.width - 1); // beside the body, not over it
   await page.mouse.wheel(0, 1500);
   await expect.poll(async () => (await indice.boundingBox())!.y).toBeLessThan(200); // sticks while the body scrolls
-  const colunas = await page.locator('.prose ul.lista-longa').first().evaluate((e) => getComputedStyle(e).columnCount);
+  const colunas = await page
+    .locator('.prose ul.lista-longa')
+    .first()
+    .evaluate((e) => getComputedStyle(e).columnCount);
   expect(Number(colunas)).toBeGreaterThanOrEqual(2);
 });
 
@@ -40,19 +47,29 @@ test('em tela comum o índice some e as listas seguem em uma coluna', async ({ p
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto(NOTA);
   await expect(page.locator('.nota-indice')).toBeHidden();
-  expect(await page.locator('.prose ul.lista-longa').first().evaluate((e) => getComputedStyle(e).columnCount)).toBe('auto');
+  expect(
+    await page
+      .locator('.prose ul.lista-longa')
+      .first()
+      .evaluate((e) => getComputedStyle(e).columnCount),
+  ).toBe('auto');
 });
 
 test('o botão Som não chama o YouTube antes do clique e o ambiente gerado move o fundo', async ({ page }) => {
   const youtube: string[] = [];
-  page.on('request', (r) => { if (/youtube/.test(r.url())) youtube.push(r.url()); });
+  page.on('request', (r) => {
+    if (/youtube/.test(r.url())) youtube.push(r.url());
+  });
   await page.goto('/pt-BR/');
   const botao = page.locator('[data-som-botao]');
   await expect(botao).toHaveText('Som');
   await page.waitForTimeout(500);
   expect(youtube).toEqual([]);
 
-  await page.evaluate(() => { (window as unknown as { energias: number[] }).energias = []; addEventListener('kit:som', (e) => (window as unknown as { energias: number[] }).energias.push((e as CustomEvent<number>).detail)); });
+  await page.evaluate(() => {
+    (window as unknown as { energias: number[] }).energias = [];
+    addEventListener('kit:som', (e) => (window as unknown as { energias: number[] }).energias.push((e as CustomEvent<number>).detail));
+  });
   await botao.click();
   await page.getByRole('button', { name: 'Ambiente gerado' }).click();
   await expect(page.locator('[data-som]')).toHaveAttribute('data-tocando', 'ambiente');

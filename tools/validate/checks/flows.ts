@@ -14,7 +14,8 @@ const LETTER: Record<string, string> = { inicio: 's', tarefa: 't', bifurcacao: '
 
 export const flows: Check = {
   name: 'flows',
-  description: 'the guide YAML (content/guide) validates against the vendored JSON Schema and the guide cross-reference rules; practical guides keep their lane and node structure',
+  description:
+    'the guide YAML (content/guide) validates against the vendored JSON Schema and the guide cross-reference rules; practical guides keep their lane and node structure',
   run(ctx) {
     const { entities } = ctx.source();
     const demands = entities.filter((e) => e.tipo === 'demanda');
@@ -40,8 +41,10 @@ export const flows: Check = {
       for (const n of nos) {
         if (!lane.has(n.raia)) problems.push(`${where}: node ${n.id} points to missing lane ${n.raia}`);
         if (n.raia_chamada !== undefined && !lane.has(n.raia_chamada)) problems.push(`${where}: node ${n.id} calls missing lane ${n.raia_chamada}`);
-        for (const p of (n.proximo as Array<{ para: string }> | undefined) ?? []) if (!node.has(p.para)) problems.push(`${where}: node ${n.id} points to missing node ${p.para}`);
-        if (!new RegExp(`^${String(n.raia).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}_${LETTER[n.tipo]}\\d+$`).test(n.id)) problems.push(`${where}: node id ${n.id} does not follow <lane>_<${LETTER[n.tipo]}><n>`);
+        for (const p of (n.proximo as Array<{ para: string }> | undefined) ?? [])
+          if (!node.has(p.para)) problems.push(`${where}: node ${n.id} points to missing node ${p.para}`);
+        if (!new RegExp(`^${String(n.raia).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}_${LETTER[n.tipo]}\\d+$`).test(n.id))
+          problems.push(`${where}: node id ${n.id} does not follow <lane>_<${LETTER[n.tipo]}><n>`);
       }
       const sigla = String(g.data.sigla ?? '');
       for (const r of raias) if (!String(r.id).startsWith(`${sigla}_`)) problems.push(`${where}: lane ${r.id} does not start with ${sigla}_`);

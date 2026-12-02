@@ -57,11 +57,9 @@ export function checarPapeis(doc: Doc, aviso: Avisar, porPergunta?: (pergunta: D
   decisoes.forEach((d, i) => {
     if (truthy(d.aprova)) {
       if (d.tipo !== 'bifurcacao') {
-        aviso('APROVA_FORA_DE_GATEWAY', `decisoes[${i}].aprova`,
-          `'${d.id}' declara \`aprova\`, mas a aprovação só existe nos gateways de qualidade`, d.id);
+        aviso('APROVA_FORA_DE_GATEWAY', `decisoes[${i}].aprova`, `'${d.id}' declara \`aprova\`, mas a aprovação só existe nos gateways de qualidade`, d.id);
       } else if (d.aprova === d.papel) {
-        aviso('APROVA_REDUNDANTE', `decisoes[${i}].aprova`,
-          `o gateway '${d.id}' aprova com o mesmo papel que decide; omita \`aprova\``, d.id);
+        aviso('APROVA_REDUNDANTE', `decisoes[${i}].aprova`, `o gateway '${d.id}' aprova com o mesmo papel que decide; omita \`aprova\``, d.id);
       }
     }
     raci(aviso, d, `decisoes[${i}]`, d.id);

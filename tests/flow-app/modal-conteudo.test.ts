@@ -21,12 +21,19 @@ const grafo = {
     { id: 'b', nome: 'Raia B', cor: '#993366', ordem: 1, orquestradora: false },
   ],
   nos: [
-    { id: 'a_t1', tipo: 'tarefa', rotulo: 'Registrar', raia: 'a', ordem: 0, temPlaybook: true,
+    {
+      id: 'a_t1',
+      tipo: 'tarefa',
+      rotulo: 'Registrar',
+      raia: 'a',
+      ordem: 0,
+      temPlaybook: true,
       subtarefas: [
         { id: 'a_t1_s1', rotulo: 'Abrir o registro', ordem: 0, condicional: false, papel: 'pm' },
         { id: 'a_t1_s2', rotulo: 'Escolher o formato', ordem: 1, condicional: true, quando: 'o time é de [[plataforma|plataforma]]', papel: 'pm' },
         { id: 'a_t1_s3', rotulo: 'Sem condição escrita', ordem: 2, condicional: true },
-      ] },
+      ],
+    },
     { id: 'a_g1', tipo: 'bifurcacao', rotulo: 'Já existe?', raia: 'a', ordem: 1, temPlaybook: true, subtarefas: [] },
     { id: 'a_c1', tipo: 'chamada', rotulo: 'Entender', raia: 'a', ordem: 2, raiaChamada: 'b', temPlaybook: true, subtarefas: [] },
     { id: 'b_t1', tipo: 'tarefa', rotulo: 'Tarefa B', raia: 'b', ordem: 0, temPlaybook: false, subtarefas: [] },
@@ -44,30 +51,83 @@ const fluxo = (extra: Partial<FluxoJson> = {}): FluxoJson =>
     fallback: false,
     decisoes: [
       { id: 'a_t1', tipo: 'tarefa', rotulo: 'Registrar', raia: 'a', playbook: 'pb_t1' },
-      { id: 'a_g1', tipo: 'bifurcacao', rotulo: 'Já existe?', raia: 'a', condicao: 'Já existe solução que atende?', papel: 'arquiteto',
-        proximo: [{ para: 'b_t1', condicao: 'atende por completo' }, { para: 'b_f1', condicao: 'atende em parte' }], playbook: 'pb_g1' },
+      {
+        id: 'a_g1',
+        tipo: 'bifurcacao',
+        rotulo: 'Já existe?',
+        raia: 'a',
+        condicao: 'Já existe solução que atende?',
+        papel: 'arquiteto',
+        proximo: [
+          { para: 'b_t1', condicao: 'atende por completo' },
+          { para: 'b_f1', condicao: 'atende em parte' },
+        ],
+        playbook: 'pb_g1',
+      },
       { id: 'a_c1', tipo: 'chamada', rotulo: 'Entender', raia: 'a', playbook: 'pb_c1', proximo: [] },
     ],
     playbooks: [
-      { id: 'pb_t1', resumo: 'Registre a [[necessidade|necessidade]] <b>agora</b>', fazer: ['Registre a origem', 'Classifique'], evitar: ['Escrever um documento longo'], perguntas_chave: ['pq_2', 'pq_1'] },
+      {
+        id: 'pb_t1',
+        resumo: 'Registre a [[necessidade|necessidade]] <b>agora</b>',
+        fazer: ['Registre a origem', 'Classifique'],
+        evitar: ['Escrever um documento longo'],
+        perguntas_chave: ['pq_2', 'pq_1'],
+      },
       { id: 'pb_g1', resumo: 'Se atende por completo, termina.', perguntas_chave: ['pq_1'] },
       { id: 'pb_c1', resumo: 'Chama a raia B.' },
     ],
-    papeis: [{ id: 'pm', nome: 'PM', url: '/p/pm/' }, { id: 'arquiteto', nome: 'Arquiteto', url: '/p/arq/' }, { id: 'tech_lead', nome: 'Tech Lead', url: null }],
+    papeis: [
+      { id: 'pm', nome: 'PM', url: '/p/pm/' },
+      { id: 'arquiteto', nome: 'Arquiteto', url: '/p/arq/' },
+      { id: 'tech_lead', nome: 'Tech Lead', url: null },
+    ],
     nos: [
-      { id: 'a_t1', tipo: 'tarefa', raia: 'a', raci: { R: ['pm'], A: ['arquiteto'], C: ['tech_lead', 'pm'], I: [] },
-        entradas: [{ id: 'registro', tipo: 'artefato', url: '/a/registro/' }, { id: 'nivel', tipo: 'variavel', url: null }],
+      {
+        id: 'a_t1',
+        tipo: 'tarefa',
+        raia: 'a',
+        raci: { R: ['pm'], A: ['arquiteto'], C: ['tech_lead', 'pm'], I: [] },
+        entradas: [
+          { id: 'registro', tipo: 'artefato', url: '/a/registro/' },
+          { id: 'nivel', tipo: 'variavel', url: null },
+        ],
         saidas: [{ id: 'mapa', tipo: 'artefato', url: null }],
         tecnicas: [{ id: 'tec_adrs', nome: 'ADRs', url: '/t/adrs/', uso: 'recomendada' }],
         subtarefas: [
           { id: 'a_t1_s1', raci: { ...vazio, R: ['pm'] }, entradas: [], saidas: [{ id: 'mapa', tipo: 'artefato', url: null }], tecnicas: [] },
-          { id: 'a_t1_s2', raci: { ...vazio, R: ['pm'], C: ['tech_lead'] }, entradas: [{ id: 'registro', tipo: 'artefato', url: null }], saidas: [], tecnicas: [{ id: 'tec_adrs', nome: 'ADRs', url: null }] },
-        ] },
-      { id: 'a_g1', tipo: 'bifurcacao', raia: 'a', raci: { R: ['arquiteto'], A: [], C: [], I: [] }, entradas: [{ id: 'registro', tipo: 'artefato', url: null }], saidas: [], tecnicas: [], subtarefas: [] },
+          {
+            id: 'a_t1_s2',
+            raci: { ...vazio, R: ['pm'], C: ['tech_lead'] },
+            entradas: [{ id: 'registro', tipo: 'artefato', url: null }],
+            saidas: [],
+            tecnicas: [{ id: 'tec_adrs', nome: 'ADRs', url: null }],
+          },
+        ],
+      },
+      {
+        id: 'a_g1',
+        tipo: 'bifurcacao',
+        raia: 'a',
+        raci: { R: ['arquiteto'], A: [], C: [], I: [] },
+        entradas: [{ id: 'registro', tipo: 'artefato', url: null }],
+        saidas: [],
+        tecnicas: [],
+        subtarefas: [],
+      },
       { id: 'a_c1', tipo: 'chamada', raia: 'a', raci: vazio, entradas: [], saidas: [], tecnicas: [], subtarefas: [] },
     ],
     dados: {
-      registro: { tipo: 'artefato', nome: 'Registro da necessidade', url: '/a/registro/', tipoArtefato: 'documento', subtipo: 'prd', produzidoPor: [], consumidoPor: ['a_t1'], semProdutor: true },
+      registro: {
+        tipo: 'artefato',
+        nome: 'Registro da necessidade',
+        url: '/a/registro/',
+        tipoArtefato: 'documento',
+        subtipo: 'prd',
+        produzidoPor: [],
+        consumidoPor: ['a_t1'],
+        semProdutor: true,
+      },
       nivel: { tipo: 'variavel', nome: 'Nível de incerteza', url: null, produzidoPor: ['x'], consumidoPor: [], semProdutor: false },
       mapa: { tipo: 'artefato', nome: 'Mapa', url: null, produzidoPor: ['a_t1'], consumidoPor: [], semProdutor: false },
     },
@@ -75,7 +135,8 @@ const fluxo = (extra: Partial<FluxoJson> = {}): FluxoJson =>
     ...extra,
   }) as unknown as FluxoJson;
 
-const t = (k: string, v: Record<string, string | number> = {}): string => (pt as Record<string, string>)[k]?.replace(/\{(\w+)\}/g, (_m, n: string) => String(v[n])) ?? k;
+const t = (k: string, v: Record<string, string | number> = {}): string =>
+  (pt as Record<string, string>)[k]?.replace(/\{(\w+)\}/g, (_m, n: string) => String(v[n])) ?? k;
 const tick = async (): Promise<void> => {
   for (let i = 0; i < 6; i++) await new Promise((r) => setTimeout(r, 0));
 };
@@ -134,11 +195,22 @@ describe('tarefa (Requirement 6.1)', () => {
     expect(botoes('entradas')).toEqual(['Registro da necessidade', 'Nível de incerteza']);
     expect(botoes('saidas')).toEqual(['Mapa']);
     // ADRs is shown by the map (it answers a question or a Subtarefa uses it), so it is not repeated in the leftover list.
-    const noMapa = [...dialogo().querySelectorAll('[data-flow-secao="mapa"] button[data-flow-item="tecnica"], [data-flow-secao="subtarefas"] button[data-flow-item="tecnica"]')].map((b) => b.textContent);
+    const noMapa = [
+      ...dialogo().querySelectorAll(
+        '[data-flow-secao="mapa"] button[data-flow-item="tecnica"], [data-flow-secao="subtarefas"] button[data-flow-item="tecnica"]',
+      ),
+    ].map((b) => b.textContent);
     expect(noMapa).toContain('ADRs');
     expect(secao('tecnicas')).toBeNull();
-    const papeis = [...(secao('papeis')?.querySelectorAll('li') ?? [])].map((li) => [[...li.querySelectorAll('abbr')].map((a) => a.textContent).join(''), li.querySelector('button')?.textContent]);
-    expect(papeis).toEqual([['RC', 'PM'], ['A', 'Arquiteto'], ['C', 'Tech Lead']]); // one line per role, letters in R A C I order
+    const papeis = [...(secao('papeis')?.querySelectorAll('li') ?? [])].map((li) => [
+      [...li.querySelectorAll('abbr')].map((a) => a.textContent).join(''),
+      li.querySelector('button')?.textContent,
+    ]);
+    expect(papeis).toEqual([
+      ['RC', 'PM'],
+      ['A', 'Arquiteto'],
+      ['C', 'Tech Lead'],
+    ]); // one line per role, letters in R A C I order
   });
 
   it('distinguishes artefact from variable, shows type and subtype, and warns "sem produtor" only on inputs without a producer', async () => {
@@ -344,7 +416,10 @@ describe('ilha: botão de abrir a raia chamada (Requirement 4.2)', () => {
       '<div data-flow-controls hidden><select data-flow-select></select>' +
       '<div data-flow-tabs role="tablist"><button role="tab" id="t0" data-view="geral"></button><button role="tab" id="t2" data-view="raia:b"></button></div>' +
       '<div id="flow-panel" role="tabpanel" data-flow-stage tabindex="0"></div></div></div></article></main>';
-    controlador = criarControlador({ carregarGrafo: async () => grafo, carregarFluxo: async () => fluxo(), buscarPagina: async () => '', navegar: () => {} }, window);
+    controlador = criarControlador(
+      { carregarGrafo: async () => grafo, carregarFluxo: async () => fluxo(), buscarPagina: async () => '', navegar: () => {} },
+      window,
+    );
     await controlador.montar(document.querySelector('[data-island="flow"]') as HTMLElement);
     const entradas = window.history.length;
     document.querySelector('[data-flow-stage]')?.dispatchEvent(new CustomEvent(EVENTO_ABRIR_NO, { detail: { id: 'a_c1' }, bubbles: true }));
@@ -363,7 +438,13 @@ describe('ilha: botão de abrir a raia chamada (Requirement 4.2)', () => {
 });
 
 describe('skills in the playbook', () => {
-  const skills = { a_t1: [{ id: 'tdd', nome: 'TDD', url: '/s/tdd/' }], a_t1_s1: [{ id: 'tdd', nome: 'TDD', url: '/s/tdd/' }, { id: 'sem_pagina', nome: 'Sem página', url: null }] };
+  const skills = {
+    a_t1: [{ id: 'tdd', nome: 'TDD', url: '/s/tdd/' }],
+    a_t1_s1: [
+      { id: 'tdd', nome: 'TDD', url: '/s/tdd/' },
+      { id: 'sem_pagina', nome: 'Sem página', url: null },
+    ],
+  };
 
   it('shows each skill of the node and its subtasks once, linking to its page', async () => {
     await montar(fluxo({ skills }));

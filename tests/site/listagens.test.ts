@@ -73,7 +73,7 @@ describe('404 page (Requirement 3)', () => {
   const fonte = readFileSync(`${root}site/src/pages/404.astro`, 'utf8');
 
   it('links to the index and switches to English by the address', () => {
-    expect(fonte).toContain("href: `${base}/${l}/`");
+    expect(fonte).toContain('href: `${base}/${l}/`');
     expect(fonte).toContain("c.base + '/en/'");
   });
 

@@ -7,7 +7,11 @@ import { contexto, isMap } from '../flow-graph/contexto';
 import type { Item } from './types';
 
 const MAX_EVENTOS = 6;
-const texto = (v: unknown): string => String(v ?? '').replace(/"/g, "'").replace(/\s+/g, ' ').trim();
+const texto = (v: unknown): string =>
+  String(v ?? '')
+    .replace(/"/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
 
 /** `timeline` of the demand: the working lanes (the orchestration lane only calls them) and the artifacts each delivers. */
 export function gerarLinhaDaDemanda(doc: Item, demandaId: string): string {
@@ -30,7 +34,8 @@ export function gerarLinhaDaDemanda(doc: Item, demandaId: string): string {
     ];
     // Up to six artifacts per lane keep the line readable; the rest is counted.
     const nomes = saidas.map((id) => semDoisPontos(artefatos.get(id) as string));
-    const eventos = nomes.length === 0 ? ['-'] : nomes.length > MAX_EVENTOS ? [...nomes.slice(0, MAX_EVENTOS - 1), `+ ${nomes.length - MAX_EVENTOS + 1}`] : nomes;
+    const eventos =
+      nomes.length === 0 ? ['-'] : nomes.length > MAX_EVENTOS ? [...nomes.slice(0, MAX_EVENTOS - 1), `+ ${nomes.length - MAX_EVENTOS + 1}`] : nomes;
     linhas.push(`  ${semDoisPontos(texto(raia.nome ?? rid))} : ${eventos.join(' : ')}`);
   }
   return linhas.join('\n');
@@ -38,7 +43,8 @@ export function gerarLinhaDaDemanda(doc: Item, demandaId: string): string {
 
 /** `gitGraph` of the branch strategy of a demand (`estrategia_de_branch.passos`), or '' when the demand has none. */
 export function gerarEstrategiaDeBranch(demanda: Item): string {
-  const passos = isMap(demanda.estrategia_de_branch) && Array.isArray(demanda.estrategia_de_branch.passos) ? demanda.estrategia_de_branch.passos.filter(isMap) : [];
+  const passos =
+    isMap(demanda.estrategia_de_branch) && Array.isArray(demanda.estrategia_de_branch.passos) ? demanda.estrategia_de_branch.passos.filter(isMap) : [];
   if (passos.length === 0) return '';
   const linhas = ['gitGraph'];
   for (const p of passos) {

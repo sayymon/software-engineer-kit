@@ -25,12 +25,7 @@ export const snakeIds = fc.stringMatching(/^[a-z][a-z0-9]{0,5}(_[a-z0-9]{1,5}){0
 
 // Allowed characters of valid texts: letters (with accents and CJK), digits, plain space and a few non-dash
 // punctuation, bracket, math and currency symbols. No control, line separator, markup, quote or dash characters.
-const TEXT_CHARS = [
-  ...'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789   ',
-  ...'áàâãéêíóôõúçñüÁÉÍÓÚÇÑÜ',
-  ...'漢字日本語ж',
-  ...'.;?/()+=~$€',
-];
+const TEXT_CHARS = [...'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789   ', ...'áàâãéêíóôõúçñüÁÉÍÓÚÇÑÜ', ...'漢字日本語ж', ...'.;?/()+=~$€'];
 const TEXT_BASE = fc.string({ unit: fc.constantFrom(...TEXT_CHARS), minLength: 1, maxLength: 30 });
 
 /** Short non-empty text, no dashes, no surrounding spaces, no `...` (safe for YAML). */
@@ -72,7 +67,9 @@ function gerarRaia(g: Draw, raia: D, demanda: string, chamados: Array<[string, s
   const rid: string = raia.id;
   const n = 2 + chamados.length + int(g, 0, 4);
   // Call positions: never the start (0) nor the last node (always an end).
-  const posicoes = shuffle(g, range(1, n - 1)).slice(0, chamados.length).sort((a, b) => a - b);
+  const posicoes = shuffle(g, range(1, n - 1))
+    .slice(0, chamados.length)
+    .sort((a, b) => a - b);
   const chamadaEm = new Map<number, [string, string[]]>(posicoes.map((p, k) => [p, chamados[k]]));
   const arestas: Aresta[][] = Array.from({ length: n }, () => []);
   for (let i = 1; i < n; i++) {
@@ -99,7 +96,11 @@ function gerarRaia(g: Draw, raia: D, demanda: string, chamados: Array<[string, s
       [tipo, letra] = ['fim', 'e'];
       extra.retorno = retornos.pop();
     } else if (alvos.length === 1) [tipo, letra] = ['tarefa', 't'];
-    else [tipo, letra] = pick(g, [['tarefa', 't'], ['bifurcacao', 'g']] as const);
+    else
+      [tipo, letra] = pick(g, [
+        ['tarefa', 't'],
+        ['bifurcacao', 'g'],
+      ] as const);
     const d: D = {
       id: `${rid}_${letra}${i}`,
       raia: rid,
@@ -175,8 +176,24 @@ export function gerarVariaveis(g: Draw, ids: readonly string[]): D[] {
 }
 
 export const TIPOS_ARTEFATO = [
-  'documento', 'dado', 'decisao', 'sinal', 'codigo', 'commit', 'pull_request', 'adr', 'teste', 'biblioteca', 'agente',
-  'skill', 'script', 'diagrama', 'card', 'comunicacao', 'acao', 'configuracao',
+  'documento',
+  'dado',
+  'decisao',
+  'sinal',
+  'codigo',
+  'commit',
+  'pull_request',
+  'adr',
+  'teste',
+  'biblioteca',
+  'agente',
+  'skill',
+  'script',
+  'diagrama',
+  'card',
+  'comunicacao',
+  'acao',
+  'configuracao',
 ];
 
 function gerarArtefatos(g: Draw, ids: readonly string[]): D[] {
@@ -210,9 +227,7 @@ function anotarDados(g: Draw, decisoes: D[], raias: D[], variaveis: D[], dados: 
 
   for (const d of decisoes) {
     if (varIds.length) {
-      d.estado = Object.fromEntries(
-        subset(g, varIds).map((k) => [k, g(fc.oneof(fc.integer({ min: 0, max: 9 }), fc.boolean(), docText()))]),
-      );
+      d.estado = Object.fromEntries(subset(g, varIds).map((k) => [k, g(fc.oneof(fc.integer({ min: 0, max: 9 }), fc.boolean(), docText()))]));
     }
     if (d.tipo === 'tarefa' && bool(g)) {
       const subs: D[] = [];
@@ -395,7 +410,8 @@ function gerarDoc(g: Draw): D {
         responsabilidade: texto(g),
         cor: `#${bool(g) ? hex : hex.toUpperCase()}`,
       };
-      if (k === 0) raia.orquestradora = true; // the first of the list orchestrates (calls the others, directly or not)
+      if (k === 0)
+        raia.orquestradora = true; // the first of the list orchestrates (calls the others, directly or not)
       else if (bool(g)) raia.orquestradora = false;
       opt(g, raia, 'status', STATUS);
       opt(g, raia, 'publico', fc.boolean());
@@ -413,7 +429,12 @@ function gerarDoc(g: Draw): D {
     const retornos: Record<number, string[]> = {};
     for (let i = lista.length - 1; i >= 0; i--) {
       // Called lanes are generated before their callers.
-      const [nos, rets] = gerarRaia(g, lista[i], dem, planos[i].map((k): [string, string[]] => [lista[k].id, retornos[k]]));
+      const [nos, rets] = gerarRaia(
+        g,
+        lista[i],
+        dem,
+        planos[i].map((k): [string, string[]] => [lista[k].id, retornos[k]]),
+      );
       retornos[i] = rets;
       decisoes.push(...nos);
     }
@@ -429,7 +450,10 @@ function gerarDoc(g: Draw): D {
   if (demIds.length >= 2) {
     for (const d of decisoes) {
       if (!bool(g)) continue;
-      const destino = pick(g, demIds.filter((x) => x !== demandaDaRaia.get(d.raia)));
+      const destino = pick(
+        g,
+        demIds.filter((x) => x !== demandaDaRaia.get(d.raia)),
+      );
       const alvos = decisoes.filter((x) => demandaDaRaia.get(x.raia) === destino).map((x) => x.id as string);
       if (!alvos.length) continue;
       const lig: D = { demanda_destino: destino, para: pick(g, alvos), condicao: textoOuVazio(g) };
@@ -571,17 +595,57 @@ export function blocklists(): fc.Arbitrary<string[]> {
 }
 
 const HOSTILE_FRAGMENTS = [
-  '</script>', '<script>alert(1)</script>', '<img src=x onerror=alert(1)>', '<!--', '-->',
-  '"', "'", '&', '&amp;', '&lt;', '<', '>', '`', '${x}', '{{ x }}', 'javascript:alert(1)',
-  '[x](javascript:alert(1))', '**negrito**', '_it_', '# titulo', '---', '```', '| a | b |',
-  '\\', '\u2014', '\u2013', '\u202e', '\u200b', '\u0000', '\r\n', '\n', '\t', '\u{1f9ea}',
-  'ação', 'Ünï', '\u0301', ']]', '[[link]]', '<style>', '</style>', '%s', '%(x)s',
+  '</script>',
+  '<script>alert(1)</script>',
+  '<img src=x onerror=alert(1)>',
+  '<!--',
+  '-->',
+  '"',
+  "'",
+  '&',
+  '&amp;',
+  '&lt;',
+  '<',
+  '>',
+  '`',
+  '${x}',
+  '{{ x }}',
+  'javascript:alert(1)',
+  '[x](javascript:alert(1))',
+  '**negrito**',
+  '_it_',
+  '# titulo',
+  '---',
+  '```',
+  '| a | b |',
+  '\\',
+  '\u2014',
+  '\u2013',
+  '\u202e',
+  '\u200b',
+  '\u0000',
+  '\r\n',
+  '\n',
+  '\t',
+  '\u{1f9ea}',
+  'ação',
+  'Ünï',
+  '\u0301',
+  ']]',
+  '[[link]]',
+  '<style>',
+  '</style>',
+  '%s',
+  '%(x)s',
 ];
 
 /** Text with HTML/JS, markdown, quotes, `&`, dashes and hostile unicode (including NUL and RTL). */
 export function hostileText(): fc.Arbitrary<string> {
   const pedaco = fc.oneof(fc.constantFrom(...HOSTILE_FRAGMENTS), fc.string({ unit: 'grapheme', maxLength: 8 }));
-  return fc.array(pedaco, { minLength: 1, maxLength: 8 }).map((l) => l.join('')).filter((s) => s.length > 0);
+  return fc
+    .array(pedaco, { minLength: 1, maxLength: 8 })
+    .map((l) => l.join(''))
+    .filter((s) => s.length > 0);
 }
 
 // ---------------------------------------------------------------- mutations
@@ -601,8 +665,20 @@ const CAMPOS_OBRIGATORIOS: Record<string, string[]> = {
   fontes: ['id', 'tipo', 'titulo', 'link', 'status_revisao', 'proxima_revisao'],
 };
 const TOPO_OBRIGATORIOS = [
-  'versao', 'demandas', 'raias', 'requisitos', 'decisoes', 'celulas', 'playbooks', 'abordagens', 'tecnicas',
-  'padroes', 'estrategias', 'categorias_ferramenta', 'fontes', 'decisor_construir_comprar_assinar',
+  'versao',
+  'demandas',
+  'raias',
+  'requisitos',
+  'decisoes',
+  'celulas',
+  'playbooks',
+  'abordagens',
+  'tecnicas',
+  'padroes',
+  'estrategias',
+  'categorias_ferramenta',
+  'fontes',
+  'decisor_construir_comprar_assinar',
 ];
 const DECISOR_OBRIGATORIOS = ['criterios', 'escala', 'opcoes', 'ordem_desempate', 'pesos'];
 const DECISOR = 'decisor_construir_comprar_assinar';
@@ -625,7 +701,10 @@ export const removeRequiredField: Mutation = (doc, pick = 0) => {
   let pai: D = novo;
   for (const parte of alvo.slice(0, -1)) pai = pai[parte];
   delete pai[alvo[alvo.length - 1]];
-  const caminho = alvo.map((p) => (typeof p === 'number' ? `[${p}]` : `.${p}`)).join('').replace(/^\./, '');
+  const caminho = alvo
+    .map((p) => (typeof p === 'number' ? `[${p}]` : `.${p}`))
+    .join('')
+    .replace(/^\./, '');
   return [novo, `campo obrigatório removido: ${caminho}`];
 };
 

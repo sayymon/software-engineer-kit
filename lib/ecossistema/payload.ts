@@ -13,7 +13,15 @@ export const VERSAO = 1 as const;
 /** Edge kinds drawn with less weight: wikilinks inside the body text. */
 export const KINDS_FRACOS = ['body'] as const;
 
-const NoSchema = z.tuple([z.string().min(1), z.number().int().nonnegative(), z.string(), z.number().int(), z.number().int(), z.number().int(), z.number().int().nonnegative()]);
+const NoSchema = z.tuple([
+  z.string().min(1),
+  z.number().int().nonnegative(),
+  z.string(),
+  z.number().int(),
+  z.number().int(),
+  z.number().int(),
+  z.number().int().nonnegative(),
+]);
 const ArestaSchema = z.tuple([z.number().int().nonnegative(), z.number().int().nonnegative(), z.number().int().nonnegative()]);
 
 export const PayloadSchema = z
@@ -149,7 +157,8 @@ export function construirShards(index: SiteIndex): Map<string, ShardDetalhe> {
         if (alvo && usavel(alvo)) add(it.id, alvo, 'relacao');
       }
     }
-    for (const e of ligadosPorGateway) if ((proprios.has(e.source) || proprios.has(e.target)) && usavel(e.source) && usavel(e.target)) add(e.source, e.target, e.kind);
+    for (const e of ligadosPorGateway)
+      if ((proprios.has(e.source) || proprios.has(e.target)) && usavel(e.source) && usavel(e.target)) add(e.source, e.target, e.kind);
     const kinds = tabela(brutas.map((b) => b[2]));
     saida.set(
       demanda,

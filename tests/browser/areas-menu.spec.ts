@@ -6,7 +6,9 @@ import { expect, test, type Page } from '@playwright/test';
 async function abrirFluxos(page: Page) {
   const erros: string[] = [];
   page.on('pageerror', (e) => erros.push(e.message));
-  page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  page.on('console', (m) => {
+    if (m.type() === 'error') erros.push(m.text());
+  });
   await page.goto('/pt-BR/flows/');
   await page.locator('header.site-header').first().waitFor();
   return erros;

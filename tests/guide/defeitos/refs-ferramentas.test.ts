@@ -10,7 +10,9 @@ import type { GuideFile } from '@lib/guide/load';
 type D = any; // eslint-disable-line @typescript-eslint/no-explicit-any
 const root = new URL('../../../', import.meta.url).pathname;
 const contentRoot = `${root}content`;
-const kit: KitRef[] = loadContent(contentRoot, 'pt-BR').entities.filter((e) => !e.derived).map((e) => ({ id: e.id, tipo: e.tipo, data: e.data }));
+const kit: KitRef[] = loadContent(contentRoot, 'pt-BR')
+  .entities.filter((e) => !e.derived)
+  .map((e) => ({ id: e.id, tipo: e.tipo, data: e.data }));
 const GUIA = kit.find((k) => k.tipo === 'guia-pratico')!.id;
 const NAO_GUIA = kit.find((k) => k.tipo !== 'guia-pratico')!.id;
 const BAD = 'id_inexistente_xyz';
@@ -20,8 +22,16 @@ const fresh = (): GuideFile[] => loadGuideFiles(guideDir(contentRoot)).map((f) =
 /** Plants a category in the catalog and returns the first task with a subtask (and that subtask). */
 function planta(files: GuideFile[]) {
   const ferramentas = files.find((f) => f.name.endsWith('ferramentas.yaml'))!;
-  (ferramentas.data.categorias_ferramenta ??= []).push({ id: CATEGORIA, nome: 'Categoria plantada', custo: 'baixo', beneficio: 'alto', dependencia_fornecedor: 'baixa' });
-  for (const f of files) for (const d of (f.data.decisoes as D[] | undefined) ?? []) if (d.tipo === 'tarefa' && d.subtarefas?.length) return { tarefa: d, sub: d.subtarefas[0] as D };
+  (ferramentas.data.categorias_ferramenta ??= []).push({
+    id: CATEGORIA,
+    nome: 'Categoria plantada',
+    custo: 'baixo',
+    beneficio: 'alto',
+    dependencia_fornecedor: 'baixa',
+  });
+  for (const f of files)
+    for (const d of (f.data.decisoes as D[] | undefined) ?? [])
+      if (d.tipo === 'tarefa' && d.subtarefas?.length) return { tarefa: d, sub: d.subtarefas[0] as D };
   throw new Error('no task with subtasks in the real guide');
 }
 const problemas = (files: GuideFile[]) => deriveGuideEntities(files, kit, contentRoot).problems;

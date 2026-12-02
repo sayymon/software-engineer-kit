@@ -15,7 +15,10 @@ export type NomeSemLink = { origem: string; tipo: string; nome: string; alvo: st
 function prosa(corpo: string): string {
   let t = corpo.replace(/^(```|~~~)[\s\S]*?^\1[ \t]*$/gm, ' ').replace(/`[^`\n]+`/g, ' ');
   for (const l of parseWikilinks(t)) t = t.replace(l.raw, ' ');
-  return t.replace(/\[[^\]\n]*\]\([^)\n]*\)/g, ' ').replace(/https?:\/\/\S+/g, ' ').replace(/^#.*$/gm, ' ');
+  return t
+    .replace(/\[[^\]\n]*\]\([^)\n]*\)/g, ' ')
+    .replace(/https?:\/\/\S+/g, ' ')
+    .replace(/^#.*$/gm, ' ');
 }
 
 const permite = (origem: string, alvo: string): boolean => {
@@ -38,7 +41,14 @@ export function nomesSemLink(entidades: LoadedEntity[]): NomeSemLink[] {
   const porNome = new Map(nomes);
   const escapar = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   // Longest first, so "Spring Boot" wins over "Spring".
-  const re = new RegExp(`(?<![\\p{L}\\p{N}_-])(?:${nomes.map(([n]) => n).sort((a, b) => b.length - a.length).map(escapar).join('|')})(?![\\p{L}\\p{N}_-])`, 'gu');
+  const re = new RegExp(
+    `(?<![\\p{L}\\p{N}_-])(?:${nomes
+      .map(([n]) => n)
+      .sort((a, b) => b.length - a.length)
+      .map(escapar)
+      .join('|')})(?![\\p{L}\\p{N}_-])`,
+    'gu',
+  );
   const out: NomeSemLink[] = [];
   for (const e of entidades) {
     if (!TIPOS_ORIGEM.has(e.tipo)) continue;
@@ -56,14 +66,7 @@ export function nomesSemLink(entidades: LoadedEntity[]): NomeSemLink[] {
 /** Ranges of the body where a name must not become a link: code, links, URLs and headings. */
 function protegidos(corpo: string): Array<[number, number]> {
   const faixas: Array<[number, number]> = [];
-  const padroes = [
-    /^(```|~~~)[\s\S]*?^\1[ \t]*$/gm,
-    /`[^`\n]+`/g,
-    /!?\[\[[^\]\n]*\]\]/g,
-    /\[[^\]\n]*\]\([^)\n]*\)/g,
-    /https?:\/\/\S+/g,
-    /^#.*$/gm,
-  ];
+  const padroes = [/^(```|~~~)[\s\S]*?^\1[ \t]*$/gm, /`[^`\n]+`/g, /!?\[\[[^\]\n]*\]\]/g, /\[[^\]\n]*\]\([^)\n]*\)/g, /https?:\/\/\S+/g, /^#.*$/gm];
   for (const re of padroes) for (const m of corpo.matchAll(re)) faixas.push([m.index!, m.index! + m[0].length]);
   return faixas;
 }

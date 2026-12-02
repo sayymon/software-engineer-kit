@@ -10,7 +10,10 @@ if (!existsSync('site/dist/pt-BR/flows/feature/index.html')) throw new Error('si
 
 export const ordemDasDemandas = (parse(readFileSync(resolve('content/guide/comum.yaml'), 'utf8')) as { ordem_das_demandas: string[] }).ordem_das_demandas;
 
-const filtro = (process.env.PLAYWRIGHT_DEMANDS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+const filtro = (process.env.PLAYWRIGHT_DEMANDS ?? '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
 /** The Demandas under test, still in the order of `ordem_das_demandas`. */
 export const demandas = ordemDasDemandas.filter((d) => !filtro.length || filtro.includes(d));
 
@@ -21,11 +24,14 @@ export interface Grafo {
   arestas: { origem: string; destino: string }[];
   transicoes: { origem: string; destino: string }[];
 }
-export const grafoDe = (demanda: string): Grafo => JSON.parse(readFileSync(join('site', 'dist', 'pt-BR', 'api', 'flows', `${demanda}.graph.json`), 'utf8')) as Grafo;
+export const grafoDe = (demanda: string): Grafo =>
+  JSON.parse(readFileSync(join('site', 'dist', 'pt-BR', 'api', 'flows', `${demanda}.graph.json`), 'utf8')) as Grafo;
 
 /** View ids of the lane tabs of a Demanda: its own lanes, in the order the guide declares them (the shared `com_*` lanes only appear as called lanes). */
 export const abasDeRaia = (demanda: string): string[] =>
-  (JSON.parse(readFileSync(join('site', 'dist', 'pt-BR', 'api', 'flows', `${demanda}.json`), 'utf8')) as { raias: { id: string }[] }).raias.map((r) => `raia:${r.id}`);
+  (JSON.parse(readFileSync(join('site', 'dist', 'pt-BR', 'api', 'flows', `${demanda}.json`), 'utf8')) as { raias: { id: string }[] }).raias.map(
+    (r) => `raia:${r.id}`,
+  );
 
 /** `<title>` of the static page of a Demanda (what the island must copy into `document.title` when it swaps the Demanda). */
 export const tituloEstatico = (demanda: string): string => {

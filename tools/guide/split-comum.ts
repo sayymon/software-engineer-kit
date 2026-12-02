@@ -108,13 +108,23 @@ const ler = (texto: string): Record<string, unknown> => YAML.parse(texto, { sche
 export function hashesPorColecao(doc: Record<string, unknown>): Record<string, string> {
   const ordenar = (v: unknown): unknown => {
     if (Array.isArray(v)) return v.map(ordenar);
-    if (v && typeof v === 'object') return Object.fromEntries(Object.keys(v).sort().map((k) => [k, ordenar((v as Record<string, unknown>)[k])]));
+    if (v && typeof v === 'object')
+      return Object.fromEntries(
+        Object.keys(v)
+          .sort()
+          .map((k) => [k, ordenar((v as Record<string, unknown>)[k])]),
+      );
     return v;
   };
   return Object.fromEntries(
     Object.keys(doc)
       .sort()
-      .map((k) => [k, createHash('sha256').update(JSON.stringify(ordenar(doc[k]))).digest('hex')]),
+      .map((k) => [
+        k,
+        createHash('sha256')
+          .update(JSON.stringify(ordenar(doc[k])))
+          .digest('hex'),
+      ]),
   );
 }
 
@@ -144,7 +154,12 @@ export type Resultado = { code: number; out: string; err: string };
 /** Entry point with injectable argv; returns the output instead of printing it. */
 export function run(argv: string[]): Resultado {
   try {
-    const { values } = parseArgs({ args: argv, options: { src: { type: 'string' }, out: { type: 'string' }, 'dry-run': { type: 'boolean' } }, strict: true, allowPositionals: false });
+    const { values } = parseArgs({
+      args: argv,
+      options: { src: { type: 'string' }, out: { type: 'string' }, 'dry-run': { type: 'boolean' } },
+      strict: true,
+      allowPositionals: false,
+    });
     const src = resolve(values.src ?? join(RAIZ, 'content/guide'));
     const destino = resolve(values.out ?? src);
     const arquivoComum = join(src, ARQUIVO_COMUM);
@@ -156,7 +171,8 @@ export function run(argv: string[]): Resultado {
 
     const saida: string[] = ['plano:', ...corte.trechos.map((t) => `${t.chave} -> ${t.destino} (linhas ${t.de}-${t.ate})`)];
     if (!values['dry-run']) {
-      if (existsSync(join(destino, PASTA_CATALOGOS))) throw new ErroDeEntrada(`${PASTA_CATALOGOS}/ já existe em ${destino}; um segundo corte esvaziaria os catálogos`);
+      if (existsSync(join(destino, PASTA_CATALOGOS)))
+        throw new ErroDeEntrada(`${PASTA_CATALOGOS}/ já existe em ${destino}; um segundo corte esvaziaria os catálogos`);
       // The baseline is read from the merged guide before anything is written.
       const baseline = linhaDeBase(src);
       mkdirSync(join(destino, PASTA_CATALOGOS), { recursive: true });
@@ -168,7 +184,12 @@ export function run(argv: string[]): Resultado {
     }
     return { code: 0, out: `${saida.join('\n')}\n`, err: '' };
   } catch (e) {
-    if (e instanceof ErroDeEntrada || e instanceof GuideLoadError || (e as NodeJS.ErrnoException).code === 'ERR_PARSE_ARGS_UNKNOWN_OPTION' || (e as NodeJS.ErrnoException).code === 'ERR_PARSE_ARGS_INVALID_OPTION_VALUE') {
+    if (
+      e instanceof ErroDeEntrada ||
+      e instanceof GuideLoadError ||
+      (e as NodeJS.ErrnoException).code === 'ERR_PARSE_ARGS_UNKNOWN_OPTION' ||
+      (e as NodeJS.ErrnoException).code === 'ERR_PARSE_ARGS_INVALID_OPTION_VALUE'
+    ) {
       return { code: 2, out: '', err: `erro: ${(e as Error).message}\n` };
     }
     throw e;

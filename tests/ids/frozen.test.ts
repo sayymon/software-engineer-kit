@@ -8,7 +8,9 @@ const root = new URL('../../', import.meta.url).pathname;
 const frozen = JSON.parse(readFileSync(`${root}schema/ids-frozen.json`, 'utf8')) as Record<string, string[]>;
 const lock = JSON.parse(readFileSync(`${root}content/ids.lock.json`, 'utf8')) as IdLock;
 const { entities } = loadContent(`${root}content`, 'pt-BR');
-const guides = Object.fromEntries(entities.filter((e) => e.tipo === 'guia-pratico').map((e) => [e.id, ((e.data.passos as Array<{ id: string }>) ?? []).map((p) => p.id)]));
+const guides = Object.fromEntries(
+  entities.filter((e) => e.tipo === 'guia-pratico').map((e) => [e.id, ((e.data.passos as Array<{ id: string }>) ?? []).map((p) => p.id)]),
+);
 
 describe('frozen guide ids', () => {
   it('keeps all 34 guia ids and every step id from the frozen list', () => {

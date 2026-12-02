@@ -3,15 +3,7 @@ import { z } from 'zod';
 import { CONCEITUAL_TRANSLATABLE, baseShape, conceitualShape, id, text, wikilink, wikilinkOrRow, wikilinks } from './common';
 
 export const CHECKLIST_ID_RE = /^(amb|repo|cicd|iac|obs|seg|custo|dados|teste|rel|doc|ops|ia)\.[a-z][a-z0-9]*(_[a-z0-9]+)*$/;
-export const CONDICAO_EIXOS = [
-  'time_maturidade',
-  'escala_volume',
-  'orcamento',
-  'latencia',
-  'compliance_dados',
-  'prazo_entrega',
-  'lock_in',
-] as const;
+export const CONDICAO_EIXOS = ['time_maturidade', 'escala_volume', 'orcamento', 'latencia', 'compliance_dados', 'prazo_entrega', 'lock_in'] as const;
 
 const slot = z.strictObject({
   id,

@@ -181,7 +181,15 @@ export class Renderer3D implements EcossistemaRenderer {
     this.montarCenario(cena);
     this.montarArestas(cena);
     cena.add(this.rotulos, this.extras);
-    this.brilho = new THREE.Sprite(new THREE.SpriteMaterial({ map: this.guardar(texturaDeBrilho('#ffffff')), color: 0xffffff, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+    this.brilho = new THREE.Sprite(
+      new THREE.SpriteMaterial({
+        map: this.guardar(texturaDeBrilho('#ffffff')),
+        color: 0xffffff,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        transparent: true,
+      }),
+    );
     this.materiais.push(this.brilho.material);
     this.brilho.visible = false;
     cena.add(this.brilho);
@@ -245,7 +253,14 @@ export class Renderer3D implements EcossistemaRenderer {
     }
     GRUPOS.forEach((grupo, k) => {
       if (!soma[k][3] || grupo === 'hubs') return;
-      const mat = new THREE.SpriteMaterial({ map: this.guardar(texturaDeBrilho(COR_DO_GRUPO[grupo])), opacity: 0.07, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false });
+      const mat = new THREE.SpriteMaterial({
+        map: this.guardar(texturaDeBrilho(COR_DO_GRUPO[grupo])),
+        opacity: 0.07,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        transparent: true,
+        fog: false,
+      });
       this.materiais.push(mat);
       const sp = new THREE.Sprite(mat);
       sp.position.set(soma[k][0] / soma[k][3], soma[k][1] / soma[k][3], soma[k][2] / soma[k][3]);
@@ -326,7 +341,8 @@ export class Renderer3D implements EcossistemaRenderer {
       m.material = ativo ? this.normais[g] : this.apagados[g];
       m.scale.setScalar(this.escalaBase[i] * (foco && i === foco.no ? 2.3 : foco && this.vizinhosFoco.has(i) ? 1.1 : foco ? 0.55 : 1));
       m.renderOrder = ativo ? 2 : 0;
-      if (this.atual[i * 3] !== this.alvo[i * 3] || this.atual[i * 3 + 1] !== this.alvo[i * 3 + 1] || this.atual[i * 3 + 2] !== this.alvo[i * 3 + 2]) this.mover.add(i);
+      if (this.atual[i * 3] !== this.alvo[i * 3] || this.atual[i * 3 + 1] !== this.alvo[i * 3 + 1] || this.atual[i * 3 + 2] !== this.alvo[i * 3 + 2])
+        this.mover.add(i);
     }
     if (!opcoes.animar || reduzMovimento()) {
       for (const i of this.mover) this.escrever(i, 1);
@@ -397,7 +413,11 @@ export class Renderer3D implements EcossistemaRenderer {
     const dy = c.y - cy;
     const dz = c.z - cz;
     const len = Math.hypot(dx, dy, dz) || 1;
-    this.grafo.cameraPosition({ x: cx + (dx / len) * dist, y: cy + (dy / len) * dist * 0.8 + raio * 0.35, z: cz + (dz / len) * dist }, { x: cx, y: cy, z: cz }, ms);
+    this.grafo.cameraPosition(
+      { x: cx + (dx / len) * dist, y: cy + (dy / len) * dist * 0.8 + raio * 0.35, z: cz + (dz / len) * dist },
+      { x: cx, y: cy, z: cz },
+      ms,
+    );
   }
 
   private distanciaMaximaFoco(): number {

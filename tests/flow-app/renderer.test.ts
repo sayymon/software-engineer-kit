@@ -83,7 +83,8 @@ describe('aplicarDataIds (SVG real do Mermaid)', () => {
       ...mini,
       nos: mini.nos.map((n) => (n.id === 'a1' ? { ...n, subtarefas: [{ id: 'a1.1' }, { id: 'a1.2' }, { id: 'a1.3' }] } : n)),
     } as unknown as typeof mini;
-    const t = (c: string, v: Record<string, string | number> = {}) => (c === 'flow.sub.contagem' ? `${v.n} subtarefas` : c === 'flow.no.rotulo_subtarefas' ? `${v.nome}, ${v.contagem}` : c);
+    const t = (c: string, v: Record<string, string | number> = {}) =>
+      c === 'flow.sub.contagem' ? `${v.n} subtarefas` : c === 'flow.no.rotulo_subtarefas' ? `${v.nome}, ${v.contagem}` : c;
     aplicarDataIds(document, mapa, comSub, t);
     expect(document.querySelector('g.node[data-id="a1"]')?.getAttribute('aria-label')).toBe('Tarefa A, 3 subtarefas');
     expect(document.querySelector('g.node[data-id="g1"]')?.getAttribute('aria-label')).toBe('Decide');

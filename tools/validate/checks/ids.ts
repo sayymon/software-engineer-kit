@@ -12,9 +12,7 @@ export const ids: Check = {
     if (entities.length === 0 && loadProblems.length === 0) return na('no content yet');
     const problems = loadProblems.map((p) => `${relative(ctx.root, p.file)}: ${p.message}`);
     problems.push(
-      ...checkIds(entities.map((e) => ({ id: e.id, file: relative(ctx.root, e.file), tipo: e.tipo }))).map(
-        (p) => `${p.kind} id ${p.id}: ${p.detail}`,
-      ),
+      ...checkIds(entities.map((e) => ({ id: e.id, file: relative(ctx.root, e.file), tipo: e.tipo }))).map((p) => `${p.kind} id ${p.id}: ${p.detail}`),
     );
     const known = new Map(entities.map((e) => [e.relPath, e.id]));
     for (const o of ctx.overlays()) {

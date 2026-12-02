@@ -47,7 +47,11 @@ export function checarLigacaoObrigatoria(doc: Doc, aviso: Aviso, demandas: reado
     const demanda = demandaDaRaia.get(d.raia);
     if (demanda === undefined || !demandas.includes(demanda)) return;
     if (strs(d.categorias_ferramenta).length || strs(d.guias_praticos).length || d.sem_ferramenta === true) return;
-    aviso('SEM_FERRAMENTA_OU_GUIA', `decisoes[${i}]`,
-      `a tarefa '${d.id}' da demanda '${demanda}' não declara \`categorias_ferramenta\` nem \`guias_praticos\`; declare ao menos um ou marque \`sem_ferramenta: true\``, d.id);
+    aviso(
+      'SEM_FERRAMENTA_OU_GUIA',
+      `decisoes[${i}]`,
+      `a tarefa '${d.id}' da demanda '${demanda}' não declara \`categorias_ferramenta\` nem \`guias_praticos\`; declare ao menos um ou marque \`sem_ferramenta: true\``,
+      d.id,
+    );
   });
 }

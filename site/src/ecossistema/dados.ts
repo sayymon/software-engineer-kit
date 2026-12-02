@@ -104,7 +104,28 @@ export function construirModelo(p: PayloadEcossistema, base: string, locale: 'pt
       area: Array.from({ length: n }, (_, i) => [areaDoTipo(tipoNome(i))]),
     },
   };
-  return { base, locale, n, ids, nomes, porId, tipos: p.tipos, tipoDoNo, grupoDoNo, camadaDoNo, hubDoNo, x, y, z, grau, adj, pares, forte, kinds: p.kinds, filtro };
+  return {
+    base,
+    locale,
+    n,
+    ids,
+    nomes,
+    porId,
+    tipos: p.tipos,
+    tipoDoNo,
+    grupoDoNo,
+    camadaDoNo,
+    hubDoNo,
+    x,
+    y,
+    z,
+    grau,
+    adj,
+    pares,
+    forte,
+    kinds: p.kinds,
+    filtro,
+  };
 }
 
 /** Description, URL and fallback flag per id. Shared with the catalog list (same file, same cache). */

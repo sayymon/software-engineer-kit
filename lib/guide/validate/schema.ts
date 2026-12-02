@@ -22,9 +22,8 @@ function validatorFor(schema: object): ReturnType<Ajv2020['compile']> {
   if (current) return current;
   const ajv = new Ajv2020({ strict: false, allErrors: true });
   ajv.addFormat('date', {
-    validate: (value: string) => /^\d{4}-\d{2}-\d{2}$/.test(value)
-      && !Number.isNaN(Date.parse(`${value}T00:00:00Z`))
-      && new Date(`${value}T00:00:00Z`).toISOString().startsWith(value),
+    validate: (value: string) =>
+      /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T00:00:00Z`)) && new Date(`${value}T00:00:00Z`).toISOString().startsWith(value),
   });
   const compiled = ajv.compile(schema);
   validators.set(schema, compiled);

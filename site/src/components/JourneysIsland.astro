@@ -16,9 +16,7 @@ interface Props {
 }
 
 const { locale, base } = Astro.props;
-const textos = Object.fromEntries(
-  Object.entries(messages[locale]).filter(([k]) => k.startsWith('jornadas.') || k.startsWith('count.')),
-);
+const textos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) => k.startsWith('jornadas.') || k.startsWith('count.')));
 ---
 <script type="application/json" id="jornadas-i18n" set:html={JSON.stringify({ base, locale, textos })}></script>
 <script>

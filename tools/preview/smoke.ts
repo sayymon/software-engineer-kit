@@ -15,7 +15,10 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outName = (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '');
 const outDir = join(root, 'site', outName);
 const base = process.env.SITE_BASE && process.env.SITE_BASE !== '/' ? process.env.SITE_BASE.replace(/\/$/, '') : '';
-const wanted = (process.env.KIT_LOCALES ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+const wanted = (process.env.KIT_LOCALES ?? '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
 const locales = LOCALES.filter((l) => (wanted.length ? wanted.includes(l) : existsSync(join(outDir, l))));
 
 const failures: string[] = [];
@@ -102,7 +105,10 @@ function probes(index: SiteIndex): Probe[] {
   const artefato = first('artefato');
   const tipoArtefato = first('tipo-de-artefato');
   const tecnica = first('tecnica', (id) => id === 'tec_tco');
-  const tarefaComSub = index.ofTipo('tarefa').sort((a, b) => a.id.localeCompare(b.id)).find((p) => index.anchorsOf(p.id).some((a) => a.tipo === 'subtarefa'));
+  const tarefaComSub = index
+    .ofTipo('tarefa')
+    .sort((a, b) => a.id.localeCompare(b.id))
+    .find((p) => index.anchorsOf(p.id).some((a) => a.tipo === 'subtarefa'));
   if (!tarefaComSub) throw new Error('no tarefa with an anchored subtarefa to probe');
   const subtarefa = index.anchorsOf(tarefaComSub.id).find((a) => a.tipo === 'subtarefa')!;
   const list: Probe[] = [
@@ -129,8 +135,12 @@ function probes(index: SiteIndex): Probe[] {
     { kind: 'licenses hub', route: 'fundamentals/licenses', expect: ['class="notice"', ...index.ofTipo('licenca').map((p) => `${p.route}/`)] },
   ];
   const licenseGuide = index.byId.get('guia_de_escolha_de_licenca');
-  if (licenseGuide) list.push({ kind: 'license decision guide', route: licenseGuide.route, expect: ['Não é aconselhamento jurídico', 'data-tipo="abordagem"'] });
-  for (const [gid, mark] of [['criar_site', 'site_3d_webgl'], ['configurar_git_github', 'ssh_identidades_por_remoto']] as const) {
+  if (licenseGuide)
+    list.push({ kind: 'license decision guide', route: licenseGuide.route, expect: ['Não é aconselhamento jurídico', 'data-tipo="abordagem"'] });
+  for (const [gid, mark] of [
+    ['criar_site', 'site_3d_webgl'],
+    ['configurar_git_github', 'ssh_identidades_por_remoto'],
+  ] as const) {
     const g = index.byId.get(gid);
     if (g) list.push({ kind: `guide ${gid} new branch`, route: g.route, expect: ['data-island="mermaid"', mark] });
   }
@@ -171,7 +181,11 @@ async function checkAreasAndLegacyRoutes(origin: string, repo: FsContentReposito
       const nav = /<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1] ?? '';
       return [...nav.matchAll(/<a ([^>]*)>/g)].filter((m) => m[1].includes('aria-current="page"')).map((m) => /href="([^"]+)"/.exec(m[1])?.[1] ?? '');
     };
-    for (const [area, expectIsland] of [['flows', false], ['journeys', false], ['catalog', true]] as const) {
+    for (const [area, expectIsland] of [
+      ['flows', false],
+      ['journeys', false],
+      ['catalog', true],
+    ] as const) {
       const path = `${base}/${locale}/${area}/`;
       const { status, text } = await get(origin, path);
       if (status !== 200) {
@@ -181,14 +195,16 @@ async function checkAreasAndLegacyRoutes(origin: string, repo: FsContentReposito
       const totals = [...text.matchAll(/data-total="(\d+)"/g)].map((m) => Number(m[1]));
       const declared = Number(/data-area-total="(\d+)"/.exec(text)?.[1] ?? NaN);
       const hasIsland = /data-island="catalog"[^>]*\bhidden\b/.test(text);
-      if (!totals.length || totals.reduce((a, b) => a + b, 0) !== declared) fail(`${locale} area ${area}: group totals ${totals.join('+')} do not add up to ${declared}`);
+      if (!totals.length || totals.reduce((a, b) => a + b, 0) !== declared)
+        fail(`${locale} area ${area}: group totals ${totals.join('+')} do not add up to ${declared}`);
       else if (hasIsland !== expectIsland) fail(`${locale} area ${area}: catalog island mount point ${hasIsland ? 'present' : 'missing'}`);
       else if (currentHref(text).join() !== path) fail(`${locale} area ${area}: header marks ${currentHref(text).join() || 'nothing'} as current`);
       else pass(`${locale} area ${area}: ${totals.length} groups, ${declared} items`);
     }
     const artefato = index.ofTipo('artefato').sort((a, b) => a.id.localeCompare(b.id))[0];
     const art = await get(origin, `${base}/${locale}/${artefato.route}/`);
-    if (art.status !== 200 || currentHref(art.text).join() !== `${base}/${locale}/catalog/`) fail(`${locale} artefato ${artefato.route}: expected Catalogo as the current Area, got ${currentHref(art.text).join() || 'nothing'}`);
+    if (art.status !== 200 || currentHref(art.text).join() !== `${base}/${locale}/catalog/`)
+      fail(`${locale} artefato ${artefato.route}: expected Catalogo as the current Area, got ${currentHref(art.text).join() || 'nothing'}`);
     else pass(`${locale} artefato page (${artefato.route}) is marked under Catalogo`);
   }
 }
@@ -266,7 +282,14 @@ async function main() {
           const links = [...nav.matchAll(/<a [^>]*>/g)].map((m) => m[0]);
           const current = links.filter((l) => l.includes('aria-current="page"')).length;
           const first = p.route.split('/')[0];
-          const area = first === 'flows' ? 1 : first === 'journeys' || first === 'certifications' ? 1 : ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'hubs'].includes(first) ? 1 : 0;
+          const area =
+            first === 'flows'
+              ? 1
+              : first === 'journeys' || first === 'certifications'
+                ? 1
+                : ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'hubs'].includes(first)
+                  ? 1
+                  : 0;
           if (links.length !== 3) fail(`${locale} ${p.kind}: header has ${links.length} Area entries, expected 3`);
           else if (current !== area) fail(`${locale} ${p.kind}: header has ${current} aria-current entries, expected ${area}`);
         }
@@ -283,16 +306,30 @@ async function main() {
             const entry = await get(origin, `${base}/vendor/mermaid-esm/mermaid.esm.min.mjs`);
             const chunk = /from"(\.\/chunks\/mermaid\.esm\.min\/[^"]+\.mjs)"/.exec(entry.text)?.[1];
             const chunkRes = chunk ? await get(origin, `${base}/vendor/mermaid-esm/${chunk.slice(2)}`) : undefined;
-            if (entry.status !== 200 || !chunk || chunkRes?.status !== 200) fail(`${locale} ${p.kind}: mermaid ESM assets not served (entry ${entry.status}, chunk ${chunkRes?.status ?? 'none'})`);
+            if (entry.status !== 200 || !chunk || chunkRes?.status !== 200)
+              fail(`${locale} ${p.kind}: mermaid ESM assets not served (entry ${entry.status}, chunk ${chunkRes?.status ?? 'none'})`);
             else pass(`${locale} mermaid ESM entry and chunks`);
           }
         }
       }
-      for (const api of ['api/index.json', 'api/graph.json', ...index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true).map((p) => `api/flows/${p.id}.json`)]) {
+      for (const api of [
+        'api/index.json',
+        'api/graph.json',
+        ...index
+          .ofTipo('demanda')
+          .filter((p) => p.entity.data.biblioteca !== true)
+          .map((p) => `api/flows/${p.id}.json`),
+      ]) {
         const { status, text } = await get(origin, `${base}/${locale}/${api}`);
         try {
           const json = JSON.parse(text);
-          const ok = status === 200 && (api.endsWith('graph.json') ? json.nodes?.length > 0 && json.edges?.length > 0 : api.endsWith('index.json') ? json.items?.length > 0 : json.raias?.length > 0 && json.diagrams?.completo);
+          const ok =
+            status === 200 &&
+            (api.endsWith('graph.json')
+              ? json.nodes?.length > 0 && json.edges?.length > 0
+              : api.endsWith('index.json')
+                ? json.items?.length > 0
+                : json.raias?.length > 0 && json.diagrams?.completo);
           if (ok) pass(`${locale} ${api}`);
           else fail(`${locale} ${api}: unexpected payload`);
         } catch {
@@ -317,8 +354,20 @@ async function main() {
           const c = JSON.parse(cat.text);
           const f = JSON.parse(fac.text);
           const ids = new Set<string>((c.items ?? []).map((i: { id: string }) => i.id));
-          const consistente = (f.facetas ?? []).every((x: { valores: Array<{ valor: string; contagem: number }> }) => x.valores.length > 0 && x.valores.every((v) => v.contagem >= 0 && v.contagem <= c.count));
-          if (cat.status === 200 && fac.status === 200 && c.items?.length > 0 && c.count === ids.size && f.total === c.count && f.facetas?.some((x: { campo: string }) => x.campo === 'tipo') && consistente) pass(`${locale} api/catalog.json (${c.count} items) and api/facets.json (${f.facetas.length} facets)`);
+          const consistente = (f.facetas ?? []).every(
+            (x: { valores: Array<{ valor: string; contagem: number }> }) =>
+              x.valores.length > 0 && x.valores.every((v) => v.contagem >= 0 && v.contagem <= c.count),
+          );
+          if (
+            cat.status === 200 &&
+            fac.status === 200 &&
+            c.items?.length > 0 &&
+            c.count === ids.size &&
+            f.total === c.count &&
+            f.facetas?.some((x: { campo: string }) => x.campo === 'tipo') &&
+            consistente
+          )
+            pass(`${locale} api/catalog.json (${c.count} items) and api/facets.json (${f.facetas.length} facets)`);
           else fail(`${locale} api/catalog.json or api/facets.json: unexpected payload`);
         } catch {
           fail(`${locale} api/catalog.json or api/facets.json: not JSON (status ${cat.status}/${fac.status})`);

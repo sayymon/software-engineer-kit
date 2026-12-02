@@ -14,15 +14,11 @@ export const guiaReal: D = loadGuideDoc(guideDir(`${root}content`)) as D;
 
 /** Ids of non-library demands that own at least one lane. */
 export const demandasComRaias = (doc: D): string[] =>
-  (doc.demandas as D[])
-    .filter((d) => d.biblioteca !== true && (doc.raias as D[]).some((r) => r.demanda === d.id))
-    .map((d) => String(d.id));
+  (doc.demandas as D[]).filter((d) => d.biblioteca !== true && (doc.raias as D[]).some((r) => r.demanda === d.id)).map((d) => String(d.id));
 
 /** A random valid document plus one of its demands. */
 export const casosAleatorios = (): fc.Arbitrary<Caso> =>
-  validDocs().chain((doc) =>
-    fc.constantFrom(...demandasComRaias(doc)).map((demanda): Caso => ({ origem: 'aleatorio', doc, demanda })),
-  );
+  validDocs().chain((doc) => fc.constantFrom(...demandasComRaias(doc)).map((demanda): Caso => ({ origem: 'aleatorio', doc, demanda })));
 
 /** One of the real demands. */
 export const casosReais = (): fc.Arbitrary<Caso> =>

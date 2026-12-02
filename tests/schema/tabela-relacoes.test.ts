@@ -3,7 +3,13 @@ import { describe, expect, it } from 'vitest';
 import { TabelaRow } from '@lib/schema/tabela';
 
 const linha = {
-  id: 'x', nome: 'X', categorias: ['C'], plataformas: [], linguagens: [], porte: [], segmentos: [],
+  id: 'x',
+  nome: 'X',
+  categorias: ['C'],
+  plataformas: [],
+  linguagens: [],
+  porte: [],
+  segmentos: [],
   preco: { modelo: [], usd: null, status: 'nao-verificado', fonte: null, data: null },
 };
 

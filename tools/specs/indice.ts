@@ -106,9 +106,7 @@ export function gerarIndice(specs: Spec[]): string {
 /** Terminal report: one line per spec with state and task progress (a struck task left the plan and does not count). */
 export function relatorioDeProgresso(specs: Spec[]): string {
   const largura = Math.max(...specs.map((s) => s.nome.length));
-  return specs
-    .map((s) => `${s.nome.padEnd(largura)}  ${(s.estado ?? '?').padEnd(10)}  ${progresso(s.tarefas)}`)
-    .join('\n');
+  return specs.map((s) => `${s.nome.padEnd(largura)}  ${(s.estado ?? '?').padEnd(10)}  ${progresso(s.tarefas)}`).join('\n');
 }
 
 function main(): void {

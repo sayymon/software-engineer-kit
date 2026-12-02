@@ -32,7 +32,7 @@ const idsDe = (index: SiteIndex, valor: unknown): string[] => {
   const lista = Array.isArray(valor) ? valor : valor === undefined || valor === null ? [] : [valor];
   const saida: string[] = [];
   for (const v of lista) {
-    const alvo = typeof v === 'string' ? linkTarget(v) ?? v : null;
+    const alvo = typeof v === 'string' ? (linkTarget(v) ?? v) : null;
     const page = alvo ? index.resolve(alvo) : undefined;
     if (page) saida.push(page.id);
   }

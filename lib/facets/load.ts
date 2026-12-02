@@ -7,7 +7,9 @@ import type { JSONSchema } from './index';
 /** Lê `schema/json/*.json` (nome do arquivo sem extensão -> schema). */
 export function lerSchemasJson(dir: string): Record<string, JSONSchema> {
   const out: Record<string, JSONSchema> = {};
-  for (const f of readdirSync(dir).filter((n) => n.endsWith('.json')).sort()) {
+  for (const f of readdirSync(dir)
+    .filter((n) => n.endsWith('.json'))
+    .sort()) {
     out[f.slice(0, -'.json'.length)] = JSON.parse(readFileSync(join(dir, f), 'utf8')) as JSONSchema;
   }
   return out;

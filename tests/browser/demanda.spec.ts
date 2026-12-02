@@ -73,7 +73,9 @@ test('o painel mostra os papéis cedo e leva ao passo anterior e ao próximo', a
   await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
   await page.locator('[data-flow-stage] g.node[data-id="feat_lev_t1"]').click();
   await expect(secao(page, 'mapa')).toBeVisible(); // the panel content arrives after the flow data loads
-  const secoes = await dialogo(page).locator('[data-flow-secao]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.flowSecao));
+  const secoes = await dialogo(page)
+    .locator('[data-flow-secao]')
+    .evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.flowSecao));
   expect(secoes.indexOf('papeis')).toBeLessThan(secoes.indexOf('mapa'));
   const vizinhos = secao(page, 'vizinhos');
   await expect(vizinhos.locator('.flow-modal__anteriores button')).toHaveText(['Necessidade entendida, levantar requisitos']);

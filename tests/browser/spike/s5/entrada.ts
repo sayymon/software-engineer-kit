@@ -71,7 +71,8 @@ export function montarEntrada(grafo: ModeloDeGrafo, conj: ConjuntoExpandido): En
     const raiaCor = corDaRaia.get(n.raia) ?? '#CCCCCC';
     const paiRaia = `raia:${n.raia}`;
     const temSub = n.subtarefas.length > 0;
-    const forma: Forma = n.tipo === 'inicio' ? 'inicio' : n.tipo === 'fim' ? 'fim' : n.tipo === 'bifurcacao' ? 'gateway' : n.tipo === 'chamada' ? 'chamada' : 'tarefa';
+    const forma: Forma =
+      n.tipo === 'inicio' ? 'inicio' : n.tipo === 'fim' ? 'fim' : n.tipo === 'bifurcacao' ? 'gateway' : n.tipo === 'chamada' ? 'chamada' : 'tarefa';
     const corpo = quebrar(n.rotulo, forma === 'gateway' ? LIMITE_GATEWAY : LIMITE_LINHA);
     const linhas: Linha[] = [{ t: n.id, k: 'id' }, ...corpo.map((t) => ({ t, k: 'txt' as const }))];
     const nSub = temSub ? 0 : (subtarefasOriginais.get(n.id) ?? 0);
@@ -83,11 +84,7 @@ export function montarEntrada(grafo: ModeloDeGrafo, conj: ConjuntoExpandido): En
       clusters.push({ id: pai, titulo: n.rotulo, fundo: clarear(raiaCor, 0.94), borda: escurecer(raiaCor, 0.3), larg: 1.5, tracejado: true, pai: paiRaia });
     }
     const chamadora = n.tipo === 'chamada' && n.raiaChamada ? corDaRaia.get(n.raiaChamada) : undefined;
-    nos.push(
-      chamadora
-        ? caixa(n.id, forma, linhas, chamadora, raiaCor, 4, pai)
-        : caixa(n.id, forma, linhas, raiaCor, escurecer(raiaCor, 0.4), 1, pai),
-    );
+    nos.push(chamadora ? caixa(n.id, forma, linhas, chamadora, raiaCor, 4, pai) : caixa(n.id, forma, linhas, raiaCor, escurecer(raiaCor, 0.4), 1, pai));
     if (temSub) {
       let ultima = n.id;
       for (const s of n.subtarefas) {
@@ -117,7 +114,10 @@ export function montarEntrada(grafo: ModeloDeGrafo, conj: ConjuntoExpandido): En
     const t = c.totais;
     const linhas: Linha[] = [
       { t: nomeDaRaia.get(c.raia) ?? c.raia, k: 'neg' },
-      { t: `${plural(t.tarefas, 'tarefa', 'tarefas')}, ${plural(t.gateways, 'gateway', 'gateways')}, ${plural(t.subtarefas, 'subtarefa', 'subtarefas')}`, k: 'txt' },
+      {
+        t: `${plural(t.tarefas, 'tarefa', 'tarefas')}, ${plural(t.gateways, 'gateway', 'gateways')}, ${plural(t.subtarefas, 'subtarefa', 'subtarefas')}`,
+        k: 'txt',
+      },
     ];
     nos.push(caixa(`cluster:${c.raia}`, 'raia', linhas, cor, escurecer(cor, 0.4), 1));
   }

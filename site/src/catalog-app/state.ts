@@ -80,7 +80,14 @@ export function lerEstado(hash: string, modelo: ModeloDoEstado): EstadoDoCatalog
     const f = conhecidas.get(chave);
     if (!f) continue;
     const conhecidos = new Set(f.valores);
-    const pedidos = [...new Set(valores.split(',').map(desfaz).filter((v) => v && conhecidos.has(v)))];
+    const pedidos = [
+      ...new Set(
+        valores
+          .split(',')
+          .map(desfaz)
+          .filter((v) => v && conhecidos.has(v)),
+      ),
+    ];
     if (pedidos.length) facetas[chave] = pedidos;
   }
   return normalizarEstado(busca ? { busca, facetas } : { facetas }, modelo);

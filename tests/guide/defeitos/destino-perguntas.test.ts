@@ -51,7 +51,9 @@ describe('responde_com and registra_em', () => {
   });
 
   it('turns the fields into relations of the derived question entity, so the technique and artifact pages list the question', () => {
-    const kit = loadContent(`${root}content`, 'pt-BR').entities.filter((e) => !e.derived).map((e) => ({ id: e.id, tipo: e.tipo, data: e.data }));
+    const kit = loadContent(`${root}content`, 'pt-BR')
+      .entities.filter((e) => !e.derived)
+      .map((e) => ({ id: e.id, tipo: e.tipo, data: e.data }));
     const files = loadGuideFiles(guideDir(`${root}content`));
     const arquivo = files.find((f) => Array.isArray(f.data.perguntas) && f.data.perguntas.length && f.data.tecnicas === undefined) as (typeof files)[number];
     const pq = (arquivo.data.perguntas as D[])[0];

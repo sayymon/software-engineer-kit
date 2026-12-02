@@ -66,7 +66,8 @@ export function unlockedIds(lock: IdLock, current: { ids: Iterable<string>; guid
   for (const [guide, steps] of Object.entries(current.guides)) {
     const lockedSteps = new Set(lock.guides[guide] ?? []);
     for (const step of steps) {
-      if (!lockedSteps.has(step)) problems.push({ kind: 'unlocked-step', id: `${guide}/${step}`, detail: 'step id is not in content/ids.lock.json: run npm run ids:lock' });
+      if (!lockedSteps.has(step))
+        problems.push({ kind: 'unlocked-step', id: `${guide}/${step}`, detail: 'step id is not in content/ids.lock.json: run npm run ids:lock' });
     }
   }
   return problems;

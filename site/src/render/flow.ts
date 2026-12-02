@@ -19,10 +19,7 @@ export function matrizTable(ctx: Ctx): string {
   const m = configDoGuia(doc);
   const gate = (Array.isArray(doc.decisoes) ? (doc.decisoes as Item[]) : []).find((n) => n.id === BUDGET_GATE);
   const playbook = gate && (Array.isArray(doc.playbooks) ? (doc.playbooks as Item[]) : []).find((p) => p.id === gate.playbook);
-  const rows = Object.entries(m.pesos).map(([objetivo, pesos]) => [
-    esc(pretty(objetivo)),
-    ...m.criterios.map((c) => esc(String(pesos[c]))),
-  ]);
+  const rows = Object.entries(m.pesos).map(([objetivo, pesos]) => [esc(pretty(objetivo)), ...m.criterios.map((c) => esc(String(pesos[c])))]);
   const gateHtml = gate
     ? `<h3>${esc(ctx.t('s.matrix.gate'))}</h3><p>${esc(gate.rotulo)}</p>` +
       (playbook?.resumo ? `<p class="muted">${esc(playbook.resumo)}</p>` : '') +
@@ -53,9 +50,7 @@ export function textoAcessivelHtml(ctx: Ctx, demandaId: string): string {
             })
             .join('');
           return (
-            `<li><strong>${esc(n.rotulo)}</strong> <span class="muted">(${esc(ctx.t(`node.${n.tipo}`))})</span>` +
-            (out ? `<ul>${out}</ul>` : '') +
-            `</li>`
+            `<li><strong>${esc(n.rotulo)}</strong> <span class="muted">(${esc(ctx.t(`node.${n.tipo}`))})</span>` + (out ? `<ul>${out}</ul>` : '') + `</li>`
           );
         })
         .join('');
@@ -284,16 +279,12 @@ function vistasExtras(ctx: Ctx, demandaId: string): string {
     }),
   ].join('');
   if (!modelos) return '';
-  return (
-    `<section class="flow-vista" data-flow-vista hidden></section>${modelos}`
-  );
+  return `<section class="flow-vista" data-flow-vista hidden></section>${modelos}`;
 }
 
 function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
   const demandas = demandasDoSeletor(ctx);
-  const opcoes = demandas
-    .map((p) => `<option value="${esc(ctx.href(p.route))}"${p.id === page.id ? ' selected' : ''}>${esc(p.nome)}</option>`)
-    .join('');
+  const opcoes = demandas.map((p) => `<option value="${esc(ctx.href(p.route))}"${p.id === page.id ? ' selected' : ''}>${esc(p.nome)}</option>`).join('');
   const orquestradora = raias.find((r) => r.orquestradora === true);
   const viewInicial = orquestradora ? `raia:${String(orquestradora.id)}` : 'geral';
   const aba = (view: string, texto: string, n: number, cor?: string): string => {
@@ -342,7 +333,6 @@ export function renderDemand(ctx: Ctx, page: Page): { html: string; diagrams: nu
       [label(ctx, 'sigla'), val(ctx, d.sigla)],
       [ctx.t('col.nodes'), esc(decisoes.length)],
       [ctx.t('col.lanes'), esc(raias.length)],
-    ]) +
-    section(ctx.t('s.diagrams'), diagramHtml ? `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagramHtml}` : '', 'diagrams');
+    ]) + section(ctx.t('s.diagrams'), diagramHtml ? `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagramHtml}` : '', 'diagrams');
   return { html, diagrams: 0, flow: diagramHtml !== '' };
 }

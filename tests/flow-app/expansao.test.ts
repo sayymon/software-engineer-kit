@@ -387,7 +387,15 @@ describe('falha de render', () => {
 });
 
 describe('textos de interface', () => {
-  const chaves = ['flow.progress.drawing', 'flow.progress.drawing.nodes', 'flow.progress.elapsed', 'flow.error.render', 'flow.error.limit', 'flow.error.retry', 'flow.error.textual'];
+  const chaves = [
+    'flow.progress.drawing',
+    'flow.progress.drawing.nodes',
+    'flow.progress.elapsed',
+    'flow.error.render',
+    'flow.error.limit',
+    'flow.error.retry',
+    'flow.error.textual',
+  ];
   it('exist in both locales', () => {
     for (const k of chaves) {
       expect((pt as Record<string, string>)[k], k).toBeTruthy();

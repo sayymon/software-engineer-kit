@@ -29,7 +29,15 @@ export async function carregarFluxo(base: string, locale: string, demanda: strin
 export async function carregarCatalogo(base: string, locale: string): Promise<{ nos: NoCatalogo[]; ids: string[]; nomes: string[]; tipos: string[] }> {
   const p = await json<PayloadEcossistema>(`${base}/${locale}/api/ecossistema/index.json`);
   return {
-    nos: p.nos.map((n) => ({ x: n[3] / ESCALA, y: n[4] / ESCALA, z: n[5] / ESCALA, grau: n[6], cor: corDe(p.tipos[n[1]]), hub: p.tipos[n[1]] === 'hub', grupo: grupoDe(p.tipos[n[1]]) })),
+    nos: p.nos.map((n) => ({
+      x: n[3] / ESCALA,
+      y: n[4] / ESCALA,
+      z: n[5] / ESCALA,
+      grau: n[6],
+      cor: corDe(p.tipos[n[1]]),
+      hub: p.tipos[n[1]] === 'hub',
+      grupo: grupoDe(p.tipos[n[1]]),
+    })),
     ids: p.nos.map((n) => n[0]),
     nomes: p.nos.map((n) => n[2]),
     tipos: p.nos.map((n) => p.tipos[n[1]]),
@@ -38,5 +46,8 @@ export async function carregarCatalogo(base: string, locale: string): Promise<{ 
 
 export async function carregarJornadas(base: string, locale: string): Promise<{ dados: DadosJornadas; bruto: JornadasHome }> {
   const j = await json<JornadasHome>(`${base}/${locale}/api/home/jornadas.json`);
-  return { dados: { jornadas: j.jornadas.length, competencias: j.competencias.length, certificacoes: j.certificacoes.map((c) => ({ area: c.area, nivel: c.nivel })) }, bruto: j };
+  return {
+    dados: { jornadas: j.jornadas.length, competencias: j.competencias.length, certificacoes: j.certificacoes.map((c) => ({ area: c.area, nivel: c.nivel })) },
+    bruto: j,
+  };
 }

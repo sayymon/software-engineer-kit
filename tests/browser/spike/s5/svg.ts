@@ -12,7 +12,10 @@ const f = (n: number): string => String(Math.round(n * 10) / 10);
 function basis(p: Ponto[]): string {
   if (p.length < 3) return p.map((q, i) => `${i ? 'L' : 'M'}${f(q.x)} ${f(q.y)}`).join('');
   let d = '';
-  let x0 = NaN, y0 = NaN, x1 = NaN, y1 = NaN;
+  let x0 = NaN,
+    y0 = NaN,
+    x1 = NaN,
+    y1 = NaN;
   let estado = 0;
   const curva = (x: number, y: number) => {
     d += `C${f((2 * x0 + x1) / 3)} ${f((2 * y0 + y1) / 3)} ${f((x0 + 2 * x1) / 3)} ${f((y0 + 2 * y1) / 3)} ${f((x0 + 4 * x1 + x) / 6)} ${f((y0 + 4 * y1 + y) / 6)}`;
@@ -27,7 +30,10 @@ function basis(p: Ponto[]): string {
       d += `L${f((5 * x0 + x1) / 6)} ${f((5 * y0 + y1) / 6)}`;
       curva(x, y);
     } else curva(x, y);
-    x0 = x1; x1 = x; y0 = y1; y1 = y;
+    x0 = x1;
+    x1 = x;
+    y0 = y1;
+    y1 = y;
   }
   curva(x1, y1);
   d += `L${f(x1)} ${f(y1)}`;
@@ -109,7 +115,9 @@ export function gerarSvg(e: EntradaLayout, r: ResultadoLayout): string {
   const porAresta = new Map(e.arestas.map((a) => [a.id, a]));
   for (const a of r.arestas) {
     const ar = porAresta.get(a.id)!;
-    linhas.push(`<path class="edge" d="${basis(a.pontos)}" fill="none" stroke="#333" stroke-width="1.5"${ar.tracejada ? ' stroke-dasharray="4 3"' : ''} marker-end="url(#s5-seta)"/>`);
+    linhas.push(
+      `<path class="edge" d="${basis(a.pontos)}" fill="none" stroke="#333" stroke-width="1.5"${ar.tracejada ? ' stroke-dasharray="4 3"' : ''} marker-end="url(#s5-seta)"/>`,
+    );
     if (ar.lw && a.lx !== undefined && a.ly !== undefined) {
       rotulos.push(
         `<text class="edge-label" x="${f(a.lx)}" y="${f((a.ly ?? 0) + 4)}" text-anchor="middle" font-size="12" fill="#333" stroke="#fff" stroke-width="3" paint-order="stroke" ${FONTE}>${esc(ar.rotulo)}</text>`,

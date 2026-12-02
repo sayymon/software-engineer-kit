@@ -65,7 +65,9 @@ async function empilhar(page: Page, botao: Locator) {
 }
 
 test.describe('conteúdo por tipo de Nó', () => {
-  test('[6.1] tarefa: nome, tipo, Raia, resumo, Fazer, Evitar, perguntas-chave na ordem do guia, saídas, técnicas e papéis com a letra RACI', async ({ page }) => {
+  test('[6.1] tarefa: nome, tipo, Raia, resumo, Fazer, Evitar, perguntas-chave na ordem do guia, saídas, técnicas e papéis com a letra RACI', async ({
+    page,
+  }) => {
     const erros = await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_t1');
     expect(hash(page)).toContain('no=feat_ent_t1');

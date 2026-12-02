@@ -18,7 +18,11 @@ const TROCA_MS = 650;
 export function iniciarPalcoDosFluxos(): void {
   const cena = document.querySelector<HTMLElement>('[data-fluxos-cena]');
   if (!cena) return;
-  const config = JSON.parse(document.getElementById('fluxos-i18n')?.textContent ?? '{}') as { base?: string; locale?: string; rotulos?: Record<string, string> };
+  const config = JSON.parse(document.getElementById('fluxos-i18n')?.textContent ?? '{}') as {
+    base?: string;
+    locale?: string;
+    rotulos?: Record<string, string>;
+  };
   const nav = navigator as Navigator & { deviceMemory?: number };
   const nivel = nivelInicial({ toqueGrosso: matchMedia('(pointer: coarse)').matches, nucleos: nav.hardwareConcurrency, memoriaGb: nav.deviceMemory });
   const n = CONFIG[nivel].particulas;
@@ -46,7 +50,7 @@ export function iniciarPalcoDosFluxos(): void {
     const estreita = camera.aspect < 0.9;
     const chip = chips.find((a) => a.dataset.demanda === id);
     const caminho = chip?.querySelector('path')?.getAttribute('d') ?? ICONE_PADRAO;
-    const cor = hexParaRgb(chip ? COR_DEMANDA[id] ?? '#56B4E9' : '#7aa8ff');
+    const cor = hexParaRgb(chip ? (COR_DEMANDA[id] ?? '#56B4E9') : '#7aa8ff');
     const centro: [number, number] = estreita ? [0, alturaVis * 0.18] : [largura * 0.24, 0];
     return layoutIcone(amostrarIcone(caminho, Math.floor(n * 0.4)), centro, Math.min(alturaVis * 0.46, largura * (estreita ? 0.6 : 0.3)), n, cor, 21);
   }
@@ -79,10 +83,14 @@ export function iniciarPalcoDosFluxos(): void {
   }
   redimensionar();
   let espera = 0;
-  addEventListener('resize', () => {
-    clearTimeout(espera);
-    espera = window.setTimeout(redimensionar, 150);
-  }, { passive: true });
+  addEventListener(
+    'resize',
+    () => {
+      clearTimeout(espera);
+      espera = window.setTimeout(redimensionar, 150);
+    },
+    { passive: true },
+  );
 
   const mostrar = (a: HTMLAnchorElement): void => {
     chips.forEach((x) => x.classList.toggle('em-foco', x === a));
@@ -102,15 +110,26 @@ export function iniciarPalcoDosFluxos(): void {
   }
 
   const ponteiro = { x: 9, y: 9, f: 0, ax: 9, ay: 9, af: 0 };
-  addEventListener('pointermove', (e) => {
-    ponteiro.x = (e.clientX / innerWidth) * 2 - 1;
-    ponteiro.y = -((e.clientY / innerHeight) * 2 - 1);
-    ponteiro.f = 1;
-  }, { passive: true });
+  addEventListener(
+    'pointermove',
+    (e) => {
+      ponteiro.x = (e.clientX / innerWidth) * 2 - 1;
+      ponteiro.y = -((e.clientY / innerHeight) * 2 - 1);
+      ponteiro.f = 1;
+    },
+    { passive: true },
+  );
   document.addEventListener('pointerleave', () => (ponteiro.f = 0));
 
   let termos: Termos | null = null;
-  void criarTermos(config.base ?? '', config.locale ?? 'pt-BR', termosParaTela(CONFIG[nivel].termos, innerWidth, innerHeight), config.rotulos ?? {}, 'livre', TIPOS_DOS_FLUXOS).then((t) => (termos = t));
+  void criarTermos(
+    config.base ?? '',
+    config.locale ?? 'pt-BR',
+    termosParaTela(CONFIG[nivel].termos, innerWidth, innerHeight),
+    config.rotulos ?? {},
+    'livre',
+    TIPOS_DOS_FLUXOS,
+  ).then((t) => (termos = t));
   const texto = cena.querySelector<HTMLElement>('.fluxos-texto');
   const cabecalho = document.querySelector<HTMLElement>('.site-header');
 

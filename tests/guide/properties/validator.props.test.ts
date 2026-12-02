@@ -54,11 +54,23 @@ function origemEsperada(doc: D, colecao: string, i: number): string {
   return colecao === 'celulas' ? `${item.demanda}:${item.requisito}` : item.id;
 }
 
-const caminhoTexto = (partes: Array<string | number>) => partes.reduce<string>((out, p) => out + (typeof p === 'number' ? `[${p}]` : out ? `.${p}` : String(p)), '');
+const caminhoTexto = (partes: Array<string | number>) =>
+  partes.reduce<string>((out, p) => out + (typeof p === 'number' ? `[${p}]` : out ? `.${p}` : String(p)), '');
 
 // ------------------------------------------------------------------ Property 7
 
-const COLECOES_DUPLICAVEIS = ['demandas', 'requisitos', 'decisoes', 'playbooks', 'abordagens', 'tecnicas', 'padroes', 'estrategias', 'categorias_ferramenta', 'fontes'];
+const COLECOES_DUPLICAVEIS = [
+  'demandas',
+  'requisitos',
+  'decisoes',
+  'playbooks',
+  'abordagens',
+  'tecnicas',
+  'padroes',
+  'estrategias',
+  'categorias_ferramenta',
+  'fontes',
+];
 
 // ------------------------------------------------------------------ Property 8
 
@@ -158,110 +170,130 @@ function percorrer(decisoes: D[]): Set<string> {
 
 describe('validador (port de test_validator_props.py)', () => {
   // Property 6: Referências quebradas e destinos inexistentes são reportados. Validates: Requirements 3.3, 8.5, 10.6
-  it('test_property_6_referencias_quebradas_sao_reportadas', () => {
-    fc.assert(
-      fc.property(validDocs(), fc.integer({ min: 0, max: 10_000 }), (doc, pick) => {
-        const alvos = alvosDeReferencia(doc);
-        expect(alvos.length, 'todo documento válido tem ao menos uma transição').toBeGreaterThan(0);
-        const [codigo, ...caminho] = alvos[pick % alvos.length];
-        const mutado = structuredClone(doc);
-        let pai: D = mutado;
-        for (const parte of caminho.slice(0, -1)) pai = pai[parte];
-        pai[caminho[caminho.length - 1]] = FAKE_ID;
+  it(
+    'test_property_6_referencias_quebradas_sao_reportadas',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), fc.integer({ min: 0, max: 10_000 }), (doc, pick) => {
+          const alvos = alvosDeReferencia(doc);
+          expect(alvos.length, 'todo documento válido tem ao menos uma transição').toBeGreaterThan(0);
+          const [codigo, ...caminho] = alvos[pick % alvos.length];
+          const mutado = structuredClone(doc);
+          let pai: D = mutado;
+          for (const parte of caminho.slice(0, -1)) pai = pai[parte];
+          pai[caminho[caminho.length - 1]] = FAKE_ID;
 
-        const issues = validateGuide(mutado, schema);
+          const issues = validateGuide(mutado, schema);
 
-        const origem = origemEsperada(mutado, caminho[0] as string, caminho[1] as number);
-        const path = caminhoTexto(caminho);
-        const achados = porCodigo(issues, codigo).filter((i) => i.path === path);
-        expect(achados.length, `nenhum ${codigo} em ${path}; issues: ${JSON.stringify(issues)}`).toBeGreaterThan(0);
-        for (const issue of achados) {
-          expect(issue.message, 'o Issue deve conter o id inválido').toContain(FAKE_ID);
-          expect(issue.itemId, 'o Issue deve identificar o item de origem').toBe(origem);
-        }
-        expect(porCodigo(issues, 'SCHEMA')).toEqual([]);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+          const origem = origemEsperada(mutado, caminho[0] as string, caminho[1] as number);
+          const path = caminhoTexto(caminho);
+          const achados = porCodigo(issues, codigo).filter((i) => i.path === path);
+          expect(achados.length, `nenhum ${codigo} em ${path}; issues: ${JSON.stringify(issues)}`).toBeGreaterThan(0);
+          for (const issue of achados) {
+            expect(issue.message, 'o Issue deve conter o id inválido').toContain(FAKE_ID);
+            expect(issue.itemId, 'o Issue deve identificar o item de origem').toBe(origem);
+          }
+          expect(porCodigo(issues, 'SCHEMA')).toEqual([]);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 7: Ids duplicados são reportados. Validates: Requirements 3.4
-  it('test_property_7_ids_duplicados_sao_reportados', () => {
-    fc.assert(
-      fc.property(validDocs(), fc.integer({ min: 0, max: 10_000 }), (doc, pick) => {
-        const candidatos = COLECOES_DUPLICAVEIS.flatMap((c) => (doc[c] as D[]).map((_, i) => [c, i] as const));
-        const [colecao, i] = candidatos[pick % candidatos.length];
-        const mutado = structuredClone(doc);
-        const id = mutado[colecao][i].id;
-        mutado[colecao].push(structuredClone(mutado[colecao][i]));
-        const n = mutado[colecao].length - 1;
+  it(
+    'test_property_7_ids_duplicados_sao_reportados',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), fc.integer({ min: 0, max: 10_000 }), (doc, pick) => {
+          const candidatos = COLECOES_DUPLICAVEIS.flatMap((c) => (doc[c] as D[]).map((_, i) => [c, i] as const));
+          const [colecao, i] = candidatos[pick % candidatos.length];
+          const mutado = structuredClone(doc);
+          const id = mutado[colecao][i].id;
+          mutado[colecao].push(structuredClone(mutado[colecao][i]));
+          const n = mutado[colecao].length - 1;
 
-        const issues = validateGuide(mutado, schema);
+          const issues = validateGuide(mutado, schema);
 
-        const duplicados = porCodigo(issues, 'ID_DUPLICADO').filter((x) => x.path === `${colecao}[${n}].id`);
-        expect(duplicados.length, `ID_DUPLICADO ausente para ${colecao}[${n}]; issues: ${JSON.stringify(issues)}`).toBeGreaterThan(0);
-        const msg = duplicados[0].message;
-        expect(msg).toContain(`${colecao}[${i}]`);
-        expect(msg).toContain(`${colecao}[${n}]`);
-        expect(msg).toContain(id);
-        expect(duplicados[0].itemId).toBe(id);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+          const duplicados = porCodigo(issues, 'ID_DUPLICADO').filter((x) => x.path === `${colecao}[${n}].id`);
+          expect(duplicados.length, `ID_DUPLICADO ausente para ${colecao}[${n}]; issues: ${JSON.stringify(issues)}`).toBeGreaterThan(0);
+          const msg = duplicados[0].message;
+          expect(msg).toContain(`${colecao}[${i}]`);
+          expect(msg).toContain(`${colecao}[${n}]`);
+          expect(msg).toContain(id);
+          expect(duplicados[0].itemId).toBe(id);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 8: Estrutura do grafo de decisões (alcançabilidade por raia). Validates: Requirements 3.5, 3.6
-  it('test_property_8_estrutura_do_grafo', () => {
-    fc.assert(
-      fc.property(grafos(), (doc) => {
-        const issues = validateGuide(doc, schema);
-        expect(porCodigo(issues, 'SCHEMA'), JSON.stringify(issues)).toEqual([]);
+  it(
+    'test_property_8_estrutura_do_grafo',
+    () => {
+      fc.assert(
+        fc.property(grafos(), (doc) => {
+          const issues = validateGuide(doc, schema);
+          expect(porCodigo(issues, 'SCHEMA'), JSON.stringify(issues)).toEqual([]);
 
-        const esperadoBif = new Set<string>(doc.decisoes.filter((d: D) => d.tipo === 'bifurcacao' && d.proximo.length < 2).map((d: D) => d.id));
-        const vistos = alcancaveis(doc.decisoes);
-        const esperadoOrfa = new Set<string>(doc.decisoes.filter((d: D) => !vistos.has(d.id)).map((d: D) => d.id));
+          const esperadoBif = new Set<string>(doc.decisoes.filter((d: D) => d.tipo === 'bifurcacao' && d.proximo.length < 2).map((d: D) => d.id));
+          const vistos = alcancaveis(doc.decisoes);
+          const esperadoOrfa = new Set<string>(doc.decisoes.filter((d: D) => !vistos.has(d.id)).map((d: D) => d.id));
 
-        expect(new Set(porCodigo(issues, 'BIFURCACAO_SAIDAS').map((i) => i.itemId))).toEqual(esperadoBif);
-        expect(new Set(porCodigo(issues, 'ORFA').map((i) => i.itemId))).toEqual(esperadoOrfa);
-        if (esperadoBif.size === 0 && esperadoOrfa.size === 0) {
-          expect(porCodigo(issues, 'BIFURCACAO_SAIDAS')).toEqual([]);
-          expect(porCodigo(issues, 'ORFA')).toEqual([]);
-        }
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+          expect(new Set(porCodigo(issues, 'BIFURCACAO_SAIDAS').map((i) => i.itemId))).toEqual(esperadoBif);
+          expect(new Set(porCodigo(issues, 'ORFA').map((i) => i.itemId))).toEqual(esperadoOrfa);
+          if (esperadoBif.size === 0 && esperadoOrfa.size === 0) {
+            expect(porCodigo(issues, 'BIFURCACAO_SAIDAS')).toEqual([]);
+            expect(porCodigo(issues, 'ORFA')).toEqual([]);
+          }
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 8 (parte final): every `proximo[].para` of a valid document points to an existing Decisao.
-  it('test_property_8_documento_valido_tem_destinos_existentes', () => {
-    fc.assert(
-      fc.property(validDocs(), (doc) => {
-        expect(validateGuide(doc, schema)).toEqual([]);
-        const ids = new Set<string>(doc.decisoes.map((d: D) => d.id));
-        expect(doc.decisoes.every((d: D) => d.proximo.every((t: D) => ids.has(t.para)))).toBe(true);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_8_documento_valido_tem_destinos_existentes',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), (doc) => {
+          expect(validateGuide(doc, schema)).toEqual([]);
+          const ids = new Set<string>(doc.decisoes.map((d: D) => d.id));
+          expect(doc.decisoes.every((d: D) => d.proximo.every((t: D) => ids.has(t.para)))).toBe(true);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 21: Pesos somam 1. Validates: Requirements 7.9
-  it('test_property_21_pesos_somam_um', () => {
-    fc.assert(
-      fc.property(validDocs(), tabelasDePesos(), (doc, pesos) => {
-        const desvio = Math.abs(fsum(Object.values(pesos)) - 1.0);
-        fc.pre(Math.abs(desvio - TOLERANCIA_PESOS) > 1e-12); // avoids the exact tolerance boundary
-        const [mutado, objetivo] = comPesos(doc, pesos);
+  it(
+    'test_property_21_pesos_somam_um',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), tabelasDePesos(), (doc, pesos) => {
+          const desvio = Math.abs(fsum(Object.values(pesos)) - 1.0);
+          fc.pre(Math.abs(desvio - TOLERANCIA_PESOS) > 1e-12); // avoids the exact tolerance boundary
+          const [mutado, objetivo] = comPesos(doc, pesos);
 
-        const issues = validateGuide(mutado, schema);
+          const issues = validateGuide(mutado, schema);
 
-        expect(porCodigo(issues, 'SCHEMA'), JSON.stringify(issues)).toEqual([]);
-        const reportado = porCodigo(issues, 'PESOS').filter((i) => i.itemId === objetivo);
-        if (desvio <= TOLERANCIA_PESOS) expect(reportado, 'soma dentro da tolerância deve ser aceita').toEqual([]);
-        else expect(reportado.length, 'soma fora da tolerância deve ser rejeitada').toBeGreaterThan(0);
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+          expect(porCodigo(issues, 'SCHEMA'), JSON.stringify(issues)).toEqual([]);
+          const reportado = porCodigo(issues, 'PESOS').filter((i) => i.itemId === objetivo);
+          if (desvio <= TOLERANCIA_PESOS) expect(reportado, 'soma dentro da tolerância deve ser aceita').toEqual([]);
+          else expect(reportado.length, 'soma fora da tolerância deve ser rejeitada').toBeGreaterThan(0);
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 21 (parte real): the sum of each objective in the real guide is 1. Validates: Requirements 7.9
   it('test_property_21_yaml_real_pesos_somam_um', () => {
@@ -274,45 +306,56 @@ describe('validador (port de test_validator_props.py)', () => {
   });
 
   // Property 32: Fluxo percorrível apenas com id, condição, próximo e estado. Validates: Requirements 13.2, 13.3, 13.5
-  it('test_property_32_fluxo_percorrivel_com_campos_minimos', () => {
-    fc.assert(
-      fc.property(validDocs(), (doc) => {
-        const reduzido = doc.decisoes.map((d: D) => Object.fromEntries(['id', 'tipo', 'condicao', 'proximo', 'estado'].map((k) => [k, d[k]])));
-        expect(percorrer(reduzido)).toEqual(new Set<string>(doc.decisoes.map((d: D) => d.id)));
-      }),
-      params(100),
-    );
-  }, TIMEOUT);
+  it(
+    'test_property_32_fluxo_percorrivel_com_campos_minimos',
+    () => {
+      fc.assert(
+        fc.property(validDocs(), (doc) => {
+          const reduzido = doc.decisoes.map((d: D) => Object.fromEntries(['id', 'tipo', 'condicao', 'proximo', 'estado'].map((k) => [k, d[k]])));
+          expect(percorrer(reduzido)).toEqual(new Set<string>(doc.decisoes.map((d: D) => d.id)));
+        }),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 
   // Property 32 (parte do Schema): rejects `proximo` without `para` or `condicao`, and `estado` that is not an object.
-  it('test_property_32_schema_rejeita_fluxo_malformado', () => {
-    const estadoRuim = fc.oneof(fc.constant(null), fc.integer(), fc.string({ maxLength: 5 }), fc.array(fc.integer(), { maxLength: 3 }), fc.boolean());
-    fc.assert(
-      fc.property(
-        validDocs(),
-        fc.integer({ min: 0, max: 10_000 }),
-        fc.constantFrom('sem_para', 'sem_condicao', 'estado_invalido'),
-        estadoRuim,
-        (doc, pick, defeito, ruim) => {
-          const mutado = structuredClone(doc);
-          let esperado: string;
-          if (defeito === 'estado_invalido') {
-            const i = pick % mutado.decisoes.length;
-            mutado.decisoes[i].estado = ruim;
-            esperado = `decisoes[${i}].estado`;
-          } else {
-            const pares = mutado.decisoes.flatMap((d: D, i: number) => d.proximo.map((_: D, j: number) => [i, j] as const));
-            const [i, j] = pares[pick % pares.length];
-            delete mutado.decisoes[i].proximo[j][defeito === 'sem_para' ? 'para' : 'condicao'];
-            esperado = `decisoes[${i}].proximo[${j}]`;
-          }
+  it(
+    'test_property_32_schema_rejeita_fluxo_malformado',
+    () => {
+      const estadoRuim = fc.oneof(fc.constant(null), fc.integer(), fc.string({ maxLength: 5 }), fc.array(fc.integer(), { maxLength: 3 }), fc.boolean());
+      fc.assert(
+        fc.property(
+          validDocs(),
+          fc.integer({ min: 0, max: 10_000 }),
+          fc.constantFrom('sem_para', 'sem_condicao', 'estado_invalido'),
+          estadoRuim,
+          (doc, pick, defeito, ruim) => {
+            const mutado = structuredClone(doc);
+            let esperado: string;
+            if (defeito === 'estado_invalido') {
+              const i = pick % mutado.decisoes.length;
+              mutado.decisoes[i].estado = ruim;
+              esperado = `decisoes[${i}].estado`;
+            } else {
+              const pares = mutado.decisoes.flatMap((d: D, i: number) => d.proximo.map((_: D, j: number) => [i, j] as const));
+              const [i, j] = pares[pick % pares.length];
+              delete mutado.decisoes[i].proximo[j][defeito === 'sem_para' ? 'para' : 'condicao'];
+              esperado = `decisoes[${i}].proximo[${j}]`;
+            }
 
-          const issues = validateGuide(mutado, schema);
+            const issues = validateGuide(mutado, schema);
 
-          expect(issues.some((x) => x.code === 'SCHEMA' && x.path === esperado), `${esperado} ${JSON.stringify(issues)}`).toBe(true);
-        },
-      ),
-      params(100),
-    );
-  }, TIMEOUT);
+            expect(
+              issues.some((x) => x.code === 'SCHEMA' && x.path === esperado),
+              `${esperado} ${JSON.stringify(issues)}`,
+            ).toBe(true);
+          },
+        ),
+        params(100),
+      );
+    },
+    TIMEOUT,
+  );
 });

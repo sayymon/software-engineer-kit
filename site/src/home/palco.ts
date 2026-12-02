@@ -85,8 +85,15 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     /** The icon of the chip in focus, or the first icon of the scene, on the right of the text. */
     const iconeDe = (raiz: HTMLElement | null, chip: HTMLAnchorElement | null, semente: number): Layout => {
       const caminho = chip?.querySelector('path')?.getAttribute('d') ?? raiz?.dataset.iconeInicial ?? ICONE_PADRAO;
-      const cor = chip ? chip.dataset.cor ?? COR_DEMANDA[chip.dataset.demanda ?? ''] ?? '#56B4E9' : raiz?.dataset.corInicial ?? '#7aa8ff';
-      return layoutIcone(amostrarIcone(caminho, Math.floor(n * 0.4)), [area.largura * (area.desloc - 0.06), 0], Math.min(area.altura * 0.46, area.largura * 0.3), n, hexParaRgb(cor), semente);
+      const cor = chip ? (chip.dataset.cor ?? COR_DEMANDA[chip.dataset.demanda ?? ''] ?? '#56B4E9') : (raiz?.dataset.corInicial ?? '#7aa8ff');
+      return layoutIcone(
+        amostrarIcone(caminho, Math.floor(n * 0.4)),
+        [area.largura * (area.desloc - 0.06), 0],
+        Math.min(area.altura * 0.46, area.largura * 0.3),
+        n,
+        hexParaRgb(cor),
+        semente,
+      );
     };
     return [titulo, iconeDe(raizes[1], foco[1], 21), iconeDe(raizes[2], foco[2], 31), noFim ? iconeDe(fim, focoDoFim, 41) : iconeDe(raizes[3], foco[3], 41)];
   }
@@ -103,18 +110,22 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     // Keep the visible height constant (about 12 world units) on narrow and wide screens.
-    camera.position.z = 12 / (2 * Math.tan((camera.fov * Math.PI) / 360)) * (w / h < 0.9 ? 1.5 : 1);
+    camera.position.z = (12 / (2 * Math.tan((camera.fov * Math.PI) / 360))) * (w / h < 0.9 ? 1.5 : 1);
   }
   redimensionar();
   aplicarLayouts();
   let tempoResize = 0;
-  addEventListener('resize', () => {
-    clearTimeout(tempoResize);
-    tempoResize = window.setTimeout(() => {
-      redimensionar();
-      aplicarLayouts();
-    }, 150);
-  }, { passive: true });
+  addEventListener(
+    'resize',
+    () => {
+      clearTimeout(tempoResize);
+      tempoResize = window.setTimeout(() => {
+        redimensionar();
+        aplicarLayouts();
+      }, 150);
+    },
+    { passive: true },
+  );
 
   const alvoPonteiro = { x: 9, y: 9, forca: 0, atualX: 9, atualY: 9, atualF: 0 };
   const onPonteiro = (e: PointerEvent) => {
@@ -191,7 +202,8 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
   let badge: HTMLElement | null = null;
   if (new URLSearchParams(location.search).has('fps')) {
     badge = document.createElement('div');
-    badge.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:99;padding:4px 8px;font:12px/1.2 ui-monospace,monospace;color:#9f9;background:#000a;border-radius:6px';
+    badge.style.cssText =
+      'position:fixed;left:8px;bottom:8px;z-index:99;padding:4px 8px;font:12px/1.2 ui-monospace,monospace;color:#9f9;background:#000a;border-radius:6px';
     document.body.append(badge);
   }
   let acumulado = 0;
@@ -251,8 +263,8 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     alvoPonteiro.atualF += (alvoPonteiro.forca - alvoPonteiro.atualF) * 0.08;
     particulas.definirPonteiro(alvoPonteiro.atualX, alvoPonteiro.atualY, alvoPonteiro.atualF);
     // Slow camera drift, plus a small parallax with the pointer.
-    camera.position.x = Math.sin(t * 0.13) * 0.5 + alvoPonteiro.atualX * 0.3 * (alvoPonteiro.atualF);
-    camera.position.y = Math.cos(t * 0.1) * 0.3 + alvoPonteiro.atualY * 0.2 * (alvoPonteiro.atualF);
+    camera.position.x = Math.sin(t * 0.13) * 0.5 + alvoPonteiro.atualX * 0.3 * alvoPonteiro.atualF;
+    camera.position.y = Math.cos(t * 0.1) * 0.3 + alvoPonteiro.atualY * 0.2 * alvoPonteiro.atualF;
     camera.lookAt(0, 0, 0);
     // The icons of the scenes sway a little; the title settles back.
     if (ativa >= 1) particulas.pontos.rotation.y += (Math.sin(t * 0.8) * 0.5 - particulas.pontos.rotation.y) * 0.06;

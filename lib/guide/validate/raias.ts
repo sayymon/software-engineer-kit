@@ -9,7 +9,11 @@ const list = (v: unknown): Doc[] => (Array.isArray(v) ? (v as Doc[]) : []);
 
 /** Ids of demands marked `biblioteca: true` (ordem.py: demandas_biblioteca). */
 export function demandasBiblioteca(doc: Doc): Set<string> {
-  return new Set(list(doc.demandas).filter((d) => d && d.biblioteca === true).map((d) => String(d.id)));
+  return new Set(
+    list(doc.demandas)
+      .filter((d) => d && d.biblioteca === true)
+      .map((d) => String(d.id)),
+  );
 }
 
 /** Lanes of a demand plus the library lanes it reaches through `chamada` nodes (ordem.py: raias_do_contexto). */

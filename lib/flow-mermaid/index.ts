@@ -20,8 +20,20 @@ const COR_PADRAO = '#CCCCCC';
 const RE_COR = /^#[0-9A-Fa-f]{6}$/;
 const RE_NOME_ARQUIVO = /^[A-Za-z0-9_.-]+$/;
 const RESERVADAS = new Set([
-  'end', 'graph', 'flowchart', 'subgraph', 'style', 'class', 'classdef', 'click', 'linkstyle',
-  'default', 'direction', 'call', 'href', 'interpolate',
+  'end',
+  'graph',
+  'flowchart',
+  'subgraph',
+  'style',
+  'class',
+  'classdef',
+  'click',
+  'linkstyle',
+  'default',
+  'direction',
+  'call',
+  'href',
+  'interpolate',
 ]);
 const RE_ID_SEGURO = /^[A-Za-z][A-Za-z0-9_]*$/;
 
@@ -97,7 +109,15 @@ const rgb = (cor: string): [number, number, number] => [
   Number.parseInt(cor.slice(5, 7), 16),
 ];
 const hex = (r: number, g: number, b: number): string =>
-  '#' + [r, g, b].map((v) => Math.max(0, Math.min(255, pyRound(v))).toString(16).toUpperCase().padStart(2, '0')).join('');
+  '#' +
+  [r, g, b]
+    .map((v) =>
+      Math.max(0, Math.min(255, pyRound(v)))
+        .toString(16)
+        .toUpperCase()
+        .padStart(2, '0'),
+    )
+    .join('');
 
 export function corValida(cor: unknown): string {
   return typeof cor === 'string' && RE_COR.test(cor) ? cor.toUpperCase() : COR_PADRAO;
@@ -225,8 +245,7 @@ const classeRaia = (ctx: Contexto, r: string) => `z_R_${indice(ctx, r)}`;
 const classeSub = (ctx: Contexto, r: string) => `z_S_${indice(ctx, r)}`;
 const classeSubCond = (ctx: Contexto, r: string) => `z_SC_${indice(ctx, r)}`;
 const classeChamada = (ctx: Contexto, chamadora: string, chamada: string) => `z_C_${indice(ctx, chamadora)}_${indice(ctx, chamada)}`;
-const classeDoNo = (ctx: Contexto, no: Item) =>
-  no.tipo === 'chamada' ? classeChamada(ctx, no.raia, no.raia_chamada) : classeRaia(ctx, no.raia);
+const classeDoNo = (ctx: Contexto, no: Item) => (no.tipo === 'chamada' ? classeChamada(ctx, no.raia, no.raia_chamada) : classeRaia(ctx, no.raia));
 const defClasse = (nome: string, fundo: string, borda: string, largura: number) =>
   `classDef ${nome} fill:${fundo},stroke:${borda},stroke-width:${largura}px,color:${corTexto(fundo)}`;
 
@@ -292,11 +311,7 @@ function pontes(ctx: Contexto, ids: Set<string>, ligacoes: Ligacoes): { decl: st
   for (const i of ordenar(ctx, ids)) {
     (ligacoes.get(i) ?? []).forEach((lig, n) => {
       const pid = `z_LIG_${sanitizarId(i)}_${n}`;
-      const partes = [
-        `<b>${escaparRotulo(lig.rotulo)}</b>`,
-        `demanda: ${escaparRotulo(lig.demandaDestino)}`,
-        `nó: ${escaparRotulo(lig.para)}`,
-      ];
+      const partes = [`<b>${escaparRotulo(lig.rotulo)}</b>`, `demanda: ${escaparRotulo(lig.demandaDestino)}`, `nó: ${escaparRotulo(lig.para)}`];
       decl.push(`${pid}{{"${partes.join('<br/>')}"}}`);
       pontesIds.push(pid);
       arestas.push(aresta(i, pid, escaparRotulo(lig.tipo), true));
@@ -334,8 +349,7 @@ function montar(
     }
   }
   const legendaSub = comLegenda && subtarefas && comSub.length > 0;
-  const legendaCond =
-    legendaSub && comSub.some((i) => subtarefasDoNo(ctx.nos.get(i) as Item).some((s) => truthy(s.quando)));
+  const legendaCond = legendaSub && comSub.some((i) => subtarefasDoNo(ctx.nos.get(i) as Item).some((s) => truthy(s.quando)));
   const linhas: string[] = ['flowchart LR'];
   if (comLegenda) linhas.push(...legenda(ctx, chamadasSemSubgraph, legendaSub, legendaCond).map((x) => '  ' + x));
   const cadeia: Aresta[] = [];
@@ -398,9 +412,7 @@ function montar(
       linhas.push('  ' + defClasse(classeSub(ctx, rid), clarear(cor, 0.55), escurecer(cor, 0.4), 1) + ',font-size:12px');
     }
     const raiasCond = [
-      ...new Set(
-        comSub.filter((i) => subtarefasDoNo(ctx.nos.get(i) as Item).some((s) => truthy(s.quando))).map((i) => String((ctx.nos.get(i) as Item).raia)),
-      ),
+      ...new Set(comSub.filter((i) => subtarefasDoNo(ctx.nos.get(i) as Item).some((s) => truthy(s.quando))).map((i) => String((ctx.nos.get(i) as Item).raia))),
     ].sort(porIndice);
     for (const rid of raiasCond) {
       const cor = corRaia(ctx, rid);
@@ -436,7 +448,9 @@ function montar(
   for (const classe of [...porClasse.keys()].sort((a, b) => cmpKey(chaveNatural(a), chaveNatural(b)))) {
     linhas.push(`  class ${(porClasse.get(classe) as string[]).join(',')} ${classe}`);
   }
-  const gateways = ordenar(ctx, ids).filter((i) => (ctx.nos.get(i) as Item).tipo === 'bifurcacao').map(sanitizarId);
+  const gateways = ordenar(ctx, ids)
+    .filter((i) => (ctx.nos.get(i) as Item).tipo === 'bifurcacao')
+    .map(sanitizarId);
   if (gateways.length) linhas.push(`  class ${gateways.join(',')} gw`);
   if (pontesIds.length) linhas.push(`  class ${pontesIds.join(',')} ponte`);
   for (const rid of agruparRaias ? raiasVisiveis : []) {
@@ -446,10 +460,7 @@ function montar(
   if (subtarefas) {
     for (const i of comSub) {
       const cor = corRaia(ctx, String((ctx.nos.get(i) as Item).raia));
-      linhas.push(
-        `  style ${idTs(i)} fill:${clarear(cor, 0.94)},stroke:${escurecer(cor, 0.3)},` +
-          'stroke-width:1.5px,stroke-dasharray:5 3,color:#000000',
-      );
+      linhas.push(`  style ${idTs(i)} fill:${clarear(cor, 0.94)},stroke:${escurecer(cor, 0.3)},` + 'stroke-width:1.5px,stroke-dasharray:5 3,color:#000000');
     }
   }
   const mapaIds: Record<string, string> = {};
@@ -507,13 +518,7 @@ function contextoDoGrafo(grafo: ModeloDeGrafo): Contexto {
  * Text of one view derived from a Modelo_de_Grafo (`visao`, `raia:<id>` or `completo`). Pure TypeScript,
  * no fs or node:*: it runs at build time and in the client. `subtarefas=true` expands the subtasks of each task.
  */
-export function gerarDiagramaDoGrafo(
-  grafo: ModeloDeGrafo,
-  visao: string,
-  comLegenda = true,
-  subtarefas = false,
-  agruparRaias = true,
-): Diagrama {
+export function gerarDiagramaDoGrafo(grafo: ModeloDeGrafo, visao: string, comLegenda = true, subtarefas = false, agruparRaias = true): Diagrama {
   const ctx = contextoDoGrafo(grafo);
   const ligacoes: Ligacoes = new Map(grafo.nos.filter((n) => n.ligacoes?.length).map((n) => [n.id, n.ligacoes as LigacaoDoGrafo[]]));
   const transicoes = (ids: Set<string>): Aresta[] =>
@@ -585,9 +590,7 @@ export function gerarDiagramaExpandido(grafo: ModeloDeGrafo, conj: ConjuntoExpan
   const v = projetar(grafo, conj);
   const ids = new Set(v.nos.map((n) => n.id));
   const ctx = contextoDoGrafo({ ...grafo, nos: grafo.nos.filter((n) => ids.has(n.id)) });
-  const ligacoes: Ligacoes = new Map(
-    grafo.nos.filter((n) => ids.has(n.id) && n.ligacoes?.length).map((n) => [n.id, n.ligacoes as LigacaoDoGrafo[]]),
-  );
+  const ligacoes: Ligacoes = new Map(grafo.nos.filter((n) => ids.has(n.id) && n.ligacoes?.length).map((n) => [n.id, n.ligacoes as LigacaoDoGrafo[]]));
   const expandeSub = new Set(v.nos.filter((n) => n.subtarefas.length > 0).map((n) => n.id));
   const comSub = ordenar(ctx, ids).filter((i) => expandeSub.has(i));
   const saidaDe = new Map<string, string>();
@@ -694,7 +697,9 @@ export function gerarDiagramaExpandido(grafo: ModeloDeGrafo, conj: ConjuntoExpan
   for (const classe of [...porClasse.keys()].sort((a, b) => cmpKey(chaveNatural(a), chaveNatural(b)))) {
     linhas.push(`  class ${(porClasse.get(classe) as string[]).join(',')} ${classe}`);
   }
-  const gateways = ordenar(ctx, ids).filter((i) => (ctx.nos.get(i) as Item).tipo === 'bifurcacao').map(sanitizarId);
+  const gateways = ordenar(ctx, ids)
+    .filter((i) => (ctx.nos.get(i) as Item).tipo === 'bifurcacao')
+    .map(sanitizarId);
   if (gateways.length) linhas.push(`  class ${gateways.join(',')} gw`);
   if (p.ids.length) linhas.push(`  class ${p.ids.join(',')} ponte`);
   for (const rid of raiasExpandidas) {
@@ -703,10 +708,7 @@ export function gerarDiagramaExpandido(grafo: ModeloDeGrafo, conj: ConjuntoExpan
   }
   for (const i of comSub) {
     const cor = corRaia(ctx, raiaDe(i));
-    linhas.push(
-      `  style ${idTs(i)} fill:${clarear(cor, 0.94)},stroke:${escurecer(cor, 0.3)},` +
-        'stroke-width:1.5px,stroke-dasharray:5 3,color:#000000',
-    );
+    linhas.push(`  style ${idTs(i)} fill:${clarear(cor, 0.94)},stroke:${escurecer(cor, 0.3)},` + 'stroke-width:1.5px,stroke-dasharray:5 3,color:#000000');
   }
   const mapaIds: Record<string, string> = {};
   for (const i of ordenar(ctx, ids)) mapaIds[sanitizarId(i)] = i;

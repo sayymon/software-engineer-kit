@@ -23,7 +23,11 @@ export interface CriterioFiltro {
 export const CRITERIO_PADRAO: CriterioFiltro = { camadas: new Set<Camada>(['nucleo', 'fluxo']), hubs: false, texto: '', facetas: {} };
 
 export function normalizar(s: string): string {
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
 }
 
 /** Nodes that pass every filter. A node without a value for a filtered facet is excluded; an unfiltered facet keeps it. */

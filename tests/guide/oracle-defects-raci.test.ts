@@ -20,7 +20,8 @@ const keyOf = (k: Key) => JSON.stringify(k);
 const clone = (): D => JSON.parse(JSON.stringify(base));
 const mine = <T extends { code: string }>(l: T[]) => l.filter((i) => CODES.includes(i.code));
 const tsIssues = (doc: D, opcoes: { avisos?: boolean; completude?: boolean }) => validateGuide(doc, schema, opcoes);
-const tsKeys = (doc: D, opcoes: { avisos?: boolean; completude?: boolean }): Key[] => mine(tsIssues(doc, opcoes)).map((p) => [p.code, p.nivel, p.path, p.itemId ?? null]);
+const tsKeys = (doc: D, opcoes: { avisos?: boolean; completude?: boolean }): Key[] =>
+  mine(tsIssues(doc, opcoes)).map((p) => [p.code, p.nivel, p.path, p.itemId ?? null]);
 
 describe('planted role/RACI warnings (TypeScript)', () => {
   it('the real document has none of these warnings', () => {

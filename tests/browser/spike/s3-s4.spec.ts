@@ -71,7 +71,13 @@ const mediana = (xs: number[]) => {
 };
 const maximo = (xs: number[]) => (xs.length ? Math.max(...xs) : null);
 const r1 = (n: number | null) => (n === null ? null : round(n));
-const resumo = (xs: number[]) => ({ n: xs.length, mediana: r1(mediana(xs)), p95: xs.length ? round(p95(xs)) : null, max: r1(maximo(xs)), amostras: xs.map((x) => round(x, 2)) });
+const resumo = (xs: number[]) => ({
+  n: xs.length,
+  mediana: r1(mediana(xs)),
+  p95: xs.length ? round(p95(xs)) : null,
+  max: r1(maximo(xs)),
+  amostras: xs.map((x) => round(x, 2)),
+});
 
 // ------------------------------------------------------------------ instrumentação da página
 interface Metricas {
@@ -178,7 +184,11 @@ async function capturar(ctx: Contexto, fases: string[]): Promise<Record<string, 
   const dados = await ctx.page.evaluate(() => {
     const w = window as any;
     w.__parar = true;
-    return { mov: w.__mov, lt: w.__lt, raf: w.__raf } as { mov: Array<{ fase: string; lat: number }>; lt: Array<{ fase: string; dur: number }>; raf: Array<{ fase: string; gap: number }> };
+    return { mov: w.__mov, lt: w.__lt, raf: w.__raf } as {
+      mov: Array<{ fase: string; lat: number }>;
+      lt: Array<{ fase: string; dur: number }>;
+      raf: Array<{ fase: string; gap: number }>;
+    };
   });
   const out: Record<string, CapturaFase> = {};
   for (const f of fases) {
@@ -230,17 +240,21 @@ const relatorio: Record<string, any> = {
     execucoes: RUNS,
     execucoes_casos_pesados: RUNS_PESADO,
     p95: 'nearest-rank sobre as amostras ordenadas',
-    por_execucao: 'contexto novo do navegador por execução, CPU 4x (CDP Emulation.setCPUThrottlingRate), uma renderização de aquecimento (diagrama de 2 nós, fora da medida)',
+    por_execucao:
+      'contexto novo do navegador por execução, CPU 4x (CDP Emulation.setCPUThrottlingRate), uma renderização de aquecimento (diagrama de 2 nós, fora da medida)',
     alvo_s3: `resposta do mouse abaixo de ${ALVO_MS} ms durante um render de cerca de 3 s`,
     resposta_do_mouse: {
-      evento_handler_ms: 'performance.now() no handler de mousemove menos event.timeStamp (atraso entre o evento chegar ao navegador e a thread principal tratá-lo)',
-      roundtrip_mouse_ms: 'tempo de page.mouse.move (CDP Input.dispatchMouseEvent), que só retorna depois que a página trata o evento; um mousemove a cada ~20 ms',
+      evento_handler_ms:
+        'performance.now() no handler de mousemove menos event.timeStamp (atraso entre o evento chegar ao navegador e a thread principal tratá-lo)',
+      roundtrip_mouse_ms:
+        'tempo de page.mouse.move (CDP Input.dispatchMouseEvent), que só retorna depois que a página trata o evento; um mousemove a cada ~20 ms',
       long_tasks: 'PerformanceObserver longtask (> 50 ms) do documento principal',
       raf_gap_max_ms: 'maior intervalo entre quadros requestAnimationFrame do documento principal',
       resposta_do_mouse_pior_momento_ms: 'por execução, o maior entre evento_handler e roundtrip; o p95 entre execuções é comparado ao alvo',
     },
     limites_do_kit: LIMITES_ELEVADOS,
-    iframe_carga_do_mermaid: 'inline no srcdoc: com origem opaca (sandbox sem allow-same-origin) o Chromium bloqueou o <script src> do servidor de loopback ("Permission was denied for this request to access the `loopback` address space"); o bundle de ~3 MB vai no próprio srcdoc e o tempo de carga fica fora da medida (aquecimento)',
+    iframe_carga_do_mermaid:
+      'inline no srcdoc: com origem opaca (sandbox sem allow-same-origin) o Chromium bloqueou o <script src> do servidor de loopback ("Permission was denied for this request to access the `loopback` address space"); o bundle de ~3 MB vai no próprio srcdoc e o tempo de carga fica fora da medida (aquecimento)',
   },
   conjuntos: Object.fromEntries(Object.entries(TEXTOS).map(([id, t]) => [id, { descricao: t.descricao, caracteres: t.texto.length }])),
 };
@@ -283,7 +297,9 @@ async function rodarS3(browser: Browser, modo: ModoS3, id: string) {
             f.setAttribute('sandbox', 'allow-scripts');
             f.style.cssText = 'position:absolute;left:-5000px;top:0;width:1200px;height:800px;border:0';
             f.srcdoc =
-              '<!doctype html><meta charset="utf-8"><body><script>' + codigo + '<\/script><script>' +
+              '<!doctype html><meta charset="utf-8"><body><script>' +
+              codigo +
+              '<\/script><script>' +
               'addEventListener("message", async (ev) => { const d = ev.data; if (d.tipo !== "render") return;' +
               ' try { mermaid.initialize(d.config); const t = performance.now(); const out = await mermaid.render("sbx-" + d.n, d.texto);' +
               ' parent.postMessage({ tipo: "fim", id: d.id, ms: performance.now() - t, bytes: out.svg.length }, "*"); }' +
@@ -431,9 +447,19 @@ test('S3: iframe com sandbox sem allow-same-origin, Mermaid na thread principal 
   }
   relatorio.s3 = {
     alvo: relatorio.metodo.alvo_s3,
-    nota_sobre_render_de_3s: 'o conjunto `completo` leva cerca de 3 a 4 s com CPU 4x (s1-s2.json); `completo_subtarefas` leva cerca de 10 s e entra com menos execuções',
-    casos: { controle_sem_render: controle, principal_completo: principal, iframe_sandbox_completo: iframe, principal_completo_subtarefas: principalPesado, iframe_sandbox_completo_subtarefas: iframePesado, iframe_sandbox_processo_isolado_completo: isoCompleto, iframe_sandbox_processo_isolado_completo_subtarefas: isoPesado },
-    nota_isolado: 'os dois últimos casos usam um Chromium lançado com --enable-features=IsolateSandboxedIframes, que pede processo próprio para iframes com sandbox; veja `iframe.processo_proprio` em cada caso',
+    nota_sobre_render_de_3s:
+      'o conjunto `completo` leva cerca de 3 a 4 s com CPU 4x (s1-s2.json); `completo_subtarefas` leva cerca de 10 s e entra com menos execuções',
+    casos: {
+      controle_sem_render: controle,
+      principal_completo: principal,
+      iframe_sandbox_completo: iframe,
+      principal_completo_subtarefas: principalPesado,
+      iframe_sandbox_completo_subtarefas: iframePesado,
+      iframe_sandbox_processo_isolado_completo: isoCompleto,
+      iframe_sandbox_processo_isolado_completo_subtarefas: isoPesado,
+    },
+    nota_isolado:
+      'os dois últimos casos usam um Chromium lançado com --enable-features=IsolateSandboxedIframes, que pede processo próprio para iframes com sandbox; veja `iframe.processo_proprio` em cada caso',
   };
   fechar(browser.version());
   expect(relatorio.s3.casos).toBeTruthy();
@@ -481,7 +507,8 @@ test('S3: Mermaid em Worker', async ({ browser }) => {
         viavel: !falhou,
         conjunto_testado: 'uma_raia',
         evidencia: r,
-        leitura: 'o bundle do Mermaid depende de document/window (DOM) para o layout e a limpeza do SVG; um Worker não tem DOM, então o render não conclui. Resultado esperado confirmado quando `viavel` é false.',
+        leitura:
+          'o bundle do Mermaid depende de document/window (DOM) para o layout e a limpeza do SVG; um Worker não tem DOM, então o render não conclui. Resultado esperado confirmado quando `viavel` é false.',
       },
     };
   } finally {
@@ -497,7 +524,18 @@ test('S4: cache de SVG por conjunto (acerto contra erro) e memória', async ({ b
   test.skip(ONLY === 's3', 'SPIKE_ONLY=s3');
   test.setTimeout(0);
   const ids = ['visao_geral', 'uma_raia', 'cinco_raias', 'completo'];
-  type Linha = { id: string; render_ms: number; insercao_sync_ms: number; insercao_ate_quadro_ms: number; hit_sync_ms: number; hit_ate_quadro_ms: number; svg_bytes: number; heap_bytes_cumulativo: number; heap_delta_bytes: number; nos_dom: number };
+  type Linha = {
+    id: string;
+    render_ms: number;
+    insercao_sync_ms: number;
+    insercao_ate_quadro_ms: number;
+    hit_sync_ms: number;
+    hit_ate_quadro_ms: number;
+    svg_bytes: number;
+    heap_bytes_cumulativo: number;
+    heap_delta_bytes: number;
+    nos_dom: number;
+  };
 
   async function sequencia(idsRun: string[]): Promise<Linha[]> {
     const { ctx, fechar: fecharCtx } = await abrir(browser, HTML_BASE);
@@ -535,7 +573,15 @@ test('S4: cache de SVG por conjunto (acerto contra erro) e memória', async ({ b
             alvo.innerHTML = '';
             const hit = await inserir(cache.get(id) as string);
             await w.__nota(`cache_${id}`);
-            out.push({ id, render_ms: renderMs, insercao_sync_ms: ins.sync, insercao_ate_quadro_ms: ins.quadro, hit_sync_ms: hit.sync, hit_ate_quadro_ms: hit.quadro, svg_bytes: r.svg.length * 2 });
+            out.push({
+              id,
+              render_ms: renderMs,
+              insercao_sync_ms: ins.sync,
+              insercao_ate_quadro_ms: ins.quadro,
+              hit_sync_ms: hit.sync,
+              hit_ate_quadro_ms: hit.quadro,
+              svg_bytes: r.svg.length * 2,
+            });
           }
           return out;
         },
@@ -547,7 +593,12 @@ test('S4: cache de SVG por conjunto (acerto contra erro) e memória', async ({ b
         const snap = ctx.snaps[`cache_${l.id}`];
         const delta = snap.heap_bytes - anterior;
         anterior = snap.heap_bytes;
-        return { ...l, heap_bytes_cumulativo: snap.heap_bytes - ctx.snaps.base.heap_bytes, heap_delta_bytes: delta, nos_dom: nodesDe(`cache_${l.id}`) } as Linha;
+        return {
+          ...l,
+          heap_bytes_cumulativo: snap.heap_bytes - ctx.snaps.base.heap_bytes,
+          heap_delta_bytes: delta,
+          nos_dom: nodesDe(`cache_${l.id}`),
+        } as Linha;
       });
     } finally {
       await fecharCtx();
@@ -598,7 +649,8 @@ test('S4: cache de SVG por conjunto (acerto contra erro) e memória', async ({ b
       erros,
       por_conjunto: { ...Object.fromEntries(ids.map((id) => [id, porId(id, rodadas)])), completo_subtarefas: porId('completo_subtarefas', pesadas) },
       memoria_total_do_cache_dos_4_conjuntos_kb_mediana: KB(mediana(rodadas.map((r) => r[r.length - 1]?.heap_bytes_cumulativo ?? 0)) ?? 0),
-      nota_memoria: 'heap_delta inclui o que o Mermaid retém ao renderizar o conjunto (estado interno) além da string do SVG; svg_kb_utf16 é só a string (2 bytes por caractere)',
+      nota_memoria:
+        'heap_delta inclui o que o Mermaid retém ao renderizar o conjunto (estado interno) além da string do SVG; svg_kb_utf16 é só a string (2 bytes por caractere)',
     },
   };
   fechar(browser.version());
@@ -674,7 +726,14 @@ test('S4: render antecipado em tempo ocioso (requestIdleCallback) depois da Vis�
             const hit = await inserir(cache.get(proximas[0].id) as string);
             const miss = await render(proximas[0].texto);
             const missAteQuadro = miss.ms + (await inserir(miss.svg));
-            await nota('fim', { visao_ate_quadro_ms: visaoAteQuadro, visao_render_ms: v.ms, itens, duracaoAntecipacao, hit_ate_quadro_ms: hit, miss_ate_quadro_ms: missAteQuadro });
+            await nota('fim', {
+              visao_ate_quadro_ms: visaoAteQuadro,
+              visao_render_ms: v.ms,
+              itens,
+              duracaoAntecipacao,
+              hit_ate_quadro_ms: hit,
+              miss_ate_quadro_ms: missAteQuadro,
+            });
           },
           { visao: TEXTOS.visao_geral.texto, proximas: PROXIMAS.map((r) => ({ id: r, texto: TEXTOS[`raia_${r}`].texto })) },
         )
@@ -688,7 +747,12 @@ test('S4: render antecipado em tempo ocioso (requestIdleCallback) depois da Vis�
       return {
         captura: cap,
         fim: fim ?? null,
-        cpu_da_antecipacao_ms: { tarefa: round(cpu('TaskDuration')), script: round(cpu('ScriptDuration')), layout: round(cpu('LayoutDuration')), estilo: round(cpu('RecalcStyleDuration')) },
+        cpu_da_antecipacao_ms: {
+          tarefa: round(cpu('TaskDuration')),
+          script: round(cpu('ScriptDuration')),
+          layout: round(cpu('LayoutDuration')),
+          estilo: round(cpu('RecalcStyleDuration')),
+        },
         heap_antes_kb: KB(ctx.snaps.antecipacao?.heap_bytes ?? 0),
         heap_depois_kb: KB(ctx.snaps.pos_antecipacao?.heap_bytes ?? 0),
         heap_delta_kb: KB((ctx.snaps.pos_antecipacao?.heap_bytes ?? 0) - (ctx.snaps.antecipacao?.heap_bytes ?? 0)),
@@ -711,7 +775,12 @@ test('S4: render antecipado em tempo ocioso (requestIdleCallback) depois da Vis�
     }
   }
   const col = (f: (e: (typeof execs)[number]) => number) => execs.map(f);
-  const itensRender = PROXIMAS.map((id, idx) => ({ id, render_ms: resumo(execs.map((e) => (e.fim as any).itens[idx].render_ms)), espera_pelo_idle_ms: resumo(execs.map((e) => (e.fim as any).itens[idx].espera_pelo_idle_ms)), did_timeout_em: execs.filter((e) => (e.fim as any).itens[idx].did_timeout).length }));
+  const itensRender = PROXIMAS.map((id, idx) => ({
+    id,
+    render_ms: resumo(execs.map((e) => (e.fim as any).itens[idx].render_ms)),
+    espera_pelo_idle_ms: resumo(execs.map((e) => (e.fim as any).itens[idx].espera_pelo_idle_ms)),
+    did_timeout_em: execs.filter((e) => (e.fim as any).itens[idx].did_timeout).length,
+  }));
   const medianaHit = mediana(col((e) => (e.fim as any).hit_ate_quadro_ms)) ?? 0;
   const medianaMiss = mediana(col((e) => (e.fim as any).miss_ate_quadro_ms)) ?? 0;
   relatorio.s4 = {
@@ -738,7 +807,11 @@ test('S4: render antecipado em tempo ocioso (requestIdleCallback) depois da Vis�
         estilo: resumo(col((e) => e.cpu_da_antecipacao_ms.estilo)),
         nota: 'tempo de CPU gasto à toa se a pessoa nunca abrir essas raias; os valores vêm do contador do navegador com CPU 4x ativo',
       },
-      memoria: { heap_delta_kb: resumo(col((e) => e.heap_delta_kb)), heap_depois_kb: resumo(col((e) => e.heap_depois_kb)), nos_dom_depois: resumo(col((e) => e.nos_dom_depois)) },
+      memoria: {
+        heap_delta_kb: resumo(col((e) => e.heap_delta_kb)),
+        heap_depois_kb: resumo(col((e) => e.heap_depois_kb)),
+        nos_dom_depois: resumo(col((e) => e.nos_dom_depois)),
+      },
       resposta_do_mouse_por_fase: {
         visao_geral_render: agregarFase(execs.map((e) => e.captura.visao_geral)),
         controle_ocioso: agregarFase(execs.map((e) => e.captura.controle_ocioso)),

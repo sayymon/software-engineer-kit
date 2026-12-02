@@ -9,14 +9,12 @@ import { casos, casosReais, demandasComRaias, guiaReal } from './geradores';
 
 const NUM_RUNS = 100;
 
-const grafoDoCaso = ({ doc, demanda }: { doc: Parameters<typeof gerarGrafo>[0]; demanda: string }): ModeloDeGrafo =>
-  gerarGrafo(doc, demanda);
+const grafoDoCaso = ({ doc, demanda }: { doc: Parameters<typeof gerarGrafo>[0]; demanda: string }): ModeloDeGrafo => gerarGrafo(doc, demanda);
 
 const tarefasDe = (g: ModeloDeGrafo): string[] => g.nos.filter((n) => n.tipo === 'tarefa').map((n) => n.id);
 
 /** Random subset of `ids`, in random order. */
-const subconjunto = (ids: string[]): fc.Arbitrary<string[]> =>
-  ids.length ? fc.shuffledSubarray(ids) : fc.constant([]);
+const subconjunto = (ids: string[]): fc.Arbitrary<string[]> => (ids.length ? fc.shuffledSubarray(ids) : fc.constant([]));
 
 const conjuntos = (g: ModeloDeGrafo): fc.Arbitrary<ConjuntoExpandido> =>
   fc
@@ -28,19 +26,12 @@ const paresMonotonos = (g: ModeloDeGrafo): fc.Arbitrary<[ConjuntoExpandido, Conj
   conjuntos(g).chain((b) =>
     fc
       .tuple(subconjunto([...b.raias]), subconjunto([...b.subtarefas]), fc.boolean())
-      .map(([r, s, t]): [ConjuntoExpandido, ConjuntoExpandido] => [
-        { raias: new Set(r), subtarefas: new Set(s), todasSubtarefas: b.todasSubtarefas && t },
-        b,
-      ]),
+      .map(([r, s, t]): [ConjuntoExpandido, ConjuntoExpandido] => [{ raias: new Set(r), subtarefas: new Set(s), todasSubtarefas: b.todasSubtarefas && t }, b]),
   );
 
 const ids = (xs: { id: string }[]) => new Set(xs.map((x) => x.id));
 const mesmo = (a: ConjuntoExpandido, b: ConjuntoExpandido) =>
-  expect([[...a.raias].sort(), [...a.subtarefas].sort(), a.todasSubtarefas]).toEqual([
-    [...b.raias].sort(),
-    [...b.subtarefas].sort(),
-    b.todasSubtarefas,
-  ]);
+  expect([[...a.raias].sort(), [...a.subtarefas].sort(), a.todasSubtarefas]).toEqual([[...b.raias].sort(), [...b.subtarefas].sort(), b.todasSubtarefas]);
 
 // Feature: experiencia-fluxos-catalogo, Property 10: A expansão é monótona
 describe('Property 10: a expansão é monótona', () => {
@@ -90,12 +81,7 @@ describe('Property 10: a expansão é monótona', () => {
         casos()
           .map(grafoDoCaso)
           .filter((g) => g.nos.some((n) => n.tipo === 'tarefa' && n.subtarefas.length > 0))
-          .chain((g) =>
-            fc.tuple(
-              fc.constant(g),
-              fc.constantFrom(...g.nos.filter((n) => n.tipo === 'tarefa' && n.subtarefas.length > 0).map((n) => n.id)),
-            ),
-          ),
+          .chain((g) => fc.tuple(fc.constant(g), fc.constantFrom(...g.nos.filter((n) => n.tipo === 'tarefa' && n.subtarefas.length > 0).map((n) => n.id)))),
         ([g, tarefa]) => {
           const todas: ConjuntoExpandido = { raias: new Set(g.raias.map((r) => r.id)), subtarefas: new Set(), todasSubtarefas: false };
           const p0 = projetar(g, todas);
@@ -151,7 +137,10 @@ describe('Property 11: a projeção conserva arestas, Nós e extremos', () => {
     const expandida = (id: string) => conj.raias.has(raiaDe.get(id)!);
     const extremos = (id: string) => (expandida(id) ? id : `cluster:${raiaDe.get(id)}`);
     const esperadas = new Set(
-      g.arestas.map((a) => [extremos(a.origem), extremos(a.destino)] as const).filter(([o, d]) => o !== d || !o.startsWith('cluster:')).map(([o, d]) => `${o}>${d}`),
+      g.arestas
+        .map((a) => [extremos(a.origem), extremos(a.destino)] as const)
+        .filter(([o, d]) => o !== d || !o.startsWith('cluster:'))
+        .map(([o, d]) => `${o}>${d}`),
     );
     expect(new Set(p.arestas.map((e) => `${e.origem}>${e.destino}`))).toEqual(esperadas);
   };

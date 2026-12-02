@@ -29,7 +29,10 @@ if (process.argv.includes('--json')) {
     for (const [k, n] of linhas) console.log(`  ${String(n).padStart(6)}  ${k}`);
   };
   console.log(`Referências fora do nível: ${violacoes.length}`);
-  tabela('Por tipo de nota', contar(violacoes, (v) => `${v.tipo} (${v.onde})`));
+  tabela(
+    'Por tipo de nota',
+    contar(violacoes, (v) => `${v.tipo} (${v.onde})`),
+  );
   console.log(`\nNomes sem link (candidatos): ${nomes.length}`);
   tabela('Por tipo de origem e destino permitido', contar(nomes, (n) => `${n.tipo} -> ${n.tipoAlvo}: ${n.permitido ? 'ligar' : 'reescrever'}`).slice(0, 30));
   tabela('Nomes mais citados', contar(nomes, (n) => n.nome).slice(0, 30));

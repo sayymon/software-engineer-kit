@@ -2,7 +2,14 @@
 // @vitest-environment jsdom
 // Interaction of the Diagrama (Requirements 3.2 to 3.11): click up to 3 px, drag, arrows, Ctrl/Cmd + wheel, zoom buttons, help text, Enter/Space.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { EVENTO_ABRIR_NO, EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, ZOOM_MAX, montarInteracao, type InteracaoMontada } from '../../site/src/flow-app/interaction';
+import {
+  EVENTO_ABRIR_NO,
+  EVENTO_ABRIR_RAIA,
+  EVENTO_EXPANDIR_RAIA,
+  ZOOM_MAX,
+  montarInteracao,
+  type InteracaoMontada,
+} from '../../site/src/flow-app/interaction';
 
 const t = (c: string) => c;
 let palco: HTMLElement;
@@ -17,7 +24,8 @@ const ptr = (tipo: string, alvo: Element, x: number, y: number, extra: MouseEven
 };
 
 beforeEach(() => {
-  document.body.innerHTML = '<div id="flow-panel" class="flow-stage" tabindex="0"><svg width="400" viewBox="0 0 400 200"><g data-id="a" role="button" tabindex="0"><text>A</text></g><g data-id="b" role="button" tabindex="0"></g></svg></div>';
+  document.body.innerHTML =
+    '<div id="flow-panel" class="flow-stage" tabindex="0"><svg width="400" viewBox="0 0 400 200"><g data-id="a" role="button" tabindex="0"><text>A</text></g><g data-id="b" role="button" tabindex="0"></g></svg></div>';
   palco = document.getElementById('flow-panel') as HTMLElement;
   abertos = [];
   palco.addEventListener(EVENTO_ABRIR_NO, (e) => abertos.push((e as CustomEvent<{ id: string }>).detail.id));
@@ -167,10 +175,12 @@ describe('Cluster_de_Raia recolhido e rótulo de raia expandida (Requirements 20
   let expandidas: string[];
   let abertas: string[];
   beforeEach(() => {
-    palco.querySelector('svg')?.insertAdjacentHTML(
-      'beforeend',
-      '<g data-id="cluster:r2" role="button" tabindex="0"><text>R2</text></g><g class="cluster" data-id="r1" role="group"><g class="cluster-label"><text>R1</text></g></g>',
-    );
+    palco
+      .querySelector('svg')
+      ?.insertAdjacentHTML(
+        'beforeend',
+        '<g data-id="cluster:r2" role="button" tabindex="0"><text>R2</text></g><g class="cluster" data-id="r1" role="group"><g class="cluster-label"><text>R1</text></g></g>',
+      );
     expandidas = [];
     abertas = [];
     palco.addEventListener(EVENTO_EXPANDIR_RAIA, (e) => expandidas.push((e as CustomEvent<{ raia: string }>).detail.raia));

@@ -211,12 +211,13 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
     };
     buscaEl.addEventListener('input', aoBuscar);
 
-    const aoSelecionar = (s: HTMLSelectElement): (() => void) => () => {
-      if (!vivo) return;
-      const mudanca: Partial<EstadoDasJornadas> =
-        s.dataset.jornadasSelect === 'emissor' ? { emissor: s.value || undefined } : { area: s.value || undefined };
-      aplicar(atualizarEstado(modelo, mudanca, 'push', win));
-    };
+    const aoSelecionar =
+      (s: HTMLSelectElement): (() => void) =>
+      () => {
+        if (!vivo) return;
+        const mudanca: Partial<EstadoDasJornadas> = s.dataset.jornadasSelect === 'emissor' ? { emissor: s.value || undefined } : { area: s.value || undefined };
+        aplicar(atualizarEstado(modelo, mudanca, 'push', win));
+      };
     const ouvintesSelecao = seletores.map((s) => {
       const ouvinte = aoSelecionar(s);
       s.addEventListener('change', ouvinte);

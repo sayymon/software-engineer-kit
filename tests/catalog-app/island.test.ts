@@ -104,7 +104,8 @@ let controlador: ControladorDoCatalogo | undefined;
 
 beforeEach(() => {
   window.history.replaceState(null, '', '/pt-BR/catalog/');
-  document.body.innerHTML = '<article><div data-island="catalog" hidden></div><section class="area-group">g1</section><section class="area-group">g2</section></article>';
+  document.body.innerHTML =
+    '<article><div data-island="catalog" hidden></div><section class="area-group">g1</section><section class="area-group">g2</section></article>';
 });
 
 afterEach(() => {
@@ -388,13 +389,17 @@ describe('histórico', () => {
   });
 });
 
-const linguagensSummary = (raiz: HTMLElement, campo: string): string => raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
+const linguagensSummary = (raiz: HTMLElement, campo: string): string =>
+  raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
 
 describe('tela inicial com essenciais', () => {
   it('sem busca nem Filtro mostra só os essenciais; ao buscar mostra todo o resultado', async () => {
     const comCategoria: CatalogoApi = {
       ...catalogo,
-      items: [...catalogo.items, { ...item('cat', 'categoria', 'Categoria', 'x', {}), faixas: { maisBarata: [], custoBeneficio: [], qualidadeMaxima: [], essenciais: ['git'] } }],
+      items: [
+        ...catalogo.items,
+        { ...item('cat', 'categoria', 'Categoria', 'x', {}), faixas: { maisBarata: [], custoBeneficio: [], qualidadeMaxima: [], essenciais: ['git'] } },
+      ],
     };
     const raiz = document.querySelector<HTMLElement>('[data-island="catalog"]')!;
     controlador = criarControlador({ ...deps, carregarCatalogo: async () => comCategoria });
@@ -413,14 +418,32 @@ describe('visão de categoria e modal', () => {
   const comCategoria: CatalogoApi = {
     ...catalogo,
     items: [
-      ...catalogo.items.map((i) => ({ ...i, facetas: { ...i.facetas, categorias: ['cat'] }, resumo: `Resumo de ${i.nome}`, detalhe: { casosDeUso: [{ nome: 'Versionar' }] } })),
+      ...catalogo.items.map((i) => ({
+        ...i,
+        facetas: { ...i.facetas, categorias: ['cat'] },
+        resumo: `Resumo de ${i.nome}`,
+        detalhe: { casosDeUso: [{ nome: 'Versionar' }] },
+      })),
       { ...item('cat', 'categoria', 'Categoria', 'x', {}), faixas: { maisBarata: [opcao], custoBeneficio: [], qualidadeMaxima: [], essenciais: [] } },
     ],
   };
   const montarCategoria = async (): Promise<HTMLElement> => {
     window.history.replaceState(null, '', '/pt-BR/catalog/#categorias=cat');
     const raiz = document.querySelector<HTMLElement>('[data-island="catalog"]')!;
-    const facetasComCategoria = { ...facetas, facetas: [...facetas.facetas, { campo: 'categorias', tipoValor: 'lista-de-ids' as const, aplicavelA: ['ferramenta', 'licenca', 'padrao'], rotuloChaveI18n: 'facet.categorias', universo: 5, valores: [{ valor: 'cat', contagem: 5 }] }] };
+    const facetasComCategoria = {
+      ...facetas,
+      facetas: [
+        ...facetas.facetas,
+        {
+          campo: 'categorias',
+          tipoValor: 'lista-de-ids' as const,
+          aplicavelA: ['ferramenta', 'licenca', 'padrao'],
+          rotuloChaveI18n: 'facet.categorias',
+          universo: 5,
+          valores: [{ valor: 'cat', contagem: 5 }],
+        },
+      ],
+    };
     controlador = criarControlador({ carregarCatalogo: async () => comCategoria, carregarFacetas: async () => facetasComCategoria });
     await controlador.montar(raiz, { locale: 'pt-BR', base: '', textos, atrasoDaBusca: 0 });
     return raiz;

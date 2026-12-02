@@ -4,7 +4,12 @@ import { appendToLock, checkIds, checkLock, lockFromFrozen, unlockedIds } from '
 
 describe('checkIds', () => {
   it('accepts unique snake_case ids', () => {
-    expect(checkIds([{ id: 'a_b', file: 'a.md' }, { id: 'c1', file: 'c.md' }])).toEqual([]);
+    expect(
+      checkIds([
+        { id: 'a_b', file: 'a.md' },
+        { id: 'c1', file: 'c.md' },
+      ]),
+    ).toEqual([]);
   });
   it('reports invalid and duplicate ids', () => {
     const kinds = checkIds([

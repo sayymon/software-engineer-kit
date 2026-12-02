@@ -41,8 +41,11 @@ const hash = (page: Page) => new URL(page.url()).hash;
 const barra = (page: Page) => page.locator('[data-flow-subtarefas]');
 const alternador = (page: Page) => page.locator('[data-flow-subtarefas-alternar]');
 const noDe = (page: Page, id: string) => palco(page).locator(`svg g.node[data-id="${id}"]`);
-const idsDosNos = (page: Page) => palco(page).locator('svg g.node[data-id]').evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id') as string));
-const texto = async (page: Page, id: string) => (((await noDe(page, id).textContent()) ?? '').replace(/\s+/g, ' ')).trim();
+const idsDosNos = (page: Page) =>
+  palco(page)
+    .locator('svg g.node[data-id]')
+    .evaluateAll((ns) => ns.map((n) => n.getAttribute('data-id') as string));
+const texto = async (page: Page, id: string) => ((await noDe(page, id).textContent()) ?? '').replace(/\s+/g, ' ').trim();
 
 async function abrirInstrumentado(page: Page, url: string) {
   const erros = coletarErros(page);
@@ -157,8 +160,15 @@ test('a Subtarefa condicional tem borda tracejada e ◆, a comum não (5.5)', as
   }
   // Every conditional Subtarefa of the lane carries the marker, and no other node does (the legend is not a node of the guide).
   const todas = tarefas.flatMap((t) => t.subtarefas);
-  const marcados = await palco(page).locator('svg g.node[data-id]').evaluateAll((ns) => ns.filter((n) => (n.textContent ?? '').includes('◆')).map((n) => n.getAttribute('data-id')));
-  expect(marcados.sort()).toEqual(todas.filter((s) => s.quando).map((s) => s.id).sort());
+  const marcados = await palco(page)
+    .locator('svg g.node[data-id]')
+    .evaluateAll((ns) => ns.filter((n) => (n.textContent ?? '').includes('◆')).map((n) => n.getAttribute('data-id')));
+  expect(marcados.sort()).toEqual(
+    todas
+      .filter((s) => s.quando)
+      .map((s) => s.id)
+      .sort(),
+  );
   expect(erros).toEqual([]);
 });
 
@@ -183,7 +193,10 @@ test('alternar mantém a View, o zoom e a rolagem (5.8)', async ({ page }) => {
   expect(await page.locator('[data-flow-zoom="reset"]').textContent()).toBe(zoom);
   expect(await palco(page).evaluate((p) => ({ esq: p.scrollLeft, topo: p.scrollTop }))).toEqual(rolagem);
   // The zoom is on the new drawing, not only on the label: the width of the svg is its natural width times the zoom.
-  const largura = await palco(page).locator('svg').first().evaluate((s) => ({ css: Number.parseFloat((s as SVGElement).style.width), base: Number(s.getAttribute('data-flow-base')) }));
+  const largura = await palco(page)
+    .locator('svg')
+    .first()
+    .evaluate((s) => ({ css: Number.parseFloat((s as SVGElement).style.width), base: Number(s.getAttribute('data-flow-base')) }));
   expect(largura.css).toBeGreaterThan(0);
   expect(largura.css / largura.base).toBeCloseTo(Number.parseInt(zoom as string, 10) / 100, 1);
 

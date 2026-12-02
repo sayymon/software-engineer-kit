@@ -32,7 +32,14 @@ describe('configMermaid', () => {
 
   it('passes the kit limits, the fixed seed and strict security', () => {
     const c = configMermaid('dark');
-    expect(c).toMatchObject({ startOnLoad: false, securityLevel: 'strict', theme: 'dark', maxTextSize: MERMAID_MAX_TEXT_SIZE, maxEdges: MERMAID_MAX_EDGES, handDrawnSeed: MERMAID_HAND_DRAWN_SEED });
+    expect(c).toMatchObject({
+      startOnLoad: false,
+      securityLevel: 'strict',
+      theme: 'dark',
+      maxTextSize: MERMAID_MAX_TEXT_SIZE,
+      maxEdges: MERMAID_MAX_EDGES,
+      handDrawnSeed: MERMAID_HAND_DRAWN_SEED,
+    });
     expect(MERMAID_HAND_DRAWN_SEED).not.toBe(0);
   });
 });
@@ -91,7 +98,9 @@ describe('renderizarDiagrama', () => {
 
   it('treats the edge-limit error as a limit error and lets other errors through', async () => {
     const lanca = (msg: string): MermaidApi => ({ initialize: () => {}, render: async () => Promise.reject(new Error(msg)) });
-    await expect(renderizarDiagrama(lanca('Edge limit exceeded. 1001 edges found, but the limit is 1000.'), 'd', 'x')).rejects.toBeInstanceOf(MermaidLimiteError);
+    await expect(renderizarDiagrama(lanca('Edge limit exceeded. 1001 edges found, but the limit is 1000.'), 'd', 'x')).rejects.toBeInstanceOf(
+      MermaidLimiteError,
+    );
     await expect(renderizarDiagrama(lanca('Parse error'), 'd', 'x')).rejects.toThrow('Parse error');
   });
 

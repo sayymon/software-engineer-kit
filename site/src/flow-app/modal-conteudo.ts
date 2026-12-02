@@ -31,7 +31,15 @@ const LETRAS = ['R', 'A', 'C', 'I'] as const;
 function textos(doc: Document, valores: string[] | undefined, chave: string, titulo: string): HTMLElement | undefined {
   const itens = (valores ?? []).filter((v) => typeof v === 'string' && v !== '');
   if (itens.length === 0) return undefined;
-  return secao(doc, titulo, chave, lista(doc, itens.map((v) => doc.createTextNode(limpar(v)))));
+  return secao(
+    doc,
+    titulo,
+    chave,
+    lista(
+      doc,
+      itens.map((v) => doc.createTextNode(limpar(v))),
+    ),
+  );
 }
 
 const nomeDoPapel = (f: FluxoJson, id: string): string => f.papeis.find((p) => p.id === id)?.nome ?? id;
@@ -54,7 +62,15 @@ function papeisComLetra(doc: Document, ctx: ContextoDoModal, f: FluxoJson, raci:
   return secao(doc, ctx.t('flow.modal.papeis'), 'papeis', lista(doc, itens));
 }
 
-function dados(doc: Document, ctx: ContextoDoModal, f: FluxoJson, refs: RefDado[], chave: string, titulo: string, avisarSemProdutor: boolean): HTMLElement | undefined {
+function dados(
+  doc: Document,
+  ctx: ContextoDoModal,
+  f: FluxoJson,
+  refs: RefDado[],
+  chave: string,
+  titulo: string,
+  avisarSemProdutor: boolean,
+): HTMLElement | undefined {
   if (refs.length === 0) return undefined;
   const itens = refs.map((r) => {
     const d = f.dados[r.id];
@@ -108,10 +124,20 @@ function tecnicasForaDoMapa(f: FluxoJson, pb: PlaybookJson | undefined, api: NoA
 }
 
 /** Tool categories and practical guides declared by the items, once each. Categories the task map already shows are left out. */
-function ligacoes(doc: Document, ctx: ContextoDoModal, itens: Array<NoApi | SubtarefaApi | undefined>, jaNoMapa: Set<string> = new Set()): Array<HTMLElement | undefined> {
+function ligacoes(
+  doc: Document,
+  ctx: ContextoDoModal,
+  itens: Array<NoApi | SubtarefaApi | undefined>,
+  jaNoMapa: Set<string> = new Set(),
+): Array<HTMLElement | undefined> {
   const unicos = (chave: 'categorias' | 'guias') => [...new Map(itens.flatMap((i) => i?.[chave] ?? []).map((d) => [d.id, d])).values()];
   return [
-    secaoDeDestinos(doc, ctx.t('flow.modal.categorias'), 'categorias', unicos('categorias').filter((c) => !jaNoMapa.has(c.id))),
+    secaoDeDestinos(
+      doc,
+      ctx.t('flow.modal.categorias'),
+      'categorias',
+      unicos('categorias').filter((c) => !jaNoMapa.has(c.id)),
+    ),
     secaoDeDestinos(doc, ctx.t('flow.modal.guias'), 'guias', unicos('guias')),
   ];
 }
@@ -149,7 +175,15 @@ function retornosDaChamada(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo): 
   const retornos = ctx.grafo.nos.filter((n) => n.raia === no.raiaChamada && n.tipo === 'fim').map((n) => limpar(n.retorno ?? n.rotulo));
   const unicos = [...new Set(retornos)];
   if (!unicos.length) return undefined;
-  return secao(doc, ctx.t('flow.modal.retornos'), 'retornos', lista(doc, unicos.map((r) => doc.createTextNode(r))));
+  return secao(
+    doc,
+    ctx.t('flow.modal.retornos'),
+    'retornos',
+    lista(
+      doc,
+      unicos.map((r) => doc.createTextNode(r)),
+    ),
+  );
 }
 
 function conteudoDoGateway(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoDoGrafo, decisao: DecisaoJson | undefined): Node[] {
@@ -210,7 +244,12 @@ function subtarefasVizinhas(doc: Document, ctx: ContextoDoModal, no: NoDoGrafo, 
 }
 
 /** The "← Anterior" and "Próximo →" rows: one button per step, named with the condition of its exit when there is one. */
-function navegacao(doc: Document, ctx: ContextoDoModal, anteriores: Array<{ id: string }>, proximos: Array<{ id: string; condicao?: string }>): HTMLElement | undefined {
+function navegacao(
+  doc: Document,
+  ctx: ContextoDoModal,
+  anteriores: Array<{ id: string }>,
+  proximos: Array<{ id: string; condicao?: string }>,
+): HTMLElement | undefined {
   const nome = (id: string): string | undefined => {
     const achado = resolverNo(ctx.grafo, id);
     return achado ? (achado.subtarefa?.rotulo ?? achado.no.rotulo) : undefined;
@@ -247,9 +286,7 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
   const mapa = no.tipo === 'tarefa' ? mapaDaTarefa(doc, ctx, f, pb, api) : [];
   const comMapa = mapa.length > 0;
   return juntar(
-    meta(doc, [
-      [ctx.t('flow.modal.raia'), nomeDaRaia(ctx, no.raia)],
-    ]),
+    meta(doc, [[ctx.t('flow.modal.raia'), nomeDaRaia(ctx, no.raia)]]),
     acaoDestacar(doc, ctx, no.id, no.rotulo),
     passosVizinhos(doc, ctx, no),
     ...(gateway ? conteudoDoGateway(doc, ctx, f, no, decisao) : []),
@@ -266,7 +303,7 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
     retornosDaChamada(doc, ctx, no), // beside the Saídas: both are what leaves the Nó
     // With the map, only the techniques it does not show: not answering a question and not in a Subtarefa.
-    tecnicas(doc, ctx, comMapa && api ? tecnicasForaDoMapa(f, pb, api) : api?.tecnicas ?? []),
+    tecnicas(doc, ctx, comMapa && api ? tecnicasForaDoMapa(f, pb, api) : (api?.tecnicas ?? [])),
     ...ligacoes(doc, ctx, [api, ...(api?.subtarefas ?? [])], comMapa && api ? categoriasNoMapa(f, pb, api) : undefined),
     skills(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
     secaoDeRitos(doc, ctx, f, [no.id, ...no.subtarefas.map((s) => s.id)]),
@@ -285,7 +322,12 @@ function conteudoDaSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, 
     subtarefasVizinhas(doc, ctx, no, sub),
     api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
     sub.condicional
-      ? secao(doc, ctx.t('flow.modal.executar_quando'), 'executar-quando', el(doc, 'p', 'flow-modal__quando', sub.quando ? limpar(sub.quando) : ctx.t('flow.modal.nao_informado')))
+      ? secao(
+          doc,
+          ctx.t('flow.modal.executar_quando'),
+          'executar-quando',
+          el(doc, 'p', 'flow-modal__quando', sub.quando ? limpar(sub.quando) : ctx.t('flow.modal.nao_informado')),
+        )
       : undefined,
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),

@@ -66,15 +66,16 @@ describe('Property 2: o Modelo_de_Grafo não acrescenta nem perde elementos do G
       const chamada = origem?.tipo === 'chamada' && inicioDa(String(origem.raia_chamada)) === a.destino;
       const retorno =
         origem?.tipo === 'fim' &&
-        nosYaml.some(
-          (c) => c.tipo === 'chamada' && c.raia_chamada === origem.raia && ((c.proximo ?? []) as D[]).some((p) => p.para === a.destino),
-        );
+        nosYaml.some((c) => c.tipo === 'chamada' && c.raia_chamada === origem.raia && ((c.proximo ?? []) as D[]).some((p) => p.para === a.destino));
       expect(chamada || retorno, `${a.origem} -> ${a.destino} sem chamada/retorno`).toBe(true);
     }
   };
 
   it('node, subtask, lane and edge sets match the guide, for random guides and demands', () => {
-    fc.assert(fc.property(casos(), ({ doc, demanda }) => verificar(doc, demanda)), { numRuns: NUM_RUNS });
+    fc.assert(
+      fc.property(casos(), ({ doc, demanda }) => verificar(doc, demanda)),
+      { numRuns: NUM_RUNS },
+    );
   });
 
   it('holds for the 12 real demands', () => {

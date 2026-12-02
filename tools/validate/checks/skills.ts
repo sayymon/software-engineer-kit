@@ -33,7 +33,8 @@ export function checkSkills(entities: LoadedEntity[], where: (e: LoadedEntity) =
         if (tipo !== undefined && !allowed.includes(tipo)) errors.push(`${where(e)}: ${field} points to ${target} (${tipo}), expected ${allowed.join(' or ')}`);
       }
     }
-    if (e.data.acoesExternas === true && !RISKS_HEADING.test(e.body)) errors.push(`${where(e)}: acoesExternas is true but the body has no "Riscos e permissões" section`);
+    if (e.data.acoesExternas === true && !RISKS_HEADING.test(e.body))
+      errors.push(`${where(e)}: acoesExternas is true but the body has no "Riscos e permissões" section`);
     for (const field of ['tarefas', 'tecnicas'] as const) {
       const list = e.data[field];
       if (!Array.isArray(list) || list.length === 0) warnings.push(`${where(e)}: no ${field}`);

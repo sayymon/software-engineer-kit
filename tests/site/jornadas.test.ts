@@ -106,7 +106,10 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('has no journey citing a certification today, so no "Citada por" can be invented', () => {
     for (const c of ctx.index.ofTipo('certificacao')) {
       const inbound = ctx.index.inbound(c.id).map((i) => i.page);
-      expect(inbound.filter((p) => p.tipo === 'jornada' || p.tipo === 'competencia'), c.id).toHaveLength(0);
+      expect(
+        inbound.filter((p) => p.tipo === 'jornada' || p.tipo === 'competencia'),
+        c.id,
+      ).toHaveLength(0);
     }
   });
 });

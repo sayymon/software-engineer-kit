@@ -44,7 +44,11 @@ describe('long link lists and the side index (Requirement 3)', () => {
   });
   it('lists the h2 with an id, keeps their escaped text and needs at least 3', () => {
     const html = '<h2 id="a">📖 A &amp; B</h2><h2>sem id</h2><h2 id="b"><span>B</span></h2><h2 id="c">C</h2>';
-    expect(secoesDaNota(html)).toEqual([{ id: 'a', texto: '📖 A &amp; B' }, { id: 'b', texto: 'B' }, { id: 'c', texto: 'C' }]);
+    expect(secoesDaNota(html)).toEqual([
+      { id: 'a', texto: '📖 A &amp; B' },
+      { id: 'b', texto: 'B' },
+      { id: 'c', texto: 'C' },
+    ]);
     expect(secoesDaNota('<h2 id="a">A</h2><h2 id="b">B</h2>')).toEqual([]);
     // Nested tags cannot rebuild markup after stripping (CodeQL js/incomplete-multi-character-sanitization).
     const aninhado = '<h2 id="x"><scr<script>ipt>alert(1)</h2><h2 id="y">Y</h2><h2 id="z">Z</h2>';

@@ -24,10 +24,23 @@ describe('entities derived from the guide YAML', () => {
     const nodes = (tipos: string[]) => doc.decisoes.filter((d: { tipo: string }) => tipos.includes(d.tipo)).length;
     const len = (list: unknown) => (Array.isArray(list) ? list.length : 0);
     const expected = {
-      demanda: len(doc.demandas), raia: len(doc.raias), tarefa: nodes(['tarefa']), decisao: nodes(['bifurcacao']), no: nodes(['inicio', 'fim', 'chamada']),
-      subtarefa: doc.decisoes.flatMap((d: { subtarefas?: unknown[] }) => d.subtarefas ?? []).length, playbook: len(doc.playbooks), pergunta: len(doc.perguntas),
-      celula: len(doc.celulas), artefato: len(doc.artefatos), variavel: len(doc.variaveis), papel: len(doc.papeis), rito: len(doc.ritos),
-      tecnica: len(doc.tecnicas) - techniqueAliases(doc), requisito: len(doc.requisitos), 'tipo-de-artefato': 21, 'categoria-ferramenta': len(doc.categorias_ferramenta),
+      demanda: len(doc.demandas),
+      raia: len(doc.raias),
+      tarefa: nodes(['tarefa']),
+      decisao: nodes(['bifurcacao']),
+      no: nodes(['inicio', 'fim', 'chamada']),
+      subtarefa: doc.decisoes.flatMap((d: { subtarefas?: unknown[] }) => d.subtarefas ?? []).length,
+      playbook: len(doc.playbooks),
+      pergunta: len(doc.perguntas),
+      celula: len(doc.celulas),
+      artefato: len(doc.artefatos),
+      variavel: len(doc.variaveis),
+      papel: len(doc.papeis),
+      rito: len(doc.ritos),
+      tecnica: len(doc.tecnicas) - techniqueAliases(doc),
+      requisito: len(doc.requisitos),
+      'tipo-de-artefato': 21,
+      'categoria-ferramenta': len(doc.categorias_ferramenta),
     };
     for (const [tipo, n] of Object.entries(expected)) expect(count(tipo), tipo).toBe(n);
     for (const tipo of ['abordagem', 'estrategia', 'fonte-guia', 'padrao-guia']) expect(count(tipo), tipo).toBe(0);
@@ -68,7 +81,8 @@ describe('entities derived from the guide YAML', () => {
     const doc = loadGuideDoc(guideDir(`${root}content`));
     const lists = ['demandas', 'raias', 'decisoes', 'playbooks', 'perguntas', 'artefatos', 'variaveis', 'papeis', 'ritos', 'tecnicas', 'requisitos'] as const;
     for (const list of lists) for (const item of doc[list] as Array<{ id: string }>) expect(index.resolve(item.id), `${list}:${item.id}`).toBeDefined();
-    for (const d of doc.decisoes as Array<{ subtarefas?: Array<{ id: string }> }>) for (const s of d.subtarefas ?? []) expect(index.resolve(s.id), s.id).toBeDefined();
+    for (const d of doc.decisoes as Array<{ subtarefas?: Array<{ id: string }> }>)
+      for (const s of d.subtarefas ?? []) expect(index.resolve(s.id), s.id).toBeDefined();
     expect(index.resolve('tec_circuit_breaker')?.id).toBe('circuit_breaker');
   });
   it('links entities in both directions through relacoes', () => {

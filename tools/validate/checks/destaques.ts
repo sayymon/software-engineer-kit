@@ -36,7 +36,8 @@ export const destaques: Check = {
         if (d.criterio === CRITERIO_NAO_VERIFICADO) pendentes++;
         const alvo = d.categoria ?? d.casoDeUso ?? '';
         const esperado = d.categoria ? 'categoria' : 'caso-de-uso';
-        if (tipoDe.get(alvo) !== esperado) problems.push(`${onde}: destaque aponta "${alvo}", que não é ${esperado === 'categoria' ? 'uma categoria' : 'um caso de uso'}`);
+        if (tipoDe.get(alvo) !== esperado)
+          problems.push(`${onde}: destaque aponta "${alvo}", que não é ${esperado === 'categoria' ? 'uma categoria' : 'um caso de uso'}`);
         if (d.variacao && !variacoesDe.get(alvo)?.has(d.variacao)) problems.push(`${onde}: o caso de uso "${alvo}" não tem a variação "${d.variacao}"`);
         const chave = `${alvo}|${d.variacao ?? ''}|${d.nivel}`;
         if (vistos.has(chave)) problems.push(`${onde}: destaque repetido (${alvo}, ${d.nivel})`);

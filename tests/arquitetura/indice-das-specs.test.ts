@@ -32,7 +32,14 @@ describe('lerEstado', () => {
 
 describe('contarTarefas', () => {
   it('counts done, open and struck tasks, including the optional marker', () => {
-    const tasks = ['- [x] 1.1 feita', '- [ ] 1.2 aberta', '  - [x] 1.3 subtarefa feita', '- [x] ~~1.4 saiu~~ (superada)', '- [ ]* 1.5 opcional', 'texto - [ ] no meio'].join('\n');
+    const tasks = [
+      '- [x] 1.1 feita',
+      '- [ ] 1.2 aberta',
+      '  - [x] 1.3 subtarefa feita',
+      '- [x] ~~1.4 saiu~~ (superada)',
+      '- [ ]* 1.5 opcional',
+      'texto - [ ] no meio',
+    ].join('\n');
     expect(contarTarefas(tasks)).toEqual({ feitas: 2, abertas: 2, riscadas: 1 });
   });
 });

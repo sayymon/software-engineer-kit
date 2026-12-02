@@ -37,7 +37,12 @@ describe('api/flows/feature.json', () => {
     for (const [id, d] of Object.entries(json.dados)) {
       expect(d.produzidoPor).toEqual(rastro[id].produzido_por);
       expect(d.consumidoPor).toEqual(rastro[id].consumido_por);
-      expect(d.semProdutor).toBe(d.produzidoPor.length === 0 && !(doc.variaveis as Array<{ id: string; inicial?: unknown }>).some((v) => v.id === id && v.inicial !== undefined && v.inicial !== null && v.inicial !== ''));
+      expect(d.semProdutor).toBe(
+        d.produzidoPor.length === 0 &&
+          !(doc.variaveis as Array<{ id: string; inicial?: unknown }>).some(
+            (v) => v.id === id && v.inicial !== undefined && v.inicial !== null && v.inicial !== '',
+          ),
+      );
     }
     expect(json.dados.registro_da_necessidade.produzidoPor).toContain('feat_ent_t1');
     expect(JSON.stringify(json.dados)).not.toContain('descricao');
@@ -83,7 +88,10 @@ describe('api/flows/feature.json', () => {
     pq.registra_em = ['metricas_de_sucesso', 'id_sem_pagina'];
     const j = flowJson({ ...ctx, doc: () => plantado } as Ctx, index.byId.get('feature')!);
     expect(j.perguntas[com].respondeCom).toEqual([{ id: 'tec_okrs', nome: index.byId.get('tec_okrs')!.nome, url: `/${index.byId.get('tec_okrs')!.route}/` }]);
-    expect(j.perguntas[com].registraEm?.map((d) => [d.id, d.url === null])).toEqual([['metricas_de_sucesso', false], ['id_sem_pagina', true]]);
+    expect(j.perguntas[com].registraEm?.map((d) => [d.id, d.url === null])).toEqual([
+      ['metricas_de_sucesso', false],
+      ['id_sem_pagina', true],
+    ]);
     expect(j.perguntas[sem]).toEqual({ texto: expect.any(String) });
   });
 
@@ -91,7 +99,10 @@ describe('api/flows/feature.json', () => {
     const skills = json.skills;
     const nosLocais = new Set(json.nos.flatMap((n) => [n.id, ...n.subtarefas.map((s) => s.id)]));
     expect(skills.feat_spc_t2.map((s) => s.id)).toEqual(expect.arrayContaining(['doc_coauthoring', 'to_spec']));
-    expect(skills.feat_spc_t2.find((s) => s.id === 'to_spec')).toMatchObject({ nome: index.byId.get('to_spec')!.nome, url: `/${index.byId.get('to_spec')!.route}/` });
+    expect(skills.feat_spc_t2.find((s) => s.id === 'to_spec')).toMatchObject({
+      nome: index.byId.get('to_spec')!.nome,
+      url: `/${index.byId.get('to_spec')!.route}/`,
+    });
     for (const [id, lista] of Object.entries(skills)) {
       expect(nosLocais.has(id), id).toBe(true);
       expect(lista.length).toBeGreaterThan(0);

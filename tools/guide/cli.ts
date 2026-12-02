@@ -164,7 +164,14 @@ function cmdDecidir(v: Valores): number {
     throw new InputError(`${v.notas}: YAML inválido: ${(e as Error).message}`);
   }
   const mapa = dados as { notas?: unknown; contexto?: ContextoFinanceiro | null };
-  if (typeof dados !== 'object' || dados === null || Array.isArray(dados) || typeof mapa.notas !== 'object' || mapa.notas === null || Array.isArray(mapa.notas)) {
+  if (
+    typeof dados !== 'object' ||
+    dados === null ||
+    Array.isArray(dados) ||
+    typeof mapa.notas !== 'object' ||
+    mapa.notas === null ||
+    Array.isArray(mapa.notas)
+  ) {
     throw new InputError(`${v.notas}: esperado um mapa com \`notas: {opcao: {criterio: nota}}\``);
   }
   const r = decidir(configDoGuia(doc), v.objetivo, mapa.notas as Notas, mapa.contexto);

@@ -2,7 +2,15 @@
 // Loader of the Catalogo island (Requirements 11.1, 15.10): the two published files are fetched once per URL, a
 // failed load is forgotten so a later call retries, and a malformed payload is rejected before it reaches the engine.
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { carregarCatalogo, carregarFacetas, esquecerCatalogo, esquecerFacetas, urlDasFacetas, urlDoCatalogo, type Buscador } from '../../site/src/catalog-app/loader';
+import {
+  carregarCatalogo,
+  carregarFacetas,
+  esquecerCatalogo,
+  esquecerFacetas,
+  urlDasFacetas,
+  urlDoCatalogo,
+  type Buscador,
+} from '../../site/src/catalog-app/loader';
 import type { CatalogoApi, FacetasApi } from '../../site/src/render/catalog-api';
 
 const item: CatalogoApi['items'][number] = {
@@ -19,7 +27,16 @@ const facetas: FacetasApi = {
   total: 1,
   campoDeTipo: 'tipo',
   descartadas: {},
-  facetas: [{ campo: 'tipo', tipoValor: 'enum', aplicavelA: ['ferramenta'], rotuloChaveI18n: 'facet.tipo', universo: 1, valores: [{ valor: 'ferramenta', contagem: 1 }] }],
+  facetas: [
+    {
+      campo: 'tipo',
+      tipoValor: 'enum',
+      aplicavelA: ['ferramenta'],
+      rotuloChaveI18n: 'facet.tipo',
+      universo: 1,
+      valores: [{ valor: 'ferramenta', contagem: 1 }],
+    },
+  ],
 };
 
 const resposta = (corpo: unknown, ok = true, status = 200): Pick<Response, 'ok' | 'status' | 'json'> => ({ ok, status, json: async () => corpo });

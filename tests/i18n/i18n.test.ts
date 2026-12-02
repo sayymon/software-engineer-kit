@@ -29,7 +29,10 @@ describe('UI strings', () => {
   });
 
   it('have no empty values', () => {
-    for (const [name, table] of [['pt-BR', pt], ['en', eng]] as const) {
+    for (const [name, table] of [
+      ['pt-BR', pt],
+      ['en', eng],
+    ] as const) {
       for (const [k, v] of Object.entries(table)) expect(v.trim(), `${name}:${k}`).not.toBe('');
     }
   });

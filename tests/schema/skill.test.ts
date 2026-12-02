@@ -25,7 +25,15 @@ const skillData = (extra: Record<string, unknown> = {}) => ({
 });
 
 const entity = (id: string, tipo: string, data: Record<string, unknown> = {}, body = ''): LoadedEntity => ({
-  id, tipo, locale: 'pt-BR', relPath: `${id}.md`, file: `/x/${id}.md`, data: { id, tipo, nome: id, ...data }, body, fallback: false, stale: false,
+  id,
+  tipo,
+  locale: 'pt-BR',
+  relPath: `${id}.md`,
+  file: `/x/${id}.md`,
+  data: { id, tipo, nome: id, ...data },
+  body,
+  fallback: false,
+  stale: false,
 });
 const world = (skill: LoadedEntity): LoadedEntity[] => [
   skill,

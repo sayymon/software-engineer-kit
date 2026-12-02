@@ -108,7 +108,8 @@ describe('guide rastrear', () => {
     const alvo = (real as any).artefatos.find((a: any) => lacunas[a.id]?.length === 0 && rastro[a.id].produzido_por.length > 0); // eslint-disable-line @typescript-eslint/no-explicit-any
     expect(alvo).toBeDefined();
     const copia = structuredClone(real) as any; // eslint-disable-line @typescript-eslint/no-explicit-any
-    const semProdutor = (x: any): void => { // eslint-disable-line @typescript-eslint/no-explicit-any
+    const semProdutor = (x: any): void => {
+      // eslint-disable-line @typescript-eslint/no-explicit-any
       if (Array.isArray(x)) return x.forEach(semProdutor);
       if (x === null || typeof x !== 'object') return;
       if (Array.isArray(x.saidas)) x.saidas = x.saidas.filter((id: string) => id !== alvo.id);

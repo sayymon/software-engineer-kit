@@ -45,14 +45,34 @@ function guiaComCatalogos(): string {
 
 describe('ARQUIVOS_DE_CATALOGO', () => {
   it('lists the eight catalog files in the order that keeps the merged key order', () => {
-    expect([...ARQUIVOS_DE_CATALOGO]).toEqual(['artefatos.yaml', 'variaveis.yaml', 'papeis.yaml', 'requisitos.yaml', 'tecnicas.yaml', 'ferramentas.yaml', 'fontes.yaml', 'decisor.yaml']);
+    expect([...ARQUIVOS_DE_CATALOGO]).toEqual([
+      'artefatos.yaml',
+      'variaveis.yaml',
+      'papeis.yaml',
+      'requisitos.yaml',
+      'tecnicas.yaml',
+      'ferramentas.yaml',
+      'fontes.yaml',
+      'decisor.yaml',
+    ]);
   });
 });
 
 describe('layout com catalogos/', () => {
   it('merges comum.yaml first, then the catalog files, keeping the order of the keys', () => {
     const dir = guiaComCatalogos();
-    expect(Object.keys(loadGuideDoc(dir))).toEqual(['versao', 'artefatos', 'variaveis', 'papeis', 'requisitos', 'abordagens', 'tecnicas', 'categorias_ferramenta', 'fontes', 'decisor_construir_comprar_assinar']);
+    expect(Object.keys(loadGuideDoc(dir))).toEqual([
+      'versao',
+      'artefatos',
+      'variaveis',
+      'papeis',
+      'requisitos',
+      'abordagens',
+      'tecnicas',
+      'categorias_ferramenta',
+      'fontes',
+      'decisor_construir_comprar_assinar',
+    ]);
   });
 
   it('puts the catalog files after comum.yaml and before raias-comuns.yaml, ritos.yaml and demandas/', () => {
@@ -60,7 +80,13 @@ describe('layout com catalogos/', () => {
     escrever(dir, 'raias-comuns.yaml', 'raias_comuns: []\n');
     escrever(dir, 'ritos.yaml', 'ritos: []\n');
     escrever(dir, 'demandas/bug.yaml', 'demanda_bug: {}\n');
-    expect(loadGuideFiles(dir).map((f) => f.name)).toEqual(['comum.yaml', ...ARQUIVOS_DE_CATALOGO.map((f) => `catalogos/${f}`), 'raias-comuns.yaml', 'ritos.yaml', 'demandas/bug.yaml']);
+    expect(loadGuideFiles(dir).map((f) => f.name)).toEqual([
+      'comum.yaml',
+      ...ARQUIVOS_DE_CATALOGO.map((f) => `catalogos/${f}`),
+      'raias-comuns.yaml',
+      'ritos.yaml',
+      'demandas/bug.yaml',
+    ]);
   });
 
   it('keeps hasGuide tied to comum.yaml', () => {

@@ -36,14 +36,26 @@ describe('adjacência', () => {
     expect(() => construirAdjacencia(3, [[-1, 1, 0]])).toThrow(/fora do intervalo/);
   });
   it('guarda os kinds de cada par e lista pares únicos', () => {
-    const adj = construirAdjacencia(3, [[0, 1, 2], [1, 0, 5], [1, 2, 0]]);
+    const adj = construirAdjacencia(3, [
+      [0, 1, 2],
+      [1, 0, 5],
+      [1, 2, 0],
+    ]);
     expect(adj.kinds(0, 1)).toEqual([2, 5]);
     expect(adj.kinds(1, 0)).toEqual([2, 5]);
     expect(adj.kinds(0, 2)).toEqual([]);
-    expect(adj.pares()).toEqual([[0, 1], [1, 2]]);
+    expect(adj.pares()).toEqual([
+      [0, 1],
+      [1, 2],
+    ]);
   });
   it('vizinhança de profundidade 2 contém a de profundidade 1 e respeita o filtro', () => {
-    const adj = construirAdjacencia(5, [[0, 1, 0], [1, 2, 0], [2, 3, 0], [3, 4, 0]]);
+    const adj = construirAdjacencia(5, [
+      [0, 1, 0],
+      [1, 2, 0],
+      [2, 3, 0],
+      [3, 4, 0],
+    ]);
     expect(vizinhanca(adj, 0, 1)).toEqual([1]);
     expect(vizinhanca(adj, 0, 2)).toEqual([1, 2]);
     expect(vizinhanca(adj, 0, 2, (i) => i !== 1)).toEqual([]);

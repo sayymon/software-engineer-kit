@@ -90,7 +90,16 @@ function pyRepr(v: unknown): string {
 }
 
 const has = (o: object, k: string): boolean => Object.hasOwn(o, k);
-const truthy = (v: unknown): boolean => !(v === null || v === undefined || v === false || v === 0 || v === '' || (Array.isArray(v) && v.length === 0) || (typeof v === 'object' && v !== null && !Array.isArray(v) && Object.keys(v).length === 0));
+const truthy = (v: unknown): boolean =>
+  !(
+    v === null ||
+    v === undefined ||
+    v === false ||
+    v === 0 ||
+    v === '' ||
+    (Array.isArray(v) && v.length === 0) ||
+    (typeof v === 'object' && v !== null && !Array.isArray(v) && Object.keys(v).length === 0)
+  );
 
 export function decidir(config: DecisorConfig, objetivo: string, notas: Notas, contexto?: ContextoFinanceiro | null): Resultado {
   const { criterios, opcoes, pesos: pesosPorObjetivo } = config;
@@ -151,7 +160,9 @@ export function contextoEmTexto(ctx: ContextoFinanceiro, opcoes: string[]): stri
   const custos = ctx.custos ?? {};
   for (const opcao of opcoes) {
     const porPrazo = (has(custos, opcao) ? custos[opcao] : null) ?? {};
-    const valores = ['curto', 'medio', 'longo'].filter((p) => has(porPrazo, p)).map((p) => `${ROTULO_PRAZO[p]} ${pyStr((porPrazo as Record<string, unknown>)[p])}`);
+    const valores = ['curto', 'medio', 'longo']
+      .filter((p) => has(porPrazo, p))
+      .map((p) => `${ROTULO_PRAZO[p]} ${pyStr((porPrazo as Record<string, unknown>)[p])}`);
     if (valores.length) trechos.push(`custo de ${opcao}: ${valores.join(', ')}`);
   }
   if (ctx.custo_de_nao_fazer != null) trechos.push(`custo de não fazer: ${pyStr(ctx.custo_de_nao_fazer)}`);

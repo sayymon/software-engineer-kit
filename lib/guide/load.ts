@@ -17,7 +17,16 @@ export const ARQUIVO_RITOS = 'ritos.yaml';
 export const PASTA_DEMANDAS = 'demandas';
 export const PASTA_CATALOGOS = 'catalogos';
 /** Catalog files (inside catalogos/) in the order that keeps the merged key order equal to the one comum.yaml had as a single file. */
-export const ARQUIVOS_DE_CATALOGO: readonly string[] = ['artefatos.yaml', 'variaveis.yaml', 'papeis.yaml', 'requisitos.yaml', 'tecnicas.yaml', 'ferramentas.yaml', 'fontes.yaml', 'decisor.yaml'];
+export const ARQUIVOS_DE_CATALOGO: readonly string[] = [
+  'artefatos.yaml',
+  'variaveis.yaml',
+  'papeis.yaml',
+  'requisitos.yaml',
+  'tecnicas.yaml',
+  'ferramentas.yaml',
+  'fontes.yaml',
+  'decisor.yaml',
+];
 export const CHAVE_ORDEM = 'ordem_das_demandas';
 
 export class GuideLoadError extends Error {
@@ -49,7 +58,8 @@ function loadCatalogFiles(dir: string, comumData: GuideDoc): GuideFile[] {
   if (!existsSync(catalogDir)) return [];
   const onDisk = readdirSync(catalogDir).filter((f) => f.endsWith('.yaml'));
   for (const f of onDisk.sort()) {
-    if (!ARQUIVOS_DE_CATALOGO.includes(f)) throw new GuideLoadError(join(catalogDir, f), `unexpected catalog file; ${PASTA_CATALOGOS}/ only accepts ${ARQUIVOS_DE_CATALOGO.join(', ')}`);
+    if (!ARQUIVOS_DE_CATALOGO.includes(f))
+      throw new GuideLoadError(join(catalogDir, f), `unexpected catalog file; ${PASTA_CATALOGOS}/ only accepts ${ARQUIVOS_DE_CATALOGO.join(', ')}`);
   }
   const origin = new Map<string, string>(Object.keys(comumData).map((k) => [k, ARQUIVO_COMUM]));
   const files: GuideFile[] = [];
@@ -81,14 +91,19 @@ export function loadGuideFiles(dir: string): GuideFile[] {
   }
   const demandsDir = join(dir, PASTA_DEMANDAS);
   const present = new Map<string, string>();
-  if (existsSync(demandsDir)) for (const f of readdirSync(demandsDir).filter((x) => x.endsWith('.yaml')).sort()) present.set(f.slice(0, -'.yaml'.length), join(demandsDir, f));
+  if (existsSync(demandsDir))
+    for (const f of readdirSync(demandsDir)
+      .filter((x) => x.endsWith('.yaml'))
+      .sort())
+      present.set(f.slice(0, -'.yaml'.length), join(demandsDir, f));
   for (const id of order) {
     const file = present.get(id);
     if (!file) throw new GuideLoadError(comum, `${CHAVE_ORDEM} lists '${id}', but demandas/${id}.yaml does not exist`);
     present.delete(id);
     files.push({ name: `${PASTA_DEMANDAS}/${id}.yaml`, file, data: readOne(file) });
   }
-  for (const id of [...present.keys()].sort()) files.push({ name: `${PASTA_DEMANDAS}/${id}.yaml`, file: present.get(id) as string, data: readOne(present.get(id) as string) });
+  for (const id of [...present.keys()].sort())
+    files.push({ name: `${PASTA_DEMANDAS}/${id}.yaml`, file: present.get(id) as string, data: readOne(present.get(id) as string) });
   return files;
 }
 

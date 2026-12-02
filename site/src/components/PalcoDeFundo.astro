@@ -3,7 +3,10 @@
 // Backdrop of a full note or a listing: loads the circuit and the flying links after the page is readable.
 import { messages } from '../i18n';
 
-interface Props { locale: 'pt-BR' | 'en'; base: string }
+interface Props {
+  locale: 'pt-BR' | 'en';
+  base: string;
+}
 const { locale, base } = Astro.props;
 const rotulos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) => k.startsWith('tipo.')));
 ---

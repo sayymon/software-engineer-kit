@@ -35,14 +35,40 @@ interface Props {
   /** Navigation Area of the page, marked aria-current in the header (undefined outside any Area). */
   area?: 'flows' | 'journeys' | 'catalog';
 }
-const { locale, title, slug, base, description = '', layer = 'site', tipo = 'page', fallback = false, hasDiagram = false, hasFlow = false, immersive = false, area, nota = false } = Astro.props;
+const {
+  locale,
+  title,
+  slug,
+  base,
+  description = '',
+  layer = 'site',
+  tipo = 'page',
+  fallback = false,
+  hasDiagram = false,
+  hasFlow = false,
+  immersive = false,
+  area,
+  nota = false,
+} = Astro.props;
 const t = makeT(locale);
 const home = layer === 'home';
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const site = t('site.title');
 /** Stage of the page (specs palco-nas-paginas and fluxo-de-demanda): full note, demand flow, Area home with an island, or a listing. */
 const PALCO_DE_LISTAGEM = new Set(['layer', 'section', 'licenses']);
-const palco = nota ? 'nota' : tipo === 'demanda' ? 'demanda' : tipo === 'area' && area === 'catalog' ? 'catalogo' : tipo === 'area' && area === 'journeys' ? 'jornadas' : tipo === 'area' && area === 'flows' ? 'fluxos' : PALCO_DE_LISTAGEM.has(tipo) ? 'lista' : undefined;
+const palco = nota
+  ? 'nota'
+  : tipo === 'demanda'
+    ? 'demanda'
+    : tipo === 'area' && area === 'catalog'
+      ? 'catalogo'
+      : tipo === 'area' && area === 'journeys'
+        ? 'jornadas'
+        : tipo === 'area' && area === 'flows'
+          ? 'fluxos'
+          : PALCO_DE_LISTAGEM.has(tipo)
+            ? 'lista'
+            : undefined;
 ---
 <!doctype html>
 <html lang={locale}>

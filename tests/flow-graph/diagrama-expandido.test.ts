@@ -57,9 +57,7 @@ describe('gerarDiagramaExpandido', () => {
 
   it('every lane expanded equals completo, with and without subtasks', () => {
     expect(gerarDiagramaExpandido(grafo, conj(todas)).texto).toBe(gerarDiagramaDoGrafo(grafo, 'completo').texto);
-    expect(gerarDiagramaExpandido(grafo, conj(todas, [], true), false)).toEqual(
-      gerarDiagramaDoGrafo(grafo, 'completo', false, true),
-    );
+    expect(gerarDiagramaExpandido(grafo, conj(todas, [], true), false)).toEqual(gerarDiagramaDoGrafo(grafo, 'completo', false, true));
   });
 
   it('expansion order does not change the text', () => {

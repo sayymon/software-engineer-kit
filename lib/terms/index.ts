@@ -3,9 +3,7 @@
 // so "Acme Corp", "acme corp" and "ACME CORP" all hit the same entry.
 import { readFileSync } from 'node:fs';
 
-export type BlockEntry =
-  | { kind: 'literal'; raw: string; needle: string }
-  | { kind: 'regex'; raw: string; re: RegExp };
+export type BlockEntry = { kind: 'literal'; raw: string; needle: string } | { kind: 'regex'; raw: string; re: RegExp };
 
 export type Hit = {
   term: string;

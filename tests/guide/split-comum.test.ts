@@ -60,7 +60,21 @@ decisor_construir_comprar_assinar:
   escala: {min: 1, max: 5}
 `;
 
-const CHAVES = ['versao', 'ordem_das_demandas', 'artefatos', 'variaveis', 'papeis', 'requisitos', 'abordagens', 'tecnicas', 'padroes', 'estrategias', 'categorias_ferramenta', 'fontes', 'decisor_construir_comprar_assinar'];
+const CHAVES = [
+  'versao',
+  'ordem_das_demandas',
+  'artefatos',
+  'variaveis',
+  'papeis',
+  'requisitos',
+  'abordagens',
+  'tecnicas',
+  'padroes',
+  'estrategias',
+  'categorias_ferramenta',
+  'fontes',
+  'decisor_construir_comprar_assinar',
+];
 
 let tmp: string;
 const novoGuia = (nome: string, texto = FIXTURE): string => {
@@ -71,7 +85,9 @@ const novoGuia = (nome: string, texto = FIXTURE): string => {
 };
 const arquivos = (dir: string): Record<string, string> =>
   Object.fromEntries(
-    [...(existsSync(join(dir, 'catalogos')) ? readdirSync(join(dir, 'catalogos')).map((f) => `catalogos/${f}`) : []), 'comum.yaml'].sort().map((f) => [f, readFileSync(join(dir, f), 'utf8')]),
+    [...(existsSync(join(dir, 'catalogos')) ? readdirSync(join(dir, 'catalogos')).map((f) => `catalogos/${f}`) : []), 'comum.yaml']
+      .sort()
+      .map((f) => [f, readFileSync(join(dir, f), 'utf8')]),
   );
 
 beforeAll(() => {
@@ -87,7 +103,10 @@ describe('split-comum --dry-run', () => {
     const linhas = r.out.split('\n');
     for (const chave of CHAVES) {
       const destino = chave === 'versao' || chave === 'ordem_das_demandas' ? 'comum.yaml' : `catalogos/${DESTINO_POR_CHAVE[chave]}`;
-      expect(linhas.some((l) => l.startsWith(`${chave} -> ${destino}`)), chave).toBe(true);
+      expect(
+        linhas.some((l) => l.startsWith(`${chave} -> ${destino}`)),
+        chave,
+      ).toBe(true);
     }
     expect(existsSync(join(dir, 'catalogos'))).toBe(false);
     expect(readFileSync(join(dir, 'comum.yaml'), 'utf8')).toBe(FIXTURE);
@@ -126,14 +145,30 @@ describe('split-comum (cut on a temporary fixture)', () => {
     const dir = novoGuia('cut');
     expect(run(['--src', dir]).code).toBe(0);
     const f = arquivos(dir);
-    expect(Object.keys(f)).toEqual(['catalogos/artefatos.yaml', 'catalogos/decisor.yaml', 'catalogos/ferramentas.yaml', 'catalogos/fontes.yaml', 'catalogos/papeis.yaml', 'catalogos/requisitos.yaml', 'catalogos/tecnicas.yaml', 'catalogos/variaveis.yaml', 'comum.yaml']);
+    expect(Object.keys(f)).toEqual([
+      'catalogos/artefatos.yaml',
+      'catalogos/decisor.yaml',
+      'catalogos/ferramentas.yaml',
+      'catalogos/fontes.yaml',
+      'catalogos/papeis.yaml',
+      'catalogos/requisitos.yaml',
+      'catalogos/tecnicas.yaml',
+      'catalogos/variaveis.yaml',
+      'comum.yaml',
+    ]);
     expect(f['comum.yaml']).toBe('# Cabeçalho explicativo do guia.\n# Segunda linha do cabeçalho.\n\nversao: 1\n\nordem_das_demandas: []\n');
-    expect(f['catalogos/artefatos.yaml']).toBe('# Comentário solto antes dos artefatos.\nartefatos:\n  - id: a1\n    nome: A1\n# comentário dentro do corpo, na coluna zero\n  - id: a2\n    nome: A2\n');
+    expect(f['catalogos/artefatos.yaml']).toBe(
+      '# Comentário solto antes dos artefatos.\nartefatos:\n  - id: a1\n    nome: A1\n# comentário dentro do corpo, na coluna zero\n  - id: a2\n    nome: A2\n',
+    );
     expect(f['catalogos/papeis.yaml']).toBe('# Papéis: linha 1.\n# Papéis: linha 2.\npapeis:\n  - id: pm\n    nome: PM\n');
-    expect(f['catalogos/tecnicas.yaml']).toBe('# Esqueleto por demanda.\nabordagens: []\n\n# Técnicas candidatas.\ntecnicas:\n  - id: tec_x\n    nome: X\n\npadroes: []\n\nestrategias: []\n');
+    expect(f['catalogos/tecnicas.yaml']).toBe(
+      '# Esqueleto por demanda.\nabordagens: []\n\n# Técnicas candidatas.\ntecnicas:\n  - id: tec_x\n    nome: X\n\npadroes: []\n\nestrategias: []\n',
+    );
     expect(f['catalogos/ferramentas.yaml']).toBe('categorias_ferramenta: []\n');
     expect(f['catalogos/fontes.yaml']).toBe('fontes: []\n');
-    expect(f['catalogos/decisor.yaml']).toBe('# Decisor: linha 1.\n# Decisor: linha 2.\ndecisor_construir_comprar_assinar:\n  criterios: [custo_total, risco]\n  escala: {min: 1, max: 5}\n');
+    expect(f['catalogos/decisor.yaml']).toBe(
+      '# Decisor: linha 1.\n# Decisor: linha 2.\ndecisor_construir_comprar_assinar:\n  criterios: [custo_total, risco]\n  escala: {min: 1, max: 5}\n',
+    );
   });
 
   it('keeps a column-0 comment that continues the previous collection (no blank line) with that collection', () => {
@@ -160,9 +195,13 @@ requisitos:
     const r = run(['--src', dir]);
     expect(r.code).toBe(0);
     const f = arquivos(dir);
-    expect(f['catalogos/variaveis.yaml']).toBe('variaveis:\n  - id: v1\n    nome: V1\n\n# Papéis: abre na coluna zero no meio dos itens de variaveis.\n  - id: v2\n    nome: V2\n# e continua, sem linha em branco, logo acima da chave seguinte.\n');
+    expect(f['catalogos/variaveis.yaml']).toBe(
+      'variaveis:\n  - id: v1\n    nome: V1\n\n# Papéis: abre na coluna zero no meio dos itens de variaveis.\n  - id: v2\n    nome: V2\n# e continua, sem linha em branco, logo acima da chave seguinte.\n',
+    );
     expect(f['catalogos/papeis.yaml']).toBe('papeis:\n  - id: pm\n    nome: PM\n');
-    expect(f['catalogos/requisitos.yaml']).toBe('# Comentário depois de linha em branco: é da chave abaixo.\nrequisitos:\n  - id: funcional\n    nome: Funcional\n');
+    expect(f['catalogos/requisitos.yaml']).toBe(
+      '# Comentário depois de linha em branco: é da chave abaixo.\nrequisitos:\n  - id: funcional\n    nome: Funcional\n',
+    );
     // the plan reports the same ranges: the continuation line is the last line of variaveis
     const linhas = texto.split('\n');
     const ultima = linhas.findIndex((l) => l.startsWith('# e continua')) + 1;
@@ -183,7 +222,17 @@ requisitos:
     const original = YAML.parse(FIXTURE, { schema: 'core', uniqueKeys: false });
     const r = run(['--src', dir]);
     expect(r.code).toBe(0);
-    const ordem = ['comum.yaml', 'catalogos/artefatos.yaml', 'catalogos/variaveis.yaml', 'catalogos/papeis.yaml', 'catalogos/requisitos.yaml', 'catalogos/tecnicas.yaml', 'catalogos/ferramentas.yaml', 'catalogos/fontes.yaml', 'catalogos/decisor.yaml'];
+    const ordem = [
+      'comum.yaml',
+      'catalogos/artefatos.yaml',
+      'catalogos/variaveis.yaml',
+      'catalogos/papeis.yaml',
+      'catalogos/requisitos.yaml',
+      'catalogos/tecnicas.yaml',
+      'catalogos/ferramentas.yaml',
+      'catalogos/fontes.yaml',
+      'catalogos/decisor.yaml',
+    ];
     const mesclado: Record<string, unknown> = {};
     for (const nome of ordem) Object.assign(mesclado, YAML.parse(readFileSync(join(dir, nome), 'utf8'), { schema: 'core', uniqueKeys: false }));
     expect(Object.keys(mesclado)).toEqual(Object.keys(original));
@@ -194,7 +243,20 @@ requisitos:
     const dir = novoGuia('baseline');
     const r = run(['--src', dir]);
     const baseline = JSON.parse(r.out.slice(r.out.indexOf('{')));
-    expect(baseline.ordem_das_chaves).toEqual(['versao', 'artefatos', 'variaveis', 'papeis', 'requisitos', 'abordagens', 'tecnicas', 'padroes', 'estrategias', 'categorias_ferramenta', 'fontes', 'decisor_construir_comprar_assinar']);
+    expect(baseline.ordem_das_chaves).toEqual([
+      'versao',
+      'artefatos',
+      'variaveis',
+      'papeis',
+      'requisitos',
+      'abordagens',
+      'tecnicas',
+      'padroes',
+      'estrategias',
+      'categorias_ferramenta',
+      'fontes',
+      'decisor_construir_comprar_assinar',
+    ]);
     // the loader does not merge ordem_das_demandas into the document
     const { ordem_das_demandas: _ordem, ...mesclado } = YAML.parse(FIXTURE, { schema: 'core', uniqueKeys: false });
     expect(baseline.hashes).toEqual(collectionHashes(mesclado));

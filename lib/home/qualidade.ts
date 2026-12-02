@@ -53,7 +53,11 @@ export const JANELA_DE_QUADROS = 60;
 export class AvaliadorDeQuadros {
   private soma = 0;
   private quantos = 0;
-  constructor(public nivel: Nivel, private readonly limite = LIMITE_MS, private readonly janela = JANELA_DE_QUADROS) {}
+  constructor(
+    public nivel: Nivel,
+    private readonly limite = LIMITE_MS,
+    private readonly janela = JANELA_DE_QUADROS,
+  ) {}
 
   /** Returns the new level when it dropped, otherwise null. */
   registrar(ms: number): Nivel | null {

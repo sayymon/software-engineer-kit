@@ -3,7 +3,10 @@
 // checked here. Frames per second are measured locally with ?fps.
 import { expect, test, type Page } from '@playwright/test';
 
-test.use({ launchOptions: { args: ['--use-angle=swiftshader', '--use-gl=angle', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }, viewport: { width: 1440, height: 900 } });
+test.use({
+  launchOptions: { args: ['--use-angle=swiftshader', '--use-gl=angle', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] },
+  viewport: { width: 1440, height: 900 },
+});
 
 const CENAS = ['apresentacao', 'fluxos', 'catalogo', 'jornadas'] as const;
 
@@ -45,7 +48,9 @@ test('a rolagem continua do navegador e a faixa de cada cena vira progresso de 0
     const s = document.querySelector('[data-cena="fluxos"]') as HTMLElement;
     window.scrollTo(0, s.offsetTop + s.offsetHeight * 0.4);
   });
-  await expect.poll(async () => Number(await page.locator('[data-cena="fluxos"]').evaluate((e) => (e as HTMLElement).style.getPropertyValue('--p')))).toBeGreaterThan(0.1);
+  await expect
+    .poll(async () => Number(await page.locator('[data-cena="fluxos"]').evaluate((e) => (e as HTMLElement).style.getPropertyValue('--p'))))
+    .toBeGreaterThan(0.1);
   const p = Number(await page.locator('[data-cena="fluxos"]').evaluate((e) => (e as HTMLElement).style.getPropertyValue('--p')));
   expect(p).toBeLessThanOrEqual(1);
 });
@@ -112,7 +117,9 @@ test('mapas do kit: um chip por mapa, legenda no foco e destinos que existem', a
 test('termos aleatórios do catálogo flutuam na primeira cena, são links e mudam a cada visita', async ({ page, browser }) => {
   await abrir(page);
   await expect.poll(() => page.locator('#termos .termo').count(), { timeout: 20_000 }).toBeGreaterThan(10);
-  const termos = await page.locator('#termos .termo').evaluateAll((els) => els.map((e) => ({ t: e.textContent, h: (e as HTMLAnchorElement).getAttribute('href') })));
+  const termos = await page
+    .locator('#termos .termo')
+    .evaluateAll((els) => els.map((e) => ({ t: e.textContent, h: (e as HTMLAnchorElement).getAttribute('href') })));
   for (const t of termos) {
     expect(t.t).toBeTruthy();
     expect(t.h).toMatch(/^\/pt-BR\/.+\/$/);
@@ -183,7 +190,9 @@ test('a cena ativa fica legível logo depois de pular pelo indicador, sem rolar 
   await abrir(page);
   for (const id of ['fluxos', 'catalogo', 'jornadas']) {
     await page.locator(`[data-cena-link="${id}"]`).click();
-    await expect.poll(async () => Number(await page.locator(`[data-cena="${id}"] .cena-texto`).evaluate((e) => getComputedStyle(e).opacity))).toBeGreaterThan(0.95);
+    await expect
+      .poll(async () => Number(await page.locator(`[data-cena="${id}"] .cena-texto`).evaluate((e) => getComputedStyle(e).opacity)))
+      .toBeGreaterThan(0.95);
   }
 });
 
@@ -206,7 +215,8 @@ test('com movimento reduzido a home vira seções estáticas com os mesmos links
   await expect(page.locator('canvas#palco')).toHaveCount(0);
   for (const id of CENAS) await expect(page.locator(`[data-cena="${id}"]`)).toBeVisible();
   const links = await page.locator('main a[href]').evaluateAll((as) => [...new Set(as.map((a) => (a as HTMLAnchorElement).getAttribute('href')))]);
-  for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/', '/pt-BR/hubs/']) expect(links).toContain(l);
+  for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/', '/pt-BR/hubs/'])
+    expect(links).toContain(l);
   await expect(page.locator('#fim [data-mapa]')).toHaveCount(11);
   await ctx.close();
 });

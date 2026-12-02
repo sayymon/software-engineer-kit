@@ -38,9 +38,20 @@ export function layoutNoWorker(codigoDoWorker: string): { layouter: Layouter; pr
       pend.set(id, resolve);
       w.postMessage({ id, entrada });
     });
-  const vazio: EntradaLayout = { nos: [{ id: 'a', forma: 'tarefa', linhas: [], w: 10, h: 10, fundo: '#fff', borda: '#000', larg: 1, tracejado: false, texto: '#000' }], clusters: [], arestas: [] };
+  const vazio: EntradaLayout = {
+    nos: [{ id: 'a', forma: 'tarefa', linhas: [], w: 10, h: 10, fundo: '#fff', borda: '#000', larg: 1, tracejado: false, texto: '#000' }],
+    clusters: [],
+    arestas: [],
+  };
   const pronto = chamar(vazio).then(() => performance.now() - t0);
-  return { layouter: chamar, pronto, encerrar: () => { w.terminate(); URL.revokeObjectURL(url); } };
+  return {
+    layouter: chamar,
+    pronto,
+    encerrar: () => {
+      w.terminate();
+      URL.revokeObjectURL(url);
+    },
+  };
 }
 
 /** Control: the same layout glue on the main thread (it blocks the page). Requires the worker script evaluated in the page. */

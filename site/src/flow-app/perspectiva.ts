@@ -66,11 +66,7 @@ export interface SeletorDePerspectiva {
  * `<label>` + `<select>` with every registered Perspectiva. It stays visible with a single option (Requirement 19.1 asks for the
  * selector with `mermaid`). Native select: Tab focuses it, arrows change the option.
  */
-export function criarSeletorDePerspectiva(
-  doc: Document,
-  t: (chave: string) => string,
-  aoEscolher: (id: string) => void,
-): SeletorDePerspectiva {
+export function criarSeletorDePerspectiva(doc: Document, t: (chave: string) => string, aoEscolher: (id: string) => void): SeletorDePerspectiva {
   const raiz = doc.createElement('div');
   raiz.className = 'flow-persp';
   raiz.dataset.flowPersp = '';

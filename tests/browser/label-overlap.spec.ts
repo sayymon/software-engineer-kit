@@ -61,7 +61,10 @@ for (const demand of demands) {
       expect(r.nodes, `${r.caption}: sem nós`).toBeGreaterThan(0);
       expect(r.overlaps, `${r.caption}: nó cobre rótulo de subgraph`).toEqual([]);
     }
-    expect(results.reduce((n, r) => n + r.clusters, 0), 'nenhum subgraph medido').toBeGreaterThan(0);
+    expect(
+      results.reduce((n, r) => n + r.clusters, 0),
+      'nenhum subgraph medido',
+    ).toBeGreaterThan(0);
     expect(errors).toEqual([]);
   });
 }

@@ -4,7 +4,10 @@
 // readable and only when motion is allowed. Without it the scene is plain text and the chips are plain links.
 import { messages } from '../i18n';
 
-interface Props { locale: 'pt-BR' | 'en'; base: string }
+interface Props {
+  locale: 'pt-BR' | 'en';
+  base: string;
+}
 const { locale, base } = Astro.props;
 const rotulos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) => k.startsWith('tipo.')));
 ---

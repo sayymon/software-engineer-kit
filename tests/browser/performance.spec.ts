@@ -27,9 +27,13 @@ test('linha de base de desempenho (sem asserção de limite)', async ({ browser 
       const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming;
       return nav.domContentLoadedEventEnd - nav.startTime;
     });
-    await page.waitForFunction(() => {
-      return document.querySelector('[data-flow-stage]')?.getAttribute('data-rendered') === 'true';
-    }, undefined, { timeout: 120_000 });
+    await page.waitForFunction(
+      () => {
+        return document.querySelector('[data-flow-stage]')?.getAttribute('data-rendered') === 'true';
+      },
+      undefined,
+      { timeout: 120_000 },
+    );
     const pronto = await page.evaluate(() => performance.now());
     tempos.dom_content_loaded_ms.push(inicial);
     tempos.diagrama_pronto_ms.push(pronto);

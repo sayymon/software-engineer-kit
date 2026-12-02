@@ -9,19 +9,36 @@ import { checarCoresDasRaias, checarDemandaDasRaias } from './raias';
 export type Doc = GuideDoc;
 export type FlowIssue = { code: string; path: string; message: string; itemId?: string | null };
 
-const ID_COLLECTIONS = ['demandas', 'raias', 'requisitos', 'decisoes', 'playbooks', 'abordagens', 'tecnicas', 'padroes', 'estrategias', 'categorias_ferramenta', 'fontes'] as const;
+const ID_COLLECTIONS = [
+  'demandas',
+  'raias',
+  'requisitos',
+  'decisoes',
+  'playbooks',
+  'abordagens',
+  'tecnicas',
+  'padroes',
+  'estrategias',
+  'categorias_ferramenta',
+  'fontes',
+] as const;
 let compiled: ReturnType<Ajv2020['compile']> | undefined;
 export function validateAgainstSchema(doc: Doc, schema: object): FlowIssue[] {
   if (!compiled) {
     const ajv = new Ajv2020({ strict: false, allErrors: true });
     ajv.addFormat('date', {
-      validate: (v: string) => /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(`${v}T00:00:00Z`)) && new Date(`${v}T00:00:00Z`).toISOString().startsWith(v),
+      validate: (v: string) =>
+        /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(`${v}T00:00:00Z`)) && new Date(`${v}T00:00:00Z`).toISOString().startsWith(v),
     });
     compiled = ajv.compile(schema);
   }
   const ok = compiled(doc);
   if (ok) return [];
-  return (compiled.errors ?? []).map((e) => ({ code: 'SCHEMA', path: e.instancePath || '(root)', message: `${e.message ?? 'invalid'}${e.params ? ` ${JSON.stringify(e.params)}` : ''}` }));
+  return (compiled.errors ?? []).map((e) => ({
+    code: 'SCHEMA',
+    path: e.instancePath || '(root)',
+    message: `${e.message ?? 'invalid'}${e.params ? ` ${JSON.stringify(e.params)}` : ''}`,
+  }));
 }
 
 const LETTER: Record<string, string> = { inicio: 's', tarefa: 't', bifurcacao: 'g', chamada: 'c', fim: 'e' };
@@ -44,7 +61,13 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   for (const c of ['artefatos', 'variaveis'] as const) {
     // Optional collections, as in Python (`doc.get(colecao, [])`).
     ((doc[c] as Doc[] | undefined) ?? []).forEach((item, i) => {
-      if (shared.has(item.id)) add('ID_DUPLICADO', `${c}[${i}].id`, `id '${item.id}' duplicado: já existe em ${shared.get(item.id)}; artefatos e variáveis dividem o mesmo espaço de ids`, item.id);
+      if (shared.has(item.id))
+        add(
+          'ID_DUPLICADO',
+          `${c}[${i}].id`,
+          `id '${item.id}' duplicado: já existe em ${shared.get(item.id)}; artefatos e variáveis dividem o mesmo espaço de ids`,
+          item.id,
+        );
       else shared.set(item.id, `${c}[${i}]`);
     });
   }
@@ -57,19 +80,29 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   const libs = new Set<string>((doc.demandas as Doc[]).filter((d) => d.biblioteca === true).map((d) => d.id));
   // Subtask ids are unique among themselves and against node ids (first occurrence wins, as in the oracle).
   const where = new Map<string, string>();
-  decisoes.forEach((d, i) => { if (!where.has(d.id)) where.set(d.id, `decisoes[${i}]`); });
+  decisoes.forEach((d, i) => {
+    if (!where.has(d.id)) where.set(d.id, `decisoes[${i}]`);
+  });
   decisoes.forEach((d, i) => {
     ((d.subtarefas as Doc[] | undefined) ?? []).forEach((s, k) => {
-      if (where.has(s.id)) add('ID_DUPLICADO', `decisoes[${i}].subtarefas[${k}].id`, `id de subtarefa '${s.id}' duplicado: já existe em ${where.get(s.id)}; os ids de subtarefas e de nós são globalmente únicos`, s.id);
+      if (where.has(s.id))
+        add(
+          'ID_DUPLICADO',
+          `decisoes[${i}].subtarefas[${k}].id`,
+          `id de subtarefa '${s.id}' duplicado: já existe em ${where.get(s.id)}; os ids de subtarefas e de nós são globalmente únicos`,
+          s.id,
+        );
       else where.set(s.id, `decisoes[${i}].subtarefas[${k}]`);
     });
   });
   // Transitions and gateways.
   decisoes.forEach((d, i) => {
     (d.proximo as Doc[]).forEach((t, j) => {
-      if (!nodeById.has(t.para)) add('TRANSICAO_INVALIDA', `decisoes[${i}].proximo[${j}].para`, `transição de '${d.id}' aponta para id inexistente '${t.para}'`);
+      if (!nodeById.has(t.para))
+        add('TRANSICAO_INVALIDA', `decisoes[${i}].proximo[${j}].para`, `transição de '${d.id}' aponta para id inexistente '${t.para}'`);
     });
-    if (d.tipo === 'bifurcacao' && (d.proximo as Doc[]).length < 2) add('BIFURCACAO_SAIDAS', `decisoes[${i}].proximo`, `bifurcação '${d.id}' tem ${(d.proximo as Doc[]).length} saída(s); o mínimo é 2`);
+    if (d.tipo === 'bifurcacao' && (d.proximo as Doc[]).length < 2)
+      add('BIFURCACAO_SAIDAS', `decisoes[${i}].proximo`, `bifurcação '${d.id}' tem ${(d.proximo as Doc[]).length} saída(s); o mínimo é 2`);
   });
   // Reachability inside each lane.
   const starts = new Map<string, string[]>();
@@ -90,7 +123,8 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     }
   }
   decisoes.forEach((d, i) => {
-    if (raiaById.has(d.raia) && !seen.has(d.id)) add('ORFA', `decisoes[${i}]`, `decisão '${d.id}' não é alcançável a partir do nó 'inicio' da raia '${d.raia}'`);
+    if (raiaById.has(d.raia) && !seen.has(d.id))
+      add('ORFA', `decisoes[${i}]`, `decisão '${d.id}' não é alcançável a partir do nó 'inicio' da raia '${d.raia}'`);
   });
   checarDemandaDasRaias(doc, add);
   // Lane structure.
@@ -102,13 +136,23 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     const nodes = nodesOf.get(r.id) ?? [];
     const inicios = nodes.filter(([, d]) => d.tipo === 'inicio');
     if (inicios.length === 0) add('RAIA_SEM_INICIO', `raias[${ri}]`, `a raia '${r.id}' não tem nó 'inicio'; o esperado é exatamente 1`);
-    if (inicios.length > 1) add('RAIA_INICIO_MULTIPLO', `raias[${ri}]`, `a raia '${r.id}' tem ${inicios.length} nós 'inicio' (${inicios.map(([, d]) => d.id).join(', ')}); o esperado é exatamente 1`);
+    if (inicios.length > 1)
+      add(
+        'RAIA_INICIO_MULTIPLO',
+        `raias[${ri}]`,
+        `a raia '${r.id}' tem ${inicios.length} nós 'inicio' (${inicios.map(([, d]) => d.id).join(', ')}); o esperado é exatamente 1`,
+      );
     const fins = nodes.filter(([, d]) => d.tipo === 'fim');
     if (fins.length === 0) add('RAIA_SEM_FIM', `raias[${ri}]`, `a raia '${r.id}' não tem nó 'fim'; cada fim é um retorno nomeado da raia`);
     const returns = new Map<string, string>();
     for (const [i, d] of fins) {
       if (!d.retorno) add('RAIA_SEM_FIM', `decisoes[${i}].retorno`, `o fim '${d.id}' da raia '${r.id}' não declara \`retorno\``);
-      else if (returns.has(d.retorno)) add('RAIA_SEM_FIM', `decisoes[${i}].retorno`, `o retorno '${d.retorno}' do fim '${d.id}' repete o de '${returns.get(d.retorno)}' na raia '${r.id}'; os retornos de uma raia são únicos`);
+      else if (returns.has(d.retorno))
+        add(
+          'RAIA_SEM_FIM',
+          `decisoes[${i}].retorno`,
+          `o retorno '${d.retorno}' do fim '${d.id}' repete o de '${returns.get(d.retorno)}' na raia '${r.id}'; os retornos de uma raia são únicos`,
+        );
       else returns.set(d.retorno, d.id);
     }
   });
@@ -116,7 +160,12 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     if (!raiaById.has(d.raia)) return;
     (d.proximo as Doc[]).forEach((t, j) => {
       const dest = nodeById.get(t.para);
-      if (dest && raiaById.has(dest.raia) && dest.raia !== d.raia) add('TRANSICAO_ENTRE_RAIAS', `decisoes[${i}].proximo[${j}].para`, `'${d.id}' (raia '${d.raia}') aponta para '${dest.id}' (raia '${dest.raia}'); uma raia só aciona outra por um nó 'chamada'`);
+      if (dest && raiaById.has(dest.raia) && dest.raia !== d.raia)
+        add(
+          'TRANSICAO_ENTRE_RAIAS',
+          `decisoes[${i}].proximo[${j}].para`,
+          `'${d.id}' (raia '${d.raia}') aponta para '${dest.id}' (raia '${dest.raia}'); uma raia só aciona outra por um nó 'chamada'`,
+        );
     });
   });
   // Calls: target lane, return names, acyclic call graph.
@@ -136,7 +185,11 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     calledLanes.add(targetId);
     if (targetId === d.raia) return void add('CHAMADA_INVALIDA', `decisoes[${i}].raia_chamada`, `'${d.id}' chama a própria raia '${targetId}'`);
     if (target.demanda !== origin.demanda && !libs.has(target.demanda)) {
-      return void add('CHAMADA_INVALIDA', `decisoes[${i}].raia_chamada`, `'${d.id}' chama a raia '${targetId}' da demanda '${target.demanda}'; \`chamada\` só liga raias da mesma demanda ('${origin.demanda}') ou de uma biblioteca; entre demandas use \`ligacoes\``);
+      return void add(
+        'CHAMADA_INVALIDA',
+        `decisoes[${i}].raia_chamada`,
+        `'${d.id}' chama a raia '${targetId}' da demanda '${target.demanda}'; \`chamada\` só liga raias da mesma demanda ('${origin.demanda}') ou de uma biblioteca; entre demandas use \`ligacoes\``,
+      );
     }
     calls.get(d.raia)?.add(targetId);
     const returns = new Set((nodesOf.get(targetId) ?? []).filter(([, x]) => x.tipo === 'fim' && x.retorno).map(([, x]) => x.retorno as string));
@@ -165,7 +218,8 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     return out;
   };
   raias.forEach((r, ri) => {
-    if (raiaById.get(r.id) === r && reach(r.id).has(r.id)) add('CHAMADA_CICLO', `raias[${ri}]`, `a raia '${r.id}' participa de um ciclo de chamadas; o grafo raia -> raia_chamada deve ser acíclico`);
+    if (raiaById.get(r.id) === r && reach(r.id).has(r.id))
+      add('CHAMADA_CICLO', `raias[${ri}]`, `a raia '${r.id}' participa de um ciclo de chamadas; o grafo raia -> raia_chamada deve ser acíclico`);
   });
   // Orchestrator per demand and orphan lanes.
   const byDemand = new Map<string, number[]>();
@@ -173,12 +227,17 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   for (const [dem, indices] of byDemand) {
     const orqs = indices.filter((ri) => raias[ri].orquestradora === true);
     if (libs.has(dem)) {
-      for (const ri of orqs) add('ORQUESTRADORA', `raias[${ri}].orquestradora`, `a raia '${raias[ri].id}' é de uma biblioteca ('${dem}') e não pode ser orquestradora`);
-    } else if (orqs.length === 0) add('ORQUESTRADORA', `raias[${indices[0]}]`, `a demanda '${dem}' tem raias, mas nenhuma é \`orquestradora\`; o esperado é exatamente 1`, dem);
-    else if (orqs.length > 1) for (const ri of orqs.slice(1)) add('ORQUESTRADORA', `raias[${ri}].orquestradora`, `a demanda '${dem}' tem ${orqs.length} raias orquestradoras; o esperado é exatamente 1`);
+      for (const ri of orqs)
+        add('ORQUESTRADORA', `raias[${ri}].orquestradora`, `a raia '${raias[ri].id}' é de uma biblioteca ('${dem}') e não pode ser orquestradora`);
+    } else if (orqs.length === 0)
+      add('ORQUESTRADORA', `raias[${indices[0]}]`, `a demanda '${dem}' tem raias, mas nenhuma é \`orquestradora\`; o esperado é exatamente 1`, dem);
+    else if (orqs.length > 1)
+      for (const ri of orqs.slice(1))
+        add('ORQUESTRADORA', `raias[${ri}].orquestradora`, `a demanda '${dem}' tem ${orqs.length} raias orquestradoras; o esperado é exatamente 1`);
     for (const ri of indices) {
       const r = raias[ri];
-      if ((libs.has(dem) || r.orquestradora !== true) && !calledLanes.has(r.id)) add('RAIA_ORFA', `raias[${ri}]`, `a raia '${r.id}' não é orquestradora e nenhuma raia a chama`);
+      if ((libs.has(dem) || r.orquestradora !== true) && !calledLanes.has(r.id))
+        add('RAIA_ORFA', `raias[${ri}]`, `a raia '${r.id}' não é orquestradora e nenhuma raia a chama`);
     }
   }
   checarCoresDasRaias(doc, add);
@@ -186,7 +245,8 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   const sigla = new Map<string, string>((doc.demandas as Doc[]).filter((d) => typeof d.sigla === 'string').map((d) => [d.id, d.sigla]));
   raias.forEach((r, ri) => {
     const s = sigla.get(r.demanda);
-    if (s && !String(r.id).startsWith(`${s}_`)) add('ID_PADRAO', `raias[${ri}].id`, `o id da raia '${r.id}' deve começar com '${s}_' (sigla da demanda '${r.demanda}')`);
+    if (s && !String(r.id).startsWith(`${s}_`))
+      add('ID_PADRAO', `raias[${ri}].id`, `o id da raia '${r.id}' deve começar com '${s}_' (sigla da demanda '${r.demanda}')`);
   });
   decisoes.forEach((d, i) => {
     if (!raiaById.has(d.raia)) return;
@@ -198,10 +258,17 @@ export function checkDoc(doc: Doc): FlowIssue[] {
   const pesos = (doc.decisor_construir_comprar_assinar?.pesos ?? {}) as Record<string, Record<string, number>>;
   for (const [goal, weights] of Object.entries(pesos)) {
     const sum = Object.values(weights).reduce((a, b) => a + b, 0);
-    if (Math.abs(sum - 1) > 1e-9) add('PESOS', `decisor_construir_comprar_assinar.pesos.${goal}`, `pesos do objetivo '${goal}' somam ${pyFloat(sum)}; o esperado é 1 (tolerância 1e-09)`, goal);
+    if (Math.abs(sum - 1) > 1e-9)
+      add(
+        'PESOS',
+        `decisor_construir_comprar_assinar.pesos.${goal}`,
+        `pesos do objetivo '${goal}' somam ${pyFloat(sum)}; o esperado é 1 (tolerância 1e-09)`,
+        goal,
+      );
   }
   // References.
-  const broken = (path: string, target: string, collection: string, origin: string) => add('REF_QUEBRADA', path, `'${origin}' referencia id inexistente '${target}' (esperado em ${collection})`, origin);
+  const broken = (path: string, target: string, collection: string, origin: string) =>
+    add('REF_QUEBRADA', path, `'${origin}' referencia id inexistente '${target}' (esperado em ${collection})`, origin);
   raias.forEach((r, i) => {
     if (!ids.demandas.has(r.demanda)) broken(`raias[${i}].demanda`, r.demanda, 'demandas', r.id);
   });
@@ -211,7 +278,13 @@ export function checkDoc(doc: Doc): FlowIssue[] {
     if (d.demanda !== undefined && !ids.demandas.has(d.demanda)) broken(`decisoes[${i}].demanda`, d.demanda, 'demandas', d.id);
     if (d.playbook !== undefined && !ids.playbooks.has(d.playbook)) broken(`decisoes[${i}].playbook`, d.playbook, 'playbooks', d.id);
   });
-  const refFields: Record<string, string> = { tecnicas: 'tecnicas', abordagens: 'abordagens', padroes: 'padroes', estrategias: 'estrategias', categorias_ferramenta: 'categorias_ferramenta' };
+  const refFields: Record<string, string> = {
+    tecnicas: 'tecnicas',
+    abordagens: 'abordagens',
+    padroes: 'padroes',
+    estrategias: 'estrategias',
+    categorias_ferramenta: 'categorias_ferramenta',
+  };
   (doc.celulas as Doc[]).forEach((c, i) => {
     const origin = `${c.demanda}:${c.requisito}`;
     if (!ids.demandas.has(c.demanda)) broken(`celulas[${i}].demanda`, c.demanda, 'demandas', origin);

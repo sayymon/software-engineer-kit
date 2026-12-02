@@ -174,7 +174,10 @@ function hslParaHex(h: number, s: number, l: number): string {
   const x = c * (1 - Math.abs((hh % 2) - 1));
   const [r1, g1, b1] = hh < 1 ? [c, x, 0] : hh < 2 ? [x, c, 0] : hh < 3 ? [0, c, x] : hh < 4 ? [0, x, c] : hh < 5 ? [x, 0, c] : [c, 0, x];
   const m = l - c / 2;
-  const to = (v: number) => Math.round((v + m) * 255).toString(16).padStart(2, '0');
+  const to = (v: number) =>
+    Math.round((v + m) * 255)
+      .toString(16)
+      .padStart(2, '0');
   return `#${to(r1)}${to(g1)}${to(b1)}`;
 }
 
@@ -186,7 +189,8 @@ export const COR_DO_TIPO: Record<Tipo, string> = (() => {
     const [h, s, l] = hexParaHsl(COR_DO_GRUPO[grupo]);
     tipos.forEach((t, k) => {
       const centro = k - (tipos.length - 1) / 2;
-      saida[t] = tipos.length === 1 ? COR_DO_GRUPO[grupo] : hslParaHex(h + centro * 3.5, Math.min(1, s), Math.min(0.8, Math.max(0.4, l + [-0.1, 0, 0.1, 0.17][k % 4])));
+      saida[t] =
+        tipos.length === 1 ? COR_DO_GRUPO[grupo] : hslParaHex(h + centro * 3.5, Math.min(1, s), Math.min(0.8, Math.max(0.4, l + [-0.1, 0, 0.1, 0.17][k % 4])));
     });
   }
   return saida;

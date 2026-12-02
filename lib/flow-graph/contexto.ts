@@ -1,15 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Context of one demand: lanes, nodes, flow order and roles, with the guide document's validations.
 // Extracted from lib/flow-mermaid/index.ts without changing behavior.
-import {
-  chaveNatural,
-  cmpKey,
-  demandasBiblioteca,
-  ordemFluxo,
-  ordemRaias,
-  ordenarNatural,
-  raiasDoContexto,
-} from '../flow-mermaid/order';
+import { chaveNatural, cmpKey, demandasBiblioteca, ordemFluxo, ordemRaias, ordenarNatural, raiasDoContexto } from '../flow-mermaid/order';
 import type { Item } from '../flow-mermaid/types';
 
 /** Letter of the node id by node type. */
@@ -47,7 +39,11 @@ export function contexto(doc: Item, demandaId: string): Contexto {
   const noContexto = raiasDoContexto(doc, demandaId);
   const raias = new Map([...todas].filter(([i]) => noContexto.has(i)));
   if (raias.size === 0) throw new GeracaoError(`a demanda ${demandaId} não tem raias`);
-  const nos = new Map(lista(doc, 'decisoes').filter((d) => noContexto.has(String(d.raia))).map((d) => [String(d.id), d]));
+  const nos = new Map(
+    lista(doc, 'decisoes')
+      .filter((d) => noContexto.has(String(d.raia)))
+      .map((d) => [String(d.id), d]),
+  );
   const chaves = [...nos.keys()].sort((a, b) => cmpKey(chaveNatural(a), chaveNatural(b)));
   for (const i of chaves) {
     const n = nos.get(i) as Item;
@@ -60,7 +56,12 @@ export function contexto(doc: Item, demandaId: string): Contexto {
   const ordemR = ordemRaias(raias, nos);
   const ordemN: string[] = [];
   for (const rid of ordemR) {
-    ordemN.push(...ordemFluxo(nos, [...nos].filter(([, n]) => n.raia === rid).map(([i]) => i)));
+    ordemN.push(
+      ...ordemFluxo(
+        nos,
+        [...nos].filter(([, n]) => n.raia === rid).map(([i]) => i),
+      ),
+    );
   }
   const dentro = new Set(ordemN);
   ordemN.push(...ordenarNatural([...nos.keys()].filter((i) => !dentro.has(i))));

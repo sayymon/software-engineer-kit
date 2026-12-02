@@ -43,7 +43,10 @@ function rotulosDo(grafo: ModeloDeGrafo, t?: Traduzir): Map<string, string> {
   }
   for (const n of grafo.nos) {
     // Requirement 5.4: a task with Subtarefas says how many (the drawing prints "N subtarefas" while they are hidden).
-    m.set(n.id, t && n.subtarefas.length ? t('flow.no.rotulo_subtarefas', { nome: n.rotulo, contagem: contagemDeSubtarefas(t, n.subtarefas.length) }) : n.rotulo);
+    m.set(
+      n.id,
+      t && n.subtarefas.length ? t('flow.no.rotulo_subtarefas', { nome: n.rotulo, contagem: contagemDeSubtarefas(t, n.subtarefas.length) }) : n.rotulo,
+    );
     for (const s of n.subtarefas) m.set(s.id, s.rotulo);
   }
   return m;
