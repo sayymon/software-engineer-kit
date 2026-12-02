@@ -59,7 +59,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/hibernate/hibernate-orm
 ## Descrição
-ORM de referência do ecossistema Java.
+ORM de referência do ecossistema [[java|Java]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[orm_acesso_dados|ORM e acesso a dados]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -77,9 +77,9 @@ ORM de referência do ecossistema Java.
 - Kysely
 - Knex.js
 - [[prisma|Prisma]]
-- SQLAlchemy
+- [[sqlalchemy|SQLAlchemy]]
 - TypeORM
-- GORM
+- [[gorm|GORM]]
 - Sequelize
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

@@ -192,10 +192,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[edicao_video|Edição de vídeo]]"
-      ferramentas:
-        - tabela:ffmpeg
-        - "[[davinci_resolve|DaVinci Resolve]]"
-        - tabela:blender
   - id: vid_orq_e3
     raia: vid_orq
     tipo: fim
@@ -230,10 +226,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[edicao_video|Edição de vídeo]]"
-      ferramentas:
-        - "[[capcut|CapCut]]"
-        - tabela:descript
-        - tabela:veed
   - id: vid_orq_e4
     raia: vid_orq
     tipo: fim
@@ -268,10 +260,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[geracao_video|Ferramentas de geração de vídeo]]"
-      ferramentas:
-        - "[[runway|Runway]]"
-        - tabela:kling
-        - tabela:luma-dream-machine
   - id: vid_ctx_s0
     raia: vid_ctx
     tipo: inicio
@@ -556,16 +544,6 @@ grupo: IA aplicada
 stacks:
   - "[[automacao_integracoes|Automação e integrações orquestradas]]"
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - tabela:ffmpeg
-  - "[[davinci_resolve|DaVinci Resolve]]"
-  - tabela:blender
-  - "[[capcut|CapCut]]"
-  - tabela:descript
-  - tabela:veed
-  - "[[runway|Runway]]"
-  - tabela:kling
-  - tabela:luma-dream-machine
 casosDeUso:
   - "[[producao_de_video|Produção de vídeo]]"
   - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"

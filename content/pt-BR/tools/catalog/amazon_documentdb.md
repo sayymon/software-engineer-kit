@@ -51,7 +51,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Banco de documentos gerenciado da AWS, compatível com a API do MongoDB.
+[[banco_documentos|Banco de documentos]] gerenciado da AWS, compatível com a API do [[mongodb|MongoDB]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[banco_documentos|Banco de documentos]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

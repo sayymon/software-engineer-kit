@@ -166,8 +166,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[prompts_agentes_repos|Prompts e agentes]]"
-      ferramentas:
-        - "[[promptfoo|Promptfoo]]"
   - id: prm_orq_e2
     raia: prm_orq
     tipo: fim
@@ -202,9 +200,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[prompts_agentes_repos|Prompts e agentes]]"
-      ferramentas:
-        - "[[promptfoo|Promptfoo]]"
-        - "[[langfuse|LangFuse]]"
   - id: prm_orq_e3
     raia: prm_orq
     tipo: fim
@@ -239,10 +234,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[modelo_fundacional|Modelo fundacional]]"
-      ferramentas:
-        - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
-        - "[[claude_opus_5_5|Claude Opus 5.5]]"
       perfil:
         funcao: raciocinio
         dados_sensiveis: false
@@ -252,10 +243,6 @@ nos:
         acesso: api
       evidencias:
         - "criterio: 16 de 60 modelos do kit atendem ao perfil (funcao raciocinio, orcamento alto, dados sensiveis nao, contexto minimo 0, latencia normal); benchmark principal: Humanity's Last Exam"
-        - "[[glm_5_3_flash|GLM-5.3-Flash]] (mais barato): precoEntradaUSD=0.15; precoSaidaUSD=0.5; contextoTokens=1000000; licenca=não verificado; disponibilidade=api+pesos-abertos; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=não verificado; fontePreco=https://docs.z.ai/guides/overview/pricing; dataVerificacao=2026-11-20"
-        - "[[gemini_3_1_pro|Gemini 3.1 Pro]] (custo-beneficio): precoEntradaUSD=2; precoSaidaUSD=12; contextoTokens=1048576; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem+audio+video+pdf; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=51.4 % (com busca e código) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark GPQA Diamond=94.3 % (sem ferramentas) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark ARC-AGI-2=77.1 % (ARC Prize Verified) (fonte https://deepmind.google/models/model-cards/gemini-3-1-pro/, 2026-11-22); benchmark FrontierMath=36.9 % (Tier 1 a 3) (fonte https://openai.com/index/introducing-gpt-5-5/, 2026-11-22); fontePreco=https://ai.google.dev/gemini-api/docs/pricing; dataVerificacao=2026-11-20"
-        - "[[claude_opus_5_5|Claude Opus 5.5]] (qualidade maxima): precoEntradaUSD=4; precoSaidaUSD=20; contextoTokens=1000000; licenca=Proprietária; disponibilidade=api+assinatura; modalidadesEntrada=texto+imagem; funcionalidade exigida=Raciocínio (presente); benchmark Humanity's Last Exam=67.7 % (com ferramentas) (fonte https://www.anthropic.com/news/claude-opus-5-5, 2026-11-22); fontePreco=https://platform.claude.com/docs/en/about-claude/pricing; dataVerificacao=2026-11-20"
-        - "lacuna: [[glm_5_3_flash|GLM-5.3-Flash]]: benchmark Humanity's Last Exam não verificado"
   - id: prm_orq_e4
     raia: prm_orq
     tipo: fim
@@ -290,9 +277,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
-      ferramentas:
-        - "[[amazon_bedrock_guardrails|Amazon Bedrock Guardrails]]"
-        - "[[promptfoo|Promptfoo]]"
   - id: prm_ctx_s0
     raia: prm_ctx
     tipo: inicio
@@ -578,13 +562,6 @@ aliases:
 grupo: IA aplicada
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - "[[promptfoo|Promptfoo]]"
-  - "[[langfuse|LangFuse]]"
-  - "[[glm_5_3_flash|GLM-5.3-Flash]]"
-  - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[amazon_bedrock_guardrails|Amazon Bedrock Guardrails]]"
 casosDeUso:
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"

@@ -67,7 +67,7 @@ tags:
 ---
 # Gemini 3.1 Pro
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-02-19
 - **Status:** preview

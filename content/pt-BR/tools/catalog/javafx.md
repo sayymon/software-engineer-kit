@@ -57,9 +57,9 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/openjdk/jfx
 ## Descrição
-Toolkit de interface rica para JavaSE dentro do projeto OpenJFX do OpenJDK, com FXML para layout, Scene Builder para design visual e distribuição via Maven Central.
+Toolkit de interface rica para JavaSE dentro do projeto OpenJFX do [[java|OpenJDK]], com FXML para layout, Scene Builder para design visual e distribuição via Maven Central.
 ## Quando Utilizar
-- Outra opção na faixa de melhor custo-benefício em [[frameworks_desktop|Frameworks de desktop]] para Java; filtre pela linguagem do projeto no kit.
+- Outra opção na faixa de melhor custo-benefício em [[frameworks_desktop|Frameworks de desktop]] para [[java|Java]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 - Ferramenta de UI madura da JVM: roda em desktop e estende a mobile e embarcados com a cadeia Gluon.
 ### Quando NÃO utilizar

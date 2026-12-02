@@ -92,15 +92,15 @@ destaques:
 - **Tipos:** Plataforma, Serviço
 - **Empresa/Fabricante:** [[langfuse_gmbh|LangFuse GmbH]]
 - **Website:** https://langfuse.com
-- **Categorias:** Evals e observabilidade
+- **Categorias:** [[evals_observabilidade|Evals e observabilidade]]
 - **Modelo de contratação:** open-source (self-hosted gratuito), subscription (cloud), enterprise
 - **Preço (USD):** Self-hosted gratuito; Hobby $0; Core $29/mês; Pro $199/mês; Enterprise $2.499/mês
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://langfuse.com/pricing
-- **Linguagens:** Python, JavaScript/TypeScript, API REST
+- **Linguagens:** [[python|Python]], [[javascript|JavaScript]]/[[typescript|TypeScript]], API REST
 
 ## Descrição
-Plataforma de observabilidade para aplicações LLM. Permite rastrear traces de chamadas a modelos, medir custos, latência, qualidade e criar datasets de avaliação. Pense nela como o "New Relic da IA".
+Plataforma de observabilidade para aplicações LLM. Permite rastrear traces de chamadas a modelos, medir custos, latência, qualidade e criar datasets de avaliação. Pense nela como o "[[new_relic|New Relic]] da IA".
 
 ## Para Que Serve
 Entender o que acontece dentro das suas aplicações de IA em produção: quanto custa, quanto demora, onde surge alucinação, onde está o gargalo.
@@ -133,7 +133,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** python, javascript, api, self-hosted, cloud
 - **Integra com:** [[langchain|LangChain]] e [[langgraph|LangGraph]] (callbacks), [[openai|OpenAI]] SDK (wrapper), [[claude|Claude AI]] e [[gemini|Gemini]] (genérico), [[adk_agent_development_kit|ADK]] (via API), Vercel AI SDK, [[llamaindex|LlamaIndex]]
-- **Requisitos:** chaves de API do projeto; para self-host, Postgres + ClickHouse
+- **Requisitos:** chaves de API do projeto; para self-host, Postgres + [[clickhouse|ClickHouse]]
 
 ## Restrições e Especificações
 - **Context window / limites:** não aplicável (é observabilidade).
@@ -170,7 +170,7 @@ result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 ```
 
 ## Alternativas
-- LangSmith (LangChain) - mais acoplado ao ecossistema, closed source
+- LangSmith ([[langchain|LangChain]]) - mais acoplado ao ecossistema, closed source
 - Weights & Biases - mais focado em treinamento que inference
 - Helicone - proxy que intercepta chamadas, simples
 - Arize Phoenix - open source, focado em evals
@@ -184,7 +184,7 @@ result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 
 ### Desvantagens
 - Setup inicial requer configuração
-- Self-host precisa de infra (Postgres + ClickHouse)
+- Self-host precisa de infra (Postgres + [[clickhouse|ClickHouse]])
 
 ## Custo e Contratação
 
@@ -199,7 +199,7 @@ result = chain.invoke({"input": "..."}, config={"callbacks": [handler]})
 ## Conhecimentos Necessários
 - Observabilidade - traces, spans, métricas
 - LLMs - tokens, modelos, custos
-- Python ou JavaScript - Básico
+- [[python|Python]] ou [[javascript|JavaScript]] - Básico
 
 ## Documentação
 - [Documentação oficial](https://langfuse.com/docs)

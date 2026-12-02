@@ -49,7 +49,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Referência de HTML, CSS, JavaScript e APIs web.
+Referência de HTML, CSS, [[javascript|JavaScript]] e APIs web.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[documentacao_referencia|Documentação e referência de APIs]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

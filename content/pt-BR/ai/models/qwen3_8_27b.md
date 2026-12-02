@@ -55,7 +55,7 @@ tags:
 ---
 # Qwen3.8-27B
 ## Informações Básicas
-- **Família:** Qwen
+- **Família:** [[qwen|Qwen]]
 - **Empresa:** [[alibaba|Alibaba]]
 - **Lançamento:** 2026-08-14
 - **Status:** ativo
@@ -78,7 +78,7 @@ Dados de lançamento e licença vêm de linha do tempo independente da Qwen; o p
 - **Fonte:** https://www.alibabacloud.com/help/en/model-studio/model-pricing (verificado em 2026-11-20)
 - **Observação:** Pesos abertos. A página oficial de preços do Alibaba Cloud não lista o modelo em 2026-11-20; valor de apoio (OpenRouter) fica fora da nota até a confirmação oficial.
 ## Quando Utilizar
-- Inferência local com visão
+- [[inferencia_local|Inferência local]] com visão
 - Fine-tuning de um modelo denso
 ### Quando NÃO utilizar
 - Raciocínio no teto (use hospedados)

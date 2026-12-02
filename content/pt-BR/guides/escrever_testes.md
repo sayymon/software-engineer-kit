@@ -118,10 +118,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[testes_qa|Testes e QA]]"
-      ferramentas:
-        - "[[playwright|Playwright]]"
-        - "[[testcontainers|Testcontainers]]"
-        - tabela:selenium
   - id: tst_orq_e2
     raia: tst_orq
     tipo: fim
@@ -156,10 +152,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[testes_qa|Testes e QA]]"
-      ferramentas:
-        - "[[browserstack|BrowserStack]]"
-        - tabela:applitools
-        - tabela:mabl
   - id: tst_ctx_s0
     raia: tst_ctx
     tipo: inicio
@@ -393,13 +385,6 @@ grupo: Qualidade entrega e operação
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
-ferramentas:
-  - "[[playwright|Playwright]]"
-  - "[[testcontainers|Testcontainers]]"
-  - tabela:selenium
-  - "[[browserstack|BrowserStack]]"
-  - tabela:applitools
-  - tabela:mabl
 casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 variacoes:

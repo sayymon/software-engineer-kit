@@ -64,7 +64,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://aws.amazon.com/eks/pricing/
 ## Descrição
-Kubernetes gerenciado na AWS.
+[[kubernetes|Kubernetes]] gerenciado na AWS.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[containers_orquestracao|Containers e orquestração]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

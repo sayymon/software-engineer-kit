@@ -62,7 +62,7 @@ destaques:
 - **Repositório oficial:** https://github.com/morluto/rea
 - **Preço (USD):** gratuito, MIT, lido em 2026-11-29
 ## Descrição
-Conecta um agente de código a ferramentas de análise por MCP e CLI: binários nativos, aplicações JavaScript e Electron, assemblies .NET e sites. O README informa que a análise roda localmente e que os resultados trazem evidências e limites de cada conclusão. Pacote oficial no npm: `rea-agents`.
+Conecta um agente de código a ferramentas de análise por MCP e CLI: binários nativos, aplicações [[javascript|JavaScript]] e [[electron|Electron]], assemblies .NET e sites. O README informa que a análise roda localmente e que os resultados trazem evidências e limites de cada conclusão. Pacote oficial no npm: `rea-agents`.
 ## Quando Utilizar
 - Entender como uma funcionalidade se comporta em um software que você tem autorização para examinar, sem o código-fonte.
 - Pedir a um agente que investigue um alvo e cite as evidências.
@@ -70,7 +70,7 @@ Conecta um agente de código a ferramentas de análise por MCP e CLI: binários 
 - Quando não há autorização para examinar o alvo.
 - Quando enviar trechos do alvo ao modelo do agente é proibido pela política de dados.
 ## Restrições e Especificações
-- análise nativa usa Hopper, Ghidra, IDA ou Kuna, cada um com a própria licença
+- análise nativa usa Hopper, [[ghidra|Ghidra]], IDA ou Kuna, cada um com a própria licença
 - instale só pelas fontes oficiais: o README avisa que nomes parecidos não são oficiais
 ## Alternativas e complementos
 - [[ghidra|Ghidra]]

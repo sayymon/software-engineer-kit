@@ -50,7 +50,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/mautic/mautic
 ## Descrição
-Automação de marketing open source.
+[[automacao_marketing|Automação de marketing]] open source.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[automacao_marketing|Automação de marketing]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
@@ -67,7 +67,7 @@ Automação de marketing open source.
 - Mailtrain
 - [[keila|Keila (ferramenta)]]
 - [[mailchimp|Mailchimp]]
-- ActiveCampaign
+- [[activecampaign|ActiveCampaign]]
 - RD Station Marketing
 - [[hubspot_marketing_hub|HubSpot Marketing Hub]]
 - Adobe Marketo Engage

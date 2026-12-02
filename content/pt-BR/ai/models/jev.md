@@ -58,14 +58,14 @@ tags:
 ---
 # Jev
 ## Informações Básicas
-- **Família:** Jev (primeiro System One Model)
+- **Família:** Jev (primeiro [[modelo_decisao|System One Model]])
 - **Empresa:** [[typesafe_ai|TypeSafe AI]]
 - **Lançamento:** 2026-09-15 (Jev 1.13); Jev 1.14 disponível desde 2026-10-14
 - **Status:** preview (early access)
 - **ID na API:** jev-1.14.0 (alias jev-latest; versão anterior jev-1.13.0)
 - **Disponibilidade:** api (endpoint `POST /v1/systemone`), também via Vercel AI Gateway como `typesafe-ai/jev`
 ## Descrição
-Modelo discriminativo de classificação e decisão: ele não gera texto. Recebe um estado (texto, JSON ou imagem) e perguntas tipadas, avalia cada pergunta em paralelo e devolve valores tipados com probabilidades calibradas. Foi treinado com RLCD (Reinforcement Learning for Calibrated Decisions).
+Modelo discriminativo de classificação e decisão: ele não gera texto. Recebe um estado (texto, JSON ou imagem) e perguntas tipadas, avalia cada pergunta em paralelo e devolve valores tipados com probabilidades calibradas. Foi treinado com RLCD (Reinforcement Learning for Calibrated Decisions). Foi o pioneiro da categoria.
 
 Primitivas (tipos de pergunta):
 | Primitiva | Pergunta | Retorno |

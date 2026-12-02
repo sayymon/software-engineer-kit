@@ -49,14 +49,14 @@ tags:
 ---
 # DeepSeek R1
 ## Informações Básicas
-- **Família:** DeepSeek
+- **Família:** [[deepseek|DeepSeek]]
 - **Empresa:** [[deepseek_ai|DeepSeek AI]]
 - **Lançamento:** 2025-01-20
 - **Status:** legado
 - **ID na API:** deepseek-r1
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Primeiro modelo aberto de raciocínio da DeepSeek, ainda muito usado em versões destiladas rodando localmente. Os IDs antigos da API (deepseek-reasoner) foram aposentados em 2026-07-24.
+Primeiro modelo aberto de raciocínio da [[deepseek|DeepSeek]], ainda muito usado em versões destiladas rodando localmente. Os IDs antigos da API (deepseek-reasoner) foram aposentados em 2026-07-24.
 
 Pesos abertos sob licença MIT; sem tarifa oficial vigente na API.
 ## Especificações

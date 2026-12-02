@@ -65,7 +65,7 @@ Roadmaps visuais de carreira e tecnologia, base do roadmap.sh.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - Coding Interview University
-- The Algorithms (Python)
+- The Algorithms ([[python|Python]])
 - [[project_based_learning|Project Based Learning]]
 - Build Your Own X
 - 30 Seconds of Code

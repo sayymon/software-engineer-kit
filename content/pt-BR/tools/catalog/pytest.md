@@ -57,7 +57,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pytest-dev/pytest
 ## Descrição
-Framework de testes Python com fixtures e plugins.
+Framework de testes [[python|Python]] com fixtures e plugins.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[frameworks_testes|Frameworks de testes]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).
@@ -71,13 +71,13 @@ Framework de testes Python com fixtures e plugins.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Vitest
-- JUnit 5
+- [[vitest|Vitest]]
+- [[junit5|JUnit 5]]
 - [[jest|Jest]]
-- RSpec
-- PHPUnit
+- [[rspec|RSpec]]
+- [[phpunit|PHPUnit]]
 - [[xunit_net|xUnit.net]]
-- Kotest
+- [[kotest|Kotest]]
 - Hypothesis
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)

@@ -87,7 +87,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Apresentações de referência, com Copilot em planos pagos.
+Apresentações de referência, com [[github_copilot|Copilot]] em planos pagos.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[apresentacoes_slides|Apresentações e slides]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -109,7 +109,7 @@ Apresentações de referência, com Copilot em planos pagos.
 - Gamma
 - Beautiful.ai
 - Pitch
-- Adobe Express
+- [[adobe|Adobe]] [[express|Express]]
 ## Custo e Contratação
 - não verificado (página oficial: https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products)
 - **Fonte:** não verificado

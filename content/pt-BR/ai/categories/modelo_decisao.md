@@ -34,32 +34,21 @@ Modelos discriminativos que avaliam um estado contra perguntas tipadas e devolve
 - APIs que recebem estado (texto, JSON, imagem) e perguntas tipadas e devolvem valores com confiança calibrada
 - Usados como etapa barata e rápida de triagem, roteamento, moderação e verificação antes de um LLM
 - Complementam os modelos de [[modelo_fundacional|Modelo fundacional]]: o LLM gera, o modelo de decisão julga
-## Comparação dos modelos de decisão
-Preços em USD por 1M tokens de entrada; nenhum cobra saída. Verificado em 2026-11-21.
-
-| Modelo | Empresa | Preço | Contexto | Entrada | Pesos abertos | Destaque |
-|---|---|---|---|---|---|---|
-| [[jev|Jev]] 1.14 | [[typesafe_ai|TypeSafe AI]] | 0,042 | 64k (262k opcional) | texto, imagem | não | pioneiro; lidera When2Call (escolha de ferramenta) |
-| [[gpt_6_luna|GPT-6 Luna]] | [[openai|OpenAI]] | 0,10 | 1,05M | texto, imagem, JSON | não | maior contexto, cache de prompt, até 400 perguntas |
-| [[gemini_decision_1|Gemini Decision 1]] | [[google|Google]] | 0,10 | 262k | texto, imagem, áudio, vídeo, PDF | não | melhor calibração autodeclarada, até 1.000 perguntas |
-| [[microsoft_decision_1_1|Microsoft-Decision-1.1]] | [[microsoft|Microsoft]] | não verificado | não verificado | texto, imagem | não | GA no Foundry, juiz de avaliações |
-| [[clef_flash|Clef-flash]] | [[cloudflare|Cloudflare]] | 0,038 | 64k | texto, imagem | sim (Apache 2.0) | mais barato hospedado; lidera BFCL e API-Bank |
-| [[clef|Clef]] | [[cloudflare|Cloudflare]] | não verificado | 64k | texto, imagem, vídeo | sim (Apache 2.0) | mais preciso em intenção (BANKING77, CLINC150) |
-| [[clef_omni|Clef-omni]] | [[cloudflare|Cloudflare]] | não verificado | 64k | texto, imagem, áudio, vídeo | sim (Apache 2.0) | multimodal aberto |
-| [[laya|Laya]] | [[laya_comunidade|Laya (comunidade)]] | 0 (self-hosted) | 512 a 1.024 | texto | sim (Apache 2.0) | roda local em CPU; qualidade baixa em agentes |
+## Como comparar
+Compare por preço por milhão de tokens de entrada (os modelos de decisão em geral não cobram saída), janela de contexto, modalidades aceitas, número máximo de perguntas por chamada, licença e disponibilidade de pesos abertos. A tabela de cada modelo está na nota dele, e esta página lista quem declara a categoria em "Referenciado por".
 
 ### Benchmarks
-Os números dos modelos de decisão vivem nas notas de benchmark: [[jevbench|JevBench]], [[when2call|When2Call]], [[bfcl|BFCL]], [[banking77|BANKING77]], [[clinc150|CLINC150]] e [[api_bank|API-Bank]]. Os valores são autodeclarados por fornecedores (Google e Cloudflare), e cada um escolhe os testes que publica. Valide no seu caso.
+Os números dos modelos de decisão vivem nas notas de benchmark: [[jevbench|JevBench]], [[when2call|When2Call]], [[bfcl|BFCL]], [[banking77|BANKING77]], [[clinc150|CLINC150]] e [[api_bank|API-Bank]]. Os valores são autodeclarados por quem publica o modelo, e cada um escolhe os testes que divulga. Valide no seu caso.
 ![[jevbench#O que avalia|JevBench]]
 ![[when2call#O que avalia|When2Call]]
 ![[bfcl#O que avalia|BFCL]]
 ### Como escolher
-- **Menor custo em texto:** [[clef_flash|Clef-flash]] ou [[jev|Jev]]
-- **Áudio, vídeo, PDF ou limiar de confiança exigente:** [[gemini_decision_1|Gemini Decision 1]]
-- **Entradas muito longas ou já no contrato OpenAI:** [[gpt_6_luna|GPT-6 Luna]] via [[openai_decisions_api|OpenAI Decisions API]]
-- **Ecossistema Azure:** [[microsoft_decision_1_1|Microsoft-Decision-1.1]]
-- **Dados que não saem do ambiente:** [[clef|Clef]] em hospedagem própria (qualidade) ou [[laya|Laya]] (leveza)
-- **Lock-in:** Jev, Clef e Laya compartilham o formato choice, score e noul, e Gemini e OpenAI seguem a mesma ideia; um adaptador fino no seu código torna a troca barata.
+- **Menor custo em texto:** modelos pequenos, hospedados ou de pesos abertos.
+- **Áudio, vídeo, PDF ou limiar de confiança exigente:** modelos multimodais com calibração declarada.
+- **Entradas muito longas ou contrato de API que você já usa:** modelos de janela grande, na API do provedor que você já tem.
+- **Ecossistema de nuvem específico:** o modelo oferecido pela plataforma de nuvem que você já usa.
+- **Dados que não saem do ambiente:** pesos abertos em hospedagem própria; em máquinas só com CPU, os mais leves.
+- **Lock-in:** o formato de resposta (choice, score e noul) é parecido entre fornecedores; um adaptador fino no seu código torna a troca barata.
 
 ## Faixas
 - **Mais barata:** [[laya|Laya]], [[clef_flash|Clef-flash]], [[jev|Jev]]

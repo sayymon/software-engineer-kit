@@ -46,7 +46,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://jsfiddle.net
 ## Descrição
-Playground rápido de HTML, CSS e JavaScript.
+Playground rápido de HTML, CSS e [[javascript|JavaScript]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[playgrounds_utilitarios_online|Playgrounds e utilitários online]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

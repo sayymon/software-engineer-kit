@@ -142,7 +142,7 @@ destaques:
 - **Data de Aquisição:** 23/02/2026
 - **Última Atualização:** 23/02/2026
 - **Relevância Atual:** Sim
-- **Desenvolvedor:** Amazon Web Services (AWS)
+- **Desenvolvedor:** [[amazon_web_services|Amazon Web Services]] (AWS)
 
 ## Descrição
 
@@ -191,7 +191,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** macOS, Windows, Linux (aplicativo desktop baseado em VS Code OSS)
-- **Integra com:** modelos da OpenAI (GPT-5.6) e da Anthropic [[claude|Claude]]; servidores MCP (Model Context Protocol); powers e hooks
+- **Integra com:** modelos da [[openai|OpenAI]] (GPT-5.6) e da [[anthropic|Anthropic]] [[claude|Claude]]; servidores MCP ([[model_context_protocol|Model Context Protocol]]); powers e hooks
 - **Requisitos:** conta Kiro; macOS, Windows ou Linux
 
 ## Restrições e Especificações
@@ -312,7 +312,7 @@ fileMatchPattern: 'README*'
 **Exemplos de Powers**:
 - `postman`: Automação de testes de API
 - `aws`: Integração com serviços AWS
-- `terraform`: Infraestrutura como código
+- `terraform`: [[infraestrutura_como_codigo|Infraestrutura como código]]
 
 ### 5. MCP (Model Context Protocol)
 
@@ -346,7 +346,7 @@ user config < workspace1 < workspace2 < ...
 - Servidor que expõe ferramentas/APIs para o Kiro
 - Roda como processo separado
 - Comunica via protocolo MCP
-- Exemplos: GitHub API, Jira, Confluence, AWS, etc.
+- Exemplos: GitHub API, [[jira|Jira]], [[confluence|Confluence]], AWS, etc.
 
 ## MCP vs Powers - Qual a Diferença?
 
@@ -363,7 +363,7 @@ user config < workspace1 < workspace2 < ...
 - Não tem steering files
 - Não tem ativação automática
 
-**Exemplo - MCP GitHub**:
+**Exemplo - MCP [[github|GitHub]]**:
 ```json
 {
   "mcpServers": {
@@ -400,7 +400,7 @@ user config < workspace1 < workspace2 < ...
 - Carrega contexto on-demand (não sobrecarrega)
 - Instalação simplificada
 
-**Exemplo - Power Postman**:
+**Exemplo - Power [[postman|Postman]]**:
 ```
 postman/
 ├── POWER.md                    # Documentação
@@ -541,7 +541,7 @@ kiro power install github
 Alguns powers populares:
 - **postman**: Testes de API
 - **aws**: Serviços AWS
-- **terraform**: Infraestrutura como código
+- **terraform**: [[infraestrutura_como_codigo|Infraestrutura como código]]
 - **kubernetes**: Orquestração de containers
 
 ### Como Criar Seu Próprio Power
@@ -664,16 +664,16 @@ MCP Server          Power
 
 ### Ferramentas Relacionadas
 - [[github_copilot|GitHub Copilot]] - Autocomplete com IA
-- [[cursor|Cursor]] - Outra IDE com IA
+- [[cursor|Cursor]] - Outra [[ide_ia|IDE com IA]]
 - VS Code - Base do Kiro
 - MCP Servers - Integrações externas
 
 ### Tecnologias Relacionadas
-- [[claude|Claude]] - um dos modelos disponíveis no Kiro (Anthropic)
+- [[claude|Claude]] - um dos modelos disponíveis no Kiro ([[anthropic|Anthropic]])
 - [[hub_ai_tools|Mapa de Ferramentas de IA]] - mapa de escolha de ferramentas de IA
-- TypeScript - Linguagem principal
-- Python - Para MCP servers (uvx)
-- Node.js - Runtime JavaScript
+- [[typescript|TypeScript]] - Linguagem principal
+- [[python|Python]] - Para MCP servers (uvx)
+- Node.js - Runtime [[javascript|JavaScript]]
 - [[aws|AWS]] - Serviços cloud
 
 ## Notas Importantes

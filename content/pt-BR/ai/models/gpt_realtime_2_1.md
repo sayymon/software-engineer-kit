@@ -107,8 +107,8 @@ Preços de texto (US$ 4,00 entrada, US$ 24,00 saída, US$ 0,40 cache). Áudio cu
 - Agentes de voz com tempo de resposta curto
 - Atendimento por voz com chamada de ferramentas
 ### Quando NÃO utilizar
-- Transcrição de arquivos (use GPT-Transcribe)
-- Narração de alta fidelidade (use ElevenLabs)
+- Transcrição de arquivos (use [[gpt_transcribe|GPT-Transcribe]])
+- Narração de alta fidelidade (use [[elevenlabs|ElevenLabs]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]], [[chat_e_assistente_geral|Chat e assistente geral]]
 - **Funcionalidades:** [[voz_em_tempo_real|Voz em tempo real]], [[tool_use_funcionalidade|Tool use]], [[raciocinio|Raciocínio]]

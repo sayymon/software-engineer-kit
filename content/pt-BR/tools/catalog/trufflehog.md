@@ -51,7 +51,7 @@ tags:
 - **Website:** https://trufflesecurity.com/trufflehog
 - **Categorias:** [[seguranca_codigo|Segurança de código]], [[senhas_segredos|Gerenciador de senhas e segredos]]
 - **Modelo de contratação:** open-source, free, enterprise
-- **Preço (USD):** Gratuito, licença AGPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença AGPL-3.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/trufflesecurity/trufflehog
 ## Descrição
@@ -70,10 +70,10 @@ Varre repositórios Git, históricos, buckets e outras fontes em busca de segred
 - a edição enterprise tem preço sob consulta (não verificado)
 ## Alternativas
 - [[gitguardian|GitGuardian]]
-- Gitleaks
+- [[gitleaks|Gitleaks]]
 - detect-secrets
 ## Custo e Contratação
-- Gratuito, licença AGPL-3.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença AGPL-3.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/trufflesecurity/trufflehog
 ## Documentação
 - https://github.com/trufflesecurity/trufflehog

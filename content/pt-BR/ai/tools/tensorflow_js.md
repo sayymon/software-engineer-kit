@@ -59,7 +59,7 @@ tags:
 - **Tipos:** Biblioteca, Framework de Machine Learning
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://www.tensorflow.org/js
-- **Categorias:** Framework de ML, Inferência local
+- **Categorias:** [[ml_framework|Framework de ML]], [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** open-source
 - **Preço (USD):** Gratuito (open source, Apache 2.0)
 - **Data de verificação:** 2026-11-20
@@ -68,7 +68,7 @@ tags:
 
 ## Descrição
 
-Biblioteca de Machine Learning do Google para rodar modelos diretamente no browser ou em Node.js. O nome vem do conceito central: tensores, estruturas de dados numéricas em formato de vetores multidimensionais (tabelas de números) que fluem (flow) através de operações matemáticas.
+Biblioteca de Machine Learning do [[google|Google]] para rodar modelos diretamente no browser ou em Node.js. O nome vem do conceito central: tensores, estruturas de dados numéricas em formato de vetores multidimensionais (tabelas de números) que fluem (flow) através de operações matemáticas.
 
 ### Conceitos-Chave
 
@@ -108,29 +108,29 @@ Função que efetivamente inicia o treinamento do modelo:
 
 ### Predição (`model.predict`)
 
-Após treinado, o modelo recebe novos dados (como tensor) e retorna as probabilidades de cada classe. O `prediction.array()` converte o tensor de saída em array JavaScript para manipulação.
+Após treinado, o modelo recebe novos dados (como tensor) e retorna as probabilidades de cada classe. O `prediction.array()` converte o tensor de saída em array [[javascript|JavaScript]] para manipulação.
 
 ### Gerenciamento de Memória
 
 Tensores ocupam memória GPU/CPU. Usar `tensor.dispose()` libera a memória manualmente quando os tensores não são mais necessários.
 
 ## Para Que Serve
-Treinar e rodar modelos de Machine Learning em JavaScript, no browser ou em Node.js, aproveitando dados e interação do lado do cliente.
+Treinar e rodar modelos de Machine Learning em [[javascript|JavaScript]], no browser ou em Node.js, aproveitando dados e interação do lado do cliente.
 
 ### Casos de Uso
 1. ML no browser (classificação, visão por webcam)
 2. Transfer learning com modelos pré-treinados
-3. Inferência local sem enviar dados para servidor
+3. [[inferencia_local|Inferência local]] sem enviar dados para servidor
 4. Aprendizado prático de ML em JavaScript
 
 ## Quando Utilizar
 - Quando o app é web e quer ML rodando no cliente
 - Quando quer inferência local (dados não saem do browser)
-- Quando o time domina JavaScript e quer ML sem Python
+- Quando o time domina JavaScript e quer ML sem [[python|Python]]
 - Para aprender fundamentos de redes neurais na prática
 
 ### Quando NÃO utilizar
-- Quando precisa treinar modelos grandes com GPU dedicada (prefira TensorFlow/PyTorch em Python)
+- Quando precisa treinar modelos grandes com GPU dedicada (prefira TensorFlow/[[pytorch|PyTorch]] em [[python|Python]])
 - Quando o modelo é pesado demais para o browser
 - Quando já existe pipeline de ML em Python consolidado
 

@@ -125,10 +125,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ci_cd_deploy|CI-CD e deploy]]"
-      ferramentas:
-        - "[[woodpecker_ci|Woodpecker CI]]"
-        - "[[jenkins|Jenkins]]"
-        - tabela:drone
   - id: cic_orq_e2
     raia: cic_orq
     tipo: fim
@@ -163,10 +159,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[ci_cd_deploy|CI-CD e deploy]]"
-      ferramentas:
-        - "[[github_actions|GitHub Actions]]"
-        - tabela:circleci
-        - "[[argo_cd|Argo CD]]"
   - id: cic_ctx_s0
     raia: cic_ctx
     tipo: inicio
@@ -401,13 +393,6 @@ grupo: Qualidade entrega e operação
 stacks:
   - "[[api_transacional_eventos|API transacional com eventos]]"
   - "[[site_conteudo_estatico|Site de conteúdo estático]]"
-ferramentas:
-  - "[[woodpecker_ci|Woodpecker CI]]"
-  - "[[jenkins|Jenkins]]"
-  - tabela:drone
-  - "[[github_actions|GitHub Actions]]"
-  - tabela:circleci
-  - "[[argo_cd|Argo CD]]"
 casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
 variacoes:

@@ -67,7 +67,7 @@ Registro e hospedagem de servidores MCP.
 - Glama
 - [[mcp_registry|MCP Registry]]
 - Docker MCP Catalog
-- GitHub MCP Registry
+- [[github|GitHub]] [[mcp_registry|MCP Registry]]
 ## Custo e Contratação
 - não verificado (página oficial: https://smithery.ai/pricing)
 - **Fonte:** não verificado

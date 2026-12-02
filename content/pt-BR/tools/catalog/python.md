@@ -64,7 +64,7 @@ destaques:
 Linguagem de propósito geral, interpretada e multiparadigma, criada por Guido van Rossum no início dos anos 1990 e mantida pela [[python_software_foundation|Python Software Foundation]], fundação sem fins lucrativos formada em 2001 para deter a propriedade intelectual relacionada a Python. O site oficial resume a proposta: trabalhar rápido e integrar sistemas com mais eficácia. Versão estável vigente: 3.15.2 (downloads oficiais, 2026-11-27); a página oficial de história e licença registra que todas as releases são open-source.
 ## Quando Utilizar
 - Produtividade e legibilidade em primeiro lugar: scripts, automação, CLIs e protótipos que viram produção.
-- Dados, ciência e IA: o site oficial lista PyTorch, TensorFlow, scikit-learn e Pandas como usos de referência.
+- Dados, ciência e IA: o site oficial lista [[pytorch|PyTorch]], TensorFlow, [[scikit_learn|scikit-learn]] e Pandas como usos de referência.
 - APIs e backends maduros com [[django|Django]] ou [[fastapi|FastAPI]].
 - Ensino e onboarding: curva de entrada baixa é ativo de formação e contratação.
 ### Quando NÃO utilizar
@@ -81,9 +81,9 @@ O que o interpretador oficial (CPython) dá sem instalar nada:
 - Fora do embutido: lint e formatação ficam com [[ruff|ruff]] no kit.
 ## Ciclo no kit
 - **Testes:** [[pytest|pytest]] em [[frameworks_testes|Frameworks de testes]].
-- **Build, lint e formatação:** [[ruff|ruff]] em [[build_lint_formatacao|Build, lint e formatação]].
-- **ORM e acesso a dados:** [[sqlalchemy|SQLAlchemy]] em [[orm_acesso_dados|ORM e acesso a dados]].
-- **Frameworks de backend:** [[django|Django]] e [[fastapi|FastAPI]] em [[frameworks_backend|Frameworks de backend]].
+- **[[build_lint_formatacao|Build, lint e formatação]]:** [[ruff|ruff]] em [[build_lint_formatacao|Build, lint e formatação]].
+- **[[orm_acesso_dados|ORM e acesso a dados]]:** [[sqlalchemy|SQLAlchemy]] em [[orm_acesso_dados|ORM e acesso a dados]].
+- **[[frameworks_backend|Frameworks de backend]]:** [[django|Django]] e [[fastapi|FastAPI]] em [[frameworks_backend|Frameworks de backend]].
 - **Cliente HTTP:** [[httpx|HTTPX]] em [[clientes_http_api|Clientes HTTP e API]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, android, ios, cli (builds para Android e iOS listadas no menu de downloads oficial em 2026-11-27; ecossistema mobile ainda discreto)

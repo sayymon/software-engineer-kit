@@ -56,7 +56,7 @@ tags:
 ---
 # Qwen3.8-Flash
 ## Informações Básicas
-- **Família:** Qwen
+- **Família:** [[qwen|Qwen]]
 - **Empresa:** [[alibaba|Alibaba]]
 - **Lançamento:** 2026-08-26
 - **Status:** ativo

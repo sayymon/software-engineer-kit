@@ -185,7 +185,7 @@ destaques:
 - **Tipos:** Serviço, Plataforma (assistente e família de modelos da xAI)
 - **Empresa/Fabricante:** [[xai|xAI]]
 - **Website:** https://x.ai
-- **Categorias:** Modelo fundacional / LLM, Assistente de chat
+- **Categorias:** [[modelo_fundacional|Modelo fundacional]] / LLM, [[assistente_chat|Assistente de chat]]
 - **Modelo de contratação:** free, subscription (via X), api-pay-per-token, enterprise
 - **Preço (USD):** Free; X Plus $8/mês; Premium $30/mês; Super $100/mês; Ultra $200/mês; API pay-per-token
 - **Data de verificação:** 2026-11-20
@@ -223,7 +223,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 
 ## Modelos e API
 
-Lineup de 2026 (flagship Grok 4.7, setembro de 2026). Preço tiered: acima de 200k tokens por prompt, as taxas sobem.
+Lineup de 2026 (flagship [[grok_4_7|Grok 4.7]], setembro de 2026). Preço tiered: acima de 200k tokens por prompt, as taxas sobem.
 
 Modelos desta ferramenta, uma nota atômica por modelo (especificações, preço e papel de cada um ficam na nota do modelo):
 - [[grok_4_6|Grok 4.6]]
@@ -232,7 +232,7 @@ Modelos desta ferramenta, uma nota atômica por modelo (especificações, preço
 Famílias e variantes citadas sem nota atômica própria:
 - Grok 4.3: Volume a custo menor
 
-> Verificação (2026-11-20): flagship Grok 4.7 ($2/$6 por 1M, context 500k) e assinaturas do X (Plus $8, Premium $30, Super $100, Ultra $200) corroborados por fontes de outubro/novembro de 2026. Relato de um "Grok 4.20" com context de 2M tokens aparece em fonte isolada e está marcado como **não verificado**. Confirme em https://x.ai/pricing e https://docs.x.ai/developers/pricing.
+> Verificação (2026-11-20): flagship [[grok_4_7|Grok 4.7]] ($2/$6 por 1M, context 500k) e assinaturas do X (Plus $8, Premium $30, Super $100, Ultra $200) corroborados por fontes de outubro/novembro de 2026. Relato de um "Grok 4.20" com context de 2M tokens aparece em fonte isolada e está marcado como **não verificado**. Confirme em https://x.ai/pricing e https://docs.x.ai/developers/pricing.
 
 ## Compatibilidade e Plataformas
 - **Plataformas:** web, iOS, Android, API, cloud

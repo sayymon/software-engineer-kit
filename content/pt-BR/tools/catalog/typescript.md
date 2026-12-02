@@ -63,7 +63,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://www.typescriptlang.org/
 ## Descrição
-Linguagem que adiciona sintaxe de tipos sobre o JavaScript; o site oficial resume: TypeScript is JavaScript with syntax for types (typescriptlang.org, lido em 2026-11-27). Compila de volta para JavaScript puro e roda em qualquer lugar que JS roda: navegador, Node.js, Deno e Bun. Versão vigente: TypeScript 7.0 estável e 7.1 em beta (anúncio no site oficial, 2026-11-27). Mantida pela [[microsoft|Microsoft]] como projeto open-source.
+Linguagem que adiciona sintaxe de tipos sobre o [[javascript|JavaScript]]; o site oficial resume: TypeScript is [[javascript|JavaScript]] with syntax for types (typescriptlang.org, lido em 2026-11-27). Compila de volta para JavaScript puro e roda em qualquer lugar que JS roda: navegador, Node.js, Deno e Bun. Versão vigente: TypeScript 7.0 estável e 7.1 em beta (anúncio no site oficial, 2026-11-27). Mantida pela [[microsoft|Microsoft]] como projeto open-source.
 ## Quando Utilizar
 - Bases médias e grandes de JS onde refatoração segura e contratos de API importam.
 - Tooling de editor: autocomplete e checagem de erros em tempo real (o site oficial lista editor checks como diferencial).
@@ -83,8 +83,8 @@ O que instalar typescript traz, sem nada mais:
 - Fora do embutido: lint e formatação ficam com [[eslint|ESLint]] e [[biome|Biome]] no kit.
 ## Ciclo no kit
 - **Testes:** [[vitest|Vitest]] em [[frameworks_testes|Frameworks de testes]].
-- **Build, lint e formatação:** [[eslint|ESLint]] e [[biome|Biome]] em [[build_lint_formatacao|Build, lint e formatação]].
-- **ORM e acesso a dados:** [[prisma|Prisma]] em [[orm_acesso_dados|ORM e acesso a dados]].
+- **[[build_lint_formatacao|Build, lint e formatação]]:** [[eslint|ESLint]] e [[biome|Biome]] em [[build_lint_formatacao|Build, lint e formatação]].
+- **[[orm_acesso_dados|ORM e acesso a dados]]:** [[prisma|Prisma]] em [[orm_acesso_dados|ORM e acesso a dados]].
 - **Framework de backend:** [[fastify|Fastify]] em [[frameworks_backend|Frameworks de backend]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli (compilador via npm) e web (o JavaScript gerado roda em qualquer runtime JS)

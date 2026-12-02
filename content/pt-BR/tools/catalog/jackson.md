@@ -61,7 +61,7 @@ Databind JSON onipresente na JVM: streaming, data binding de POJOs e módulos pa
 - Opção da faixa melhor custo-benefício em [[validacao_schemas|Validação e schemas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
 - Databind JSON onipresente na JVM: o repositório oficial o apresenta como "the Java JSON library", com streaming, data binding de POJOs e módulos para XML, YAML, CSV, CBOR e outros formatos.
-- Presença nas stacks JVM: [[spring_boot|Spring Boot]] usa Jackson 3 como biblioteca de JSON preferida e padrão, o que reduz fricção de adoção em projetos Java.
+- Presença nas stacks JVM: [[spring_boot|Spring Boot]] usa Jackson 3 como biblioteca de JSON preferida e padrão, o que reduz fricção de adoção em projetos [[java|Java]].
 - Enquadramento defensivo: a desserialização polimórfica (default typing) é vetor clássico de ataques de gadgets: entrada não confiável pode instanciar classes arbitrárias do classpath. Mitigue com whitelist de subtipos (validador de tipos polimórficos) e mantendo o databind atualizado.
 ### Quando NÃO utilizar
 - Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.

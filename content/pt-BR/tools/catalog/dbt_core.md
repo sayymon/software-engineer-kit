@@ -58,7 +58,7 @@ destaques:
 - **Website:** https://www.getdbt.com/
 - **Categorias:** [[pipelines_orquestracao_dados|Pipelines e orquestração de dados]]
 - **Modelo de contratação:** open-source, free
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/dbt-labs/dbt
 ## Descrição
@@ -81,7 +81,7 @@ Framework de transformação de dados em SQL com testes, documentação e linhag
 - Apache Airflow
 - Meltano
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/dbt-labs/dbt
 ## Documentação
 - https://docs.getdbt.com/

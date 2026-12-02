@@ -28,7 +28,7 @@ tags:
 ---
 # Captura de mudanças e event store
 ## Descrição
-Captura de mudanças (CDC) do log dos bancos e armazenamento de eventos para Outbox, Event Sourcing e replicação.
+Captura de mudanças (CDC) do log dos bancos e armazenamento de eventos para Outbox, [[event_sourcing|Event Sourcing]] e replicação.
 ## Como aparece nas ferramentas
 - Grupo do kit: Dados e bancos.
 - Cada faixa tem 3 opções; a primeira de cada faixa é a referência e tem nota própria quando existe.

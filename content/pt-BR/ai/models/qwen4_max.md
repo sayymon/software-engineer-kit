@@ -48,16 +48,16 @@ tags:
 ---
 # Qwen4-Max
 ## Informações Básicas
-- **Família:** Qwen
+- **Família:** [[qwen|Qwen]]
 - **Empresa:** [[alibaba|Alibaba]]
 - **Lançamento:** 2026-11-16
 - **Status:** ativo
 - **ID na API:** qwen4-max
 - **Disponibilidade:** api
 ## Descrição
-Modelo hospedado mais capaz da família Qwen, de visão nativa e contexto de 1M tokens, vendido pela Alibaba Cloud Model Studio e QwenCloud.
+Modelo hospedado mais capaz da família [[qwen|Qwen]], de visão nativa e contexto de 1M tokens, vendido pela Alibaba Cloud Model Studio e QwenCloud.
 
-Preço da região internacional de Model Studio; cache de leitura a US$ 0,075. A Alibaba informa que modelos Qwen4 menores terão pesos abertos, sem data.
+Preço da região internacional de Model Studio; cache de leitura a US$ 0,075. A [[alibaba|Alibaba]] informa que modelos Qwen4 menores terão pesos abertos, sem data.
 ## Especificações
 - **Janela de contexto:** 1.000.000 tokens
 - **Saída máxima:** não verificado tokens

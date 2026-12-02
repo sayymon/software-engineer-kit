@@ -70,7 +70,7 @@ Linguagem moderna oficial do Android e da JVM.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- Swift
+- [[swift|Swift]]
 - Jetpack Compose
 - [[swiftui|SwiftUI]]
 - Android Studio

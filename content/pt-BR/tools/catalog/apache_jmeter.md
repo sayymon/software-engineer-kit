@@ -50,16 +50,16 @@ tags:
 - **Website:** https://jmeter.apache.org/
 - **Categorias:** [[testes_carga_desempenho|Testes de carga e desempenho]]
 - **Modelo de contratação:** open-source, free
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/apache/jmeter
 ## Descrição
-Ferramenta Java de teste de carga e desempenho para HTTP, bancos de dados, filas e outros protocolos, com interface gráfica para montar planos e modo CLI para CI.
+Ferramenta [[java|Java]] de teste de carga e desempenho para HTTP, bancos de dados, filas e outros protocolos, com interface gráfica para montar planos e modo CLI para CI.
 ## Quando Utilizar
 - Testes de carga com muitos protocolos além de HTTP.
 - Equipes que já têm planos .jmx e plugins do ecossistema JMeter.
 ### Quando NÃO utilizar
-- Quando cenários como código e revisão em pull request importam: [[gatling|Gatling]] ou Grafana k6 se encaixam melhor.
+- Quando cenários como código e revisão em pull request importam: [[gatling|Gatling]] ou [[k6|Grafana k6]] se encaixam melhor.
 ## Compatibilidade e Plataformas
 - **Plataformas:** linux, macos, windows, cli, desktop
 - **Linguagens:** java
@@ -70,11 +70,11 @@ Ferramenta Java de teste de carga e desempenho para HTTP, bancos de dados, filas
 - scripts em XML (.jmx) são difíceis de revisar em pull requests
 ## Alternativas
 - [[gatling|Gatling]]
-- Grafana k6
-- Locust
+- [[k6|Grafana k6]]
+- [[locust|Locust]]
 - Artillery
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/apache/jmeter
 ## Documentação
 - https://jmeter.apache.org/usermanual/

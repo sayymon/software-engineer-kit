@@ -66,7 +66,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Servidor MCP remoto para Jira, Confluence e Compass.
+Servidor MCP remoto para [[jira|Jira]], [[confluence|Confluence]] e Compass.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_produtividade_documentos|MCP de produtividade e documentos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

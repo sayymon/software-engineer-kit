@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/tokio-rs/axum
 ## Descrição
-Framework web Rust modular sobre Tokio e Tower.
+Framework web [[rust|Rust]] modular sobre [[tokio|Tokio]] e [[tower|Tower]].
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
@@ -69,7 +69,7 @@ Framework web Rust modular sobre Tokio e Tower.
 - [[warp_rust|Warp (Rust)]]
 - Rocket
 - Poem
-- Actix Web
+- [[actix_web|Actix Web]]
 - Loco
 - [[tokio|Tokio]]
 - tonic

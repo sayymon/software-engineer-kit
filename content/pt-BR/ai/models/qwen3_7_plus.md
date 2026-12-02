@@ -53,14 +53,14 @@ tags:
 ---
 # Qwen3.7-Plus
 ## Informações Básicas
-- **Família:** Qwen
+- **Família:** [[qwen|Qwen]]
 - **Empresa:** [[alibaba|Alibaba]]
 - **Lançamento:** 2026-05-26
 - **Status:** ativo
 - **ID na API:** qwen3.7-plus
 - **Disponibilidade:** api
 ## Descrição
-Modelo hospedado equilibrado da Qwen entre desempenho, velocidade e custo, com compreensão visual. A data é a do snapshot qwen3.7-plus-2026-05-26.
+Modelo hospedado equilibrado da [[qwen|Qwen]] entre desempenho, velocidade e custo, com compreensão visual. A data é a do snapshot qwen3.7-plus-2026-05-26.
 
 Preço de até 256 mil tokens por requisição, a US$ 0,40 de entrada e US$ 1,60 de saída (valor original; há 20% de desconto temporário). Entre 256 mil e 1M tokens: US$ 1,20 e US$ 4,80.
 ## Especificações
@@ -79,7 +79,7 @@ Preço de até 256 mil tokens por requisição, a US$ 0,40 de entrada e US$ 1,60
 - Uso geral com bom custo-benefício
 - Visão e agentes de médio porte
 ### Quando NÃO utilizar
-- Raciocínio no teto (use Qwen4-Max)
+- Raciocínio no teto (use [[qwen4_max|Qwen4-Max]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[construcao_de_agentes|Construção de agentes]], [[geracao_de_conteudo|Geração de conteúdo]], [[analise_de_documentos_e_imagens|Análise de documentos e imagens]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[saida_estruturada|Saída estruturada]], [[contexto_longo|Contexto longo]]

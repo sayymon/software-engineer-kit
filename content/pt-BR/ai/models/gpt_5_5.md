@@ -97,7 +97,7 @@ Preço vale para prompts de até 272 mil tokens.
 ## Quando Utilizar
 - Manter fluxos antigos estáveis
 ### Quando NÃO utilizar
-- Projetos novos (prefira GPT-6.2 Sol)
+- Projetos novos (prefira [[gpt_6_2_sol|GPT-6.2 Sol]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[construcao_de_agentes|Construção de agentes]], [[geracao_de_conteudo|Geração de conteúdo]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[saida_estruturada|Saída estruturada]], [[contexto_longo|Contexto longo]]

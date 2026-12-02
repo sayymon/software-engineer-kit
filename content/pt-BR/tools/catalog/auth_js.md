@@ -56,7 +56,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/nextauthjs/next-auth
 ## Descrição
-Autenticação para aplicações web em TypeScript com muitos provedores.
+Autenticação para aplicações web em [[typescript|TypeScript]] com muitos provedores.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[autenticacao_autorizacao_libs|Autenticação e autorização]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

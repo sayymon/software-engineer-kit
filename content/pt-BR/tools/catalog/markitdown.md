@@ -75,7 +75,7 @@ Converte PDF, Office e outros formatos em Markdown para LLMs.
 - Docling
 - [[ocrmypdf|OCRmyPDF]]
 - Unstructured
-- LlamaParse
+- [[llamaindex|LlamaParse]]
 - [[azure_ai_document_intelligence|Azure AI Document Intelligence]]
 - Google Document AI
 - Amazon Textract

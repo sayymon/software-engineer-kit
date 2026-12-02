@@ -53,7 +53,7 @@ destaques:
 - **Website:** https://github.com/Imbad0202/academic-research-skills
 - **Categorias:** [[skills_pesquisa_conhecimento|Skills de pesquisa e conhecimento]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito para obter (repositório público no GitHub, lido em 2026-11-22); o GitHub não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
+- **Preço (USD):** Gratuito para obter (repositório público no [[github|GitHub]], lido em 2026-11-22); o [[github|GitHub]] não identificou uma licença padrão, confirme o arquivo de licença do repositório antes de redistribuir
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/Imbad0202/academic-research-skills
 ## Descrição
@@ -69,7 +69,7 @@ Fluxo de pesquisa acadêmica para agentes: pesquisar, escrever, revisar e finali
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** pesquisa-conhecimento, educacao
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 - licença não identificada pelo GitHub; leia o arquivo de licença antes de redistribuir
 ## Alternativas
 - [[k_dense_scientific_writer|K-Dense Scientific Writer]]

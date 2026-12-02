@@ -200,9 +200,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
-      ferramentas:
-        - tabela:bun
-        - "[[vitest|Vitest]]"
   - id: nod_orq_e3
     raia: nod_orq
     tipo: fim
@@ -237,9 +234,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
-      ferramentas:
-        - tabela:nvm
-        - "[[eslint|ESLint]]"
   - id: nod_orq_e4
     raia: nod_orq
     tipo: fim
@@ -274,10 +268,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
-      ferramentas:
-        - tabela:pnpm
-        - "[[vitest|Vitest]]"
-        - "[[eslint|ESLint]]"
   - id: nod_ctx_s0
     raia: nod_ctx
     tipo: inicio
@@ -598,12 +588,6 @@ grupo: Configurar o ambiente
 stacks:
   - "[[web_fullstack_js_ts|Aplicação web full-stack em JavaScript e TypeScript]]"
   - "[[site_conteudo_estatico|Site de conteúdo estático]]"
-ferramentas:
-  - tabela:bun
-  - "[[vitest|Vitest]]"
-  - tabela:nvm
-  - "[[eslint|ESLint]]"
-  - tabela:pnpm
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"

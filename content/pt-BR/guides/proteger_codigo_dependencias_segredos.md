@@ -142,10 +142,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[seguranca_codigo|Segurança de código]]"
-      ferramentas:
-        - "[[gitleaks|Gitleaks (ferramenta)]]"
-        - "[[trivy|Trivy]]"
-        - "[[semgrep_oss|Semgrep OSS]]"
   - id: seg_orq_e2
     raia: seg_orq
     tipo: fim
@@ -180,10 +176,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[seguranca_codigo|Segurança de código]]"
-      ferramentas:
-        - "[[github_advanced_security|GitHub Advanced Security]]"
-        - "[[snyk|Snyk]]"
-        - "[[sonarqube|SonarQube]]"
   - id: seg_orq_e3
     raia: seg_orq
     tipo: fim
@@ -218,10 +210,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[senhas_segredos|Gerenciador de senhas e segredos]]"
-      ferramentas:
-        - "[[n_1password|1Password]]"
-        - tabela:doppler
-        - "[[bitwarden|Bitwarden]]"
   - id: seg_ctx_s0
     raia: seg_ctx
     tipo: inicio
@@ -468,16 +456,6 @@ aliases:
 grupo: Segurança
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - "[[gitleaks|Gitleaks (ferramenta)]]"
-  - "[[trivy|Trivy]]"
-  - "[[semgrep_oss|Semgrep OSS]]"
-  - "[[github_advanced_security|GitHub Advanced Security]]"
-  - "[[snyk|Snyk]]"
-  - "[[sonarqube|SonarQube]]"
-  - "[[n_1password|1Password]]"
-  - tabela:doppler
-  - "[[bitwarden|Bitwarden]]"
 casosDeUso:
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"

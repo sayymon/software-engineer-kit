@@ -59,7 +59,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/prisma/prisma
 ## Descrição
-ORM TypeScript com schema declarativo e migrações.
+ORM [[typescript|TypeScript]] com schema declarativo e migrações.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[orm_acesso_dados|ORM e acesso a dados]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -76,10 +76,10 @@ ORM TypeScript com schema declarativo e migrações.
 - [[drizzle_orm|Drizzle ORM]]
 - Kysely
 - Knex.js
-- SQLAlchemy
+- [[sqlalchemy|SQLAlchemy]]
 - TypeORM
 - [[hibernate_orm|Hibernate ORM]]
-- GORM
+- [[gorm|GORM]]
 - Sequelize
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

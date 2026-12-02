@@ -87,7 +87,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://sentry.io/pricing/
 ## Descrição
-Plataforma de rastreamento de erros e performance de aplicações: SDKs oficiais capturam exceções com stack traces e contexto de release, e a plataforma agrega monitoramento de erros, logs, tracing, profiling e session replay. Disponível como SaaS ou self-hosted; o código do servidor é source-available.
+Plataforma de rastreamento de erros e performance de aplicações: SDKs oficiais capturam exceções com stack traces e contexto de release, e a plataforma agrega monitoramento de erros, logs, [[tracing_rust|tracing]], profiling e session replay. Disponível como SaaS ou self-hosted; o código do servidor é source-available.
 ## Quando Utilizar
 - Outra opção na faixa melhor custo-benefício em [[observabilidade_apm|Observabilidade e APM]].
 - Rastrear erros de aplicação com stack traces, release health e alertas, começando sem custo no plano Developer e escalando por consumo.

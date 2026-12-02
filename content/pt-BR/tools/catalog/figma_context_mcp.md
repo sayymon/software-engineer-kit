@@ -52,7 +52,7 @@ tags:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/GLips/Figma-Context-MCP
 ## Descrição
-Entrega layout do Figma ao agente de código.
+Entrega layout do [[figma|Figma]] ao agente de código.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[mcp_design|MCP de design]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

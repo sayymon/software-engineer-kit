@@ -125,10 +125,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[migracao_administracao_banco|Migração e administração de banco]]"
-      ferramentas:
-        - "[[liquibase|Liquibase (ferramenta)]]"
-        - tabela:flyway
-        - "[[dbeaver_community|DBeaver Community]]"
   - id: mgr_orq_e2
     raia: mgr_orq
     tipo: fim
@@ -163,10 +159,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[migracao_administracao_banco|Migração e administração de banco]]"
-      ferramentas:
-        - "[[tableplus|TablePlus]]"
-        - tabela:datagrip
-        - tabela:beekeeper-studio
   - id: mgr_ctx_s0
     raia: mgr_ctx
     tipo: inicio
@@ -401,13 +393,6 @@ grupo: Qualidade entrega e operação
 stacks:
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
   - "[[api_transacional_eventos|API transacional com eventos]]"
-ferramentas:
-  - "[[liquibase|Liquibase (ferramenta)]]"
-  - tabela:flyway
-  - "[[dbeaver_community|DBeaver Community]]"
-  - "[[tableplus|TablePlus]]"
-  - tabela:datagrip
-  - tabela:beekeeper-studio
 casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 variacoes:

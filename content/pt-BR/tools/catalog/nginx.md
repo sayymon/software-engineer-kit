@@ -86,7 +86,7 @@ Servidor web, proxy reverso e balanceador usado como gateway de borda.
 - Tyk
 - [[istio|Istio]]
 - Linkerd
-- Amazon API Gateway
+- [[amazon_api_gateway|Amazon API Gateway]]
 ## Custo e Contratação
 - Gratuito, licença BSD-2-Clause (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/nginx/nginx

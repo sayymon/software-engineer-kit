@@ -49,7 +49,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/vinta/awesome-python
 ## Descrição
-Bibliotecas e frameworks Python por tema.
+Bibliotecas e frameworks [[python|Python]] por tema.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[listas_curadas_awesome|Listas curadas (awesome)]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

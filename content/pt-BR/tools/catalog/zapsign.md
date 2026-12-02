@@ -81,7 +81,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Assinatura eletrônica brasileira com plano gratuito.
+[[assinatura_eletronica|Assinatura eletrônica]] brasileira com plano gratuito.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[assinatura_eletronica|Assinatura eletrônica]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

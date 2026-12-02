@@ -65,7 +65,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/prometheus/prometheus
 ## Descrição
-Sistema open-source de monitoramento e alertas: coleta métricas de séries temporais dos serviços por HTTP pull, armazena em banco local e consulta com PromQL. Projeto hospedado na Cloud Native Computing Foundation.
+Sistema open-source de monitoramento e alertas: coleta métricas de séries temporais dos serviços por HTTP pull, armazena em banco local e consulta com PromQL. Projeto hospedado na [[cloud_native_computing_foundation|Cloud Native Computing Foundation]].
 ## Quando Utilizar
 - Outra opção na faixa mais barata em [[observabilidade_apm|Observabilidade e APM]]; também consta nos essenciais da categoria.
 - Métricas e alertas self-hosted sem custo de licença, com o modelo pull do ecossistema cloud native.

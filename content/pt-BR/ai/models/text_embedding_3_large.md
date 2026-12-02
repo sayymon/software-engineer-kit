@@ -54,7 +54,7 @@ destaques:
 - **ID na API:** text-embedding-3-large
 - **Disponibilidade:** api
 ## Descrição
-Modelo de embeddings de maior qualidade da OpenAI, para busca semântica e recuperação em RAG. A data vem do changelog oficial (modelos de embedding V3).
+Modelo de embeddings de maior qualidade da [[openai|OpenAI]], para busca semântica e recuperação em RAG. A data vem do changelog oficial (modelos de embedding V3).
 
 Sem custo de saída (embeddings). Janela máxima de entrada não consta na página consultada.
 ## Especificações
@@ -73,7 +73,7 @@ Sem custo de saída (embeddings). Janela máxima de entrada não consta na pági
 - Indexar documentos para RAG
 - Busca semântica em acervos
 ### Quando NÃO utilizar
-- Texto multimodal com imagens ou vídeo (use Gemini Embedding 2)
+- Texto multimodal com imagens ou vídeo (use [[gemini_embedding_2|Gemini Embedding 2]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[geracao_de_embeddings_para_busca|Geração de embeddings para busca]], [[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]], [[busca_semantica_em_acervos|Busca semântica em acervos]]
 - **Funcionalidades:** [[geracao_de_embeddings|Geração de embeddings]], [[busca_semantica|Busca semântica]]

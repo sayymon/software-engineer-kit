@@ -71,7 +71,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Plataforma corporativa de AppSec com SAST, DAST e SCA.
+Plataforma corporativa de AppSec com [[sast_dast_sca|SAST, DAST e SCA]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[seguranca_codigo|Segurança de código]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.
@@ -86,11 +86,11 @@ Plataforma corporativa de AppSec com SAST, DAST e SCA.
 - preço não verificado nas páginas oficiais; confirme antes de contratar
 ## Alternativas
 - [[gitleaks|Gitleaks (ferramenta)]]
-- Trivy
-- Semgrep OSS
+- [[trivy|Trivy]]
+- [[semgrep_oss|Semgrep OSS]]
 - [[github_advanced_security|GitHub Advanced Security]]
-- Snyk
-- SonarQube
+- [[snyk|Snyk]]
+- [[sonarqube|SonarQube]]
 - Checkmarx
 - Sonatype
 ## Custo e Contratação

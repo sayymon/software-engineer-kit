@@ -69,7 +69,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/postgres/postgres
 ## Descrição
-Banco relacional open source, extensível, referência de mercado para dados transacionais.
+[[banco_relacional|Banco relacional]] open source, extensível, referência de mercado para dados transacionais.
 ## Quando Utilizar
 - Referência da faixa mais barata em [[banco_relacional|Banco relacional]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

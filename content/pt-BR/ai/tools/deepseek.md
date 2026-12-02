@@ -91,7 +91,7 @@ tags:
 - **Tipos:** Serviço, Plataforma, Biblioteca (modelos abertos e chat)
 - **Empresa/Fabricante:** [[deepseek_ai|DeepSeek AI]] (empresa chinesa)
 - **Website:** https://www.deepseek.com
-- **Categorias:** Modelo fundacional / LLM, Assistente de chat
+- **Categorias:** [[modelo_fundacional|Modelo fundacional]] / LLM, [[assistente_chat|Assistente de chat]]
 - **Modelo de contratação:** free (chat web), api-pay-per-token, open-source (pesos abertos)
 - **Preço (USD):** Chat web gratuito; API pay-per-token a partir de cerca de $0,14/1M de entrada; pesos abertos sem custo de licença
 - **Data de verificação:** 2026-11-20
@@ -145,7 +145,7 @@ Famílias e variantes citadas sem nota atômica própria:
 > Verificação (2026-11-20): preços variam entre fontes por causa do esquema peak/off-peak e de mudanças frequentes de lineup (V3.2, R1, V4). Os valores acima vêm de agregadores de novembro de 2026 e estão em parte **não verificados**: confirme em https://api-docs.deepseek.com/quick_start/pricing. A licença dos pesos V4 é citada como MIT por fonte secundária.
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** web, API, Python, self-hosted, cloud
+- **Plataformas:** web, API, [[python|Python]], self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos abertos), [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[langchain|LangChain]] e [[langgraph|LangGraph]] (provider), [[promptfoo|Promptfoo]] (evals)
 - **Requisitos:** conta e chave de API; GPU para self-host
 

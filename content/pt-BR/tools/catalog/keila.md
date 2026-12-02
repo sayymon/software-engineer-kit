@@ -67,7 +67,7 @@ Newsletters open source em Elixir.
 - [[mautic|Mautic]]
 - Mailtrain
 - [[mailchimp|Mailchimp]]
-- ActiveCampaign
+- [[activecampaign|ActiveCampaign]]
 - RD Station Marketing
 - [[hubspot_marketing_hub|HubSpot Marketing Hub]]
 - Adobe Marketo Engage

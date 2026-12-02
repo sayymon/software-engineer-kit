@@ -81,10 +81,10 @@ Broker de mensagens open source com AMQP e filas flexíveis.
 ## Restrições e Especificações
 - sem restrições relevantes registradas
 ## Alternativas
-- NATS
-- Apache Kafka
+- [[nats|NATS]]
+- [[apache_kafka|Apache Kafka]]
 - [[amazon_sqs|Amazon SQS]]
-- Google Pub/Sub
+- [[google|Google]] [[publish_subscribe|Pub/Sub]]
 - Redpanda
 - [[confluent_cloud|Confluent Cloud]]
 - [[amazon_msk|Amazon MSK (ferramenta)]]

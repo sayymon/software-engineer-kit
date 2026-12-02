@@ -75,7 +75,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Data warehouse serverless do Google Cloud, com camada gratuita mensal.
+Data warehouse serverless do [[google_cloud|Google Cloud]], com camada gratuita mensal.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[warehouse_lakehouse|Data warehouse e lakehouse]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

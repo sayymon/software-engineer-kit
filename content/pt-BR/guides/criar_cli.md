@@ -213,10 +213,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[terminal_produtividade_local|Terminal e produtividade local]]"
-      ferramentas:
-        - tabela:jq
-        - tabela:fzf
-        - tabela:ripgrep
   - id: cli_orq_e4
     raia: cli_orq
     tipo: fim
@@ -251,10 +247,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[pacotes_ambientes_execucao|Pacotes e ambientes de execução]]"
-      ferramentas:
-        - "[[uv|uv]]"
-        - tabela:pnpm
-        - tabela:deno
   - id: cli_ctx_s0
     raia: cli_ctx
     tipo: inicio
@@ -505,13 +497,6 @@ grupo: Construir software
 stacks:
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - tabela:jq
-  - tabela:fzf
-  - tabela:ripgrep
-  - "[[uv|uv]]"
-  - tabela:pnpm
-  - tabela:deno
 casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[programacao_em_par|Programação em par]]"

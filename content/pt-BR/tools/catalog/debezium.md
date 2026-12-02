@@ -60,13 +60,13 @@ destaques:
 - **Website:** https://debezium.io
 - **Categorias:** [[captura_mudancas_event_store|Captura de mudanças e event store]], [[mensageria_streaming|Mensageria e streaming]]
 - **Modelo de contratação:** open-source, free
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/debezium/debezium
 ## Descrição
-Captura de mudanças (CDC) do log dos bancos de dados para o Apache Kafka. Base prática do Transactional Outbox e da replicação de dados entre serviços.
+Captura de mudanças (CDC) do log dos bancos de dados para o [[apache_kafka|Apache Kafka]]. Base prática do [[transactional_outbox|Transactional Outbox]] e da replicação de dados entre serviços.
 ## Quando Utilizar
-- Referência da faixa mais barata em Captura de mudanças e event store.
+- Referência da faixa mais barata em [[captura_mudancas_event_store|Captura de mudanças e event store]].
 ### Quando NÃO utilizar
 - Quando uma opção mais simples da mesma categoria já resolve o problema.
 ## Compatibilidade e Plataformas
@@ -81,7 +81,7 @@ Captura de mudanças (CDC) do log dos bancos de dados para o Apache Kafka. Base 
 - Striim
 - Airbyte
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/debezium/debezium
 ## Relacionamentos
 - **Empresa:** [[red_hat|Red Hat]]

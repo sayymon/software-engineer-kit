@@ -79,7 +79,7 @@ destaques:
 - **Tipos:** Runtime para modelos de IA locais
 - **Empresa/Fabricante:** [[ollama_inc|Ollama Inc]] (open source)
 - **Website:** https://ollama.com
-- **Categorias:** Inferência local
+- **Categorias:** [[inferencia_local|Inferência local]]
 - **Modelo de contratação:** open-source / free (local)
 - **Preço (USD):** Gratuito para rodar localmente; único custo é o hardware. Ollama Cloud (hosted) cobrado à parte
 - **Data de verificação:** 2026-11-20
@@ -87,7 +87,7 @@ destaques:
 - **Licença:** MIT
 
 ## Descrição
-Runtime que roda modelos de IA (LLMs) localmente. Suporta Llama, Mistral, Gemma, CodeLlama, Phi e dezenas de outros modelos. Interface via CLI simples e API REST compatível com o formato OpenAI. Gerencia download, quantização e execução dos modelos.
+Runtime que roda modelos de IA (LLMs) localmente. Suporta [[llama|Llama]], [[mistral|Mistral]], Gemma, CodeLlama, Phi e dezenas de outros modelos. Interface via CLI simples e API REST compatível com o formato [[openai|OpenAI]]. Gerencia download, quantização e execução dos modelos.
 
 ## Para Que Serve
 Rodar modelos de linguagem localmente sem depender de APIs externas, com privacidade total e sem custo por token.

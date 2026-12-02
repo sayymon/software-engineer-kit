@@ -56,7 +56,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/microsoft/autogen
 ## Descrição
-Framework da Microsoft para sistemas multiagente.
+Framework da [[microsoft|Microsoft]] para sistemas multiagente.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[prompts_agentes_repos|Prompts e agentes]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

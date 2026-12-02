@@ -44,7 +44,7 @@ tags:
 - **Website:** https://github.com/ljagiello/ctf-skills
 - **Categorias:** [[skills_seguranca|Skills de segurança]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/ljagiello/ctf-skills
 ## Descrição
@@ -60,7 +60,7 @@ Skills para resolver desafios CTF: exploração web, binários, criptografia e e
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** seguranca
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - Snyk Studio Recipes
 - OpenQodex
@@ -71,7 +71,7 @@ Skills para resolver desafios CTF: exploração web, binários, criptografia e e
 - OpenAI Codex Security
 - Cisco Skill Scanner
 ## Custo e Contratação
-- Gratuito, licença MIT (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença MIT (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/ljagiello/ctf-skills
 ## Relacionamentos
 - **Empresa:** [[ctf_skills_comunidade|CTF Skills (comunidade)]]

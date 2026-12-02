@@ -61,7 +61,7 @@ destaques:
 - **Empresa/Fabricante:** [[storytold|Storytold (ArtCraft)]]
 - **Website:** https://github.com/storytold/craft-anything
 - **Repositório oficial:** https://github.com/storytold/craft-anything
-- **Preço (USD):** gratuito, MIT ou Apache-2.0 (README; a API do GitHub informa só Apache-2.0), lido em 2026-11-29
+- **Preço (USD):** gratuito, MIT ou Apache-2.0 (README; a API do [[github|GitHub]] informa só Apache-2.0), lido em 2026-11-29
 ## Descrição
 Estuda um site, aplicativo ou jogo, aciona um agente de código para construir um projeto novo e compara o resultado com o original. O modo Clean room (padrão) trabalha só com o que se vê de fora; o modo Deep libera as ferramentas que olham o interior do alvo.
 ## Quando Utilizar

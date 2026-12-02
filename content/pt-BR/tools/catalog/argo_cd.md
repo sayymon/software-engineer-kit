@@ -66,9 +66,9 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/argoproj/argo-cd
 ## Descrição
-Ferramenta declarativa de entrega contínua (GitOps) para Kubernetes: controlador que monitora as aplicações em execução, compara o estado vivo com o estado desejado versionado no Git e sincroniza automatica ou manualmente (documentação oficial lida em 2026-11-27). Parte do projeto Argo, com suporte a kustomize, Helm, jsonnet e YAML puro.
+Ferramenta declarativa de entrega contínua (GitOps) para [[kubernetes|Kubernetes]]: controlador que monitora as aplicações em execução, compara o estado vivo com o estado desejado versionado no Git e sincroniza automatica ou manualmente (documentação oficial lida em 2026-11-27). Parte do projeto Argo, com suporte a kustomize, [[helm|Helm]], jsonnet e YAML puro.
 ## Quando Utilizar
-- Entrega contínua GitOps em Kubernetes: o Git como fonte da verdade para o estado desejado, com drift detection e rollback.
+- Entrega contínua GitOps em [[kubernetes|Kubernetes]]: o Git como fonte da verdade para o estado desejado, com drift detection e rollback.
 - Visualizar e auditar deploys de múltiplos clusters com UI, CLI e webhooks.
 - Rollouts complexos com hooks de pre-sync, sync e post-sync (blue/green, canary).
 ### Quando NÃO utilizar

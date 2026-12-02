@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[suporte_atendimento|Suporte e atendimento]]"
-      ferramentas:
-        - "[[zendesk|Zendesk]]"
-        - "[[freshdesk|Freshdesk]]"
-        - tabela:intercom
   - id: bot_ctx_s0
     raia: bot_ctx
     tipo: inicio
@@ -492,10 +488,6 @@ grupo: Construir software
 stacks:
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
   - "[[app_rag_producao|App RAG de produção]]"
-ferramentas:
-  - "[[zendesk|Zendesk]]"
-  - "[[freshdesk|Freshdesk]]"
-  - tabela:intercom
 casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[construcao_de_agentes|Construção de agentes]]"

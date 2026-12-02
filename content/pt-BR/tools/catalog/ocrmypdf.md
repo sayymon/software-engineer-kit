@@ -81,7 +81,7 @@ Adiciona camada de texto pesquisável a PDFs digitalizados.
 - Pandoc
 - Docling
 - Unstructured
-- LlamaParse
+- [[llamaindex|LlamaParse]]
 - [[azure_ai_document_intelligence|Azure AI Document Intelligence]]
 - Google Document AI
 - Amazon Textract

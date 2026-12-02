@@ -69,7 +69,7 @@ Framework de endpoints para ASP.NET com menos cerimônia.
 - Carter
 - ServiceStack
 - [[asp_net_core|ASP.NET Core]]
-- Entity Framework Core
+- [[entity_framework_core|Entity Framework Core]]
 - SignalR
 - [[orleans|Orleans]]
 - Dapr

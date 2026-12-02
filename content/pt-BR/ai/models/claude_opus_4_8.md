@@ -48,7 +48,7 @@ tags:
 ---
 # Claude Opus 4.8
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2026-05-28
 - **Status:** legado

@@ -69,7 +69,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/jestjs/jest
 ## Descrição
-Framework de testes JavaScript com mocks e snapshots.
+Framework de testes [[javascript|JavaScript]] com mocks e snapshots.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_testes|Frameworks de testes]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -84,12 +84,12 @@ Framework de testes JavaScript com mocks e snapshots.
 - sem restrições relevantes registradas
 ## Alternativas
 - [[pytest|pytest]]
-- Vitest
-- JUnit 5
-- RSpec
-- PHPUnit
+- [[vitest|Vitest]]
+- [[junit5|JUnit 5]]
+- [[rspec|RSpec]]
+- [[phpunit|PHPUnit]]
 - [[xunit_net|xUnit.net]]
-- Kotest
+- [[kotest|Kotest]]
 - Hypothesis
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)

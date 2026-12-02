@@ -74,7 +74,7 @@ Gateway de IA e MCP com políticas, limites e observabilidade.
 - Docker MCP Gateway
 - [[composio|Composio]]
 - IBM ContextForge
-- MCP Router
+- MCP [[routing_llm|Router]]
 - Portkey
 - Amazon Bedrock AgentCore Gateway
 ## Custo e Contratação

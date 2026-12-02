@@ -270,10 +270,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[baas_backend_pronto|BaaS e backend pronto]]"
-      ferramentas:
-        - "[[pocketbase|PocketBase]]"
-        - "[[firebase|Firebase]]"
-        - "[[aws_amplify|AWS Amplify]]"
   - id: api_orq_e5
     raia: api_orq
     tipo: fim
@@ -308,10 +304,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 2
       categoria: "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
-      ferramentas:
-        - "[[kong_gateway|Kong Gateway]]"
-        - tabela:tyk
-        - "[[amazon_api_gateway|Amazon API Gateway]]"
   - id: api_ctx_s0
     raia: api_ctx
     tipo: inicio
@@ -612,13 +604,6 @@ stacks:
   - "[[api_serverless_edge|API serverless e edge]]"
   - "[[api_transacional_eventos|API transacional com eventos]]"
   - "[[monolito_web_relacional|Monolito web com banco relacional]]"
-ferramentas:
-  - "[[pocketbase|PocketBase]]"
-  - "[[firebase|Firebase]]"
-  - "[[aws_amplify|AWS Amplify]]"
-  - "[[kong_gateway|Kong Gateway]]"
-  - tabela:tyk
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes:

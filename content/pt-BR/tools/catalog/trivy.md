@@ -58,7 +58,7 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/aquasecurity/trivy
 ## Descrição
-Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigurações (IaC) em repositórios de código, artefatos binários, imagens de container e clusters Kubernetes (descrição do site oficial).
+Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigurações (IaC) em repositórios de código, artefatos binários, imagens de container e clusters [[kubernetes|Kubernetes]] (descrição do site oficial).
 ## Quando Utilizar
 - Outra opção na faixa mais barata em [[seguranca_codigo|Segurança de código]]; também consta nos essenciais da categoria.
 - Escanear imagens de container e dependências no pipeline, sem custo de licença.
@@ -81,7 +81,7 @@ Scanner all-in-one de segurança: encontra vulnerabilidades (CVE) e misconfigura
 - [[veracode|Veracode]]
 - Checkmarx
 - Sonatype
-- Semgrep OSS
+- [[semgrep_oss|Semgrep OSS]]
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-27)
 - **Fonte:** https://github.com/aquasecurity/trivy

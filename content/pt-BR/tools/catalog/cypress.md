@@ -78,9 +78,9 @@ Framework de testes E2E e de componentes para web.
 ## Alternativas
 - [[playwright|Playwright]]
 - Selenium
-- Grafana k6
-- Testcontainers
-- Locust
+- [[k6|Grafana k6]]
+- [[testcontainers|Testcontainers]]
+- [[locust|Locust]]
 - [[browserstack|BrowserStack]]
 - Applitools
 - mabl

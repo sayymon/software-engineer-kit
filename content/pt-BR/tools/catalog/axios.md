@@ -63,7 +63,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/axios/axios
 ## Descrição
-Cliente HTTP mais usado em JavaScript.
+Cliente HTTP mais usado em [[javascript|JavaScript]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[clientes_http_api|Clientes HTTP e API]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -81,10 +81,10 @@ Cliente HTTP mais usado em JavaScript.
 - ofetch
 - got
 - Requests
-- HTTPX
+- [[httpx|HTTPX]]
 - [[okhttp|OkHttp]]
 - Retrofit
-- reqwest
+- [[reqwest|reqwest]]
 ## Custo e Contratação
 - Gratuito, licença MIT (arquivo de licença do repositório lido em 2026-11-21)
 - **Fonte:** https://github.com/axios/axios

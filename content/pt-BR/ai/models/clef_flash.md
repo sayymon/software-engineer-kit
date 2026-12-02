@@ -55,16 +55,16 @@ tags:
 ---
 # Clef-flash
 ## Informações Básicas
-- **Família:** Clef
+- **Família:** [[clef|Clef]]
 - **Empresa:** [[cloudflare|Cloudflare]]
 - **Lançamento:** 2026-10-01
 - **Status:** ativo
 - **ID na API:** @cf/cloudflare/clef-flash
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo de decisão de pesos abertos da Cloudflare (9B), compatível com a API do Jev e licenciado em Apache 2.0 no Hugging Face. Hospedado no Workers AI e ajustável com a plataforma de fine-tuning por reforço da Cloudflare. O mais barato hospedado da categoria (US$ 0,038 por 1M tokens de entrada desde 2026-10-09) e líder em BFCL e API-Bank na tabela da Cloudflare. Latência: cerca de 39 ms de mediana (fonte de apoio).
+[[modelo_decisao|Modelo de decisão]] de pesos abertos da [[cloudflare|Cloudflare]] (9B), compatível com a API do Jev e licenciado em Apache 2.0 no [[hugging_face|Hugging Face]]. Hospedado no [[cloudflare_workers_ai|Workers AI]] e ajustável com a plataforma de fine-tuning por reforço da [[cloudflare|Cloudflare]]. O mais barato hospedado da categoria (US$ 0,038 por 1M tokens de entrada desde 2026-10-09) e líder em BFCL e API-Bank na tabela da Cloudflare. Latência: cerca de 39 ms de mediana (fonte de apoio).
 ## Especificações
-- **Janela de contexto:** 64k tokens (valor do anúncio da família Clef)
+- **Janela de contexto:** 64k tokens (valor do anúncio da família [[clef|Clef]])
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)
 - **Modalidades de entrada:** texto, imagem
 - **Modalidades de saída:** decisão tipada (escolha, nota, probabilidade)
@@ -97,4 +97,4 @@ Modelo de decisão de pesos abertos da Cloudflare (9B), compatível com a API do
 - **Índice:** Modelos de IA
 ## Fontes
 - Família Clef e licença: https://blog.cloudflare.com/clef-decision-models/
-- Clef-omni e preço do Clef-flash: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
+- [[clef_omni|Clef-omni]] e preço do Clef-flash: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/

@@ -51,13 +51,13 @@ tags:
 - **Website:** https://micronaut.io
 - **Categorias:** [[frameworks_backend|Frameworks de backend]]
 - **Modelo de contratação:** open-source, free
-- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- **Preço (USD):** Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Data de verificação:** 2026-11-23
 - **Fonte do preço:** https://github.com/micronaut-projects/micronaut-core
 ## Descrição
 Framework JVM com injeção de dependência e AOP em tempo de compilação, sem reflexão em tempo de execução, voltado a microsserviços e serverless.
 ## Quando Utilizar
-- Microsserviços e funções com partida rápida e pouca memória.
+- [[microservices|Microsserviços]] e funções com partida rápida e pouca memória.
 - Aplicações que precisam de compilação ahead-of-time com GraalVM.
 ### Quando NÃO utilizar
 - Quando o ecossistema do [[spring_boot|Spring Boot]] é requisito central.
@@ -68,14 +68,14 @@ Framework JVM com injeção de dependência e AOP em tempo de compilação, sem 
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** geral
 ## Restrições e Especificações
-- foco em Java, Kotlin e Groovy
+- foco em [[java|Java]], [[kotlin|Kotlin]] e Groovy
 ## Alternativas
 - [[spring_boot|Spring Boot]]
-- Quarkus
+- [[quarkus|Quarkus]]
 - Helidon
-- Javalin
+- [[javalin|Javalin]]
 ## Custo e Contratação
-- Gratuito, licença Apache-2.0 (campo license da API do GitHub, lido em 2026-11-23)
+- Gratuito, licença Apache-2.0 (campo license da API do [[github|GitHub]], lido em 2026-11-23)
 - **Fonte:** https://github.com/micronaut-projects/micronaut-core
 ## Documentação
 - https://docs.micronaut.io/latest/guide/

@@ -71,7 +71,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://docs.github.com/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions
 ## Descrição
-CI/CD embutido no GitHub, com minutos gratuitos e marketplace de ações.
+CI/CD embutido no [[github|GitHub]], com minutos gratuitos e marketplace de ações.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[ci_cd_deploy|CI-CD e deploy]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -86,10 +86,10 @@ CI/CD embutido no GitHub, com minutos gratuitos e marketplace de ações.
 - plano gratuito verificado; consumo acima do incluído é cobrado (plano gratuito com minutos incluídos; excedente cobrado por minuto)
 ## Alternativas
 - [[woodpecker_ci|Woodpecker CI]]
-- Jenkins
+- [[jenkins|Jenkins]]
 - Drone CI
 - CircleCI
-- Argo CD
+- [[argo_cd|Argo CD]]
 - [[harness|Harness]]
 - Buildkite
 - Octopus Deploy

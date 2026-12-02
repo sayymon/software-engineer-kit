@@ -60,7 +60,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://www.figma.com/pricing/
 ## Descrição
-Servidor MCP oficial do Figma com variáveis e Code Connect.
+Servidor MCP oficial do [[figma|Figma]] com variáveis e Code Connect.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[mcp_design|MCP de design]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

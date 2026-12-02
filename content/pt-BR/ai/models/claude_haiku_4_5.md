@@ -47,7 +47,7 @@ tags:
 ---
 # Claude Haiku 4.5
 ## Informações Básicas
-- **Família:** Claude
+- **Família:** [[claude|Claude]]
 - **Empresa:** [[anthropic|Anthropic]]
 - **Lançamento:** 2025-10-15
 - **Status:** legado

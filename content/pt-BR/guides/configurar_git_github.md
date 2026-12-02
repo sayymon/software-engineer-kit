@@ -154,9 +154,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
-      ferramentas:
-        - tabela:git
-        - "[[github|GitHub (ferramenta)]]"
   - id: git_orq_e2
     raia: git_orq
     tipo: fim
@@ -191,9 +188,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
-      ferramentas:
-        - tabela:git
-        - "[[github|GitHub (ferramenta)]]"
   - id: git_orq_e3
     raia: git_orq
     tipo: fim
@@ -228,8 +222,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
-      ferramentas:
-        - "[[github_enterprise|GitHub Enterprise]]"
   - id: git_orq_e4
     raia: git_orq
     tipo: fim
@@ -264,9 +256,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
-      ferramentas:
-        - "[[github|GitHub (ferramenta)]]"
-        - tabela:git
   - id: git_orq_c7
     raia: git_orq
     tipo: chamada
@@ -309,9 +298,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
-      ferramentas:
-        - tabela:git
-        - "[[github|GitHub (ferramenta)]]"
   - id: git_ctx_s0
     raia: git_ctx
     tipo: inicio
@@ -681,10 +667,6 @@ aliases:
 grupo: Configurar o ambiente
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - tabela:git
-  - "[[github|GitHub (ferramenta)]]"
-  - "[[github_enterprise|GitHub Enterprise]]"
 casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"

@@ -60,7 +60,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pola-rs/polars
 ## Descrição
-DataFrames rápidos em Rust com API para Python.
+DataFrames rápidos em [[rust|Rust]] com API para [[python|Python]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[frameworks_analise_dados|Frameworks de análise de dados]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

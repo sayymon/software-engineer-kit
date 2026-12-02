@@ -51,14 +51,14 @@ tags:
 ---
 # Grok 4.6
 ## Informações Básicas
-- **Família:** Grok
+- **Família:** [[grok|Grok]]
 - **Empresa:** [[xai|xAI]]
 - **Lançamento:** 2026-08-12
 - **Status:** legado
 - **ID na API:** grok-4.6
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Geração anterior da xAI, lançada em 2026-08-12 com nível extra de raciocínio, mesmo contexto e mesmo preço relatado do Grok 4.7.
+Geração anterior da xAI, lançada em 2026-08-12 com nível extra de raciocínio, mesmo contexto e mesmo preço relatado do [[grok_4_7|Grok 4.7]].
 
 Valores relatados por veículos independentes; página oficial indisponível neste ambiente.
 ## Especificações
@@ -76,7 +76,7 @@ Valores relatados por veículos independentes; página oficial indisponível nes
 ## Quando Utilizar
 - Integrações já validadas no 4.6
 ### Quando NÃO utilizar
-- Projetos novos (prefira Grok 4.7)
+- Projetos novos (prefira [[grok_4_7|Grok 4.7]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[chat_e_assistente_geral|Chat e assistente geral]], [[programacao_em_par|Programação em par]], [[refatoracao_de_codigo|Refatoração de código]], [[revisao_de_codigo|Revisão de código]], [[construcao_de_agentes|Construção de agentes]], [[geracao_de_conteudo|Geração de conteúdo]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[multimodal|Multimodal]], [[saida_estruturada|Saída estruturada]]

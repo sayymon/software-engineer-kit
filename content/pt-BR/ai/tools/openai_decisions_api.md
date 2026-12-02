@@ -52,16 +52,16 @@ tags:
 ---
 # OpenAI Decisions API
 ## Informações Básicas
-- **Tipos:** Endpoint da API da OpenAI para decisões tipadas
+- **Tipos:** Endpoint da API da [[openai|OpenAI]] para decisões tipadas
 - **Empresa/Fabricante:** [[openai|OpenAI]]
 - **Website:** https://openai.com/index/decisions-api/
-- **Categorias:** Modelo de decisão
+- **Categorias:** [[modelo_decisao|Modelo de decisão]]
 - **Modelo de contratação:** API paga por token de entrada
 - **Preço (USD):** US$ 0,10 por 1M tokens de entrada; saída sem cobrança
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://community.openai.com/t/decisions-api-is-now-available-in-public-beta/1403877
 ## Descrição
-Endpoint `POST /v1/decisions` da OpenAI, anunciado no DevDay (2026-09-29), em beta desde 2026-10-06 e GA desde 2026-10-22. Recebe texto, imagem ou JSON e perguntas tipadas (probabilidade de um predicado, escolha, nota em níveis ordenados) e devolve respostas tipadas, ou uma recusa por pergunta. Roda só sobre o [[gpt_6_luna|GPT-6 Luna]].
+Endpoint `POST /v1/decisions` da [[openai|OpenAI]], anunciado no DevDay (2026-09-29), em beta desde 2026-10-06 e GA desde 2026-10-22. Recebe texto, imagem ou JSON e perguntas tipadas (probabilidade de um predicado, escolha, nota em níveis ordenados) e devolve respostas tipadas, ou uma recusa por pergunta. Roda só sobre o [[gpt_6_luna|GPT-6 Luna]].
 ## Para Que Serve
 Trocar chamadas de chat usadas para classificar e rotear por um endpoint que devolve só a decisão, sem custo de saída.
 ### Casos de Uso
@@ -73,7 +73,7 @@ Trocar chamadas de chat usadas para classificar e rotear por um endpoint que dev
 - Entradas longas (contexto de 1,05M do Luna)
 - Contexto repetido com cache de prompt
 ### Quando NÃO utilizar
-- Custo mínimo: [[jev_api|Jev API]] ou [[cloudflare_workers_ai|Cloudflare Workers AI]] com Clef-flash
+- Custo mínimo: [[jev_api|Jev API]] ou [[cloudflare_workers_ai|Cloudflare Workers AI]] com [[clef_flash|Clef-flash]]
 - Áudio ou vídeo: [[gemini_decisions_api|Gemini Decisions API]]
 - Calibração crítica sem validação própria: a documentação não descreve o método de calibração
 ## Categorias e Funcionalidades
@@ -87,7 +87,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Integra com:** SDKs oficiais da OpenAI; gateways de API
 - **Requisitos:** chave da API OpenAI em variável de ambiente ou cofre
 ## Restrições e Especificações
-- **Limites:** até 400 perguntas por requisição; contexto do GPT-6 Luna
+- **Limites:** até 400 perguntas por requisição; contexto do [[gpt_6_luna|GPT-6 Luna]]
 - **Residência de dados / privacidade:** regida pelos termos da API da OpenAI
 - **Offline:** não
 - **Outras:** calibração não documentada; faça backtest antes de automatizar

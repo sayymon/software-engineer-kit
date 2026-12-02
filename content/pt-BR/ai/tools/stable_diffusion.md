@@ -76,7 +76,7 @@ destaques:
 - **Fonte do preço:** https://stability.ai/license e https://platform.stability.ai/pricing
 
 ## Descrição
-Família de modelos de geração de imagem com pesos abertos. Os pesos podem ser baixados e executados localmente ou acessados pela API da Stability AI. Interfaces populares da comunidade (AUTOMATIC1111, ComfyUI) facilitam o uso local, com controle fino via LoRAs, ControlNet e fine-tuning.
+Família de modelos de geração de imagem com pesos abertos. Os pesos podem ser baixados e executados localmente ou acessados pela API da [[stability_ai|Stability AI]]. Interfaces populares da comunidade (AUTOMATIC1111, ComfyUI) facilitam o uso local, com controle fino via LoRAs, ControlNet e fine-tuning.
 
 ## Para Que Serve
 Gerar imagens a partir de texto com total controle do pipeline, rodando local ou via API, com liberdade para customizar e fazer fine-tuning.
@@ -108,7 +108,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** windows, macos, linux, python, api, self-hosted, cloud
 - **Integra com:** [[hugging_face|Hugging Face]] (pesos e difusores), interfaces da comunidade (AUTOMATIC1111, ComfyUI)
-- **Requisitos:** GPU com VRAM adequada para rodar local; ou chave de API da Stability AI
+- **Requisitos:** GPU com VRAM adequada para rodar local; ou chave de API da [[stability_ai|Stability AI]]
 
 ## Restrições e Especificações
 - **Context window / limites:** não aplicável; limites práticos de VRAM local ou de créditos na API.

@@ -209,10 +209,10 @@ destaques:
 # Gemini
 
 ## Informações Básicas
-- **Tipos:** Serviço, Plataforma (assistente de chat e família de modelos do Google)
+- **Tipos:** Serviço, Plataforma (assistente de chat e família de modelos do [[google|Google]])
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://gemini.google.com
-- **Categorias:** Assistente de chat, Modelo fundacional / LLM
+- **Categorias:** [[assistente_chat|Assistente de chat]], [[modelo_fundacional|Modelo fundacional]] / LLM
 - **Modelo de contratação:** free, subscription, api-pay-per-token, enterprise
 - **Preço (USD):** Free $0; Google AI Plus $4,99/mês; Google AI Pro $19,99/mês; Google AI Ultra $99,99 a $199,99/mês; API pay-per-token
 - **Data de verificação:** 2026-11-20

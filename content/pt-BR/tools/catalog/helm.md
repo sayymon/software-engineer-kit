@@ -57,10 +57,10 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/helm/helm
 ## Descrição
-Gerenciador de pacotes para Kubernetes: charts definem, instalam e atualizam aplicações, substituindo o copy-and-paste de manifests. Projeto graduado na CNCF, mantido pela comunidade Helm (site oficial lido em 2026-11-27).
+Gerenciador de pacotes para [[kubernetes|Kubernetes]]: charts definem, instalam e atualizam aplicações, substituindo o copy-and-paste de manifests. Projeto graduado na CNCF, mantido pela comunidade Helm (site oficial lido em 2026-11-27).
 ## Quando Utilizar
 - Outra opção nos essenciais em [[containers_orquestracao|Containers e orquestração]].
-- Empacotar aplicações Kubernetes complexas com versão, compartilhamento e rollback.
+- Empacotar aplicações [[kubernetes|Kubernetes]] complexas com versão, compartilhamento e rollback.
 - Padronizar deploys repetíveis entre ambimentos a partir de charts versionados.
 ### Quando NÃO utilizar
 - Manifests simples e estáticos: kubectl com YAML já resolve, sem camada de templating.

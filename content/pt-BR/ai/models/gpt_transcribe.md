@@ -55,7 +55,7 @@ destaques:
 - **ID na API:** gpt-transcribe
 - **Disponibilidade:** api
 ## Descrição
-Modelo de transcrição de arquivos de áudio e de transcrições finais de turnos do Realtime. Substitui o whisper-1 e os modelos gpt-4o-transcribe, que têm desligamento previsto para 2027-02-26.
+Modelo de transcrição de arquivos de áudio e de transcrições finais de turnos do Realtime. Substitui o [[whisper|whisper-1]] e os modelos gpt-4o-transcribe, que têm desligamento previsto para 2027-02-26.
 
 A página oficial cobra por minuto de áudio (US$ 0,0045 por minuto), sem tarifa por token; por isso os campos por token ficam como não verificado.
 ## Especificações

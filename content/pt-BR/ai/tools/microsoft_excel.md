@@ -92,7 +92,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Planilha de referência do mercado, com Copilot em planos pagos.
+Planilha de referência do mercado, com [[github_copilot|Copilot]] em planos pagos.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[planilhas_analise_dados|Planilhas e análise de dados]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

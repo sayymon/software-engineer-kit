@@ -111,7 +111,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Editor de vídeo profissional da Adobe, com recursos de IA.
+Editor de vídeo profissional da [[adobe|Adobe]], com recursos de IA.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[edicao_video|Edição de vídeo]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

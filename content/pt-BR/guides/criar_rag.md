@@ -216,10 +216,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[rag_categoria|Ferramentas de RAG]]"
-      ferramentas:
-        - "[[notebooklm|NotebookLM]]"
-        - tabela:amazon-bedrock-knowledge-bases
-        - tabela:llamaparse
   - id: rag_ctx_s0
     raia: rag_ctx
     tipo: inicio
@@ -515,10 +511,6 @@ grupo: IA aplicada
 stacks:
   - "[[app_rag_producao|App RAG de produção]]"
   - "[[agente_ferramentas_memoria|Agente com ferramentas e memória]]"
-ferramentas:
-  - "[[notebooklm|NotebookLM]]"
-  - tabela:amazon-bedrock-knowledge-bases
-  - tabela:llamaparse
 casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[prototipacao_de_rag|Prototipação de RAG]]"

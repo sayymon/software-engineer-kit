@@ -71,7 +71,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/github/github-mcp-server
 ## Descrição
-Servidor MCP oficial para repositórios, issues e PRs do GitHub.
+Servidor MCP oficial para repositórios, issues e PRs do [[github|GitHub]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[mcp_codigo_repositorio|MCP de código e repositório]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

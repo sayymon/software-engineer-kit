@@ -61,7 +61,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/colinhacks/zod
 ## Descrição
-Validação de schemas com inferência de tipos TypeScript.
+Validação de schemas com inferência de tipos [[typescript|TypeScript]].
 ## Quando Utilizar
 - Referência da faixa mais barata em [[validacao_schemas|Validação e schemas]].
 - Escolha quando o custo precisa ficar o mais baixo possível (gratuito ou código aberto).

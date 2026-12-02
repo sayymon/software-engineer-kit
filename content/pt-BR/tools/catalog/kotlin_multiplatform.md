@@ -83,7 +83,7 @@ Compartilha lógica de negócio entre Android, iOS e desktop.
 - [[flutter|Flutter]]
 - React Native
 - Expo
-- dotNET MAUI
+- [[dotnet_maui|dotNET MAUI]]
 - Compose Multiplatform
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (arquivo de licença do repositório lido em 2026-11-21)

@@ -85,13 +85,13 @@ destaques:
 - **Tipos:** Plataforma Azure para modelos, agentes e avaliações
 - **Empresa/Fabricante:** [[microsoft|Microsoft]]
 - **Website:** https://ai.azure.com
-- **Categorias:** Modelo de decisão, Evals e observabilidade
+- **Categorias:** [[modelo_decisao|Modelo de decisão]], [[evals_observabilidade|Evals e observabilidade]]
 - **Modelo de contratação:** pago por uso via assinatura Azure; enterprise
-- **Preço (USD):** por uso; valor do Microsoft-Decision-1.1 não verificado
+- **Preço (USD):** por uso; valor do [[microsoft_decision_1_1|Microsoft-Decision-1.1]] não verificado
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://commandline.microsoft.com/microsoft-decision-model-ga/
 ## Descrição
-Plataforma da Microsoft no Azure para hospedar modelos, construir agentes e rodar avaliações. Aqui ela entra como a casa do [[microsoft_decision_1_1|Microsoft-Decision-1.1]], que também pode ser o juiz das avaliações do Foundry.
+Plataforma da [[microsoft|Microsoft]] no Azure para hospedar modelos, construir agentes e rodar avaliações. Aqui ela entra como a casa do [[microsoft_decision_1_1|Microsoft-Decision-1.1]], que também pode ser o juiz das avaliações do Foundry.
 ## Para Que Serve
 Usar modelos de decisão com governança, faturamento e observabilidade do Azure.
 ### Casos de Uso
@@ -102,7 +102,7 @@ Usar modelos de decisão com governança, faturamento e observabilidade do Azure
 - Você quer avaliações com um juiz de decisão barato
 ### Quando NÃO utilizar
 - Projeto pessoal pequeno: [[jev_api|Jev API]] ou [[laya_router|Laya Router]] são mais simples
-- Fora do ecossistema Azure: o mesmo modelo está no OpenRouter e na Vercel
+- Fora do ecossistema Azure: o mesmo modelo está no OpenRouter e na [[vercel|Vercel]]
 ## Categorias e Funcionalidades
 - **Categorias:** [[modelo_decisao|Modelo de decisão]], [[evals_observabilidade|Evals e observabilidade]]
 - **Funcionalidades:** [[decisao_tipada_com_confianca|Decisão tipada com confiança]], [[saida_estruturada|Saída estruturada]], [[human_in_the_loop_funcionalidade|Human in the loop]], [[avaliacao_de_qualidade|Avaliação de qualidade]], [[deploy_gerenciado|Deploy gerenciado]]
@@ -111,7 +111,7 @@ Usar modelos de decisão com governança, faturamento e observabilidade do Azure
 Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 ## Compatibilidade e Plataformas
 - **Plataformas:** api, python, cloud
-- **Integra com:** Azure, OpenRouter, Vercel
+- **Integra com:** Azure, OpenRouter, [[vercel|Vercel]]
 - **Requisitos:** assinatura Azure e recurso Foundry
 ## Restrições e Especificações
 - **Limites:** conforme o deployment no Azure
@@ -120,7 +120,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Outras:** juiz de avaliação em preview, sem SLA
 ## Alternativas
 - [[jev_api|Jev API]] - pioneira, menor preço em texto
-- [[cloudflare_workers_ai|Cloudflare Workers AI]] - Clef com pesos abertos
+- [[cloudflare_workers_ai|Cloudflare Workers AI]] - [[clef|Clef]] com pesos abertos
 ### Vantagens sobre alternativas
 - Governança enterprise do Azure
 - Juiz de avaliação integrado
@@ -129,7 +129,7 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - Mais burocracia de setup
 ## Custo e Contratação
 ### Planos (USD)
-- **Pay-per-use:** conforme o modelo no Azure (Decision-1 lançado a US$ 0,042 por 1M de entrada, fonte de apoio)
+- **Pay-per-use:** conforme o modelo no Azure ([[microsoft_decision_1_1|Decision-1]] lançado a US$ 0,042 por 1M de entrada, fonte de apoio)
 - **Enterprise:** contratos Azure
 - **Fonte:** https://commandline.microsoft.com/microsoft-decision-model-ga/ (verificado em 2026-11-21)
 ## Relacionamentos

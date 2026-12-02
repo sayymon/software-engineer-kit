@@ -79,7 +79,7 @@ Licença exata não confirmada (a documentação o descreve como open source). S
 - Alto volume barato e agentes leves
 - Hospedagem própria de um modelo aberto de fronteira
 ### Quando NÃO utilizar
-- Raciocínio no teto (use GLM-5.3)
+- Raciocínio no teto (use [[glm_5_3|GLM-5.3]])
 ## Casos de uso e funcionalidades
 - **Casos de uso:** [[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]], [[resumo_de_documentos|Resumo de documentos]], [[analise_de_sentimento|Análise de sentimento]], [[traducao_de_textos|Tradução de textos]], [[chat_e_assistente_geral|Chat e assistente geral]], [[inferencia_privada_local|Inferência privada local]]
 - **Funcionalidades:** [[geracao_de_texto|Geração de texto]], [[raciocinio|Raciocínio]], [[geracao_de_codigo|Geração de código]], [[execucao_local|Execução local]], [[fine_tuning|Fine-tuning]], [[quantizacao_de_modelos|Quantização de modelos]], [[multimodal|Multimodal]], [[contexto_longo|Contexto longo]], [[tool_use_funcionalidade|Tool use]]

@@ -59,7 +59,7 @@ Framework de engenharia reversa de software com desmontagem, descompilação e a
 - Análise estática e descompilação de binários nativos sem custo de licença.
 - Base de análise para ferramentas de agente como o REA.
 ### Quando NÃO utilizar
-- Quando o alvo é bytecode Android: o jadx é mais direto.
+- Quando o alvo é bytecode Android: o [[jadx|jadx]] é mais direto.
 ## Restrições e Especificações
 - trate amostras suspeitas em ambiente isolado
 ## Alternativas e complementos

@@ -233,7 +233,7 @@ destaques:
 - **Tipos:** Motor de resposta com IA (pesquisa e busca com citações)
 - **Empresa/Fabricante:** [[perplexity_ai|Perplexity AI]]
 - **Website:** https://www.perplexity.ai
-- **Categorias:** Pesquisa e busca, Assistente de chat
+- **Categorias:** [[pesquisa_busca|Pesquisa e busca]], [[assistente_chat|Assistente de chat]]
 - **Modelo de contratação:** free, subscription, API paga por uso, enterprise
 - **Preço (USD):** Free $0; Pro $20/mês (ou $200/ano); Max $200/mês; Enterprise Pro a partir de $40/assento/mês
 - **Data de verificação:** 2026-11-20
@@ -282,8 +282,8 @@ Notas atômicas e legendas em [[hub_ai_tools|Mapa de Ferramentas de IA]].
 - **Outras restrições:** respostas dependem de fontes web e podem conter erros; conferir citações.
 
 ## Alternativas
-- [[chatgpt|ChatGPT]] - busca e chat integrados da OpenAI
-- [[gemini|Gemini]] - respostas com busca do Google
+- [[chatgpt|ChatGPT]] - busca e chat integrados da [[openai|OpenAI]]
+- [[gemini|Gemini]] - respostas com busca do [[google|Google]]
 - [[notebooklm|NotebookLM]] - pesquisa ancorada nos seus próprios documentos
 - You.com - outro motor de resposta com IA
 

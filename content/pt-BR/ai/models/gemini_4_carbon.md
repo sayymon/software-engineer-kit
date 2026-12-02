@@ -61,14 +61,14 @@ destaques:
 ---
 # Gemini 4 Carbon
 ## Informações Básicas
-- **Família:** Gemini
+- **Família:** [[gemini|Gemini]]
 - **Empresa:** [[google|Google]]
 - **Lançamento:** 2026-11-10
 - **Status:** ativo
 - **ID na API:** gemini-4-carbon
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo de raciocínio mais forte da Google, para engenharia de software complexa, matemática e ciência, alta precisão factual e agentes autônomos de várias etapas, com geração longa (saída de até 1M tokens).
+Modelo de raciocínio mais forte da [[google|Google]], para engenharia de software complexa, matemática e ciência, alta precisão factual e agentes autônomos de várias etapas, com geração longa (saída de até 1M tokens).
 
 Saída máxima de 64K tokens, ou até 1M no modo de geração longa. Preço promocional até 2026-11-30; a partir de 2026-12-01 a entrada passa a US$ 4,00, a saída a US$ 20,00 e o cache a US$ 0,20.
 ## Especificações

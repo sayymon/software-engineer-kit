@@ -60,11 +60,11 @@ destaques:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/vercel/next.js
 ## Descrição
-Framework full-stack sobre React com roteamento, renderização no servidor, cache e data fetching, e ferramentas de build em Rust.
+Framework full-stack sobre [[react|React]] com roteamento, renderização no servidor, cache e data fetching, e ferramentas de build em [[rust|Rust]].
 ## Quando Utilizar
 - Outra opção na faixa de melhor custo-benefício em [[frameworks_frontend_web|Frameworks de frontend web]]; filtre pela linguagem do projeto no kit.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
-- Full-stack sobre React: roteamento por arquivo, renderização no servidor e cache no mesmo framework.
+- Full-stack sobre [[react|React]]: roteamento por arquivo, renderização no servidor e cache no mesmo framework.
 ### Quando NÃO utilizar
 - Quando o site é puramente estático ou um SPA sem servidor: Astro, [[svelte|Svelte]] ou Vite direto resolvem com menos camadas.
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.

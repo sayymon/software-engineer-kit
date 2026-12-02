@@ -64,7 +64,7 @@ destaques:
 ---
 # Grok 4.7
 ## Informações Básicas
-- **Família:** Grok
+- **Família:** [[grok|Grok]]
 - **Empresa:** [[xai|xAI]]
 - **Lançamento:** 2026-09-21
 - **Status:** ativo

@@ -120,7 +120,7 @@ destaques:
 - **ID na API:** gpt-6.2-astra
 - **Disponibilidade:** api, assinatura
 ## Descrição
-Modelo mais capaz da OpenAI para os projetos mais difíceis: constrói e revisa software, usa computador e trabalha com documentos, do início ao fim.
+Modelo mais capaz da [[openai|OpenAI]] para os projetos mais difíceis: constrói e revisa software, usa computador e trabalha com documentos, do início ao fim.
 
 Janela de 1.050.000 tokens; acima de 272 mil tokens de entrada o preço de entrada dobra e a saída custa 1,5 vez. Modo Fast custa o dobro e Batch custa metade.
 ## Especificações

@@ -55,7 +55,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/googleapis/gcloud-mcp
 ## Descrição
-Servidor MCP do gcloud para operar o Google Cloud.
+Servidor MCP do gcloud para operar o [[google_cloud|Google Cloud]].
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[mcp_nuvem_infraestrutura|MCP de nuvem e infraestrutura]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

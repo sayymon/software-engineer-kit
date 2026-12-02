@@ -46,11 +46,11 @@ destaques:
 - **Website:** https://github.com/cloudflare/skills
 - **Categorias:** [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]]
 - **Modelo de contratação:** open-source
-- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- **Preço (USD):** Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Data de verificação:** 2026-11-22
 - **Fonte do preço:** https://github.com/cloudflare/skills
 ## Descrição
-Skills oficiais para ensinar agentes a construir na Cloudflare.
+Skills oficiais para ensinar agentes a construir na [[cloudflare|Cloudflare]].
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[skills_devops_infraestrutura|Skills de DevOps e infraestrutura]].
 - Escolha quando o equilíbrio entre qualidade e custo importa mais que o teto de qualidade.
@@ -62,7 +62,7 @@ Skills oficiais para ensinar agentes a construir na Cloudflare.
 - **Porte:** pessoa-fisica, pequena, media, grande
 - **Segmentos:** devops-infra
 ## Restrições e Especificações
-- confirme o cliente compatível (Claude Code, Copilot, Cursor, Codex ou Kiro) antes de instalar
+- confirme o cliente compatível ([[claude_code|Claude Code]], [[github_copilot|Copilot]], [[cursor|Cursor]], Codex ou Kiro) antes de instalar
 ## Alternativas
 - [[devops_security_agent_skills|DevOps Security Agent Skills]]
 - Terraform Skill
@@ -73,7 +73,7 @@ Skills oficiais para ensinar agentes a construir na Cloudflare.
 - AWS Agent Plugins
 - Microsoft Azure Skills
 ## Custo e Contratação
-- Gratuito, licença Apache 2.0 (campo de licença do repositório no GitHub, lido em 2026-11-22)
+- Gratuito, licença Apache 2.0 (campo de licença do repositório no [[github|GitHub]], lido em 2026-11-22)
 - **Fonte:** https://github.com/cloudflare/skills
 ## Relacionamentos
 - **Empresa:** [[cloudflare|Cloudflare]]

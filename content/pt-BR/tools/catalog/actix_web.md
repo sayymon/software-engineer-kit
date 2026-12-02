@@ -54,10 +54,10 @@ tags:
 - **Data de verificação:** 2026-11-27
 - **Fonte do preço:** https://github.com/actix/actix-web
 ## Descrição
-Framework web Rust poderoso, pragmático e de alto desempenho.
+Framework web [[rust|Rust]] poderoso, pragmático e de alto desempenho.
 ## Quando Utilizar
 - Outra opção em [[frameworks_backend|Frameworks de backend]]; filtre pela linguagem do projeto no kit.
-- Alternativa madura a [[axum|axum]] em Rust, com extratores tipados, ecossistema próprio de crates e desempenho verificado em benchmarks independentes.
+- Alternativa madura a [[axum|axum]] em [[rust|Rust]], com extratores tipados, ecossistema próprio de crates e desempenho verificado em benchmarks independentes.
 - Escolha quando a linguagem e o ecossistema do projeto combinam com a ferramenta.
 ### Quando NÃO utilizar
 - Quando suporte dedicado, SLA ou recursos corporativos forem requisito.

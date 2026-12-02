@@ -62,16 +62,16 @@ destaques:
 ---
 # Clef-omni
 ## Informações Básicas
-- **Família:** Clef
+- **Família:** [[clef|Clef]]
 - **Empresa:** [[cloudflare|Cloudflare]]
 - **Lançamento:** 2026-10-09
 - **Status:** ativo
 - **ID na API:** @cf/cloudflare/clef-omni
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo de decisão de pesos abertos da Cloudflare (30B MoE (3B ativos)), compatível com a API do Jev e licenciado em Apache 2.0 no Hugging Face. Hospedado no Workers AI e ajustável com a plataforma de fine-tuning por reforço da Cloudflare. Lê áudio (WAV, MP3) e vídeo (MP4, WebM) com o som alinhado aos quadros, sem encadear transcrição. Latência: cerca de 20 ms em texto, menos de 100 ms com imagem ou áudio, 300 ms num vídeo de 21 s.
+[[modelo_decisao|Modelo de decisão]] de pesos abertos da [[cloudflare|Cloudflare]] (30B MoE (3B ativos)), compatível com a API do Jev e licenciado em Apache 2.0 no [[hugging_face|Hugging Face]]. Hospedado no [[cloudflare_workers_ai|Workers AI]] e ajustável com a plataforma de fine-tuning por reforço da [[cloudflare|Cloudflare]]. Lê áudio (WAV, MP3) e vídeo (MP4, WebM) com o som alinhado aos quadros, sem encadear transcrição. Latência: cerca de 20 ms em texto, menos de 100 ms com imagem ou áudio, 300 ms num vídeo de 21 s.
 ## Especificações
-- **Janela de contexto:** 64k tokens (valor do anúncio da família Clef)
+- **Janela de contexto:** 64k tokens (valor do anúncio da família [[clef|Clef]])
 - **Saída máxima:** não se aplica (a saída é a decisão tipada)
 - **Modalidades de entrada:** texto, imagem, audio, video
 - **Modalidades de saída:** decisão tipada (escolha, nota, probabilidade)
@@ -104,4 +104,4 @@ Modelo de decisão de pesos abertos da Cloudflare (30B MoE (3B ativos)), compat�
 - **Índice:** Modelos de IA
 ## Fontes
 - Família Clef e licença: https://blog.cloudflare.com/clef-decision-models/
-- Clef-omni e preço do Clef-flash: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/
+- Clef-omni e preço do [[clef_flash|Clef-flash]]: https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/

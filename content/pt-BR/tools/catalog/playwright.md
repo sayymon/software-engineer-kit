@@ -83,10 +83,10 @@ Testes E2E multinavegador com traces e paralelismo.
 - sem restrições relevantes registradas
 ## Alternativas
 - Selenium
-- Grafana k6
+- [[k6|Grafana k6]]
 - [[cypress|Cypress (ferramenta)]]
-- Testcontainers
-- Locust
+- [[testcontainers|Testcontainers]]
+- [[locust|Locust]]
 - [[browserstack|BrowserStack]]
 - Applitools
 - mabl

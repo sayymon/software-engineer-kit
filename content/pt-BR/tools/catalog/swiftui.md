@@ -62,7 +62,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://developer.apple.com/xcode/
 ## Descrição
-Framework declarativo de UI da Apple.
+Framework declarativo de UI da [[apple|Apple]].
 ## Quando Utilizar
 - Opção da faixa melhor custo-benefício em [[frameworks_mobile|Frameworks de mobile]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
@@ -77,7 +77,7 @@ Framework declarativo de UI da Apple.
 - sem restrições relevantes registradas
 ## Alternativas
 - [[kotlin|Kotlin]]
-- Swift
+- [[swift|Swift]]
 - Jetpack Compose
 - Android Studio
 - Xcode

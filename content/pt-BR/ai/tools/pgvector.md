@@ -68,10 +68,10 @@ destaques:
 # pgvector
 
 ## Informações Básicas
-- **Tipos:** Extensão de banco de dados (PostgreSQL)
+- **Tipos:** Extensão de banco de dados ([[postgresql|PostgreSQL]])
 - **Empresa/Fabricante:** [[pgvector_comunidade|pgvector (comunidade)]] (mantenedor principal: Andrew Kane)
 - **Website:** https://github.com/pgvector/pgvector
-- **Categorias:** Vector store, RAG
+- **Categorias:** [[vector_store|Vector store]], RAG
 - **Modelo de contratação:** open-source
 - **Preço (USD):** Gratuito (open source). Custo apenas do Postgres managed quando aplicável
 - **Data de verificação:** 2026-11-20

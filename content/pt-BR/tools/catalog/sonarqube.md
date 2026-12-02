@@ -105,7 +105,7 @@ Plataforma de verificação contínua de código: análise estática que encontr
 - [[gitleaks|Gitleaks (ferramenta)]]
 - Checkmarx
 - Sonatype
-- Semgrep OSS
+- [[semgrep_oss|Semgrep OSS]]
 ## Custo e Contratação
 - Community Build gratuita, licença LGPL-3.0 (repositório oficial lido em 2026-11-27)
 - Plano Free (Cloud) para projetos privados até 50k LOC; plano Team a partir de $34/mês (até 100k LOC); plano Enterprise sob consulta; SonarQube Server nas edições Developer, Enterprise e Data Center, por instância/ano por LOC, sob consulta

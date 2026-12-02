@@ -45,16 +45,16 @@ tags:
 ---
 # Whisper Large v3
 ## Informações Básicas
-- **Família:** Whisper
+- **Família:** [[whisper|Whisper]]
 - **Empresa:** [[openai|OpenAI]]
 - **Lançamento:** 2023-11-06
 - **Status:** legado
 - **ID na API:** whisper-large-v3
 - **Disponibilidade:** pesos-abertos
 ## Descrição
-Modelo aberto de reconhecimento de fala da OpenAI, executável localmente. A API hospedada whisper-1 está depreciada, com desligamento previsto para 2027-02-26, em favor do GPT-Transcribe.
+Modelo aberto de reconhecimento de fala da [[openai|OpenAI]], executável localmente. A API hospedada [[whisper|whisper-1]] está depreciada, com desligamento previsto para 2027-02-26, em favor do [[gpt_transcribe|GPT-Transcribe]].
 
-Pesos abertos sob licença MIT (publicação original da OpenAI). A data é a de lançamento do large-v3. A API whisper-1 custava US$ 0,006 por minuto segundo a página oficial.
+Pesos abertos sob licença MIT (publicação original da [[openai|OpenAI]]). A data é a de lançamento do large-v3. A API whisper-1 custava US$ 0,006 por minuto segundo a página oficial.
 ## Especificações
 - **Janela de contexto:** não verificado tokens
 - **Saída máxima:** 0 tokens

@@ -74,7 +74,7 @@ tags:
 - **Tipos:** Serviço, Biblioteca (família de modelos de pesos abertos)
 - **Empresa/Fabricante:** [[meta_ai|Meta AI]]
 - **Website:** https://www.llama.com
-- **Categorias:** Modelo fundacional / LLM
+- **Categorias:** [[modelo_fundacional|Modelo fundacional]] / LLM
 - **Modelo de contratação:** open-source (open-weight), free, api-pay-per-token (via provedores)
 - **Preço (USD):** Pesos abertos sem custo de licença; inferência paga conforme hardware próprio ou provedor de API
 - **Data de verificação:** 2026-11-20
@@ -124,10 +124,10 @@ Modelos desta ferramenta, uma nota atômica por modelo (especificações, preço
 Famílias e variantes citadas sem nota atômica própria:
 - Llama 4 Behemoth: Tarefas de maior exigência (modelo professor)
 
-> Verificação (2026-11-20): Llama 4 Scout e Maverick (pesos abertos, abril de 2025) e a janela de 10M tokens do Scout confirmados por múltiplas fontes de 2026. Em 2026 a Meta criou o Meta Superintelligence Labs e passou a oferecer modelos fechados via API (Muse Spark, abril de 2026) ao lado de novos abertos (Muse Glimmer, 30B Apache, agosto de 2026). Relatos de um "Llama 5" de 400B com context de 5M tokens aparecem em fonte isolada e estão marcados como **não verificado**.
+> Verificação (2026-11-20): [[llama_4_scout|Llama 4 Scout]] e Maverick (pesos abertos, abril de 2025) e a janela de 10M tokens do Scout confirmados por múltiplas fontes de 2026. Em 2026 a Meta criou o Meta Superintelligence Labs e passou a oferecer modelos fechados via API (Muse Spark, abril de 2026) ao lado de novos abertos (Muse Glimmer, 30B Apache, agosto de 2026). Relatos de um "Llama 5" de 400B com context de 5M tokens aparecem em fonte isolada e estão marcados como **não verificado**.
 
 ## Compatibilidade e Plataformas
-- **Plataformas:** Linux, macOS, Windows, API (via provedores), Python, self-hosted, cloud
+- **Plataformas:** Linux, macOS, Windows, API (via provedores), [[python|Python]], self-hosted, cloud
 - **Integra com:** [[ollama|Ollama]] e [[lm_studio|LM Studio]] (rodar local), [[hugging_face|Hugging Face]] (download dos pesos), [[langchain|LangChain]] e [[langgraph|LangGraph]] (orquestração), provedores de nuvem (API)
 - **Requisitos:** GPU/CPU conforme a variante; conta para baixar os pesos
 
@@ -158,7 +158,7 @@ Famílias e variantes citadas sem nota atômica própria:
 
 ### Planos (USD)
 - **Open source (open-weight):** $0 de licença; baixe e rode os pesos
-- **Inferência local:** custo do seu hardware (GPU/CPU e energia)
+- **[[inferencia_local|Inferência local]]:** custo do seu hardware (GPU/CPU e energia)
 - **API (pay-per-token):** via provedores de nuvem que servem Llama; preço por token varia por provedor
 - **Fonte:** https://www.llama.com/ (verificado em 2026-11-20)
 

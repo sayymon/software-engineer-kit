@@ -80,14 +80,14 @@ destaques:
 - **Tipos:** Plataforma de integrações e camada de ferramentas para agentes (MCP)
 - **Empresa/Fabricante:** [[composio_inc|Composio Inc]]
 - **Website:** https://composio.dev
-- **Categorias:** MCP e integrações
+- **Categorias:** [[mcp_integracoes|MCP e integrações]]
 - **Modelo de contratação:** free, subscription, API paga por uso, enterprise
 - **Preço (USD):** Hobby/Free $0 (100.000 tool calls/mês); Pro $29/mês; team Standard $18/assento/mês; Enterprise sob consulta
 - **Data de verificação:** 2026-11-20
 - **Fonte do preço:** https://composio.dev/pricing
 
 ## Descrição
-Plataforma que dá aos agentes de IA uma camada única de ferramentas, com mais de 1.000 integrações de aplicativos, OAuth gerenciado, sessões por usuário e gatilhos. Expõe as integrações via SDK e via MCP (Model Context Protocol), para conectar modelos e agentes a serviços externos sem implementar cada autenticação manualmente.
+Plataforma que dá aos agentes de IA uma camada única de ferramentas, com mais de 1.000 integrações de aplicativos, OAuth gerenciado, sessões por usuário e gatilhos. Expõe as integrações via SDK e via MCP ([[model_context_protocol|Model Context Protocol]]), para conectar modelos e agentes a serviços externos sem implementar cada autenticação manualmente.
 
 ## Para Que Serve
 Conectar agentes de IA a muitos aplicativos externos com autenticação gerenciada, para que o agente execute ações reais (criar tarefas, enviar mensagens, consultar sistemas) via tool use e MCP.

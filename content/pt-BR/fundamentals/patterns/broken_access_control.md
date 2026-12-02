@@ -34,7 +34,7 @@ notaCompleta:
 ---
 # Falha de controle de acesso
 
-Pode expor dados ou permitir ações indevidas. Centralize decisões, aplique menor privilégio, negue por padrão e teste caminhos permitidos e negados. RBAC, ABAC ou ACL são modelos, enquanto Middleware pode aplicar a decisão.
+Pode expor dados ou permitir ações indevidas. Centralize decisões, aplique menor privilégio, negue por padrão e teste caminhos permitidos e negados. [[rbac|RBAC]], [[abac|ABAC]] ou ACL são modelos, enquanto [[middleware|Middleware]] pode aplicar a decisão.
 
 **Escopo:** esta é uma seleção curada para decisões de engenharia e para o fluxo [[seguranca|Segurança]]. Ela não é um inventário exaustivo.
 

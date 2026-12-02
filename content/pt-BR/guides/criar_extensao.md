@@ -176,10 +176,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 2
       categoria: "[[extensoes_navegador|Extensões de navegador]]"
-      ferramentas:
-        - "[[grammarly|Grammarly]]"
-        - tabela:wappalyzer
-        - tabela:vimium
   - id: ext_orq_e3
     raia: ext_orq
     tipo: fim
@@ -214,8 +210,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[extensoes_navegador|Extensões de navegador]]"
-      ferramentas:
-        - tabela:tampermonkey
   - id: ext_ctx_s0
     raia: ext_ctx
     tipo: inicio
@@ -465,11 +459,6 @@ aliases:
 grupo: Construir software
 stacks:
   - "[[web_fullstack_js_ts|Aplicação web full-stack em JavaScript e TypeScript]]"
-ferramentas:
-  - "[[grammarly|Grammarly]]"
-  - tabela:wappalyzer
-  - tabela:vimium
-  - tabela:tampermonkey
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"

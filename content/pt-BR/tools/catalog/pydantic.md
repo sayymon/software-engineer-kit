@@ -67,7 +67,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** https://github.com/pydantic/pydantic
 ## Descrição
-Validação de dados em Python baseada em type hints.
+Validação de dados em [[python|Python]] baseada em type hints.
 ## Quando Utilizar
 - Referência da faixa melhor custo-benefício em [[validacao_schemas|Validação e schemas]].
 - Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.

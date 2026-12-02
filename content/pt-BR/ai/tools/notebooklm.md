@@ -98,7 +98,7 @@ destaques:
 - **Tipos:** Assistente de pesquisa ancorado nas suas fontes (grounded RAG)
 - **Empresa/Fabricante:** [[google|Google]]
 - **Website:** https://notebooklm.google
-- **Categorias:** Pesquisa e busca, RAG
+- **Categorias:** [[pesquisa_busca|Pesquisa e busca]], RAG
 - **Modelo de contratação:** free; recursos Plus via assinaturas Google AI; enterprise
 - **Preço (USD):** Gratuito; NotebookLM Plus via Google AI Plus ($4.99/mês) ou Google AI Pro ($19.99/mês); opções Workspace e Enterprise
 - **Data de verificação:** 2026-11-20

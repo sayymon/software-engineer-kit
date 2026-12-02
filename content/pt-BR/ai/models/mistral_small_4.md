@@ -57,14 +57,14 @@ tags:
 ---
 # Mistral Small 4
 ## Informações Básicas
-- **Família:** Mistral
+- **Família:** [[mistral|Mistral]]
 - **Empresa:** [[mistral_ai|Mistral AI]]
 - **Lançamento:** 2026-03
 - **Status:** ativo
 - **ID na API:** mistral-small-4
 - **Disponibilidade:** api, pesos-abertos
 ## Descrição
-Modelo Small da Mistral, versão 26.03, sob Apache 2.0, bom para volume e para rodar em infraestrutura própria. O mês de lançamento vem do código de versão 26.03; o dia não foi confirmado.
+Modelo Small da [[mistral|Mistral]], versão 26.03, sob Apache 2.0, bom para volume e para rodar em infraestrutura própria. O mês de lançamento vem do código de versão 26.03; o dia não foi confirmado.
 
 Veículos independentes citam US$ 0,15 de entrada e US$ 0,60 de saída, sem confirmação oficial.
 ## Especificações
@@ -81,7 +81,7 @@ Veículos independentes citam US$ 0,15 de entrada e US$ 0,60 de saída, sem conf
 - **Observação:** Página oficial inacessível nesta rede (HTTP 403, filtro corporativo) em 2026-11-20. Valores de fontes de apoio ficam fora da nota até a confirmação em docs.mistral.ai.
 ## Quando Utilizar
 - Volume com pesos abertos permissivos
-- Inferência local
+- [[inferencia_local|Inferência local]]
 ### Quando NÃO utilizar
 - Raciocínio no teto
 ## Casos de uso e funcionalidades

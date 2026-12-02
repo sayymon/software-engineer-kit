@@ -152,9 +152,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[extensoes_navegador|Extensões de navegador]]"
-      ferramentas:
-        - tabela:chrome-devtools-mcp
-        - tabela:react-developer-tools
   - id: nav_orq_e2
     raia: nav_orq
     tipo: fim
@@ -189,9 +186,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[extensoes_navegador|Extensões de navegador]]"
-      ferramentas:
-        - "[[ublock_origin|uBlock Origin]]"
-        - "[[bitwarden|Bitwarden]]"
   - id: nav_orq_e3
     raia: nav_orq
     tipo: fim
@@ -226,9 +220,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[senhas_segredos|Gerenciador de senhas e segredos]]"
-      ferramentas:
-        - "[[n_1password|1Password]]"
-        - "[[bitwarden|Bitwarden]]"
   - id: nav_orq_e4
     raia: nav_orq
     tipo: fim
@@ -263,9 +254,6 @@ nos:
           dependencia_fornecedor: 2
           risco: 3
       categoria: "[[extensoes_navegador|Extensões de navegador]]"
-      ferramentas:
-        - tabela:wappalyzer
-        - tabela:vimium
   - id: nav_ctx_s0
     raia: nav_ctx
     tipo: inicio
@@ -538,14 +526,6 @@ aliases:
 grupo: Configurar o ambiente
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
-ferramentas:
-  - tabela:chrome-devtools-mcp
-  - tabela:react-developer-tools
-  - "[[ublock_origin|uBlock Origin]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[n_1password|1Password]]"
-  - tabela:wappalyzer
-  - tabela:vimium
 casosDeUso:
   - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
   - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"

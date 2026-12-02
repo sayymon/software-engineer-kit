@@ -67,7 +67,7 @@ destaques:
 - **Data de verificação:** 2026-11-21
 - **Fonte do preço:** não verificado
 ## Descrição
-Gestão de projetos e issues padrão em times de software.
+[[gestao_projetos|Gestão de projetos]] e issues padrão em times de software.
 ## Quando Utilizar
 - Referência da faixa qualidade máxima em [[gestao_projetos|Gestão de projetos]].
 - Escolha quando a qualidade, a escala ou o suporte máximos justificam o custo.

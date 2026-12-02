@@ -87,7 +87,7 @@ Service mesh com mTLS, roteamento, retry, timeout e circuit breaking sem alterar
 - [[envoy|Envoy]]
 - Tyk
 - Linkerd
-- Amazon API Gateway
+- [[amazon_api_gateway|Amazon API Gateway]]
 ## Custo e Contratação
 - Gratuito, licença Apache-2.0 (licença lida no repositório oficial em 2026-11-27)
 - **Fonte:** https://github.com/istio/istio
