@@ -1,0 +1,58 @@
+{
+  "produto": "elevenlabs",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 6,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Creator",
+      "cobranca": "assinatura",
+      "valorUSD": 22,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 99,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Scale",
+      "cobranca": "assinatura",
+      "valorUSD": 299,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 990,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://elevenlabs.io/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "produto": "composio",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://composio.dev/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "mes",
+      "observacao": "com crédito de uso e cobrança por chamada acima disso; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://composio.dev/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

@@ -16,17 +16,14 @@ export function itensDaCategoria(ctx: Ctx, page: Page, nomes: string[]): Array<I
     const p = i.page;
     if (p.tipo !== 'ferramenta' || vistos.has(p.id)) continue;
     vistos.add(p.id);
-    const preco = (p.entity.data as { precoUSD?: unknown }).precoUSD;
-    const legado = typeof preco === 'number' ? { verificado: true, usd: preco } : undefined;
-    itens.push({ item: { nome: p.nome, html: anchor(ctx, p), ref: `[[${p.id}]]` }, preco: classificar(ctx.planos?.get(p.id), legado) });
+    itens.push({ item: { nome: p.nome, html: anchor(ctx, p), ref: `[[${p.id}]]` }, preco: classificar(ctx.planos?.get(p.id)) });
   }
   for (const r of nomes.flatMap((n) => ctx.rowsByCategory?.get(n) ?? [])) {
     if (vistos.has(r.id)) continue;
     vistos.add(r.id);
-    const legado = r.preco.status === 'verificado' ? { verificado: true, usd: r.preco.usd } : undefined;
     itens.push({
       item: { nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), ref: `tabela:${r.id}` },
-      preco: classificar(ctx.planos?.get(r.id), legado),
+      preco: classificar(ctx.planos?.get(r.id)),
     });
   }
   return itens;

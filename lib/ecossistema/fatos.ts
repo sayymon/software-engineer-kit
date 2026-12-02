@@ -3,6 +3,8 @@
 // Every volatile value (price, cost) carries its source and date, or the "não verificado" marker.
 import { z } from 'zod';
 import { linkTarget } from '../wikilinks';
+import { classificar } from '../content/classificacao-preco';
+import type { Plano } from '../schema/planos';
 import type { Page, SiteIndex } from '../content/site';
 
 export const NAO_VERIFICADO = 'não verificado';
@@ -46,7 +48,20 @@ function dinheiro(rotulo: string, valor: unknown, fonte: unknown, data: unknown)
   return { rotulo, naoVerificado: true, valor: NAO_VERIFICADO };
 }
 
-function fatosDe(page: Page, index: SiteIndex): Fato[] {
+/** Price fact of a tool from its plans: US$ 0 when only free, else the lowest paid plan, with that plan's source and date. */
+function fatoDePreco(planos: Plano[] | undefined): Fato | null {
+  const c = classificar(planos);
+  const escolhido =
+    c.classe === 'gratuito'
+      ? planos?.find((p) => p.cobranca === 'gratuito')
+      : c.menor
+        ? planos?.find((p) => p.valorUSD === c.menor!.valorUSD && p.unidade === c.menor!.unidade)
+        : undefined;
+  if (!escolhido) return { rotulo: 'Preço', naoVerificado: true, valor: NAO_VERIFICADO };
+  return { rotulo: 'Preço', valor: `US$ ${escolhido.valorUSD}`, fonte: escolhido.fonte, data: escolhido.data };
+}
+
+function fatosDe(page: Page, index: SiteIndex, planos: Map<string, Plano[]>): Fato[] {
   const d = page.entity.data;
   const fatos: Array<Fato | null> = [];
   const lista = (rotulo: string, valor: unknown) => {
@@ -58,7 +73,7 @@ function fatosDe(page: Page, index: SiteIndex): Fato[] {
       lista('Categorias', d.categorias);
       lista('Empresa', d.empresa);
       if (Array.isArray(d.licenca) && d.licenca.length) fatos.push({ rotulo: 'Licença', valor: d.licenca.join(', ') });
-      fatos.push(dinheiro('Preço', d.precoUSD, d.fontePreco, d.dataVerificacao));
+      fatos.push(fatoDePreco(planos.get(page.id)));
       break;
     case 'modelo':
       lista('Empresa', d.empresa);
@@ -91,12 +106,12 @@ function fatosDe(page: Page, index: SiteIndex): Fato[] {
   return fatos.filter((f): f is Fato => f !== null);
 }
 
-export function construirFatos(index: SiteIndex): Map<string, FatosPorTipo> {
+export function construirFatos(index: SiteIndex, planos: Map<string, Plano[]> = new Map()): Map<string, FatosPorTipo> {
   const saida = new Map<string, FatosPorTipo>();
   for (const tipo of TIPOS_COM_FATOS) {
     const itens: Record<string, Fato[]> = {};
     for (const p of index.ofTipo(tipo)) {
-      const f = fatosDe(p, index);
+      const f = fatosDe(p, index, planos);
       if (f.length) itens[p.id] = f;
     }
     saida.set(tipo, FatosSchema.parse({ versao: 1, tipo, itens }));

@@ -1,0 +1,31 @@
+{
+  "produto": "napkin",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.napkin.ai/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "usuario-mes",
+      "observacao": "a partir de, no plano anual; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.napkin.ai/pricing/",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 22,
+      "unidade": "usuario-mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.napkin.ai/pricing/",
+      "data": "2026-11-20"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "produto": "grok",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://x.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "X Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 8,
+      "unidade": "mes",
+      "observacao": "assinatura do X; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://x.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Premium",
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "mes",
+      "observacao": "assinatura do X; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://x.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Super",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "mes",
+      "observacao": "assinatura do X; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://x.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Ultra",
+      "cobranca": "assinatura",
+      "valorUSD": 200,
+      "unidade": "mes",
+      "observacao": "assinatura do X; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://x.ai/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

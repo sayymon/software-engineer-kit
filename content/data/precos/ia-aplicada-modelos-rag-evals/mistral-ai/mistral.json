@@ -1,0 +1,31 @@
+{
+  "produto": "mistral",
+  "planos": [
+    {
+      "nome": "App Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://mistral.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 14.99,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://mistral.ai/pricing",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 24.99,
+      "unidade": "usuario-mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://mistral.ai/pricing",
+      "data": "2026-11-20"
+    }
+  ]
+}

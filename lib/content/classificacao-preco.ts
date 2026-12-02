@@ -13,10 +13,7 @@ export type Classificacao = {
   menor?: { valorUSD: number; unidade: string };
 };
 
-/** Price kept in the old fields while the migration is not finished. Free text unit: never compared. */
-export type PrecoLegado = { verificado: boolean; usd?: number; unidade?: string };
-
-export function classificar(planos: Plano[] | undefined, legado?: PrecoLegado): Classificacao {
+export function classificar(planos: Plano[] | undefined): Classificacao {
   if (planos && planos.length > 0) {
     // A paid plan quoted at 0 is a data gap, not a price: it never becomes "the cheapest paid plan".
     const pagos = planos.filter((p) => p.cobranca !== 'gratuito' && p.unidade && p.valorUSD > 0);
@@ -25,10 +22,6 @@ export function classificar(planos: Plano[] | undefined, legado?: PrecoLegado): 
     // A free plan with paid tiers keeps both facts: it starts free, and the paid tier is still shown.
     if (planos.some((p) => p.cobranca === 'gratuito')) return menor ? { classe: 'gratuito-com-pago', ...preco } : { classe: 'gratuito' };
     if (menor) return { classe: 'pago', ...preco };
-  }
-  if (legado?.verificado && legado.usd === 0) return { classe: 'gratuito' };
-  if (legado?.verificado && typeof legado.usd === 'number' && legado.usd > 0) {
-    return { classe: 'pago', ...(legado.unidade ? { menor: { valorUSD: legado.usd, unidade: legado.unidade } } : {}) };
   }
   return { classe: 'nao-verificado' };
 }

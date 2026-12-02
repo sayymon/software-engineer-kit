@@ -1,0 +1,40 @@
+{
+  "produto": "perplexity",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.perplexity.ai/pro",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 20,
+      "unidade": "mes",
+      "observacao": "ou US$ 200 por ano; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.perplexity.ai/pro",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Max",
+      "cobranca": "assinatura",
+      "valorUSD": 200,
+      "unidade": "mes",
+      "observacao": "valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.perplexity.ai/pro",
+      "data": "2026-11-20"
+    },
+    {
+      "nome": "Enterprise Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 40,
+      "unidade": "usuario-mes",
+      "observacao": "a partir de; valores da nota verificada em 2026-11-20; página oficial não relida nesta migração",
+      "fonte": "https://www.perplexity.ai/pro",
+      "data": "2026-11-20"
+    }
+  ]
+}

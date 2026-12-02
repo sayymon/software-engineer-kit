@@ -8,6 +8,8 @@ import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeF
 import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
 import { lerSchemasJson } from '@lib/facets/load';
 import { parseWikilinks } from '@lib/wikilinks';
+import { classificar } from '@lib/content/classificacao-preco';
+import type { Plano } from '@lib/schema/planos';
 import type { Ctx } from './util';
 import { AREA_DE_CAMADA } from './routes';
 import { faixasDaCategoria } from './preco';
@@ -87,8 +89,15 @@ export type FacetasApi = {
 export const FAIXAS_DE_PRECO = ['gratuito', 'ate_10', 'de_10_a_50', 'acima_50', 'nao_verificado'] as const;
 export type FaixaDePreco = (typeof FAIXAS_DE_PRECO)[number];
 
-export function faixaDePreco(data: Record<string, unknown>): FaixaDePreco {
-  const valor = data.precoUSD;
+/** Representative price of a product, from its plans: 0 when only free, the lowest paid plan otherwise. */
+export function precoDosPlanos(planos: Plano[] | undefined): number | undefined {
+  const c = classificar(planos);
+  if (c.classe === 'gratuito') return 0;
+  return c.menor?.valorUSD;
+}
+
+export function faixaDePreco(data: Record<string, unknown>, planos?: Plano[]): FaixaDePreco {
+  const valor = precoDosPlanos(planos);
   if (typeof valor === 'number') {
     if (valor <= 0) return 'gratuito';
     if (valor <= 10) return 'ate_10';
@@ -159,7 +168,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     const f = porId.get(e.id) ?? {};
     for (const vs of Object.values(f)) vs.sort();
     facetasPorId.set(e.id, f);
-    const facetasItem = e.tipo === 'ferramenta' ? { ...f, faixaPreco: [faixaDePreco(e.data)] } : f;
+    const facetasItem = e.tipo === 'ferramenta' ? { ...f, faixaPreco: [faixaDePreco(e.data, ctx.planos?.get(e.id))] } : f;
     return {
       id: e.id,
       tipo: e.tipo,
@@ -230,7 +239,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
           .map((campo) => [campo, row[campo]])
           .filter(([, valores]) => Array.isArray(valores) && valores.length),
       ) as Record<string, string[]>;
-      facetas.faixaPreco = [faixaDePreco({ precoUSD: row.preco.status === 'verificado' ? row.preco.usd : 'não verificado' })];
+      facetas.faixaPreco = [faixaDePreco({}, ctx.planos?.get(row.id))];
       return {
         id: `tabela:${id}`,
         nome: row.nome,
@@ -238,7 +247,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
         ...(row.url ? { urlExterna: row.url } : {}),
         ...(row.empresa ? { empresa: row.empresa } : {}),
         ...((row as { nota?: string }).nota ? { resumo: (row as { nota?: string }).nota } : {}),
-        ...(typeof row.preco.usd === 'number' ? { preco: row.preco.usd } : { preco: 'não verificado' }),
+        preco: precoDosPlanos(ctx.planos?.get(row.id)) ?? 'não verificado',
         facetas,
         ...(companyPage ? { atalhos: [{ tipo: 'empresa' as const, id: companyPage.id, nome: companyPage.nome, url: ctx.href(companyPage.route) }] } : {}),
       };
@@ -246,7 +255,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
     const page = ctx.index.resolve(id);
     if (!page) return undefined;
     const dados = page.entity.data as Record<string, unknown>;
-    const f = { ...(facetasPorId.get(page.id) ?? {}), ...(page.tipo === 'ferramenta' ? { faixaPreco: [faixaDePreco(dados)] } : {}) };
+    const f = { ...(facetasPorId.get(page.id) ?? {}), ...(page.tipo === 'ferramenta' ? { faixaPreco: [faixaDePreco(dados, ctx.planos?.get(page.id))] } : {}) };
     const empresaRaw = typeof dados.empresa === 'string' ? dados.empresa : '';
     const empresaId = empresaRaw ? idDeReferencia(empresaRaw) : '';
     const empresaNome = empresaId ? ctx.index.resolve(empresaId)?.nome : undefined;
@@ -256,7 +265,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       tipo: page.tipo,
       url: ctx.href(page.route),
       ...(empresaNome ? { empresa: empresaNome } : {}),
-      ...(typeof dados.precoUSD === 'number' || typeof dados.precoUSD === 'string' ? { preco: dados.precoUSD } : {}),
+      ...(page.tipo === 'ferramenta' ? { preco: precoDosPlanos(ctx.planos?.get(page.id)) ?? 'não verificado' } : {}),
       facetas: f,
       ...(page.tipo === 'ferramenta' ? { atalhos: atalhosDeFerramenta(page.id) } : {}),
     };
@@ -340,7 +349,7 @@ export function facetsJson(ctx: Ctx): FacetasApi {
   const ferramentas = entidades.filter((e) => e.tipo === 'ferramenta');
   const contagemPreco = new Map<FaixaDePreco, number>(FAIXAS_DE_PRECO.map((faixa) => [faixa, 0]));
   for (const ferramenta of ferramentas) {
-    const faixa = faixaDePreco(ferramenta.data);
+    const faixa = faixaDePreco(ferramenta.data, ctx.planos?.get(ferramenta.id));
     contagemPreco.set(faixa, (contagemPreco.get(faixa) ?? 0) + 1);
   }
   facetas.push({
