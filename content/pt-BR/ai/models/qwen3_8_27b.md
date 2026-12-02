@@ -44,6 +44,7 @@ casosDeUso:
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
   - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://www.alibabacloud.com/help/en/model-studio/model-pricing

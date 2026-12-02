@@ -23,6 +23,8 @@ casosDeUso:
   - "[[automacao_de_processos|Automação de processos]]"
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[observabilidade_em_producao|Observabilidade em produção]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 modelos:
   - "[[microsoft_decision_1_1|Microsoft-Decision-1.1]]"
 modeloContratacao:
@@ -53,6 +55,28 @@ tags:
   - classificacao
 destaques:
   - categoria: evals_observabilidade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: avaliacao_de_prompts
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: avaliacao_de_prompts
+    variacao: eval-llm-juiz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
+    variacao: decisao-avaliacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: observabilidade_em_producao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: observabilidade_em_producao
+    variacao: obs-qualidade-respostas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_rag
+    variacao: proto-rag-avaliado
     nivel: qualidade-maxima
     criterio: não verificado
 ---

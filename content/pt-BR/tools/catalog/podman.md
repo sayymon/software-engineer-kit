@@ -11,7 +11,11 @@ aliases:
 categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source

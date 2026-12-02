@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[industria_media_empresa|Indústria (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -38,6 +40,12 @@ tags:
   - serie-temporal
 destaques:
   - categoria: serie_temporal
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: industria_media_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

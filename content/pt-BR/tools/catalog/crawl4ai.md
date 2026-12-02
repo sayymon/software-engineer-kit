@@ -11,7 +11,10 @@ website: https://github.com/unclecode/crawl4ai
 categorias:
 - '[[web_scraping_proxies|Coleta web e proxies]]'
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
 modelos: []
 modeloContratacao:
 - open-source

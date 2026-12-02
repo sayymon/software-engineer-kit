@@ -15,13 +15,6 @@ categorias:
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
   - "[[comunicacao_equipe|Comunicação de equipe]]"
-ferramentasRecomendadas:
-  - "[[gusto|Gusto]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[notion|Notion]]"
-  - "[[slack|Slack]]"
-  - "[[workday_hcm|Workday HCM]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

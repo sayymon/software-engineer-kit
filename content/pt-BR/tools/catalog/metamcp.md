@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[registro_gateway_mcp|Registro e gateway de MCP]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source

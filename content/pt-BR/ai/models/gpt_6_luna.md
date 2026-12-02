@@ -41,6 +41,7 @@ casosDeUso:
   - "[[analise_de_sentimento|Análise de sentimento]]"
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 benchmarks:
   - "[[jevbench|JevBench]]"
   - "[[when2call|When2Call]]"
@@ -52,6 +53,16 @@ tags:
   - llm
 destaques:
   - categoria: modelo_decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-moderacao-conteudo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
     nivel: qualidade-maxima
     criterio: não verificado
 ---

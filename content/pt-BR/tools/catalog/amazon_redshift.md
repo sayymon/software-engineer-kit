@@ -11,7 +11,11 @@ aliases:
 categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -36,6 +40,21 @@ tags:
   - warehouse-lakehouse
 destaques:
   - categoria: warehouse_lakehouse
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-warehouse-consulta
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: bancos_e_seguros_grande_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-transformacao-sql
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: industria_e_supply_chain_grande_empresa
+    variacao: supply-analitica-telemetria
     nivel: qualidade-maxima
     criterio: não verificado
 ---

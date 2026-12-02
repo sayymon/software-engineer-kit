@@ -16,13 +16,6 @@ categorias:
   - "[[playgrounds_utilitarios_online|Playgrounds e utilitários online]]"
   - "[[frameworks_analise_dados|Frameworks de análise de dados]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
-ferramentasRecomendadas:
-  - "[[looker_studio|Looker Studio]]"
-  - "[[microsoft_excel|Microsoft Excel]]"
-  - "[[airtable|Airtable]]"
-  - "[[codesandbox|CodeSandbox]]"
-  - "[[polars|Polars]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

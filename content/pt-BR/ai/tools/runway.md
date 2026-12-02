@@ -21,6 +21,11 @@ casosDeUso:
   - "[[producao_de_video|Produção de vídeo]]"
   - "[[criacao_de_imagens|Criação de imagens]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
 modelos: []
 modeloContratacao:
   - free
@@ -62,6 +67,44 @@ destaques:
     criterio: não verificado
   - categoria: geracao_video
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-gravacao-edicao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+    variacao: infoproduto-producao-aulas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_midia_media_empresa
+    variacao: marketing-producao-criativa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-videocast
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-anuncio
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-filme-curta
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-tiktok
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-youtube
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # Runway

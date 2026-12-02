@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
 modelos: []
 modeloContratacao:
   - open-source

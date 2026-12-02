@@ -50,6 +50,13 @@ destaques:
   - categoria: frameworks_mobile
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: educacao_e_edtech_media_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logistica_media_empresa
+    variacao: logistica-app-motorista
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Flutter
 ## Informações Básicas

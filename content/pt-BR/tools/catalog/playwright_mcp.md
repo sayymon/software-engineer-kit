@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[mcp_navegador_testes|MCP de navegador e testes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
 modelos: []
 modeloContratacao:
   - open-source

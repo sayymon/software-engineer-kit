@@ -10,7 +10,15 @@ aliases:
 categorias:
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[documentacao_de_software|Documentação de software]]"
+  - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -36,6 +44,46 @@ tags:
   - wiki-base-conhecimento
 destaques:
   - categoria: wiki_base_conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-base-conhecimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-wiki-equipe
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-adr
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-site-publico
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    variacao: tarefas-documentacao-projeto
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-pos-mortem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-pauta
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-registro-wiki
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-colaborativa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-onboarding
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -11,13 +11,6 @@ categorias:
   - "[[carro|Carro conectado]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
-ferramentasRecomendadas:
-  - "[[home_assistant|Home Assistant]]"
-  - "[[google_home|Google Home]]"
-  - "[[apple_casa_homekit|Apple Casa (HomeKit)]]"
-  - "[[immich|Immich]]"
-  - "[[bitwarden|Bitwarden]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

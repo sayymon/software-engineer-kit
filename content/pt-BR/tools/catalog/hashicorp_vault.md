@@ -16,6 +16,8 @@ casosDeUso:
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
   - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[inferencia_privada_local|Inferência privada local]]"
+  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +46,24 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: senhas_segredos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-cofre-aplicacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-rotacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: inferencia_privada_local
+    variacao: local-dados-sensiveis
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
     nivel: qualidade-maxima
     criterio: não verificado
 ---

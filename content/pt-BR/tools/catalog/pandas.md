@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[frameworks_analise_dados|Frameworks de análise de dados]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
 modelos: []
 modeloContratacao:
   - open-source

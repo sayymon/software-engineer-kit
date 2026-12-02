@@ -15,15 +15,6 @@ categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
-ferramentasRecomendadas:
-  - "[[freshdesk|Freshdesk]]"
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[langchain|LangChain]]"
-  - "[[notion|Notion]]"
-  - "[[elevenlabs|ElevenLabs]]"
-modelosRecomendados:
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

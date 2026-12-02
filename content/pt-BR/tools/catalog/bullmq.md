@@ -14,7 +14,9 @@ padroes:
   - "[[command|Command]]"
   - "[[competing_consumers|Competing Consumers]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source

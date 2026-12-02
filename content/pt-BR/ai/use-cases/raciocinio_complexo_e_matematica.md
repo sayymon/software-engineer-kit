@@ -10,15 +10,6 @@ funcionalidadesNecessarias:
   - "[[contexto_longo|Contexto longo]]"
 categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[chatgpt|ChatGPT]]"
-  - "[[claude|Claude AI]]"
-modelosRecomendados:
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[gpt_6_2_astra|GPT-6.2 Astra]]"
-  - "[[gemini_4_carbon|Gemini 4 Carbon]]"
-  - "[[deepseek_r1|DeepSeek R1]]"
-  - "[[claude_fable_5_2|Claude Fable 5.2]]"
 criteriosDesempate:
   - lock-in
   - custo

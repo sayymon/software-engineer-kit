@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

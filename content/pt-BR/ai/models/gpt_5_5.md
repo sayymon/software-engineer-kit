@@ -41,6 +41,9 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
   - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[avaliacao_de_prompts|Avaliação de prompts]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 benchmarks:
   - "[[mmlu_pro|MMLU-Pro]]"
   - "[[gpqa_diamond|GPQA Diamond]]"

@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[extracao_conversao_documentos|Extração e conversão de documentos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
 modelos: []
 modeloContratacao:
   - open-source

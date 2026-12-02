@@ -6,8 +6,6 @@ aliases: []
 descricao: Operar vendas, atendimento, marketing, finanças, RH, loja virtual e cobrança.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

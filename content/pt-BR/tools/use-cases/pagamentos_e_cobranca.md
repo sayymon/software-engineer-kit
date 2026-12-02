@@ -16,13 +16,6 @@ categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[seguranca_codigo|Segurança de código]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
-ferramentasRecomendadas:
-  - "[[stripe|Stripe]]"
-  - "[[stripe_billing|Stripe Billing]]"
-  - "[[microsoft_excel|Microsoft Excel]]"
-  - "[[airtable|Airtable]]"
-  - "[[github_advanced_security|GitHub Advanced Security]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

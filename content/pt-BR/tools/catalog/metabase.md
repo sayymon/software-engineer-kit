@@ -15,6 +15,11 @@ casosDeUso:
   - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
   - "[[industria_media_empresa|Indústria (média empresa)]]"
   - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - open-source

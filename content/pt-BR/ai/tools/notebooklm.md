@@ -29,6 +29,12 @@ casosDeUso:
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
+  - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
 modelos:
   - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
 modeloContratacao:
@@ -65,6 +71,24 @@ tags:
   - google
 destaques:
   - categoria: estudo_base_conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-captura-web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-aula-palestra
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: mapa-mental
     nivel: custo-beneficio
     criterio: não verificado
 ---

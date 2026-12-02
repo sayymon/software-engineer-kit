@@ -10,12 +10,6 @@ funcionalidadesNecessarias:
   - "[[voz_em_tempo_real|Voz em tempo real]]"
 categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
-ferramentasRecomendadas:
-  - "[[elevenlabs|ElevenLabs]]"
-  - "[[whisper|Whisper]]"
-modelosRecomendados:
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
-  - "[[gpt_transcribe|GPT-Transcribe]]"
 criteriosDesempate:
   - lock-in
   - custo

@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[design_para_codigo|Design para código]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source

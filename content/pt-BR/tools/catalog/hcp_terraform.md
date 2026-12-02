@@ -38,6 +38,17 @@ destaques:
   - categoria: infraestrutura_como_codigo
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-configuracao-servidores
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-linguagem-geral
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # HCP Terraform
 ## Informações Básicas

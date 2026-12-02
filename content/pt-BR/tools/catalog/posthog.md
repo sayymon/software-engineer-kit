@@ -14,6 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
   - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -47,6 +49,14 @@ destaques:
     criterio: não verificado
   - categoria: analytics_produto_web
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: analise-desempenho
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-analytics-atribuicao
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # PostHog

@@ -19,6 +19,11 @@ funcionalidades:
 casosDeUso:
   - "[[inferencia_privada_local|Inferência privada local]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelos:
   - "[[deepseek_r1|DeepSeek R1]]"
   - "[[deepseek_v4_1_flash|DeepSeek V4.1 Flash]]"

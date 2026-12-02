@@ -31,6 +31,7 @@ funcionalidades:
 casosDeUso:
   - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
   - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[narracao_de_voz|Narração de voz]]"
 benchmarks:
   - "[[open_asr_leaderboard|Open ASR Leaderboard]]"
 dataVerificacao: 2026-11-20
@@ -39,6 +40,11 @@ tags:
   - modelo
   - ia
   - llm
+destaques:
+  - casoDeUso: transcricao_de_reunioes_e_midia
+    variacao: transcricao-podcast-video
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # GPT-Transcribe
 ## Informações Básicas

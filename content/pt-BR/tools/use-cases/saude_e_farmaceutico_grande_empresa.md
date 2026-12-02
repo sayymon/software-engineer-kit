@@ -12,13 +12,6 @@ categorias:
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
-ferramentasRecomendadas:
-  - "[[google_cloud|Google Cloud (ferramenta)]]"
-  - "[[google_bigquery|Google BigQuery]]"
-  - "[[pytorch|PyTorch]]"
-  - "[[docusign|DocuSign]]"
-  - "[[hashicorp_vault|HashiCorp Vault]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

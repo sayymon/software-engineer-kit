@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[pesquisa_busca|Pesquisa e busca]]"
-ferramentasRecomendadas:
-  - "[[notebooklm|NotebookLM]]"
-  - "[[claude|Claude AI]]"
-  - "[[gemini|Gemini]]"
-modelosRecomendados:
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
 criteriosDesempate:
   - privacidade-de-dados
   - custo

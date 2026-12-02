@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[rh_folha|RH e folha]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:
   - open-source

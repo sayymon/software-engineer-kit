@@ -47,6 +47,9 @@ destaques:
   - categoria: testes_qa
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Cypress (ferramenta)
 ## Informações Básicas

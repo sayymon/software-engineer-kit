@@ -52,6 +52,10 @@ destaques:
   - categoria: frameworks_frontend_web
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-framework-web
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # React
 ## Informações Básicas

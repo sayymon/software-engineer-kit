@@ -22,6 +22,11 @@ casosDeUso:
   - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -74,6 +79,48 @@ destaques:
     nivel: custo-beneficio
     criterio: não verificado
   - categoria: windows_utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-seguranca-monitoramento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: casa_e_familia_pessoa_fisica
+    variacao: familia-arquivo-fotos-senhas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-utilitarios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-cofre-aplicacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-utilitarios-seguranca
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+    variacao: priv-navegador-celular
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-dados-abertos
     nivel: qualidade-maxima
     criterio: não verificado
 ---

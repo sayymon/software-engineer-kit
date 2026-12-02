@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[revisao_codigo_pr|Revisão de código e PR]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +40,21 @@ tags:
   - revisao-codigo-pr
 destaques:
   - categoria: revisao_codigo_pr
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    variacao: auto-dev-pipeline-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-revisao-pr
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_de_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_de_codigo
+    variacao: revisao-qualidade-padroes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

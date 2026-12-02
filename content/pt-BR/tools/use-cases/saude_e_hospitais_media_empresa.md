@@ -13,13 +13,6 @@ categorias:
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
-ferramentasRecomendadas:
-  - "[[aws|AWS (ferramenta)]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[keycloak|Keycloak]]"
-  - "[[hashicorp_vault|HashiCorp Vault]]"
-  - "[[metabase|Metabase]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

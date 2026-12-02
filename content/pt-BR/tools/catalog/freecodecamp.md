@@ -12,6 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
 modelos: []
 modeloContratacao:
   - free

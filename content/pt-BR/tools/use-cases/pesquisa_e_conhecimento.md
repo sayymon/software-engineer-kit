@@ -6,8 +6,6 @@ aliases: []
 descricao: Pesquisar, estudar e organizar conhecimento com busca, resumo, RAG e bases pessoais.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

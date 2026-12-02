@@ -43,6 +43,16 @@ destaques:
   - categoria: casa_inteligente
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-assistente-voz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: casa_e_familia_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Google Home
 ## Informações Básicas

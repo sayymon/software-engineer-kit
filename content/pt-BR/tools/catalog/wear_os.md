@@ -42,6 +42,12 @@ destaques:
   - categoria: wearables_oculos
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Wear OS
 ## Informações Básicas

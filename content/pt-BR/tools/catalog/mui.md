@@ -12,6 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -40,6 +41,14 @@ tags:
   - ui-componentes-web
 destaques:
   - categoria: ui_componentes_web
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-design-system
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-componentes
     nivel: qualidade-maxima
     criterio: não verificado
 ---

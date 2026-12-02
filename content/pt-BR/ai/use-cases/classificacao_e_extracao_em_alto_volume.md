@@ -12,16 +12,6 @@ categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[inferencia_local|Inferência local]]"
   - "[[modelo_decisao|Modelo de decisão]]"
-ferramentasRecomendadas:
-  - "[[hugging_face|Hugging Face]]"
-  - "[[ollama|Ollama]]"
-  - "[[jev_api|Jev API]]"
-modelosRecomendados:
-  - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
-  - "[[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]]"
-  - "[[gpt_5_4_mini|GPT-5.4 mini]]"
-  - "[[qwen3_8_flash|Qwen3.8-Flash]]"
-  - "[[jev|Jev]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

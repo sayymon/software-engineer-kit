@@ -14,15 +14,6 @@ categorias:
   - "[[apresentacoes_slides|Apresentações e slides]]"
   - "[[skills_design_criatividade|Skills de design e criatividade]]"
   - "[[visualizacao_ia|Visualização com IA]]"
-ferramentasRecomendadas:
-  - "[[midjourney|Midjourney]]"
-  - "[[canva|Canva]]"
-  - "[[impeccable|Impeccable]]"
-  - "[[napkin|Napkin]]"
-  - "[[adobe_photoshop|Adobe Photoshop]]"
-modelosRecomendados:
-  - "[[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]"
-  - "[[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -46,6 +46,7 @@ casosDeUso:
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[programacao_em_par|Programação em par]]"
+  - "[[ingestao_de_dados_da_web|Ingestão de dados da web]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://api-docs.deepseek.com/quick_start/pricing

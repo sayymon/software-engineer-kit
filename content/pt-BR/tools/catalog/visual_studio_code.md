@@ -14,6 +14,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[programacao_em_par|Programação em par]]"
+  - "[[refatoracao_de_codigo|Refatoração de código]]"
 modelos: []
 modeloContratacao:
   - free
@@ -51,6 +54,13 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-linux-dev
     nivel: custo-beneficio
     criterio: não verificado
 ---

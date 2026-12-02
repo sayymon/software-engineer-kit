@@ -15,13 +15,6 @@ categorias:
   - "[[status_incidentes|Status e incidentes]]"
   - "[[agente_codigo|Agente de código]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[grafana_cloud|Grafana Cloud]]"
-  - "[[instatus|Instatus]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[cursor|Cursor]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -52,6 +52,35 @@ destaques:
   - categoria: geracao_imagem
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: criacao_de_imagens
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: preenchimento-generativo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: personagem-consistente
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ilustracao_e_arte_conceitual
+    variacao: storyboard
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: logo_e_identidade_visual
+    variacao: mockups-aplicacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-criativos
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Midjourney
 

@@ -16,14 +16,6 @@ categorias:
   - "[[edicao_video|Edição de vídeo]]"
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[assistente_chat|Assistente de chat]]"
-ferramentasRecomendadas:
-  - "[[suno|Suno]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[capcut|CapCut]]"
-  - "[[elevenlabs|ElevenLabs]]"
-  - "[[gemini|Gemini]]"
-modelosRecomendados:
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

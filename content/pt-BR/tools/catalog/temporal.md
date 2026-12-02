@@ -24,6 +24,9 @@ casosDeUso:
   - "[[logistica_media_empresa|Logística (média empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -70,6 +73,17 @@ destaques:
     criterio: não verificado
   - categoria: orquestracao_workflows_sagas
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-autohospedado
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-webhooks-recebimento
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # Temporal

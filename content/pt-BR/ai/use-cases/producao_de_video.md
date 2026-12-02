@@ -11,11 +11,6 @@ funcionalidadesNecessarias:
   - "[[multimodal|Multimodal]]"
 categorias:
   - "[[geracao_video|Ferramentas de geração de vídeo]]"
-ferramentasRecomendadas:
-  - "[[runway|Runway]]"
-  - "[[midjourney|Midjourney]]"
-modelosRecomendados:
-  - "[[gemini_omni_1_2_flash|Gemini Omni 1.2 Flash]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

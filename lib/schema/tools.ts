@@ -88,8 +88,6 @@ export const CasoDeUso = z.strictObject({
   macro: wikilink.or(z.literal('')).optional(),
   funcionalidadesNecessarias: wikilinks.optional(),
   categorias: wikilinks.optional(),
-  ferramentasRecomendadas: wikilinks.optional(),
-  modelosRecomendados: wikilinks.optional(),
   criteriosDesempate: vocab.optional(),
   criterioPadrao: z.enum(['custo', 'privacidade-de-dados', 'lock-in']).optional(),
   porte: vocab.optional(),

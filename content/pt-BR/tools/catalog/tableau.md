@@ -13,6 +13,12 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - per-seat
@@ -37,6 +43,29 @@ tags:
   - bi-dashboards
 destaques:
   - categoria: bi_dashboards
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agronegocio_grande_empresa
+    variacao: agro-imagens-erp
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-painel-resultados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-painel
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-previsao-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-painel-bi
     nivel: qualidade-maxima
     criterio: não verificado
 ---

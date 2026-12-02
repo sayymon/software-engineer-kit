@@ -12,6 +12,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
+  - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -35,6 +37,17 @@ tags:
   - automacao-marketing
 destaques:
   - categoria: automacao_marketing
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-e-mail-automacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_midia_media_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: vendas_e_crm
+    variacao: vendas-automacao-marketing
     nivel: qualidade-maxima
     criterio: não verificado
 ---

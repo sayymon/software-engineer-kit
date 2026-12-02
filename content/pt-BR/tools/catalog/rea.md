@@ -51,6 +51,9 @@ destaques:
   - categoria: engenharia_reversa_ferramentas
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: engenharia_reversa_de_software
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # REA
 ## Informações Básicas

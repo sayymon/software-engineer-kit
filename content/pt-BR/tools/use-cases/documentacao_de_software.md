@@ -14,13 +14,6 @@ categorias:
   - "[[documentacao_diagramas|Documentação e diagramas]]"
   - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[excalidraw|Excalidraw (ferramenta)]]"
-  - "[[insomnia|Insomnia]]"
-  - "[[notion|Notion]]"
-  - "[[lucidchart|Lucidchart]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

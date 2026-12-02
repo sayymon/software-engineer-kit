@@ -13,13 +13,6 @@ categorias:
   - "[[busca_analitico|Busca e analítico]]"
   - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
   - "[[observabilidade_apm|Observabilidade e APM]]"
-ferramentasRecomendadas:
-  - "[[adobe_commerce|Adobe Commerce]]"
-  - "[[sap_s_4hana|SAP S-4HANA]]"
-  - "[[salesforce_sales_cloud|Salesforce Sales Cloud]]"
-  - "[[algolia|Algolia]]"
-  - "[[amazon_cloudfront|Amazon CloudFront]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

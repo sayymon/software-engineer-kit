@@ -13,13 +13,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[automacao_nocode|Automação e no-code]]"
-ferramentasRecomendadas:
-  - "[[claude_code|Claude-Code]]"
-  - "[[n8n|n8n]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-modelosRecomendados:
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-  - "[[gpt_5_4_mini|GPT-5.4 mini]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

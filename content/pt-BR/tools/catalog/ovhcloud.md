@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription

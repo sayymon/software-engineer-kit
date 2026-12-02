@@ -12,6 +12,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +39,18 @@ tags:
   - formularios-bancos-no-code
 destaques:
   - categoria: formularios_bancos_no_code
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-formularios-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_pessoais_pessoa_fisica
+    variacao: fin-pessoais-banco-no-code
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-banco-no-code
     nivel: qualidade-maxima
     criterio: não verificado
 ---

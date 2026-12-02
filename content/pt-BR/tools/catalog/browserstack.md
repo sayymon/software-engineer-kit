@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[testes_qa|Testes e QA]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +41,12 @@ tags:
   - testes-qa
 destaques:
   - categoria: testes_qa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

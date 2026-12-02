@@ -13,13 +13,6 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[frameworks_mobile|Frameworks de mobile]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
-ferramentasRecomendadas:
-  - "[[timescaledb|TimescaleDB]]"
-  - "[[amazon_s3|Amazon S3 (ferramenta)]]"
-  - "[[odoo_community|Odoo Community]]"
-  - "[[metabase|Metabase]]"
-  - "[[flutter|Flutter]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

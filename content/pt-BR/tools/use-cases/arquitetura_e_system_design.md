@@ -19,13 +19,6 @@ categorias:
   - "[[gateway_api_service_mesh|Gateway de API e service mesh]]"
   - "[[orquestracao_workflows_sagas|Orquestração de workflows e sagas]]"
   - "[[captura_mudancas_event_store|Captura de mudanças e event store]]"
-ferramentasRecomendadas:
-  - "[[architecture_decision_record|Architecture Decision Record]]"
-  - "[[obsidian|Obsidian (ferramenta)]]"
-  - "[[excalidraw|Excalidraw (ferramenta)]]"
-  - "[[neon|Neon]]"
-  - "[[amazon_sqs|Amazon SQS]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

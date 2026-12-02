@@ -12,7 +12,9 @@ categorias:
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
   - "[[ml_framework|Framework de ML]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -47,6 +49,16 @@ destaques:
     criterio: não verificado
   - categoria: ml_framework
     nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: aprendizado_de_ml
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: aprendizado_de_ml
+    variacao: ml-deep-learning
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: saude_e_farmaceutico_grande_empresa
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # JAX

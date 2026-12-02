@@ -14,13 +14,6 @@ categorias:
   - "[[filas_jobs_background|Filas e jobs em background]]"
   - "[[banco_relacional|Banco relacional]]"
   - "[[serverless_edge|Serverless e edge]]"
-ferramentasRecomendadas:
-  - "[[adyen|Adyen]]"
-  - "[[confluent_cloud|Confluent Cloud]]"
-  - "[[algolia|Algolia]]"
-  - "[[datadog|Datadog]]"
-  - "[[temporal|Temporal]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

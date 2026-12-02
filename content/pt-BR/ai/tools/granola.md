@@ -14,6 +14,12 @@ funcionalidades: []
 casosDeUso:
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[resumo_de_documentos|Resumo de documentos]]"
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
+  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -42,6 +48,35 @@ tags:
   - reunioes-transcricao
 destaques:
   - categoria: reunioes_transcricao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-pesquisa-usuario
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    variacao: legendas-sincronizadas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-entrevista
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    variacao: resumo-reuniao-chamadas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-entrevistas-transcricao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: trabalho_remoto_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: transcricao_de_reunioes_e_midia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

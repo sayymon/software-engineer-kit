@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[fintech_media_empresa|Fintech (média empresa)]]"
+  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -40,6 +43,22 @@ tags:
   - autenticacao-identidade
 destaques:
   - categoria: autenticacao_identidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: bancos_e_seguros_grande_empresa
+    variacao: banco-identidade-conformidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: fintech_media_empresa
+    variacao: fintech-identidade-seguranca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-identidade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: setor_publico_grande_empresa
+    variacao: publico-identidade-iac
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -39,6 +39,35 @@ casosDeUso:
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
   - "[[celular_android_e_ios|Celular (Android e iOS)]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
+  - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
+  - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos:
   - "[[claude_fable_5_2|Claude Fable 5.2]]"
   - "[[claude_haiku_4_5|Claude Haiku 4.5]]"
@@ -111,6 +140,205 @@ destaques:
     nivel: qualidade-maxima
     criterio: não verificado
   - categoria: traducao_idiomas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agentes_autonomos_de_longa_duracao
+    variacao: longa-duracao-computador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-exploracao-linguagem-natural
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-contrato-pdf
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-assistente-pessoal
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-agente-navegador
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-ia-no-fluxo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: reaproveitamento-formatos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-diagnostico
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: carro_e_mobilidade
+    variacao: carro-projecao-celular
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-celular-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: chat_e_assistente_geral
+    variacao: chat-trabalho-escritorio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-aula-palestra
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-relatorio-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: agenda-agendamento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: email-triagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-idioma
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    variacao: estudo-tutor-socratico
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-conciliacao-planilha
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: financas_pessoais_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-conciliacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-academica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pesquisa_aprofundada
+    variacao: pesquisa-tecnica-decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-limpeza-dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-divulgacao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-planejamento-decisao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: copy-anuncios
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resumo_de_documentos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-pauta
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-consistencia-termos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-estilo-tom
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-idioma-estrangeiro
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    variacao: saude-rotina-atalhos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-conversa-tempo-real
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: viagem_pessoa_fisica
+    variacao: viagem-idiomas-deslocamento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-assistente-voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-oculos-camera
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    variacao: wear-realidade-mista
     nivel: qualidade-maxima
     criterio: não verificado
 ---

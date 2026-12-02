@@ -12,14 +12,6 @@ categorias:
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
   - "[[musica_audio|Música e áudio]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
-ferramentasRecomendadas:
-  - "[[elevenlabs|ElevenLabs]]"
-  - "[[suno|Suno]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[granola|Granola]]"
-  - "[[whisper|Whisper]]"
-modelosRecomendados:
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

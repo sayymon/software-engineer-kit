@@ -14,6 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
   - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +41,17 @@ tags:
   - cms
 destaques:
   - categoria: cms
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    variacao: publicacao-cms
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketing_e_anuncios
+    variacao: mkt-seo-conteudo
     nivel: custo-beneficio
     criterio: não verificado
 ---

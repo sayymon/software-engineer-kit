@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[chatgpt|ChatGPT]]"
-  - "[[gemini|Gemini]]"
-  - "[[deepseek|DeepSeek]]"
-modelosRecomendados:
-  - "[[gemini_3_5_flash_lite|Gemini 3.5 Flash-Lite]]"
-  - "[[gpt_5_4_mini|GPT-5.4 mini]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

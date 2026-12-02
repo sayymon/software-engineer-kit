@@ -14,13 +14,6 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[seguranca_codigo|Segurança de código]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
-ferramentasRecomendadas:
-  - "[[postgresql|PostgreSQL]]"
-  - "[[keycloak|Keycloak]]"
-  - "[[adyen|Adyen]]"
-  - "[[datadog|Datadog]]"
-  - "[[terraform|Terraform]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

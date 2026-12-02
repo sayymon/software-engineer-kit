@@ -15,6 +15,7 @@ casosDeUso:
   - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -41,6 +42,13 @@ tags:
   - aplicativos-self-hosted
 destaques:
   - categoria: aplicativos_self_hosted
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-servidor-proprio
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: setor_publico_grande_empresa
     nivel: custo-beneficio
     criterio: não verificado
 ---

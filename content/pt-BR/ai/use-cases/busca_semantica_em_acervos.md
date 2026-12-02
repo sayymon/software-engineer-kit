@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[vector_store|Vector store]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
-ferramentasRecomendadas:
-  - "[[pgvector|pgvector]]"
-  - "[[chromadb|ChromaDB]]"
-  - "[[pinecone|Pinecone]]"
-modelosRecomendados:
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
-  - "[[text_embedding_3_large|text-embedding-3-large]]"
 criteriosDesempate:
   - lock-in
   - custo

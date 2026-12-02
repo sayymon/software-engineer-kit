@@ -48,6 +48,14 @@ destaques:
   - categoria: terminal_produtividade_local
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-linux-dev
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-terminal-ia
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Ghostty
 ## Informações Básicas

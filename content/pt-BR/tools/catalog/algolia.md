@@ -16,6 +16,7 @@ casosDeUso:
   - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
   - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -43,6 +44,26 @@ tags:
   - busca-analitico
 destaques:
   - categoria: busca_analitico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: busca_semantica_em_acervos
+    variacao: busca-catalogo-produtos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketplace_e_plataformas_grande_empresa
+    variacao: marketplace-busca-escala
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-busca-recomendacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: varejo_de_grande_escala_grande_empresa
+    variacao: varejo-grande-busca-cdn
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: varejo_omnichannel_media_empresa
+    variacao: omni-busca-pagamento
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -11,7 +11,8 @@ website: https://vuejs.org
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -45,6 +46,10 @@ destaques:
     criterio: não verificado
   - categoria: frameworks_frontend_web
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-framework-web
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Vue.js

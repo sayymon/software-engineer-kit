@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - open-source

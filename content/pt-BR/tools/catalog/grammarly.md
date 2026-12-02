@@ -54,6 +54,29 @@ destaques:
   - categoria: extensoes_navegador
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-consistencia-termos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-estilo-tom
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Grammarly
 ## Informações Básicas

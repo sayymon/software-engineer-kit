@@ -10,7 +10,9 @@ aliases:
 categorias:
   - "[[mcp_nuvem_infraestrutura|MCP de nuvem e infraestrutura]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_processos|Automação de processos]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -45,6 +47,14 @@ destaques:
     criterio: não verificado
   - categoria: mcp_nuvem_infraestrutura
     nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    variacao: proc-agente-tarefas-repetitivas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-ferramentas-mcp
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # AWS MCP Servers

@@ -12,6 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:
   - free

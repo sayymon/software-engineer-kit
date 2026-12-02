@@ -40,6 +40,17 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "agentes_autonomos_de_longa_duracao",
+      "automacao_de_desenvolvimento",
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo",
+      "resposta_a_incidentes",
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -76,7 +87,18 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Agente de código open source dentro do VS Code com aprovação passo a passo."
+    "nota": "Agente de código open source dentro do VS Code com aprovação passo a passo.",
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "agentes_autonomos_de_longa_duracao",
+      "automacao_de_desenvolvimento",
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo",
+      "resposta_a_incidentes",
+      "testes_de_software_e_qa"
+    ]
   },
   {
     "id": "openai-codex",
@@ -118,7 +140,79 @@
         "categoria": "agente_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-agente-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-correcao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-troca-linguagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "variacao": "refator-migrar-linguagem-framework",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-investigacao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-gerado-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "agentes_autonomos_de_longa_duracao",
+      "automacao_de_desenvolvimento",
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo",
+      "resposta_a_incidentes",
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -161,7 +255,67 @@
         "categoria": "agente_codigo",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-agente-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-correcao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resposta_a_incidentes",
+        "variacao": "inc-investigacao-agente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "testes_de_software_e_qa",
+        "variacao": "teste-gerado-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "agentes_autonomos_de_longa_duracao",
+      "automacao_de_desenvolvimento",
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo",
+      "resposta_a_incidentes",
+      "testes_de_software_e_qa"
     ]
   },
   {
@@ -200,7 +354,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Editor rápido em Rust com agente de IA integrado."
+    "nota": "Editor rápido em Rust com agente de IA integrado.",
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "programacao_em_par",
+      "refatoracao_de_codigo"
+    ]
   },
   {
     "id": "continue-dev",
@@ -237,7 +396,12 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Assistente open source para VS Code e JetBrains com modelos à escolha."
+    "nota": "Assistente open source para VS Code e JetBrains com modelos à escolha.",
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "programacao_em_par",
+      "refatoracao_de_codigo"
+    ]
   },
   {
     "id": "windsurf",
@@ -280,7 +444,43 @@
         "categoria": "ide_ia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-depurador-ide",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-troca-linguagem",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-feature-do-zero",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-ide-autocomplete",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "variacao": "refator-legado-testes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo"
     ]
   },
   {
@@ -322,7 +522,43 @@
         "categoria": "ide_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-depurador-ide",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "migracao_e_modernizacao_de_codigo",
+        "variacao": "migra-troca-linguagem",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-feature-do-zero",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-ide-autocomplete",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "variacao": "refator-legado-testes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "migracao_e_modernizacao_de_codigo",
+      "programacao_em_par",
+      "refatoracao_de_codigo"
     ]
   },
   {
@@ -366,7 +602,42 @@
         "categoria": "ide_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "depuracao_e_correcao_de_bugs",
+        "variacao": "bug-depurador-ide",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-feature-do-zero",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "programacao_em_par",
+        "variacao": "par-ide-autocomplete",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "variacao": "refator-legado-testes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "refatoracao_de_codigo",
+        "variacao": "refator-migrar-linguagem-framework",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "depuracao_e_correcao_de_bugs",
+      "programacao_em_par",
+      "refatoracao_de_codigo"
     ]
   },
   {
@@ -404,7 +675,21 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação visual open source com MCP."
+    "nota": "Automação visual open source com MCP.",
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
+    ]
   },
   {
     "id": "node-red",
@@ -441,7 +726,21 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação por fluxos, forte em IoT e integração."
+    "nota": "Automação por fluxos, forte em IoT e integração.",
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
+    ]
   },
   {
     "id": "windmill",
@@ -478,7 +777,21 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Automação e scripts como código com interface."
+    "nota": "Automação e scripts como código com interface.",
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
+    ]
   },
   {
     "id": "make",
@@ -519,7 +832,91 @@
         "categoria": "automacao_nocode",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-automacoes-fluxo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-fluxos-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-fluxo-agendado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-automacao-regras",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "edicao-em-lote",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "agendamento-publicacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-automacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-monitoramento-mudancas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-automacao-pedidos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-relatorio-automatico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -561,7 +958,97 @@
         "categoria": "automacao_nocode",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-automacoes-fluxo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-fluxos-no-code",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-fluxo-agendado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-ia-no-fluxo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-automacao-regras",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "edicao-em-lote",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "agendamento-publicacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-automacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-monitoramento-mudancas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-automacao-pedidos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-relatorio-automatico",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -608,7 +1095,97 @@
         "categoria": "automacao_nocode",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-automacoes-fluxo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-fluxos-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-fluxo-agendado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "variacao": "nocode-ia-no-fluxo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-automacao-regras",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "edicao-em-lote",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "agendamento-publicacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-automacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-monitoramento-mudancas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-automacao-pedidos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-relatorio-automatico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -651,7 +1228,91 @@
         "categoria": "automacao_nocode",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-automacoes-fluxo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-fluxos-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-fluxo-agendado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-automacao-regras",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "edicao-em-lote",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "agendamento-publicacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-automacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-monitoramento-mudancas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-automacao-pedidos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-relatorio-automatico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -693,7 +1354,91 @@
         "categoria": "automacao_nocode",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_da_casa_inteligente",
+        "variacao": "casa-automacoes-fluxo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_desenvolvimento",
+        "variacao": "auto-dev-fluxos-no-code",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-fluxo-agendado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_no_code_de_fluxos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "e_mail_e_agenda",
+        "variacao": "email-automacao-regras",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "edicao-em-lote",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_redes_sociais",
+        "variacao": "agendamento-publicacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "gestao_de_tarefas_e_projetos",
+        "variacao": "tarefas-automacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-monitoramento-mudancas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "operacao_de_loja_virtual",
+        "variacao": "loja-automacao-pedidos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "planilhas_e_relatorios",
+        "variacao": "planilha-relatorio-automatico",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_da_casa_inteligente",
+      "automacao_de_desenvolvimento",
+      "automacao_de_navegador_e_rpa",
+      "automacao_de_processos",
+      "automacao_no_code_de_fluxos",
+      "e_mail_e_agenda",
+      "edicao_e_retoque_de_foto",
+      "gestao_de_redes_sociais",
+      "gestao_de_tarefas_e_projetos",
+      "ingestao_de_dados_da_web",
+      "operacao_de_loja_virtual",
+      "planilhas_e_relatorios"
     ]
   },
   {
@@ -734,6 +1479,12 @@
     "padroes": [
       "evaluator_optimizer",
       "llm_as_judge"
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
     ]
   },
   {
@@ -770,7 +1521,13 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Testes unitários para LLM com métricas prontas."
+    "nota": "Testes unitários para LLM com métricas prontas.",
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
+    ]
   },
   {
     "id": "arize-phoenix",
@@ -816,7 +1573,47 @@
         "categoria": "evals_observabilidade",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-llm-juiz",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-avaliacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-qualidade-respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-avaliado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
     ]
   },
   {
@@ -858,7 +1655,47 @@
         "categoria": "evals_observabilidade",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-llm-juiz",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-avaliacao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-qualidade-respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-avaliado",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
     ]
   },
   {
@@ -904,7 +1741,47 @@
         "categoria": "evals_observabilidade",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-llm-juiz",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-avaliacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-qualidade-respostas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-avaliado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
     ]
   },
   {
@@ -946,7 +1823,47 @@
         "categoria": "evals_observabilidade",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "avaliacao_de_prompts",
+        "variacao": "eval-llm-juiz",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-avaliacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "observabilidade_em_producao",
+        "variacao": "obs-qualidade-respostas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-avaliado",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "avaliacao_de_prompts",
+      "modelos_de_decisao_e_fine_tuning",
+      "observabilidade_em_producao",
+      "prototipacao_de_rag"
     ]
   },
   {
@@ -996,7 +1913,23 @@
         "categoria": "vector_store",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-base-codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "busca_semantica_em_acervos",
+      "contratos_e_documentos_juridicos",
+      "curso_e_infoproduto",
+      "geracao_de_embeddings_para_busca",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1041,7 +1974,55 @@
         "categoria": "rag_categoria",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-chatbot-rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-busca-semantica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-conformidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-tutor-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-juridico-compliance",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "contratos_e_documentos_juridicos",
+      "curso_e_infoproduto",
+      "geracao_de_embeddings_para_busca",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1096,7 +2077,75 @@
         "categoria": "vector_store",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-chatbot-rag",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "base_de_conhecimento_pessoal",
+        "variacao": "kb-busca-semantica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "contratos_e_documentos_juridicos",
+        "variacao": "contrato-conformidade",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "curso_e_infoproduto",
+        "variacao": "curso-tutor-ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-indexacao-vetorial",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-documentacao-interna",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-juridico-compliance",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "atendimento_e_suporte",
+      "base_de_conhecimento_pessoal",
+      "busca_semantica_em_acervos",
+      "contratos_e_documentos_juridicos",
+      "curso_e_infoproduto",
+      "geracao_de_embeddings_para_busca",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1144,7 +2193,36 @@
         "categoria": "vector_store",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-indexacao-vetorial",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-documentacao-interna",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "geracao_de_embeddings_para_busca",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1188,7 +2266,42 @@
         "categoria": "vector_store",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "variacao": "busca-base-codigo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-indexacao-vetorial",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-documentacao-interna",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "geracao_de_embeddings_para_busca",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1231,7 +2344,42 @@
         "categoria": "vector_store",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "busca_semantica_em_acervos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-indexacao-vetorial",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "variacao": "proto-rag-local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-documentacao-interna",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "rag_sobre_base_de_conhecimento",
+        "variacao": "rag-juridico-compliance",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "busca_semantica_em_acervos",
+      "geracao_de_embeddings_para_busca",
+      "prototipacao_de_rag",
+      "rag_sobre_base_de_conhecimento"
     ]
   },
   {
@@ -1269,7 +2417,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Modelos de imagem de alta qualidade com pesos abertos."
+    "nota": "Modelos de imagem de alta qualidade com pesos abertos.",
+    "casosDeUso": [
+      "criacao_de_imagens",
+      "edicao_e_retoque_de_foto",
+      "ilustracao_e_arte_conceitual",
+      "logo_e_identidade_visual",
+      "marketing_e_anuncios"
+    ]
   },
   {
     "id": "comfyui",
@@ -1314,6 +2469,13 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "criacao_de_imagens",
+      "edicao_e_retoque_de_foto",
+      "ilustracao_e_arte_conceitual",
+      "logo_e_identidade_visual",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -1356,7 +2518,59 @@
         "categoria": "geracao_imagem",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "criacao_de_imagens",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "criacao_de_imagens",
+        "variacao": "imagem-marketing-social",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "preenchimento-generativo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ilustracao_e_arte_conceitual",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ilustracao_e_arte_conceitual",
+        "variacao": "personagem-consistente",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logo_e_identidade_visual",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logo_e_identidade_visual",
+        "variacao": "logo-refino-vetorial",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-criativos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "criacao_de_imagens",
+      "edicao_e_retoque_de_foto",
+      "ilustracao_e_arte_conceitual",
+      "logo_e_identidade_visual",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -1398,7 +2612,71 @@
         "categoria": "geracao_imagem",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "criacao_de_imagens",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "criacao_de_imagens",
+        "variacao": "imagem-marketing-social",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "preenchimento-generativo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "edicao_e_retoque_de_foto",
+        "variacao": "restauracao-ampliacao",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ilustracao_e_arte_conceitual",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ilustracao_e_arte_conceitual",
+        "variacao": "personagem-consistente",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logo_e_identidade_visual",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logo_e_identidade_visual",
+        "variacao": "kit-redes-sociais",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "logo_e_identidade_visual",
+        "variacao": "logo-refino-vetorial",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "marketing_e_anuncios",
+        "variacao": "mkt-criativos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "criacao_de_imagens",
+      "edicao_e_retoque_de_foto",
+      "ilustracao_e_arte_conceitual",
+      "logo_e_identidade_visual",
+      "marketing_e_anuncios"
     ]
   },
   {
@@ -1435,7 +2713,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Modelo de vídeo com pesos abertos."
+    "nota": "Modelo de vídeo com pesos abertos.",
+    "casosDeUso": [
+      "producao_de_video"
+    ]
   },
   {
     "id": "hunyuan-video",
@@ -1507,7 +2788,10 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Modelo de vídeo rápido com pesos abertos."
+    "nota": "Modelo de vídeo rápido com pesos abertos.",
+    "casosDeUso": [
+      "producao_de_video"
+    ]
   },
   {
     "id": "pika",
@@ -1548,7 +2832,22 @@
         "categoria": "geracao_video",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-anuncio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-filme-curta",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "producao_de_video"
     ]
   },
   {
@@ -1591,7 +2890,16 @@
         "categoria": "geracao_video",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-filme-curta",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "producao_de_video"
     ]
   },
   {
@@ -1633,7 +2941,22 @@
         "categoria": "geracao_video",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-anuncio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-filme-curta",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "producao_de_video"
     ]
   },
   {
@@ -1675,7 +2998,16 @@
         "categoria": "geracao_video",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_video",
+        "variacao": "video-anuncio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "producao_de_video"
     ]
   },
   {
@@ -1718,7 +3050,40 @@
         "categoria": "web_scraping",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-extracao-estruturada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-extracao-web-api",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-crawl-para-rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "engenharia_de_dados_e_etl",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -1761,7 +3126,35 @@
         "categoria": "web_scraping",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-extracao-estruturada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-extracao-web-api",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-crawl-para-rag",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "engenharia_de_dados_e_etl",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -1804,7 +3197,40 @@
         "categoria": "web_scraping",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-extracao-estruturada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-extracao-web-api",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "variacao": "web-crawl-para-rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "engenharia_de_dados_e_etl",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -1846,7 +3272,34 @@
         "categoria": "web_scraping",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-extracao-estruturada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-extracao-web-api",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "engenharia_de_dados_e_etl",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -1889,7 +3342,34 @@
         "categoria": "web_scraping",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_navegador_e_rpa",
+        "variacao": "rpa-extracao-estruturada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "engenharia_de_dados_e_etl",
+        "variacao": "etl-extracao-web-api",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "ingestao_de_dados_da_web",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_navegador_e_rpa",
+      "engenharia_de_dados_e_etl",
+      "ingestao_de_dados_da_web"
     ]
   },
   {
@@ -1927,7 +3407,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Voz sintética local e rápida."
+    "nota": "Voz sintética local e rápida.",
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "producao_de_podcast",
+      "producao_de_video"
+    ]
   },
   {
     "id": "kokoro",
@@ -1964,7 +3452,14 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Síntese de voz leve com pesos abertos."
+    "nota": "Síntese de voz leve com pesos abertos.",
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "producao_de_podcast"
+    ]
   },
   {
     "id": "deepgram",
@@ -2005,7 +3500,47 @@
         "categoria": "geracao_audio",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "assistente_de_voz_em_tempo_real",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-voz-telefone",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "dublagem_e_limpeza_de_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-ia-tempo-real",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-podcast-video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2047,7 +3582,47 @@
         "categoria": "geracao_audio",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "assistente_de_voz_em_tempo_real",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-voz-telefone",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "dublagem_e_limpeza_de_audio",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-ia-tempo-real",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-podcast-video",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2090,7 +3665,60 @@
         "categoria": "geracao_audio",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "assistente_de_voz_em_tempo_real",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-voz-telefone",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "dublagem_e_limpeza_de_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-ia-tempo-real",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-video-explicativo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_podcast",
+        "variacao": "podcast-voz-sintetica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-podcast-video",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "producao_de_podcast",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2132,7 +3760,53 @@
         "categoria": "geracao_audio",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "assistente_de_voz_em_tempo_real",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "atendimento_e_suporte",
+        "variacao": "suporte-voz-telefone",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "dublagem_e_limpeza_de_audio",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-ia-tempo-real",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "narracao_de_voz",
+        "variacao": "narracao-video-explicativo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "producao_de_podcast",
+        "variacao": "podcast-voz-sintetica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "assistente_de_voz_em_tempo_real",
+      "atendimento_e_suporte",
+      "dublagem_e_limpeza_de_audio",
+      "narracao_de_voz",
+      "producao_de_podcast"
     ]
   },
   {
@@ -2174,7 +3848,23 @@
         "categoria": "ml_framework",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-notebook-analise",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-fine-tuning",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "modelos_de_decisao_e_fine_tuning"
     ]
   },
   {
@@ -2216,7 +3906,23 @@
         "categoria": "ml_framework",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "analise_de_dados_e_bi",
+        "variacao": "bi-notebook-analise",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-fine-tuning",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "analise_de_dados_e_bi",
+      "modelos_de_decisao_e_fine_tuning"
     ]
   },
   {
@@ -2272,7 +3978,28 @@
         "categoria": "framework_agentes",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "variacao": "longa-duracao-pesquisa",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agentes_autonomos_de_longa_duracao",
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -2315,7 +4042,34 @@
         "categoria": "framework_agentes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "variacao": "longa-duracao-pesquisa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-pesquisa-analise",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agentes_autonomos_de_longa_duracao",
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -2358,7 +4112,28 @@
         "categoria": "framework_agentes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "variacao": "longa-duracao-pesquisa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agentes_autonomos_de_longa_duracao",
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -2400,7 +4175,28 @@
         "categoria": "framework_agentes",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agentes_autonomos_de_longa_duracao",
+        "variacao": "longa-duracao-pesquisa",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agentes_autonomos_de_longa_duracao",
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -2447,6 +4243,11 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2491,7 +4292,35 @@
         "categoria": "inferencia_local",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-servidor-equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2536,7 +4365,29 @@
         "categoria": "inferencia_local",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2580,7 +4431,41 @@
         "categoria": "inferencia_local",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-dados-sensiveis",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-servidor-equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2629,7 +4514,41 @@
         "categoria": "inferencia_local",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-dados-sensiveis",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-servidor-equipe",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2673,7 +4592,41 @@
         "categoria": "inferencia_local",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-dados-sensiveis",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-servidor-equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2717,7 +4670,41 @@
         "categoria": "inferencia_local",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-dados-sensiveis",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "inferencia_privada_local",
+        "variacao": "local-servidor-equipe",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "modelos_de_decisao_e_fine_tuning",
+        "variacao": "decisao-self-hosted",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "transcricao_de_reunioes_e_midia",
+        "variacao": "transcricao-local-privada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "inferencia_privada_local",
+      "modelos_de_decisao_e_fine_tuning",
+      "transcricao_de_reunioes_e_midia"
     ]
   },
   {
@@ -2762,6 +4749,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_processos",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -2799,7 +4790,11 @@
     "segmentos": [
       "desenvolvimento-software"
     ],
-    "nota": "Expõe servidores MCP como API OpenAPI."
+    "nota": "Expõe servidores MCP como API OpenAPI.",
+    "casosDeUso": [
+      "automacao_de_processos",
+      "integracao_de_apis_e_webhooks"
+    ]
   },
   {
     "id": "fastmcp",
@@ -2842,6 +4837,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_processos",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -2885,7 +4884,23 @@
         "categoria": "mcp_integracoes",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "automacao_de_processos",
+        "variacao": "proc-agente-tarefas-repetitivas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "integracao_de_apis_e_webhooks",
+        "variacao": "api-ferramentas-mcp",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "automacao_de_processos",
+      "integracao_de_apis_e_webhooks"
     ]
   },
   {
@@ -2936,6 +4951,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -2977,6 +4996,10 @@
       "agentic_rag",
       "busca_hibrida_reranking",
       "rag"
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -3025,7 +5048,23 @@
         "categoria": "orquestracao_llm",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-operacoes-internas",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "variacao": "multi-orquestrador-subagentes",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -3071,7 +5110,23 @@
         "categoria": "orquestracao_llm",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-operacoes-internas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "variacao": "multi-orquestrador-subagentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -3119,7 +5174,23 @@
         "categoria": "orquestracao_llm",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-operacoes-internas",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "sistemas_multiagentes",
+        "variacao": "multi-orquestrador-subagentes",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "construcao_de_agentes",
+      "sistemas_multiagentes"
     ]
   },
   {
@@ -3157,7 +5228,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Metabuscador privado e self-hosted."
+    "nota": "Metabuscador privado e self-hosted.",
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "duckduckgo",
@@ -3195,7 +5274,15 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Busca privada com respostas assistidas por IA."
+    "nota": "Busca privada com respostas assistidas por IA.",
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
+    ]
   },
   {
     "id": "tavily",
@@ -3241,7 +5328,62 @@
         "categoria": "pesquisa_busca",
         "nivel": "essencial",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-pesquisa-autonoma",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "pesquisa-de-pauta",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-pesquisa-analise",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "variacao": "pesquisa-academica",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resumo_de_documentos",
+        "variacao": "resumo-pdf-longo",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-prospeccao-ia",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "construcao_de_agentes",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
     ]
   },
   {
@@ -3283,7 +5425,62 @@
         "categoria": "pesquisa_busca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-pesquisa-autonoma",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "pesquisa-de-pauta",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "construcao_de_agentes",
+        "variacao": "agente-pesquisa-analise",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "variacao": "pesquisa-academica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resumo_de_documentos",
+        "variacao": "resumo-pdf-longo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-prospeccao-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "construcao_de_agentes",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
     ]
   },
   {
@@ -3325,7 +5522,49 @@
         "categoria": "pesquisa_busca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-pesquisa-autonoma",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "pesquisa-de-pauta",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resumo_de_documentos",
+        "variacao": "resumo-pdf-longo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-prospeccao-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
     ]
   },
   {
@@ -3367,7 +5606,55 @@
         "categoria": "pesquisa_busca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "agente_que_usa_o_computador",
+        "variacao": "computador-pesquisa-autonoma",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "blog_e_newsletter",
+        "variacao": "pesquisa-de-pauta",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "pesquisa_aprofundada",
+        "variacao": "pesquisa-academica",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "prototipacao_de_rag",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "resumo_de_documentos",
+        "variacao": "resumo-pdf-longo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "vendas_e_crm",
+        "variacao": "vendas-prospeccao-ia",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "agente_que_usa_o_computador",
+      "blog_e_newsletter",
+      "pesquisa_aprofundada",
+      "prototipacao_de_rag",
+      "resumo_de_documentos",
+      "vendas_e_crm"
     ]
   },
   {
@@ -3412,6 +5699,10 @@
         "nivel": "essencial",
         "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3448,7 +5739,11 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Hub de modelos da comunidade chinesa."
+    "nota": "Hub de modelos da comunidade chinesa.",
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
+    ]
   },
   {
     "id": "kaggle-models",
@@ -3490,7 +5785,23 @@
         "categoria": "repositorio_modelos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3533,7 +5844,28 @@
         "categoria": "repositorio_modelos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3580,7 +5912,28 @@
         "categoria": "repositorio_modelos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "custo-beneficio",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3623,7 +5976,28 @@
         "categoria": "repositorio_modelos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3666,7 +6040,23 @@
         "categoria": "repositorio_modelos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3709,7 +6099,23 @@
         "categoria": "repositorio_modelos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "aprendizado_de_ml",
+        "variacao": "ml-modelos-abertos-hub",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "geracao_de_embeddings_para_busca",
+        "variacao": "emb-modelos-abertos",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "aprendizado_de_ml",
+      "geracao_de_embeddings_para_busca"
     ]
   },
   {
@@ -3752,7 +6158,29 @@
         "categoria": "visualizacao_ia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "documentacao_de_software",
+        "variacao": "doc-diagramas-codigo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "diagrama-colaborativo",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
+      },
+      {
+        "casoDeUso": "infograficos_e_diagramas",
+        "variacao": "infografico-dados",
+        "nivel": "qualidade-maxima",
+        "criterio": "não verificado"
       }
+    ],
+    "casosDeUso": [
+      "documentacao_de_software",
+      "infograficos_e_diagramas"
     ]
   },
   {

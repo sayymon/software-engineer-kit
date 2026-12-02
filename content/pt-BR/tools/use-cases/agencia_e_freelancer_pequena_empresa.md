@@ -12,13 +12,6 @@ categorias:
   - "[[cms|CMS]]"
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
-ferramentasRecomendadas:
-  - "[[plane|Plane]]"
-  - "[[figma|Figma]]"
-  - "[[webflow|Webflow]]"
-  - "[[canva|Canva]]"
-  - "[[docuseal|DocuSeal]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

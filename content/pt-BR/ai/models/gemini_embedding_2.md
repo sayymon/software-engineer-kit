@@ -40,6 +40,8 @@ casosDeUso:
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 benchmarks:
   - "[[mteb|MTEB]]"
 dataVerificacao: 2026-11-20
@@ -50,6 +52,32 @@ tags:
   - llm
 destaques:
   - categoria: rag_categoria
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-chatbot-rag
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-busca-semantica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: busca_semantica_em_acervos
+    variacao: busca-base-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-conformidade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-tutor-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: geracao_de_embeddings_para_busca
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rag_sobre_base_de_conhecimento
     nivel: qualidade-maxima
     criterio: não verificado
 ---

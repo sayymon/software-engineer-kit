@@ -10,7 +10,9 @@ aliases:
 categorias:
   - "[[ui_componentes_web|UI e componentes web]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source

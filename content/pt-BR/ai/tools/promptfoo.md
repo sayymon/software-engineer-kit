@@ -21,6 +21,7 @@ casosDeUso:
   - "[[avaliacao_de_prompts|Avaliação de prompts]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 modelos: []
 modeloContratacao:
   - open-source

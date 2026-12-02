@@ -54,6 +54,32 @@ destaques:
   - categoria: planilhas_analise_dados
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: analise_de_dados_e_bi
+    variacao: bi-exploracao-linguagem-natural
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_apresentacoes
+    variacao: slides-relatorio-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_fiscal_e_contabilidade
+    variacao: fin-conciliacao-planilha
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: financas_pessoais_pessoa_fisica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-conciliacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-limpeza-dados
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Microsoft Excel
 ## Informações Básicas

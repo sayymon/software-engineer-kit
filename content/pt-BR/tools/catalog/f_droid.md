@@ -12,6 +12,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos: []
 modeloContratacao:
   - open-source

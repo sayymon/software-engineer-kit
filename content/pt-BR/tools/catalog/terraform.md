@@ -44,6 +44,13 @@ destaques:
   - categoria: infraestrutura_como_codigo
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-configuracao-servidores
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Terraform
 ## Informações Básicas

@@ -14,13 +14,6 @@ categorias:
   - "[[android_utilitarios|Android utilitários]]"
   - "[[carro|Carro conectado]]"
   - "[[apps_ia_celular|Apps de IA no celular]]"
-ferramentasRecomendadas:
-  - "[[bitwarden|Bitwarden]]"
-  - "[[torque_pro|Torque Pro]]"
-  - "[[chatgpt|ChatGPT]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[n_1password|1Password]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

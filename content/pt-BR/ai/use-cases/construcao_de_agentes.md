@@ -14,13 +14,6 @@ categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
   - "[[guardrails_seguranca_llm|Guardrails e segurança de LLM]]"
-ferramentasRecomendadas:
-  - "[[langgraph|LangGraph]]"
-  - "[[adk_agent_development_kit|ADK]]"
-  - "[[crewai|CrewAI]]"
-modelosRecomendados:
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
-  - "[[gpt_5_5|GPT-5.5]]"
 criteriosDesempate:
   - lock-in
   - custo

@@ -16,14 +16,6 @@ categorias:
   - "[[apresentacoes_slides|Apresentações e slides]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[rag_categoria|Ferramentas de RAG]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[capcut|CapCut]]"
-  - "[[canva|Canva]]"
-  - "[[stripe|Stripe]]"
-modelosRecomendados:
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

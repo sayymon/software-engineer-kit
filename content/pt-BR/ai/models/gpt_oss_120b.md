@@ -41,6 +41,7 @@ casosDeUso:
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://developers.openai.com/api/docs/pricing

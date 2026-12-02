@@ -15,6 +15,8 @@ casosDeUso:
   - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
   - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
   - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
 modelos: []
 modeloContratacao:
   - open-source

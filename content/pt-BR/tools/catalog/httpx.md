@@ -11,7 +11,8 @@ website: https://www.python-httpx.org
 categorias:
   - "[[clientes_http_api|Clientes HTTP e API]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -42,6 +43,9 @@ tags:
   - clientes-http-api
 destaques:
   - categoria: clientes_http_api
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
     nivel: custo-beneficio
     criterio: não verificado
 ---

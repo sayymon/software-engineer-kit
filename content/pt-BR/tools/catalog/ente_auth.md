@@ -12,6 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -39,6 +40,11 @@ fontePreco: https://github.com/ente-io/ente
 tags:
   - ferramenta
   - ios-utilitarios
+destaques:
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+    variacao: priv-navegador-celular
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Ente Auth
 ## Informações Básicas

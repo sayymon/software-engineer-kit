@@ -6,8 +6,6 @@ aliases: []
 descricao: Escolher ferramentas para celular, casa inteligente, carro, wearables e computador pessoal.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

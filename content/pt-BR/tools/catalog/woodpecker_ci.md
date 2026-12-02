@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[ci_cd_deploy|CI-CD e deploy]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

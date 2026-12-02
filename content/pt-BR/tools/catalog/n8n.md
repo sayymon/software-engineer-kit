@@ -29,6 +29,8 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - free
@@ -75,6 +77,71 @@ destaques:
     criterio: não verificado
   - categoria: mcp_integracoes
     nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-automacoes-fluxo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    variacao: auto-dev-fluxos-no-code
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_navegador_e_rpa
+    variacao: rpa-fluxo-agendado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_de_processos
+    variacao: proc-agente-tarefas-repetitivas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-autohospedado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-ia-no-fluxo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: email-automacao-regras
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: edicao_e_retoque_de_foto
+    variacao: edicao-em-lote
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_redes_sociais
+    variacao: agendamento-publicacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    variacao: tarefas-automacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: ingestao_de_dados_da_web
+    variacao: web-monitoramento-mudancas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-ferramentas-mcp
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-automacao-pedidos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: planilhas_e_relatorios
+    variacao: planilha-relatorio-automatico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: setor_publico_grande_empresa
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # n8n

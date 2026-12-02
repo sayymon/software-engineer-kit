@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -35,6 +38,18 @@ tags:
   - containers-orquestracao
 destaques:
   - categoria: containers_orquestracao
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agente_que_usa_o_computador
+    variacao: computador-ambiente-isolado
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: migracao_e_modernizacao_de_codigo
+    variacao: migra-monolito-servicos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-containers
     nivel: qualidade-maxima
     criterio: não verificado
 ---

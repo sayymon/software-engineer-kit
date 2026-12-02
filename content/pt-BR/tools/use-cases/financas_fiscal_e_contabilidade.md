@@ -16,13 +16,6 @@ categorias:
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[bi_dashboards|BI e dashboards]]"
-ferramentasRecomendadas:
-  - "[[omie|Omie]]"
-  - "[[contabilizei|Contabilizei]]"
-  - "[[enotas|eNotas (ferramenta)]]"
-  - "[[stripe_billing|Stripe Billing]]"
-  - "[[microsoft_excel|Microsoft Excel]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

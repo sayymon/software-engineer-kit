@@ -14,6 +14,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -52,6 +54,12 @@ destaques:
     criterio: não verificado
   - categoria: ml_framework
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: aprendizado_de_ml
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: saude_e_farmaceutico_grande_empresa
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # PyTorch

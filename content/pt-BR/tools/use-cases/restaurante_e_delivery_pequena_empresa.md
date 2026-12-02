@@ -12,13 +12,6 @@ categorias:
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[automacao_marketing|Automação de marketing]]"
-ferramentasRecomendadas:
-  - "[[omie|Omie]]"
-  - "[[mercado_pago|Mercado Pago]]"
-  - "[[focus_nfe|Focus NFe]]"
-  - "[[chatwoot|Chatwoot]]"
-  - "[[mailchimp|Mailchimp]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

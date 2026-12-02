@@ -15,6 +15,8 @@ casosDeUso:
   - "[[fintech_media_empresa|Fintech (média empresa)]]"
   - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
   - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
 modelos: []
 modeloContratacao:
   - open-source

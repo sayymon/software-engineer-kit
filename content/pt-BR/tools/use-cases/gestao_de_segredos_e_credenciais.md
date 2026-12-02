@@ -14,13 +14,6 @@ categorias:
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[autenticacao_identidade|Autenticação e identidade]]"
   - "[[seguranca_codigo|Segurança de código]]"
-ferramentasRecomendadas:
-  - "[[n_1password|1Password]]"
-  - "[[clerk|Clerk]]"
-  - "[[github_advanced_security|GitHub Advanced Security]]"
-  - "[[hashicorp_vault|HashiCorp Vault]]"
-  - "[[aws_secrets_manager|AWS Secrets Manager]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

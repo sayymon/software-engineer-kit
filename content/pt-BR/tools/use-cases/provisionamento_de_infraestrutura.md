@@ -14,13 +14,6 @@ categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"
-ferramentasRecomendadas:
-  - "[[terraform|Terraform]]"
-  - "[[docker_desktop|Docker Desktop]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[instances_vantage|Instances (Vantage)]]"
-  - "[[hcp_terraform|HCP Terraform]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -51,6 +51,15 @@ casosDeUso:
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[analise_de_documentos_e_imagens|Análise de documentos e imagens]]"
+  - "[[analise_de_sentimento|Análise de sentimento]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[automacao_de_processos|Automação de processos]]"
+  - "[[classificacao_e_extracao_em_alto_volume|Classificação e extração em alto volume]]"
+  - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 benchmarks:
   - "[[terminal_bench_2_0|Terminal-Bench 2.0]]"
 dataVerificacao: 2026-11-20
@@ -65,6 +74,64 @@ destaques:
     criterio: não verificado
   - categoria: modelo_fundacional
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: analise_de_documentos_e_imagens
+    variacao: analise-grafico-tabela-imagem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-atendimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: analise_de_sentimento
+    variacao: sentimento-redes-sociais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    variacao: voz-tutor-idiomas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-qualidade-sentimento
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-extracao-documentos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: classificacao_e_extracao_em_alto_volume
+    variacao: classif-moderacao-conteudo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    variacao: contrato-revisao-clausulas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: depuracao_e_correcao_de_bugs
+    variacao: bug-causa-raiz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: geracao_de_conteudo
+    variacao: roteiro-script
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: raciocinio_complexo_e_matematica
+    variacao: raciocinio-depuracao-logica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    variacao: redacao-tecnica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-localizacao-software
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Claude Sonnet 5.5

@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 modelos: []
 modeloContratacao:
   - free
@@ -38,6 +39,14 @@ tags:
   - precos-custos-nuvem-ia
 destaques:
   - categoria: precos_custos_nuvem_ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-custos-nuvem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-custo-previsto
     nivel: custo-beneficio
     criterio: não verificado
 ---

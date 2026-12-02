@@ -16,13 +16,6 @@ categorias:
   - "[[web_scraping|Ferramentas de web scraping]]"
   - "[[mcp_navegador_testes|MCP de navegador e testes]]"
   - "[[automacao_nocode|Automação e no-code]]"
-ferramentasRecomendadas:
-  - "[[cypress|Cypress (ferramenta)]]"
-  - "[[manus|Manus]]"
-  - "[[firecrawl|Firecrawl]]"
-  - "[[browserbase_mcp|Browserbase MCP]]"
-  - "[[n8n|n8n]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

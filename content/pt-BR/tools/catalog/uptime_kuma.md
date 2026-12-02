@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
+  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

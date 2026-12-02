@@ -11,7 +11,11 @@ aliases:
 categorias:
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[blog_e_newsletter|Blog e newsletter]]"
+  - "[[e_mail_e_agenda|E-mail e agenda]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
+  - "[[redacao_e_copywriting|Redação e copywriting]]"
 modelos: []
 modeloContratacao:
   - subscription

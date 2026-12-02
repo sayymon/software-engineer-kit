@@ -12,13 +12,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[pesquisa_busca|Pesquisa e busca]]"
   - "[[assistente_chat|Assistente de chat]]"
-ferramentasRecomendadas:
-  - "[[perplexity|Perplexity]]"
-  - "[[chatgpt|ChatGPT]]"
-  - "[[notebooklm|NotebookLM]]"
-modelosRecomendados:
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[gemini_4_carbon|Gemini 4 Carbon]]"
 criteriosDesempate:
   - lock-in
   - custo

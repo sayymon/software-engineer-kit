@@ -16,6 +16,10 @@ casosDeUso:
   - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
   - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
   - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
 modeloContratacao:
   - subscription

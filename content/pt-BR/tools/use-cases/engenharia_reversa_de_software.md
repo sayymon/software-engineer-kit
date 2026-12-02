@@ -9,11 +9,6 @@ funcionalidadesNecessarias: &id001
   - '[[raciocinio|Raciocínio]]'
 categorias:
   - '[[engenharia_reversa_ferramentas|Engenharia reversa]]'
-ferramentasRecomendadas:
-  - '[[ghidra|Ghidra]]'
-  - '[[rea|REA]]'
-  - '[[frida|Frida]]'
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -13,6 +13,10 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
+  - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
+  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -41,6 +45,13 @@ tags:
   - aplicativos-self-hosted
 destaques:
   - categoria: aplicativos_self_hosted
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_no_code_de_fluxos
+    variacao: nocode-autohospedado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: setor_publico_grande_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

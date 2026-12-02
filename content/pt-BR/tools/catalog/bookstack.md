@@ -12,6 +12,13 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[documentacao_de_software|Documentação de software]]"
+  - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:
   - open-source

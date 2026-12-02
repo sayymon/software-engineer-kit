@@ -12,7 +12,10 @@ categorias:
   - "[[frameworks_ml|Frameworks de ML e deep learning]]"
   - "[[ml_framework|Framework de ML]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

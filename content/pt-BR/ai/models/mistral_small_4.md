@@ -46,6 +46,7 @@ casosDeUso:
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[inferencia_privada_local|Inferência privada local]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://docs.mistral.ai/inference/pricing

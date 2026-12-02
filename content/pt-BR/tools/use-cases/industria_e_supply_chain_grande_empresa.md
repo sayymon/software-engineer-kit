@@ -13,13 +13,6 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
   - "[[rh_folha|RH e folha]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"
-ferramentasRecomendadas:
-  - "[[sap_s_4hana|SAP S-4HANA]]"
-  - "[[azure_data_explorer|Azure Data Explorer]]"
-  - "[[snowflake|Snowflake]]"
-  - "[[tableau|Tableau]]"
-  - "[[workday_hcm|Workday HCM]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

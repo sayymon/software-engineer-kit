@@ -11,7 +11,11 @@ aliases:
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
+  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +41,20 @@ tags:
   - mensageria-streaming
 destaques:
   - categoria: mensageria_streaming
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-mensageria
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: engenharia_de_dados_e_etl
+    variacao: etl-streaming-eventos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: logistica_media_empresa
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: telecom_grande_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

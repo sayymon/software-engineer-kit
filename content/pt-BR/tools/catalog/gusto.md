@@ -38,6 +38,9 @@ destaques:
   - categoria: rh_folha
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Gusto
 ## Informações Básicas

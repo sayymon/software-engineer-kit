@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription

@@ -12,13 +12,6 @@ categorias:
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[inferencia_local|Inferência local]]"
-ferramentasRecomendadas:
-  - "[[zapsign|ZapSign]]"
-  - "[[twenty|Twenty]]"
-  - "[[chatwoot|Chatwoot]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[whisper|Whisper]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

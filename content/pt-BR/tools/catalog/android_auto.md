@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[carro_e_mobilidade|Carro e mobilidade]]"
 modelos: []
 modeloContratacao:
   - free

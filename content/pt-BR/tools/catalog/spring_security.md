@@ -16,7 +16,8 @@ padroes:
   - "[[proxy|Proxy]]"
   - "[[strategy|Strategy]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -48,6 +49,10 @@ tags:
   - autenticacao-autorizacao-libs
 destaques:
   - categoria: autenticacao_autorizacao_libs
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-autenticacao
     nivel: qualidade-maxima
     criterio: não verificado
 ---

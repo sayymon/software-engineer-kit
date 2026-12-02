@@ -37,6 +37,9 @@ casosDeUso:
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
   - "[[programacao_em_par|Programação em par]]"
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[automacao_de_processos|Automação de processos]]"
+  - "[[geracao_de_conteudo|Geração de conteúdo]]"
 benchmarks: []
 dataVerificacao: 2026-11-20
 fontePreco: https://developers.openai.com/api/docs/pricing

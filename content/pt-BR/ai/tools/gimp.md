@@ -14,6 +14,11 @@ funcionalidades: []
 casosDeUso:
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
+  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[criacao_de_imagens|Criação de imagens]]"
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 modelos: []
 modeloContratacao:
   - open-source

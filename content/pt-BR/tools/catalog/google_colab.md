@@ -12,7 +12,15 @@ categorias:
   - "[[playgrounds_utilitarios_online|Playgrounds e utilitários online]]"
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
+  - "[[aprendizado_de_ml|Aprendizado de ML]]"
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
+  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
+  - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
 modelos: []
 modeloContratacao:
   - free
@@ -38,6 +46,14 @@ tags:
 destaques:
   - categoria: playgrounds_utilitarios_online
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: aprendizado_de_ml
+    variacao: ml-deep-learning
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: modelos_de_decisao_e_fine_tuning
+    variacao: decisao-fine-tuning
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Google Colab (ferramenta)

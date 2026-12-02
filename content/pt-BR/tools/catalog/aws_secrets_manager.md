@@ -14,6 +14,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -40,6 +41,20 @@ tags:
   - senhas-segredos
 destaques:
   - categoria: senhas_segredos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-cofre-aplicacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-rotacao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
     nivel: qualidade-maxima
     criterio: não verificado
 ---

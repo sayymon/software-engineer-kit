@@ -13,13 +13,6 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[busca_analitico|Busca e analítico]]"
   - "[[bi_dashboards|BI e dashboards]]"
-ferramentasRecomendadas:
-  - "[[shopify|Shopify]]"
-  - "[[odoo_community|Odoo Community]]"
-  - "[[hubspot_crm|HubSpot CRM]]"
-  - "[[adyen|Adyen]]"
-  - "[[algolia|Algolia]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

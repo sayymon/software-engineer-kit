@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[testes_documentacao_apis|Testes e documentação de APIs]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[documentacao_de_software|Documentação de software]]"
+  - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +41,18 @@ tags:
   - testes-documentacao-apis
 destaques:
   - categoria: testes_documentacao_apis
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-referencia-api
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-site-publico
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-teste-contrato
     nivel: qualidade-maxima
     criterio: não verificado
 ---

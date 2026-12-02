@@ -14,13 +14,6 @@ categorias:
   - "[[wearables_oculos|Wearables e óculos]]"
   - "[[android_utilitarios|Android utilitários]]"
   - "[[apps_ia_celular|Apps de IA no celular]]"
-ferramentasRecomendadas:
-  - "[[wear_os|Wear OS]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[chatgpt|ChatGPT]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[apple_watch|Apple Watch]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

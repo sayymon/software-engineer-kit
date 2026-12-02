@@ -15,6 +15,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[documentacao_de_software|Documentação de software]]"
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -49,6 +52,39 @@ destaques:
     criterio: não verificado
   - categoria: visualizacao_ia
     nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-diagrama-c4
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-diagramas-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-arquitetura
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-colaborativo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: infografico-dados
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-diagrama-arquitetura
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # Lucidchart

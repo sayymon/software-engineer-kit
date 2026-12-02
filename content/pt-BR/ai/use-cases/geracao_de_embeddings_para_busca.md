@@ -11,12 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[modelo_fundacional|Modelo fundacional]]"
   - "[[vector_store|Vector store]]"
-ferramentasRecomendadas:
-  - "[[hugging_face|Hugging Face]]"
-  - "[[pgvector|pgvector]]"
-modelosRecomendados:
-  - "[[text_embedding_3_large|text-embedding-3-large]]"
-  - "[[gemini_embedding_2|Gemini Embedding 2]]"
 criteriosDesempate:
   - lock-in
   - custo

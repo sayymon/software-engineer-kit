@@ -16,6 +16,9 @@ casosDeUso:
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,6 +47,32 @@ destaques:
     criterio: não verificado
   - categoria: pagamentos
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: comercio_local_pequena_empresa
+    variacao: comercio-pagamentos-vendas
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    variacao: curso-checkout
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: loja_virtual_pequena_empresa
+    variacao: loja-pagamento-pos-venda
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: marketplace_e_plataformas_grande_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    variacao: loja-pagamento-checkout
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pagamentos_e_cobranca
+    variacao: pag-antifraude-seguranca
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Stripe

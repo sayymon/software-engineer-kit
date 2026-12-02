@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:
   - per-seat
@@ -40,6 +41,14 @@ tags:
   - comunicacao-equipe
 destaques:
   - categoria: comunicacao_equipe
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-videoconferencia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-comunicacao-interna
     nivel: qualidade-maxima
     criterio: não verificado
 ---

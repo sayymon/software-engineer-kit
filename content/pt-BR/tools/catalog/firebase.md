@@ -47,6 +47,10 @@ destaques:
   - categoria: baas_backend_pronto
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-backend-pronto
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Firebase
 ## Informações Básicas

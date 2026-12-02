@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[ranking_modelos_ia|Ranking e comparação de modelos de IA]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[avaliacao_de_prompts|Avaliação de prompts]]"
 modelos: []
 modeloContratacao:
   - free
@@ -39,6 +40,10 @@ destaques:
     criterio: não verificado
   - categoria: ranking_modelos_ia
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: avaliacao_de_prompts
+    variacao: eval-comparar-modelos
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Artificial Analysis

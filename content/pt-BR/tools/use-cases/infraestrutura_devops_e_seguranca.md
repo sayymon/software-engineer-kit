@@ -6,8 +6,6 @@ aliases: []
 descricao: "Entregar, operar e proteger sistemas: pipelines, infraestrutura como código, incidentes e segredos."
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

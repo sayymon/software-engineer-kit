@@ -11,7 +11,10 @@ aliases:
 categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
+  - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
 modelos: []
 modeloContratacao:
   - open-source

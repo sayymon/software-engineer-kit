@@ -23,6 +23,11 @@ casosDeUso:
   - "[[celular_android_e_ios|Celular (Android e iOS)]]"
   - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
   - "[[documentacao_de_software|Documentação de software]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[reunioes_e_atas|Reuniões e atas]]"
+  - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - free
@@ -63,6 +68,36 @@ destaques:
     nivel: custo-beneficio
     criterio: não verificado
   - categoria: windows_dev_produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-diagrama-c4
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-produtividade
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-diagramas-codigo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: diagrama-arquitetura
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: visualizacao_de_dados
+    variacao: viz-diagrama-arquitetura
     nivel: custo-beneficio
     criterio: não verificado
 ---

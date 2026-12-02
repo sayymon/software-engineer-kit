@@ -10,7 +10,10 @@ aliases:
 categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
+  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,6 +42,17 @@ destaques:
     nivel: essencial
     criterio: não verificado
   - categoria: gestao_projetos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: agencia_e_freelancer_pequena_empresa
+    variacao: agencia-projetos-contratos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: trabalho_remoto_pessoa_fisica
+    variacao: remoto-gestao-tarefas
     nivel: qualidade-maxima
     criterio: não verificado
 ---

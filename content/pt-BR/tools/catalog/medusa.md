@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

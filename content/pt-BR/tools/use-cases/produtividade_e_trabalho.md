@@ -6,8 +6,6 @@ aliases: []
 descricao: Organizar reuniões, e-mail, agenda, planilhas e projetos no trabalho diário e remoto.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

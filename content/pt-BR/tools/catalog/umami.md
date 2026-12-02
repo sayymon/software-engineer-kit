@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[analytics_produto_web|Analytics de produto e web]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
+  - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
   - open-source

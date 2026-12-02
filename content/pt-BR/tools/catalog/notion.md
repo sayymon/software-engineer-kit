@@ -30,6 +30,9 @@ casosDeUso:
   - "[[blog_e_newsletter|Blog e newsletter]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
   - "[[documentacao_de_software|Documentação de software]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
+  - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -73,6 +76,95 @@ destaques:
     criterio: não verificado
   - categoria: wiki_base_conhecimento
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-base-conhecimento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-captura-web
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: base_de_conhecimento_pessoal
+    variacao: kb-wiki-equipe
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: blog_e_newsletter
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-android-produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: contratos_e_documentos_juridicos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: curso_e_infoproduto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-adr
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: e_mail_e_agenda
+    variacao: agenda-agendamento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: estudo_e_aprendizado
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    variacao: tarefas-documentacao-projeto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    variacao: tarefas-lista-pessoal
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: infograficos_e_diagramas
+    variacao: mapa-mental
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: redacao_e_copywriting
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-pos-mortem
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-pauta
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-registro-wiki
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-colaborativa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-consistencia-termos
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: revisao_e_correcao_de_texto
+    variacao: revisao-estilo-tom
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-onboarding
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Notion

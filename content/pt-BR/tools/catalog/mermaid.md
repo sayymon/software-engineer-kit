@@ -13,7 +13,11 @@ categorias:
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
   - "[[visualizacao_ia|Visualização com IA]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[documentacao_de_software|Documentação de software]]"
+  - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
+  - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos: []
 modeloContratacao:
   - open-source

@@ -6,8 +6,6 @@ aliases: []
 descricao: Ingerir, transformar, analisar e visualizar dados, de ETL a painéis e classificação em volume.
 funcionalidadesNecessarias: []
 categorias: []
-ferramentasRecomendadas: []
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

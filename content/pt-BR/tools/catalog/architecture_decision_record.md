@@ -41,6 +41,9 @@ destaques:
   - categoria: system_design_arquitetura
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Architecture Decision Record
 ## Informações Básicas

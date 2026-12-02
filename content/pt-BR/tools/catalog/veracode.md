@@ -14,6 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
+  - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
+  - "[[revisao_de_codigo|Revisão de código]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -36,6 +38,25 @@ tags:
   - seguranca-codigo
 destaques:
   - categoria: seguranca_codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_segredos_e_credenciais
+    variacao: segredos-auditoria-leaks
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: revisao_de_codigo
+    variacao: revisao-seguranca-codigo
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-dependencias-sbom
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-segredos-vazados
     nivel: qualidade-maxima
     criterio: não verificado
 ---

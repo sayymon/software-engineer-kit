@@ -13,6 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
+  - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -44,6 +45,14 @@ tags:
 destaques:
   - categoria: casa_inteligente
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-seguranca-monitoramento
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: automacao_da_casa_inteligente
+    variacao: casa-servidor-proprio
+    nivel: qualidade-maxima
     criterio: não verificado
 ---
 # Home Assistant

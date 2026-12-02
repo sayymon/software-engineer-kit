@@ -49,6 +49,14 @@ destaques:
   - categoria: frameworks_testes
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-integracao
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: testes_de_software_e_qa
+    variacao: teste-unitario
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Jest
 ## Informações Básicas

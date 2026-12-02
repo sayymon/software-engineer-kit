@@ -14,13 +14,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[framework_agentes|Framework de agentes]]"
-ferramentasRecomendadas:
-  - "[[claude_code|Claude-Code]]"
-  - "[[langgraph|LangGraph]]"
-modelosRecomendados:
-  - "[[claude_fable_5_2|Claude Fable 5.2]]"
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[gpt_6_2_astra|GPT-6.2 Astra]]"
 criteriosDesempate:
   - lock-in
   - custo

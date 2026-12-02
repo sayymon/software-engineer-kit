@@ -24,7 +24,7 @@ The Zod schemas in `lib/schema/` are the single source. `npm run schema:gen` wri
 ## Front matter names
 
 - One name per concept, in `camelCase`. Kept as published: `quando_usar`, `quando_evitar`, `fonte_ids` and the fields inside `fontes`.
-- A relation is named after the target type, in the plural (`categorias`, `ferramentas`, `padroes`, `casosDeUso`). A suffix appears only when the meaning changes (`ferramentasRecomendadas`, `funcionalidadesNecessarias`, `modelosAvaliados`).
+- A relation is named after the target type, in the plural (`categorias`, `ferramentas`, `padroes`, `casosDeUso`). A suffix appears only when the meaning changes (`funcionalidadesNecessarias`, `modelosAvaliados`).
 - A name never holds links in some notes and free text in others (`casosDeUso` is a relation; free sentences are `exemplosDeUso`).
 - Catalog filters come only from `lib/facets/declaradas.ts`.
 - Replaced names live in `tools/migrate-attrs/rules.ts`; the `atributos` check refuses them.

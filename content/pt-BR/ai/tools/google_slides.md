@@ -11,7 +11,11 @@ aliases:
 categorias:
   - "[[apresentacoes_slides|Apresentações e slides]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[criacao_de_apresentacoes|Criação de apresentações]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[logo_e_identidade_visual|Logo e identidade visual]]"
+  - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
   - free

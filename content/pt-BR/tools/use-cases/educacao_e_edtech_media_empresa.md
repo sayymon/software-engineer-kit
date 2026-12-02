@@ -12,13 +12,6 @@ categorias:
   - "[[analytics_produto_web|Analytics de produto e web]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[flutter|Flutter]]"
-  - "[[firebase|Firebase]]"
-  - "[[posthog|PostHog]]"
-  - "[[chatwoot|Chatwoot]]"
-  - "[[notebooklm|NotebookLM]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

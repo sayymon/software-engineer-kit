@@ -39,6 +39,8 @@ casosDeUso:
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[narracao_de_voz|Narração de voz]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 benchmarks:
   - "[[open_asr_leaderboard|Open ASR Leaderboard]]"
 dataVerificacao: 2026-11-20
@@ -49,6 +51,31 @@ tags:
   - llm
 destaques:
   - categoria: geracao_audio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-voz-telefone
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    variacao: narracao-ia-tempo-real
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-voz-sintetica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: traducao_de_textos
+    variacao: traducao-conversa-tempo-real
     nivel: qualidade-maxima
     criterio: não verificado
 ---

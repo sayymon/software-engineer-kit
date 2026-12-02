@@ -18,6 +18,8 @@ funcionalidades:
 casosDeUso:
   - "[[inferencia_privada_local|Inferência privada local]]"
   - "[[chat_e_assistente_geral|Chat e assistente geral]]"
+  - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
+  - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelos:
   - "[[deepseek_r1|DeepSeek R1]]"
   - "[[gemma_4|Gemma 4]]"

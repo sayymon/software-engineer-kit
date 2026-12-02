@@ -52,6 +52,9 @@ destaques:
   - categoria: engenharia_reversa_ferramentas
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: engenharia_reversa_de_software
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Craft Anything
 ## Informações Básicas

@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[macos_dev_produtividade|macOS para dev e produtividade]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +38,10 @@ tags:
   - macos-dev-produtividade
 destaques:
   - categoria: macos_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pc_windows_macos_e_linux
+    variacao: pc-macos-dev
     nivel: qualidade-maxima
     criterio: não verificado
 ---

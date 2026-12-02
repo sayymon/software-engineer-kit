@@ -23,6 +23,9 @@ casosDeUso:
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[producao_de_podcast|Produção de podcast]]"
+  - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
+  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
   - free
@@ -64,6 +67,57 @@ destaques:
     criterio: não verificado
   - categoria: musica_audio
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: assistente_de_voz_em_tempo_real
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: atendimento_e_suporte
+    variacao: suporte-voz-telefone
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+    variacao: criador-podcast-musica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: dublagem_e_limpeza_de_audio
+    variacao: limpeza-ruido
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: musica_e_trilha_sonora
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: musica_e_trilha_sonora
+    variacao: efeitos-sonoros
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: musica_e_trilha_sonora
+    variacao: voz-cantada
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    variacao: narracao-ia-tempo-real
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: narracao_de_voz
+    variacao: narracao-video-explicativo
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_podcast
+    variacao: podcast-voz-sintetica
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: producao_de_video
+    variacao: video-apresentacao
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # ElevenLabs

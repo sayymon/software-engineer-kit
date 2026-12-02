@@ -12,6 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
+  - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -38,6 +39,14 @@ tags:
   - ios-dev-produtividade
 destaques:
   - categoria: ios_dev_produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: celular_android_e_ios
+    variacao: celular-ios-produtividade
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: gestao_de_tarefas_e_projetos
+    variacao: tarefas-lista-pessoal
     nivel: qualidade-maxima
     criterio: não verificado
 ---

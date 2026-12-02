@@ -46,6 +46,14 @@ destaques:
   - categoria: ui_componentes_web
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: design_de_interfaces_e_prototipo
+    variacao: ui-design-system
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-componentes
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Tailwind CSS
 ## Informações Básicas

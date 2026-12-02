@@ -10,13 +10,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[musica_audio|Música e áudio]]"
   - "[[geracao_audio|Ferramentas de áudio e voz]]"
-ferramentasRecomendadas:
-  - "[[suno|Suno]]"
-  - "[[elevenlabs|ElevenLabs]]"
-  - "[[audacity|Audacity]]"
-  - "[[whisper|Whisper]]"
-modelosRecomendados:
-  - "[[gpt_realtime_2_1|GPT-Realtime-2.1]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

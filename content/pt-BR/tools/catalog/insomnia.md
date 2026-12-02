@@ -43,6 +43,14 @@ destaques:
   - categoria: testes_documentacao_apis
     nivel: custo-beneficio
     criterio: não verificado
+  - casoDeUso: documentacao_de_software
+    variacao: doc-referencia-api
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: integracao_de_apis_e_webhooks
+    variacao: api-teste-contrato
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Insomnia
 ## Informações Básicas

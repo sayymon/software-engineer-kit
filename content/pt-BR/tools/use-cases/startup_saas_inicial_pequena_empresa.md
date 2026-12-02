@@ -14,13 +14,6 @@ categorias:
   - "[[autenticacao_identidade|Autenticação e identidade]]"
   - "[[pagamentos|Pagamentos]]"
   - "[[agente_codigo|Agente de código]]"
-ferramentasRecomendadas:
-  - "[[react|React]]"
-  - "[[postgresql|PostgreSQL]]"
-  - "[[vercel|Vercel]]"
-  - "[[stripe|Stripe]]"
-  - "[[claude_code|Claude-Code]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

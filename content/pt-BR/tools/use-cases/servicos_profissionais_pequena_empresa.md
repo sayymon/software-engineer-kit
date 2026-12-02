@@ -11,13 +11,6 @@ categorias:
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
   - "[[crm|CRM]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[zapsign|ZapSign]]"
-  - "[[docuseal|DocuSeal]]"
-  - "[[contabilizei|Contabilizei]]"
-  - "[[twenty|Twenty]]"
-  - "[[notion|Notion]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

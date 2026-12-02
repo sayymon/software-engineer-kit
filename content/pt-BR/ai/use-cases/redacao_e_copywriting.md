@@ -14,16 +14,6 @@ categorias:
   - "[[assistente_chat|Assistente de chat]]"
   - "[[email_transacional_marketing|E-mail transacional e marketing]]"
   - "[[modelo_fundacional|Modelo fundacional]]"
-ferramentasRecomendadas:
-  - "[[grammarly|Grammarly]]"
-  - "[[notion|Notion]]"
-  - "[[gemini|Gemini]]"
-  - "[[grok|Grok]]"
-  - "[[perplexity|Perplexity]]"
-modelosRecomendados:
-  - "[[gpt_6_1_terra|GPT-6.1 Terra]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[claude_sonnet_5_5|Claude Sonnet 5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

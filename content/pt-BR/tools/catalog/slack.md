@@ -49,6 +49,14 @@ destaques:
   - categoria: comunicacao_equipe
     nivel: essencial
     criterio: não verificado
+  - casoDeUso: reunioes_e_atas
+    variacao: reuniao-videoconferencia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: rh_e_recrutamento
+    variacao: rh-comunicacao-interna
+    nivel: custo-beneficio
+    criterio: não verificado
 ---
 # Slack
 ## Informações Básicas

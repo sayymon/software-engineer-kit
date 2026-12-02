@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source

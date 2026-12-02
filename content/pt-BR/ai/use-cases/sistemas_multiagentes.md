@@ -13,13 +13,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[framework_agentes|Framework de agentes]]"
   - "[[orquestracao_llm|Orquestração de LLM]]"
-ferramentasRecomendadas:
-  - "[[crewai|CrewAI]]"
-  - "[[langgraph|LangGraph]]"
-  - "[[adk_agent_development_kit|ADK]]"
-modelosRecomendados:
-  - "[[claude_opus_5_5|Claude Opus 5.5]]"
-  - "[[claude_haiku_5_5|Claude Haiku 5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

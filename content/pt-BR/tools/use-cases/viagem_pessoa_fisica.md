@@ -12,13 +12,6 @@ categorias:
   - "[[android_utilitarios|Android utilitários]]"
   - "[[ios_utilitarios|iOS utilitários]]"
   - "[[carro|Carro conectado]]"
-ferramentasRecomendadas:
-  - "[[perplexity|Perplexity]]"
-  - "[[deepl|DeepL]]"
-  - "[[libretranslate|LibreTranslate]]"
-  - "[[android_auto|Android Auto]]"
-  - "[[bitwarden|Bitwarden]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

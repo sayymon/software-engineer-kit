@@ -15,6 +15,7 @@ casosDeUso:
   - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
   - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
+  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -46,6 +47,18 @@ destaques:
     criterio: não verificado
   - categoria: ecommerce_lojas
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: loja_virtual_pequena_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: operacao_de_loja_virtual
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: varejo_de_grande_escala_grande_empresa
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: varejo_omnichannel_media_empresa
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Shopify

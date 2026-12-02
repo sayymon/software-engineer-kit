@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[status_incidentes|Status e incidentes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -37,6 +38,13 @@ tags:
 destaques:
   - categoria: status_incidentes
     nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: resposta_a_incidentes
+    variacao: inc-comunicacao-status
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # Atlassian Statuspage

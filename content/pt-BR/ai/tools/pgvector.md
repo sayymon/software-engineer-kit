@@ -22,6 +22,12 @@ funcionalidades:
 casosDeUso:
   - "[[rag_sobre_base_de_conhecimento|RAG sobre base de conhecimento]]"
   - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
+  - "[[atendimento_e_suporte|Atendimento e suporte]]"
+  - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
+  - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
+  - "[[curso_e_infoproduto|Curso e infoproduto]]"
+  - "[[geracao_de_embeddings_para_busca|Geração de embeddings para busca]]"
+  - "[[prototipacao_de_rag|Prototipação de RAG]]"
 modelos: []
 modeloContratacao:
   - open-source

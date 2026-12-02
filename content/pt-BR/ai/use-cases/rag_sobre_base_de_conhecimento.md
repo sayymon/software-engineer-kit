@@ -14,14 +14,6 @@ categorias:
   - "[[rag_categoria|Ferramentas de RAG]]"
   - "[[vector_store|Vector store]]"
   - "[[banco_grafos|Banco de grafos]]"
-ferramentasRecomendadas:
-  - "[[llamaindex|LlamaIndex]]"
-  - "[[pinecone|Pinecone]]"
-  - "[[pgvector|pgvector]]"
-  - "[[chromadb|ChromaDB]]"
-modelosRecomendados:
-  - "[[text_embedding_3_large|text-embedding-3-large]]"
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
 criteriosDesempate:
   - privacidade-de-dados
   - custo

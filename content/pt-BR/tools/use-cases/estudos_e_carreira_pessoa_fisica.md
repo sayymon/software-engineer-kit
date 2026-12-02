@@ -12,13 +12,6 @@ categorias:
   - "[[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]]"
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
   - "[[playgrounds_utilitarios_online|Playgrounds e utilitários online]]"
-ferramentasRecomendadas:
-  - "[[freecodecamp|freeCodeCamp]]"
-  - "[[developer_roadmap|Developer Roadmap]]"
-  - "[[stack_overflow|Stack Overflow]]"
-  - "[[notebooklm|NotebookLM]]"
-  - "[[obsidian|Obsidian (ferramenta)]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -13,6 +13,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
+  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
 modelos: []
 modeloContratacao:
   - per-seat
@@ -37,6 +39,20 @@ tags:
   - ci-cd-deploy
 destaques:
   - categoria: ci_cd_deploy
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    variacao: auto-dev-pipeline-ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-deploy-gitops
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: software_b2b_media_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

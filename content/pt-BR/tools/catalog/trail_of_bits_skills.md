@@ -39,6 +39,10 @@ destaques:
   - categoria: skills_seguranca
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: seguranca_de_codigo_e_dependencias
+    variacao: sec-revisao-agente
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Trail of Bits Skills
 ## Informações Básicas

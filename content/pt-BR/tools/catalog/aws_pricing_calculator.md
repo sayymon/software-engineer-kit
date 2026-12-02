@@ -11,7 +11,9 @@ aliases:
 categorias:
   - "[[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
+  - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
 modelos: []
 modeloContratacao:
   - free
@@ -37,6 +39,14 @@ tags:
   - precos-custos-nuvem-ia
 destaques:
   - categoria: precos_custos_nuvem_ia
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
+    variacao: arq-custos-nuvem
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: provisionamento_de_infraestrutura
+    variacao: iac-custo-previsto
     nivel: qualidade-maxima
     criterio: não verificado
 ---

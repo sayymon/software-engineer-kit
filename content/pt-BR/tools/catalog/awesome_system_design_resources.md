@@ -10,7 +10,8 @@ aliases:
 categorias:
   - "[[system_design_arquitetura|System design e arquitetura]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -35,6 +36,9 @@ tags:
   - system-design-arquitetura
 destaques:
   - categoria: system_design_arquitetura
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: arquitetura_e_system_design
     nivel: qualidade-maxima
     criterio: não verificado
 ---

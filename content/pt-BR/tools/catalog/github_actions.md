@@ -14,6 +14,7 @@ funcionalidades: []
 casosDeUso:
   - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
+  - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -43,6 +44,20 @@ destaques:
     criterio: não verificado
   - categoria: ci_cd_deploy
     nivel: essencial
+    criterio: não verificado
+  - casoDeUso: automacao_de_desenvolvimento
+    variacao: auto-dev-pipeline-ia
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: pipelines_de_ci_e_cd
+    variacao: cicd-deploy-gitops
+    nivel: custo-beneficio
+    criterio: não verificado
+  - casoDeUso: software_b2b_media_empresa
+    nivel: custo-beneficio
     criterio: não verificado
 ---
 # GitHub Actions

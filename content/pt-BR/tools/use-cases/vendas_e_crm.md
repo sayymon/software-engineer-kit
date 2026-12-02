@@ -16,13 +16,6 @@ categorias:
   - "[[pesquisa_busca|Pesquisa e busca]]"
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[bi_dashboards|BI e dashboards]]"
-ferramentasRecomendadas:
-  - "[[hubspot_crm|HubSpot CRM]]"
-  - "[[zapsign|ZapSign]]"
-  - "[[perplexity|Perplexity]]"
-  - "[[firecrawl|Firecrawl]]"
-  - "[[mailchimp|Mailchimp]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

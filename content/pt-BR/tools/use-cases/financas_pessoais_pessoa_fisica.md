@@ -11,12 +11,6 @@ categorias:
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
   - "[[senhas_segredos|Gerenciador de senhas e segredos]]"
   - "[[assistente_chat|Assistente de chat]]"
-ferramentasRecomendadas:
-  - "[[microsoft_excel|Microsoft Excel]]"
-  - "[[nocodb|NocoDB]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[chatgpt|ChatGPT]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

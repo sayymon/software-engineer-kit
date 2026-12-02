@@ -13,7 +13,10 @@ categorias:
 padroes:
   - "[[tool_use|Tool Use]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[automacao_de_navegador_e_rpa|Automação de navegador e RPA]]"
 modelos: []
 modeloContratacao:
   - open-source

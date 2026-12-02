@@ -12,15 +12,6 @@ categorias:
   - "[[edicao_imagem|Edição de imagem]]"
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
   - "[[automacao_nocode|Automação e no-code]]"
-ferramentasRecomendadas:
-  - "[[canva|Canva]]"
-  - "[[midjourney|Midjourney]]"
-  - "[[n8n|n8n]]"
-  - "[[adobe_photoshop|Adobe Photoshop]]"
-  - "[[gimp|GIMP]]"
-modelosRecomendados:
-  - "[[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]"
-  - "[[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -14,13 +14,6 @@ categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
-ferramentasRecomendadas:
-  - "[[slack|Slack]]"
-  - "[[otter_ai|Otter.ai]]"
-  - "[[notion|Notion]]"
-  - "[[microsoft_teams|Microsoft Teams]]"
-  - "[[granola|Granola]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

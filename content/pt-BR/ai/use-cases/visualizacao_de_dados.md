@@ -11,13 +11,6 @@ funcionalidadesNecessarias:
 categorias:
   - "[[visualizacao_ia|Visualização com IA]]"
   - "[[assistente_chat|Assistente de chat]]"
-ferramentasRecomendadas:
-  - "[[napkin|Napkin]]"
-  - "[[chatgpt|ChatGPT]]"
-  - "[[claude|Claude AI]]"
-modelosRecomendados:
-  - "[[gemini_3_8_flash|Gemini 3.8 Flash]]"
-  - "[[gpt_5_5|GPT-5.5]]"
 criteriosDesempate:
   - custo
   - privacidade-de-dados

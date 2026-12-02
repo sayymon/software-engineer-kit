@@ -17,7 +17,8 @@ padroes:
   - "[[mediator|Mediator]]"
   - "[[observer|Observer]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -46,6 +47,10 @@ tags:
   - frontend-web
 destaques:
   - categoria: frameworks_frontend_web
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: prototipacao_de_front_end
+    variacao: proto-framework-web
     nivel: qualidade-maxima
     criterio: não verificado
 ---

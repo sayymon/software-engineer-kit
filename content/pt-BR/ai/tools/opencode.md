@@ -18,6 +18,13 @@ funcionalidades:
 casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[programacao_em_par|Programação em par]]"
+  - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
+  - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
+  - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
+  - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
+  - "[[refatoracao_de_codigo|Refatoração de código]]"
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
+  - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
   - open-source

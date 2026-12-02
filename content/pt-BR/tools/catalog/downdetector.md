@@ -11,7 +11,8 @@ aliases:
 categorias:
   - "[[status_incidentes|Status e incidentes]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[resposta_a_incidentes|Resposta a incidentes]]"
 modelos: []
 modeloContratacao:
   - free

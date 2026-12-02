@@ -10,12 +10,6 @@ funcionalidadesNecessarias:
   - "[[multimodal|Multimodal]]"
 categorias:
   - "[[geracao_imagem|Ferramentas de geração de imagem]]"
-ferramentasRecomendadas:
-  - "[[midjourney|Midjourney]]"
-  - "[[stable_diffusion|Stable Diffusion]]"
-modelosRecomendados:
-  - "[[gpt_image_2_6_sunburst|GPT-Image-2.6 Sunburst]]"
-  - "[[gemini_nano_banana_2_1|Gemini Nano Banana 2.1]]"
 criteriosDesempate:
   - lock-in
   - custo

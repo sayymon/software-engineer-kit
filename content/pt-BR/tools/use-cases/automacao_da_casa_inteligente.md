@@ -15,13 +15,6 @@ categorias:
   - "[[automacao_nocode|Automação e no-code]]"
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[linux_utilitarios|Linux utilitários]]"
-ferramentasRecomendadas:
-  - "[[google_home|Google Home]]"
-  - "[[n8n|n8n]]"
-  - "[[immich|Immich]]"
-  - "[[bitwarden|Bitwarden]]"
-  - "[[apple_casa_homekit|Apple Casa (HomeKit)]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

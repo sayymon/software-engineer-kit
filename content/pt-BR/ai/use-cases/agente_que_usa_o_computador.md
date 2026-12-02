@@ -15,13 +15,6 @@ categorias:
   - "[[agente_codigo|Agente de código]]"
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[pesquisa_busca|Pesquisa e busca]]"
-ferramentasRecomendadas:
-  - "[[manus|Manus]]"
-  - "[[github_copilot|GitHub Copilot]]"
-  - "[[cursor|Cursor]]"
-  - "[[kiro_ide|Kiro-IDE]]"
-  - "[[docker_desktop|Docker Desktop]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

@@ -42,6 +42,12 @@ destaques:
   - categoria: wearables_oculos
     nivel: qualidade-maxima
     criterio: não verificado
+  - casoDeUso: saude_e_rotina_pessoa_fisica
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: wearables_e_oculos_inteligentes
+    nivel: qualidade-maxima
+    criterio: não verificado
 ---
 # Apple Watch
 ## Informações Básicas

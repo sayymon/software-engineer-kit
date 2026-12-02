@@ -14,13 +14,6 @@ categorias:
   - "[[containers_orquestracao|Containers e orquestração]]"
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
   - "[[suporte_atendimento|Suporte e atendimento]]"
-ferramentasRecomendadas:
-  - "[[confluent_cloud|Confluent Cloud]]"
-  - "[[clickhouse|ClickHouse]]"
-  - "[[datadog|Datadog]]"
-  - "[[kubernetes|Kubernetes (ferramenta)]]"
-  - "[[zendesk|Zendesk]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados

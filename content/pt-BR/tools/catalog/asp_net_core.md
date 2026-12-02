@@ -19,7 +19,8 @@ padroes:
   - "[[singleton|Singleton]]"
   - "[[template_method|Template Method]]"
 funcionalidades: []
-casosDeUso: []
+casosDeUso:
+  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -50,6 +51,9 @@ tags:
   - backend-dotnet
 destaques:
   - categoria: frameworks_backend
+    nivel: qualidade-maxima
+    criterio: não verificado
+  - casoDeUso: startup_saas_inicial_pequena_empresa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

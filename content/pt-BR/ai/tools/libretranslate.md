@@ -13,6 +13,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
+  - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
+  - "[[traducao_de_textos|Tradução de textos]]"
 modelos: []
 modeloContratacao:
   - open-source

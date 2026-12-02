@@ -12,13 +12,6 @@ categorias:
   - "[[musica_audio|Música e áudio]]"
   - "[[apresentacoes_slides|Apresentações e slides]]"
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
-ferramentasRecomendadas:
-  - "[[capcut|CapCut]]"
-  - "[[davinci_resolve|DaVinci Resolve]]"
-  - "[[canva|Canva]]"
-  - "[[audacity|Audacity]]"
-  - "[[suno|Suno]]"
-modelosRecomendados: []
 criteriosDesempate:
   - custo
   - privacidade-de-dados
