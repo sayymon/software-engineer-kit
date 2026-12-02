@@ -42,6 +42,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [ ] 4.3 Mover uma área por commit (som, busca, jornadas, ecossistema, catálogo, home, nota, fluxos), trazendo a lógica que hoje está em `lib/`, com `index.ts` e comparação do build. _Requirement 4_
 - [ ] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/fluxo/`. _Requirement 4_
 - [ ] 4.5 Dividir `render/entity.ts` (estratégia por tipo), `catalog-app/island.ts`, `ecossistema/main.ts` e `flow-mermaid/index.ts`. _Requirement 4_
+- [ ] 4.5b Áreas de teste com os nomes dos contextos (`flows`, `catalog`, `journeys`) e `telas-largas` distribuída nas áreas a que pertence (ADR 0006). _Requirements 4, 7_
 - [ ] 4.6 Regras de dependência do modo relatório para erro, mais o teste do mapa de componentes. _Requirements 2, 4_
 - [ ] 4.7 ADR 0008 e visão geral atualizados com a estrutura final. _Requirement 5_
 
