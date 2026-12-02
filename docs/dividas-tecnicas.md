@@ -61,6 +61,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Observado em:** 2026-11-30
 - **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
 - **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
+- **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
 - **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
 - **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
 
@@ -76,12 +77,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Observado em:** 2026-11-30
 - **Evidência:** `npm run schema:gen` na `main` acrescenta `diagrama` em `schema/json/{decisao,demanda,no,tarefa}.json` (campo da v2.1.0).
 - **Proposta:** regenerar e criar um teste que compare o gerado com o versionado.
-
-### DT-15 · Testes de navegador fora do CI
-- **Prioridade:** alta
-- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 11.1, 11.4 e 11.5 de `experiencia-fluxos-catalogo`)
-- **Evidência:** `.github/workflows/pr.yml` roda `validate`, `npm test`, `build` e `smoke`, mas não `npm run test:browser`. Os 201 testes de navegador só rodam quando alguém os executa localmente antes do PR. A matriz de sobreposição de rótulos de todas as demandas (`label-overlap.spec.ts`) também não roda agendada.
-- **Proposta:** job de Playwright no `pr.yml` (`npx playwright install --with-deps chromium` e `npm run test:browser`), obrigatório para o merge; com a DT-01, rodar só as áreas afetadas. A matriz completa de sobreposição em um workflow agendado, não obrigatório.
 
 ### DT-16 · Orçamentos de desempenho sem asserção no CI
 - **Prioridade:** média
@@ -114,6 +109,13 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Proposta:** mover os tipos compartilhados para um arquivo próprio (`flow-app/tipos.ts` e `lib/guide/tipos.ts`) e passar `sem-ciclo-de-tipo` para erro. Cabe na Fase 4.
 
 ## Pagas
+
+### DT-15 · Testes de navegador fora do CI
+- **Prioridade:** alta
+- **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 11.1, 11.4 e 11.5 de `experiencia-fluxos-catalogo`)
+- **Evidência:** `.github/workflows/pr.yml` roda `validate`, `npm test`, `build` e `smoke`, mas não `npm run test:browser`. Os 201 testes de navegador só rodam quando alguém os executa localmente antes do PR. A matriz de sobreposição de rótulos de todas as demandas (`label-overlap.spec.ts`) também não roda agendada.
+- **Proposta:** job de Playwright no `pr.yml` (`npx playwright install --with-deps chromium` e `npm run test:browser`), obrigatório para o merge; com a DT-01, rodar só as áreas afetadas. A matriz completa de sobreposição em um workflow agendado, não obrigatório.
+- **Paga em:** 2026-12-02, job `browser` no `pr.yml` (build com base na raiz, Chromium e `npm run test:browser`, cerca de 7 minutos) e `browser` em `REQUIRED_CHECKS` de `tools/github/apply-settings.sh`. Uma nova tentativa só no CI. Rodar só as áreas afetadas segue com a DT-01.
 
 ### DT-03 · `npm run preview` encerra antes de ficar pronto
 - **Prioridade:** média
