@@ -107,6 +107,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** a página `/ecossistema/` abre pelo menu e aceita foco pelo endereço (`#f=<id>`, `lib/ecossistema/estado.ts`), mas as páginas de nota e de demanda não têm o link "Ver no ecossistema" que abre o grafo já centrado nelas.
 - **Proposta:** link `…/ecossistema/#f=<id>` no cabeçalho da nota e da demanda, só para ids que existem no payload do Ecossistema.
 
+### DT-20 · Ciclos de `import type`
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-02, tarefa 1.4 da spec `arquitetura-e-organizacao`
+- **Evidência:** `npm run deps` aponta 5 avisos `sem-ciclo-de-tipo`. Quatro em `site/src/flow-app`: `renderer.ts` importa `perspectives/mermaid.ts`, `perspectives/texto.ts` e `expansao.ts`, que importam de volta os tipos `EstadoDiagrama`, `InstanciaRenderizador` e `Renderizador`. Um em `lib/guide`: `index.ts` reexporta `rastreio.ts`, que usa `validate/dados.ts`, que importa o tipo `GuideDoc` de `index.ts`. Nenhum existe em tempo de execução.
+- **Proposta:** mover os tipos compartilhados para um arquivo próprio (`flow-app/tipos.ts` e `lib/guide/tipos.ts`) e passar `sem-ciclo-de-tipo` para erro. Cabe na Fase 4.
+
 ## Pagas
 
 ### DT-03 · `npm run preview` encerra antes de ficar pronto
