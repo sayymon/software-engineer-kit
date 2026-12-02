@@ -1,0 +1,14 @@
+{
+  "produto": "azure-service-bus",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "observacao": "unidade base por mês; operações de mensagem cobradas à parte; API de preços de varejo oficial da Azure; região eastus, medidor representativo; outras regiões e medidores diferem",
+      "fonte": "https://prices.azure.com/api/retail/prices",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_dynamodb",
+  "planos": [
+    {
+      "nome": "Sob demanda (escrita)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.625,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de unidades de escrita; leitura a US$ 0,125 por milhão; API de preços oficial; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDynamoDB/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}
