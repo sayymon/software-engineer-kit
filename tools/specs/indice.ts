@@ -69,7 +69,8 @@ export function problemasDasSpecs(specs: Spec[], root: string): string[] {
   return problemas;
 }
 
-const celula = (texto: string): string => texto.replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
+/** Table cell text: the backslash is escaped first, then the pipe, so neither breaks the Markdown table. */
+export const celula = (texto: string): string => texto.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
 
 function progresso(t: Tarefas | undefined): string {
   if (!t) return 'sem tasks.md';

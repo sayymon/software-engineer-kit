@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { contarTarefas, gerarIndice, lerEstado, lerSpecs, problemasDasSpecs } from '../../tools/specs/indice';
+import { celula, contarTarefas, gerarIndice, lerEstado, lerSpecs, problemasDasSpecs } from '../../tools/specs/indice';
 import { specs as checkDasSpecs } from '../../tools/validate/checks/specs';
 import { createContext } from '../../tools/validate/context';
 
@@ -34,6 +34,14 @@ describe('contarTarefas', () => {
   it('counts done, open and struck tasks, including the optional marker', () => {
     const tasks = ['- [x] 1.1 feita', '- [ ] 1.2 aberta', '  - [x] 1.3 subtarefa feita', '- [x] ~~1.4 saiu~~ (superada)', '- [ ]* 1.5 opcional', 'texto - [ ] no meio'].join('\n');
     expect(contarTarefas(tasks)).toEqual({ feitas: 2, abertas: 2, riscadas: 1 });
+  });
+});
+
+describe('celula', () => {
+  it('escapes the backslash before the pipe and folds whitespace', () => {
+    expect(celula('a | b')).toBe('a \\| b');
+    expect(celula('c:\\x\\|y')).toBe('c:\\\\x\\\\\\|y');
+    expect(celula(' linha\n  nova ')).toBe('linha nova');
   });
 });
 
