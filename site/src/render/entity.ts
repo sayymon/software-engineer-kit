@@ -391,7 +391,7 @@ function alternatives(ctx: Ctx, page: Page): Page[] {
 function relationIds(value: unknown): string[] {
   const out: string[] = [];
   for (const v of Array.isArray(value) ? value : []) {
-    const m = typeof v === 'string' ? /^\[\[([^\[\]|#]+)/.exec(v) : null;
+    const m = typeof v === 'string' ? /^\[\[([^[\]|#]+)/.exec(v) : null;
     if (m) out.push(m[1].trim());
   }
   return out;

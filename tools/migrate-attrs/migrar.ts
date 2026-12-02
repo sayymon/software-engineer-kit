@@ -19,7 +19,7 @@ export function migrarNota(texto: string): { texto: string; mudancas: string[] }
   const m = /^---\n([\s\S]*?\n)---\n/.exec(texto);
   if (!m) return { texto, mudancas: [] };
   const dados = (YAML.parse(m[1]) ?? {}) as Record<string, unknown>;
-  let linhas = m[1].split('\n');
+  const linhas = m[1].split('\n');
   let corpo = texto.slice(m[0].length);
   const mudancas: string[] = [];
   for (const r of regrasDoTipo(String(dados.tipo))) {

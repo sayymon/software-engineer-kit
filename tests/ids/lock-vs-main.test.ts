@@ -8,7 +8,7 @@ import type { IdLock } from '@lib/ids';
 const root = new URL('../../', import.meta.url).pathname;
 
 /** Lista os ids presentes no lock base e ausentes no lock atual (entidades e passos de guia). */
-export function idsRemovidos(base: IdLock, atual: IdLock): string[] {
+function idsRemovidos(base: IdLock, atual: IdLock): string[] {
   const out: string[] = [];
   const entidades = new Set(atual.entities);
   for (const id of base.entities) if (!entidades.has(id)) out.push(id);

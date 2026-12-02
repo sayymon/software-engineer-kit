@@ -202,7 +202,7 @@ describe('tarefa (Requirement 6.1)', () => {
     ].map((b) => b.textContent);
     expect(noMapa).toContain('ADRs');
     expect(secao('tecnicas')).toBeNull();
-    const papeis = [...(secao('papeis')?.querySelectorAll('li') ?? [])].map((li) => [
+    const papeis = [...(secao('papeis')!.querySelectorAll('li') ?? [])].map((li) => [
       [...li.querySelectorAll('abbr')].map((a) => a.textContent).join(''),
       li.querySelector('button')?.textContent,
     ]);
@@ -243,7 +243,7 @@ describe('tarefa (Requirement 6.1)', () => {
 
   it('turns a related item into a button that pushes it on the history', async () => {
     await abrir('a_t1');
-    (secao('papeis')?.querySelector('button') as HTMLButtonElement).click();
+    (secao('papeis')!.querySelector('button') as HTMLButtonElement).click();
     expect(modal.pilha().map((i) => `${i.tipo}:${i.id}`)).toEqual(['no:a_t1', 'papel:pm']);
     await tick();
     expect(dialogo().querySelector('h2')?.textContent).toBe('PM'); // the heading takes the name of the item once the content loads

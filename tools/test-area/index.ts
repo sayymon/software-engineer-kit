@@ -28,7 +28,7 @@ function main(): number {
     listar();
     return 0;
   }
-  if (!Object.prototype.hasOwnProperty.call(AREAS_DE_TESTE, nome)) {
+  if (!Object.hasOwn(AREAS_DE_TESTE, nome)) {
     console.error(`Área desconhecida: ${nome}\n`);
     listar();
     return 2;

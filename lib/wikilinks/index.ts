@@ -12,7 +12,7 @@ export type WikiLink = {
   end: number;
 };
 
-const LINK_RE = /(!?)\[\[([^\[\]\n|#]+?)(?:#([^\[\]\n|]*))?(?:\|([^\[\]\n]*))?\]\]/g;
+const LINK_RE = /(!?)\[\[([^[\]\n|#]+?)(?:#([^[\]\n|]*))?(?:\|([^[\]\n]*))?\]\]/g;
 
 /** Ranges of fenced code blocks and inline code spans. */
 function codeRanges(text: string): Array<[number, number]> {
@@ -76,6 +76,6 @@ export function formatWikilink(link: Pick<WikiLink, 'id' | 'section' | 'label' |
 
 /** Target id of a front matter relation value such as `"[[id|label]]"`. Returns null for other strings. */
 export function linkTarget(value: string): string | null {
-  const m = /^\[\[([^\[\]\n|#]+?)(?:#[^\[\]\n|]*)?(?:\|[^\[\]\n]*)?\]\]$/.exec(value.trim());
+  const m = /^\[\[([^[\]\n|#]+?)(?:#[^[\]\n|]*)?(?:\|[^[\]\n]*)?\]\]$/.exec(value.trim());
   return m ? m[1].trim() : null;
 }

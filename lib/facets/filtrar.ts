@@ -20,7 +20,7 @@
 // para uma Faceta selecionada é a contagem "disponível" (os outros valores de `F` são trocados por `v`, padrão de facetas).
 // Valores com contagem 0 continuam listados. Facetas inaplicáveis ficam sem contagens.
 
-import { type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas } from './index';
+import type { DefinicaoDeFaceta, EntidadeFacetavel, IndiceDeFacetas } from './index';
 
 export interface FiltroDeFacetas {
   /** campo da Faceta -> valores selecionados (OU). Lista vazia ou ausente = sem Filtro. */

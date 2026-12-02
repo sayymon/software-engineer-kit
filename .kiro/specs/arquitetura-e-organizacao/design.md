@@ -51,6 +51,7 @@ Estado: rascunho em <data>: <de onde veio>.
 
 - **Tipos:** paga a DT-04 (tipos de `d3-force-3d`, `ids` em `EngineDoCatalogo`, `IntersectionObserver`) e adiciona `tsc --noEmit -p site` e `-p .` como check `tipos` do `validate`.
 - **Linter:** Biome (decisão do dono 4) com formatação, `noUnusedImports` e `useImportType`. Primeiro PR só formata, sem mudar lógica, para o diff ser revisável.
+  Regras do conjunto recomendado desligadas, por serem idiomas do projeto e não defeitos: `noAssignInExpressions` (`(x ??= []).push(...)` e memo com `map.set(k, (v = ...))`) e `useIterableCallbackReturn` (`forEach((x) => set.add(x))` em uma linha). Também `noNonNullAssertion`, `useTemplate` e `noExplicitAny`. Uso proposital de uma regra ligada leva `biome-ignore` com o motivo, como o regex que remove caracteres de controle em `lib/flow-mermaid`. Na CI, erro falha e aviso só anota.
 - **Dependências:** `dependency-cruiser` com `.dependency-cruiser.cjs`:
 
 | Regra | De | Para | Proibido |

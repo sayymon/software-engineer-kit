@@ -4,7 +4,7 @@
 // the text of the active scene, so they never pass behind the title, the text or the search. The first scene shows all of
 // them; the other scenes keep a smaller share. A decorative layer (links with tabindex -1): the same pages are reachable from
 // the lists and from the search.
-import * as THREE from 'three';
+import type * as THREE from 'three';
 import { corDe } from '@lib/ecossistema/camadas';
 
 /** Catalog types worth showing: concepts, tools and roles people recognize. */
