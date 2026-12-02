@@ -61,7 +61,8 @@ Estado: rascunho em <data>: <de onde veio>.
 | `lib-por-alias` | `^site/` | caminho relativo para `lib/` | sempre (lint de import) |
 | `sem-ciclo` | qualquer | qualquer | ciclos |
 
-  A regra entra primeiro como relatório (estado atual), depois como erro, quando a Fase 4 terminar.
+  A regra entra primeiro como relatório (estado atual), depois como erro, quando a Fase 4 terminar. Regra que já é cumprida entra direto como erro: `lib-puro`, `lib-por-alias` e `sem-ciclo`. O ciclo foi dividido: `sem-ciclo` (erro) olha só imports que existem em tempo de execução, e `sem-ciclo-de-tipo` (aviso) conta ciclos feitos de `import type`, que somem na compilação mas acoplam os módulos.
+  O TypeScript 7.0 nativo não tem a API de compilador que o `dependency-cruiser` usa, então a configuração usa o parser `swc` (`@swc/core`). Quando o TypeScript 7.1 sair, dá para voltar ao parser padrão e remover o `@swc/core`.
 - **Preview:** `package.json` passa a chamar o preview como o smoke faz (`KIT_ROOT`, `--root` absoluto e `--host`), isolando qual falta (DT-03); o smoke encerra com `astro preview stop` (DT-02).
 
 ## 3. Template de HTML seguro

@@ -52,6 +52,7 @@ path = [
   "package-lock.json",
   "tsconfig.json",
   "biome.json",
+  ".dependency-cruiser.cjs",
   "vitest.config.ts",
   "playwright.config.ts",
   "THIRD-PARTY-NOTICES.md",
