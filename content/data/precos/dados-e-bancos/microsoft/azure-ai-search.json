@@ -1,0 +1,14 @@
+{
+  "produto": "azure-ai-search",
+  "planos": [
+    {
+      "nome": "Basic",
+      "cobranca": "por-uso",
+      "valorUSD": 0.101,
+      "unidade": "hora",
+      "observacao": "por unidade por hora; API de preços de varejo oficial da Azure; região eastus, medidor representativo; outras regiões e medidores diferem",
+      "fonte": "https://prices.azure.com/api/retail/prices",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "produto": "azure-functions",
+  "planos": [
+    {
+      "nome": "Consumo (execuções)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de execuções; tempo de execução a US$ 0,000016 por GB-segundo; API de preços de varejo oficial da Azure; região eastus, medidor representativo; outras regiões e medidores diferem",
+      "fonte": "https://prices.azure.com/api/retail/prices",
+      "data": "2026-12-02"
+    }
+  ]
+}

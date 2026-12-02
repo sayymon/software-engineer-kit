@@ -1,0 +1,14 @@
+{
+  "produto": "aws_kms",
+  "planos": [
+    {
+      "nome": "Chave gerenciada pelo cliente",
+      "cobranca": "assinatura",
+      "valorUSD": 1,
+      "unidade": "mes",
+      "observacao": "por chave por mês; API de preços oficial; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/awskms/current/index.json",
+      "data": "2026-12-02"
+    }
+  ]
+}
