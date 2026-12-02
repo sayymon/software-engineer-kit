@@ -97,6 +97,22 @@ const SCENARIOS: Scenario[] = [
     expect: { destaques: 'fail' },
   },
   {
+    name: 'abstract note linking to a tool fails nivel',
+    files: {
+      'content/pt-BR/tools/pat.md': '---\nid: pat\ntipo: padrao\nnome: Pat\npublico: false\n---\nVeja [[ferr]].\n',
+      'content/pt-BR/tools/ferr.md': '---\nid: ferr\ntipo: ferramenta\nnome: Ferr\npublico: false\n---\nTexto limpo.\n',
+    },
+    expect: { nivel: 'fail' },
+  },
+  {
+    name: 'tool linking to an abstract note passes nivel',
+    files: {
+      'content/pt-BR/tools/pat.md': '---\nid: pat\ntipo: padrao\nnome: Pat\npublico: false\n---\nTexto limpo.\n',
+      'content/pt-BR/tools/ferr.md': '---\nid: ferr\ntipo: ferramenta\nnome: Ferr\npublico: false\n---\nVeja [[pat]].\n',
+    },
+    expect: { nivel: 'ok' },
+  },
+  {
     name: 'dash and emoji fail estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '## \u{1F4DD} Título\nUm \u2014 dois.') },
     expect: { estilo: 'fail' },

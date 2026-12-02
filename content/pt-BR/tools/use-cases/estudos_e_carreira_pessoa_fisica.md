@@ -25,19 +25,6 @@ nicho: aprendizado contínuo e transição de carreira
 nivel: caso
 eixo: cenario
 macro: "[[vida_pessoal|Vida pessoal]]"
-faixasPadrao:
-  maisBarata:
-    - "[[freecodecamp|freeCodeCamp]]"
-    - tabela:the-odin-project
-    - tabela:cs50
-  custoBeneficio:
-    - "[[udemy|Udemy (ferramenta)]]"
-    - tabela:scrimba
-    - tabela:exercism
-  qualidadeMaxima:
-    - "[[frontend_masters|Frontend Masters]]"
-    - tabela:oreilly
-    - tabela:deeplearning-ai
 variacoes:
   - id: estudo-aprender-programar
     nome: Aprender a programar
@@ -45,7 +32,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[raciocinio|Raciocínio]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Pessoa física estudando
@@ -62,20 +48,6 @@ variacoes:
     funcionalidades:
       - "[[busca_na_web|Busca na web]]"
       - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[developer_roadmap|Developer Roadmap]]"
-      - tabela:coding-interview-university
-      - tabela:the-algorithms
-    custoBeneficio:
-      - "[[project_based_learning|Project Based Learning]]"
-      - tabela:build-your-own-x
-      - tabela:30-seconds-of-code
-    qualidadeMaxima:
-      - "[[javascript_algorithms|JavaScript Algorithms]]"
-      - tabela:you-dont-know-js
-      - tabela:33-js-concepts
-    justificativaFerramentas: "Muda Volume típico para dezenas de projetos e vagas no ano: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -103,20 +75,6 @@ Montar uma trilha de estudos em tecnologia com cursos, roadmaps, comunidade e um
 - [[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]] - tirar dúvidas e ver soluções
 - [[estudo_base_conhecimento|Estudo e base de conhecimento]] - notas e resumos conectados
 - [[playgrounds_utilitarios_online|Playgrounds e utilitários online]] - praticar sem instalar nada
-## Recomendações
-- [[freecodecamp|freeCodeCamp]] - currículo gratuito e prático
-- [[developer_roadmap|Developer Roadmap]] - roadmaps visuais por carreira
-- [[stack_overflow|Stack Overflow]] - perguntas e respostas técnicas
-- [[notebooklm|NotebookLM]] - resumos e perguntas sobre o material estudado
-- [[obsidian|Obsidian (ferramenta)]] - base de notas local em Markdown
-## Variações
-- **Aprender a programar** (`estudo-aprender-programar`): Trilhas gratuitas e roteiros para quem começa. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[raciocinio|Raciocínio]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Pessoa física estudando; Regulação aplicável: Nenhuma específica; Volume típico: Algumas horas de estudo por semana.
-- **Transição de carreira** (`estudo-transicao-carreira`): Mapa de habilidades, comunidade e base de notas de estudo. Funcionalidades: [[busca_na_web|Busca na web]], [[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]. Mais barata: [[developer_roadmap|Developer Roadmap]], Coding Interview University, The Algorithms (Python). Custo-benefício: [[project_based_learning|Project Based Learning]], Build Your Own X, 30 Seconds of Code. Qualidade máxima: [[javascript_algorithms|JavaScript Algorithms]], You Don't Know JS, 33 JS Concepts. Por que difere do caso: Muda Volume típico para dezenas de projetos e vagas no ano: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Pessoa física estudando; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de projetos e vagas no ano.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[freecodecamp|freeCodeCamp]], The Odin Project, CS50
-- **Custo-benefício:** [[udemy|Udemy (ferramenta)]], Scrimba, Exercism
-- **Qualidade máxima:** [[frontend_masters|Frontend Masters]], O'Reilly Learning, DeepLearning.AI
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

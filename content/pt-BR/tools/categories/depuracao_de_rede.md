@@ -6,10 +6,6 @@ aliases: []
 descricao: "Inspeção de tráfego e túneis para expor serviços locais."
 slug: depuracao-de-rede-e-tuneis
 grupo: Desenvolvimento e entrega
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: ""
 guia: []
 tags:

@@ -30,19 +30,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[infraestrutura_devops_e_seguranca|Infraestrutura, DevOps e segurança]]"
-faixasPadrao:
-  maisBarata:
-    - "[[opentofu|OpenTofu]]"
-    - tabela:ansible
-    - tabela:terragrunt
-  custoBeneficio:
-    - "[[terraform|Terraform]]"
-    - tabela:pulumi
-    - tabela:aws-cdk
-  qualidadeMaxima:
-    - "[[hcp_terraform|HCP Terraform]]"
-    - tabela:spacelift
-    - tabela:env0
 variacoes:
   - id: iac-declarativo
     nome: Provisionamento declarativo
@@ -50,7 +37,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Linguagem ou runtime
         valor: HCL, linguagem declarativa de recursos
@@ -67,20 +53,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[edicao_de_codebase|Edição de codebase]]"
-    herdaFerramentas: false
-    maisBarata:
-      - tabela:aws-cdk
-      - "[[opentofu|OpenTofu]]"
-      - "[[terraform|Terraform]]"
-    custoBeneficio:
-      - tabela:pulumi
-      - tabela:terragrunt
-      - tabela:sst
-    qualidadeMaxima:
-      - "[[hcp_terraform|HCP Terraform]]"
-      - tabela:spacelift
-      - tabela:env0
-    justificativaFerramentas: "Muda Escala típica para centenas de recursos: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -99,20 +71,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[edicao_de_codebase|Edição de codebase]]"
-    herdaFerramentas: false
-    maisBarata:
-      - tabela:ansible
-      - tabela:salt
-      - tabela:chef
-    custoBeneficio:
-      - tabela:puppet
-      - tabela:packer
-      - "[[terraform|Terraform]]"
-    qualidadeMaxima:
-      - tabela:spacelift
-      - tabela:env0
-      - "[[hcp_terraform|HCP Terraform]]"
-    justificativaFerramentas: "Muda Escala típica para dezenas de servidores: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -131,20 +89,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[deploy_gerenciado|Deploy gerenciado]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[podman|Podman]]"
-      - tabela:k3s
-      - tabela:rancher-desktop
-    custoBeneficio:
-      - "[[docker_desktop|Docker Desktop]]"
-      - tabela:orbstack
-      - "[[kubernetes|Kubernetes (ferramenta)]]"
-    qualidadeMaxima:
-      - "[[amazon_eks|Amazon EKS]]"
-      - tabela:google-gke
-      - tabela:red-hat-openshift
-    justificativaFerramentas: "Muda Escala típica para dezenas de serviços em contêineres: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -162,20 +106,6 @@ variacoes:
     funcionalidades:
       - "[[raciocinio|Raciocínio]]"
       - "[[contexto_longo|Contexto longo]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[models_dev|models.dev]]"
-      - tabela:openrouter-models
-      - tabela:pricepertoken
-    custoBeneficio:
-      - "[[instances_vantage|Instances (Vantage)]]"
-      - tabela:infracost
-      - tabela:opencost
-    qualidadeMaxima:
-      - "[[aws_pricing_calculator|AWS Pricing Calculator]]"
-      - tabela:azure-pricing-calculator
-      - tabela:gcp-pricing-calculator
-    justificativaFerramentas: "Muda Escala típica para custo mensal previsto por mudança: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -203,23 +133,6 @@ Definir e versionar infraestrutura com código, módulos e políticas.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
 - [[deploy_gerenciado|Deploy gerenciado]] - Hospedagem de modelos e agentes em serviço gerenciado, com escala e monitoramento.
 - [[raciocinio|Raciocínio]] - Resolução de problemas em várias etapas, com planejamento, lógica e matemática.
-## Recomendações
-- [[terraform|Terraform]] - Faixa custo-benefício em [[infraestrutura_como_codigo|Infraestrutura como código]].
-- [[docker_desktop|Docker Desktop]] - Faixa custo-benefício em [[containers_orquestracao|Containers e orquestração]].
-- [[kubernetes|Kubernetes (ferramenta)]] - Faixa custo-benefício em [[containers_orquestracao|Containers e orquestração]].
-- [[instances_vantage|Instances (Vantage)]] - Faixa custo-benefício em [[precos_custos_nuvem_ia|Preços e custos de nuvem e IA]].
-- [[hcp_terraform|HCP Terraform]] - Faixa qualidade máxima em [[infraestrutura_como_codigo|Infraestrutura como código]].
-## Variações
-- **Provisionamento declarativo** (`iac-declarativo`): Recursos em arquivos versionados com plano e aplicação. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Linguagem ou runtime: HCL, linguagem declarativa de recursos; Ambiente de execução: CLI local e pipeline; Escala típica: Dezenas de recursos.
-- **Infraestrutura em linguagem geral** (`iac-linguagem-geral`): Código em linguagem de programação com testes. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: AWS CDK, [[opentofu|OpenTofu]], [[terraform|Terraform]]. Custo-benefício: Pulumi, Terragrunt, SST. Qualidade máxima: [[hcp_terraform|HCP Terraform]], Spacelift, env0. Por que difere do caso: Muda Escala típica para centenas de recursos: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: TypeScript, Python, Go ou C#; Ambiente de execução: CLI e SDK com testes unitários; Escala típica: Centenas de recursos.
-- **Configuração de servidores** (`iac-configuracao-servidores`): Pacotes e serviços por playbook. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: Ansible, Salt, Chef. Custo-benefício: Puppet, Packer, [[terraform|Terraform]]. Qualidade máxima: Spacelift, env0, [[hcp_terraform|HCP Terraform]]. Por que difere do caso: Muda Escala típica para dezenas de servidores: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: YAML em playbooks; Ambiente de execução: Conexão SSH nos servidores; Escala típica: Dezenas de servidores.
-- **Contêineres e orquestração** (`iac-containers`): Imagens, manifestos e clusters. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[deploy_gerenciado|Deploy gerenciado]]. Mais barata: [[podman|Podman]], K3s, Rancher Desktop. Custo-benefício: [[docker_desktop|Docker Desktop]], OrbStack, [[kubernetes|Kubernetes (ferramenta)]]. Qualidade máxima: [[amazon_eks|Amazon EKS]], Google Kubernetes Engine, Red Hat OpenShift. Por que difere do caso: Muda Escala típica para dezenas de serviços em contêineres: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Dockerfile e manifestos YAML; Ambiente de execução: Docker local e cluster Kubernetes; Escala típica: Dezenas de serviços em contêineres.
-- **Custo previsto no plano** (`iac-custo-previsto`): Estimar custo antes de aplicar. Funcionalidades: [[raciocinio|Raciocínio]], [[contexto_longo|Contexto longo]]. Mais barata: [[models_dev|models.dev]], OpenRouter Models, Price Per Token. Custo-benefício: [[instances_vantage|Instances (Vantage)]], Infracost, OpenCost. Qualidade máxima: [[aws_pricing_calculator|AWS Pricing Calculator]], Azure Pricing Calculator, Google Cloud Pricing Calculator. Por que difere do caso: Muda Escala típica para custo mensal previsto por mudança: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Saída do plano de infraestrutura como código; Ambiente de execução: Etapa do pipeline antes do apply; Escala típica: Custo mensal previsto por mudança.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[opentofu|OpenTofu]], Ansible, Terragrunt
-- **Custo-benefício:** [[terraform|Terraform]], Pulumi, AWS CDK
-- **Qualidade máxima:** [[hcp_terraform|HCP Terraform]], Spacelift, env0
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

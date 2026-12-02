@@ -27,19 +27,6 @@ nicho: produto de software em estágio inicial
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[javalin|Javalin]]"
-    - tabela:hono
-    - tabela:gin
-  custoBeneficio:
-    - "[[spring_boot|Spring Boot]]"
-    - "[[fastapi|FastAPI]]"
-    - tabela:nestjs
-  qualidadeMaxima:
-    - "[[asp_net_core|ASP.NET Core]]"
-    - "[[spring_cloud|Spring Cloud]]"
-    - "[[ruby_on_rails|Ruby on Rails]]"
 variacoes:
   - id: saas-stack-mvp
     nome: Stack do MVP
@@ -47,7 +34,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[edicao_de_codebase|Edição de codebase]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Startup em fase inicial
@@ -64,20 +50,6 @@ variacoes:
     funcionalidades:
       - "[[deploy_gerenciado|Deploy gerenciado]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[coolify|Coolify]]"
-      - tabela:dokku
-      - tabela:caprover
-    custoBeneficio:
-      - "[[render|Render]]"
-      - tabela:railway
-      - tabela:flyio
-    qualidadeMaxima:
-      - "[[vercel|Vercel]]"
-      - tabela:heroku
-      - tabela:platform-sh
-    justificativaFerramentas: "Muda Volume típico para centenas de assinantes pagantes: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -107,20 +79,6 @@ Lançar um produto SaaS com pouca equipe, usando pilha moderna, PaaS, autentica�
 - [[autenticacao_identidade|Autenticação e identidade]] - login e contas
 - [[pagamentos|Pagamentos]] - cobrança dos clientes
 - [[agente_codigo|Agente de código]] - mais velocidade para um time pequeno
-## Recomendações
-- [[react|React]] - biblioteca de interface mais difundida
-- [[postgresql|PostgreSQL]] - banco relacional robusto e gratuito
-- [[vercel|Vercel]] - deploy simples para aplicações web
-- [[stripe|Stripe]] - pagamentos e cobrança com documentação sólida
-- [[claude_code|Claude-Code]] - agente de código no terminal
-## Variações
-- **Stack do MVP** (`saas-stack-mvp`): Frontend, backend e banco para lançar rápido. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Startup em fase inicial; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de requisições por segundo no lançamento.
-- **Deploy, autenticação e cobrança** (`saas-deploy-auth-pagamento`): PaaS, login e pagamento recorrente. Funcionalidades: [[deploy_gerenciado|Deploy gerenciado]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[coolify|Coolify]], Dokku, CapRover. Custo-benefício: [[render|Render]], Railway, Fly.io. Qualidade máxima: [[vercel|Vercel]], Heroku, Platform.sh. Por que difere do caso: Muda Volume típico para centenas de assinantes pagantes: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Startup em fase inicial; Regulação aplicável: LGPD e Código de Defesa do Consumidor (não verificado); Volume típico: Centenas de assinantes pagantes.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[javalin|Javalin]], Hono, Gin
-- **Custo-benefício:** [[spring_boot|Spring Boot]], [[fastapi|FastAPI]], NestJS
-- **Qualidade máxima:** [[asp_net_core|ASP.NET Core]], [[spring_cloud|Spring Cloud]], [[ruby_on_rails|Ruby on Rails]]
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

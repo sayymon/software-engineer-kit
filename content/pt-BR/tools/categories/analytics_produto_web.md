@@ -6,16 +6,6 @@ aliases: []
 descricao: "Medição de tráfego e audiência de sites."
 slug: analytics-web
 grupo: SaaS e plataformas de negócio
-maisBarata:
-  - "[[umami|Umami]]"
-  - tabela:plausible
-  - tabela:matomo
-custoBeneficio:
-  - tabela:google-analytics
-  - tabela:fathom
-qualidadeMaxima: []
-essenciais:
-  - tabela:google-analytics
 excecao: ""
 guia: []
 tags:

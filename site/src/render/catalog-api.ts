@@ -10,6 +10,7 @@ import { lerSchemasJson } from '@lib/facets/load';
 import { parseWikilinks } from '@lib/wikilinks';
 import type { Ctx } from './util';
 import { AREA_DE_CAMADA } from './routes';
+import { faixasDaCategoria } from './preco';
 
 export type AtalhoDoCatalogo = { tipo: 'empresa' | 'guia' | 'stack' | 'padrao'; id: string; nome: string; url: string };
 export type OpcaoDeFaixa = {
@@ -276,9 +277,11 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       };
     }
     if (item.tipo === 'categoria') {
-      const faixa = (key: string): OpcaoDeFaixa[] => refsDe(dados[key]).map(opcaoDe).filter((x): x is OpcaoDeFaixa => !!x);
-      const essenciais = refsDe(dados.essenciais).map((raw) => opcaoDe(raw)?.id ?? idDeReferencia(raw));
-      item.faixas = { maisBarata: faixa('maisBarata'), custoBeneficio: faixa('custoBeneficio'), qualidadeMaxima: faixa('qualidadeMaxima'), essenciais };
+      // Tiers come from what the tools declare and from their price plans, not from lists on the category.
+      const f = faixasDaCategoria(ctx, page);
+      const faixa = (lista: string[]): OpcaoDeFaixa[] => lista.map(opcaoDe).filter((x): x is OpcaoDeFaixa => !!x);
+      const essenciais = f.essenciais.map((raw) => opcaoDe(raw)?.id ?? idDeReferencia(raw));
+      item.faixas = { maisBarata: faixa(f.maisBarata), custoBeneficio: faixa(f.custoBeneficio), qualidadeMaxima: faixa(f.qualidadeMaxima), essenciais };
       item.atalhos = refsDe(dados.guia)
         .map((raw) => {
           const id = idDeReferencia(raw);

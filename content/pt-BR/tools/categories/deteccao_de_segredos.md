@@ -6,10 +6,6 @@ aliases: []
 descricao: "Varredura de repositórios e históricos atrás de credenciais expostas."
 slug: deteccao-de-segredos-vazados
 grupo: SaaS e plataformas de negócio
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: ""
 guia: []
 tags:

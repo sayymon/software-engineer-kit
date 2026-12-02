@@ -20,5 +20,5 @@ Um PR por fase.
 - [x] 9. Classificação no catálogo (página de categoria; as faixas e o catálogo interativo seguem até a tarefa 10) _(R3.3 a R3.5)_
 
 ## Fase 4: remoção
-- [ ] 10. Remover faixas das categorias e seções repetidas do corpo _(R3.1, R4.4)_
-- [ ] 11. Check em modo erro e atualização da regra _(R1, R5.2)_
+- [x] 10. Remover faixas das categorias e seções repetidas do corpo (as faixas das lacunas de stack ficam: stack é concreta) _(R3.1, R4.4)_
+- [x] 11. Check em modo erro e atualização da regra _(R1, R5.2)_

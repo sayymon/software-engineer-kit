@@ -6,10 +6,6 @@ aliases: []
 descricao: Ambientes legais para praticar segurança.
 slug: laboratorios-ctf
 grupo: Sites úteis
-maisBarata: []
-custoBeneficio: []
-qualidadeMaxima: []
-essenciais: []
 excecao: Faixas em aberto até a decisão da revisão editorial sobre categorias agnósticas. As ferramentas declaram a categoria e aparecem na página.
 guia: []
 tags:

@@ -23,7 +23,6 @@ nicho: ""
 nivel: macro
 eixo: tarefa
 macro: ""
-faixasPadrao: {}
 variacoes: []
 tags:
   - caso-de-uso

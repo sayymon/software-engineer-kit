@@ -32,19 +32,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[desenvolvimento_de_software|Desenvolvimento de software]]"
-faixasPadrao:
-  maisBarata:
-    - "[[playwright|Playwright]]"
-    - tabela:selenium
-    - "[[k6|Grafana k6]]"
-  custoBeneficio:
-    - "[[cypress|Cypress (ferramenta)]]"
-    - "[[testcontainers|Testcontainers]]"
-    - "[[locust|Locust]]"
-  qualidadeMaxima:
-    - "[[browserstack|BrowserStack]]"
-    - tabela:applitools
-    - tabela:mabl
 variacoes:
   - id: teste-unitario
     nome: Testes unitários
@@ -52,20 +39,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[pytest|pytest]]"
-      - "[[vitest|Vitest]]"
-      - "[[junit5|JUnit 5]]"
-    custoBeneficio:
-      - "[[jest|Jest]]"
-      - "[[rspec|RSpec]]"
-      - "[[phpunit|PHPUnit]]"
-    qualidadeMaxima:
-      - "[[xunit_net|xUnit.net]]"
-      - "[[kotest|Kotest]]"
-      - tabela:hypothesis
-    justificativaFerramentas: "Muda Escala típica para milhares de casos em segundos: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -83,20 +56,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[testcontainers|Testcontainers]]"
-      - "[[podman|Podman]]"
-      - "[[pytest|pytest]]"
-    custoBeneficio:
-      - "[[docker_desktop|Docker Desktop]]"
-      - "[[junit5|JUnit 5]]"
-      - "[[jest|Jest]]"
-    qualidadeMaxima:
-      - "[[xunit_net|xUnit.net]]"
-      - "[[kotest|Kotest]]"
-      - tabela:k3s
-    justificativaFerramentas: "Muda Escala típica para centenas de cenários: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -114,7 +73,6 @@ variacoes:
     funcionalidades:
       - "[[uso_de_computador|Uso de computador]]"
       - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
-    herdaFerramentas: true
     parametros:
       - chave: Linguagem ou runtime
         valor: JavaScript ou TypeScript no teste
@@ -135,20 +93,6 @@ variacoes:
     funcionalidades:
       - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
       - "[[tracing|Tracing]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[locust|Locust]]"
-      - "[[k6|Grafana k6]]"
-      - "[[opentelemetry|OpenTelemetry]]"
-    custoBeneficio:
-      - "[[grafana_cloud|Grafana Cloud]]"
-      - tabela:signoz
-      - "[[prometheus|Prometheus]]"
-    qualidadeMaxima:
-      - "[[datadog|Datadog]]"
-      - "[[new_relic|New Relic (ferramenta)]]"
-      - tabela:dynatrace
-    justificativaFerramentas: "Muda Escala típica para milhares de usuários virtuais: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -167,20 +111,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_codigo|Geração de código]]"
       - "[[edicao_de_codebase|Edição de codebase]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[opencode|OpenCode]]"
-      - tabela:aider
-      - tabela:cline
-    custoBeneficio:
-      - "[[github_copilot|GitHub Copilot]]"
-      - "[[cursor|Cursor]]"
-      - "[[kiro_ide|Kiro-IDE]]"
-    qualidadeMaxima:
-      - "[[claude_code|Claude-Code]]"
-      - tabela:openai-codex
-      - tabela:gemini-cli
-    justificativaFerramentas: "Muda Escala típica para cobertura ampliada em módulos sem teste: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Linguagem ou runtime
@@ -208,23 +138,6 @@ Garantir qualidade com testes unitários, de integração, de ponta a ponta e de
 - [[uso_de_computador|Uso de computador]] - Operação de interfaces gráficas por captura de tela, cliques e digitação.
 - [[tracing|Tracing]] - Registro detalhado de cada chamada de modelo e ferramenta, com tempo, custo e entrada e saída.
 - [[edicao_de_codebase|Edição de codebase]] - Alteração coordenada de vários arquivos de um repositório, com leitura de contexto e execução de comandos.
-## Recomendações
-- [[jest|Jest]] - Faixa custo-benefício em [[frameworks_testes|Frameworks de testes]].
-- [[cypress|Cypress (ferramenta)]] - Faixa custo-benefício em [[testes_qa|Testes e QA]].
-- [[github_copilot|GitHub Copilot]] - Faixa custo-benefício em [[agente_codigo|Agente de código]].
-- [[cursor|Cursor]] - Faixa custo-benefício em [[agente_codigo|Agente de código]].
-- [[kiro_ide|Kiro-IDE]] - Faixa custo-benefício em [[agente_codigo|Agente de código]].
-## Variações
-- **Testes unitários** (`teste-unitario`): Casos rápidos por função e módulo. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Mais barata: [[pytest|pytest]], Vitest, JUnit 5. Custo-benefício: [[jest|Jest]], RSpec, PHPUnit. Qualidade máxima: [[xunit_net|xUnit.net]], Kotest, Hypothesis. Por que difere do caso: Muda Escala típica para milhares de casos em segundos: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Linguagem do projeto; Ambiente de execução: Processo local rápido; Escala típica: Milhares de casos em segundos.
-- **Testes de integração** (`teste-integracao`): Serviço com banco e filas reais em contêiner. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Mais barata: Testcontainers, [[podman|Podman]], [[pytest|pytest]]. Custo-benefício: [[docker_desktop|Docker Desktop]], JUnit 5, [[jest|Jest]]. Qualidade máxima: [[xunit_net|xUnit.net]], Kotest, K3s. Por que difere do caso: Muda Escala típica para centenas de cenários: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Linguagem do projeto com biblioteca de contêineres; Ambiente de execução: Contêineres com banco e fila reais; Escala típica: Centenas de cenários.
-- **Testes de ponta a ponta** (`teste-e2e-navegador`): Fluxos de usuário no navegador. Funcionalidades: [[uso_de_computador|Uso de computador]], [[avaliacao_de_qualidade|Avaliação de qualidade]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Linguagem ou runtime: JavaScript ou TypeScript no teste; Ambiente de execução: Navegador real, local ou no CI; Escala típica: Dezenas de fluxos críticos; Navegadores suportados: Chromium, Firefox e WebKit, além de Chrome e Edge, no Playwright.
-- **Testes de carga** (`teste-carga`): Capacidade e gargalos sob tráfego. Funcionalidades: [[avaliacao_de_qualidade|Avaliação de qualidade]], [[tracing|Tracing]]. Mais barata: Locust, Grafana k6, [[opentelemetry|OpenTelemetry]]. Custo-benefício: [[grafana_cloud|Grafana Cloud]], SigNoz, Prometheus. Qualidade máxima: [[datadog|Datadog]], [[new_relic|New Relic (ferramenta)]], Dynatrace. Por que difere do caso: Muda Escala típica para milhares de usuários virtuais: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Scripts em JavaScript no k6; Ambiente de execução: Gerador de carga local ou na nuvem; Escala típica: Milhares de usuários virtuais.
-- **Testes gerados por IA** (`teste-gerado-ia`): Casos de teste e dados sintéticos sugeridos por agente. Funcionalidades: [[geracao_de_codigo|Geração de código]], [[edicao_de_codebase|Edição de codebase]]. Mais barata: OpenCode, Aider, Cline. Custo-benefício: [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]. Qualidade máxima: [[claude_code|Claude-Code]], Codex CLI, Gemini CLI. Por que difere do caso: Muda Escala típica para cobertura ampliada em módulos sem teste: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Linguagem ou runtime: Linguagem do projeto; Ambiente de execução: Agente no terminal com execução dos testes; Escala típica: Cobertura ampliada em módulos sem teste.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[playwright|Playwright]], Selenium, Grafana k6
-- **Custo-benefício:** [[cypress|Cypress (ferramenta)]], Testcontainers, Locust
-- **Qualidade máxima:** [[browserstack|BrowserStack]], Applitools, mabl
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

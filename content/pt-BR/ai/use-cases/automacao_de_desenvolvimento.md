@@ -29,19 +29,6 @@ nicho: ""
 nivel: caso
 eixo: tarefa
 macro: "[[desenvolvimento_de_software|Desenvolvimento de software]]"
-faixasPadrao:
-  maisBarata:
-    - "[[opencode|OpenCode]]"
-    - tabela:aider
-    - tabela:cline
-  custoBeneficio:
-    - "[[github_copilot|GitHub Copilot]]"
-    - "[[cursor|Cursor]]"
-    - "[[kiro_ide|Kiro-IDE]]"
-  qualidadeMaxima:
-    - "[[claude_code|Claude-Code]]"
-    - tabela:openai-codex
-    - tabela:gemini-cli
 variacoes:
   - id: auto-dev-issues-para-pr
     nome: De issue para pull request
@@ -50,7 +37,6 @@ variacoes:
       - "[[edicao_de_codebase|Edição de codebase]]"
       - "[[tool_use_funcionalidade|Tool use]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Ambiente de execução
         valor: Terminal e repositório local ou runner de CI
@@ -67,20 +53,6 @@ variacoes:
     funcionalidades:
       - "[[automacao_de_workflow|Automação de workflow]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[qodo_pr_agent|Qodo PR-Agent]]"
-      - tabela:aider
-      - "[[woodpecker_ci|Woodpecker CI]]"
-    custoBeneficio:
-      - "[[github_actions|GitHub Actions]]"
-      - tabela:coderabbit
-      - "[[github_copilot|GitHub Copilot]]"
-    qualidadeMaxima:
-      - "[[claude_code|Claude-Code]]"
-      - "[[greptile|Greptile]]"
-      - "[[harness|Harness]]"
-    justificativaFerramentas: "Muda Etapa do fluxo para revisão e notas de versão dentro do pipeline: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Ambiente de execução
@@ -98,20 +70,6 @@ variacoes:
     funcionalidades:
       - "[[automacao_de_workflow|Automação de workflow]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: false
-    maisBarata:
-      - tabela:activepieces
-      - tabela:node-red
-      - tabela:windmill
-    custoBeneficio:
-      - "[[n8n|n8n]]"
-      - tabela:make
-      - tabela:pipedream
-    qualidadeMaxima:
-      - tabela:zapier
-      - tabela:power-automate
-      - tabela:workato
-    justificativaFerramentas: "Muda Etapa do fluxo para alertas e sincronização de tickets: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Ambiente de execução
@@ -138,21 +96,6 @@ Automatizar tarefas do ciclo de desenvolvimento, como testes, documentação e m
 - [[tool_use_funcionalidade|Tool use]] - Capacidade do modelo de chamar funções e ferramentas externas com argumentos estruturados.
 - [[integracao_de_apis|Integração de APIs]] - Conexão de modelos e agentes a APIs e serviços de terceiros.
 - [[automacao_de_workflow|Automação de workflow]] - Execução automática de processos entre sistemas, com gatilhos e ações.
-## Recomendações
-- [[claude_code|Claude-Code]] - Execução não interativa e uso de ferramentas em scripts
-- [[n8n|n8n]] - Orquestra fluxos que chamam modelos e APIs
-- [[kiro_ide|Kiro-IDE]] - Specs e hooks para automatizar etapas do desenvolvimento
-- [[claude_sonnet_5_5|Claude Sonnet 5.5]] - Equilíbrio entre custo e capacidade em agentes
-- [[gpt_5_4_mini|GPT-5.4 mini]] - Tarefas simples de automação com custo baixo
-## Variações
-- **De issue para pull request** (`auto-dev-issues-para-pr`): Agente que pega uma issue, implementa e abre o PR. Funcionalidades: [[edicao_de_codebase|Edição de codebase]], [[tool_use_funcionalidade|Tool use]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Ambiente de execução: Terminal e repositório local ou runner de CI; Escala típica: Equipe de 3 a 15 pessoas; Etapa do fluxo: Do ticket ao pull request.
-- **IA dentro do pipeline** (`auto-dev-pipeline-ia`): Passos de IA em CI para revisar, resumir mudanças e gerar notas de versão. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[qodo_pr_agent|Qodo PR-Agent]], Aider, [[woodpecker_ci|Woodpecker CI]]. Custo-benefício: [[github_actions|GitHub Actions]], CodeRabbit, [[github_copilot|GitHub Copilot]]. Qualidade máxima: [[claude_code|Claude-Code]], [[greptile|Greptile]], [[harness|Harness]]. Por que difere do caso: Muda Etapa do fluxo para revisão e notas de versão dentro do pipeline: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Runner do pipeline de CI; Escala típica: Todo pull request e cada release; Etapa do fluxo: Revisão e notas de versão dentro do pipeline.
-- **Fluxos no-code para o time de dev** (`auto-dev-fluxos-no-code`): Alertas, sincronização de tickets e rotinas sem escrever serviço. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: Activepieces, Node-RED, Windmill. Custo-benefício: [[n8n|n8n]], Make, Pipedream. Qualidade máxima: Zapier, Power Automate, Workato. Por que difere do caso: Muda Etapa do fluxo para alertas e sincronização de tickets: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Ambiente de execução: Plataforma de fluxos na nuvem ou self-hosted; Escala típica: Dezenas de rotinas por equipe; Etapa do fluxo: Alertas e sincronização de tickets.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** OpenCode, Aider, Cline
-- **Custo-benefício:** [[github_copilot|GitHub Copilot]], [[cursor|Cursor]], [[kiro_ide|Kiro-IDE]]
-- **Qualidade máxima:** [[claude_code|Claude-Code]], Codex CLI, Gemini CLI
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

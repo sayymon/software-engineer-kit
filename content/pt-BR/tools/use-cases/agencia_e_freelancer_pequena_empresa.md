@@ -25,19 +25,6 @@ nicho: agências, estúdios e freelancers
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[penpot|Penpot]]"
-    - tabela:onlook
-    - tabela:storybook
-  custoBeneficio:
-    - "[[v0|v0]]"
-    - tabela:lovable
-    - tabela:bolt
-  qualidadeMaxima:
-    - "[[figma|Figma]]"
-    - tabela:framer
-    - tabela:builder-io
 variacoes:
   - id: agencia-design-entrega
     nome: Design e entrega ao cliente
@@ -45,7 +32,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_imagem|Geração de imagem]]"
       - "[[geracao_de_codigo|Geração de código]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Agência pequena ou freelancer
@@ -62,20 +48,6 @@ variacoes:
     funcionalidades:
       - "[[automacao_de_workflow|Automação de workflow]]"
       - "[[integracao_de_apis|Integração de APIs]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[plane|Plane]]"
-      - tabela:taiga
-      - tabela:openproject
-    custoBeneficio:
-      - "[[linear|Linear]]"
-      - tabela:clickup
-      - tabela:trello
-    qualidadeMaxima:
-      - "[[jira|Jira (ferramenta)]]"
-      - tabela:asana
-      - tabela:monday
-    justificativaFerramentas: "Muda Volume típico para dezenas de contratos por ano: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -103,20 +75,6 @@ Entregar projetos de design e sites para clientes com gestão de tarefas, contra
 - [[cms|CMS]] - sites entregues ao cliente
 - [[edicao_imagem|Edição de imagem]] - peças e retoques
 - [[assinatura_eletronica|Assinatura eletrônica]] - contratos e aprovações
-## Recomendações
-- [[plane|Plane]] - gestão de projetos open source
-- [[figma|Figma]] - padrão de mercado para design colaborativo
-- [[webflow|Webflow]] - sites visuais com CMS embutido
-- [[canva|Canva]] - peças rápidas para redes sociais
-- [[docuseal|DocuSeal]] - contratos assinados sem custo de licença por usuário
-## Variações
-- **Design e entrega ao cliente** (`agencia-design-entrega`): Protótipo, edição de imagem e site para clientes. Funcionalidades: [[geracao_de_imagem|Geração de imagem]], [[geracao_de_codigo|Geração de código]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Agência pequena ou freelancer; Regulação aplicável: Nenhuma específica; Volume típico: Dezenas de entregas de design por mês.
-- **Projetos e contratos** (`agencia-projetos-contratos`): Gestão de entregas e assinatura de propostas. Funcionalidades: [[automacao_de_workflow|Automação de workflow]], [[integracao_de_apis|Integração de APIs]]. Mais barata: [[plane|Plane]], Taiga, OpenProject. Custo-benefício: [[linear|Linear]], ClickUp, Trello. Qualidade máxima: [[jira|Jira (ferramenta)]], Asana, monday.com. Por que difere do caso: Muda Volume típico para dezenas de contratos por ano: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Agência pequena ou freelancer; Regulação aplicável: Código Civil e Lei 14.063/2020 sobre assinaturas eletrônicas (não verificado); Volume típico: Dezenas de contratos por ano.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[penpot|Penpot]], Onlook, Storybook
-- **Custo-benefício:** [[v0|v0]], Lovable, Bolt
-- **Qualidade máxima:** [[figma|Figma]], Framer, Builder.io
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

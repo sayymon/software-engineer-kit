@@ -11,6 +11,7 @@ import { contexto, isMap } from '@lib/flow-graph/contexto';
 import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
 import { parseWikilinks } from '@lib/wikilinks';
 import type { Ctx } from './util';
+import { faixasDaCategoria } from './preco';
 
 export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
 export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };
@@ -129,12 +130,13 @@ function dadosDoFluxo(
   for (const cf of Array.isArray(doc.categorias_ferramenta) ? doc.categorias_ferramenta : []) if (isMap(cf) && typeof cf.id === 'string') categoriasDoGuia.set(cf.id, cf);
   /** Editorial picks of a catalog category, in this order: essential, best value, cheapest, top quality. Only notes that exist. */
   const escolhasDoCatalogo = (catId: string): DestinoApi[] => {
-    const dados = ctx.index.byId.get(catId)?.entity.data ?? {};
+    const page = ctx.index.byId.get(catId);
+    const faixas = page ? faixasDaCategoria(ctx, page) : undefined;
     const vistos = new Set<string>();
     const saida: DestinoApi[] = [];
-    for (const campo of ['essenciais', 'custoBeneficio', 'maisBarata', 'qualidadeMaxima'])
-      for (const raw of Array.isArray(dados[campo]) ? (dados[campo] as unknown[]) : []) {
-        const alvo = typeof raw === 'string' ? parseWikilinks(raw)[0]?.id : undefined;
+    for (const campo of ['essenciais', 'custoBeneficio', 'maisBarata', 'qualidadeMaxima'] as const)
+      for (const raw of faixas?.[campo] ?? []) {
+        const alvo = parseWikilinks(raw)[0]?.id;
         if (!alvo || vistos.has(alvo) || saida.length >= 3 || ctx.index.byId.get(alvo)?.tipo !== 'ferramenta') continue;
         vistos.add(alvo);
         saida.push({ id: alvo, nome: nome(alvo), url: url(alvo) });

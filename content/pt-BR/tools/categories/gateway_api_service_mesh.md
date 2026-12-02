@@ -6,19 +6,6 @@ aliases: []
 descricao: "Entrada única de APIs, com roteamento, autenticação e limites."
 slug: gateway-de-api
 grupo: Nuvem e PaaS
-maisBarata:
-  - "[[traefik|Traefik]]"
-  - "[[nginx|NGINX]]"
-  - tabela:apache-apisix
-custoBeneficio:
-  - "[[kong_gateway|Kong Gateway]]"
-  - "[[envoy|Envoy]]"
-  - tabela:tyk
-qualidadeMaxima:
-  - "[[amazon_api_gateway|Amazon API Gateway]]"
-essenciais:
-  - "[[nginx|NGINX]]"
-  - "[[envoy|Envoy]]"
 excecao: ""
 guia: []
 tags:

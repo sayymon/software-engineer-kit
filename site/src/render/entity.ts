@@ -37,7 +37,7 @@ export const SPEC: Record<string, Spec> = {
     facts: ['empresa', 'formasDeEntrega', 'modeloContratacao', 'precoUSD', 'plataformas', 'linguagens', 'porte', 'segmentos', 'restricoes', 'fontePreco', 'licenca', 'dataVerificacao'],
     rels: ['categorias', 'funcionalidades', 'casosDeUso', 'padroes', 'algoritmos', 'estruturasDeDados', 'modelos'],
   },
-  categoria: { facts: ['grupo', 'excecao', 'guia'], rels: ['maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais'] },
+  categoria: { facts: ['grupo', 'excecao', 'guia'], rels: [] },
   'caso-de-uso': {
     facts: ['nivel', 'eixo', 'macro', 'nicho', 'criterioPadrao', 'criteriosDesempate', 'porte', 'segmentos'],
     rels: ['funcionalidadesNecessarias', 'categorias'],
@@ -107,9 +107,9 @@ export const EXTRA_FIELD_KEYS = [
   'linguagemReferencia', 'versao', 'bibliotecaPadrao', 'papel', 'categoria', 'obrigatorio', 'lacuna', 'instancias', 'nome', 'descricao',
   'ferramentas', 'linguagens', 'favorece', 'contra', 'preferir', 'semAlternativa', 'outrosArquetipos', 'quando', 'perguntasDecisao',
   'passos', 'comoFazerHoje', 'armadilhas', 'validacao', 'preRequisitos', 'verificacao', 'depende', 'comandos', 'versaoTestada',
-  'fonteUrl', 'como_aplicar', 'resultado_esperado', 'etapas', 'itens', 'niveis', 'faixasPadrao', 'resultados', 'valor', 'origem', 'fonte',
+  'fonteUrl', 'como_aplicar', 'resultado_esperado', 'etapas', 'itens', 'niveis', 'resultados', 'valor', 'origem', 'fonte',
   'data', 'modelo', 'unidade', 'nota', 'permissoes', 'compatibilidade', 'fontes', 'tags', 'aliases',
-  'slots', 'condicoes', 'checklist', 'titulo', 'dominio', 'nivelItem', 'maisBarata', 'custoBeneficio', 'qualidadeMaxima', 'essenciais',
+  'slots', 'condicoes', 'checklist', 'titulo', 'dominio', 'nivelItem', 'maisBarata', 'custoBeneficio', 'qualidadeMaxima',
   'evidencias', 'detalhe', 'raias', 'responsabilidade', 'orquestradora', 'playbooks', 'perguntas_chave', 'resumo',
 ];
 
@@ -371,13 +371,17 @@ function categoria(ctx: Ctx, page: Page): string {
 
 function casoDeUso(ctx: Ctx, page: Page): string {
   const d = page.entity.data;
-  const faixas = (d.faixasPadrao ?? {}) as Record<string, unknown>;
   const variacoes = Array.isArray(d.variacoes) ? (d.variacoes as Array<Record<string, unknown>>) : [];
   const v = variacoes
     .map(
       (x) =>
         `<article class="variant"><h3>${esc(x.nome)}</h3>${x.descricao ? `<p>${inline(ctx, String(x.descricao))}</p>` : ''}` +
-        (Array.isArray(x.maisBarata) && (x.maisBarata as unknown[]).length ? `<h4>${esc(label(ctx, 'maisBarata'))}</h4>${linkList(ctx, x.maisBarata)}` : '') +
+        dl([
+          [label(ctx, 'funcionalidades'), Array.isArray(x.funcionalidades) ? (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))).join(', ') : ''],
+          ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map(
+            (p): [string, string] => [p.chave, esc(String(p.valor))],
+          ),
+        ]) +
         destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao) +
         `</article>`,
     )
@@ -385,7 +389,6 @@ function casoDeUso(ctx: Ctx, page: Page): string {
   return (
     facts(ctx, d, SPEC['caso-de-uso'].facts) +
     relations(ctx, d, SPEC['caso-de-uso'].rels) +
-    section(label(ctx, 'maisBarata'), linkList(ctx, faixas.maisBarata), 'rel') +
     destaquesDe(ctx, (d) => d.casoDeUso === page.id && !d.variacao, blocoDeSecao) +
     section(label(ctx, 'variacoes'), v)
   );

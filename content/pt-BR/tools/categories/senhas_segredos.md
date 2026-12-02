@@ -6,15 +6,6 @@ aliases: []
 descricao: "Cofres de senhas para pessoas e equipes."
 slug: gerenciador-de-senhas
 grupo: SaaS e plataformas de negócio
-maisBarata:
-  - "[[bitwarden|Bitwarden]]"
-  - tabela:keepassxc
-custoBeneficio:
-  - "[[n_1password|1Password]]"
-  - tabela:proton-pass
-qualidadeMaxima: []
-essenciais:
-  - "[[bitwarden|Bitwarden]]"
 excecao: ""
 guia: []
 tags:

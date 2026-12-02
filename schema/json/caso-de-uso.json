@@ -176,33 +176,6 @@
     "nicho": {
       "type": "string"
     },
-    "faixasPadrao": {
-      "type": "object",
-      "properties": {
-        "maisBarata": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-          }
-        },
-        "custoBeneficio": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-          }
-        },
-        "qualidadeMaxima": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-          }
-        }
-      },
-      "additionalProperties": false
-    },
     "variacoes": {
       "type": "array",
       "items": {
@@ -225,33 +198,6 @@
               "type": "string",
               "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
             }
-          },
-          "herdaFerramentas": {
-            "type": "boolean"
-          },
-          "maisBarata": {
-            "type": "array",
-            "items": {
-              "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-            }
-          },
-          "custoBeneficio": {
-            "type": "array",
-            "items": {
-              "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-            }
-          },
-          "qualidadeMaxima": {
-            "type": "array",
-            "items": {
-              "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
-            }
-          },
-          "justificativaFerramentas": {
-            "type": "string"
           },
           "excecao": {
             "type": "string"
@@ -292,8 +238,7 @@
         },
         "required": [
           "id",
-          "nome",
-          "herdaFerramentas"
+          "nome"
         ],
         "additionalProperties": false
       }

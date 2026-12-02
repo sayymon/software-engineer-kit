@@ -27,19 +27,6 @@ nicho: agências de porte médio e produtoras de conteúdo
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[mautic|Mautic]]"
-    - tabela:mailtrain
-    - "[[keila|Keila (ferramenta)]]"
-  custoBeneficio:
-    - "[[mailchimp|Mailchimp]]"
-    - tabela:activecampaign
-    - tabela:rd-station-marketing
-  qualidadeMaxima:
-    - "[[hubspot_marketing_hub|HubSpot Marketing Hub]]"
-    - tabela:marketo
-    - tabela:salesforce-marketing-cloud
 variacoes:
   - id: marketing-campanhas-automacao
     nome: Campanhas e automação
@@ -47,7 +34,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_texto|Geração de texto]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Agência ou área de marketing de médio porte
@@ -64,20 +50,6 @@ variacoes:
     funcionalidades:
       - "[[geracao_de_video|Geração de vídeo]]"
       - "[[geracao_de_imagem|Geração de imagem]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[davinci_resolve|DaVinci Resolve]]"
-      - tabela:kdenlive
-      - tabela:shotcut
-    custoBeneficio:
-      - "[[capcut|CapCut]]"
-      - tabela:descript
-      - tabela:veed
-    qualidadeMaxima:
-      - "[[adobe_premiere_pro|Adobe Premiere Pro]]"
-      - "[[runway|Runway]]"
-      - tabela:final-cut-pro
-    justificativaFerramentas: "Muda Volume típico para dezenas de vídeos por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -106,20 +78,6 @@ Produzir e distribuir conteúdo em escala com automação de marketing, CMS, an�
 - [[bi_dashboards|BI e dashboards]] - relatórios para clientes
 - [[edicao_video|Edição de vídeo]] - produção audiovisual
 - [[edicao_imagem|Edição de imagem]] - peças gráficas
-## Recomendações
-- [[hubspot_marketing_hub|HubSpot Marketing Hub]] - automação e CRM integrados
-- [[wordpress|WordPress]] - CMS com ecossistema amplo
-- [[posthog|PostHog]] - analytics com funis e gravações
-- [[looker_studio|Looker Studio]] - relatórios gratuitos para clientes
-- [[adobe_premiere_pro|Adobe Premiere Pro]] - edição profissional de vídeo
-## Variações
-- **Campanhas e automação** (`marketing-campanhas-automacao`): Jornadas, e-mail e segmentação de público. Funcionalidades: [[geracao_de_texto|Geração de texto]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Agência ou área de marketing de médio porte; Regulação aplicável: LGPD e consentimento do destinatário (não verificado); Volume típico: Milhares de envios por semana.
-- **Produção criativa** (`marketing-producao-criativa`): Vídeo, imagem e site de campanha. Funcionalidades: [[geracao_de_video|Geração de vídeo]], [[geracao_de_imagem|Geração de imagem]]. Mais barata: [[davinci_resolve|DaVinci Resolve]], Kdenlive, Shotcut. Custo-benefício: [[capcut|CapCut]], Descript, VEED. Qualidade máxima: [[adobe_premiere_pro|Adobe Premiere Pro]], [[runway|Runway]], Final Cut Pro. Por que difere do caso: Muda Volume típico para dezenas de vídeos por mês: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Agência ou área de marketing de médio porte; Regulação aplicável: CONAR e regras de publicidade das plataformas (não verificado); Volume típico: Dezenas de vídeos por mês.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[mautic|Mautic]], Mailtrain, [[keila|Keila (ferramenta)]]
-- **Custo-benefício:** [[mailchimp|Mailchimp]], ActiveCampaign, RD Station Marketing
-- **Qualidade máxima:** [[hubspot_marketing_hub|HubSpot Marketing Hub]], Adobe Marketo Engage, Salesforce Marketing Cloud
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo

@@ -25,19 +25,6 @@ nicho: restaurantes, lanchonetes e delivery
 nivel: caso
 eixo: cenario
 macro: "[[negocios_por_porte_e_segmento|Negócios por porte e segmento]]"
-faixasPadrao:
-  maisBarata:
-    - "[[odoo_community|Odoo Community]]"
-    - tabela:erpnext
-    - tabela:dolibarr
-  custoBeneficio:
-    - "[[omie|Omie]]"
-    - tabela:bling
-    - tabela:conta-azul
-  qualidadeMaxima:
-    - "[[sap_s_4hana|SAP S-4HANA]]"
-    - tabela:oracle-netsuite
-    - tabela:totvs-protheus
 variacoes:
   - id: restaurante-gestao-fiscal
     nome: Gestão e fiscal
@@ -45,7 +32,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[automacao_de_workflow|Automação de workflow]]"
-    herdaFerramentas: true
     parametros:
       - chave: Porte
         valor: Restaurante ou delivery pequeno
@@ -62,20 +48,6 @@ variacoes:
     funcionalidades:
       - "[[integracao_de_apis|Integração de APIs]]"
       - "[[geracao_de_texto|Geração de texto]]"
-    herdaFerramentas: false
-    maisBarata:
-      - "[[chatwoot|Chatwoot]]"
-      - tabela:zammad
-      - tabela:freescout
-    custoBeneficio:
-      - "[[freshdesk|Freshdesk]]"
-      - tabela:help-scout
-      - tabela:crisp
-    qualidadeMaxima:
-      - "[[zendesk|Zendesk]]"
-      - tabela:intercom
-      - tabela:servicenow
-    justificativaFerramentas: "Muda Volume típico para centenas de conversas por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso."
     excecao: ""
     parametros:
       - chave: Porte
@@ -103,20 +75,6 @@ Gerir pedidos, estoque, pagamentos, nota fiscal e relacionamento com clientes de
 - [[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]] - emissão de nota fiscal
 - [[suporte_atendimento|Suporte e atendimento]] - atendimento por WhatsApp e redes
 - [[automacao_marketing|Automação de marketing]] - promoções e fidelidade
-## Recomendações
-- [[omie|Omie]] - ERP brasileiro para pequenas empresas
-- [[mercado_pago|Mercado Pago]] - recebimento com meios populares no Brasil
-- [[focus_nfe|Focus NFe]] - API de emissão de nota fiscal
-- [[chatwoot|Chatwoot]] - central de mensagens com custo baixo
-- [[mailchimp|Mailchimp]] - campanhas de fidelização
-## Variações
-- **Gestão e fiscal** (`restaurante-gestao-fiscal`): ERP de salão, estoque e nota fiscal. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[automacao_de_workflow|Automação de workflow]]. Ferramentas: herda do caso (ver Faixas padrão do caso). Parâmetros: Porte: Restaurante ou delivery pequeno; Regulação aplicável: Legislação de NF-e e NFS-e (não verificado); Volume típico: Centenas de pedidos por semana.
-- **Pedidos e atendimento** (`restaurante-pedidos-atendimento`): Pagamento, chat com cliente e promoções. Funcionalidades: [[integracao_de_apis|Integração de APIs]], [[geracao_de_texto|Geração de texto]]. Mais barata: [[chatwoot|Chatwoot]], Zammad, FreeScout. Custo-benefício: [[freshdesk|Freshdesk]], Help Scout, Crisp. Qualidade máxima: [[zendesk|Zendesk]], Intercom, ServiceNow. Por que difere do caso: Muda Volume típico para centenas de conversas por semana: as ferramentas acompanham esse contexto e diferem do padrão do caso. Parâmetros: Porte: Restaurante ou delivery pequeno; Regulação aplicável: Código de Defesa do Consumidor (não verificado); Volume típico: Centenas de conversas por semana.
-## Faixas padrão do caso
-Ferramentas herdadas pelas variações com `herdaFerramentas: true`.
-- **Mais barata:** [[odoo_community|Odoo Community]], ERPNext, Dolibarr
-- **Custo-benefício:** [[omie|Omie]], Bling, Conta Azul
-- **Qualidade máxima:** [[sap_s_4hana|SAP S-4HANA]], Oracle NetSuite, TOTVS Protheus
 ## Critérios de desempate
 - **custo:** menor gasto total (assinatura, tokens, tempo)
 - **privacidade-de-dados:** onde os dados são processados e se treinam o modelo
