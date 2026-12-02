@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: rascunho em 2026-12-02, para revisão do dono. Nasce da dívida DT-21 e do fecho da spec `precos-refinados`.
+Estado: aprovada pelo dono em 2026-12-02 (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`.
 
 ## Introduction
 
@@ -29,7 +29,7 @@ Medida em 2026-12-02 na `main`:
 
 ### Requirement 3: Nota nova nasce com pesquisa de preço
 1. WHEN uma nota de ferramenta ou uma linha de tabela for criada, THE processo SHALL abrir a pesquisa de plano para ela, ou marcá-la "não verificado" com o motivo.
-2. THE check `precos` SHALL listar, no relatório, as notas criadas há mais de 30 dias sem plano e sem motivo.
+2. THE check `precos` SHALL falhar (e portanto bloquear o merge) para nota ou linha criada no PR sem plano e sem motivo registrado; o legado sem plano continua só no relatório.
 
 ### Requirement 4: Frescor e atualização
 1. THE relatório de frescor SHALL agrupar por segmento os planos com mais de 90, 180 e 365 dias, com os produtos mais referenciados primeiro.

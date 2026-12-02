@@ -42,8 +42,11 @@
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.
 - Sites mudam de layout: a extração quebra em silêncio. Mitigação: proposta traz o trecho lido; diferença grande de valor entre duas leituras vira alerta.
 
-## Perguntas para o dono
-0. Aceita que agregadores sejam só sinal (D8), dado o limite de licença e de cobertura?
-1. A pesquisa de nota nova (R3) deve bloquear o merge ou só aparecer no relatório?
-2. Posso pedir a chave gratuita do GCP Cloud Billing (D7), ou GCP fica manual?
-3. Vale incluir um navegador sem interface (Playwright, já no projeto) para as páginas com JavaScript na fase 2?
+## Decisões do dono (2026-12-02)
+
+| # | Pergunta | Decisão |
+|---|---|---|
+| 0 | Agregadores só como sinal (D8) | Aceito |
+| 1 | Pesquisa de nota nova (R3) | Bloqueia o merge: o check `precos` falha para nota ou linha nova sem plano e sem motivo registrado |
+| 2 | Chave do GCP Cloud Billing (D7) | Em aberto: a chave só serviria para ler SKUs de uns 10 produtos do Google Cloud (`google_cloud`, BigQuery, Spanner, Run, Pub/Sub, Bigtable, GKE, Memorystore, Workflows). Sem a chave, o Playwright (decisão 3) tenta as páginas e o restante fica manual. Pedir a chave só se a leitura por página não bastar |
+| 3 | Playwright | Aceito para as páginas com JavaScript, na fase 2 (D5 passa a incluir `precos:propor --navegador`) |
