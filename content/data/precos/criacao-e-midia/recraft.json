@@ -1,0 +1,20 @@
+{
+  "produto": "recraft",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.recraft.ai/pricing",
+      "data": "2026-12-02",
+      "observacao": "credito limitado, imagem publica e sem uso comercial"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://www.recraft.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

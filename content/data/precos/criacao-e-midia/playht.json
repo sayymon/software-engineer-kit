@@ -1,0 +1,20 @@
+{
+  "produto": "playht",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://playht.co/pricing",
+      "data": "2026-12-02",
+      "observacao": "plano Starter gratuito com limite mensal"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 9.99,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://playht.co/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

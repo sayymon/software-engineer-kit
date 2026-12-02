@@ -1,0 +1,21 @@
+{
+  "produto": "udio",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.udio.com/pricing",
+      "data": "2026-12-02",
+      "observacao": "uso pessoal, sem download e sem uso comercial"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://www.udio.com/pricing",
+      "data": "2026-12-02",
+      "observacao": "uso pessoal, sem download e sem uso comercial"
+    }
+  ]
+}

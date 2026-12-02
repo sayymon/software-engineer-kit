@@ -1,0 +1,20 @@
+{
+  "produto": "gamma",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://gamma.app/pricing",
+      "data": "2026-12-02",
+      "observacao": "400 creditos unicos e marca Gamma"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://gamma.app/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

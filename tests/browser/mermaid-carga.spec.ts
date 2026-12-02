@@ -32,7 +32,7 @@ test('Diagrama: ESM local renderiza a Visão geral e o aviso de limite é reconh
     const corpo =
       caminho === '/blank.html'
         ? Buffer.from('<!doctype html><meta charset="utf-8"><body></body>')
-        : arq && arq.startsWith(RAIZ + sep) && existsSync(arq) && statSync(arq).isFile()
+        : arq?.startsWith(RAIZ + sep) && existsSync(arq) && statSync(arq).isFile()
           ? readFileSync(arq)
           : undefined;
     if (!corpo) return void res.writeHead(404).end('not found');

@@ -242,7 +242,7 @@ export function montarModal(opcoes: OpcoesDoModal): ModalMontado {
     else dialogo.removeAttribute('open');
     liberarOResto();
     pilha = [];
-    const alvo = origem && origem.isConnected ? origem : (opcoes.focoReserva?.() ?? raiz.querySelector<HTMLElement>('[data-flow-stage]'));
+    const alvo = origem?.isConnected ? origem : (opcoes.focoReserva?.() ?? raiz.querySelector<HTMLElement>('[data-flow-stage]'));
     origem = null;
     alvo?.focus();
   }

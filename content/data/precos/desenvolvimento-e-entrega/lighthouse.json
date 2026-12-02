@@ -1,0 +1,12 @@
+{
+  "produto": "lighthouse",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/GoogleChrome/lighthouse",
+      "data": "2026-12-02",
+      "observacao": "Apache-2.0"
+    }
+  ]
+}

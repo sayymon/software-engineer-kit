@@ -267,7 +267,7 @@ test('render acima do alvo termina sem erro e informa o tempo decorrido (20.9, 1
   const status = palco(page).locator('[role="status"]');
   await expect(status).toBeVisible();
   await expect(status).toHaveText(/Diagrama desenhado em \d+(\.\d)? s\./);
-  expect(Number(/(\d+(?:\.\d)?) s/.exec(await status.innerText())?.[1])).toBeGreaterThanOrEqual(1.3);
+  expect(Number(/(\d+(?:\.\d)?) s/.exec((await status.textContent()) ?? '')?.[1])).toBeGreaterThanOrEqual(1.3);
   await expect(palco(page)).not.toHaveAttribute('aria-busy', 'true');
   expect(erros).toEqual([]);
 });

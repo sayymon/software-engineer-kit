@@ -1,0 +1,12 @@
+{
+  "produto": "hudi",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/apache/hudi",
+      "data": "2026-12-02",
+      "observacao": "Apache-2.0"
+    }
+  ]
+}

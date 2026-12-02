@@ -58,7 +58,7 @@ const pareceFacetas = (v: unknown): v is FacetasApi => {
   );
 };
 
-async function buscarUma<T>(url: string, cache: Map<string, Promise<T>>, valida: (v: unknown) => v is T, buscar: Buscador, rotulo: string): Promise<T> {
+async function buscarUma<T>(url: string, _cache: Map<string, Promise<T>>, valida: (v: unknown) => v is T, buscar: Buscador, rotulo: string): Promise<T> {
   const r = await buscar(url);
   if (!r.ok) throw new Error(`Falha ao carregar ${url}: HTTP ${r.status}`);
   const dados: unknown = await r.json();

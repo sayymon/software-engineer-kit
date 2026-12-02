@@ -31,7 +31,9 @@ function donos(doc: D): Array<[string, D, boolean]> {
   const out: Array<[string, D, boolean]> = doc.raias.map((r: D, i: number) => [`raias[${i}]`, r, false] as [string, D, boolean]);
   doc.decisoes.forEach((d: D, i: number) => {
     out.push([`decisoes[${i}]`, d, true]);
-    (d.subtarefas ?? []).forEach((s: D, k: number) => out.push([`decisoes[${i}].subtarefas[${k}]`, s, true]));
+    (d.subtarefas ?? []).forEach((s: D, k: number) => {
+      out.push([`decisoes[${i}].subtarefas[${k}]`, s, true]);
+    });
   });
   return out;
 }
@@ -50,11 +52,14 @@ const docComCondicao = (): fc.Arbitrary<[D, D]> =>
     const uso = { tecnica: TECNICA_PROP, uso: 'condicional', quando: condicao };
     const alvos = donos(doc).filter(([c]) => !c.startsWith('raias'));
     const alvo = alvos[g(fc.integer({ min: 0, max: alvos.length - 1 }))][1];
-    (alvo.tecnicas ??= []).push(uso);
+    alvo.tecnicas = [...(alvo.tecnicas ?? []), uso];
     const citadas = new Set<string>([...(condicao.todos ?? []), ...(condicao.algum ?? [])].map((t: D) => t.var));
     for (const v of variaveis) {
       // A variable with no use would raise ITEM_SEM_USO: a node state key counts as use and does not open adoption.
-      if (!citadas.has(v.id)) (doc.decisoes[0].estado ??= {})[v.id] = 'x';
+      if (!citadas.has(v.id)) {
+        if (!doc.decisoes[0].estado) doc.decisoes[0].estado = {};
+        doc.decisoes[0].estado[v.id] = 'x';
+      }
     }
     return [doc, condicao];
   });
@@ -115,7 +120,7 @@ describe('subtarefas, dados e técnicas condicionais (port de test_subtarefas_da
           const doc = structuredClone(original);
           const candidatos = donos(doc).filter(([, , aceitaSaidas]) => campo === 'entradas' || aceitaSaidas);
           const [caminho, item] = candidatos[pick % candidatos.length];
-          (item[campo] ??= []).push(FAKE);
+          item[campo] = [...(item[campo] ?? []), FAKE];
           const esperado = `${caminho}.${campo}[${item[campo].length - 1}]`;
           const achados = validateGuide(doc, schema).filter((i) => i.code === 'REF_QUEBRADA' && i.path === esperado);
           expect(achados.length).toBe(1);
@@ -136,7 +141,7 @@ describe('subtarefas, dados e técnicas condicionais (port de test_subtarefas_da
           const doc = structuredClone(original);
           const candidatos = donos(doc).filter(([c]) => !c.startsWith('raias'));
           const [caminho, item] = candidatos[pick % candidatos.length];
-          (item.tecnicas ??= []).push({ tecnica: FAKE, uso: 'opcional' });
+          item.tecnicas = [...(item.tecnicas ?? []), { tecnica: FAKE, uso: 'opcional' }];
           const esperado = `${caminho}.tecnicas[${item.tecnicas.length - 1}].tecnica`;
           const achados = validateGuide(doc, schema).filter((i) => i.code === 'REF_QUEBRADA' && i.path === esperado);
           expect(achados.map((i) => [i.itemId, i.nivel])).toEqual([[item.id, 'erro']]);
@@ -156,7 +161,7 @@ describe('subtarefas, dados e técnicas condicionais (port de test_subtarefas_da
           doc.tecnicas = [...doc.tecnicas, { id: TECNICA_PROP, nome: 'T' }];
           const candidatos = donos(doc).filter(([c]) => !c.startsWith('raias'));
           const [caminho, item] = candidatos[pick % candidatos.length];
-          (item.tecnicas ??= []).push({ tecnica: TECNICA_PROP, uso: 'condicional', quando: quandoFalso() });
+          item.tecnicas = [...(item.tecnicas ?? []), { tecnica: TECNICA_PROP, uso: 'condicional', quando: quandoFalso() }];
           const esperado = `${caminho}.tecnicas[${item.tecnicas.length - 1}].quando.todos[0].var`;
           const achados = validateGuide(doc, schema).filter((i) => i.code === 'REF_QUEBRADA' && i.path === esperado);
           expect(achados.map((i) => [i.itemId, i.nivel])).toEqual([[item.id, 'erro']]);

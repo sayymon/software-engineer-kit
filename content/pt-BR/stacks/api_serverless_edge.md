@@ -53,7 +53,7 @@ slots:
     categoria: "[[frameworks_backend|Frameworks de backend]]"
     obrigatorio: true
     maisBarata:
-      - tabela:hono
+      - "[[hono|Hono]]"
     custoBeneficio:
       - "[[fastapi|FastAPI]]"
     qualidadeMaxima: []
@@ -433,7 +433,7 @@ ferramentas:
   - "[[aws_lambda|AWS Lambda (ferramenta)]]"
   - tabela:google-cloud-run
   - "[[fastly_compute|Fastly Compute]]"
-  - tabela:hono
+  - "[[hono|Hono]]"
   - "[[fastapi|FastAPI]]"
   - tabela:turso
   - "[[neon|Neon]]"

@@ -163,8 +163,14 @@ export function lerConjunto(chave: string, grafo: ModeloDeGrafo): ConjuntoExpand
     if (i < 0) continue;
     const k = parte.slice(0, i);
     const v = parte.slice(i + 1);
-    if (k === 'r') dec(v).forEach((x) => bruto.raias.add(x));
-    else if (k === 's') dec(v).forEach((x) => bruto.subtarefas.add(x));
+    if (k === 'r')
+      dec(v).forEach((x) => {
+        bruto.raias.add(x);
+      });
+    else if (k === 's')
+      dec(v).forEach((x) => {
+        bruto.subtarefas.add(x);
+      });
     else if (k === 't') bruto.todasSubtarefas = v === '1';
   }
   return normalizar(bruto, grafo);

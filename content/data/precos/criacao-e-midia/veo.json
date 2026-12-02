@@ -1,0 +1,20 @@
+{
+  "produto": "veo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-12-02",
+      "observacao": "credito diario gratuito"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 19.99,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://gemini.google/subscriptions/",
+      "data": "2026-12-02"
+    }
+  ]
+}

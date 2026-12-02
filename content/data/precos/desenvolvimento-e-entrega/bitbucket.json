@@ -1,0 +1,20 @@
+{
+  "produto": "bitbucket",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://www.atlassian.com/software/bitbucket/pricing",
+      "data": "2026-12-02",
+      "observacao": "plano gratuito ate 5 usuarios e Standard a US$ 3,65 por usuario/mes"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 3.65,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "fonte": "https://www.atlassian.com/software/bitbucket/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

@@ -142,7 +142,7 @@ export function table(headers: string[], rows: string[][], cls = ''): string {
 }
 
 /** Mermaid island. The source stays in a <pre> for readers without JavaScript. */
-export function diagram(ctx: Ctx, id: string, title: string, source: string): string {
+export function diagram(_ctx: Ctx, id: string, title: string, source: string): string {
   return (
     `<figure class="diagram" data-island="mermaid" data-diagram="${esc(id)}">` +
     `<figcaption>${esc(title)}</figcaption>` +

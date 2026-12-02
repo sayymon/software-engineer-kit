@@ -2,12 +2,19 @@
   "produto": "circleci",
   "planos": [
     {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://circleci.com/pricing/",
+      "data": "2026-12-02",
+      "observacao": "plano gratuito e Performance a partir de US$ 15 por mes"
+    },
+    {
       "cobranca": "assinatura",
       "valorUSD": 15,
       "unidade": "mes",
       "aPartirDe": true,
       "fonte": "https://circleci.com/pricing/",
-      "data": "2026-11-21"
+      "data": "2026-12-02"
     }
   ]
 }

@@ -3,7 +3,7 @@
 import type { Page, SiteLayer } from '@lib/content/site';
 import { type Ctx, UNVERIFIED, anchor, cardList, cardText, dl, esc, groupBy, inline, label, linkList, section, table, val } from './util';
 import { normalizarTexto } from '@lib/facets/filtrar';
-import { AREA_DE_CAMADA, LAYER_PAGES, LICENSES_SLUG } from './routes';
+import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/ecossistema/camadas';
 import { messages } from '../i18n';
@@ -28,7 +28,7 @@ function sectionTitle(ctx: Ctx, layer: string, key: string): string {
   return ctx.t.has(k) ? ctx.t(k) : key;
 }
 
-function groupKey(ctx: Ctx, p: Page): string {
+function groupKey(_ctx: Ctx, p: Page): string {
   const d = p.entity.data;
   switch (p.tipo) {
     case 'algoritmo':

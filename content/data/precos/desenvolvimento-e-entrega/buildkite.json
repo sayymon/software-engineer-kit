@@ -2,11 +2,19 @@
   "produto": "buildkite",
   "planos": [
     {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://buildkite.com/pricing",
+      "data": "2026-12-02",
+      "observacao": "plano gratuito e Pro a US$ 30 por usuario ativo/mes"
+    },
+    {
       "cobranca": "assinatura",
       "valorUSD": 30,
       "unidade": "usuario-mes",
-      "fonte": "https://buildkite.com/pricing/",
-      "data": "2026-11-21"
+      "aPartirDe": true,
+      "fonte": "https://buildkite.com/pricing",
+      "data": "2026-12-02"
     }
   ]
 }

@@ -63,6 +63,8 @@ export function checarPapeis(doc: Doc, aviso: Avisar, porPergunta?: (pergunta: D
       }
     }
     raci(aviso, d, `decisoes[${i}]`, d.id);
-    list(d.subtarefas).forEach((sub, k) => raci(aviso, sub, `decisoes[${i}].subtarefas[${k}]`, sub.id));
+    list(d.subtarefas).forEach((sub, k) => {
+      raci(aviso, sub, `decisoes[${i}].subtarefas[${k}]`, sub.id);
+    });
   });
 }

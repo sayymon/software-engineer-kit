@@ -21,7 +21,7 @@ const grafo = {
 
 const original = PERSPECTIVAS.mermaid as Renderizador;
 let controlador: ControladorDaIlha;
-const tick = async (): Promise<void> => {
+const _tick = async (): Promise<void> => {
   for (let i = 0; i < 5; i++) await new Promise((r) => setTimeout(r, 0));
 };
 const palco = (): HTMLElement => document.querySelector('[data-flow-stage]') as HTMLElement;

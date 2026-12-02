@@ -5,7 +5,8 @@
       "cobranca": "gratuito",
       "valorUSD": 0,
       "fonte": "https://github.com/qdrant/qdrant",
-      "data": "2026-11-21"
+      "data": "2026-12-02",
+      "observacao": "Apache-2.0; servico gerenciado a parte"
     }
   ]
 }

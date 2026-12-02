@@ -1,0 +1,12 @@
+{
+  "produto": "docusaurus",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/facebook/docusaurus",
+      "data": "2026-12-02",
+      "observacao": "MIT"
+    }
+  ]
+}

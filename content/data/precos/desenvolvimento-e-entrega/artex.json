@@ -1,0 +1,12 @@
+{
+  "produto": "artex",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/BaaRai/ARTEX",
+      "data": "2026-12-02",
+      "observacao": "software AGPL-3.0; o uso do modelo e cobrado a parte"
+    }
+  ]
+}

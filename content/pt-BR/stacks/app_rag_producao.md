@@ -63,7 +63,7 @@ slots:
     obrigatorio: true
     maisBarata:
       - "[[pgvector|pgvector]]"
-      - tabela:qdrant
+      - "[[qdrant|Qdrant]]"
     custoBeneficio:
       - tabela:weaviate
       - tabela:milvus
@@ -125,7 +125,7 @@ slots:
     maisBarata:
       - tabela:guardrails-ai
     custoBeneficio:
-      - tabela:llama-guard
+      - "[[llama_guard|Llama Guard]]"
     qualidadeMaxima:
       - "[[amazon_bedrock_guardrails|Amazon Bedrock Guardrails]]"
     lacuna: ""
@@ -494,7 +494,7 @@ ferramentas:
   - tabela:unstructured
   - "[[azure_ai_document_intelligence|Azure AI Document Intelligence]]"
   - "[[pgvector|pgvector]]"
-  - tabela:qdrant
+  - "[[qdrant|Qdrant]]"
   - tabela:weaviate
   - tabela:milvus
   - "[[pinecone|Pinecone]]"
@@ -515,7 +515,7 @@ ferramentas:
   - "[[langfuse|LangFuse]]"
   - tabela:langsmith
   - tabela:guardrails-ai
-  - tabela:llama-guard
+  - "[[llama_guard|Llama Guard]]"
   - "[[amazon_bedrock_guardrails|Amazon Bedrock Guardrails]]"
 dataVerificacao: 2026-11-23
 tags:

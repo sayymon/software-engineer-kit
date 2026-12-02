@@ -42,7 +42,11 @@ function iniciar(home: HTMLElement): void {
     home.dataset.fim = estado.progressos[3] > 0.97 ? 'sim' : 'nao';
     if (estado.ativa !== atual) {
       atual = estado.ativa;
-      links.forEach((a, i) => a && (i === atual ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+      links.forEach((a, i) => {
+        if (!a) return;
+        if (i === atual) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
       home.dataset.cenaAtiva = CENAS[atual];
     }
   }

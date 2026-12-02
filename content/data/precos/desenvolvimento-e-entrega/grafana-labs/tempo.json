@@ -1,0 +1,12 @@
+{
+  "produto": "tempo",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/grafana/tempo",
+      "data": "2026-12-02",
+      "observacao": "AGPL-3.0; servico gerenciado a parte"
+    }
+  ]
+}

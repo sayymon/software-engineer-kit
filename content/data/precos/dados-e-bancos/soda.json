@@ -1,0 +1,12 @@
+{
+  "produto": "soda",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://github.com/sodadata/soda-core",
+      "data": "2026-12-02",
+      "observacao": "Elastic-2.0; servico gerenciado a parte"
+    }
+  ]
+}

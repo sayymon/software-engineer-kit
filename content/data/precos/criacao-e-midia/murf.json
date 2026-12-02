@@ -1,0 +1,20 @@
+{
+  "produto": "murf",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "fonte": "https://murf.ai/pricing",
+      "data": "2026-12-02",
+      "observacao": "plano gratuito com 10 minutos totais e sem uso comercial"
+    },
+    {
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "fonte": "https://murf.ai/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}

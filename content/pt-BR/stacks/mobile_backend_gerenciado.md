@@ -126,7 +126,7 @@ slots:
     custoBeneficio:
       - "[[github_actions|GitHub Actions]]"
     qualidadeMaxima:
-      - tabela:buildkite
+      - "[[buildkite|Buildkite]]"
     lacuna: ""
 instancias: []
 condicoes:
@@ -447,7 +447,7 @@ ferramentas:
   - "[[browserstack|BrowserStack]]"
   - "[[woodpecker_ci|Woodpecker CI]]"
   - "[[github_actions|GitHub Actions]]"
-  - tabela:buildkite
+  - "[[buildkite|Buildkite]]"
 dataVerificacao: 2026-11-23
 tags:
   - stack
