@@ -92,3 +92,12 @@ Achado que muda o plano: das cerca de 2860 referências de abstratos e guias a i
 - **Categorias com texto escrito à mão:** `modelo_decisao` perdeu a tabela de comparação com preços e empresas e ganhou "Como comparar" e "Como escolher" por critério. Três frases que só existiam na tabela (pioneiro do Jev, 400 perguntas do GPT-6 Luna, qualidade baixa do Laya em agentes) foram para as notas dos modelos. `linguagens_programacao` e `referencias_sites_3d` perderam as listas de âncoras e entradas, que as ferramentas já declaram.
 - **Nomes sem link:** `npm run relatorio:nivel -- --ligar` (com `--seco` para só contar) liga a primeira menção de cada nome permitido fora de código, links, URLs e títulos. Em duas passadas, revisadas por amostragem, reduziu os candidatos de 1725 para 900; saltam o nome que abre um item de lista seguido de palavra maiúscula ("Redis MCP", "Adobe Acrobat Sign") ou que continua com ponto ("Builder.io"). Os que sobram são menções repetidas, nomes colados a outro nome de produto e os das seções geradas.
 - Referências fora do nível: 6620 antes, 6408 agora, quase todas nos campos de faixas e nas seções geradas da tarefa 10.
+
+## Resultado da tarefa 9 (classificação por preço)
+
+- `lib/content/classificacao-preco.ts`: `classificar` (gratuito, pago ou não verificado, com o menor plano pago e sua unidade), `compararPreco` (só compara a mesma unidade) e `agruparPorPreco`. Lê os planos de `content/data/precos`; o campo antigo só entra quando não há plano.
+- A página de categoria mostra "Ferramentas por preço": gratuitas, pagas agrupadas por unidade (da mais barata, com a menor marcada), pagas sem unidade comparável (campo antigo sem unidade) e preço não verificado. Substitui a lista `maisBarata`, que deixa de ser lida na categoria.
+- Um produto com plano gratuito conta como gratuito, mesmo se também vende planos pagos.
+- Limite conhecido: as 71 notas com `precoUSD` maior que 0 e sem unidade caem em "pagas, sem unidade comparável" até haver pesquisa de preço.
+- O catálogo interativo (`catalog-api.ts`, `island.ts`) ainda lê as faixas das categorias; migra na tarefa 10.
+

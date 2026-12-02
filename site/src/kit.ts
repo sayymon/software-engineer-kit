@@ -2,7 +2,8 @@
 // Build-time access to the content for the Astro pages. Reads only through lib/content (FsContentRepository).
 import { join } from 'node:path';
 import { FsContentRepository, LOCALES, type Locale } from '@lib/content';
-import { SiteIndex, readData, tabelaRows } from '@lib/content/site';
+import type { Plano } from '@lib/schema/planos';
+import { SiteIndex, planosPorProduto, readData, tabelaRows } from '@lib/content/site';
 import type { TabelaRow } from '@lib/schema/tabela';
 import { makeT } from './i18n';
 import type { Doc } from '@lib/flows';
@@ -16,6 +17,7 @@ type Shared = {
   repo: FsContentRepository;
   indexes: Map<Locale, SiteIndex>;
   rows?: TabelaRow[];
+  planos?: Map<string, Plano[]>;
   data: Map<string, unknown>;
   docs: Map<Locale, Doc>;
 };
@@ -44,6 +46,10 @@ export function siteIndex(locale: Locale): SiteIndex {
     shared.indexes.set(locale, index);
   }
   return index;
+}
+
+export function planos() {
+  return (shared.planos ??= planosPorProduto(contentRoot));
 }
 
 export function rows(): TabelaRow[] {
@@ -85,6 +91,7 @@ export function ctxFor(locale: Locale): Ctx {
       rowById,
       rowsByCategory,
       rowsByRef,
+      planos: planos(),
       href: (route: string) => (route ? `${base}/${locale}/${route}/` : `${base}/${locale}/`),
       data,
       doc: () => flowDoc(locale),

@@ -893,5 +893,21 @@
   "flow.zoom.ajustar.rotulo": "Fit the whole diagram to the screen",
   "flow.modal.vizinhos": "Neighbouring steps",
   "flow.modal.anterior": "← Previous",
-  "flow.modal.proximo": "Next →"
+  "flow.modal.proximo": "Next →",
+  "s.porPreco": "Tools by price",
+  "s.porPreco.hint": "Computed from the registered plans. Only values in the same unit are compared.",
+  "s.preco.gratuito": "Free",
+  "s.preco.pagoPor": "Paid, per {unidade}",
+  "s.preco.pagoSemUnidade": "Paid, no comparable unit",
+  "s.preco.naoVerificado": "Price not verified",
+  "s.preco.menor": "lowest price",
+  "unidade.mes": "month",
+  "unidade.ano": "year",
+  "unidade.usuario-mes": "user per month",
+  "unidade.usuario-ano": "user per year",
+  "unidade.hora": "hour",
+  "unidade.gb": "GB",
+  "unidade.tb": "TB",
+  "unidade.1m-tokens": "1 million tokens",
+  "unidade.licenca": "license"
 }
