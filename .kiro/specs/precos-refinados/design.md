@@ -69,3 +69,10 @@
 - Não legível em 2026-12-02, planos montados do que as notas registravam em 2026-11-20 e dito na `observacao`: `cursor` (a página redireciona para outro domínio), `chatgpt` (os valores não aparecem no texto), `github_copilot` Business e Enterprise (a página não traz).
 - Fora: `kiro_cli` (a página não expõe os planos da CLI) e os agregadores (OpenRouter e semelhantes), que passam para a tarefa 6.
 - Para a tarefa 7: o campo antigo da nota é um valor representativo, não o menor plano. `chatgpt` tem `precoUSD: 20` (Plus) e o menor plano pago é o Go a US$ 8. O check de divergência deve comparar com algum plano pago do produto, ou a remoção do campo vem antes.
+
+## Resultado da tarefa 6 (lote 1)
+
+- Gravados em 2026-12-02, da página oficial: `kiro_cli` (a página de preços do Kiro diz que a assinatura vale para o Kiro CLI, então reusa os planos do `kiro_ide`), `jira` (Free, Standard 8,48 e Premium 15,56 por usuário por mês; Enterprise sob consulta), `harness` (só o Free tem preço público: 25 usuários e 1.000 unidades por mês), `anthropic_skills` (sem preço próprio, incluído nos planos do Claude) e `hugging_face` (Free, PRO 9, Team 20 por usuário, Enterprise a partir de 500 por usuário).
+- Ficam "não verificados": `datadog` (a página monta os preços por JavaScript e o texto lido mistura produtos, sem leitura segura) e `google_cloud` (cobrança por SKU, sem plano único).
+- Cobertura: 1170 para 1174 produtos com plano (o relatório mostra 1174 com plano e 520 não verificados).
+- `npm run validate` falha no check `manifest` também na `main` (entidades sem entrada no manifesto), fora do escopo desta tarefa.

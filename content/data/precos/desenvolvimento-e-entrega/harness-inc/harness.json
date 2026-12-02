@@ -1,0 +1,23 @@
+{
+  "produto": "harness",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "o plano Enterprise é sob consulta, sem preço publicado; o uso acima das unidades prepagas é cobrado por unidade",
+      "inclui": [
+        {
+          "chave": "usuários",
+          "valor": "até 25"
+        },
+        {
+          "chave": "unidades",
+          "valor": "1.000 por mês"
+        }
+      ],
+      "fonte": "https://www.harness.io/pricing",
+      "data": "2026-12-02"
+    }
+  ]
+}
