@@ -1,6 +1,6 @@
 # Conteúdo das células e dos playbooks das 9 demandas novas
 
-Estado: rascunho em 2026-12-01, vindo do backlog (Fase 4 do guia). Começa pela medição do item 1.
+Estado: superada em 2026-12-03 por `fluxos-e-casos-de-uso` (as 9 demandas novas são a Frente A de lá).
 
 ## Contexto
 
