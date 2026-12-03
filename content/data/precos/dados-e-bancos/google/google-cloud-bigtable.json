@@ -1,0 +1,14 @@
+{
+  "produto": "google-cloud-bigtable",
+  "planos": [
+    {
+      "nome": "Nó Enterprise Plus",
+      "cobranca": "por-uso",
+      "valorUSD": 0.85,
+      "unidade": "hora",
+      "observacao": "por nó por hora na região us-central1; armazenamento e outras edições têm preço à parte; API Cloud Billing Catalog oficial do Google Cloud; região us-central1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://cloudbilling.googleapis.com/v1/services/C3BE-24A5-0975/skus",
+      "data": "2026-12-03"
+    }
+  ]
+}

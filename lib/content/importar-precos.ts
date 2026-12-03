@@ -5,13 +5,13 @@ import { Plano } from '../schema/planos';
 
 export type Entrada = {
   produto: string;
-  provedor: 'aws' | 'azure';
+  provedor: 'aws' | 'azure' | 'gcp';
   /** AWS offer code (for example `AWSQueueService`) or Azure `serviceName`. */
   oferta: string;
   regiao: string;
   /** Regex per attribute: AWS `products[].attributes`, Azure item fields (`skuName`, `meterName`, `productName`). */
   filtro: Record<string, string>;
-  /** AWS only: regex over the price dimension description, and the first tier to take (default 0). */
+  /** AWS and GCP: regex over the price dimension description. AWS takes the tier that starts at `faixaInicial` (default 0); GCP takes the first paid tier unless `faixaInicial` is set. */
   descricao?: string;
   faixaInicial?: number;
   /** Azure only: `unitOfMeasure` the meter must have. */
@@ -28,6 +28,12 @@ type Dimensao = { unit: string; description: string; beginRange?: string; endRan
 export type OfertaAws = {
   products: Record<string, { attributes: Record<string, string> }>;
   terms: { OnDemand?: Record<string, Record<string, { priceDimensions: Record<string, Dimensao> }>> };
+};
+export type SkuGcp = {
+  description: string;
+  category?: { resourceFamily?: string; resourceGroup?: string; usageType?: string };
+  serviceRegions?: string[];
+  pricingInfo?: Array<{ pricingExpression: { usageUnit: string; tieredRates: Array<{ startUsageAmount?: number; unitPrice: { units?: string; nanos?: number } }> } }>;
 };
 export type ItemAzure = { retailPrice: number; unitOfMeasure: string; productName: string; skuName: string; meterName: string; tierMinimumUnits?: number; type?: string };
 
@@ -59,6 +65,23 @@ export function selecionarAzure(itens: ItemAzure[], e: Entrada): Preco {
   return unico(achados, e);
 }
 
+/** GCP Cloud Billing Catalog: a SKU of the region, filtered by regex on `description` and on the `category` fields; the first paid tier unless `faixaInicial`. */
+export function selecionarGcp(skus: SkuGcp[], e: Entrada): Preco {
+  const achados: Preco[] = [];
+  for (const s of skus) {
+    if (e.regiao && !(s.serviceRegions ?? []).includes(e.regiao)) continue;
+    const campos: Record<string, string | undefined> = { description: s.description, ...s.category };
+    if (!Object.entries(e.filtro).every(([chave, regex]) => casa(campos[chave], regex))) continue;
+    const expr = s.pricingInfo?.[0]?.pricingExpression;
+    if (!expr) continue;
+    const faixas = [...expr.tieredRates].sort((a, b) => (a.startUsageAmount ?? 0) - (b.startUsageAmount ?? 0));
+    const faixa = faixas.find((f) => (e.faixaInicial === undefined ? true : (f.startUsageAmount ?? 0) === e.faixaInicial) && Number(f.unitPrice.units ?? 0) + (f.unitPrice.nanos ?? 0) / 1e9 > 0);
+    if (!faixa) continue;
+    achados.push({ valor: Number(faixa.unitPrice.units ?? 0) + (faixa.unitPrice.nanos ?? 0) / 1e9, unidadeApi: expr.usageUnit, descricao: s.description });
+  }
+  return unico(achados, e);
+}
+
 function unico(achados: Preco[], e: Entrada): Preco {
   const distintos = new Map(achados.map((a) => [`${a.valor}|${a.unidadeApi}`, a]));
   if (distintos.size === 0) throw new Error(`${e.produto}: o filtro não achou nenhuma dimensão paga`);
@@ -69,7 +92,7 @@ function unico(achados: Preco[], e: Entrada): Preco {
 const arredonda = (n: number) => Number(n.toPrecision(10));
 
 export function montarPlano(e: Entrada, preco: Preco, data: string, fonte: string): Plano {
-  const marca = e.provedor === 'aws' ? 'API de preços oficial da AWS' : 'API de preços de varejo oficial da Azure';
+  const marca = { aws: 'API de preços oficial da AWS', azure: 'API de preços de varejo oficial da Azure', gcp: 'API Cloud Billing Catalog oficial do Google Cloud' }[e.provedor];
   const regiao = e.provedor === 'aws' ? `tabela sob demanda da região ${e.regiao}` : `região ${e.regiao}`;
   return Plano.parse({
     nome: e.plano.nome,
