@@ -1,0 +1,22 @@
+{
+  "produto": "v0",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito sem prazo, com US$ 5 em créditos únicos para novos usuários; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://v0.dev/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 100,
+      "unidade": "usuario-mes",
+      "observacao": "por usuário por mês; o plano Plus mostra dois valores na leitura (US$ 30 e US$ 90) e não foi gravado; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://v0.dev/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}
