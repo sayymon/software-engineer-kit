@@ -38,7 +38,7 @@ npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem á
 npm run guide        # CLI do guia
 npm run specs        # regenera o índice das specs (.kiro/specs/README.md)
 npm run ids:lock     # trava no content/ids.lock.json os ids de notas novas
-npm run precos:importar   # lê as APIs oficiais da AWS e da Azure pelo tools/precos/mapeamento.yaml e compara com os planos (-- --gravar cria só arquivo de produto sem plano; -- --explorar aws <oferta> <regex> ajuda a achar a dimensão)
+npm run precos:importar   # lê as APIs oficiais da AWS, da Azure e da GCP (esta exige GCP_BILLING_API_KEY) pelo tools/precos/mapeamento.yaml e compara com os planos (-- --gravar cria só arquivo de produto sem plano; -- --explorar aws|azure|gcp <oferta> <termos separados por |> ajuda a achar a dimensão)
 npm run precos:propor     # lê a página oficial de um SaaS e grava uma proposta em private/ (-- <id>[=<url>] --navegador)
 npm run precos:sinais    # sinais de agregadores (PricePulse e VerifiedPricing) em private/sinais-precos.json; só indica onde ler
 npm run precos:fila      # fila semanal de produtos para ler na página oficial (frescor, sinais, mais referenciados); `-- --limite N`

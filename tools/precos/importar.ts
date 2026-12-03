@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar | --atualizar | --json <arquivo>]
+// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <termos> | --explorar azure <servico> [<termos>] | --explorar gcp <servico> <termos> [<regiao>] | --gravar | --atualizar | --json <arquivo>]
 // Reads the official AWS Price List and Azure Retail Prices APIs (no key), applies tools/precos/mapeamento.yaml and compares with the stored plans.
 // `--gravar` only creates the file of a product that has none. `--atualizar` rewrites the value, date and source of the plan of the same name
 // when the API differs, and renews the date of a plan the API confirms after 30 days (freshness means confirmed, not only changed); it is meant for a draft PR, where the merge is the review (spec precos-automatizados, R4.2).
@@ -118,13 +118,17 @@ async function itensAzure(servico: string, regiao: string): Promise<ItemAzure[]>
   return itens;
 }
 
+// The explorer takes literal terms separated by `|` (case-insensitive; `.` matches everything). It never builds a regex from the command line.
+const achaTermo = (texto: string, termos: string[]) => termos.length === 0 || termos.some((t) => t === '.' || texto.toLowerCase().includes(t.toLowerCase()));
+
 if (iExp >= 0) {
   const [provedor, oferta, regex] = args.slice(iExp + 1);
+  const termos = regex ? regex.split('|').filter(Boolean) : [];
   if (provedor === 'aws') {
     const dados = await ofertaAws(oferta!, 'us-east-1');
     for (const [sku, p] of Object.entries(dados.products)) {
       const texto = Object.values(p.attributes).join(' ');
-      if (regex && !new RegExp(regex, 'i').test(texto)) continue;
+      if (!achaTermo(texto, termos)) continue;
       for (const t of Object.values(dados.terms.OnDemand?.[sku] ?? {})) {
         for (const d of Object.values(t.priceDimensions)) {
           if (Number(d.pricePerUnit.USD))
@@ -137,7 +141,7 @@ if (iExp >= 0) {
     const regiao = args[iExp + 4] ?? 'us-central1';
     for (const s of skus) {
       if (!(s.serviceRegions ?? []).includes(regiao)) continue;
-      if (regex && !new RegExp(regex, 'i').test(`${s.description} ${s.category?.resourceGroup ?? ''}`)) continue;
+      if (!achaTermo(`${s.description} ${s.category?.resourceGroup ?? ''}`, termos)) continue;
       const e = s.pricingInfo?.[0]?.pricingExpression;
       const faixas = (e?.tieredRates ?? [])
         .map((f) => `${f.startUsageAmount ?? 0}:${Number(f.unitPrice.units ?? 0) + (f.unitPrice.nanos ?? 0) / 1e9}`)
@@ -146,7 +150,7 @@ if (iExp >= 0) {
     }
   } else {
     for (const i of await itensAzure(oferta!, 'eastus')) {
-      if (regex && !new RegExp(regex, 'i').test(`${i.skuName} ${i.meterName}`)) continue;
+      if (!achaTermo(`${i.skuName} ${i.meterName}`, termos)) continue;
       console.log(`${i.retailPrice} ${i.unitOfMeasure} faixa ${i.tierMinimumUnits} | sku=${i.skuName} | meter=${i.meterName}`);
     }
   }
