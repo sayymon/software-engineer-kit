@@ -3,6 +3,10 @@
     "productId": "product:activecampaign.com",
     "data": "2026-12-03"
   },
+  "adobe_commerce": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "adobe_photoshop": {
     "productId": null,
     "data": "2026-12-03"
@@ -11,11 +15,103 @@
     "productId": null,
     "data": "2026-12-03"
   },
+  "adyen": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "akamai-cdn": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "akamai-edgeworkers": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "alfred": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "alibaba-cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "amazon_bedrock_guardrails": {
     "productId": null,
     "data": "2026-12-03"
   },
+  "amazon_cloudwatch": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_cognito": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_guardduty": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_inspector": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_macie": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "amazon_ses": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon-elasticache": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon-kinesis": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "asaas": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "atalhos_shortcuts": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "avalonia-ui": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws_certificate_manager": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws_cloudtrail": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws_iam": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws_security_hub": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws_shield": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws-dms": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws-sagemaker": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "aws-textract": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -31,11 +127,103 @@
     "productId": null,
     "data": "2026-12-03"
   },
+  "azure-devops": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure-dns": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure-managed-redis": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure-sql-database": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "backblaze-b2": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "bolt": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "braintree": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "builder-io": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "bunny-edge-scripting": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "burp_suite": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "canva": {
     "productId": "product:canva.com",
     "data": "2026-12-03"
   },
+  "capcut": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "checkmarx": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "checkout-com": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "clickhouse-cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "cloudflare-registrar": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "coda": {
+    "productId": "product:coda.io",
+    "data": "2026-12-03"
+  },
+  "cohere-rerank": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "contabilizei": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "contabo": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "databricks": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "datagrip": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "deepl": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "docusign": {
+    "productId": "product:docusign.com",
+    "data": "2026-12-03"
+  },
+  "elastic-cloud": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -43,7 +231,15 @@
     "productId": null,
     "data": "2026-12-03"
   },
+  "env0": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "fastly_compute": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "fastly-cdn": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -51,11 +247,83 @@
     "productId": "product:firebase.google.com",
     "data": "2026-12-03"
   },
+  "firebase-auth": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "firestore": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "fivetran": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "focus_nfe": {
     "productId": null,
     "data": "2026-12-03"
   },
+  "google_antigravity": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "google_cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google_home": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google_slides": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-cloud-bigtable": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-cloud-run": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-cloud-spanner": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-document-ai": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-gke": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-memorystore": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-vertex-ai-search": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-vertex-model-garden": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google-workspace": {
+    "productId": "product:workspace.google.com",
+    "data": "2026-12-03"
+  },
+  "granola": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "guru": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "gusto": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -67,7 +335,19 @@
     "productId": "product:heap.io",
     "data": "2026-12-03"
   },
+  "hetzner_cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "hubspot_crm": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "hubspot_marketing_hub": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "ibm-cloud": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -79,15 +359,123 @@
     "productId": null,
     "data": "2026-12-03"
   },
+  "jetbrains-junie": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "kaggle-models": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "kdb-insights": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "kurrent-eventstoredb": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "lakera-guard": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "lambda-edge": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "latitude-sh": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "linode": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "llamaparse": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "lovable": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "lucidchart": {
     "productId": "product:lucidchart.com",
+    "data": "2026-12-03"
+  },
+  "mabl": {
+    "productId": null,
     "data": "2026-12-03"
   },
   "mailchimp": {
     "productId": "product:mailchimp.com",
     "data": "2026-12-03"
   },
+  "mailersend": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "make": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "maltego": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "manus": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "mercado_pago": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft_excel": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft_powerpoint": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft_teams": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft-agent-framework": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft-azure": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft-entra-id": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "microsoft-sharepoint": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "modelscope": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "monday": {
+    "productId": "product:monday.com",
+    "data": "2026-12-03"
+  },
   "navicat_premium": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "omie": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "otter_ai": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -95,7 +483,79 @@
     "productId": null,
     "data": "2026-12-03"
   },
+  "paddle": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "pagbank": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "paypal": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "ping-identity": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "platform-sh": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "power-bi": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "qodo": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "qt": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "ravendb": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "red-hat-openshift": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "redpanda": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "replicate": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "resend": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "sap_s_4hana": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "scaleway": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "servicenow": {
+    "productId": "product:servicenow.com",
+    "data": "2026-12-03"
+  },
+  "shodan": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "shopify": {
+    "productId": "product:shopify.com",
+    "data": "2026-12-03"
+  },
+  "sidekiq": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -107,11 +567,47 @@
     "productId": "product:snowflake.com",
     "data": "2026-12-03"
   },
+  "sonatype": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "sora": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "stripe": {
     "productId": null,
     "data": "2026-12-03"
   },
+  "stripe_billing": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "tencent-cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "things": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "tome": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "torque_pro": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
   "twilio_sendgrid": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "upcloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "v0": {
     "productId": null,
     "data": "2026-12-03"
   },
@@ -120,6 +616,38 @@
     "data": "2026-12-03"
   },
   "visual_studio": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "vultr": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "weaviate": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "workato": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "workday_hcm": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "zapsign": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "zendesk": {
+    "productId": "product:zendesk.com",
+    "data": "2026-12-03"
+  },
+  "zoom": {
+    "productId": "product:zoom.us",
+    "data": "2026-12-03"
+  },
+  "zuora": {
     "productId": null,
     "data": "2026-12-03"
   }
