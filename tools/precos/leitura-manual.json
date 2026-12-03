@@ -1,0 +1,23 @@
+{
+  "motivoPadrao": "página bloqueada, em moeda local ou sem preço público: lida por uma pessoa",
+  "ids": {
+    "canva": "página em reais pelo IP do Brasil (2026-12-02)",
+    "activecampaign": "página em reais pelo IP do Brasil (2026-12-02)",
+    "mailchimp": "página em reais pelo IP do Brasil (2026-12-02)",
+    "stripe": "página em reais pelo IP do Brasil (2026-12-02)",
+    "enotas": "página em reais, produto brasileiro (2026-12-02)",
+    "google-workspace": "página em reais mesmo com gl=us (2026-12-02)",
+    "google-docs": "mesmo preço do Workspace, em reais (2026-12-02)",
+    "google-sheets": "mesmo preço do Workspace, em reais (2026-12-02)",
+    "adobe_photoshop": "página bloqueada (403) para o navegador (2026-12-02)",
+    "adobe_premiere_pro": "página bloqueada (403) para o navegador (2026-12-02)",
+    "contabilizei": "página bloqueada (403) para o navegador (2026-12-02)",
+    "visual_studio": "página mistura preço do primeiro ano e da renovação (2026-12-03)",
+    "qt": "preço por dispositivo e por licença, sem unidade única (2026-12-03)",
+    "firebase": "Spark gratuito e Blaze por serviço; gravar só um enganaria (2026-12-03)",
+    "snowflake": "página sem preço público (2026-12-03)",
+    "slack": "página mostra preço cheio e promocional lado a lado (2026-12-03)",
+    "heap": "página sem texto de preço (2026-12-02)",
+    "google_cloud": "produto guarda-chuva: o preço é por serviço, sem valor único (2026-12-03)"
+  }
+}

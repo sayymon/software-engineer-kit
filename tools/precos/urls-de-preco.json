@@ -1,0 +1,17 @@
+{
+  "motivo": "produtos que partilham o site do fornecedor: a raiz /pricing não é a página do produto",
+  "urls": {
+    "google-cloud-run": "https://cloud.google.com/run/pricing",
+    "google-gke": "https://cloud.google.com/kubernetes-engine/pricing",
+    "google-cloud-spanner": "https://cloud.google.com/spanner/pricing",
+    "google-cloud-bigtable": "https://cloud.google.com/bigtable/pricing",
+    "google-memorystore": "https://cloud.google.com/memorystore/docs/redis/pricing",
+    "google-vertex-ai": "https://cloud.google.com/vertex-ai/pricing",
+    "google-vertex-ai-search": "https://cloud.google.com/generative-ai-app-builder/pricing",
+    "google-vertex-model-garden": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "vertex-ai-vector-search": "https://cloud.google.com/vertex-ai/pricing",
+    "google-document-ai": "https://cloud.google.com/document-ai/pricing",
+    "google-model-armor": "https://cloud.google.com/security-command-center/pricing",
+    "google-translate": "https://cloud.google.com/translate/pricing"
+  }
+}

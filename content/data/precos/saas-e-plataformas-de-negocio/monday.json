@@ -1,0 +1,32 @@
+{
+  "produto": "monday",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito sem prazo, até 2 assentos; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "inclui": [
+        {
+          "chave": "assentos",
+          "valor": "até 2"
+        },
+        {
+          "chave": "quadros",
+          "valor": "até 3"
+        }
+      ],
+      "fonte": "https://monday.com/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Basic",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "usuario-mes",
+      "observacao": "por assento por mês, cobrança anual; os planos Standard e Pro mostram oferta promocional com preço cheio riscado e não foram gravados; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://monday.com/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}

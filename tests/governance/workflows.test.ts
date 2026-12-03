@@ -15,8 +15,8 @@ const load = (f: string): Workflow => YAML.parse(readFileSync(join(dir, f), 'utf
 const raw = (f: string): string => readFileSync(join(dir, f), 'utf8');
 
 describe('workflows', () => {
-  it('finds the four workflows', () => {
-    expect(files.sort()).toEqual(['codeql.yml', 'pr.yml', 'release.yml', 'spike-desempenho.yml']);
+  it('finds the five workflows', () => {
+    expect(files.sort()).toEqual(['codeql.yml', 'pr.yml', 'precos-automatico.yml', 'release.yml', 'spike-desempenho.yml']);
   });
 
   it('pins every action to a 40 hex commit SHA', () => {
@@ -50,6 +50,14 @@ describe('workflows', () => {
     expect(raw('release.yml')).toContain('merge-base --is-ancestor');
     expect(wf.jobs.guard.steps?.some((s) => s.run?.includes('sayymon'))).toBe(true);
     expect(wf.jobs.verify.needs).toBe('guard');
+  });
+
+  it('runs the weekly price routine on schedule and by hand, and never merges', () => {
+    const wf = load('precos-automatico.yml');
+    expect(Object.keys(wf.on as object).sort()).toEqual(['schedule', 'workflow_dispatch']);
+    expect(raw('precos-automatico.yml')).not.toMatch(/gh pr merge|--admin|--auto/);
+    expect(raw('precos-automatico.yml')).toContain('gh pr create --draft');
+    expect(wf.jobs.rotina.permissions).toEqual({ contents: 'write', 'pull-requests': 'write', issues: 'write', actions: 'write' });
   });
 
   it('grants write scopes only to the release and deploy jobs', () => {

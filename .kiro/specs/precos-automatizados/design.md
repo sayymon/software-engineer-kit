@@ -75,7 +75,7 @@ Chromium com `locale en-US`, fuso de Nova York e `Accept-Language` em inglês, l
 |---|---|---|
 | D11 | Workflow `.github/workflows/precos-automatico.yml`, toda segunda às 06:00 UTC e sob demanda (`workflow_dispatch` com `limite` de propostas e `sinais` ligado ou não) | Ritmo semanal basta: preço de SaaS muda em meses |
 | D12 | Duas trilhas. Oficial: `precos:importar --atualizar` troca o valor dos planos de AWS e Azure cuja API mudou. SaaS: frescor e sinais escolhem até 15 produtos e `precos:propor --navegador` lê a página oficial. A trilha SaaS nunca escreve em `content/` | API é fonte estruturada e pode virar diff; página lida é só proposta |
-| D13 | O PR é sempre rascunho, na branch `precos/auto-AAAA-MM-DD`, com o rótulo `precos-auto`. Se já há um aberto, a rotina o atualiza em vez de abrir outro | Evita enxurrada de PRs e mantém uma fila só de conferência |
+| D13 | O PR é sempre rascunho, na branch `precos/auto` (recriada a cada execução), com o rótulo `precos-auto`. Se já há um aberto, a rotina o atualiza em vez de abrir outro. Um PR exige diferença em arquivo: quando nenhum plano da trilha oficial mudou e só há propostas, a rotina atualiza uma issue com o mesmo rótulo e o mesmo relatório | Evita enxurrada de PRs e mantém uma fila só de conferência |
 | D14 | Só o `GITHUB_TOKEN` da execução e, opcional, o segredo `VERIFIEDPRICING_KEY`. O PR aberto pelo `GITHUB_TOKEN` não dispara o `pr.yml`, então a rotina chama `gh workflow run pr.yml --ref <branch>` no fim, para o PR ter os checks | Limitação do GitHub; `pr.yml` já aceita `workflow_dispatch` |
 | D15 | Falha de um produto não derruba a rotina. O corpo do PR lista produto, etapa e motivo (R7.2) | Uma página fora do ar não pode parar as outras |
 | D16 | VerifiedPricing no máximo 150 buscas por execução, uma de cada vez com pausa de 1,5 s e recuo no 429 (orçamento de 1.000 por dia, dividido com uso manual) | Medido em 2026-12-02 |
@@ -128,7 +128,7 @@ flowchart TD
 
 ### Limites e riscos
 
-- Página de SaaS lida pelo Chromium pode vir em reais, bloqueada ou sem preço: a proposta registra o estado e o produto volta na semana seguinte; após 3 falhas seguidas, entra numa lista de leitura manual do relatório.
+- Página de SaaS lida pelo Chromium pode vir em reais, bloqueada ou sem preço: a proposta registra o estado. A rotina não guarda contador entre execuções: o relatório lista os "candidatos a leitura manual" e a pessoa os move para `tools/precos/leitura-manual.json`, com o motivo, para a fila deixar de tentá-los.
 - Mudar o repositório para aceitar PR criado por Actions e cadastrar `VERIFIEDPRICING_KEY` são ações do dono (D14).
 - A rotina não acessa `~/.config`: a chave só existe como segredo do repositório.
 
