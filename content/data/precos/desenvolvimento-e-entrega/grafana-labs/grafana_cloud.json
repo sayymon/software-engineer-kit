@@ -1,0 +1,23 @@
+{
+  "produto": "grafana_cloud",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito sem prazo, com limites de uso; todos os serviços do Grafana Cloud, suporte da comunidade e retenção de 14 dias",
+      "fonte": "https://grafana.com/pricing/",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "a partir de US$ 19 por mês mais uso acima da camada gratuita",
+      "fonte": "https://grafana.com/pricing/",
+      "data": "2026-12-03"
+    }
+  ]
+}

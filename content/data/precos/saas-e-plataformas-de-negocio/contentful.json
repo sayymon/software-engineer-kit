@@ -1,0 +1,49 @@
+{
+  "produto": "contentful",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito sem prazo",
+      "inclui": [
+        {
+          "chave": "usuarios",
+          "valor": "10"
+        },
+        {
+          "chave": "chamadas de API",
+          "valor": "100 mil por mês"
+        },
+        {
+          "chave": "banda de CDN",
+          "valor": "50 GB por mês"
+        }
+      ],
+      "fonte": "https://www.contentful.com/pricing/",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Lite",
+      "cobranca": "assinatura",
+      "valorUSD": 300,
+      "unidade": "mes",
+      "inclui": [
+        {
+          "chave": "usuarios",
+          "valor": "20"
+        },
+        {
+          "chave": "chamadas de API",
+          "valor": "1 milhão por mês"
+        },
+        {
+          "chave": "banda de CDN",
+          "valor": "100 GB por mês"
+        }
+      ],
+      "fonte": "https://www.contentful.com/pricing/",
+      "data": "2026-12-03"
+    }
+  ]
+}
