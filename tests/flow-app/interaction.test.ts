@@ -9,7 +9,7 @@ import {
   ZOOM_MAX,
   montarInteracao,
   type InteracaoMontada,
-} from '../../site/src/flow-app/interaction';
+} from '../../site/src/flows/client/interaction';
 
 const t = (c: string) => c;
 let palco: HTMLElement;

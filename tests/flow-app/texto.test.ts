@@ -5,8 +5,8 @@
 // and every Nó and Subtarefa is a `data-id` button, so the Modal opens from the text as it does from the diagram.
 import { describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { htmlDoTexto, criarRenderizadorTexto, PERSPECTIVA_TEXTO } from '../../site/src/flow-app/perspectives/texto';
-import type { EstadoDiagrama } from '../../site/src/flow-app/renderer';
+import { htmlDoTexto, criarRenderizadorTexto, PERSPECTIVA_TEXTO } from '../../site/src/flows/client/perspectives/texto';
+import type { EstadoDiagrama } from '../../site/src/flows/client/renderer';
 
 const no = (id: string, raia: string, extra: Record<string, unknown> = {}) => ({
   id,

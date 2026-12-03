@@ -6,7 +6,7 @@
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import matter from 'gray-matter';
-import { loadGuideDoc } from '@lib/guide/load';
+import { loadGuideDoc } from '@lib/flows/guide/load';
 
 const root = process.cwd();
 type Server = { description: string; type: 'local' | 'remote'; command?: string[]; url?: string; tokenEnv?: string };

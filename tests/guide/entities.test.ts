@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
-import { ANCHOR_TIPOS, guideDir, loadGuideDoc } from '@lib/guide';
+import { ANCHOR_TIPOS, guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { TIPOS, validateEntity } from '@lib/kit';
 const root = new URL('../../', import.meta.url).pathname;
 const { entities, problems } = loadContent(`${root}content`, 'pt-BR');

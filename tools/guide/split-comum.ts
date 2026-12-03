@@ -19,7 +19,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import YAML from 'yaml';
-import { ARQUIVOS_DE_CATALOGO, GuideLoadError, loadGuideDoc } from '@lib/guide/load';
+import { ARQUIVOS_DE_CATALOGO, GuideLoadError, loadGuideDoc } from '@lib/flows/guide/load';
 
 const RAIZ = fileURLToPath(new URL('../../', import.meta.url));
 

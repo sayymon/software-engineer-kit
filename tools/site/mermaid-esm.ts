@@ -6,7 +6,7 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 
-/** Folder, inside the output, where the ESM build lands. The loader (site/src/flow-app/mermaid-loader.ts) uses the same path. */
+/** Folder, inside the output, where the ESM build lands. The loader (site/src/flows/client/mermaid-loader.ts) uses the same path. */
 export const MERMAID_ESM_DIR = 'vendor/mermaid-esm';
 export const MERMAID_ESM_ENTRY = 'mermaid.esm.min.mjs';
 const CHUNKS = 'chunks/mermaid.esm.min';

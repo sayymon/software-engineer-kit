@@ -3,8 +3,8 @@
 // the files are now the source of truth. Regenerate one only deliberately, by hand, after reviewing the behavior change.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { guideDir, loadGuideDoc } from '@lib/guide';
-import { validateGuide } from '@lib/guide/validate';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
+import { validateGuide } from '@lib/flows/guide/validate';
 
 export const root = new URL('../../../', import.meta.url).pathname;
 export const expectedDir = join(root, 'tests/guide/expected');

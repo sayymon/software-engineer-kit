@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
-import { guideDir, hasGuide, loadGuideDoc } from '@lib/guide';
-import { elosDasTarefas } from '@lib/guide/elos';
+import { guideDir, hasGuide, loadGuideDoc } from '@lib/flows/guide';
+import { elosDasTarefas } from '@lib/flows/guide/elos';
 import { na, ok, type Check } from '../types';
 
 /** Warnings only (spec fluxo-de-demanda, 5.1): the count of missing links per demand, never a failure. */

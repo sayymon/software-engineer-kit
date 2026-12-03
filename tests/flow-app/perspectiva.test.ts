@@ -5,10 +5,10 @@
 // A second Perspectiva stand-in (`alt`) stands for the 3D one, which is a later spec.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { CHAVE_PERSPECTIVA } from '../../site/src/flow-app/perspectiva';
-import { PERSPECTIVAS, type Renderizador } from '../../site/src/flow-app/renderer';
-import { PERSPECTIVAS_CONHECIDAS } from '../../site/src/flow-app/state';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { CHAVE_PERSPECTIVA } from '../../site/src/flows/client/perspectiva';
+import { PERSPECTIVAS, type Renderizador } from '../../site/src/flows/client/renderer';
+import { PERSPECTIVAS_CONHECIDAS } from '../../site/src/flows/client/state';
 
 const no = (id: string, raia: string) => ({ id, tipo: 'tarefa', rotulo: id, raia, ordem: 0, subtarefas: [], temPlaybook: false });
 const grafo = {

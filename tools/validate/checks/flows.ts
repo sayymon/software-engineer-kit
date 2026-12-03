@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { guideDir, hasGuide, loadGuideDoc, type GuideDoc } from '@lib/guide';
-import { validateGuide } from '@lib/guide/validate';
+import { guideDir, hasGuide, loadGuideDoc, type GuideDoc } from '@lib/flows/guide';
+import { validateGuide } from '@lib/flows/guide/validate';
 import { fail, na, ok, type Check } from '../types';
 
 /** Strict: schema, rules, warnings (`avisos`) and completeness (`completude`) all count as problems. */

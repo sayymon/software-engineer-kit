@@ -4,10 +4,10 @@
 // hides the bar when the View shows no task with Subtarefas. The Perspectiva is a stand-in that records the states it is asked to draw.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
-import { contagemDeSubtarefas, tarefasComSubtarefas } from '../../site/src/flow-app/subtarefas';
-import { estadoVazio } from '../../site/src/flow-app/state';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flows/client/renderer';
+import { contagemDeSubtarefas, tarefasComSubtarefas } from '../../site/src/flows/client/subtarefas';
+import { estadoVazio } from '../../site/src/flows/client/state';
 
 const sub = (id: string, quando?: string) => ({ id, rotulo: id, quando });
 const no = (id: string, raia: string, subtarefas: unknown[] = []) => ({

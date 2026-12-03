@@ -7,10 +7,10 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import YAML from 'yaml';
-import { configDoGuia, decidir, DecisorError, type ContextoFinanceiro, type Notas } from '@lib/catalog/decisor';
-import { GuideLoadError, hasGuide, loadGuideDoc, type GuideDoc } from '@lib/guide/load';
-import { lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/guide/rastreio';
-import { validateGuide } from '@lib/guide/validate';
+import { configDoGuia, decidir, DecisorError, type ContextoFinanceiro, type Notas } from '@lib/flows/decisor';
+import { GuideLoadError, hasGuide, loadGuideDoc, type GuideDoc } from '@lib/flows/guide/load';
+import { lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/flows/guide/rastreio';
+import { validateGuide } from '@lib/flows/guide/validate';
 
 export const EXIT_OK = 0;
 export const EXIT_VALIDACAO = 1;

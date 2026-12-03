@@ -16,6 +16,6 @@
       "@lib/*": ["./lib/*"]
     }
   },
-  "include": ["lib", "tools", "tests", "config", "private", "vitest.config.ts", "playwright.config.ts", "site/src/common/i18n", "site/src/common/render", "site/src/journeys/render", "site/src/catalog/render", "site/src/render", "site/src/ecossistema", "site/src/home"],
+  "include": ["lib", "tools", "tests", "config", "private", "vitest.config.ts", "playwright.config.ts", "site/src/common/i18n", "site/src/common/render", "site/src/journeys/render", "site/src/catalog/render", "site/src/flows/render", "site/src/ecossistema", "site/src/home"],
   "exclude": ["node_modules", "dist", ".astro", ".agents"]
 }

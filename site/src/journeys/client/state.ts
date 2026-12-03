@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Fragmento_de_Estado of the Jornadas Area island (Requirements 12.5, 12.6, 15.10). Pure parse/serialize plus a thin
-// history writer, the same mechanism of the flow island (flow-app/state.ts) and of the Catalogo island
+// history writer, the same mechanism of the flow island (flows/client/state.ts) and of the Catalogo island
 // (catalog/client/state.ts): applying a Filtro rewrites `location.hash` with `history.pushState` (Back undoes it)
 // without reloading the page, and a URL opened with a fragment reproduces the same result.
 //

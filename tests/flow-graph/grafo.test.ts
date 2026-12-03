@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { contexto } from '@lib/flow-graph/contexto';
-import { GrafoInvalidoError, gerarGrafo, gerarGrafos } from '@lib/flow-graph';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { contexto } from '@lib/flows/graph/contexto';
+import { GrafoInvalidoError, gerarGrafo, gerarGrafos } from '@lib/flows/graph';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 
 const root = new URL('../../', import.meta.url).pathname;
@@ -113,9 +113,9 @@ describe('grafo real da feature', () => {
   });
 });
 
-describe('lib/flow-graph portability', () => {
+describe('lib/flows/graph portability', () => {
   it('does not import fs or node:*', () => {
-    const src = readFileSync(`${root}lib/flow-graph/index.ts`, 'utf8');
+    const src = readFileSync(`${root}lib/flows/graph/index.ts`, 'utf8');
     expect(src).not.toMatch(/from ['"](node:|fs['"])/);
   });
 });

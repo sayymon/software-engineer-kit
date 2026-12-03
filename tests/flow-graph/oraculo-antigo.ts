@@ -5,11 +5,11 @@
 // Original header: port of the reference `guias_diagrama.py` generator.
 // Assembly, ids, colors (Okabe-Ito), escapes, flow order and views (`visao`, `raia:<id>`, `completo`)
 // match the Python reference byte for byte. See tests/mermaid-parity.
-import { chaveNatural, cmpKey, demandasBiblioteca, ordemFluxo, ordemRaias, ordenarNatural, raiasDoContexto } from '@lib/flow-mermaid/order';
-import type { Diagrama, Item } from '@lib/flow-mermaid/types';
+import { chaveNatural, cmpKey, demandasBiblioteca, ordemFluxo, ordemRaias, ordenarNatural, raiasDoContexto } from '@lib/flows/mermaid/order';
+import type { Diagrama, Item } from '@lib/flows/mermaid/types';
 
-export type { Diagrama, Item } from '@lib/flow-mermaid/types';
-export { chaveNatural, ordemFluxo, ordemRaias, ordenarNatural } from '@lib/flow-mermaid/order';
+export type { Diagrama, Item } from '@lib/flows/mermaid/types';
+export { chaveNatural, ordemFluxo, ordemRaias, ordenarNatural } from '@lib/flows/mermaid/order';
 
 export const VISAO = 'visao';
 export const COMPLETO = 'completo';

@@ -6,9 +6,9 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { readExpected, tsRows, type D, type IssueRow } from './support/expected';
-import { validateGuide } from '@lib/guide/validate';
+import { validateGuide } from '@lib/flows/guide/validate';
 
 const root = new URL('../../', import.meta.url).pathname;
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));

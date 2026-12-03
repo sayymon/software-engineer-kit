@@ -3,13 +3,13 @@
 // Content of the Modal_de_Playbook per Nó type (Requirements 6.1 to 6.4, 4.1, 4.2, 8.5, 8.6, 8.7, 6.12). jsdom has no layout: the tests read the DOM.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
-import { esquecerFluxos, carregarFluxo, type FluxoJson } from '../../site/src/flow-app/loader';
-import { semWikilinks, criarRenderizadorDeConteudo } from '../../site/src/flow-app/modal-conteudo';
-import { montarModal } from '../../site/src/flow-app/modal';
-import { PERSPECTIVAS, type Renderizador } from '../../site/src/flow-app/renderer';
-import { CHAVES_DO_CLIENTE } from '../../site/src/render/flow';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { EVENTO_ABRIR_NO } from '../../site/src/flows/client/interaction';
+import { esquecerFluxos, carregarFluxo, type FluxoJson } from '../../site/src/flows/client/loader';
+import { semWikilinks, criarRenderizadorDeConteudo } from '../../site/src/flows/client/modal-conteudo';
+import { montarModal } from '../../site/src/flows/client/modal';
+import { PERSPECTIVAS, type Renderizador } from '../../site/src/flows/client/renderer';
+import { CHAVES_DO_CLIENTE } from '../../site/src/flows/render/flow';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 import en from '../../site/src/common/i18n/en.json';
 

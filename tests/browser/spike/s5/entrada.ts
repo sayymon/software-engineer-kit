@@ -2,8 +2,8 @@
 // Spike S5. Modelo_de_Grafo + Conjunto_Expandido -> dagre input (nodes with estimated sizes, clusters, edges).
 // Text is measured by a character-count estimate: a Worker has no DOM to measure text, and measuring in the main thread
 // would add a layout pass per node. The estimate is one of the fidelity gaps recorded in docs/spike-fluxos/s5.json.
-import { projetar } from '@lib/flow-graph/expansao';
-import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import { projetar } from '@lib/flows/graph/expansao';
+import type { ConjuntoExpandido } from '@lib/flows/graph/expansao';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { clarear, corTexto, escurecer } from './cor';
 import type { ArestaLayout, ClusterLayout, EntradaLayout, Forma, Linha, NoLayout } from './tipos';

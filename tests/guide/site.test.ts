@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
-import { ANCHOR_TIPOS } from '@lib/guide';
+import { ANCHOR_TIPOS } from '@lib/flows/guide';
 const root = new URL('../../', import.meta.url).pathname;
 const { entities } = loadContent(`${root}content`, 'pt-BR');
 const index = new SiteIndex('pt-BR', entities);

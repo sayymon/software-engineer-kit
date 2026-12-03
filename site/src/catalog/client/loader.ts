@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Loads the two published files of the Catalogo once per page load (Requirements 11.1, 15.10): state changes never
-// fetch again. Same shape guards and cache-and-forget-on-failure policy of flow-app/loader.ts.
+// fetch again. Same shape guards and cache-and-forget-on-failure policy of flows/client/loader.ts.
 // Type-only import: render/catalog-api.ts is build-side (node:path); only its types cross into the client.
 import type { CatalogoApi, FacetasApi } from '../render/catalog-api';
 

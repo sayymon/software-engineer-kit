@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import type { APIRoute } from 'astro';
-import { gerarGrafos } from '@lib/flow-graph';
+import { gerarGrafos } from '@lib/flows/graph';
 import { buildLocales, flowDoc } from '../../../../common/kit';
 
 export function getStaticPaths() {

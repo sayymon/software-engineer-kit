@@ -7,7 +7,7 @@ import { SiteIndex, planosPorProduto, readData, tabelaRows } from '@lib/kit';
 import type { TabelaRow } from '@lib/catalog/schema/tabela';
 import { makeT } from './i18n';
 import type { Doc } from '@lib/flows';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import type { Ctx } from './render/util';
 
 const root = process.env.KIT_ROOT ?? process.cwd();

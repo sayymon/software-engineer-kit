@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Fragmento_de_Estado of the Catalogo Area island (Requirements 11.8, 11.9, 15.10). Pure parse/serialize plus a thin
-// history writer, the same mechanism of the flow island (flow-app/state.ts): applying a Filtro rewrites `location.hash`
+// history writer, the same mechanism of the flow island (flows/client/state.ts): applying a Filtro rewrites `location.hash`
 // with `history.pushState` (Back undoes it) without reloading the page and without a new fetch, and a URL opened with a
 // fragment reproduces the same result.
 //
@@ -34,7 +34,7 @@ export type EstadoParcial = Partial<EstadoDoCatalogo>;
 
 export const estadoVazio = (): EstadoDoCatalogo => ({ facetas: {} });
 
-// Unlike flow-app/state.ts, `%2C` stays escaped: this fragment lists valores separated by commas, so a valor that
+// Unlike flows/client/state.ts, `%2C` stays escaped: this fragment lists valores separated by commas, so a valor that
 // contains a comma must not split. Everything else is plain encodeURIComponent/decodeURIComponent.
 const seguro = (v: string): string => encodeURIComponent(v);
 const desfaz = (v: string): string => {

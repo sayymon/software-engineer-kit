@@ -28,10 +28,11 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `schema/guide.ts`, `flows.ts`, `grafo.ts` | `flows/schema/` | Feito na 4.2b. `grafo.ts` é o modelo de grafo dos fluxos. |
 | `schema/catalog.ts` (8 tipos de origens diferentes) | `journeys/schema/jornadas.ts`, `catalog/schema/{hub,abordagem}.ts`, `flows/schema/conceituais.ts` | Feito na 4.2b. |
 | `schema/stacks.ts`, `guides.ts` | `catalog/schema/` | Feito na 4.2b. |
-| `guide/` (YAML das demandas, entidades derivadas, validação) | `flows/guide/` | Decisão do dono: o guia é dos fluxos. |
-| `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | `flow-mermaid/index.ts` é dividido por vista na tarefa 4.5. |
+| `guide/` (YAML das demandas, entidades derivadas, validação) | `flows/guide/` | Feito na 4.3. Decisão do dono: o guia é dos fluxos. |
+| `decisor.ts` | `flows/decisor.ts` | Feito na 4.3. O mapa dizia `catalog`, mas o decisor lê o bloco do guia (`content/guide/catalogos/decisor.yaml`) e só o render dos fluxos usa: a regra `contexto-por-api` apontou. |
+| `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | Feito na 4.3 (era a tarefa 4.4). `flows/mermaid/index.ts` é dividido por vista na tarefa 4.5. |
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
-| `facets/`, `decisor.ts` | `catalog/facets/`, `catalog/decisor.ts` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
+| `facets/` | `catalog/facets/` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
 | `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
 | `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
 | `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
@@ -55,9 +56,9 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 
 | Hoje | Destino |
 |---|---|
-| `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/` |
+| `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/{client,components,render}` e `flows/index.ts` (feito na 4.3). O `common/render/entity.ts` ainda chama `renderDemand`: um aviso de `site-common-sem-contexto` que a 4.5 resolve. |
 | `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3) |
-| `render/preco.ts` | fica em `common/render/` até a tarefa 4.5: o render de nota (`entity.ts`) e o `api.ts` usam. Vai para `catalog` quando o `entity.ts` for dividido por tipo. |
+| `render/preco.ts` | `common/render/preco.ts` até a tarefa 4.5: o render de nota (`entity.ts`) e o `api.ts` usam. Vai para `catalog` quando o `entity.ts` for dividido por tipo. |
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` |
 | `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` |

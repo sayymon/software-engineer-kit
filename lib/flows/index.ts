@@ -4,14 +4,14 @@ export {
   checkDoc,
   validateAgainstSchema,
   validateGuide,
-} from '../guide/validate';
+} from './guide/validate';
 export type {
   Doc,
   FlowIssue,
   Nivel,
   OpcoesValidacao,
   Problema,
-} from '../guide/validate';
+} from './guide/validate';
 
 export * from './schema';
 export { derivadorDoGuia } from './derivador';

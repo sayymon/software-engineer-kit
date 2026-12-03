@@ -5,9 +5,9 @@
 // The Perspectiva is a stand-in that records the states it is asked to draw (Mermaid is covered in renderer.test.ts and in Playwright).
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA } from '../../site/src/flow-app/interaction';
-import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA } from '../../site/src/flows/client/interaction';
+import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flows/client/renderer';
 
 const no = (id: string, raia: string) => ({ id, tipo: 'tarefa', rotulo: id, raia, ordem: 0, subtarefas: [], temPlaybook: false });
 const grafo = {

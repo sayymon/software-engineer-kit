@@ -5,12 +5,12 @@
 // (rendered with Mermaid 11.17.2 in Chromium from a small Visão-geral-like text).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '@lib/flow-graph';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { gerarGrafo } from '@lib/flows/graph';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { PERSPECTIVAS, perspectivaDe, registrarPerspectiva, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
-import { PERSPECTIVAS_CONHECIDAS } from '../../site/src/flow-app/state';
-import { aplicarDataIds, criarRenderizadorMermaid, diagramaDoEstado } from '../../site/src/flow-app/perspectives/mermaid';
+import { PERSPECTIVAS, perspectivaDe, registrarPerspectiva, type EstadoDiagrama, type Renderizador } from '../../site/src/flows/client/renderer';
+import { PERSPECTIVAS_CONHECIDAS } from '../../site/src/flows/client/state';
+import { aplicarDataIds, criarRenderizadorMermaid, diagramaDoEstado } from '../../site/src/flows/client/perspectives/mermaid';
 
 const root = `${process.cwd()}/`;
 const svgReal = readFileSync(`${root}tests/fixtures/flow-app/mermaid-real.svg`, 'utf8');

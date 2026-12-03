@@ -21,11 +21,11 @@ import { build } from 'esbuild';
 import { existsSync, readFileSync } from 'node:fs';
 import os from 'node:os';
 import { join, resolve } from 'node:path';
-import { gerarGrafo, projetar } from '@lib/flow-graph';
-import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import { gerarDiagramaExpandido } from '@lib/flow-mermaid';
-import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flow-mermaid/limites';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { gerarGrafo, projetar } from '@lib/flows/graph';
+import type { ConjuntoExpandido } from '@lib/flows/graph/expansao';
+import { gerarDiagramaExpandido } from '@lib/flows/mermaid';
+import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flows/mermaid/limites';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, gzipBytes, p95, round, throttleCpu } from '../helpers/medicao';
 
 const SAIDA = 'docs/spike-fluxos/s5.json';
