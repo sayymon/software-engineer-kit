@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { comparar, montarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
+import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
 
 const base: Entrada = { produto: 'amazon_sqs', provedor: 'aws', oferta: 'AWSQueueService', regiao: 'us-east-1', filtro: { usagetype: '^Requests-Tier1$' }, escala: 1_000_000, plano: { nome: 'Fila padrão', cobranca: 'por-uso', unidade: '1m-requisicoes' }, observacao: 'por milhão de requisições' };
 const dim = (usd: string, begin = '0') => ({ unit: 'Requests', description: 'req', beginRange: begin, endRange: 'Inf', pricePerUnit: { USD: usd } });
@@ -41,5 +41,20 @@ describe('montarPlano e comparar', () => {
     expect(comparar(undefined, plano).estado).toBe('sem-gravado');
     expect(comparar([plano], plano).estado).toBe('igual');
     expect(comparar([{ ...plano, valorUSD: 0.5 }], plano)).toEqual({ estado: 'diferente', gravado: 0.5, novo: 0.4 });
+  });
+});
+
+describe('trocarPlano', () => {
+  const novo = montarPlano(base, { valor: 0.0000005, unidadeApi: 'Requests', descricao: 'req' }, '2026-12-10', 'https://exemplo.dev/index.json');
+  const outro = montarPlano({ ...base, plano: { ...base.plano, nome: 'Fila FIFO' } }, { valor: 0.0000005, unidadeApi: 'Requests', descricao: 'req' }, '2026-11-01', 'https://exemplo.dev/index.json');
+  const antigo = montarPlano(base, { valor: 0.0000004, unidadeApi: 'Requests', descricao: 'req' }, '2026-11-01', 'https://exemplo.dev/index.json');
+  it('troca só o plano de mesmo nome e mantém a ordem', () => {
+    const r = trocarPlano([outro, antigo], novo);
+    expect(r.map((p) => p.nome)).toEqual(['Fila FIFO', 'Fila padrão']);
+    expect(r[1]).toMatchObject({ valorUSD: 0.5, data: '2026-12-10' });
+    expect(r[0]).toBe(outro);
+  });
+  it('falha quando o plano não existe', () => {
+    expect(() => trocarPlano([outro], novo)).toThrow(/não há plano/);
   });
 });
