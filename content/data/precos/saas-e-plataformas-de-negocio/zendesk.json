@@ -1,0 +1,14 @@
+{
+  "produto": "zendesk",
+  "planos": [
+    {
+      "nome": "Support Team",
+      "cobranca": "assinatura",
+      "valorUSD": 19,
+      "unidade": "usuario-mes",
+      "observacao": "por agente por mês, cobrança anual; os planos Suite e Professional não foram gravados por nome incerto na leitura; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://www.zendesk.com/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}
