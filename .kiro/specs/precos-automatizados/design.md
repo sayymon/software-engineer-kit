@@ -60,6 +60,13 @@ Chromium com `locale en-US`, fuso de Nova York e `Accept-Language` em inglês, l
 - "Candidato" não é plano: traz valor, moeda, período, nome provável e a marca de promoção, e uma pessoa confere na página antes de gravar. Páginas com muitos valores (`grafana_cloud`, `fastly_compute`, 40 candidatos) pedem a leitura do trecho.
 - As propostas ficam em `private/propostas-precos/` (fora do git, D4). O comando não escreve em `content/`.
 
+## Fonte candidata: SourceForge (registrada em 2026-12-03, a avaliar)
+
+- Indicada pelo dono: `https://sourceforge.net/software/vendors/`, com preço inicial e avaliações de software comercial.
+- Já verificado: o `robots.txt` não proíbe `/software/` para robôs comuns; a leitura simples (`curl`) recebe 403. Falta testar com o Playwright e ler os termos de uso (citar preço e avaliação, compatibilidade com CC BY 4.0).
+- Papel provável, como as demais agregadoras (decisão 0): sinal e descoberta de produtos, e segunda opinião no valor lido na página oficial. Não é a fonte do valor gravado, porque agregadora não é o preço do fornecedor. As avaliações podem alimentar o critério de destaque, desde que a licença permita.
+- Entra na tarefa 7 (sinais), depois da leitura dos termos.
+
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.
