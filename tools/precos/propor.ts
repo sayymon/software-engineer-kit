@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// npm run precos:propor -- <id>... | --top N [--navegador] [--saida <pasta>]
+// npm run precos:propor -- <id>[=<url>]... | --top N [--navegador] [--saida <pasta>]
 // Reads the official pricing page of products without a plan and writes a PROPOSAL (never a plan) outside `content/`
 // (spec precos-automatizados, R2 and D4). A person turns a proposal into a plan file after checking the page.
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -17,7 +17,11 @@ const iTop = args.indexOf('--top');
 const top = iTop >= 0 ? Number(args[iTop + 1]) : 0;
 const iSaida = args.indexOf('--saida');
 const saida = iSaida >= 0 ? args[iSaida + 1]! : join(root, 'private/propostas-precos');
-const pedidos = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--top' && args[i - 1] !== '--saida');
+const pedidosBrutos = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--top' && args[i - 1] !== '--saida');
+
+/** `id=url` forces the page: use it when several products share one host and the root /pricing is not theirs. */
+const urlsForcadas = new Map(pedidosBrutos.filter((a) => a.includes('=')).map((a) => [a.slice(0, a.indexOf('=')), a.slice(a.indexOf('=') + 1)] as const));
+const pedidos = pedidosBrutos.map((a) => a.split('=')[0]!);
 
 const ctx = createContext(root);
 const linhasDaTabela = tabelaRows(ctx.contentRoot);
@@ -95,11 +99,13 @@ mkdirSync(saida, { recursive: true });
 const data = new Date().toISOString().slice(0, 10);
 const resumo = new Map<string, number>();
 for (const id of alvos) {
-  const site = siteDe(id);
+  const forcada = urlsForcadas.get(id);
+  const site = forcada ?? siteDe(id);
   let proposta: Proposta;
   if (!site) proposta = { produto: id, url: '', data, moedaPredominante: null, candidatos: [], descartados: { naoDolar: 0 }, status: 'erro' };
   else {
-    const leitura = navegador ? await lerComNavegador(candidatos(site)) : await lerSimples(candidatos(site));
+    const paginas = forcada ? [forcada] : candidatos(site);
+    const leitura = navegador ? await lerComNavegador(paginas) : await lerSimples(paginas);
     proposta = montarProposta(id, leitura.url, data, leitura.texto, leitura.http);
   }
   resumo.set(proposta.status, (resumo.get(proposta.status) ?? 0) + 1);

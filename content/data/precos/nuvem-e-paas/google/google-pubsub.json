@@ -1,0 +1,14 @@
+{
+  "produto": "google-pubsub",
+  "planos": [
+    {
+      "nome": "Message Delivery Basic",
+      "cobranca": "por-uso",
+      "valorUSD": 40,
+      "unidade": "tb",
+      "observacao": "por TiB de vazão em todas as regiões; os primeiros 10 GiB por mês de cada conta de cobrança são gratuitos; tópicos de importação, assinaturas de exportação e armazenamento têm tabelas à parte",
+      "fonte": "https://cloud.google.com/pubsub/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}

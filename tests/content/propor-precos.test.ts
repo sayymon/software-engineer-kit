@@ -9,6 +9,7 @@ describe('numero', () => {
     expect(numero('7.25')).toBe(7.25);
     expect(numero('1.299')).toBe(1299);
     expect(numero('19')).toBe(19);
+    expect(numero('0.025')).toBe(0.025);
   });
 });
 
@@ -23,6 +24,10 @@ describe('extrairCandidatos', () => {
     const c = extrairCandidatos('Pro Drive productivity $7.25$4.35 USD per user / month, when paying yearly');
     expect(c).toHaveLength(2);
     expect(c.every((x) => x.promocional)).toBe(true);
+  });
+  it('mantém valores pequenos com muitas casas e milhares', () => {
+    const c = extrairCandidatos('CPU (per vCPU-second) $0.000018 e $1,299.50 e $0.025 / 1,000 count');
+    expect(c.map((x) => x.valor)).toEqual([0.000018, 1299.5, 0.025]);
   });
   it('separa a moeda', () => {
     const c = extrairCandidatos('Standard R$ 105 /mês por usuário e €18 e £9');

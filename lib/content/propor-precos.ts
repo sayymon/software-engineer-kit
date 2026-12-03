@@ -17,7 +17,7 @@ export type Candidato = {
   promocional: boolean;
 };
 
-const SIMBOLO = /(R\$|US\$|A\$|C\$|\$|€|£)\s?(\d{1,3}(?:[.,]\d{3})*(?:[.,]\d{1,2})?|\d+)/g;
+const SIMBOLO = /(R\$|US\$|A\$|C\$|\$|€|£)\s?(\d{1,3}(?:[.,]\d{3})+(?![\d])(?:[.,]\d{1,2})?|\d+(?:[.,]\d+)?)/g;
 const PERIODO = /(per\s+(?:user|seat|member|host|editor|site|dev)[^.]{0,30}?(?:month|mo|year)|\/\s?(?:user|seat|mo|month|yr|year)[^.]{0,25}|per\s+month|per\s+year|billed\s+(?:annually|yearly|monthly)|a\s+month|\/mo)/i;
 const PROMO = /(save|off\b|discount|special offer|limited|% off|promo|black friday|first month|trial)/i;
 const PLANOS = /\b(Free|Starter|Basic|Hobby(?:ist)?|Developer|Standard|Plus|Pro(?:fessional)?|Premium|Team|Business|Scale|Growth|Enterprise|Essentials?|Advanced|Core|Lite|Max|Ultimate|Creator|Studio)\b/g;
@@ -29,6 +29,7 @@ export function numero(texto: string): number {
   const ultimaVirgula = t.lastIndexOf(',');
   const decimal = Math.max(ultimoPonto, ultimaVirgula);
   if (decimal === -1) return Number(t);
+  if (/^0[.,]\d+$/.test(t)) return Number(`0.${t.slice(2)}`);
   const casas = t.length - decimal - 1;
   if (casas === 3 && (ultimoPonto === -1 || ultimaVirgula === -1)) return Number(t.replace(/[.,]/g, ''));
   return Number(t.slice(0, decimal).replace(/[.,]/g, '') + '.' + t.slice(decimal + 1));
