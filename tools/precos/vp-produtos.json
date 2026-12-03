@@ -1,0 +1,126 @@
+{
+  "activecampaign": {
+    "productId": "product:activecampaign.com",
+    "data": "2026-12-03"
+  },
+  "adobe_photoshop": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "adobe_premiere_pro": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_bedrock_guardrails": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "amazon_ses": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure_ai_document_intelligence": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure_cosmos_db": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "azure_data_explorer": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "canva": {
+    "productId": "product:canva.com",
+    "data": "2026-12-03"
+  },
+  "contabilizei": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "enotas": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "fastly_compute": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "firebase": {
+    "productId": "product:firebase.google.com",
+    "data": "2026-12-03"
+  },
+  "focus_nfe": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "google_cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "hashicorp_vault": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "heap": {
+    "productId": "product:heap.io",
+    "data": "2026-12-03"
+  },
+  "hubspot_marketing_hub": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "influxdb_cloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "jetbrains_all_products_pack": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "lucidchart": {
+    "productId": "product:lucidchart.com",
+    "data": "2026-12-03"
+  },
+  "mailchimp": {
+    "productId": "product:mailchimp.com",
+    "data": "2026-12-03"
+  },
+  "navicat_premium": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "ovhcloud": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "qt": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "slack": {
+    "productId": "product:slack.com",
+    "data": "2026-12-03"
+  },
+  "snowflake": {
+    "productId": "product:snowflake.com",
+    "data": "2026-12-03"
+  },
+  "stripe": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "twilio_sendgrid": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "veracode": {
+    "productId": null,
+    "data": "2026-12-03"
+  },
+  "visual_studio": {
+    "productId": null,
+    "data": "2026-12-03"
+  }
+}
