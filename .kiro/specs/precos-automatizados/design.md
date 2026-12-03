@@ -67,6 +67,71 @@ Chromium com `locale en-US`, fuso de Nova York e `Accept-Language` em inglês, l
 - Papel provável, como as demais agregadoras (decisão 0): sinal e descoberta de produtos, e segunda opinião no valor lido na página oficial. Não é a fonte do valor gravado, porque agregadora não é o preço do fornecedor. As avaliações podem alimentar o critério de destaque, desde que a licença permita.
 - Entra na tarefa 7 (sinais), depois da leitura dos termos.
 
+## Rotina agendada (tarefa 7)
+
+### Decisões
+
+| # | Decisão | Motivo |
+|---|---|---|
+| D11 | Workflow `.github/workflows/precos-automatico.yml`, toda segunda às 06:00 UTC e sob demanda (`workflow_dispatch` com `limite` de propostas e `sinais` ligado ou não) | Ritmo semanal basta: preço de SaaS muda em meses |
+| D12 | Duas trilhas. Oficial: `precos:importar --atualizar` troca o valor dos planos de AWS e Azure cuja API mudou. SaaS: frescor e sinais escolhem até 15 produtos e `precos:propor --navegador` lê a página oficial. A trilha SaaS nunca escreve em `content/` | API é fonte estruturada e pode virar diff; página lida é só proposta |
+| D13 | O PR é sempre rascunho, na branch `precos/auto-AAAA-MM-DD`, com o rótulo `precos-auto`. Se já há um aberto, a rotina o atualiza em vez de abrir outro | Evita enxurrada de PRs e mantém uma fila só de conferência |
+| D14 | Só o `GITHUB_TOKEN` da execução e, opcional, o segredo `VERIFIEDPRICING_KEY`. O PR aberto pelo `GITHUB_TOKEN` não dispara o `pr.yml`, então a rotina chama `gh workflow run pr.yml --ref <branch>` no fim, para o PR ter os checks | Limitação do GitHub; `pr.yml` já aceita `workflow_dispatch` |
+| D15 | Falha de um produto não derruba a rotina. O corpo do PR lista produto, etapa e motivo (R7.2) | Uma página fora do ar não pode parar as outras |
+| D16 | VerifiedPricing no máximo 150 buscas por execução, uma de cada vez com pausa de 1,5 s e recuo no 429 (orçamento de 1.000 por dia, dividido com uso manual) | Medido em 2026-12-02 |
+
+### Fluxo
+
+```mermaid
+flowchart TD
+  A[cron semanal ou dispatch] --> B[checkout, npm ci, instala Chromium]
+  B --> C[precos:frescor<br/>planos vencidos por segmento]
+  B --> D[precos:importar --atualizar<br/>AWS e Azure]
+  B --> E[precos:sinais<br/>VerifiedPricing e PricePulse]
+  C --> F[fila de candidatos<br/>vencidos + sinais + maiores sem plano]
+  E --> F
+  F --> G[precos:propor --navegador<br/>até 15 produtos]
+  D --> H[arquivos de planos alterados]
+  G --> I[propostas em artefato do workflow<br/>fora de content/]
+  H --> J[commit na branch precos/auto-data]
+  I --> K[relatório em Markdown]
+  J --> L[PR rascunho com rótulo precos-auto]
+  K --> L
+  L --> M[gh workflow run pr.yml na branch]
+  M --> N[pessoa confere, grava os planos do relatório e faz o merge]
+```
+
+### Endpoints acionados
+
+| Etapa | Chamada | Chave | Papel |
+|---|---|---|---|
+| Importar AWS | `GET pricing.us-east-1.amazonaws.com/offers/v1.0/aws/index.json`, depois o índice de regiões da oferta e o arquivo `current` da região | não | fonte do valor |
+| Importar Azure | `GET prices.azure.com/api/retail/prices?$filter=serviceName eq '…' and armRegionName eq '…' and priceType eq 'Consumption'`, seguindo `NextPageLink` | não | fonte do valor |
+| Sinal VerifiedPricing | `GET verifiedpricing.com/api/v1/prices?product_id=product:<domínio>` com `Authorization: Bearer` | `VERIFIEDPRICING_KEY` | sinal: produto novo, valor diferente do gravado |
+| Sinal PricePulse | `GET api/companies?changed=true` e `feed.xml` | não | sinal de mudança |
+| Sinal ComparEdge | `api/v2`, só leitura para sinalizar | não | sinal; nada é copiado (licença não comercial) |
+| Proposta SaaS | página de preço oficial, lida no Chromium (`locale en-US`) | não | proposta para conferência |
+| Abrir PR | `gh pr create --draft`, `gh pr edit`, `gh workflow run pr.yml` | `GITHUB_TOKEN` | entrega |
+
+### Lógica
+
+1. **Frescor** (`precos:frescor --json`): planos com mais de 365 dias entram na fila como "vencido".
+2. **Importar** (`precos:importar --atualizar`): para cada linha do `mapeamento.yaml`, se o valor da API difere do plano gravado de mesmo nome em mais de 0,5%, o arquivo é reescrito com o valor novo, a `data` de hoje e a `fonte`. O histórico fica no git; o merge do PR é a conferência (R4.2). Produto sem arquivo ganha o arquivo, como hoje.
+3. **Sinais** (`precos:sinais`): três casos.
+   - **Divergência:** produto com plano e valor em dólar do agregador diferente do gravado em mais de 5%, na mesma unidade de período, vira candidato "mudança".
+   - **Descoberta:** produto sem plano que aparece com valor em dólar vira candidato "descoberta".
+   - **Mudança declarada:** o PricePulse marca `changed` e o nome casa com um produto do catálogo.
+   Moeda diferente de dólar é descartada, como no `propor`. Cada sinal grava de onde veio e a data.
+4. **Fila**: união de vencidos, sinais e os mais referenciados sem plano, sem repetir, ordenada por prioridade (sinal de mudança, vencido, descoberta, referências) e cortada em `limite` (15).
+5. **Propor**: para cada item da fila, `precos:propor --navegador` com a URL forçada quando o produto partilha o site. O resultado vira artefato do workflow e uma tabela no PR (produto, estado, candidatos em dólar, sinal que motivou).
+6. **PR**: commit só do que a trilha oficial alterou, mais o relatório `private/relatorio-precos-auto.md` no corpo (não commitado). Se nada mudou e a fila está vazia, a rotina termina sem abrir PR.
+
+### Limites e riscos
+
+- Página de SaaS lida pelo Chromium pode vir em reais, bloqueada ou sem preço: a proposta registra o estado e o produto volta na semana seguinte; após 3 falhas seguidas, entra numa lista de leitura manual do relatório.
+- Mudar o repositório para aceitar PR criado por Actions e cadastrar `VERIFIEDPRICING_KEY` são ações do dono (D14).
+- A rotina não acessa `~/.config`: a chave só existe como segredo do repositório.
+
 ## Riscos
 - Valor de API por dimensão pode enganar (região, faixa). Mitigação: R1.3 e a `observacao` com região e dimensão.
 - Extração de página pode ler promoção ou moeda errada. Mitigação: R2.2 e a conferência humana.
