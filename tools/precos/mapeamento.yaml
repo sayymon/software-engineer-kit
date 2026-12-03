@@ -1,0 +1,34 @@
+# Mapeia produto do catálogo para uma dimensão das APIs oficiais de preço (AWS Price List e Azure Retail Prices).
+# Escolher a dimensão é decisão editorial: a ferramenta nunca adivinha. Filtro que acha zero ou vários preços falha.
+# Campos: produto, provedor, oferta (AWS: código da oferta; Azure: serviceName), regiao, filtro (regex por atributo),
+# descricao e faixaInicial (AWS), unidadeApi (Azure), escala (preço da API vezes escala = valor do plano),
+# plano (nome, cobranca, unidade, aPartirDe) e observacao (o que a tabela não diz sozinha).
+# Fora do mapa por medidor ambíguo: azure-functions (o medidor achado é do plano Flex, o gravado é do Consumo clássico)
+# e amazon_ses (a dimensão padrão de envio não aparece pelos atributos testados).
+
+# ---- AWS, provados contra os planos já gravados ----
+- { produto: amazon_s3, provedor: aws, oferta: AmazonS3, regiao: us-east-1, filtro: { usagetype: '^TimedStorage-ByteHrs$' }, descricao: 'First 50 TB', plano: { nome: S3 Standard (armazenamento), cobranca: por-uso, unidade: gb }, observacao: por GB por mês, primeiros 50 TB }
+- { produto: amazon_sqs, provedor: aws, oferta: AWSQueueService, regiao: us-east-1, filtro: { usagetype: '^Requests-RBP$' }, escala: 1000000, plano: { nome: Fila padrão, cobranca: por-uso, unidade: 1m-requisicoes }, observacao: 'por milhão de requisições, primeiras faixas; primeiro milhão por mês gratuito' }
+- { produto: amazon-sns, provedor: aws, oferta: AmazonSNS, regiao: us-east-1, filtro: { usagetype: '^Requests-Tier1$' }, faixaInicial: 1000000, escala: 1000000, plano: { nome: Requisições da API, cobranca: por-uso, unidade: 1m-requisicoes }, observacao: por milhão de requisições além do primeiro milhão gratuito por mês }
+- { produto: aws-step-functions, provedor: aws, oferta: AmazonStates, regiao: us-east-1, filtro: { usagetype: '^USE1-StateTransition$' }, escala: 1000000, plano: { nome: Fluxo padrão, cobranca: por-uso, unidade: 1m-requisicoes }, observacao: por milhão de transições de estado; primeiras 4.000 por mês gratuitas }
+- { produto: aws_kms, provedor: aws, oferta: awskms, regiao: us-east-1, filtro: { usagetype: '^us-east-1-KMS-Keys$' }, plano: { nome: Chave gerenciada pelo cliente, cobranca: por-uso, unidade: mes }, observacao: por chave por mês }
+- { produto: aws_waf, provedor: aws, oferta: awswaf, regiao: us-east-1, filtro: { usagetype: '^USE1-WebACLV2$' }, plano: { nome: Web ACL, cobranca: por-uso, unidade: mes }, observacao: 'por web ACL por mês, cobrada por hora proporcional; regras e requisições têm preço à parte' }
+- { produto: amazon_api_gateway, provedor: aws, oferta: AmazonApiGateway, regiao: us-east-1, filtro: { usagetype: '^USE1-ApiGatewayRequest$' }, escala: 1000000, plano: { nome: API REST, cobranca: por-uso, unidade: 1m-requisicoes }, observacao: por milhão de requisições, primeiras 333 milhões por mês }
+- { produto: amazon_ecr, provedor: aws, oferta: AmazonECR, regiao: us-east-1, filtro: { usagetype: '^TimedStorage-ByteHrs$' }, plano: { nome: Armazenamento de imagens, cobranca: por-uso, unidade: gb }, observacao: por GB por mês }
+- { produto: amazon_dynamodb, provedor: aws, oferta: AmazonDynamoDB, regiao: us-east-1, filtro: { usagetype: '^WriteRequestUnits$' }, escala: 1000000, plano: { nome: Sob demanda (escrita), cobranca: por-uso, unidade: 1m-requisicoes }, observacao: por milhão de unidades de escrita }
+
+# ---- Azure, provados contra os planos já gravados ----
+- { produto: azure-event-hubs, provedor: azure, oferta: Event Hubs, regiao: eastus, filtro: { meterName: '^Standard Throughput Unit$' }, plano: { nome: Standard (unidade de vazão), cobranca: por-uso, unidade: hora }, observacao: por unidade de vazão por hora }
+- { produto: azure-service-bus, provedor: azure, oferta: Service Bus, regiao: eastus, filtro: { skuName: '^Standard$', meterName: '^Standard Base Unit$' }, unidadeApi: 1/Month, plano: { nome: Standard, cobranca: assinatura, unidade: mes }, observacao: unidade base por mês; operações de mensagem cobradas à parte }
+- { produto: azure-ai-search, provedor: azure, oferta: Azure Cognitive Search, regiao: eastus, filtro: { skuName: '^Basic$', meterName: '^Basic Unit$' }, plano: { nome: Basic, cobranca: por-uso, unidade: hora }, observacao: por unidade por hora }
+
+# ---- AWS, sem plano gravado (novos) ----
+- { produto: amazon_aurora, provedor: aws, oferta: AmazonRDS, regiao: us-east-1, filtro: { usagetype: '^Aurora:StorageUsage$' }, plano: { nome: Armazenamento, cobranca: por-uso, unidade: gb }, observacao: 'por GB por mês de armazenamento consumido; instâncias e E/S têm preço à parte' }
+- { produto: amazon_aurora, provedor: aws, oferta: AmazonRDS, regiao: us-east-1, filtro: { usagetype: '^Aurora:StorageIOUsage$' }, escala: 1000000, plano: { nome: Requisições de E/S, cobranca: por-uso, unidade: 1m-requisicoes }, observacao: por milhão de requisições de E/S }
+- { produto: amazon_documentdb, provedor: aws, oferta: AmazonDocDB, regiao: us-east-1, filtro: { usagetype: '^StorageUsage$' }, plano: { nome: Armazenamento, cobranca: por-uso, unidade: gb }, observacao: por GB por mês de armazenamento consumido; instâncias e E/S têm preço à parte }
+- { produto: amazon_documentdb, provedor: aws, oferta: AmazonDocDB, regiao: us-east-1, filtro: { usagetype: '^InstanceUsage:db.t3.medium$' }, plano: { nome: Instância db.t3.medium, cobranca: por-uso, unidade: hora }, observacao: por hora de instância db.t3.medium }
+- { produto: amazon_opensearch_service, provedor: aws, oferta: AmazonES, regiao: us-east-1, filtro: { usagetype: '^ESInstance:r6g.large$' }, plano: { nome: Instância r6g.large.search, cobranca: por-uso, unidade: hora }, observacao: por hora de instância r6g.large.search }
+- { produto: amazon_opensearch_service, provedor: aws, oferta: AmazonES, regiao: us-east-1, filtro: { usagetype: '^ES:GP2-Storage$' }, plano: { nome: Armazenamento gp2, cobranca: por-uso, unidade: gb }, observacao: por GB por mês de armazenamento provisionado de uso geral }
+- { produto: amazon_timestream, provedor: aws, oferta: AmazonTimestream, regiao: us-east-1, filtro: { usagetype: '^USE1-QueryTCU$' }, plano: { nome: Consulta (TCU), cobranca: por-uso, unidade: hora }, observacao: por TCU-hora de consulta }
+- { produto: aws_amplify, provedor: aws, oferta: AWSAmplify, regiao: us-east-1, filtro: { usagetype: '^USE1-BuildDuration$' }, plano: { nome: Minuto de build, cobranca: por-uso, unidade: minuto }, observacao: 'por minuto de build (4 vCPU e 7 GB de memória)' }
+- { produto: aws_amplify, provedor: aws, oferta: AWSAmplify, regiao: us-east-1, filtro: { usagetype: '^USE1-DataStorage$' }, plano: { nome: Artefatos de build, cobranca: por-uso, unidade: gb }, observacao: por GB de artefatos de build armazenados }

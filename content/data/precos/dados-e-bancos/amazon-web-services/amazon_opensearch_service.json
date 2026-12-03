@@ -1,0 +1,23 @@
+{
+  "produto": "amazon_opensearch_service",
+  "planos": [
+    {
+      "nome": "Instância r6g.large.search",
+      "cobranca": "por-uso",
+      "valorUSD": 0.167,
+      "unidade": "hora",
+      "observacao": "por hora de instância r6g.large.search; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonES/current/index.json",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Armazenamento gp2",
+      "cobranca": "por-uso",
+      "valorUSD": 0.135,
+      "unidade": "gb",
+      "observacao": "por GB por mês de armazenamento provisionado de uso geral; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonES/current/index.json",
+      "data": "2026-12-03"
+    }
+  ]
+}

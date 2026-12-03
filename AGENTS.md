@@ -38,6 +38,9 @@ npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem á
 npm run guide        # CLI do guia
 npm run specs        # regenera o índice das specs (.kiro/specs/README.md)
 npm run ids:lock     # trava no content/ids.lock.json os ids de notas novas
+npm run precos:importar   # lê as APIs oficiais da AWS e da Azure pelo tools/precos/mapeamento.yaml e compara com os planos (-- --gravar cria só arquivo de produto sem plano; -- --explorar aws <oferta> <regex> ajuda a achar a dimensão)
+npm run precos:propor     # lê a página oficial de um SaaS e grava uma proposta em private/ (-- <id>[=<url>] --navegador)
+npm run precos:frescor    # relatório de idade dos planos por segmento
 npm run precos:organizar  # move os arquivos de content/data/precos para o lugar que o layout manda
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto

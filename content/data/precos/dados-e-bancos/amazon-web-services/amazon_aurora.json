@@ -1,0 +1,23 @@
+{
+  "produto": "amazon_aurora",
+  "planos": [
+    {
+      "nome": "Armazenamento",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "gb",
+      "observacao": "por GB por mês de armazenamento consumido; instâncias e E/S têm preço à parte; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/index.json",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Requisições de E/S",
+      "cobranca": "por-uso",
+      "valorUSD": 0.2,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de requisições de E/S; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/index.json",
+      "data": "2026-12-03"
+    }
+  ]
+}
