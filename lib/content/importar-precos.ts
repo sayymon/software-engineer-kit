@@ -92,3 +92,9 @@ export function comparar(gravados: Plano[] | undefined, novo: Plano): Comparacao
   const mesmo = Math.abs(antigo.valorUSD - novo.valorUSD) <= Math.max(1e-9, Math.abs(novo.valorUSD) * 0.005);
   return { estado: mesmo ? 'igual' : 'diferente', gravado: antigo.valorUSD, novo: novo.valorUSD };
 }
+
+/** The stored plans with the one of the same name replaced by `novo`; the other plans and their order are kept. Throws when the name is missing. */
+export function trocarPlano(gravados: Plano[], novo: Plano): Plano[] {
+  if (!gravados.some((p) => p.nome === novo.nome)) throw new Error(`não há plano "${novo.nome}" para trocar`);
+  return gravados.map((p) => (p.nome === novo.nome ? novo : p));
+}

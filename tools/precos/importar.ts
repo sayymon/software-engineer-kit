@@ -1,19 +1,21 @@
 // SPDX-License-Identifier: MIT
-// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar]
+// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar | --atualizar]
 // Reads the official AWS Price List and Azure Retail Prices APIs (no key), applies tools/precos/mapeamento.yaml and compares with the stored plans.
-// Never overwrites a stored plan (spec precos-automatizados, R4.2): `--gravar` only creates the file of a product that has none.
+// `--gravar` only creates the file of a product that has none. `--atualizar` rewrites the value, date and source of the plan of the same name
+// when the API differs, and renews the date of a plan the API confirms after 30 days (freshness means confirmed, not only changed); it is meant for a draft PR, where the merge is the review (spec precos-automatizados, R4.2).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
 import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
-import { comparar, montarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
+import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const args = process.argv.slice(2);
 const gravar = args.includes('--gravar');
+const atualizar = args.includes('--atualizar');
 const iExp = args.indexOf('--explorar');
 const AWS = 'https://pricing.us-east-1.amazonaws.com';
 
@@ -92,8 +94,9 @@ for (const rel of arquivosDePrecos(ctx.contentRoot)) {
   gravados.set(arq.produto, { rel, planos: arq.planos });
 }
 const data = new Date().toISOString().slice(0, 10);
-const contagem = { igual: 0, diferente: 0, 'sem-gravado': 0, erro: 0, criado: 0 };
+const contagem = { igual: 0, diferente: 0, 'sem-gravado': 0, erro: 0, criado: 0, atualizado: 0 };
 const novosPorProduto = new Map<string, ReturnType<typeof montarPlano>[]>();
+const mudancas = new Map<string, ReturnType<typeof montarPlano>[]>();
 
 for (const e of alvos) {
   try {
@@ -103,6 +106,9 @@ for (const e of alvos) {
     const c = comparar(gravados.get(e.produto)?.planos, plano);
     contagem[c.estado]++;
     console.log(`${c.estado.padEnd(12)} ${e.produto.padEnd(28)} ${e.plano.nome.padEnd(30)} novo ${plano.valorUSD}${c.gravado !== undefined ? ` | gravado ${c.gravado}` : ''}`);
+    const gravado = gravados.get(e.produto)?.planos?.find((p) => p.nome === e.plano.nome);
+    const confirmadoVelho = c.estado === 'igual' && gravado !== undefined && (Date.parse(data) - Date.parse(gravado.data)) / 86_400_000 > 30;
+    if (c.estado === 'diferente' || confirmadoVelho) mudancas.set(e.produto, [...(mudancas.get(e.produto) ?? []), plano]);
     if (c.estado === 'sem-gravado') novosPorProduto.set(e.produto, [...(novosPorProduto.get(e.produto) ?? []), plano]);
   } catch (erro) {
     contagem.erro++;
@@ -123,6 +129,16 @@ if (gravar) {
     if (existsSync(alvo)) continue;
     writeFileSync(alvo, `${JSON.stringify({ produto, planos }, null, 2)}\n`);
     contagem.criado++;
+  }
+}
+if (atualizar) {
+  for (const [produto, planos] of mudancas) {
+    const atual = gravados.get(produto);
+    if (!atual?.planos) continue;
+    let lista = atual.planos;
+    for (const plano of planos) lista = trocarPlano(lista, plano);
+    writeFileSync(join(base, atual.rel), `${JSON.stringify({ produto, planos: lista }, null, 2)}\n`);
+    contagem.atualizado++;
   }
 }
 console.log(`\n${Object.entries(contagem).map(([k, v]) => `${k}: ${v}`).join(' | ')}`);
