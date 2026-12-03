@@ -2,7 +2,7 @@
 // npm run precos:propor -- <id>[=<url>]... | --top N [--navegador] [--saida <pasta>]
 // Reads the official pricing page of products without a plan and writes a PROPOSAL (never a plan) outside `content/`
 // (spec precos-automatizados, R2 and D4). A person turns a proposal into a plan file after checking the page.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cobertura } from '@lib/content/cobertura-precos';
@@ -21,7 +21,10 @@ const saida = iSaida >= 0 ? args[iSaida + 1]! : join(root, 'private/propostas-pr
 const pedidosBrutos = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--top' && args[i - 1] !== '--saida');
 
 /** `id=url` forces the page: use it when several products share one host and the root /pricing is not theirs. */
-const urlsForcadas = new Map(pedidosBrutos.filter((a) => a.includes('=')).map((a) => [a.slice(0, a.indexOf('=')), a.slice(a.indexOf('=') + 1)] as const));
+const mapaDeUrls = (JSON.parse(readFileSync(join(root, 'tools/precos/urls-de-preco.json'), 'utf8')) as { urls: Record<string, string> }).urls;
+const urlsForcadas = new Map<string, string>(Object.entries(mapaDeUrls));
+// `id=url` on the command line wins over the map.
+for (const a of pedidosBrutos.filter((x) => x.includes('='))) urlsForcadas.set(a.slice(0, a.indexOf('=')), a.slice(a.indexOf('=') + 1));
 const pedidos = pedidosBrutos.map((a) => a.split('=')[0]!);
 
 const ctx = createContext(root);
