@@ -1,0 +1,12 @@
+{
+  "produto": "microsoft-agent-framework",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "Fonte de apoio: licença MIT declarada no repositório; vale para o código aberto, e serviço hospedado, suporte ou camada comercial não entram",
+      "fonte": "https://github.com/microsoft/agent-framework",
+      "data": "2026-12-03"
+    }
+  ]
+}
