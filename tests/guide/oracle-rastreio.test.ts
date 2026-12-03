@@ -3,7 +3,7 @@
 // recorded once from the former rastreio.py). Compares rastrearDados, usosEmCondicoes,
 // lacunasDeDados (values and key order) and descreverCondicao on every `quando`, for the real guide and mutated copies.
 import { describe, expect, it } from 'vitest';
-import { descreverCondicao, lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/guide';
+import { descreverCondicao, lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/flows/guide';
 import { rastreioDocs } from './cases/rastreio';
 import { readExpected } from './support/expected';
 

@@ -3,8 +3,8 @@
 // gaps. The real guide has none; each rule fires on a small synthetic guide.
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { guideDir, loadGuideDoc, type GuideDoc } from '@lib/guide';
-import { elosDasTarefas } from '@lib/guide/elos';
+import { guideDir, loadGuideDoc, type GuideDoc } from '@lib/flows/guide';
+import { elosDasTarefas } from '@lib/flows/guide/elos';
 
 const guia = (tarefa: Record<string, unknown>, pergunta: Record<string, unknown> = {}): GuideDoc =>
   ({

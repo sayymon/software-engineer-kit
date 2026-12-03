@@ -2,8 +2,8 @@
 // Property tests of the progressive expansion (Requirement 20) over random guides and the real demands.
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '@lib/flow-graph';
-import { chaveDoConjunto, lerConjunto, normalizar, projetar, type ConjuntoExpandido } from '@lib/flow-graph/expansao';
+import { gerarGrafo } from '@lib/flows/graph';
+import { chaveDoConjunto, lerConjunto, normalizar, projetar, type ConjuntoExpandido } from '@lib/flows/graph/expansao';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { casos, casosReais, demandasComRaias, guiaReal } from './geradores';
 

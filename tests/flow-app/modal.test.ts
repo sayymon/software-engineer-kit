@@ -4,10 +4,10 @@
 // attribute, and one test installs a minimal `showModal`/`close` to prove the native path is the one taken when it exists.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
-import { PERSPECTIVAS, type Renderizador } from '../../site/src/flow-app/renderer';
-import { montarModal } from '../../site/src/flow-app/modal';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { EVENTO_ABRIR_NO } from '../../site/src/flows/client/interaction';
+import { PERSPECTIVAS, type Renderizador } from '../../site/src/flows/client/renderer';
+import { montarModal } from '../../site/src/flows/client/modal';
 
 const no = (id: string, raia: string) => ({ id, tipo: 'tarefa', rotulo: `Nome ${id}`, raia, ordem: 0, subtarefas: [], temPlaybook: false });
 const grafo = {

@@ -4,9 +4,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafo } from '@lib/flow-graph';
-import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, type Item } from '@lib/flow-mermaid';
+import { gerarGrafo } from '@lib/flows/graph';
+import type { ConjuntoExpandido } from '@lib/flows/graph/expansao';
+import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, type Item } from '@lib/flows/mermaid';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { casosAleatorios, casosReais } from './geradores';
 

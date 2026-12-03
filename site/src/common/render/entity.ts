@@ -4,10 +4,10 @@ import { classificar } from '@lib/catalog/precos/classificacao-preco';
 import type { TabelaRow } from '@lib/catalog/schema/tabela';
 import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
 import type { Page } from '@lib/kit';
-import { visoesDoGuia } from '@lib/flow-mermaid';
+import { visoesDoGuia } from '@lib/flows/mermaid';
 import { type Ctx, anchor, cardList, cardText, dl, diagram, esc, ext, groupBy, inline, label, linkList as listaDeLinks, section, table, val } from './util';
-import { renderDemand } from '../../render/flow';
-import { classificacaoPorPreco, planosDaFerramenta } from '../../render/preco';
+import { renderDemand } from '../../flows/render/flow';
+import { classificacaoPorPreco, planosDaFerramenta } from './preco';
 
 /** Inside a full note every list of links is a grid of cards. */
 const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);

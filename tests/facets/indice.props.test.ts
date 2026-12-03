@@ -4,8 +4,8 @@ import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
-import { construirIndice, derivarFacetas, normalizarValor, type EntidadeFacetavel, type JSONSchema } from '@lib/facets';
-import { lerSchemasJson } from '@lib/facets/load';
+import { construirIndice, derivarFacetas, normalizarValor, type EntidadeFacetavel, type JSONSchema } from '@lib/catalog/facets';
+import { lerSchemasJson } from '@lib/catalog/facets/load';
 
 const ROOT = join(__dirname, '../..');
 const ID = '^[a-z][a-z0-9]*(_[a-z0-9]+)*$';

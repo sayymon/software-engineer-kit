@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { DecisorError, configDoGuia, decidir, type Notas } from '@lib/decisor';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { DecisorError, configDoGuia, decidir, type Notas } from '@lib/flows/decisor';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 
 const config = configDoGuia(loadGuideDoc(guideDir(new URL('../content', import.meta.url).pathname)));
 const flat = (v: number): Notas => Object.fromEntries(config.opcoes.map((o) => [o, Object.fromEntries(config.criterios.map((c) => [c, v]))]));

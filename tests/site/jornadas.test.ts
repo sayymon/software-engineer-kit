@@ -7,7 +7,7 @@ import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SITE_LAYERS, SiteIndex, readData } from '@lib/kit';
 import { siteRoutes } from '../../site/src/common/render/routes';
-import { renderJourneys } from '../../site/src/common/render/layers';
+import { renderJourneys } from '../../site/src/journeys';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 

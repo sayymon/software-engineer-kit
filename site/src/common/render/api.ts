@@ -1,17 +1,17 @@
 // SPDX-License-Identifier: MIT
 // Static JSON API payloads. A backend can replace these endpoints later; ids stay the keys.
 import type { Page } from '@lib/kit';
-import { gerarGrafo } from '@lib/flow-graph';
-import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flow-mermaid';
-import { gerarDiagramaDaTarefa } from '@lib/flow-mermaid/vistas';
+import { gerarGrafo } from '@lib/flows/graph';
+import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
+import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
 import { construirFatos } from '@lib/ecossistema/fatos';
-import { construirJornadas } from '@lib/home/jornadas';
+import { construirJornadas } from '@lib/journeys';
 import { construirPayload, construirShards } from '@lib/ecossistema/payload';
-import { contexto, isMap } from '@lib/flow-graph/contexto';
-import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
+import { contexto, isMap } from '@lib/flows/graph/contexto';
+import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/flows/guide/rastreio';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Ctx } from './util';
-import { faixasDaCategoria } from '../../render/preco';
+import { faixasDaCategoria } from './preco';
 
 export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
 export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };

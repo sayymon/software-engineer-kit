@@ -4,7 +4,7 @@ import { corDe, grupoDe } from '@lib/ecossistema/camadas';
 import { ESCALA } from '@lib/ecossistema/constantes';
 import type { FluxoDados, NoCatalogo } from '@lib/home/layouts';
 import type { DadosJornadas } from '@lib/home/layouts-cena';
-import type { JornadasHome } from '@lib/home/jornadas';
+import type { JornadasHome } from '@lib/journeys';
 import type { PayloadEcossistema } from '@lib/ecossistema/payload';
 
 async function json<T>(url: string): Promise<T> {

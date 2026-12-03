@@ -10,10 +10,10 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { extname, join, normalize, resolve, sep } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { gerarGrafo } from '@lib/flow-graph';
-import { gerarDiagramaExpandido } from '@lib/flow-mermaid';
-import { guideDir, loadGuideDoc } from '@lib/guide';
-import { configMermaid, ehSvgDeLimiteExcedido, urlEsm } from '../../site/src/flow-app/mermaid-loader';
+import { gerarGrafo } from '@lib/flows/graph';
+import { gerarDiagramaExpandido } from '@lib/flows/mermaid';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
+import { configMermaid, ehSvgDeLimiteExcedido, urlEsm } from '../../site/src/flows/client/mermaid-loader';
 
 const RAIZ = resolve('site/dist');
 const MIME: Record<string, string> = { '.html': 'text/html; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };

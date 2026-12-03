@@ -2,9 +2,9 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
-import { gerarGrafo } from '@lib/flow-graph';
-import { guideDir, loadGuideDoc } from '@lib/guide';
-import { rastrearDados } from '@lib/guide/rastreio';
+import { gerarGrafo } from '@lib/flows/graph';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
+import { rastrearDados } from '@lib/flows/guide/rastreio';
 import { flowJson } from '../../site/src/common/render/api';
 import type { Ctx } from '../../site/src/common/render/util';
 

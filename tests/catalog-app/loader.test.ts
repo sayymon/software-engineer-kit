@@ -10,8 +10,8 @@ import {
   urlDasFacetas,
   urlDoCatalogo,
   type Buscador,
-} from '../../site/src/catalog-app/loader';
-import type { CatalogoApi, FacetasApi } from '../../site/src/render/catalog-api';
+} from '../../site/src/catalog/client/loader';
+import type { CatalogoApi, FacetasApi } from '../../site/src/catalog/render/catalog-api';
 
 const item: CatalogoApi['items'][number] = {
   id: 'git',

@@ -4,8 +4,8 @@
 // `guias_praticos` resolves only to notes of tipo `guia-pratico`; `categorias_ferramenta` only to categories.
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
-import { deriveGuideEntities, guideDir, loadGuideFiles, type KitRef } from '@lib/guide';
-import type { GuideFile } from '@lib/guide/load';
+import { deriveGuideEntities, guideDir, loadGuideFiles, type KitRef } from '@lib/flows/guide';
+import type { GuideFile } from '@lib/flows/guide/load';
 
 type D = any; // eslint-disable-line @typescript-eslint/no-explicit-any
 const root = new URL('../../../', import.meta.url).pathname;

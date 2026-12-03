@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 import { gzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { gerarGrafos } from '@lib/flow-graph';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { gerarGrafos } from '@lib/flows/graph';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 
 const LIMITE_GZIP = 200 * 1024;
 

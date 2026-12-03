@@ -3,8 +3,8 @@
 // (tests/guide/expected/parity.json, recorded once from the former Python oracle).
 // The loaded document is compared by the SHA-256 of each canonical collection, so a difference names the collection.
 import { describe, expect, it } from 'vitest';
-import { gerarTodos } from '@lib/flow-mermaid';
-import { guideDir, loadGuideDoc } from '@lib/guide';
+import { gerarTodos } from '@lib/flows/mermaid';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { collectionHashes } from './cases/parity';
 import { readExpected, root } from './support/expected';
 

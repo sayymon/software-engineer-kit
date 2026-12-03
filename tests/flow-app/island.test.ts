@@ -3,8 +3,8 @@
 // Island helpers of the Pagina_de_Demanda (Requirements 2.5, 2.7): old `visao` URLs are aliases and the tab selection follows the View.
 import { describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { aliasDaUrl, marcarAba, paraDiagrama } from '../../site/src/flow-app/island';
-import { estadoVazio } from '../../site/src/flow-app/state';
+import { aliasDaUrl, marcarAba, paraDiagrama } from '../../site/src/flows/client/island';
+import { estadoVazio } from '../../site/src/flows/client/state';
 
 const grafoSemOrquestradora = { raias: [] } as unknown as ModeloDeGrafo;
 const grafoComOrquestradora = { raias: [{ id: 'feat_orq', orquestradora: true }] } as unknown as ModeloDeGrafo;

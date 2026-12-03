@@ -4,10 +4,10 @@
 // neither field is the warning PERGUNTA_SEM_DESTINO (run with `avisos` + `completude`).
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
-import { deriveGuideEntities, guideDir, loadGuideFiles } from '@lib/guide';
-import type { Problema } from '@lib/guide/validate';
-import { validateGuide } from '@lib/guide/validate';
-import { checarDestinoDasPerguntas, DEMANDAS_COM_DESTINO_OBRIGATORIO } from '@lib/guide/validate/perguntas';
+import { deriveGuideEntities, guideDir, loadGuideFiles } from '@lib/flows/guide';
+import type { Problema } from '@lib/flows/guide/validate';
+import { validateGuide } from '@lib/flows/guide/validate';
+import { checarDestinoDasPerguntas, DEMANDAS_COM_DESTINO_OBRIGATORIO } from '@lib/flows/guide/validate/perguntas';
 import { realDoc, schema, type D } from '../support/expected';
 
 const root = new URL('../../../', import.meta.url).pathname;

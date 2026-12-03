@@ -7,8 +7,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import YAML from 'yaml';
-import { guideDir, loadGuideDoc } from '@lib/guide';
-import { lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
+import { guideDir, loadGuideDoc } from '@lib/flows/guide';
+import { lacunasDeDados, rastrearDados } from '@lib/flows/guide/rastreio';
 import { ARQUIVO, docComDefeito } from './cases/cli';
 import { readExpected } from './support/expected';
 

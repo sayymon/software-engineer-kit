@@ -44,7 +44,8 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [x] 4.2b `lib/kit` como raiz de composição: `common/content` recebe o registro de tipos e os derivadores, cada contexto exporta seus tipos, `TYPES` e `Entity` montados no `kit`, build comparado. _Requirement 4_
   - Evidência: 2026-12-03. `lib/common/content` recebe `Registro` e `Derivador[]`; `flows`, `catalog` e `journeys` exportam `TIPOS_*`; `flows/derivador.ts` lê o guia; `lib/kit` monta `TYPES`, `Entity`, `loadContent` e `FsContentRepository`. Preços em `lib/catalog/precos`. Build idêntico à referência (0 diferenças; a primeira tentativa achou o formato conceitual dentro do JavaScript dos fluxos, corrigido com um arquivo próprio). `common-sem-contexto` vira erro, com zero violações.
 - [ ] 4.3 Mover um contexto por commit (`journeys`, `experience/ecosystem`, `experience/home`, `catalog`, `flows`), em `lib/` e `site/src/`, com `index.ts` e comparação do build. Preços por último. _Requirement 4_
-- [ ] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/flows/{graph,mermaid}`. _Requirement 4_
+- [x] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/flows/{graph,mermaid}`. _Requirement 4_
+  - Evidência: 2026-12-03, feito junto com o contexto `flows` na 4.3, com o build idêntico.
 - [ ] 4.5 Dividir `render/entity.ts` (estratégia por tipo), `catalog-app/island.ts`, `ecossistema/main.ts` e `flow-mermaid/index.ts`. _Requirement 4_
 - [ ] 4.5b Áreas de teste com os nomes dos contextos (`flows`, `catalog`, `journeys`) e `telas-largas` distribuída nas áreas a que pertence (ADR 0006). _Requirements 4, 7_
 - [ ] 4.6 Regras de dependência do modo relatório para erro, mais o teste do mapa de componentes. _Requirements 2, 4_

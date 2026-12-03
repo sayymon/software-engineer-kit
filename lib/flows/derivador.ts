@@ -2,7 +2,7 @@
 // Derivador of the flows context: turns the guide YAML (content/guide) into kit entities.
 // The content loader in lib/common does not know the guide; lib/kit passes this derivador to it.
 import type { Derivador } from '../common/content';
-import { ANCHOR_TIPOS, deriveGuideEntities, guideDir, hasGuide, loadGuideFiles } from '../guide';
+import { ANCHOR_TIPOS, deriveGuideEntities, guideDir, hasGuide, loadGuideFiles } from './guide';
 
 export const derivadorDoGuia: Derivador = {
   derivar(contentRoot, existentes) {

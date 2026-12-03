@@ -7,9 +7,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { chaveNatural, cmpKey } from '@lib/flow-mermaid/order';
-import { descreverCondicao, rastrearDados } from '@lib/guide/rastreio';
-import { validateGuide } from '@lib/guide/validate';
+import { chaveNatural, cmpKey } from '@lib/flows/mermaid/order';
+import { descreverCondicao, rastrearDados } from '@lib/flows/guide/rastreio';
+import { validateGuide } from '@lib/flows/guide/validate';
 import { type D, TIPOS_ARTEFATO, gerarCondicao, gerarVariaveis, validDocs } from './geradores';
 
 const root = new URL('../../../', import.meta.url).pathname;

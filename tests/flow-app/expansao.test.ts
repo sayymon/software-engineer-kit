@@ -12,9 +12,9 @@ import {
   INDICADOR_ATE_MS,
   type PedidoDeRender,
   type Traduzir,
-} from '../../site/src/flow-app/expansao';
-import { MermaidLimiteError } from '../../site/src/flow-app/mermaid-loader';
-import type { EstadoDiagrama } from '../../site/src/flow-app/renderer';
+} from '../../site/src/flows/client/expansao';
+import { MermaidLimiteError } from '../../site/src/flows/client/mermaid-loader';
+import type { EstadoDiagrama } from '../../site/src/flows/client/renderer';
 import en from '../../site/src/common/i18n/en.json';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 

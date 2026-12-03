@@ -4,11 +4,11 @@
 // is the only way back (no extra entry), the scroll of the stage is restored and the toggle only exists in `completo`.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { EVENTO_EXPANDIR_RAIA } from '../../site/src/flow-app/interaction';
-import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
-import { lerEstado, serializarEstado } from '../../site/src/flow-app/state';
-import { HistoricoDeViews } from '../../site/src/flow-app/voltar';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { EVENTO_EXPANDIR_RAIA } from '../../site/src/flows/client/interaction';
+import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flows/client/renderer';
+import { lerEstado, serializarEstado } from '../../site/src/flows/client/state';
+import { HistoricoDeViews } from '../../site/src/flows/client/voltar';
 
 const no = (id: string, raia: string) => ({ id, tipo: 'tarefa', rotulo: id, raia, ordem: 0, subtarefas: [], temPlaybook: false });
 const grafo = {

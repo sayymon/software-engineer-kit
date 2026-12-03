@@ -4,8 +4,8 @@
 // counts, "N de M", "Limpar filtros", the "nenhum item" state with the undo suggestion, the disabled Faceta when the
 // tipo does not have the attribute, and the Fragmento_de_Estado (hash reproduces the result, Back re-renders).
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { criarControlador, type ControladorDoCatalogo } from '../../site/src/catalog-app/island';
-import type { CatalogoApi, FacetasApi } from '../../site/src/render/catalog-api';
+import { criarControlador, type ControladorDoCatalogo } from '../../site/src/catalog/client/island';
+import type { CatalogoApi, FacetasApi } from '../../site/src/catalog/render/catalog-api';
 
 const textos: Record<string, string> = {
   'catalog.count': '{n} de {m}',

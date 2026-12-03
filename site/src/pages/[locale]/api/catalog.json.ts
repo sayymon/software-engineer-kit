@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import type { APIRoute } from 'astro';
 import { buildLocales, ctxFor } from '../../../common/kit';
-import { catalogJson } from '../../../render/catalog-api';
+import { catalogJson } from '../../../catalog';
 export function getStaticPaths() {
   return buildLocales().map((locale) => ({ params: { locale } }));
 }

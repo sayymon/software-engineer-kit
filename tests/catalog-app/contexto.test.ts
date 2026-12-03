@@ -3,9 +3,9 @@
 // id, nome, descricao and exemplo). The engine semantics (E between Facetas, OU inside, counts) come from
 // lib/facets/filtrar; these tests pin what the island feeds it from api/catalog.json + api/facets.json.
 import { describe, expect, it } from 'vitest';
-import { filtrar } from '@lib/facets/filtrar';
-import { montarEngine, type ItemParaBusca } from '../../site/src/catalog-app/contexto';
-import type { CatalogoApi, FacetasApi } from '../../site/src/render/catalog-api';
+import { filtrar } from '@lib/catalog/facets/filtrar';
+import { montarEngine, type ItemParaBusca } from '../../site/src/catalog/client/contexto';
+import type { CatalogoApi, FacetasApi } from '../../site/src/catalog/render/catalog-api';
 
 const item = (id: string, tipo: string, nome: string, descricao: string, facetas: Record<string, string[]>): ItemParaBusca => ({
   id,

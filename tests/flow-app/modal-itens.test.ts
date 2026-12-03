@@ -4,15 +4,15 @@
 // jsdom has no layout: the tests read the DOM, the history and what the island hands to the Perspectiva.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { planejarDestaque } from '../../site/src/flow-app/destaque';
-import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
-import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
-import { carregarFatos, esquecerFatos, lerFatosDaPagina, type FatosDaPagina, type FluxoJson } from '../../site/src/flow-app/loader';
-import { montarModal } from '../../site/src/flow-app/modal';
-import { criarRenderizadorDeConteudo } from '../../site/src/flow-app/modal-conteudo';
-import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
-import { estadoVazio, lerEstado } from '../../site/src/flow-app/state';
-import { CHAVES_DO_CLIENTE } from '../../site/src/render/flow';
+import { planejarDestaque } from '../../site/src/flows/client/destaque';
+import { EVENTO_ABRIR_NO } from '../../site/src/flows/client/interaction';
+import { criarControlador, type ControladorDaIlha } from '../../site/src/flows/client/island';
+import { carregarFatos, esquecerFatos, lerFatosDaPagina, type FatosDaPagina, type FluxoJson } from '../../site/src/flows/client/loader';
+import { montarModal } from '../../site/src/flows/client/modal';
+import { criarRenderizadorDeConteudo } from '../../site/src/flows/client/modal-conteudo';
+import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flows/client/renderer';
+import { estadoVazio, lerEstado } from '../../site/src/flows/client/state';
+import { CHAVES_DO_CLIENTE } from '../../site/src/flows/render/flow';
 import en from '../../site/src/common/i18n/en.json';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 

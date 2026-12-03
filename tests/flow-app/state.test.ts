@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { carregarGrafo, esquecerGrafos, urlDoGrafo } from '../../site/src/flow-app/loader';
+import { carregarGrafo, esquecerGrafos, urlDoGrafo } from '../../site/src/flows/client/loader';
 import {
   PERSPECTIVAS_CONHECIDAS,
   atualizarEstado,
@@ -11,7 +11,7 @@ import {
   lerEstado,
   serializarEstado,
   viewInicial,
-} from '../../site/src/flow-app/state';
+} from '../../site/src/flows/client/state';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 
 const no = (id: string, raia: string, tipo = 'tarefa') => ({ id, tipo, rotulo: id, raia, ordem: 0, subtarefas: [], temPlaybook: false });
