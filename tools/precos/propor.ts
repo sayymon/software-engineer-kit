@@ -9,6 +9,7 @@ import { cobertura } from '@lib/content/cobertura-precos';
 import { montarProposta, type Proposta } from '@lib/content/propor-precos';
 import { planosPorProduto, tabelaRows } from '@lib/content/site';
 import { createContext } from '../validate/context';
+import { siteDoProduto } from './sites';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const args = process.argv.slice(2);
@@ -28,13 +29,7 @@ const linhasDaTabela = tabelaRows(ctx.contentRoot);
 const planos = planosPorProduto(ctx.contentRoot);
 const estado = cobertura(ctx.source().entities, linhasDaTabela, planos);
 
-/** Site of a product: the table row url, or the `Website:` line of its note. */
-function siteDe(id: string): string | undefined {
-  const linha = linhasDaTabela.find((r) => r.id === id);
-  if (linha?.url) return linha.url;
-  const nota = ctx.source().entities.find((e) => e.id === id);
-  return /\*\*Website:\*\*\s*(https?:\/\/\S+)/.exec(nota?.body ?? '')?.[1];
-}
+const siteDe = (id: string) => siteDoProduto(id, linhasDaTabela, ctx.source().entities);
 
 const alvos = pedidos.length
   ? pedidos
