@@ -1,0 +1,14 @@
+{
+  "produto": "azure_cosmos_db",
+  "planos": [
+    {
+      "nome": "Taxa provisionada (100 RU/s)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.008,
+      "unidade": "hora",
+      "observacao": "por hora para cada 100 RU/s provisionados; armazenamento e backup têm preço à parte; API de preços de varejo oficial da Azure; região eastus, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://prices.azure.com/api/retail/prices",
+      "data": "2026-12-03"
+    }
+  ]
+}

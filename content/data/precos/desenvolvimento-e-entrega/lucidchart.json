@@ -1,0 +1,31 @@
+{
+  "produto": "lucidchart",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "gratuito sem prazo, com 3 documentos editáveis; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://www.lucidchart.com/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Individual",
+      "cobranca": "assinatura",
+      "valorUSD": 9,
+      "unidade": "mes",
+      "observacao": "por mês, cobrança anual; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://www.lucidchart.com/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "usuario-mes",
+      "observacao": "por usuário por mês, cobrança anual; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://www.lucidchart.com/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}

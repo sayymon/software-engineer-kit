@@ -1,0 +1,23 @@
+{
+  "produto": "google_antigravity",
+  "planos": [
+    {
+      "nome": "Individuals",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "US$ 0 por mês para indivíduos, sem plano de assinatura; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://antigravity.google/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Enterprise (Standard e Plus)",
+      "cobranca": "assinatura",
+      "valorUSD": 30,
+      "unidade": "usuario-mes",
+      "aPartirDe": true,
+      "observacao": "planos Standard e Plus a partir de US$ 30 por assento por mês; há também pagamento por consumo sem taxa de assento; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://antigravity.google/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}

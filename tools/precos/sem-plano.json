@@ -79,7 +79,6 @@
   "azure-managed-redis": "legado",
   "azure-sql-database": "legado",
   "azure_ai_document_intelligence": "legado",
-  "azure_cosmos_db": "legado",
   "azure_data_explorer": "legado",
   "backblaze-b2": "legado",
   "beautiful-ai": "legado",
@@ -127,7 +126,6 @@
   "dify": "legado",
   "docker-mcp-catalog": "legado",
   "docker-mcp-toolkit": "legado",
-  "docusign": "legado",
   "dokploy": "legado",
   "duckduckgo": "legado",
   "duolingo": "legado",
@@ -187,7 +185,6 @@
   "hubspot_marketing_hub": "legado",
   "hunyuan-video": "legado",
   "ibm-cloud": "legado",
-  "influxdb_cloud": "legado",
   "inkscape": "legado",
   "intellij-idea": "legado",
   "jetbrains-junie": "legado",
@@ -212,7 +209,6 @@
   "llamaparse": "legado",
   "looker": "legado",
   "lovable": "legado",
-  "lucidchart": "legado",
   "luma-dream-machine": "legado",
   "mabl": "legado",
   "magnific-ai": "legado",
@@ -344,7 +340,6 @@
   "twilio_sendgrid": "legado",
   "tyk": "legado",
   "upcloud": "legado",
-  "v0": "legado",
   "veed": "legado",
   "veracode": "legado",
   "vertex-ai-vector-search": "legado",
@@ -366,7 +361,6 @@
   "zuora": "legado",
   "zyte": "legado",
   "sora": "produto descontinuado em 2026; sem plano vigente",
-  "tome": "produto descontinuado em 2025; sem plano vigente",
-  "google_antigravity": "preco dos planos nao verificado na pagina oficial em 2026-12-02"
+  "tome": "produto descontinuado em 2025; sem plano vigente"
  }
 }
