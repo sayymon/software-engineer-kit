@@ -9,6 +9,15 @@
       "observacao": "por TiB processado nas consultas sob demanda; o primeiro TiB por mês é gratuito; armazenamento, reservas de capacidade e outras regiões têm tabelas à parte",
       "fonte": "https://cloud.google.com/bigquery/pricing",
       "data": "2026-12-03"
+    },
+    {
+      "nome": "Armazenamento lógico ativo",
+      "cobranca": "por-uso",
+      "valorUSD": 3.1507e-05,
+      "unidade": "gb-hora",
+      "observacao": "por GiB por hora (região us-central1, Iowa), os primeiros 10 GiB por mês são gratuitos; armazenamento de longo prazo e físico têm preço à parte; outras regiões diferem",
+      "fonte": "https://cloud.google.com/bigquery/pricing",
+      "data": "2026-12-03"
     }
   ]
 }
