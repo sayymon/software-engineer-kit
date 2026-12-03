@@ -1,0 +1,109 @@
+name: precos-automatico
+# Rotina semanal de preços (spec precos-automatizados, tarefa 7). Nunca faz merge: abre PR em rascunho (ou atualiza uma issue)
+# com o relatório. Os valores de SaaS são só propostas; a conferência é de uma pessoa.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Máximo de produtos lidos na página oficial"
+        default: "15"
+        type: string
+      sinais:
+        description: "Consultar agregadores (PricePulse e VerifiedPricing)"
+        default: true
+        type: boolean
+permissions: {}
+concurrency:
+  group: precos-automatico
+  cancel-in-progress: false
+jobs:
+  rotina:
+    name: rotina
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LIMITE: ${{ inputs.limite || '15' }}
+      SINAIS: ${{ github.event_name == 'workflow_dispatch' && inputs.sinais == false && 'nao' || 'sim' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22.23.4
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Importar AWS e Azure (valor oficial)
+        run: npm run precos:importar -- --atualizar --json private/importar-precos.json
+      - name: Sinais de agregadores
+        env:
+          VERIFIEDPRICING_KEY: ${{ secrets.VERIFIEDPRICING_KEY }}
+        run: |
+          if [ "$SINAIS" = "nao" ]; then
+            npm run precos:sinais -- --sem-vp
+          else
+            npm run precos:sinais
+          fi
+      - name: Fila da semana
+        id: fila
+        run: |
+          npm run precos:fila -- --limite "$LIMITE"
+          echo "ids=$(node -p "require('./private/fila-precos.json').fila.map((i) => i.produto).join(' ')")" >> "$GITHUB_OUTPUT"
+      - name: Ler as páginas oficiais da fila
+        if: steps.fila.outputs.ids != ''
+        continue-on-error: true
+        env:
+          IDS: ${{ steps.fila.outputs.ids }}
+        run: |
+          read -ra LISTA <<< "$IDS"
+          npm run precos:propor -- "${LISTA[@]}" --navegador
+      - name: Relatório
+        run: npm run precos:relatorio-auto
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: propostas-precos
+          path: |
+            private/propostas-precos
+            private/*.json
+            private/relatorio-precos-auto.md
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Abrir ou atualizar o PR em rascunho (ou a issue, se só há propostas)
+        env:
+          FILA: ${{ steps.fila.outputs.ids }}
+        run: |
+          set -euo pipefail
+          DATA="$(date -u +%F)"
+          BRANCH="precos/auto"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh label create precos-auto --color 0e8a16 --description "Rotina semanal de preços" --force
+          git add -A content tools/precos/vp-produtos.json
+          if ! git diff --cached --quiet; then
+            git checkout -B "$BRANCH"
+            git commit -m "chore(precos): rotina semanal de preços $DATA"
+            git push --force origin "$BRANCH"
+            if [ "$(gh pr view "$BRANCH" --json state -q .state 2>/dev/null || true)" = "OPEN" ]; then
+              gh pr edit "$BRANCH" --title "chore(precos): rotina semanal de preços $DATA" --body-file private/relatorio-precos-auto.md
+            else
+              gh pr create --draft --base main --head "$BRANCH" --label precos-auto --title "chore(precos): rotina semanal de preços $DATA" --body-file private/relatorio-precos-auto.md
+            fi
+            # O PR aberto pelo GITHUB_TOKEN não dispara o pr.yml: roda na branch para o PR ter os checks.
+            gh workflow run pr.yml --ref "$BRANCH"
+          elif [ -n "$FILA" ]; then
+            N="$(gh issue list --label precos-auto --state open --json number -q '.[0].number // empty')"
+            if [ -n "$N" ]; then
+              gh issue edit "$N" --title "Preços: fila de leitura de $DATA" --body-file private/relatorio-precos-auto.md
+            else
+              gh issue create --label precos-auto --title "Preços: fila de leitura de $DATA" --body-file private/relatorio-precos-auto.md
+            fi
+          else
+            echo "Nada mudou e a fila está vazia: sem PR e sem issue."
+          fi
