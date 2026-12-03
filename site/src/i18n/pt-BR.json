@@ -942,5 +942,7 @@
   "unidade.1m-requisicoes": "1 milhão de requisições",
   "unidade.credito": "crédito",
   "unidade.minuto": "minuto",
+  "unidade.gb-hora": "GB por hora",
+  "unidade.dbu": "DBU (unidade do Databricks)",
   "unidade.workspace-mes": "workspace por mês"
 }

@@ -27,6 +27,9 @@ export const UNIDADES_DE_PRECO = [
   'credito',
   'workspace-mes',
   'minuto',
+  // Added 2026-12-03 (spec precos-automatizados, unidades novas): storage billed per GB-hour, and the Databricks unit. Each compares only with itself.
+  'gb-hora',
+  'dbu',
 ] as const;
 
 export const Cobranca = z.enum(COBRANCAS);

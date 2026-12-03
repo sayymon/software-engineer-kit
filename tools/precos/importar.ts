@@ -126,8 +126,14 @@ for (const e of alvos) {
 if (gravar) {
   const catalogo = produtosDoCatalogo(ctx.source().entities, tabelaRows(ctx.contentRoot));
   for (const [produto, planos] of novosPorProduto) {
-    if (gravados.has(produto)) {
-      console.log(`não gravei ${produto}: já tem arquivo de preços, a mudança vai por conferência`);
+    const existente = gravados.get(produto);
+    if (existente) {
+      // A product that already has a file only gains the plans whose name is missing; existing plans are never touched.
+      const faltando = planos.filter((p) => !existente.planos?.some((g) => g.nome === p.nome));
+      if (faltando.length) {
+        writeFileSync(join(base, existente.rel), `${JSON.stringify({ produto, planos: [...(existente.planos ?? []), ...faltando] }, null, 2)}\n`);
+        contagem.criado += faltando.length;
+      }
       continue;
     }
     const rel = caminhosEsperados(catalogo, [produto]).get(produto) ?? `${produto}.json`;

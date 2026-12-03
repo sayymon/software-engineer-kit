@@ -9,6 +9,15 @@
       "observacao": "por GB de dados de saída; o plano por uso cobra ainda entrada de dados (US$ 0,0025 por MB), consultas (US$ 0,012 por 100 execuções) e armazenamento (US$ 0,002 por GB-hora); sem compromisso mínimo; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
       "fonte": "https://www.influxdata.com/pricing",
       "data": "2026-12-03"
+    },
+    {
+      "nome": "Armazenamento",
+      "cobranca": "por-uso",
+      "valorUSD": 0.002,
+      "unidade": "gb-hora",
+      "observacao": "por GB por hora de armazenamento no plano por uso; lido em dólar pela rotina semanal, a partir de servidor nos EUA",
+      "fonte": "https://www.influxdata.com/pricing",
+      "data": "2026-12-03"
     }
   ]
 }
