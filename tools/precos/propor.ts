@@ -105,7 +105,9 @@ for (const id of alvos) {
   }
   resumo.set(proposta.status, (resumo.get(proposta.status) ?? 0) + 1);
   writeFileSync(join(saida, `${id}.json`), `${JSON.stringify(proposta, null, 2)}\n`);
-  console.log(`${proposta.status.padEnd(13)} ${id.padEnd(32)} ${proposta.candidatos.length} candidatos em dólar${proposta.descartados.naoDolar ? `, ${proposta.descartados.naoDolar} em outra moeda` : ''}`);
+  console.log(
+    `${proposta.status.padEnd(13)} ${id.padEnd(32)} ${proposta.candidatos.length} candidatos em dólar${proposta.descartados.naoDolar ? `, ${proposta.descartados.naoDolar} em outra moeda` : ''}`,
+  );
   await new Promise((r) => setTimeout(r, 1000));
 }
 await browser?.close();

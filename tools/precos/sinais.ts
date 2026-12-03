@@ -49,7 +49,10 @@ function chave(): string | undefined {
   if (process.env.VERIFIEDPRICING_KEY) return process.env.VERIFIEDPRICING_KEY;
   const arq = join(homedir(), '.config/kit/verifiedpricing.env');
   if (!existsSync(arq)) return undefined;
-  return /^VERIFIEDPRICING_KEY=(.*)$/m.exec(readFileSync(arq, 'utf8'))?.[1]?.trim().replace(/^["']|["']$/g, '');
+  return /^VERIFIEDPRICING_KEY=(.*)$/m
+    .exec(readFileSync(arq, 'utf8'))?.[1]
+    ?.trim()
+    .replace(/^["']|["']$/g, '');
 }
 
 type Cache = Record<string, { productId: string | null; data: string }>;
@@ -63,7 +66,10 @@ async function vp<T>(caminho: string, q: Record<string, string>, token: string):
     if (consultas >= limite) return null;
     consultas++;
     try {
-      const r = await fetch(`https://verifiedpricing.com/api/v1${caminho}?${new URLSearchParams(q)}`, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30000) });
+      const r = await fetch(`https://verifiedpricing.com/api/v1${caminho}?${new URLSearchParams(q)}`, {
+        headers: { Authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(30000),
+      });
       if (r.status === 429) {
         await pausa(15000 * tentativa);
         continue;
@@ -84,14 +90,22 @@ if (!token) console.log(`verifiedpricing  ${semVp ? 'desligado por --sem-vp' : '
 else {
   // First the products with no plan that more notes point to, then the oldest plans.
   const semPlano = estado.filter((l) => l.estado === 'nao-verificado').sort((a, b) => b.referencias - a.referencias);
-  const velhos = estado.filter((l) => l.estado === 'com-plano').map((l) => ({ l, data: [...(planos.get(l.id) ?? [])].map((p) => p.data).sort()[0] ?? '' })).sort((a, b) => a.data.localeCompare(b.data)).map((x) => x.l);
+  const velhos = estado
+    .filter((l) => l.estado === 'com-plano')
+    .map((l) => ({ l, data: [...(planos.get(l.id) ?? [])].map((p) => p.data).sort()[0] ?? '' }))
+    .sort((a, b) => a.data.localeCompare(b.data))
+    .map((x) => x.l);
   for (const l of [...semPlano, ...velhos]) {
     if (consultas >= limite) break;
     try {
       let em = cache[l.id];
       const vencido = em && em.productId === null && Date.parse(hoje) - Date.parse(em.data) > 90 * 86_400_000;
       if (!em || vencido) {
-        const busca = await vp<{ data: { products: Array<{ name: string; domain: string; product_id: string }> } }>('/products', { q: l.id.replace(/[_-]/g, ' '), limit: '5' }, token);
+        const busca = await vp<{ data: { products: Array<{ name: string; domain: string; product_id: string }> } }>(
+          '/products',
+          { q: l.id.replace(/[_-]/g, ' '), limit: '5' },
+          token,
+        );
         if (!busca) break;
         const achou = busca.data.products.find((p) => norm(p.name) === norm(l.id) || norm(p.domain.split('.')[0] ?? '') === norm(l.id));
         em = cache[l.id] = { productId: achou?.product_id ?? null, data: hoje };
@@ -113,4 +127,6 @@ mkdirSync(dirname(saida), { recursive: true });
 writeFileSync(saida, `${JSON.stringify({ gerado: hoje, consultasVerifiedPricing: consultas, sinais, falhas }, null, 2)}\n`);
 const porTipo = new Map<string, number>();
 for (const s of sinais) porTipo.set(`${s.fonte}:${s.tipo}`, (porTipo.get(`${s.fonte}:${s.tipo}`) ?? 0) + 1);
-console.log(`\n${[...porTipo].map(([k, v]) => `${k} ${v}`).join(' | ') || 'nenhum sinal'}${falhas.length ? ` | falhas ${falhas.length}` : ''}\nSinais em ${saida}. Nada em content/ foi alterado.`);
+console.log(
+  `\n${[...porTipo].map(([k, v]) => `${k} ${v}`).join(' | ') || 'nenhum sinal'}${falhas.length ? ` | falhas ${falhas.length}` : ''}\nSinais em ${saida}. Nada em content/ foi alterado.`,
+);

@@ -71,7 +71,8 @@ if (iExp >= 0) {
       if (regex && !new RegExp(regex, 'i').test(texto)) continue;
       for (const t of Object.values(dados.terms.OnDemand?.[sku] ?? {})) {
         for (const d of Object.values(t.priceDimensions)) {
-          if (Number(d.pricePerUnit.USD)) console.log(`${d.pricePerUnit.USD} ${d.unit} faixa ${d.beginRange} | usagetype=${p.attributes.usagetype} | ${d.description.slice(0, 90)}`);
+          if (Number(d.pricePerUnit.USD))
+            console.log(`${d.pricePerUnit.USD} ${d.unit} faixa ${d.beginRange} | usagetype=${p.attributes.usagetype} | ${d.description.slice(0, 90)}`);
         }
       }
     }
@@ -108,7 +109,9 @@ for (const e of alvos) {
     const c = comparar(gravados.get(e.produto)?.planos, plano);
     contagem[c.estado]++;
     resultado.push({ produto: e.produto, plano: e.plano.nome, estado: c.estado, novo: plano.valorUSD, gravado: c.gravado });
-    console.log(`${c.estado.padEnd(12)} ${e.produto.padEnd(28)} ${e.plano.nome.padEnd(30)} novo ${plano.valorUSD}${c.gravado !== undefined ? ` | gravado ${c.gravado}` : ''}`);
+    console.log(
+      `${c.estado.padEnd(12)} ${e.produto.padEnd(28)} ${e.plano.nome.padEnd(30)} novo ${plano.valorUSD}${c.gravado !== undefined ? ` | gravado ${c.gravado}` : ''}`,
+    );
     const gravado = gravados.get(e.produto)?.planos?.find((p) => p.nome === e.plano.nome);
     const confirmadoVelho = c.estado === 'igual' && gravado !== undefined && (Date.parse(data) - Date.parse(gravado.data)) / 86_400_000 > 30;
     if (c.estado === 'diferente' || confirmadoVelho) mudancas.set(e.produto, [...(mudancas.get(e.produto) ?? []), plano]);
@@ -149,4 +152,8 @@ if (arquivoJson) {
   mkdirSync(dirname(arquivoJson), { recursive: true });
   writeFileSync(arquivoJson, `${JSON.stringify({ data, atualizou: atualizar, resultado }, null, 2)}\n`);
 }
-console.log(`\n${Object.entries(contagem).map(([k, v]) => `${k}: ${v}`).join(' | ')}`);
+console.log(
+  `\n${Object.entries(contagem)
+    .map(([k, v]) => `${k}: ${v}`)
+    .join(' | ')}`,
+);

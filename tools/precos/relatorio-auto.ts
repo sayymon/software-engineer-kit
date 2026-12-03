@@ -13,12 +13,23 @@ const priv = (...p: string[]) => join(root, 'private', ...p);
 const saida = process.argv.includes('--saida') ? process.argv[process.argv.indexOf('--saida') + 1]! : priv('relatorio-precos-auto.md');
 const ler = <T>(arq: string, padrao: T): T => (existsSync(arq) ? (JSON.parse(readFileSync(arq, 'utf8')) as T) : padrao);
 
-type Importacao = { data: string; atualizou: boolean; resultado: Array<{ produto: string; plano: string; estado: string; novo?: number; gravado?: number; motivo?: string }> };
+type Importacao = {
+  data: string;
+  atualizou: boolean;
+  resultado: Array<{ produto: string; plano: string; estado: string; novo?: number; gravado?: number; motivo?: string }>;
+};
 const imp = ler<Importacao>(priv('importar-precos.json'), { data: '', atualizou: false, resultado: [] });
-const sinais = ler<{ sinais: Sinal[]; falhas: Array<{ fonte: string; produto?: string; motivo: string }> }>(priv('sinais-precos.json'), { sinais: [], falhas: [] });
+const sinais = ler<{ sinais: Sinal[]; falhas: Array<{ fonte: string; produto?: string; motivo: string }> }>(priv('sinais-precos.json'), {
+  sinais: [],
+  falhas: [],
+});
 const fila = ler<{ fila: Array<{ produto: string; prioridade: number; motivos: string[] }> }>(priv('fila-precos.json'), { fila: [] });
 const pasta = priv('propostas-precos');
-const propostas: Proposta[] = existsSync(pasta) ? readdirSync(pasta).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(pasta, f), 'utf8')) as Proposta) : [];
+const propostas: Proposta[] = existsSync(pasta)
+  ? readdirSync(pasta)
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => JSON.parse(readFileSync(join(pasta, f), 'utf8')) as Proposta)
+  : [];
 
 const mudaram = imp.resultado.filter((r) => r.estado === 'diferente');
 const erros = imp.resultado.filter((r) => r.estado === 'erro');
@@ -30,13 +41,23 @@ const usd = (n?: number) => (n === undefined ? '-' : `US$ ${n}`);
 const linhas: string[] = [];
 linhas.push('Rotina semanal de preços. PR em rascunho: nada aqui foi conferido por pessoa, e a conferência é o merge.', '');
 linhas.push('## Resumo', '');
-linhas.push(`- Planos de AWS e Azure conferidos pela API: ${imp.resultado.length} (diferentes: ${mudaram.length}, sem plano ainda: ${novos.length}, com erro: ${erros.length}).`);
+linhas.push(
+  `- Planos de AWS e Azure conferidos pela API: ${imp.resultado.length} (diferentes: ${mudaram.length}, sem plano ainda: ${novos.length}, com erro: ${erros.length}).`,
+);
 linhas.push(`- Sinais de agregadores: ${sinais.sinais.length}.`);
-linhas.push(`- Fila desta semana: ${fila.fila.length} produtos; propostas com candidatos em dólar: ${comCandidatos.length}; sem leitura útil: ${semLeitura.length}.`, '');
+linhas.push(
+  `- Fila desta semana: ${fila.fila.length} produtos; propostas com candidatos em dólar: ${comCandidatos.length}; sem leitura útil: ${semLeitura.length}.`,
+  '',
+);
 
 linhas.push('## Trilha oficial (AWS e Azure)', '');
 if (mudaram.length) {
-  linhas.push(imp.atualizou ? 'Planos com valor trocado neste PR (o diff mostra o antigo e o novo):' : 'Planos cujo valor difere da API (não alterados):', '', '| Produto | Plano | Gravado | API |', '|---|---|---|---|');
+  linhas.push(
+    imp.atualizou ? 'Planos com valor trocado neste PR (o diff mostra o antigo e o novo):' : 'Planos cujo valor difere da API (não alterados):',
+    '',
+    '| Produto | Plano | Gravado | API |',
+    '|---|---|---|---|',
+  );
   for (const m of mudaram) linhas.push(`| ${m.produto} | ${m.plano} | ${usd(m.gravado)} | ${usd(m.novo)} |`);
 } else linhas.push('Nenhuma diferença de valor.');
 linhas.push('');
@@ -48,13 +69,22 @@ if (fila.fila.length) {
     const p = propostas.find((x) => x.produto === i.produto);
     linhas.push(`| ${i.produto} | ${i.motivos[0]?.replaceAll('|', '/').slice(0, 90) ?? ''} | ${p?.status ?? 'não lido'} | ${p ? p.candidatos.length : '-'} |`);
   }
-  linhas.push('', 'Os candidatos ficam no artefato `propostas-precos` desta execução. Para gravar um plano: abra a `url` da proposta, confira valor, moeda, período e se há preço promocional, escreva o arquivo em `content/data/precos` e rode `npm run precos:organizar`.');
+  linhas.push(
+    '',
+    'Os candidatos ficam no artefato `propostas-precos` desta execução. Para gravar um plano: abra a `url` da proposta, confira valor, moeda, período e se há preço promocional, escreva o arquivo em `content/data/precos` e rode `npm run precos:organizar`.',
+  );
 } else linhas.push('Fila vazia.');
 linhas.push('');
 
 if (semLeitura.length) {
-  linhas.push('## Candidatos a leitura manual', '', 'Páginas que o navegador não resolveu. Para a rotina deixar de tentar, adicione o id em `tools/precos/leitura-manual.json` com o motivo.', '');
-  for (const p of semLeitura) linhas.push(`- \`${p.produto}\`: ${p.status}${p.descartados.naoDolar ? `, ${p.descartados.naoDolar} valores em outra moeda` : ''}`);
+  linhas.push(
+    '## Candidatos a leitura manual',
+    '',
+    'Páginas que o navegador não resolveu. Para a rotina deixar de tentar, adicione o id em `tools/precos/leitura-manual.json` com o motivo.',
+    '',
+  );
+  for (const p of semLeitura)
+    linhas.push(`- \`${p.produto}\`: ${p.status}${p.descartados.naoDolar ? `, ${p.descartados.naoDolar} valores em outra moeda` : ''}`);
   linhas.push('');
 }
 
