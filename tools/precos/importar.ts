@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar | --atualizar]
+// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar | --atualizar | --json <arquivo>]
 // Reads the official AWS Price List and Azure Retail Prices APIs (no key), applies tools/precos/mapeamento.yaml and compares with the stored plans.
 // `--gravar` only creates the file of a product that has none. `--atualizar` rewrites the value, date and source of the plan of the same name
 // when the API differs, and renews the date of a plan the API confirms after 30 days (freshness means confirmed, not only changed); it is meant for a draft PR, where the merge is the review (spec precos-automatizados, R4.2).
@@ -16,6 +16,8 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const args = process.argv.slice(2);
 const gravar = args.includes('--gravar');
 const atualizar = args.includes('--atualizar');
+const arquivoJson = args.includes('--json') ? args[args.indexOf('--json') + 1] : undefined;
+const resultado: Array<{ produto: string; plano: string; estado: string; novo?: number; gravado?: number; motivo?: string }> = [];
 const iExp = args.indexOf('--explorar');
 const AWS = 'https://pricing.us-east-1.amazonaws.com';
 
@@ -83,7 +85,7 @@ if (iExp >= 0) {
 }
 
 const entradas = parse(readFileSync(join(root, 'tools/precos/mapeamento.yaml'), 'utf8')) as Entrada[];
-const pedidos = args.filter((a) => !a.startsWith('--'));
+const pedidos = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--json');
 const alvos = pedidos.length ? entradas.filter((e) => pedidos.includes(e.produto)) : entradas;
 
 const ctx = createContext(root);
@@ -105,6 +107,7 @@ for (const e of alvos) {
     const plano = montarPlano(e, preco, data, fonte);
     const c = comparar(gravados.get(e.produto)?.planos, plano);
     contagem[c.estado]++;
+    resultado.push({ produto: e.produto, plano: e.plano.nome, estado: c.estado, novo: plano.valorUSD, gravado: c.gravado });
     console.log(`${c.estado.padEnd(12)} ${e.produto.padEnd(28)} ${e.plano.nome.padEnd(30)} novo ${plano.valorUSD}${c.gravado !== undefined ? ` | gravado ${c.gravado}` : ''}`);
     const gravado = gravados.get(e.produto)?.planos?.find((p) => p.nome === e.plano.nome);
     const confirmadoVelho = c.estado === 'igual' && gravado !== undefined && (Date.parse(data) - Date.parse(gravado.data)) / 86_400_000 > 30;
@@ -112,6 +115,7 @@ for (const e of alvos) {
     if (c.estado === 'sem-gravado') novosPorProduto.set(e.produto, [...(novosPorProduto.get(e.produto) ?? []), plano]);
   } catch (erro) {
     contagem.erro++;
+    resultado.push({ produto: e.produto, plano: e.plano.nome, estado: 'erro', motivo: (erro as Error).message });
     console.log(`erro         ${e.produto.padEnd(28)} ${(erro as Error).message}`);
   }
 }
@@ -140,5 +144,9 @@ if (atualizar) {
     writeFileSync(join(base, atual.rel), `${JSON.stringify({ produto, planos: lista }, null, 2)}\n`);
     contagem.atualizado++;
   }
+}
+if (arquivoJson) {
+  mkdirSync(dirname(arquivoJson), { recursive: true });
+  writeFileSync(arquivoJson, `${JSON.stringify({ data, atualizou: atualizar, resultado }, null, 2)}\n`);
 }
 console.log(`\n${Object.entries(contagem).map(([k, v]) => `${k}: ${v}`).join(' | ')}`);
