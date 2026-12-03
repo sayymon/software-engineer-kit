@@ -11,6 +11,6 @@
 - [x] 7c. `precos:fila` e relatório em Markdown: união de vencidos, sinais e maiores sem plano, cortada em `limite`; `precos:frescor --json` _(R4, R7.2)_
 - [x] 7d. Workflow `precos-automatico.yml` com cron, PR rascunho, rótulo, `pr.yml` na branch e artefato das propostas _(R7, D11, D13, D14)_
 - [x] 7e. Dono liga a permissão de Actions criar PR e cadastra `VERIFIEDPRICING_KEY` (opcional) _(D14)_
-- [ ] 8. Fontes de apoio (modelos e licença do GitHub) no importador, sempre marcadas _(R5)_
+- [x] 8. Fontes de apoio (modelos e licença do GitHub) no importador, sempre marcadas _(R5)_
 - [x] 9. `precos:propor --navegador` com o Playwright, para páginas com JavaScript (fase 2) _(R2, D5)_
 - [x] 10. Importador da GCP pela Cloud Billing Catalog API, no mesmo `mapeamento.yaml` da tarefa 3. Depende de uma chave de API que o dono gera (projeto GCP, gratuita) e guarda fora do repositório, como `~/.config/kit/gcp.env`. Até lá, os serviços da GCP seguem por `precos:propor` e conferência _(R1)_

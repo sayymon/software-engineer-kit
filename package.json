@@ -25,6 +25,7 @@
     "precos:frescor": "tsx tools/precos/frescor.ts",
     "precos:propor": "tsx tools/precos/propor.ts",
     "precos:importar": "tsx tools/precos/importar.ts",
+    "precos:licencas": "tsx tools/precos/licencas.ts",
     "precos:sinais": "tsx tools/precos/sinais.ts",
     "precos:fila": "tsx tools/precos/fila.ts",
     "precos:relatorio-auto": "tsx tools/precos/relatorio-auto.ts",
