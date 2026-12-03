@@ -26,6 +26,8 @@
     "precos:propor": "tsx tools/precos/propor.ts",
     "precos:importar": "tsx tools/precos/importar.ts",
     "precos:sinais": "tsx tools/precos/sinais.ts",
+    "precos:fila": "tsx tools/precos/fila.ts",
+    "precos:relatorio-auto": "tsx tools/precos/relatorio-auto.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",
     "build:en": "tsx tools/site/build.ts en",

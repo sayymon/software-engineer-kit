@@ -128,7 +128,7 @@ flowchart TD
 
 ### Limites e riscos
 
-- Página de SaaS lida pelo Chromium pode vir em reais, bloqueada ou sem preço: a proposta registra o estado e o produto volta na semana seguinte; após 3 falhas seguidas, entra numa lista de leitura manual do relatório.
+- Página de SaaS lida pelo Chromium pode vir em reais, bloqueada ou sem preço: a proposta registra o estado. A rotina não guarda contador entre execuções: o relatório lista os "candidatos a leitura manual" e a pessoa os move para `tools/precos/leitura-manual.json`, com o motivo, para a fila deixar de tentá-los.
 - Mudar o repositório para aceitar PR criado por Actions e cadastrar `VERIFIEDPRICING_KEY` são ações do dono (D14).
 - A rotina não acessa `~/.config`: a chave só existe como segredo do repositório.
 
