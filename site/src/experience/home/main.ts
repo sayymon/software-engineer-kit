@@ -2,7 +2,7 @@
 // Immersive Home entry: reads scroll progress per scene (native scroll, nothing is intercepted), updates the indicator and
 // CSS variables, and hands the progress to the WebGL stage once it is loaded. Without WebGL or with reduced motion it does
 // nothing and the static sections stay as they are.
-import { CENAS, cenaAtiva, progressoDaCena } from '@lib/home/progresso';
+import { CENAS, cenaAtiva, progressoDaCena } from '@lib/experience/home/progresso';
 
 const raiz = document.querySelector<HTMLElement>('[data-home]');
 if (raiz) iniciar(raiz);

@@ -2,8 +2,8 @@
 // Technology backdrop of the Home: printed-circuit traces with chips and vias, server racks with blinking LEDs, and data
 // packets that travel along the traces. Everything is generated from a fixed seed, so the board is the same on every visit.
 import * as THREE from 'three';
-import { energiaDoSom } from '../common/som/energia';
-import { semeada } from '@lib/home/layouts';
+import { energiaDoSom } from '../som/energia';
+import { semeada } from '@lib/common/palco/layouts';
 
 interface Trilha {
   pontos: Array<[number, number]>;

@@ -21,12 +21,12 @@ module.exports = {
     },
     {
       name: 'contexto-por-api',
-      comment: 'A context imports another context only through its index.ts (ADR 0008). The same context in lib/ and site/src/ is one context.',
+      comment: 'A context imports another context only through its index.ts (ADR 0008). The same context in lib/ and site/src/ is one context. navegador.ts is the light entry for browser code.',
       severity: 'warn',
-      from: { path: '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/' },
+      from: { path: '^(lib|site/src)/(flows|catalog|journeys|experience)/' },
       to: {
-        path: '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/',
-        pathNot: ['^(lib|site/src)/$2/', '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/index\\.ts$'],
+        path: '^(lib|site/src)/(flows|catalog|journeys|experience)/',
+        pathNot: ['^(lib|site/src)/$2/', '^(lib|site/src)/(flows|catalog|journeys|experience)/(index|navegador)\\.ts$'],
       },
     },
     {
@@ -45,9 +45,9 @@ module.exports = {
     },
     {
       name: 'contexto-sem-kit',
-      comment: 'Only the site, tools and tests use lib/kit, the composition root; a lib context or lib/common never does.',
+      comment: 'Only the site, tools, tests and the experience use lib/kit, the composition root; a domain context or lib/common never does.',
       severity: 'warn',
-      from: { path: '^lib/(flows|catalog|journeys|experience|common)/' },
+      from: { path: '^lib/(flows|catalog|journeys|common)/' },
       to: { path: '^lib/kit/' },
     },
     {

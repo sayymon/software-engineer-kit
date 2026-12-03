@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // One Points object whose particles morph between four scene layouts, entirely in the vertex shader (one draw call).
 import * as THREE from 'three';
-import { energiaDoSom } from '../common/som/energia';
-import type { Layout } from '@lib/home/layouts';
+import { energiaDoSom } from '../som/energia';
+import type { Layout } from '@lib/common/palco/layouts';
 
 const VERT = `
 attribute vec4 aP0; attribute vec4 aP1; attribute vec4 aP2; attribute vec4 aP3;

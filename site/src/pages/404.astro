@@ -50,7 +50,7 @@ const pt = textos['pt-BR'];
       })();
     </script>
     <script>
-      import '../scripts/hero-title';
+      import '../experience/home/hero-title';
       const h1 = document.querySelector<HTMLElement>('[data-hero-title]');
       if (h1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         void import('../common/erro/palco').then((m) => m.iniciarPalcoDoErro(h1)).catch((e) => console.warn('404: palco indisponível', e));

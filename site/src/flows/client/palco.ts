@@ -3,13 +3,13 @@
 // under the pointer or the keyboard focus, and the flying links are drawn from the structure of the demands (decisions,
 // lanes, tasks) and from roles and rites. The chips stay plain links: the click opens the flow.
 import * as THREE from 'three';
-import { hexParaRgb, type Layout } from '@lib/home/layouts';
-import { layoutIcone } from '@lib/home/layouts-cena';
-import { CONFIG, nivelInicial, termosParaTela } from '@lib/home/qualidade';
-import { criarCircuito } from '../../home/circuito';
-import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from '../../home/icones';
-import { criarParticulas } from '../../home/particulas';
-import { criarTermos, type Termos } from '../../home/termos';
+import { hexParaRgb, type Layout } from '@lib/common/palco/layouts';
+import { layoutIcone } from '@lib/common/palco/layouts-cena';
+import { CONFIG, nivelInicial, termosParaTela } from '@lib/common/palco/qualidade';
+import { criarCircuito } from '../../common/palco/circuito';
+import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from '../../common/palco/icones';
+import { criarParticulas } from '../../common/palco/particulas';
+import { criarTermos, type Termos } from '../../common/palco/termos';
 
 /** Types of "Estrutura das demandas" and "Papéis e ritos" (render/areas.ts, groups structure and people). */
 const TIPOS_DOS_FLUXOS = ['decisao', 'raia', 'tarefa', 'papel', 'rito'];

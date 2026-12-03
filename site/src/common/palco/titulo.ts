@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Samples the title letters into normalized points (0..1 inside the title box), to be turned into particles.
-import { layoutTitulo, type Layout } from '@lib/home/layouts';
+import { layoutTitulo, type Layout } from '@lib/common/palco/layouts';
 
 /** Returns points inside the h1 box, or null when the text cannot be measured. The text stays in the DOM. */
 export function amostrarTitulo(h1: HTMLElement, maximo = 1800): Array<[number, number]> | null {

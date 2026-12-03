@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 // Lazy loaders for the data each scene draws. Each file is fetched once, when its scene gets close.
-import { corDe, grupoDe } from '@lib/ecossistema/camadas';
-import { ESCALA } from '@lib/ecossistema/constantes';
-import type { FluxoDados, NoCatalogo } from '@lib/home/layouts';
-import type { DadosJornadas } from '@lib/home/layouts-cena';
+import { corDe, grupoDe } from '@lib/experience/ecosystem/camadas';
+import { ESCALA } from '@lib/experience/ecosystem/constantes';
+import type { FluxoDados, NoCatalogo } from '@lib/common/palco/layouts';
+import type { DadosJornadas } from '@lib/common/palco/layouts-cena';
 import type { JornadasHome } from '@lib/journeys';
-import type { PayloadEcossistema } from '@lib/ecossistema/payload';
+import type { PayloadEcossistema } from '@lib/experience/ecosystem/payload';
 
 async function json<T>(url: string): Promise<T> {
   const r = await fetch(url);

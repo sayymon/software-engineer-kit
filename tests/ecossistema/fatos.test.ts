@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { NAO_VERIFICADO, TIPOS_COM_FATOS, construirFatos } from '@lib/ecossistema/fatos';
+import { NAO_VERIFICADO, TIPOS_COM_FATOS, construirFatos } from '@lib/experience/ecosystem/fatos';
 import { index } from './dados';
 
 const fatos = construirFatos(index);

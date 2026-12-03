@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
 // Orchestrates the Ecossistema page: data, filters, focus, side panel, legend and URL state.
 // The renderer is loaded last, by dynamic import, so the page shell stays small.
-import { GRUPOS, COR_DO_GRUPO, corDe, formaDe, grupoDe } from '@lib/ecossistema/camadas';
+import { GRUPOS, COR_DO_GRUPO, corDe, formaDe, grupoDe } from '@lib/experience/ecosystem/camadas';
 import { icone } from './icones';
-import { ESTADO_PADRAO, ler, serializar, type EstadoEcossistema } from '@lib/ecossistema/estado';
-import type { Fato } from '@lib/ecossistema/fatos';
-import { contarFaceta, filtrarNos, normalizar, type CriterioFiltro } from '@lib/ecossistema/filtro';
-import { arranjoEmCasca, calcularFoco, raioDaCasca, type EstadoDeFoco } from '@lib/ecossistema/foco';
-import type { ShardDetalhe } from '@lib/ecossistema/payload';
+import { ESTADO_PADRAO, ler, serializar, type EstadoEcossistema } from '@lib/experience/ecosystem/estado';
+import type { Fato } from '@lib/experience/ecosystem/fatos';
+import { contarFaceta, filtrarNos, normalizar, type CriterioFiltro } from '@lib/experience/ecosystem/filtro';
+import { arranjoEmCasca, calcularFoco, raioDaCasca, type EstadoDeFoco } from '@lib/experience/ecosystem/foco';
+import type { ShardDetalhe } from '@lib/experience/ecosystem/payload';
 import { carregarFatos, carregarIndice, carregarModelo, carregarShard, type ItemIndice, type Modelo } from './dados';
 import type { CameraSalva, EcossistemaRenderer } from './renderer';
 

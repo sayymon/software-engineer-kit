@@ -2,10 +2,9 @@
 // Facts shown in the side panel, per tipo. Loaded on demand, so the main payload stays small.
 // Every volatile value (price, cost) carries its source and date, or the "não verificado" marker.
 import { z } from 'zod';
-import { linkTarget } from '../common/wikilinks';
-import { classificar } from '../catalog/precos/classificacao-preco';
-import type { Plano } from '../catalog/schema/planos';
-import type { Page, SiteIndex } from '../common/content/site';
+import { linkTarget } from '../../common/wikilinks';
+import { classificar, type Plano } from '../../catalog/navegador';
+import type { Page, SiteIndex } from '../../common/content/site';
 
 export const NAO_VERIFICADO = 'não verificado';
 

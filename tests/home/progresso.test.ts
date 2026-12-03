@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { cenaAtiva, janelaDeMorph, progressoDaCena, suavizar } from '@lib/home/progresso';
+import { cenaAtiva, janelaDeMorph, progressoDaCena, suavizar } from '@lib/experience/home/progresso';
 
 describe('progresso da cena', () => {
   it('fica entre 0 e 1 para qualquer posição', () => {

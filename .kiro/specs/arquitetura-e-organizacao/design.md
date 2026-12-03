@@ -61,7 +61,7 @@ Estado: rascunho em <data>: <de onde veio>.
 | `contexto-por-api` | `^(lib\|site/src)/<contexto>/` | outro contexto fora do `index.ts` | sempre |
 | `common-sem-contexto` | `^lib/common/` | um contexto de `lib` ou `lib/kit` | sempre (erro desde a tarefa 4.2b) |
 | `site-common-sem-contexto` | `^site/src/common/` | um contexto de `site/src` | sempre |
-| `contexto-sem-kit` | um contexto de `lib` ou `lib/common` | `^lib/kit/` | sempre |
+| `contexto-sem-kit` | `lib/flows`, `lib/catalog`, `lib/journeys` ou `lib/common` | `^lib/kit/` | sempre (a experiência pode usar o `kit`: decisão do dono, 2026-12-03) |
 | `lib-por-alias` | `^site/` | caminho relativo para `lib/` | sempre (lint de import) |
 | `sem-ciclo` | qualquer | qualquer | ciclos |
 
@@ -108,7 +108,7 @@ site/src/
   experience/ home/  ecosystem/
 ```
 
-Regra de dependência: `common` ◄ contextos ◄ `kit` ◄ páginas, ferramentas e testes. Os schemas são divididos por contexto (decisão do dono): cada contexto exporta seus tipos com schema e campos traduzíveis, e `common/content` recebe o registro e os derivadores como parâmetro, em vez de importar `TYPES` e o guia (inversão de dependência).
+Regra de dependência: `common` ◄ contextos ◄ `kit` ◄ experiência, páginas, ferramentas e testes. Os schemas são divididos por contexto (decisão do dono): cada contexto exporta seus tipos com schema e campos traduzíveis, e `common/content` recebe o registro e os derivadores como parâmetro, em vez de importar `TYPES` e o guia (inversão de dependência).
 
 ### Mapa de componentes
 `docs/arquitetura/componentes.md` tem uma tabela por camada:
