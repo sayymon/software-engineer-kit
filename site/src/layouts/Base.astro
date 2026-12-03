@@ -1,22 +1,22 @@
 ---
 // SPDX-License-Identifier: MIT
-import '../styles/tokens.css';
-import '../styles/global.css';
-import '../styles/glass.css';
-import '../../styles/catalog.css';
-import '../styles/stage.css';
-import '../styles/som.css';
-import PalcoDeFundo from '../components/PalcoDeFundo.astro';
-import ListaBusca from '../components/ListaBusca.astro';
-import FluxosPalco from '../../components/FluxosPalco.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import Diagram from '../components/Diagram.astro';
-import FlowIsland from '../../components/FlowIsland.astro';
-import CatalogIsland from '../../components/CatalogIsland.astro';
-import JourneysIsland from '../../components/JourneysIsland.astro';
-import SomAmbiente from '../components/SomAmbiente.astro';
-import { makeT } from '../i18n';
+import '../common/styles/tokens.css';
+import '../common/styles/global.css';
+import '../common/styles/glass.css';
+import '../styles/catalog.css';
+import '../common/styles/stage.css';
+import '../common/styles/som.css';
+import PalcoDeFundo from '../common/components/PalcoDeFundo.astro';
+import ListaBusca from '../common/components/ListaBusca.astro';
+import FluxosPalco from '../components/FluxosPalco.astro';
+import Header from '../common/components/Header.astro';
+import Footer from '../common/components/Footer.astro';
+import Diagram from '../common/components/Diagram.astro';
+import FlowIsland from '../components/FlowIsland.astro';
+import CatalogIsland from '../components/CatalogIsland.astro';
+import JourneysIsland from '../journeys/components/JourneysIsland.astro';
+import SomAmbiente from '../common/components/SomAmbiente.astro';
+import { makeT } from '../common/i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
   title: string;

@@ -32,7 +32,7 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | `flow-mermaid/index.ts` é dividido por vista na tarefa 4.5. |
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
 | `facets/`, `decisor.ts` | `catalog/facets/`, `catalog/decisor.ts` | |
-| `home/jornadas.ts` | `journeys/` | Dados de jornadas, competências e certificações. |
+| `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
 | `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
 | `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
 | `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. |
@@ -57,15 +57,15 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 |---|---|
 | `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/` |
 | `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `render/preco.ts`, `styles/catalog.css` | `catalog/` |
-| `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/` |
+| `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` |
 | `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` |
-| `layouts/Base.astro` | `common/layouts/` |
+| `layouts/Base.astro` | `layouts/` (fica fora de `common`: monta as ilhas de todos os contextos, então é composição de página, como `pages/`) |
 | `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
 | `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |
 | `styles/tokens.css`, `global.css`, `glass.css`, `stage.css`, `som.css` | `common/styles/` |
 | `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`; `entity.ts` é dividido por tipo na tarefa 4.5, com cada contexto registrando a sua estratégia |
-| `pages/` | fica: só rotas, que chamam os contextos |
+| `pages/` | fica: só rotas, que chamam os contextos. Com `layouts/`, é a composição do site e pode importar qualquer contexto. |
 
 Dentro de um contexto de `site/src/`: `index.ts` (API pública), `components/` (`.astro`), `client/` (código de navegador, sem `node:*`), `render/` (HTML do build) e `styles.css`.
 

@@ -12,7 +12,7 @@ import {
   normalizarEstado,
   serializarEstado,
   type ModeloDoEstado,
-} from '../../site/src/jornadas-app/state';
+} from '../../site/src/journeys/client/state';
 
 const modelo: ModeloDoEstado = {
   emissores: ['Amazon Web Services', 'Microsoft', 'Scrum.org'],

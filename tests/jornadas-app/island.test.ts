@@ -4,7 +4,7 @@
 // (texto, emissor, área) filter the server-rendered groups in place, the counters "N de M" update without reload,
 // the "nenhum item" line appears per group, and the Fragmento_de_Estado reproduces the result (Back re-renders).
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { criarControlador, type ControladorDasJornadas } from '../../site/src/jornadas-app/island';
+import { criarControlador, type ControladorDasJornadas } from '../../site/src/journeys/client/island';
 
 const esperar = (ms = 20): Promise<void> => new Promise((r) => setTimeout(r, ms));
 

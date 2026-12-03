@@ -5,7 +5,7 @@ import { gerarGrafo } from '@lib/flow-graph';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flow-mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flow-mermaid/vistas';
 import { construirFatos } from '@lib/ecossistema/fatos';
-import { construirJornadas } from '@lib/home/jornadas';
+import { construirJornadas } from '@lib/journeys';
 import { construirPayload, construirShards } from '@lib/ecossistema/payload';
 import { contexto, isMap } from '@lib/flow-graph/contexto';
 import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';

@@ -1,11 +1,12 @@
 ---
 // SPDX-License-Identifier: MIT
 // One route for every page of a locale: entity pages and the generated listings (see render/routes.ts).
-import Base from '../../common/layouts/Base.astro';
+import Base from '../../layouts/Base.astro';
 import { buildLocales, ctxFor, siteIndex } from '../../common/kit';
 import { areaDeRota, siteRoutes } from '../../common/render/routes';
 import { renderEntity } from '../../common/render/entity';
-import { renderLayer, renderLicenses, renderJourneys, renderSection } from '../../common/render/layers';
+import { renderLayer, renderLicenses, renderSection } from '../../common/render/layers';
+import { renderJourneys } from '../../journeys';
 import { renderArea, renderFluxos } from '../../common/render/areas';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) => siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })));

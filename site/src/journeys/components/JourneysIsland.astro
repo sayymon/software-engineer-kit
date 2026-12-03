@@ -8,7 +8,7 @@
 // The hidden JSON carries the page config the island reads at runtime: the site base, the locale and every UI
 // string of the `jornadas.`/`count.` families that site/src/common/i18n declares (the island keeps per-locale defaults
 // for the keys that have not landed there yet).
-import { messages } from '../common/i18n';
+import { messages } from '../../common/i18n';
 
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -20,6 +20,6 @@ const textos = Object.fromEntries(Object.entries(messages[locale]).filter(([k]) 
 ---
 <script type="application/json" id="jornadas-i18n" set:html={JSON.stringify({ base, locale, textos })}></script>
 <script>
-  import { iniciarIlhaDeJornadas } from '../jornadas-app/island';
+  import { iniciarIlhaDeJornadas } from '../client/island';
   iniciarIlhaDeJornadas();
 </script>
