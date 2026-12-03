@@ -1,0 +1,32 @@
+{
+  "produto": "snowflake",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "por-uso",
+      "valorUSD": 2,
+      "unidade": "credito",
+      "observacao": "Preço por crédito de computação na AWS US East (Norte da Virgínia), cobrança sob demanda; armazenamento e outras regiões têm preço à parte",
+      "fonte": "https://www.snowflake.com/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "por-uso",
+      "valorUSD": 3,
+      "unidade": "credito",
+      "observacao": "Preço por crédito de computação na AWS US East (Norte da Virgínia), cobrança sob demanda; armazenamento e outras regiões têm preço à parte",
+      "fonte": "https://www.snowflake.com/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Business Critical",
+      "cobranca": "por-uso",
+      "valorUSD": 4,
+      "unidade": "credito",
+      "observacao": "Preço por crédito de computação na AWS US East (Norte da Virgínia), cobrança sob demanda; armazenamento e outras regiões têm preço à parte",
+      "fonte": "https://www.snowflake.com/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}
