@@ -20,6 +20,7 @@ import {
   type Entrada,
   type ItemAzure,
   type OfertaAws,
+  type Preco,
   type SkuGcp,
 } from '@lib/content/importar-precos';
 import { createContext } from '../validate/context';
@@ -171,7 +172,7 @@ const mudancas = new Map<string, ReturnType<typeof montarPlano>[]>();
 for (const e of alvos) {
   try {
     let fonte = 'https://prices.azure.com/api/retail/prices';
-    let preco;
+    let preco: Preco;
     if (e.provedor === 'aws') {
       preco = selecionarAws(await ofertaAws(e.oferta, e.regiao), e);
       fonte = `${AWS}/offers/v1.0/aws/${e.oferta}/current/index.json`;
