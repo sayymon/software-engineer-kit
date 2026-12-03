@@ -84,42 +84,28 @@ type Valor = Html | Html[] | string | number | null | undefined | false; // null
 - Migração arquivo a arquivo: `util.ts` primeiro (`dl`, `label`, `inline`), depois `entity.ts`, `layers.ts`, `flow.ts`, `api.ts`. Para cada arquivo, o build antes e depois é comparado (`diff -r` em `site/dist`), e toda diferença é revisada.
 - No fim, um teste da área `arquitetura` falha se `esc(` aparecer fora de `shared/html.ts`.
 
-## 4. Pastas por domínio
+## 4. Pastas por contexto
 
 ### Alvo
 
+Revisto pelo ADR 0008 e confirmado com o dono em 2026-12-03 (tarefa 4.1). O mapa arquivo por arquivo está em `docs/arquitetura/componentes.md`.
+
 ```
-lib/                          # domínio, usado por mais de uma camada
-  content/  schema/  ids/  wikilinks/  terms/  routes/
-  guide/    decisor/                       # metodologia
-  fluxo/    (flow-graph + flow-mermaid)    # modelo do fluxo e geradores de texto
+lib/
+  common/     content/ (carregador genérico, Markdown)  schema/ (peças comuns e o contrato Registro)  ids/ routes/ terms/ wikilinks/
+  flows/      guide/  graph/  mermaid/  schema/          # núcleo: o guia é dos fluxos
+  catalog/    facets/  precos/  decisor.ts  schema/
+  journeys/   schema/  jornadas.ts
+  experience/ home/  ecosystem/                          # lógica pura da home e do Ecossistema
+  kit/        # raiz de composição: registro de tipos, Entity, loadContent, SiteIndex
 site/src/
-  pages/  layouts/                         # rotas do Astro, finas: chamam as áreas
-  shared/
-    html.ts  i18n/  styles/ (tokens, global, glass)
-    components/ Header, Footer, PalcoDeFundo, Diagram, ListaBusca
-    palco/        # base comum dos palcos (hoje home/palco, fluxos/palco, nota/palco, erro/palco)
-    kit.ts        # acesso ao conteúdo (SiteIndex)
-  areas/
-    home/         index.ts  components/  client/ (palco, circuito, partículas, título)  logic/ (hoje lib/home)
-    fluxos/       index.ts  components/  client/ (hoje flow-app)  render/ (flow.ts)  logic/ (hoje lib/flows)
-    catalogo/     index.ts  components/  client/ (hoje catalog-app)  render/ (catalog-api.ts)  logic/ (hoje lib/facets)
-    ecossistema/  index.ts  client/  logic/ (hoje lib/ecossistema)
-    jornadas/     index.ts  components/  client/ (hoje jornadas-app)
-    nota/         index.ts  render/ (entity.ts dividido por tipo)  client/ (palco)
-    som/          index.ts  components/  client/
-    busca/        index.ts  client/ (scripts/search.ts, lista/busca.ts)
+  pages/      # só rotas
+  common/     components/ i18n/ styles/ render/ som/ kit.ts
+  flows/  catalog/  journeys/   index.ts components/ client/ render/ styles.css
+  experience/ home/  ecosystem/
 ```
 
-Convenção dentro de uma área:
-- `index.ts`: a API pública da área, o que as páginas e as outras áreas podem usar.
-- `components/`: `.astro` da área.
-- `client/`: código que roda no navegador (ilha). Sem `node:*`.
-- `render/`: HTML gerado no build, com o template seguro.
-- `logic/`: funções puras, testáveis em Node, sem DOM. É o que hoje está em `lib/home`, `lib/ecossistema`, `lib/facets` e `lib/flows`, e que sai de `lib/` porque só o site usa.
-- `styles.css` da área (hoje `catalog.css`, `ecossistema.css`, `home.css`, `som.css`).
-
-Os testes acompanham a área em `tests/<área>/`, e `tests/areas.ts` aponta para os caminhos novos.
+Regra de dependência: `common` ◄ contextos ◄ `kit` ◄ páginas, ferramentas e testes. Os schemas são divididos por contexto (decisão do dono): cada contexto exporta seus tipos com schema e campos traduzíveis, e `common/content` recebe o registro e os derivadores como parâmetro, em vez de importar `TYPES` e o guia (inversão de dependência).
 
 ### Mapa de componentes
 `docs/arquitetura/componentes.md` tem uma tabela por camada:
@@ -127,16 +113,18 @@ Os testes acompanham a área em `tests/<área>/`, e `tests/areas.ts` aponta para
 | Componente | Responsabilidade | API pública | Usado por | Testes |
 |---|---|---|---|---|
 
-Ele nasce do levantamento da Fase 4 e é mantido à mão. O teste da área `arquitetura` lista `lib/*`, `site/src/areas/*` e `site/src/shared/*` e falha se algum não aparecer no mapa.
+Ele nasce do levantamento da Fase 4 e é mantido à mão. O teste da área `arquitetura` lista `lib/*`, `lib/experience/*`, `site/src/*` e `site/src/experience/*` e falha se algum não aparecer no mapa.
 
 ### Movimentação sem quebra
 1. Antes de mover: build de referência (`site/dist` guardado em `private/`), suíte completa verde.
 2. Uma área por commit, com `git mv`, atualizando imports, `tests/areas.ts` e o mapa.
 3. Depois de cada área: build comparado com a referência (mesmo HTML e mesmos JSON), `test:area` da área.
-4. `lib/flow-graph` e `lib/flow-mermaid` viram `lib/fluxo/{grafo,mermaid}`: o alias `@lib/fluxo` e um commit só para isso, porque muitos arquivos importam.
+4. `lib/flow-graph` e `lib/flow-mermaid` viram `lib/flows/{graph,mermaid}` num commit só, porque muitos arquivos importam.
+5. A inversão do carregador (`lib/kit` e `common/content` com registro) vem antes de mover os contextos, com o build comparado.
+6. Os arquivos de preços movem por último, combinado com o trabalho em preços.
 
 ### Arquivos grandes
-- `render/entity.ts`: o `SPEC` por tipo vira `areas/nota/render/tipos/<grupo>.ts` (ferramenta, padrão, guia, certificação…), cada um exportando `{ fatos, relacoes }`, escolhidos por um mapa `tipo → estratégia`.
+- `render/entity.ts`: o `SPEC` por tipo vira uma estratégia por tipo registrada por cada contexto (`site/src/<contexto>/render/tipos/<grupo>.ts`) (ferramenta, padrão, guia, certificação…), cada um exportando `{ fatos, relacoes }`, escolhidos por um mapa `tipo → estratégia`.
 - `catalog-app/island.ts`: separar montagem, filtros, lista e URL.
 - `ecossistema/main.ts`: separar carregamento, cena e interação.
 - `lib/flow-mermaid/index.ts`: separar por vista (`visao`, `raia`, `completo`) e escape.

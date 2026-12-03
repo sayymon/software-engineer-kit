@@ -36,11 +36,13 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 
 ### Fase 4: pastas por domínio (sem branch de feature aberta)
 
-> Alvo revisto pelo ADR 0008 (2026-12-02): contextos `flows`, `catalog` e `journeys` mais `common` em `lib/` e `site/src/`, no lugar de `site/src/areas/<área de tela>`. A seção 4 do design é atualizada na tarefa 4.1. O conteúdo e as URLs seguem depois, pelo ADR 0011.
-- [ ] 4.1 Levantar o mapa de componentes (`docs/arquitetura/componentes.md`) do estado atual e confirmar o alvo com o dono, incluindo a regra de nomes (decisão do dono 1). _Requirement 4_
-- [ ] 4.2 Build de referência e criação de `site/src/shared/` (template, i18n, estilos de base, componentes comuns, `kit.ts`, base do palco). _Requirement 4_
-- [ ] 4.3 Mover uma área por commit (som, busca, jornadas, ecossistema, catálogo, home, nota, fluxos), trazendo a lógica que hoje está em `lib/`, com `index.ts` e comparação do build. _Requirement 4_
-- [ ] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/fluxo/`. _Requirement 4_
+> Alvo revisto pelo ADR 0008 (2026-12-02): contextos `flows`, `catalog` e `journeys` mais `common` em `lib/` e `site/src/`, no lugar de `site/src/areas/<área de tela>`. A seção 4 do design foi atualizada na tarefa 4.1. O conteúdo e as URLs seguem depois, pelo ADR 0011.
+- [x] 4.1 Levantar o mapa de componentes (`docs/arquitetura/componentes.md`) do estado atual e confirmar o alvo com o dono, incluindo a regra de nomes (decisão do dono 1). _Requirement 4_
+  - Evidência: 2026-12-03, mapa escrito com o dono. Decisões: o guia é de `flows`; schemas divididos por contexto com `lib/kit` como raiz de composição; `experience/{home,ecosystem}`; preços movem por último; `abordagem`, `stack`, `guia-pratico` e `hub` são de `catalog`, `certificacao` é de `journeys`.
+- [ ] 4.2 Build de referência e criação de `lib/common/` e `site/src/common/` (carregador, ids, rotas, termos, wikilinks, i18n, estilos de base, componentes comuns, `kit.ts`, base do palco). _Requirement 4_
+- [ ] 4.2b `lib/kit` como raiz de composição: `common/content` recebe o registro de tipos e os derivadores, cada contexto exporta seus tipos, `TYPES` e `Entity` montados no `kit`, build comparado. _Requirement 4_
+- [ ] 4.3 Mover um contexto por commit (`journeys`, `experience/ecosystem`, `experience/home`, `catalog`, `flows`), em `lib/` e `site/src/`, com `index.ts` e comparação do build. Preços por último. _Requirement 4_
+- [ ] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/flows/{graph,mermaid}`. _Requirement 4_
 - [ ] 4.5 Dividir `render/entity.ts` (estratégia por tipo), `catalog-app/island.ts`, `ecossistema/main.ts` e `flow-mermaid/index.ts`. _Requirement 4_
 - [ ] 4.5b Áreas de teste com os nomes dos contextos (`flows`, `catalog`, `journeys`) e `telas-largas` distribuída nas áreas a que pertence (ADR 0006). _Requirements 4, 7_
 - [ ] 4.6 Regras de dependência do modo relatório para erro, mais o teste do mapa de componentes. _Requirements 2, 4_
