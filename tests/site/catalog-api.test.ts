@@ -6,13 +6,13 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex, planosPorProduto } from '@lib/kit';
-import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '@lib/facets';
-import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '@lib/facets/filtrar';
+import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '@lib/catalog/facets';
+import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '@lib/catalog/facets/filtrar';
 import { indexJson } from '../../site/src/common/render/api';
-import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
+import { FACETAS_DECLARADAS } from '@lib/catalog/facets/declaradas';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 import en from '../../site/src/common/i18n/en.json';
-import { catalogJson, facetsJson } from '../../site/src/render/catalog-api';
+import { catalogJson, facetsJson } from '../../site/src/catalog/render/catalog-api';
 import { AREA_DE_CAMADA } from '../../site/src/common/render/routes';
 import type { Ctx } from '../../site/src/common/render/util';
 

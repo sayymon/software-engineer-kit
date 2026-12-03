@@ -31,11 +31,11 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `guide/` (YAML das demandas, entidades derivadas, validação) | `flows/guide/` | Decisão do dono: o guia é dos fluxos. |
 | `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | `flow-mermaid/index.ts` é dividido por vista na tarefa 4.5. |
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
-| `facets/`, `decisor.ts` | `catalog/facets/`, `catalog/decisor.ts` | |
+| `facets/`, `decisor.ts` | `catalog/facets/`, `catalog/decisor.ts` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
 | `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
 | `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
 | `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
-| `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. |
+| `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. `common/texto` (normalização de busca) entrou na 4.3. |
 | (novo) | `kit/` | Feito na 4.2b. Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e `FsContentRepository` já ligados aos tipos e ao derivador do guia. |
 
 ## Tipos de entidade por contexto
@@ -56,7 +56,8 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | Hoje | Destino |
 |---|---|
 | `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/` |
-| `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `render/preco.ts`, `styles/catalog.css` | `catalog/` |
+| `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3) |
+| `render/preco.ts` | fica em `common/render/` até a tarefa 4.5: o render de nota (`entity.ts`) e o `api.ts` usam. Vai para `catalog` quando o `entity.ts` for dividido por tipo. |
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` |
 | `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` |

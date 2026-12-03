@@ -3,7 +3,7 @@
 // budget is not a Decisor criterion (it is the gate before the Decisor, in the com_dcs flow).
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { type ContextoFinanceiro, type DecisorConfig, configDoGuia, decidir } from '@lib/decisor';
+import { type ContextoFinanceiro, type DecisorConfig, configDoGuia, decidir } from '@lib/catalog/decisor';
 import { guideDir, loadGuideDoc } from '@lib/guide';
 
 const root = new URL('../../../', import.meta.url).pathname;

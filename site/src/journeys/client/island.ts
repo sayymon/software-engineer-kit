@@ -7,7 +7,7 @@
 // with data). The state lives in the Fragmento_de_Estado (state.ts): each applied Filtro pushes to `history`
 // (Back undoes it), the fragment is canonicalized on mount and `popstate` re-renders, so copying the URL
 // reproduces the same result.
-import { normalizarTexto } from '@lib/facets/filtrar';
+import { normalizarTexto } from '@lib/common/texto';
 import { el } from './dom';
 import { atualizarEstado, escreverEstado, lerDaUrl, type EstadoDasJornadas, type ModeloDoEstado } from './state';
 

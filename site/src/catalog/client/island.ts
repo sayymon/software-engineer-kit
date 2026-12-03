@@ -7,7 +7,7 @@
 // canonicalized on mount and `popstate` re-renders, so copying the URL reproduces the same result.
 // Facetas whose campo the selected tipo does not have are disabled (Requirement 11.10) and the engine ignores their
 // Filtros (an invisible Filtro cannot hide items).
-import { filtrar, type ResultadoDoFiltro } from '@lib/facets/filtrar';
+import { filtrar, type ResultadoDoFiltro } from '@lib/catalog/facets/filtrar';
 // Type-only: render/catalog-api.ts is build-side; only its types cross into the client bundle.
 import type { CatalogoApi, FacetasApi, ItemDoCatalogo } from '../render/catalog-api';
 import { el } from './dom';

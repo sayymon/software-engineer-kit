@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Page of the journeys context: journeys, competencies and certifications, filtered in place by the jornadas island.
 import type { Page } from '@lib/kit';
-import { normalizarTexto } from '@lib/facets/filtrar';
+import { normalizarTexto } from '@lib/common/texto';
 import { renderArea } from '../../common/render/areas';
 import { type Ctx, UNVERIFIED, anchor, dl, esc, inline, label, linkList, section, val } from '../../common/render/util';
 

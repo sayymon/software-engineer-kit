@@ -2,3 +2,4 @@
 // Public API of the catalog context (ADR 0008).
 export * from './precos/dados';
 export * from './schema';
+export * from './decisor';

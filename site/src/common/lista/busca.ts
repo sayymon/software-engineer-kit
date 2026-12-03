@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Local filter of a listing: hides the cards whose text does not contain the term, and the group headings left empty.
 // Without JavaScript the box stays hidden and the whole list is visible.
-import { normalizarTexto } from '@lib/facets/filtrar';
+import { normalizarTexto } from '@lib/common/texto';
 
 export function iniciarBuscaDaLista(doc: Document = document): void {
   const caixa = doc.querySelector<HTMLElement>('[data-lista-busca]');

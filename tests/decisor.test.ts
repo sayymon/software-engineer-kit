@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { DecisorError, configDoGuia, decidir, type Notas } from '@lib/decisor';
+import { DecisorError, configDoGuia, decidir, type Notas } from '@lib/catalog/decisor';
 import { guideDir, loadGuideDoc } from '@lib/guide';
 
 const config = configDoGuia(loadGuideDoc(guideDir(new URL('../content', import.meta.url).pathname)));

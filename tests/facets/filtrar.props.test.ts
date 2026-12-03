@@ -12,9 +12,9 @@ import {
   type EntidadeFacetavel,
   type IndiceDeFacetas,
   type JSONSchema,
-} from '@lib/facets';
-import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro, type FiltroDeFacetas } from '@lib/facets/filtrar';
-import { lerSchemasJson } from '@lib/facets/load';
+} from '@lib/catalog/facets';
+import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro, type FiltroDeFacetas } from '@lib/catalog/facets/filtrar';
+import { lerSchemasJson } from '@lib/catalog/facets/load';
 
 const ROOT = join(__dirname, '../..');
 const NUM_RUNS = 150;

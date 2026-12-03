@@ -12,7 +12,7 @@ import {
   normalizarEstado,
   serializarEstado,
   type ModeloDoEstado,
-} from '../../site/src/catalog-app/state';
+} from '../../site/src/catalog/client/state';
 
 const modelo: ModeloDoEstado = {
   campoDeTipo: 'tipo',

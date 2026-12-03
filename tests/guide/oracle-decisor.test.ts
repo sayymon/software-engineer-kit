@@ -3,7 +3,7 @@
 // the former decisor.py): the real guide config plus varied cases (ties, errors, scale
 // violations, with and without financial context).
 import { describe, expect, it } from 'vitest';
-import { DecisorError, decidir } from '@lib/decisor';
+import { DecisorError, decidir } from '@lib/catalog/decisor';
 import { casos, type Caso } from './cases/decisor';
 import { readExpected } from './support/expected';
 

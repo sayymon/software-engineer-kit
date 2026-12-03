@@ -21,12 +21,12 @@ module.exports = {
     },
     {
       name: 'contexto-por-api',
-      comment: 'A context imports another context only through its index.ts (ADR 0008).',
+      comment: 'A context imports another context only through its index.ts (ADR 0008). The same context in lib/ and site/src/ is one context.',
       severity: 'warn',
       from: { path: '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/' },
       to: {
         path: '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/',
-        pathNot: ['^$1/$2/', '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/index\\.ts$'],
+        pathNot: ['^(lib|site/src)/$2/', '^(lib|site/src)/(flows|catalog|journeys|experience/[^/]+)/index\\.ts$'],
       },
     },
     {

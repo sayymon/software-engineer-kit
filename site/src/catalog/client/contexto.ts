@@ -3,8 +3,8 @@
 // `api/facets.json`). This is the same reconstruction tests/site/catalog-api.test.ts verifies against api/index.json, so
 // the island never reprocesses schemas nor the full index.json (Requirements 11.1, 11.12, 15.1): the filter engine
 // (`lib/facets/filtrar.ts`) consumes exactly this shape. Pure module: no `fs`, no `node:*`, no DOM.
-import type { DefinicaoDeFaceta, EntidadeFacetavel, IndiceDeFacetas, TipoValor } from '@lib/facets';
-import { montarTextos, type ContextoDeFiltro } from '@lib/facets/filtrar';
+import type { DefinicaoDeFaceta, EntidadeFacetavel, IndiceDeFacetas, TipoValor } from '@lib/catalog/facets';
+import { montarTextos, type ContextoDeFiltro } from '@lib/catalog/facets/filtrar';
 // Type-only: render/catalog-api.ts carries build-only imports (node:path, schema reader), so it must not reach the client bundle.
 import type { CatalogoApi, FacetasApi, ItemDoCatalogo } from '../render/catalog-api';
 

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { decidir, configDoGuia } from '@lib/decisor';
+import { decidir, configDoGuia } from '@lib/catalog/decisor';
 import { guideDir, loadGuideDoc } from '@lib/guide';
 import { lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/guide/rastreio';
 import { validateGuide } from '@lib/guide/validate';

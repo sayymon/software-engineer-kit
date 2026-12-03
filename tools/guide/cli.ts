@@ -7,7 +7,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import YAML from 'yaml';
-import { configDoGuia, decidir, DecisorError, type ContextoFinanceiro, type Notas } from '@lib/decisor';
+import { configDoGuia, decidir, DecisorError, type ContextoFinanceiro, type Notas } from '@lib/catalog/decisor';
 import { GuideLoadError, hasGuide, loadGuideDoc, type GuideDoc } from '@lib/guide/load';
 import { lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/guide/rastreio';
 import { validateGuide } from '@lib/guide/validate';

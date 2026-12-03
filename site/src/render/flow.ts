@@ -3,7 +3,7 @@
 // responsabilidade, playbooks and the build, buy or subscribe table read from the guide.
 import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
-import { configDoGuia } from '@lib/decisor';
+import { configDoGuia } from '@lib/catalog/decisor';
 import { type Ctx, esc, label, section, table, dl, val } from '../common/render/util';
 import { resumoDasRaias, type DestinoApi } from '../common/render/api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flow-mermaid/vistas';

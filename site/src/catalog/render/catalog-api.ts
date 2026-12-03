@@ -1,18 +1,18 @@
 // SPDX-License-Identifier: MIT
 // Static JSON for the Catalogo (Requirements 11.1, 11.14, 15.1): `api/catalog.json` (Entities of the Catalogo Area with the Facet
 // values already extracted) and `api/facets.json` (Facet definitions, values and base counts). The client builds the controls and
-// runs the filter engine (`lib/facets/filtrar.ts`) from these two files, without reprocessing schemas or the full `api/index.json`.
+// runs the filter engine (`lib/catalog/facets/filtrar.ts`) from these two files, without reprocessing schemas or the full `api/index.json`.
 // Facets come from the shape of `schema/json/*.json` (`derivarFacetas`); no field name is fixed here.
 import { join } from 'node:path';
-import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas, type TipoValor } from '@lib/facets';
-import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
-import { lerSchemasJson } from '@lib/facets/load';
+import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas, type TipoValor } from '@lib/catalog/facets';
+import { FACETAS_DECLARADAS } from '@lib/catalog/facets/declaradas';
+import { lerSchemasJson } from '@lib/catalog/facets/load';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import { classificar } from '@lib/catalog/precos/classificacao-preco';
 import type { Plano } from '@lib/catalog/schema/planos';
-import type { Ctx } from '../common/render/util';
-import { AREA_DE_CAMADA } from '../common/render/routes';
-import { faixasDaCategoria } from './preco';
+import type { Ctx } from '../../common/render/util';
+import { AREA_DE_CAMADA } from '../../common/render/routes';
+import { faixasDaCategoria } from '../../render/preco';
 
 export type AtalhoDoCatalogo = { tipo: 'empresa' | 'guia' | 'stack' | 'padrao'; id: string; nome: string; url: string };
 export type OpcaoDeFaixa = {

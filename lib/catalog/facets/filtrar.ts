@@ -21,6 +21,7 @@
 // Valores com contagem 0 continuam listados. Facetas inaplicáveis ficam sem contagens.
 
 import type { DefinicaoDeFaceta, EntidadeFacetavel, IndiceDeFacetas } from './index';
+import { normalizarTexto } from '../../common/texto';
 
 export interface FiltroDeFacetas {
   /** campo da Faceta -> valores selecionados (OU). Lista vazia ou ausente = sem Filtro. */
@@ -59,13 +60,7 @@ export interface ResultadoDoFiltro {
   ignorados: string[];
 }
 
-/** Minúsculas e sem acentos. */
-export function normalizarTexto(s: string): string {
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
+export { normalizarTexto };
 
 /** Monta o texto pesquisável de cada Entidade: id e os `campos` de texto presentes em `data`. */
 export function montarTextos(entidades: readonly EntidadeFacetavel[], campos: readonly string[] = ['nome', 'descricao', 'exemplo']): Map<string, string> {
