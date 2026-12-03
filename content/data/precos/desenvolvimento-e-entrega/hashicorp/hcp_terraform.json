@@ -1,0 +1,25 @@
+{
+  "produto": "hcp_terraform",
+  "planos": [
+    {
+      "nome": "Standard",
+      "cobranca": "por-uso",
+      "valorUSD": 0.47,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "por recurso por mês, cobrado por hora (US$ 0,00064 por hora); inclui HCP Waypoint; há crédito de teste de US$ 500",
+      "fonte": "https://www.hashicorp.com/en/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Premium",
+      "cobranca": "por-uso",
+      "valorUSD": 0.99,
+      "unidade": "mes",
+      "aPartirDe": true,
+      "observacao": "por recurso por mês, cobrado por hora (US$ 0,00135 por hora); inclui HCP Waypoint; há crédito de teste de US$ 500",
+      "fonte": "https://www.hashicorp.com/en/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}
