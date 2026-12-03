@@ -24,6 +24,7 @@
     "precos:organizar": "tsx tools/precos/organizar.ts",
     "precos:frescor": "tsx tools/precos/frescor.ts",
     "precos:propor": "tsx tools/precos/propor.ts",
+    "precos:importar": "tsx tools/precos/importar.ts",
     "build": "tsx tools/site/build.ts",
     "build:pt-BR": "tsx tools/site/build.ts pt-BR",
     "build:en": "tsx tools/site/build.ts en",

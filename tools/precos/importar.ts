@@ -1,0 +1,128 @@
+// SPDX-License-Identifier: MIT
+// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar]
+// Reads the official AWS Price List and Azure Retail Prices APIs (no key), applies tools/precos/mapeamento.yaml and compares with the stored plans.
+// Never overwrites a stored plan (spec precos-automatizados, R4.2): `--gravar` only creates the file of a product that has none.
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse } from 'yaml';
+import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
+import { comparar, montarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
+import { createContext } from '../validate/context';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const args = process.argv.slice(2);
+const gravar = args.includes('--gravar');
+const iExp = args.indexOf('--explorar');
+const AWS = 'https://pricing.us-east-1.amazonaws.com';
+
+const json = async <T>(url: string): Promise<T> => {
+  for (let tentativa = 1; ; tentativa++) {
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(120000) });
+      if (!r.ok) throw new Error(`${r.status} ${url}`);
+      return (await r.json()) as T;
+    } catch (e) {
+      if (tentativa >= 3) throw e;
+      await new Promise((ok) => setTimeout(ok, 2000 * tentativa));
+    }
+  }
+};
+
+const cacheAws = new Map<string, OfertaAws>();
+async function ofertaAws(codigo: string, regiao: string): Promise<OfertaAws> {
+  const chave = `${codigo}|${regiao}`;
+  const guardada = cacheAws.get(chave);
+  if (guardada) return guardada;
+  const indice = await json<{ offers: Record<string, { currentRegionIndexUrl: string }> }>(`${AWS}/offers/v1.0/aws/index.json`);
+  const oferta = indice.offers[codigo];
+  if (!oferta) throw new Error(`oferta AWS desconhecida: ${codigo}`);
+  const regioes = await json<{ regions: Record<string, { currentVersionUrl: string }> }>(`${AWS}${oferta.currentRegionIndexUrl}`);
+  const regional = regioes.regions[regiao];
+  if (!regional) throw new Error(`${codigo} não tem a região ${regiao}`);
+  const dados = await json<OfertaAws>(`${AWS}${regional.currentVersionUrl}`);
+  cacheAws.set(chave, dados);
+  return dados;
+}
+
+async function itensAzure(servico: string, regiao: string): Promise<ItemAzure[]> {
+  const filtro = `serviceName eq '${servico}' and armRegionName eq '${regiao}' and priceType eq 'Consumption'`;
+  let url: string | null = `https://prices.azure.com/api/retail/prices?${new URLSearchParams({ $filter: filtro })}`;
+  const itens: ItemAzure[] = [];
+  while (url) {
+    const pagina: { Items: ItemAzure[]; NextPageLink: string | null } = await json(url);
+    itens.push(...pagina.Items);
+    url = pagina.NextPageLink;
+  }
+  return itens;
+}
+
+if (iExp >= 0) {
+  const [provedor, oferta, regex] = args.slice(iExp + 1);
+  if (provedor === 'aws') {
+    const dados = await ofertaAws(oferta!, 'us-east-1');
+    for (const [sku, p] of Object.entries(dados.products)) {
+      const texto = Object.values(p.attributes).join(' ');
+      if (regex && !new RegExp(regex, 'i').test(texto)) continue;
+      for (const t of Object.values(dados.terms.OnDemand?.[sku] ?? {})) {
+        for (const d of Object.values(t.priceDimensions)) {
+          if (Number(d.pricePerUnit.USD)) console.log(`${d.pricePerUnit.USD} ${d.unit} faixa ${d.beginRange} | usagetype=${p.attributes.usagetype} | ${d.description.slice(0, 90)}`);
+        }
+      }
+    }
+  } else {
+    for (const i of await itensAzure(oferta!, 'eastus')) {
+      if (regex && !new RegExp(regex, 'i').test(`${i.skuName} ${i.meterName}`)) continue;
+      console.log(`${i.retailPrice} ${i.unitOfMeasure} faixa ${i.tierMinimumUnits} | sku=${i.skuName} | meter=${i.meterName}`);
+    }
+  }
+  process.exit(0);
+}
+
+const entradas = parse(readFileSync(join(root, 'tools/precos/mapeamento.yaml'), 'utf8')) as Entrada[];
+const pedidos = args.filter((a) => !a.startsWith('--'));
+const alvos = pedidos.length ? entradas.filter((e) => pedidos.includes(e.produto)) : entradas;
+
+const ctx = createContext(root);
+const base = join(ctx.contentRoot, 'data/precos');
+const gravados = new Map<string, { rel: string; planos: Parameters<typeof comparar>[0] }>();
+for (const rel of arquivosDePrecos(ctx.contentRoot)) {
+  const arq = JSON.parse(readFileSync(join(base, rel), 'utf8')) as { produto: string; planos: Parameters<typeof comparar>[0] };
+  gravados.set(arq.produto, { rel, planos: arq.planos });
+}
+const data = new Date().toISOString().slice(0, 10);
+const contagem = { igual: 0, diferente: 0, 'sem-gravado': 0, erro: 0, criado: 0 };
+const novosPorProduto = new Map<string, ReturnType<typeof montarPlano>[]>();
+
+for (const e of alvos) {
+  try {
+    const preco = e.provedor === 'aws' ? selecionarAws(await ofertaAws(e.oferta, e.regiao), e) : selecionarAzure(await itensAzure(e.oferta, e.regiao), e);
+    const fonte = e.provedor === 'aws' ? `${AWS}/offers/v1.0/aws/${e.oferta}/current/index.json` : 'https://prices.azure.com/api/retail/prices';
+    const plano = montarPlano(e, preco, data, fonte);
+    const c = comparar(gravados.get(e.produto)?.planos, plano);
+    contagem[c.estado]++;
+    console.log(`${c.estado.padEnd(12)} ${e.produto.padEnd(28)} ${e.plano.nome.padEnd(30)} novo ${plano.valorUSD}${c.gravado !== undefined ? ` | gravado ${c.gravado}` : ''}`);
+    if (c.estado === 'sem-gravado') novosPorProduto.set(e.produto, [...(novosPorProduto.get(e.produto) ?? []), plano]);
+  } catch (erro) {
+    contagem.erro++;
+    console.log(`erro         ${e.produto.padEnd(28)} ${(erro as Error).message}`);
+  }
+}
+
+if (gravar) {
+  const catalogo = produtosDoCatalogo(ctx.source().entities, tabelaRows(ctx.contentRoot));
+  for (const [produto, planos] of novosPorProduto) {
+    if (gravados.has(produto)) {
+      console.log(`não gravei ${produto}: já tem arquivo de preços, a mudança vai por conferência`);
+      continue;
+    }
+    const rel = caminhosEsperados(catalogo, [produto]).get(produto) ?? `${produto}.json`;
+    const alvo = join(base, rel);
+    mkdirSync(dirname(alvo), { recursive: true });
+    if (existsSync(alvo)) continue;
+    writeFileSync(alvo, `${JSON.stringify({ produto, planos }, null, 2)}\n`);
+    contagem.criado++;
+  }
+}
+console.log(`\n${Object.entries(contagem).map(([k, v]) => `${k}: ${v}`).join(' | ')}`);

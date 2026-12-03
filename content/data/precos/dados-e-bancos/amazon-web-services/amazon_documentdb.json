@@ -1,0 +1,23 @@
+{
+  "produto": "amazon_documentdb",
+  "planos": [
+    {
+      "nome": "Armazenamento",
+      "cobranca": "por-uso",
+      "valorUSD": 0.1,
+      "unidade": "gb",
+      "observacao": "por GB por mês de armazenamento consumido; instâncias e E/S têm preço à parte; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDocDB/current/index.json",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Instância db.t3.medium",
+      "cobranca": "por-uso",
+      "valorUSD": 0.078,
+      "unidade": "hora",
+      "observacao": "por hora de instância db.t3.medium; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonDocDB/current/index.json",
+      "data": "2026-12-03"
+    }
+  ]
+}

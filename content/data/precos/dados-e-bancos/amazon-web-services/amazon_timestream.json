@@ -1,0 +1,14 @@
+{
+  "produto": "amazon_timestream",
+  "planos": [
+    {
+      "nome": "Consulta (TCU)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.518,
+      "unidade": "hora",
+      "observacao": "por TCU-hora de consulta; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonTimestream/current/index.json",
+      "data": "2026-12-03"
+    }
+  ]
+}

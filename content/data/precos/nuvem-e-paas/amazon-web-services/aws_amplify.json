@@ -1,0 +1,23 @@
+{
+  "produto": "aws_amplify",
+  "planos": [
+    {
+      "nome": "Minuto de build",
+      "cobranca": "por-uso",
+      "valorUSD": 0.01,
+      "unidade": "minuto",
+      "observacao": "por minuto de build (4 vCPU e 7 GB de memória); API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSAmplify/current/index.json",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Artefatos de build",
+      "cobranca": "por-uso",
+      "valorUSD": 0.023,
+      "unidade": "gb",
+      "observacao": "por GB de artefatos de build armazenados; API de preços oficial da AWS; tabela sob demanda da região us-east-1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSAmplify/current/index.json",
+      "data": "2026-12-03"
+    }
+  ]
+}
