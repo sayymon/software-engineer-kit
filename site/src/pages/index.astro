@@ -1,10 +1,10 @@
 ---
 // SPDX-License-Identifier: MIT
 // Root page: picks a locale from the browser language and redirects.
-import { makeT } from '../i18n';
-import { buildLocales, siteBase } from '../kit';
-import '../styles/tokens.css';
-import '../styles/global.css';
+import { makeT } from '../common/i18n';
+import { buildLocales, siteBase } from '../common/kit';
+import '../common/styles/tokens.css';
+import '../common/styles/global.css';
 const base = siteBase();
 const locales = buildLocales();
 const fallbackLocale = locales.includes('pt-BR') ? 'pt-BR' : locales[0];

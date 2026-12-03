@@ -13,8 +13,8 @@ import { criarRenderizadorDeConteudo } from '../../site/src/flow-app/modal-conte
 import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
 import { estadoVazio, lerEstado } from '../../site/src/flow-app/state';
 import { CHAVES_DO_CLIENTE } from '../../site/src/render/flow';
-import en from '../../site/src/i18n/en.json';
-import pt from '../../site/src/i18n/pt-BR.json';
+import en from '../../site/src/common/i18n/en.json';
+import pt from '../../site/src/common/i18n/pt-BR.json';
 
 const sub = (id: string, rotulo: string, ordem: number) => ({ id, rotulo, ordem, condicional: false });
 const no = (id: string, raia: string, ordem: number, extra: Record<string, unknown> = {}) => ({

@@ -27,7 +27,7 @@ function importsRelativosDeLib(texto: string): string[] {
 
 describe('imports de lib', () => {
   it('detects a relative import and ignores the alias', () => {
-    expect(importsRelativosDeLib("import { a } from '../../lib/schema';\nimport { b } from '@lib/ids';\nconst c = await import('../lib/x');")).toEqual([
+    expect(importsRelativosDeLib("import { a } from '../../lib/schema';\nimport { b } from '@lib/common/ids';\nconst c = await import('../lib/x');")).toEqual([
       '../../lib/schema',
       '../lib/x',
     ]);

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Own diagram of a task in the Modal_de_Playbook (spec fluxo-de-demanda, Requirement 4): root cause fishbone, Cynefin domains or
 // the flow of an agent. The Mermaid text comes from the API; it is drawn with the loader of the diagram, after the panel opens.
-import type { NoApi } from '../render/api';
+import type { NoApi } from '../common/render/api';
 import type { ContextoDoModal } from './modal';
 import { el, limpar, secao } from './modal-dom';
 import { carregarMermaid, renderizarDiagrama } from './mermaid-loader';

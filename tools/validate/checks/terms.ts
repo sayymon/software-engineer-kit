@@ -2,7 +2,7 @@
 import { existsSync, readFileSync, statSync, readdirSync } from 'node:fs';
 import { extname, join, relative } from 'node:path';
 import { parseFile } from '@lib/content';
-import { findBlocked, findBlockedInValue, loadBlocklist, type BlockEntry, type Hit } from '@lib/terms';
+import { findBlocked, findBlockedInValue, loadBlocklist, type BlockEntry, type Hit } from '@lib/common/terms';
 import { fail, ok, type Check } from '../types';
 export const PUBLIC_TERMS_FILE = 'config/public-terms.txt';
 export const PRIVATE_TERMS_FILE = 'private/config/internal-terms.txt';

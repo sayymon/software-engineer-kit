@@ -2,8 +2,8 @@
 // Full note stage: the Home circuit board behind the page and catalog links flying in the side gutters.
 import { termosParaTela } from '@lib/home/qualidade';
 import * as THREE from 'three';
-import { criarCircuito } from '../home/circuito';
-import { criarTermos, type Termos } from '../home/termos';
+import { criarCircuito } from '../../home/circuito';
+import { criarTermos, type Termos } from '../../home/termos';
 
 const TERMOS = 16;
 

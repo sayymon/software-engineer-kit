@@ -2,10 +2,10 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
 import { SITE_LAYERS, SiteIndex } from '@lib/content/site';
-import { AREAS, AREA_DE_CAMADA, AREA_ENTRADA, areaDePagina, areaDeRota, siteRoutes } from '../../site/src/render/routes';
-import { AREA_GRUPOS, areaGroups, cartaoDeDemanda, grupoDePagina, ordemDasDemandas, renderArea } from '../../site/src/render/areas';
-import type { Ctx } from '../../site/src/render/util';
-import { makeT } from '../../site/src/i18n';
+import { AREAS, AREA_DE_CAMADA, AREA_ENTRADA, areaDePagina, areaDeRota, siteRoutes } from '../../site/src/common/render/routes';
+import { AREA_GRUPOS, areaGroups, cartaoDeDemanda, grupoDePagina, ordemDasDemandas, renderArea } from '../../site/src/common/render/areas';
+import type { Ctx } from '../../site/src/common/render/util';
+import { makeT } from '../../site/src/common/i18n';
 
 const root = new URL('../../', import.meta.url).pathname;
 const index = new SiteIndex('pt-BR', loadContent(`${root}content`, 'pt-BR').entities);

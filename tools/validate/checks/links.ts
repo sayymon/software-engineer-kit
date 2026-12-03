@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { parseWikilinks, linkTarget } from '@lib/wikilinks';
+import { parseWikilinks, linkTarget } from '@lib/common/wikilinks';
 import { fail, na, ok, type Check } from '../types';
 
 function stringsOf(value: unknown, out: string[] = []): string[] {

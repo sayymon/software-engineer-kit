@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // DOM helpers shared by the content of the Modal_de_Playbook (modal-conteudo.ts: Nós) and the item details (modal-itens.ts).
 // Everything reaches the DOM through `textContent` and `createElement`, never `innerHTML`.
-import type { DestinoApi } from '../render/api';
+import type { DestinoApi } from '../common/render/api';
 import type { ContextoDoModal } from './modal';
 
 /** `[[id]]`, `[[id|label]]` and `[[id#anchor|label]]` of the guide text: the label, or the id. */

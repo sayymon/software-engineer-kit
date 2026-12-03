@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Loads the Modelo_de_Grafo of a flow once per page load (Requirements 15.10, 2.7). State changes never call this again.
 import type { ModeloDeGrafo } from '@lib/schema/grafo';
-import type { DadoApi, DestinoApi, ExternoApi, NoApi, PapelApi, PerguntaApi, RitoApi } from '../render/api';
+import type { DadoApi, DestinoApi, ExternoApi, NoApi, PapelApi, PerguntaApi, RitoApi } from '../common/render/api';
 
 export type Buscador = (url: string) => Promise<Pick<Response, 'ok' | 'status' | 'json'>>;
 

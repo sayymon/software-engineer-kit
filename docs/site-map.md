@@ -1,6 +1,6 @@
 # Estrutura do site
 
-Mapa das páginas, de como as entidades viram rotas e de como a pessoa navega. A fonte é a spec `.kiro/specs/experiencia-fluxos-catalogo/requirements.md` (etapa 3 da migração do guia). As rotas atuais são geradas por `site/src/render/routes.ts` e renderizadas por `site/src/pages/[locale]/[...slug].astro`. O idioma é o primeiro segmento (`/pt-BR/` ou `/en/`).
+Mapa das páginas, de como as entidades viram rotas e de como a pessoa navega. A fonte é a spec `.kiro/specs/experiencia-fluxos-catalogo/requirements.md` (etapa 3 da migração do guia). As rotas atuais são geradas por `site/src/common/render/routes.ts` e renderizadas por `site/src/pages/[locale]/[...slug].astro`. O idioma é o primeiro segmento (`/pt-BR/` ou `/en/`).
 
 Estado: as três áreas, o diagrama interativo, o Catálogo filtrável e o grafo 3D descritos aqui são o alvo da spec. Hoje o menu ainda lista 8 camadas. As rotas atuais continuam acessíveis por redirecionamento ou alias (Requirement 1.5).
 

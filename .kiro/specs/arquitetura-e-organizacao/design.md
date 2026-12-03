@@ -57,8 +57,10 @@ Estado: rascunho em <data>: <de onde veio>.
 | Regra | De | Para | Proibido |
 |---|---|---|---|
 | `lib-puro` | `^lib/` | `^(site\|tools)/` | sempre |
-| `navegador-sem-node` | `^site/src/areas/[^/]+/client/`, `^site/src/shared/client/` | `^node:` | sempre |
-| `area-por-api` | `^site/src/areas/([^/]+)/` | `^site/src/areas/(?!$1)[^/]+/(?!index\.ts)` | sempre |
+| `navegador-sem-node` | `^site/src/[^/]+/client/`, `^site/src/experience/[^/]+/client/` | `^node:` | sempre |
+| `contexto-por-api` | `^(lib\|site/src)/<contexto>/` | outro contexto fora do `index.ts` | sempre |
+| `common-sem-contexto` | `^(lib\|site/src)/common/` | um contexto ou `lib/kit` | sempre |
+| `contexto-sem-kit` | um contexto ou `common` | `^lib/kit/` | sempre |
 | `lib-por-alias` | `^site/` | caminho relativo para `lib/` | sempre (lint de import) |
 | `sem-ciclo` | qualquer | qualquer | ciclos |
 

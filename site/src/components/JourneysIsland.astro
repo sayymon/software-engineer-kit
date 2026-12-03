@@ -6,9 +6,9 @@
 // so there is no fetch and the page works offline.
 //
 // The hidden JSON carries the page config the island reads at runtime: the site base, the locale and every UI
-// string of the `jornadas.`/`count.` families that site/src/i18n declares (the island keeps per-locale defaults
+// string of the `jornadas.`/`count.` families that site/src/common/i18n declares (the island keeps per-locale defaults
 // for the keys that have not landed there yet).
-import { messages } from '../i18n';
+import { messages } from '../common/i18n';
 
 interface Props {
   locale: 'pt-BR' | 'en';

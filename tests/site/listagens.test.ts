@@ -5,10 +5,10 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
 import { SiteIndex, readData } from '@lib/content/site';
-import { siteRoutes } from '../../site/src/render/routes';
-import { renderLayer, renderSection } from '../../site/src/render/layers';
-import type { Ctx } from '../../site/src/render/util';
-import { makeT } from '../../site/src/i18n';
+import { siteRoutes } from '../../site/src/common/render/routes';
+import { renderLayer, renderSection } from '../../site/src/common/render/layers';
+import type { Ctx } from '../../site/src/common/render/util';
+import { makeT } from '../../site/src/common/i18n';
 
 const root = new URL('../../', import.meta.url).pathname;
 const content = `${root}content`;

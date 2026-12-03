@@ -1,9 +1,9 @@
 ---
 // SPDX-License-Identifier: MIT
 // Search page. The Pagefind bundle is generated after the build and loaded from the built files (works offline).
-import Base from '../../layouts/Base.astro';
-import { buildLocales, ctxFor } from '../../kit';
-import { LAYER_PAGES } from '../../render/routes';
+import Base from '../../common/layouts/Base.astro';
+import { buildLocales, ctxFor } from '../../common/kit';
+import { LAYER_PAGES } from '../../common/render/routes';
 export function getStaticPaths() {
   return buildLocales().map((locale) => ({ params: { locale } }));
 }
@@ -32,5 +32,5 @@ const t = ctx.t;
   </div>
 </Base>
 <script>
-  import '../../scripts/search';
+  import '../../common/scripts/search';
 </script>

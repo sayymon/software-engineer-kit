@@ -1,9 +1,9 @@
 ---
 // SPDX-License-Identifier: MIT
 import '../../styles/home.css';
-import Base from '../../layouts/Base.astro';
-import { buildLocales, ctxFor } from '../../kit';
-import { renderHome } from '../../render/layers';
+import Base from '../../common/layouts/Base.astro';
+import { buildLocales, ctxFor } from '../../common/kit';
+import { renderHome } from '../../common/render/layers';
 export function getStaticPaths() {
   return buildLocales().map((locale) => ({ params: { locale } }));
 }

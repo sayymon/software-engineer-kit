@@ -2,7 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { LoadedEntity } from '@lib/content';
-import { checkLock, type IdLock, unlockedIds } from '@lib/ids';
+import { checkLock, type IdLock, unlockedIds } from '@lib/common/ids';
 import { fail, na, ok, type Check } from '../types';
 
 /** Ids the lock must cover: every loaded entity (kit notes and the entities derived from the guide) and the step ids of each practical guide. */

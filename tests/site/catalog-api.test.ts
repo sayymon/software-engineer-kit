@@ -8,13 +8,13 @@ import { loadContent } from '@lib/content';
 import { SiteIndex, planosPorProduto } from '@lib/content/site';
 import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '@lib/facets';
 import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '@lib/facets/filtrar';
-import { indexJson } from '../../site/src/render/api';
+import { indexJson } from '../../site/src/common/render/api';
 import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
-import pt from '../../site/src/i18n/pt-BR.json';
-import en from '../../site/src/i18n/en.json';
+import pt from '../../site/src/common/i18n/pt-BR.json';
+import en from '../../site/src/common/i18n/en.json';
 import { catalogJson, facetsJson } from '../../site/src/render/catalog-api';
-import { AREA_DE_CAMADA } from '../../site/src/render/routes';
-import type { Ctx } from '../../site/src/render/util';
+import { AREA_DE_CAMADA } from '../../site/src/common/render/routes';
+import type { Ctx } from '../../site/src/common/render/util';
 
 const root = new URL('../../', import.meta.url).pathname;
 process.env.KIT_ROOT = root.replace(/\/$/, '');

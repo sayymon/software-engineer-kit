@@ -10,8 +10,8 @@ import remarkRehype from 'remark-rehype';
 import { unified } from 'unified';
 import type { LoadedEntity, Locale } from './index';
 import { ANCHOR_TIPOS } from '../guide/entities';
-import { routePath } from '../routes';
-import { linkTarget, parseWikilinks, replaceWikilinks } from '../wikilinks';
+import { routePath } from '../common/routes';
+import { linkTarget, parseWikilinks, replaceWikilinks } from '../common/wikilinks';
 import type { TabelaRow } from '../schema/tabela';
 import type { Plano, PrecosProduto } from '../schema/planos';
 

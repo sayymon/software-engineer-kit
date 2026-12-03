@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Price coverage of the catalog (spec precos-refinados, R5): which products have structured plans, which keep
 // only the legacy field, which are unverified, how often each is referenced, and which plans are stale.
-import { parseWikilinks } from '../wikilinks';
+import { parseWikilinks } from '../common/wikilinks';
 import type { Plano } from '../schema/planos';
 import { produtosDoCatalogo } from './precos-layout';
 import type { LoadedEntity } from './index';

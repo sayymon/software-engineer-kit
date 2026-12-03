@@ -41,10 +41,10 @@ The guide validator, loader, Mermaid generator, tracing and Decisor were ported 
 
 ## Site build (FEAT-003)
 - `npm run build` runs `tools/site/build.ts`: `astro build` (both locales into `site/dist`) followed by `pagefind --site site/dist`. `npm run build:pt-BR` and `npm run build:en` build one locale into `site/dist-<locale>` with its own Pagefind index. Env: `SITE_BASE` (path prefix for Pages), `SITE_URL` (canonical origin), `KIT_LOCALES`, `KIT_OUT_DIR`.
-- Routing: one catch-all page `site/src/pages/[locale]/[...slug].astro` renders every entity (route equals the content path) plus the generated listings from `site/src/render/routes.ts` (layer pages, section pages, licenses hub, journeys). `/` redirects by `navigator.language`.
-- Content access: pages call `site/src/kit.ts`, which reads only through `FsContentRepository` and `SiteIndex` (`lib/content/site.ts`). `SiteIndex` resolves wikilinks to real routes (build fails on an unresolved link), adds heading anchors, computes inverse relations and the typed edge list.
+- Routing: one catch-all page `site/src/pages/[locale]/[...slug].astro` renders every entity (route equals the content path) plus the generated listings from `site/src/common/render/routes.ts` (layer pages, section pages, licenses hub, journeys). `/` redirects by `navigator.language`.
+- Content access: pages call `site/src/common/kit.ts`, which reads only through `FsContentRepository` and `SiteIndex` (`lib/content/site.ts`). `SiteIndex` resolves wikilinks to real routes (build fails on an unresolved link), adds heading anchors, computes inverse relations and the typed edge list.
 - Renderers (`site/src/render/*.ts`) turn front matter into HTML strings: facts and relation lists per tipo (`SPEC` in `entity.ts`), complexity tables, stack slots and setup checklist, guide diagrams, demand flows. Every value passes through `esc`.
-- Design tokens live in `site/src/styles/tokens.css`; Wave B restyles by changing those variables.
+- Design tokens live in `site/src/common/styles/tokens.css`; Wave B restyles by changing those variables.
 
 ## Static API
 | Path | Content |
@@ -54,10 +54,10 @@ The guide validator, loader, Mermaid generator, tracing and Decisor were ported 
 | `/{locale}/api/flows/<id>.json` | demand flow: raias, decisoes, playbooks and the Mermaid `visao` and `completo` sources |
 
 ## Island convention (Wave B)
-Interactive parts mount on elements that carry `data-island="<name>"` (plus `data-<name>` attributes for props). Today `data-island="mermaid"` marks each diagram figure; the loader in `site/src/components/Diagram.astro` runs only on pages that contain one and loads `vendor/mermaid/mermaid.min.js` from the local copy. Wave B adds `data-island="graph"` (3d-force-graph fed by `api/graph.json`) the same way: the page emits the placeholder and the data URL, a client script hydrates it, and pages without the attribute ship no extra JavaScript. Use Astro `client:only` or `client:visible` components for larger islands.
+Interactive parts mount on elements that carry `data-island="<name>"` (plus `data-<name>` attributes for props). Today `data-island="mermaid"` marks each diagram figure; the loader in `site/src/common/components/Diagram.astro` runs only on pages that contain one and loads `vendor/mermaid/mermaid.min.js` from the local copy. Wave B adds `data-island="graph"` (3d-force-graph fed by `api/graph.json`) the same way: the page emits the placeholder and the data URL, a client script hydrates it, and pages without the attribute ship no extra JavaScript. Use Astro `client:only` or `client:visible` components for larger islands.
 
 ## Search
-Pagefind indexes the built HTML after `astro build` (`main[data-pagefind-body]`, filter `layer` taken from `data-layer`). One index per `<html lang>`. The header search box submits to `/{locale}/search/?q=...`; `site/src/scripts/search.ts` loads `pagefind/pagefind.js` from the built files, so search works offline from the output folder.
+Pagefind indexes the built HTML after `astro build` (`main[data-pagefind-body]`, filter `layer` taken from `data-layer`). One index per `<html lang>`. The header search box submits to `/{locale}/search/?q=...`; `site/src/common/scripts/search.ts` loads `pagefind/pagefind.js` from the built files, so search works offline from the output folder.
 
 ## Preview smoke check
 `npm run smoke` (`tools/preview/smoke.ts`) starts `astro preview` on a free port over `site/dist`, fetches the main page kinds in each built locale (home, tool, category, pattern, algorithm, stack, practical guide with the local Mermaid asset, certification, flow, journeys, search, licenses hub, the MIT note once it exists), checks the en fallback marker, the Pagefind files, the static API and every internal link of the built HTML, and exits non-zero on any failure.

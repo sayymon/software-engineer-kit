@@ -6,8 +6,8 @@ import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
 import type { Page } from '@lib/content/site';
 import { visoesDoGuia } from '@lib/flow-mermaid';
 import { type Ctx, anchor, cardList, cardText, dl, diagram, esc, ext, groupBy, inline, label, linkList as listaDeLinks, section, table, val } from './util';
-import { renderDemand } from './flow';
-import { classificacaoPorPreco, planosDaFerramenta } from './preco';
+import { renderDemand } from '../../render/flow';
+import { classificacaoPorPreco, planosDaFerramenta } from '../../render/preco';
 
 /** Inside a full note every list of links is a grid of cards. */
 const linkList = (ctx: Ctx, values: unknown): string => listaDeLinks(ctx, values, true);

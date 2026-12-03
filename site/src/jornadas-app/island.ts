@@ -24,7 +24,7 @@ export interface ConfigDaIlha {
 }
 
 /**
- * UI strings of the island. The `jornadas.*` keys are not in site/src/i18n yet (they arrive with the i18n task,
+ * UI strings of the island. The `jornadas.*` keys are not in site/src/common/i18n yet (they arrive with the i18n task,
  * reported by this spec); these per-locale defaults keep the page readable in both languages until then, and the
  * strings of the `#jornadas-i18n` JSON override them the moment the keys land.
  */

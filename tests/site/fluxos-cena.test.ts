@@ -3,9 +3,9 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
 import { SiteIndex, readData } from '@lib/content/site';
-import { chipsDeDemanda, renderFluxos } from '../../site/src/render/areas';
-import type { Ctx } from '../../site/src/render/util';
-import { makeT } from '../../site/src/i18n';
+import { chipsDeDemanda, renderFluxos } from '../../site/src/common/render/areas';
+import type { Ctx } from '../../site/src/common/render/util';
+import { makeT } from '../../site/src/common/i18n';
 
 const root = new URL('../../', import.meta.url).pathname;
 const content = `${root}content`;

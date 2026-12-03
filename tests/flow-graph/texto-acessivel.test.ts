@@ -2,9 +2,9 @@
 import { describe, expect, it } from 'vitest';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { guideDir, loadGuideDoc } from '@lib/guide';
-import { makeT } from '../../site/src/i18n';
+import { makeT } from '../../site/src/common/i18n';
 import { textoAcessivelHtml } from '../../site/src/render/flow';
-import type { Ctx } from '../../site/src/render/util';
+import type { Ctx } from '../../site/src/common/render/util';
 
 const root = new URL('../../', import.meta.url).pathname;
 const doc = loadGuideDoc(guideDir(`${root}content`));

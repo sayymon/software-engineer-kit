@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { formatWikilink, linkTarget, parseWikilinks, replaceWikilinks, resolveWikilinks } from '@lib/wikilinks';
+import { formatWikilink, linkTarget, parseWikilinks, replaceWikilinks, resolveWikilinks } from '@lib/common/wikilinks';
 
 describe('parseWikilinks', () => {
   it('parses id, label, section and embed forms', () => {

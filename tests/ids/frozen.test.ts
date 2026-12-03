@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
-import { checkLock, type IdLock } from '@lib/ids';
+import { checkLock, type IdLock } from '@lib/common/ids';
 
 const root = new URL('../../', import.meta.url).pathname;
 const frozen = JSON.parse(readFileSync(`${root}schema/ids-frozen.json`, 'utf8')) as Record<string, string[]>;
