@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { gerarGrafo } from '@lib/flow-graph';
 import { guideDir, loadGuideDoc } from '@lib/guide';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { PERSPECTIVAS, perspectivaDe, registrarPerspectiva, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
 import { PERSPECTIVAS_CONHECIDAS } from '../../site/src/flow-app/state';
 import { aplicarDataIds, criarRenderizadorMermaid, diagramaDoEstado } from '../../site/src/flow-app/perspectives/mermaid';

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { httpsUrl, isoDate } from './common';
+import { httpsUrl, isoDate } from '../../common/schema/common';
 
 /**
  * Structured price of a tool: one entry per plan, with a closed list of billing types and units,

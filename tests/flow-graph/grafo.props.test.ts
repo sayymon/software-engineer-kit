@@ -3,7 +3,7 @@ import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { gerarGrafo, gerarGrafos } from '@lib/flow-graph';
 import { raiasDoContexto } from '@lib/flow-mermaid/order';
-import { ModeloDeGrafo } from '@lib/schema/grafo';
+import { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { casos, demandasComRaias, guiaReal } from './geradores';
 import type { D } from '../guide/properties/geradores';
 

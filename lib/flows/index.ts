@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Compatibility exports for callers that still import the legacy flows module.
+// Public API of the flows context (ADR 0008): its entity types, the guide derivador and the guide validation.
 export {
   checkDoc,
   validateAgainstSchema,
@@ -12,3 +12,6 @@ export type {
   OpcoesValidacao,
   Problema,
 } from '../guide/validate';
+
+export * from './schema';
+export { derivadorDoGuia } from './derivador';

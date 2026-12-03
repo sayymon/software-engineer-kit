@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// Build-time access to the content for the Astro pages. Reads only through lib/content (FsContentRepository).
+// Build-time access to the content for the Astro pages. Reads only through lib/kit (FsContentRepository).
 import { join } from 'node:path';
-import { FsContentRepository, LOCALES, type Locale } from '@lib/content';
-import type { Plano } from '@lib/schema/planos';
-import { SiteIndex, planosPorProduto, readData, tabelaRows } from '@lib/content/site';
-import type { TabelaRow } from '@lib/schema/tabela';
+import { FsContentRepository, LOCALES, type Locale } from '@lib/kit';
+import type { Plano } from '@lib/catalog/schema/planos';
+import { SiteIndex, planosPorProduto, readData, tabelaRows } from '@lib/kit';
+import type { TabelaRow } from '@lib/catalog/schema/tabela';
 import { makeT } from './i18n';
 import type { Doc } from '@lib/flows';
 import { guideDir, loadGuideDoc } from '@lib/guide';

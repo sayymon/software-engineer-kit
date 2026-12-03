@@ -5,8 +5,8 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Proposta } from '@lib/content/propor-precos';
-import type { Sinal } from '@lib/content/sinais-precos';
+import type { Proposta } from '@lib/catalog/precos/propor-precos';
+import type { Sinal } from '@lib/catalog/precos/sinais-precos';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const priv = (...p: string[]) => join(root, 'private', ...p);

@@ -11,7 +11,8 @@ common  ◄──  flows, catalog, journeys, experience  ◄──  kit  ◄─�
 - `common` não importa nenhum contexto nem o `kit`.
 - Um contexto importa `common` e, de outro contexto, só o `index.ts`. Uma entidade de outro contexto é referenciada pelo id (`[[id]]`), não pelo schema.
 - Só o `kit` (raiz de composição) importa todos os contextos: junta os tipos de cada um num registro, liga o derivador do guia e monta o `SiteIndex`.
-- `common/content` recebe o registro de tipos e os derivadores como parâmetro (inversão de dependência). Hoje ele importa o `TYPES` de `lib/schema` e o `lib/guide` diretamente.
+- `common/content` recebe o registro de tipos e os derivadores como parâmetro (inversão de dependência), desde a tarefa 4.2b. Antes ele importava o `TYPES` de `lib/schema` e o `lib/guide` diretamente.
+- A camada do site (`site/src`, inclusive `site/src/common`) usa o `lib/kit` e o `index.ts` dos contextos de `lib`; `site/src/common` não importa os contextos de `site/src`.
 
 As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tarefa 4.6.
 
@@ -19,23 +20,23 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 
 | Hoje | Destino | Observação |
 |---|---|---|
-| `content/index.ts` (carregador, overlay, `source_hash`) | `common/content/` | Recebe `Registro` e `Derivador[]` em vez de importar `TYPES` e o guia (tarefa 4.2b). |
-| `content/site.ts` (pipeline de Markdown e `SiteIndex`) | dividir: `common/content/` (Markdown para HTML) e `kit/` (montagem do `SiteIndex`) | A montagem importa planos, tabela e o guia, por isso fica no `kit`. |
-| `content/*precos*.ts`, `classificacao-preco.ts`, `fila-precos.ts`, `sinais-precos.ts` (7 arquivos) | `catalog/precos/` | Último a mover, por conflito com o trabalho em preços (PR #90 aberto em 2026-12-03). |
-| `schema/common.ts`, `schema/index.ts` (funções `sourceHash`, `canonicalJson`, `validateEntity`) | `common/schema/` | Ganha `registro.ts` com `TipoRegistrado`, `Registro` e `Derivador`. O `TYPES` e a união `Entity` vão para o `kit`. |
-| `schema/tools.ts`, `fundamentals.ts`, `skills.ts`, `licenca.ts`, `planos.ts`, `tabela.ts`, `destaques.ts` | `catalog/schema/` | Tipos na tabela abaixo. |
-| `schema/guide.ts`, `flows.ts`, `grafo.ts` | `flows/schema/` | `grafo.ts` é o modelo de grafo dos fluxos. |
-| `schema/catalog.ts` (8 tipos de origens diferentes) | dividir pelos donos da tabela abaixo | O nome engana: tem jornada, competência e tipos do guia. |
-| `schema/stacks.ts`, `guides.ts` | `catalog/schema/` | |
+| `content/index.ts` (carregador, overlay, `source_hash`) | `common/content/` | Feito na 4.2b: recebe `Registro` e `Derivador[]`. A entidade derivada marca `anchor` em vez de o índice conhecer os tipos-âncora do guia. |
+| `content/site.ts` (pipeline de Markdown e `SiteIndex`) | `common/content/site.ts`; funções de preço e tabela em `catalog/precos/dados.ts` | Feito na 4.2b. Sem os preços e sem os tipos-âncora, o `SiteIndex` ficou genérico e não precisou ir para o `kit`. |
+| `content/*precos*.ts`, `classificacao-preco.ts`, `fila-precos.ts`, `sinais-precos.ts` (7 arquivos) | `catalog/precos/` | Feito na 4.2b, sem PR de preços aberto. |
+| `schema/common.ts`, `schema/index.ts` | `common/schema/` (peças comuns, `TipoRegistrado`, `Registro` e funções genéricas) e `kit/schema.ts` (`TYPES`, `Entity` e as funções por tipo) | Feito na 4.2b. O formato compartilhado pelos tipos conceituais fica em `common/schema/conceitual.ts`, fora do `common.ts`, para não entrar no JavaScript do navegador. |
+| `schema/tools.ts`, `fundamentals.ts`, `skills.ts`, `licenca.ts`, `planos.ts`, `tabela.ts`, `destaques.ts` | `catalog/schema/` | Feito na 4.2b. |
+| `schema/guide.ts`, `flows.ts`, `grafo.ts` | `flows/schema/` | Feito na 4.2b. `grafo.ts` é o modelo de grafo dos fluxos. |
+| `schema/catalog.ts` (8 tipos de origens diferentes) | `journeys/schema/jornadas.ts`, `catalog/schema/{hub,abordagem}.ts`, `flows/schema/conceituais.ts` | Feito na 4.2b. |
+| `schema/stacks.ts`, `guides.ts` | `catalog/schema/` | Feito na 4.2b. |
 | `guide/` (YAML das demandas, entidades derivadas, validação) | `flows/guide/` | Decisão do dono: o guia é dos fluxos. |
 | `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | `flow-mermaid/index.ts` é dividido por vista na tarefa 4.5. |
-| `flows/index.ts` (reexport legado) | removido | Os chamadores passam a usar `@lib/flows`. |
+| `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
 | `facets/`, `decisor.ts` | `catalog/facets/`, `catalog/decisor.ts` | |
 | `home/jornadas.ts` | `journeys/` | Dados de jornadas, competências e certificações. |
 | `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
 | `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
 | `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. |
-| (novo) | `kit/` | Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e o `SiteIndex`. |
+| (novo) | `kit/` | Feito na 4.2b. Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e `FsContentRepository` já ligados aos tipos e ao derivador do guia. |
 
 ## Tipos de entidade por contexto
 

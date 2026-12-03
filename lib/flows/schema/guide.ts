@@ -2,7 +2,7 @@
 // Entities derived from the guide YAML (content/guide). They are never authored as files: `lib/guide` derives one
 // typed entity per guide item, so every id has a page or an anchor and a place in the graph.
 import { z } from 'zod';
-import { BASE_TRANSLATABLE, baseShape, conceitualShape, id, statusEditorial, text, wikilink, wikilinks } from './common';
+import { BASE_TRANSLATABLE, baseShape, conceitualShape, id, statusEditorial, text, wikilink, wikilinks } from '../../common/schema/common';
 
 const ids = z.array(id);
 const raw = z.array(z.unknown());

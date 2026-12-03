@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Static JSON API payloads. A backend can replace these endpoints later; ids stay the keys.
-import type { Page } from '@lib/content/site';
+import type { Page } from '@lib/kit';
 import { gerarGrafo } from '@lib/flow-graph';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flow-mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flow-mermaid/vistas';

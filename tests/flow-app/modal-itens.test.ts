@@ -3,7 +3,7 @@
 // Detail of the items a Nó cites (Requirements 6.5, 6.6, 6.8, 8.1 to 8.5, 8.7, 13.2) and the "Destacar no Diagrama" action (8.3, 8.4).
 // jsdom has no layout: the tests read the DOM, the history and what the island hands to the Perspectiva.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { planejarDestaque } from '../../site/src/flow-app/destaque';
 import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';

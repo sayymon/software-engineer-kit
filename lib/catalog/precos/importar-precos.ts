@@ -33,9 +33,19 @@ export type SkuGcp = {
   description: string;
   category?: { resourceFamily?: string; resourceGroup?: string; usageType?: string };
   serviceRegions?: string[];
-  pricingInfo?: Array<{ pricingExpression: { usageUnit: string; tieredRates: Array<{ startUsageAmount?: number; unitPrice: { units?: string; nanos?: number } }> } }>;
+  pricingInfo?: Array<{
+    pricingExpression: { usageUnit: string; tieredRates: Array<{ startUsageAmount?: number; unitPrice: { units?: string; nanos?: number } }> };
+  }>;
 };
-export type ItemAzure = { retailPrice: number; unitOfMeasure: string; productName: string; skuName: string; meterName: string; tierMinimumUnits?: number; type?: string };
+export type ItemAzure = {
+  retailPrice: number;
+  unitOfMeasure: string;
+  productName: string;
+  skuName: string;
+  meterName: string;
+  tierMinimumUnits?: number;
+  type?: string;
+};
 
 const casa = (valor: string | undefined, regex: string) => valor !== undefined && new RegExp(regex, 'i').test(valor);
 
@@ -75,7 +85,11 @@ export function selecionarGcp(skus: SkuGcp[], e: Entrada): Preco {
     const expr = s.pricingInfo?.[0]?.pricingExpression;
     if (!expr) continue;
     const faixas = [...expr.tieredRates].sort((a, b) => (a.startUsageAmount ?? 0) - (b.startUsageAmount ?? 0));
-    const faixa = faixas.find((f) => (e.faixaInicial === undefined ? true : (f.startUsageAmount ?? 0) === e.faixaInicial) && Number(f.unitPrice.units ?? 0) + (f.unitPrice.nanos ?? 0) / 1e9 > 0);
+    const faixa = faixas.find(
+      (f) =>
+        (e.faixaInicial === undefined ? true : (f.startUsageAmount ?? 0) === e.faixaInicial) &&
+        Number(f.unitPrice.units ?? 0) + (f.unitPrice.nanos ?? 0) / 1e9 > 0,
+    );
     if (!faixa) continue;
     achados.push({ valor: Number(faixa.unitPrice.units ?? 0) + (faixa.unitPrice.nanos ?? 0) / 1e9, unidadeApi: expr.usageUnit, descricao: s.description });
   }
@@ -85,14 +99,21 @@ export function selecionarGcp(skus: SkuGcp[], e: Entrada): Preco {
 function unico(achados: Preco[], e: Entrada): Preco {
   const distintos = new Map(achados.map((a) => [`${a.valor}|${a.unidadeApi}`, a]));
   if (distintos.size === 0) throw new Error(`${e.produto}: o filtro não achou nenhuma dimensão paga`);
-  if (distintos.size > 1) throw new Error(`${e.produto}: o filtro achou ${distintos.size} preços diferentes, aperte o filtro (${[...distintos.values()].map((a) => `${a.valor} ${a.unidadeApi}`).join('; ')})`);
+  if (distintos.size > 1)
+    throw new Error(
+      `${e.produto}: o filtro achou ${distintos.size} preços diferentes, aperte o filtro (${[...distintos.values()].map((a) => `${a.valor} ${a.unidadeApi}`).join('; ')})`,
+    );
   return [...distintos.values()][0]!;
 }
 
 const arredonda = (n: number) => Number(n.toPrecision(10));
 
 export function montarPlano(e: Entrada, preco: Preco, data: string, fonte: string): Plano {
-  const marca = { aws: 'API de preços oficial da AWS', azure: 'API de preços de varejo oficial da Azure', gcp: 'API Cloud Billing Catalog oficial do Google Cloud' }[e.provedor];
+  const marca = {
+    aws: 'API de preços oficial da AWS',
+    azure: 'API de preços de varejo oficial da Azure',
+    gcp: 'API Cloud Billing Catalog oficial do Google Cloud',
+  }[e.provedor];
   const regiao = e.provedor === 'aws' ? `tabela sob demanda da região ${e.regiao}` : `região ${e.regiao}`;
   return Plano.parse({
     nome: e.plano.nome,

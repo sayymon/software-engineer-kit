@@ -31,16 +31,23 @@ module.exports = {
     },
     {
       name: 'common-sem-contexto',
-      comment: 'common/ is shared by every context, so it never imports a context or the composition root (ADR 0008).',
+      comment: 'lib/common is shared by every context, so it never imports a context or the composition root (ADR 0008).',
+      severity: 'error',
+      from: { path: '^lib/common/' },
+      to: { path: '^lib/(flows|catalog|journeys|experience|kit)/' },
+    },
+    {
+      name: 'site-common-sem-contexto',
+      comment: 'site/src/common is shared by the site contexts, so it never imports one of them (ADR 0008).',
       severity: 'warn',
-      from: { path: '^(lib|site/src)/common/' },
-      to: { path: '^(lib|site/src)/(flows|catalog|journeys|experience|kit)/' },
+      from: { path: '^site/src/common/' },
+      to: { path: '^site/src/(flows|catalog|journeys|experience)/' },
     },
     {
       name: 'contexto-sem-kit',
-      comment: 'Only pages, tools and tests use lib/kit, the composition root; a context never does.',
+      comment: 'Only the site, tools and tests use lib/kit, the composition root; a lib context or lib/common never does.',
       severity: 'warn',
-      from: { path: '^(lib|site/src)/(flows|catalog|journeys|experience|common)/' },
+      from: { path: '^lib/(flows|catalog|journeys|experience|common)/' },
       to: { path: '^lib/kit/' },
     },
     {

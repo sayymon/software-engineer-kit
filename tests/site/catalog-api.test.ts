@@ -4,8 +4,8 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
-import { SiteIndex, planosPorProduto } from '@lib/content/site';
+import { loadContent } from '@lib/kit';
+import { SiteIndex, planosPorProduto } from '@lib/kit';
 import { normalizarValor, type DefinicaoDeFaceta, type IndiceDeFacetas } from '@lib/facets';
 import { filtrar, montarTextos, normalizarTexto, type ContextoDeFiltro } from '@lib/facets/filtrar';
 import { indexJson } from '../../site/src/common/render/api';

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import type { LoadResult } from '@lib/content';
+import type { LoadResult } from '@lib/kit';
 
 export type CheckStatus = 'ok' | 'fail' | 'na';
 

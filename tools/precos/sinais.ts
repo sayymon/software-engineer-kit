@@ -7,9 +7,16 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { cobertura } from '@lib/content/cobertura-precos';
-import { casarPricePulse, sinalDoVerifiedPricing, valoresEmDolar, type EmpresaPricePulse, type ObservacaoVp, type Sinal } from '@lib/content/sinais-precos';
-import { planosPorProduto, tabelaRows } from '@lib/content/site';
+import { cobertura } from '@lib/catalog/precos/cobertura-precos';
+import {
+  casarPricePulse,
+  sinalDoVerifiedPricing,
+  valoresEmDolar,
+  type EmpresaPricePulse,
+  type ObservacaoVp,
+  type Sinal,
+} from '@lib/catalog/precos/sinais-precos';
+import { planosPorProduto, tabelaRows } from '@lib/kit';
 import { createContext } from '../validate/context';
 import { siteDoProduto } from './sites';
 

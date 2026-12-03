@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Progressive expansion of the Modelo_de_Grafo (Requirement 20). Pure TypeScript: no fs, node:* or DOM,
 // so the same code runs in the build and in the browser.
-import type { ModeloDeGrafo, NoDoGrafo } from '../schema/grafo';
+import type { ModeloDeGrafo, NoDoGrafo } from '../flows/schema/grafo';
 
 export interface ConjuntoExpandido {
   /** Ids of expanded lanes. */

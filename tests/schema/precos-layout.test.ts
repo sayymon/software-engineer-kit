@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import type { LoadedEntity } from '@lib/content';
-import { caminhosEsperados, produtosDoCatalogo, slug } from '@lib/content/precos-layout';
+import type { LoadedEntity } from '@lib/kit';
+import { caminhosEsperados, produtosDoCatalogo, slug } from '@lib/catalog/precos/precos-layout';
 
 const entidade = (id: string, tipo: string, data: Record<string, unknown>) =>
   ({ id, tipo, data: { nome: id, ...data }, body: '', file: '', relPath: '', locale: 'pt-BR', fallback: false, stale: false }) as LoadedEntity;

@@ -4,8 +4,8 @@
 // orientação de estudo and the itens of each competência, and the certifications with custo and validade each
 // followed by its Fonte_e_Data (or the Marcador_Nao_Verificado) and the "sem jornada" marker.
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
-import { SITE_LAYERS, SiteIndex, readData } from '@lib/content/site';
+import { loadContent } from '@lib/kit';
+import { SITE_LAYERS, SiteIndex, readData } from '@lib/kit';
 import { siteRoutes } from '../../site/src/common/render/routes';
 import { renderJourneys } from '../../site/src/common/render/layers';
 import type { Ctx } from '../../site/src/common/render/util';

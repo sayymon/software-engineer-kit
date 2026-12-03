@@ -12,7 +12,7 @@
 //  - when the modal was opened by the URL itself (load, Back/Forward), there is no entry of ours to undo: closing rewrites the
 //    entry with `replaceState`, dropping `no`.
 // The island owns the history writes; this module only asks for them through `gravar` and `recuar`.
-import type { ModeloDeGrafo, NoDoGrafo, SubtarefaGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo, NoDoGrafo, SubtarefaGrafo } from '@lib/flows/schema/grafo';
 import { EVENTO_ABRIR_NO } from './interaction';
 
 export const TIPO_NO = 'no';

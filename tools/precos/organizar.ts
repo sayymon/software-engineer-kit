@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 // npm run precos:organizar [-- --dry-run]
-// Moves each price file to where the layout puts it (lib/content/precos-layout.ts) and removes empty folders.
+// Moves each price file to where the layout puts it (lib/catalog/precos/precos-layout.ts) and removes empty folders.
 import { mkdirSync, readFileSync, readdirSync, renameSync, rmdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
-import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
+import { arquivosDePrecos, tabelaRows } from '@lib/kit';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/catalog/precos/precos-layout';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));

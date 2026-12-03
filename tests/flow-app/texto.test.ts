@@ -4,7 +4,7 @@
 // `raia:<id>` shows one lane, `completo` every lane, the Visão geral the expanded lanes plus a collapsed summary per lane —
 // and every Nó and Subtarefa is a `data-id` button, so the Modal opens from the text as it does from the diagram.
 import { describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { htmlDoTexto, criarRenderizadorTexto, PERSPECTIVA_TEXTO } from '../../site/src/flow-app/perspectives/texto';
 import type { EstadoDiagrama } from '../../site/src/flow-app/renderer';
 

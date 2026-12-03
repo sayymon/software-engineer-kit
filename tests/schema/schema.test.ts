@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { TIPOS, TYPES, jsonSchemaFor, overlaySchema, sourceHash, validateEntity, validateOverlay } from '@lib/schema';
-import { Fonte } from '@lib/schema/common';
+import { TIPOS, TYPES, jsonSchemaFor, overlaySchema, sourceHash, validateEntity, validateOverlay } from '@lib/kit';
+import { Fonte } from '@lib/common/schema/common';
 import { invalidMutations, valid } from './fixtures';
 
 describe('entity schemas', () => {

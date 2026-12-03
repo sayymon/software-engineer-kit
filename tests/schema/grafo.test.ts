@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { ModeloDeGrafo, VERSAO_MODELO_DE_GRAFO, jsonSchemaGrafo } from '@lib/schema/grafo';
+import { ModeloDeGrafo, VERSAO_MODELO_DE_GRAFO, jsonSchemaGrafo } from '@lib/flows/schema/grafo';
 
 const grafoMinimo = {
   versaoContrato: VERSAO_MODELO_DE_GRAFO,
@@ -24,7 +24,7 @@ const grafoMinimo = {
   arestas: [{ origem: 'inicio', destino: 'fim', rotulo: '', tracejada: false }],
 };
 
-describe('ModeloDeGrafo (lib/schema/grafo.ts)', () => {
+describe('ModeloDeGrafo (lib/flows/schema/grafo.ts)', () => {
   it('aceita um grafo mínimo e faz round trip em JSON', () => {
     const r = ModeloDeGrafo.safeParse(grafoMinimo);
     expect(r.success).toBe(true);

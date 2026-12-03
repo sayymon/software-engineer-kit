@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Static data of the Home journeys scene: journeys, competencies and certifications, plus the links the content declares.
 import { z } from 'zod';
-import { relationTargets, type SiteIndex } from '../content/site';
+import { relationTargets, type SiteIndex } from '../common/content/site';
 
 export const NAO_VERIFICADO = 'não verificado';
 

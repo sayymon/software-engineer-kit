@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { casarPricePulse, sinalDoVerifiedPricing, valoresEmDolar } from '@lib/content/sinais-precos';
-import type { Plano } from '@lib/schema/planos';
+import { casarPricePulse, sinalDoVerifiedPricing, valoresEmDolar } from '@lib/catalog/precos/sinais-precos';
+import type { Plano } from '@lib/catalog/schema/planos';
 
 const plano = (valorUSD: number, data = '2026-01-10'): Plano => ({ nome: 'Pro', cobranca: 'assinatura', valorUSD, unidade: 'usuario-mes', fonte: 'https://x.dev/p', data });
 const notion = { slug: 'notion', name: 'Notion', url: 'notion.so/pricing', last_change: '2026-03', summary: 'Plus de 8 para 10' };

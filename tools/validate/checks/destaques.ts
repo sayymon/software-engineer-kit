@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { relative } from 'node:path';
-import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
-import { tabelaRows } from '@lib/content/site';
+import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
+import { tabelaRows } from '@lib/kit';
 import { fail, na, ok, type Check } from '../types';
 
 export const destaques: Check = {

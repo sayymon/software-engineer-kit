@@ -2,7 +2,7 @@
 // Barra "Subtarefas" of the Diagrama (Requirements 5.1, 5.2, 5.3, 5.6, 5.8, 20.5): the "Subtarefas" toggle (every task of every
 // expanded lane, `sub=1`), the per-task expansion (`exp=...;s=<tarefa>`) and the rule that hides both when the View shows no task
 // with Subtarefas. Buttons stay in the DOM across redraws, so focus survives. Pure DOM: the island wires the callbacks and the state.
-import type { ModeloDeGrafo, NoDoGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo, NoDoGrafo } from '@lib/flows/schema/grafo';
 import { viewInicial, type EstadoDoFragmento } from './state';
 
 export type TraduzirSubtarefas = (chave: string, vars?: Record<string, string | number>) => string;

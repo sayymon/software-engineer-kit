@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { BASE_TRANSLATABLE, baseShape, id, statusEditorial, wikilinks } from './common';
+import { BASE_TRANSLATABLE, baseShape, id, statusEditorial, wikilinks } from '../../common/schema/common';
 
 /** Demand sigla: 3 or 4 letters (feat, bug, inc ...). Practical guides keep the 3 letter list. */
 const DEMAND_SIGLA_RE = /^[a-z]{3,4}$/;

@@ -10,7 +10,7 @@
 //  - on failure the previous drawing stays, with "Tentar de novo" (not for a Mermaid limit overrun) and the textual alternative.
 // No Mermaid import here: the caller passes `renderizar` (task 6.2 loader), so the queue and the cache are testable with a fake.
 import { chaveDoConjunto, type ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { MermaidLimiteError } from './mermaid-loader';
 import type { EstadoDiagrama } from './renderer';
 

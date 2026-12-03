@@ -2,7 +2,7 @@
 // @vitest-environment jsdom
 // Content of the Modal_de_Playbook per Nó type (Requirements 6.1 to 6.4, 4.1, 4.2, 8.5, 8.6, 8.7, 6.12). jsdom has no layout: the tests read the DOM.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
 import { EVENTO_ABRIR_NO } from '../../site/src/flow-app/interaction';
 import { esquecerFluxos, carregarFluxo, type FluxoJson } from '../../site/src/flow-app/loader';

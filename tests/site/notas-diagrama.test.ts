@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { markdownToHtml } from '@lib/content/site';
+import { markdownToHtml } from '@lib/kit';
 
 describe('mermaid in note bodies', () => {
   it('becomes a diagram island and keeps the source as text', () => {

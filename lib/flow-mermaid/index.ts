@@ -5,7 +5,7 @@
 import { type Contexto, GeracaoError, LETRA_TIPO, contexto, isMap, lista, pyRepr } from '../flow-graph/contexto';
 import { gerarGrafo } from '../flow-graph';
 import { type ConjuntoExpandido, projetar } from '../flow-graph/expansao';
-import type { LigacaoDoGrafo, ModeloDeGrafo } from '../schema/grafo';
+import type { LigacaoDoGrafo, ModeloDeGrafo } from '../flows/schema/grafo';
 import { chaveNatural, cmpKey } from './order';
 import type { Diagrama, Item } from './types';
 

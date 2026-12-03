@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { agruparPorPreco, classificar, compararPreco } from '@lib/content/classificacao-preco';
-import { Plano as PlanoSchema, type Plano } from '@lib/schema/planos';
+import { agruparPorPreco, classificar, compararPreco } from '@lib/catalog/precos/classificacao-preco';
+import { Plano as PlanoSchema, type Plano } from '@lib/catalog/schema/planos';
 
 const base = { fonte: 'https://exemplo.dev/precos', data: '2026-11-30' };
 const pago = (valorUSD: number, unidade: Plano['unidade'], cobranca: Plano['cobranca'] = 'assinatura'): Plano => ({ cobranca, valorUSD, unidade, ...base });

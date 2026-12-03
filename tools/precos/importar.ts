@@ -8,8 +8,8 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { homedir } from 'node:os';
 import { parse } from 'yaml';
-import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
-import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
+import { arquivosDePrecos, tabelaRows } from '@lib/kit';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/catalog/precos/precos-layout';
 import {
   comparar,
   montarPlano,
@@ -22,7 +22,7 @@ import {
   type OfertaAws,
   type Preco,
   type SkuGcp,
-} from '@lib/content/importar-precos';
+} from '@lib/catalog/precos/importar-precos';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));

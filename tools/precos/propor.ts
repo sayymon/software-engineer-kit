@@ -5,9 +5,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { cobertura } from '@lib/content/cobertura-precos';
-import { montarProposta, type Proposta } from '@lib/content/propor-precos';
-import { planosPorProduto, tabelaRows } from '@lib/content/site';
+import { cobertura } from '@lib/catalog/precos/cobertura-precos';
+import { montarProposta, type Proposta } from '@lib/catalog/precos/propor-precos';
+import { planosPorProduto, tabelaRows } from '@lib/kit';
 import { createContext } from '../validate/context';
 import { siteDoProduto } from './sites';
 

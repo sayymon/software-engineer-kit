@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: one renderer per tipo, built from the front matter (structure) and the Markdown body (prose).
-import { classificar } from '@lib/content/classificacao-preco';
-import type { TabelaRow } from '@lib/schema/tabela';
-import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/schema/destaques';
-import type { Page } from '@lib/content/site';
+import { classificar } from '@lib/catalog/precos/classificacao-preco';
+import type { TabelaRow } from '@lib/catalog/schema/tabela';
+import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
+import type { Page } from '@lib/kit';
 import { visoesDoGuia } from '@lib/flow-mermaid';
 import { type Ctx, anchor, cardList, cardText, dl, diagram, esc, ext, groupBy, inline, label, linkList as listaDeLinks, section, table, val } from './util';
 import { renderDemand } from '../../render/flow';

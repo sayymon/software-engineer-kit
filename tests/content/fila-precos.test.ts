@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { montarFila } from '@lib/content/fila-precos';
-import type { Sinal } from '@lib/content/sinais-precos';
+import { montarFila } from '@lib/catalog/precos/fila-precos';
+import type { Sinal } from '@lib/catalog/precos/sinais-precos';
 
 const sinal = (produto: string, tipo: Sinal['tipo']): Sinal => ({ produto, tipo, fonte: 'pricepulse', detalhe: 'x', data: '2026-12-03' });
 const base = { sinais: [], vencidos: [], semPlano: [], limite: 10 };

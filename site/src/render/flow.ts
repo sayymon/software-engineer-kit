@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Demand flow pages: the interactive Diagrama island (demand selector, view tabs, legend), the textual alternative, raias with
 // responsabilidade, playbooks and the build, buy or subscribe table read from the guide.
-import type { Page } from '@lib/content/site';
+import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
 import { type Ctx, esc, label, section, table, dl, val } from '../common/render/util';

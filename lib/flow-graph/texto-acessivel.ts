@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Textual alternative of a flow, derived from the Modelo_de_Grafo (Requirement 2.10, 19.7).
 // Pure: no fs or node:* imports, and no localized strings (the renderer owns the wording).
-import type { ModeloDeGrafo } from '../schema/grafo';
+import type { ModeloDeGrafo } from '../flows/schema/grafo';
 
 export type TransicaoTexto = {
   /** Id of the destination node. */

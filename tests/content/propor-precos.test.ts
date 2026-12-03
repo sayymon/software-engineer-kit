@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { extrairCandidatos, montarProposta, numero } from '@lib/content/propor-precos';
+import { extrairCandidatos, montarProposta, numero } from '@lib/catalog/precos/propor-precos';
 
 describe('numero', () => {
   it('lê os formatos pt-BR e en-US', () => {

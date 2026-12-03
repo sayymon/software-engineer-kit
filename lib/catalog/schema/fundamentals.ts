@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { CONCEITUAL_TRANSLATABLE, baseShape, bigO, bigOOrNa, conceitualShape, text, tradeoffs, wikilinks } from './common';
+import { CONCEITUAL_TRANSLATABLE, baseShape, bigO, bigOOrNa, conceitualShape, text, tradeoffs, wikilinks } from '../../common/schema/common';
 
 export const Padrao = z.strictObject({
   ...baseShape,

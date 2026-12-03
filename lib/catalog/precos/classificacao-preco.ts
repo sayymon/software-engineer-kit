@@ -55,7 +55,8 @@ export function agruparPorPreco<T>(itens: Array<ItemClassificado<T>>, nome: (i: 
   const naoVerificado = itens.filter((i) => i.preco.classe === 'nao-verificado').sort(porNome);
   const pagos = itens.filter((i) => i.preco.classe === 'pago');
   const porUnidade = new Map<string, Array<ItemClassificado<T>>>();
-  for (const i of pagos) if (i.preco.menor) (porUnidade.get(i.preco.menor.unidade) ?? porUnidade.set(i.preco.menor.unidade, []).get(i.preco.menor.unidade)!).push(i);
+  for (const i of pagos)
+    if (i.preco.menor) (porUnidade.get(i.preco.menor.unidade) ?? porUnidade.set(i.preco.menor.unidade, []).get(i.preco.menor.unidade)!).push(i);
   const pago = [...porUnidade.entries()]
     .map(([unidade, lista]) => ({ unidade, itens: lista.sort((a, b) => compararPreco(a.preco, b.preco)! || porNome(a, b)) }))
     .sort((a, b) => b.itens.length - a.itens.length || a.unidade.localeCompare(b.unidade));

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Every route of a locale: entity pages from the content index plus generated listing pages.
-import type { SiteIndex, SiteLayer } from '@lib/content/site';
+import type { SiteIndex, SiteLayer } from '@lib/kit';
 
 export type SiteRoute =
   | { slug: string; kind: 'entity'; id: string }

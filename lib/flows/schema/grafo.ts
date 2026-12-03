@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { id } from './common';
+import { id } from '../../common/schema/common';
 
 /** Versão do contrato do Modelo_de_Grafo. Incrementar quando o formato quebrar consumidores. */
 export const VERSAO_MODELO_DE_GRAFO = 1;

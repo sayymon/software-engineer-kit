@@ -7,7 +7,7 @@ import { describe, expect, it } from 'vitest';
 import { gerarGrafo } from '@lib/flow-graph';
 import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
 import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, type Item } from '@lib/flow-mermaid';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { casosAleatorios, casosReais } from './geradores';
 
 const NUM_RUNS = 100;
