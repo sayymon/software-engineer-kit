@@ -4,7 +4,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
 import { SiteIndex } from '@lib/content/site';
-import { siteRoutes } from '../../site/src/render/routes';
+import { siteRoutes } from '../../site/src/common/render/routes';
 
 const root = new URL('../../', import.meta.url).pathname;
 

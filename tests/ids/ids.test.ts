@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { appendToLock, checkIds, checkLock, lockFromFrozen, unlockedIds } from '@lib/ids';
+import { appendToLock, checkIds, checkLock, lockFromFrozen, unlockedIds } from '@lib/common/ids';
 
 describe('checkIds', () => {
   it('accepts unique snake_case ids', () => {

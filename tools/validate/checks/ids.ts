@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { basename, extname, relative } from 'node:path';
-import { checkIds } from '@lib/ids';
+import { checkIds } from '@lib/common/ids';
 import { SOURCE_LOCALE, parseFile } from '@lib/content';
 import { fail, na, ok, type Check } from '../types';
 

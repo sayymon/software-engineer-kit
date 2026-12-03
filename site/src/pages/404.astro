@@ -2,12 +2,12 @@
 // SPDX-License-Identifier: MIT
 // Not found page (spec palco-nas-paginas, Requirement 3). Built once as dist/404.html, which GitHub Pages serves for every
 // missing route, so the language comes from the address: `<base>/en/...` shows English, anything else pt-BR.
-import '../styles/tokens.css';
-import '../styles/global.css';
-import '../styles/glass.css';
-import '../styles/stage.css';
-import { siteBase } from '../kit';
-import { makeT } from '../i18n';
+import '../common/styles/tokens.css';
+import '../common/styles/global.css';
+import '../common/styles/glass.css';
+import '../common/styles/stage.css';
+import { siteBase } from '../common/kit';
+import { makeT } from '../common/i18n';
 
 const base = siteBase();
 const textos = Object.fromEntries(
@@ -53,7 +53,7 @@ const pt = textos['pt-BR'];
       import '../scripts/hero-title';
       const h1 = document.querySelector<HTMLElement>('[data-hero-title]');
       if (h1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        void import('../erro/palco').then((m) => m.iniciarPalcoDoErro(h1)).catch((e) => console.warn('404: palco indisponível', e));
+        void import('../common/erro/palco').then((m) => m.iniciarPalcoDoErro(h1)).catch((e) => console.warn('404: palco indisponível', e));
       }
     </script>
   </body>

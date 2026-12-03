@@ -3,9 +3,9 @@
 import * as THREE from 'three';
 import { layoutVazio, preencherPoeira } from '@lib/home/layouts';
 import { CONFIG, nivelInicial } from '@lib/home/qualidade';
-import { criarCircuito } from '../home/circuito';
-import { criarParticulas } from '../home/particulas';
-import { layoutDoTitulo } from '../home/titulo';
+import { criarCircuito } from '../../home/circuito';
+import { criarParticulas } from '../../home/particulas';
+import { layoutDoTitulo } from '../../home/titulo';
 
 export function iniciarPalcoDoErro(h1: HTMLElement): void {
   const nav = navigator as Navigator & { deviceMemory?: number };

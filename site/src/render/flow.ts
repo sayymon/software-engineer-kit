@@ -4,8 +4,8 @@
 import type { Page } from '@lib/content/site';
 import { gerarGrafo, textoAcessivel } from '@lib/flow-graph';
 import { configDoGuia } from '@lib/decisor';
-import { type Ctx, esc, label, section, table, dl, val } from './util';
-import { resumoDasRaias, type DestinoApi } from './api';
+import { type Ctx, esc, label, section, table, dl, val } from '../common/render/util';
+import { resumoDasRaias, type DestinoApi } from '../common/render/api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flow-mermaid/vistas';
 
 type Item = Record<string, any>;

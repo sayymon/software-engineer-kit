@@ -5,10 +5,10 @@ import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/content';
 import { TIPOS } from '@lib/schema';
 import { SITE_LAYERS } from '@lib/content/site';
-import en from '../../site/src/i18n/en.json';
-import ptBR from '../../site/src/i18n/pt-BR.json';
-import { makeT } from '../../site/src/i18n';
-import { EXTRA_FIELD_KEYS, SPEC } from '../../site/src/render/entity';
+import en from '../../site/src/common/i18n/en.json';
+import ptBR from '../../site/src/common/i18n/pt-BR.json';
+import { makeT } from '../../site/src/common/i18n';
+import { EXTRA_FIELD_KEYS, SPEC } from '../../site/src/common/render/entity';
 
 const root = join(__dirname, '..', '..');
 const pt = ptBR as Record<string, string>;

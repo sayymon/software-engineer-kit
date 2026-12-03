@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { findBlocked, findBlockedInValue, loadBlocklist, normalize, parseBlocklist } from '@lib/terms';
+import { findBlocked, findBlockedInValue, loadBlocklist, normalize, parseBlocklist } from '@lib/common/terms';
 
 const ROOT = join(__dirname, '../..');
 const blocklist = loadBlocklist(join(ROOT, 'config/public-terms.txt'));

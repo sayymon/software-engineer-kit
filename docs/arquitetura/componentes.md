@@ -34,7 +34,7 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `home/jornadas.ts` | `journeys/` | Dados de jornadas, competências e certificações. |
 | `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
 | `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
-| `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | |
+| `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. |
 | (novo) | `kit/` | Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e o `SiteIndex`. |
 
 ## Tipos de entidade por contexto
@@ -59,8 +59,9 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/` |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` |
 | `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` |
-| `layouts/Base.astro`, `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
-| `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` |
+| `layouts/Base.astro` | `common/layouts/` |
+| `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
+| `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |
 | `styles/tokens.css`, `global.css`, `glass.css`, `stage.css`, `som.css` | `common/styles/` |
 | `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`; `entity.ts` é dividido por tipo na tarefa 4.5, com cada contexto registrando a sua estratégia |
 | `pages/` | fica: só rotas, que chamam os contextos |

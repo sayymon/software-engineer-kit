@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // spec telas-largas, Requirement 4: the body's opening heading that repeats the note name leaves the page, once.
 import { describe, expect, it } from 'vitest';
-import { semTituloRepetido } from '../../site/src/render/entity';
+import { semTituloRepetido } from '../../site/src/common/render/entity';
 
 describe('semTituloRepetido', () => {
   it('drops the opening heading equal to the name', () => {
@@ -31,7 +31,7 @@ describe('termosParaTela (Requirement 2)', () => {
   });
 });
 
-import { marcarListasLongas, secoesDaNota } from '../../site/src/render/entity';
+import { marcarListasLongas, secoesDaNota } from '../../site/src/common/render/entity';
 
 const links = (n: number) => Array.from({ length: n }, (_, i) => `<li><a href="/x${i}/">Item ${i}</a></li>`).join('\n');
 

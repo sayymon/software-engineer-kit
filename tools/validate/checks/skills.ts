@@ -3,7 +3,7 @@
 // each target has the right tipo, and warns when a skill is not yet tied to a task or a technique.
 import { relative } from 'node:path';
 import type { LoadedEntity } from '@lib/content';
-import { linkTarget } from '@lib/wikilinks';
+import { linkTarget } from '@lib/common/wikilinks';
 import { fail, na, ok, type Check } from '../types';
 
 /** Allowed target tipos per relation field of a skill. */

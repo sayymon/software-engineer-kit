@@ -3,10 +3,10 @@
 // spec telas-largas, Requirements 5 to 7: sound energy, the radio player URL and the "Som" panel (no player before a click,
 // the choice remembered for "Continuar o som", a page that works without storage).
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { EVENTO_DO_SOM, energiaDasFaixas, energiaDoSom } from '../../site/src/som/energia';
-import { ORIGEM_DO_PLAYER, RADIOS, urlDoPlayer } from '../../site/src/som/radios';
-import { hz, PROGRESSAO } from '../../site/src/som/ambiente';
-import { montarPainelDeSom } from '../../site/src/som/painel';
+import { EVENTO_DO_SOM, energiaDasFaixas, energiaDoSom } from '../../site/src/common/som/energia';
+import { ORIGEM_DO_PLAYER, RADIOS, urlDoPlayer } from '../../site/src/common/som/radios';
+import { hz, PROGRESSAO } from '../../site/src/common/som/ambiente';
+import { montarPainelDeSom } from '../../site/src/common/som/painel';
 
 describe('energia do som', () => {
   it('averages the low bins from 0 to 1', () => {

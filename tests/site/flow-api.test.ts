@@ -5,8 +5,8 @@ import { SiteIndex } from '@lib/content/site';
 import { gerarGrafo } from '@lib/flow-graph';
 import { guideDir, loadGuideDoc } from '@lib/guide';
 import { rastrearDados } from '@lib/guide/rastreio';
-import { flowJson } from '../../site/src/render/api';
-import type { Ctx } from '../../site/src/render/util';
+import { flowJson } from '../../site/src/common/render/api';
+import type { Ctx } from '../../site/src/common/render/util';
 
 const root = new URL('../../', import.meta.url).pathname;
 const { entities } = loadContent(`${root}content`, 'pt-BR');

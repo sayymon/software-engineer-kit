@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { appendToLock, type IdLock, unlockedIds } from '@lib/ids';
+import { appendToLock, type IdLock, unlockedIds } from '@lib/common/ids';
 import { idsAtuais } from '../validate/checks/ids-lock';
 import { createContext } from '../validate/context';
 

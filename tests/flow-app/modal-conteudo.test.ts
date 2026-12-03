@@ -10,8 +10,8 @@ import { semWikilinks, criarRenderizadorDeConteudo } from '../../site/src/flow-a
 import { montarModal } from '../../site/src/flow-app/modal';
 import { PERSPECTIVAS, type Renderizador } from '../../site/src/flow-app/renderer';
 import { CHAVES_DO_CLIENTE } from '../../site/src/render/flow';
-import pt from '../../site/src/i18n/pt-BR.json';
-import en from '../../site/src/i18n/en.json';
+import pt from '../../site/src/common/i18n/pt-BR.json';
+import en from '../../site/src/common/i18n/en.json';
 
 const base = { versaoContrato: 1 as const, demanda: 'd', nomeDemanda: 'D' };
 const grafo = {

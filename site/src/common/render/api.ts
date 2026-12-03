@@ -9,9 +9,9 @@ import { construirJornadas } from '@lib/home/jornadas';
 import { construirPayload, construirShards } from '@lib/ecossistema/payload';
 import { contexto, isMap } from '@lib/flow-graph/contexto';
 import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/guide/rastreio';
-import { parseWikilinks } from '@lib/wikilinks';
+import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Ctx } from './util';
-import { faixasDaCategoria } from './preco';
+import { faixasDaCategoria } from '../../render/preco';
 
 export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
 export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };

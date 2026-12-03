@@ -163,7 +163,7 @@ type Autoavaliacao = Array<{ nome: string; itens: string[] }>;
 type RegraInvestimento = Array<{ camada: string; regra: string }>;
 
 /**
- * New UI strings of the Area Jornadas_e_Competencias. The `jornadas.*` keys are not in site/src/i18n yet (they are
+ * New UI strings of the Area Jornadas_e_Competencias. The `jornadas.*` keys are not in site/src/common/i18n yet (they are
  * listed for the i18n task): until they land there this helper falls back to the pt-BR/en text, and `t.has` picks the
  * real key the moment it exists, in both locales.
  */
