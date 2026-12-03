@@ -4,7 +4,7 @@
 // would add a layout pass per node. The estimate is one of the fidelity gaps recorded in docs/spike-fluxos/s5.json.
 import { projetar } from '@lib/flow-graph/expansao';
 import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { clarear, corTexto, escurecer } from './cor';
 import type { ArestaLayout, ClusterLayout, EntradaLayout, Forma, Linha, NoLayout } from './tipos';
 

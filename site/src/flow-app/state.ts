@@ -2,7 +2,7 @@
 // Fragmento_de_Estado of the flow page (Requirements 15.10, 20.8, 2.7). Pure parse/serialize plus a thin
 // history writer. Changing state never reloads the page and never fetches the graph again.
 import { chaveDoConjunto, lerConjunto, normalizar, type ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 
 export const VIEW_GERAL = 'geral';
 export const VIEW_COMPLETO = 'completo';

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-import { ID_RE } from '../../schema/common';
+import { ID_RE } from '../schema/common';
 
 export type IdRecord = { id: string; file: string; tipo?: string };
 

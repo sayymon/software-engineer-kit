@@ -5,8 +5,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { basename, extname, join, relative } from 'node:path';
 import matter from 'gray-matter';
 import YAML from 'yaml';
-import { TYPES, sourceHash, translatableFields, type Tipo } from '../schema';
-import { deriveGuideEntities, guideDir, hasGuide, loadGuideFiles } from '../guide';
+import { sourceHashOf, type Registro, type TipoRegistrado } from '../schema';
 
 export const SOURCE_LOCALE = 'pt-BR';
 export const LOCALES = ['pt-BR', 'en'] as const;
@@ -30,11 +29,27 @@ export type LoadedEntity = {
   fallback: boolean;
   /** True when the overlay was written for an older pt-BR text (source_hash differs). */
   stale: boolean;
-  /** True for entities derived from the guide YAML (content/guide). They have no file of their own. */
+  /** True for entities derived from another source (the guide YAML). They have no file of their own. */
   derived?: boolean;
+  /** True for a derived entity that lives as an anchor on the page of another entity. */
+  anchor?: boolean;
 };
 
 export type LoadProblem = { file: string; message: string };
+
+/** An entity the loader already read, as seen by a derivador. */
+export type EntidadeExistente = { id: string; tipo: string; data: Record<string, unknown> };
+
+/** An entity derived from another source; the loader adds the locale and the flags. */
+export type EntidadeDerivada = { id: string; tipo: string; relPath: string; file: string; data: Record<string, unknown>; anchor?: boolean };
+
+/**
+ * Source of entities that are not content files (the guide YAML of the flows context, for example).
+ * The context that owns the source implements it; lib/kit passes it to the loader (dependency inversion).
+ */
+export interface Derivador {
+  derivar(contentRoot: string, existentes: EntidadeExistente[]): { entities: EntidadeDerivada[]; problems: LoadProblem[] };
+}
 
 /** YAML 1.2 core schema keeps dates as strings, which is what the schema expects. */
 export const yamlEngine = {
@@ -84,21 +99,24 @@ export function deepMerge(source: unknown, overlay: unknown): unknown {
 }
 
 /** Applies a locale overlay to a pt-BR entity. Only translatable fields are taken from the overlay. */
-export function applyOverlay(tipo: Tipo, source: Parsed, overlay: Parsed): { data: Record<string, unknown>; body: string; stale: boolean } {
-  const allowed = new Set(translatableFields(tipo));
+export function applyOverlay(tipo: TipoRegistrado, source: Parsed, overlay: Parsed): { data: Record<string, unknown>; body: string; stale: boolean } {
+  const allowed = new Set(tipo.translatable);
   const merged: Record<string, unknown> = { ...source.data };
   for (const key of Object.keys(overlay.data)) {
     if (allowed.has(key)) merged[key] = deepMerge(source.data[key], overlay.data[key]);
   }
-  const stale = overlay.data.source_hash !== sourceHash(tipo, source.data, source.body);
+  const stale = overlay.data.source_hash !== sourceHashOf(tipo, source.data, source.body);
   const body = overlay.body.trim() ? overlay.body : source.body;
   return { data: merged, body, stale };
 }
 
 export type LoadResult = { entities: LoadedEntity[]; problems: LoadProblem[] };
 
-/** Loads every entity of a locale: pt-BR source, then the overlay when the locale is not pt-BR. */
-export function loadContent(contentRoot: string, locale: Locale = SOURCE_LOCALE): LoadResult {
+/**
+ * Loads every entity of a locale: pt-BR source, then the overlay when the locale is not pt-BR.
+ * `registro` holds the known entity types and `derivadores` add entities from other sources; lib/kit gives both.
+ */
+export function loadContent(contentRoot: string, locale: Locale, registro: Registro, derivadores: readonly Derivador[] = []): LoadResult {
   const entities: LoadedEntity[] = [];
   const problems: LoadProblem[] = [];
   const sourceDir = join(contentRoot, SOURCE_LOCALE);
@@ -112,7 +130,7 @@ export function loadContent(contentRoot: string, locale: Locale = SOURCE_LOCALE)
       continue;
     }
     const tipo = String(parsed.data.tipo ?? '');
-    if (!(tipo in TYPES)) {
+    if (!Object.hasOwn(registro, tipo)) {
       problems.push({ file, message: `unknown or missing tipo: ${JSON.stringify(parsed.data.tipo)}` });
       continue;
     }
@@ -128,7 +146,7 @@ export function loadContent(contentRoot: string, locale: Locale = SOURCE_LOCALE)
       const overlayFile = join(contentRoot, locale, relPath);
       if (existsSync(overlayFile)) {
         try {
-          const applied = applyOverlay(tipo as Tipo, parsed, parseFile(overlayFile));
+          const applied = applyOverlay(registro[tipo], parsed, parseFile(overlayFile));
           data = applied.data;
           body = applied.body;
           stale = applied.stale;
@@ -142,22 +160,17 @@ export function loadContent(contentRoot: string, locale: Locale = SOURCE_LOCALE)
     }
     entities.push({ id, tipo, locale, relPath, file, data, body, fallback, stale });
   }
-  if (hasGuide(guideDir(contentRoot))) deriveGuide(contentRoot, locale, entities, problems);
-  return { entities, problems };
-}
-
-/** Appends the entities derived from content/guide. A broken guide folder is reported as a problem. */
-function deriveGuide(contentRoot: string, locale: Locale, entities: LoadedEntity[], problems: LoadProblem[]): void {
-  const dir = guideDir(contentRoot);
-  try {
-    const derived = deriveGuideEntities(loadGuideFiles(dir), entities.map((e) => ({ id: e.id, tipo: e.tipo, data: e.data })), contentRoot);
-    for (const message of derived.problems) problems.push({ file: dir, message });
+  for (const derivador of derivadores) {
+    const derived = derivador.derivar(
+      contentRoot,
+      entities.map((e) => ({ id: e.id, tipo: e.tipo, data: e.data })),
+    );
+    problems.push(...derived.problems);
     for (const d of derived.entities) {
-      entities.push({ id: d.id, tipo: d.tipo, locale, relPath: d.relPath, file: d.file, data: d.data, body: '', fallback: locale !== SOURCE_LOCALE, stale: false, derived: true });
+      entities.push({ id: d.id, tipo: d.tipo, locale, relPath: d.relPath, file: d.file, data: d.data, body: '', fallback: locale !== SOURCE_LOCALE, stale: false, derived: true, ...(d.anchor ? { anchor: true } : {}) });
     }
-  } catch (error) {
-    problems.push({ file: dir, message: `cannot load the guide: ${(error as Error).message}` });
   }
+  return { entities, problems };
 }
 
 /** Content access used by the site and the tools. A backend can replace the filesystem later. */
@@ -168,9 +181,13 @@ export interface ContentRepository {
 
 export class FsContentRepository implements ContentRepository {
   private cache = new Map<Locale, LoadResult>();
-  constructor(private readonly contentRoot: string) {}
+  constructor(
+    private readonly contentRoot: string,
+    private readonly registro: Registro,
+    private readonly derivadores: readonly Derivador[] = [],
+  ) {}
   private load(locale: Locale): LoadResult {
-    if (!this.cache.has(locale)) this.cache.set(locale, loadContent(this.contentRoot, locale));
+    if (!this.cache.has(locale)) this.cache.set(locale, loadContent(this.contentRoot, locale, this.registro, this.derivadores));
     return this.cache.get(locale) as LoadResult;
   }
   list(locale: Locale): LoadedEntity[] {

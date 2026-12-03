@@ -2,7 +2,7 @@
 // One agent skill per note (content/pt-BR/ai/skills/<id>.md). The skill holds the links to the guide (roles, tasks,
 // techniques, artifacts); the pages of those items and of the collection list the skill through the inverse relations.
 import { z } from 'zod';
-import { BASE_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, isoDate, text, wikilink, wikilinks } from './common';
+import { BASE_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, isoDate, text, wikilink, wikilinks } from '../../common/schema/common';
 
 export const Skill = z.strictObject({
   ...baseShape,

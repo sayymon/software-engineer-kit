@@ -3,7 +3,7 @@
 // Subtarefas na ilha (Requirements 5.1, 5.2, 5.3, 5.6, 5.8, 20.5): the "Subtarefas" toggle, the per-task expansion and the rule that
 // hides the bar when the View shows no task with Subtarefas. The Perspectiva is a stand-in that records the states it is asked to draw.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
 import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';
 import { contagemDeSubtarefas, tarefasComSubtarefas } from '../../site/src/flow-app/subtarefas';

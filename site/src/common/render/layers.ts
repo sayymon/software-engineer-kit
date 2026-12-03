@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Listing pages: home, layer hubs, sections, licenses hub and the Area Jornadas_e_Competencias. Static lists, search is handled by Pagefind.
-import type { Page, SiteLayer } from '@lib/content/site';
+import type { Page, SiteLayer } from '@lib/kit';
 import { type Ctx, UNVERIFIED, anchor, cardList, cardText, dl, esc, groupBy, inline, label, linkList, section, table, val } from './util';
 import { normalizarTexto } from '@lib/facets/filtrar';
 import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';

@@ -2,7 +2,7 @@
 // Names and aliases of notes that appear in prose without a link. Heuristic: whole word, case sensitive, four
 // characters or more, and only names that identify a single note.
 import { readFileSync, writeFileSync } from 'node:fs';
-import type { LoadedEntity } from '@lib/content';
+import type { LoadedEntity } from '@lib/kit';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import { TIPOS_ABSTRATOS } from '../validate/checks/nivel';
 

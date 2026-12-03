@@ -2,13 +2,13 @@
 // Modelo_de_Grafo of a demand: lanes and nodes in display order (same order as the Mermaid generator),
 // explicit `ordem`, subtasks and edges. No fs or node:* imports: this module also compiles for the client.
 import { descreverCondicao } from '../guide/rastreio';
-import { ModeloDeGrafo, VERSAO_MODELO_DE_GRAFO } from '../schema/grafo';
-import type { ArestaDoGrafo, LigacaoDoGrafo, NoDoGrafo, RaiaDoGrafo, SubtarefaGrafo } from '../schema/grafo';
+import { ModeloDeGrafo, VERSAO_MODELO_DE_GRAFO } from '../flows/schema/grafo';
+import type { ArestaDoGrafo, LigacaoDoGrafo, NoDoGrafo, RaiaDoGrafo, SubtarefaGrafo } from '../flows/schema/grafo';
 import { type Contexto, GeracaoError, contexto, isMap, lista } from './contexto';
 import { ordenarNatural } from '../flow-mermaid/order';
 import type { Item } from '../flow-mermaid/types';
 
-export type { ModeloDeGrafo } from '../schema/grafo';
+export type { ModeloDeGrafo } from '../flows/schema/grafo';
 
 /** The generated graph violates the Modelo_de_Grafo schema. Names the demand and the field path. */
 export class GrafoInvalidoError extends GeracaoError {}

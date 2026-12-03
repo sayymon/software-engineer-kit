@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { CONCEITUAL_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, id, isoDate, text, wikilinks, wikilinkOrRow } from './common';
+import { CONCEITUAL_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, id, isoDate, text, wikilinks, wikilinkOrRow } from '../../common/schema/common';
 
 /** Three-letter prefixes of raia and node ids. Mirrors the sigla list in the guias README. */
 export const SIGLA_RE = /^[a-z]{3}$/;

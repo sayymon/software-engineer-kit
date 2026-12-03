@@ -3,7 +3,7 @@
 // on a task and on a subtask. The problem names the item id, the field and the unresolved id.
 // `guias_praticos` resolves only to notes of tipo `guia-pratico`; `categorias_ferramenta` only to categories.
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
+import { loadContent } from '@lib/kit';
 import { deriveGuideEntities, guideDir, loadGuideFiles, type KitRef } from '@lib/guide';
 import type { GuideFile } from '@lib/guide/load';
 

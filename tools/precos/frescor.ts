@@ -3,8 +3,8 @@
 // Plans older than 90, 180 and 365 days by segment, most referenced products first (spec precos-automatizados, R4.1).
 import { fileURLToPath } from 'node:url';
 import { createContext } from '../validate/context';
-import { cobertura, frescorPorSegmento } from '@lib/content/cobertura-precos';
-import { planosPorProduto, tabelaRows } from '@lib/content/site';
+import { cobertura, frescorPorSegmento } from '@lib/catalog/precos/cobertura-precos';
+import { planosPorProduto, tabelaRows } from '@lib/kit';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const ctx = createContext(root);

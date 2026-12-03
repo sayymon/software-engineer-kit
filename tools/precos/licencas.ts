@@ -6,9 +6,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
-import { planoDeLicenca } from '@lib/content/licencas-precos';
-import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
+import { arquivosDePrecos, tabelaRows } from '@lib/kit';
+import { planoDeLicenca } from '@lib/catalog/precos/licencas-precos';
+import { caminhosEsperados, produtosDoCatalogo } from '@lib/catalog/precos/precos-layout';
 import { createContext } from '../validate/context';
 
 type Item = { produto: string; github?: string; hf?: string };

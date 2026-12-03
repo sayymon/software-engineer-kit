@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, selecionarGcp, type Entrada, type ItemAzure, type OfertaAws, type SkuGcp } from '@lib/content/importar-precos';
+import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, selecionarGcp, type Entrada, type ItemAzure, type OfertaAws, type SkuGcp } from '@lib/catalog/precos/importar-precos';
 
 const base: Entrada = { produto: 'amazon_sqs', provedor: 'aws', oferta: 'AWSQueueService', regiao: 'us-east-1', filtro: { usagetype: '^Requests-Tier1$' }, escala: 1_000_000, plano: { nome: 'Fila padrão', cobranca: 'por-uso', unidade: '1m-requisicoes' }, observacao: 'por milhão de requisições' };
 const dim = (usd: string, begin = '0') => ({ unit: 'Requests', description: 'req', beginRange: begin, endRange: 'Inf', pricePerUnit: { USD: usd } });

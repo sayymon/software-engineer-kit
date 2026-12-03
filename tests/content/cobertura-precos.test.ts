@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { cobertura, contarReferencias, frescorPorSegmento, planosDesatualizados } from '@lib/content/cobertura-precos';
-import type { Plano } from '@lib/schema/planos';
-import type { LoadedEntity } from '@lib/content';
+import { cobertura, contarReferencias, frescorPorSegmento, planosDesatualizados } from '@lib/catalog/precos/cobertura-precos';
+import type { Plano } from '@lib/catalog/schema/planos';
+import type { LoadedEntity } from '@lib/kit';
 
 const base = { fonte: 'https://exemplo.dev/precos' };
 const plano = (data: string, modelo?: string): Plano => ({ cobranca: 'gratuito', valorUSD: 0, data, ...base, ...(modelo ? { modelo } : {}) });

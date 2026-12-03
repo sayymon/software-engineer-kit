@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { LoadedEntity } from '@lib/content';
+import type { LoadedEntity } from '@lib/kit';
 import { checkLock, type IdLock, unlockedIds } from '@lib/common/ids';
 import { fail, na, ok, type Check } from '../types';
 

@@ -3,8 +3,8 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
-import { deepMerge, FsContentRepository, loadContent } from '@lib/content';
-import { sourceHash } from '@lib/schema';
+import { deepMerge, FsContentRepository, loadContent } from '@lib/kit';
+import { sourceHash } from '@lib/kit';
 
 const dirs: string[] = [];
 function content(files: Record<string, string>): string {

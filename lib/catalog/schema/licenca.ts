@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
-import { baseShape, BASE_TRANSLATABLE, httpsUrl, statusEditorial, text, wikilinks } from './common';
+import { baseShape, BASE_TRANSLATABLE, httpsUrl, statusEditorial, text, wikilinks } from '../../common/schema/common';
 /** Marker for facts the official sources did not confirm. */
 export const UNVERIFIED = 'não verificado';
 export const TIPOS_LICENCA = [

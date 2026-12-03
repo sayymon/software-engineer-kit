@@ -1,0 +1,26 @@
+// SPDX-License-Identifier: MIT
+// Conceptual types born in the guide YAML: technique, strategy and requirement.
+import { z } from 'zod';
+import { text } from '../../common/schema/common';
+import { conceitual } from '../../common/schema/conceitual';
+
+export const Tecnica = z.strictObject({
+  ...conceitual,
+  /** Guide techniques accept a single `quando_usar` entry (the kit conceptual notes require two). */
+  quando_usar: z.array(text).min(1).optional(),
+  tipo: z.literal('tecnica'),
+  /** Guide technique fields kept 1:1 (free text lists and structures). */
+  como_aplicar: z.array(z.string()).optional(),
+  resultado_esperado: z.string().optional(),
+  perspectivas: z.unknown().optional(),
+  formato_de_comentario: z.unknown().optional(),
+  boas_praticas: z.unknown().optional(),
+  niveis: z.unknown().optional(),
+  classificacao_de_comentarios: z.unknown().optional(),
+});
+export const Estrategia = z.strictObject({ ...conceitual, tipo: z.literal('estrategia') });
+export const Requisito = z.strictObject({
+  ...conceitual,
+  tipo: z.literal('requisito'),
+  categoria: z.enum(['funcional', 'nao-funcional']).optional(),
+});

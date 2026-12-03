@@ -5,10 +5,10 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { cobertura, planosDesatualizados } from '@lib/content/cobertura-precos';
-import { montarFila } from '@lib/content/fila-precos';
-import type { Sinal } from '@lib/content/sinais-precos';
-import { planosPorProduto, tabelaRows } from '@lib/content/site';
+import { cobertura, planosDesatualizados } from '@lib/catalog/precos/cobertura-precos';
+import { montarFila } from '@lib/catalog/precos/fila-precos';
+import type { Sinal } from '@lib/catalog/precos/sinais-precos';
+import { planosPorProduto, tabelaRows } from '@lib/kit';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));

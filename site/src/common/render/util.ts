@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // HTML helpers shared by the page renderers. Everything that comes from content goes through `esc`.
-import type { SiteIndex, Page } from '@lib/content/site';
+import type { SiteIndex, Page } from '@lib/kit';
 import { parseWikilinks } from '@lib/common/wikilinks';
-import type { Plano } from '@lib/schema/planos';
-import type { TabelaRow } from '@lib/schema/tabela';
+import type { Plano } from '@lib/catalog/schema/planos';
+import type { TabelaRow } from '@lib/catalog/schema/tabela';
 import type { Doc } from '@lib/flows';
 import type { T } from '../i18n';
 

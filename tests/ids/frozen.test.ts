@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
+import { loadContent } from '@lib/kit';
 import { checkLock, type IdLock } from '@lib/common/ids';
 
 const root = new URL('../../', import.meta.url).pathname;

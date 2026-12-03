@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Site index over loaded entities: routes, wikilink resolution, Markdown rendering, inverse relations and the graph.
 // The site reads content only through this module and `ContentRepository`.
-import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import rehypeStringify from 'rehype-stringify';
 import remarkGfm from 'remark-gfm';
@@ -9,11 +9,8 @@ import remarkParse from 'remark-parse';
 import remarkRehype from 'remark-rehype';
 import { unified } from 'unified';
 import type { LoadedEntity, Locale } from './index';
-import { ANCHOR_TIPOS } from '../guide/entities';
-import { routePath } from '../common/routes';
-import { linkTarget, parseWikilinks, replaceWikilinks } from '../common/wikilinks';
-import type { TabelaRow } from '../schema/tabela';
-import type { Plano, PrecosProduto } from '../schema/planos';
+import { routePath } from '../routes';
+import { linkTarget, parseWikilinks, replaceWikilinks } from '../wikilinks';
 
 /** Top-level folder of a content path is the layer. */
 export const SITE_LAYERS = ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys', 'hubs'] as const;
@@ -140,7 +137,7 @@ export class SiteIndex {
     readonly locale: Locale,
     entities: LoadedEntity[],
   ) {
-    const isAnchor = (e: LoadedEntity) => e.derived === true && (ANCHOR_TIPOS as readonly string[]).includes(e.tipo);
+    const isAnchor = (e: LoadedEntity) => e.derived === true && e.anchor === true;
     const anchors = entities.filter(isAnchor);
     this.pages = entities.filter((e) => !isAnchor(e)).map((entity) => ({
       id: entity.id,
@@ -273,51 +270,6 @@ export class SiteIndex {
     if (problems.length && options.strict !== false) throw new BrokenLinkError(problems);
     return markdownToHtml(prepared);
   }
-}
-
-export function tabelaRows(contentRoot: string): TabelaRow[] {
-  const dir = join(contentRoot, 'data', 'tabela');
-  if (!existsSync(dir)) return [];
-  const rows: TabelaRow[] = [];
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
-    rows.push(...(JSON.parse(readFileSync(join(dir, f), 'utf8')) as TabelaRow[]));
-  }
-  return rows;
-}
-
-/** Price files, as paths relative to `content/data/precos`, at any depth. */
-export function arquivosDePrecos(contentRoot: string): string[] {
-  const base = join(contentRoot, 'data', 'precos');
-  const out: string[] = [];
-  const andar = (dir: string, rel: string) => {
-    for (const nome of readdirSync(dir).sort()) {
-      const cheio = join(dir, nome);
-      if (statSync(cheio).isDirectory()) andar(cheio, rel ? `${rel}/${nome}` : nome);
-      else if (nome.endsWith('.json')) out.push(rel ? `${rel}/${nome}` : nome);
-    }
-  };
-  if (existsSync(base)) andar(base, '');
-  return out;
-}
-
-/** Structured prices by product id, from `content/data/precos/**` (spec revisao-editorial-agnostica, D5). */
-export function planosPorProduto(contentRoot: string): Map<string, Plano[]> {
-  const out = new Map<string, Plano[]>();
-  for (const rel of arquivosDePrecos(contentRoot)) {
-    const e = JSON.parse(readFileSync(join(contentRoot, 'data', 'precos', rel), 'utf8')) as PrecosProduto;
-    out.set(e.produto, e.planos);
-  }
-  return out;
-}
-
-/** Every product that charges for a model, with the plans that name it. */
-export function precosDoModelo(planos: Map<string, Plano[]>, modelo: string): Array<{ produto: string; planos: Plano[] }> {
-  const out: Array<{ produto: string; planos: Plano[] }> = [];
-  for (const [produto, lista] of planos) {
-    const meus = lista.filter((p) => p.modelo === modelo);
-    if (meus.length) out.push({ produto, planos: meus });
-  }
-  return out;
 }
 
 export function readData<T = unknown>(contentRoot: string, name: string): T {

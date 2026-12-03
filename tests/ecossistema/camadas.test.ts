@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
 import { CAMADAS, CAMADA_DO_TIPO, COR_DO_TIPO, FORMA_DO_TIPO, GRUPOS, GRUPO_DO_TIPO, camadaDe, grupoDe } from '@lib/ecossistema/camadas';
-import { TIPOS } from '@lib/schema';
+import { TIPOS } from '@lib/kit';
 
 describe('camadas do ecossistema', () => {
   it('todo tipo do schema tem exatamente uma camada e um grupo', () => {

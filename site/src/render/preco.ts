@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Price classification block of a category page: computed from the structured plans, never declared by hand.
-import { agruparPorPreco, classificar, type ItemClassificado } from '@lib/content/classificacao-preco';
+import { agruparPorPreco, classificar, type ItemClassificado } from '@lib/catalog/precos/classificacao-preco';
 import { anchor, dl, ext, esc, section, type Ctx } from '../common/render/util';
-import type { Page } from '@lib/content/site';
+import type { Page } from '@lib/kit';
 
 export type Linha = { nome: string; html: string /** `[[id]]` for a note, `tabela:id` for a table row. */; ref: string };
 

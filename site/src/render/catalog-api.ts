@@ -8,8 +8,8 @@ import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeF
 import { FACETAS_DECLARADAS } from '@lib/facets/declaradas';
 import { lerSchemasJson } from '@lib/facets/load';
 import { parseWikilinks } from '@lib/common/wikilinks';
-import { classificar } from '@lib/content/classificacao-preco';
-import type { Plano } from '@lib/schema/planos';
+import { classificar } from '@lib/catalog/precos/classificacao-preco';
+import type { Plano } from '@lib/catalog/schema/planos';
 import type { Ctx } from '../common/render/util';
 import { AREA_DE_CAMADA } from '../common/render/routes';
 import { faixasDaCategoria } from './preco';

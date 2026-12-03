@@ -1,6 +1,6 @@
 # Modelo de domínio
 
-Descreve os contextos delimitados (DDD), a linguagem ubíqua e as entidades do kit. A fonte da verdade dos campos são os schemas Zod em `lib/schema/`. As regras de conteúdo estão em `docs/content-contract.md`.
+Descreve os contextos delimitados (DDD), a linguagem ubíqua e as entidades do kit. A fonte da verdade dos campos são os schemas Zod de cada contexto (`lib/flows/schema`, `lib/catalog/schema` e `lib/journeys/schema`), reunidos em `lib/kit`. As regras de conteúdo estão em `docs/content-contract.md`.
 
 ## Mapa de contextos
 

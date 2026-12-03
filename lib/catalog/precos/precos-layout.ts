@@ -3,8 +3,8 @@
 //   content/data/precos/<segmento>/<produto>.json             company with one priced product in the segment
 //   content/data/precos/<segmento>/<empresa>/<produto>.json   company with two or more
 // The segment is the group of the product's main category. Loaders find files by their `produto`, never by path.
-import { linkTarget } from '../common/wikilinks';
-import type { LoadedEntity } from './index';
+import { linkTarget } from '../../common/wikilinks';
+import type { LoadedEntity } from '../../common/content/index';
 
 export type ProdutoDoCatalogo = { id: string; segmento: string; empresa: string };
 

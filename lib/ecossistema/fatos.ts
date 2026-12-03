@@ -3,9 +3,9 @@
 // Every volatile value (price, cost) carries its source and date, or the "não verificado" marker.
 import { z } from 'zod';
 import { linkTarget } from '../common/wikilinks';
-import { classificar } from '../content/classificacao-preco';
-import type { Plano } from '../schema/planos';
-import type { Page, SiteIndex } from '../content/site';
+import { classificar } from '../catalog/precos/classificacao-preco';
+import type { Plano } from '../catalog/schema/planos';
+import type { Page, SiteIndex } from '../common/content/site';
 
 export const NAO_VERIFICADO = 'não verificado';
 

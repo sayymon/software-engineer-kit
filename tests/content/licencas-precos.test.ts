@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { licencaLivre, planoDeLicenca } from '@lib/content/licencas-precos';
+import { licencaLivre, planoDeLicenca } from '@lib/catalog/precos/licencas-precos';
 
 describe('planoDeLicenca', () => {
   it('cria plano gratuito marcado como apoio para licença livre do GitHub', () => {

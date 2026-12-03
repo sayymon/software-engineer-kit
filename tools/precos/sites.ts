@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Site of a catalog product: the table row `url`, or the `Website:` line of its note.
-import type { LoadedEntity } from '@lib/content/index';
+import type { LoadedEntity } from '@lib/kit';
 
 export function siteDoProduto(id: string, linhas: Array<{ id: string; url?: string }>, entidades: LoadedEntity[]): string | undefined {
   const linha = linhas.find((r) => r.id === id);

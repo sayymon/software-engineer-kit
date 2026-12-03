@@ -1,16 +1,26 @@
 // SPDX-License-Identifier: MIT
 // Price coverage of the catalog (spec precos-refinados, R5): which products have structured plans, which keep
 // only the legacy field, which are unverified, how often each is referenced, and which plans are stale.
-import { parseWikilinks } from '../common/wikilinks';
+import { parseWikilinks } from '../../common/wikilinks';
 import type { Plano } from '../schema/planos';
 import { produtosDoCatalogo } from './precos-layout';
-import type { LoadedEntity } from './index';
+import type { LoadedEntity } from '../../common/content/index';
 
 /** Segments whose items are not priced products (skills, GitHub repositories and useful sites): out of the coverage count, not researched. */
 export const SEGMENTOS_SEM_PRECO = new Set(['skills', 'repositorios-github', 'sites-uteis']);
 
 /** Hardware, embedded systems and OS features: a purchase or a built-in, not a software plan. Apps and platforms with plans stay in. */
-export const IDS_SEM_PRECO = new Set(['apple_watch', 'ray-ban-meta', 'apple-vision-pro', 'control4', 'wear_os', 'android_automotive_os', 'apple-carplay', 'fitbit', 'whoop']);
+export const IDS_SEM_PRECO = new Set([
+  'apple_watch',
+  'ray-ban-meta',
+  'apple-vision-pro',
+  'control4',
+  'wear_os',
+  'android_automotive_os',
+  'apple-carplay',
+  'fitbit',
+  'whoop',
+]);
 
 export type EstadoDePreco = 'com-plano' | 'nao-verificado';
 export type LinhaDeCobertura = {
@@ -55,13 +65,31 @@ export function cobertura(entidades: LoadedEntity[], linhas: LinhaDaTabela[], pl
   const out: LinhaDeCobertura[] = [];
   for (const e of entidades) {
     if (e.tipo === 'ferramenta') {
-      out.push({ id: e.id, tipo: 'ferramenta', segmento: catalogo.get(e.id)?.segmento ?? 'outros', estado: planos.has(e.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
+      out.push({
+        id: e.id,
+        tipo: 'ferramenta',
+        segmento: catalogo.get(e.id)?.segmento ?? 'outros',
+        estado: planos.has(e.id) ? 'com-plano' : 'nao-verificado',
+        referencias: refs.get(e.id) ?? 0,
+      });
     } else if (e.tipo === 'modelo') {
-      out.push({ id: e.id, tipo: 'modelo', segmento: 'modelos', estado: comModelo.has(e.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(e.id) ?? 0 });
+      out.push({
+        id: e.id,
+        tipo: 'modelo',
+        segmento: 'modelos',
+        estado: comModelo.has(e.id) ? 'com-plano' : 'nao-verificado',
+        referencias: refs.get(e.id) ?? 0,
+      });
     }
   }
   for (const r of linhas) {
-    out.push({ id: r.id, tipo: 'linha', segmento: catalogo.get(r.id)?.segmento ?? 'outros', estado: planos.has(r.id) ? 'com-plano' : 'nao-verificado', referencias: refs.get(r.id) ?? 0 });
+    out.push({
+      id: r.id,
+      tipo: 'linha',
+      segmento: catalogo.get(r.id)?.segmento ?? 'outros',
+      estado: planos.has(r.id) ? 'com-plano' : 'nao-verificado',
+      referencias: refs.get(r.id) ?? 0,
+    });
   }
   return out.filter((l) => !SEGMENTOS_SEM_PRECO.has(l.segmento) && !IDS_SEM_PRECO.has(l.id));
 }
@@ -71,7 +99,10 @@ export function planosDesatualizados(planos: Map<string, Plano[]>, hoje: Date, d
   const limite = hoje.getTime() - dias * 86_400_000;
   const out: Array<{ produto: string; data: string }> = [];
   for (const [produto, lista] of planos) {
-    const velha = lista.map((p) => p.data).filter((d) => Date.parse(d) < limite).sort()[0];
+    const velha = lista
+      .map((p) => p.data)
+      .filter((d) => Date.parse(d) < limite)
+      .sort()[0];
     if (velha) out.push({ produto, data: velha });
   }
   return out;

@@ -2,7 +2,7 @@
 // Skill notes link to the guide and to tools. `links` already proves that every target exists; this check proves that
 // each target has the right tipo, and warns when a skill is not yet tied to a task or a technique.
 import { relative } from 'node:path';
-import type { LoadedEntity } from '@lib/content';
+import type { LoadedEntity } from '@lib/kit';
 import { linkTarget } from '@lib/common/wikilinks';
 import { fail, na, ok, type Check } from '../types';
 

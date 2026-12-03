@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
-import { SiteIndex } from '@lib/content/site';
+import { loadContent } from '@lib/kit';
+import { SiteIndex } from '@lib/kit';
 import { ANCHOR_TIPOS } from '@lib/guide';
 const root = new URL('../../', import.meta.url).pathname;
 const { entities } = loadContent(`${root}content`, 'pt-BR');

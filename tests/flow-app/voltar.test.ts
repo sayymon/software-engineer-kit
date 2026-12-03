@@ -3,7 +3,7 @@
 // Botão "Voltar" (Requirements 4.4, 4.5) e alternador "Raias" (4.6): the stack mirrors the entries the island pushes, `history.back()`
 // is the only way back (no extra entry), the scroll of the stage is restored and the toggle only exists in `completo`.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { criarControlador, type ControladorDaIlha } from '../../site/src/flow-app/island';
 import { EVENTO_EXPANDIR_RAIA } from '../../site/src/flow-app/interaction';
 import { PERSPECTIVAS, type EstadoDiagrama, type Renderizador } from '../../site/src/flow-app/renderer';

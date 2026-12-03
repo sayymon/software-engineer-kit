@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// Writes schema/json/<tipo>.json from the Zod schemas in lib/schema (npm run schema:gen).
+// Writes schema/json/<tipo>.json from the Zod schemas joined in lib/kit (npm run schema:gen).
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TIPOS, jsonSchemaFor } from '@lib/schema';
-import { jsonSchemaGrafo } from '@lib/schema/grafo';
+import { TIPOS, jsonSchemaFor } from '@lib/kit';
+import { jsonSchemaGrafo } from '@lib/flows/schema/grafo';
 
 const outDir = join(fileURLToPath(new URL('../../', import.meta.url)), 'schema/json');
 mkdirSync(outDir, { recursive: true });

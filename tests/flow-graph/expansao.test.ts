@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { chaveDoConjunto, lerConjunto, normalizar, projetar } from '@lib/flow-graph/expansao';
 import type { ConjuntoExpandido } from '@lib/flow-graph/expansao';
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 
 const no = (id: string, tipo: string, raia: string, subs: string[] = []) => ({
   id,

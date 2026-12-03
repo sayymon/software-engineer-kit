@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
+// Types of the journeys context: journey, competency and certification.
 import { z } from 'zod';
-import { BASE_TRANSLATABLE, CONCEITUAL_TRANSLATABLE, baseShape, conceitualShape, httpsUrl, id, numberOrUnverified, text, wikilinks } from './common';
+import { BASE_TRANSLATABLE, baseShape, httpsUrl, id, numberOrUnverified, text, wikilinks } from '../../common/schema/common';
 
 export const Certificacao = z.strictObject({
   ...baseShape,
@@ -33,16 +34,6 @@ export const CERTIFICACAO_TRANSLATABLE = [
   'paraQuem',
   'observacoes',
 ] as const;
-
-/** Layer hub (map of tools, patterns, stacks...). Children are listed by id and resolved at build. */
-export const Hub = z.strictObject({
-  ...baseShape,
-  tipo: z.literal('hub'),
-  camada: z.enum(['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys']),
-  ordem: z.number().int().optional(),
-  itens: wikilinks.optional(),
-});
-export const HUB_TRANSLATABLE = [...BASE_TRANSLATABLE] as const;
 
 const etapa = z.strictObject({
   id,
@@ -77,30 +68,3 @@ export const Competencia = z.strictObject({
   certificacoes: wikilinks.optional(),
 });
 export const COMPETENCIA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'area', 'niveis', 'meiaVida', 'estudo', 'itens'] as const;
-
-/** Guide `ItemConceitual` kinds: tecnica, abordagem, estrategia, requisito. */
-/** `relacoes` holds the [[id]] links derived from the guide reference fields. */
-const conceitual = { ...baseShape, ...conceitualShape, relacoes: wikilinks.optional() };
-
-export const Tecnica = z.strictObject({
-  ...conceitual,
-  /** Guide techniques accept a single `quando_usar` entry (the kit conceptual notes require two). */
-  quando_usar: z.array(text).min(1).optional(),
-  tipo: z.literal('tecnica'),
-  /** Guide technique fields kept 1:1 (free text lists and structures). */
-  como_aplicar: z.array(z.string()).optional(),
-  resultado_esperado: z.string().optional(),
-  perspectivas: z.unknown().optional(),
-  formato_de_comentario: z.unknown().optional(),
-  boas_praticas: z.unknown().optional(),
-  niveis: z.unknown().optional(),
-  classificacao_de_comentarios: z.unknown().optional(),
-});
-export const Abordagem = z.strictObject({ ...conceitual, tipo: z.literal('abordagem') });
-export const Estrategia = z.strictObject({ ...conceitual, tipo: z.literal('estrategia') });
-export const Requisito = z.strictObject({
-  ...conceitual,
-  tipo: z.literal('requisito'),
-  categoria: z.enum(['funcional', 'nao-funcional']).optional(),
-});
-export const CONCEITUAL_ONLY_TRANSLATABLE = [...CONCEITUAL_TRANSLATABLE] as const;

@@ -59,8 +59,9 @@ Estado: rascunho em <data>: <de onde veio>.
 | `lib-puro` | `^lib/` | `^(site\|tools)/` | sempre |
 | `navegador-sem-node` | `^site/src/[^/]+/client/`, `^site/src/experience/[^/]+/client/` | `^node:` | sempre |
 | `contexto-por-api` | `^(lib\|site/src)/<contexto>/` | outro contexto fora do `index.ts` | sempre |
-| `common-sem-contexto` | `^(lib\|site/src)/common/` | um contexto ou `lib/kit` | sempre |
-| `contexto-sem-kit` | um contexto ou `common` | `^lib/kit/` | sempre |
+| `common-sem-contexto` | `^lib/common/` | um contexto de `lib` ou `lib/kit` | sempre (erro desde a tarefa 4.2b) |
+| `site-common-sem-contexto` | `^site/src/common/` | um contexto de `site/src` | sempre |
+| `contexto-sem-kit` | um contexto de `lib` ou `lib/common` | `^lib/kit/` | sempre |
 | `lib-por-alias` | `^site/` | caminho relativo para `lib/` | sempre (lint de import) |
 | `sem-ciclo` | qualquer | qualquer | ciclos |
 

@@ -3,7 +3,7 @@
 import { join } from 'node:path';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
+import { loadContent } from '@lib/kit';
 import { construirIndice, derivarFacetas, normalizarValor, type EntidadeFacetavel, type JSONSchema } from '@lib/facets';
 import { lerSchemasJson } from '@lib/facets/load';
 

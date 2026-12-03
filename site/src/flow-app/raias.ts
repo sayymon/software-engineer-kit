@@ -2,7 +2,7 @@
 // Barra "Raias" of the Diagrama (Requirements 20.3, 20.4, 20.6, 20.11, 4.3): the keyboard path to expand, collapse and open each lane
 // without depending on a click on the drawing, plus "Expandir tudo" / "Recolher tudo". Buttons stay in the DOM across redraws (the
 // drawing is replaced, the bar is not), so focus survives an expansion. Pure DOM: the island wires the callbacks and the state.
-import type { ModeloDeGrafo } from '@lib/schema/grafo';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 
 export type TraduzirRaias = (chave: string, vars?: Record<string, string | number>) => string;
 

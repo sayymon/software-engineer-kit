@@ -2,8 +2,8 @@
 // Requirement 1.5: every route of the build before the Areas (entity pages, layer pages, sections, licenses hub)
 // still resolves. The legacy list below is computed independently of `siteRoutes`.
 import { describe, expect, it } from 'vitest';
-import { loadContent } from '@lib/content';
-import { SiteIndex } from '@lib/content/site';
+import { loadContent } from '@lib/kit';
+import { SiteIndex } from '@lib/kit';
 import { siteRoutes } from '../../site/src/common/render/routes';
 
 const root = new URL('../../', import.meta.url).pathname;

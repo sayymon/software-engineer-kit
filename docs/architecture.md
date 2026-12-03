@@ -24,7 +24,7 @@ The kit is a static site built from Markdown and YAML content, with shared TypeS
 - **Own Markdown pipeline.** `unified` with `remark-parse`, `remark-gfm` and a wikilink plugin. Astro content collections cannot express the pt-BR source plus overlay merge or build-time resolution against a global id index.
 - **Node and TypeScript only.** (Node 22.23.4 or newer, TypeScript 7.) One toolchain for CI, the schema, the validators and the site. The site build and the tools are Node only. The former Python reference of the guide was removed in stage 2.
 - **Single root package.** One `package.json`, one lockfile, no workspaces. `lib/` is imported through the `@lib/*` path alias.
-- **Backend readiness.** The site reads content through `lib/content` (`ContentRepository`, filesystem today). The build also emits static JSON (`/{locale}/api/index.json`, `graph.json`, `flows/<id>.json`). A later backend can replace those endpoints, and ids stay the keys for progress, accounts and retrieval.
+- **Backend readiness.** The site reads content through `lib/kit` (`ContentRepository` from `lib/common/content`, filesystem today). The build also emits static JSON (`/{locale}/api/index.json`, `graph.json`, `flows/<id>.json`). A later backend can replace those endpoints, and ids stay the keys for progress, accounts and retrieval.
 
 ## Mermaid
 
@@ -42,7 +42,7 @@ The guide validator, loader, Mermaid generator, tracing and Decisor were ported 
 ## Site build (FEAT-003)
 - `npm run build` runs `tools/site/build.ts`: `astro build` (both locales into `site/dist`) followed by `pagefind --site site/dist`. `npm run build:pt-BR` and `npm run build:en` build one locale into `site/dist-<locale>` with its own Pagefind index. Env: `SITE_BASE` (path prefix for Pages), `SITE_URL` (canonical origin), `KIT_LOCALES`, `KIT_OUT_DIR`.
 - Routing: one catch-all page `site/src/pages/[locale]/[...slug].astro` renders every entity (route equals the content path) plus the generated listings from `site/src/common/render/routes.ts` (layer pages, section pages, licenses hub, journeys). `/` redirects by `navigator.language`.
-- Content access: pages call `site/src/common/kit.ts`, which reads only through `FsContentRepository` and `SiteIndex` (`lib/content/site.ts`). `SiteIndex` resolves wikilinks to real routes (build fails on an unresolved link), adds heading anchors, computes inverse relations and the typed edge list.
+- Content access: pages call `site/src/common/kit.ts`, which reads only through `FsContentRepository` and `SiteIndex` (`lib/common/content/site.ts`, exposed by `lib/kit`). `SiteIndex` resolves wikilinks to real routes (build fails on an unresolved link), adds heading anchors, computes inverse relations and the typed edge list.
 - Renderers (`site/src/render/*.ts`) turn front matter into HTML strings: facts and relation lists per tipo (`SPEC` in `entity.ts`), complexity tables, stack slots and setup checklist, guide diagrams, demand flows. Every value passes through `esc`.
 - Design tokens live in `site/src/common/styles/tokens.css`; Wave B restyles by changing those variables.
 
