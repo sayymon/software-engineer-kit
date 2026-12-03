@@ -1,0 +1,14 @@
+{
+  "produto": "google-cloud-spanner",
+  "planos": [
+    {
+      "nome": "Nó regional",
+      "cobranca": "por-uso",
+      "valorUSD": 0.9,
+      "unidade": "hora",
+      "observacao": "por nó por hora na configuração regional dos Estados Unidos; armazenamento, backup e outras configurações têm preço à parte; API Cloud Billing Catalog oficial do Google Cloud; região us-central1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://cloudbilling.googleapis.com/v1/services/CC63-0873-48FD/skus",
+      "data": "2026-12-03"
+    }
+  ]
+}

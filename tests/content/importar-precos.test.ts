@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
+import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, selecionarGcp, type Entrada, type ItemAzure, type OfertaAws, type SkuGcp } from '@lib/content/importar-precos';
 
 const base: Entrada = { produto: 'amazon_sqs', provedor: 'aws', oferta: 'AWSQueueService', regiao: 'us-east-1', filtro: { usagetype: '^Requests-Tier1$' }, escala: 1_000_000, plano: { nome: 'Fila padrão', cobranca: 'por-uso', unidade: '1m-requisicoes' }, observacao: 'por milhão de requisições' };
 const dim = (usd: string, begin = '0') => ({ unit: 'Requests', description: 'req', beginRange: begin, endRange: 'Inf', pricePerUnit: { USD: usd } });
@@ -56,5 +56,25 @@ describe('trocarPlano', () => {
   });
   it('falha quando o plano não existe', () => {
     expect(() => trocarPlano([outro], novo)).toThrow(/não há plano/);
+  });
+});
+
+describe('selecionarGcp', () => {
+  const sku = (description: string, regioes: string[], tiers: Array<[number, number]>, unit = 'GiBy.mo'): SkuGcp => ({
+    description,
+    category: { resourceGroup: 'Storage', usageType: 'OnDemand' },
+    serviceRegions: regioes,
+    pricingInfo: [{ pricingExpression: { usageUnit: unit, tieredRates: tiers.map(([inicio, nanos]) => ({ startUsageAmount: inicio, unitPrice: { units: '0', nanos } })) } }],
+  });
+  const e: Entrada = { ...base, produto: 'google_bigquery', provedor: 'gcp', oferta: 'BigQuery', regiao: 'us-central1', filtro: { description: '^Active Logical Storage' }, escala: 1, plano: { nome: 'Armazenamento', cobranca: 'por-uso', unidade: 'gb' } };
+  it('pega a primeira faixa paga da região e converte nanos', () => {
+    const r = selecionarGcp([sku('Active Logical Storage (us-central1)', ['us-central1'], [[0, 0], [10, 20_000_000]]), sku('Active Logical Storage (europe-west1)', ['europe-west1'], [[0, 90_000_000]])], e);
+    expect(r.valor).toBeCloseTo(0.02, 9);
+    expect(r.unidadeApi).toBe('GiBy.mo');
+  });
+  it('respeita a faixa pedida e falha sem SKU', () => {
+    const s = sku('Active Logical Storage', ['us-central1'], [[0, 10_000_000], [100, 5_000_000]]);
+    expect(selecionarGcp([s], { ...e, faixaInicial: 100 }).valor).toBeCloseTo(0.005, 9);
+    expect(() => selecionarGcp([s], { ...e, filtro: { description: 'inexistente' } })).toThrow(/nenhuma dimensão/);
   });
 });

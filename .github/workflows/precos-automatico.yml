@@ -40,7 +40,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Importar AWS e Azure (valor oficial)
+      - name: Importar AWS, Azure e GCP (valor oficial)
+        env:
+          GCP_BILLING_API_KEY: ${{ secrets.GCP_BILLING_API_KEY }}
         run: npm run precos:importar -- --atualizar --json private/importar-precos.json
       - name: Sinais de agregadores
         env:

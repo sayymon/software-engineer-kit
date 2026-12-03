@@ -1,0 +1,23 @@
+{
+  "produto": "google-cloud-run",
+  "planos": [
+    {
+      "nome": "CPU de serviço (cobrança por instância)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.0648,
+      "unidade": "vcpu-hora",
+      "observacao": "por vCPU-hora (US$ 0,000018 por vCPU-segundo no catálogo); memória, requisições e outras regiões têm preço à parte; API Cloud Billing Catalog oficial do Google Cloud; região us-central1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://cloudbilling.googleapis.com/v1/services/152E-C115-5142/skus",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "CPU de serviço (cobrança por requisição)",
+      "cobranca": "por-uso",
+      "valorUSD": 0.0864,
+      "unidade": "vcpu-hora",
+      "observacao": "por vCPU-hora (US$ 0,000024 por vCPU-segundo no catálogo); memória, requisições e outras regiões têm preço à parte; API Cloud Billing Catalog oficial do Google Cloud; região us-central1, uma dimensão representativa; outras regiões e dimensões diferem",
+      "fonte": "https://cloudbilling.googleapis.com/v1/services/152E-C115-5142/skus",
+      "data": "2026-12-03"
+    }
+  ]
+}

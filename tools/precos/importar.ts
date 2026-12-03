@@ -1,15 +1,28 @@
 // SPDX-License-Identifier: MIT
-// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <regex> | --explorar azure <servico> [<regex>] | --gravar | --atualizar | --json <arquivo>]
+// npm run precos:importar [-- <produto>... | --explorar aws <oferta> <termos> | --explorar azure <servico> [<termos>] | --explorar gcp <servico> <termos> [<regiao>] | --gravar | --atualizar | --json <arquivo>]
 // Reads the official AWS Price List and Azure Retail Prices APIs (no key), applies tools/precos/mapeamento.yaml and compares with the stored plans.
 // `--gravar` only creates the file of a product that has none. `--atualizar` rewrites the value, date and source of the plan of the same name
 // when the API differs, and renews the date of a plan the API confirms after 30 days (freshness means confirmed, not only changed); it is meant for a draft PR, where the merge is the review (spec precos-automatizados, R4.2).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { homedir } from 'node:os';
 import { parse } from 'yaml';
 import { arquivosDePrecos, tabelaRows } from '@lib/content/site';
 import { caminhosEsperados, produtosDoCatalogo } from '@lib/content/precos-layout';
-import { comparar, montarPlano, trocarPlano, selecionarAws, selecionarAzure, type Entrada, type ItemAzure, type OfertaAws } from '@lib/content/importar-precos';
+import {
+  comparar,
+  montarPlano,
+  trocarPlano,
+  selecionarAws,
+  selecionarAzure,
+  selecionarGcp,
+  type Entrada,
+  type ItemAzure,
+  type OfertaAws,
+  type Preco,
+  type SkuGcp,
+} from '@lib/content/importar-precos';
 import { createContext } from '../validate/context';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -50,6 +63,49 @@ async function ofertaAws(codigo: string, regiao: string): Promise<OfertaAws> {
   return dados;
 }
 
+// GCP Cloud Billing Catalog needs an API key: GCP_BILLING_API_KEY (CI secret) or ~/.config/kit/gcp.env. The key is never written to a plan.
+function chaveGcp(): string {
+  const env = process.env.GCP_BILLING_API_KEY;
+  if (env) return env;
+  const arq = join(homedir(), '.config/kit/gcp.env');
+  const lida = existsSync(arq) ? /^GCP_BILLING_API_KEY=(.*)$/m.exec(readFileSync(arq, 'utf8'))?.[1]?.trim() : undefined;
+  if (!lida) throw new Error('sem GCP_BILLING_API_KEY (ambiente ou ~/.config/kit/gcp.env)');
+  return lida;
+}
+const GCP = 'https://cloudbilling.googleapis.com/v1';
+let servicosGcp: Map<string, string> | undefined;
+async function idDoServicoGcp(nome: string): Promise<string> {
+  if (!servicosGcp) {
+    servicosGcp = new Map();
+    let token = '';
+    do {
+      const q = new URLSearchParams({ pageSize: '5000', key: chaveGcp(), ...(token ? { pageToken: token } : {}) });
+      const r = await json<{ services: Array<{ name: string; displayName: string }>; nextPageToken?: string }>(`${GCP}/services?${q}`);
+      for (const s of r.services) servicosGcp.set(s.displayName, s.name.replace('services/', ''));
+      token = r.nextPageToken ?? '';
+    } while (token);
+  }
+  const id = servicosGcp.get(nome);
+  if (!id) throw new Error(`serviço GCP desconhecido: ${nome}`);
+  return id;
+}
+const cacheGcp = new Map<string, SkuGcp[]>();
+async function skusGcp(nome: string): Promise<{ id: string; skus: SkuGcp[] }> {
+  const id = await idDoServicoGcp(nome);
+  const guardado = cacheGcp.get(id);
+  if (guardado) return { id, skus: guardado };
+  const skus: SkuGcp[] = [];
+  let token = '';
+  do {
+    const q = new URLSearchParams({ currencyCode: 'USD', pageSize: '5000', key: chaveGcp(), ...(token ? { pageToken: token } : {}) });
+    const r = await json<{ skus: SkuGcp[]; nextPageToken?: string }>(`${GCP}/services/${id}/skus?${q}`);
+    skus.push(...(r.skus ?? []));
+    token = r.nextPageToken ?? '';
+  } while (token);
+  cacheGcp.set(id, skus);
+  return { id, skus };
+}
+
 async function itensAzure(servico: string, regiao: string): Promise<ItemAzure[]> {
   const filtro = `serviceName eq '${servico}' and armRegionName eq '${regiao}' and priceType eq 'Consumption'`;
   let url: string | null = `https://prices.azure.com/api/retail/prices?${new URLSearchParams({ $filter: filtro })}`;
@@ -62,13 +118,17 @@ async function itensAzure(servico: string, regiao: string): Promise<ItemAzure[]>
   return itens;
 }
 
+// The explorer takes literal terms separated by `|` (case-insensitive; `.` matches everything). It never builds a regex from the command line.
+const achaTermo = (texto: string, termos: string[]) => termos.length === 0 || termos.some((t) => t === '.' || texto.toLowerCase().includes(t.toLowerCase()));
+
 if (iExp >= 0) {
   const [provedor, oferta, regex] = args.slice(iExp + 1);
+  const termos = regex ? regex.split('|').filter(Boolean) : [];
   if (provedor === 'aws') {
     const dados = await ofertaAws(oferta!, 'us-east-1');
     for (const [sku, p] of Object.entries(dados.products)) {
       const texto = Object.values(p.attributes).join(' ');
-      if (regex && !new RegExp(regex, 'i').test(texto)) continue;
+      if (!achaTermo(texto, termos)) continue;
       for (const t of Object.values(dados.terms.OnDemand?.[sku] ?? {})) {
         for (const d of Object.values(t.priceDimensions)) {
           if (Number(d.pricePerUnit.USD))
@@ -76,9 +136,21 @@ if (iExp >= 0) {
         }
       }
     }
+  } else if (provedor === 'gcp') {
+    const { skus } = await skusGcp(oferta!);
+    const regiao = args[iExp + 4] ?? 'us-central1';
+    for (const s of skus) {
+      if (!(s.serviceRegions ?? []).includes(regiao)) continue;
+      if (!achaTermo(`${s.description} ${s.category?.resourceGroup ?? ''}`, termos)) continue;
+      const e = s.pricingInfo?.[0]?.pricingExpression;
+      const faixas = (e?.tieredRates ?? [])
+        .map((f) => `${f.startUsageAmount ?? 0}:${Number(f.unitPrice.units ?? 0) + (f.unitPrice.nanos ?? 0) / 1e9}`)
+        .join(' ');
+      console.log(`${e?.usageUnit} | ${faixas} | ${s.category?.resourceGroup} | ${s.description.slice(0, 100)}`);
+    }
   } else {
     for (const i of await itensAzure(oferta!, 'eastus')) {
-      if (regex && !new RegExp(regex, 'i').test(`${i.skuName} ${i.meterName}`)) continue;
+      if (!achaTermo(`${i.skuName} ${i.meterName}`, termos)) continue;
       console.log(`${i.retailPrice} ${i.unitOfMeasure} faixa ${i.tierMinimumUnits} | sku=${i.skuName} | meter=${i.meterName}`);
     }
   }
@@ -97,14 +169,22 @@ for (const rel of arquivosDePrecos(ctx.contentRoot)) {
   gravados.set(arq.produto, { rel, planos: arq.planos });
 }
 const data = new Date().toISOString().slice(0, 10);
-const contagem = { igual: 0, diferente: 0, 'sem-gravado': 0, erro: 0, criado: 0, atualizado: 0 };
+const contagem = { igual: 0, diferente: 0, 'sem-gravado': 0, erro: 0, pulado: 0, criado: 0, atualizado: 0 };
 const novosPorProduto = new Map<string, ReturnType<typeof montarPlano>[]>();
 const mudancas = new Map<string, ReturnType<typeof montarPlano>[]>();
 
 for (const e of alvos) {
   try {
-    const preco = e.provedor === 'aws' ? selecionarAws(await ofertaAws(e.oferta, e.regiao), e) : selecionarAzure(await itensAzure(e.oferta, e.regiao), e);
-    const fonte = e.provedor === 'aws' ? `${AWS}/offers/v1.0/aws/${e.oferta}/current/index.json` : 'https://prices.azure.com/api/retail/prices';
+    let fonte = 'https://prices.azure.com/api/retail/prices';
+    let preco: Preco;
+    if (e.provedor === 'aws') {
+      preco = selecionarAws(await ofertaAws(e.oferta, e.regiao), e);
+      fonte = `${AWS}/offers/v1.0/aws/${e.oferta}/current/index.json`;
+    } else if (e.provedor === 'gcp') {
+      const { id, skus } = await skusGcp(e.oferta);
+      preco = selecionarGcp(skus, e);
+      fonte = `${GCP}/services/${id}/skus`;
+    } else preco = selecionarAzure(await itensAzure(e.oferta, e.regiao), e);
     const plano = montarPlano(e, preco, data, fonte);
     const c = comparar(gravados.get(e.produto)?.planos, plano);
     contagem[c.estado]++;
@@ -117,6 +197,11 @@ for (const e of alvos) {
     if (c.estado === 'diferente' || confirmadoVelho) mudancas.set(e.produto, [...(mudancas.get(e.produto) ?? []), plano]);
     if (c.estado === 'sem-gravado') novosPorProduto.set(e.produto, [...(novosPorProduto.get(e.produto) ?? []), plano]);
   } catch (erro) {
+    if ((erro as Error).message.startsWith('sem GCP_BILLING_API_KEY')) {
+      contagem.pulado++;
+      resultado.push({ produto: e.produto, plano: e.plano.nome, estado: 'pulado', motivo: (erro as Error).message });
+      continue;
+    }
     contagem.erro++;
     resultado.push({ produto: e.produto, plano: e.plano.nome, estado: 'erro', motivo: (erro as Error).message });
     console.log(`erro         ${e.produto.padEnd(28)} ${(erro as Error).message}`);
