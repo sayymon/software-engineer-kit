@@ -85,8 +85,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           gh label create precos-auto --color 0e8a16 --description "Rotina semanal de preços" --force
-          git add -A content tools/precos/vp-produtos.json
+          # Só mudança em content/ justifica PR. O cache de ids do VerifiedPricing vai junto, mas sozinho não abre PR.
+          git add -A content
           if ! git diff --cached --quiet; then
+            git add tools/precos/vp-produtos.json
             git checkout -B "$BRANCH"
             git commit -m "chore(precos): rotina semanal de preços $DATA"
             git push --force origin "$BRANCH"
