@@ -34,7 +34,7 @@ O build publica, por idioma, endpoints JSON estáticos em `/{locale}/api/`, gera
 - As ilhas do site são o primeiro consumidor: o contrato é exercitado a cada build pelos testes de navegador.
 - O id é o que liga um consumidor ao kit. A mudança de URLs do ADR 0011 altera o valor dos campos `url`, não o formato, então não quebra o contrato.
 - Agentes de IA são consumidores de primeira classe: nomes de campos estáveis e documentação legível por máquina.
-- Conteúdo legível por modelos de linguagem (`llms.txt` e a versão `.md` de cada página) é outro formato de consumo, decidido no ADR 0012.
+- Conteúdo legível por modelos de linguagem (`llms.txt` e um servidor MCP que lê esta API) foi decidido no ADR 0012.
 - Custo: arquivos grandes. O catálogo leva 317 kB gzip para a ilha. Dividir em partes, como o Ecossistema já faz com `detalhe/` e `fatos/`, é uma otimização possível.
 - Custo: disciplina de versão. Renomear ou remover um campo passa a ser uma quebra, e cada quebra mantém duas versões publicadas até a próxima versão maior.
 - Pendente (Fase 5): os schemas, a validação no smoke e o `docs/arquitetura/api.md` com a lista de endpoints e a política de quebra.

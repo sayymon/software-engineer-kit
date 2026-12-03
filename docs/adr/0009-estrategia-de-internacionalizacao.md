@@ -36,4 +36,4 @@ Nomes: pastas, contextos e código em inglês (ADR 0008). Os termos de domínio 
 - A interface em inglês está completa e testada. O conteúdo em inglês é o pt-BR com aviso até a spec de i18n.
 - As páginas sem tradução ainda não seguem a regra de `canonical`, `hreflang` e `lang` desta decisão (DT-25).
 - O `source_hash` é o gancho para uma tradução automática que traduza só o que mudou (ADR 0003).
-- A versão `.md` de cada página e o `llms.txt` (ADR 0012) seguem o mesmo modelo de idioma.
+- O `llms.txt` e o MCP (ADR 0012) começam só em pt-BR e seguem o mesmo modelo de idioma.

@@ -170,7 +170,7 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`). C
 | 0009 | Estratégia de i18n: overlay com `source_hash`, interface em inglês, conteúdo traduzido na spec de i18n e página sem tradução com `canonical` para o pt-BR (escrito em 2026-12-02, revisado pelo dono) |
 | 0010 | Biome como formatador e linter (escrito em 2026-12-02, com o dono) |
 | 0011 | Conteúdo e URLs seguem a navegação, com redirecionamento das URLs antigas (escrito em 2026-12-02, com o dono; spec própria depois da Fase 4) |
-| 0012 | Conteúdo legível por modelos de linguagem: `llms.txt` e a versão `.md` de cada página (a escrever, ideia do dono em 2026-12-02) |
+| 0012 | Conteúdo legível por modelos de linguagem: `llms.txt` com fluxos e hubs, caminho-fonte na API e servidor MCP, sem `.md` por página (escrito em 2026-12-03, com o dono; MCP na spec `servidor-mcp`) |
 
 `AGENTS.md`, os READMEs e os steering são atualizados para os caminhos novos. Um teste da área `arquitetura` resolve todo link relativo de Markdown em `docs/`, `.kiro/`, `AGENTS.md` e `README*.md`.
 

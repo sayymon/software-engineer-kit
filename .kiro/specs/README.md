@@ -12,7 +12,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (5)
+## Rascunho (6)
 
 | Spec | Detalhe |
 |---|---|
@@ -21,6 +21,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-02, junta o plano P0 com o mapa P1. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
+| [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
 
 ## Pausada (2)
 
