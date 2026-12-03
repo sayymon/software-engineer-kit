@@ -1,0 +1,23 @@
+{
+  "produto": "google-cloud-workflows",
+  "planos": [
+    {
+      "nome": "Etapas internas",
+      "cobranca": "por-uso",
+      "valorUSD": 10,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de etapas internas (a página publica US$ 0,01 por mil); as primeiras 5.000 por mês são gratuitas",
+      "fonte": "https://cloud.google.com/workflows/pricing",
+      "data": "2026-12-03"
+    },
+    {
+      "nome": "Etapas externas",
+      "cobranca": "por-uso",
+      "valorUSD": 25,
+      "unidade": "1m-requisicoes",
+      "observacao": "por milhão de etapas externas (a página publica US$ 0,025 por mil); as primeiras 2.000 por mês são gratuitas",
+      "fonte": "https://cloud.google.com/workflows/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}

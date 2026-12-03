@@ -1,0 +1,14 @@
+{
+  "produto": "google_bigquery",
+  "planos": [
+    {
+      "nome": "Sob demanda (análise)",
+      "cobranca": "por-uso",
+      "valorUSD": 6.25,
+      "unidade": "tb",
+      "observacao": "por TiB processado nas consultas sob demanda; o primeiro TiB por mês é gratuito; armazenamento, reservas de capacidade e outras regiões têm tabelas à parte",
+      "fonte": "https://cloud.google.com/bigquery/pricing",
+      "data": "2026-12-03"
+    }
+  ]
+}
