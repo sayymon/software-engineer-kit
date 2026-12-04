@@ -6,7 +6,8 @@
 - [ ] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
 - [ ] 3. Remover o endpoint `api/home/jornadas.json`, as funções mortas da Home antiga e a `matrizTable`, com os testes delas. `api.md` com a exceção registrada, DT-10 paga. Build: só os dois `home/jornadas.json` a menos. _Requirements 3, 5.2_
 - [ ] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
-- [ ] 5. DT-20 aberta renumerada para DT-27, referência em `lacunas-do-catalogo-e-fundamentos` atualizada. _Requirement 5.1_
+- [x] 5. DT-20 aberta renumerada para DT-27, referência em `lacunas-do-catalogo-e-fundamentos` atualizada. _Requirement 5.1_
+  - Evidência: 2026-12-04. Nenhum número de dívida aparece duas vezes (`grep -o "^### DT-[0-9]*" | sort | uniq -d` vazio). A DT-20 paga (ciclos), citada no ADR 0008, manteve o número.
 - [ ] 6. No fim: `Estado: concluída` e `npm run specs`. _Requirement 6_
 
 Os grupos 1, 2, 4 e 5 são independentes. O 3 vem depois do 1, porque mexe em `lib/journeys/jornadas.ts`, que também perde a constante.

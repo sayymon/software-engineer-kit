@@ -38,7 +38,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run validate` avisa `no tecnicas` em `content/pt-BR/ai/skills/ask_matt.md`, `docx.md`, `pdf.md`, `pptx.md` e `xlsx.md`.
 - **Proposta:** ligar cada skill às técnicas que ela aplica, ou registrar por que não há.
 
-### DT-20 · Referências `tabela:` em stacks sem nota
+### DT-27 · Referências `tabela:` em stacks sem nota
 - **Prioridade:** média
 - **Observado em:** 2026-12-02, spec `lacunas-do-catalogo-e-fundamentos` (tarefa 8.7)
 - **Evidência:** `grep -ro 'tabela:' content/pt-BR | wc -l` retorna 310, contra 337 no início da spec. As stacks com mais referências são `agente_ferramentas_memoria`, `app_rag_producao` e `pipeline_dados_batch`/`pipeline_dados_streaming`.
