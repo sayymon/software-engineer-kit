@@ -4838,17 +4838,52 @@
   },
   {
    "code": "REF_QUEBRADA",
-   "item_id": "cho_ent_t1",
-   "message": "'cho_ent_t1' referencia id inexistente 'dev' (esperado em papeis)",
+   "item_id": "cho_ent_t1_st1",
+   "message": "'cho_ent_t1_st1' referencia id inexistente 'dev' (esperado em papeis)",
    "nivel": "erro",
-   "path": "decisoes[358].papel"
+   "path": "decisoes[358].subtarefas[0].papel"
   },
   {
    "code": "REF_QUEBRADA",
-   "item_id": "cho_ent_t1",
-   "message": "'cho_ent_t1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "item_id": "cho_ent_t1_st1",
+   "message": "'cho_ent_t1_st1' referencia id inexistente 'tech_lead' (esperado em papeis)",
    "nivel": "erro",
-   "path": "decisoes[358].apoio[0]"
+   "path": "decisoes[358].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "cho_ent_t1_st2",
+   "message": "'cho_ent_t1_st2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[358].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "cho_ent_t1_st2",
+   "message": "'cho_ent_t1_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[358].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "cho_ent_t1_st3",
+   "message": "'cho_ent_t1_st3' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[358].subtarefas[2].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "cho_ent_t1_st4",
+   "message": "'cho_ent_t1_st4' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[358].subtarefas[3].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "cho_ent_t1_st4",
+   "message": "'cho_ent_t1_st4' referencia id inexistente 'arquiteto' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[358].subtarefas[3].consultado[0]"
   },
   {
    "code": "REF_QUEBRADA",
