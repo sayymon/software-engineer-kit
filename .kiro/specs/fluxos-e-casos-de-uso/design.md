@@ -18,7 +18,7 @@
 | D11 | Artefato que falta nasce no catálogo (id, `tipo`, `subtipo`, descrição, exemplo) no mesmo PR da tarefa que o usa | O check de rastreabilidade só fecha com o artefato existindo |
 | D12 | Categoria de ferramenta que falta vira item da spec `expandir-catalogo-ferramentas`, não improviso no nó | Uma nota, um tipo |
 
-| D13 | Objetivo da tarefa é a primeira frase do `resumo` do playbook, escrita como "Objetivo: ...", sem campo novo no schema | Evita migração e o playbook já é o lugar do texto; se o dono preferir campo próprio (`objetivo`), vira tarefa de schema antes da Frente A |
+| D13 | Objetivo da tarefa é a primeira frase do `resumo` do playbook, escrita como "Objetivo: ...", sem campo novo no schema | Evita migração e o playbook já é o lugar do texto; decidido pelo dono em 2026-12-03: sem campo próprio, a descrição da tarefa já cumpre esse papel |
 | D14 | Pergunta-chave segue o molde existente: `texto`, `depende_de` (tarefa ou subtarefa), `registra_em` (artefato) e `responde_com` (técnica) | 244 perguntas já usam esse molde |
 | D15 | O elo pergunta, artefato é o que fecha a rastreabilidade: o `registra_em` da pergunta tem de ser saída do nó; o check avisa quando não for | Pergunta sem lugar onde a resposta fica é pergunta que se perde |
 | D16 | Escrever na ordem objetivo, perguntas, subtarefas, artefatos de entrada e saída, RACI, categorias de ferramenta | Cada passo alimenta o próximo; as perguntas dizem quais artefatos a tarefa precisa produzir |
