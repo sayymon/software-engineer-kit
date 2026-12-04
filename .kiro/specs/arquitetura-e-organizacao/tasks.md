@@ -29,11 +29,14 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
   - Evidência: 2026-12-04. `site/src/common/render/html.ts` (`html`, `raw`, `juntar`, `vazio`) com 13 testes; os 9 renderizadores migrados (310 `esc(` a menos); `tests/arquitetura/template-html.test.ts` falha com `esc(` ou `raw` de origem desconhecida plantados. Build: 98 páginas mudam no bruto, 0 depois de normalizar `&#39;` para `'` nos dois lados (decisão do dono: escapar o apóstrofo); API e índice da busca idênticos. A origem temporária `legado` não foi usada.
 
 ### Fase 3: documentação
-- [ ] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
+- [x] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
+  - Evidência: 2026-12-04. 37 arquivos movidos com `git mv` (`produto/`, `arquitetura/` com `adr/`, `operacao/`, `registros/`) e referências atualizadas em 85 arquivos, inclusive os testes de medição que gravam em `docs/registros/spikes/fluxos/`. Achado: `pages.md` é a configuração do GitHub Pages, não as páginas do produto, e foi para `operacao/github-pages.md`. Índice em `docs/README.md`.
 - [ ] 3.2 Reescrever a visão geral (`architecture`, em inglês por enquanto, decisão do dono 3) com o estado atual. _Requirement 5_
-- [ ] 3.3 ADRs 0002 a 0009. _Requirement 5_
+- [x] 3.3 ADRs 0002 a 0009. _Requirement 5_
+  - Evidência: escritos em 2026-12-02 e 2026-12-03 com o dono (0002 a 0012), em `docs/arquitetura/adr/`.
 - [ ] 3.4 `docs/operacao/guia-de-engenharia.md`, executando cada comando do texto (antigo `fase-7-readme-do-guia`). _Requirement 5_
-- [ ] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
+- [x] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
+  - Evidência: 2026-12-04. `tests/arquitetura/links-markdown.test.ts` confere todo link relativo de `docs/`, `.kiro/`, `.agents/` e dos `.md` da raiz; falhou com um link plantado.
 
 ### Fase 4: pastas por domínio (sem branch de feature aberta)
 
