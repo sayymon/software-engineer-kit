@@ -12,7 +12,16 @@ export type IdLock = {
 };
 
 export type IdProblem = {
-  kind: 'invalid' | 'duplicate' | 'redirect-target-missing' | 'redirect-chain' | 'locked-missing' | 'locked-step-missing' | 'locked-guide-missing' | 'unlocked' | 'unlocked-step';
+  kind:
+    | 'invalid'
+    | 'duplicate'
+    | 'redirect-target-missing'
+    | 'redirect-chain'
+    | 'locked-missing'
+    | 'locked-step-missing'
+    | 'locked-guide-missing'
+    | 'unlocked'
+    | 'unlocked-step';
   id: string;
   detail: string;
 };

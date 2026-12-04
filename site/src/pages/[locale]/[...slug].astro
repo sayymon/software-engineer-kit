@@ -10,7 +10,10 @@ import { renderJourneys } from '../../journeys';
 import { renderArea, renderFluxos } from '../../common/render/areas';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) =>
-    [...siteRoutes(siteIndex(locale)), ...rotasDeRedirecionamento(siteIndex(locale), redirecionamentos())].map((route) => ({ params: { locale, slug: route.slug }, props: { route } })),
+    [...siteRoutes(siteIndex(locale)), ...rotasDeRedirecionamento(siteIndex(locale), redirecionamentos())].map((route) => ({
+      params: { locale, slug: route.slug },
+      props: { route },
+    })),
   );
 }
 const locale = Astro.params.locale as 'pt-BR' | 'en';
