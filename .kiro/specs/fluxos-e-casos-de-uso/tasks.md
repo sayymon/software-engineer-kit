@@ -8,8 +8,8 @@
 - [ ] 3. Molde: enriquecer `seguranca` (objetivo, playbooks, perguntas-chave, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R2A, R3A, R5.2)_
   - Feito em `seguranca`: 10 tarefas e gates reescritos, 6 nós novos (4 gates e 2 tarefas), 3 artefatos novos, 25 perguntas-chave, 22 subtarefas. Falta a aprovação do dono sobre tom e tamanho, A separação de `cf_seguranca_de_codigo` e `cf_documentacao_e_diagramas` foi feita no PR seguinte.
 - [x] 4. Enriquecer `spike` _(R2)_
-- [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
-  - `chore` e `infraestrutura` feitas. Falta `teste_qa`.
+- [x] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
+  - `chore`, `infraestrutura` e `teste_qa` feitas.
 - [ ] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
 - [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
