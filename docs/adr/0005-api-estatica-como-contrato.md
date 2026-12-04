@@ -1,6 +1,6 @@
 # ADR 0005: API estática como contrato
 
-- Status: aceita. Os endpoints existem desde a fundação; o schema versionado será feito na Fase 5 da spec `arquitetura-e-organizacao`.
+- Status: aceita. Os endpoints existem desde a fundação; o schema versionado foi feito na Fase 5 da spec `arquitetura-e-organizacao` (2026-12-04).
 - Data da decisão: na fundação, antes de 2026-11-24 (o primeiro commit já publica `index.json`, `graph.json` e `flows/<id>.json`). Registrada em 2026-12-02, com a política de versões decidida pelo dono.
 - Escrito por: o agente, revisado pelo dono
 
@@ -37,4 +37,4 @@ O build publica, por idioma, endpoints JSON estáticos em `/{locale}/api/`, gera
 - Conteúdo legível por modelos de linguagem (`llms.txt` e um servidor MCP que lê esta API) foi decidido no ADR 0012.
 - Custo: arquivos grandes. O catálogo leva 317 kB gzip para a ilha. Dividir em partes, como o Ecossistema já faz com `detalhe/` e `fatos/`, é uma otimização possível.
 - Custo: disciplina de versão. Renomear ou remover um campo passa a ser uma quebra, e cada quebra mantém duas versões publicadas até a próxima versão maior.
-- Pendente (Fase 5): os schemas, a validação no smoke e o `docs/arquitetura/api.md` com a lista de endpoints e a política de quebra.
+- Feito na Fase 5 (2026-12-04): os 10 endpoints têm schema em `schema/api/`, gerado do Zod e fechado; o smoke valida o build; o `docs/arquitetura/api.md` lista os endpoints, a política de versões e como as partes do guia no fluxo seguem o `schema/flows.schema.json`.

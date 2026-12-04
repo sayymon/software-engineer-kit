@@ -62,12 +62,13 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
   - Evidência: 2026-12-04. ADR 0008 com status executada e a seção Resultado (estrutura final, desvios do alvo e garantias); `docs/architecture.md` com a seção Code organization, os caminhos novos e os diagramas C4 nível 2 e 3 atualizados; `README.pt-BR.md` e `README.en.md` com a estrutura e a tabela da analogia com Java; caminhos de `lib/` corrigidos em `docs/content-contract.md` e `docs/guide-rules-parity.md`; DT-20 movida para as pagas.
 
 ### Fase 5: contrato da API
-- [ ] 5.1 Schemas `schema/api/*.v1.json`, validação no smoke e `docs/arquitetura/api.md`. _Requirement 6_
+- [x] 5.1 Schemas `schema/api/*.v1.json`, validação no smoke e `docs/arquitetura/api.md`. _Requirement 6_
   - [x] 5.1a Base: `tools/schema/api.ts`, geração em `schema/api/`, validação no smoke, teste de schema atualizado e `docs/arquitetura/api.md`; endpoints que já têm Zod (`ecossistema`, `ecossistema-detalhe`, `ecossistema-fatos`, `flow-graph`, `home-jornadas`) mais `index` e `graph`.
     - Evidência: 2026-12-04. 7 schemas em `schema/api/`; o smoke validou 70 arquivos do build (pt-BR e en) e avisou dos 30 que ainda não têm schema (`catalog`, `facets`, `flow`); build idêntico byte a byte ao da `main`. `tests/arquitetura/schemas-gerados.test.ts` falhou com um schema velho e com um arquivo sem fonte plantados; `contrato-da-api.test.ts` planta campo extra, tipo errado, campo ausente, caminho sem endpoint e JSON inválido. Achado: `schema/json` estava desatualizado (4 tipos do guia sem `diagrama` e `estrategia_de_branch`, mais a forma de escapar 100 padrões); regenerado, sem mudar o build. O tipo do `index` pegou que `descricao` não era garantidamente string.
   - [x] 5.1b `catalog` e `facets`: os tipos de `site/src/catalog/render/catalog-api.ts` passam a vir do Zod.
     - Evidência: 2026-12-04. `lib/catalog/api.ts` com o contrato; os tipos da ilha vêm dele por `z.infer` e o TypeScript aceitou os construtores sem mudança; o smoke valida `catalog.json` e `facets.json` nos dois idiomas; build idêntico ao da `main`.
-  - [ ] 5.1c `flow` (`flows/<id>.json`): o maior, com raias, decisões e playbooks do guia.
+  - [x] 5.1c `flow` (`flows/<id>.json`): o maior, com raias, decisões e playbooks do guia.
+    - Evidência: 2026-12-04. `lib/flows/api.ts` com o contrato; `raias`, `decisoes` e `playbooks` apontam para os `$defs` de `schema/flows.schema.json`, então o enriquecimento do guia (spec `fluxos-e-casos-de-uso`) não precisa mexer no contrato da API. O smoke valida os 10 endpoints (100 arquivos em pt-BR e en). Testes plantados: campo fora do guia numa raia e campo novo numa parte calculada falham.
 
 ### Verificação
 - [ ] 6.1 Em cada fase: suíte completa, smoke e build comparado com a referência. No fim, `Estado: concluída` e índice das specs atualizado.
