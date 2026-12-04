@@ -63,7 +63,14 @@ export const AREAS_DE_TESTE = {
   },
   common: {
     descricao: 'Partes comuns do site: menu das Áreas, rotas, listagens, mapas, 404, nota, telas largas e som',
-    unit: ['tests/site/areas.test.ts', 'tests/site/rotas.test.ts', 'tests/site/listagens.test.ts', 'tests/site/notas-diagrama.test.ts', 'tests/telas-largas/'],
+    unit: [
+      'tests/site/areas.test.ts',
+      'tests/site/rotas.test.ts',
+      'tests/site/listagens.test.ts',
+      'tests/site/notas-diagrama.test.ts',
+      'tests/site/html.test.ts',
+      'tests/telas-largas/',
+    ],
     browser: ['areas-menu.spec.ts', 'listagens.spec.ts', 'telas-largas.spec.ts'],
   },
   arquitetura: {

@@ -22,7 +22,7 @@ const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
 const ctx = ctxOf('pt-BR');
 
 describe('Fluxos Area scene (Requirement 6)', () => {
-  const html = renderFluxos(ctx);
+  const html = String(renderFluxos(ctx));
   const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
 
   it('opens with the scene: one h1, the hint, a chip per demand and the caption', () => {
@@ -33,8 +33,8 @@ describe('Fluxos Area scene (Requirement 6)', () => {
   });
 
   it('chips are links to the flows, the same chips of the Home', () => {
-    for (const d of demandas) expect(chipsDeDemanda(ctx)).toContain(`href="/pt-BR/${d.route}/" data-demanda="${d.id}"`);
-    expect(html).toContain(chipsDeDemanda(ctx));
+    for (const d of demandas) expect(String(chipsDeDemanda(ctx))).toContain(`href="/pt-BR/${d.route}/" data-demanda="${d.id}"`);
+    expect(html).toContain(String(chipsDeDemanda(ctx)));
   });
 
   it('keeps the three Area groups below the scene', () => {

@@ -22,10 +22,11 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [x] 1.6 Lock de ids obrigatório: o check `ids-lock` falha com id fora do lock e `npm run ids:lock` acrescenta os que faltam. _Requirement 2_
 
 ### Fase 2: HTML seguro por padrão
-- [ ] 2.1 `html`, `raw` e `juntar` com testes (escape de texto e atributo, valores vazios, listas, origem do `raw`). _Requirement 3_
-- [ ] 2.2 Migrar `render/util.ts` e `render/entity.ts`, comparando o `site/dist` antes e depois. _Requirement 3_
-- [ ] 2.3 Migrar `layers.ts`, `flow.ts`, `api.ts`, `catalog-api.ts`, `areas.ts` e `routes.ts`, com a mesma comparação. _Requirement 3_
-- [ ] 2.4 Teste que falha com `esc(` fora do template. _Requirement 3_
+- [x] 2.1 `html`, `raw` e `juntar` com testes (escape de texto e atributo, valores vazios, listas, origem do `raw`). _Requirement 3_
+- [x] 2.2 Migrar `render/util.ts` e `render/entity.ts`, comparando o `site/dist` antes e depois. _Requirement 3_
+- [x] 2.3 Migrar `layers.ts`, `flow.ts`, `api.ts`, `catalog-api.ts`, `areas.ts` e `routes.ts`, com a mesma comparação. _Requirement 3_
+- [x] 2.4 Teste que falha com `esc(` fora do template. _Requirement 3_
+  - Evidência: 2026-12-04. `site/src/common/render/html.ts` (`html`, `raw`, `juntar`, `vazio`) com 13 testes; os 9 renderizadores migrados (310 `esc(` a menos); `tests/arquitetura/template-html.test.ts` falha com `esc(` ou `raw` de origem desconhecida plantados. Build: 98 páginas mudam no bruto, 0 depois de normalizar `&#39;` para `'` nos dois lados (decisão do dono: escapar o apóstrofo); API e índice da busca idênticos. A origem temporária `legado` não foi usada.
 
 ### Fase 3: documentação
 - [ ] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_

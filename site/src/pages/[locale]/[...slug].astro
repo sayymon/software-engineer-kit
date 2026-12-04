@@ -38,27 +38,27 @@ switch (route.kind) {
     break;
   }
   case 'layer':
-    html = renderLayer(ctx, route.layer);
+    html = String(renderLayer(ctx, route.layer));
     title = ctx.t(`layer.${route.layer}`);
     description = ctx.t(`layerdesc.${route.layer}`);
     layer = route.layer;
     tipo = 'layer';
     break;
   case 'section':
-    html = renderSection(ctx, route.layer, route.dir);
+    html = String(renderSection(ctx, route.layer, route.dir));
     title = route.dir;
     layer = route.layer;
     tipo = 'section';
     break;
   case 'licenses':
-    html = renderLicenses(ctx);
+    html = String(renderLicenses(ctx));
     title = ctx.t('licenses.title');
     description = ctx.t('licenses.lede');
     layer = 'fundamentals';
     tipo = 'licenses';
     break;
   case 'area':
-    html = route.area === 'journeys' ? renderJourneys(ctx) : route.area === 'flows' ? renderFluxos(ctx) : renderArea(ctx, route.area);
+    html = String(route.area === 'journeys' ? renderJourneys(ctx) : route.area === 'flows' ? renderFluxos(ctx) : renderArea(ctx, route.area));
     title = ctx.t(`nav.area.${route.area}`);
     description = ctx.t(`areadesc.${route.area}`);
     layer = route.area;

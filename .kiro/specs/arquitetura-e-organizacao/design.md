@@ -87,6 +87,13 @@ type Valor = Html | Html[] | string | number | null | undefined | false; // null
 - Migração arquivo a arquivo: `util.ts` primeiro (`dl`, `label`, `inline`), depois `entity.ts`, `layers.ts`, `flow.ts`, `api.ts`. Para cada arquivo, o build antes e depois é comparado (`diff -r` em `site/dist`), e toda diferença é revisada.
 - No fim, um teste da área `arquitetura` falha se `esc(` aparecer fora de `shared/html.ts`.
 
+Como ficou (2026-12-04):
+- **Lugar:** `site/src/common/render/html.ts`, porque `shared/` virou `common/` no ADR 0008. `Html` é uma classe com `toString()`. Na fronteira com o Astro, as rotas convertem com `String(...)`.
+- **Apóstrofo:** escapado já na migração (`&#39;`), por decisão do dono. A comparação do build normaliza `&#39;` para `'` nos dois lados antes do `diff`, para provar que nada além disso mudou.
+- **Origens do `raw`:** `markdown` (saída do pipeline de Markdown), `svg-proprio` (marcação escrita no código, sem valor de conteúdo) e `json-em-script` (JSON com `<` como `\u003c` dentro de `<script type="application/json">`). A lista é fechada: uma origem nova é decisão de review.
+- **Parâmetros de marcação são `Html`, nunca `string`:** `section(titulo, inner: Html)`, as células de `table` e o valor de `dl`. Assim, uma string de HTML antiga não é escapada de novo sem aviso, e o compilador aponta cada chamador.
+- **Ícones SVG:** passam pelo `html` com o `path` escapado, que não muda nada nos dados de caminho, em vez de `raw`.
+
 ## 4. Pastas por contexto
 
 ### Alvo

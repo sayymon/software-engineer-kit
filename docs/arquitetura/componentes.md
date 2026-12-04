@@ -74,7 +74,7 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
 | `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |
 | `styles/tokens.css`, `global.css`, `glass.css`, `stage.css`, `som.css` | `common/styles/` |
-| `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`. Na 4.5, o `entity.ts` ficou com o esqueleto da nota e cada contexto registra a estratégia dos seus tipos em `render/notas.ts`; a API de um fluxo foi para `flows/render/api.ts`. O `api.ts` que fica no `common` tem o índice, o grafo, o Ecossistema e as jornadas da home. |
+| `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`. Na Fase 2, `common/render/html.ts` passou a ser o template de HTML seguro (`html`, `raw`, `juntar`): todo renderizador monta HTML com ele, e o `esc(` só existe lá. Na 4.5, o `entity.ts` ficou com o esqueleto da nota e cada contexto registra a estratégia dos seus tipos em `render/notas.ts`; a API de um fluxo foi para `flows/render/api.ts`. O `api.ts` que fica no `common` tem o índice, o grafo, o Ecossistema e as jornadas da home. |
 | (novo) | `notas.ts`, na raiz de `site/src` (feito na 4.5): raiz de composição das notas, como o `lib/kit`. Junta `NOTAS_CATALOG`, `NOTAS_JOURNEYS` e `NOTAS_FLOWS` e dá o `renderEntity(ctx, page)` que a rota da nota chama. |
 | `pages/` | fica: só rotas, que chamam os contextos. Com `layouts/`, é a composição do site e pode importar qualquer contexto. |
 
