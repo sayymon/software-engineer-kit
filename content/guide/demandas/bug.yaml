@@ -24,6 +24,15 @@ demandas:
         ramo: fix/boleto-vencido
         rotulo: "PR da correção"
         tag: "v1.4.1"
+artefatos:
+  - id: plano_de_reparo_de_dados
+    nome: "Plano de reparo de dados"
+    descricao: "Como corrigir e conferir os dados já corrompidos ou perdidos, quem foi afetado e o aviso a cada um"
+    exemplo: "1.240 saldos recalculados a partir do histórico, testados em cópia, com aviso por e-mail"
+    tipo: documento
+    subtipo: plano
+    status: rascunho
+    publico: false
 raias:
   - id: bug_orq
     nome: Orquestração do bug
@@ -146,7 +155,7 @@ decisoes:
     raia: bug_orq
     tipo: chamada
     raia_chamada: bug_tri
-    rotulo: Triar e classificar o bug
+    rotulo: "Triar e classificar o bug"
     condicao: ''
     proximo:
     - para: bug_orq_c3
@@ -157,14 +166,18 @@ decisoes:
       condicao: comportamento_esperado
     - para: bug_orq_e3
       condicao: pedido_feature
+    - para: bug_orq_e5
+      condicao: duplicado
+    - para: bug_orq_e6
+      condicao: reclassificar_como_seguranca
     estado: {}
     entradas: [relato_do_bug, passos_de_reproducao, ambiente_do_bug, logs_do_bug, registro_visual_do_bug]
     saidas: [tipo_defeito, severidade_bug, prioridade, hotfix_aberto, item_de_backlog, resposta_ao_relator, demanda_de_feature, muda_jornada, justificativa_da_severidade, paliativo_aplicado, mitigacao_paliativa]
     playbook: pb_bug_orq_c2
-    layout:
-      coluna: 2
     status: rascunho
     publico: false
+    layout:
+      coluna: 2
   - id: bug_orq_c3
     raia: bug_orq
     tipo: chamada
@@ -185,23 +198,24 @@ decisoes:
   - id: bug_orq_g1
     raia: bug_orq
     tipo: bifurcacao
-    rotulo: É hotfix?
-    condicao: A triagem abriu a correção como hotfix?
+    rotulo: "É hotfix?"
+    condicao: "A triagem abriu a correção como hotfix?"
     proximo:
     - para: bug_orq_c7
-      condicao: 'sim: hotfix segue direto para a validação e entrega'
+      condicao: "sim: hotfix segue direto para a validação e entrega"
     - para: bug_orq_c4
-      condicao: 'não: publicar e rodar a regressão'
+      condicao: "não: publicar e rodar a regressão"
     estado: {}
-    entradas:
-    - prioridade
+    entradas: [prioridade]
     papel: tech_lead
     informado: [suporte, stakeholder]
+    apoio: [sre]
+    consultado: [qa]
     playbook: pb_bug_orq_g1
-    layout:
-      coluna: 4
     status: rascunho
     publico: false
+    layout:
+      coluna: 4
   - id: bug_orq_c4
     raia: bug_orq
     tipo: chamada
@@ -353,6 +367,28 @@ decisoes:
     status: rascunho
     publico: false
   # ---- raia bug_rep: Reprodução ----
+  - id: bug_orq_e5
+    raia: bug_orq
+    tipo: fim
+    rotulo: "Duplicado: vinculado ao bug existente"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: duplicado
+    playbook: pb_bug_orq_e5
+    status: rascunho
+    publico: false
+  - id: bug_orq_e6
+    raia: bug_orq
+    tipo: fim
+    rotulo: "Reclassificado como segurança"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: reclassificar_como_seguranca
+    playbook: pb_bug_orq_e6
+    status: rascunho
+    publico: false
   - id: bug_rep_s0
     raia: bug_rep
     tipo: inicio
@@ -483,88 +519,70 @@ decisoes:
   - id: bug_rep_g1
     raia: bug_rep
     tipo: bifurcacao
-    rotulo: Reproduziu?
-    condicao: Reproduziu?
+    rotulo: "Reproduziu?"
+    condicao: "Reproduziu?"
     proximo:
     - para: bug_rep_e1
       condicao: sim
     - para: bug_rep_t2
-      condicao: não
+      condicao: "não"
     estado:
-      reproduzido: sim|nao
-    entradas:
-    - reproduzido
-    - passos_de_reproducao
+      reproduzido: "sim|nao"
+    entradas: [reproduzido, passos_de_reproducao]
     papel: qa
+    apoio: [dev]
     playbook: pb_bug_rep_g1
-    layout:
-      coluna: 2
     status: rascunho
     publico: false
+    layout:
+      coluna: 2
   - id: bug_rep_t2
     raia: bug_rep
     tipo: tarefa
-    rotulo: Coletar evidências e tentar de novo
+    rotulo: "Coletar evidências e tentar de novo"
     condicao: ''
     proximo:
     - para: bug_rep_g2
       condicao: ''
     estado:
       reproduzido: nao
-    entradas:
-    - relato_do_bug
-    - ambiente_do_bug
-    - logs_do_bug
-    saidas:
-    - logs_do_bug
-    - estado_dos_dados
-    - registro_visual_do_bug
-    - passos_de_reproducao
+    entradas: [relato_do_bug, ambiente_do_bug, logs_do_bug]
+    saidas: [logs_do_bug, estado_dos_dados, registro_visual_do_bug, passos_de_reproducao]
     subtarefas:
-    - id: bug_rep_t2_st1
-      categorias_ferramenta: [cf_observabilidade]
-      rotulo: Ampliar a coleta para outros serviços e um período maior
-      papel: dev
-      apoio:
-      - sre
-      entradas:
-      - logs_do_bug
-      saidas:
-      - logs_do_bug
-      tecnicas:
-      - tecnica: tec_logs_e_rastreamento
-        uso: obrigatoria
-        porque: a causa pode estar num serviço vizinho ou começar antes do horário relatado
-      exemplo: Rastros de pagamentos e cupons nas 2 horas anteriores; 4 erros parecidos em outras contas.
-      status: rascunho
-    - id: bug_rep_t2_st2
-      categorias_ferramenta: [cf_comunicacao_da_equipe]
-      rotulo: Pedir ao relator gravação de tela ou dados adicionais
-      papel: suporte
-      entradas:
-      - relato_do_bug
-      saidas:
-      - registro_visual_do_bug
-      exemplo: O comprador enviou a gravação; o erro só aparece com o cupom aplicado depois do frete.
-      status: rascunho
-    - id: bug_rep_t2_st3
-      categorias_ferramenta: [cf_testes_automatizados]
-      rotulo: Tentar em ambiente próximo de produção com dados mascarados
-      papel: qa
-      apoio:
-      - dev
-      entradas:
-      - logs_do_bug
-      - registro_visual_do_bug
-      saidas:
-      - estado_dos_dados
-      - passos_de_reproducao
-      tecnicas:
-      - tecnica: tec_mascaramento_de_dados
-        uso: obrigatoria
-        porque: dados próximos dos reais reproduzem sem expor pessoas
-      exemplo: Reproduzido em homologação com cópia mascarada do pedido 98213.
-      status: rascunho
+      - id: bug_rep_t2_st1
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Ampliar a coleta para outros serviços e um período maior"
+        papel: dev
+        apoio: [sre]
+        entradas: [logs_do_bug]
+        saidas: [logs_do_bug]
+        tecnicas:
+          - tecnica: tec_logs_e_rastreamento
+            uso: obrigatoria
+            porque: "a causa pode estar num serviço vizinho ou começar antes do horário relatado"
+        exemplo: "Rastros de pagamentos e cupons nas 2 horas anteriores; 4 erros parecidos em outras contas."
+        status: rascunho
+      - id: bug_rep_t2_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Pedir ao relator gravação de tela ou dados adicionais"
+        papel: suporte
+        entradas: [relato_do_bug]
+        saidas: [registro_visual_do_bug]
+        exemplo: "O comprador enviou a gravação; o erro só aparece com o cupom aplicado depois do frete."
+        status: rascunho
+      - id: bug_rep_t2_st3
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Tentar em ambiente próximo de produção com dados mascarados"
+        papel: qa
+        apoio: [dev]
+        entradas: [logs_do_bug, registro_visual_do_bug]
+        saidas: [estado_dos_dados, passos_de_reproducao]
+        tecnicas:
+          - tecnica: tec_mascaramento_de_dados
+            uso: obrigatoria
+            porque: "dados próximos dos reais reproduzem sem expor pessoas"
+        exemplo: "Reproduzido em homologação com cópia mascarada do pedido 98213."
+        status: rascunho
     playbook: pb_bug_rep_t2
     layout:
       coluna: 3
@@ -573,25 +591,24 @@ decisoes:
   - id: bug_rep_g2
     raia: bug_rep
     tipo: bifurcacao
-    rotulo: Reproduz com as novas evidências?
-    condicao: Reproduz com as novas evidências?
+    rotulo: "Reproduz com as novas evidências?"
+    condicao: "Reproduz com as novas evidências?"
     proximo:
     - para: bug_rep_e1
       condicao: sim
     - para: bug_rep_e2
-      condicao: não
+      condicao: "não"
     estado:
-      reproduzido: sim|nao
-    entradas:
-    - passos_de_reproducao
-    - registro_visual_do_bug
+      reproduzido: "sim|nao"
+    entradas: [passos_de_reproducao, registro_visual_do_bug]
     papel: qa
     apoio: [dev]
+    consultado: [suporte]
     playbook: pb_bug_rep_g2
-    layout:
-      coluna: 4
     status: rascunho
     publico: false
+    layout:
+      coluna: 4
   - id: bug_rep_e1
     raia: bug_rep
     tipo: fim
@@ -634,16 +651,33 @@ decisoes:
   - id: bug_tri_s0
     raia: bug_tri
     tipo: inicio
-    rotulo: Bug reproduzido, triar
+    rotulo: "Bug reproduzido, triar"
     condicao: ''
     proximo:
-    - para: bug_tri_g1
+    - para: bug_tri_g6
       condicao: ''
     estado: {}
     entradas: [relato_do_bug, passos_de_reproducao]
     playbook: pb_bug_tri_s0
     layout:
       coluna: 0
+    status: rascunho
+    publico: false
+  - id: bug_tri_g6
+    raia: bug_tri
+    tipo: bifurcacao
+    rotulo: "Já existe bug aberto com o mesmo sintoma ou a mesma causa?"
+    condicao: "Já existe bug aberto com o mesmo sintoma ou a mesma causa?"
+    proximo:
+    - para: bug_tri_t8
+      condicao: "sim, vincular ao existente e fechar como duplicado"
+    - para: bug_tri_g1
+      condicao: "não"
+    estado: {}
+    entradas: [relato_do_bug, passos_de_reproducao]
+    papel: qa
+    apoio: [suporte]
+    playbook: pb_bug_tri_g6
     status: rascunho
     publico: false
   - id: bug_tri_g1
@@ -680,7 +714,7 @@ decisoes:
   - id: bug_tri_t1
     raia: bug_tri
     tipo: tarefa
-    rotulo: Responder e documentar o comportamento esperado
+    rotulo: "Responder e documentar o comportamento esperado"
     condicao: ''
     proximo:
     - para: bug_tri_e3
@@ -692,20 +726,28 @@ decisoes:
     subtarefas:
       - id: bug_tri_t1_st1
         categorias_ferramenta: [cf_rastreio_de_tarefas]
-        exemplo: "Resposta ao relator: \"Este é o comportamento previsto no requisito RF-12: o cupom só vale para a primeira compra. Segue o link da regra\"."
         rotulo: "Redigir a resposta citando o requisito"
         papel: qa
         apoio: [pm]
         entradas: [relato_do_bug, requisito_de_referencia]
         saidas: [resposta_ao_relator]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: recomendada
+            porque: "a spec e o critério de aceitação dizem o que é esperado"
+        exemplo: "Resposta ao relator: \"Este é o comportamento previsto no requisito RF-12: o cupom só vale para a primeira compra. Segue o link da regra\"."
         status: rascunho
       - id: bug_tri_t1_st2
         categorias_ferramenta: [cf_comunicacao_da_equipe]
-        exemplo: "A resposta foi enviada em 1 hora. Como é a 3ª vez no mês que chega essa dúvida, abre-se uma tarefa para deixar a regra visível na tela do cupom."
         rotulo: "Enviar a resposta e avaliar a melhoria de UX"
         papel: pm
         entradas: [resposta_ao_relator]
         saidas: [resposta_ao_relator]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "mostra quem mais precisa saber da resposta e da melhoria"
+        exemplo: "A resposta foi enviada em 1 hora. Como é a 3ª vez no mês que chega essa dúvida, abre-se uma tarefa para deixar a regra visível na tela do cupom."
         status: rascunho
     playbook: pb_bug_tri_t1
     layout:
@@ -715,7 +757,7 @@ decisoes:
   - id: bug_tri_t2
     raia: bug_tri
     tipo: tarefa
-    rotulo: Encaminhar como demanda de feature
+    rotulo: "Encaminhar como demanda de feature"
     condicao: ''
     proximo:
     - para: bug_tri_e4
@@ -739,44 +781,96 @@ decisoes:
         status: rascunho
       - id: bug_tri_t2_st2
         categorias_ferramenta: [cf_comunicacao_da_equipe]
-        exemplo: "Mensagem ao relator: \"Isso é uma melhoria, não um defeito. Ela entrou no fluxo de produtos e você acompanha pelo novo link\"."
         rotulo: "Avisar o relator sobre o novo caminho"
         papel: pm
         entradas: [demanda_de_feature]
         saidas: [resposta_ao_relator]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "leva o contexto de quem pediu à nova demanda"
+        exemplo: "Mensagem ao relator: \"Isso é uma melhoria, não um defeito. Ela entrou no fluxo de produtos e você acompanha pelo novo link\"."
         status: rascunho
     playbook: pb_bug_tri_t2
     layout:
       coluna: 2
     status: rascunho
     publico: false
+  - id: bug_tri_t8
+    raia: bug_tri
+    tipo: tarefa
+    rotulo: "Vincular ao bug existente e somar as evidências"
+    condicao: ''
+    proximo:
+    - para: bug_tri_e5
+      condicao: ''
+    estado: {}
+    entradas: [relato_do_bug, passos_de_reproducao]
+    saidas: [relato_do_bug, resposta_ao_relator]
+    subtarefas:
+      - id: bug_tri_t8_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Confirmar que sintoma ou causa são os mesmos do bug aberto"
+        papel: qa
+        entradas: [relato_do_bug, passos_de_reproducao]
+        saidas: [relato_do_bug]
+        tecnicas:
+          - tecnica: tec_logs_e_rastreamento
+            uso: recomendada
+            porque: "compara a assinatura do erro entre os dois relatos"
+        exemplo: "O relato de \"cupom some no checkout\" tem a mesma mensagem de erro do bug aberto há 3 dias."
+        status: rascunho
+      - id: bug_tri_t8_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Somar as evidências ao bug existente e fechar este como duplicado"
+        papel: qa
+        apoio: [suporte]
+        entradas: [relato_do_bug]
+        saidas: [relato_do_bug]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "lista o que foi somado, para nada se perder"
+        exemplo: "Logs e passos do novo relato anexados ao bug existente; este ticket fechado com link para ele."
+        status: rascunho
+      - id: bug_tri_t8_st3
+        categorias_ferramenta: [cf_suporte_e_atendimento]
+        rotulo: "Avisar quem reportou que o problema já é conhecido"
+        papel: suporte
+        entradas: [relato_do_bug]
+        saidas: [resposta_ao_relator]
+        exemplo: "Resposta ao relator: já é conhecido, está em correção, e quem acompanha recebe o aviso do bug existente."
+        status: rascunho
+    playbook: pb_bug_tri_t8
+    status: rascunho
+    publico: false
   - id: bug_tri_g2
     raia: bug_tri
     tipo: bifurcacao
-    rotulo: É um potencial incidente?
-    condicao: É um potencial incidente?
+    rotulo: "É um potencial incidente?"
+    condicao: "É um potencial incidente?"
     proximo:
     - para: bug_tri_t3
-      condicao: sim, pelo menos um critério atendido
-    - para: bug_tri_t4
-      condicao: não, nenhum critério atendido
+      condicao: "sim, pelo menos um critério atendido"
+    - para: bug_tri_g7
+      condicao: "não, nenhum critério atendido"
     estado:
-      potencial_incidente: sim|nao
-      criterios_incidente: 'lista dos critérios atendidos: raio_impacto, perda_corrupcao_dados, seguranca_compliance, dinheiro, degradacao_crescente_ou_sem_contorno, janela_critica'
-      janela_critica: sim|nao
-      tipo_janela: sazonal|repentina|freeze|manutencao|nenhuma
+      potencial_incidente: "sim|nao"
+      criterios_incidente: "lista dos critérios atendidos: raio_impacto, perda_corrupcao_dados, seguranca_compliance, dinheiro, degradacao_crescente_ou_sem_contorno, janela_critica"
+      janela_critica: "sim|nao"
+      tipo_janela: "sazonal|repentina|freeze|manutencao|nenhuma"
     entradas: [relato_do_bug, passos_de_reproducao, logs_do_bug]
     saidas: [potencial_incidente, criterios_incidente, janela_critica, tipo_janela]
     tecnicas:
-      - tecnica: tec_blast_radius
-        uso: obrigatoria
-        porque: "o critério de raio de impacto pede número, não impressão"
-      - tecnica: tec_matriz_severidade
-        uso: recomendada
-        porque: "o mesmo critério de gravidade usado no incidente evita dois pesos e duas medidas"
-      - tecnica: tec_slo_sli
-        uso: opcional
-        porque: "mostra se o indicador do serviço já está degradado"
+    - tecnica: tec_blast_radius
+      uso: obrigatoria
+      porque: "o critério de raio de impacto pede número, não impressão"
+    - tecnica: tec_matriz_severidade
+      uso: recomendada
+      porque: "o mesmo critério de gravidade usado no incidente evita dois pesos e duas medidas"
+    - tecnica: tec_slo_sli
+      uso: opcional
+      porque: "mostra se o indicador do serviço já está degradado"
     papel: qa
     apoio: [sre]
     consultado: [pm]
@@ -785,33 +879,54 @@ decisoes:
       coluna: 2
     status: rascunho
     publico: false
+  - id: bug_tri_g7
+    raia: bug_tri
+    tipo: bifurcacao
+    rotulo: "O defeito expõe dados ou permite acesso indevido?"
+    condicao: "O defeito expõe dados ou permite acesso indevido?"
+    proximo:
+    - para: bug_tri_e6
+      condicao: "sim, seguir pelo fluxo de segurança, em ramo restrito"
+    - para: bug_tri_t4
+      condicao: "não"
+    estado: {}
+    entradas: [relato_do_bug, passos_de_reproducao, logs_do_bug]
+    papel: qa
+    apoio: [seguranca]
+    playbook: pb_bug_tri_g7
+    status: rascunho
+    publico: false
   - id: bug_tri_t3
     raia: bug_tri
     tipo: tarefa
-    rotulo: Acionar o incidente e seguir com a correção em paralelo
+    rotulo: "Acionar o incidente e seguir com a correção em paralelo"
     condicao: ''
     proximo:
-    - para: bug_tri_t4
+    - para: bug_tri_g7
       condicao: ''
     estado:
       potencial_incidente: sim
-      criterios_incidente: registrar os critérios atendidos no ticket do bug e do incidente
+      criterios_incidente: "registrar os critérios atendidos no ticket do bug e do incidente"
     ligacoes:
     - demanda_destino: incidente
       para: inc_orq_s0
-      condicao: 'pelo menos um critério: raio de impacto (quantos usuários, creators ou compras afetados), perda ou corrupção de dados, segurança ou compliance, dinheiro (pagamentos, repasses), degradação crescente ou sem contorno'
+      condicao: "pelo menos um critério: raio de impacto (quantos usuários, creators ou compras afetados), perda ou corrupção de dados, segurança ou compliance, dinheiro (pagamentos, repasses), degradação crescente ou sem contorno"
       tipo: aciona
-      rotulo: Bug vira potencial incidente
+      rotulo: "Bug vira potencial incidente"
     entradas: [passos_de_reproducao, criterios_incidente, potencial_incidente, logs_do_bug, ambiente_do_bug]
     saidas: [incidente_aberto, relato_do_bug]
     subtarefas:
       - id: bug_tri_t3_st1
         categorias_ferramenta: [cf_rastreio_de_tarefas]
-        exemplo: "Critérios atendidos no ticket: o defeito afeta o fluxo de pagamento e atinge mais de 5% dos clientes."
         rotulo: "Registrar os critérios atendidos no ticket"
         papel: qa
         entradas: [criterios_incidente, potencial_incidente]
         saidas: [relato_do_bug]
+        tecnicas:
+          - tecnica: tec_matriz_severidade
+            uso: recomendada
+            porque: "cada critério de incidente vira um fato registrado"
+        exemplo: "Critérios atendidos no ticket: o defeito afeta o fluxo de pagamento e atinge mais de 5% dos clientes."
         status: rascunho
       - id: bug_tri_t3_st2
         categorias_ferramenta: [cf_rastreio_de_tarefas]
@@ -823,9 +938,9 @@ decisoes:
         saidas: [incidente_aberto]
         status: rascunho
         tecnicas:
-        - tecnica: tec_incident_command
-          uso: recomendada
-          porque: "responde à pergunta-chave: O incidente já foi aberto e quem é o incident commander"
+          - tecnica: tec_incident_command
+            uso: recomendada
+            porque: "responde à pergunta-chave: O incidente já foi aberto e quem é o incident commander"
       - id: bug_tri_t3_st3
         categorias_ferramenta: [cf_rastreio_de_tarefas]
         exemplo: "Para o incidente seguem 4 evidências: horário da primeira falha, versão afetada, identificador de 3 compras e o trecho do log."
@@ -847,14 +962,14 @@ decisoes:
   - id: bug_tri_t4
     raia: bug_tri
     tipo: tarefa
-    rotulo: Avaliar severidade e prioridade
+    rotulo: "Avaliar severidade e prioridade"
     condicao: ''
     proximo:
-    - para: bug_tri_g3
+    - para: bug_tri_g8
       condicao: ''
     estado:
-      severidade_bug: bloqueante|alta|media|baixa
-      prioridade: hotfix|backlog
+      severidade_bug: "bloqueante|alta|media|baixa"
+      prioridade: "hotfix|backlog"
     entradas: [relato_do_bug, passos_de_reproducao, potencial_incidente, logs_do_bug, ambiente_do_bug]
     saidas: [avaliacao_de_impacto, severidade_bug, prioridade, muda_jornada, justificativa_da_severidade]
     subtarefas:
@@ -872,7 +987,7 @@ decisoes:
             porque: "mede quantos usuários e qual fluxo o defeito atinge"
         status: rascunho
       - id: bug_tri_t4_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_analise_de_uso_do_produto]
         exemplo: "Existe contorno: o cliente consegue concluir a compra pelo aplicativo. O contorno exige uma etapa extra, mas é aceitável por alguns dias."
         rotulo: "Verificar se há contorno aceitável"
         papel: pm
@@ -902,77 +1017,152 @@ decisoes:
       coluna: 4
     status: rascunho
     publico: false
+  - id: bug_tri_g8
+    raia: bug_tri
+    tipo: bifurcacao
+    rotulo: "O defeito veio de uma entrega recente que pode ser revertida?"
+    condicao: "O defeito veio de uma entrega recente que pode ser revertida?"
+    proximo:
+    - para: bug_tri_t9
+      condicao: "sim, reverter a entrega como mitigação enquanto corrige"
+    - para: bug_tri_g3
+      condicao: "não, seguir a prioridade"
+    estado: {}
+    entradas: [avaliacao_de_impacto, severidade_bug]
+    papel: tech_lead
+    apoio: [sre]
+    playbook: pb_bug_tri_g8
+    status: rascunho
+    publico: false
+  - id: bug_tri_t9
+    raia: bug_tri
+    tipo: tarefa
+    rotulo: "Reverter a entrega recente como mitigação"
+    condicao: ''
+    proximo:
+    - para: bug_tri_g3
+      condicao: ''
+    estado: {}
+    entradas: [avaliacao_de_impacto, severidade_bug]
+    saidas: [paliativo_aplicado, mitigacao_paliativa]
+    subtarefas:
+      - id: bug_tri_t9_st1
+        categorias_ferramenta: [cf_controle_de_versao]
+        rotulo: "Identificar a entrega que introduziu o defeito"
+        papel: dev
+        entradas: [avaliacao_de_impacto, severidade_bug]
+        saidas: [paliativo_aplicado]
+        tecnicas:
+          - tecnica: tec_bisect
+            uso: recomendada
+            porque: "acha a mudança exata que introduziu o defeito"
+        exemplo: "O defeito começou na versão 4.12.0, de terça; a anterior não tem o problema."
+        status: rascunho
+      - id: bug_tri_t9_st2
+        categorias_ferramenta: [cf_integracao_e_entrega_continuas]
+        rotulo: "Reverter a entrega e confirmar que o sintoma sumiu"
+        papel: sre
+        apoio: [devops]
+        entradas: [paliativo_aplicado]
+        saidas: [paliativo_aplicado, mitigacao_paliativa]
+        tecnicas:
+          - tecnica: tec_rollback
+            uso: obrigatoria
+            porque: "voltar à versão anterior costuma ser mais rápido e seguro que um hotfix"
+        exemplo: "Versão 4.12.0 revertida para a 4.11.3; a taxa de erro do checkout voltou ao normal em 6 minutos."
+        status: rascunho
+      - id: bug_tri_t9_st3
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Registrar que a correção definitiva continua pendente"
+        papel: tech_lead
+        entradas: [paliativo_aplicado]
+        saidas: [paliativo_aplicado]
+        tecnicas:
+          - tecnica: tec_acoes_corretivas
+            uso: recomendada
+            porque: "a mitigação precisa de dono e data para a correção real"
+        exemplo: "Ticket do bug segue aberto, com a nota: a reversão é paliativa e a 4.12.0 só volta com a correção."
+        status: rascunho
+    playbook: pb_bug_tri_t9
+    status: rascunho
+    publico: false
   - id: bug_tri_g3
     raia: bug_tri
     tipo: bifurcacao
-    rotulo: Afetado por janela crítica ou sazonalidade?
-    condicao: O fluxo é afetado por janela crítica, evento repentino ou sazonalidade?
+    rotulo: "Afetado por janela crítica ou sazonalidade?"
+    condicao: "O fluxo é afetado por janela crítica, evento repentino ou sazonalidade?"
     proximo:
     - para: bug_tri_g4
-      condicao: sim, há janela crítica ativa
+      condicao: "sim, há janela crítica ativa"
     - para: bug_tri_g5
-      condicao: não, sem janela crítica
+      condicao: "não, sem janela crítica"
     estado:
-      janela_critica: sim|nao
-      tipo_janela: sazonal|repentina|freeze|manutencao|nenhuma
+      janela_critica: "sim|nao"
+      tipo_janela: "sazonal|repentina|freeze|manutencao|nenhuma"
     entradas: [janela_critica, tipo_janela]
     saidas: [janela_critica, tipo_janela]
     tecnicas:
-      - tecnica: tec_calendario_eventos_criticos
-        uso: obrigatoria
-        porque: "a janela crítica só aparece quando alguém consulta o calendário"
-      - tecnica: tec_status_de_janela
-        uso: recomendada
-        porque: "mostra se há freeze ou manutenção em vigor agora"
+    - tecnica: tec_calendario_eventos_criticos
+      uso: obrigatoria
+      porque: "a janela crítica só aparece quando alguém consulta o calendário"
+    - tecnica: tec_status_de_janela
+      uso: recomendada
+      porque: "mostra se há freeze ou manutenção em vigor agora"
     papel: tech_lead
     apoio: [pm]
+    consultado: [sre]
     playbook: pb_bug_tri_g3
-    layout:
-      coluna: 5
     status: rascunho
     publico: false
+    layout:
+      coluna: 5
   - id: bug_tri_g4
     raia: bug_tri
     tipo: bifurcacao
-    rotulo: A janela pede correção imediata ou adiamento?
-    condicao: A janela pede correção imediata ou adiamento?
+    rotulo: "A janela pede correção imediata ou adiamento?"
+    condicao: "A janela pede correção imediata ou adiamento?"
     proximo:
     - para: bug_tri_t6
-      condicao: correção imediata (hotfix)
+      condicao: "correção imediata (hotfix)"
     - para: bug_tri_t5
-      condicao: adiar com mitigação paliativa
+      condicao: "adiar com mitigação paliativa"
     - para: bug_tri_g5
-      condicao: a janela não altera a decisão
+      condicao: "a janela não altera a decisão"
     estado:
-      prioridade: hotfix|backlog
-      tipo_janela: sazonal|repentina|freeze|manutencao
+      prioridade: "hotfix|backlog"
+      tipo_janela: "sazonal|repentina|freeze|manutencao"
     entradas: [tipo_janela, avaliacao_de_impacto, severidade_bug]
     saidas: [prioridade]
     tecnicas:
-      - tecnica: tec_code_freeze
-        uso: condicional
-        quando: {todos: [{var: tipo_janela, em: [freeze, manutencao]}]}
-        porque: "em freeze, o hotfix só sai com exceção aprovada"
-      - tecnica: tec_hotfix
-        uso: recomendada
-        porque: "a correção imediata é a menor mudança que resolve"
+    - tecnica: tec_code_freeze
+      uso: condicional
+      quando:
+        todos:
+        - var: tipo_janela
+          em: [freeze, manutencao]
+      porque: "em freeze, o hotfix só sai com exceção aprovada"
+    - tecnica: tec_hotfix
+      uso: recomendada
+      porque: "a correção imediata é a menor mudança que resolve"
     papel: tech_lead
     aprova: pm
+    apoio: [sre]
+    consultado: [qa]
     playbook: pb_bug_tri_g4
-    layout:
-      coluna: 6
     status: rascunho
     publico: false
+    layout:
+      coluna: 6
   - id: bug_tri_t5
     raia: bug_tri
     tipo: tarefa
-    rotulo: Aplicar paliativo e adiar a correção para depois da janela
+    rotulo: "Aplicar paliativo e adiar a correção para depois da janela"
     condicao: ''
     proximo:
     - para: bug_tri_t7
       condicao: ''
     estado:
-      prioridade: backlog  # com data de retomada logo após a janela
+      prioridade: backlog
       mitigacao_paliativa: sim
     entradas: [tipo_janela, avaliacao_de_impacto]
     saidas: [paliativo_aplicado, mitigacao_paliativa, prioridade, item_de_backlog]
@@ -1003,7 +1193,10 @@ decisoes:
         tecnicas:
           - tecnica: tec_code_freeze
             uso: condicional
-            quando: {todos: [{var: tipo_janela, em: [freeze, manutencao]}]}
+            quando:
+              todos:
+              - var: tipo_janela
+                em: [freeze, manutencao]
             porque: "a retomada acompanha o fim do freeze ou da manutenção"
         status: rascunho
     playbook: pb_bug_tri_t5
@@ -1040,7 +1233,7 @@ decisoes:
   - id: bug_tri_t6
     raia: bug_tri
     tipo: tarefa
-    rotulo: Abrir hotfix com escopo mínimo
+    rotulo: "Abrir hotfix com escopo mínimo"
     condicao: ''
     proximo:
     - para: bug_tri_e1
@@ -1073,7 +1266,10 @@ decisoes:
         tecnicas:
           - tecnica: tec_feature_flags
             uso: condicional
-            quando: {todos: [{var: janela_critica, igual: "sim"}]}
+            quando:
+              todos:
+              - var: janela_critica
+                igual: sim
             porque: "em janela crítica, a flag contorna o defeito sem deploy grande"
           - tecnica: tec_rollback
             uso: opcional
@@ -1099,7 +1295,7 @@ decisoes:
   - id: bug_tri_t7
     raia: bug_tri
     tipo: tarefa
-    rotulo: Priorizar no backlog com prazo
+    rotulo: "Priorizar no backlog com prazo"
     condicao: ''
     proximo:
     - para: bug_tri_e2
@@ -1200,6 +1396,30 @@ decisoes:
     status: rascunho
     publico: false
   # ---- raia bug_cor: Correção ----
+  - id: bug_tri_e5
+    raia: bug_tri
+    tipo: fim
+    rotulo: Duplicado
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: duplicado
+    saidas: [relato_do_bug, resposta_ao_relator]
+    playbook: pb_bug_tri_e5
+    status: rascunho
+    publico: false
+  - id: bug_tri_e6
+    raia: bug_tri
+    tipo: fim
+    rotulo: "Reclassificar como segurança"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: reclassificar_como_seguranca
+    saidas: [relato_do_bug]
+    playbook: pb_bug_tri_e6
+    status: rascunho
+    publico: false
   - id: bug_cor_s0
     raia: bug_cor
     tipo: inicio
@@ -1217,7 +1437,7 @@ decisoes:
   - id: bug_cor_t1
     raia: bug_cor
     tipo: tarefa
-    rotulo: Isolar a causa raiz
+    rotulo: "Isolar a causa raiz"
     condicao: ''
     proximo:
     - para: bug_cor_t2
@@ -1246,7 +1466,10 @@ decisoes:
         categorias_ferramenta: [cf_controle_de_versao]
         rotulo: "Localizar a mudança que introduziu o defeito"
         papel: dev
-        quando: {todos: [{var: reproduzido, igual: sim}]}
+        quando:
+          todos:
+          - var: reproduzido
+            igual: sim
         porque: "só dá para buscar no histórico quando o teste reproduz o defeito"
         entradas: [hipoteses_de_causa, teste_que_reproduz]
         saidas: [hipoteses_de_causa]
@@ -1272,6 +1495,10 @@ decisoes:
         apoio: [arquiteto]
         entradas: [causa_raiz]
         saidas: [causa_raiz]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "acha outros pontos do código com o mesmo padrão"
         exemplo: "O mesmo cache atende vale-presente; o caso entra na correção."
         status: rascunho
     playbook: pb_bug_cor_t1
@@ -1283,15 +1510,15 @@ decisoes:
         causas:
         - "Mudança recente apontada pelo bisect"
         - "Regra de negócio mal interpretada"
-      - nome: "Dados"
+      - nome: Dados
         causas:
         - "Registro em estado não previsto"
         - "Valor no limite: vazio, zero ou data vencida"
-      - nome: "Ambiente"
+      - nome: Ambiente
         causas:
         - "Configuração diferente entre ambientes"
         - "Dependência em outra versão"
-      - nome: "Processo"
+      - nome: Processo
         causas:
         - "Teste que não cobria o caso"
         - "Revisão sem o critério de aceite"
@@ -1303,10 +1530,10 @@ decisoes:
   - id: bug_cor_t2
     raia: bug_cor
     tipo: tarefa
-    rotulo: Corrigir com teste de regressão
+    rotulo: "Corrigir com teste de regressão"
     condicao: ''
     proximo:
-    - para: bug_cor_e1
+    - para: bug_cor_g1
       condicao: ''
     estado: {}
     saidas: [teste_que_reproduz, codigo_da_correcao, entrega_integrada]
@@ -1328,7 +1555,10 @@ decisoes:
         categorias_ferramenta: [cf_controle_de_versao]
         rotulo: "Corrigir na branch do hotfix com escopo mínimo"
         papel: dev
-        quando: {todos: [{var: prioridade, igual: hotfix}]}
+        quando:
+          todos:
+          - var: prioridade
+            igual: hotfix
         porque: "o hotfix não pode carregar mudanças que ainda não estão em produção"
         entradas: [hotfix_aberto, causa_raiz]
         saidas: [codigo_da_correcao]
@@ -1342,7 +1572,10 @@ decisoes:
         categorias_ferramenta: [cf_ide_e_editor]
         rotulo: "Implementar a correção mínima na causa raiz"
         papel: dev
-        quando: {todos: [{var: prioridade, igual: backlog}]}
+        quando:
+          todos:
+          - var: prioridade
+            igual: backlog
         porque: "fora do hotfix, a correção segue o fluxo normal do time"
         entradas: [causa_raiz, teste_que_reproduz]
         saidas: [codigo_da_correcao]
@@ -1352,10 +1585,17 @@ decisoes:
         categorias_ferramenta: [cf_sinalizadores_e_experimentos]
         rotulo: "Remover o paliativo aplicado na triagem"
         papel: dev
-        quando: {todos: [{var: mitigacao_paliativa, igual: sim}]}
+        quando:
+          todos:
+          - var: mitigacao_paliativa
+            igual: sim
         porque: "paliativo esquecido vira dívida e esconde a próxima falha"
         entradas: [paliativo_aplicado, codigo_da_correcao]
         saidas: [codigo_da_correcao]
+        tecnicas:
+          - tecnica: tec_feature_flags
+            uso: recomendada
+            porque: "a flag do paliativo precisa sair junto com a correção"
         exemplo: "A flag que escondia o campo de cupom no checkout é removida junto com a correção."
         status: rascunho
       - id: bug_cor_t2_st5
@@ -1373,6 +1613,78 @@ decisoes:
     playbook: pb_bug_cor_t2
     layout:
       coluna: 2
+    status: rascunho
+    publico: false
+  - id: bug_cor_g1
+    raia: bug_cor
+    tipo: bifurcacao
+    rotulo: "Há dados de clientes já corrompidos ou perdidos que o código corrigido não conserta?"
+    condicao: "Há dados de clientes já corrompidos ou perdidos que o código corrigido não conserta?"
+    proximo:
+    - para: bug_cor_t3
+      condicao: "sim, reparar os dados e avisar os afetados"
+    - para: bug_cor_e1
+      condicao: "não, seguir para a validação"
+    estado: {}
+    entradas: [causa_raiz, estado_dos_dados, codigo_da_correcao]
+    papel: dev
+    apoio: [engenheiro_de_dados]
+    consultado: [suporte]
+    playbook: pb_bug_cor_g1
+    status: rascunho
+    publico: false
+  - id: bug_cor_t3
+    raia: bug_cor
+    tipo: tarefa
+    rotulo: "Reparar os dados corrompidos e avisar quem foi afetado"
+    condicao: ''
+    proximo:
+    - para: bug_cor_e1
+      condicao: ''
+    estado: {}
+    entradas: [causa_raiz, estado_dos_dados, codigo_da_correcao]
+    saidas: [plano_de_reparo_de_dados]
+    subtarefas:
+      - id: bug_cor_t3_st1
+        categorias_ferramenta: [cf_migracao_de_banco]
+        rotulo: "Medir quais dados e quantas pessoas foram afetados"
+        papel: engenheiro_de_dados
+        apoio: [dev]
+        entradas: [causa_raiz, estado_dos_dados]
+        saidas: [plano_de_reparo_de_dados]
+        tecnicas:
+          - tecnica: tec_data_lineage
+            uso: recomendada
+            porque: "mostra de onde cada dado ruim veio, para medir o alcance"
+        exemplo: "1.240 saldos de vale-presente ficaram com valor negativo entre terça e quarta."
+        status: rascunho
+      - id: bug_cor_t3_st2
+        categorias_ferramenta: [cf_migracao_de_banco]
+        rotulo: "Escrever e testar o reparo em uma cópia antes de aplicar"
+        papel: engenheiro_de_dados
+        apoio: [dev]
+        entradas: [plano_de_reparo_de_dados, codigo_da_correcao]
+        saidas: [plano_de_reparo_de_dados]
+        tecnicas:
+          - tecnica: tec_rollback
+            uso: obrigatoria
+            porque: "o reparo de dados precisa de um caminho de volta"
+        exemplo: "Script que recalcula o saldo a partir do histórico, testado em uma cópia do banco, com contagem antes e depois."
+        status: rascunho
+      - id: bug_cor_t3_st3
+        categorias_ferramenta: [cf_suporte_e_atendimento]
+        rotulo: "Avisar quem foi afetado e registrar o que foi corrigido"
+        papel: suporte
+        consultado: [pm]
+        entradas: [plano_de_reparo_de_dados]
+        saidas: [plano_de_reparo_de_dados]
+        tecnicas:
+          - tecnica: tec_comunicacao_incidente
+            uso: recomendada
+            porque: "estrutura a mensagem: o que houve, o efeito e o que foi feito"
+        exemplo: "E-mail aos 1.240 clientes com o saldo corrigido e o motivo; protocolo de cada envio guardado."
+        status: rascunho
+    playbook: pb_bug_cor_t3
     status: rascunho
     publico: false
   - id: bug_cor_e1
@@ -1426,46 +1738,50 @@ decisoes:
   - id: bug_ent_g1
     raia: bug_ent
     tipo: bifurcacao
-    rotulo: Existe QA dedicado no time?
-    condicao: Existe QA dedicado no time?
+    rotulo: "Existe QA dedicado no time?"
+    condicao: "Existe QA dedicado no time?"
     proximo:
     - para: bug_ent_t2
-      condicao: sim, com QA dedicado
+      condicao: "sim, com QA dedicado"
     - para: bug_ent_t3
-      condicao: não, sem QA dedicado
+      condicao: "não, sem QA dedicado"
     estado:
-      tem_qa_dedicado: sim|nao
+      tem_qa_dedicado: "sim|nao"
     entradas: [tem_qa_dedicado]
     papel: tech_lead
+    consultado: [pm]
     playbook: pb_bug_ent_g1
-    layout:
-      coluna: 2
     status: rascunho
     publico: false
+    layout:
+      coluna: 2
   - id: bug_ent_t2
     raia: bug_ent
     tipo: tarefa
-    rotulo: QA valida a correção e explora cenários vizinhos
+    rotulo: "QA valida a correção e explora cenários vizinhos"
     condicao: ''
     proximo:
     - para: bug_ent_c2
       condicao: ''
     estado:
       tem_qa_dedicado: sim
-    saidas:
-    - validacao_da_correcao
+    saidas: [validacao_da_correcao]
     entradas: [entrega_integrada, passos_de_reproducao, causa_raiz]
     subtarefas:
       - id: bug_ent_t2_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Repetir o cenário do relato"
         papel: qa
         entradas: [passos_de_reproducao, entrega_integrada]
         saidas: [validacao_da_correcao]
+        tecnicas:
+          - tecnica: tec_teste_regressao
+            uso: obrigatoria
+            porque: "o cenário do relato vira teste que passa com a correção"
         exemplo: "Os 3 passos do relato no ambiente de testes: mensagem de cupom inválido, sem erro."
         status: rascunho
       - id: bug_ent_t2_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Explorar cenários vizinhos onde a mesma causa pode aparecer"
         papel: qa
         entradas: [causa_raiz, validacao_da_correcao]
@@ -1484,23 +1800,26 @@ decisoes:
   - id: bug_ent_t3
     raia: bug_ent
     tipo: tarefa
-    rotulo: 'Validação por par: autor demonstra a correção'
+    rotulo: "Validação por par: autor demonstra a correção"
     condicao: ''
     proximo:
     - para: bug_ent_c2
       condicao: ''
     estado:
       tem_qa_dedicado: nao
-    saidas:
-    - validacao_da_correcao
+    saidas: [validacao_da_correcao]
     entradas: [entrega_integrada, passos_de_reproducao, teste_que_reproduz]
     subtarefas:
       - id: bug_ent_t3_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_testes_automatizados]
         rotulo: "Demonstrar a correção a um par repetindo o relato"
         papel: dev
         entradas: [passos_de_reproducao, entrega_integrada]
         saidas: [validacao_da_correcao]
+        tecnicas:
+          - tecnica: tec_gemba_observa_o
+            uso: recomendada
+            porque: "ver o par repetir o relato mostra se a correção basta"
         exemplo: "O autor repete os 3 passos do relato com outra pessoa do time olhando."
         status: rascunho
       - id: bug_ent_t3_st2
@@ -1543,23 +1862,27 @@ decisoes:
   - id: bug_ent_t5
     raia: bug_ent
     tipo: tarefa
-    rotulo: Verificar em produção que o defeito não acontece mais
+    rotulo: "Verificar em produção que o defeito não acontece mais"
     condicao: ''
     proximo:
     - para: bug_ent_g2
       condicao: ''
     estado:
-      corrigido_em_producao: sim|nao
+      corrigido_em_producao: "sim|nao"
     saidas: [verificacao_em_producao, corrigido_em_producao]
     entradas: [passos_de_reproducao, logs_do_bug]
     subtarefas:
       - id: bug_ent_t5_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_observabilidade]
         rotulo: "Repetir o cenário do relato em produção"
         papel: qa
         apoio: [suporte]
         entradas: [passos_de_reproducao]
         saidas: [verificacao_em_producao, corrigido_em_producao]
+        tecnicas:
+          - tecnica: tec_reproducao_minima
+            uso: obrigatoria
+            porque: "repete em produção exatamente o cenário do relato"
         exemplo: "Com a conta de teste, o cupom expirado mostra a mensagem certa em produção."
         status: rascunho
       - id: bug_ent_t5_st2
@@ -1582,23 +1905,24 @@ decisoes:
   - id: bug_ent_g2
     raia: bug_ent
     tipo: bifurcacao
-    rotulo: Corrigido em produção?
-    condicao: Corrigido em produção?
+    rotulo: "Corrigido em produção?"
+    condicao: "Corrigido em produção?"
     proximo:
     - para: bug_ent_c3
       condicao: sim
     - para: bug_ent_e2
-      condicao: não, reabrir o isolamento da causa
+      condicao: "não, reabrir o isolamento da causa"
     estado:
-      corrigido_em_producao: sim|nao
+      corrigido_em_producao: "sim|nao"
     entradas: [verificacao_em_producao, corrigido_em_producao]
     papel: qa
     apoio: [sre]
+    consultado: [suporte]
     playbook: pb_bug_ent_g2
-    layout:
-      coluna: 6
     status: rascunho
     publico: false
+    layout:
+      coluna: 6
   - id: bug_ent_c3
     raia: bug_ent
     tipo: chamada
@@ -1620,7 +1944,7 @@ decisoes:
   - id: bug_ent_t6
     raia: bug_ent
     tipo: tarefa
-    rotulo: Fechar o bug e avisar quem reportou
+    rotulo: "Fechar o bug e avisar quem reportou"
     condicao: ''
     proximo:
     - para: bug_ent_e1
@@ -1635,6 +1959,10 @@ decisoes:
         papel: dev
         entradas: [causa_raiz, verificacao_em_producao]
         saidas: [relato_do_bug]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "confere se o ticket tem causa, correção, versão e link"
         exemplo: "Ticket fechado com a causa raiz, o link do PR e a versão 4.12.1."
         status: rascunho
       - id: bug_ent_t6_st2
@@ -1643,6 +1971,10 @@ decisoes:
         papel: suporte
         entradas: [relato_do_bug]
         saidas: [aviso_de_correcao]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "diz quem precisa saber que o defeito foi corrigido"
         exemplo: "Mensagem ao comprador e ao suporte: corrigido na versão 4.12.1."
         status: rascunho
     playbook: pb_bug_ent_t6
@@ -1705,7 +2037,7 @@ decisoes:
     saidas: [analise_de_escape, origem_escape, grafico_de_pareto]
     subtarefas:
       - id: bug_pre_t1_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
         rotulo: "Reconstruir o caminho do defeito até produção"
         papel: tech_lead
         apoio: [qa, dev]
@@ -1718,7 +2050,7 @@ decisoes:
         exemplo: "O defeito entrou com o cache de cupons, passou pelo review, pelos testes e pela homologação sem nenhum caso de expiração."
         status: rascunho
       - id: bug_pre_t1_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_analise_de_uso_do_produto]
         rotulo: "Classificar a origem do escape"
         papel: tech_lead
         entradas: [analise_de_escape]
@@ -1740,29 +2072,30 @@ decisoes:
   - id: bug_pre_g1
     raia: bug_pre
     tipo: bifurcacao
-    rotulo: 'Análise de escape: por que este bug chegou à produção?'
-    condicao: 'Análise de escape: por que este bug chegou à produção?'
+    rotulo: "Análise de escape: por que este bug chegou à produção?"
+    condicao: "Análise de escape: por que este bug chegou à produção?"
     proximo:
     - para: bug_pre_t2
-      condicao: faltou teste
+      condicao: "faltou teste"
     - para: bug_pre_t3
-      condicao: requisito ambíguo
+      condicao: "requisito ambíguo"
     - para: bug_pre_t4
-      condicao: a revisão não pegou
+      condicao: "a revisão não pegou"
     - para: bug_pre_t5
-      condicao: sem observabilidade ou alerta
+      condicao: "sem observabilidade ou alerta"
     - para: bug_pre_t6
-      condicao: mudança sem proteção
+      condicao: "mudança sem proteção"
     estado:
-      origem_escape: teste|requisito|revisao|observabilidade|protecao_mudanca
+      origem_escape: "teste|requisito|revisao|observabilidade|protecao_mudanca"
     entradas: [origem_escape, analise_de_escape, grafico_de_pareto]
     papel: tech_lead
     apoio: [qa]
+    consultado: [sre]
     playbook: pb_bug_pre_g1
-    layout:
-      coluna: 1
     status: rascunho
     publico: false
+    layout:
+      coluna: 1
   - id: bug_pre_t2
     raia: bug_pre
     tipo: tarefa
@@ -1936,13 +2269,13 @@ decisoes:
   - id: bug_pre_t7
     raia: bug_pre
     tipo: tarefa
-    rotulo: Registrar ação preventiva e acompanhar
+    rotulo: "Registrar ação preventiva e acompanhar"
     condicao: ''
     proximo:
     - para: bug_pre_e1
       condicao: ''
     estado:
-      acao_preventiva: registrada com dono, prazo e critério de pronto
+      acao_preventiva: "registrada com dono, prazo e critério de pronto"
     entradas: [analise_de_escape, teste_preventivo, criterios_de_aceite, regra_de_revisao, alerta_e_slo, protecao_da_mudanca]
     saidas: [registro_da_acao_preventiva, acao_preventiva, aprendizado_do_escape]
     subtarefas:
@@ -1955,15 +2288,19 @@ decisoes:
         exemplo: "Card do teste de contrato de cupons, dono do time de checkout, prazo de 2 semanas."
         status: rascunho
         tecnicas:
-        - tecnica: tec_acoes_corretivas
-          uso: recomendada
-          porque: "responde à pergunta-chave: Quem faz, até quando e como saberemos que funcionou"
+          - tecnica: tec_acoes_corretivas
+            uso: recomendada
+            porque: "responde à pergunta-chave: Quem faz, até quando e como saberemos que funcionou"
       - id: bug_pre_t7_st2
         categorias_ferramenta: [cf_base_de_conhecimento]
         rotulo: "Compartilhar o aprendizado com os times"
         papel: tech_lead
         entradas: [analise_de_escape, registro_da_acao_preventiva]
         saidas: [aprendizado_do_escape]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "mostra quais times podem ter o mesmo problema"
         exemplo: "Mensagem aos times: o que escapou, por quê e o que mudou, sem culpados."
         status: rascunho
     playbook: pb_bug_pre_t7
@@ -2103,21 +2440,20 @@ playbooks:
     resumo: 'Início da raia Reprodução. Responsabilidade: reproduzir o problema relatado.'
     status: rascunho
     publico: false
-  - evitar:
-    - Corrigir "no escuro" por intuição
-    - Descartar o relato por não reproduzir de primeira
-    fazer:
-    - Siga os passos do relato no ambiente equivalente
-    - Reduza ao caso mínimo (menos dados, menos passos)
-    - Anote o resultado esperado e o observado
-    id: pb_bug_rep_t1
+  - id: pb_bug_rep_t1
     exemplo: "Com o passo a passo do relator, o time reproduz o erro em ambiente de teste usando só um cupom e um produto, o menor caso possível."
+    resumo: "Objetivo: reproduzir o problema em ambiente controlado e deixar um teste automatizado que falha com o bug. Sem reprodução não há correção verificável. Procure o menor caso que mostra a falha."
     perguntas_chave: [pq_bug_rep_t1_1, pq_bug_rep_t1_2]
-    publico: false
-    resumo: Sem reprodução não há correção verificável. Procure o menor caso que mostra a falha.
+    fazer:
+    - "Siga os passos do relato no ambiente equivalente"
+    - "Reduza ao caso mínimo (menos dados, menos passos)"
+    - "Anote o resultado esperado e o observado"
+    evitar:
+    - "Corrigir \"no escuro\" por intuição"
+    - "Descartar o relato por não reproduzir de primeira"
+    tecnicas: [tec_reproducao_minima]
     status: rascunho
-    tecnicas:
-    - tec_reproducao_minima
+    publico: false
   - evitar:
     - Fechar na primeira tentativa
     fazer:
@@ -2127,21 +2463,20 @@ playbooks:
     publico: false
     resumo: Reproduzir é a porta de entrada do fluxo.
     status: rascunho
-  - evitar:
-    - Pedir informação sem dizer qual
-    - Usar dados reais de clientes em ambiente de teste
-    fazer:
-    - Peça ao reporter passos, captura e horário
-    - Procure o rastro nos logs e traços
-    - Tente com dados e configuração de produção (sem copiar dados sensíveis)
-    id: pb_bug_rep_t2
+  - id: pb_bug_rep_t2
     exemplo: "O time pede ao relator o horário exato, o identificador da compra e a versão do aplicativo, e acha o rastro nos registros do mesmo minuto."
-    publico: false
-    resumo: Peça logs, horário, identificador da operação, versão e dados. Procure o rastro nos registros de produção.
+    resumo: "Objetivo: reunir novas evidências e tentar reproduzir uma segunda e última vez antes de fechar por falta de reprodução. Peça logs, horário, identificador da operação, versão e dados. Procure o rastro nos registros de produção."
+    perguntas_chave: [pq_bug_rep_t2_1, pq_bug_rep_t2_2]
+    fazer:
+    - "Peça ao reporter passos, captura e horário"
+    - "Procure o rastro nos logs e traços"
+    - "Tente com dados e configuração de produção (sem copiar dados sensíveis)"
+    evitar:
+    - "Pedir informação sem dizer qual"
+    - "Usar dados reais de clientes em ambiente de teste"
+    tecnicas: [tec_reproducao_minima, tec_telemetria_padronizada]
     status: rascunho
-    tecnicas:
-    - tec_reproducao_minima
-    - tec_telemetria_padronizada
+    publico: false
   - evitar:
     - Manter o bug aberto para sempre sem ação
     fazer:
@@ -2178,24 +2513,28 @@ playbooks:
     publico: false
     resumo: Compare o comportamento com o requisito ou a spec. Se não há requisito, a discussão é de produto, não de defeito.
     status: rascunho
-  - evitar:
-    - Resposta seca, sem explicação
+  - id: pb_bug_tri_t1
+    exemplo: "O time responde que o cupom só vale para a primeira compra, cita o requisito e propõe uma mensagem mais clara na tela."
+    resumo: "Objetivo: explicar ao relator que o comportamento é esperado e, se a surpresa for frequente, melhorar a documentação ou a interface. Explique ao reporter por que é esperado e, se a surpresa for frequente, melhore a documentação ou a interface."
+    perguntas_chave: [pq_bug_tri_t1_1, pq_bug_tri_t1_2]
     fazer:
     - "Se mais de uma pessoa se confundiu, a melhoria de UX ou de texto vira item de backlog"
-    id: pb_bug_tri_t1
-    exemplo: "O time responde que o cupom só vale para a primeira compra, cita o requisito e propõe uma mensagem mais clara na tela."
-    publico: false
-    resumo: Explique ao reporter por que é esperado e, se a surpresa for frequente, melhore a documentação ou a interface.
+    evitar:
+    - "Resposta seca, sem explicação"
+    tecnicas: [tec_criterios_aceitacao, tec_mapa_de_interessados]
     status: rascunho
-  - evitar:
-    - Segurar o ticket como "bug" para fugir da priorização de produto
+    publico: false
+  - id: pb_bug_tri_t2
+    exemplo: "O pedido \"aceitar carteira digital\" sai do fluxo de bug e entra no de feature, com o relato e o print do relator."
+    resumo: "Objetivo: encaminhar o pedido como demanda de feature, com o contexto do relator, e avisá-lo do novo caminho. Reclassifique e envie ao fluxo de feature, com o contexto do reporter."
+    perguntas_chave: [pq_bug_tri_t2_1, pq_bug_tri_t2_2]
     fazer:
     - "Leve o contexto do relator (quem, quando, o que esperava) para a demanda de produto"
-    id: pb_bug_tri_t2
-    exemplo: "O pedido \"aceitar carteira digital\" sai do fluxo de bug e entra no de feature, com o relato e o print do relator."
-    publico: false
-    resumo: Reclassifique e envie ao fluxo de feature, com o contexto do reporter.
+    evitar:
+    - "Segurar o ticket como \"bug\" para fugir da priorização de produto"
+    tecnicas: [tec_mapa_de_interessados]
     status: rascunho
+    publico: false
   - id: pb_bug_tri_g2
     exemplo: "O defeito de pagamento duplicado pode estar afetando outros clientes agora, então é tratado como um potencial incidente."
     resumo: 'Mapeamento: este defeito pode ser um incidente em formação? Se sim, o fluxo de incidente é acionado e o bug segue em paralelo para a correção.'
@@ -2216,34 +2555,30 @@ playbooks:
     publico: false
   - id: pb_bug_tri_t3
     exemplo: "O incidente é aberto para acompanhar o impacto, e o bug segue em paralelo para a equipe de correção."
-    resumo: Este bug atende a critério de incidente. O fluxo de incidente é acionado pela ligação e o fluxo de bug continua em paralelo, com a correção.
-    perguntas_chave: [pq_bug_tri_t3_1]
+    resumo: "Objetivo: abrir o incidente ligado a este bug, com as evidências, e seguir com a correção em paralelo. Este bug atende a critério de incidente. O fluxo de incidente é acionado pela ligação e o fluxo de bug continua em paralelo, com a correção."
+    perguntas_chave: [pq_bug_tri_t3_1, pq_bug_tri_t3_2, pq_bug_tri_t3_3]
     fazer:
     - "Siga com a correção do bug em paralelo: o incidente restaura o serviço, o bug corrige a causa"
     - "Quando o incidente mitigar, a correção do bug continua normalmente"
     evitar:
-    - Parar a correção do bug porque o incidente foi aberto
-    - Tratar os dois fluxos como se fossem um só
-    tecnicas:
-    - tec_incident_command
-    - tec_matriz_severidade
+    - "Parar a correção do bug porque o incidente foi aberto"
+    - "Tratar os dois fluxos como se fossem um só"
+    tecnicas: [tec_incident_command, tec_matriz_severidade]
     status: rascunho
     publico: false
-  - evitar:
-    - Priorizar por quem reclama mais alto
-    - Rebaixar bug de segurança por ser raro
+  - id: pb_bug_tri_t4
+    exemplo: "Defeito no checkout, atingindo cerca de 2% dos pedidos e com contorno pelo aplicativo: severidade alta e prioridade média."
+    resumo: "Objetivo: definir a severidade (o dano) e a prioridade (a ordem de tratamento), combinando impacto, alcance e contorno. Severidade é o dano; prioridade é a ordem de tratamento. Combine impacto, alcance e existência de contorno."
+    perguntas_chave: [pq_bug_tri_t4_1, pq_bug_tri_t4_2, pq_bug_tri_t4_3]
     fazer:
     - "Registre as duas coisas: severidade é o dano e prioridade é a ordem de tratamento"
     - "Se algum critério de incidente foi atendido, o mapeamento anterior já acionou o fluxo de incidente; aqui a severidade orienta a prioridade da correção"
-    id: pb_bug_tri_t4
-    exemplo: "Defeito no checkout, atingindo cerca de 2% dos pedidos e com contorno pelo aplicativo: severidade alta e prioridade média."
-    perguntas_chave: [pq_bug_tri_t4_1, pq_bug_tri_t4_2, pq_bug_tri_t4_3]
-    publico: false
-    resumo: Severidade é o dano; prioridade é a ordem de tratamento. Combine impacto, alcance e existência de contorno.
+    evitar:
+    - "Priorizar por quem reclama mais alto"
+    - "Rebaixar bug de segurança por ser raro"
+    tecnicas: [tec_matriz_severidade, tec_classes_de_servi_o]
     status: rascunho
-    tecnicas:
-    - tec_matriz_severidade
-    - tec_classes_de_servi_o
+    publico: false
   - id: pb_bug_tri_g3
     exemplo: "O bug foi relatado em plena semana de um lançamento de creator, então a janela crítica está ativa e o fluxo segue pelo caminho \"sim\"."
     resumo: Janela crítica altera a prioridade do bug. Confira o calendário antes de decidir hotfix ou backlog.
@@ -2285,17 +2620,16 @@ playbooks:
     publico: false
   - id: pb_bug_tri_t5
     exemplo: "A flag da novidade é desligada durante a janela e a correção é agendada para 10 dias depois, com dono definido."
-    resumo: O paliativo reduz o dano até o fim da janela. A correção entra no backlog com data de retomada logo depois.
+    resumo: "Objetivo: reduzir o dano com um paliativo seguro durante a janela e deixar a correção agendada para logo depois. O paliativo reduz o dano até o fim da janela. A correção entra no backlog com data de retomada logo depois."
+    perguntas_chave: [pq_bug_tri_t5_1, pq_bug_tri_t5_2]
     fazer:
     - "O paliativo pode ser feature flag, ajuste de configuração ou orientação ao suporte"
     - "Reavalie se a janela se estender"
     - "Registre a data de retomada e o dono"
     evitar:
-    - Esquecer o bug depois da janela
-    - Paliativo sem dono nem data de remoção
-    tecnicas:
-    - tec_feature_flags
-    - tec_code_freeze
+    - "Esquecer o bug depois da janela"
+    - "Paliativo sem dono nem data de remoção"
+    tecnicas: [tec_feature_flags, tec_code_freeze]
     status: rascunho
     publico: false
   - evitar:
@@ -2309,30 +2643,29 @@ playbooks:
     publico: false
     resumo: Hotfix interrompe o planejado e custa risco de pressa. Reserve para o que realmente não pode esperar.
     status: rascunho
-  - evitar:
-    - Aproveitar o hotfix para "arrumar de passagem"
+  - id: pb_bug_tri_t6
+    exemplo: "A flag do novo fluxo de pagamento é desligada em 2 minutos, e o hotfix corrige só a validação do valor."
+    resumo: "Objetivo: abrir o hotfix com o escopo mínimo que resolve o problema, a partir do que está em produção. Hotfix é a menor mudança que resolve. Uma flag desligada pode ser o contorno mais rápido."
+    perguntas_chave: [pq_bug_tri_t6_1, pq_bug_tri_t6_2]
     fazer:
     - "Escopo mínimo é regra: o que não resolve o defeito vai para outro ticket"
     - "Uma flag desligada pode ser o contorno mais rápido"
-    id: pb_bug_tri_t6
-    exemplo: "A flag do novo fluxo de pagamento é desligada em 2 minutos, e o hotfix corrige só a validação do valor."
-    publico: false
-    resumo: Hotfix é a menor mudança que resolve. Uma flag desligada pode ser o contorno mais rápido.
+    evitar:
+    - "Aproveitar o hotfix para \"arrumar de passagem\""
+    tecnicas: [tec_hotfix, tec_feature_flags]
     status: rascunho
-    tecnicas:
-    - tec_hotfix
-    - tec_feature_flags
-  - evitar:
-    - Backlog de bugs eterno
+    publico: false
+  - id: pb_bug_tri_t7
+    exemplo: "O bug de severidade média entra no backlog com prazo de 2 sprints e a pessoa responsável pelo checkout como dona."
+    resumo: "Objetivo: colocar o bug no backlog com dono, prioridade e prazo. Bug no backlog tem dono, prioridade e prazo, senão apodrece."
+    perguntas_chave: [pq_bug_tri_t7_1, pq_bug_tri_t7_2]
     fazer:
     - "Revise os prazos na cadência de planejamento: bug sem dono e sem prazo apodrece"
-    id: pb_bug_tri_t7
-    exemplo: "O bug de severidade média entra no backlog com prazo de 2 sprints e a pessoa responsável pelo checkout como dona."
-    publico: false
-    resumo: Bug no backlog tem dono, prioridade e prazo, senão apodrece.
+    evitar:
+    - "Backlog de bugs eterno"
+    tecnicas: [tec_classes_de_servi_o]
     status: rascunho
-    tecnicas:
-    - tec_classes_de_servi_o
+    publico: false
   - id: pb_bug_tri_e1
     exemplo: "A raia Triagem e classificação devolve «hotfix» entregando Tipo do relato, Severidade do bug e Prioridade da correção; em Triar e classificar o bug (bug_orq_c2), o fluxo segue para «Corrigir a causa raiz». Por exemplo, Card do hotfix: Branch hotfix/tela-branca-ios e ticket com escopo mínimo: só a validação do campo de cupom."
     resumo: 'Retorno «hotfix» da raia Triagem e classificação: hotfix. Quem chamou a raia segue por este retorno.'
@@ -2358,38 +2691,34 @@ playbooks:
     resumo: 'Início da raia Correção. Responsabilidade: isolar a causa raiz e corrigir com teste de regressão.'
     status: rascunho
     publico: false
-  - evitar:
-    - Tratar o sintoma e esquecer a causa
-    - Mudar várias coisas ao mesmo tempo
-    fazer:
-    - Reduza o problema por bisseção (histórico de commits e dados)
-    - Use logs, traços e depurador
-    - Faça 5 porquês até a causa do processo
-    id: pb_bug_cor_t1
+  - id: pb_bug_cor_t1
     exemplo: "H1 cache de cupons sem tratar expiração; H2 fuso no cálculo de validade. A busca binária entre as versões 4.10 e 4.12 aponta o commit do cache de cupons. Desligando o cache, o teste passa; ligando, falha: causa confirmada."
-    perguntas_chave: [pq_bug_cor_t1_1, pq_bug_cor_t1_2]
-    publico: false
-    resumo: Encontre onde e por que falha, não apenas onde aparece.
-    status: rascunho
-    tecnicas:
-    - tec_x5_whys
-    - tec_bisect
-  - evitar:
-    - Corrigir sem teste
-    - Teste que passa antes e depois da correção
+    resumo: "Objetivo: descobrir onde e por que a falha acontece, não só onde aparece, e confirmar a causa raiz com o teste que reproduz. Encontre onde e por que falha, não apenas onde aparece."
+    perguntas_chave: [pq_bug_cor_t1_1, pq_bug_cor_t1_2, pq_bug_cor_t1_3]
     fazer:
-    - Escreva o teste de regressão que reproduz o bug
-    - Corrija no menor escopo possível
-    - Rode a suíte completa
-    id: pb_bug_cor_t2
-    exemplo: "O teste do cupom expirado existe e falha; o caso do vale-presente ganha o seu. Branch hotfix/cupom-expirado a partir da versão em produção, só com o tratamento da expiração. Tratamento de cupom expirado na consulta de saldo, 14 linhas."
-    perguntas_chave: [pq_bug_cor_t2_1]
-    publico: false
-    resumo: Escreva primeiro o teste que falha com o bug e passe com a correção. Ele protege contra a volta.
+    - "Reduza o problema por bisseção (histórico de commits e dados)"
+    - "Use logs, traços e depurador"
+    - "Faça 5 porquês até a causa do processo"
+    evitar:
+    - "Tratar o sintoma e esquecer a causa"
+    - "Mudar várias coisas ao mesmo tempo"
+    tecnicas: [tec_x5_whys, tec_bisect, tec_analise_estatica]
     status: rascunho
-    tecnicas:
-    - tec_teste_regressao
-    - tec_tdd
+    publico: false
+  - id: pb_bug_cor_t2
+    exemplo: "O teste do cupom expirado existe e falha; o caso do vale-presente ganha o seu. Branch hotfix/cupom-expirado a partir da versão em produção, só com o tratamento da expiração. Tratamento de cupom expirado na consulta de saldo, 14 linhas."
+    resumo: "Objetivo: corrigir a causa raiz no menor escopo, com um teste de regressão que falha antes e passa depois. Escreva primeiro o teste que falha com o bug e passe com a correção. Ele protege contra a volta."
+    perguntas_chave: [pq_bug_cor_t2_1, pq_bug_cor_t2_2, pq_bug_cor_t2_3]
+    fazer:
+    - "Escreva o teste de regressão que reproduz o bug"
+    - "Corrija no menor escopo possível"
+    - "Rode a suíte completa"
+    evitar:
+    - "Corrigir sem teste"
+    - "Teste que passa antes e depois da correção"
+    tecnicas: [tec_teste_regressao, tec_tdd, tec_code_review, tec_feature_flags]
+    status: rascunho
+    publico: false
   - id: pb_bug_cor_e1
     exemplo: "A raia Correção devolve «correcao_pronta» entregando Entrega integrada, Causa raiz e Teste que reproduz o defeito; em Corrigir a causa raiz (bug_orq_c3), o fluxo segue para «É hotfix?». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
     resumo: 'Retorno «correcao_pronta» da raia Correção: correção pronta com teste de regressão. Quem chamou a raia segue por este retorno.'
@@ -2424,32 +2753,31 @@ playbooks:
     publico: false
     resumo: Quem valida depende de como o time é organizado. Sem QA, o time assume a validação.
     status: rascunho
-  - evitar:
-    - Validar só o caminho feliz
-    fazer:
-    - Execute o cenário do relato
-    - Explore casos vizinhos (dados limite, perfis diferentes)
-    - Confirme que o teste automatizado cobre o caso
-    id: pb_bug_ent_t2
+  - id: pb_bug_ent_t2
     exemplo: "Os 3 passos do relato no ambiente de testes: mensagem de cupom inválido, sem erro. Cupom vencendo hoje, ontem e amanhã, em dois fusos, e o vale-presente."
-    publico: false
-    resumo: QA verifica o cenário original e testa variações próximas onde a mesma causa pode aparecer.
-    status: rascunho
-    tecnicas:
-    - tec_teste_regressao
-  - evitar:
-    - Autor validar sozinho a própria correção sem demonstrar
+    resumo: "Objetivo: confirmar com QA que o cenário original está corrigido e que a mesma causa não aparece em cenários vizinhos. QA verifica o cenário original e testa variações próximas onde a mesma causa pode aparecer."
+    perguntas_chave: [pq_bug_ent_t2_1, pq_bug_ent_t2_2]
     fazer:
-    - Autor e par repetem os passos do relato
-    - Revise a cobertura do teste automatizado
-    id: pb_bug_ent_t3
-    exemplo: "O autor repete os 3 passos do relato com outra pessoa do time olhando. O par confere que o teste cobre o caso do relato e o do vale-presente."
-    publico: false
-    resumo: Sem QA dedicado, outra pessoa do time reproduz o bug e confirma a correção.
+    - "Execute o cenário do relato"
+    - "Explore casos vizinhos (dados limite, perfis diferentes)"
+    - "Confirme que o teste automatizado cobre o caso"
+    evitar:
+    - "Validar só o caminho feliz"
+    tecnicas: [tec_teste_regressao]
     status: rascunho
-    tecnicas:
-    - tec_teste_regressao
-    - tec_code_review
+    publico: false
+  - id: pb_bug_ent_t3
+    exemplo: "O autor repete os 3 passos do relato com outra pessoa do time olhando. O par confere que o teste cobre o caso do relato e o do vale-presente."
+    resumo: "Objetivo: confirmar a correção por par, quando não há QA dedicado, com outra pessoa repetindo o relato. Sem QA dedicado, outra pessoa do time reproduz o bug e confirma a correção."
+    perguntas_chave: [pq_bug_ent_t3_1, pq_bug_ent_t3_2]
+    fazer:
+    - "Autor e par repetem os passos do relato"
+    - "Revise a cobertura do teste automatizado"
+    evitar:
+    - "Autor validar sozinho a própria correção sem demonstrar"
+    tecnicas: [tec_teste_regressao, tec_code_review, tec_gemba_observa_o]
+    status: rascunho
+    publico: false
   - evitar:
     - Atalhar a esteira sem motivo registrado
     fazer:
@@ -2465,18 +2793,18 @@ playbooks:
     - tec_ci_cd
     - tec_deploy_gradual
     - tec_rollback
-  - evitar:
-    - Dar como resolvido apenas porque o deploy passou
-    fazer:
-    - Repita o cenário do relato
-    - Observe erros e métricas por uma janela
-    id: pb_bug_ent_t5
+  - id: pb_bug_ent_t5
     exemplo: "Com a conta de teste, o cupom expirado mostra a mensagem certa em produção. Erros 500 no checkout com cupom: 40 por hora antes, zero nas 24 horas seguintes."
-    publico: false
-    resumo: Confirme em produção que o sintoma sumiu e que nada novo apareceu.
+    resumo: "Objetivo: confirmar em produção que o sintoma sumiu e que nada novo apareceu. Confirme em produção que o sintoma sumiu e que nada novo apareceu."
+    perguntas_chave: [pq_bug_ent_t5_1, pq_bug_ent_t5_2]
+    fazer:
+    - "Repita o cenário do relato"
+    - "Observe erros e métricas por uma janela"
+    evitar:
+    - "Dar como resolvido apenas porque o deploy passou"
+    tecnicas: [tec_telemetria_padronizada, tec_reproducao_minima]
     status: rascunho
-    tecnicas:
-    - tec_telemetria_padronizada
+    publico: false
   - evitar:
     - Repetir a mesma correção esperando outro resultado
     fazer:
@@ -2486,17 +2814,19 @@ playbooks:
     publico: false
     resumo: Se não está corrigido, volte à causa. Revise a hipótese em vez de repetir a mesma correção.
     status: rascunho
-  - evitar:
-    - Fechar sem avisar quem reportou
-    fazer:
-    - Atualize o ticket com causa, correção e versão
-    - Avise o reporter e o suporte
-    - Em seguida, faça a análise de escape para evitar que o mesmo tipo de bug volte
-    id: pb_bug_ent_t6
+  - id: pb_bug_ent_t6
     exemplo: "Ticket fechado com a causa raiz, o link do PR e a versão 4.12.1. Mensagem ao comprador e ao suporte: corrigido na versão 4.12.1."
-    publico: false
-    resumo: 'Feche o ciclo com o reporter e deixe o rastro: causa, correção e link do PR.'
+    resumo: "Objetivo: fechar o ciclo com quem reportou e deixar o rastro: causa, correção, versão e link do PR. Feche o ciclo com o reporter e deixe o rastro: causa, correção e link do PR."
+    perguntas_chave: [pq_bug_ent_t6_1, pq_bug_ent_t6_2]
+    fazer:
+    - "Atualize o ticket com causa, correção e versão"
+    - "Avise o reporter e o suporte"
+    - "Em seguida, faça a análise de escape para evitar que o mesmo tipo de bug volte"
+    evitar:
+    - "Fechar sem avisar quem reportou"
+    tecnicas: [tec_checklist_revisao, tec_mapa_de_interessados]
     status: rascunho
+    publico: false
   - id: pb_bug_ent_e1
     exemplo: "A raia Validação e entrega devolve «verificado» entregando Aviso de correção e Verificação em produção; em Validar, entregar e verificar em produção (bug_orq_c7), o fluxo segue para «Analisar o escape e registrar a prevenção». Por exemplo, Aviso de correção: Corrigimos o erro ao aplicar cupom expirado na versão 4.12.1; agora aparece a mensagem de cupom inválido."
     resumo: 'Retorno «verificado» da raia Validação e entrega: corrigido e fechado. Quem chamou a raia segue por este retorno.'
@@ -2531,108 +2861,92 @@ playbooks:
     - tec_x5_whys
     status: rascunho
     publico: false
-  - evitar:
-    - Teste que repete a correção sem proteger a classe de falha
-    - Teste frágil que depende de ambiente instável
-    fazer:
-    - Crie teste de regressão para o caso, se ainda não existir
-    - Crie teste de contrato quando a falha veio da integração entre serviços
-    - Cubra casos vizinhos da mesma causa
-    id: pb_bug_pre_t2
+  - id: pb_bug_pre_t2
     exemplo: "Teste de contrato entre checkout e cupons com expirado, esgotado e de outro produto."
-    perguntas_chave: [pq_bug_pre_t2_1]
-    publico: false
-    resumo: 'O teste de regressão já cobre este bug. Aqui você olha a lacuna maior: o que mais, na mesma área, está sem teste?'
-    status: rascunho
-    tecnicas:
-    - tec_teste_regressao
-    - tec_contract_testing
-  - evitar:
-    - Corrigir só o código e deixar a spec vaga
-    - Critério de aceitação que não dá para testar
+    resumo: "Objetivo: fechar a lacuna de teste que deixou o defeito passar, para a mesma classe de defeito parar ali. O teste de regressão já cobre este bug. Aqui você olha a lacuna maior: o que mais, na mesma área, está sem teste?"
+    perguntas_chave: [pq_bug_pre_t2_1, pq_bug_pre_t2_2]
     fazer:
-    - Reescreva o requisito com critérios de aceitação em exemplos
-    - Valide com o PM e com quem testa
-    - Registre a decisão na documentação
-    id: pb_bug_pre_t3
-    exemplo: "Critério novo: cupom vencido no dia exato da validade é aceito até 23h59 no fuso do comprador."
-    perguntas_chave: [pq_bug_pre_t3_1]
-    publico: false
-    resumo: Requisito ambíguo gera bug de interpretação. Reescreva com critérios de aceitação verificáveis.
+    - "Crie teste de regressão para o caso, se ainda não existir"
+    - "Crie teste de contrato quando a falha veio da integração entre serviços"
+    - "Cubra casos vizinhos da mesma causa"
+    evitar:
+    - "Teste que repete a correção sem proteger a classe de falha"
+    - "Teste frágil que depende de ambiente instável"
+    tecnicas: [tec_teste_regressao, tec_contract_testing]
     status: rascunho
-    tecnicas:
-    - tec_criterios_aceitacao
-    - tec_bdd_gherkin
+    publico: false
+  - id: pb_bug_pre_t3
+    exemplo: "Critério novo: cupom vencido no dia exato da validade é aceito até 23h59 no fuso do comprador."
+    resumo: "Objetivo: reescrever o requisito ambíguo com critérios de aceitação verificáveis. Requisito ambíguo gera bug de interpretação. Reescreva com critérios de aceitação verificáveis."
+    perguntas_chave: [pq_bug_pre_t3_1, pq_bug_pre_t3_2]
+    fazer:
+    - "Reescreva o requisito com critérios de aceitação em exemplos"
+    - "Valide com o PM e com quem testa"
+    - "Registre a decisão na documentação"
+    evitar:
+    - "Corrigir só o código e deixar a spec vaga"
+    - "Critério de aceitação que não dá para testar"
+    tecnicas: [tec_criterios_aceitacao, tec_bdd_gherkin]
+    status: rascunho
+    publico: false
   - id: pb_bug_pre_t4
     exemplo: "Item no checklist: toda regra com data de validade tem teste para o dia exato da expiração."
-    resumo: A revisão não pegou. Transforme o que escapou em item de checklist ou em regra automática.
-    perguntas_chave: [pq_bug_pre_t4_1]
+    resumo: "Objetivo: transformar o que a revisão deixou passar em item de checklist ou regra automática. A revisão não pegou. Transforme o que escapou em item de checklist ou em regra automática."
+    perguntas_chave: [pq_bug_pre_t4_1, pq_bug_pre_t4_2]
     fazer:
-    - Se é padrão detectável, crie regra de lint ou análise estática
-    - Se depende de julgamento, acrescente item ao checklist de revisão
-    - Compartilhe o caso com o time
-    - 'Passo completo: Atualizar o checklist de revisão ou criar regra de lint ou análise estática'
+    - "Se é padrão detectável, crie regra de lint ou análise estática"
+    - "Se depende de julgamento, acrescente item ao checklist de revisão"
+    - "Compartilhe o caso com o time"
+    - "Passo completo: Atualizar o checklist de revisão ou criar regra de lint ou análise estática"
     evitar:
-    - Culpar o revisor
-    - Checklist enorme que ninguém lê
-    tecnicas:
-    - tec_analise_estatica
-    - tec_checklist_revisao
-    - tec_linters
-    - tec_code_review
+    - "Culpar o revisor"
+    - "Checklist enorme que ninguém lê"
+    tecnicas: [tec_analise_estatica, tec_checklist_revisao, tec_linters, tec_code_review]
     status: rascunho
     publico: false
-  - evitar:
-    - Alerta que dispara sem ação possível
-    - Dashboard sem alerta
-    fazer:
-    - Defina um SLI para o comportamento e um SLO com meta
-    - Crie alerta acionável com dono e runbook
-    - Teste o alerta provocando a falha em ambiente seguro
-    id: pb_bug_pre_t5
+  - id: pb_bug_pre_t5
     exemplo: "Alerta quando a taxa de erro do checkout com cupom passa de 0,5% em 5 minutos."
-    perguntas_chave: [pq_bug_pre_t5_1]
-    publico: false
-    resumo: O bug ficou invisível. Crie o sinal que o teria revelado antes do cliente.
+    resumo: "Objetivo: criar o sinal que teria revelado o problema antes do cliente. O bug ficou invisível. Crie o sinal que o teria revelado antes do cliente."
+    perguntas_chave: [pq_bug_pre_t5_1, pq_bug_pre_t5_2]
+    fazer:
+    - "Defina um SLI para o comportamento e um SLO com meta"
+    - "Crie alerta acionável com dono e runbook"
+    - "Teste o alerta provocando a falha em ambiente seguro"
+    evitar:
+    - "Alerta que dispara sem ação possível"
+    - "Dashboard sem alerta"
+    tecnicas: [tec_slo_sli, tec_alertas, tec_telemetria_padronizada]
     status: rascunho
-    tecnicas:
-    - tec_slo_sli
-    - tec_alertas
-    - tec_telemetria_padronizada
+    publico: false
   - id: pb_bug_pre_t6
     exemplo: "Mudanças no cálculo de cupons saem atrás de flag, para 5% do tráfego primeiro."
-    resumo: A mudança foi para todos de uma vez. Reduza o raio de impacto das próximas com liberação gradual.
-    perguntas_chave: [pq_bug_pre_t6_1]
+    resumo: "Objetivo: reduzir o raio de impacto das próximas mudanças com liberação gradual ou proteção. A mudança foi para todos de uma vez. Reduza o raio de impacto das próximas com liberação gradual."
+    perguntas_chave: [pq_bug_pre_t6_1, pq_bug_pre_t6_2]
     fazer:
-    - Use feature flag para ligar e desligar rápido
-    - Libere por canary ou rollout gradual, olhando os indicadores
-    - Tenha um plano de reversão pronto
-    - 'Passo completo: Proteger a mudança com feature flag, canary ou rollout gradual'
+    - "Use feature flag para ligar e desligar rápido"
+    - "Libere por canary ou rollout gradual, olhando os indicadores"
+    - "Tenha um plano de reversão pronto"
+    - "Passo completo: Proteger a mudança com feature flag, canary ou rollout gradual"
     evitar:
-    - Flags que ficam para sempre no código
-    - Canary sem métricas para comparar
-    tecnicas:
-    - tec_feature_flags
-    - tec_canary_release
-    - tec_deploy_gradual
+    - "Flags que ficam para sempre no código"
+    - "Canary sem métricas para comparar"
+    tecnicas: [tec_feature_flags, tec_canary_release, tec_deploy_gradual]
     status: rascunho
     publico: false
-  - evitar:
-    - Ação genérica ("melhorar testes")
-    - Registrar e não acompanhar
-    fazer:
-    - Registre a ação no backlog com dono, prazo e critério de pronto
-    - Acompanhe a taxa de escape de defeitos
-    - Este nó também recebe ações vindas de post-mortems de incidente (ligação alimenta de inc_pos_t2)
-    id: pb_bug_pre_t7
+  - id: pb_bug_pre_t7
     exemplo: "Card do teste de contrato de cupons, dono do time de checkout, prazo de 2 semanas. Mensagem aos times: o que escapou, por quê e o que mudou, sem culpados."
-    perguntas_chave: [pq_bug_pre_t7_1]
-    publico: false
-    resumo: Ação preventiva sem dono vira boa intenção. Registre com prazo, critério de pronto e acompanhe até concluir.
+    resumo: "Objetivo: registrar a ação preventiva com dono, prazo e critério de pronto, e acompanhar até concluir. Ação preventiva sem dono vira boa intenção. Registre com prazo, critério de pronto e acompanhe até concluir."
+    perguntas_chave: [pq_bug_pre_t7_1, pq_bug_pre_t7_2]
+    fazer:
+    - "Registre a ação no backlog com dono, prazo e critério de pronto"
+    - "Acompanhe a taxa de escape de defeitos"
+    - "Este nó também recebe ações vindas de post-mortems de incidente (ligação alimenta de inc_pos_t2)"
+    evitar:
+    - "Ação genérica (\"melhorar testes\")"
+    - "Registrar e não acompanhar"
+    tecnicas: [tec_escape_analysis, tec_acoes_corretivas, tec_mapa_de_interessados]
     status: rascunho
-    tecnicas:
-    - tec_escape_analysis
-    - tec_acoes_corretivas
+    publico: false
   - id: pb_bug_pre_e1
     exemplo: "A raia Prevenção devolve «acao_registrada» entregando Registro da ação preventiva e Ação preventiva; em Analisar o escape e registrar a prevenção (bug_orq_c8), o fluxo segue para «Bug corrigido, verificado e fechado». Por exemplo, Registro da ação preventiva: Card: teste de contrato de cupons, dono do time de checkout, prazo de 2 semanas, pronto quando roda no pipeline."
     resumo: 'Retorno «acao_registrada» da raia Prevenção: ação preventiva registrada. Quem chamou a raia segue por este retorno.'
@@ -2657,14 +2971,93 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_bug_pre_t1
-    resumo: 'Antes de escolher a ação, descubra por qual barreira o defeito passou: teste, requisito, revisão, observabilidade ou proteção da mudança. A ação certa fecha a barreira que falhou.'
+    resumo: "Objetivo: descobrir por qual barreira o defeito passou: teste, requisito, revisão, observabilidade ou proteção da mudança. Antes de escolher a ação, descubra por qual barreira o defeito passou: teste, requisito, revisão, observabilidade ou proteção da mudança. A ação certa fecha a barreira que falhou."
+    exemplo: "O defeito passou pelo review e pelos testes; a barreira certa era o teste de contrato entre checkout e cupons."
     perguntas_chave: [pq_bug_pre_t1_1, pq_bug_pre_t1_2]
     fazer:
-    - Reconstrua o caminho do defeito com datas e versões
-    - Discuta barreiras, nunca pessoas
+    - "Reconstrua o caminho do defeito com datas e versões"
+    - "Discuta barreiras, nunca pessoas"
     evitar:
-    - Escolher a ação mais fácil em vez da barreira que falhou
-    exemplo: O defeito passou pelo review e pelos testes; a barreira certa era o teste de contrato entre checkout e cupons.
+    - "Escolher a ação mais fácil em vez da barreira que falhou"
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_g6
+    exemplo: "O QA confere o Relato do bug e os Passos de reprodução: «sim, vincular ao existente» leva a «Vincular ao bug existente»; «não» leva a «Defeito, comportamento esperado ou feature?». Por exemplo, o mesmo erro de cupom já está aberto."
+    resumo: "A triagem é a entrada mais cara do fluxo: um duplicado gasta reprodução, triagem e priorização inteiras."
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_g7
+    exemplo: "O QA confere o Relato, os Passos e os Logs, com apoio de segurança: «sim, seguir pelo fluxo de segurança» leva a «Reclassificar como segurança»; «não» leva a «Avaliar severidade e prioridade». Por exemplo, o bug deixa um cliente ver o pedido de outro."
+    resumo: "O bug só pergunta se é incidente; uma falha de segurança precisa de contenção e divulgação, que o fluxo de bug não tem."
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_g8
+    exemplo: "O tech lead confere a Avaliação de impacto e a Severidade: «sim, reverter a entrega» leva a «Reverter a entrega recente como mitigação»; «não» leva ao gate da janela crítica."
+    resumo: "Reverter costuma ser mais rápido e seguro que um hotfix: se a entrega recente causou o defeito, volte e corrija com calma."
+    status: rascunho
+    publico: false
+  - id: pb_bug_cor_g1
+    exemplo: "O dev confere a Causa raiz, o Estado dos dados e o Código da correção: «sim, reparar os dados» leva a «Reparar os dados corrompidos»; «não» leva a «Correção pronta com teste de regressão»."
+    resumo: "O código corrigido não conserta o dado já corrompido: sem reparo, o dado ruim continua no banco."
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_t8
+    exemplo: "O relato de \"cupom some no checkout\" tem a mesma mensagem de erro do bug aberto há 3 dias. Logs e passos do novo relato anexados ao bug existente; este ticket fechado com link para ele. Resposta ao relator: já é conhecido, está em correção, e quem acompanha recebe o aviso do bug existente."
+    resumo: "Objetivo: ligar este relato ao bug já aberto, somar as evidências e fechar como duplicado, sem repetir a reprodução e a triagem."
+    perguntas_chave: [pq_bug_tri_t8_1, pq_bug_tri_t8_2]
+    fazer:
+    - "Confira sintoma e causa"
+    - "Some logs e passos ao bug existente"
+    - "Avise quem reportou"
+    evitar:
+    - "Reproduzir e triar de novo um bug conhecido"
+    tecnicas: [tec_logs_e_rastreamento, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_t9
+    exemplo: "O defeito começou na versão 4.12.0, de terça; a anterior não tem o problema. Versão 4.12.0 revertida para a 4.11.3; a taxa de erro do checkout voltou ao normal em 6 minutos. Ticket do bug segue aberto, com a nota: a reversão é paliativa e a 4.12.0 só volta com a correção."
+    resumo: "Objetivo: reverter a entrega que introduziu o defeito, como mitigação, enquanto a correção definitiva é preparada."
+    perguntas_chave: [pq_bug_tri_t9_1, pq_bug_tri_t9_2]
+    fazer:
+    - "Ache a entrega que introduziu o defeito"
+    - "Reverta e confirme que o sintoma sumiu"
+    - "Deixe a correção definitiva registrada"
+    evitar:
+    - "Tratar a reversão como solução definitiva"
+    tecnicas: [tec_bisect, tec_rollback, tec_acoes_corretivas]
+    status: rascunho
+    publico: false
+  - id: pb_bug_cor_t3
+    exemplo: "1.240 saldos de vale-presente ficaram com valor negativo entre terça e quarta. Script que recalcula o saldo a partir do histórico, testado em uma cópia do banco, com contagem antes e depois. E-mail aos 1.240 clientes com o saldo corrigido e o motivo; protocolo de cada envio guardado."
+    resumo: "Objetivo: medir, reparar e conferir os dados já corrompidos e avisar quem foi afetado."
+    perguntas_chave: [pq_bug_cor_t3_1, pq_bug_cor_t3_2]
+    fazer:
+    - "Meça quais dados e quantas pessoas"
+    - "Teste o reparo em uma cópia"
+    - "Avise cada afetado"
+    evitar:
+    - "Corrigir só o código e deixar o dado ruim no banco"
+    tecnicas: [tec_data_lineage, tec_rollback, tec_comunicacao_incidente]
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_e5
+    exemplo: "A raia devolve «duplicado» entregando o Relato do bug."
+    resumo: "Retorno «duplicado» da raia de triagem: o bug já está aberto. Quem chamou a raia encerra este relato, sem corrigir de novo."
+    status: rascunho
+    publico: false
+  - id: pb_bug_tri_e6
+    exemplo: "A raia devolve «reclassificar_como_seguranca» entregando o Relato do bug."
+    resumo: "Retorno «reclassificar_como_seguranca» da raia de triagem: o defeito expõe dados ou permite acesso indevido. Quem chamou a raia segue pelo fluxo de segurança."
+    status: rascunho
+    publico: false
+  - id: pb_bug_orq_e5
+    exemplo: "O fluxo termina em «Duplicado»."
+    resumo: "O bug era duplicado: ficou vinculado ao bug existente e este relato foi encerrado."
+    status: rascunho
+    publico: false
+  - id: pb_bug_orq_e6
+    exemplo: "O fluxo termina em «Reclassificado como segurança»."
+    resumo: "O defeito expõe dados ou permite acesso indevido: o tratamento segue pelo fluxo de segurança, em ramo restrito."
     status: rascunho
     publico: false
 celulas:
@@ -2937,5 +3330,264 @@ perguntas:
     registra_em: [analise_de_escape]
     texto: "O que faria a mesma classe de defeito parar ali da próxima vez?"
     depende_de: [bug_pre_t1]
+    status: rascunho
+    publico: false
+  - id: pq_bug_rep_t2_1
+    responde_com: [tec_logs_e_rastreamento]
+    registra_em: [logs_do_bug]
+    texto: "Que evidência nova (log, horário, versão, gravação) faltava na primeira tentativa?"
+    depende_de: [bug_rep_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_rep_t2_2
+    responde_com: [tec_mascaramento_de_dados]
+    registra_em: [passos_de_reproducao]
+    texto: "O ambiente da nova tentativa se parece com produção, sem expor dados reais?"
+    depende_de: [bug_rep_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t1_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [resposta_ao_relator]
+    texto: "O que a spec ou o critério de aceitação diz sobre o comportamento relatado?"
+    depende_de: [bug_tri_t1]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t1_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [resposta_ao_relator]
+    texto: "Quem precisa saber desta resposta além do relator, e o que muda na documentação?"
+    depende_de: [bug_tri_t1]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t2_1
+    responde_com: [tec_jobs_to_be_done]
+    registra_em: [demanda_de_feature]
+    texto: "Que necessidade do usuário o pedido revela?"
+    depende_de: [bug_tri_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t2_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [resposta_ao_relator]
+    texto: "Que contexto de quem pediu vai junto para a nova demanda?"
+    depende_de: [bug_tri_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t3_2
+    responde_com: [tec_linha_do_tempo]
+    registra_em: [incidente_aberto]
+    texto: "Que evidências já foram passadas ao incidente, em ordem de tempo?"
+    depende_de: [bug_tri_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t3_3
+    responde_com: [tec_matriz_severidade]
+    registra_em: [incidente_aberto]
+    texto: "Quais critérios de incidente o bug atende, e com que fato cada um?"
+    depende_de: [bug_tri_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t5_1
+    responde_com: [tec_degradacao_controlada]
+    registra_em: [paliativo_aplicado]
+    texto: "O paliativo reduz o dano sem criar um risco novo?"
+    depende_de: [bug_tri_t5]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t5_2
+    responde_com: [tec_code_freeze]
+    registra_em: [item_de_backlog]
+    texto: "Quando e por quem a correção volta à mesa?"
+    depende_de: [bug_tri_t5]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t6_1
+    responde_com: [tec_hotfix]
+    registra_em: [hotfix_aberto]
+    texto: "A branch parte do que está em produção e leva só a correção?"
+    depende_de: [bug_tri_t6]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t6_2
+    responde_com: [tec_feature_flags]
+    registra_em: [hotfix_aberto]
+    texto: "Existe um contorno imediato mais rápido, como desligar uma flag?"
+    depende_de: [bug_tri_t6]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t7_1
+    responde_com: [tec_wsjf]
+    registra_em: [item_de_backlog]
+    texto: "Onde este bug entra na fila, pelo valor e pelo custo de esperar?"
+    depende_de: [bug_tri_t7]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t7_2
+    responde_com: [tec_classes_de_servi_o]
+    registra_em: [item_de_backlog]
+    texto: "Qual é o prazo pela classe de serviço, e quem é o dono?"
+    depende_de: [bug_tri_t7]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t8_1
+    responde_com: [tec_logs_e_rastreamento]
+    registra_em: [relato_do_bug]
+    texto: "O que iguala os dois relatos: o sintoma, a causa ou os dois?"
+    depende_de: [bug_tri_t8]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t8_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [relato_do_bug]
+    texto: "As evidências do novo relato foram somadas ao bug existente?"
+    depende_de: [bug_tri_t8]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t9_1
+    responde_com: [tec_bisect]
+    registra_em: [paliativo_aplicado]
+    texto: "Qual entrega introduziu o defeito, e ela pode ser revertida sozinha?"
+    depende_de: [bug_tri_t9]
+    status: rascunho
+    publico: false
+  - id: pq_bug_tri_t9_2
+    responde_com: [tec_rollback]
+    registra_em: [paliativo_aplicado]
+    texto: "Depois de reverter, o sintoma sumiu?"
+    depende_de: [bug_tri_t9]
+    status: rascunho
+    publico: false
+  - id: pq_bug_cor_t1_3
+    responde_com: [tec_analise_estatica]
+    registra_em: [causa_raiz]
+    texto: "Que outros pontos do código têm a mesma causa?"
+    depende_de: [bug_cor_t1]
+    status: rascunho
+    publico: false
+  - id: pq_bug_cor_t2_2
+    responde_com: [tec_code_review]
+    registra_em: [codigo_da_correcao]
+    texto: "A correção trata a causa raiz ou só esconde o sintoma?"
+    depende_de: [bug_cor_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_cor_t2_3
+    responde_com: [tec_feature_flags]
+    registra_em: [codigo_da_correcao]
+    texto: "O paliativo da triagem saiu junto com a correção?"
+    depende_de: [bug_cor_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_cor_t3_1
+    responde_com: [tec_data_lineage]
+    registra_em: [plano_de_reparo_de_dados]
+    texto: "Quais dados e quantas pessoas foram afetados?"
+    depende_de: [bug_cor_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_cor_t3_2
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_reparo_de_dados]
+    texto: "O reparo foi testado em cópia, e há como voltar atrás?"
+    depende_de: [bug_cor_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t2_1
+    responde_com: [tec_teste_regressao]
+    registra_em: [validacao_da_correcao]
+    texto: "O cenário do relato passa com a correção?"
+    depende_de: [bug_ent_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t2_2
+    responde_com: [tec_teste_exploratorio]
+    registra_em: [validacao_da_correcao]
+    texto: "Que cenários vizinhos compartilham a causa e foram testados?"
+    depende_de: [bug_ent_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t3_1
+    responde_com: [tec_gemba_observa_o]
+    registra_em: [validacao_da_correcao]
+    texto: "O par repetiu o relato sozinho, sem a ajuda de quem corrigiu?"
+    depende_de: [bug_ent_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t3_2
+    responde_com: [tec_code_review]
+    registra_em: [validacao_da_correcao]
+    texto: "O teste automatizado cobre a causa e não só o sintoma?"
+    depende_de: [bug_ent_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t5_1
+    responde_com: [tec_reproducao_minima]
+    registra_em: [verificacao_em_producao]
+    texto: "O cenário do relato deixou de acontecer em produção?"
+    depende_de: [bug_ent_t5]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t5_2
+    responde_com: [tec_telemetria_padronizada]
+    registra_em: [verificacao_em_producao]
+    texto: "A métrica de erro caiu depois da correção, e nada novo apareceu?"
+    depende_de: [bug_ent_t5]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t6_1
+    responde_com: [tec_checklist_revisao]
+    registra_em: [relato_do_bug]
+    texto: "O ticket tem causa, correção, versão e link do PR?"
+    depende_de: [bug_ent_t6]
+    status: rascunho
+    publico: false
+  - id: pq_bug_ent_t6_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [aviso_de_correcao]
+    texto: "Quem reportou e o suporte foram avisados do que mudou?"
+    depende_de: [bug_ent_t6]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t2_2
+    responde_com: [tec_teste_regressao]
+    registra_em: [teste_preventivo]
+    texto: "O teste novo falha sem a correção e passa com ela?"
+    depende_de: [bug_pre_t2]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t3_2
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [criterios_de_aceite]
+    texto: "Cada critério pode ser verificado por um teste?"
+    depende_de: [bug_pre_t3]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t4_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [regra_de_revisao]
+    texto: "O item de checklist é específico o bastante para ser verificado numa revisão?"
+    depende_de: [bug_pre_t4]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t5_2
+    responde_com: [tec_alertas]
+    registra_em: [alerta_e_slo]
+    texto: "O alerta dispara sobre o sintoma que o usuário sente, sem ruído demais?"
+    depende_de: [bug_pre_t5]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t6_2
+    responde_com: [tec_feature_flags]
+    registra_em: [protecao_da_mudanca]
+    texto: "Dá para desligar a mudança sem uma nova implantação?"
+    depende_de: [bug_pre_t6]
+    status: rascunho
+    publico: false
+  - id: pq_bug_pre_t7_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [aprendizado_do_escape]
+    texto: "O aprendizado chegou aos times que podem ter o mesmo problema?"
+    depende_de: [bug_pre_t7]
     status: rascunho
     publico: false

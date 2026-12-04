@@ -226,6 +226,15 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): Html
       lista.map((d) => (d.url ? html`<a href="${d.url}">${d.nome}</a>` : html`${d.nome}`)),
       ', ',
     );
+  // An input is an artifact made inside the demand by another lane, so each one says where it comes from.
+  const recebe = (lista: Array<DestinoApi & { de: string[] }>): Html =>
+    juntar(
+      lista.map((d) => {
+        const origem = d.de.length ? ctx.t('flow.resumo.de', { raias: d.de.join(', ') }) : ctx.t('flow.resumo.de_fora');
+        return html`${links([d])} <span class="muted">(${origem})</span>`;
+      }),
+      ', ',
+    );
   return juntar(
     Object.entries(resumoDasRaias(ctx, demandaId)).map(([id, r]) => {
       const linhas = (
@@ -233,13 +242,13 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): Html
           [ctx.t('flow.resumo.faz'), r.papeis.R],
           [ctx.t('flow.resumo.aprova'), r.papeis.A],
           [ctx.t('flow.resumo.consulta'), r.papeis.C],
-          [ctx.t('flow.resumo.recebe'), r.entradas],
+          [ctx.t('flow.resumo.recebe'), r.entradas, true],
           [ctx.t('flow.resumo.entrega'), r.saidas],
-        ] as Array<[string, DestinoApi[]]>
+        ] as Array<[string, DestinoApi[], boolean?]>
       ).filter(([, v]) => v.length > 0);
       return html`<section class="flow-raia-resumo" data-raia-resumo="${id}"${viewInicial !== `raia:${id}` && html` hidden`}>${
         r.responsabilidade && html`<p class="flow-raia-resumo__missao">${r.responsabilidade}</p>`
-      }<dl>${linhas.map(([k, v]) => html`<dt>${k}</dt><dd>${links(v)}</dd>`)}</dl></section>`;
+      }<dl>${linhas.map(([k, v, entradas]) => html`<dt>${k}</dt><dd>${entradas ? recebe(v as Array<DestinoApi & { de: string[] }>) : links(v)}</dd>`)}</dl></section>`;
     }),
   );
 }
