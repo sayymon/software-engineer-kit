@@ -1,4 +1,5 @@
-# Categorias de ferramenta que as tarefas da demanda feature usam. Nome e descrição agnósticos: nenhum produto aparece aqui.
+# Categorias de ferramenta que as tarefas das demandas usam. Nome e descrição agnósticos: nenhum produto aparece aqui.
+# Antes de criar uma categoria nova, confira se alguma das existentes já cobre o uso: uma categoria, um assunto. A descrição diz o que a separa da vizinha.
 # As ferramentas de cada categoria vivem no catálogo (content/pt-BR/tools); `categoria_catalogo` aponta a categoria equivalente do catálogo.
 # RASCUNHO: revisão humana.
 categorias_ferramenta:
@@ -155,3 +156,147 @@ categorias_ferramenta:
     dependencia_fornecedor: medio
     status: rascunho
     publico: true
+  - id: cf_infraestrutura_como_codigo
+    nome: Infraestrutura como código
+    categoria_catalogo: infraestrutura_como_codigo
+    descricao: "Descreve servidores, redes e serviços em arquivos versionados, simula a mudança antes de aplicar e a repete do mesmo jeito em cada ambiente."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_containers_e_orquestracao
+    nome: Containers e orquestração
+    categoria_catalogo: containers_orquestracao
+    descricao: "Empacota a aplicação com suas dependências e coordena onde e quantas cópias rodam, com escala e substituição sem parar o serviço."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_seguranca_da_nuvem
+    nome: Segurança da nuvem e da configuração
+    categoria_catalogo: seguranca_nuvem
+    descricao: "Confere permissões, rede e configuração dos recursos em nuvem contra boas práticas, e aponta o que está aberto demais. Olha o ambiente, não o código (para o código, segurança do código e das dependências)."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_custos_de_nuvem
+    nome: Custos de nuvem
+    categoria_catalogo: precos_custos_nuvem_ia
+    descricao: "Estima, acompanha e compara o gasto de recursos em nuvem, para saber se a mudança cabe no orçamento antes e depois de aplicar."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_gerenciamento_de_segredos
+    nome: Gerenciamento de segredos
+    categoria_catalogo: gerenciamento_de_segredos
+    descricao: "Guarda, entrega e rotaciona senhas, chaves e credenciais, com controle de acesso e registro de uso. Cuida do segredo em uso; achar segredo vazado no código fica com segurança do código e das dependências."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_seguranca_ofensiva
+    nome: Testes de intrusão e segurança ofensiva
+    categoria_catalogo: seguranca_ofensiva
+    descricao: "Tenta explorar a aplicação como um atacante faria, para confirmar se uma vulnerabilidade é real e até onde ela chega."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_gestao_de_incidentes
+    nome: Gestão de incidentes e plantão
+    categoria_catalogo: gestao_incidentes_on_call
+    descricao: "Aciona a pessoa de plantão, escala para outro time, reúne a resposta num lugar só e guarda a linha do tempo do incidente. O alerta nasce em observabilidade; aqui começa a resposta das pessoas."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_pagina_de_status
+    nome: Página de status
+    categoria_catalogo: status_incidentes
+    descricao: "Mostra a clientes e interessados, fora do time, se o serviço está bem, degradado ou fora do ar, e publica as atualizações do incidente. Para avisos internos, comunicação da equipe."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_testes_de_carga
+    nome: Testes de carga e desempenho
+    categoria_catalogo: testes_carga_desempenho
+    descricao: "Simula muitos usuários ou chamadas ao mesmo tempo para medir latência, vazão e uso de recursos contra as metas. Testes de comportamento ficam em testes automatizados."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_testes_de_api_e_contrato
+    nome: Testes de API e de contrato
+    categoria_catalogo: testes_documentacao_apis
+    descricao: "Chama as APIs, confere o contrato combinado entre quem oferece e quem consome e simula serviços que ainda não existem ou não estão ao alcance."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_migracao_de_banco
+    nome: Migração de banco de dados
+    categoria_catalogo: migracao_administracao_banco
+    descricao: "Versiona as mudanças de estrutura e de dados do banco, aplica em etapas, confere o resultado e permite voltar atrás."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_gateway_de_api
+    nome: Gateway de API
+    categoria_catalogo: gateway_api_service_mesh
+    descricao: "Fica na frente das APIs para controlar versões, cotas, autenticação e roteamento, e para desligar uma versão de forma gradual."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: alto
+    status: rascunho
+    publico: false
+  - id: cf_qualidade_estatica_de_codigo
+    nome: Qualidade estática do código
+    categoria_catalogo: build_lint_formatacao
+    descricao: "Mede sem executar o código: padrões de estilo, complexidade e duplicação, para mostrar onde a dívida técnica se concentra. A discussão da mudança fica em revisão de código."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_ambientes_de_experimento
+    nome: Ambientes descartáveis de experimento
+    categoria_catalogo: playgrounds_utilitarios_online
+    descricao: "Dão um lugar para rodar código de teste sem tocar no projeto, e que se joga fora ao fim: prova de conceito, comparação de abordagens, trecho para compartilhar."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_design_e_prototipacao
+    nome: Design e prototipação de interface
+    categoria_catalogo: design_para_codigo
+    descricao: "Desenha telas e fluxos, valida com quem vai usar e entrega o resultado em forma que o código consegue seguir, com critérios de acessibilidade."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_suporte_e_atendimento
+    nome: Suporte e atendimento
+    categoria_catalogo: suporte_atendimento
+    descricao: "Recebe os relatos e as dúvidas de clientes, agrupa os repetidos, responde e devolve ao time o que as pessoas encontram na prática."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: alto
+    status: rascunho
+    publico: false
