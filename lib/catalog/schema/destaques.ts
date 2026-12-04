@@ -9,7 +9,6 @@ export const NIVEIS_DE_DESTAQUE = ['essencial', 'custo-beneficio', 'qualidade-ma
 export const NivelDeDestaque = z.enum(NIVEIS_DE_DESTAQUE);
 
 /** Criterion of a highlight migrated from the old tiers. Listed as pending by `npm run validate` (DT-13). */
-export const CRITERIO_NAO_VERIFICADO = 'não verificado';
 
 const idDeNota = z.string().regex(/^[a-z0-9][a-z0-9_.-]*$/, 'id must be lowercase ascii');
 

@@ -3,7 +3,8 @@
 // Registered in site/src/notas.ts; the skeleton is site/src/common/render/entity.ts (task 4.5).
 import { classificar } from '@lib/catalog/precos/classificacao-preco';
 import type { TabelaRow } from '@lib/catalog/schema/tabela';
-import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
+import type { Destaque } from '@lib/catalog/schema/destaques';
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import type { Page } from '@lib/kit';
 import { visoesDoGuia } from '@lib/flows';
 import { type Html, html, juntar } from '../../common/render/html';
@@ -155,7 +156,7 @@ function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo:
         .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
         .map((i) => {
           // The criterion is shown only when someone verified it: "não verificado" would repeat on every item.
-          const criterio = i.criterio !== CRITERIO_NAO_VERIFICADO && html` <span class="muted">(${ctx.t('s.criterio')}: ${i.criterio})</span>`;
+          const criterio = i.criterio !== NAO_VERIFICADO && html` <span class="muted">(${ctx.t('s.criterio')}: ${i.criterio})</span>`;
           return html`<li>${i.html}${criterio}</li>`;
         });
       return lis.length > 0 && bloco(label(ctx, chave), html`<ul class="links">${lis}</ul>`);
@@ -212,7 +213,7 @@ function benchmark(ctx: Ctx, page: Page): Html {
   const rows = results.map((r) => [
     inline(ctx, String(r.modelo)),
     html`${val(ctx, r.valor, 'valor')}${r.unidade ? html` ${r.unidade}` : null}`,
-    html`${r.origem === 'não verificado' ? ctx.t('unverified') : String(r.origem)}`,
+    html`${r.origem === NAO_VERIFICADO ? ctx.t('unverified') : String(r.origem)}`,
     inline(ctx, String(r.fonte)),
     html`${String(r.data)}`,
   ]);

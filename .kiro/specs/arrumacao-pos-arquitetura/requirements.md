@@ -1,6 +1,6 @@
 # Requirements: arrumação pós-arquitetura
 
-Estado: rascunho. Planejada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono.
+Estado: ativa. Planejada e aprovada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono.
 
 ## Objetivo
 
