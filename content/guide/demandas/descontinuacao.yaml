@@ -53,6 +53,30 @@ artefatos:
     exemplo: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias
     status: rascunho
     publico: false
+  - id: levantamento_de_obrigacoes
+    nome: "Levantamento de obrigações"
+    descricao: "Contratos, prazos de retenção e obrigações legais que limitam a remoção, e quais clientes cada um alcança"
+    exemplo: "Dois contratos garantem o formato antigo até dezembro; retenção de 5 anos das exportações"
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
+  - id: guia_de_migracao
+    nome: "Guia de migração"
+    descricao: "Passo a passo que o consumidor segue para sair do que será removido e adotar a alternativa"
+    exemplo: "Cinco passos: trocar o endpoint, ajustar o formato, testar em homologação e confirmar"
+    tipo: documento
+    subtipo: guia
+    status: rascunho
+    publico: false
+  - id: plano_de_remocao
+    nome: "Plano de remoção"
+    descricao: "Data, escopo e reversão da remoção, com o limite de consumidores restantes aceito para remover"
+    exemplo: "Remoção em 90 dias, só do formato antigo; reversão por configuração em uma hora"
+    tipo: documento
+    subtipo: plano
+    status: rascunho
+    publico: false
 raias:
   - id: dsc_orq
     nome: 'Orquestração: descontinuação e deprecação'
@@ -74,6 +98,7 @@ raias:
     demanda: descontinuacao
     responsabilidade: Anunciar o prazo, oferecer o caminho de migração e acompanhar a adoção
     cor: '#117733'
+    entradas: [mapa_de_consumidores]
     status: rascunho
     publico: false
 decisoes:
@@ -92,43 +117,90 @@ decisoes:
   - id: dsc_ava_t1
     raia: dsc_ava
     tipo: tarefa
-    rotulo: Medir o uso e identificar os consumidores
+    rotulo: "Medir o uso e identificar os consumidores"
     condicao: ''
     proximo:
-      - para: dsc_ava_g1
-        condicao: ''
+    - para: dsc_ava_g1
+      condicao: ''
     estado: {}
-    saidas:
-      - mapa_de_consumidores
-    papel: pm
-    apoio: [engenheiro_de_dados]
+    saidas: [mapa_de_consumidores]
+    subtarefas:
+      - id: dsc_ava_t1_st1
+        categorias_ferramenta: [cf_analise_de_uso_do_produto]
+        rotulo: "Medir o uso da funcionalidade, consumidor por consumidor"
+        papel: pm
+        apoio: [engenheiro_de_dados]
+        saidas: [mapa_de_consumidores]
+        tecnicas:
+          - tecnica: tec_telemetria_padronizada
+            uso: obrigatoria
+            porque: "dá a mesma medida de uso para todos os consumidores"
+        exemplo: "A exportação em formato antigo teve 41 chamadas no último mês, vindas de 3 clientes e de 1 serviço interno."
+        status: rascunho
+      - id: dsc_ava_t1_st2
+        categorias_ferramenta: [cf_gateway_de_api]
+        rotulo: "Identificar o que cada consumidor usa e de que forma depende"
+        papel: pm
+        apoio: [times_dependentes]
+        entradas: [mapa_de_consumidores]
+        saidas: [mapa_de_consumidores]
+        tecnicas:
+          - tecnica: tec_analise_de_dependencias
+            uso: recomendada
+            porque: "mostra quem depende, direta ou indiretamente"
+        exemplo: "O serviço de relatórios depende do formato antigo para um relatório mensal; os clientes só para importar."
+        status: rascunho
+      - id: dsc_ava_t1_st3
+        sem_ferramenta: true
+        rotulo: "Estimar o custo de manter e o que a remoção libera"
+        papel: tech_lead
+        entradas: [mapa_de_consumidores]
+        saidas: [mapa_de_consumidores]
+        tecnicas:
+          - tecnica: tec_tco
+            uso: recomendada
+            porque: "conta o custo recorrente de manter, não só o de remover"
+        exemplo: "Manter o formato antigo custa cerca de 12 horas por mês de suporte e impede atualizar uma biblioteca."
+        status: rascunho
     playbook: pb_dsc_ava_t1
-    categorias_ferramenta: [cf_analise_de_uso_do_produto]
-    tecnicas:
-    - tecnica: tec_telemetria_padronizada
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para medir o uso e identificar os consumidores"
     status: rascunho
     publico: false
   - id: dsc_ava_g1
     raia: dsc_ava
     tipo: bifurcacao
-    rotulo: Descontinuar?
-    condicao: Descontinuar?
+    rotulo: "Descontinuar?"
+    condicao: "Descontinuar?"
     proximo:
-      - para: dsc_ava_e1
-        condicao: sim
-      - para: dsc_ava_e2
-        condicao: não
+    - para: dsc_ava_g2
+      condicao: sim
+    - para: dsc_ava_e2
+      condicao: "não"
     estado: {}
-    entradas:
-      - mapa_de_consumidores
+    informado: [times_dependentes]
     papel: pm
     apoio: [tech_lead]
-    aprova: stakeholder
     consultado: [suporte]
-    informado: [times_dependentes]
+    aprova: stakeholder
+    entradas: [mapa_de_consumidores]
     playbook: pb_dsc_ava_g1
+    status: rascunho
+    publico: false
+  - id: dsc_ava_g2
+    raia: dsc_ava
+    tipo: bifurcacao
+    rotulo: "Existe alternativa que cubra o que os consumidores usam hoje?"
+    condicao: "Existe alternativa que cubra o que os consumidores usam hoje?"
+    proximo:
+    - para: dsc_ava_e1
+      condicao: "sim, seguir com a descontinuação"
+    - para: dsc_ava_e3
+      condicao: "não, pausar e abrir demanda de feature para a alternativa"
+    estado: {}
+    entradas: [mapa_de_consumidores]
+    papel: arquiteto
+    apoio: [pm]
+    consultado: [times_dependentes]
+    playbook: pb_dsc_ava_g2
     status: rascunho
     publico: false
   - id: dsc_ava_e1
@@ -157,60 +229,255 @@ decisoes:
     playbook: pb_dsc_ava_e2
     status: rascunho
     publico: false
+  - id: dsc_ava_e3
+    raia: dsc_ava
+    tipo: fim
+    rotulo: "Sem alternativa"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: sem_alternativa
+    saidas: [mapa_de_consumidores]
+    playbook: pb_dsc_ava_e3
+    status: rascunho
+    publico: false
   - id: dsc_avi_s0
     raia: dsc_avi
     tipo: inicio
-    rotulo: 'Iniciar: aviso e migração dos consumidores'
+    rotulo: "Iniciar: aviso e migração dos consumidores"
     condicao: ''
     proximo:
-      - para: dsc_avi_t1
-        condicao: ''
+    - para: dsc_avi_t3
+      condicao: ''
     estado: {}
     playbook: pb_dsc_avi_s0
+    status: rascunho
+    publico: false
+  - id: dsc_avi_t3
+    raia: dsc_avi
+    tipo: tarefa
+    rotulo: "Levantar contratos, retenção e obrigações legais que limitam a remoção"
+    condicao: ''
+    proximo:
+    - para: dsc_avi_g1
+      condicao: ''
+    estado: {}
+    entradas: [mapa_de_consumidores]
+    saidas: [levantamento_de_obrigacoes]
+    subtarefas:
+      - id: dsc_avi_t3_st1
+        sem_ferramenta: true
+        rotulo: "Levantar contratos, prazos de retenção e obrigações legais ligados à funcionalidade"
+        papel: pm
+        apoio: [suporte]
+        consultado: [stakeholder]
+        entradas: [mapa_de_consumidores]
+        saidas: [levantamento_de_obrigacoes]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: obrigatoria
+            porque: "identifica quem conhece cada obrigação, inclusive o jurídico"
+        exemplo: "Dois contratos garantem o formato antigo até dezembro; a política de retenção exige guardar as exportações por 5 anos."
+        status: rascunho
+      - id: dsc_avi_t3_st2
+        categorias_ferramenta: [cf_suporte_e_atendimento]
+        rotulo: "Cruzar as obrigações com os clientes do mapa de consumidores"
+        papel: pm
+        apoio: [suporte]
+        entradas: [mapa_de_consumidores, levantamento_de_obrigacoes]
+        saidas: [levantamento_de_obrigacoes]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "confere cada cliente contra cada obrigação"
+        exemplo: "Dos 3 clientes que usam o formato antigo, 2 têm contrato com o prazo acima."
+        status: rascunho
+    playbook: pb_dsc_avi_t3
+    status: rascunho
+    publico: false
+  - id: dsc_avi_g1
+    raia: dsc_avi
+    tipo: bifurcacao
+    rotulo: "A remoção fere contrato, prazo de retenção ou obrigação legal com algum cliente?"
+    condicao: "A remoção fere contrato, prazo de retenção ou obrigação legal com algum cliente?"
+    proximo:
+    - para: dsc_avi_t4
+      condicao: "sim, ajustar o prazo ou obter acordo antes de anunciar"
+    - para: dsc_avi_t1
+      condicao: "não"
+    estado: {}
+    entradas: [mapa_de_consumidores, levantamento_de_obrigacoes]
+    papel: pm
+    apoio: [suporte]
+    consultado: [stakeholder]
+    playbook: pb_dsc_avi_g1
+    status: rascunho
+    publico: false
+  - id: dsc_avi_t4
+    raia: dsc_avi
+    tipo: tarefa
+    rotulo: "Ajustar o prazo ou obter acordo com os clientes afetados"
+    condicao: ''
+    proximo:
+    - para: dsc_avi_t1
+      condicao: ''
+    estado: {}
+    entradas: [mapa_de_consumidores, levantamento_de_obrigacoes]
+    saidas: [plano_de_remocao]
+    subtarefas:
+      - id: dsc_avi_t4_st1
+        sem_ferramenta: true
+        rotulo: "Propor o novo prazo ou o acordo que respeita a obrigação"
+        papel: pm
+        consultado: [stakeholder]
+        entradas: [mapa_de_consumidores, levantamento_de_obrigacoes]
+        saidas: [plano_de_remocao]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "diz com quem negociar e quem aprova"
+        exemplo: "Remoção adiada para janeiro, depois do fim dos dois contratos, com exportação antiga mantida só para eles."
+        status: rascunho
+      - id: dsc_avi_t4_st2
+        categorias_ferramenta: [cf_suporte_e_atendimento]
+        rotulo: "Registrar o acordo com cada cliente afetado"
+        papel: pm
+        apoio: [suporte]
+        entradas: [plano_de_remocao]
+        saidas: [plano_de_remocao]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "garante um registro por cliente afetado"
+        exemplo: "Os dois clientes confirmaram por e-mail o novo prazo; os e-mails ficam anexados ao plano de remoção."
+        status: rascunho
+    playbook: pb_dsc_avi_t4
     status: rascunho
     publico: false
   - id: dsc_avi_t1
     raia: dsc_avi
     tipo: tarefa
-    rotulo: Anunciar a deprecação com prazo e guia de migração
+    rotulo: "Anunciar a deprecação com prazo e guia de migração"
     condicao: ''
     proximo:
-      - para: dsc_avi_t2
-        condicao: ''
+    - para: dsc_avi_t2
+      condicao: ''
     estado: {}
-    saidas:
-      - aviso_de_deprecacao
-    papel: pm
-    apoio: [suporte, tech_lead]
+    saidas: [aviso_de_deprecacao, guia_de_migracao, plano_de_remocao]
+    entradas: [mapa_de_consumidores]
+    subtarefas:
+      - id: dsc_avi_t1_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Escrever o guia de migração, com o passo a passo para sair do que será removido"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [mapa_de_consumidores]
+        saidas: [guia_de_migracao]
+        tecnicas:
+          - tecnica: tec_versionamento_semantico
+            uso: recomendada
+            porque: "diz qual versão traz a alternativa e qual remove a antiga"
+        exemplo: "Guia de 5 passos: trocar o endpoint, ajustar o formato dos campos, testar em homologação e confirmar a troca."
+        status: rascunho
+      - id: dsc_avi_t1_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Definir data, escopo e reversão da remoção"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [mapa_de_consumidores]
+        saidas: [plano_de_remocao]
+        tecnicas:
+          - tecnica: tec_rollback
+            uso: recomendada
+            porque: "a remoção precisa de um caminho de volta definido antes do anúncio"
+        exemplo: "Remoção em 90 dias, só do formato antigo; se algo falhar, o endpoint volta por configuração em uma hora."
+        status: rascunho
+      - id: dsc_avi_t1_st3
+        categorias_ferramenta: [cf_comunicacao_da_equipe, cf_pagina_de_status]
+        rotulo: "Anunciar com prazo, alternativa e guia"
+        papel: pm
+        apoio: [suporte]
+        entradas: [guia_de_migracao, plano_de_remocao]
+        saidas: [aviso_de_deprecacao]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: obrigatoria
+            porque: "cada tipo de consumidor recebe pelo canal que usa"
+        exemplo: "E-mail aos 3 clientes e aviso na página de status, com a data, a alternativa e o link do guia."
+        status: rascunho
     playbook: pb_dsc_avi_t1
-    categorias_ferramenta: [cf_comunicacao_da_equipe]
-    tecnicas:
-    - tecnica: tec_versionamento_semantico
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para anunciar a deprecação com prazo e guia de migração"
     status: rascunho
     publico: false
   - id: dsc_avi_t2
     raia: dsc_avi
     tipo: tarefa
-    rotulo: Acompanhar a migração dos consumidores
+    rotulo: "Acompanhar a migração dos consumidores"
     condicao: ''
     proximo:
-      - para: dsc_avi_e1
-        condicao: ''
+    - para: dsc_avi_g2
+      condicao: ''
     estado: {}
-    entradas:
-      - aviso_de_deprecacao
-    saidas:
-      - adocao_da_alternativa
-    papel: pm
-    apoio: [suporte, times_dependentes]
+    saidas: [adocao_da_alternativa]
+    entradas: [aviso_de_deprecacao, mapa_de_consumidores, plano_de_remocao]
+    subtarefas:
+      - id: dsc_avi_t2_st1
+        categorias_ferramenta: [cf_analise_de_uso_do_produto]
+        rotulo: "Acompanhar o uso de cada consumidor durante o prazo"
+        papel: pm
+        apoio: [engenheiro_de_dados]
+        entradas: [aviso_de_deprecacao, mapa_de_consumidores]
+        saidas: [adocao_da_alternativa]
+        tecnicas:
+          - tecnica: tec_telemetria_padronizada
+            uso: obrigatoria
+            porque: "mede a adoção do mesmo jeito em cada consumidor"
+        exemplo: "Na quarta semana, 2 dos 3 clientes migraram; o serviço interno de relatórios ainda usa o formato antigo."
+        status: rascunho
+      - id: dsc_avi_t2_st2
+        categorias_ferramenta: [cf_suporte_e_atendimento]
+        rotulo: "Procurar quem não migrou e ajudar a destravar"
+        papel: pm
+        apoio: [suporte, times_dependentes]
+        entradas: [adocao_da_alternativa]
+        saidas: [adocao_da_alternativa]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "mostra quem ainda precisa de ajuda e quem pode dá-la"
+        exemplo: "O time de relatórios não migrou por falta de tempo; a equipe de plataforma pareou com eles por um dia."
+        status: rascunho
+      - id: dsc_avi_t2_st3
+        categorias_ferramenta: [cf_gateway_de_api]
+        rotulo: "Reduzir o acesso à versão antiga de forma gradual"
+        papel: devops
+        entradas: [adocao_da_alternativa, plano_de_remocao]
+        saidas: [adocao_da_alternativa]
+        tecnicas:
+          - tecnica: tec_degradacao_controlada
+            uso: recomendada
+            porque: "expõe quem ainda depende antes do desligamento"
+        exemplo: "A cota do endpoint antigo cai em 25% por semana, com alerta quando alguém ainda o usa."
+        status: rascunho
     playbook: pb_dsc_avi_t2
-    categorias_ferramenta: [cf_analise_de_uso_do_produto]
-    tecnicas:
-    - tecnica: tec_telemetria_padronizada
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para acompanhar a migração dos consumidores"
+    status: rascunho
+    publico: false
+  - id: dsc_avi_g2
+    raia: dsc_avi
+    tipo: bifurcacao
+    rotulo: "O prazo de transição acabou e os consumidores que restam estão dentro do limite aceito para remover?"
+    condicao: "O prazo de transição acabou e os consumidores que restam estão dentro do limite aceito para remover?"
+    proximo:
+    - para: dsc_avi_e1
+      condicao: "sim, seguir para a remoção"
+    - para: dsc_avi_t2
+      condicao: "não, estender o prazo ou escalar"
+    estado: {}
+    entradas: [adocao_da_alternativa, mapa_de_consumidores, plano_de_remocao]
+    papel: pm
+    apoio: [suporte]
+    consultado: [times_dependentes]
+    aprova: tech_lead
+    playbook: pb_dsc_avi_g2
     status: rascunho
     publico: false
   - id: dsc_avi_e1
@@ -242,16 +509,17 @@ decisoes:
     raia: dsc_orq
     tipo: chamada
     raia_chamada: dsc_ava
-    rotulo: Avaliação de uso e impacto
+    rotulo: "Avaliação de uso e impacto"
     condicao: ''
     proximo:
-      - para: dsc_orq_c2
-        condicao: descontinuar
-      - para: dsc_orq_e2
-        condicao: manter
+    - para: dsc_orq_c2
+      condicao: descontinuar
+    - para: dsc_orq_e2
+      condicao: manter
+    - para: dsc_orq_e4
+      condicao: sem_alternativa
     estado: {}
-    saidas:
-      - mapa_de_consumidores
+    saidas: [mapa_de_consumidores]
     playbook: pb_dsc_orq_c1
     status: rascunho
     publico: false
@@ -365,6 +633,18 @@ decisoes:
     playbook: pb_dsc_orq_e3
     status: rascunho
     publico: false
+  - id: dsc_orq_e4
+    raia: dsc_orq
+    tipo: fim
+    rotulo: "Pausada: falta alternativa, abrir feature"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: sem_alternativa
+    saidas: [mapa_de_consumidores]
+    playbook: pb_dsc_orq_e4
+    status: rascunho
+    publico: false
 playbooks:
   - id: pb_dsc_ava_s0
     exemplo: "A raia Avaliação de uso e impacto começa; o primeiro passo é «Medir o uso e identificar os consumidores»."
@@ -372,9 +652,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_ava_t1
-    exemplo: "PM entrega Mapa de consumidores. Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
-    resumo: 'Medir o uso e identificar os consumidores. Entrega: quem usa, quanto e com que dependência.'
-    perguntas_chave: [pq_dsc_ava_t1_1]
+    exemplo: "A exportação em formato antigo teve 41 chamadas no último mês, vindas de 3 clientes e de 1 serviço interno. O serviço de relatórios depende do formato antigo para um relatório mensal; os clientes só para importar. Manter o formato antigo custa cerca de 12 horas por mês de suporte e impede atualizar uma biblioteca."
+    resumo: "Objetivo: saber quem usa a funcionalidade, quanto, com que dependência e o que custa mantê-la, para decidir se descontinua."
+    perguntas_chave: [pq_dsc_ava_t1_1, pq_dsc_ava_t1_2, pq_dsc_ava_t1_3]
+    fazer:
+    - "Meça o uso por consumidor"
+    - "Veja de que forma cada um depende"
+    - "Estime o custo de manter"
+    evitar:
+    - "Decidir pelo uso médio, sem olhar quem depende"
+    - "Ignorar consumidores internos"
+    tecnicas: [tec_telemetria_padronizada, tec_analise_de_dependencias, tec_tco]
     status: rascunho
     publico: false
   - id: pb_dsc_ava_g1
@@ -398,15 +686,31 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_avi_t1
-    exemplo: "PM entrega Aviso de deprecação. Aviso de deprecação: Aviso aos consumidores: endpoint antigo sai em 90 dias; use o novo, guia de migração anexo."
-    resumo: 'Anunciar a deprecação com prazo e guia de migração. Entrega: mensagem aos consumidores com prazo, alternativa e guia.'
-    perguntas_chave: [pq_dsc_avi_t1_1]
+    exemplo: "Guia de 5 passos: trocar o endpoint, ajustar o formato dos campos, testar em homologação e confirmar a troca. Remoção em 90 dias, só do formato antigo; se algo falhar, o endpoint volta por configuração em uma hora. E-mail aos 3 clientes e aviso na página de status, com a data, a alternativa e o link do guia."
+    resumo: "Objetivo: anunciar a deprecação com prazo, alternativa e guia de migração, e deixar a remoção definida, com caminho de volta."
+    perguntas_chave: [pq_dsc_avi_t1_1, pq_dsc_avi_t1_2, pq_dsc_avi_t1_3]
+    fazer:
+    - "Escreva o guia antes de anunciar"
+    - "Defina data, escopo e reversão da remoção"
+    - "Avise cada consumidor pelo canal que ele usa"
+    evitar:
+    - "Anunciar sem guia de migração"
+    - "Prazo sem data nem escopo da remoção"
+    tecnicas: [tec_versionamento_semantico, tec_rollback, tec_mapa_de_interessados]
     status: rascunho
     publico: false
   - id: pb_dsc_avi_t2
-    exemplo: "PM entrega Adoção da alternativa. Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
-    resumo: 'Acompanhar a migração dos consumidores. Entrega: percentual de consumidores migrados até o prazo.'
-    perguntas_chave: [pq_dsc_avi_t2_1]
+    exemplo: "Na quarta semana, 2 dos 3 clientes migraram; o serviço interno de relatórios ainda usa o formato antigo. O time de relatórios não migrou por falta de tempo; a equipe de plataforma pareou com eles por um dia. A cota do endpoint antigo cai em 25% por semana, com alerta quando alguém ainda o usa."
+    resumo: "Objetivo: acompanhar quem migrou e quem não, ajudar quem travou e reduzir o acesso à versão antiga de forma gradual."
+    perguntas_chave: [pq_dsc_avi_t2_1, pq_dsc_avi_t2_2, pq_dsc_avi_t2_3]
+    fazer:
+    - "Meça a adoção por consumidor"
+    - "Procure quem não migrou e ajude"
+    - "Reduza o acesso antigo aos poucos"
+    evitar:
+    - "Medir só o total, sem ver quem falta"
+    - "Desligar de uma vez"
+    tecnicas: [tec_telemetria_padronizada, tec_mapa_de_interessados, tec_degradacao_controlada]
     status: rascunho
     publico: false
   - id: pb_dsc_avi_e1
@@ -476,6 +780,55 @@ playbooks:
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
+  - id: pb_dsc_ava_g2
+    exemplo: "O arquiteto confere o Mapa de consumidores: «sim, seguir com a descontinuação» leva a «Descontinuar»; «não, pausar e abrir demanda de feature para a alternativa» leva a «Sem alternativa». Por exemplo, nenhum endpoint novo cobre o relatório mensal."
+    resumo: "Descontinuar sem alternativa só empurra o problema para quem consome: confirme que existe caminho antes de anunciar o prazo."
+    status: rascunho
+    publico: false
+  - id: pb_dsc_ava_e3
+    exemplo: "A raia devolve «sem_alternativa» entregando o Mapa de consumidores."
+    resumo: "Retorno «sem_alternativa» da raia de avaliação: nada cobre o que os consumidores usam hoje. Quem chamou a raia pausa a descontinuação e abre demanda de feature para a alternativa."
+    status: rascunho
+    publico: false
+  - id: pb_dsc_orq_e4
+    exemplo: "O fluxo termina em «Pausada» entregando o Mapa de consumidores."
+    resumo: "A descontinuação pausa: sem alternativa para os consumidores, abra uma demanda de feature para construí-la."
+    status: rascunho
+    publico: false
+  - id: pb_dsc_avi_t3
+    exemplo: "Dois contratos garantem o formato antigo até dezembro; a política de retenção exige guardar as exportações por 5 anos. Dos 3 clientes que usam o formato antigo, 2 têm contrato com o prazo acima."
+    resumo: "Objetivo: levantar contratos, retenção e obrigações legais que limitam a remoção e quais clientes cada um alcança."
+    perguntas_chave: [pq_dsc_avi_t3_1, pq_dsc_avi_t3_2]
+    fazer:
+    - "Pergunte ao jurídico, pelo stakeholder, quais obrigações existem"
+    - "Cruze cada obrigação com o mapa de consumidores"
+    evitar:
+    - "Anunciar o prazo sem conferir contratos"
+    tecnicas: [tec_mapa_de_interessados, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_dsc_avi_g1
+    exemplo: "O PM confere o Levantamento de obrigações, consultando o stakeholder: «sim, ajustar o prazo ou obter acordo» leva a «Ajustar o prazo ou obter acordo»; «não» leva a «Anunciar a deprecação». Por exemplo, dois contratos garantem o formato até dezembro."
+    resumo: "Um prazo anunciado e depois corrigido custa mais confiança do que um prazo bem conferido."
+    status: rascunho
+    publico: false
+  - id: pb_dsc_avi_t4
+    exemplo: "Remoção adiada para janeiro, depois do fim dos dois contratos, com exportação antiga mantida só para eles. Os dois clientes confirmaram por e-mail o novo prazo; os e-mails ficam anexados ao plano de remoção."
+    resumo: "Objetivo: ajustar o prazo ou obter acordo com cada cliente afetado, antes de anunciar a remoção."
+    perguntas_chave: [pq_dsc_avi_t4_1, pq_dsc_avi_t4_2]
+    fazer:
+    - "Proponha um prazo que respeite a obrigação"
+    - "Registre o acordo de cada cliente por escrito"
+    evitar:
+    - "Anunciar o prazo e negociar depois"
+    tecnicas: [tec_mapa_de_interessados, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_dsc_avi_g2
+    exemplo: "O PM confere a Adoção da alternativa e o Plano de remoção, com aprovação do tech lead: «sim, seguir para a remoção» leva a «Consumidores migrados»; «não, estender o prazo ou escalar» volta a «Acompanhar a migração dos consumidores»."
+    resumo: "A remoção é o passo difícil de desfazer: só segue com o prazo vencido e os consumidores restantes dentro do limite aceito."
+    status: rascunho
+    publico: false
 celulas:
   - demanda: descontinuacao
     requisito: funcional
@@ -517,21 +870,91 @@ perguntas:
   - id: pq_dsc_ava_t1_1
     responde_com: [tec_telemetria_padronizada]
     registra_em: [mapa_de_consumidores]
-    texto: "O que precisa estar claro para medir o uso e identificar os consumidores?"
+    texto: "Quem usa, quanto e com que dependência?"
     depende_de: [dsc_ava_t1]
     status: rascunho
     publico: false
   - id: pq_dsc_avi_t1_1
     responde_com: [tec_versionamento_semantico]
-    registra_em: [aviso_de_deprecacao]
-    texto: "O que precisa estar claro para anunciar a deprecação com prazo e guia de migração?"
+    registra_em: [guia_de_migracao]
+    texto: "O guia leva o consumidor da versão antiga à alternativa, em que versão?"
     depende_de: [dsc_avi_t1]
     status: rascunho
     publico: false
   - id: pq_dsc_avi_t2_1
     responde_com: [tec_telemetria_padronizada]
     registra_em: [adocao_da_alternativa]
-    texto: "O que precisa estar claro para acompanhar a migração dos consumidores?"
+    texto: "Qual percentual migrou, por consumidor?"
+    depende_de: [dsc_avi_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_ava_t1_2
+    responde_com: [tec_analise_de_dependencias]
+    registra_em: [mapa_de_consumidores]
+    texto: "Que consumidores dependem da funcionalidade e de que forma?"
+    depende_de: [dsc_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_ava_t1_3
+    responde_com: [tec_tco]
+    registra_em: [mapa_de_consumidores]
+    texto: "Quanto custa manter, comparado ao que entrega?"
+    depende_de: [dsc_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t3_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [levantamento_de_obrigacoes]
+    texto: "Que contratos, prazos de retenção ou obrigações legais limitam a remoção?"
+    depende_de: [dsc_avi_t3]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t3_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [levantamento_de_obrigacoes]
+    texto: "Quais clientes do mapa cada obrigação alcança?"
+    depende_de: [dsc_avi_t3]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t4_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [plano_de_remocao]
+    texto: "Que prazo ou acordo respeita a obrigação, e quem o aprova?"
+    depende_de: [dsc_avi_t4]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t4_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [plano_de_remocao]
+    texto: "Cada cliente afetado confirmou o acordo por escrito?"
+    depende_de: [dsc_avi_t4]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t1_2
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_remocao]
+    texto: "O que será removido, quando, e como se desfaz?"
+    depende_de: [dsc_avi_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t1_3
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [aviso_de_deprecacao]
+    texto: "Cada tipo de consumidor recebeu o aviso pelo canal que usa?"
+    depende_de: [dsc_avi_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t2_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [adocao_da_alternativa]
+    texto: "Quem não migrou, e o que bloqueia?"
+    depende_de: [dsc_avi_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dsc_avi_t2_3
+    responde_com: [tec_degradacao_controlada]
+    registra_em: [adocao_da_alternativa]
+    texto: "A redução gradual já mostrou quem ainda depende da versão antiga?"
     depende_de: [dsc_avi_t2]
     status: rascunho
     publico: false
