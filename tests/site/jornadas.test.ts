@@ -26,7 +26,7 @@ const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
 
 describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   const ctx = ctxOf('pt-BR');
-  const html = renderJourneys(ctx);
+  const html = String(renderJourneys(ctx));
 
   it('lists the three groups with the total of each one (Requirement 12.1)', () => {
     expect(ctx.index.ofTipo('jornada')).toHaveLength(6);
@@ -88,14 +88,14 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('links only to routes that exist, in both locales', () => {
     const routes = new Set(siteRoutes(ctx.index).map((r) => r.slug));
     for (const locale of ['pt-BR', 'en'] as const) {
-      const page = renderJourneys(ctxOf(locale));
+      const page = String(renderJourneys(ctxOf(locale)));
       for (const m of page.matchAll(/href="\/[^/]+\/([^"]*?)\/"/g)) expect(routes.has(m[1]), `${locale} links to ${m[1]}`).toBe(true);
     }
   });
 
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
-      const page = renderJourneys(ctxOf(locale));
+      const page = String(renderJourneys(ctxOf(locale)));
       expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(55);
       expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(3);
       // Normalized: no accents, lower case.
@@ -123,7 +123,7 @@ describe('jornadas layers helpers', () => {
 
 describe('Jornadas cards (spec palco-nas-paginas, Requirement 4)', () => {
   const ctx = ctxOf('pt-BR');
-  const html = renderJourneys(ctx);
+  const html = String(renderJourneys(ctx));
 
   it('keeps the island hooks on every item', () => {
     const total = ctx.index.ofTipo('jornada').length + ctx.index.ofTipo('competencia').length + ctx.index.ofTipo('certificacao').length;

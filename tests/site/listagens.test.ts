@@ -25,7 +25,7 @@ const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
 const ctx = ctxOf('pt-BR');
 
 describe('listings (Requirement 1)', () => {
-  const skills = renderSection(ctx, 'ai', 'ai/skills');
+  const skills = String(renderSection(ctx, 'ai', 'ai/skills'));
 
   it('has no heading per initial letter', () => {
     expect(skills).not.toMatch(/<h3 id="g-[a-z]">/);
@@ -48,11 +48,11 @@ describe('listings (Requirement 1)', () => {
   });
 
   it('keeps meaningful groups that are not letters (model families)', () => {
-    expect(renderSection(ctx, 'ai', 'ai/models')).toMatch(/<h3 id="g-claude">/);
+    expect(String(renderSection(ctx, 'ai', 'ai/models'))).toMatch(/<h3 id="g-claude">/);
   });
 
   it('has no link to the Catalogo when the listing mixes tipos', () => {
-    expect(renderLayer(ctx, 'fundamentals')).not.toContain('#tipo=');
+    expect(String(renderLayer(ctx, 'fundamentals'))).not.toContain('#tipo=');
   });
 });
 
@@ -62,7 +62,7 @@ describe('maps index (Requirement 2)', () => {
   });
 
   it('lists every hub once, grouped by the layer it maps', () => {
-    const html = renderLayer(ctx, 'hubs');
+    const html = String(renderLayer(ctx, 'hubs'));
     for (const h of ctx.index.ofTipo('hub')) expect(html.split(`href="/pt-BR/${h.route}/"`).length - 1).toBe(1);
     expect(html).toContain('<h1>Mapas</h1>');
     expect(html).toMatch(/<h3>Inteligência artificial <span class="count">/);

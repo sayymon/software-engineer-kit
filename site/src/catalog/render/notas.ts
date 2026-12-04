@@ -6,7 +6,8 @@ import type { TabelaRow } from '@lib/catalog/schema/tabela';
 import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
 import type { Page } from '@lib/kit';
 import { visoesDoGuia } from '@lib/flows';
-import { type Ctx, anchor, cardList, cardText, dl, diagram, esc, ext, groupBy, inline, label, section, table, val } from '../../common/render/util';
+import { type Html, html, juntar } from '../../common/render/html';
+import { type Ctx, anchor, cardList, cardText, dl, diagram, ext, groupBy, inline, label, section, table, val } from '../../common/render/util';
 import { type Campos, type NotasPorTipo, conceitual, facts, licenseNotice, linkList, notaConceitual, relations } from '../../common/render/entity';
 import { classificacaoPorPreco, planosDaFerramenta } from './preco';
 
@@ -93,40 +94,39 @@ function relationIds(value: unknown): string[] {
   return out;
 }
 
-function rowsTable(ctx: Ctx, names: string[]): string {
+function rowsTable(ctx: Ctx, names: string[]): Html {
   return rowList(
     ctx,
     names.flatMap((name) => ctx.rowsByCategory.get(name) ?? []),
   );
 }
 
-function rowList(ctx: Ctx, list: TabelaRow[]): string {
+function rowList(ctx: Ctx, list: TabelaRow[]): Html {
   const rows = [...new Map(list.map((r) => [r.id, r])).values()].map((r) => {
     const c = classificar(ctx.planos?.get(r.id));
     const price =
-      c.classe === 'gratuito' ? 'US$ 0' : c.menor ? `US$ ${esc(c.menor.valorUSD)} (${esc(ctx.t(`unidade.${c.menor.unidade}`))})` : esc(ctx.t('unverified'));
-    return [r.url ? ext(r.url, r.nome) : esc(r.nome), esc(r.empresa ?? ''), price, esc(r.plataformas.join(', '))];
+      c.classe === 'gratuito' ? html`US$ 0` : c.menor ? html`US$ ${c.menor.valorUSD} (${ctx.t(`unidade.${c.menor.unidade}`)})` : html`${ctx.t('unverified')}`;
+    return [r.url ? ext(r.url, r.nome) : html`${r.nome}`, html`${r.empresa ?? ''}`, price, html`${r.plataformas.join(', ')}`];
   });
-  rows.sort((a, b) => a[0].localeCompare(b[0], ctx.locale));
+  // Ordered by the markup of the name cell, as before the template (the link markup is the same for every row).
+  rows.sort((a, b) => (a[0] as Html).__html.localeCompare((b[0] as Html).__html, ctx.locale));
   return table([ctx.t('col.name'), ctx.t('col.company'), ctx.t('col.price'), ctx.t('col.platforms')], rows, 'rows');
 }
 
-function ferramenta(ctx: Ctx, page: Page): string {
+function ferramenta(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const alt = alternatives(ctx, page);
-  return (
-    facts(ctx, d, CAMPOS.ferramenta.facts) +
-    planosDaFerramenta(ctx, page.id) +
-    relations(ctx, d, CAMPOS.ferramenta.rels) +
-    section(ctx.t('s.alternatives'), alt.length ? `<p class="muted">${esc(ctx.t('s.alternatives.hint'))}</p>${cardList(ctx, alt, false)}` : '')
-  );
+  return html`${facts(ctx, d, CAMPOS.ferramenta.facts)}${planosDaFerramenta(ctx, page.id)}${relations(ctx, d, CAMPOS.ferramenta.rels)}${section(
+    ctx.t('s.alternatives'),
+    alt.length ? html`<p class="muted">${ctx.t('s.alternatives.hint')}</p>${cardList(ctx, alt, false)}` : html``,
+  )}`;
 }
 
 /** Table rows that declare the page as a use case or pattern: the part of "Referenciado por" for tools without a note. */
-function declaredRows(ctx: Ctx, page: Page): string {
+function declaredRows(ctx: Ctx, page: Page): Html {
   const list = ctx.rowsByRef.get(page.id) ?? [];
-  if (list.length === 0) return '';
-  return section(ctx.t('s.declaredRows'), `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rowList(ctx, list)}`, 'inbound');
+  if (list.length === 0) return html``;
+  return section(ctx.t('s.declaredRows'), html`<p class="muted">${ctx.t('s.tableRows.hint')}</p>${rowList(ctx, list)}`, 'inbound');
 }
 
 const NIVEL_DO_DESTAQUE: Array<[Destaque['nivel'], string]> = [
@@ -136,8 +136,8 @@ const NIVEL_DO_DESTAQUE: Array<[Destaque['nivel'], string]> = [
 ];
 
 /** Highlights that tools, models and table rows declare, filtered by target (spec revisao-editorial-agnostica, D8). */
-function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo: string, lista: string) => string): string {
-  const itens: Array<{ nivel: Destaque['nivel']; nome: string; html: string; criterio: string }> = [];
+function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo: string, lista: Html) => Html): Html {
+  const itens: Array<{ nivel: Destaque['nivel']; nome: string; html: Html; criterio: string }> = [];
   for (const p of ctx.index.pages) {
     if (p.entity.tipo !== 'ferramenta' && p.entity.tipo !== 'modelo') continue;
     const lista = p.entity.data.destaques;
@@ -146,172 +146,158 @@ function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo:
   }
   for (const r of ctx.rowById.values()) {
     for (const d of r.destaques ?? [])
-      if (filtro(d)) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), criterio: d.criterio });
+      if (filtro(d)) itens.push({ nivel: d.nivel, nome: r.nome, html: r.url ? ext(r.url, r.nome) : html`${r.nome}`, criterio: d.criterio });
   }
-  return NIVEL_DO_DESTAQUE.map(([nivel, chave]) => {
-    const lis = itens
-      .filter((i) => i.nivel === nivel)
-      .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
-      .map((i) => {
-        // The criterion is shown only when someone verified it: "não verificado" would repeat on every item.
-        const criterio = i.criterio === CRITERIO_NAO_VERIFICADO ? '' : ` <span class="muted">(${esc(ctx.t('s.criterio'))}: ${esc(i.criterio)})</span>`;
-        return `<li>${i.html}${criterio}</li>`;
-      });
-    return lis.length ? bloco(label(ctx, chave), `<ul class="links">${lis.join('')}</ul>`) : '';
-  }).join('');
+  return juntar(
+    NIVEL_DO_DESTAQUE.map(([nivel, chave]) => {
+      const lis = itens
+        .filter((i) => i.nivel === nivel)
+        .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale))
+        .map((i) => {
+          // The criterion is shown only when someone verified it: "não verificado" would repeat on every item.
+          const criterio = i.criterio !== CRITERIO_NAO_VERIFICADO && html` <span class="muted">(${ctx.t('s.criterio')}: ${i.criterio})</span>`;
+          return html`<li>${i.html}${criterio}</li>`;
+        });
+      return lis.length > 0 && bloco(label(ctx, chave), html`<ul class="links">${lis}</ul>`);
+    }),
+  );
 }
 
-const blocoDeSecao = (titulo: string, lista: string) => section(titulo, lista, 'rel');
-const blocoDeVariacao = (titulo: string, lista: string) => `<h4>${esc(titulo)}</h4>${lista}`;
+const blocoDeSecao = (titulo: string, lista: Html): Html => section(titulo, lista, 'rel');
+const blocoDeVariacao = (titulo: string, lista: Html): Html => html`<h4>${titulo}</h4>${lista}`;
 
-function categoria(ctx: Ctx, page: Page): string {
+function categoria(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const names = [page.nome, ...(Array.isArray(d.aliases) ? (d.aliases as string[]) : [])];
   // The cheapest tools are computed from the plans (spec revisao-editorial-agnostica, R3.3 to R3.5), not listed by hand.
-  const tiers = classificacaoPorPreco(ctx, page, names) + destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao);
+  const tiers = html`${classificacaoPorPreco(ctx, page, names)}${destaquesDe(ctx, (d) => d.categoria === page.id, blocoDeSecao)}`;
   const rows = rowsTable(ctx, names);
-  return (
-    facts(ctx, d, CAMPOS.categoria.facts) + tiers + section(ctx.t('s.tableRows'), rows ? `<p class="muted">${esc(ctx.t('s.tableRows.hint'))}</p>${rows}` : '')
-  );
+  return html`${facts(ctx, d, CAMPOS.categoria.facts)}${tiers}${section(
+    ctx.t('s.tableRows'),
+    rows.__html ? html`<p class="muted">${ctx.t('s.tableRows.hint')}</p>${rows}` : html``,
+  )}`;
 }
 
-function casoDeUso(ctx: Ctx, page: Page): string {
+function casoDeUso(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const variacoes = Array.isArray(d.variacoes) ? (d.variacoes as Array<Record<string, unknown>>) : [];
-  const v = variacoes
-    .map(
-      (x) =>
-        `<article class="variant"><h3>${esc(x.nome)}</h3>${x.descricao ? `<p>${inline(ctx, String(x.descricao))}</p>` : ''}` +
-        dl([
-          [
-            label(ctx, 'funcionalidades'),
-            Array.isArray(x.funcionalidades) ? (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))).join(', ') : '',
-          ],
-          ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map((p): [string, string] => [
-            p.chave,
-            esc(String(p.valor)),
-          ]),
-        ]) +
-        destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao) +
-        `</article>`,
-    )
-    .join('');
-  return (
-    facts(ctx, d, CAMPOS['caso-de-uso'].facts) +
-    relations(ctx, d, CAMPOS['caso-de-uso'].rels) +
-    destaquesDe(ctx, (d) => d.casoDeUso === page.id && !d.variacao, blocoDeSecao) +
-    section(label(ctx, 'variacoes'), v)
+  const v = variacoes.map(
+    (x) =>
+      html`<article class="variant"><h3>${String(x.nome)}</h3>${x.descricao ? html`<p>${inline(ctx, String(x.descricao))}</p>` : null}${dl([
+        [
+          label(ctx, 'funcionalidades'),
+          Array.isArray(x.funcionalidades)
+            ? juntar(
+                (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))),
+                ', ',
+              )
+            : html``,
+        ],
+        ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map((p): [string, Html] => [
+          p.chave,
+          html`${String(p.valor)}`,
+        ]),
+      ])}${destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao)}</article>`,
   );
+  return html`${facts(ctx, d, CAMPOS['caso-de-uso'].facts)}${relations(ctx, d, CAMPOS['caso-de-uso'].rels)}${destaquesDe(
+    ctx,
+    (d) => d.casoDeUso === page.id && !d.variacao,
+    blocoDeSecao,
+  )}${section(label(ctx, 'variacoes'), juntar(v))}`;
 }
 
-function benchmark(ctx: Ctx, page: Page): string {
+function benchmark(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const results = Array.isArray(d.resultados) ? (d.resultados as Array<Record<string, string | number>>) : [];
   const rows = results.map((r) => [
     inline(ctx, String(r.modelo)),
-    val(ctx, r.valor, 'valor') + (r.unidade ? ` ${esc(r.unidade)}` : ''),
-    esc(r.origem === 'não verificado' ? ctx.t('unverified') : r.origem),
+    html`${val(ctx, r.valor, 'valor')}${r.unidade ? html` ${r.unidade}` : null}`,
+    html`${r.origem === 'não verificado' ? ctx.t('unverified') : String(r.origem)}`,
     inline(ctx, String(r.fonte)),
-    esc(r.data),
+    html`${String(r.data)}`,
   ]);
-  return (
-    facts(ctx, d, CAMPOS.benchmark.facts) +
-    relations(ctx, d, CAMPOS.benchmark.rels) +
-    section(label(ctx, 'resultados'), table([label(ctx, 'modelo'), label(ctx, 'valor'), label(ctx, 'origem'), label(ctx, 'fonte'), label(ctx, 'data')], rows))
-  );
+  return html`${facts(ctx, d, CAMPOS.benchmark.facts)}${relations(ctx, d, CAMPOS.benchmark.rels)}${section(
+    label(ctx, 'resultados'),
+    table([label(ctx, 'modelo'), label(ctx, 'valor'), label(ctx, 'origem'), label(ctx, 'fonte'), label(ctx, 'data')], rows),
+  )}`;
 }
 
-function padrao(ctx: Ctx, page: Page): string {
+function padrao(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
-  return (
-    facts(ctx, d, CAMPOS.padrao.facts) +
-    conceitual(ctx, d) +
-    section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs)) +
-    section(label(ctx, 'consequencias'), val(ctx, d.consequencias)) +
-    section(label(ctx, 'variacoes'), val(ctx, d.variacoes)) +
-    relations(ctx, d, CAMPOS.padrao.rels)
-  );
+  return html`${facts(ctx, d, CAMPOS.padrao.facts)}${conceitual(ctx, d)}${section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs))}${section(
+    label(ctx, 'consequencias'),
+    val(ctx, d.consequencias),
+  )}${section(label(ctx, 'variacoes'), val(ctx, d.variacoes))}${relations(ctx, d, CAMPOS.padrao.rels)}`;
 }
 
-function implementacao(ctx: Ctx, d: Record<string, unknown>): string {
+function implementacao(ctx: Ctx, d: Record<string, unknown>): Html {
   const impl = d.implementacao as Record<string, unknown> | undefined;
-  if (!impl) return '';
+  if (!impl) return html``;
   return section(
     label(ctx, 'implementacao'),
-    dl(['linguagemReferencia', 'versao', 'bibliotecaPadrao', 'casosDeBorda'].map((k) => [label(ctx, k), val(ctx, impl[k], k)] as [string, string])),
+    dl(['linguagemReferencia', 'versao', 'bibliotecaPadrao', 'casosDeBorda'].map((k) => [label(ctx, k), val(ctx, impl[k], k)] as [string, Html])),
   );
 }
 
-function algoritmo(ctx: Ctx, page: Page): string {
+/** A complexity cell: the "does not apply" marker in the reader's language, else the value as text. */
+const celula = (ctx: Ctx, v: unknown): Html => html`${v === 'não se aplica' ? ctx.t('notApplicable') : String(v)}`;
+
+function algoritmo(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const c = (d.complexidade ?? {}) as Record<string, string>;
   const cx = table(
     [ctx.t('col.measure'), ctx.t('col.value')],
-    [
-      [esc(label(ctx, 'tempoMelhor')), esc(c.tempoMelhor)],
-      [esc(label(ctx, 'tempoMedio')), esc(c.tempoMedio)],
-      [esc(label(ctx, 'tempoPior')), esc(c.tempoPior)],
-      [esc(label(ctx, 'memoria')), esc(c.memoria)],
-    ].map((r) => r.map((cell) => (cell === 'não se aplica' ? esc(ctx.t('notApplicable')) : cell))),
+    (['tempoMelhor', 'tempoMedio', 'tempoPior', 'memoria'] as const).map((k) => [celula(ctx, label(ctx, k)), celula(ctx, c[k])]),
     'complexity',
   );
-  return (
-    facts(ctx, d, CAMPOS.algoritmo.facts) +
-    section(ctx.t('s.complexity'), cx + (c.observacao ? `<p class="muted">${inline(ctx, c.observacao)}</p>` : '')) +
-    section(label(ctx, 'preCondicoes'), val(ctx, d.preCondicoes)) +
-    section(label(ctx, 'limitacoes'), val(ctx, d.limitacoes)) +
-    section(label(ctx, 'exemplosDeUso'), val(ctx, d.exemplosDeUso)) +
-    conceitual(ctx, d) +
-    implementacao(ctx, d) +
-    relations(ctx, d, CAMPOS.algoritmo.rels)
-  );
+  return html`${facts(ctx, d, CAMPOS.algoritmo.facts)}${section(
+    ctx.t('s.complexity'),
+    html`${cx}${c.observacao && html`<p class="muted">${inline(ctx, c.observacao)}</p>`}`,
+  )}${section(label(ctx, 'preCondicoes'), val(ctx, d.preCondicoes))}${section(label(ctx, 'limitacoes'), val(ctx, d.limitacoes))}${section(
+    label(ctx, 'exemplosDeUso'),
+    val(ctx, d.exemplosDeUso),
+  )}${conceitual(ctx, d)}${implementacao(ctx, d)}${relations(ctx, d, CAMPOS.algoritmo.rels)}`;
 }
 
-function estrutura(ctx: Ctx, page: Page): string {
+function estrutura(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const ops = Array.isArray(d.operacoes) ? (d.operacoes as Array<Record<string, string>>) : [];
-  const cell = (v: string | undefined) => (v === 'não se aplica' ? esc(ctx.t('notApplicable')) : esc(v ?? ''));
+  const cell = (v: string | undefined) => celula(ctx, v ?? '');
   const opsTable = table(
     [ctx.t('col.operation'), ctx.t('col.best'), ctx.t('col.average'), ctx.t('col.worst'), label(ctx, 'observacao')],
-    ops.map((o) => [esc(o.nome), cell(o.melhor), cell(o.medio), cell(o.pior), o.observacao ? inline(ctx, o.observacao) : '']),
+    ops.map((o) => [html`${String(o.nome)}`, cell(o.melhor), cell(o.medio), cell(o.pior), o.observacao ? inline(ctx, o.observacao) : html``]),
     'complexity',
   );
-  return (
-    facts(ctx, d, CAMPOS['estrutura-de-dados'].facts) +
-    section(label(ctx, 'operacoes'), opsTable) +
-    section(label(ctx, 'propriedades'), val(ctx, d.propriedades)) +
-    section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs)) +
-    section(label(ctx, 'casosDeBorda'), val(ctx, d.casosDeBorda)) +
-    section(label(ctx, 'exemplosDeUso'), val(ctx, d.exemplosDeUso)) +
-    conceitual(ctx, d) +
-    implementacao(ctx, d) +
-    relations(ctx, d, CAMPOS['estrutura-de-dados'].rels)
-  );
+  return html`${facts(ctx, d, CAMPOS['estrutura-de-dados'].facts)}${section(label(ctx, 'operacoes'), opsTable)}${section(
+    label(ctx, 'propriedades'),
+    val(ctx, d.propriedades),
+  )}${section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs))}${section(label(ctx, 'casosDeBorda'), val(ctx, d.casosDeBorda))}${section(
+    label(ctx, 'exemplosDeUso'),
+    val(ctx, d.exemplosDeUso),
+  )}${conceitual(ctx, d)}${implementacao(ctx, d)}${relations(ctx, d, CAMPOS['estrutura-de-dados'].rels)}`;
 }
 
 type ChecklistItem = { id: string; dominio: string; titulo: string; verificacao: string; nivel: string };
 
-function checklistHtml(ctx: Ctx, items: ChecklistItem[]): string {
+function checklistHtml(ctx: Ctx, items: ChecklistItem[]): Html {
   const groups = groupBy(items, (i) => i.dominio, ctx.locale);
-  return groups
-    .map(
+  return juntar(
+    groups.map(
       ([dominio, list]) =>
-        `<h3>${esc(dominio)}</h3><ul class="checklist">${list
-          .map(
-            (i) =>
-              `<li><label><input type="checkbox" aria-describedby="chk-${esc(i.id)}"> <strong>${esc(i.titulo)}</strong></label>` +
-              `<span class="badge ${i.nivel === 'essencial' ? 'badge-strong' : ''}">${esc(ctx.t(`level.${i.nivel}`))}</span>` +
-              `<p id="chk-${esc(i.id)}" class="muted">${esc(i.verificacao)}</p></li>`,
-          )
-          .join('')}</ul>`,
-    )
-    .join('');
+        html`<h3>${dominio}</h3><ul class="checklist">${list.map(
+          (i) =>
+            html`<li><label><input type="checkbox" aria-describedby="chk-${i.id}"> <strong>${i.titulo}</strong></label><span class="badge ${
+              i.nivel === 'essencial' ? 'badge-strong' : ''
+            }">${ctx.t(`level.${i.nivel}`)}</span><p id="chk-${i.id}" class="muted">${i.verificacao}</p></li>`,
+        )}</ul>`,
+    ),
+  );
 }
 
-function stack(ctx: Ctx, page: Page): string {
+function stack(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const slots = Array.isArray(d.slots) ? (d.slots as Array<Record<string, unknown>>) : [];
-  const tier = (v: unknown) => (Array.isArray(v) && v.length ? `<ul>${(v as string[]).map((x) => `<li>${inline(ctx, x)}</li>`).join('')}</ul>` : '');
+  const tier = (v: unknown): Html => (Array.isArray(v) && v.length ? html`<ul>${(v as string[]).map((x) => html`<li>${inline(ctx, x)}</li>`)}</ul>` : html``);
   const slotTable = table(
     [
       label(ctx, 'papel'),
@@ -323,93 +309,89 @@ function stack(ctx: Ctx, page: Page): string {
       label(ctx, 'lacuna'),
     ],
     slots.map((s) => [
-      esc(s.papel),
+      html`${String(s.papel)}`,
       inline(ctx, String(s.categoria)),
       val(ctx, s.obrigatorio),
       tier(s.maisBarata),
       tier(s.custoBeneficio),
       tier(s.qualidadeMaxima),
-      s.lacuna ? inline(ctx, String(s.lacuna)) : '',
+      s.lacuna ? inline(ctx, String(s.lacuna)) : html``,
     ]),
   );
   const cond = (d.condicoes ?? {}) as Record<string, Record<string, unknown>>;
-  const condHtml = Object.entries(cond)
-    .map(
-      ([axis, e]) =>
-        `<article class="axis"><h3>${esc(ctx.t(`axis.${axis}`))}</h3>` +
-        `<h4>${esc(label(ctx, 'favorece'))}</h4>${val(ctx, e.favorece)}` +
-        `<h4>${esc(label(ctx, 'contra'))}</h4>${val(ctx, e.contra)}` +
-        (Array.isArray(e.preferir) && e.preferir.length ? `<h4>${esc(label(ctx, 'preferir'))}</h4>${linkList(ctx, e.preferir)}` : '') +
-        (e.semAlternativa ? `<p class="muted">${inline(ctx, String(e.semAlternativa))}</p>` : '') +
-        `</article>`,
-    )
-    .join('');
+  const condHtml = Object.entries(cond).map(
+    ([axis, e]) =>
+      html`<article class="axis"><h3>${ctx.t(`axis.${axis}`)}</h3><h4>${label(ctx, 'favorece')}</h4>${val(ctx, e.favorece)}<h4>${label(ctx, 'contra')}</h4>${val(
+        ctx,
+        e.contra,
+      )}${Array.isArray(e.preferir) && e.preferir.length > 0 && html`<h4>${label(ctx, 'preferir')}</h4>${linkList(ctx, e.preferir)}`}${
+        e.semAlternativa ? html`<p class="muted">${inline(ctx, String(e.semAlternativa))}</p>` : null
+      }</article>`,
+  );
   const inst = Array.isArray(d.instancias) ? (d.instancias as Array<Record<string, unknown>>) : [];
-  const instHtml = inst
-    .map(
-      (i) =>
-        `<article class="variant"><h3>${esc(i.nome)}</h3>${i.descricao ? `<p>${inline(ctx, String(i.descricao))}</p>` : ''}` +
-        (Array.isArray(i.linguagens) ? `<p class="muted">${esc(label(ctx, 'linguagens'))}: ${esc((i.linguagens as string[]).join(', '))}</p>` : '') +
-        (Array.isArray(i.ferramentas) && i.ferramentas.length ? linkList(ctx, i.ferramentas) : '') +
-        `</article>`,
-    )
-    .join('');
+  const instHtml = inst.map(
+    (i) =>
+      html`<article class="variant"><h3>${String(i.nome)}</h3>${i.descricao ? html`<p>${inline(ctx, String(i.descricao))}</p>` : null}${
+        Array.isArray(i.linguagens) && html`<p class="muted">${label(ctx, 'linguagens')}: ${(i.linguagens as string[]).join(', ')}</p>`
+      }${Array.isArray(i.ferramentas) && i.ferramentas.length > 0 && linkList(ctx, i.ferramentas)}</article>`,
+  );
   const others = Array.isArray(d.outrosArquetipos) ? (d.outrosArquetipos as Array<Record<string, string>>) : [];
-  const othersHtml = others.length ? `<ul class="links">${others.map((o) => `<li>${inline(ctx, o.stack)}: ${inline(ctx, o.quando)}</li>`).join('')}</ul>` : '';
+  const othersHtml = others.length
+    ? html`<ul class="links">${others.map((o) => html`<li>${inline(ctx, o.stack as string)}: ${inline(ctx, o.quando as string)}</li>`)}</ul>`
+    : html``;
   const base = ctx.data<{ itens: ChecklistItem[]; base_ia: ChecklistItem[] }>('checklist-base.json');
   const own = Array.isArray(d.checklist) ? (d.checklist as ChecklistItem[]) : [];
   const baseItems = d.dominio === 'ia' ? [...base.itens, ...base.base_ia] : base.itens;
-  return (
-    facts(ctx, d, CAMPOS.stack.facts) +
-    conceitual(ctx, d) +
-    section(ctx.t('s.slots'), `<p class="muted">${esc(ctx.t('s.slots.hint'))}</p>${slotTable}`) +
-    section(ctx.t('s.conditions'), `<p class="muted">${esc(ctx.t('s.conditions.hint'))}</p>${condHtml}`) +
-    section(label(ctx, 'instancias'), instHtml) +
-    section(label(ctx, 'outrosArquetipos'), othersHtml) +
-    section(
-      ctx.t('s.setup'),
-      `<p class="muted">${esc(ctx.t('s.setup.hint'))}</p>${own.length ? `<h3>${esc(ctx.t('s.setup.own'))}</h3>${checklistHtml(ctx, own)}` : ''}<h3>${esc(ctx.t('s.setup.base'))}</h3>${checklistHtml(ctx, baseItems)}`,
-      'setup',
-    ) +
-    relations(ctx, d, CAMPOS.stack.rels)
-  );
+  return html`${facts(ctx, d, CAMPOS.stack.facts)}${conceitual(ctx, d)}${section(
+    ctx.t('s.slots'),
+    html`<p class="muted">${ctx.t('s.slots.hint')}</p>${slotTable}`,
+  )}${section(ctx.t('s.conditions'), html`<p class="muted">${ctx.t('s.conditions.hint')}</p>${condHtml}`)}${section(
+    label(ctx, 'instancias'),
+    juntar(instHtml),
+  )}${section(label(ctx, 'outrosArquetipos'), othersHtml)}${section(
+    ctx.t('s.setup'),
+    html`<p class="muted">${ctx.t('s.setup.hint')}</p>${own.length > 0 && html`<h3>${ctx.t('s.setup.own')}</h3>${checklistHtml(ctx, own)}`}<h3>${ctx.t(
+      's.setup.base',
+    )}</h3>${checklistHtml(ctx, baseItems)}`,
+    'setup',
+  )}${relations(ctx, d, CAMPOS.stack.rels)}`;
 }
 
-function guia(ctx: Ctx, page: Page): { html: string; diagrams: number } {
+function guia(ctx: Ctx, page: Page): { html: Html; diagrams: number } {
   const d = page.entity.data;
   const views = visoesDoGuia(d).filter((v) => v.visao === 'visao' || v.visao === 'completo');
-  const diagrams = views.map((v) => diagram(ctx, `${page.id}.${v.visao}`, ctx.t(`view.${v.visao}`), v.mmd)).join('');
+  const diagrams = views.map((v) => diagram(ctx, `${page.id}.${v.visao}`, ctx.t(`view.${v.visao}`), v.mmd));
   const perguntas = Array.isArray(d.perguntasDecisao) ? (d.perguntasDecisao as Array<Record<string, string>>) : [];
   const passos = Array.isArray(d.passos) ? (d.passos as Array<Record<string, unknown>>) : [];
   const como = Array.isArray(d.comoFazerHoje) ? (d.comoFazerHoje as Array<Record<string, unknown>>) : [];
-  const comoHtml = como
-    .map(
-      (b) =>
-        `<article class="variant"><h3>${esc(b.passo)}${b.variante ? ` <span class="muted">(${esc(b.variante)})</span>` : ''}</h3>` +
-        `<pre><code>${esc((b.comandos as string[]).join('\n'))}</code></pre>` +
-        `<p class="muted">${esc(label(ctx, 'versaoTestada'))}: ${esc(b.versaoTestada)}; ${esc(label(ctx, 'dataVerificacao'))}: ${esc(b.dataVerificacao)}; ${ext(String(b.fonteUrl), ctx.t('source'))}</p></article>`,
-    )
-    .join('');
-  const html =
-    facts(ctx, d, CAMPOS['guia-pratico'].facts) +
-    section(label(ctx, 'preRequisitos'), val(ctx, d.preRequisitos)) +
-    section(ctx.t('s.diagrams'), `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagrams}`, 'diagrams') +
-    section(label(ctx, 'perguntasDecisao'), perguntas.length ? `<ol>${perguntas.map((q) => `<li>${esc(q.pergunta)}</li>`).join('')}</ol>` : '') +
-    section(
-      label(ctx, 'passos'),
-      passos.length
-        ? `<ol class="steps">${passos.map((p) => `<li><strong>${esc(p.titulo)}</strong><p>${esc(p.descricao)}</p><p class="muted">${esc(label(ctx, 'verificacao'))}: ${esc(p.verificacao)}</p></li>`).join('')}</ol>`
-        : '',
-    ) +
-    section(label(ctx, 'comoFazerHoje'), comoHtml) +
-    section(label(ctx, 'armadilhas'), val(ctx, d.armadilhas)) +
-    section(label(ctx, 'validacao'), val(ctx, d.validacao)) +
-    conceitual(ctx, d) +
-    relations(ctx, d, CAMPOS['guia-pratico'].rels);
-  return { html, diagrams: views.length };
+  const comoHtml = como.map(
+    (b) =>
+      html`<article class="variant"><h3>${String(b.passo)}${b.variante ? html` <span class="muted">(${String(b.variante)})</span>` : null}</h3><pre><code>${(
+        b.comandos as string[]
+      ).join('\n')}</code></pre><p class="muted">${label(ctx, 'versaoTestada')}: ${String(b.versaoTestada)}; ${label(ctx, 'dataVerificacao')}: ${String(
+        b.dataVerificacao,
+      )}; ${ext(String(b.fonteUrl), ctx.t('source'))}</p></article>`,
+  );
+  const corpo = html`${facts(ctx, d, CAMPOS['guia-pratico'].facts)}${section(label(ctx, 'preRequisitos'), val(ctx, d.preRequisitos))}${section(
+    ctx.t('s.diagrams'),
+    html`<p class="muted">${ctx.t('s.diagrams.hint')}</p>${diagrams}`,
+    'diagrams',
+  )}${section(label(ctx, 'perguntasDecisao'), perguntas.length ? html`<ol>${perguntas.map((q) => html`<li>${String(q.pergunta)}</li>`)}</ol>` : html``)}${section(
+    label(ctx, 'passos'),
+    passos.length
+      ? html`<ol class="steps">${passos.map(
+          (p) =>
+            html`<li><strong>${String(p.titulo)}</strong><p>${String(p.descricao)}</p><p class="muted">${label(ctx, 'verificacao')}: ${String(p.verificacao)}</p></li>`,
+        )}</ol>`
+      : html``,
+  )}${section(label(ctx, 'comoFazerHoje'), juntar(comoHtml))}${section(label(ctx, 'armadilhas'), val(ctx, d.armadilhas))}${section(
+    label(ctx, 'validacao'),
+    val(ctx, d.validacao),
+  )}${conceitual(ctx, d)}${relations(ctx, d, CAMPOS['guia-pratico'].rels)}`;
+  return { html: corpo, diagrams: views.length };
 }
 
-function licenca(ctx: Ctx, page: Page): string {
+function licenca(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const list = (k: string) => section(label(ctx, k), val(ctx, d[k], k));
   const spdx = String(d.spdx ?? '');
@@ -417,24 +399,16 @@ function licenca(ctx: Ctx, page: Page): string {
     .ofTipo('ferramenta')
     .filter((p) => Array.isArray(p.entity.data.licenca) && (p.entity.data.licenca as string[]).includes(spdx))
     .sort((x, y) => x.nome.localeCompare(y.nome, ctx.locale));
-  return (
-    licenseNotice(ctx) +
-    facts(ctx, d, CAMPOS.licenca.facts) +
-    list('permissoes') +
-    list('condicoes') +
-    list('limitacoes') +
-    list('compatibilidade') +
-    list('quando_usar') +
-    list('quando_evitar') +
-    (tools.length
-      ? section(
-          label(ctx, 'ferramentas'),
-          `<ul class="cards link-cards">${tools.map((p) => `<li class="card-link">${anchor(ctx, p)}${cardText(p)}</li>`).join('')}</ul>`,
-          'rel',
-        )
-      : '') +
-    relations(ctx, d, CAMPOS.licenca.rels)
-  );
+  return html`${licenseNotice(ctx)}${facts(ctx, d, CAMPOS.licenca.facts)}${list('permissoes')}${list('condicoes')}${list('limitacoes')}${list(
+    'compatibilidade',
+  )}${list('quando_usar')}${list('quando_evitar')}${
+    tools.length > 0 &&
+    section(
+      label(ctx, 'ferramentas'),
+      html`<ul class="cards link-cards">${tools.map((p) => html`<li class="card-link">${anchor(ctx, p)}${cardText(p)}</li>`)}</ul>`,
+      'rel',
+    )
+  }${relations(ctx, d, CAMPOS.licenca.rels)}`;
 }
 
 export const NOTAS_CATALOG: NotasPorTipo = {
@@ -455,7 +429,7 @@ export const NOTAS_CATALOG: NotasPorTipo = {
   abordagem: { campos: CAMPOS.abordagem, corpo: notaConceitual },
   skill: {
     campos: CAMPOS.skill,
-    corpo: (ctx, page, c) => facts(ctx, page.entity.data, c.facts) + relations(ctx, page.entity.data, c.rels) + conceitual(ctx, page.entity.data),
+    corpo: (ctx, page, c) => html`${facts(ctx, page.entity.data, c.facts)}${relations(ctx, page.entity.data, c.rels)}${conceitual(ctx, page.entity.data)}`,
   },
 };
 
