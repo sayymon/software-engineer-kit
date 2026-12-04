@@ -7,7 +7,7 @@
 // Every item that is an Entidade ends with a link to its Pagina_Canonica (a plain anchor). The text of the Entidade is not copied
 // into the API: the API carries names and references, and the description and the example of an artefact or variable are read from
 // its canonical page when the item opens (loader.ts `carregarFatos`).
-import type { LetrasRaci } from '../../common/render/api';
+import type { LetrasRaci } from '../render/api';
 import type { FatosDaPagina, FluxoJson } from './loader';
 import { botaoItem, el, juntar, limpar, linkCanonico, lista, meta, secao, secaoDeDestinos } from './modal-dom';
 import { resolverNo, TIPO_NO, type ContextoDoModal, type ItemDoModal } from './modal';

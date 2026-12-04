@@ -5,7 +5,7 @@ import { SiteIndex } from '@lib/kit';
 import { gerarGrafo } from '@lib/flows/graph';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { rastrearDados } from '@lib/flows/guide/rastreio';
-import { flowJson } from '../../site/src/common/render/api';
+import { flowJson } from '../../site/src/flows';
 import type { Ctx } from '../../site/src/common/render/util';
 
 const root = new URL('../../', import.meta.url).pathname;

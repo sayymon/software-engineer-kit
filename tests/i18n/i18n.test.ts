@@ -8,7 +8,8 @@ import { SITE_LAYERS } from '@lib/kit';
 import en from '../../site/src/common/i18n/en.json';
 import ptBR from '../../site/src/common/i18n/pt-BR.json';
 import { makeT } from '../../site/src/common/i18n';
-import { EXTRA_FIELD_KEYS, SPEC } from '../../site/src/common/render/entity';
+import { EXTRA_FIELD_KEYS } from '../../site/src/common/render/entity';
+import { NOTAS } from '../../site/src/notas';
 
 const root = join(__dirname, '..', '..');
 const pt = ptBR as Record<string, string>;
@@ -65,7 +66,7 @@ describe('UI strings', () => {
     const need: string[] = [];
     for (const tipo of TIPOS) need.push(`tipo.${tipo}`);
     for (const layer of [...SITE_LAYERS, 'journeys']) need.push(`layer.${layer}`, `layerdesc.${layer}`);
-    for (const spec of Object.values(SPEC)) for (const k of [...spec.facts, ...spec.rels]) need.push(`f.${k}`);
+    for (const { campos } of Object.values(NOTAS.tipos)) for (const k of [...campos.facts, ...campos.rels]) need.push(`f.${k}`);
     for (const k of EXTRA_FIELD_KEYS) need.push(`f.${k}`);
     for (const k of ['visao', 'completo']) need.push(`view.${k}`);
     for (const k of ['essencial', 'recomendado']) need.push(`level.${k}`);

@@ -15,6 +15,7 @@ common  ◄──  flows, catalog, journeys  ◄──  kit  ◄──  experien
 - Um contexto pode ter, além do `index.ts`, um `navegador.ts`: a entrada leve para código que roda no navegador, sem os schemas Zod que iriam para o bundle da página.
 - `common/content` recebe o registro de tipos e os derivadores como parâmetro (inversão de dependência), desde a tarefa 4.2b. Antes ele importava o `TYPES` de `lib/schema` e o `lib/guide` diretamente.
 - A camada do site (`site/src`, inclusive `site/src/common`) usa o `lib/kit` e o `index.ts` dos contextos de `lib`; `site/src/common` não importa os contextos de `site/src`.
+- Quando o `common` precisa de um comportamento que depende do tipo (a nota de uma ferramenta, de uma jornada, de um fluxo), ele define a interface e recebe as implementações (padrão Strategy): `common/render/entity.ts` recebe as `Notas`, e só `site/src/notas.ts` junta as estratégias dos contextos. Desde a tarefa 4.5.
 
 As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tarefa 4.6.
 
@@ -59,9 +60,9 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 
 | Hoje | Destino |
 |---|---|
-| `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/{client,components,render}` e `flows/index.ts` (feito na 4.3). O `common/render/entity.ts` ainda chama `renderDemand`: um aviso de `site-common-sem-contexto` que a 4.5 resolve. |
+| `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/{client,components,render}` e `flows/index.ts` (feito na 4.3) |
 | `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3) |
-| `render/preco.ts` | `common/render/preco.ts` até a tarefa 4.5: o render de nota (`entity.ts`) e o `api.ts` usam. Vai para `catalog` quando o `entity.ts` for dividido por tipo. |
+| `render/preco.ts` | `catalog/render/preco.ts` (feito na 4.5). A API dos fluxos lê as faixas de uma categoria pelo `site/src/catalog/index.ts`. |
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` (feito na 4.3) |
 | `home/particulas.ts`, `circuito.ts`, `titulo.ts`, `termos.ts`, `icones.ts` | `common/palco/` (feito na 4.3): motor do palco, usado pela home, pelos fluxos, pelas notas e pela página de erro |
@@ -70,7 +71,8 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
 | `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |
 | `styles/tokens.css`, `global.css`, `glass.css`, `stage.css`, `som.css` | `common/styles/` |
-| `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`; `entity.ts` é dividido por tipo na tarefa 4.5, com cada contexto registrando a sua estratégia |
+| `render/util.ts`, `routes.ts`, `api.ts`, `areas.ts`, `layers.ts`, `entity.ts` | `common/render/`. Na 4.5, o `entity.ts` ficou com o esqueleto da nota e cada contexto registra a estratégia dos seus tipos em `render/notas.ts`; a API de um fluxo foi para `flows/render/api.ts`. O `api.ts` que fica no `common` tem o índice, o grafo, o Ecossistema e as jornadas da home. |
+| (novo) | `notas.ts`, na raiz de `site/src` (feito na 4.5): raiz de composição das notas, como o `lib/kit`. Junta `NOTAS_CATALOG`, `NOTAS_JOURNEYS` e `NOTAS_FLOWS` e dá o `renderEntity(ctx, page)` que a rota da nota chama. |
 | `pages/` | fica: só rotas, que chamam os contextos. Com `layouts/`, é a composição do site e pode importar qualquer contexto. |
 
 Dentro de um contexto de `site/src/`: `index.ts` (API pública), `components/` (`.astro`), `client/` (código de navegador, sem `node:*`), `render/` (HTML do build) e `styles.css`.
