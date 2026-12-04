@@ -4,7 +4,8 @@ import type { Page } from '@lib/kit';
 import { normalizarTexto } from '@lib/common/texto';
 import { renderArea } from '../../common/render/areas';
 import { type Html, html, juntar } from '../../common/render/html';
-import { type Ctx, UNVERIFIED, anchor, dl, inline, label, linkList, section, val } from '../../common/render/util';
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
+import { type Ctx, anchor, dl, inline, label, linkList, section, val } from '../../common/render/util';
 
 type Autoavaliacao = Array<{ nome: string; itens: string[] }>;
 type RegraInvestimento = Array<{ camada: string; regra: string }>;
@@ -39,9 +40,9 @@ function textoDeBusca(d: Record<string, unknown>): string {
  */
 function dadoComFonte(ctx: Ctx, valor: unknown, dataVerificacao: unknown, chave: string): Html {
   const bruto = valor === null || valor === undefined ? '' : String(valor).trim();
-  const marcador = normalizarTexto(bruto) === normalizarTexto(UNVERIFIED);
+  const marcador = normalizarTexto(bruto) === normalizarTexto(NAO_VERIFICADO);
   if (!bruto || marcador) return html`<span class="badge">${ctx.t('unverified')}</span>`;
-  const auto = normalizarTexto(bruto).includes(normalizarTexto(UNVERIFIED));
+  const auto = normalizarTexto(bruto).includes(normalizarTexto(NAO_VERIFICADO));
   const corpo = chave === 'custoUSD' ? val(ctx, valor, chave) : inline(ctx, bruto);
   const data = !auto && !!dataVerificacao && html` <span class="muted">· ${ctx.t('f.dataVerificacao')}: ${String(dataVerificacao)}</span>`;
   return html`${corpo}${data}`;

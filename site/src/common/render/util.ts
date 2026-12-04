@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // HTML helpers shared by the page renderers, built with the safe template (./html): every value is escaped by default.
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import type { SiteIndex, Page } from '@lib/kit';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Plano } from '@lib/catalog/schema/planos';
@@ -26,8 +27,6 @@ export type Ctx = {
   doc: () => Doc;
 };
 
-export const UNVERIFIED = 'não verificado';
-
 export function isUrl(s: string): boolean {
   return /^https?:\/\/\S+$/.test(s);
 }
@@ -47,7 +46,7 @@ export function inline(ctx: Ctx, s: string): Html {
     const r = ctx.rowById.get(row[1] as string);
     return html`${r ? r.nome : row[1]}`;
   }
-  if (s === UNVERIFIED) return html`${ctx.t('unverified')}`;
+  if (s === NAO_VERIFICADO) return html`${ctx.t('unverified')}`;
   if (isUrl(s)) return ext(s);
   const links = parseWikilinks(s);
   if (links.length === 0) return html`${s}`;

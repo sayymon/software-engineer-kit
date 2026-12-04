@@ -2,7 +2,8 @@
 
 ## Tasks
 
-- [ ] 1. Marcador único `NAO_VERIFICADO` em `lib/common/verificacao.ts`, com as cinco constantes e os literais trocados. Build idêntico. _Requirement 1_
+- [x] 1. Marcador único `NAO_VERIFICADO` em `lib/common/verificacao.ts`, com as cinco constantes e os literais trocados. Build idêntico. _Requirement 1_
+  - Evidência: 2026-12-04. `git grep "'não verificado'" -- lib site/src tools` só acha a constante (e o texto de i18n). Build igual ao da `main`, exceto o bundle da ilha dos fluxos: o literal virou variável na minificação (+6 bytes), e as 24 páginas de fluxo apontam para o hash novo. Testes de navegador dos fluxos passam.
 - [ ] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
 - [ ] 3. Remover o endpoint `api/home/jornadas.json`, as funções mortas da Home antiga e a `matrizTable`, com os testes delas. `api.md` com a exceção registrada, DT-10 paga. Build: só os dois `home/jornadas.json` a menos. _Requirements 3, 5.2_
 - [ ] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
