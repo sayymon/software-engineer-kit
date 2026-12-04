@@ -4,7 +4,7 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { AREAS_DE_TESTE, MEDICAO } from './areas';
+import { AREAS_DE_TESTE, MEDICAO, NOMES_ANTIGOS } from './areas';
 
 const root = join(__dirname, '..');
 
@@ -40,5 +40,12 @@ describe('test areas (spec testes-por-area)', () => {
 
   it('every listed browser spec exists', () => {
     for (const [, a] of areas) for (const spec of a.browser) expect(browser).toContain(spec);
+  });
+
+  it('every old area name points to an area and is not a current name', () => {
+    for (const [antigo, atual] of Object.entries(NOMES_ANTIGOS)) {
+      expect(Object.hasOwn(AREAS_DE_TESTE, atual), antigo).toBe(true);
+      expect(Object.hasOwn(AREAS_DE_TESTE, antigo), antigo).toBe(false);
+    }
   });
 });
