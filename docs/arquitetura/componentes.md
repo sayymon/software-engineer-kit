@@ -33,7 +33,7 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `schema/stacks.ts`, `guides.ts` | `catalog/schema/` | Feito na 4.2b. |
 | `guide/` (YAML das demandas, entidades derivadas, validação) | `flows/guide/` | Feito na 4.3. Decisão do dono: o guia é dos fluxos. |
 | `decisor.ts` | `flows/decisor.ts` | Feito na 4.3. O mapa dizia `catalog`, mas o decisor lê o bloco do guia (`content/guide/catalogos/decisor.yaml`) e só o render dos fluxos usa: a regra `contexto-por-api` apontou. |
-| `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | Feito na 4.3 (era a tarefa 4.4). `flows/mermaid/index.ts` é dividido por vista na tarefa 4.5. |
+| `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | Feito na 4.3 (era a tarefa 4.4). Na 4.5, `flows/mermaid/index.ts` virou só a API pública, com o código em `texto`, `cores`, `pecas`, `montar`, `grafo`, `expandido` e `guia`. |
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
 | `facets/` | `catalog/facets/` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
 | `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
