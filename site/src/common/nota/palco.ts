@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Full note stage: the Home circuit board behind the page and catalog links flying in the side gutters.
-import { termosParaTela } from '@lib/home/qualidade';
+import { termosParaTela } from '@lib/common/palco/qualidade';
 import * as THREE from 'three';
-import { criarCircuito } from '../../home/circuito';
-import { criarTermos, type Termos } from '../../home/termos';
+import { criarCircuito } from '../palco/circuito';
+import { criarTermos, type Termos } from '../palco/termos';
 
 const TERMOS = 16;
 

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { CAMADAS, CAMADA_DO_TIPO, COR_DO_TIPO, FORMA_DO_TIPO, GRUPOS, GRUPO_DO_TIPO, camadaDe, grupoDe } from '@lib/ecossistema/camadas';
+import { CAMADAS, CAMADA_DO_TIPO, COR_DO_TIPO, FORMA_DO_TIPO, GRUPOS, GRUPO_DO_TIPO, camadaDe, grupoDe } from '@lib/experience/ecosystem/camadas';
 import { TIPOS } from '@lib/kit';
 
 describe('camadas do ecossistema', () => {

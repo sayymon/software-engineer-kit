@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Small SVG icons that match the 3D shapes, for the legend and the side panel. Pure DOM, no assets.
-import type { Forma } from '@lib/ecossistema/camadas';
+import type { Forma } from '@lib/experience/ecosystem/camadas';
 
 const NS = 'http://www.w3.org/2000/svg';
 

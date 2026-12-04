@@ -4,7 +4,7 @@
 //  - detalhe/<demanda>.json: the detalhe layer (gateways, subtasks, questions, nodes, cells, playbooks), loaded on demand.
 import { createHash } from 'node:crypto';
 import { z } from 'zod';
-import { relationTargets, type Page, type SiteIndex } from '../common/content/site';
+import { relationTargets, type Page, type SiteIndex } from '../../common/content/site';
 import { construirAdjacencia } from './adjacencia';
 import { areaDaCamada, camadaDe, grupoDe, type Area } from './camadas';
 import { calcularLayout } from './layout';

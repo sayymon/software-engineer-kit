@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
 // Stage of the 404 page: the Home circuit behind, and the Home particles gathered into the title.
 import * as THREE from 'three';
-import { layoutVazio, preencherPoeira } from '@lib/home/layouts';
-import { CONFIG, nivelInicial } from '@lib/home/qualidade';
-import { criarCircuito } from '../../home/circuito';
-import { criarParticulas } from '../../home/particulas';
-import { layoutDoTitulo } from '../../home/titulo';
+import { layoutVazio, preencherPoeira } from '@lib/common/palco/layouts';
+import { CONFIG, nivelInicial } from '@lib/common/palco/qualidade';
+import { criarCircuito } from '../palco/circuito';
+import { criarParticulas } from '../palco/particulas';
+import { layoutDoTitulo } from '../palco/titulo';
 
 export function iniciarPalcoDoErro(h1: HTMLElement): void {
   const nav = navigator as Navigator & { deviceMemory?: number };

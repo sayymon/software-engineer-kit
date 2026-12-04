@@ -2,15 +2,15 @@
 // The single WebGL stage of the Home: one renderer, one camera, one particle system, one animation loop.
 // The loop pauses when the tab is hidden. Quality steps down when frames get slow (never up).
 import * as THREE from 'three';
-import { hexParaRgb, layoutVazio, preencherPoeira, type Area, type Layout } from '@lib/home/layouts';
-import { layoutIcone } from '@lib/home/layouts-cena';
-import { CENAS, janelaDeMorph } from '@lib/home/progresso';
-import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel, termosParaTela } from '@lib/home/qualidade';
-import { criarCircuito, type Circuito } from './circuito';
-import { criarTermos, type Termos } from './termos';
-import { criarParticulas } from './particulas';
-import { layoutDoTitulo } from './titulo';
-import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from './icones';
+import { hexParaRgb, layoutVazio, preencherPoeira, type Area, type Layout } from '@lib/common/palco/layouts';
+import { layoutIcone } from '@lib/common/palco/layouts-cena';
+import { CENAS, janelaDeMorph } from '@lib/experience/home/progresso';
+import { AvaliadorDeQuadros, CONFIG, nivelInicial, type Nivel, termosParaTela } from '@lib/common/palco/qualidade';
+import { criarCircuito, type Circuito } from '../../common/palco/circuito';
+import { criarTermos, type Termos } from '../../common/palco/termos';
+import { criarParticulas } from '../../common/palco/particulas';
+import { layoutDoTitulo } from '../../common/palco/titulo';
+import { COR_DEMANDA, ICONE_PADRAO, amostrarIcone } from '../../common/palco/icones';
 
 export interface EstadoDeScroll {
   progressos: number[];

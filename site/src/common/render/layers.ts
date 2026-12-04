@@ -4,7 +4,7 @@ import type { Page, SiteLayer } from '@lib/kit';
 import { type Ctx, anchor, cardList, cardText, esc, groupBy, label, section, table, val } from './util';
 import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
-import { GRUPOS } from '@lib/ecossistema/camadas';
+import { GRUPOS } from '@lib/experience/ecosystem/camadas';
 import { messages } from '../i18n';
 import { chipsDeDemanda, renderArea } from './areas';
 

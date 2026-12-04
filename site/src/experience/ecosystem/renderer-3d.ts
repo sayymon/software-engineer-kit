@@ -4,7 +4,7 @@
 import ForceGraph3D, { type ForceGraph3DInstance } from '3d-force-graph';
 import * as THREE from 'three';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
-import { COR_DO_GRUPO, GRUPOS, corDe, formaDe, type Forma } from '@lib/ecossistema/camadas';
+import { COR_DO_GRUPO, GRUPOS, corDe, formaDe, type Forma } from '@lib/experience/ecosystem/camadas';
 import type { Modelo } from './dados';
 import type { CameraSalva, EcossistemaRenderer, FocoVisual } from './renderer';
 

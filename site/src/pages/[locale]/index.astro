@@ -1,6 +1,6 @@
 ---
 // SPDX-License-Identifier: MIT
-import '../../styles/home.css';
+import '../../experience/home/styles.css';
 import Base from '../../layouts/Base.astro';
 import { buildLocales, ctxFor } from '../../common/kit';
 import { renderHome } from '../../common/render/layers';
@@ -14,6 +14,6 @@ const ctx = ctxFor(locale);
   <Fragment set:html={renderHome(ctx)} />
 </Base>
 <script>
-  import '../../scripts/hero-title';
-  import '../../home/main';
+  import '../../experience/home/hero-title';
+  import '../../experience/home/main';
 </script>

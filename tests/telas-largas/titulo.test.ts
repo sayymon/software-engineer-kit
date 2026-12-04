@@ -20,7 +20,7 @@ describe('semTituloRepetido', () => {
   });
 });
 
-import { termosParaTela } from '@lib/home/qualidade';
+import { termosParaTela } from '@lib/common/palco/qualidade';
 
 describe('termosParaTela (Requirement 2)', () => {
   it('keeps the count up to 1920x1080 and grows with the area, at most twice', () => {

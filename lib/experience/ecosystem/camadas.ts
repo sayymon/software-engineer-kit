@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Granularity layers and visual groups of the Ecossistema 3D. Every entity tipo has exactly one of each.
 // The records are exhaustive over `Tipo`: a new tipo in the schema fails to compile until it is placed here.
-import type { Tipo } from '../kit';
+import type { Tipo } from '../../kit';
 
 export const CAMADAS = ['nucleo', 'fluxo', 'detalhe'] as const;
 export type Camada = (typeof CAMADAS)[number];

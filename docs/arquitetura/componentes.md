@@ -5,12 +5,14 @@ Estado atual e destino do código de `lib/` e `site/src/`, pela organização em
 ## Regra de dependência
 
 ```
-common  ◄──  flows, catalog, journeys, experience  ◄──  kit  ◄──  site/src (pages), tools, tests
+common  ◄──  flows, catalog, journeys  ◄──  kit  ◄──  experience, site/src (pages), tools, tests
 ```
 
 - `common` não importa nenhum contexto nem o `kit`.
 - Um contexto importa `common` e, de outro contexto, só o `index.ts`. Uma entidade de outro contexto é referenciada pelo id (`[[id]]`), não pelo schema.
-- Só o `kit` (raiz de composição) importa todos os contextos: junta os tipos de cada um num registro, liga o derivador do guia e monta o `SiteIndex`.
+- Só o `kit` (raiz de composição) importa todos os contextos: junta os tipos de cada um num registro e liga o derivador do guia.
+- A experiência (home e Ecossistema) é um contexto só e pode usar o `kit`: é a vista sobre os três contextos de domínio, não dona de domínio (decisão do dono, 2026-12-03).
+- Um contexto pode ter, além do `index.ts`, um `navegador.ts`: a entrada leve para código que roda no navegador, sem os schemas Zod que iriam para o bundle da página.
 - `common/content` recebe o registro de tipos e os derivadores como parâmetro (inversão de dependência), desde a tarefa 4.2b. Antes ele importava o `TYPES` de `lib/schema` e o `lib/guide` diretamente.
 - A camada do site (`site/src`, inclusive `site/src/common`) usa o `lib/kit` e o `index.ts` dos contextos de `lib`; `site/src/common` não importa os contextos de `site/src`.
 
@@ -34,8 +36,9 @@ As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tare
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
 | `facets/` | `catalog/facets/` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
 | `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
-| `home/` (layouts, cenas, progresso, qualidade) | `experience/home/` | Lógica pura da home imersiva. |
-| `ecossistema/` | `experience/ecosystem/` | A URL segue `/ecossistema/` até a spec do ADR 0011. |
+| `home/progresso.ts` | `experience/home/` | Feito na 4.3. Progresso de rolagem da home imersiva. |
+| `home/layouts.ts`, `layouts-cena.ts`, `qualidade.ts` | `common/palco/` | Feito na 4.3. O mapa dizia `experience/home`, mas o palco é usado também pelos palcos dos fluxos, das notas e da página de erro. |
+| `ecossistema/` | `experience/ecosystem/` | Feito na 4.3. A URL segue `/ecossistema/` até a spec do ADR 0011. Usa o `catalog` por `lib/catalog/navegador.ts`, a entrada leve para código de navegador, sem os schemas. |
 | `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. `common/texto` (normalização de busca) entrou na 4.3. |
 | (novo) | `kit/` | Feito na 4.2b. Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e `FsContentRepository` já ligados aos tipos e ao derivador do guia. |
 
@@ -60,8 +63,9 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3) |
 | `render/preco.ts` | `common/render/preco.ts` até a tarefa 4.5: o render de nota (`entity.ts`) e o `api.ts` usam. Vai para `catalog` quando o `entity.ts` for dividido por tipo. |
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
-| `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` |
-| `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` |
+| `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` (feito na 4.3) |
+| `home/particulas.ts`, `circuito.ts`, `titulo.ts`, `termos.ts`, `icones.ts` | `common/palco/` (feito na 4.3): motor do palco, usado pela home, pelos fluxos, pelas notas e pela página de erro |
+| `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` (feito na 4.3) |
 | `layouts/Base.astro` | `layouts/` (fica fora de `common`: monta as ilhas de todos os contextos, então é composição de página, como `pages/`) |
 | `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
 | `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |

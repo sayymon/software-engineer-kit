@@ -5,7 +5,7 @@
 // them; the other scenes keep a smaller share. A decorative layer (links with tabindex -1): the same pages are reachable from
 // the lists and from the search.
 import type * as THREE from 'three';
-import { corDe } from '@lib/ecossistema/camadas';
+import { corDe } from '@lib/experience/ecosystem/camadas';
 
 /** Catalog types worth showing: concepts, tools and roles people recognize. */
 const TIPOS = [

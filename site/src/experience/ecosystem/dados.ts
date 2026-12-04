@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
 // Loads the static payloads of the Ecossistema and builds the in-memory model (typed arrays, adjacency, filter data).
-import { construirAdjacencia, type Adjacencia } from '@lib/ecossistema/adjacencia';
-import { GRUPOS, camadaDe, grupoDe, type Camada, type Grupo } from '@lib/ecossistema/camadas';
-import { ESCALA, areaDoTipo } from '@lib/ecossistema/constantes';
-import type { DadosFiltro } from '@lib/ecossistema/filtro';
-import { normalizar } from '@lib/ecossistema/filtro';
-import type { Fato } from '@lib/ecossistema/fatos';
-import type { PayloadEcossistema, ShardDetalhe } from '@lib/ecossistema/payload';
+import { construirAdjacencia, type Adjacencia } from '@lib/experience/ecosystem/adjacencia';
+import { GRUPOS, camadaDe, grupoDe, type Camada, type Grupo } from '@lib/experience/ecosystem/camadas';
+import { ESCALA, areaDoTipo } from '@lib/experience/ecosystem/constantes';
+import type { DadosFiltro } from '@lib/experience/ecosystem/filtro';
+import { normalizar } from '@lib/experience/ecosystem/filtro';
+import type { Fato } from '@lib/experience/ecosystem/fatos';
+import type { PayloadEcossistema, ShardDetalhe } from '@lib/experience/ecosystem/payload';
 
 export interface Modelo {
   base: string;
