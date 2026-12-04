@@ -12,7 +12,7 @@ categorias:
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
 funcionalidades: []
 casosDeUso:
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []

@@ -15,8 +15,8 @@ categorias:
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
 funcionalidades: []
 casosDeUso:
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
-  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
+  - "[[estruturar_escritorio_de_servicos|Estruturar um escritório de serviços profissionais]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"

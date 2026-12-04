@@ -12,11 +12,11 @@ categorias:
   - "[[erp|ERP]]"
 funcionalidades: []
 casosDeUso:
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
-  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
+  - "[[conectar_planta_fornecedores_e_financas|Conectar planta, fornecedores e finanças ao ERP corporativo]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -43,20 +43,20 @@ destaques:
   - categoria: erp
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: comercio_local_pequena_empresa
+  - casoDeUso: controlar_vendas_e_estoque_de_loja_local
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: financas_fiscal_e_contabilidade
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: industria_e_supply_chain_grande_empresa
+  - casoDeUso: conectar_planta_fornecedores_e_financas
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: industria_media_empresa
+  - casoDeUso: coletar_dados_do_chao_de_fabrica
     variacao: industria-erp-indicadores
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: restaurante_e_delivery_pequena_empresa
+  - casoDeUso: gerir_pedidos_e_entrega_de_restaurante
     nivel: custo-beneficio
     criterio: não verificado
 ---

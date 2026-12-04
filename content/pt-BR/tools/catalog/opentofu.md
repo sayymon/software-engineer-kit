@@ -12,7 +12,7 @@ categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
 funcionalidades: []
 casosDeUso:
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
 modelos: []
 modeloContratacao:

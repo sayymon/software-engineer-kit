@@ -14,7 +14,7 @@ funcionalidades: []
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -50,7 +50,7 @@ destaques:
     variacao: proto-deploy-rapido
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: startup_saas_inicial_pequena_empresa
+  - casoDeUso: lancar_produto_saas_com_pouca_equipe
     variacao: saas-deploy-auth-pagamento
     nivel: custo-beneficio
     criterio: não verificado

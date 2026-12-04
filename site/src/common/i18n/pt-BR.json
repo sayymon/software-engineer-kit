@@ -882,6 +882,7 @@
   "flow.resumo.faz": "Quem faz",
   "flow.resumo.aprova": "Quem aprova",
   "flow.resumo.consulta": "Quem é consultado",
+  "redirect.moved": "Esta página mudou de endereço:",
   "flow.resumo.recebe": "Recebe",
   "flow.resumo.de": "feito em {raias}",
   "flow.resumo.de_fora": "vem de fora da demanda",

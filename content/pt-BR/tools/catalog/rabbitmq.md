@@ -21,10 +21,10 @@ padroes:
   - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
 modelos: []
 modeloContratacao:
   - open-source

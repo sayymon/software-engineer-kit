@@ -12,7 +12,7 @@ categorias:
   - "[[musica_audio|Música e áudio]]"
 funcionalidades: []
 casosDeUso:
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
   - "[[musica_e_trilha_sonora|Música e trilha sonora]]"
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[producao_de_podcast|Produção de podcast]]"
@@ -43,7 +43,7 @@ destaques:
   - categoria: musica_audio
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+  - casoDeUso: produzir_conteudo_para_redes_sociais
     variacao: criador-podcast-musica
     nivel: custo-beneficio
     criterio: não verificado

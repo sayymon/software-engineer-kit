@@ -12,13 +12,13 @@ categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
 funcionalidades: []
 casosDeUso:
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
@@ -61,11 +61,11 @@ destaques:
     variacao: inc-deteccao-alertas
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: software_b2b_media_empresa
+  - casoDeUso: entregar_produto_b2b
     variacao: b2b-operacao-cobranca
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: telecom_grande_empresa
+  - casoDeUso: tratar_eventos_e_telemetria_de_rede
     variacao: telecom-operacao-suporte
     nivel: custo-beneficio
     criterio: não verificado

@@ -12,12 +12,12 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []

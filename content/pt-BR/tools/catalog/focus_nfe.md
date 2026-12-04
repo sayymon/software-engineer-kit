@@ -12,7 +12,7 @@ categorias:
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"
 funcionalidades: []
 casosDeUso:
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []

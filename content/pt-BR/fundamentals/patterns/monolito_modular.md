@@ -58,8 +58,8 @@ padroes:
   - "[[microservices|Microservices]]"
   - "[[strangler_fig|Strangler Fig]]"
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
+  - "[[entregar_produto_b2b|Software B2B (média empresa)]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

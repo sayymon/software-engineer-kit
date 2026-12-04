@@ -30,7 +30,7 @@ casosDeUso:
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
   - "[[e_mail_e_agenda|E-mail e agenda]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
 modelos: []
 modeloContratacao:
   - free
@@ -138,7 +138,7 @@ destaques:
     variacao: planilha-relatorio-automatico
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: setor_publico_grande_empresa
+  - casoDeUso: prover_servicos_digitais_publicos
     nivel: qualidade-maxima
     criterio: não verificado
 ---

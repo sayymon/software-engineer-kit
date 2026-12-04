@@ -35,7 +35,7 @@ casosDeUso:
   - "[[resumo_de_documentos|Resumo de documentos]]"
   - "[[programacao_em_par|Programação em par]]"
   - "[[traducao_de_textos|Tradução de textos]]"
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
@@ -62,8 +62,8 @@ casosDeUso:
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[visualizacao_de_dados|Visualização de dados]]"
 modelos:
   - "[[gpt_5_4_mini|GPT-5.4 mini]]"
@@ -237,7 +237,7 @@ destaques:
     variacao: fin-conciliacao-planilha
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: financas_pessoais_pessoa_fisica
+  - casoDeUso: controlar_financas_pessoais
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: geracao_de_conteudo
@@ -293,7 +293,7 @@ destaques:
     variacao: revisao-idioma-estrangeiro
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_rotina_pessoa_fisica
+  - casoDeUso: acompanhar_sono_atividade_e_habitos
     variacao: saude-rotina-atalhos
     nivel: custo-beneficio
     criterio: não verificado
@@ -304,10 +304,10 @@ destaques:
     variacao: traducao-conversa-tempo-real
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: viagem_pessoa_fisica
+  - casoDeUso: planejar_e_viver_uma_viagem
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: viagem_pessoa_fisica
+  - casoDeUso: planejar_e_viver_uma_viagem
     variacao: viagem-idiomas-deslocamento
     nivel: qualidade-maxima
     criterio: não verificado

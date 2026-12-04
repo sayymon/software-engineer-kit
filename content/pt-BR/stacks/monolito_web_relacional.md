@@ -485,8 +485,8 @@ padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[strangler_fig|Strangler Fig]]"
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
 variacoes:
   - saas-stack-mvp
   - b2b-entrega-continua

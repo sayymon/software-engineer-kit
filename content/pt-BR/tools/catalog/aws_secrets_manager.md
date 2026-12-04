@@ -14,7 +14,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -52,7 +52,7 @@ destaques:
     variacao: segredos-rotacao
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+  - casoDeUso: proteger_contas_e_navegacao_pessoais
     nivel: qualidade-maxima
     criterio: não verificado
 ---

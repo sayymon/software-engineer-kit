@@ -11,7 +11,7 @@ categorias:
   - "[[wiki_base_conhecimento|Wiki e base de conhecimento]]"
 funcionalidades: []
 casosDeUso:
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
   - "[[documentacao_de_software|Documentação de software]]"

@@ -12,8 +12,8 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
 funcionalidades: []
 casosDeUso:
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"

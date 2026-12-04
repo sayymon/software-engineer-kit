@@ -11,10 +11,10 @@ categorias:
   - "[[crm|CRM]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
-  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
+  - "[[estruturar_escritorio_de_servicos|Estruturar um escritório de serviços profissionais]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -45,10 +45,10 @@ destaques:
   - categoria: crm
     nivel: essencial
     criterio: não verificado
-  - casoDeUso: clinica_e_consultorio_pequena_empresa
+  - casoDeUso: organizar_atendimento_e_prontuario
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: servicos_profissionais_pequena_empresa
+  - casoDeUso: estruturar_escritorio_de_servicos
     variacao: servicos-crm-conhecimento
     nivel: custo-beneficio
     criterio: não verificado

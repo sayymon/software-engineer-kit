@@ -12,7 +12,7 @@ categorias:
   - "[[reunioes_transcricao|Reuniões e transcrição]]"
 funcionalidades: []
 casosDeUso:
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[reunioes_e_atas|Reuniões e atas]]"
@@ -71,7 +71,7 @@ destaques:
     variacao: rh-entrevistas-transcricao
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: trabalho_remoto_pessoa_fisica
+  - casoDeUso: organizar_o_trabalho_remoto
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: transcricao_de_reunioes_e_midia

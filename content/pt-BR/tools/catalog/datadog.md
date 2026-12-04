@@ -12,13 +12,13 @@ categorias:
   - "[[observabilidade_apm|Observabilidade e APM]]"
 funcionalidades: []
 casosDeUso:
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:
@@ -60,11 +60,11 @@ destaques:
     variacao: inc-deteccao-alertas
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: software_b2b_media_empresa
+  - casoDeUso: entregar_produto_b2b
     variacao: b2b-operacao-cobranca
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: telecom_grande_empresa
+  - casoDeUso: tratar_eventos_e_telemetria_de_rede
     variacao: telecom-operacao-suporte
     nivel: qualidade-maxima
     criterio: não verificado

@@ -13,10 +13,10 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -46,7 +46,7 @@ destaques:
     variacao: busca-catalogo-produtos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: marketplace_e_plataformas_grande_empresa
+  - casoDeUso: conectar_vendedores_e_compradores_em_escala
     variacao: marketplace-busca-escala
     nivel: qualidade-maxima
     criterio: não verificado
@@ -54,11 +54,11 @@ destaques:
     variacao: loja-busca-recomendacao
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: varejo_de_grande_escala_grande_empresa
+  - casoDeUso: operar_varejo_com_picos_sazonais
     variacao: varejo-grande-busca-cdn
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: varejo_omnichannel_media_empresa
+  - casoDeUso: integrar_loja_fisica_e_online
     variacao: omni-busca-pagamento
     nivel: qualidade-maxima
     criterio: não verificado

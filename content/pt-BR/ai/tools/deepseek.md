@@ -43,9 +43,9 @@ casosDeUso:
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
   - "[[traducao_de_textos|Tradução de textos]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[deepseek_r1|DeepSeek R1]]"

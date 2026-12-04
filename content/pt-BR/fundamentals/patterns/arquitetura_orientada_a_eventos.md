@@ -65,9 +65,9 @@ padroes:
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[rastrear_entregas_e_frotas|Logística (média empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
 variacoes:
   - arq-mensageria
 notaCompleta: []

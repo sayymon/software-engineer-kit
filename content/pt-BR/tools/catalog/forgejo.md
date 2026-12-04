@@ -12,7 +12,7 @@ categorias:
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
 funcionalidades: []
 casosDeUso:
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
 modelos: []
 modeloContratacao:
   - open-source

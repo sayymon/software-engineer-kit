@@ -29,7 +29,7 @@ segmentos:
 nicho: ""
 nivel: caso
 eixo: tarefa
-macro: "[[escrita_e_documentos_macro|Escrita e documentos (macro)]]"
+macro: "[[escrita_e_documentos|Escrita e documentos]]"
 variacoes:
   - id: revisao-gramatical
     nome: Correção gramatical
@@ -139,4 +139,4 @@ Revisar gramática, estilo, clareza e consistência de textos em vários idiomas
 ## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
-- **Macro:** [[escrita_e_documentos_macro|Escrita e documentos (macro)]]
+- **Macro:** [[escrita_e_documentos|Escrita e documentos]]

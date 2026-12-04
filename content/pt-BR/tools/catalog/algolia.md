@@ -12,9 +12,9 @@ categorias:
   - "[[busca_analitico|Busca e analítico]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[busca_semantica_em_acervos|Busca semântica em acervos]]"
 modelos: []
@@ -48,7 +48,7 @@ destaques:
     variacao: busca-catalogo-produtos
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: marketplace_e_plataformas_grande_empresa
+  - casoDeUso: conectar_vendedores_e_compradores_em_escala
     variacao: marketplace-busca-escala
     nivel: custo-beneficio
     criterio: não verificado
@@ -56,11 +56,11 @@ destaques:
     variacao: loja-busca-recomendacao
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: varejo_de_grande_escala_grande_empresa
+  - casoDeUso: operar_varejo_com_picos_sazonais
     variacao: varejo-grande-busca-cdn
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: varejo_omnichannel_media_empresa
+  - casoDeUso: integrar_loja_fisica_e_online
     variacao: omni-busca-pagamento
     nivel: custo-beneficio
     criterio: não verificado

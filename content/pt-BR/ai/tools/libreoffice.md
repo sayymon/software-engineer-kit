@@ -19,7 +19,7 @@ casosDeUso:
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"

@@ -62,8 +62,8 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

@@ -16,7 +16,7 @@ categorias:
   - "[[estudo_base_conhecimento|Estudo e base de conhecimento]]"
 funcionalidades: []
 casosDeUso:
-  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[montar_trilha_de_estudos_em_tecnologia|Montar uma trilha de estudos em tecnologia]]"
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
   - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"

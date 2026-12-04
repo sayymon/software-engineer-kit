@@ -21,8 +21,8 @@ padroes:
   - "[[transactional_outbox|Transactional Outbox]]"
 funcionalidades: []
 casosDeUso:
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"

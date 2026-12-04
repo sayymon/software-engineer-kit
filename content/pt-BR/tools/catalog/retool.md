@@ -12,7 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
 modelos: []
 modeloContratacao:
@@ -43,7 +43,7 @@ destaques:
     variacao: nocode-formularios-dados
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: financas_pessoais_pessoa_fisica
+  - casoDeUso: controlar_financas_pessoais
     variacao: fin-pessoais-banco-no-code
     nivel: qualidade-maxima
     criterio: não verificado

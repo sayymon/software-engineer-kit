@@ -64,7 +64,7 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
+  - "[[operar_produto_financeiro|Fintech (média empresa)]]"
 variacoes:
   - arq-mensageria
 notaCompleta: []

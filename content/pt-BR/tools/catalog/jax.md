@@ -14,7 +14,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
-  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[analisar_dados_clinicos_e_de_pesquisa|Analisar dados clínicos e de pesquisa com rastreabilidade]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -55,7 +55,7 @@ destaques:
     variacao: ml-deep-learning
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_farmaceutico_grande_empresa
+  - casoDeUso: analisar_dados_clinicos_e_de_pesquisa
     nivel: qualidade-maxima
     criterio: não verificado
 ---

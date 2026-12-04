@@ -11,7 +11,7 @@ categorias:
   - "[[frameworks_backend|Frameworks de backend]]"
 funcionalidades: []
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
 modelos: []
 modeloContratacao:
   - open-source

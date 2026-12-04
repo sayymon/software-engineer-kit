@@ -12,9 +12,9 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -45,7 +45,7 @@ destaques:
   - casoDeUso: atendimento_e_suporte
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: educacao_e_edtech_media_empresa
+  - casoDeUso: construir_produto_educacional
     variacao: edtech-suporte-conhecimento
     nivel: custo-beneficio
     criterio: não verificado
@@ -53,7 +53,7 @@ destaques:
     variacao: moderacao-respostas
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: restaurante_e_delivery_pequena_empresa
+  - casoDeUso: gerir_pedidos_e_entrega_de_restaurante
     variacao: restaurante-pedidos-atendimento
     nivel: custo-beneficio
     criterio: não verificado

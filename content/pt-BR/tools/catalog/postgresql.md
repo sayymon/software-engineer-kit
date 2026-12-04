@@ -22,10 +22,10 @@ estruturasDeDados:
   - "[[b_tree|B-tree]]"
 funcionalidades: []
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
 modelos: []
 modeloContratacao:

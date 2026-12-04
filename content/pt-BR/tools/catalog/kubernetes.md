@@ -19,8 +19,8 @@ padroes:
   - "[[sidecar|Sidecar]]"
 funcionalidades: []
 casosDeUso:
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
   - "[[inferencia_privada_local|Inferência privada local]]"

@@ -11,10 +11,10 @@ categorias:
   - "[[suporte_atendimento|Suporte e atendimento]]"
 funcionalidades: []
 casosDeUso:
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
 modelos: []

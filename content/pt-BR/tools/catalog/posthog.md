@@ -12,8 +12,8 @@ categorias:
   - "[[analytics_de_produto|Analytics de produto]]"
 funcionalidades: []
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []

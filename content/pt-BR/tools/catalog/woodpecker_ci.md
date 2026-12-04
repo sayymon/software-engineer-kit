@@ -14,7 +14,7 @@ funcionalidades: []
 casosDeUso:
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
 modelos: []
 modeloContratacao:
   - open-source

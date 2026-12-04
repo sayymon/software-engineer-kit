@@ -7,10 +7,12 @@ export type IdRecord = { id: string; file: string; tipo?: string };
 export type IdLock = {
   entities: string[];
   guides: Record<string, string[]>;
+  /** Renamed entities: old id to new id. The old id stays frozen, its page redirects to the new one (spec fluxos-e-casos-de-uso, D6). */
+  redirecionamentos?: Record<string, string>;
 };
 
 export type IdProblem = {
-  kind: 'invalid' | 'duplicate' | 'locked-missing' | 'locked-step-missing' | 'locked-guide-missing' | 'unlocked' | 'unlocked-step';
+  kind: 'invalid' | 'duplicate' | 'redirect-target-missing' | 'redirect-chain' | 'locked-missing' | 'locked-step-missing' | 'locked-guide-missing' | 'unlocked' | 'unlocked-step';
   id: string;
   detail: string;
 };
@@ -35,8 +37,15 @@ export function checkIds(records: IdRecord[]): IdProblem[] {
 export function checkLock(lock: IdLock, current: { ids: Iterable<string>; guides: Record<string, string[]> }): IdProblem[] {
   const problems: IdProblem[] = [];
   const ids = new Set(current.ids);
+  const redir = lock.redirecionamentos ?? {};
   for (const id of lock.entities) {
-    if (!ids.has(id)) problems.push({ kind: 'locked-missing', id, detail: 'locked id is not present in content' });
+    if (ids.has(id)) continue;
+    if (Object.hasOwn(redir, id)) continue;
+    problems.push({ kind: 'locked-missing', id, detail: 'locked id is not present in content' });
+  }
+  for (const [de, para] of Object.entries(redir)) {
+    if (!ids.has(para)) problems.push({ kind: 'redirect-target-missing', id: de, detail: `redirects to ${para}, which is not present in content` });
+    if (Object.hasOwn(redir, para)) problems.push({ kind: 'redirect-chain', id: de, detail: `${para} is itself redirected: point to the final id` });
   }
   for (const [guide, steps] of Object.entries(lock.guides)) {
     const now = current.guides[guide];
@@ -80,7 +89,7 @@ export function appendToLock(lock: IdLock, current: { ids: Iterable<string>; gui
   for (const [guide, steps] of Object.entries(current.guides)) {
     guides[guide] = [...new Set([...(guides[guide] ?? []), ...steps])];
   }
-  return { entities, guides };
+  return lock.redirecionamentos ? { entities, guides, redirecionamentos: lock.redirecionamentos } : { entities, guides };
 }
 
 /** Seed from `schema/ids-frozen.json` (guide id to list of step ids). */

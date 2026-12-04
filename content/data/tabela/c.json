@@ -305,7 +305,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "variacao": "familia-arquivo-fotos-senhas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -331,7 +331,7 @@
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica",
+      "organizar_a_casa_e_proteger_a_familia",
       "celular_android_e_ios",
       "pc_windows_macos_e_linux",
       "wearables_e_oculos_inteligentes"
@@ -404,7 +404,7 @@
     "casosDeUso": [
       "automacao_da_casa_inteligente",
       "celular_android_e_ios",
-      "privacidade_e_seguranca_digital_pessoa_fisica",
+      "proteger_contas_e_navegacao_pessoais",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -485,7 +485,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "casoDeUso": "proteger_contas_e_navegacao_pessoais",
         "variacao": "priv-navegador-celular",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -501,7 +501,7 @@
       "automacao_da_casa_inteligente",
       "celular_android_e_ios",
       "pc_windows_macos_e_linux",
-      "privacidade_e_seguranca_digital_pessoa_fisica",
+      "proteger_contas_e_navegacao_pessoais",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -657,11 +657,11 @@
     "nota": "Mensageiro com criptografia ponta a ponta e código aberto, gratuito.",
     "casosDeUso": [
       "celular_android_e_ios",
-      "privacidade_e_seguranca_digital_pessoa_fisica"
+      "proteger_contas_e_navegacao_pessoais"
     ],
     "destaques": [
       {
-        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "casoDeUso": "proteger_contas_e_navegacao_pessoais",
         "variacao": "priv-navegador-celular",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -1243,14 +1243,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "privacidade_e_seguranca_digital_pessoa_fisica",
+        "casoDeUso": "proteger_contas_e_navegacao_pessoais",
         "variacao": "priv-navegador-celular",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "privacidade_e_seguranca_digital_pessoa_fisica"
+      "proteger_contas_e_navegacao_pessoais"
     ]
   },
   {
@@ -1450,8 +1450,8 @@
       "carro_e_mobilidade",
       "celular_android_e_ios",
       "chat_e_assistente_geral",
-      "saude_e_rotina_pessoa_fisica",
-      "viagem_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
+      "planejar_e_viver_uma_viagem",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -1595,13 +1595,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_rotina_pessoa_fisica",
+        "casoDeUso": "acompanhar_sono_atividade_e_habitos",
         "variacao": "saude-rotina-atalhos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "viagem_pessoa_fisica",
+        "casoDeUso": "planejar_e_viver_uma_viagem",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -1641,8 +1641,8 @@
       "raciocinio_complexo_e_matematica",
       "redacao_e_copywriting",
       "resumo_de_documentos",
-      "saude_e_rotina_pessoa_fisica",
-      "viagem_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
+      "planejar_e_viver_uma_viagem",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -1673,7 +1673,7 @@
     ],
     "nota": "Pintura digital e ilustração de código aberto, com ferramentas para artistas.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -1707,7 +1707,7 @@
     ],
     "nota": "Editor de imagens no navegador compatível com arquivos PSD, gratuito com anúncios.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -1762,7 +1762,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-imagem-design",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -1861,7 +1861,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -1904,7 +1904,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-imagem-design",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -1946,7 +1946,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -1986,7 +1986,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-imagem-design",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -2034,7 +2034,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -2073,7 +2073,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-imagem-design",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -2121,7 +2121,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "criacao_de_imagens",
       "edicao_e_retoque_de_foto",
       "gestao_de_redes_sociais",
@@ -2157,10 +2157,10 @@
     ],
     "nota": "Editor de vídeo não linear de código aberto.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "curso_e_infoproduto",
-      "infoproduto_e_curso_online_pequena_empresa",
-      "marketing_e_midia_media_empresa",
+      "vender_e_entregar_curso_online",
+      "produzir_e_distribuir_conteudo_em_escala",
       "producao_de_podcast",
       "producao_de_video"
     ]
@@ -2192,10 +2192,10 @@
     ],
     "nota": "Editor de vídeo de código aberto, multiplataforma.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "curso_e_infoproduto",
-      "infoproduto_e_curso_online_pequena_empresa",
-      "marketing_e_midia_media_empresa",
+      "vender_e_entregar_curso_online",
+      "produzir_e_distribuir_conteudo_em_escala",
       "producao_de_podcast",
       "producao_de_video"
     ]
@@ -2233,7 +2233,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2256,13 +2256,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "casoDeUso": "vender_e_entregar_curso_online",
         "variacao": "infoproduto-producao-aulas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "marketing_e_midia_media_empresa",
+        "casoDeUso": "produzir_e_distribuir_conteudo_em_escala",
         "variacao": "marketing-producao-criativa",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -2321,11 +2321,11 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "curso_e_infoproduto",
       "dublagem_e_limpeza_de_audio",
-      "infoproduto_e_curso_online_pequena_empresa",
-      "marketing_e_midia_media_empresa",
+      "vender_e_entregar_curso_online",
+      "produzir_e_distribuir_conteudo_em_escala",
       "producao_de_podcast",
       "producao_de_video",
       "transcricao_de_reunioes_e_midia"
@@ -2362,7 +2362,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2373,13 +2373,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "casoDeUso": "vender_e_entregar_curso_online",
         "variacao": "infoproduto-producao-aulas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "marketing_e_midia_media_empresa",
+        "casoDeUso": "produzir_e_distribuir_conteudo_em_escala",
         "variacao": "marketing-producao-criativa",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -2415,10 +2415,10 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "curso_e_infoproduto",
-      "infoproduto_e_curso_online_pequena_empresa",
-      "marketing_e_midia_media_empresa",
+      "vender_e_entregar_curso_online",
+      "produzir_e_distribuir_conteudo_em_escala",
       "producao_de_podcast",
       "producao_de_video"
     ]
@@ -2455,7 +2455,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -2472,13 +2472,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "infoproduto_e_curso_online_pequena_empresa",
+        "casoDeUso": "vender_e_entregar_curso_online",
         "variacao": "infoproduto-producao-aulas",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "marketing_e_midia_media_empresa",
+        "casoDeUso": "produzir_e_distribuir_conteudo_em_escala",
         "variacao": "marketing-producao-criativa",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -2520,11 +2520,11 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "curso_e_infoproduto",
       "dublagem_e_limpeza_de_audio",
-      "infoproduto_e_curso_online_pequena_empresa",
-      "marketing_e_midia_media_empresa",
+      "vender_e_entregar_curso_online",
+      "produzir_e_distribuir_conteudo_em_escala",
       "producao_de_podcast",
       "producao_de_video"
     ]
@@ -2556,7 +2556,7 @@
     ],
     "nota": "Estação de produção musical de código aberto.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "dublagem_e_limpeza_de_audio",
       "musica_e_trilha_sonora"
     ]
@@ -2588,7 +2588,7 @@
     ],
     "nota": "Editor de áudio rápido e gratuito, com análise espectral.",
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "dublagem_e_limpeza_de_audio",
       "musica_e_trilha_sonora",
       "producao_de_podcast"
@@ -2639,7 +2639,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-podcast-musica",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -2668,7 +2668,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "dublagem_e_limpeza_de_audio",
       "musica_e_trilha_sonora",
       "producao_de_podcast"
@@ -2706,7 +2706,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-podcast-musica",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -2753,7 +2753,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "dublagem_e_limpeza_de_audio",
       "musica_e_trilha_sonora",
       "producao_de_podcast"
@@ -2791,7 +2791,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "criacao_de_conteudo_pessoa_fisica",
+        "casoDeUso": "produzir_conteudo_para_redes_sociais",
         "variacao": "criador-podcast-musica",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -2832,7 +2832,7 @@
       }
     ],
     "casosDeUso": [
-      "criacao_de_conteudo_pessoa_fisica",
+      "produzir_conteudo_para_redes_sociais",
       "dublagem_e_limpeza_de_audio",
       "musica_e_trilha_sonora",
       "producao_de_podcast"
@@ -2876,7 +2876,7 @@
       "analise_de_dados_e_bi",
       "criacao_de_apresentacoes",
       "financas_fiscal_e_contabilidade",
-      "financas_pessoais_pessoa_fisica",
+      "controlar_financas_pessoais",
       "pagamentos_e_cobranca",
       "planilhas_e_relatorios"
     ]
@@ -2931,7 +2931,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "casoDeUso": "controlar_financas_pessoais",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2957,7 +2957,7 @@
       "analise_de_dados_e_bi",
       "criacao_de_apresentacoes",
       "financas_fiscal_e_contabilidade",
-      "financas_pessoais_pessoa_fisica",
+      "controlar_financas_pessoais",
       "pagamentos_e_cobranca",
       "planilhas_e_relatorios"
     ]
@@ -3017,7 +3017,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "financas_pessoais_pessoa_fisica",
+        "casoDeUso": "controlar_financas_pessoais",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -3043,7 +3043,7 @@
       "analise_de_dados_e_bi",
       "criacao_de_apresentacoes",
       "financas_fiscal_e_contabilidade",
-      "financas_pessoais_pessoa_fisica",
+      "controlar_financas_pessoais",
       "pagamentos_e_cobranca",
       "planilhas_e_relatorios"
     ]
@@ -3694,7 +3694,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -3730,7 +3730,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -3800,7 +3800,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "casoDeUso": "organizar_o_trabalho_remoto",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -3817,7 +3817,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -3887,7 +3887,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "casoDeUso": "organizar_o_trabalho_remoto",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -3904,7 +3904,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -3973,7 +3973,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "casoDeUso": "organizar_o_trabalho_remoto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -3990,7 +3990,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -4062,7 +4062,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "trabalho_remoto_pessoa_fisica",
+        "casoDeUso": "organizar_o_trabalho_remoto",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -4085,7 +4085,7 @@
       "resumo_de_documentos",
       "reunioes_e_atas",
       "rh_e_recrutamento",
-      "trabalho_remoto_pessoa_fisica",
+      "organizar_o_trabalho_remoto",
       "transcricao_de_reunioes_e_midia"
     ]
   },
@@ -4119,7 +4119,7 @@
       "estudo_e_aprendizado",
       "revisao_e_correcao_de_texto",
       "traducao_de_textos",
-      "viagem_pessoa_fisica",
+      "planejar_e_viver_uma_viagem",
       "wearables_e_oculos_inteligentes"
     ],
     "destaques": [
@@ -4160,7 +4160,7 @@
       "estudo_e_aprendizado",
       "revisao_e_correcao_de_texto",
       "traducao_de_textos",
-      "viagem_pessoa_fisica"
+      "planejar_e_viver_uma_viagem"
     ]
   },
   {
@@ -4207,7 +4207,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "viagem_pessoa_fisica",
+        "casoDeUso": "planejar_e_viver_uma_viagem",
         "variacao": "viagem-idiomas-deslocamento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -4217,7 +4217,7 @@
       "estudo_e_aprendizado",
       "revisao_e_correcao_de_texto",
       "traducao_de_textos",
-      "viagem_pessoa_fisica"
+      "planejar_e_viver_uma_viagem"
     ]
   },
   {
@@ -4275,7 +4275,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "viagem_pessoa_fisica",
+        "casoDeUso": "planejar_e_viver_uma_viagem",
         "variacao": "viagem-idiomas-deslocamento",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -4285,7 +4285,7 @@
       "estudo_e_aprendizado",
       "revisao_e_correcao_de_texto",
       "traducao_de_textos",
-      "viagem_pessoa_fisica"
+      "planejar_e_viver_uma_viagem"
     ]
   },
   {
@@ -4330,7 +4330,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "viagem_pessoa_fisica",
+        "casoDeUso": "planejar_e_viver_uma_viagem",
         "variacao": "viagem-idiomas-deslocamento",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -4339,7 +4339,7 @@
     "casosDeUso": [
       "revisao_e_correcao_de_texto",
       "traducao_de_textos",
-      "viagem_pessoa_fisica"
+      "planejar_e_viver_uma_viagem"
     ]
   },
   {
@@ -4825,7 +4825,7 @@
     "nota": "Plataforma de automação residencial de código aberto, agnóstica de fabricante.",
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -4855,7 +4855,7 @@
     "nota": "Expõe dispositivos sem HomeKit nativo ao app Casa da Apple.",
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -4902,14 +4902,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -4950,14 +4950,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -5004,14 +5004,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -5049,14 +5049,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica"
+      "organizar_a_casa_e_proteger_a_familia"
     ]
   },
   {
@@ -5359,7 +5359,7 @@
       }
     ],
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -5391,7 +5391,7 @@
     ],
     "nota": "Aplicativo gratuito para dados de relógios e dispositivos Garmin.",
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -5428,7 +5428,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_rotina_pessoa_fisica",
+        "casoDeUso": "acompanhar_sono_atividade_e_habitos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -5439,7 +5439,7 @@
       }
     ],
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -5476,7 +5476,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_rotina_pessoa_fisica",
+        "casoDeUso": "acompanhar_sono_atividade_e_habitos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -5493,7 +5493,7 @@
       }
     ],
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -5528,7 +5528,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_rotina_pessoa_fisica",
+        "casoDeUso": "acompanhar_sono_atividade_e_habitos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -5551,7 +5551,7 @@
       }
     ],
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   },
@@ -5588,7 +5588,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_rotina_pessoa_fisica",
+        "casoDeUso": "acompanhar_sono_atividade_e_habitos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -5599,7 +5599,7 @@
       }
     ],
     "casosDeUso": [
-      "saude_e_rotina_pessoa_fisica",
+      "acompanhar_sono_atividade_e_habitos",
       "wearables_e_oculos_inteligentes"
     ]
   }

@@ -497,7 +497,7 @@ padroes:
   - "[[cache_aside|Cache-aside]]"
   - "[[strangler_fig|Strangler Fig]]"
 casosDeUso:
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 variacoes:

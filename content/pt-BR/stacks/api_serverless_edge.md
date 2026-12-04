@@ -423,7 +423,7 @@ padroes:
   - "[[circuit_breaker|Circuit Breaker]]"
 casosDeUso:
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
 variacoes:
   - api-webhooks-recebimento
   - saas-deploy-auth-pagamento

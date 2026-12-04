@@ -11,7 +11,7 @@ categorias:
   - "[[rh_folha|RH e folha]]"
 funcionalidades: []
 casosDeUso:
-  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[conectar_planta_fornecedores_e_financas|Conectar planta, fornecedores e finanças ao ERP corporativo]]"
   - "[[rh_e_recrutamento|RH e recrutamento]]"
 modelos: []
 modeloContratacao:

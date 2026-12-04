@@ -14,7 +14,7 @@ padroes:
   - "[[claim_check|Claim Check]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -45,7 +45,7 @@ destaques:
   - categoria: objetos_cdn
     nivel: essencial
     criterio: não verificado
-  - casoDeUso: agronegocio_grande_empresa
+  - casoDeUso: analisar_safras_e_operacao_de_campo
     variacao: agro-imagens-erp
     nivel: custo-beneficio
     criterio: não verificado

@@ -13,7 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -44,7 +44,7 @@ destaques:
     variacao: arq-escolha-dados
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: fintech_media_empresa
+  - casoDeUso: operar_produto_financeiro
     nivel: qualidade-maxima
     criterio: não verificado
 ---

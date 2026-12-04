@@ -53,8 +53,8 @@ casosDeUso:
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[gemini_3_1_pro|Gemini 3.1 Pro]]"

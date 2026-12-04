@@ -12,7 +12,7 @@ categorias:
   - "[[traducao_idiomas|Tradução e idiomas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
   - "[[traducao_de_textos|Tradução de textos]]"
@@ -65,7 +65,7 @@ destaques:
     variacao: traducao-conversa-tempo-real
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: viagem_pessoa_fisica
+  - casoDeUso: planejar_e_viver_uma_viagem
     variacao: viagem-idiomas-deslocamento
     nivel: custo-beneficio
     criterio: não verificado

@@ -61,7 +61,7 @@ casosDeUso:
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

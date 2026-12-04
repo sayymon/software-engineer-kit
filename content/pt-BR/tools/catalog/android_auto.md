@@ -12,7 +12,7 @@ categorias:
   - "[[carro|Carro conectado]]"
 funcionalidades: []
 casosDeUso:
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[carro_e_mobilidade|Carro e mobilidade]]"
 modelos: []
 modeloContratacao:

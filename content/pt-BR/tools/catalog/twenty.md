@@ -11,8 +11,8 @@ categorias:
   - "[[crm|CRM]]"
 funcionalidades: []
 casosDeUso:
-  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[estruturar_escritorio_de_servicos|Estruturar um escritório de serviços profissionais]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:

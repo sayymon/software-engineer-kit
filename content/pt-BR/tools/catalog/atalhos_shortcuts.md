@@ -11,7 +11,7 @@ categorias:
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
   - "[[celular_android_e_ios|Celular (Android e iOS)]]"
 modelos: []
 modeloContratacao:

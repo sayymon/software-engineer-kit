@@ -11,12 +11,12 @@ categorias:
   - "[[automacao_marketing|Automação de marketing]]"
 funcionalidades: []
 casosDeUso:
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -49,7 +49,7 @@ destaques:
     variacao: mkt-e-mail-automacao
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: marketing_e_midia_media_empresa
+  - casoDeUso: produzir_e_distribuir_conteudo_em_escala
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: vendas_e_crm

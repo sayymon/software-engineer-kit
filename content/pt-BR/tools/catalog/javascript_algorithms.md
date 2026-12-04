@@ -11,7 +11,7 @@ categorias:
   - "[[roadmaps_aprendizado|Roadmaps e aprendizado]]"
 funcionalidades: []
 casosDeUso:
-  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[montar_trilha_de_estudos_em_tecnologia|Montar uma trilha de estudos em tecnologia]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -38,7 +38,7 @@ destaques:
   - categoria: roadmaps_aprendizado
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: estudos_e_carreira_pessoa_fisica
+  - casoDeUso: montar_trilha_de_estudos_em_tecnologia
     variacao: estudo-transicao-carreira
     nivel: qualidade-maxima
     criterio: não verificado

@@ -12,7 +12,7 @@ categorias:
   - "[[cdn_distribuicao_conteudo|CDN]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
 modelos: []
 modeloContratacao:
   - subscription

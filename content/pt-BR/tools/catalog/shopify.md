@@ -12,10 +12,10 @@ categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -46,16 +46,16 @@ destaques:
   - categoria: ecommerce_lojas
     nivel: essencial
     criterio: não verificado
-  - casoDeUso: loja_virtual_pequena_empresa
+  - casoDeUso: abrir_e_operar_loja_online
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: operacao_de_loja_virtual
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: varejo_de_grande_escala_grande_empresa
+  - casoDeUso: operar_varejo_com_picos_sazonais
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: varejo_omnichannel_media_empresa
+  - casoDeUso: integrar_loja_fisica_e_online
     nivel: custo-beneficio
     criterio: não verificado
 ---

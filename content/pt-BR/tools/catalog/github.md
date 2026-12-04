@@ -12,7 +12,7 @@ categorias:
   - "[[controle_versao_colaboracao|Controle de versão e colaboração]]"
 funcionalidades: []
 casosDeUso:
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
 modelos: []
 modeloContratacao:
   - subscription

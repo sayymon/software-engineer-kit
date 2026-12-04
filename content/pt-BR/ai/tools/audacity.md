@@ -12,7 +12,7 @@ categorias:
   - "[[musica_audio|Música e áudio]]"
 funcionalidades: []
 casosDeUso:
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
   - "[[musica_e_trilha_sonora|Música e trilha sonora]]"
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[narracao_de_voz|Narração de voz]]"

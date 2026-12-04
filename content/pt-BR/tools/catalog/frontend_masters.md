@@ -12,7 +12,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
-  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[montar_trilha_de_estudos_em_tecnologia|Montar uma trilha de estudos em tecnologia]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,7 +41,7 @@ destaques:
     variacao: estudo-curso-online
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: estudos_e_carreira_pessoa_fisica
+  - casoDeUso: montar_trilha_de_estudos_em_tecnologia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

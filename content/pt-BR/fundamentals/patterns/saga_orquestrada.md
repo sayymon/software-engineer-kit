@@ -62,8 +62,8 @@ padroes:
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[rastrear_entregas_e_frotas|Logística (média empresa)]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
 variacoes:
   - arq-mensageria

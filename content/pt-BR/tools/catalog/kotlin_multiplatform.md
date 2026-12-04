@@ -11,8 +11,8 @@ categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
 funcionalidades: []
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -42,10 +42,10 @@ destaques:
   - categoria: frameworks_mobile
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: educacao_e_edtech_media_empresa
+  - casoDeUso: construir_produto_educacional
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: logistica_media_empresa
+  - casoDeUso: rastrear_entregas_e_frotas
     variacao: logistica-app-motorista
     nivel: qualidade-maxima
     criterio: não verificado

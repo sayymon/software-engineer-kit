@@ -13,7 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[blog_e_newsletter|Blog e newsletter]]"
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
@@ -42,7 +42,7 @@ destaques:
     variacao: publicacao-cms
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+  - casoDeUso: vender_e_entregar_curso_online
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: marketing_e_anuncios

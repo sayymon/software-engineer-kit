@@ -13,7 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
 modelos: []
 modeloContratacao:
   - open-source

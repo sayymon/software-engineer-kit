@@ -419,8 +419,8 @@ padroes:
   - "[[inbox_idempotent_consumer|Idempotência]]"
 casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
 variacoes:
   - etl-streaming-eventos
   - telecom-eventos-metricas

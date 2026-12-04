@@ -43,8 +43,8 @@ casosDeUso:
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[redacao_e_copywriting|Redação e copywriting]]"
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[mistral_large_4|Mistral Large 4]]"
@@ -108,11 +108,11 @@ destaques:
     variacao: email-triagem
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_rotina_pessoa_fisica
+  - casoDeUso: acompanhar_sono_atividade_e_habitos
     variacao: saude-rotina-atalhos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: viagem_pessoa_fisica
+  - casoDeUso: planejar_e_viver_uma_viagem
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: wearables_e_oculos_inteligentes

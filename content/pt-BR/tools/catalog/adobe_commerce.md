@@ -12,10 +12,10 @@ categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -40,16 +40,16 @@ destaques:
   - categoria: ecommerce_lojas
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: loja_virtual_pequena_empresa
+  - casoDeUso: abrir_e_operar_loja_online
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: operacao_de_loja_virtual
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: varejo_de_grande_escala_grande_empresa
+  - casoDeUso: operar_varejo_com_picos_sazonais
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: varejo_omnichannel_media_empresa
+  - casoDeUso: integrar_loja_fisica_e_online
     nivel: qualidade-maxima
     criterio: não verificado
 ---

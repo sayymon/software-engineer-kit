@@ -497,7 +497,7 @@ stacks:
   - "[[web_fullstack_js_ts|Aplicação web full-stack em JavaScript e TypeScript]]"
 casosDeUso:
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
 variacoes:
   - proto-backend-pronto
   - saas-stack-mvp

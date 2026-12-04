@@ -7,7 +7,8 @@ export type SiteRoute =
   | { slug: string; kind: 'layer'; layer: SiteLayer }
   | { slug: string; kind: 'area'; area: Area }
   | { slug: string; kind: 'section'; layer: SiteLayer; dir: string }
-  | { slug: string; kind: 'licenses' };
+  | { slug: string; kind: 'licenses' }
+  | { slug: string; kind: 'redirect'; para: string };
 
 export const LAYER_PAGES: SiteLayer[] = ['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys'];
 /** The three navigation Areas (Requirement 1.1), in menu order. */
@@ -74,6 +75,21 @@ export function areaDeRota(index: SiteIndex, slug: string): Area | undefined {
 }
 
 export const LICENSES_SLUG = 'fundamentals/licenses';
+
+/**
+ * Pages that stay at the old route of a renamed entity and point to the new one (ids.lock.json `redirecionamentos`).
+ * Kept apart from `siteRoutes`: they are not part of the site map, the search or the listings.
+ */
+export function rotasDeRedirecionamento(index: SiteIndex, redirecionamentos: Record<string, string>): SiteRoute[] {
+  const out: SiteRoute[] = [];
+  for (const [de, para] of Object.entries(redirecionamentos)) {
+    const alvo = index.byId.get(para);
+    if (!alvo) continue;
+    const dir = alvo.route.split('/').slice(0, -1).join('/');
+    out.push({ slug: `${dir}/${de}`, kind: 'redirect', para: alvo.route });
+  }
+  return out;
+}
 
 export function siteRoutes(index: SiteIndex): SiteRoute[] {
   const routes: SiteRoute[] = index.pages.map((p) => ({ slug: p.route, kind: 'entity', id: p.id }));

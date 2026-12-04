@@ -546,7 +546,7 @@ stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
 casosDeUso:
   - "[[producao_de_video|Produção de vídeo]]"
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
 variacoes:
   - video-curto-vertical
   - video-youtube

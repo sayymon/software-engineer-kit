@@ -20,7 +20,7 @@ padroes:
   - "[[template_method|Template Method]]"
 funcionalidades: []
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -51,7 +51,7 @@ destaques:
   - categoria: frameworks_backend
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: startup_saas_inicial_pequena_empresa
+  - casoDeUso: lancar_produto_saas_com_pouca_equipe
     nivel: qualidade-maxima
     criterio: não verificado
 ---

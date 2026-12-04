@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Build-time access to the content for the Astro pages. Reads only through lib/kit (FsContentRepository).
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { FsContentRepository, LOCALES, type Locale } from '@lib/kit';
 import type { Plano } from '@lib/catalog/schema/planos';
@@ -50,6 +51,15 @@ export function siteIndex(locale: Locale): SiteIndex {
     shared.indexes.set(locale, index);
   }
   return index;
+}
+
+/** Renamed entities (content/ids.lock.json, `redirecionamentos`): old id to new id. */
+export function redirecionamentos(): Record<string, string> {
+  try {
+    return (JSON.parse(readFileSync(join(contentRoot, 'ids.lock.json'), 'utf8')) as { redirecionamentos?: Record<string, string> }).redirecionamentos ?? {};
+  } catch {
+    return {};
+  }
 }
 
 export function planos() {

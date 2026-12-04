@@ -12,9 +12,9 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"

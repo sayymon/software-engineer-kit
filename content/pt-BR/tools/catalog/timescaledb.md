@@ -12,9 +12,9 @@ categorias:
   - "[[serie_temporal|Série temporal]]"
 funcionalidades: []
 casosDeUso:
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
 modelos: []
 modeloContratacao:
   - open-source

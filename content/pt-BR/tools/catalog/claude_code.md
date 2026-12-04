@@ -30,7 +30,7 @@ casosDeUso:
   - "[[revisao_de_codigo|Revisão de código]]"
   - "[[automacao_de_desenvolvimento|Automação de desenvolvimento]]"
   - "[[construcao_de_agentes|Construção de agentes]]"
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
   - "[[agente_que_usa_o_computador|Agente que usa o computador]]"
   - "[[agentes_autonomos_de_longa_duracao|Agentes autônomos de longa duração]]"
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"

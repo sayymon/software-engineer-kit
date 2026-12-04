@@ -12,12 +12,12 @@ categorias:
   - "[[gerenciamento_de_segredos|Gerenciamento de segredos e chaves]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
-  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
+  - "[[analisar_dados_clinicos_e_de_pesquisa|Analisar dados clínicos e de pesquisa com rastreabilidade]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[inferencia_privada_local|Inferência privada local]]"
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -61,7 +61,7 @@ destaques:
     variacao: local-dados-sensiveis
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+  - casoDeUso: proteger_contas_e_navegacao_pessoais
     nivel: qualidade-maxima
     criterio: não verificado
 ---

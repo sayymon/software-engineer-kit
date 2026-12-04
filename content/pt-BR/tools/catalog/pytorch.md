@@ -13,7 +13,7 @@ categorias:
   - "[[ml_framework|Framework de ML]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[analisar_dados_clinicos_e_de_pesquisa|Analisar dados clínicos e de pesquisa com rastreabilidade]]"
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
 modelos: []
@@ -56,7 +56,7 @@ destaques:
   - casoDeUso: aprendizado_de_ml
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: saude_e_farmaceutico_grande_empresa
+  - casoDeUso: analisar_dados_clinicos_e_de_pesquisa
     nivel: custo-beneficio
     criterio: não verificado
 ---

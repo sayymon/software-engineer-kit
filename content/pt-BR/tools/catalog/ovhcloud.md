@@ -13,7 +13,7 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
 modelos: []
 modeloContratacao:
   - subscription

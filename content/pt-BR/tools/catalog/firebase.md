@@ -12,7 +12,7 @@ categorias:
   - "[[baas_backend_pronto|BaaS e backend pronto]]"
 funcionalidades: []
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
 modeloContratacao:

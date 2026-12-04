@@ -12,7 +12,7 @@ categorias:
   - "[[design_para_codigo|Design para código]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []

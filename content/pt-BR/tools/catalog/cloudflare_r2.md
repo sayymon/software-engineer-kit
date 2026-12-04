@@ -12,7 +12,7 @@ categorias:
   - "[[objetos_cdn|Armazenamento de objetos e CDN]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
 modelos: []
 modeloContratacao:
   - subscription
