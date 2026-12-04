@@ -4,19 +4,19 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (3)
+## Ativa (4)
 
 | Spec | Detalhe |
 |---|---|
 | [arquitetura-e-organizacao](arquitetura-e-organizacao/) | Aprovada em 2026-12-01 com as quatro decisões do dono. |
+| [fluxos-e-casos-de-uso](fluxos-e-casos-de-uso/) | desde 2026-12-03, aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (6)
+## Rascunho (5)
 
 | Spec | Detalhe |
 |---|---|
-| [conteudo-das-demandas](conteudo-das-demandas/) | em 2026-12-01, vindo do backlog (Fase 4 do guia). Começa pela medição do item 1. |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-02, junta o plano P0 com o mapa P1. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
@@ -53,3 +53,9 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [seguranca-ofensiva-e-confiavel](seguranca-ofensiva-e-confiavel/) | em 2026-11-30 (PR #19). |
 | [telas-largas](telas-largas/) | em 2026-12-01 (PR #25, v2.2.0). Aprovada em 2026-11-30 com tipografia fluida, som gerado + rádio e as três melhorias visuais. |
 | [testes-por-area](testes-por-area/) | em 2026-11-29 (PR #17). |
+
+## Superada (1)
+
+| Spec | Detalhe |
+|---|---|
+| [conteudo-das-demandas](conteudo-das-demandas/) | em 2026-12-03 por `fluxos-e-casos-de-uso` (as 9 demandas novas são a Frente A de lá). |
