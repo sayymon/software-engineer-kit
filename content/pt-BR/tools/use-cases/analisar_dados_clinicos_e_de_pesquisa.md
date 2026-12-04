@@ -6,7 +6,11 @@ aliases:
   - saude-e-farmaceutico-grande-empresa
   - Saúde e farmacêutico (grande empresa)
 descricao: Analisar dados clínicos e de pesquisa em nuvem com aprendizado de máquina, segredos protegidos e documentos assinados com rastreabilidade.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[raciocinio|Raciocínio]]"
+  - "[[contexto_longo|Contexto longo]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"

@@ -6,7 +6,11 @@ aliases:
   - bancos-e-seguros-grande-empresa
   - Bancos e seguros (grande empresa)
 descricao: Sustentar sistemas financeiros em escala com análise de dados, identidade corporativa, segredos, streaming e segurança de código.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"

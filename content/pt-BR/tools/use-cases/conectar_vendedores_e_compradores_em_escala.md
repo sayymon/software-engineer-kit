@@ -6,7 +6,11 @@ aliases:
   - marketplace-e-plataformas-grande-empresa
   - Marketplace e plataformas (grande empresa)
 descricao: Conectar vendedores e compradores em escala com pagamentos divididos, busca, eventos, jobs duráveis e observabilidade.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[busca_semantica|Busca semântica]]"
+  - "[[geracao_de_embeddings|Geração de embeddings]]"
 categorias:
   - "[[pagamentos|Pagamentos]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"

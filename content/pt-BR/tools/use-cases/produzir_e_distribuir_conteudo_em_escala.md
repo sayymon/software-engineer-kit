@@ -6,7 +6,11 @@ aliases:
   - marketing-e-midia-media-empresa
   - Marketing e mídia (média empresa)
 descricao: Produzir e distribuir conteúdo em escala com automação de marketing, CMS, análise de audiência e produção audiovisual.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[geracao_de_video|Geração de vídeo]]"
+  - "[[geracao_de_imagem|Geração de imagem]]"
 categorias:
   - "[[automacao_marketing|Automação de marketing]]"
   - "[[cms|CMS]]"

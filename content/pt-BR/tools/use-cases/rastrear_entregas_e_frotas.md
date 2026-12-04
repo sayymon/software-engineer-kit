@@ -6,7 +6,11 @@ aliases:
   - logistica-media-empresa
   - Logística (média empresa)
 descricao: Rastrear entregas e frotas em tempo real com eventos, séries temporais, jobs agendados e aplicativo para motoristas.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[geracao_de_codigo|Geração de código]]"
+  - "[[edicao_de_codebase|Edição de codebase]]"
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[serie_temporal|Série temporal]]"

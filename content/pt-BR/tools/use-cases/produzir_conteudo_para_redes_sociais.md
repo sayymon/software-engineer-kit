@@ -6,7 +6,12 @@ aliases:
   - criacao-de-conteudo-pessoa-fisica
   - Criação de conteúdo (pessoa física)
 descricao: Produzir vídeos, imagens, trilhas e apresentações para redes sociais com ferramentas gratuitas ou de baixo custo e apoio de IA.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_video|Geração de vídeo]]"
+  - "[[transcricao_de_audio|Transcrição de áudio]]"
+  - "[[geracao_de_imagem|Geração de imagem]]"
+  - "[[multimodal|Multimodal]]"
+  - "[[geracao_de_audio|Geração de áudio]]"
 categorias:
   - "[[edicao_video|Edição de vídeo]]"
   - "[[edicao_imagem|Edição de imagem]]"

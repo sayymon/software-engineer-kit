@@ -6,7 +6,10 @@ aliases:
   - saude-e-rotina-pessoa-fisica
   - Saúde e rotina (pessoa física)
 descricao: Acompanhar sono, atividade e hábitos com wearables e automações no celular, escolhendo o ecossistema pelo controle dos dados.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[wearables_oculos|Wearables e óculos]]"
   - "[[ios_dev_produtividade|iOS para dev e produtividade]]"

@@ -6,7 +6,11 @@ aliases:
   - varejo-de-grande-escala-grande-empresa
   - Varejo de grande escala (grande empresa)
 descricao: Operar e-commerce, ERP, CRM e busca com volumes altos e picos sazonais, distribuindo conteúdo por CDN.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[busca_semantica|Busca semântica]]"
+  - "[[tracing|Tracing]]"
 categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[erp|ERP]]"

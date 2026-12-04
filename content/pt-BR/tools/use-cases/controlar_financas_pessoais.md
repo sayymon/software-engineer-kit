@@ -6,7 +6,10 @@ aliases:
   - financas-pessoais-pessoa-fisica
   - Finanças pessoais (pessoa física)
 descricao: Controlar receitas, despesas e metas financeiras com planilhas, bancos de dados simples e apoio de IA, mantendo os dados sob controle.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
 categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"

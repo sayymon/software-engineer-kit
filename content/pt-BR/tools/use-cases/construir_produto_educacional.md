@@ -6,7 +6,11 @@ aliases:
   - educacao-e-edtech-media-empresa
   - Educação e EdTech (média empresa)
 descricao: Construir produto educacional com aplicativo móvel, backend pronto, métricas de aprendizagem e atendimento a alunos.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_codigo|Geração de código]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
+  - "[[busca_semantica|Busca semântica]]"
 categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
   - "[[baas_backend_pronto|BaaS e backend pronto]]"

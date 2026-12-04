@@ -6,7 +6,9 @@ aliases:
   - setor-publico-grande-empresa
   - Setor público (grande empresa)
 descricao: Prover serviços digitais com software aberto, identidade centralizada, repositórios próprios e infraestrutura declarada em código.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
   - "[[banco_relacional|Banco relacional]]"
