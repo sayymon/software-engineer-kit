@@ -5,7 +5,7 @@
    "item_id": "alerta_de_falha",
    "message": "id 'alerta_de_falha' duplicado: já existe em artefatos[0]; artefatos e variáveis dividem o mesmo espaço de ids",
    "nivel": "erro",
-   "path": "artefatos[201].id"
+   "path": "artefatos[204].id"
   }
  ],
  "artefatos.destinatarios": [
@@ -74,10 +74,10 @@
  "decisoes.tecnicas.tecnica": [
   {
    "code": "REF_QUEBRADA",
-   "nivel": "erro",
-   "path": "decisoes[2].tecnicas[0].tecnica",
    "item_id": "com_set_t2",
-   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em tecnicas)"
+   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em tecnicas)",
+   "nivel": "erro",
+   "path": "decisoes[2].tecnicas[0].tecnica"
   }
  ],
  "fonte_ids": [
@@ -131,7 +131,7 @@
    "item_id": "pq_com_pub_s0_1",
    "message": "id 'pq_com_pub_s0_1' duplicado em perguntas",
    "nivel": "erro",
-   "path": "perguntas[451].id"
+   "path": "perguntas[470].id"
   }
  ],
  "perguntas.depende_de": [
@@ -326,10 +326,10 @@
  "tecnicas.quando.var": [
   {
    "code": "REF_QUEBRADA",
-   "nivel": "erro",
-   "path": "decisoes[2].tecnicas[0].quando.todos[0].var",
    "item_id": "com_set_t2",
-   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em variaveis)"
+   "message": "'com_set_t2' referencia id inexistente 'id_inexistente_xyz' (esperado em variaveis)",
+   "nivel": "erro",
+   "path": "decisoes[2].tecnicas[0].quando.todos[0].var"
   }
  ]
 }
