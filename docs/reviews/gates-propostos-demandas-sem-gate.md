@@ -1,6 +1,6 @@
 # Gates propostos para as demandas sem gate
 
-Rascunho de 2026-12-03 para o dono aprovar (spec `fluxos-e-casos-de-uso`, tarefa 2c, Requirement 3B). Nada disto está no YAML: gate muda o caminho do fluxo, então só entra depois da sua decisão, linha por linha.
+Estado: **aprovado pelo dono em 2026-12-03**, com duas perguntas reescritas (`doc_esc_g1` e `inf_pla_g1`); as outras 9 foram aprovadas como estavam, inclusive as de prioridade B e o gate de custo próprio da infraestrutura. Spec `fluxos-e-casos-de-uso`, tarefa 2c, Requirement 3B. Nada disto está no YAML ainda: os gates entram no PR de cada demanda (Frente A), junto com perguntas, subtarefas e RACI.
 
 ## Como a varredura foi feita
 
@@ -27,21 +27,21 @@ Prioridade: **A** protege algo difícil de desfazer, **B** evita retrabalho, **C
 
 ### documentacao
 
-| # | Onde entra | Pergunta (condicao) | Papel | Apoio | Consultado | Aprova | Entradas | Ramos | Motivo | Prio |
-|---|---|---|---|---|---|---|---|---|---|---|
-| doc_pla_g1 | Depois de `doc_pla_s0`, antes de `doc_pla_t1` | Já existe documento que cobre este assunto? | tech_lead | dev | pm | | **novo** `levantamento_de_documentacao_existente` (documento/analise) | cobre por completo: fim "Já documentado"; cobre em parte: atualizar o existente (`doc_pla_t1`); não existe: criar (`doc_pla_t1`) | Evita documento duplicado ou concorrente com outra fonte de verdade; é o espelho do `levantamento_de_reuso` da feature | B |
-| doc_esc_g1 | Depois de `doc_esc_t2` | A pessoa do público concluiu o que precisava usando só o documento? | tech_lead | | quem representa o público | tech_lead | `documentacao_escrita`, `documentacao_validada` | sim: `doc_esc_e1`; não: volta a `doc_esc_t1` | Hoje a validação termina em "Documentação pronta" sem decidir se passou; o retorno só ocorre depois do review humano, tarde e mais caro | A |
+| #          | Onde entra                                    | Pergunta (condicao)                                                 | Papel     | Apoio | Consultado                | Aprova    | Entradas                                                              | Ramos                                                                                                                            | Motivo                                                                                                                                  | Prio |
+| ---------- | --------------------------------------------- | ------------------------------------------------------------------- | --------- | ----- | ------------------------- | --------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---- |
+| doc_pla_g1 | Depois de `doc_pla_s0`, antes de `doc_pla_t1` | Já existe documento que cobre este assunto?                         | tech_lead | dev   | pm                        |           | **novo** `levantamento_de_documentacao_existente` (documento/analise) | cobre por completo: fim "Já documentado"; cobre em parte: atualizar o existente (`doc_pla_t1`); não existe: criar (`doc_pla_t1`) | Evita documento duplicado ou concorrente com outra fonte de verdade; é o espelho do `levantamento_de_reuso` da feature                  | B    |
+| doc_esc_g1 | Depois de `doc_esc_t2` | Quem vai usar o documento (suporte e atendimento, CX e CS, o stakeholder ou quem faz a comunicação externa) conseguiu fazer o que o documento promete sem pedir ajuda ao autor? | pm | suporte | stakeholder | tech_lead | `documentacao_escrita`, `documentacao_validada` | sim, sem pedir ajuda: `doc_esc_e1`; não, travou ou pediu ajuda: volta a `doc_esc_t1`, registrando onde travou | Hoje a validação termina em "Documentação pronta" sem decidir se passou; o retorno só ocorre depois do review humano, tarde e mais caro. Decide o `pm` porque o público costuma ser externo ao time de engenharia; `suporte` e `stakeholder` testam o texto na prática | A |
 
 Não propus gate na publicação: a decisão de revisar já está em `com_rev_g1` (chamada `doc_orq_c3`) e o aviso é só uma comunicação (`aviso_de_documentacao`).
 
 ### infraestrutura
 
-| # | Onde entra | Pergunta (condicao) | Papel | Apoio | Consultado | Aprova | Entradas | Ramos | Motivo | Prio |
-|---|---|---|---|---|---|---|---|---|---|---|
-| inf_pla_g1 | Depois de `inf_pla_t1`, antes de `inf_pla_t2` | O plano de execução mostra só as mudanças esperadas, sem deriva? | devops | seguranca | arquiteto | | `mudanca_de_infraestrutura` | sim: `inf_pla_t2`; não: volta a `inf_pla_t1` | O diff do plano é o ponto de revisão mais barato da infraestrutura como código; deriva descoberta depois de aplicar custa um incidente | A |
-| inf_pla_g2 | Depois de `inf_pla_t2` | A mudança apaga ou substitui recurso, dado, rede ou identidade? | devops | seguranca | sre | arquiteto | `mudanca_de_infraestrutura`, `plano_de_mudanca` | sim: exige restauração testada e aprovação, depois `inf_pla_e1`; não: `inf_pla_e1` | Mudança destrutiva ou irreversível não deve seguir na mesma trilha de uma mudança aditiva | A |
-| inf_pla_g3 | Depois de `inf_pla_t2` | O rollback foi exercitado em ambiente não produtivo? | sre | devops | | | `plano_de_mudanca`, `ambiente_de_dr` | sim: `inf_pla_e1`; não: volta a `inf_pla_t2` | O `plano_de_mudanca` fala em "passos para voltar", mas nada garante que alguém os executou antes | A |
-| inf_pla_g4 | Depois de `inf_pla_t2` | O custo mensal estimado cabe no orçamento? | devops | | gerente_de_engenharia | gerente_de_engenharia | `plano_de_mudanca`, `relatorio_de_custo` | sim: `inf_pla_e1`; não, fora do orçamento: volta a `inf_pla_t1` | Infraestrutura nova costuma mudar a conta; o gate de orçamento já existe para construir, comprar ou assinar (`com_dcs_g1`), mas não cobre mudança de infraestrutura (usa a mesma terminologia "fora do orçamento") | B |
+| #          | Onde entra                                    | Pergunta (condicao)                                              | Papel  | Apoio     | Consultado            | Aprova                | Entradas                                        | Ramos                                                                              | Motivo                                                                                                                                                                                                             | Prio |
+| ---------- | --------------------------------------------- | ---------------------------------------------------------------- | ------ | --------- | --------------------- | --------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---- |
+| inf_pla_g1 | Depois de `inf_pla_t1`, antes de `inf_pla_t2` | Ao simular a mudança sem aplicá-la (o plano de execução da ferramenta de infraestrutura como código), a lista de alterações é exatamente a que o código pretendia, sem nenhuma alteração a mais? | devops | seguranca | arquiteto | | `mudanca_de_infraestrutura` | sim, só o previsto: `inf_pla_t2`; não, há alteração inesperada: investigar a origem e voltar a `inf_pla_t1` | A simulação é o ponto de revisão mais barato: ela mostra o que mudaria de verdade. Uma alteração que o código não pediu costuma significar que alguém mexeu no ambiente por fora do código (a chamada deriva), e aplicar assim desfaz ou sobrescreve essa mudança sem ninguém saber | A |
+| inf_pla_g2 | Depois de `inf_pla_t2`                        | A mudança apaga ou substitui recurso, dado, rede ou identidade?  | devops | seguranca | sre                   | arquiteto             | `mudanca_de_infraestrutura`, `plano_de_mudanca` | sim: exige restauração testada e aprovação, depois `inf_pla_e1`; não: `inf_pla_e1` | Mudança destrutiva ou irreversível não deve seguir na mesma trilha de uma mudança aditiva                                                                                                                          | A    |
+| inf_pla_g3 | Depois de `inf_pla_t2`                        | O rollback foi exercitado em ambiente não produtivo?             | sre    | devops    |                       |                       | `plano_de_mudanca`, `ambiente_de_dr`            | sim: `inf_pla_e1`; não: volta a `inf_pla_t2`                                       | O `plano_de_mudanca` fala em "passos para voltar", mas nada garante que alguém os executou antes                                                                                                                   | A    |
+| inf_pla_g4 | Depois de `inf_pla_t2`                        | O custo mensal estimado cabe no orçamento?                       | devops |           | gerente_de_engenharia | gerente_de_engenharia | `plano_de_mudanca`, `relatorio_de_custo`        | sim: `inf_pla_e1`; não, fora do orçamento: volta a `inf_pla_t1`                    | Infraestrutura nova costuma mudar a conta; o gate de orçamento já existe para construir, comprar ou assinar (`com_dcs_g1`), mas não cobre mudança de infraestrutura (usa a mesma terminologia "fora do orçamento") | B    |
 
 ### migracao
 
@@ -72,12 +72,9 @@ Avaliado e **não proposto**: "o risco justifica teste de ponta a ponta ou de pe
 | teste_qa | 0 | 2 | 1 | 0 | 0 |
 | **Total** | 0 | **11** | **7** | **1** | **0** |
 
-## O que preciso de você
+## Decisões do dono (2026-12-03)
 
-Para cada linha: **aprovar**, **ajustar** (diga o quê) ou **recusar**. Em especial:
-
-1. `inf_pla_g4` (custo): o gate de orçamento existente chama-se `com_dcs_g1` e vive em outra raia. Prefere um gate próprio na infraestrutura, como proposto, ou reusar o existente?
-2. `doc_esc_g1`: o público valida, mas quem decide é `tech_lead`. Quer outro papel (por exemplo `pm` quando o público é usuário externo)?
-3. `mig_ava_g2` (consumidor fora do escopo) e `tqa_est_g1` (liga a dívida técnica) têm prioridade B. Entram agora ou depois da Frente A?
-
-Aprovadas as linhas, entram no YAML dentro do PR da demanda (Frente A), junto com perguntas, subtarefas e RACI, e cada gate novo passa por `npm run validate` (que checa `SEM_PAPEL`, `RACI_CONFLITO` e `APROVA_FORA_DE_GATEWAY`).
+- `doc_esc_g1`: pergunta reescrita citando suporte e atendimento, CX e CS, stakeholder e comunicação externa. O catálogo de papéis não tem "comunicação", então ela fica com `pm` (decide) e `stakeholder` (consultado), com `suporte` como apoio.
+- `inf_pla_g1`: pergunta reescrita sem o termo "deriva" na frase; o conceito fica explicado no motivo.
+- Demais linhas: aprovadas como propostas. Isso fecha as 3 dúvidas abertas: `inf_pla_g4` fica como gate próprio da infraestrutura, e `mig_ava_g2` e `tqa_est_g1` (prioridade B) entram junto com a Frente A.
+- Os gates entram no YAML no PR de cada demanda, com `npm run validate` conferindo `SEM_PAPEL`, `RACI_CONFLITO` e `APROVA_FORA_DE_GATEWAY`.

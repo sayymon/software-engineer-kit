@@ -4,7 +4,7 @@
 - [ ] 2. Elos tarefa, artefato, técnica e categoria de ferramenta: aviso de rastreabilidade no `validate` e cadeia na página da tarefa _(R3)_
 - [x] 2a. `relatorio:fluxos` mede objetivo, quantidade de perguntas por tarefa (2 a 5) e `registra_em` que não é saída do nó _(R2A.6, D15)_
 - [x] 2b. `relatorio:fluxos` passa a medir também subtarefas por tarefa, RACI (`papel`, `apoio`, `consultado`, `informado`, `aprova`) e gates por demanda _(R1, R3A, R3B)_
-- [ ] 2c. Varredura de gates que faltam nas 12 demandas e tabela de proposta para o dono aprovar. Feitas as 4 sem nenhum gate (`documentacao`, `infraestrutura`, `migracao`, `teste_qa`, tabela em `docs/reviews/gates-propostos-demandas-sem-gate.md`, aguardando aprovação do dono); faltam `chore`, `descontinuacao`, `divida_tecnica`, `seguranca`, `spike`, `feature`, `bug` e `incidente` _(R3B)_
+- [ ] 2c. Varredura de gates que faltam nas 12 demandas e tabela de proposta para o dono aprovar. Feitas as 4 sem nenhum gate (`documentacao`, `infraestrutura`, `migracao`, `teste_qa`, tabela em `docs/reviews/gates-propostos-demandas-sem-gate.md`, aprovada pelo dono em 2026-12-03, com 2 perguntas reescritas); faltam `chore`, `descontinuacao`, `divida_tecnica`, `seguranca`, `spike`, `feature`, `bug` e `incidente` _(R3B)_
 - [ ] 3. Molde: enriquecer `seguranca` (objetivo, playbooks, perguntas-chave, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R2A, R3A, R5.2)_
 - [ ] 4. Enriquecer `spike` _(R2)_
 - [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
