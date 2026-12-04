@@ -11,7 +11,7 @@ const locale = Astro.params.locale as 'pt-BR' | 'en';
 const ctx = ctxFor(locale);
 ---
 <Base locale={locale} title={ctx.t('site.title')} slug="" base={ctx.base} description={ctx.t('home.lede')} layer="home" tipo="home">
-  <Fragment set:html={renderHome(ctx)} />
+  <Fragment set:html={String(renderHome(ctx))} />
 </Base>
 <script>
   import '../../experience/home/hero-title';

@@ -75,15 +75,15 @@ describe('Areas (Requirement 1)', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const ctx = ctxOf(locale);
       for (const area of AREAS) {
-        const html = renderArea(ctx, area, { inline: area !== 'journeys' });
+        const html = String(renderArea(ctx, area, { inline: area !== 'journeys' }));
         for (const g of areaGroups(ctx, area).filter((x) => x.total > 0)) expect(html).toContain(`data-group="${g.id}" data-total="${g.total}"`);
         for (const m of html.matchAll(/href="\/[^/]+\/([^"]*?)\/"/g)) expect(routes.has(m[1]), `${locale} ${area} links to ${m[1]}`).toBe(true);
       }
     }
-    const catalog = renderArea(ctxOf('pt-BR'), 'catalog');
+    const catalog = String(renderArea(ctxOf('pt-BR'), 'catalog'));
     expect(catalog).toContain('data-island="catalog"');
     expect(catalog).toMatch(/data-island="catalog"[^>]*\bhidden\b[^>]*><\/div>/);
-    expect(renderArea(ctxOf('pt-BR'), 'flows')).not.toContain('data-island="catalog"');
+    expect(String(renderArea(ctxOf('pt-BR'), 'flows'))).not.toContain('data-island="catalog"');
   });
 });
 
@@ -95,7 +95,7 @@ describe('Fluxos home (task 8.5: Demandas grouped and totaled in the site standa
     const ordered = ordemDasDemandas(ctxOf('pt-BR'), pages);
     expect(ordered.map((p) => p.id)).toEqual([...(index.byId.get('comum')!.entity.data.ordem_das_demandas as string[]), 'comum']);
     for (const locale of ['pt-BR', 'en'] as const) {
-      const demands = grupo(renderArea(ctxOf(locale), 'flows'), 'demands');
+      const demands = grupo(String(renderArea(ctxOf(locale), 'flows')), 'demands');
       const nomes = [...demands.matchAll(/<a href="[^"]+">([^<]+)<\/a>/g)].map((m) => m[1]);
       expect(nomes).toEqual([...ordem, index.byId.get('comum')!.nome]);
     }
@@ -105,9 +105,9 @@ describe('Fluxos home (task 8.5: Demandas grouped and totaled in the site standa
     const feature = index.byId.get('feature')!;
     const raias = (feature.entity.data.raias as unknown[]).length;
     const nos = (feature.entity.data.decisoes as unknown[]).length;
-    expect(cartaoDeDemanda(ctxOf('pt-BR'), feature)).toContain(`Raias: ${raias} · Nós: ${nos}`);
-    expect(cartaoDeDemanda(ctxOf('pt-BR'), feature)).toContain('href="/pt-BR/flows/feature/"');
-    expect(cartaoDeDemanda(ctxOf('en'), feature)).toContain(`Lanes: ${raias} · Nodes: ${nos}`);
+    expect(String(cartaoDeDemanda(ctxOf('pt-BR'), feature))).toContain(`Raias: ${raias} · Nós: ${nos}`);
+    expect(String(cartaoDeDemanda(ctxOf('pt-BR'), feature))).toContain('href="/pt-BR/flows/feature/"');
+    expect(String(cartaoDeDemanda(ctxOf('en'), feature))).toContain(`Lanes: ${raias} · Nodes: ${nos}`);
   });
 
   it('marks the library entry once `fluxos.demanda.biblioteca` exists, and degrades to the counts only when the key is absent', () => {
@@ -117,7 +117,7 @@ describe('Fluxos home (task 8.5: Demandas grouped and totaled in the site standa
     const tSem = Object.assign((key: string, vars?: Record<string, string | number>) => (key === 'fluxos.demanda.biblioteca' ? key : base.t(key, vars)), {
       has: (key: string) => key !== 'fluxos.demanda.biblioteca' && base.t.has(key),
     });
-    const degradado = cartaoDeDemanda({ ...base, t: tSem } as unknown as Ctx, comum);
+    const degradado = String(cartaoDeDemanda({ ...base, t: tSem } as unknown as Ctx, comum));
     expect(degradado).toContain('href="/pt-BR/flows/comum/"');
     expect((degradado.match(/class="muted"/g) ?? []).length).toBe(1);
     // With the key present (both locales), the card carries the marker.
@@ -125,25 +125,25 @@ describe('Fluxos home (task 8.5: Demandas grouped and totaled in the site standa
     const tCom = Object.assign((key: string, vars?: Record<string, string | number>) => (key === 'fluxos.demanda.biblioteca' ? marcado : base.t(key, vars)), {
       has: (key: string) => key === 'fluxos.demanda.biblioteca' || base.t.has(key),
     });
-    const com = cartaoDeDemanda({ ...base, t: tCom } as unknown as Ctx, comum);
+    const com = String(cartaoDeDemanda({ ...base, t: tCom } as unknown as Ctx, comum));
     expect(com).toContain(marcado);
     expect((com.match(/class="muted"/g) ?? []).length).toBe(2);
     // The real i18n files carry the key today, so the real card renders the marker too.
-    expect((cartaoDeDemanda(base, comum).match(/class="muted"/g) ?? []).length).toBe(2);
+    expect((String(cartaoDeDemanda(base, comum)).match(/class="muted"/g) ?? []).length).toBe(2);
   });
 
   it('collapses a group whose single row has no listing page: no empty cards list, no duplicated heading', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
-      const html = renderArea(ctxOf(locale), 'flows');
+      const html = String(renderArea(ctxOf(locale), 'flows'));
       expect(html).not.toContain('<ul class="cards"></ul>');
       expect(grupo(html, 'demands')).not.toContain('<h3>');
       // The shared mechanics also hold for the maps group of Catalogo (hubs have no listing page of their own).
-      expect(renderArea(ctxOf(locale), 'catalog')).not.toContain('<ul class="cards"></ul>');
+      expect(String(renderArea(ctxOf(locale), 'catalog'))).not.toContain('<ul class="cards"></ul>');
     }
     // Groups with listing rows keep them: the section pages of the previous build stay the entry points.
-    const structure = grupo(renderArea(ctxOf('pt-BR'), 'flows'), 'structure');
+    const structure = grupo(String(renderArea(ctxOf('pt-BR'), 'flows')), 'structure');
     for (const dir of ['flows/decisoes', 'flows/raias', 'flows/tarefas']) expect(structure).toContain(`href="/pt-BR/${dir}/"`);
-    const people = grupo(renderArea(ctxOf('pt-BR'), 'flows'), 'people');
+    const people = grupo(String(renderArea(ctxOf('pt-BR'), 'flows')), 'people');
     for (const dir of ['flows/papeis', 'flows/ritos']) expect(people).toContain(`href="/pt-BR/${dir}/"`);
   });
 });

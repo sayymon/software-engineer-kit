@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: MIT
 // Price classification block of a category page: computed from the structured plans, never declared by hand.
 import { agruparPorPreco, classificar, type ItemClassificado } from '@lib/catalog/precos/classificacao-preco';
-import { anchor, dl, ext, esc, section, type Ctx } from '../../common/render/util';
+import { type Html, html } from '../../common/render/html';
+import { anchor, dl, ext, section, type Ctx } from '../../common/render/util';
 import type { Page } from '@lib/kit';
 
-export type Linha = { nome: string; html: string /** `[[id]]` for a note, `tabela:id` for a table row. */; ref: string };
+export type Linha = { nome: string; html: Html /** `[[id]]` for a note, `tabela:id` for a table row. */; ref: string };
 
 const usd = (v: number) => `US$ ${v}`;
 
@@ -22,7 +23,7 @@ export function itensDaCategoria(ctx: Ctx, page: Page, nomes: string[]): Array<I
     if (vistos.has(r.id)) continue;
     vistos.add(r.id);
     itens.push({
-      item: { nome: r.nome, html: r.url ? ext(r.url, r.nome) : esc(r.nome), ref: `tabela:${r.id}` },
+      item: { nome: r.nome, html: r.url ? ext(r.url, r.nome) : html`${r.nome}`, ref: `tabela:${r.id}` },
       preco: classificar(ctx.planos?.get(r.id)),
     });
   }
@@ -30,53 +31,47 @@ export function itensDaCategoria(ctx: Ctx, page: Page, nomes: string[]): Array<I
 }
 
 /** Tools and table rows that declare the category, grouped by cost and ordered by price within the same unit. */
-export function classificacaoPorPreco(ctx: Ctx, page: Page, nomes: string[]): string {
+export function classificacaoPorPreco(ctx: Ctx, page: Page, nomes: string[]): Html {
   const itens = itensDaCategoria(ctx, page, nomes);
-  if (itens.length === 0) return '';
+  if (itens.length === 0) return html``;
   const g = agruparPorPreco(itens, (l) => l.nome);
-  const lista = (l: Array<ItemClassificado<Linha>>, detalhe?: (i: ItemClassificado<Linha>, n: number) => string) =>
-    `<ul>${l.map((i, n) => `<li>${i.item.html}${detalhe?.(i, n) ?? ''}</li>`).join('')}</ul>`;
-  const grupo = (titulo: string, corpo: string, n: number) => (n ? `<h3>${esc(titulo)} <span class="count">${n}</span></h3>${corpo}` : '');
-  const pagos = g.pago
-    .map((u) =>
-      grupo(
-        ctx.t('s.preco.pagoPor', { unidade: ctx.t(`unidade.${u.unidade}`) }),
-        lista(u.itens, (i, n) => ` <span class="muted">(${usd(i.preco.menor!.valorUSD)}${n === 0 ? `, ${esc(ctx.t('s.preco.menor'))}` : ''})</span>`),
-        u.itens.length,
-      ),
-    )
-    .join('');
-  const corpo =
-    grupo(ctx.t('s.preco.gratuito'), lista(g.gratuito), g.gratuito.length) +
+  const lista = (l: Array<ItemClassificado<Linha>>, detalhe?: (i: ItemClassificado<Linha>, n: number) => Html) =>
+    html`<ul>${l.map((i, n) => html`<li>${i.item.html}${detalhe?.(i, n)}</li>`)}</ul>`;
+  const grupo = (titulo: string, corpo: Html, n: number) => n > 0 && html`<h3>${titulo} <span class="count">${n}</span></h3>${corpo}`;
+  const pagos = g.pago.map((u) =>
     grupo(
-      ctx.t('s.preco.gratuitoComPago'),
-      lista(
-        g.gratuitoComPago,
-        (i) =>
-          ` <span class="muted">(${esc(ctx.t('s.preco.pagoAPartir', { preco: usd(i.preco.menor!.valorUSD), unidade: ctx.t(`unidade.${i.preco.menor!.unidade}`) }))})</span>`,
-      ),
-      g.gratuitoComPago.length,
-    ) +
-    pagos +
-    grupo(ctx.t('s.preco.naoVerificado'), lista(g.naoVerificado), g.naoVerificado.length);
-  return section(ctx.t('s.porPreco'), `<p class="muted">${esc(ctx.t('s.porPreco.hint'))}</p>${corpo}`, 'rel');
+      ctx.t('s.preco.pagoPor', { unidade: ctx.t(`unidade.${u.unidade}`) }),
+      lista(u.itens, (i, n) => html` <span class="muted">(${usd(i.preco.menor!.valorUSD)}${n === 0 && html`, ${ctx.t('s.preco.menor')}`})</span>`),
+      u.itens.length,
+    ),
+  );
+  const corpo = html`${grupo(ctx.t('s.preco.gratuito'), lista(g.gratuito), g.gratuito.length)}${grupo(
+    ctx.t('s.preco.gratuitoComPago'),
+    lista(
+      g.gratuitoComPago,
+      (i) =>
+        html` <span class="muted">(${ctx.t('s.preco.pagoAPartir', { preco: usd(i.preco.menor!.valorUSD), unidade: ctx.t(`unidade.${i.preco.menor!.unidade}`) })})</span>`,
+    ),
+    g.gratuitoComPago.length,
+  )}${pagos}${grupo(ctx.t('s.preco.naoVerificado'), lista(g.naoVerificado), g.naoVerificado.length)}`;
+  return section(ctx.t('s.porPreco'), html`<p class="muted">${ctx.t('s.porPreco.hint')}</p>${corpo}`, 'rel');
 }
 
 /** Plans of one product, as published on its official page: price, qualifier, what it includes and the source with date. */
-export function planosDaFerramenta(ctx: Ctx, id: string): string {
+export function planosDaFerramenta(ctx: Ctx, id: string): Html {
   const planos = ctx.planos?.get(id) ?? [];
-  if (planos.length === 0) return '';
+  if (planos.length === 0) return html``;
   const itens = planos.map((p) => {
     const preco =
       p.cobranca === 'gratuito'
         ? ctx.t('s.plano.gratuito')
         : `${p.aPartirDe ? `${ctx.t('s.plano.aPartirDe')} ` : ''}${usd(p.valorUSD)} / ${ctx.t(`unidade.${p.unidade}`)}`;
     const titulo = [p.nome, p.modelo].filter(Boolean).join(' · ');
-    const inclui = p.inclui?.length ? dl(p.inclui.map((i) => [i.chave, esc(i.valor)] as [string, string])) : '';
-    const rodape = `<span class="muted">${esc(ctx.t('s.plano.fonte'))}: ${ext(p.fonte)} (${esc(p.data)})</span>`;
-    return `<li><strong>${esc(titulo || preco)}</strong>${titulo ? ` ${esc(preco)}` : ''}${p.observacao ? ` <span class="muted">${esc(p.observacao)}</span>` : ''}${inclui}${rodape}</li>`;
+    const inclui = p.inclui?.length ? dl(p.inclui.map((i) => [i.chave, html`${i.valor}`] as [string, Html])) : null;
+    const rodape = html`<span class="muted">${ctx.t('s.plano.fonte')}: ${ext(p.fonte)} (${p.data})</span>`;
+    return html`<li><strong>${titulo || preco}</strong>${titulo && html` ${preco}`}${p.observacao && html` <span class="muted">${p.observacao}</span>`}${inclui}${rodape}</li>`;
   });
-  return section(ctx.t('s.planos'), `<p class="muted">${esc(ctx.t('s.planos.hint'))}</p><ul>${itens.join('')}</ul>`, 'planos');
+  return section(ctx.t('s.planos'), html`<p class="muted">${ctx.t('s.planos.hint')}</p><ul>${itens}</ul>`, 'planos');
 }
 
 export type Faixas = { essenciais: string[]; custoBeneficio: string[]; maisBarata: string[]; qualidadeMaxima: string[] };

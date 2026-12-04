@@ -47,13 +47,15 @@ describe('textoAcessivel', () => {
 describe('textoAcessivelHtml (feature)', () => {
   const ctx = { t: makeT('pt-BR'), doc: () => doc } as unknown as Ctx;
   const g = gerarGrafo(doc, 'feature');
-  const html = textoAcessivelHtml(ctx, 'feature');
+  const html = String(textoAcessivelHtml(ctx, 'feature'));
 
   it('renders one heading and ordered list per lane, and every node label', () => {
     expect(html.match(/<h3>/g)?.length).toBe(g.raias.length);
     expect(html.match(/<ol>/g)?.length).toBe(g.raias.length);
     for (const n of g.nos)
-      expect(html).toContain(`<strong>${n.rotulo.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</strong>`);
+      expect(html).toContain(
+        `<strong>${n.rotulo.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')}</strong>`,
+      );
   });
 
   it('escapes content', () => {

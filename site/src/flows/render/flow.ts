@@ -4,7 +4,8 @@
 import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flows/graph';
 import { configDoGuia } from '@lib/flows/decisor';
-import { type Ctx, esc, label, section, table, dl, val } from '../../common/render/util';
+import { type Html, html, juntar } from '../../common/render/html';
+import { type Ctx, label, section, table, dl, val } from '../../common/render/util';
 import { resumoDasRaias, type DestinoApi } from './api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flows/mermaid/vistas';
 
@@ -14,49 +15,39 @@ const pretty = (id: string) => id.replace(/_/g, ' ');
 const BUDGET_GATE = 'com_dcs_g1';
 
 /** Weights table of the guide Decisor, plus the budget gate and the financial context. Reads only the loaded guide. */
-export function matrizTable(ctx: Ctx): string {
+export function matrizTable(ctx: Ctx): Html {
   const doc = ctx.doc();
   const m = configDoGuia(doc);
   const gate = (Array.isArray(doc.decisoes) ? (doc.decisoes as Item[]) : []).find((n) => n.id === BUDGET_GATE);
   const playbook = gate && (Array.isArray(doc.playbooks) ? (doc.playbooks as Item[]) : []).find((p) => p.id === gate.playbook);
-  const rows = Object.entries(m.pesos).map(([objetivo, pesos]) => [esc(pretty(objetivo)), ...m.criterios.map((c) => esc(String(pesos[c])))]);
-  const gateHtml = gate
-    ? `<h3>${esc(ctx.t('s.matrix.gate'))}</h3><p>${esc(gate.rotulo)}</p>` +
-      (playbook?.resumo ? `<p class="muted">${esc(playbook.resumo)}</p>` : '') +
-      `<p class="muted">${esc(ctx.t('s.matrix.gate.hint'))}</p>`
-    : '';
-  return (
-    `<p class="muted">${esc(ctx.t('s.matrix.hint', { min: m.escala.min, max: m.escala.max }))}</p>` +
-    `<ul class="links">${m.opcoes.map((o) => `<li><strong>${esc(o)}</strong></li>`).join('')}</ul>` +
-    table([ctx.t('col.goal'), ...m.criterios.map(pretty)], rows, 'matrix') +
-    `<p class="muted">${esc(ctx.t('s.matrix.tiebreak'))}: ${esc(m.ordem_desempate.join(' > '))}</p>` +
-    gateHtml +
-    `<h3>${esc(ctx.t('s.matrix.finance'))}</h3><p class="muted">${esc(ctx.t('s.matrix.finance.hint'))}</p>`
-  );
+  const rows = Object.entries(m.pesos).map(([objetivo, pesos]) => [html`${pretty(objetivo)}`, ...m.criterios.map((c) => html`${String(pesos[c])}`)]);
+  const gateHtml =
+    gate &&
+    html`<h3>${ctx.t('s.matrix.gate')}</h3><p>${String(gate.rotulo)}</p>${playbook?.resumo ? html`<p class="muted">${String(playbook.resumo)}</p>` : null}<p class="muted">${ctx.t(
+      's.matrix.gate.hint',
+    )}</p>`;
+  return html`<p class="muted">${ctx.t('s.matrix.hint', { min: m.escala.min, max: m.escala.max })}</p><ul class="links">${m.opcoes.map(
+    (o) => html`<li><strong>${o}</strong></li>`,
+  )}</ul>${table([ctx.t('col.goal'), ...m.criterios.map(pretty)], rows, 'matrix')}<p class="muted">${ctx.t('s.matrix.tiebreak')}: ${m.ordem_desempate.join(
+    ' > ',
+  )}</p>${gateHtml}<h3>${ctx.t('s.matrix.finance')}</h3><p class="muted">${ctx.t('s.matrix.finance.hint')}</p>`;
 }
 
 /** Ordered list of nodes per lane with their transitions, generated from the Modelo_de_Grafo. Visible without JavaScript. */
-export function textoAcessivelHtml(ctx: Ctx, demandaId: string): string {
+export function textoAcessivelHtml(ctx: Ctx, demandaId: string): Html {
   const lanes = textoAcessivel(gerarGrafo(ctx.doc(), demandaId));
-  return lanes
-    .map((r) => {
-      const items = r.nos
-        .map((n) => {
-          const out = n.transicoes
-            .map((t) => {
-              const cond = t.rotulo ? `${esc(t.rotulo)}: ` : '';
-              const alvo = `${esc(t.destinoRotulo)} (${esc(t.destinoRaia)})`;
-              return `<li>${esc(ctx.t(t.tracejada ? 'flow.text.cross' : 'flow.text.to'))} ${cond}${alvo}</li>`;
-            })
-            .join('');
-          return (
-            `<li><strong>${esc(n.rotulo)}</strong> <span class="muted">(${esc(ctx.t(`node.${n.tipo}`))})</span>` + (out ? `<ul>${out}</ul>` : '') + `</li>`
-          );
-        })
-        .join('');
-      return `<h3>${esc(r.nome)}</h3><ol>${items}</ol>`;
-    })
-    .join('');
+  return juntar(
+    lanes.map((r) => {
+      const items = r.nos.map((n) => {
+        const out = n.transicoes.map(
+          (t) =>
+            html`<li>${ctx.t(t.tracejada ? 'flow.text.cross' : 'flow.text.to')} ${t.rotulo && html`${t.rotulo}: `}${t.destinoRotulo} (${t.destinoRaia})</li>`,
+        );
+        return html`<li><strong>${n.rotulo}</strong> <span class="muted">(${ctx.t(`node.${n.tipo}`)})</span>${out.length > 0 && html`<ul>${out}</ul>`}</li>`;
+      });
+      return html`<h3>${r.nome}</h3><ol>${items}</ol>`;
+    }),
+  );
 }
 
 /** UI strings the island needs on the client (progress and error messages of the redraw queue). Sent in the page, never bundled. */
@@ -229,24 +220,28 @@ export function demandasDoSeletor(ctx: Ctx): Page[] {
  * come in from outside and go out. One block per lane, all hidden but the one of the initial view; the island shows the one of
  * the selected tab.
  */
-function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): string {
-  const links = (lista: DestinoApi[]) => lista.map((d) => (d.url ? `<a href="${esc(d.url)}">${esc(d.nome)}</a>` : esc(d.nome))).join(', ');
-  return Object.entries(resumoDasRaias(ctx, demandaId))
-    .map(([id, r]) => {
-      const linhas: Array<[string, string]> = [
-        [ctx.t('flow.resumo.faz'), links(r.papeis.R)],
-        [ctx.t('flow.resumo.aprova'), links(r.papeis.A)],
-        [ctx.t('flow.resumo.consulta'), links(r.papeis.C)],
-        [ctx.t('flow.resumo.recebe'), links(r.entradas)],
-        [ctx.t('flow.resumo.entrega'), links(r.saidas)],
-      ].filter(([, v]) => v) as Array<[string, string]>;
-      return (
-        `<section class="flow-raia-resumo" data-raia-resumo="${esc(id)}"${viewInicial === `raia:${id}` ? '' : ' hidden'}>` +
-        (r.responsabilidade ? `<p class="flow-raia-resumo__missao">${esc(r.responsabilidade)}</p>` : '') +
-        `<dl>${linhas.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')}</dl></section>`
-      );
-    })
-    .join('');
+function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): Html {
+  const links = (lista: DestinoApi[]): Html =>
+    juntar(
+      lista.map((d) => (d.url ? html`<a href="${d.url}">${d.nome}</a>` : html`${d.nome}`)),
+      ', ',
+    );
+  return juntar(
+    Object.entries(resumoDasRaias(ctx, demandaId)).map(([id, r]) => {
+      const linhas = (
+        [
+          [ctx.t('flow.resumo.faz'), r.papeis.R],
+          [ctx.t('flow.resumo.aprova'), r.papeis.A],
+          [ctx.t('flow.resumo.consulta'), r.papeis.C],
+          [ctx.t('flow.resumo.recebe'), r.entradas],
+          [ctx.t('flow.resumo.entrega'), r.saidas],
+        ] as Array<[string, DestinoApi[]]>
+      ).filter(([, v]) => v.length > 0);
+      return html`<section class="flow-raia-resumo" data-raia-resumo="${id}"${viewInicial !== `raia:${id}` && html` hidden`}>${
+        r.responsabilidade && html`<p class="flow-raia-resumo__missao">${r.responsabilidade}</p>`
+      }<dl>${linhas.map(([k, v]) => html`<dt>${k}</dt><dd>${links(v)}</dd>`)}</dl></section>`;
+    }),
+  );
 }
 
 /**
@@ -260,16 +255,16 @@ function estrategiaPorque(doc: Item, demandaId: string): string {
   return typeof e?.porque === 'string' ? e.porque : '';
 }
 
-function vistasExtras(ctx: Ctx, demandaId: string): string {
+function vistasExtras(ctx: Ctx, demandaId: string): Html {
   const doc = ctx.doc() as Item;
-  const modelo = (chave: string, titulo: string, dica: string, gerar: () => string): string => {
+  const modelo = (chave: string, titulo: string, dica: string, gerar: () => string): Html | null => {
     let texto = '';
     try {
       texto = gerar();
     } catch {
-      return '';
+      return null;
     }
-    return texto ? `<template data-flow-vista-texto="${esc(chave)}" data-titulo="${esc(titulo)}" data-dica="${esc(dica)}">${esc(texto)}</template>` : '';
+    return texto ? html`<template data-flow-vista-texto="${chave}" data-titulo="${titulo}" data-dica="${dica}">${texto}</template>` : null;
   };
   const modelos = [
     modelo('geral', ctx.t('flow.vista.linha'), ctx.t('flow.vista.linha.dica'), () => gerarLinhaDaDemanda(doc, demandaId)),
@@ -277,62 +272,55 @@ function vistasExtras(ctx: Ctx, demandaId: string): string {
       const demanda = (Array.isArray(doc.demandas) ? (doc.demandas as Item[]) : []).find((d) => d.id === demandaId);
       return demanda ? gerarEstrategiaDeBranch(demanda) : '';
     }),
-  ].join('');
-  if (!modelos) return '';
-  return `<section class="flow-vista" data-flow-vista hidden></section>${modelos}`;
+  ].filter((m): m is Html => m !== null);
+  if (modelos.length === 0) return html``;
+  return html`<section class="flow-vista" data-flow-vista hidden></section>${modelos}`;
 }
 
-function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): string {
+function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): Html {
   const demandas = demandasDoSeletor(ctx);
-  const opcoes = demandas.map((p) => `<option value="${esc(ctx.href(p.route))}"${p.id === page.id ? ' selected' : ''}>${esc(p.nome)}</option>`).join('');
+  const opcoes = demandas.map((p) => html`<option value="${ctx.href(p.route)}"${p.id === page.id && html` selected`}>${p.nome}</option>`);
   const orquestradora = raias.find((r) => r.orquestradora === true);
   const viewInicial = orquestradora ? `raia:${String(orquestradora.id)}` : 'geral';
-  const aba = (view: string, texto: string, n: number, cor?: string): string => {
+  const aba = (view: string, texto: string, n: number, cor?: string): Html => {
     const ativa = view === viewInicial;
-    return (
-      `<button type="button" role="tab" id="flow-tab-${n}" class="flow-tab${cor ? ' flow-tab--raia' : ''}" data-view="${esc(view)}" aria-selected="${ativa}" aria-controls="flow-panel" tabindex="${ativa ? 0 : -1}"${cor ? ` style="--raia-cor:${esc(cor)}"` : ''}>` +
-      (cor ? `<span class="swatch" aria-hidden="true"></span> ` : '') +
-      `${esc(texto)}</button>`
-    );
+    return html`<button type="button" role="tab" id="flow-tab-${n}" class="flow-tab${cor ? ' flow-tab--raia' : ''}" data-view="${view}" aria-selected="${String(
+      ativa,
+    )}" aria-controls="flow-panel" tabindex="${ativa ? 0 : -1}"${cor && html` style="--raia-cor:${cor}"`}>${cor && html`<span class="swatch" aria-hidden="true"></span> `}${texto}</button>`;
   };
   const abas = [
     aba('geral', ctx.t('flow.tab.geral'), 0),
     ...raias.map((r, i) => aba(`raia:${r.id}`, String(r.nome), i + 1, String(r.cor ?? '#888888'))),
     aba('completo', ctx.t('flow.tab.completo'), raias.length + 1),
-  ].join('');
+  ];
   const abaInicial = viewInicial === 'geral' ? 0 : 1 + raias.findIndex((r) => r.id === orquestradora?.id);
   const legenda = LEGENDA.map(
-    (k) => `<li><span class="flow-legend__icon flow-legend__icon--${k.replace('.', '-')}" aria-hidden="true"></span>${esc(ctx.t(`flow.legend.${k}`))}</li>`,
-  ).join('');
-  const textos = Object.fromEntries(CHAVES_DO_CLIENTE.map((k) => [k, ctx.t(k)]));
-  return (
-    `<div class="flow-app" data-island="flow" data-flow-id="${esc(page.id)}" data-flow-base="${esc(ctx.base)}" data-flow-locale="${esc(ctx.locale)}" data-flow-i18n="${esc(JSON.stringify(textos))}">` +
-    `<noscript><p class="muted">${esc(ctx.t('flow.nojs'))}</p></noscript>` +
-    `<div class="flow-controls" data-flow-controls hidden>` +
-    `<div class="flow-toolbar"><label for="flow-demanda">${esc(ctx.t('flow.demand.label'))}</label>` +
-    `<select id="flow-demanda" data-flow-select>${opcoes}</select></div>` +
-    `<div class="flow-tabs" role="tablist" aria-label="${esc(ctx.t('flow.tabs.label'))}" data-flow-tabs>${abas}</div>` +
-    resumosDasRaias(ctx, page.id, viewInicial) +
-    `<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div>` +
-    `<div class="flow-legend"><h3>${esc(ctx.t('flow.legend.title'))}</h3><ul>${legenda}</ul></div>` +
-    vistasExtras(ctx, page.id) +
-    `</div></div>`
+    (k) => html`<li><span class="flow-legend__icon flow-legend__icon--${k.replace('.', '-')}" aria-hidden="true"></span>${ctx.t(`flow.legend.${k}`)}</li>`,
   );
+  const textos = Object.fromEntries(CHAVES_DO_CLIENTE.map((k) => [k, ctx.t(k)]));
+  return html`<div class="flow-app" data-island="flow" data-flow-id="${page.id}" data-flow-base="${ctx.base}" data-flow-locale="${ctx.locale}" data-flow-i18n="${JSON.stringify(
+    textos,
+  )}"><noscript><p class="muted">${ctx.t('flow.nojs')}</p></noscript><div class="flow-controls" data-flow-controls hidden><div class="flow-toolbar"><label for="flow-demanda">${ctx.t(
+    'flow.demand.label',
+  )}</label><select id="flow-demanda" data-flow-select>${opcoes}</select></div><div class="flow-tabs" role="tablist" aria-label="${ctx.t(
+    'flow.tabs.label',
+  )}" data-flow-tabs>${abas}</div>${resumosDasRaias(ctx, page.id, viewInicial)}<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div><div class="flow-legend"><h3>${ctx.t(
+    'flow.legend.title',
+  )}</h3><ul>${legenda}</ul></div>${vistasExtras(ctx, page.id)}</div></div>`;
 }
 
-export function renderDemand(ctx: Ctx, page: Page): { html: string; diagrams: number; flow: boolean } {
+export function renderDemand(ctx: Ctx, page: Page): { html: Html; diagrams: number; flow: boolean } {
   const d = page.entity.data;
   const raias = Array.isArray(d.raias) ? (d.raias as Item[]) : [];
   const decisoes = Array.isArray(d.decisoes) ? (d.decisoes as Item[]) : [];
   const library = d.biblioteca === true;
   // The page is the diagram (spec fluxo-de-demanda): the text flow, the lanes table, the playbooks, the roles and the matrix
   // left the page, since the task panel shows each step with its roles and the "Texto" perspective reads the flow as text.
-  const diagramHtml = !library && raias.length ? ilhaDoDiagrama(ctx, page, raias) : '';
-  const html =
-    dl([
-      [label(ctx, 'sigla'), val(ctx, d.sigla)],
-      [ctx.t('col.nodes'), esc(decisoes.length)],
-      [ctx.t('col.lanes'), esc(raias.length)],
-    ]) + section(ctx.t('s.diagrams'), diagramHtml ? `<p class="muted">${esc(ctx.t('s.diagrams.hint'))}</p>${diagramHtml}` : '', 'diagrams');
-  return { html, diagrams: 0, flow: diagramHtml !== '' };
+  const diagrama = !library && raias.length > 0 ? ilhaDoDiagrama(ctx, page, raias) : null;
+  const corpo = html`${dl([
+    [label(ctx, 'sigla'), val(ctx, d.sigla)],
+    [ctx.t('col.nodes'), html`${decisoes.length}`],
+    [ctx.t('col.lanes'), html`${raias.length}`],
+  ])}${section(ctx.t('s.diagrams'), diagrama ? html`<p class="muted">${ctx.t('s.diagrams.hint')}</p>${diagrama}` : html``, 'diagrams')}`;
+  return { html: corpo, diagrams: 0, flow: diagrama !== null };
 }
