@@ -58,6 +58,14 @@ artefatos:
     exemplo: PR que remove a coluna antiga, a escrita dupla e a flag de transição
     status: rascunho
     publico: false
+  - id: relatorio_de_reconciliacao
+    nome: "Relatório de reconciliação"
+    descricao: "Comparação entre os dados de origem e de destino: o que bate, o que difere e a explicação de cada diferença"
+    exemplo: "40 milhões de linhas comparadas; 12 com arredondamento diferente, aceitas pelo financeiro"
+    tipo: documento
+    subtipo: relatorio
+    status: rascunho
+    publico: false
 raias:
   - id: mig_orq
     nome: 'Orquestração: migração e upgrade'
@@ -79,6 +87,7 @@ raias:
     demanda: migracao
     responsabilidade: Remover o caminho antigo depois que o novo está provado em produção
     cor: '#117733'
+    entradas: [plano_de_migracao, inventario_da_migracao]
     status: rascunho
     publico: false
 decisoes:
@@ -97,45 +106,185 @@ decisoes:
   - id: mig_ava_t1
     raia: mig_ava
     tipo: tarefa
-    rotulo: Inventariar o que muda e quem depende
+    rotulo: "Inventariar o que muda e quem depende"
     condicao: ''
     proximo:
-      - para: mig_ava_t2
-        condicao: ''
+    - para: mig_ava_g2
+      condicao: ''
     estado: {}
-    saidas:
-      - inventario_da_migracao
-    papel: arquiteto
-    apoio: [dev, engenheiro_de_dados, times_dependentes]
+    saidas: [inventario_da_migracao]
+    subtarefas:
+      - id: mig_ava_t1_st1
+        categorias_ferramenta: [cf_migracao_de_banco]
+        rotulo: "Listar os componentes, os dados e os esquemas que mudam"
+        papel: arquiteto
+        apoio: [dev, engenheiro_de_dados]
+        saidas: [inventario_da_migracao]
+        tecnicas:
+          - tecnica: tec_analise_de_dependencias
+            uso: obrigatoria
+            porque: "mostra tudo o que depende do que muda"
+        exemplo: "O banco de pedidos troca o tipo da coluna de valor; 3 tabelas, 2 serviços e 1 rotina de relatório mudam."
+        status: rascunho
+      - id: mig_ava_t1_st2
+        categorias_ferramenta: [cf_testes_de_api_e_contrato]
+        rotulo: "Identificar quem consome o que muda e de que forma"
+        papel: arquiteto
+        apoio: [times_dependentes]
+        entradas: [inventario_da_migracao]
+        saidas: [inventario_da_migracao]
+        tecnicas:
+          - tecnica: tec_contract_testing
+            uso: recomendada
+            porque: "revela o que cada consumidor espera do contrato atual"
+        exemplo: "O serviço de cobrança lê a coluna direto; o de relatórios lê por uma API que esconde o tipo."
+        status: rascunho
+      - id: mig_ava_t1_st3
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Mapear a origem e o destino dos dados e o volume afetado"
+        papel: engenheiro_de_dados
+        apoio: [arquiteto]
+        entradas: [inventario_da_migracao]
+        saidas: [inventario_da_migracao]
+        tecnicas:
+          - tecnica: tec_data_lineage
+            uso: recomendada
+            porque: "mostra de onde os dados vêm e para onde vão"
+        exemplo: "40 milhões de linhas em pedidos, alimentadas por 2 serviços e lidas pelo data warehouse."
+        status: rascunho
     playbook: pb_mig_ava_t1
-    categorias_ferramenta: [cf_documentacao_e_diagramas]
-    tecnicas:
-    - tecnica: tec_analise_de_dependencias
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para inventariar o que muda e quem depende"
+    status: rascunho
+    publico: false
+  - id: mig_ava_g2
+    raia: mig_ava
+    tipo: bifurcacao
+    rotulo: "O inventário achou consumidor ou dado fora do escopo da equipe?"
+    condicao: "O inventário achou consumidor ou dado fora do escopo da equipe?"
+    proximo:
+    - para: mig_ava_t3
+      condicao: "sim, alinhar com o time dependente antes de planejar"
+    - para: mig_ava_t2
+      condicao: "não"
+    estado: {}
+    entradas: [inventario_da_migracao]
+    papel: arquiteto
+    apoio: [pm]
+    consultado: [times_dependentes]
+    playbook: pb_mig_ava_g2
+    status: rascunho
+    publico: false
+  - id: mig_ava_t3
+    raia: mig_ava
+    tipo: tarefa
+    rotulo: "Alinhar com o time dependente antes de planejar"
+    condicao: ''
+    proximo:
+    - para: mig_ava_t2
+      condicao: ''
+    estado: {}
+    entradas: [inventario_da_migracao]
+    saidas: [inventario_da_migracao]
+    subtarefas:
+      - id: mig_ava_t3_st1
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Apresentar o consumidor ou o dado fora do escopo ao time responsável"
+        papel: arquiteto
+        apoio: [pm]
+        consultado: [times_dependentes]
+        entradas: [inventario_da_migracao]
+        saidas: [inventario_da_migracao]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: obrigatoria
+            porque: "diz quem é dono do que está fora do escopo"
+        exemplo: "O time de dados é dono do data warehouse que lê a coluna; recebeu o inventário e a data prevista."
+        status: rascunho
+      - id: mig_ava_t3_st2
+        sem_ferramenta: true
+        rotulo: "Registrar o que o time combinou e até quando"
+        papel: arquiteto
+        entradas: [inventario_da_migracao]
+        saidas: [inventario_da_migracao]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "garante um combinado por dependência"
+        exemplo: "O time de dados adapta a leitura até a segunda semana e confirma por escrito."
+        status: rascunho
+    playbook: pb_mig_ava_t3
     status: rascunho
     publico: false
   - id: mig_ava_t2
     raia: mig_ava
     tipo: tarefa
-    rotulo: Planejar expandir, migrar e contrair com rollback
+    rotulo: "Planejar expandir, migrar e contrair com rollback"
     condicao: ''
     proximo:
-      - para: mig_ava_e1
-        condicao: ''
+    - para: mig_ava_g1
+      condicao: ''
     estado: {}
-    entradas:
-      - inventario_da_migracao
-    saidas:
-      - plano_de_migracao
-    papel: arquiteto
-    apoio: [sre, devops]
+    saidas: [plano_de_migracao]
+    entradas: [inventario_da_migracao]
+    subtarefas:
+      - id: mig_ava_t2_st1
+        categorias_ferramenta: [cf_migracao_de_banco]
+        rotulo: "Desenhar as fases expandir, migrar e contrair"
+        papel: arquiteto
+        apoio: [devops]
+        entradas: [inventario_da_migracao]
+        saidas: [plano_de_migracao]
+        tecnicas:
+          - tecnica: tec_deploy_gradual
+            uso: recomendada
+            porque: "move o tráfego aos poucos entre o caminho antigo e o novo"
+        exemplo: "Expandir: nova coluna ao lado da antiga. Migrar: copiar e ler dos dois. Contrair: remover a coluna antiga."
+        status: rascunho
+      - id: mig_ava_t2_st2
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Escrever o rollback de cada passo"
+        papel: arquiteto
+        apoio: [sre]
+        entradas: [inventario_da_migracao, plano_de_migracao]
+        saidas: [plano_de_migracao]
+        tecnicas:
+          - tecnica: tec_rollback
+            uso: obrigatoria
+            porque: "cada passo precisa de um caminho de volta definido antes de começar"
+        exemplo: "Em cada fase, o texto diz como voltar: desligar a leitura nova, restaurar a cópia ou manter a coluna antiga."
+        status: rascunho
+      - id: mig_ava_t2_st3
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Definir o critério de avanço de cada fase"
+        papel: arquiteto
+        apoio: [sre]
+        entradas: [plano_de_migracao]
+        saidas: [plano_de_migracao]
+        tecnicas:
+          - tecnica: tec_slo_sli
+            uso: recomendada
+            porque: "transforma \"estável\" em uma medida"
+        exemplo: "Avança quando as duas colunas têm os mesmos valores por 48 horas e o erro de leitura fica abaixo de 0,1%."
+        status: rascunho
     playbook: pb_mig_ava_t2
-    categorias_ferramenta: [cf_documentacao_e_diagramas]
-    tecnicas:
-    - tecnica: tec_rollback
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para planejar expandir, migrar e contrair com rollback"
+    status: rascunho
+    publico: false
+  - id: mig_ava_g1
+    raia: mig_ava
+    tipo: bifurcacao
+    rotulo: "Cada passo do plano tem caminho de volta?"
+    condicao: "Cada passo do plano tem caminho de volta?"
+    proximo:
+    - para: mig_ava_e1
+      condicao: sim
+    - para: mig_ava_t2
+      condicao: "não, completar o rollback"
+    estado: {}
+    entradas: [plano_de_migracao, inventario_da_migracao]
+    papel: arquiteto
+    apoio: [dev]
+    consultado: [sre]
+    aprova: tech_lead
+    playbook: pb_mig_ava_g1
     status: rascunho
     publico: false
   - id: mig_ava_e1
@@ -154,34 +303,124 @@ decisoes:
   - id: mig_lim_s0
     raia: mig_lim
     tipo: inicio
-    rotulo: 'Iniciar: limpeza pós-migração'
+    rotulo: "Iniciar: limpeza pós-migração"
     condicao: ''
     proximo:
-      - para: mig_lim_t1
-        condicao: ''
+    - para: mig_lim_t2
+      condicao: ''
     estado: {}
     playbook: pb_mig_lim_s0
+    status: rascunho
+    publico: false
+  - id: mig_lim_t2
+    raia: mig_lim
+    tipo: tarefa
+    rotulo: "Reconciliar os dados de origem e de destino"
+    condicao: ''
+    proximo:
+    - para: mig_lim_g1
+      condicao: ''
+    estado: {}
+    entradas: [plano_de_migracao, inventario_da_migracao]
+    saidas: [relatorio_de_reconciliacao]
+    subtarefas:
+      - id: mig_lim_t2_st1
+        categorias_ferramenta: [cf_migracao_de_banco]
+        rotulo: "Comparar origem e destino, registro a registro ou por amostra"
+        papel: engenheiro_de_dados
+        apoio: [dev]
+        entradas: [plano_de_migracao, inventario_da_migracao]
+        saidas: [relatorio_de_reconciliacao]
+        tecnicas:
+          - tecnica: tec_data_lineage
+            uso: recomendada
+            porque: "mostra de onde cada valor veio, para explicar a diferença"
+        exemplo: "A contagem e a soma de valor batem nas 40 milhões de linhas; 12 linhas têm arredondamento diferente."
+        status: rascunho
+      - id: mig_lim_t2_st2
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Explicar ou corrigir cada diferença e registrar o resultado"
+        papel: arquiteto
+        entradas: [relatorio_de_reconciliacao]
+        saidas: [relatorio_de_reconciliacao]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: obrigatoria
+            porque: "nenhuma diferença fica sem explicação"
+        exemplo: "As 12 linhas foram explicadas pelo arredondamento novo, aceito pelo financeiro."
+        status: rascunho
+    playbook: pb_mig_lim_t2
+    status: rascunho
+    publico: false
+  - id: mig_lim_g1
+    raia: mig_lim
+    tipo: bifurcacao
+    rotulo: "O caminho novo está provado em produção e ninguém mais lê do legado?"
+    condicao: "O caminho novo está provado em produção e ninguém mais lê do legado?"
+    proximo:
+    - para: mig_lim_t1
+      condicao: "sim, remover o legado"
+    - para: mig_lim_e2
+      condicao: "não, seguir observando"
+    estado: {}
+    entradas: [plano_de_migracao, inventario_da_migracao, relatorio_de_reconciliacao]
+    papel: sre
+    apoio: [dev]
+    consultado: [arquiteto]
+    aprova: tech_lead
+    playbook: pb_mig_lim_g1
     status: rascunho
     publico: false
   - id: mig_lim_t1
     raia: mig_lim
     tipo: tarefa
-    rotulo: Remover o caminho antigo e o código de transição
+    rotulo: "Remover o caminho antigo e o código de transição"
     condicao: ''
     proximo:
-      - para: mig_lim_e1
-        condicao: ''
+    - para: mig_lim_e1
+      condicao: ''
     estado: {}
-    saidas:
-      - remocao_do_legado
-    papel: dev
-    apoio: [tech_lead]
+    saidas: [remocao_do_legado]
+    entradas: [relatorio_de_reconciliacao]
+    subtarefas:
+      - id: mig_lim_t1_st1
+        categorias_ferramenta: [cf_controle_de_versao]
+        rotulo: "Remover o caminho antigo e confirmar que nada o referencia"
+        papel: dev
+        apoio: [tech_lead]
+        entradas: [relatorio_de_reconciliacao]
+        saidas: [remocao_do_legado]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "acha referências esquecidas ao caminho antigo"
+        exemplo: "A busca estática não acha mais leitura da coluna antiga; o código de leitura dupla foi removido."
+        status: rascunho
+      - id: mig_lim_t1_st2
+        categorias_ferramenta: [cf_sinalizadores_e_experimentos]
+        rotulo: "Remover as flags e a infraestrutura de transição"
+        papel: devops
+        entradas: [remocao_do_legado]
+        saidas: [remocao_do_legado]
+        tecnicas:
+          - tecnica: tec_feature_flags
+            uso: recomendada
+            porque: "flag de transição esquecida vira dívida"
+        exemplo: "As 2 flags de transição saíram da configuração e a réplica de leitura temporária foi desligada."
+        status: rascunho
+      - id: mig_lim_t1_st3
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Rodar a suíte completa sem o caminho antigo"
+        papel: qa
+        entradas: [remocao_do_legado]
+        saidas: [remocao_do_legado]
+        tecnicas:
+          - tecnica: tec_teste_regressao
+            uso: obrigatoria
+            porque: "prova que a remoção não quebrou o que já funcionava"
+        exemplo: "A suíte passa e o teste de regressão de pedidos antigos continua verde."
+        status: rascunho
     playbook: pb_mig_lim_t1
-    categorias_ferramenta: [cf_controle_de_versao]
-    tecnicas:
-    - tecnica: tec_teste_regressao
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para remover o caminho antigo e o código de transição"
     status: rascunho
     publico: false
   - id: mig_lim_e1
@@ -195,6 +434,18 @@ decisoes:
     saidas:
       - remocao_do_legado
     playbook: pb_mig_lim_e1
+    status: rascunho
+    publico: false
+  - id: mig_lim_e2
+    raia: mig_lim
+    tipo: fim
+    rotulo: "Ainda em uso"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: ainda_em_uso
+    saidas: [relatorio_de_reconciliacao]
+    playbook: pb_mig_lim_e2
     status: rascunho
     publico: false
   - id: mig_orq_s0
@@ -333,14 +584,15 @@ decisoes:
     raia: mig_orq
     tipo: chamada
     raia_chamada: mig_lim
-    rotulo: Limpeza pós-migração
+    rotulo: "Limpeza pós-migração"
     condicao: ''
     proximo:
-      - para: mig_orq_e1
-        condicao: legado_removido
+    - para: mig_orq_e1
+      condicao: legado_removido
+    - para: mig_orq_c8
+      condicao: ainda_em_uso
     estado: {}
-    saidas:
-      - remocao_do_legado
+    saidas: [remocao_do_legado]
     playbook: pb_mig_orq_c9
     status: rascunho
     publico: false
@@ -375,15 +627,31 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_ava_t1
-    exemplo: "Arquiteto de Software entrega Inventário da migração. Inventário da migração: Banco de pedidos na versão antiga, 4 serviços leem direto da tabela, 2 relatórios dependem do formato atual."
-    resumo: 'Inventariar o que muda e quem depende. Entrega: componentes, dados e consumidores afetados.'
-    perguntas_chave: [pq_mig_ava_t1_1]
+    exemplo: "O banco de pedidos troca o tipo da coluna de valor; 3 tabelas, 2 serviços e 1 rotina de relatório mudam. O serviço de cobrança lê a coluna direto; o de relatórios lê por uma API que esconde o tipo. 40 milhões de linhas em pedidos, alimentadas por 2 serviços e lidas pelo data warehouse."
+    resumo: "Objetivo: inventariar o que muda e quem depende, para a migração não quebrar quem não foi avisado."
+    perguntas_chave: [pq_mig_ava_t1_1, pq_mig_ava_t1_2, pq_mig_ava_t1_3]
+    fazer:
+    - "Liste componentes, dados e esquemas que mudam"
+    - "Descubra quem consome e de que forma"
+    - "Mapeie de onde os dados vêm e para onde vão"
+    evitar:
+    - "Planejar sem conhecer os consumidores"
+    - "Inventariar só o que o time é dono"
+    tecnicas: [tec_analise_de_dependencias, tec_contract_testing, tec_data_lineage]
     status: rascunho
     publico: false
   - id: pb_mig_ava_t2
-    exemplo: "Arquiteto de Software entrega Plano de migração. Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
-    resumo: 'Planejar expandir, migrar e contrair com rollback. Entrega: passos reversíveis, critério de avanço e rollback de cada passo.'
-    perguntas_chave: [pq_mig_ava_t2_1]
+    exemplo: "Expandir: nova coluna ao lado da antiga. Migrar: copiar e ler dos dois. Contrair: remover a coluna antiga. Em cada fase, o texto diz como voltar: desligar a leitura nova, restaurar a cópia ou manter a coluna antiga. Avança quando as duas colunas têm os mesmos valores por 48 horas e o erro de leitura fica abaixo de 0,1%."
+    resumo: "Objetivo: planejar em fases reversíveis (expandir, migrar, contrair), com rollback e critério de avanço em cada uma."
+    perguntas_chave: [pq_mig_ava_t2_1, pq_mig_ava_t2_2, pq_mig_ava_t2_3]
+    fazer:
+    - "Desenhe as três fases"
+    - "Escreva o rollback de cada passo"
+    - "Diga que medida libera a fase seguinte"
+    evitar:
+    - "Passo sem caminho de volta"
+    - "Critério de avanço sem número"
+    tecnicas: [tec_deploy_gradual, tec_rollback, tec_slo_sli]
     status: rascunho
     publico: false
   - id: pb_mig_ava_e1
@@ -397,9 +665,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_lim_t1
-    exemplo: "Dev entrega Remoção do legado. Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
-    resumo: 'Remover o caminho antigo e o código de transição. Entrega: pR que remove o caminho antigo e as flags de transição.'
-    perguntas_chave: [pq_mig_lim_t1_1]
+    exemplo: "A busca estática não acha mais leitura da coluna antiga; o código de leitura dupla foi removido. As 2 flags de transição saíram da configuração e a réplica de leitura temporária foi desligada. A suíte passa e o teste de regressão de pedidos antigos continua verde."
+    resumo: "Objetivo: remover o caminho antigo, as flags e o código de transição, sem quebrar o que já funcionava."
+    perguntas_chave: [pq_mig_lim_t1_1, pq_mig_lim_t1_2, pq_mig_lim_t1_3]
+    fazer:
+    - "Remova o caminho antigo e procure referências esquecidas"
+    - "Remova flags e infraestrutura de transição"
+    - "Rode a suíte completa"
+    evitar:
+    - "Deixar flag de transição esquecida"
+    - "Remover sem rodar a regressão"
+    tecnicas: [tec_analise_estatica, tec_feature_flags, tec_teste_regressao]
     status: rascunho
     publico: false
   - id: pb_mig_lim_e1
@@ -485,6 +761,50 @@ playbooks:
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
+  - id: pb_mig_ava_g2
+    exemplo: "O arquiteto confere o Inventário da migração: «sim, alinhar com o time dependente» leva a «Alinhar com o time dependente»; «não» leva a «Planejar expandir, migrar e contrair». Por exemplo, o data warehouse de outro time lê a coluna."
+    resumo: "Time dependente é a causa clássica de migração que quebra outro time: se o inventário achou algo fora do escopo, converse antes de planejar."
+    status: rascunho
+    publico: false
+  - id: pb_mig_ava_t3
+    exemplo: "O time de dados é dono do data warehouse que lê a coluna; recebeu o inventário e a data prevista. O time de dados adapta a leitura até a segunda semana e confirma por escrito."
+    resumo: "Objetivo: alinhar com o time responsável por consumidor ou dado fora do escopo e registrar o que ficou combinado."
+    perguntas_chave: [pq_mig_ava_t3_1, pq_mig_ava_t3_2]
+    fazer:
+    - "Apresente o inventário e a data prevista"
+    - "Registre o combinado por escrito"
+    evitar:
+    - "Planejar e avisar depois"
+    tecnicas: [tec_mapa_de_interessados, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_mig_ava_g1
+    exemplo: "O arquiteto confere o Plano de migração, com aprovação do tech lead: «sim» leva a «Plano de migração pronto»; «não, completar o rollback» volta a «Planejar expandir, migrar e contrair»."
+    resumo: "A estratégia é expandir e contrair para sempre existir caminho de volta: a decisão confere que cada passo tem o seu."
+    status: rascunho
+    publico: false
+  - id: pb_mig_lim_t2
+    exemplo: "A contagem e a soma de valor batem nas 40 milhões de linhas; 12 linhas têm arredondamento diferente. As 12 linhas foram explicadas pelo arredondamento novo, aceito pelo financeiro."
+    resumo: "Objetivo: provar que origem e destino têm os mesmos dados antes de remover o caminho antigo."
+    perguntas_chave: [pq_mig_lim_t2_1, pq_mig_lim_t2_2]
+    fazer:
+    - "Compare origem e destino"
+    - "Explique ou corrija cada diferença"
+    evitar:
+    - "Remover o legado sem comparar os dados"
+    tecnicas: [tec_data_lineage, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_mig_lim_g1
+    exemplo: "O SRE confere o Plano de migração e o Relatório de reconciliação, com aprovação do tech lead: «sim, remover o legado» leva a «Remover o caminho antigo»; «não, seguir observando» leva a «Ainda em uso». Por exemplo, ainda há leituras da coluna antiga."
+    resumo: "Remover o caminho antigo é o passo irreversível: só com o novo provado em produção e ninguém mais lendo do legado."
+    status: rascunho
+    publico: false
+  - id: pb_mig_lim_e2
+    exemplo: "A raia devolve «ainda_em_uso» entregando o Relatório de reconciliação."
+    resumo: "Retorno «ainda_em_uso» da raia de limpeza: o caminho antigo ainda tem leituras. Quem chamou a raia volta ao monitoramento antes de tentar remover."
+    status: rascunho
+    publico: false
 celulas:
   - demanda: migracao
     requisito: funcional
@@ -526,21 +846,91 @@ perguntas:
   - id: pq_mig_ava_t1_1
     responde_com: [tec_analise_de_dependencias]
     registra_em: [inventario_da_migracao]
-    texto: "O que precisa estar claro para inventariar o que muda e quem depende?"
+    texto: "O que muda, em quais componentes, dados e esquemas?"
     depende_de: [mig_ava_t1]
     status: rascunho
     publico: false
   - id: pq_mig_ava_t2_1
-    responde_com: [tec_rollback]
+    responde_com: [tec_deploy_gradual]
     registra_em: [plano_de_migracao]
-    texto: "O que precisa estar claro para planejar expandir, migrar e contrair com rollback?"
+    texto: "Quais são as fases e o que cada uma deixa funcionando?"
     depende_de: [mig_ava_t2]
     status: rascunho
     publico: false
   - id: pq_mig_lim_t1_1
+    responde_com: [tec_analise_estatica]
+    registra_em: [remocao_do_legado]
+    texto: "Ainda há referência ao caminho antigo?"
+    depende_de: [mig_lim_t1]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t1_2
+    responde_com: [tec_contract_testing]
+    registra_em: [inventario_da_migracao]
+    texto: "Quem consome o que muda, e o que espera do contrato atual?"
+    depende_de: [mig_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t1_3
+    responde_com: [tec_data_lineage]
+    registra_em: [inventario_da_migracao]
+    texto: "De onde vêm os dados, para onde vão e quanto é afetado?"
+    depende_de: [mig_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t3_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [inventario_da_migracao]
+    texto: "Quem é o time dono do que ficou fora do escopo?"
+    depende_de: [mig_ava_t3]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t3_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [inventario_da_migracao]
+    texto: "O que o time combinou, e até quando?"
+    depende_de: [mig_ava_t3]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t2_2
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_migracao]
+    texto: "Qual é o rollback de cada passo?"
+    depende_de: [mig_ava_t2]
+    status: rascunho
+    publico: false
+  - id: pq_mig_ava_t2_3
+    responde_com: [tec_slo_sli]
+    registra_em: [plano_de_migracao]
+    texto: "Que medida diz que a fase pode avançar?"
+    depende_de: [mig_ava_t2]
+    status: rascunho
+    publico: false
+  - id: pq_mig_lim_t2_1
+    responde_com: [tec_data_lineage]
+    registra_em: [relatorio_de_reconciliacao]
+    texto: "Origem e destino têm os mesmos dados?"
+    depende_de: [mig_lim_t2]
+    status: rascunho
+    publico: false
+  - id: pq_mig_lim_t2_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [relatorio_de_reconciliacao]
+    texto: "Cada diferença foi explicada ou corrigida?"
+    depende_de: [mig_lim_t2]
+    status: rascunho
+    publico: false
+  - id: pq_mig_lim_t1_2
+    responde_com: [tec_feature_flags]
+    registra_em: [remocao_do_legado]
+    texto: "As flags e a infraestrutura de transição foram removidas?"
+    depende_de: [mig_lim_t1]
+    status: rascunho
+    publico: false
+  - id: pq_mig_lim_t1_3
     responde_com: [tec_teste_regressao]
     registra_em: [remocao_do_legado]
-    texto: "O que precisa estar claro para remover o caminho antigo e o código de transição?"
+    texto: "A suíte passa sem o caminho antigo?"
     depende_de: [mig_lim_t1]
     status: rascunho
     publico: false
