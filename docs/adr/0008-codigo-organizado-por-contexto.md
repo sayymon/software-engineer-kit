@@ -1,6 +1,6 @@
 # ADR 0008: Código organizado por contexto
 
-- Status: aceita, a executar na Fase 4 da spec `arquitetura-e-organizacao`
+- Status: aceita e executada (Fase 4 da spec `arquitetura-e-organizacao`, concluída em 2026-12-04)
 - Data da decisão: 2026-12-02
 - Escrito por: dono do projeto, com o agente
 
@@ -37,3 +37,30 @@ site/src/   pages/  flows/  catalog/  journeys/  home/  ecossistema/  common/   
 - Os ciclos de `import type` (DT-20) se resolvem com os tipos de cada contexto num arquivo próprio.
 - A tradução de nomes de domínio em português que restarem no código fica para a spec de i18n.
 - O conteúdo segue a mesma organização, em decisão separada por ser de mão única (ADR 0011).
+
+## Resultado
+
+Executado entre 2026-12-03 e 2026-12-04, nos PRs #92, #94, #96, #98, #100, #101, #104, #109, #111, #112 e #113. A cada passo o build foi comparado com o de referência: o HTML ficou idêntico, e só mudaram nomes de arquivos JavaScript com hash.
+
+```
+lib/        flows/  catalog/  journeys/  common/  experience/  kit/
+site/src/   pages/  layouts/  flows/  catalog/  journeys/  common/  experience/  notas.ts
+```
+
+O que mudou em relação ao alvo:
+
+- **`experience/` em vez de `home/` e `ecossistema/`.** A home e o Ecossistema são um contexto só, a vista sobre os três contextos de domínio. Por isso podem usar o `kit` (decisão do dono, 2026-12-03).
+- **O decisor é de `flows`, não do `catalog`.** Ele lê o bloco do guia e só o render dos fluxos o usa. A regra `contexto-por-api` apontou isso.
+- **O motor do palco é de `common`** (`lib/common/palco`, `site/src/common/palco`), porque a home, os fluxos, as notas e a página de erro o usam.
+- **`lib/kit` é a raiz de composição.** É o único lugar que importa todos os contextos: junta os tipos num registro e liga o derivador do guia. `common/content` recebe esse registro como parâmetro.
+- **Um contexto pode ter `navegador.ts`** além do `index.ts`: a entrada leve para código de navegador, sem os schemas Zod (`lib/catalog/navegador.ts`, usado pelo Ecossistema).
+- **A nota usa o padrão Strategy.** `common/render/entity.ts` tem o esqueleto, cada contexto registra as estratégias dos seus tipos em `render/notas.ts`, e `site/src/notas.ts` junta as estratégias, como o `kit` faz com os tipos.
+- **`layouts/` fica fora de `common`.** Ele monta as ilhas de todos os contextos, então é composição de página, como `pages/`.
+
+Números e garantias:
+
+- "Fluxo de demanda" mora em `content/guide`, `lib/flows` e `site/src/flows`, mais a rota da API em `site/src/pages/[locale]/api/flows`, que é só rota.
+- As 10 regras do `.dependency-cruiser.cjs` são erro desde a tarefa 4.6, com 0 violações em 445 módulos. Um import que fure a fronteira faz o `npm run validate` e a CI falharem.
+- `tests/arquitetura/mapa-de-componentes.test.ts` falha quando uma pasta de `lib/` ou `site/src/` não está no [mapa de componentes](../arquitetura/componentes.md).
+- Os ciclos de `import type` (DT-20) foram desfeitos na tarefa 4.6.
+- As áreas de teste seguem os contextos desde a tarefa 4.5b (ADR 0006). As pastas de `tests/` ainda usam os nomes antigos (`flow-app`, `catalog-app`, `jornadas-app`).

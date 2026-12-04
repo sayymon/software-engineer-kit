@@ -30,10 +30,26 @@ npm run guide -- decidir --objetivo <id> --notas notas.yaml
 |---|---|
 | `content/` | Notas em Markdown: `pt-BR` é a fonte, `en` guarda as traduções |
 | `schema/` | Schemas JSON gerados e a semente de ids congelados |
-| `lib/` | Bibliotecas compartilhadas (schema, carregador de conteúdo, ids, termos) |
+| `lib/` | Domínio, usado pelo site e pelas ferramentas: um contexto por pasta (`flows`, `catalog`, `journeys`, `experience`), mais `common` e o `kit` |
 | `tools/` | Validação, build do site, smoke e scripts de manutenção |
-| `site/` | Site Astro |
+| `site/` | Site Astro: `site/src/` tem os mesmos contextos, mais `pages/` (rotas) e `layouts/` |
 | `docs/` | Arquitetura, contrato de conteúdo, i18n, publicação, Pages e governança |
+
+### Como o código está organizado
+
+O código segue os contextos da navegação do site, com o mesmo nome da URL ([ADR 0008](docs/adr/0008-codigo-organizado-por-contexto.md)). Para quem vem de Java:
+
+| Aqui | Em Java |
+|---|---|
+| `lib/`, `site/` e `tools/` | Módulos de um projeto Maven multi-módulo: `lib` é o domínio, `site` é a camada web e `tools` é a linha de comando |
+| `flows/`, `catalog/`, `journeys/` | *Package by feature*: o pacote é a funcionalidade, não a camada técnica (`controller`, `service`) |
+| `index.ts` de um contexto | A API pública do pacote, como os `exports` do `module-info.java`. Outro contexto importa só o `index.ts` |
+| `lib/common/` | *Shared kernel*: o que todos usam (conteúdo, ids, wikilinks, rotas). Não conhece nenhum contexto |
+| `lib/kit/` | Raiz de composição, como uma classe `@Configuration` do Spring: o único lugar que liga todos os contextos |
+| `site/src/notas.ts` | A mesma ideia no site: registra a estratégia de nota de cada contexto (padrão Strategy) |
+| `.dependency-cruiser.cjs` | O ArchUnit: regras de dependência verificadas no `npm run validate` e na CI |
+
+O [mapa de componentes](docs/arquitetura/componentes.md) diz onde fica cada parte e as regras de dependência.
 
 ## Licenças: o que vale para o quê
 | Parte | Licença | Arquivo |

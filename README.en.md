@@ -30,10 +30,26 @@ npm run guide -- decidir --objetivo <id> --notas notas.yaml
 |---|---|
 | `content/` | Markdown notes: `pt-BR` is the source, `en` holds translations |
 | `schema/` | Generated JSON Schemas and the frozen id seed |
-| `lib/` | Shared libraries (schema, content loader, ids, terms) |
+| `lib/` | Domain code used by the site and the tools: one context per folder (`flows`, `catalog`, `journeys`, `experience`), plus `common` and the `kit` |
 | `tools/` | Validation, site build, smoke and maintenance scripts |
-| `site/` | Astro site |
+| `site/` | Astro site: `site/src/` has the same contexts, plus `pages/` (routes) and `layouts/` |
 | `docs/` | Architecture, content contract, i18n, publishing, Pages and governance |
+
+### How the code is organized
+
+The code follows the site's navigation contexts, named as in the URL ([ADR 0008](docs/adr/0008-codigo-organizado-por-contexto.md)). For readers coming from Java:
+
+| Here | In Java |
+|---|---|
+| `lib/`, `site/` and `tools/` | Modules of a multi-module Maven project: `lib` is the domain, `site` the web layer and `tools` the command line |
+| `flows/`, `catalog/`, `journeys/` | Package by feature: the package is the feature, not the technical layer (`controller`, `service`) |
+| A context's `index.ts` | The package's public API, like the `exports` of `module-info.java`. Another context imports only the `index.ts` |
+| `lib/common/` | Shared kernel: what everyone uses (content, ids, wikilinks, routes). It knows no context |
+| `lib/kit/` | Composition root, like a Spring `@Configuration` class: the only place that wires every context |
+| `site/src/notas.ts` | The same idea in the site: registers each context's note strategy (Strategy pattern) |
+| `.dependency-cruiser.cjs` | ArchUnit: dependency rules checked by `npm run validate` and CI |
+
+The [component map](docs/arquitetura/componentes.md) (Portuguese) says where each part lives and lists the dependency rules.
 
 ## Licenses: what applies to what
 | Part | License | File |
