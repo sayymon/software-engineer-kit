@@ -62,6 +62,22 @@ artefatos:
     exemplo: '5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto'
     status: rascunho
     publico: false
+  - id: decisao_sobre_a_divida
+    nome: "Decisão sobre a dívida"
+    descricao: "Decisão de adiar a dívida, com o motivo, o risco aceito e a data de revisão"
+    exemplo: "Adiada por 60 dias; risco aceito: 3 dias extras por mudança no módulo de preços"
+    tipo: documento
+    subtipo: registro
+    status: rascunho
+    publico: false
+  - id: resultado_da_divida
+    nome: "Resultado da dívida"
+    descricao: "O indicador que justificou pagar a dívida, antes e depois da refatoração"
+    exemplo: "Tempo de mudança no módulo de preços: de 5 para 2 dias"
+    tipo: documento
+    subtipo: relatorio
+    status: rascunho
+    publico: false
 raias:
   - id: dvt_orq
     nome: 'Orquestração: dívida técnica e refatoração'
@@ -83,6 +99,15 @@ raias:
     demanda: divida_tecnica
     responsabilidade: Planejar a refatoração em passos pequenos, reversíveis e protegidos por testes
     cor: '#117733'
+    entradas: [custo_da_divida, mapa_da_divida]
+    status: rascunho
+    publico: false
+  - id: dvt_fec
+    nome: Fechamento do ciclo
+    demanda: divida_tecnica
+    responsabilidade: Medir se o indicador que justificou pagar a dívida melhorou
+    cor: '#CC6677'
+    entradas: [custo_da_divida]
     status: rascunho
     publico: false
 decisoes:
@@ -101,66 +126,164 @@ decisoes:
   - id: dvt_ava_t1
     raia: dvt_ava
     tipo: tarefa
-    rotulo: Mapear a dívida e onde ela dói
+    rotulo: "Mapear a dívida e onde ela dói"
     condicao: ''
     proximo:
-      - para: dvt_ava_t2
-        condicao: ''
+    - para: dvt_ava_t2
+      condicao: ''
     estado: {}
-    saidas:
-      - mapa_da_divida
-    papel: tech_lead
-    apoio: [dev, arquiteto]
+    saidas: [mapa_da_divida]
+    subtarefas:
+      - id: dvt_ava_t1_st1
+        categorias_ferramenta: [cf_qualidade_estatica_de_codigo, cf_seguranca_de_dependencias]
+        rotulo: "Levantar onde a dívida está, no código, na arquitetura e nas dependências"
+        papel: dev
+        apoio: [arquiteto]
+        saidas: [mapa_da_divida]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "mede complexidade e acoplamento em vez de depender de opinião"
+        exemplo: "O módulo de preços tem 3 classes com mais de 1500 linhas e usa uma biblioteca duas versões atrás."
+        status: rascunho
+      - id: dvt_ava_t1_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Contar quais mudanças ela atrasa e com que frequência"
+        papel: tech_lead
+        entradas: [mapa_da_divida]
+        saidas: [mapa_da_divida]
+        tecnicas:
+          - tecnica: tec_pareto
+            uso: obrigatoria
+            porque: "mostra as poucas áreas que concentram o atraso"
+        exemplo: "Em 20 mudanças do trimestre, 11 passaram pelo módulo de preços e levaram o dobro do tempo estimado."
+        status: rascunho
+      - id: dvt_ava_t1_st3
+        categorias_ferramenta: [cf_gestao_de_incidentes]
+        rotulo: "Ligar a dívida a incidentes e defeitos que ela causou"
+        papel: arquiteto
+        entradas: [mapa_da_divida]
+        saidas: [mapa_da_divida]
+        tecnicas:
+          - tecnica: tec_x5_whys
+            uso: recomendada
+            porque: "liga o incidente à dívida que o permitiu"
+        exemplo: "Dois incidentes do trimestre vieram de efeitos colaterais no cálculo de preços."
+        status: rascunho
     playbook: pb_dvt_ava_t1
-    categorias_ferramenta: [cf_revisao_de_codigo]
-    tecnicas:
-    - tecnica: tec_pareto
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para mapear a dívida e onde ela dói"
     status: rascunho
     publico: false
   - id: dvt_ava_t2
     raia: dvt_ava
     tipo: tarefa
-    rotulo: Estimar o custo de carregar e o risco de pagar
+    rotulo: "Estimar o custo de carregar e o risco de pagar"
     condicao: ''
     proximo:
-      - para: dvt_ava_g1
-        condicao: ''
+    - para: dvt_ava_g1
+      condicao: ''
     estado: {}
-    entradas:
-      - mapa_da_divida
-    saidas:
-      - custo_da_divida
-    papel: tech_lead
-    apoio: [pm]
+    saidas: [custo_da_divida]
+    entradas: [mapa_da_divida]
+    subtarefas:
+      - id: dvt_ava_t2_st1
+        sem_ferramenta: true
+        rotulo: "Estimar o tempo perdido por mudança enquanto a dívida existe"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [mapa_da_divida]
+        saidas: [custo_da_divida]
+        tecnicas:
+          - tecnica: tec_tco
+            uso: obrigatoria
+            porque: "soma o custo recorrente de carregar a dívida"
+        exemplo: "Cerca de 3 dias extras por mudança no módulo de preços, 11 mudanças por trimestre."
+        status: rascunho
+      - id: dvt_ava_t2_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Estimar o esforço de pagar a dívida"
+        papel: arquiteto
+        apoio: [dev]
+        entradas: [mapa_da_divida, custo_da_divida]
+        saidas: [custo_da_divida]
+        tecnicas:
+          - tecnica: tec_planning_poker
+            uso: recomendada
+            porque: "a estimativa sai do time, com a incerteza à vista"
+        exemplo: "Refatorar o módulo de preços: cerca de 15 pontos, em 5 passos."
+        status: rascunho
+      - id: dvt_ava_t2_st3
+        sem_ferramenta: true
+        rotulo: "Listar o que pode dar errado ao pagar e como limitar"
+        papel: arquiteto
+        entradas: [custo_da_divida]
+        saidas: [custo_da_divida]
+        tecnicas:
+          - tecnica: tec_roam
+            uso: recomendada
+            porque: "classifica cada risco: resolvido, aceito, mitigado ou próprio de outro"
+        exemplo: "Risco de mudar o resultado de preços; mitigado por testes de caracterização e passos reversíveis."
+        status: rascunho
     playbook: pb_dvt_ava_t2
-    sem_ferramenta: true
-    tecnicas:
-    - tecnica: tec_tco
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para estimar o custo de carregar e o risco de pagar"
     status: rascunho
     publico: false
   - id: dvt_ava_g1
     raia: dvt_ava
     tipo: bifurcacao
-    rotulo: Pagar a dívida agora?
-    condicao: Pagar a dívida agora?
+    rotulo: "Pagar a dívida agora?"
+    condicao: "Pagar a dívida agora?"
     proximo:
-      - para: dvt_ava_e1
-        condicao: sim
-      - para: dvt_ava_e2
-        condicao: não
+    - para: dvt_ava_e1
+      condicao: sim
+    - para: dvt_ava_t3
+      condicao: "não"
     estado: {}
-    entradas:
-      - custo_da_divida
+    informado: [stakeholder]
     papel: tech_lead
     apoio: [pm]
-    aprova: gerente_de_engenharia
     consultado: [arquiteto]
-    informado: [stakeholder]
+    aprova: gerente_de_engenharia
+    entradas: [custo_da_divida]
     playbook: pb_dvt_ava_g1
+    status: rascunho
+    publico: false
+  - id: dvt_ava_t3
+    raia: dvt_ava
+    tipo: tarefa
+    rotulo: "Registrar a decisão de adiar a dívida e quando rever"
+    condicao: ''
+    proximo:
+    - para: dvt_ava_e2
+      condicao: ''
+    estado: {}
+    entradas: [custo_da_divida]
+    saidas: [decisao_sobre_a_divida]
+    subtarefas:
+      - id: dvt_ava_t3_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Registrar o motivo de adiar e o risco aceito"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [custo_da_divida]
+        saidas: [decisao_sobre_a_divida]
+        tecnicas:
+          - tecnica: tec_roam
+            uso: obrigatoria
+            porque: "deixa explícito o risco aceito, em vez de esquecido"
+        exemplo: "Adiada: a equipe está em uma entrega de data fixa; o risco aceito é continuar perdendo 3 dias por mudança."
+        status: rascunho
+      - id: dvt_ava_t3_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Marcar a data e o gatilho de revisão"
+        papel: tech_lead
+        entradas: [decisao_sobre_a_divida]
+        saidas: [decisao_sobre_a_divida]
+        tecnicas:
+          - tecnica: tec_timebox
+            uso: recomendada
+            porque: "a dívida adiada ganha data para voltar à mesa"
+        exemplo: "Rever em 60 dias ou antes, se a dívida atrasar duas mudanças seguidas."
+        status: rascunho
+    playbook: pb_dvt_ava_t3
     status: rascunho
     publico: false
   - id: dvt_ava_e1
@@ -204,45 +327,125 @@ decisoes:
   - id: dvt_pla_t1
     raia: dvt_pla
     tipo: tarefa
-    rotulo: Escrever testes de caracterização do comportamento atual
+    rotulo: "Escrever testes de caracterização do comportamento atual"
     condicao: ''
     proximo:
-      - para: dvt_pla_t2
-        condicao: ''
+    - para: dvt_pla_g1
+      condicao: ''
     estado: {}
-    saidas:
-      - testes_de_caracterizacao
-    papel: dev
-    apoio: [qa]
+    saidas: [testes_de_caracterizacao]
+    entradas: [mapa_da_divida]
+    subtarefas:
+      - id: dvt_pla_t1_st1
+        categorias_ferramenta: [cf_qualidade_estatica_de_codigo]
+        rotulo: "Identificar os caminhos que a refatoração vai mexer"
+        papel: dev
+        entradas: [mapa_da_divida]
+        saidas: [testes_de_caracterizacao]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "acha o que chama o trecho a refatorar"
+        exemplo: "A refatoração mexe no cálculo de desconto, no de frete e na aplicação de cupom."
+        status: rascunho
+      - id: dvt_pla_t1_st2
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Escrever testes que fixam o comportamento atual"
+        papel: dev
+        apoio: [qa]
+        entradas: [testes_de_caracterizacao]
+        saidas: [testes_de_caracterizacao]
+        tecnicas:
+          - tecnica: tec_teste_regressao
+            uso: obrigatoria
+            porque: "o teste guarda o comportamento enquanto a estrutura muda"
+        exemplo: "Trinta casos de preço, com os valores que o código devolve hoje, inclusive os estranhos."
+        status: rascunho
+      - id: dvt_pla_t1_st3
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Rodar no código atual e medir se os testes pegam defeitos"
+        papel: qa
+        entradas: [testes_de_caracterizacao]
+        saidas: [testes_de_caracterizacao]
+        tecnicas:
+          - tecnica: tec_mutation_testing
+            uso: recomendada
+            porque: "troca o código de propósito para ver se algum teste reclama"
+        exemplo: "Todos passam no código atual; a mutação no cálculo de desconto foi pega em 92% dos casos."
+        status: rascunho
     playbook: pb_dvt_pla_t1
-    categorias_ferramenta: [cf_testes_automatizados]
-    tecnicas:
-    - tecnica: tec_teste_regressao
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para escrever testes de caracterização do comportamento atual"
+    status: rascunho
+    publico: false
+  - id: dvt_pla_g1
+    raia: dvt_pla
+    tipo: bifurcacao
+    rotulo: "Os testes de caracterização cobrem os caminhos que a refatoração vai mexer e passam no código atual?"
+    condicao: "Os testes de caracterização cobrem os caminhos que a refatoração vai mexer e passam no código atual?"
+    proximo:
+    - para: dvt_pla_t2
+      condicao: sim
+    - para: dvt_pla_t1
+      condicao: "não, completar os testes"
+    estado: {}
+    entradas: [testes_de_caracterizacao, mapa_da_divida]
+    papel: qa
+    apoio: [dev]
+    consultado: [arquiteto]
+    aprova: tech_lead
+    playbook: pb_dvt_pla_g1
     status: rascunho
     publico: false
   - id: dvt_pla_t2
     raia: dvt_pla
     tipo: tarefa
-    rotulo: Fatiar a refatoração em passos pequenos e reversíveis
+    rotulo: "Fatiar a refatoração em passos pequenos e reversíveis"
     condicao: ''
     proximo:
-      - para: dvt_pla_e1
-        condicao: ''
+    - para: dvt_pla_e1
+      condicao: ''
     estado: {}
-    entradas:
-      - testes_de_caracterizacao
-    saidas:
-      - plano_de_refatoracao
-    papel: tech_lead
-    apoio: [dev]
+    saidas: [plano_de_refatoracao]
+    entradas: [testes_de_caracterizacao]
+    subtarefas:
+      - id: dvt_pla_t2_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Fatiar a refatoração em passos pequenos"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [testes_de_caracterizacao]
+        saidas: [plano_de_refatoracao]
+        tecnicas:
+          - tecnica: tec_slicing_vertical
+            uso: obrigatoria
+            porque: "cada passo entrega valor sozinho e cabe em um PR"
+        exemplo: "Cinco passos: extrair o desconto, extrair o frete, isolar o cupom, trocar a biblioteca, remover o código velho."
+        status: rascunho
+      - id: dvt_pla_t2_st2
+        categorias_ferramenta: [cf_controle_de_versao]
+        rotulo: "Garantir que cada passo é integrável e reversível sozinho"
+        papel: tech_lead
+        entradas: [plano_de_refatoracao]
+        saidas: [plano_de_refatoracao]
+        tecnicas:
+          - tecnica: tec_rollback
+            uso: recomendada
+            porque: "cada passo precisa de um caminho de volta"
+        exemplo: "Cada passo entra atrás de uma flag e pode ser revertido sem afetar os outros."
+        status: rascunho
+      - id: dvt_pla_t2_st3
+        sem_ferramenta: true
+        rotulo: "Ordenar os passos pelo ganho e pelo risco"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [plano_de_refatoracao]
+        saidas: [plano_de_refatoracao]
+        tecnicas:
+          - tecnica: tec_wsjf
+            uso: recomendada
+            porque: "ordena pelo valor entregue por unidade de esforço"
+        exemplo: "O desconto vem primeiro: tem o maior ganho e o menor risco; a troca da biblioteca fica por último."
+        status: rascunho
     playbook: pb_dvt_pla_t2
-    categorias_ferramenta: [cf_rastreio_de_tarefas]
-    tecnicas:
-    - tecnica: tec_slicing_vertical
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para fatiar a refatoração em passos pequenos e reversíveis"
     status: rascunho
     publico: false
   - id: dvt_pla_e1
@@ -396,15 +599,31 @@ decisoes:
     raia: dvt_orq
     tipo: chamada
     raia_chamada: com_mon
-    rotulo: Validação em produção e monitoramento
+    rotulo: "Validação em produção e monitoramento"
     condicao: ''
     proximo:
-      - para: dvt_orq_e1
-        condicao: feature_validada
-      - para: dvt_orq_e3
-        condicao: incidente_acionado
+    - para: dvt_orq_c10
+      condicao: feature_validada
+    - para: dvt_orq_e3
+      condicao: incidente_acionado
     estado: {}
     playbook: pb_dvt_orq_c9
+    status: rascunho
+    publico: false
+  - id: dvt_orq_c10
+    raia: dvt_orq
+    tipo: chamada
+    raia_chamada: dvt_fec
+    rotulo: "Fechar o ciclo e medir o resultado"
+    condicao: ''
+    proximo:
+    - para: dvt_orq_e1
+      condicao: indicador_melhorou
+    - para: dvt_orq_c1
+      condicao: indicador_nao_melhorou
+    estado: {}
+    saidas: [resultado_da_divida]
+    playbook: pb_dvt_orq_c10
     status: rascunho
     publico: false
   - id: dvt_orq_e1
@@ -440,6 +659,99 @@ decisoes:
     playbook: pb_dvt_orq_e3
     status: rascunho
     publico: false
+  - id: dvt_fec_s0
+    raia: dvt_fec
+    tipo: inicio
+    rotulo: "Dívida paga, fechar o ciclo"
+    condicao: ''
+    proximo:
+    - para: dvt_fec_t1
+      condicao: ''
+    estado: {}
+    playbook: pb_dvt_fec_s0
+    status: rascunho
+    publico: false
+  - id: dvt_fec_t1
+    raia: dvt_fec
+    tipo: tarefa
+    rotulo: "Medir o indicador depois de pagar a dívida"
+    condicao: ''
+    proximo:
+    - para: dvt_fec_g1
+      condicao: ''
+    estado: {}
+    entradas: [custo_da_divida]
+    saidas: [resultado_da_divida]
+    subtarefas:
+      - id: dvt_fec_t1_st1
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Medir o indicador que justificou pagar, depois da refatoração"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [custo_da_divida]
+        saidas: [resultado_da_divida]
+        tecnicas:
+          - tecnica: tec_metricas_dora_e_fluxo
+            uso: recomendada
+            porque: "mede o fluxo de mudanças antes e depois"
+        exemplo: "Tempo médio de mudança no módulo de preços: de 5 dias para 2 dias, depois de um mês."
+        status: rascunho
+      - id: dvt_fec_t1_st2
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Comparar com o valor de antes e registrar o resultado"
+        papel: tech_lead
+        entradas: [custo_da_divida, resultado_da_divida]
+        saidas: [resultado_da_divida]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "confere cada indicador do custo contra o resultado"
+        exemplo: "Antes: 5 dias e 2 incidentes por trimestre. Depois: 2 dias e nenhum incidente."
+        status: rascunho
+    playbook: pb_dvt_fec_t1
+    status: rascunho
+    publico: false
+  - id: dvt_fec_g1
+    raia: dvt_fec
+    tipo: bifurcacao
+    rotulo: "O indicador que justificou pagar a dívida melhorou?"
+    condicao: "O indicador que justificou pagar a dívida melhorou?"
+    proximo:
+    - para: dvt_fec_e1
+      condicao: sim
+    - para: dvt_fec_e2
+      condicao: "não, reavaliar a dívida"
+    estado: {}
+    entradas: [custo_da_divida, resultado_da_divida]
+    papel: tech_lead
+    apoio: [pm]
+    playbook: pb_dvt_fec_g1
+    status: rascunho
+    publico: false
+  - id: dvt_fec_e1
+    raia: dvt_fec
+    tipo: fim
+    rotulo: "Indicador melhorou"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: indicador_melhorou
+    saidas: [resultado_da_divida]
+    playbook: pb_dvt_fec_e1
+    status: rascunho
+    publico: false
+  - id: dvt_fec_e2
+    raia: dvt_fec
+    tipo: fim
+    rotulo: "Indicador não melhorou"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: indicador_nao_melhorou
+    saidas: [resultado_da_divida]
+    playbook: pb_dvt_fec_e2
+    status: rascunho
+    publico: false
 playbooks:
   - id: pb_dvt_ava_s0
     exemplo: "A raia Avaliação da dívida começa; o primeiro passo é «Mapear a dívida e onde ela dói»."
@@ -447,15 +759,30 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_ava_t1
-    exemplo: "Tech Lead entrega Mapa da dívida. Mapa da dívida: Módulo de cupons com regras duplicadas em três serviços; toda mudança de desconto leva o dobro do tempo."
-    resumo: 'Mapear a dívida e onde ela dói. Entrega: onde está a dívida, que mudanças ela atrasa e com que frequência.'
-    perguntas_chave: [pq_dvt_ava_t1_1]
+    exemplo: "O módulo de preços tem 3 classes com mais de 1500 linhas e usa uma biblioteca duas versões atrás. Em 20 mudanças do trimestre, 11 passaram pelo módulo de preços e levaram o dobro do tempo estimado. Dois incidentes do trimestre vieram de efeitos colaterais no cálculo de preços."
+    resumo: "Objetivo: mostrar onde está a dívida, que mudanças ela atrasa, com que frequência e que incidentes ela causou."
+    perguntas_chave: [pq_dvt_ava_t1_1, pq_dvt_ava_t1_2, pq_dvt_ava_t1_3]
+    fazer:
+    - "Meça complexidade e dependências em vez de opinar"
+    - "Conte as mudanças atrasadas"
+    - "Ligue a dívida a incidentes"
+    evitar:
+    - "Chamar de dívida tudo o que incomoda"
+    - "Mapear sem medir o que ela custa"
+    tecnicas: [tec_analise_estatica, tec_pareto, tec_x5_whys]
     status: rascunho
     publico: false
   - id: pb_dvt_ava_t2
-    exemplo: "Tech Lead entrega Custo da dívida. Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
-    resumo: 'Estimar o custo de carregar e o risco de pagar. Entrega: tempo perdido por mudança, incidentes ligados e esforço estimado da refatoração.'
-    perguntas_chave: [pq_dvt_ava_t2_1]
+    exemplo: "Cerca de 3 dias extras por mudança no módulo de preços, 11 mudanças por trimestre. Refatorar o módulo de preços: cerca de 15 pontos, em 5 passos. Risco de mudar o resultado de preços; mitigado por testes de caracterização e passos reversíveis."
+    resumo: "Objetivo: estimar o custo de carregar a dívida e o risco e o esforço de pagá-la, para decidir com números."
+    perguntas_chave: [pq_dvt_ava_t2_1, pq_dvt_ava_t2_2, pq_dvt_ava_t2_3]
+    fazer:
+    - "Estime o tempo perdido por mudança"
+    - "Estime o esforço de pagar"
+    - "Liste o que pode dar errado ao pagar"
+    evitar:
+    - "Decidir sem estimar o custo de esperar"
+    tecnicas: [tec_tco, tec_planning_poker, tec_roam]
     status: rascunho
     publico: false
   - id: pb_dvt_ava_g1
@@ -479,15 +806,30 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_pla_t1
-    exemplo: "Dev entrega Testes de caracterização. Testes de caracterização: 40 testes fixam o cálculo atual de desconto antes da extração do módulo."
-    resumo: 'Escrever testes de caracterização do comportamento atual. Entrega: testes que fixam o comportamento atual antes de mexer na estrutura.'
-    perguntas_chave: [pq_dvt_pla_t1_1]
+    exemplo: "A refatoração mexe no cálculo de desconto, no de frete e na aplicação de cupom. Trinta casos de preço, com os valores que o código devolve hoje, inclusive os estranhos. Todos passam no código atual; a mutação no cálculo de desconto foi pega em 92% dos casos."
+    resumo: "Objetivo: ter testes que fixam o comportamento atual dos caminhos que a refatoração vai mexer, antes de mexer."
+    perguntas_chave: [pq_dvt_pla_t1_1, pq_dvt_pla_t1_2, pq_dvt_pla_t1_3]
+    fazer:
+    - "Identifique os caminhos afetados"
+    - "Escreva os testes com o comportamento de hoje"
+    - "Meça se eles pegam defeitos"
+    evitar:
+    - "Refatorar sem testes de caracterização"
+    - "Testes que mudam junto com o código"
+    tecnicas: [tec_analise_estatica, tec_teste_regressao, tec_mutation_testing]
     status: rascunho
     publico: false
   - id: pb_dvt_pla_t2
-    exemplo: "Tech Lead entrega Plano de refatoração. Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
-    resumo: 'Fatiar a refatoração em passos pequenos e reversíveis. Entrega: sequência de passos, cada um integrável e reversível sozinho.'
-    perguntas_chave: [pq_dvt_pla_t2_1]
+    exemplo: "Cinco passos: extrair o desconto, extrair o frete, isolar o cupom, trocar a biblioteca, remover o código velho. Cada passo entra atrás de uma flag e pode ser revertido sem afetar os outros. O desconto vem primeiro: tem o maior ganho e o menor risco; a troca da biblioteca fica por último."
+    resumo: "Objetivo: fatiar a refatoração em passos pequenos, integráveis e reversíveis sozinhos, na ordem de ganho e risco."
+    perguntas_chave: [pq_dvt_pla_t2_1, pq_dvt_pla_t2_2, pq_dvt_pla_t2_3]
+    fazer:
+    - "Um passo por PR"
+    - "Cada passo atrás de flag ou reversível"
+    - "Comece pelo maior ganho com menor risco"
+    evitar:
+    - "Passos grandes que só funcionam juntos"
+    tecnicas: [tec_slicing_vertical, tec_rollback, tec_wsjf]
     status: rascunho
     publico: false
   - id: pb_dvt_pla_e1
@@ -578,6 +920,60 @@ playbooks:
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
+  - id: pb_dvt_ava_t3
+    exemplo: "Adiada: a equipe está em uma entrega de data fixa; o risco aceito é continuar perdendo 3 dias por mudança. Rever em 60 dias ou antes, se a dívida atrasar duas mudanças seguidas."
+    resumo: "Objetivo: registrar a decisão de adiar a dívida, com o risco aceito e a data para voltar a ela."
+    perguntas_chave: [pq_dvt_ava_t3_1, pq_dvt_ava_t3_2]
+    fazer:
+    - "Escreva o motivo e o risco aceito"
+    - "Marque a data ou o gatilho de revisão"
+    evitar:
+    - "Adiar sem registrar nada"
+    tecnicas: [tec_roam, tec_timebox]
+    status: rascunho
+    publico: false
+  - id: pb_dvt_pla_g1
+    exemplo: "O QA confere os Testes de caracterização e o Mapa da dívida, com aprovação do tech lead: «sim» leva a «Fatiar a refatoração em passos pequenos»; «não, completar os testes» volta a «Escrever testes de caracterização». Por exemplo, o cálculo de frete não tem teste."
+    resumo: "A refatoração segura parte de testes que ninguém confirmou? Confirme antes de planejar os passos."
+    status: rascunho
+    publico: false
+  - id: pb_dvt_fec_s0
+    exemplo: "Início da raia de fechamento do ciclo."
+    resumo: "A dívida foi paga e validada: fechar o ciclo medindo o indicador que a justificou."
+    status: rascunho
+    publico: false
+  - id: pb_dvt_fec_t1
+    exemplo: "Tempo médio de mudança no módulo de preços: de 5 dias para 2 dias, depois de um mês. Antes: 5 dias e 2 incidentes por trimestre. Depois: 2 dias e nenhum incidente."
+    resumo: "Objetivo: medir o indicador que justificou pagar a dívida, depois da refatoração, e compará-lo com o de antes."
+    perguntas_chave: [pq_dvt_fec_t1_1, pq_dvt_fec_t1_2]
+    fazer:
+    - "Meça o mesmo indicador do mesmo jeito"
+    - "Registre antes e depois lado a lado"
+    evitar:
+    - "Medir um indicador diferente do que justificou pagar"
+    tecnicas: [tec_metricas_dora_e_fluxo, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_dvt_fec_g1
+    exemplo: "O tech lead confere o Custo da dívida e o Resultado da dívida: «sim» leva a «Indicador melhorou»; «não, reavaliar a dívida» leva a «Indicador não melhorou». Por exemplo, o tempo de mudança caiu de 5 para 2 dias."
+    resumo: "Sem fechar o ciclo não se sabe se pagar a dívida valeu; a resposta alimenta as próximas decisões de pagar ou aceitar."
+    status: rascunho
+    publico: false
+  - id: pb_dvt_fec_e1
+    exemplo: "A raia devolve «indicador_melhorou» entregando o Resultado da dívida."
+    resumo: "Retorno «indicador_melhorou» da raia de fechamento: a dívida paga trouxe o ganho esperado."
+    status: rascunho
+    publico: false
+  - id: pb_dvt_fec_e2
+    exemplo: "A raia devolve «indicador_nao_melhorou» entregando o Resultado da dívida."
+    resumo: "Retorno «indicador_nao_melhorou» da raia de fechamento: o ganho esperado não veio. Quem chamou a raia reavalia a dívida."
+    status: rascunho
+    publico: false
+  - id: pb_dvt_orq_c10
+    exemplo: "A chamada à raia de fechamento devolve «indicador_melhorou» ou «indicador_nao_melhorou»."
+    resumo: "Fechar o ciclo: medir se o indicador que justificou pagar a dívida melhorou, para alimentar a próxima decisão."
+    status: rascunho
+    publico: false
 celulas:
   - demanda: divida_tecnica
     requisito: funcional
@@ -617,30 +1013,114 @@ celulas:
     publico: false
 perguntas:
   - id: pq_dvt_ava_t1_1
-    responde_com: [tec_pareto]
+    responde_com: [tec_analise_estatica]
     registra_em: [mapa_da_divida]
-    texto: "O que precisa estar claro para mapear a dívida e onde ela dói?"
+    texto: "Onde está a dívida, no código, na arquitetura e nas dependências?"
     depende_de: [dvt_ava_t1]
     status: rascunho
     publico: false
   - id: pq_dvt_ava_t2_1
     responde_com: [tec_tco]
     registra_em: [custo_da_divida]
-    texto: "O que precisa estar claro para estimar o custo de carregar e o risco de pagar?"
+    texto: "Quanto tempo ela custa por mudança, ao longo do trimestre?"
     depende_de: [dvt_ava_t2]
     status: rascunho
     publico: false
   - id: pq_dvt_pla_t1_1
-    responde_com: [tec_teste_regressao]
+    responde_com: [tec_analise_estatica]
     registra_em: [testes_de_caracterizacao]
-    texto: "O que precisa estar claro para escrever testes de caracterização do comportamento atual?"
+    texto: "Que caminhos do código a refatoração vai mexer?"
     depende_de: [dvt_pla_t1]
     status: rascunho
     publico: false
   - id: pq_dvt_pla_t2_1
     responde_com: [tec_slicing_vertical]
     registra_em: [plano_de_refatoracao]
-    texto: "O que precisa estar claro para fatiar a refatoração em passos pequenos e reversíveis?"
+    texto: "Cada passo cabe em um PR e entrega valor sozinho?"
     depende_de: [dvt_pla_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t1_2
+    responde_com: [tec_pareto]
+    registra_em: [mapa_da_divida]
+    texto: "Que mudanças ela atrasa, e com que frequência?"
+    depende_de: [dvt_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t1_3
+    responde_com: [tec_x5_whys]
+    registra_em: [mapa_da_divida]
+    texto: "Que incidentes e defeitos vieram dela?"
+    depende_de: [dvt_ava_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t2_2
+    responde_com: [tec_planning_poker]
+    registra_em: [custo_da_divida]
+    texto: "Quanto esforço custa pagá-la?"
+    depende_de: [dvt_ava_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t2_3
+    responde_com: [tec_roam]
+    registra_em: [custo_da_divida]
+    texto: "O que pode dar errado ao pagar, e como se limita?"
+    depende_de: [dvt_ava_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t3_1
+    responde_com: [tec_roam]
+    registra_em: [decisao_sobre_a_divida]
+    texto: "Qual risco foi aceito ao adiar, e por quê?"
+    depende_de: [dvt_ava_t3]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_ava_t3_2
+    responde_com: [tec_timebox]
+    registra_em: [decisao_sobre_a_divida]
+    texto: "Quando a decisão volta a ser revista, e o que antecipa a revisão?"
+    depende_de: [dvt_ava_t3]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_pla_t1_2
+    responde_com: [tec_teste_regressao]
+    registra_em: [testes_de_caracterizacao]
+    texto: "Os testes fixam o comportamento de hoje, inclusive o estranho?"
+    depende_de: [dvt_pla_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_pla_t1_3
+    responde_com: [tec_mutation_testing]
+    registra_em: [testes_de_caracterizacao]
+    texto: "Os testes pegam defeitos de verdade, ou só passam?"
+    depende_de: [dvt_pla_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_pla_t2_2
+    responde_com: [tec_rollback]
+    registra_em: [plano_de_refatoracao]
+    texto: "Cada passo pode ser revertido sem afetar os outros?"
+    depende_de: [dvt_pla_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_pla_t2_3
+    responde_com: [tec_wsjf]
+    registra_em: [plano_de_refatoracao]
+    texto: "Qual passo vem primeiro, e por que o ganho compensa o risco?"
+    depende_de: [dvt_pla_t2]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_fec_t1_1
+    responde_com: [tec_metricas_dora_e_fluxo]
+    registra_em: [resultado_da_divida]
+    texto: "Que indicador justificou pagar a dívida, e quanto valia antes?"
+    depende_de: [dvt_fec_t1]
+    status: rascunho
+    publico: false
+  - id: pq_dvt_fec_t1_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [resultado_da_divida]
+    texto: "O que mudou depois de pagar, indicador por indicador?"
+    depende_de: [dvt_fec_t1]
     status: rascunho
     publico: false
