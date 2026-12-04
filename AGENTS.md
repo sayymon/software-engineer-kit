@@ -25,6 +25,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 npm ci
 npm run validate     # valida conteúdo e esquemas
 npm run relatorio:nivel  # referências fora do nível e nomes sem link
+npm run relatorio:fluxos # completude dos fluxos de demanda por demanda: objetivo, perguntas-chave, subtarefas, RACI, artefatos, categorias de ferramenta e gates (-- --json)
 npm run relatorio:precos # cobertura de preço por segmento e prioridade de pesquisa (-- --ligar liga os permitidos; --seco só conta)
 npm test             # Vitest
 npm run build        # gera o site
