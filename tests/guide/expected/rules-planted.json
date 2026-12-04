@@ -329,31 +329,17 @@
    "item_id": "sec_orq_c4",
    "message": "as saídas de 'sec_orq_c4' não casam com os retornos da raia 'com_pub': sobram ['falha_na_publicacao']",
    "nivel": "erro",
-   "path": "decisoes[407].proximo"
+   "path": "decisoes[413].proximo"
   },
   {
    "code": "RETORNOS_INCOMPATIVEIS",
    "item_id": "dvt_orq_c5",
    "message": "as saídas de 'dvt_orq_c5' não casam com os retornos da raia 'com_pub': sobram ['falha_na_publicacao']",
    "nivel": "erro",
-   "path": "decisoes[456].proximo"
+   "path": "decisoes[462].proximo"
   }
  ],
  "RAIA_SEM_INICIO and ORFA": [
-  {
-   "code": "RAIA_SEM_INICIO",
-   "item_id": "com_set",
-   "message": "a raia 'com_set' não tem nó 'inicio'; o esperado é exatamente 1",
-   "nivel": "erro",
-   "path": "raias[0]"
-  },
-  {
-   "code": "ID_PADRAO",
-   "item_id": "com_set_s0",
-   "message": "o id 'com_set_s0' deve ter a forma 'com_set_t<n>' (tipo 'tarefa', raia 'com_set')",
-   "nivel": "erro",
-   "path": "decisoes[0].id"
-  },
   {
    "code": "ORFA",
    "item_id": "com_set_s0",
@@ -444,6 +430,20 @@
    "message": "decisão 'com_set_e1' não é alcançável a partir do nó 'inicio' da raia 'com_set'",
    "nivel": "erro",
    "path": "decisoes[12]"
+  },
+  {
+   "code": "RAIA_SEM_INICIO",
+   "item_id": "com_set",
+   "message": "a raia 'com_set' não tem nó 'inicio'; o esperado é exatamente 1",
+   "nivel": "erro",
+   "path": "raias[0]"
+  },
+  {
+   "code": "ID_PADRAO",
+   "item_id": "com_set_s0",
+   "message": "o id 'com_set_s0' deve ter a forma 'com_set_t<n>' (tipo 'tarefa', raia 'com_set')",
+   "nivel": "erro",
+   "path": "decisoes[0].id"
   }
  ],
  "REF_QUEBRADA in a playbook and a cell": [

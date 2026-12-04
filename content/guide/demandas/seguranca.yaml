@@ -87,6 +87,30 @@ artefatos:
     destinatarios: [times_dependentes, suporte, stakeholder]
     status: rascunho
     publico: false
+  - id: registro_de_rotacao_de_segredos
+    nome: "Registro de rotação de segredos"
+    descricao: "O que foi rotacionado e revogado, quando e por quem, para provar que o segredo exposto deixou de valer"
+    exemplo: "Chave de API do provedor de pagamento rotacionada às 14h20, anterior revogada, por devops"
+    tipo: documento
+    subtipo: registro
+    status: rascunho
+    publico: false
+  - id: plano_de_divulgacao_coordenada
+    nome: "Plano de divulgação coordenada"
+    descricao: "Prazo acordado para divulgar, quem é avisado em privado e quando, para ninguém saber da falha antes da correção"
+    exemplo: "Três clientes avisados em privado hoje; divulgação pública combinada para daqui a 7 dias"
+    tipo: documento
+    subtipo: plano
+    status: rascunho
+    publico: false
+  - id: analise_de_variantes
+    nome: "Análise de variantes"
+    descricao: "Onde mais a mesma classe de falha pode existir: o padrão procurado, onde foi procurado e o que foi achado"
+    exemplo: "Entrada aninhada sem limite: 4 chamadas em 3 repositórios, todas abertas no rastreador"
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
 
 raias:
   - id: sec_orq
@@ -127,7 +151,7 @@ raias:
     cor: '#44AA99'
     status: rascunho
     publico: false
-    entradas: [achado_de_seguranca, classificacao_de_risco]
+    entradas: [achado_de_seguranca, classificacao_de_risco, codigo_da_correcao]
 
 decisoes:
   - id: sec_tri_s0
@@ -149,17 +173,49 @@ decisoes:
     condicao: ''
     proximo:
     - para: sec_tri_g1
-      condicao: ""
+      condicao: ''
     estado: {}
     saidas: [achado_de_seguranca]
-    papel: seguranca
-    apoio: [dev]
+    subtarefas:
+      - id: sec_tri_t1_st1
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Registrar a origem, o componente e a evidência do achado em canal restrito"
+        papel: seguranca
+        apoio: [dev]
+        saidas: [achado_de_seguranca]
+        tecnicas:
+          - tecnica: tec_gestao_de_superficie_de_ataque
+            uso: recomendada
+            porque: "mostra por qual origem e por qual superfície o achado chegou"
+        exemplo: "Achado aberto no canal restrito de segurança: varredura de dependências, CVE de alta severidade, link do relatório."
+        status: rascunho
+      - id: sec_tri_t1_st2
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Identificar qual componente e qual versão estão afetados"
+        papel: seguranca
+        apoio: [dev]
+        entradas: [achado_de_seguranca]
+        saidas: [achado_de_seguranca]
+        tecnicas:
+          - tecnica: tec_analise_de_dependencias
+            uso: recomendada
+            porque: "mostra todos os serviços que trazem o componente afetado"
+        exemplo: "A biblioteca de parsing de JSON na versão 2.3.1, usada pelo serviço de checkout e pelo de pedidos."
+        status: rascunho
+      - id: sec_tri_t1_st3
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Preservar logs e evidências antes de qualquer mudança"
+        papel: sre
+        apoio: [seguranca]
+        entradas: [achado_de_seguranca]
+        saidas: [achado_de_seguranca]
+        tecnicas:
+          - tecnica: tec_logs_e_rastreamento
+            uso: obrigatoria
+            porque: "os logs de acesso são a evidência mais frágil e a primeira a ser sobrescrita"
+        exemplo: "Cópia dos logs de acesso do checkout das últimas 48 horas, guardada em local com acesso restrito."
+        status: rascunho
     playbook: pb_sec_tri_t1
-    categorias_ferramenta: [cf_seguranca_de_codigo]
-    tecnicas:
-    - tecnica: tec_analise_de_dependencias
-      uso: recomendada
-      porque: "responde à pergunta-chave: Qual componente e qual versão estão afetados"
     status: rascunho
     publico: false
   - id: sec_tri_g1
@@ -185,22 +241,68 @@ decisoes:
     rotulo: "Reproduzir e classificar o risco pelo CVSS e pela exposição"
     condicao: ''
     proximo:
-    - para: sec_tri_g2
-      condicao: ""
+    - para: sec_tri_g3
+      condicao: ''
     estado: {}
-    entradas: [achado_de_seguranca]
     saidas: [classificacao_de_risco]
-    papel: seguranca
-    apoio: [dev]
-    tecnicas:
-    - tecnica: tec_cvss
-      uso: obrigatoria
-      porque: "a mesma régua de severidade para todos os achados"
-    - tecnica: tec_modelagem_de_ameacas
-      uso: recomendada
-      porque: "responde à pergunta-chave: O componente está exposto na internet"
+    entradas: [achado_de_seguranca]
+    subtarefas:
+      - id: sec_tri_t2_st1
+        categorias_ferramenta: [cf_seguranca_ofensiva]
+        rotulo: "Reproduzir a falha em ambiente controlado"
+        papel: seguranca
+        apoio: [dev]
+        entradas: [achado_de_seguranca]
+        saidas: [classificacao_de_risco]
+        tecnicas:
+          - tecnica: tec_reproducao_minima
+            uso: obrigatoria
+            porque: "a reprodução mínima prova que a falha é real e mostra o que a dispara"
+        exemplo: "A requisição com payload aninhado derruba o parser no ambiente de homologação, sem tocar em produção."
+        status: rascunho
+      - id: sec_tri_t2_st2
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Pontuar pelo CVSS e pela exposição"
+        papel: seguranca
+        consultado: [arquiteto]
+        entradas: [achado_de_seguranca, classificacao_de_risco]
+        saidas: [classificacao_de_risco]
+        tecnicas:
+          - tecnica: tec_cvss
+            uso: obrigatoria
+            porque: "dá uma nota comparável entre achados"
+          - tecnica: tec_modelagem_de_ameacas
+            uso: recomendada
+            porque: "mostra por onde o atacante chegaria ao componente"
+        exemplo: "CVSS 8,1 (alta); o checkout é público na internet, então a exposição agrava a nota."
+        status: rascunho
+      - id: sec_tri_t2_st3
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Verificar se há exploração pública e quais dados seriam afetados"
+        papel: seguranca
+        entradas: [achado_de_seguranca, classificacao_de_risco]
+        saidas: [classificacao_de_risco]
+        exemplo: "Há prova de conceito pública desde a semana passada; o serviço lê dados de cartão tokenizados."
+        status: rascunho
     playbook: pb_sec_tri_t2
-    categorias_ferramenta: [cf_seguranca_de_codigo]
+    status: rascunho
+    publico: false
+  - id: sec_tri_g3
+    raia: sec_tri
+    tipo: bifurcacao
+    rotulo: "Há segredo, chave ou credencial exposta (no código, em log ou em repositório)?"
+    condicao: "Há segredo, chave ou credencial exposta (no código, em log ou em repositório)?"
+    proximo:
+    - para: sec_tri_e2
+      condicao: "sim, expor segredo é vulnerabilidade confirmada"
+    - para: sec_tri_g2
+      condicao: "não"
+    estado: {}
+    entradas: [achado_de_seguranca, classificacao_de_risco]
+    papel: seguranca
+    apoio: [devops]
+    consultado: [sre]
+    playbook: pb_sec_tri_g3
     status: rascunho
     publico: false
   - id: sec_tri_g2
@@ -271,17 +373,17 @@ decisoes:
   - id: sec_con_g1
     raia: sec_con
     tipo: bifurcacao
-    rotulo: "Severidade crítica ou alta, ou exposta na internet?"
-    condicao: ''
+    rotulo: "Severidade crítica ou alta, exposta na internet ou com segredo exposto?"
+    condicao: "Severidade crítica ou alta, exposta na internet ou com segredo exposto?"
     proximo:
     - para: sec_con_t1
       condicao: "sim, conter já"
     - para: sec_con_e2
       condicao: "não, seguir para a correção"
     estado: {}
-    entradas: [classificacao_de_risco]
     papel: seguranca
     consultado: [sre]
+    entradas: [classificacao_de_risco]
     playbook: pb_sec_con_g1
     status: rascunho
     publico: false
@@ -291,23 +393,72 @@ decisoes:
     rotulo: "Conter a exposição: WAF, bloqueio ou rotação de segredos"
     condicao: ''
     proximo:
-    - para: sec_con_e1
-      condicao: ""
+    - para: sec_con_g2
+      condicao: ''
     estado: {}
-    entradas: [classificacao_de_risco, achado_de_seguranca]
-    saidas: [contencao_de_seguranca]
-    papel: seguranca
-    apoio: [sre, devops]
+    saidas: [contencao_de_seguranca, registro_de_rotacao_de_segredos]
     informado: [tech_lead]
-    tecnicas:
-    - tecnica: tec_patch_virtual
-      uso: recomendada
-      porque: "a regra no WAF fecha a porta sem esperar o deploy"
-    - tecnica: tec_feature_flags
-      uso: recomendada
-      porque: "desliga o recurso vulnerável sem novo deploy"
+    entradas: [classificacao_de_risco, achado_de_seguranca]
+    subtarefas:
+      - id: sec_con_t1_st1
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Escolher a medida que reduz a exposição sem derrubar o serviço"
+        papel: seguranca
+        apoio: [sre]
+        entradas: [classificacao_de_risco, achado_de_seguranca]
+        saidas: [contencao_de_seguranca]
+        tecnicas:
+          - tecnica: tec_patch_virtual
+            uso: recomendada
+            porque: "compra tempo sem alterar o código em produção"
+        exemplo: "Regra no WAF que bloqueia payloads com mais de 20 níveis de aninhamento no endpoint do checkout."
+        status: rascunho
+      - id: sec_con_t1_st2
+        categorias_ferramenta: [cf_infraestrutura_como_codigo]
+        rotulo: "Aplicar o bloqueio ou desligar o recurso afetado"
+        papel: devops
+        apoio: [sre]
+        entradas: [contencao_de_seguranca]
+        saidas: [contencao_de_seguranca]
+        tecnicas:
+          - tecnica: tec_kill_switch
+            uso: recomendada
+            porque: "permite desligar o recurso sem nova implantação"
+        exemplo: "Regra publicada no WAF por código versionado; o recurso de importação em lote fica desligado até a correção."
+        status: rascunho
+      - id: sec_con_t1_st3
+        categorias_ferramenta: [cf_gerenciamento_de_segredos]
+        rotulo: "Rotacionar e revogar os segredos expostos, se houver"
+        papel: devops
+        apoio: [seguranca]
+        entradas: [classificacao_de_risco, achado_de_seguranca]
+        saidas: [registro_de_rotacao_de_segredos]
+        tecnicas:
+          - tecnica: tec_varredura_de_segredos
+            uso: obrigatoria
+            porque: "acha todos os lugares onde o segredo aparece, para nenhum ficar válido"
+        exemplo: "Chave de API do provedor de pagamento rotacionada às 14h20 e a anterior revogada; quem fez e quando ficou no registro."
+        status: rascunho
     playbook: pb_sec_con_t1
-    categorias_ferramenta: [cf_seguranca_de_codigo]
+    status: rascunho
+    publico: false
+  - id: sec_con_g2
+    raia: sec_con
+    tipo: bifurcacao
+    rotulo: "A contenção reduziu a exposição e conseguimos provar isso?"
+    condicao: "A contenção reduziu a exposição e conseguimos provar isso?"
+    proximo:
+    - para: sec_con_e1
+      condicao: "sim, exposição reduzida e comprovada"
+    - para: sec_con_t1
+      condicao: "não, aplicar nova contenção"
+    estado: {}
+    entradas: [contencao_de_seguranca, classificacao_de_risco, registro_de_rotacao_de_segredos]
+    papel: seguranca
+    apoio: [sre]
+    consultado: [devops]
+    aprova: tech_lead
+    playbook: pb_sec_con_g2
     status: rascunho
     publico: false
   - id: sec_con_e1
@@ -352,18 +503,37 @@ decisoes:
     condicao: ''
     proximo:
     - para: sec_cor_t2
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [achado_de_seguranca, classificacao_de_risco]
     saidas: [teste_de_exploracao]
-    papel: dev
-    apoio: [seguranca]
-    tecnicas:
-    - tecnica: tec_teste_regressao
-      uso: obrigatoria
-      porque: "o teste de exploração protege contra a volta da vulnerabilidade"
+    entradas: [achado_de_seguranca, classificacao_de_risco]
+    subtarefas:
+      - id: sec_cor_t1_st1
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Escrever o teste que explora a falha"
+        papel: dev
+        apoio: [seguranca]
+        entradas: [achado_de_seguranca, classificacao_de_risco]
+        saidas: [teste_de_exploracao]
+        tecnicas:
+          - tecnica: tec_teste_regressao
+            uso: obrigatoria
+            porque: "o teste guarda a correção contra a volta da falha"
+        exemplo: "Teste que envia o payload aninhado ao parser e espera erro controlado em vez de queda do serviço."
+        status: rascunho
+      - id: sec_cor_t1_st2
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Confirmar que o teste falha na versão afetada"
+        papel: qa
+        entradas: [teste_de_exploracao]
+        saidas: [teste_de_exploracao]
+        tecnicas:
+          - tecnica: tec_tdd
+            uso: recomendada
+            porque: "vermelho antes do verde prova que o teste enxerga a falha"
+        exemplo: "O teste falha na versão 2.3.1 e passa na 2.3.4, que já traz a correção do fornecedor."
+        status: rascunho
     playbook: pb_sec_cor_t1
-    categorias_ferramenta: [cf_testes_automatizados]
     status: rascunho
     publico: false
   - id: sec_cor_t2
@@ -373,34 +543,53 @@ decisoes:
     condicao: ''
     proximo:
     - para: sec_cor_e1
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [teste_de_exploracao]
     saidas: [codigo_da_correcao, entrega_integrada]
-    papel: dev
-    apoio: [seguranca]
-    consultado: [arquiteto]
-    tecnicas:
-    - tecnica: tec_devsecops
-      uso: obrigatoria
-      porque: "o pipeline confirma que a dependência e o código estão limpos"
-    - tecnica: tec_rbac
-      uso: obrigatoria
-      porque: "a autorização por papéis precisa preservar o menor privilégio quando a correção altera acesso"
-    - tecnica: tec_abac
-      uso: recomendada
-      porque: "usar quando a correção altera autorização baseada em atributos ou contexto"
-    - tecnica: tec_access_control_list
-      uso: recomendada
-      porque: "usar quando a correção altera permissões específicas por recurso, sujeito ou grupo"
-    - tecnica: tec_middleware
-      uso: recomendada
-      porque: "usar quando a correção altera o ponto do pipeline que aplica a decisão de autorização"
-    - tecnica: tec_analise_de_dependencias
-      uso: recomendada
-      porque: "responde à pergunta-chave: Outros serviços usam o mesmo componente vulnerável"
+    entradas: [teste_de_exploracao]
+    subtarefas:
+      - id: sec_cor_t2_st1
+        categorias_ferramenta: [cf_ide_e_editor]
+        rotulo: "Corrigir na causa, com o menor escopo possível"
+        papel: dev
+        apoio: [seguranca]
+        entradas: [teste_de_exploracao]
+        saidas: [codigo_da_correcao]
+        tecnicas:
+          - tecnica: tec_devsecops
+            uso: recomendada
+            porque: "a correção já nasce com as verificações de segurança do pipeline"
+        exemplo: "Limite de profundidade no parser de entrada do checkout e atualização da biblioteca para a versão 2.3.4."
+        status: rascunho
+      - id: sec_cor_t2_st2
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Procurar o mesmo componente ou padrão em outros serviços"
+        papel: dev
+        entradas: [codigo_da_correcao]
+        saidas: [codigo_da_correcao]
+        tecnicas:
+          - tecnica: tec_analise_de_dependencias
+            uso: obrigatoria
+            porque: "a falha vale para todo serviço que traz o componente"
+        exemplo: "A busca achou a mesma biblioteca no serviço de pedidos e no de relatórios; os dois entram no mesmo PR."
+        status: rascunho
+      - id: sec_cor_t2_st3
+        categorias_ferramenta: [cf_revisao_de_codigo]
+        rotulo: "Abrir o PR em ramo restrito com a causa, a correção e o risco"
+        papel: dev
+        consultado: [arquiteto]
+        entradas: [codigo_da_correcao, teste_de_exploracao]
+        saidas: [entrega_integrada]
+        tecnicas:
+          - tecnica: tec_code_review
+            uso: obrigatoria
+            porque: "a revisão confere se a correção trata a causa e não só o sintoma"
+          - tecnica: tec_estrategia_de_branches
+            uso: recomendada
+            porque: "o ramo restrito mantém a correção fora de vista até a versão sair"
+        exemplo: "PR no ramo sec/correcao-restrita com o CVE, o teste de exploração e a lista de serviços atualizados."
+        status: rascunho
     playbook: pb_sec_cor_t2
-    categorias_ferramenta: [cf_seguranca_de_codigo]
     status: rascunho
     publico: false
   - id: sec_cor_e1
@@ -434,19 +623,39 @@ decisoes:
     condicao: ''
     proximo:
     - para: sec_div_g1
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [achado_de_seguranca, classificacao_de_risco]
     saidas: [avaliacao_de_dados_pessoais, houve_exposicao_de_dados]
-    papel: seguranca
-    apoio: [engenheiro_de_dados]
-    consultado: [stakeholder]
+    entradas: [achado_de_seguranca, classificacao_de_risco]
+    subtarefas:
+      - id: sec_div_t1_st1
+        categorias_ferramenta: [cf_observabilidade]
+        rotulo: "Levantar quais dados pessoais, de quantas pessoas e por quanto tempo"
+        papel: seguranca
+        apoio: [engenheiro_de_dados]
+        entradas: [achado_de_seguranca, classificacao_de_risco]
+        saidas: [avaliacao_de_dados_pessoais]
+        tecnicas:
+          - tecnica: tec_blast_radius
+            uso: obrigatoria
+            porque: "limita o que foi alcançado e por quanto tempo"
+        exemplo: "Nomes e e-mails de até 12 mil clientes ficaram acessíveis por 9 dias; não havia dados de cartão."
+        status: rascunho
+      - id: sec_div_t1_st2
+        sem_ferramenta: true
+        rotulo: "Decidir se houve exposição e ouvir o jurídico sobre o prazo"
+        papel: pm
+        apoio: [seguranca]
+        consultado: [stakeholder]
+        entradas: [avaliacao_de_dados_pessoais]
+        saidas: [avaliacao_de_dados_pessoais, houve_exposicao_de_dados]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "identifica quem precisa ser ouvido, aqui o jurídico"
+        exemplo: "Houve exposição de dados pessoais; o jurídico confirmou o prazo legal de notificação contado da ciência do incidente."
+        status: rascunho
     playbook: pb_sec_div_t1
-    categorias_ferramenta: [cf_observabilidade]
-    tecnicas:
-    - tecnica: tec_blast_radius
-      uso: recomendada
-      porque: "responde à pergunta-chave: Que dados pessoais, de quantas pessoas e por quanto tempo"
     status: rascunho
     publico: false
   - id: sec_div_g1
@@ -457,12 +666,12 @@ decisoes:
     proximo:
     - para: sec_div_t2
       condicao: "sim, notificar"
-    - para: sec_div_t3
+    - para: sec_div_g2
       condicao: "não"
     estado: {}
-    entradas: [avaliacao_de_dados_pessoais, houve_exposicao_de_dados]
-    papel: seguranca
     aprova: gerente_de_engenharia
+    papel: seguranca
+    entradas: [avaliacao_de_dados_pessoais, houve_exposicao_de_dados]
     playbook: pb_sec_div_g1
     status: rascunho
     publico: false
@@ -472,16 +681,102 @@ decisoes:
     rotulo: "Notificar a autoridade e os titulares no prazo legal"
     condicao: ''
     proximo:
-    - para: sec_div_t3
-      condicao: ""
+    - para: sec_div_g2
+      condicao: ''
     estado: {}
-    entradas: [avaliacao_de_dados_pessoais]
     saidas: [notificacao_regulatoria]
+    sem_ferramenta: true
+    entradas: [avaliacao_de_dados_pessoais]
+    subtarefas:
+      - id: sec_div_t2_st1
+        sem_ferramenta: true
+        rotulo: "Redigir a notificação com o que houve, quais dados, quem foi afetado e o que foi feito"
+        papel: pm
+        apoio: [seguranca]
+        consultado: [stakeholder]
+        entradas: [avaliacao_de_dados_pessoais]
+        saidas: [notificacao_regulatoria]
+        tecnicas:
+          - tecnica: tec_comunicacao_incidente
+            uso: recomendada
+            porque: "estrutura a mensagem: o que houve, o impacto e o que foi feito"
+        exemplo: "Texto para a autoridade e para os titulares, revisado pelo jurídico antes do envio."
+        status: rascunho
+      - id: sec_div_t2_st2
+        sem_ferramenta: true
+        rotulo: "Enviar à autoridade e aos titulares dentro do prazo legal"
+        papel: seguranca
+        apoio: [pm]
+        entradas: [notificacao_regulatoria]
+        saidas: [notificacao_regulatoria]
+        tecnicas:
+          - tecnica: tec_comunicacao_incidente
+            uso: recomendada
+            porque: "guarda o registro do que foi enviado, a quem e quando"
+        exemplo: "Envio à autoridade no segundo dia útil e e-mail aos titulares no mesmo dia, com protocolo guardado."
+        status: rascunho
+    playbook: pb_sec_div_t2
+    status: rascunho
+    publico: false
+  - id: sec_div_g2
+    raia: sec_div
+    tipo: bifurcacao
+    rotulo: "A correção já está disponível para todos os afetados, ou o prazo de divulgação coordenada venceu?"
+    condicao: "A correção já está disponível para todos os afetados, ou o prazo de divulgação coordenada venceu?"
+    proximo:
+    - para: sec_div_t3
+      condicao: "sim, publicar o aviso"
+    - para: sec_div_t4
+      condicao: "não, avisar em privado e combinar o prazo"
+    estado: {}
+    entradas: [achado_de_seguranca, codigo_da_correcao]
     papel: seguranca
     apoio: [pm]
-    consultado: [stakeholder]
-    playbook: pb_sec_div_t2
-    sem_ferramenta: true
+    consultado: [suporte]
+    aprova: tech_lead
+    playbook: pb_sec_div_g2
+    status: rascunho
+    publico: false
+  - id: sec_div_t4
+    raia: sec_div
+    tipo: tarefa
+    rotulo: "Avisar em privado os afetados e combinar o prazo de divulgação"
+    condicao: ''
+    proximo:
+    - para: sec_div_g2
+      condicao: ''
+    estado: {}
+    entradas: [achado_de_seguranca, codigo_da_correcao]
+    saidas: [plano_de_divulgacao_coordenada]
+    subtarefas:
+      - id: sec_div_t4_st1
+        sem_ferramenta: true
+        rotulo: "Listar quem precisa ser avisado e combinar a data de divulgação"
+        papel: seguranca
+        apoio: [pm]
+        entradas: [achado_de_seguranca, codigo_da_correcao]
+        saidas: [plano_de_divulgacao_coordenada]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: obrigatoria
+            porque: "diz quem roda a versão afetada e precisa ser avisado antes"
+        exemplo: "Três clientes que rodam a versão afetada e o fornecedor da biblioteca; divulgação combinada para dali a 7 dias."
+        status: rascunho
+      - id: sec_div_t4_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Avisar em privado os afetados com a orientação de correção"
+        papel: pm
+        apoio: [seguranca]
+        consultado: [suporte]
+        entradas: [plano_de_divulgacao_coordenada]
+        saidas: [plano_de_divulgacao_coordenada]
+        tecnicas:
+          - tecnica: tec_comunicacao_incidente
+            uso: recomendada
+            porque: "mantém a mensagem privada objetiva e com um contato direto"
+        exemplo: "E-mail individual aos três clientes, com o passo a passo de atualização e um contato direto."
+        status: rascunho
+    playbook: pb_sec_div_t4
     status: rascunho
     publico: false
   - id: sec_div_t3
@@ -490,15 +785,94 @@ decisoes:
     rotulo: "Publicar o aviso de segurança para quem precisa agir"
     condicao: ''
     proximo:
-    - para: sec_div_e1
-      condicao: ""
+    - para: sec_div_g3
+      condicao: ''
     estado: {}
-    entradas: [achado_de_seguranca]
     saidas: [aviso_de_seguranca]
-    papel: seguranca
-    apoio: [tech_lead]
+    entradas: [achado_de_seguranca, codigo_da_correcao]
+    subtarefas:
+      - id: sec_div_t3_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Redigir o aviso com o que foi corrigido e quem precisa agir"
+        papel: seguranca
+        apoio: [tech_lead]
+        entradas: [achado_de_seguranca, codigo_da_correcao]
+        saidas: [aviso_de_seguranca]
+        tecnicas:
+          - tecnica: tec_comunicacao_incidente
+            uso: recomendada
+            porque: "separa o que o público precisa saber do que ensinaria a explorar"
+        exemplo: "Aviso diz que a biblioteca foi atualizada para a 2.3.4 e pede que os times atualizem seus serviços, sem descrever como explorar."
+        status: rascunho
+      - id: sec_div_t3_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Publicar nos canais e avisar suporte e times dependentes"
+        papel: seguranca
+        apoio: [suporte]
+        entradas: [aviso_de_seguranca]
+        saidas: [aviso_de_seguranca]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "lista quem precisa receber o aviso e o que cada um deve fazer"
+        exemplo: "Aviso publicado no canal de engenharia e enviado ao suporte, com o texto que ele pode repetir ao cliente."
+        status: rascunho
     playbook: pb_sec_div_t3
-    categorias_ferramenta: [cf_comunicacao_da_equipe]
+    status: rascunho
+    publico: false
+  - id: sec_div_g3
+    raia: sec_div
+    tipo: bifurcacao
+    rotulo: "O achado revela uma classe de falha que pode existir em outros lugares?"
+    condicao: "O achado revela uma classe de falha que pode existir em outros lugares?"
+    proximo:
+    - para: sec_div_t5
+      condicao: "sim, varrer variantes"
+    - para: sec_div_e1
+      condicao: "não, encerrar"
+    estado: {}
+    entradas: [achado_de_seguranca, classificacao_de_risco]
+    papel: seguranca
+    apoio: [arquiteto]
+    consultado: [dev]
+    playbook: pb_sec_div_g3
+    status: rascunho
+    publico: false
+  - id: sec_div_t5
+    raia: sec_div
+    tipo: tarefa
+    rotulo: "Varrer variantes da mesma classe de falha"
+    condicao: ''
+    proximo:
+    - para: sec_div_e1
+      condicao: ''
+    estado: {}
+    entradas: [achado_de_seguranca, classificacao_de_risco]
+    saidas: [analise_de_variantes]
+    subtarefas:
+      - id: sec_div_t5_st1
+        categorias_ferramenta: [cf_seguranca_de_codigo]
+        rotulo: "Descrever a classe de falha e o padrão de código que a causa"
+        papel: seguranca
+        apoio: [arquiteto]
+        entradas: [achado_de_seguranca, classificacao_de_risco]
+        saidas: [analise_de_variantes]
+        exemplo: "Classe: entrada aninhada sem limite de profundidade. Padrão: chamada ao parser sem a opção de limite."
+        status: rascunho
+      - id: sec_div_t5_st2
+        categorias_ferramenta: [cf_qualidade_estatica_de_codigo]
+        rotulo: "Varrer repositórios e serviços atrás do mesmo padrão"
+        papel: dev
+        apoio: [seguranca]
+        entradas: [analise_de_variantes]
+        saidas: [analise_de_variantes]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "acha todas as ocorrências do padrão, não só a conhecida"
+        exemplo: "A varredura achou 4 chamadas sem limite em 3 repositórios; cada uma virou item no rastreador."
+        status: rascunho
+    playbook: pb_sec_div_t5
     status: rascunho
     publico: false
   - id: sec_div_e1
@@ -738,11 +1112,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_tri_t1
-    exemplo: "Segurança entrega Achado de segurança. Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
-    resumo: "Registre o achado antes de agir, num canal restrito: segurança não se discute em canal aberto."
-    perguntas_chave: [pq_sec_tri_t1_1]
+    exemplo: "Achado aberto no canal restrito de segurança: varredura de dependências, CVE de alta severidade, link do relatório. A biblioteca de parsing de JSON na versão 2.3.1, usada pelo serviço de checkout e pelo de pedidos. Cópia dos logs de acesso do checkout das últimas 48 horas, guardada em local com acesso restrito."
+    resumo: "Objetivo: abrir o achado com origem, componente e evidência, num canal restrito, antes de qualquer ação. Segurança não se discute em canal aberto."
+    perguntas_chave: [pq_sec_tri_t1_1, pq_sec_tri_t1_2, pq_sec_tri_t1_3]
+    fazer:
+    - "Registre a origem: varredura, teste de intrusão, recompensa por bugs, alerta ou CVE de dependência"
+    - "Anote o componente, a versão e quem reportou"
+    - "Guarde logs e evidências antes de mexer em qualquer coisa"
     evitar:
     - "Discutir a vulnerabilidade em canal público"
+    - "Corrigir ou reiniciar antes de guardar as evidências"
+    tecnicas: [tec_analise_de_dependencias, tec_gestao_de_superficie_de_ataque, tec_logs_e_rastreamento]
     status: rascunho
     publico: false
   - id: pb_sec_tri_g1
@@ -751,9 +1131,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_tri_t2
-    exemplo: "Segurança entrega Classificação de risco de segurança. Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
-    resumo: "Reproduza em ambiente controlado e classifique pelo CVSS, pela exposição e pela exploração conhecida."
-    perguntas_chave: [pq_sec_tri_t2_1, pq_sec_tri_t2_2]
+    exemplo: "A requisição com payload aninhado derruba o parser no ambiente de homologação, sem tocar em produção. CVSS 8,1 (alta); o checkout é público na internet, então a exposição agrava a nota. Há prova de conceito pública desde a semana passada; o serviço lê dados de cartão tokenizados."
+    resumo: "Objetivo: reproduzir a falha em ambiente controlado e classificar o risco pelo CVSS, pela exposição e pela exploração conhecida."
+    perguntas_chave: [pq_sec_tri_t2_1, pq_sec_tri_t2_2, pq_sec_tri_t2_3]
+    fazer:
+    - "Reproduza só em ambiente controlado, nunca em produção"
+    - "Pontue pelo CVSS e ajuste pela exposição real do componente"
+    - "Verifique se existe prova de conceito pública"
+    evitar:
+    - "Classificar só pela nota do CVSS, sem olhar a exposição"
+    - "Testar a exploração em produção"
+    tecnicas: [tec_cvss, tec_modelagem_de_ameacas, tec_reproducao_minima]
     status: rascunho
     publico: false
   - id: pb_sec_tri_g2
@@ -782,14 +1170,22 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_con_g1
-    exemplo: "Segurança decide com Classificação de risco de segurança: «sim, conter já» leva a «Conter a exposição: WAF, bloqueio ou rotação de segredos»; «não, seguir para a correção» leva a «Sem contenção imediata». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
-    resumo: "Conter antes de corrigir quando o risco é alto: cada hora exposta conta."
+    exemplo: "Segurança decide com Classificação de risco: «sim, conter já» leva a «Conter a exposição: WAF, bloqueio ou rotação de segredos»; «não, seguir para a correção» leva a «Sem contenção imediata»."
+    resumo: "Conter antes de corrigir quando o risco é alto, a exposição é pública ou há segredo exposto: cada hora exposta conta."
     status: rascunho
     publico: false
   - id: pb_sec_con_t1
-    exemplo: "Segurança entrega Contenção de segurança. Contenção de segurança: Regra de WAF bloqueando o payload malicioso e rotação das chaves da API de cupons."
-    resumo: "A contenção é temporária: compra tempo para a correção na causa."
-    perguntas_chave: [pq_sec_con_t1_1]
+    exemplo: "Regra no WAF que bloqueia payloads com mais de 20 níveis de aninhamento no endpoint do checkout. Regra publicada no WAF por código versionado; o recurso de importação em lote fica desligado até a correção. Chave de API do provedor de pagamento rotacionada às 14h20 e a anterior revogada; quem fez e quando ficou no registro."
+    resumo: "Objetivo: reduzir a exposição agora, de forma temporária, para comprar tempo até a correção na causa."
+    perguntas_chave: [pq_sec_con_t1_1, pq_sec_con_t1_2, pq_sec_con_t1_3]
+    fazer:
+    - "Escolha a medida que reduz o risco sem derrubar o serviço"
+    - "Publique a regra ou o bloqueio por código versionado, para poder desfazer"
+    - "Rotacione e revogue qualquer segredo exposto e registre quando e por quem"
+    evitar:
+    - "Tratar a contenção como solução definitiva"
+    - "Rotacionar um segredo sem revogar o antigo"
+    tecnicas: [tec_patch_virtual, tec_kill_switch, tec_varredura_de_segredos]
     status: rascunho
     publico: false
   - id: pb_sec_con_e1
@@ -808,14 +1204,31 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_cor_t1
-    exemplo: "Dev entrega Teste de exploração. Teste de exploração: Teste que envia o JSON malicioso ao checkout e espera a recusa, não a execução."
-    resumo: "O teste falha com a vulnerabilidade e passa com a correção."
+    exemplo: "Teste que envia o payload aninhado ao parser e espera erro controlado em vez de queda do serviço. O teste falha na versão 2.3.1 e passa na 2.3.4, que já traz a correção do fornecedor."
+    resumo: "Objetivo: ter um teste que reproduz a exploração, falha com a vulnerabilidade e passa com a correção."
+    perguntas_chave: [pq_sec_cor_t1_1, pq_sec_cor_t1_2]
+    fazer:
+    - "Escreva o teste a partir do achado, com o payload que explora a falha"
+    - "Rode e confirme que falha na versão afetada"
+    - "Deixe o teste na suíte, para a falha não voltar"
+    evitar:
+    - "Escrever o teste depois da correção"
+    - "Teste que passa antes e depois"
+    tecnicas: [tec_teste_regressao, tec_tdd]
     status: rascunho
     publico: false
   - id: pb_sec_cor_t2
-    exemplo: "Dev entrega Código da correção e Entrega integrada. Código da correção: Tratamento de cupom expirado na consulta de saldo, 14 linhas, com o teste do cupom expirado verde."
-    resumo: "Corrija na causa e procure o mesmo padrão em outros serviços."
-    perguntas_chave: [pq_sec_cor_t2_1]
+    exemplo: "Limite de profundidade no parser de entrada do checkout e atualização da biblioteca para a versão 2.3.4. A busca achou a mesma biblioteca no serviço de pedidos e no de relatórios; os dois entram no mesmo PR. PR no ramo sec/correcao-restrita com o CVE, o teste de exploração e a lista de serviços atualizados."
+    resumo: "Objetivo: corrigir na causa, com o menor escopo, e procurar o mesmo padrão nos outros serviços antes de abrir o PR."
+    perguntas_chave: [pq_sec_cor_t2_1, pq_sec_cor_t2_2, pq_sec_cor_t2_3]
+    fazer:
+    - "Corrija na causa, não só no sintoma"
+    - "Procure o componente ou o padrão em todos os serviços"
+    - "Abra o PR em ramo restrito, com a causa, o teste e o risco"
+    evitar:
+    - "Corrigir só o serviço onde a falha apareceu"
+    - "Abrir o PR em ramo público antes de a versão corrigida sair"
+    tecnicas: [tec_devsecops, tec_analise_de_dependencias, tec_code_review, tec_estrategia_de_branches]
     status: rascunho
     publico: false
   - id: pb_sec_cor_e1
@@ -829,9 +1242,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_div_t1
-    exemplo: "Segurança entrega Avaliação de dados pessoais e Houve exposição de dados pessoais. Avaliação de dados pessoais: Sem exposição: logs mostram tentativas bloqueadas pela regra de WAF desde a primeira hora."
-    resumo: "A lei de proteção de dados define prazos de notificação: avalie cedo quem e o que foi exposto."
-    perguntas_chave: [pq_sec_div_t1_1]
+    exemplo: "Nomes e e-mails de até 12 mil clientes ficaram acessíveis por 9 dias; não havia dados de cartão. Houve exposição de dados pessoais; o jurídico confirmou o prazo legal de notificação contado da ciência do incidente."
+    resumo: "Objetivo: saber se houve exposição de dados pessoais, quais, de quantas pessoas e por quanto tempo, para decidir as notificações legais."
+    perguntas_chave: [pq_sec_div_t1_1, pq_sec_div_t1_2, pq_sec_div_t1_3]
+    fazer:
+    - "Levante quais dados, de quantas pessoas e por quanto tempo"
+    - "Registre se houve exposição, para o gate seguir o ramo certo"
+    - "Ouça o jurídico, que é quem conhece o prazo legal"
+    evitar:
+    - "Esperar a correção para só então avaliar a exposição"
+    - "Estimar o número de pessoas sem consultar os logs"
+    tecnicas: [tec_blast_radius, tec_mapa_de_interessados]
     status: rascunho
     publico: false
   - id: pb_sec_div_g1
@@ -840,15 +1261,29 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_div_t2
-    exemplo: "Segurança entrega Notificação regulatória. Notificação regulatória: Notificação à autoridade em até 3 dias úteis com a natureza dos dados e as medidas tomadas."
-    resumo: "A notificação diz o que aconteceu, quais dados, quem foi afetado e o que foi feito."
+    exemplo: "Texto para a autoridade e para os titulares, revisado pelo jurídico antes do envio. Envio à autoridade no segundo dia útil e e-mail aos titulares no mesmo dia, com protocolo guardado."
+    resumo: "Objetivo: notificar a autoridade e os titulares, dentro do prazo legal, dizendo o que houve, quais dados, quem foi afetado e o que foi feito."
+    perguntas_chave: [pq_sec_div_t2_1, pq_sec_div_t2_2]
+    fazer:
+    - "Redija com o jurídico antes de enviar"
+    - "Envie dentro do prazo e guarde o protocolo"
+    evitar:
+    - "Notificar sem dizer quais dados foram expostos"
+    - "Deixar o prazo correr enquanto a correção não sai"
+    tecnicas: [tec_comunicacao_incidente]
     status: rascunho
     publico: false
   - id: pb_sec_div_t3
-    exemplo: "Segurança entrega Aviso de segurança. Aviso de segurança: Aviso aos times: dependência atualizada no checkout; nenhum dado exposto; atualizar também nos serviços X e Y."
-    resumo: "Divulgação responsável: o suficiente para quem precisa agir, sem ensinar a explorar."
+    exemplo: "Aviso diz que a biblioteca foi atualizada para a 2.3.4 e pede que os times atualizem seus serviços, sem descrever como explorar. Aviso publicado no canal de engenharia e enviado ao suporte, com o texto que ele pode repetir ao cliente."
+    resumo: "Objetivo: informar, de forma responsável, o que foi corrigido para quem precisa agir, sem ensinar a explorar."
+    perguntas_chave: [pq_sec_div_t3_1, pq_sec_div_t3_2]
+    fazer:
+    - "Diga o que foi corrigido, em que versão e o que cada time deve fazer"
+    - "Dê ao suporte um texto que ele possa repetir"
     evitar:
     - "Publicar detalhes de exploração antes de todos corrigirem"
+    - "Avisar só o time de engenharia e esquecer o suporte"
+    tecnicas: [tec_comunicacao_incidente, tec_mapa_de_interessados]
     status: rascunho
     publico: false
   - id: pb_sec_div_e1
@@ -930,6 +1365,51 @@ playbooks:
   - id: pb_sec_orq_e4
     exemplo: "A demanda termina em «incidente_acionado»: incidente acionado em produção."
     resumo: "Incidente acionado em produção. Fim da demanda."
+    status: rascunho
+    publico: false
+  - id: pb_sec_tri_g3
+    exemplo: "Segurança decide com Achado de segurança e Classificação de risco: «sim, expor segredo é vulnerabilidade confirmada» leva a «Vulnerabilidade confirmada»; «não» leva a «É uma vulnerabilidade real?». Por exemplo, uma chave de API achada num repositório público."
+    resumo: "Segredo exposto é vulnerabilidade confirmada, qualquer que seja a severidade: segue direto para a contenção e a rotação."
+    status: rascunho
+    publico: false
+  - id: pb_sec_con_g2
+    exemplo: "Segurança confere Contenção de segurança e Classificação de risco: «sim, exposição reduzida e comprovada» leva a «Exposição contida»; «não, aplicar nova contenção» volta a «Conter a exposição». Por exemplo, a regra do WAF barrou os payloads de teste."
+    resumo: "Só segue para a correção quem consegue provar que a exposição caiu; sem prova, a correção andaria com a falha ainda aberta."
+    status: rascunho
+    publico: false
+  - id: pb_sec_div_g2
+    exemplo: "Segurança confere Achado de segurança e Código da correção: «sim, publicar o aviso» leva a «Publicar o aviso de segurança»; «não, avisar em privado e combinar o prazo» leva a «Avisar em privado os afetados». Por exemplo, três clientes ainda na versão afetada."
+    resumo: "Divulgar antes de a correção chegar a todos entrega o roteiro do ataque: sem correção, avise em privado e combine o prazo."
+    status: rascunho
+    publico: false
+  - id: pb_sec_div_t4
+    exemplo: "Três clientes que rodam a versão afetada e o fornecedor da biblioteca; divulgação combinada para dali a 7 dias. E-mail individual aos três clientes, com o passo a passo de atualização e um contato direto."
+    resumo: "Objetivo: avisar em privado quem ainda não pode corrigir e combinar a data da divulgação, para ninguém saber da falha antes da correção."
+    perguntas_chave: [pq_sec_div_t4_1, pq_sec_div_t4_2]
+    fazer:
+    - "Liste quem roda a versão afetada"
+    - "Combine uma data e cumpra"
+    evitar:
+    - "Divulgar em público enquanto há afetados sem correção"
+    tecnicas: [tec_mapa_de_interessados, tec_comunicacao_incidente]
+    status: rascunho
+    publico: false
+  - id: pb_sec_div_g3
+    exemplo: "Segurança confere Achado de segurança e Classificação de risco: «sim, varrer variantes» leva a «Varrer variantes da mesma classe de falha»; «não, encerrar» leva a «Divulgado». Por exemplo, a mesma chamada sem limite em outros repositórios."
+    resumo: "Corrigir uma instância e esquecer a classe é a causa mais comum de a mesma falha voltar."
+    status: rascunho
+    publico: false
+  - id: pb_sec_div_t5
+    exemplo: "Classe: entrada aninhada sem limite de profundidade. Padrão: chamada ao parser sem a opção de limite. A varredura achou 4 chamadas sem limite em 3 repositórios; cada uma virou item no rastreador."
+    resumo: "Objetivo: descobrir onde mais a mesma classe de falha existe e abrir item para cada ocorrência."
+    perguntas_chave: [pq_sec_div_t5_1, pq_sec_div_t5_2]
+    fazer:
+    - "Descreva a classe e o padrão de código"
+    - "Varra todos os repositórios, não só o afetado"
+    - "Abra um item no rastreador para cada ocorrência"
+    evitar:
+    - "Varrer só o repositório onde a falha foi achada"
+    tecnicas: [tec_analise_estatica]
     status: rascunho
     publico: false
 
@@ -1017,5 +1497,138 @@ perguntas:
   - id: pq_sec_orq_s0_1
     texto: "De onde veio o achado e quem mais sabe dele?"
     depende_de: [sec_orq_s0]
+    status: rascunho
+    publico: false
+  - id: pq_sec_tri_t1_2
+    responde_com: [tec_gestao_de_superficie_de_ataque]
+    registra_em: [achado_de_seguranca]
+    texto: "Por qual origem o achado chegou: varredura, teste de intrusão, recompensa por bugs, alerta ou CVE de dependência?"
+    depende_de: [sec_tri_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_tri_t1_3
+    responde_com: [tec_logs_e_rastreamento]
+    registra_em: [achado_de_seguranca]
+    texto: "As evidências (logs, requisições, capturas) estão guardadas em local com acesso restrito?"
+    depende_de: [sec_tri_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_tri_t2_3
+    responde_com: [tec_reproducao_minima]
+    registra_em: [classificacao_de_risco]
+    texto: "A falha foi reproduzida em ambiente controlado, e com que resultado?"
+    depende_de: [sec_tri_t2]
+    status: rascunho
+    publico: false
+  - id: pq_sec_con_t1_2
+    responde_com: [tec_kill_switch]
+    registra_em: [contencao_de_seguranca]
+    texto: "A medida pode ser desfeita sem nova implantação, se atrapalhar o serviço?"
+    depende_de: [sec_con_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_con_t1_3
+    responde_com: [tec_varredura_de_segredos]
+    registra_em: [registro_de_rotacao_de_segredos]
+    texto: "Que segredos estavam expostos, e todos foram rotacionados e revogados?"
+    depende_de: [sec_con_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_cor_t1_1
+    responde_com: [tec_teste_regressao]
+    registra_em: [teste_de_exploracao]
+    texto: "O teste usa o payload que explora a falha de verdade?"
+    depende_de: [sec_cor_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_cor_t1_2
+    responde_com: [tec_tdd]
+    registra_em: [teste_de_exploracao]
+    texto: "O teste falha na versão afetada?"
+    depende_de: [sec_cor_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_cor_t2_2
+    responde_com: [tec_code_review]
+    registra_em: [codigo_da_correcao]
+    texto: "A correção trata a causa ou só esconde o sintoma?"
+    depende_de: [sec_cor_t2]
+    status: rascunho
+    publico: false
+  - id: pq_sec_cor_t2_3
+    responde_com: [tec_estrategia_de_branches]
+    registra_em: [entrega_integrada]
+    texto: "O PR está em ramo restrito, sem pistas da falha para quem não precisa?"
+    depende_de: [sec_cor_t2]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t1_2
+    responde_com: [tec_blast_radius]
+    registra_em: [avaliacao_de_dados_pessoais]
+    texto: "Houve exposição de dados pessoais, sim ou não?"
+    depende_de: [sec_div_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t1_3
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [avaliacao_de_dados_pessoais]
+    texto: "Quem do jurídico confirmou o prazo legal de notificação e a data de onde ele conta?"
+    depende_de: [sec_div_t1]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t2_1
+    responde_com: [tec_comunicacao_incidente]
+    registra_em: [notificacao_regulatoria]
+    texto: "A notificação diz o que houve, quais dados, quem foi afetado e o que foi feito?"
+    depende_de: [sec_div_t2]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t2_2
+    responde_com: [tec_comunicacao_incidente]
+    registra_em: [notificacao_regulatoria]
+    texto: "O envio foi dentro do prazo, e o protocolo está guardado?"
+    depende_de: [sec_div_t2]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t3_1
+    responde_com: [tec_comunicacao_incidente]
+    registra_em: [aviso_de_seguranca]
+    texto: "O aviso diz o que foi corrigido e o que cada time deve fazer, sem descrever como explorar?"
+    depende_de: [sec_div_t3]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t3_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [aviso_de_seguranca]
+    texto: "O suporte tem um texto pronto para responder o cliente?"
+    depende_de: [sec_div_t3]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t4_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [plano_de_divulgacao_coordenada]
+    texto: "Quem ainda roda a versão afetada e precisa ser avisado antes do público?"
+    depende_de: [sec_div_t4]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t4_2
+    responde_com: [tec_comunicacao_incidente]
+    registra_em: [plano_de_divulgacao_coordenada]
+    texto: "Qual é a data combinada para divulgar, e quem a confirmou?"
+    depende_de: [sec_div_t4]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t5_1
+    responde_com: [tec_analise_estatica]
+    registra_em: [analise_de_variantes]
+    texto: "Qual é o padrão de código que causou a falha?"
+    depende_de: [sec_div_t5]
+    status: rascunho
+    publico: false
+  - id: pq_sec_div_t5_2
+    responde_com: [tec_analise_estatica]
+    registra_em: [analise_de_variantes]
+    texto: "Quantas ocorrências a varredura achou, e cada uma virou item no rastreador?"
+    depende_de: [sec_div_t5]
     status: rascunho
     publico: false
