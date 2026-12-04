@@ -10,8 +10,8 @@
 - [x] 4. Enriquecer `spike` _(R2)_
 - [x] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
   - `chore`, `infraestrutura` e `teste_qa` feitas.
-- [ ] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
-  - `documentacao`, `descontinuacao` e `migracao` feitas. Falta `divida_tecnica`.
+- [x] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
+  - As 4 demandas feitas.
 - [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
 - [ ] 9. Aplicar a reclassificação aprovada (renomeação com redirecionamento no `ids.lock.json`) _(R4.1, R4.2)_
