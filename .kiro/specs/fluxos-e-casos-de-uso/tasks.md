@@ -12,7 +12,7 @@
   - `chore`, `infraestrutura` e `teste_qa` feitas.
 - [x] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
   - As 4 demandas feitas.
-- [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_ . `bug` feito: objetivo e perguntas em todas as tarefas, gates `bug_tri_g6`, `bug_tri_g7` (retorno para segurança), `bug_tri_g8`, `bug_cor_g1`, tarefas `bug_tri_t8`, `bug_tri_t9`, `bug_cor_t3`; faltam `incidente` e `feature`
+- [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_ . `bug` feito: objetivo e perguntas em todas as tarefas, gates `bug_tri_g6`, `bug_tri_g7` (retorno para segurança), `bug_tri_g8`, `bug_cor_g1`, tarefas `bug_tri_t8`, `bug_tri_t9`, `bug_cor_t3`; `incidente` feito (gates `inc_tri_g2` com acionamento paralelo de segurança, `inc_mit_g3`, `inc_com_g2`, `inc_enc_g1`); falta `feature`
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
 - [ ] 9. Aplicar a reclassificação aprovada (renomeação com redirecionamento no `ids.lock.json`) _(R4.1, R4.2)_
 - [ ] 10. Completar funcionalidades e categorias dos casos sem elas, e definir cada funcionalidade _(R4.3, R4.4)_
