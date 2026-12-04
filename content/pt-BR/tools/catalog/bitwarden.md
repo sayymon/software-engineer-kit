@@ -18,12 +18,12 @@ categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
 funcionalidades: []
 casosDeUso:
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
-  - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
+  - "[[organizar_a_casa_e_proteger_a_familia|Organizar a casa e proteger as contas da família]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
   - "[[base_de_conhecimento_pessoal|Base de conhecimento pessoal]]"
   - "[[celular_android_e_ios|Celular (Android e iOS)]]"
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
@@ -94,7 +94,7 @@ destaques:
     variacao: casa-seguranca-monitoramento
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: casa_e_familia_pessoa_fisica
+  - casoDeUso: organizar_a_casa_e_proteger_a_familia
     variacao: familia-arquivo-fotos-senhas
     nivel: custo-beneficio
     criterio: não verificado
@@ -118,7 +118,7 @@ destaques:
     variacao: pc-utilitarios-seguranca
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+  - casoDeUso: proteger_contas_e_navegacao_pessoais
     variacao: priv-navegador-celular
     nivel: custo-beneficio
     criterio: não verificado

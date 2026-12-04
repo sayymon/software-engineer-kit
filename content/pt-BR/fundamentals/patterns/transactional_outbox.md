@@ -62,7 +62,7 @@ casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
 variacoes:
   - arq-mensageria
 notaCompleta: []

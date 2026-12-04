@@ -12,12 +12,12 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []
@@ -43,7 +43,7 @@ destaques:
   - categoria: pagamentos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: comercio_local_pequena_empresa
+  - casoDeUso: controlar_vendas_e_estoque_de_loja_local
     variacao: comercio-pagamentos-vendas
     nivel: qualidade-maxima
     criterio: não verificado
@@ -51,11 +51,11 @@ destaques:
     variacao: curso-checkout
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: loja_virtual_pequena_empresa
+  - casoDeUso: abrir_e_operar_loja_online
     variacao: loja-pagamento-pos-venda
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: marketplace_e_plataformas_grande_empresa
+  - casoDeUso: conectar_vendedores_e_compradores_em_escala
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: operacao_de_loja_virtual

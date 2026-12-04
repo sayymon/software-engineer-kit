@@ -11,9 +11,9 @@ categorias:
   - "[[crm|CRM]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
-  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
+  - "[[estruturar_escritorio_de_servicos|Estruturar um escritório de serviços profissionais]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
@@ -41,10 +41,10 @@ destaques:
   - categoria: crm
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: clinica_e_consultorio_pequena_empresa
+  - casoDeUso: organizar_atendimento_e_prontuario
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: servicos_profissionais_pequena_empresa
+  - casoDeUso: estruturar_escritorio_de_servicos
     variacao: servicos-crm-conhecimento
     nivel: qualidade-maxima
     criterio: não verificado

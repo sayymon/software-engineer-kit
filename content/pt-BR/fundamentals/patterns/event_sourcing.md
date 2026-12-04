@@ -59,8 +59,8 @@ padroes:
   - "[[saga_coreografada|SAGA Coreografada]]"
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
+  - "[[operar_produto_financeiro|Fintech (média empresa)]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 variacoes:
   - arq-escolha-dados

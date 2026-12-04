@@ -12,13 +12,13 @@ categorias:
   - "[[erp|ERP]]"
 funcionalidades: []
 casosDeUso:
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[conectar_planta_fornecedores_e_financas|Conectar planta, fornecedores e finanças ao ERP corporativo]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
-  - "[[restaurante_e_delivery_pequena_empresa|Restaurante e delivery (pequena empresa)]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
+  - "[[gerir_pedidos_e_entrega_de_restaurante|Gerir pedidos, estoque e relacionamento de restaurante e delivery]]"
 modelos: []
 modeloContratacao:
   - enterprise
@@ -44,24 +44,24 @@ destaques:
   - categoria: erp
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: agronegocio_grande_empresa
+  - casoDeUso: analisar_safras_e_operacao_de_campo
     variacao: agro-imagens-erp
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: comercio_local_pequena_empresa
+  - casoDeUso: controlar_vendas_e_estoque_de_loja_local
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: financas_fiscal_e_contabilidade
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: industria_e_supply_chain_grande_empresa
+  - casoDeUso: conectar_planta_fornecedores_e_financas
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: industria_media_empresa
+  - casoDeUso: coletar_dados_do_chao_de_fabrica
     variacao: industria-erp-indicadores
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: restaurante_e_delivery_pequena_empresa
+  - casoDeUso: gerir_pedidos_e_entrega_de_restaurante
     nivel: qualidade-maxima
     criterio: não verificado
 ---

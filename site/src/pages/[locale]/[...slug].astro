@@ -2,14 +2,19 @@
 // SPDX-License-Identifier: MIT
 // One route for every page of a locale: entity pages and the generated listings (see render/routes.ts).
 import Base from '../../layouts/Base.astro';
-import { buildLocales, ctxFor, siteIndex } from '../../common/kit';
-import { areaDeRota, siteRoutes } from '../../common/render/routes';
+import { buildLocales, ctxFor, redirecionamentos, siteIndex } from '../../common/kit';
+import { areaDeRota, rotasDeRedirecionamento, siteRoutes } from '../../common/render/routes';
 import { renderEntity } from '../../notas';
 import { renderLayer, renderLicenses, renderSection } from '../../common/render/layers';
 import { renderJourneys } from '../../journeys';
 import { renderArea, renderFluxos } from '../../common/render/areas';
 export function getStaticPaths() {
-  return buildLocales().flatMap((locale) => siteRoutes(siteIndex(locale)).map((route) => ({ params: { locale, slug: route.slug }, props: { route } })));
+  return buildLocales().flatMap((locale) =>
+    [...siteRoutes(siteIndex(locale)), ...rotasDeRedirecionamento(siteIndex(locale), redirecionamentos())].map((route) => ({
+      params: { locale, slug: route.slug },
+      props: { route },
+    })),
+  );
 }
 const locale = Astro.params.locale as 'pt-BR' | 'en';
 const { route } = Astro.props;
@@ -57,6 +62,15 @@ switch (route.kind) {
     layer = 'fundamentals';
     tipo = 'licenses';
     break;
+  case 'redirect': {
+    const destino = ctx.href(route.para);
+    const alvo = ctx.index.byRoute.get(route.para);
+    title = alvo?.nome ?? route.para;
+    html = `<meta http-equiv="refresh" content="0; url=${destino}"><p>${ctx.t('redirect.moved')} <a href="${destino}">${title}</a></p>`;
+    layer = alvo?.layer ?? 'site';
+    tipo = 'redirect';
+    break;
+  }
   case 'area':
     html = String(route.area === 'journeys' ? renderJourneys(ctx) : route.area === 'flows' ? renderFluxos(ctx) : renderArea(ctx, route.area));
     title = ctx.t(`nav.area.${route.area}`);

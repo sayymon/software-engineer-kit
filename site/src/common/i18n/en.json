@@ -882,6 +882,7 @@
   "flow.resumo.faz": "Who does it",
   "flow.resumo.aprova": "Who approves",
   "flow.resumo.consulta": "Who is consulted",
+  "redirect.moved": "This page has moved:",
   "flow.resumo.recebe": "Receives",
   "flow.resumo.de": "made in {raias}",
   "flow.resumo.de_fora": "comes from outside the demand",

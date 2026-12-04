@@ -15,7 +15,7 @@ casosDeUso:
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
   - "[[edicao_e_retoque_de_foto|Edição e retoque de foto]]"
   - "[[logo_e_identidade_visual|Logo e identidade visual]]"
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
   - "[[criacao_de_imagens|Criação de imagens]]"
   - "[[gestao_de_redes_sociais|Gestão de redes sociais]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
@@ -48,7 +48,7 @@ destaques:
   - categoria: edicao_imagem
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+  - casoDeUso: produzir_conteudo_para_redes_sociais
     variacao: criador-imagem-design
     nivel: qualidade-maxima
     criterio: não verificado

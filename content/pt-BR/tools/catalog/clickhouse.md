@@ -12,11 +12,11 @@ categorias:
   - "[[warehouse_lakehouse|Data warehouse e lakehouse]]"
 funcionalidades: []
 casosDeUso:
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
-  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
+  - "[[conectar_planta_fornecedores_e_financas|Conectar planta, fornecedores e finanças ao ERP corporativo]]"
 modelos: []
 modeloContratacao:
   - open-source

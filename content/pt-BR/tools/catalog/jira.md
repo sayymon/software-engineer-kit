@@ -11,9 +11,9 @@ categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -42,14 +42,14 @@ destaques:
   - categoria: gestao_projetos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: agencia_e_freelancer_pequena_empresa
+  - casoDeUso: entregar_projetos_de_design_e_sites
     variacao: agencia-projetos-contratos
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: gestao_de_tarefas_e_projetos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: trabalho_remoto_pessoa_fisica
+  - casoDeUso: organizar_o_trabalho_remoto
     variacao: remoto-gestao-tarefas
     nivel: qualidade-maxima
     criterio: não verificado

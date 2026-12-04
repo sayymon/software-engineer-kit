@@ -59,8 +59,8 @@ padroes:
 casosDeUso:
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

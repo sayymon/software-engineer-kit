@@ -12,9 +12,9 @@ categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
+  - "[[analisar_dados_clinicos_e_de_pesquisa|Analisar dados clínicos e de pesquisa com rastreabilidade]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -50,7 +50,7 @@ destaques:
     variacao: migra-nuvem
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_hospitais_media_empresa
+  - casoDeUso: hospedar_sistemas_de_saude_com_seguranca
     nivel: qualidade-maxima
     criterio: não verificado
 ---

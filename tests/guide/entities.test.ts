@@ -93,9 +93,9 @@ describe('entities derived from the guide YAML', () => {
     expect(papel).toBeDefined();
   });
   it('keeps the ids of the committed lock and locks every derived id', () => {
-    const lock = JSON.parse(readFileSync(`${root}content/ids.lock.json`, 'utf8')) as { entities: string[] };
+    const lock = JSON.parse(readFileSync(`${root}content/ids.lock.json`, 'utf8')) as { entities: string[]; redirecionamentos?: Record<string, string> };
     const ids = new Set(entities.map((e) => e.id));
-    for (const id of lock.entities) expect(ids.has(id), id).toBe(true);
+    for (const id of lock.entities) expect(ids.has(id) || ids.has(lock.redirecionamentos?.[id] ?? ''), id).toBe(true);
     const locked = new Set(lock.entities);
     for (const e of derived) expect(locked.has(e.id), e.id).toBe(true);
   });

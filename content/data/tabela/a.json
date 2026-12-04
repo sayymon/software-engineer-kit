@@ -417,7 +417,7 @@
     "nota": "CI/CD open source baseado em containers e pipelines em YAML.",
     "casosDeUso": [
       "pipelines_de_ci_e_cd",
-      "software_b2b_media_empresa"
+      "entregar_produto_b2b"
     ]
   },
   {
@@ -461,14 +461,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "software_b2b_media_empresa",
+        "casoDeUso": "entregar_produto_b2b",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "pipelines_de_ci_e_cd",
-      "software_b2b_media_empresa"
+      "entregar_produto_b2b"
     ]
   },
   {
@@ -1031,8 +1031,8 @@
       "depuracao_e_correcao_de_bugs",
       "observabilidade_em_producao",
       "resposta_a_incidentes",
-      "software_b2b_media_empresa",
-      "telecom_grande_empresa",
+      "entregar_produto_b2b",
+      "tratar_eventos_e_telemetria_de_rede",
       "testes_de_software_e_qa"
     ],
     "destaques": [
@@ -1106,13 +1106,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "software_b2b_media_empresa",
+        "casoDeUso": "entregar_produto_b2b",
         "variacao": "b2b-operacao-cobranca",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "telecom_grande_empresa",
+        "casoDeUso": "tratar_eventos_e_telemetria_de_rede",
         "variacao": "telecom-operacao-suporte",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
@@ -1122,8 +1122,8 @@
       "depuracao_e_correcao_de_bugs",
       "observabilidade_em_producao",
       "resposta_a_incidentes",
-      "software_b2b_media_empresa",
-      "telecom_grande_empresa"
+      "entregar_produto_b2b",
+      "tratar_eventos_e_telemetria_de_rede"
     ]
   },
   {
@@ -1179,13 +1179,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "software_b2b_media_empresa",
+        "casoDeUso": "entregar_produto_b2b",
         "variacao": "b2b-operacao-cobranca",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "telecom_grande_empresa",
+        "casoDeUso": "tratar_eventos_e_telemetria_de_rede",
         "variacao": "telecom-operacao-suporte",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
@@ -1201,8 +1201,8 @@
       "depuracao_e_correcao_de_bugs",
       "observabilidade_em_producao",
       "resposta_a_incidentes",
-      "software_b2b_media_empresa",
-      "telecom_grande_empresa",
+      "entregar_produto_b2b",
+      "tratar_eventos_e_telemetria_de_rede",
       "testes_de_software_e_qa"
     ]
   },
@@ -1976,7 +1976,7 @@
     ],
     "nota": "Editor visual open source que altera código React e Tailwind.",
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2014,7 +2014,7 @@
       }
     ],
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2051,7 +2051,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "casoDeUso": "entregar_projetos_de_design_e_sites",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2067,7 +2067,7 @@
       }
     ],
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2104,7 +2104,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "casoDeUso": "entregar_projetos_de_design_e_sites",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
@@ -2120,7 +2120,7 @@
       }
     ],
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2157,7 +2157,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "casoDeUso": "entregar_projetos_de_design_e_sites",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -2173,7 +2173,7 @@
       }
     ],
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2210,7 +2210,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "agencia_e_freelancer_pequena_empresa",
+        "casoDeUso": "entregar_projetos_de_design_e_sites",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
@@ -2232,7 +2232,7 @@
       }
     ],
     "casosDeUso": [
-      "agencia_e_freelancer_pequena_empresa",
+      "entregar_projetos_de_design_e_sites",
       "design_de_interfaces_e_prototipo",
       "prototipacao_de_front_end"
     ]
@@ -2845,13 +2845,13 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "startup_saas_inicial_pequena_empresa",
+        "casoDeUso": "lancar_produto_saas_com_pouca_equipe",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "startup_saas_inicial_pequena_empresa"
+      "lancar_produto_saas_com_pouca_equipe"
     ]
   },
   {
@@ -3221,7 +3221,7 @@
     ],
     "nota": "Framework HTTP Go popular e rápido.",
     "casosDeUso": [
-      "startup_saas_inicial_pequena_empresa"
+      "lancar_produto_saas_com_pouca_equipe"
     ]
   },
   {
@@ -4021,8 +4021,8 @@
     ],
     "nota": "Apps nativos com JavaScript e TypeScript sem WebView.",
     "casosDeUso": [
-      "educacao_e_edtech_media_empresa",
-      "logistica_media_empresa"
+      "construir_produto_educacional",
+      "rastrear_entregas_e_frotas"
     ]
   },
   {
@@ -4092,20 +4092,20 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "casoDeUso": "construir_produto_educacional",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "logistica_media_empresa",
+        "casoDeUso": "rastrear_entregas_e_frotas",
         "variacao": "logistica-app-motorista",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "educacao_e_edtech_media_empresa",
-      "logistica_media_empresa"
+      "construir_produto_educacional",
+      "rastrear_entregas_e_frotas"
     ]
   },
   {
@@ -4136,8 +4136,8 @@
     ],
     "nota": "Plataforma e ferramentas sobre React Native com serviços de build.",
     "casosDeUso": [
-      "educacao_e_edtech_media_empresa",
-      "logistica_media_empresa"
+      "construir_produto_educacional",
+      "rastrear_entregas_e_frotas"
     ]
   },
   {
@@ -4209,20 +4209,20 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "educacao_e_edtech_media_empresa",
+        "casoDeUso": "construir_produto_educacional",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "logistica_media_empresa",
+        "casoDeUso": "rastrear_entregas_e_frotas",
         "variacao": "logistica-app-motorista",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "educacao_e_edtech_media_empresa",
-      "logistica_media_empresa"
+      "construir_produto_educacional",
+      "rastrear_entregas_e_frotas"
     ]
   },
   {
@@ -4507,9 +4507,9 @@
     ],
     "casosDeUso": [
       "analise_de_dados_e_bi",
-      "bancos_e_seguros_grande_empresa",
+      "sustentar_sistemas_financeiros_em_escala",
       "engenharia_de_dados_e_etl",
-      "industria_e_supply_chain_grande_empresa"
+      "conectar_planta_fornecedores_e_financas"
     ]
   },
   {
@@ -4674,7 +4674,7 @@
     "nota": "Gradient boosting eficiente para dados tabulares.",
     "casosDeUso": [
       "aprendizado_de_ml",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -4706,7 +4706,7 @@
     "nota": "Gradient boosting rápido e leve em memória.",
     "casosDeUso": [
       "aprendizado_de_ml",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -4748,7 +4748,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "casoDeUso": "analisar_dados_clinicos_e_de_pesquisa",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
@@ -4756,7 +4756,7 @@
     "casosDeUso": [
       "aprendizado_de_ml",
       "modelos_de_decisao_e_fine_tuning",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -4803,14 +4803,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "casoDeUso": "analisar_dados_clinicos_e_de_pesquisa",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "aprendizado_de_ml",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -4864,7 +4864,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "casoDeUso": "analisar_dados_clinicos_e_de_pesquisa",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -4872,7 +4872,7 @@
     "casosDeUso": [
       "aprendizado_de_ml",
       "modelos_de_decisao_e_fine_tuning",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -4926,7 +4926,7 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "saude_e_farmaceutico_grande_empresa",
+        "casoDeUso": "analisar_dados_clinicos_e_de_pesquisa",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
@@ -4934,7 +4934,7 @@
     "casosDeUso": [
       "aprendizado_de_ml",
       "modelos_de_decisao_e_fine_tuning",
-      "saude_e_farmaceutico_grande_empresa"
+      "analisar_dados_clinicos_e_de_pesquisa"
     ]
   },
   {
@@ -6319,11 +6319,11 @@
       }
     ],
     "casosDeUso": [
-      "bancos_e_seguros_grande_empresa",
-      "fintech_media_empresa",
+      "sustentar_sistemas_financeiros_em_escala",
+      "operar_produto_financeiro",
       "gestao_de_segredos_e_credenciais",
       "seguranca_de_codigo_e_dependencias",
-      "setor_publico_grande_empresa"
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -6666,7 +6666,7 @@
     ],
     "nota": "Plano de estudo de ciência da computação para entrevistas técnicas.",
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -6694,7 +6694,7 @@
     ],
     "nota": "Implementações de algoritmos clássicos em Python.",
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -6728,14 +6728,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "variacao": "estudo-transicao-carreira",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -6769,14 +6769,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "variacao": "estudo-transicao-carreira",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -6810,14 +6810,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "variacao": "estudo-transicao-carreira",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -6851,14 +6851,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "variacao": "estudo-transicao-carreira",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -7080,8 +7080,8 @@
     "nota": "Servidor compatível com Bitwarden, leve e self-hosted.",
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica",
-      "setor_publico_grande_empresa"
+      "organizar_a_casa_e_proteger_a_familia",
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -7126,8 +7126,8 @@
     "casosDeUso": [
       "automacao_da_casa_inteligente",
       "automacao_no_code_de_fluxos",
-      "casa_e_familia_pessoa_fisica",
-      "setor_publico_grande_empresa"
+      "organizar_a_casa_e_proteger_a_familia",
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -7169,21 +7169,21 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "variacao": "familia-arquivo-fotos-senhas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "setor_publico_grande_empresa",
+        "casoDeUso": "prover_servicos_digitais_publicos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica",
-      "setor_publico_grande_empresa"
+      "organizar_a_casa_e_proteger_a_familia",
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -7225,21 +7225,21 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "casa_e_familia_pessoa_fisica",
+        "casoDeUso": "organizar_a_casa_e_proteger_a_familia",
         "variacao": "familia-arquivo-fotos-senhas",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "setor_publico_grande_empresa",
+        "casoDeUso": "prover_servicos_digitais_publicos",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "automacao_da_casa_inteligente",
-      "casa_e_familia_pessoa_fisica",
-      "setor_publico_grande_empresa"
+      "organizar_a_casa_e_proteger_a_familia",
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -7291,14 +7291,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "setor_publico_grande_empresa",
+        "casoDeUso": "prover_servicos_digitais_publicos",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "prototipacao_de_front_end",
-      "setor_publico_grande_empresa"
+      "prover_servicos_digitais_publicos"
     ]
   },
   {
@@ -9937,7 +9937,7 @@
     "nota": "Currículo full-stack gratuito e open source.",
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -9973,7 +9973,7 @@
     ],
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -10013,14 +10013,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -10060,14 +10060,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "nivel": "custo-beneficio",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -10107,14 +10107,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {
@@ -10154,14 +10154,14 @@
         "criterio": "não verificado"
       },
       {
-        "casoDeUso": "estudos_e_carreira_pessoa_fisica",
+        "casoDeUso": "montar_trilha_de_estudos_em_tecnologia",
         "nivel": "qualidade-maxima",
         "criterio": "não verificado"
       }
     ],
     "casosDeUso": [
       "estudo_e_aprendizado",
-      "estudos_e_carreira_pessoa_fisica"
+      "montar_trilha_de_estudos_em_tecnologia"
     ]
   },
   {

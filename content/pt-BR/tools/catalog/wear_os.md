@@ -12,7 +12,7 @@ categorias:
   - "[[wearables_oculos|Wearables e óculos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos: []
 modeloContratacao:
@@ -40,7 +40,7 @@ destaques:
   - categoria: wearables_oculos
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: saude_e_rotina_pessoa_fisica
+  - casoDeUso: acompanhar_sono_atividade_e_habitos
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: wearables_e_oculos_inteligentes

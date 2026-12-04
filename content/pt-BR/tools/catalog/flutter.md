@@ -12,9 +12,9 @@ categorias:
   - "[[frameworks_desktop|Frameworks de desktop]]"
 funcionalidades: []
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -48,10 +48,10 @@ destaques:
   - categoria: frameworks_mobile
     nivel: essencial
     criterio: não verificado
-  - casoDeUso: educacao_e_edtech_media_empresa
+  - casoDeUso: construir_produto_educacional
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: logistica_media_empresa
+  - casoDeUso: rastrear_entregas_e_frotas
     variacao: logistica-app-motorista
     nivel: custo-beneficio
     criterio: não verificado

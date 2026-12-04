@@ -12,7 +12,7 @@ categorias:
   - "[[traducao_idiomas|Tradução e idiomas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
   - "[[revisao_e_correcao_de_texto|Revisão e correção de texto]]"
   - "[[traducao_de_textos|Tradução de textos]]"

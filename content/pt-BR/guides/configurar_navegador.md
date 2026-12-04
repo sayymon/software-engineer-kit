@@ -529,8 +529,8 @@ grupo: Configurar o ambiente
 stacks:
   - "[[fluxo_dev_assistido_ia|Fluxo de desenvolvimento assistido por IA]]"
 casosDeUso:
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
 variacoes:
   - priv-navegador-celular
   - priv-contas-senhas

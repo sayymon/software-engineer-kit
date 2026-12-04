@@ -12,10 +12,10 @@ categorias:
   - "[[aplicativos_self_hosted|Aplicativos self-hosted]]"
 funcionalidades: []
 casosDeUso:
-  - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
+  - "[[organizar_a_casa_e_proteger_a_familia|Organizar a casa e proteger as contas da família]]"
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
 modelos: []
 modeloContratacao:
   - open-source
@@ -46,7 +46,7 @@ destaques:
     variacao: casa-servidor-proprio
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: setor_publico_grande_empresa
+  - casoDeUso: prover_servicos_digitais_publicos
     nivel: custo-beneficio
     criterio: não verificado
 ---

@@ -12,8 +12,8 @@ categorias:
 funcionalidades: []
 casosDeUso:
   - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -41,7 +41,7 @@ destaques:
   - categoria: gestao_projetos
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: agencia_e_freelancer_pequena_empresa
+  - casoDeUso: entregar_projetos_de_design_e_sites
     variacao: agencia-projetos-contratos
     nivel: custo-beneficio
     criterio: não verificado
@@ -52,7 +52,7 @@ destaques:
     variacao: tarefas-lista-pessoal
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: trabalho_remoto_pessoa_fisica
+  - casoDeUso: organizar_o_trabalho_remoto
     variacao: remoto-gestao-tarefas
     nivel: custo-beneficio
     criterio: não verificado

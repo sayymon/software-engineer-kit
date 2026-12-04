@@ -12,11 +12,11 @@ categorias:
   - "[[edicao_video|Edição de vídeo]]"
 funcionalidades: []
 casosDeUso:
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
   - "[[narracao_de_voz|Narração de voz]]"
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[producao_de_video|Produção de vídeo]]"
@@ -47,7 +47,7 @@ destaques:
   - categoria: edicao_video
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+  - casoDeUso: produzir_conteudo_para_redes_sociais
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: curso_e_infoproduto
@@ -62,11 +62,11 @@ destaques:
     variacao: masterizacao-voz
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+  - casoDeUso: vender_e_entregar_curso_online
     variacao: infoproduto-producao-aulas
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: marketing_e_midia_media_empresa
+  - casoDeUso: produzir_e_distribuir_conteudo_em_escala
     variacao: marketing-producao-criativa
     nivel: qualidade-maxima
     criterio: não verificado

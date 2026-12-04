@@ -12,7 +12,7 @@ categorias:
   - "[[paas_aplicacoes|PaaS de aplicações]]"
 funcionalidades: []
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
   - "[[prototipacao_de_front_end|Prototipação de front-end]]"
 modelos: []
@@ -54,7 +54,7 @@ destaques:
     variacao: proto-deploy-rapido
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: startup_saas_inicial_pequena_empresa
+  - casoDeUso: lancar_produto_saas_com_pouca_equipe
     variacao: saas-deploy-auth-pagamento
     nivel: qualidade-maxima
     criterio: não verificado

@@ -11,7 +11,7 @@ categorias:
   - "[[formularios_bancos_no_code|Formulários e bancos no-code]]"
 funcionalidades: []
 casosDeUso:
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
 modelos: []

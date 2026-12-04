@@ -62,7 +62,7 @@ casosDeUso:
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Software B2B (média empresa)]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

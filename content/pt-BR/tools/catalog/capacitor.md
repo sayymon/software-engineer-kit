@@ -11,8 +11,8 @@ categorias:
   - "[[frameworks_mobile|Frameworks de mobile]]"
 funcionalidades: []
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
 modelos: []
 modeloContratacao:
   - open-source

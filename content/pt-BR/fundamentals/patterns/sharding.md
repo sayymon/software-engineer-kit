@@ -58,9 +58,9 @@ padroes:
   - "[[leader_election|Leader Election]]"
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
 variacoes:
   - arq-escolha-dados
 notaCompleta: []

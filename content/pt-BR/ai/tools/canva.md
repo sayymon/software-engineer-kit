@@ -14,8 +14,8 @@ categorias:
   - "[[infograficos_diagramas|Infográficos e diagramas visuais]]"
 funcionalidades: []
 casosDeUso:
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[infograficos_e_diagramas|Infográficos e diagramas]]"
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
@@ -76,7 +76,7 @@ destaques:
     variacao: slides-codigo
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+  - casoDeUso: produzir_conteudo_para_redes_sociais
     variacao: criador-imagem-design
     nivel: custo-beneficio
     criterio: não verificado

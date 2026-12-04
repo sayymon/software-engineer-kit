@@ -12,9 +12,9 @@ categorias:
   - "[[cms|CMS]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[blog_e_newsletter|Blog e newsletter]]"
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []
 modeloContratacao:
@@ -45,7 +45,7 @@ destaques:
     variacao: publicacao-cms
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: infoproduto_e_curso_online_pequena_empresa
+  - casoDeUso: vender_e_entregar_curso_online
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: marketing_e_anuncios

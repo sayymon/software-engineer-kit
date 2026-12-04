@@ -24,7 +24,7 @@ casosDeUso:
   - "[[atendimento_e_suporte|Atendimento e suporte]]"
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
-  - "[[criacao_de_conteudo_pessoa_fisica|Criação de conteúdo (pessoa física)]]"
+  - "[[produzir_conteudo_para_redes_sociais|Produzir conteúdo para redes sociais com baixo custo]]"
   - "[[producao_de_video|Produção de vídeo]]"
 modelos: []
 modeloContratacao:
@@ -73,7 +73,7 @@ destaques:
     variacao: suporte-voz-telefone
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: criacao_de_conteudo_pessoa_fisica
+  - casoDeUso: produzir_conteudo_para_redes_sociais
     variacao: criador-podcast-musica
     nivel: qualidade-maxima
     criterio: não verificado

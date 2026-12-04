@@ -60,7 +60,7 @@ casosDeUso:
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
 variacoes:
   - arq-mensageria
 notaCompleta: []

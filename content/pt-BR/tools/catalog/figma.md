@@ -14,7 +14,7 @@ categorias:
   - "[[visualizacao_ia|Visualização com IA]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[design_de_interfaces_e_prototipo|Design de interfaces e protótipo]]"
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
   - "[[ilustracao_e_arte_conceitual|Ilustração e arte conceitual]]"
@@ -56,7 +56,7 @@ destaques:
   - categoria: visualizacao_ia
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: agencia_e_freelancer_pequena_empresa
+  - casoDeUso: entregar_projetos_de_design_e_sites
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: criacao_de_apresentacoes

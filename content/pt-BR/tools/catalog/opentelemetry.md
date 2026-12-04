@@ -18,8 +18,8 @@ casosDeUso:
   - "[[depuracao_e_correcao_de_bugs|Depuração e correção de bugs]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []
 modeloContratacao:

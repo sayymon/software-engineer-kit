@@ -12,8 +12,8 @@ categorias:
   - "[[serie_temporal|Série temporal]]"
 funcionalidades: []
 casosDeUso:
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
-  - "[[industria_media_empresa|Indústria (média empresa)]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
+  - "[[coletar_dados_do_chao_de_fabrica|Coletar dados do chão de fábrica e integrá-los ao ERP]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -39,10 +39,10 @@ destaques:
   - categoria: serie_temporal
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: agronegocio_grande_empresa
+  - casoDeUso: analisar_safras_e_operacao_de_campo
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: industria_media_empresa
+  - casoDeUso: coletar_dados_do_chao_de_fabrica
     nivel: custo-beneficio
     criterio: não verificado
 ---

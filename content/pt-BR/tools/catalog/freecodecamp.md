@@ -11,7 +11,7 @@ categorias:
   - "[[aprendizado_cursos|Aprendizado e cursos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[montar_trilha_de_estudos_em_tecnologia|Montar uma trilha de estudos em tecnologia]]"
   - "[[estudo_e_aprendizado|Estudo e aprendizado]]"
 modelos: []
 modeloContratacao:

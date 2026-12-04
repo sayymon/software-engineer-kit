@@ -12,8 +12,8 @@ categorias:
   - "[[cms|CMS]]"
 funcionalidades: []
 casosDeUso:
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
   - "[[blog_e_newsletter|Blog e newsletter]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
 modelos: []

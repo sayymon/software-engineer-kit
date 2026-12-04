@@ -12,7 +12,7 @@ categorias:
   - "[[infraestrutura_como_codigo|Infraestrutura como código]]"
 funcionalidades: []
 casosDeUso:
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
 modelos: []
 modeloContratacao:

@@ -11,7 +11,7 @@ categorias:
   - "[[automacao_marketing|Automação de marketing]]"
 funcionalidades: []
 casosDeUso:
-  - "[[marketing_e_midia_media_empresa|Marketing e mídia (média empresa)]]"
+  - "[[produzir_e_distribuir_conteudo_em_escala|Produzir e distribuir conteúdo em escala]]"
   - "[[marketing_e_anuncios|Marketing e anúncios]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
@@ -41,7 +41,7 @@ destaques:
     variacao: mkt-e-mail-automacao
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: marketing_e_midia_media_empresa
+  - casoDeUso: produzir_e_distribuir_conteudo_em_escala
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: vendas_e_crm

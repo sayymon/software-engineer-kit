@@ -12,10 +12,10 @@ categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
+  - "[[integrar_loja_fisica_e_online|Integrar loja física e online com catálogo e estoque únicos]]"
 modelos: []
 modeloContratacao:
   - open-source

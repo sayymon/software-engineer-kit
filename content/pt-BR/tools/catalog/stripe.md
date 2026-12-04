@@ -12,13 +12,13 @@ categorias:
   - "[[pagamentos|Pagamentos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[startup_saas_inicial_pequena_empresa|Startup SaaS inicial (pequena empresa)]]"
+  - "[[lancar_produto_saas_com_pouca_equipe|Lançar um produto SaaS com pouca equipe]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[curso_e_infoproduto|Curso e infoproduto]]"
-  - "[[comercio_local_pequena_empresa|Comércio local (pequena empresa)]]"
-  - "[[loja_virtual_pequena_empresa|Loja virtual (pequena empresa)]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[controlar_vendas_e_estoque_de_loja_local|Controlar vendas, estoque e nota fiscal de uma loja local]]"
+  - "[[abrir_e_operar_loja_online|Abrir e operar uma loja online]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -46,7 +46,7 @@ destaques:
   - categoria: pagamentos
     nivel: essencial
     criterio: não verificado
-  - casoDeUso: comercio_local_pequena_empresa
+  - casoDeUso: controlar_vendas_e_estoque_de_loja_local
     variacao: comercio-pagamentos-vendas
     nivel: custo-beneficio
     criterio: não verificado
@@ -54,11 +54,11 @@ destaques:
     variacao: curso-checkout
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: loja_virtual_pequena_empresa
+  - casoDeUso: abrir_e_operar_loja_online
     variacao: loja-pagamento-pos-venda
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: marketplace_e_plataformas_grande_empresa
+  - casoDeUso: conectar_vendedores_e_compradores_em_escala
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: operacao_de_loja_virtual

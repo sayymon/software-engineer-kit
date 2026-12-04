@@ -58,8 +58,8 @@ padroes:
   - "[[publish_subscribe|Publish-Subscribe]]"
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[varejo_omnichannel_media_empresa|Varejo omnichannel (média empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[integrar_loja_fisica_e_online|Varejo omnichannel (média empresa)]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes:
   - arq-mensageria

@@ -60,7 +60,7 @@ padroes:
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[operacao_de_loja_virtual|Operação de loja virtual]]"
-  - "[[varejo_de_grande_escala_grande_empresa|Varejo de grande escala (grande empresa)]]"
+  - "[[operar_varejo_com_picos_sazonais|Operar varejo online com volume alto e picos sazonais]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
 variacoes:
   - arq-escolha-dados

@@ -18,7 +18,7 @@ casosDeUso:
   - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
   - "[[traducao_de_textos|Tradução de textos]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
   - "[[musica_e_trilha_sonora|Música e trilha sonora]]"
   - "[[dublagem_e_limpeza_de_audio|Dublagem e limpeza de áudio]]"
   - "[[assistente_de_voz_em_tempo_real|Assistente de voz em tempo real]]"
@@ -28,7 +28,7 @@ casosDeUso:
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[reunioes_e_atas|Reuniões e atas]]"
   - "[[rh_e_recrutamento|RH e recrutamento]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
 modelos:
   - "[[gpt_transcribe|GPT-Transcribe]]"
   - "[[whisper_large_v3|Whisper Large v3]]"

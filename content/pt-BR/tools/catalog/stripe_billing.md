@@ -12,8 +12,8 @@ categorias:
   - "[[cobranca_assinaturas_billing|Cobrança e assinaturas (billing)]]"
 funcionalidades: []
 casosDeUso:
-  - "[[infoproduto_e_curso_online_pequena_empresa|Infoproduto e curso online (pequena empresa)]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[vender_e_entregar_curso_online|Produzir, vender e entregar um curso online]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
 modelos: []

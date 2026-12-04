@@ -12,7 +12,7 @@ categorias:
   - "[[seguranca_codigo|Segurança de código]]"
 funcionalidades: []
 casosDeUso:
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
   - "[[seguranca_de_codigo_e_dependencias|Segurança de código e dependências]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[revisao_de_codigo|Revisão de código]]"

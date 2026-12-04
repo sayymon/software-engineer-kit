@@ -17,7 +17,7 @@ casosDeUso:
   - "[[aprendizado_de_ml|Aprendizado de ML]]"
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[modelos_de_decisao_e_fine_tuning|Modelos de decisão e fine-tuning]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"

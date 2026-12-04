@@ -65,7 +65,7 @@ casosDeUso:
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[observabilidade_em_producao|Observabilidade em produção]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
 variacoes: []
 notaCompleta: []

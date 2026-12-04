@@ -12,10 +12,10 @@ categorias:
   - "[[autenticacao_identidade|Autenticação e identidade]]"
 funcionalidades: []
 casosDeUso:
-  - "[[fintech_media_empresa|Fintech (média empresa)]]"
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
+  - "[[operar_produto_financeiro|Operar um produto financeiro com dados consistentes e identidade segura]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
+  - "[[prover_servicos_digitais_publicos|Prover serviços digitais públicos com software aberto]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
 modelos: []
 modeloContratacao:

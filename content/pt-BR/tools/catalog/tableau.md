@@ -12,8 +12,8 @@ categorias:
   - "[[bi_dashboards|BI e dashboards]]"
 funcionalidades: []
 casosDeUso:
-  - "[[industria_e_supply_chain_grande_empresa|Indústria e supply chain (grande empresa)]]"
-  - "[[agronegocio_grande_empresa|Agronegócio (grande empresa)]]"
+  - "[[conectar_planta_fornecedores_e_financas|Conectar planta, fornecedores e finanças ao ERP corporativo]]"
+  - "[[analisar_safras_e_operacao_de_campo|Analisar safras e integrar a operação de campo ao ERP]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
@@ -43,7 +43,7 @@ destaques:
   - categoria: bi_dashboards
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: agronegocio_grande_empresa
+  - casoDeUso: analisar_safras_e_operacao_de_campo
     variacao: agro-imagens-erp
     nivel: qualidade-maxima
     criterio: não verificado

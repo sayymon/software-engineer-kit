@@ -50,4 +50,17 @@ describe('id lock', () => {
     expect(next.entities).toEqual(['criar_api', 'criar_site', 'novo']);
     expect(next.guides.criar_api).toEqual(['ctx.a', 'prep.b', 'exec.novo']);
   });
+
+  it('a renamed id may leave the content when it redirects to an id that exists', () => {
+    const renomeado = { ...lock, redirecionamentos: { criar_site: 'criar_pagina' } };
+    const atual = { ids: ['criar_api', 'criar_pagina'], guides: { criar_api: ['ctx.a', 'prep.b'], criar_site: ['ctx.c'] } };
+    expect(checkLock(renomeado, atual)).toEqual([]);
+    expect(
+      checkLock({ ...renomeado, redirecionamentos: { criar_site: 'criar_pagina' } }, { ids: ['criar_api'], guides: atual.guides }).map((p) => p.kind),
+    ).toEqual(['redirect-target-missing']);
+    expect(
+      checkLock({ ...renomeado, redirecionamentos: { criar_site: 'a', a: 'b' } }, { ids: ['criar_api', 'a', 'b'], guides: atual.guides }).map((p) => p.kind),
+    ).toEqual(['redirect-chain']);
+    expect(appendToLock(renomeado, { ids: [], guides: {} }).redirecionamentos).toEqual({ criar_site: 'criar_pagina' });
+  });
 });

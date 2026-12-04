@@ -62,8 +62,8 @@ padroes:
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
-  - "[[marketplace_e_plataformas_grande_empresa|Marketplace e plataformas (grande empresa)]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[conectar_vendedores_e_compradores_em_escala|Conectar vendedores e compradores em escala]]"
+  - "[[entregar_produto_b2b|Software B2B (média empresa)]]"
 variacoes:
   - arq-escolha-dados
 notaCompleta: []

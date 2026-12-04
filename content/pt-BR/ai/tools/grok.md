@@ -42,8 +42,8 @@ casosDeUso:
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[raciocinio_complexo_e_matematica|Raciocínio complexo e matemática]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
-  - "[[saude_e_rotina_pessoa_fisica|Saúde e rotina (pessoa física)]]"
-  - "[[viagem_pessoa_fisica|Viagem (pessoa física)]]"
+  - "[[acompanhar_sono_atividade_e_habitos|Acompanhar sono, atividade e hábitos]]"
+  - "[[planejar_e_viver_uma_viagem|Planejar roteiros e manter documentos seguros em viagem]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
 modelos:
   - "[[grok_4_6|Grok 4.6]]"
@@ -161,11 +161,11 @@ destaques:
   - casoDeUso: resumo_de_documentos
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: saude_e_rotina_pessoa_fisica
+  - casoDeUso: acompanhar_sono_atividade_e_habitos
     variacao: saude-rotina-atalhos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: viagem_pessoa_fisica
+  - casoDeUso: planejar_e_viver_uma_viagem
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: wearables_e_oculos_inteligentes

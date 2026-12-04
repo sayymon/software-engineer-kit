@@ -11,7 +11,7 @@ categorias:
   - "[[comunidade_perguntas_respostas|Comunidade e perguntas e respostas]]"
 funcionalidades: []
 casosDeUso:
-  - "[[estudos_e_carreira_pessoa_fisica|Estudos e carreira (pessoa física)]]"
+  - "[[montar_trilha_de_estudos_em_tecnologia|Montar uma trilha de estudos em tecnologia]]"
 modelos: []
 modeloContratacao:
   - free

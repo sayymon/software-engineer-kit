@@ -61,7 +61,7 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[integracao_de_apis_e_webhooks|Integração de APIs e webhooks]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Software B2B (média empresa)]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

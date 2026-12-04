@@ -18,7 +18,7 @@ casosDeUso:
   - "[[producao_de_podcast|Produção de podcast]]"
   - "[[resumo_de_documentos|Resumo de documentos]]"
   - "[[rh_e_recrutamento|RH e recrutamento]]"
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
   - "[[transcricao_de_reunioes_e_midia|Transcrição de reuniões e mídia]]"
 modelos: []
 modeloContratacao:
@@ -71,7 +71,7 @@ destaques:
     variacao: rh-entrevistas-transcricao
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: trabalho_remoto_pessoa_fisica
+  - casoDeUso: organizar_o_trabalho_remoto
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: transcricao_de_reunioes_e_midia

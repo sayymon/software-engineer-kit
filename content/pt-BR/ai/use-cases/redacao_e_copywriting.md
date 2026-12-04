@@ -30,7 +30,7 @@ segmentos:
 nicho: ""
 nivel: caso
 eixo: tarefa
-macro: "[[escrita_e_documentos_macro|Escrita e documentos (macro)]]"
+macro: "[[escrita_e_documentos|Escrita e documentos]]"
 variacoes:
   - id: copy-pagina-vendas
     nome: Página de vendas
@@ -138,4 +138,4 @@ Escrever textos persuasivos, institucionais e técnicos com tom de marca.
 ## Relacionamentos
 - **Mapa:** [[hub_ai_tools|Mapa de Ferramentas de IA]]
 - **Índice:** Casos de Uso de IA
-- **Macro:** [[escrita_e_documentos_macro|Escrita e documentos (macro)]]
+- **Macro:** [[escrita_e_documentos|Escrita e documentos]]

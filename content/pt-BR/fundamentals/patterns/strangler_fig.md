@@ -62,8 +62,8 @@ casosDeUso:
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
   - "[[refatoracao_de_codigo|Refatoração de código]]"
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
-  - "[[setor_publico_grande_empresa|Setor público (grande empresa)]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
+  - "[[prover_servicos_digitais_publicos|Setor público (grande empresa)]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22

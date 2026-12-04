@@ -18,7 +18,7 @@ casosDeUso:
   - "[[automacao_no_code_de_fluxos|Automação no-code de fluxos]]"
   - "[[pagamentos_e_cobranca|Pagamentos e cobrança]]"
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -68,10 +68,10 @@ destaques:
     variacao: fin-conciliacao-planilha
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: financas_pessoais_pessoa_fisica
+  - casoDeUso: controlar_financas_pessoais
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: financas_pessoais_pessoa_fisica
+  - casoDeUso: controlar_financas_pessoais
     variacao: fin-pessoais-banco-no-code
     nivel: custo-beneficio
     criterio: não verificado

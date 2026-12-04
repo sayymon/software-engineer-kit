@@ -412,8 +412,8 @@ padroes:
   - "[[retry_backoff_exponencial|Retry]]"
   - "[[inbox_idempotent_consumer|Idempotência]]"
 casosDeUso:
-  - "[[educacao_e_edtech_media_empresa|Educação e EdTech (média empresa)]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
+  - "[[construir_produto_educacional|Construir um produto educacional com métricas de aprendizagem]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
 variacoes:
   - edtech-app-aluno
   - logistica-app-motorista

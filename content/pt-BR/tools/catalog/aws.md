@@ -12,7 +12,7 @@ categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 modelos: []
 modeloContratacao:
@@ -49,7 +49,7 @@ destaques:
     variacao: migra-nuvem
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_hospitais_media_empresa
+  - casoDeUso: hospedar_sistemas_de_saude_com_seguranca
     nivel: qualidade-maxima
     criterio: não verificado
 ---

@@ -12,7 +12,7 @@ categorias:
   - "[[planilhas_analise_dados|Planilhas e análise de dados]]"
 funcionalidades: []
 casosDeUso:
-  - "[[financas_pessoais_pessoa_fisica|Finanças pessoais (pessoa física)]]"
+  - "[[controlar_financas_pessoais|Controlar receitas, despesas e metas pessoais]]"
   - "[[criacao_de_apresentacoes|Criação de apresentações]]"
   - "[[planilhas_e_relatorios|Planilhas e relatórios]]"
   - "[[analise_de_dados_e_bi|Análise de dados e BI]]"
@@ -64,7 +64,7 @@ destaques:
     variacao: fin-conciliacao-planilha
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: financas_pessoais_pessoa_fisica
+  - casoDeUso: controlar_financas_pessoais
     nivel: custo-beneficio
     criterio: não verificado
   - casoDeUso: pagamentos_e_cobranca

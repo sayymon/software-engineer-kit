@@ -12,7 +12,7 @@ categorias:
   - "[[casa_inteligente|Casa inteligente]]"
 funcionalidades: []
 casosDeUso:
-  - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
+  - "[[organizar_a_casa_e_proteger_a_familia|Organizar a casa e proteger as contas da família]]"
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
 modelos: []
 modeloContratacao:
@@ -51,7 +51,7 @@ destaques:
     variacao: casa-seguranca-monitoramento
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: casa_e_familia_pessoa_fisica
+  - casoDeUso: organizar_a_casa_e_proteger_a_familia
     nivel: qualidade-maxima
     criterio: não verificado
 ---

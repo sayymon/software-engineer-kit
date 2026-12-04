@@ -11,8 +11,8 @@ categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
 funcionalidades: []
 casosDeUso:
-  - "[[trabalho_remoto_pessoa_fisica|Trabalho remoto (pessoa física)]]"
-  - "[[agencia_e_freelancer_pequena_empresa|Agência e freelancer (pequena empresa)]]"
+  - "[[organizar_o_trabalho_remoto|Organizar tarefas, reuniões e decisões do trabalho remoto]]"
+  - "[[entregar_projetos_de_design_e_sites|Entregar projetos de design e sites para clientes]]"
   - "[[gestao_de_tarefas_e_projetos|Gestão de tarefas e projetos]]"
 modelos: []
 modeloContratacao:

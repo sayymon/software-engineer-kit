@@ -12,7 +12,7 @@ categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
 funcionalidades: []
 casosDeUso:
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
 modelos: []
 modeloContratacao:
   - open-source

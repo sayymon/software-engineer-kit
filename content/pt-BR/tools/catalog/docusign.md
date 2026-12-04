@@ -11,11 +11,11 @@ categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
 funcionalidades: []
 casosDeUso:
-  - "[[saude_e_farmaceutico_grande_empresa|Saúde e farmacêutico (grande empresa)]]"
-  - "[[clinica_e_consultorio_pequena_empresa|Clínica e consultório (pequena empresa)]]"
+  - "[[analisar_dados_clinicos_e_de_pesquisa|Analisar dados clínicos e de pesquisa com rastreabilidade]]"
+  - "[[organizar_atendimento_e_prontuario|Organizar atendimento e prontuário protegendo dados sensíveis]]"
   - "[[contratos_e_documentos_juridicos|Contratos e documentos jurídicos]]"
-  - "[[saude_e_hospitais_media_empresa|Saúde e hospitais (média empresa)]]"
-  - "[[servicos_profissionais_pequena_empresa|Serviços profissionais (pequena empresa)]]"
+  - "[[hospedar_sistemas_de_saude_com_seguranca|Hospedar sistemas de saúde com segurança e indicadores]]"
+  - "[[estruturar_escritorio_de_servicos|Estruturar um escritório de serviços profissionais]]"
   - "[[vendas_e_crm|Vendas e CRM]]"
 modelos: []
 modeloContratacao:
@@ -46,7 +46,7 @@ destaques:
   - categoria: assinatura_eletronica
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: clinica_e_consultorio_pequena_empresa
+  - casoDeUso: organizar_atendimento_e_prontuario
     variacao: clinica-documentos-assinatura
     nivel: qualidade-maxima
     criterio: não verificado
@@ -54,15 +54,15 @@ destaques:
     variacao: contrato-assinatura
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_farmaceutico_grande_empresa
+  - casoDeUso: analisar_dados_clinicos_e_de_pesquisa
     variacao: pharma-assinatura-segredos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: saude_e_hospitais_media_empresa
+  - casoDeUso: hospedar_sistemas_de_saude_com_seguranca
     variacao: hospital-assinatura-indicadores
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: servicos_profissionais_pequena_empresa
+  - casoDeUso: estruturar_escritorio_de_servicos
     nivel: qualidade-maxima
     criterio: não verificado
   - casoDeUso: vendas_e_crm

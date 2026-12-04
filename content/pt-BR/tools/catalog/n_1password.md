@@ -19,11 +19,11 @@ categorias:
   - "[[extensoes_navegador|Extensões de navegador]]"
 funcionalidades: []
 casosDeUso:
-  - "[[privacidade_e_seguranca_digital_pessoa_fisica|Privacidade e segurança digital (pessoa física)]]"
+  - "[[proteger_contas_e_navegacao_pessoais|Proteger contas, autenticação e navegação pessoais]]"
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[carro_e_mobilidade|Carro e mobilidade]]"
   - "[[automacao_da_casa_inteligente|Automação da casa inteligente]]"
-  - "[[casa_e_familia_pessoa_fisica|Casa e família (pessoa física)]]"
+  - "[[organizar_a_casa_e_proteger_a_familia|Organizar a casa e proteger as contas da família]]"
   - "[[celular_android_e_ios|Celular (Android e iOS)]]"
   - "[[pc_windows_macos_e_linux|PC (Windows, macOS e Linux)]]"
   - "[[wearables_e_oculos_inteligentes|Wearables e óculos inteligentes]]"
@@ -83,7 +83,7 @@ destaques:
     variacao: casa-seguranca-monitoramento
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: casa_e_familia_pessoa_fisica
+  - casoDeUso: organizar_a_casa_e_proteger_a_familia
     variacao: familia-arquivo-fotos-senhas
     nivel: qualidade-maxima
     criterio: não verificado
@@ -110,10 +110,10 @@ destaques:
     variacao: pc-utilitarios-seguranca
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+  - casoDeUso: proteger_contas_e_navegacao_pessoais
     nivel: custo-beneficio
     criterio: não verificado
-  - casoDeUso: privacidade_e_seguranca_digital_pessoa_fisica
+  - casoDeUso: proteger_contas_e_navegacao_pessoais
     variacao: priv-navegador-celular
     nivel: qualidade-maxima
     criterio: não verificado

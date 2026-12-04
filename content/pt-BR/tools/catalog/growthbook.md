@@ -12,7 +12,7 @@ categorias:
   - "[[feature_flags_experimentacao|Feature flags e experimentação]]"
 funcionalidades: []
 casosDeUso:
-  - "[[software_b2b_media_empresa|Software B2B (média empresa)]]"
+  - "[[entregar_produto_b2b|Entregar um produto B2B com pipeline, flags e suporte]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"
 modelos: []
 modeloContratacao:

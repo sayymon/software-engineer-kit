@@ -14,8 +14,8 @@ funcionalidades: []
 casosDeUso:
   - "[[arquitetura_e_system_design|Arquitetura e system design]]"
   - "[[engenharia_de_dados_e_etl|Engenharia de dados e ETL]]"
-  - "[[logistica_media_empresa|Logística (média empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[rastrear_entregas_e_frotas|Rastrear entregas e frotas em tempo real]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
 modelos: []
 modeloContratacao:
   - subscription
@@ -49,10 +49,10 @@ destaques:
     variacao: etl-streaming-eventos
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: logistica_media_empresa
+  - casoDeUso: rastrear_entregas_e_frotas
     nivel: qualidade-maxima
     criterio: não verificado
-  - casoDeUso: telecom_grande_empresa
+  - casoDeUso: tratar_eventos_e_telemetria_de_rede
     nivel: qualidade-maxima
     criterio: não verificado
 ---

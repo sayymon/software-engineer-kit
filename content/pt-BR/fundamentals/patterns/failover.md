@@ -62,8 +62,8 @@ padroes:
 casosDeUso:
   - "[[resposta_a_incidentes|Resposta a incidentes]]"
   - "[[provisionamento_de_infraestrutura|Provisionamento de infraestrutura]]"
-  - "[[bancos_e_seguros_grande_empresa|Bancos e seguros (grande empresa)]]"
-  - "[[telecom_grande_empresa|Telecom (grande empresa)]]"
+  - "[[sustentar_sistemas_financeiros_em_escala|Sustentar sistemas financeiros em escala]]"
+  - "[[tratar_eventos_e_telemetria_de_rede|Tratar eventos e telemetria de rede em escala]]"
 variacoes: []
 notaCompleta: []
 dataVerificacao: 2026-11-22
