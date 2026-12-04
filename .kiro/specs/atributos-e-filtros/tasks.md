@@ -26,3 +26,6 @@ Começar só depois da revisão de requirements, design e inventário.
 
 ### Fase 5: Verificação
 - [x] 5.1 `validate`, `test`, `build`, `smoke`, navegador e manifest local. _Requirement 5.3_
+
+### Emenda de 2026-12-03
+- [x] 6.1 Casos de uso de volta à lista declarada (`lib/catalog/facets/declaradas.ts`), logo depois de categorias: 117 valores, 866 itens de 6 tipos, todos com rótulo. _Requirement 3.2_

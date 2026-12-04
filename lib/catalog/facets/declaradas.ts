@@ -4,6 +4,7 @@
 export const FACETAS_DECLARADAS = [
   'tipo',
   'categorias',
+  'casosDeUso',
   'formasDeEntrega',
   'plataformas',
   'linguagens',
