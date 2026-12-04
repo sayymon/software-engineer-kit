@@ -36,6 +36,7 @@
     "preview": "tsx tools/preview/abrir.ts",
     "preview:stop": "tsx tools/preview/abrir.ts stop",
     "guide": "tsx tools/guide/cli.ts",
+    "guide:expected": "sh tools/guide/expected.sh",
     "smoke": "tsx tools/preview/smoke.ts",
     "test:browser": "playwright test",
     "test:area": "tsx tools/test-area/index.ts",
