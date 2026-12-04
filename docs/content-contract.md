@@ -26,7 +26,7 @@ The Zod schemas of each context (`lib/flows/schema`, `lib/catalog/schema`, `lib/
 - One name per concept, in `camelCase`. Kept as published: `quando_usar`, `quando_evitar`, `fonte_ids` and the fields inside `fontes`.
 - A relation is named after the target type, in the plural (`categorias`, `ferramentas`, `padroes`, `casosDeUso`). A suffix appears only when the meaning changes (`funcionalidadesNecessarias`, `modelosAvaliados`).
 - A name never holds links in some notes and free text in others (`casosDeUso` is a relation; free sentences are `exemplosDeUso`).
-- Catalog filters come only from `lib/facets/declaradas.ts`.
+- Catalog filters come only from `lib/catalog/facets/declaradas.ts`.
 - Replaced names live in `tools/migrate-attrs/rules.ts`; the `atributos` check refuses them.
 
 ## Skills
@@ -64,7 +64,7 @@ The id is the skill name in snake_case. When two collections publish the same na
 
 `config/public-terms.txt` lists the patterns that must not appear anywhere in the tracked tree: personal paths, email addresses, personal knowledge base names, secret shapes. Matching of literals ignores case and accents. An optional private list adds more terms (see `docs/publishing.md`).
 ## Guide source
-`content/guide/` holds the engineering guide as YAML files originally copied verbatim from the frozen guide commit `7abed1c` (the former `comum.yaml` is now split into `comum.yaml` with header, `versao` and `ordem_das_demandas`, plus the catalog files in `catalogos/*.yaml`): `comum.yaml`, `catalogos/*.yaml`, `raias-comuns.yaml`, `ritos.yaml` and `demandas/<demanda>.yaml` (12 demands). It is the single source of the methodology (ADR `docs/adr/0001-yaml-como-fonte-unica.md`). Edit these files directly. The folder is a sibling of `content/pt-BR/`, so `loadContent` does not read it as entity files. `lib/guide/` merges the files with the same semantics as the reference loader (`comum.yaml`, `catalogos/*.yaml`, `raias-comuns.yaml`, `ritos.yaml`, then `demandas/*.yaml` in `ordem_das_demandas`, lists concatenated) and derives one typed entity per item. `schema/flows.schema.json` validates the merged document with Ajv.
+`content/guide/` holds the engineering guide as YAML files originally copied verbatim from the frozen guide commit `7abed1c` (the former `comum.yaml` is now split into `comum.yaml` with header, `versao` and `ordem_das_demandas`, plus the catalog files in `catalogos/*.yaml`): `comum.yaml`, `catalogos/*.yaml`, `raias-comuns.yaml`, `ritos.yaml` and `demandas/<demanda>.yaml` (12 demands). It is the single source of the methodology (ADR `docs/adr/0001-yaml-como-fonte-unica.md`). Edit these files directly. The folder is a sibling of `content/pt-BR/`, so `loadContent` does not read it as entity files. `lib/flows/guide/` merges the files with the same semantics as the reference loader (`comum.yaml`, `catalogos/*.yaml`, `raias-comuns.yaml`, `ritos.yaml`, then `demandas/*.yaml` in `ordem_das_demandas`, lists concatenated) and derives one typed entity per item. `schema/flows.schema.json` validates the merged document with Ajv.
 
 Derived entities are not files. Their `relPath` is virtual (for example `flows/tarefas/<id>.yaml`), their body is empty, their text falls back to pt-BR in `en`, and every one carries `relacoes` built from the guide reference fields, so inverse relations and `graph.json` stay bidirectional.
 
@@ -85,7 +85,7 @@ Derived entities are not files. Their `relPath` is virtual (for example `flows/t
 | `rito` | `ritos` | 16 | `flows/ritos/<id>` |
 | `tecnica` | `tecnicas` (Fundamentos, family "Técnicas de engenharia") | 157 | `fundamentals/techniques/<id>` |
 | `requisito` | `requisitos` | 4 | `flows/catalog/<id>` |
-| `tipo-de-artefato` | `lib/guide/taxonomia.ts` (16 tipos plus 5 legacy) | 21 | `flows/tipos-de-artefato/<id>` |
+| `tipo-de-artefato` | `lib/flows/guide/taxonomia.ts` (16 tipos plus 5 legacy) | 21 | `flows/tipos-de-artefato/<id>` |
 | `abordagem`, `estrategia`, `categoria-ferramenta`, `fonte-guia`, `padrao-guia` | `abordagens`, `estrategias`, `categorias_ferramenta`, `fontes`, `padroes` | 0 | none yet |
 
 The counts are asserted in `tests/guide/entities.test.ts`. Three guide techniques (`tec_circuit_breaker`, `tec_multi_agent`, `tec_rate_limiting`) are aliases of kit notes through `guia_ids`, so they have no derived entity (160 techniques minus 3 aliases gives 157).
@@ -108,7 +108,7 @@ A node, subtask, question or rite may declare `papel` (responsible), `apoio`, `c
 - Every task, gateway, subtask and rite names a `papel` (`SEM_PAPEL`).
 
 ### Tipo and subtipo of artifacts
-An artifact has a `tipo` from a closed list and, when the tipo has subtypes, a `subtipo` from the closed list of that tipo (`lib/guide/taxonomia.ts`). Current tipos: documento, diagrama, teste, ambiente, acao, evidencia, sinal, dashboard, codigo, commit, pull_request, adr, biblioteca, agente, skill and script. Card, comunicacao and configuracao are subtypes of `acao`, and `dado` is a `documento`. The legacy tipos (`dado`, `decisao`, `card`, `comunicacao`, `configuracao`) stay valid in the schema and warn with `TIPO_LEGADO`. The environments (local, desenvolvimento, sandbox, efemero, qa, staging, homologacao, dr and similar) are subtypes of the tipo `ambiente`.
+An artifact has a `tipo` from a closed list and, when the tipo has subtypes, a `subtipo` from the closed list of that tipo (`lib/flows/guide/taxonomia.ts`). Current tipos: documento, diagrama, teste, ambiente, acao, evidencia, sinal, dashboard, codigo, commit, pull_request, adr, biblioteca, agente, skill and script. Card, comunicacao and configuracao are subtypes of `acao`, and `dado` is a `documento`. The legacy tipos (`dado`, `decisao`, `card`, `comunicacao`, `configuracao`) stay valid in the schema and warn with `TIPO_LEGADO`. The environments (local, desenvolvimento, sandbox, efemero, qa, staging, homologacao, dr and similar) are subtypes of the tipo `ambiente`.
 
 ### Budget terminology
 Budget is a gate, not an input to the score. Use "fora do orçamento" for the failing branch of the cost gate (gateway `com_dcs_g1`, return `fora_do_orcamento`) and "custo dentro do previsto ou estimado aceitável" for the passing condition. Short, medium and long term costs, ROI and the cost of not doing it are context for the Decisor and never change its score.
