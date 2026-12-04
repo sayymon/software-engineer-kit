@@ -17,7 +17,7 @@ common  ◄──  flows, catalog, journeys  ◄──  kit  ◄──  experien
 - A camada do site (`site/src`, inclusive `site/src/common`) usa o `lib/kit` e o `index.ts` dos contextos de `lib`; `site/src/common` não importa os contextos de `site/src`.
 - Quando o `common` precisa de um comportamento que depende do tipo (a nota de uma ferramenta, de uma jornada, de um fluxo), ele define a interface e recebe as implementações (padrão Strategy): `common/render/entity.ts` recebe as `Notas`, e só `site/src/notas.ts` junta as estratégias dos contextos. Desde a tarefa 4.5.
 
-As regras entram no `.dependency-cruiser.cjs` como aviso e passam a erro na tarefa 4.6.
+As regras estão no `.dependency-cruiser.cjs` e, desde a tarefa 4.6, são todas erro: uma violação nova faz o `npm run validate` falhar. O teste `tests/arquitetura/mapa-de-componentes.test.ts` falha quando uma pasta ou módulo de `lib/`, `lib/experience/`, `site/src/` ou `site/src/experience/` não aparece neste mapa.
 
 ## `lib/`
 

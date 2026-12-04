@@ -7,7 +7,7 @@ import { textoAcessivel, type RaiaTexto } from '@lib/flows/graph';
 import type { ModeloDeGrafo, NoDoGrafo } from '@lib/flows/schema/grafo';
 import { EVENTO_EXPANDIR_RAIA } from '../interaction';
 import { el } from '../modal-dom';
-import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../renderer';
+import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../contrato';
 
 export const PERSPECTIVA_TEXTO = 'texto';
 const PREFIXO_RAIA = 'raia:';

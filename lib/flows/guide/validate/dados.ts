@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Cross-reference and duplicate-id rules for sources, links, data, roles, questions and rites.
 // Ported from the Python oracle (validator.py: _checar_referencias, _checar_ligacoes, _checar_dados).
-import type { GuideDoc } from '../index';
+import type { GuideDoc } from '../load';
 
 type Doc = GuideDoc;
 export type AddIssue = (code: string, path: string, message: string, itemId?: string | null) => void;

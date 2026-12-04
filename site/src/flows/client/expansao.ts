@@ -12,12 +12,13 @@
 import { chaveDoConjunto, type ConjuntoExpandido } from '@lib/flows/graph/expansao';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { MermaidLimiteError } from './mermaid-loader';
-import type { EstadoDiagrama } from './renderer';
+import { CacheDeSvg } from './cache-svg';
+import type { EstadoDiagrama } from './contrato';
+
+export { CACHE_MAX_BYTES, CACHE_MAX_CONJUNTOS, CacheDeSvg } from './cache-svg';
 
 const PREFIXO_RAIA = 'raia:';
 
-export const CACHE_MAX_CONJUNTOS = 6;
-export const CACHE_MAX_BYTES = 24 * 1024 * 1024;
 /** The indicator must be on screen within this time of the request (Requirement 20.9). */
 export const INDICADOR_ATE_MS = 100;
 /** From this many visible nodes the indicator says how many nodes are being drawn. */
@@ -35,66 +36,6 @@ export function chaveDoEstado(grafo: ModeloDeGrafo, estado: EstadoDiagrama): str
   const raias = estado.view === 'completo' ? new Set(grafo.raias.map((r) => r.id)) : estado.expandidas.raias;
   const conj: ConjuntoExpandido = { raias, subtarefas: estado.expandidas.subtarefas, todasSubtarefas: estado.subtarefas };
   return chaveDoConjunto(conj) + (estado.view === 'completo' && estado.semRaias ? '|sr' : '');
-}
-
-const bytesDe = (texto: string): number => (typeof TextEncoder === 'undefined' ? texto.length : new TextEncoder().encode(texto).length);
-
-/** LRU cache of SVG text bounded by entry count and total bytes. An SVG bigger than the byte limit is not stored. */
-export class CacheDeSvg {
-  private readonly itens = new Map<string, { svg: string; bytes: number }>();
-  private total = 0;
-
-  constructor(
-    readonly maxConjuntos = CACHE_MAX_CONJUNTOS,
-    readonly maxBytes = CACHE_MAX_BYTES,
-  ) {}
-
-  get tamanho(): number {
-    return this.itens.size;
-  }
-
-  get bytes(): number {
-    return this.total;
-  }
-
-  has(chave: string): boolean {
-    return this.itens.has(chave);
-  }
-
-  /** Cached SVG, marked as the most recently used. */
-  get(chave: string): string | undefined {
-    const item = this.itens.get(chave);
-    if (!item) return undefined;
-    this.itens.delete(chave);
-    this.itens.set(chave, item);
-    return item.svg;
-  }
-
-  /** Stores `svg`, evicting the least recently used entries to fit. Returns false when it alone exceeds the byte limit. */
-  set(chave: string, svg: string): boolean {
-    this.remover(chave);
-    const bytes = bytesDe(svg);
-    if (bytes > this.maxBytes || this.maxConjuntos < 1) return false;
-    this.itens.set(chave, { svg, bytes });
-    this.total += bytes;
-    for (const [antiga] of this.itens) {
-      if (this.itens.size <= this.maxConjuntos && this.total <= this.maxBytes) break;
-      this.remover(antiga);
-    }
-    return true;
-  }
-
-  remover(chave: string): void {
-    const item = this.itens.get(chave);
-    if (!item) return;
-    this.total -= item.bytes;
-    this.itens.delete(chave);
-  }
-
-  limpar(): void {
-    this.itens.clear();
-    this.total = 0;
-  }
 }
 
 export interface PedidoDeRender {

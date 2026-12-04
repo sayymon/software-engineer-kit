@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Import boundaries of the repository (spec arquitetura-e-organizacao, design section 2, task 1.4).
 // The `deps` check of `npm run validate` fails on `error` violations and only counts `warn` ones (report mode).
-// A rule goes from `warn` to `error` once the code follows it; the area rules become errors when phase 4 ends.
+// Every rule is an error since task 4.6: the code follows all of them, and a new violation fails the validate.
 /** @type {import('dependency-cruiser').IConfiguration} */
 module.exports = {
   forbidden: [
@@ -15,14 +15,14 @@ module.exports = {
     {
       name: 'navegador-sem-node',
       comment: 'Code that runs in the browser (client/ of a context) does not import Node built-ins.',
-      severity: 'warn',
+      severity: 'error',
       from: { path: ['^site/src/[^/]+/client/', '^site/src/experience/[^/]+/client/'] },
       to: { dependencyTypes: ['core'] },
     },
     {
       name: 'contexto-por-api',
       comment: 'A context imports another context only through its index.ts (ADR 0008). The same context in lib/ and site/src/ is one context. navegador.ts is the light entry for browser code.',
-      severity: 'warn',
+      severity: 'error',
       from: { path: '^(lib|site/src)/(flows|catalog|journeys|experience)/' },
       to: {
         path: '^(lib|site/src)/(flows|catalog|journeys|experience)/',
@@ -39,14 +39,14 @@ module.exports = {
     {
       name: 'site-common-sem-contexto',
       comment: 'site/src/common is shared by the site contexts, so it never imports one of them (ADR 0008).',
-      severity: 'warn',
+      severity: 'error',
       from: { path: '^site/src/common/' },
       to: { path: '^site/src/(flows|catalog|journeys|experience)/' },
     },
     {
       name: 'contexto-sem-kit',
       comment: 'Only the site, tools, tests and the experience use lib/kit, the composition root; a domain context or lib/common never does.',
-      severity: 'warn',
+      severity: 'error',
       from: { path: '^lib/(flows|catalog|journeys|common)/' },
       to: { path: '^lib/kit/' },
     },
@@ -74,7 +74,7 @@ module.exports = {
     {
       name: 'sem-ciclo-de-tipo',
       comment: 'Cycles made of import type vanish at run time but still couple the modules: move the shared types to their own file.',
-      severity: 'warn',
+      severity: 'error',
       from: {},
       to: { circular: true },
     },

@@ -7,7 +7,7 @@ import { gerarDiagramaDoGrafo, gerarDiagramaExpandido, idSubgraph, mostrarIdNoRo
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { chaveDoEstado, criarExpansao } from '../expansao';
 import { carregarMermaid, renderizarDiagrama, type MermaidApi } from '../mermaid-loader';
-import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../renderer';
+import type { EstadoDiagrama, InstanciaRenderizador, Renderizador } from '../contrato';
 import { contagemDeSubtarefas } from '../subtarefas';
 
 // The id of a Nó stays in `data-id` and in the task panel; the drawn label shows only its name (spec fluxo-de-demanda, 2.1).
