@@ -4,7 +4,7 @@
 // runs the filter engine (`lib/catalog/facets/filtrar.ts`) from these two files, without reprocessing schemas or the full `api/index.json`.
 // Facets come from the shape of `schema/json/*.json` (`derivarFacetas`); no field name is fixed here.
 import { join } from 'node:path';
-import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas, type TipoValor } from '@lib/catalog/facets';
+import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas } from '@lib/catalog/facets';
 import { FACETAS_DECLARADAS } from '@lib/catalog/facets/declaradas';
 import { lerSchemasJson } from '@lib/catalog/facets/load';
 import { parseWikilinks } from '@lib/common/wikilinks';
@@ -14,76 +14,19 @@ import type { Ctx } from '../../common/render/util';
 import { AREA_DE_CAMADA } from '../../common/render/routes';
 import { faixasDaCategoria } from './preco';
 
-export type AtalhoDoCatalogo = { tipo: 'empresa' | 'guia' | 'stack' | 'padrao'; id: string; nome: string; url: string };
-export type OpcaoDeFaixa = {
-  id: string;
-  nome: string;
-  tipo: string;
-  /** Link canônico da nota. Ausente em linhas `tabela:` sem página no site. */
-  url?: string;
-  /** Link externo declarado pela linha da tabela, nunca inferido. */
-  urlExterna?: string;
-  empresa?: string;
-  preco?: number | string;
-  /** `nota` da linha `tabela:`; notas com página usam o `resumo` do item. */
-  resumo?: string;
-  facetas: Record<string, string[]>;
-  atalhos?: AtalhoDoCatalogo[];
-};
-export type FaixasDoCatalogo = {
-  maisBarata: OpcaoDeFaixa[];
-  custoBeneficio: OpcaoDeFaixa[];
-  qualidadeMaxima: OpcaoDeFaixa[];
-  essenciais: string[];
-};
-
-export type RefDoCatalogo = { nome: string; url?: string };
-export type DetalheDoCatalogo = { empresa?: string; casosDeUso?: RefDoCatalogo[]; funcionalidades?: RefDoCatalogo[]; alternativas?: RefDoCatalogo[] };
-
-export type ItemDoCatalogo = {
-  id: string;
-  tipo: string;
-  nome: string;
-  /** Same text as `api/index.json` (the engine searches id, nome and descricao; the list may shorten it for display). */
-  descricao: string;
-  url: string;
-  /** campo da Faceta -> valores normalizados da Entidade. Só campos com valor. */
-  facetas: Record<string, string[]>;
-  /** Resumo para o card: o campo `descricao` ou o primeiro parágrafo da seção Descrição da nota. */
-  resumo?: string;
-  /** Conteúdo do modal de ferramentas. */
-  detalhe?: DetalheDoCatalogo;
-  /** Texto adicional para busca: empresa, grupo e categorias relacionadas, além de id/nome/descrição. */
-  termosBusca?: string[];
-  /** Grupo editorial usado na navegação lateral das categorias. */
-  grupo?: string;
-  /** Faixas editoriais só nas páginas de categoria. */
-  faixas?: FaixasDoCatalogo;
-  /** Guias práticos, stacks, padrões e empresa relacionados; apenas relações resolvidas do SiteIndex. */
-  atalhos?: AtalhoDoCatalogo[];
-};
-export type CatalogoApi = { locale: string; count: number; items: ItemDoCatalogo[] };
-
-export type FacetaApi = {
-  campo: string;
-  tipoValor: TipoValor;
-  /** Tipos de Entidade que têm o atributo (Requirement 11.10). */
-  aplicavelA: string[];
-  rotuloChaveI18n: string;
-  /** Entidades dos tipos aplicáveis, com ou sem valor (universo filtrável da Faceta). */
-  universo: number;
-  /** Valores e contagem base (sem Filtros ativos), do maior para o menor, depois por valor. */
-  valores: Array<{ valor: string; contagem: number /** Name of the referenced entity, when the value is an id. */; rotulo?: string }>;
-};
-export type FacetasApi = {
-  locale: string;
-  /** M: total de Entidades do Catalogo. */
-  total: number;
-  campoDeTipo: 'tipo';
-  facetas: FacetaApi[];
-  /** Facetas derivadas do schema que os dados não sustentam: campo -> motivo. */
-  descartadas: Record<string, string>;
-};
+// The types of both payloads come from the contract in lib/catalog/api.ts (Zod is the source; schema/api has the JSON Schema).
+export type {
+  AtalhoDoCatalogo,
+  CatalogoApi,
+  DetalheDoCatalogo,
+  FacetaApi,
+  FacetasApi,
+  FaixasDoCatalogo,
+  ItemDoCatalogo,
+  OpcaoDeFaixa,
+  RefDoCatalogo,
+} from '@lib/catalog/api';
+import type { AtalhoDoCatalogo, CatalogoApi, FacetaApi, FacetasApi, ItemDoCatalogo, OpcaoDeFaixa, RefDoCatalogo } from '@lib/catalog/api';
 
 /** Price ranges are a display filter derived from declared tool price/contract data, never an inferred score. */
 export const FAIXAS_DE_PRECO = ['gratuito', 'ate_10', 'de_10_a_50', 'acima_50', 'nao_verificado'] as const;

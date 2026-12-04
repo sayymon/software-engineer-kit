@@ -14,7 +14,7 @@ export function schemasGerados(): Map<string, string> {
   for (const tipo of TIPOS) saida.set(`schema/json/${tipo}.json`, texto(jsonSchemaFor(tipo)));
   // Modelo_de_Grafo (contrato dos Renderizadores), não é uma entidade do kit.
   saida.set('schema/json/grafo-fluxo.json', texto(jsonSchemaGrafo()));
-  // Endpoints still without a Zod schema are skipped (tasks 5.1b and 5.1c).
+  // Endpoints still without a Zod schema are skipped (task 5.1c).
   for (const endpoint of ENDPOINTS_DA_API) {
     const schema = jsonSchemaDoEndpoint(endpoint);
     if (schema) saida.set(`schema/api/${arquivoDoSchema(endpoint)}`, texto(schema));

@@ -4,6 +4,7 @@
 // a registry in lib/kit would close a cycle (kit -> experience -> kit). `npm run schema:gen` writes schema/api/<nome>.v<versao>.json,
 // and the smoke validates every JSON of the build against the schema of its endpoint.
 import { z } from 'zod';
+import { CatalogoApiSchema, FacetasApiSchema } from '@lib/catalog/api';
 import { GraphApiSchema, IndexApiSchema } from '@lib/common/api';
 import { FatosSchema } from '@lib/experience/ecosystem/fatos';
 import { PayloadSchema, ShardSchema } from '@lib/experience/ecosystem/payload';
@@ -15,7 +16,7 @@ export interface EndpointDaApi {
   versao: number;
   /** Path under `/{locale}/api/`; `*` stands for one path segment (an id). */
   caminho: string;
-  /** The contract. `undefined` while the endpoint has no schema yet (tasks 5.1b and 5.1c). */
+  /** The contract. `undefined` while the endpoint has no schema yet (task 5.1c). */
   schema?: z.ZodType;
 }
 
@@ -23,8 +24,8 @@ export interface EndpointDaApi {
 export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'index', versao: 1, caminho: 'index.json', schema: IndexApiSchema },
   { nome: 'graph', versao: 1, caminho: 'graph.json', schema: GraphApiSchema },
-  { nome: 'catalog', versao: 1, caminho: 'catalog.json' },
-  { nome: 'facets', versao: 1, caminho: 'facets.json' },
+  { nome: 'catalog', versao: 1, caminho: 'catalog.json', schema: CatalogoApiSchema },
+  { nome: 'facets', versao: 1, caminho: 'facets.json', schema: FacetasApiSchema },
   { nome: 'flow-graph', versao: 1, caminho: 'flows/*.graph.json', schema: ModeloDeGrafo },
   { nome: 'flow', versao: 1, caminho: 'flows/*.json' },
   { nome: 'home-jornadas', versao: 1, caminho: 'home/jornadas.json', schema: JornadasHomeSchema },

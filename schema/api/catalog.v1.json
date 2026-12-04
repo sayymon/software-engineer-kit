@@ -1,0 +1,457 @@
+{
+  "title": "api/catalog.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "locale": {
+      "type": "string",
+      "enum": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "facetas": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "resumo": {
+            "type": "string"
+          },
+          "detalhe": {
+            "type": "object",
+            "properties": {
+              "empresa": {
+                "type": "string"
+              },
+              "casosDeUso": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "nome"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "funcionalidades": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "nome"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "alternativas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "nome"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "termosBusca": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "grupo": {
+            "type": "string"
+          },
+          "faixas": {
+            "type": "object",
+            "properties": {
+              "maisBarata": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "nome": {
+                      "type": "string"
+                    },
+                    "tipo": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "urlExterna": {
+                      "type": "string"
+                    },
+                    "empresa": {
+                      "type": "string"
+                    },
+                    "preco": {
+                      "type": [
+                        "number",
+                        "string"
+                      ]
+                    },
+                    "resumo": {
+                      "type": "string"
+                    },
+                    "facetas": {
+                      "type": "object",
+                      "propertyNames": {
+                        "type": "string"
+                      },
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "atalhos": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tipo": {
+                            "type": "string",
+                            "enum": [
+                              "empresa",
+                              "guia",
+                              "stack",
+                              "padrao"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "nome": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "tipo",
+                          "id",
+                          "nome",
+                          "url"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "nome",
+                    "tipo",
+                    "facetas"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "custoBeneficio": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "nome": {
+                      "type": "string"
+                    },
+                    "tipo": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "urlExterna": {
+                      "type": "string"
+                    },
+                    "empresa": {
+                      "type": "string"
+                    },
+                    "preco": {
+                      "type": [
+                        "number",
+                        "string"
+                      ]
+                    },
+                    "resumo": {
+                      "type": "string"
+                    },
+                    "facetas": {
+                      "type": "object",
+                      "propertyNames": {
+                        "type": "string"
+                      },
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "atalhos": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tipo": {
+                            "type": "string",
+                            "enum": [
+                              "empresa",
+                              "guia",
+                              "stack",
+                              "padrao"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "nome": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "tipo",
+                          "id",
+                          "nome",
+                          "url"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "nome",
+                    "tipo",
+                    "facetas"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "qualidadeMaxima": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "nome": {
+                      "type": "string"
+                    },
+                    "tipo": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    },
+                    "urlExterna": {
+                      "type": "string"
+                    },
+                    "empresa": {
+                      "type": "string"
+                    },
+                    "preco": {
+                      "type": [
+                        "number",
+                        "string"
+                      ]
+                    },
+                    "resumo": {
+                      "type": "string"
+                    },
+                    "facetas": {
+                      "type": "object",
+                      "propertyNames": {
+                        "type": "string"
+                      },
+                      "additionalProperties": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "atalhos": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tipo": {
+                            "type": "string",
+                            "enum": [
+                              "empresa",
+                              "guia",
+                              "stack",
+                              "padrao"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "nome": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "tipo",
+                          "id",
+                          "nome",
+                          "url"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "nome",
+                    "tipo",
+                    "facetas"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "essenciais": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "maisBarata",
+              "custoBeneficio",
+              "qualidadeMaxima",
+              "essenciais"
+            ],
+            "additionalProperties": false
+          },
+          "atalhos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tipo": {
+                  "type": "string",
+                  "enum": [
+                    "empresa",
+                    "guia",
+                    "stack",
+                    "padrao"
+                  ]
+                },
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "tipo",
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "tipo",
+          "nome",
+          "descricao",
+          "url",
+          "facetas"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "locale",
+    "count",
+    "items"
+  ],
+  "additionalProperties": false
+}

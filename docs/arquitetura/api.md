@@ -8,8 +8,8 @@ O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo
 |---|---|---|---|---|---|
 | `index` | `index.json` | 1 | `schema/api/index.v1.json` | `lib/common/api.ts` | Busca das listas, termos do palco |
 | `graph` | `graph.json` | 1 | `schema/api/graph.v1.json` | `lib/common/api.ts` | Nenhuma ilha hoje; agentes e o servidor MCP |
-| `catalog` | `catalog.json` | 1 | pendente (tarefa 5.1b) | tipos em `site/src/catalog/render/catalog-api.ts` | Ilha do Catálogo |
-| `facets` | `facets.json` | 1 | pendente (tarefa 5.1b) | tipos em `site/src/catalog/render/catalog-api.ts` | Ilha do Catálogo |
+| `catalog` | `catalog.json` | 1 | `schema/api/catalog.v1.json` | `lib/catalog/api.ts` | Ilha do Catálogo |
+| `facets` | `facets.json` | 1 | `schema/api/facets.v1.json` | `lib/catalog/api.ts` | Ilha do Catálogo |
 | `flow` | `flows/<id>.json` | 1 | pendente (tarefa 5.1c) | `site/src/flows/render/api.ts` | Ilha dos Fluxos |
 | `flow-graph` | `flows/<id>.graph.json` | 1 | `schema/api/flow-graph.v1.json` | `lib/flows/schema/grafo.ts` (Modelo_de_Grafo) | Nenhuma ilha hoje; é o mesmo grafo que gera o Mermaid |
 | `home-jornadas` | `home/jornadas.json` | 1 | `schema/api/home-jornadas.v1.json` | `lib/journeys/jornadas.ts` | Cena de jornadas da Home |
