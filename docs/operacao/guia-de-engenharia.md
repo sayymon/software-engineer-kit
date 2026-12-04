@@ -52,7 +52,11 @@ A demanda fica em `http://localhost:4321/pt-BR/flows/<demanda>/`, por exemplo `/
 
 Rode `npm run test:area -- flows` e `npm run test:area -- conteudo`.
 
-Mudar o conteúdo do guia de propósito faz falhar os testes de paridade (`tests/guide/catalogos.test.ts` e `tests/guide/oracle-parity.test.ts`). Eles comparam o guia com saídas gravadas em `tests/guide/expected/` e servem para que nenhuma mudança passe sem ser vista. Quando a mudança é intencional, as saídas gravadas são atualizadas no mesmo pull request, e o review confere a diferença.
+Mudar o conteúdo do guia de propósito faz falhar os testes de paridade (`tests/guide/catalogos.test.ts` e `tests/guide/oracle-parity.test.ts`). Eles comparam o guia com saídas gravadas em `tests/guide/expected/` e servem para que nenhuma mudança passe sem ser vista. Quando a mudança é intencional, as saídas gravadas são atualizadas no mesmo pull request:
+
+1. Regere `tests/guide/expected/` (`parity.json`, `defects-*.json`, `rules-planted.json` e `rastreio.json`). Ainda não há comando para isso: hoje se usa um teste Vitest temporário, apagado depois ([DT-26](../registros/dividas-tecnicas.md)). Grave o JSON com as chaves ordenadas e indent de 1 espaço, senão o diff vira formatação.
+2. Rode `npm test` inteiro.
+3. Confira o diff: em `defects-*`, `rules-planted` e na cópia real do `rastreio`, só devem mudar os índices (`decisoes[N]`) e os itens da demanda editada. Quando muda só uma coleção, basta trocar o hash dela em `parity.json`.
 
 ## Mais
 
