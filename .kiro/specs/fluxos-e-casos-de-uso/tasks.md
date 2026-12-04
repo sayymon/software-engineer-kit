@@ -13,7 +13,7 @@
 - [x] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
   - As 4 demandas feitas.
 - [x] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_ . `bug` feito: objetivo e perguntas em todas as tarefas, gates `bug_tri_g6`, `bug_tri_g7` (retorno para segurança), `bug_tri_g8`, `bug_cor_g1`, tarefas `bug_tri_t8`, `bug_tri_t9`, `bug_cor_t3`; `incidente` feito (gates `inc_tri_g2` com acionamento paralelo de segurança, `inc_mit_g3`, `inc_com_g2`, `inc_enc_g1`); `feature` feito (gates `feat_cls_g1` e `feat_spc_g3`, tarefas `feat_cls_t2` e `feat_spc_t6`); tarefa 7 concluída
-- [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
+- [x] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_ . Proposta em `reclassificacao.md`, aguardando aprovação do dono
 - [ ] 9. Aplicar a reclassificação aprovada (renomeação com redirecionamento no `ids.lock.json`) _(R4.1, R4.2)_
 - [ ] 10. Completar funcionalidades e categorias dos casos sem elas, e definir cada funcionalidade _(R4.3, R4.4)_
 - [x] 10b. Categorias de ferramenta que o catálogo não tinha: 16 criadas em `ferramentas.yaml` (3 das 19 propostas foram reusadas), de 17 para 33 _(R3A.4, D12)_
