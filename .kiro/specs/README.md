@@ -4,11 +4,10 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (4)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
-| [arrumacao-pos-arquitetura](arrumacao-pos-arquitetura/) | Planejada e aprovada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono. |
 | [fluxos-e-casos-de-uso](fluxos-e-casos-de-uso/) | desde 2026-12-03, aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
@@ -30,11 +29,12 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
 | [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
-## Concluída (20)
+## Concluída (21)
 
 | Spec | Detalhe |
 |---|---|
 | [arquitetura-e-organizacao](arquitetura-e-organizacao/) | em 2026-12-04 (fases 1 a 5, PRs #92 a #131). Aprovada em 2026-12-01 com as quatro decisões do dono. |
+| [arrumacao-pos-arquitetura](arrumacao-pos-arquitetura/) | em 2026-12-04 (PRs #137 a #142). Planejada e aprovada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono. |
 | [atributos-e-filtros](atributos-e-filtros/) | em 2026-11-29 (PRs #13, #14 e #17). |
 | [authorization-techniques](authorization-techniques/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [catalogo-visual](catalogo-visual/) | em 2026-11-28 (PR #12, v2.0.0). |

@@ -3,35 +3,12 @@
 // responsabilidade, playbooks and the build, buy or subscribe table read from the guide.
 import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flows/graph';
-import { configDoGuia } from '@lib/flows/decisor';
 import { type Html, html, juntar } from '../../common/render/html';
-import { type Ctx, label, section, table, dl, val } from '../../common/render/util';
+import { type Ctx, label, section, dl, val } from '../../common/render/util';
 import { resumoDasRaias, type DestinoApi } from './api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flows/mermaid/vistas';
 
 type Item = Record<string, any>;
-
-const pretty = (id: string) => id.replace(/_/g, ' ');
-const BUDGET_GATE = 'com_dcs_g1';
-
-/** Weights table of the guide Decisor, plus the budget gate and the financial context. Reads only the loaded guide. */
-export function matrizTable(ctx: Ctx): Html {
-  const doc = ctx.doc();
-  const m = configDoGuia(doc);
-  const gate = (Array.isArray(doc.decisoes) ? (doc.decisoes as Item[]) : []).find((n) => n.id === BUDGET_GATE);
-  const playbook = gate && (Array.isArray(doc.playbooks) ? (doc.playbooks as Item[]) : []).find((p) => p.id === gate.playbook);
-  const rows = Object.entries(m.pesos).map(([objetivo, pesos]) => [html`${pretty(objetivo)}`, ...m.criterios.map((c) => html`${String(pesos[c])}`)]);
-  const gateHtml =
-    gate &&
-    html`<h3>${ctx.t('s.matrix.gate')}</h3><p>${String(gate.rotulo)}</p>${playbook?.resumo ? html`<p class="muted">${String(playbook.resumo)}</p>` : null}<p class="muted">${ctx.t(
-      's.matrix.gate.hint',
-    )}</p>`;
-  return html`<p class="muted">${ctx.t('s.matrix.hint', { min: m.escala.min, max: m.escala.max })}</p><ul class="links">${m.opcoes.map(
-    (o) => html`<li><strong>${o}</strong></li>`,
-  )}</ul>${table([ctx.t('col.goal'), ...m.criterios.map(pretty)], rows, 'matrix')}<p class="muted">${ctx.t('s.matrix.tiebreak')}: ${m.ordem_desempate.join(
-    ' > ',
-  )}</p>${gateHtml}<h3>${ctx.t('s.matrix.finance')}</h3><p class="muted">${ctx.t('s.matrix.finance.hint')}</p>`;
-}
 
 /** Ordered list of nodes per lane with their transitions, generated from the Modelo_de_Grafo. Visible without JavaScript. */
 export function textoAcessivelHtml(ctx: Ctx, demandaId: string): Html {
