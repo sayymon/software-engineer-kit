@@ -31,10 +31,12 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 ### Fase 3: documentação
 - [x] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
   - Evidência: 2026-12-04. 37 arquivos movidos com `git mv` (`produto/`, `arquitetura/` com `adr/`, `operacao/`, `registros/`) e referências atualizadas em 85 arquivos, inclusive os testes de medição que gravam em `docs/registros/spikes/fluxos/`. Achado: `pages.md` é a configuração do GitHub Pages, não as páginas do produto, e foi para `operacao/github-pages.md`. Índice em `docs/README.md`.
-- [ ] 3.2 Reescrever a visão geral (`architecture`, em inglês por enquanto, decisão do dono 3) com o estado atual. _Requirement 5_
+- [x] 3.2 Reescrever a visão geral (`architecture`, em inglês por enquanto, decisão do dono 3) com o estado atual. _Requirement 5_
+  - Evidência: 2026-12-04. `docs/arquitetura/visao-geral.md` reescrita: tecnologias e porquês, caminho do conteúdo ao site (diagrama), contextos, checks e C4 níveis 1 e 2, sem as partes velhas (Wave B, FEAT-003, caminhos antigos). A pedido do dono, o README trocou a tabela de analogias com Java por uma explicação direta.
 - [x] 3.3 ADRs 0002 a 0009. _Requirement 5_
   - Evidência: escritos em 2026-12-02 e 2026-12-03 com o dono (0002 a 0012), em `docs/arquitetura/adr/`.
-- [ ] 3.4 `docs/operacao/guia-de-engenharia.md`, executando cada comando do texto (antigo `fase-7-readme-do-guia`). _Requirement 5_
+- [x] 3.4 `docs/operacao/guia-de-engenharia.md`, executando cada comando do texto (antigo `fase-7-readme-do-guia`). _Requirement 5_
+  - Evidência: 2026-12-04. `docs/operacao/guia-de-engenharia.md` e `docs/operacao/como-trabalhar-no-kit.md`, com ensaio de cada fluxo: nota de ferramenta nova (validate apontou ids-lock e precos, `ids:lock` e o plano resolveram), `build:pt-BR` em ~15 s, preview servindo a página, smoke do build pt-BR e en, rótulo de tarefa editado com `guide -- validar --estrito`, `proximo` quebrado plantado (11 erros) e os 4 testes de paridade que reagem a uma edição do guia. O ensaio foi desfeito.
 - [x] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
   - Evidência: 2026-12-04. `tests/arquitetura/links-markdown.test.ts` confere todo link relativo de `docs/`, `.kiro/`, `.agents/` e dos `.md` da raiz; falhou com um link plantado.
 

@@ -16,7 +16,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 | `content/ids.lock.json` | Ids estáveis dos conceitos |
 | `schema/`, `tools/` | Esquemas, validação, build e CLI do guia |
 | `site/` | Site estático em Astro |
-| `docs/` | PRD, arquitetura (C4), ADRs, contratos de conteúdo, dívidas técnicas (`docs/registros/dividas-tecnicas.md`) |
+| `docs/` | Por finalidade, com índice em `docs/README.md`: `produto/`, `arquitetura/` (visão geral, componentes, ADRs, contratos), `operacao/` (como trabalhar no kit, guia de engenharia, publicação) e `registros/` (dívidas técnicas em `docs/registros/dividas-tecnicas.md`) |
 | `.kiro/specs/` | Specs por entrega (requirements, design, tasks) |
 
 ## Comandos

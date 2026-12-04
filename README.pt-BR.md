@@ -6,15 +6,17 @@ English: [README.en.md](README.en.md). Visão geral: [README.md](README.md).
 Um lugar para consultar e usar como guia nas decisões de engenharia de software e de IA. Reúne ferramentas, fundamentos (padrões, estruturas de dados, algoritmos e licenças), stacks, guias práticos, jornadas, competências e certificações, com navegação entre os termos relacionados. O conteúdo é escrito em português (pt-BR) e recebe uma camada em inglês (`content/en`) ao longo do tempo. O site é estático (Astro, com busca Pagefind).
 
 ## Como rodar localmente
-Requisito: Node 22.23.4 ou superior (exigência do Astro 7).
+Requisito: Node 22.23.4 ou superior.
 ```bash
 npm ci
-npm run validate     # schema, ids, termos, licenças
-npm test             # testes unitários e de paridade
-npm run build        # site estático nos dois idiomas
-npm run smoke        # verificação do site construído
+npm run build:pt-BR                                      # gera o site em português (uns 15 segundos)
+KIT_OUT_DIR=./dist-pt-BR npm run preview -- --port 4321   # abre em http://localhost:4321/pt-BR/
+npm run preview:stop                                     # para o preview
 ```
-`npm run preview` serve o site construído.
+Antes do pull request: `npm run validate`, `npm test`, `npm run build` e `npm run smoke`.
+
+**Para o dia a dia** (adicionar uma nota ou ferramenta, traduzir, testar a geração): [docs/operacao/como-trabalhar-no-kit.md](docs/operacao/como-trabalhar-no-kit.md). **Para editar um fluxo de demanda:** [docs/operacao/guia-de-engenharia.md](docs/operacao/guia-de-engenharia.md).
+
 ## Comando do guia
 `npm run guide -- <comando>` valida, rastreia e decide a partir do guia em `content/guide/`.
 ```bash
@@ -28,28 +30,14 @@ npm run guide -- decidir --objetivo <id> --notas notas.yaml
 ## Estrutura
 | Pasta | Conteúdo |
 |---|---|
-| `content/` | Notas em Markdown: `pt-BR` é a fonte, `en` guarda as traduções |
-| `schema/` | Schemas JSON gerados e a semente de ids congelados |
-| `lib/` | Domínio, usado pelo site e pelas ferramentas: um contexto por pasta (`flows`, `catalog`, `journeys`, `experience`), mais `common` e o `kit` |
-| `tools/` | Validação, build do site, smoke e scripts de manutenção |
-| `site/` | Site Astro: `site/src/` tem os mesmos contextos, mais `pages/` (rotas) e `layouts/` |
-| `docs/` | Arquitetura, contrato de conteúdo, i18n, publicação, Pages e governança |
+| `content/` | Notas em Markdown (`pt-BR` é a fonte, `en` a tradução), o guia em YAML e os planos de preço |
+| `lib/` | O domínio, usado pelo site e pelas ferramentas |
+| `site/` | O site em Astro |
+| `tools/` | Validação, build, preview, smoke e scripts de manutenção |
+| `schema/` | JSON Schemas gerados do código e a semente de ids |
+| `docs/` | Produto, arquitetura, operação e registros ([índice](docs/README.md)) |
 
-### Como o código está organizado
-
-O código segue os contextos da navegação do site, com o mesmo nome da URL ([ADR 0008](docs/arquitetura/adr/0008-codigo-organizado-por-contexto.md)). Para quem vem de Java:
-
-| Aqui | Em Java |
-|---|---|
-| `lib/`, `site/` e `tools/` | Módulos de um projeto Maven multi-módulo: `lib` é o domínio, `site` é a camada web e `tools` é a linha de comando |
-| `flows/`, `catalog/`, `journeys/` | *Package by feature*: o pacote é a funcionalidade, não a camada técnica (`controller`, `service`) |
-| `index.ts` de um contexto | A API pública do pacote, como os `exports` do `module-info.java`. Outro contexto importa só o `index.ts` |
-| `lib/common/` | *Shared kernel*: o que todos usam (conteúdo, ids, wikilinks, rotas). Não conhece nenhum contexto |
-| `lib/kit/` | Raiz de composição, como uma classe `@Configuration` do Spring: o único lugar que liga todos os contextos |
-| `site/src/notas.ts` | A mesma ideia no site: registra a estratégia de nota de cada contexto (padrão Strategy) |
-| `.dependency-cruiser.cjs` | O ArchUnit: regras de dependência verificadas no `npm run validate` e na CI |
-
-O [mapa de componentes](docs/arquitetura/componentes.md) diz onde fica cada parte e as regras de dependência.
+O código é dividido pelas mesmas áreas do site: `flows` (fluxos de demanda), `catalog` (catálogo), `journeys` (jornadas), `experience` (Home e Ecossistema 3D) e `common` (o que todas usam). Cada área tem uma pasta em `lib/` e outra em `site/src/`, e outra área só usa o que ela publica no `index.ts`. O `npm run validate` confere essas regras. Mais em [visão geral](docs/arquitetura/visao-geral.md) e [mapa de componentes](docs/arquitetura/componentes.md).
 
 ## Licenças: o que vale para o quê
 | Parte | Licença | Arquivo |
