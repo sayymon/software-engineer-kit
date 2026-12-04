@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 import type { APIRoute } from 'astro';
 import { buildLocales, ctxFor } from '../../../../../common/kit';
-import { ecossistemaFatos } from '../../../../../common/render/api';
+import { ecossistemaFatos } from '../../../../../experience/render/api';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) => [...ecossistemaFatos(ctxFor(locale)).keys()].map((tipo) => ({ params: { locale, tipo } })));
 }
