@@ -190,7 +190,7 @@ decisoes:
         exemplo: "Achado aberto no canal restrito de segurança: varredura de dependências, CVE de alta severidade, link do relatório."
         status: rascunho
       - id: sec_tri_t1_st2
-        categorias_ferramenta: [cf_seguranca_de_codigo]
+        categorias_ferramenta: [cf_seguranca_de_dependencias]
         rotulo: "Identificar qual componente e qual versão estão afetados"
         papel: seguranca
         apoio: [dev]
@@ -562,7 +562,7 @@ decisoes:
         exemplo: "Limite de profundidade no parser de entrada do checkout e atualização da biblioteca para a versão 2.3.4."
         status: rascunho
       - id: sec_cor_t2_st2
-        categorias_ferramenta: [cf_seguranca_de_codigo]
+        categorias_ferramenta: [cf_seguranca_de_dependencias]
         rotulo: "Procurar o mesmo componente ou padrão em outros serviços"
         papel: dev
         entradas: [codigo_da_correcao]
