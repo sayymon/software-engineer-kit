@@ -6,7 +6,11 @@ aliases:
   - startup-saas-inicial-pequena-empresa
   - Startup SaaS inicial (pequena empresa)
 descricao: Lançar um produto SaaS com pouca equipe, usando pilha moderna, PaaS, autenticação, pagamentos e agente de código para ganhar velocidade.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_codigo|Geração de código]]"
+  - "[[edicao_de_codebase|Edição de codebase]]"
+  - "[[deploy_gerenciado|Deploy gerenciado]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
 categorias:
   - "[[frameworks_frontend_web|Frameworks de frontend web]]"
   - "[[frameworks_backend|Frameworks de backend]]"

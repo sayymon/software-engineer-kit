@@ -6,7 +6,11 @@ aliases:
   - servicos-profissionais-pequena-empresa
   - Serviços profissionais (pequena empresa)
 descricao: Estruturar escritório de serviços com contratos assinados online, contabilidade em dia, relacionamento com clientes e documentos organizados.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[recuperacao_aumentada_rag|Recuperação aumentada (RAG)]]"
+  - "[[busca_semantica|Busca semântica]]"
 categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[fiscal_contabilidade_brasil|Fiscal e contabilidade (Brasil)]]"

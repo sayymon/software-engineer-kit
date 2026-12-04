@@ -6,7 +6,11 @@ aliases:
   - fintech-media-empresa
   - Fintech (média empresa)
 descricao: Operar produto financeiro com consistência de dados, identidade segura, observabilidade e infraestrutura reproduzível.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[banco_relacional|Banco relacional]]"
   - "[[mensageria_streaming|Mensageria e streaming]]"

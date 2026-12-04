@@ -4,14 +4,14 @@ tipo: funcionalidade
 nome: Web scraping
 aliases:
   - web-scraping
-descricao: Coleta e estruturação de conteúdo de páginas web.
+descricao: Coleta de páginas web e extração do conteúdo em formato estruturado, como markdown ou JSON, para alimentar análises e agentes. Respeita as regras do site e não substitui uma API oficial quando ela existe.
 tags:
   - funcionalidade
   - ia
 ---
 # Web scraping
 ## Descrição
-Coleta e estruturação de conteúdo de páginas web.
+Coleta de páginas web e extração do conteúdo em formato estruturado, como markdown ou JSON, para alimentar análises e agentes. Respeita as regras do site e não substitui uma API oficial quando ela existe.
 ## Como aparece nas ferramentas
 - Ferramentas que devolvem markdown ou JSON a partir de URLs
 ## Relacionamentos

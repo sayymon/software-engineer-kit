@@ -6,7 +6,11 @@ aliases:
   - agencia-e-freelancer-pequena-empresa
   - Agência e freelancer (pequena empresa)
 descricao: Entregar projetos de design e sites para clientes com gestão de tarefas, contratos e produção visual eficientes.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_imagem|Geração de imagem]]"
+  - "[[geracao_de_codigo|Geração de código]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
 categorias:
   - "[[gestao_projetos|Gestão de projetos]]"
   - "[[design_para_codigo|Design para código]]"

@@ -6,7 +6,10 @@ aliases:
   - varejo-omnichannel-media-empresa
   - Varejo omnichannel (média empresa)
 descricao: Integrar loja física e online com catálogo único, estoque, pagamentos, CRM e busca eficiente no site.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[busca_semantica|Busca semântica]]"
 categorias:
   - "[[ecommerce_lojas|E-commerce e lojas]]"
   - "[[erp|ERP]]"

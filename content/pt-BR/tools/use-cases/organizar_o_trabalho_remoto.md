@@ -6,7 +6,10 @@ aliases:
   - trabalho-remoto-pessoa-fisica
   - Trabalho remoto (pessoa física)
 descricao: Organizar tarefas, reuniões e conhecimento de quem trabalha de casa, com comunicação assíncrona e registro das decisões.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[transcricao_de_audio|Transcrição de áudio]]"
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
 categorias:
   - "[[comunicacao_equipe|Comunicação de equipe]]"
   - "[[reunioes_transcricao|Reuniões e transcrição]]"

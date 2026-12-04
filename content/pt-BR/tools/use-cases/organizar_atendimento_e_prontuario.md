@@ -6,7 +6,11 @@ aliases:
   - clinica-e-consultorio-pequena-empresa
   - Clínica e consultório (pequena empresa)
 descricao: Organizar agenda, prontuário, termos assinados e atendimento de pacientes protegendo dados sensíveis conforme a LGPD.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[assinatura_eletronica|Assinatura eletrônica]]"
   - "[[crm|CRM]]"

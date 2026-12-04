@@ -6,7 +6,9 @@ aliases:
   - saude-e-hospitais-media-empresa
   - Saúde e hospitais (média empresa)
 descricao: Hospedar sistemas de saúde com segurança, identidade centralizada, segredos protegidos e indicadores para a gestão.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[nuvem_publica_generalista|Nuvem pública generalista]]"
   - "[[banco_relacional|Banco relacional]]"

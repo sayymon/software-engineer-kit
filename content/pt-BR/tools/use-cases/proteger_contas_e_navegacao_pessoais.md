@@ -6,7 +6,9 @@ aliases:
   - privacidade-e-seguranca-digital-pessoa-fisica
   - Privacidade e segurança digital (pessoa física)
 descricao: Proteger contas, autenticação em dois fatores e navegação com ferramentas abertas e confiáveis em todos os dispositivos.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[senhas_segredos|Gerenciador de senhas]]"
   - "[[deteccao_de_segredos|Detecção de segredos vazados]]"

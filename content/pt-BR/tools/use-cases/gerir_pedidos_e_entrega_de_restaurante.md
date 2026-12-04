@@ -6,7 +6,10 @@ aliases:
   - restaurante-e-delivery-pequena-empresa
   - Restaurante e delivery (pequena empresa)
 descricao: Gerir pedidos, estoque, pagamentos, nota fiscal e relacionamento com clientes de um restaurante ou operação de delivery.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[erp|ERP]]"
   - "[[pagamentos|Pagamentos]]"

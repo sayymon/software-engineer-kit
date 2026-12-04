@@ -6,7 +6,10 @@ aliases:
   - telecom-grande-empresa
   - Telecom (grande empresa)
 descricao: Tratar grandes volumes de eventos e telemetria de rede, com análise em tempo real, observabilidade e plataforma de containers.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[tracing|Tracing]]"
+  - "[[avaliacao_de_qualidade|Avaliação de qualidade]]"
 categorias:
   - "[[mensageria_streaming|Mensageria e streaming]]"
   - "[[serie_temporal|Série temporal]]"

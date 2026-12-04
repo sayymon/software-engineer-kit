@@ -6,7 +6,10 @@ aliases:
   - industria-e-supply-chain-grande-empresa
   - Indústria e supply chain (grande empresa)
 descricao: Conectar planta, fornecedores e finanças com ERP corporativo, dados de sensores, data warehouse e RH global.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[saida_estruturada|Saída estruturada]]"
 categorias:
   - "[[erp|ERP]]"
   - "[[serie_temporal|Série temporal]]"

@@ -6,7 +6,11 @@ aliases:
   - agronegocio-grande-empresa
   - Agronegócio (grande empresa)
 descricao: Coletar dados de campo e máquinas, armazenar grandes volumes, analisar safras e integrar operação ao ERP.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[saida_estruturada|Saída estruturada]]"
+  - "[[geracao_de_texto|Geração de texto]]"
 categorias:
   - "[[serie_temporal|Série temporal]]"
   - "[[objetos_cdn|Armazenamento de objetos]]"

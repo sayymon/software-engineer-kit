@@ -6,7 +6,10 @@ aliases:
   - viagem-pessoa-fisica
   - Viagem (pessoa física)
 descricao: Planejar roteiros, traduzir idiomas, navegar de carro e manter documentos seguros durante viagens.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[busca_na_web|Busca na web]]"
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[voz_em_tempo_real|Voz em tempo real]]"
 categorias:
   - "[[apps_ia_celular|Apps de IA no celular]]"
   - "[[traducao_idiomas|Tradução e idiomas]]"

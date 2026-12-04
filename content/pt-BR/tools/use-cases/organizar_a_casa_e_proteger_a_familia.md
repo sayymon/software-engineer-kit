@@ -6,7 +6,11 @@ aliases:
   - casa-e-familia-pessoa-fisica
   - Casa e família (pessoa física)
 descricao: Automatizar a casa, guardar fotos e documentos da família e proteger as contas de todos com ferramentas de uso doméstico.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[automacao_de_workflow|Automação de workflow]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[busca_semantica|Busca semântica]]"
+  - "[[geracao_de_embeddings|Geração de embeddings]]"
 categorias:
   - "[[casa_inteligente|Casa inteligente]]"
   - "[[carro|Carro conectado]]"

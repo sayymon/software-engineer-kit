@@ -6,7 +6,11 @@ aliases:
   - infoproduto-e-curso-online-pequena-empresa
   - Infoproduto e curso online (pequena empresa)
 descricao: Produzir, vender e entregar um curso online com página de vendas, cobrança recorrente, e-mails e vídeos bem editados.
-funcionalidadesNecessarias: []
+funcionalidadesNecessarias:
+  - "[[geracao_de_texto|Geração de texto]]"
+  - "[[integracao_de_apis|Integração de APIs]]"
+  - "[[geracao_de_video|Geração de vídeo]]"
+  - "[[transcricao_de_audio|Transcrição de áudio]]"
 categorias:
   - "[[cms|CMS]]"
   - "[[pagamentos|Pagamentos]]"
