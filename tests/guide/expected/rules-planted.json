@@ -329,14 +329,14 @@
    "item_id": "sec_orq_c4",
    "message": "as saídas de 'sec_orq_c4' não casam com os retornos da raia 'com_pub': sobram ['falha_na_publicacao']",
    "nivel": "erro",
-   "path": "decisoes[413].proximo"
+   "path": "decisoes[424].proximo"
   },
   {
    "code": "RETORNOS_INCOMPATIVEIS",
    "item_id": "dvt_orq_c5",
    "message": "as saídas de 'dvt_orq_c5' não casam com os retornos da raia 'com_pub': sobram ['falha_na_publicacao']",
    "nivel": "erro",
-   "path": "decisoes[470].proximo"
+   "path": "decisoes[481].proximo"
   }
  ],
  "RAIA_SEM_INICIO and ORFA": [
