@@ -4,7 +4,7 @@
 
 Deixar a organização do repositório clara para quem chega (pessoa ou agente): pastas por domínio, componentes reutilizáveis visíveis, documentação atual e classificada, specs e backlog refletindo o que já foi entregue, e regras de arquitetura checadas pela máquina em vez da disciplina.
 
-Estado: ativa. Aprovada em 2026-12-01 com as quatro decisões do dono.
+Estado: concluída em 2026-12-04 (fases 1 a 5, PRs #92 a #131). Aprovada em 2026-12-01 com as quatro decisões do dono.
 
 ## Diagnóstico (2026-12-01, `main` em `423cf9c`, v2.2.0)
 

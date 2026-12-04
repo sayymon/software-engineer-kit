@@ -77,4 +77,5 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
     - Evidência: 2026-12-04. `lib/flows/api.ts` com o contrato; `raias`, `decisoes` e `playbooks` apontam para os `$defs` de `schema/flows.schema.json`, então o enriquecimento do guia (spec `fluxos-e-casos-de-uso`) não precisa mexer no contrato da API. O smoke valida os 10 endpoints (100 arquivos em pt-BR e en). Testes plantados: campo fora do guia numa raia e campo novo numa parte calculada falham.
 
 ### Verificação
-- [ ] 6.1 Em cada fase: suíte completa, smoke e build comparado com a referência. No fim, `Estado: concluída` e índice das specs atualizado.
+- [x] 6.1 Em cada fase: suíte completa, smoke e build comparado com a referência. No fim, `Estado: concluída` e índice das specs atualizado.
+  - Evidência: 2026-12-04. Cada PR das fases 2, 4 e 5 trouxe a suíte completa, o smoke e o build comparado com a referência da `main` (byte a byte, ou com a diferença explicada, como o `&#39;` da Fase 2). As 30 tarefas têm evidência. `Estado: concluída` no requirements e índice regenerado com `npm run specs`.

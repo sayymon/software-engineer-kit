@@ -6,12 +6,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
-### DT-26 · Sem comando para regerar as saídas gravadas do guia
-- **Prioridade:** média
-- **Observado em:** 2026-12-04, tarefa 3.4 da spec `arquitetura-e-organizacao` (guia de engenharia)
-- **Evidência:** toda mudança intencional no YAML do guia faz falhar 4 testes de paridade (`tests/guide/catalogos.test.ts` e `tests/guide/oracle-parity.test.ts`) até que `tests/guide/expected/` seja atualizado. Não há comando no repositório. Os PRs da spec `fluxos-e-casos-de-uso` (#124, #126 e #127) regeram os arquivos com um teste Vitest temporário, não commitado, e mudam mais de 10 mil linhas por PR. Sem a ordenação de chaves e o indent de 1 espaço, o diff vira formatação.
-- **Proposta:** `npm run guide:expected`, que regera `parity.json`, `defects-*.json`, `rules-planted.json` e `rastreio.json` no formato estável e imprime um resumo do diff (o que mudou por demanda e por coleção). A sessão que enriquece o guia já tem o script e pode trazê-lo para `tools/`.
-
 ### DT-01 · CI roda só as áreas afetadas pelo PR
 - **Prioridade:** média
 - **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
@@ -59,7 +53,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 ### DT-10 · Código da home antiga sem uso
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
-- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/home/layouts.ts`), `layoutJornadas` (`lib/home/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
+- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/common/palco/layouts.ts`), `layoutJornadas` (`lib/common/palco/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/experience/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
 - **Proposta:** confirmar que o Ecossistema 3D não precisa deles e remover funções, testes e endpoint juntos.
 
 ### DT-11 · Critério de modelo "flagship"
@@ -140,6 +134,13 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Proposta:** na página com `fallback`, marcar o bloco de texto com `lang="pt-BR"`, apontar o `canonical` para a versão pt-BR e tirar a página do `hreflang`. Um teste do build confere a regra numa página traduzida e numa sem tradução.
 
 ## Pagas
+
+### DT-26 · Sem comando para regerar as saídas gravadas do guia
+- **Prioridade:** média
+- **Observado em:** 2026-12-04, tarefa 3.4 da spec `arquitetura-e-organizacao` (guia de engenharia)
+- **Evidência:** toda mudança intencional no YAML do guia faz falhar 4 testes de paridade (`tests/guide/catalogos.test.ts` e `tests/guide/oracle-parity.test.ts`) até que `tests/guide/expected/` seja atualizado. Não há comando no repositório. Os PRs da spec `fluxos-e-casos-de-uso` (#124, #126 e #127) regeram os arquivos com um teste Vitest temporário, não commitado, e mudam mais de 10 mil linhas por PR. Sem a ordenação de chaves e o indent de 1 espaço, o diff vira formatação.
+- **Proposta:** `npm run guide:expected`, que regera `parity.json`, `defects-*.json`, `rules-planted.json` e `rastreio.json` no formato estável e imprime um resumo do diff (o que mudou por demanda e por coleção). A sessão que enriquece o guia já tem o script e pode trazê-lo para `tools/`.
+- **Paga em:** 2026-12-04, PR #134: `npm run guide:expected` (`tools/guide/expected.sh` e `tests/guide/regen-expected.test.ts`, que só escreve com `GUIDE_EXPECTED=1`), registrado no `AGENTS.md`.
 
 ### DT-20 · Ciclos de `import type`
 - **Prioridade:** baixa
