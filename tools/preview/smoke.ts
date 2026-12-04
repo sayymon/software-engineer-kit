@@ -10,6 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { FsContentRepository, LOCALES, type Locale } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
+import { validarApi } from './api';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outName = (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '');
@@ -209,6 +210,16 @@ async function checkAreasAndLegacyRoutes(origin: string, repo: FsContentReposito
   }
 }
 
+/** Every JSON of the static API against the schema of its endpoint (ADR 0005). */
+function checkApiContract(): void {
+  const r = validarApi(outDir, locales, join(root, 'schema', 'api'));
+  for (const erro of r.erros.slice(0, 30)) fail(`api contract: ${erro}`);
+  if (r.erros.length > 30) fail(`api contract: ... and ${r.erros.length - 30} more`);
+  const listar = (m: Map<string, number>): string => [...m].map(([nome, n]) => `${nome} ${n}`).join(', ');
+  if (!r.erros.length) pass(`api contract: ${listar(r.validados)} file(s) valid against schema/api`);
+  if (r.semSchema.size) console.log(`  note: api endpoints without schema yet: ${listar(r.semSchema)}`);
+}
+
 async function main() {
   if (!existsSync(join(outDir, 'index.html'))) {
     console.error(`no build at ${outDir}. Run npm run build first.`);
@@ -394,6 +405,7 @@ async function main() {
     }
     await checkAreasAndLegacyRoutes(origin, repo);
     checkInternalLinks();
+    checkApiContract();
   } finally {
     stop();
   }

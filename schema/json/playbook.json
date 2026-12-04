@@ -115,12 +115,12 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "pagina": {
       "type": "string",
-      "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+      "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
     },
     "tipo": {
       "type": "string",

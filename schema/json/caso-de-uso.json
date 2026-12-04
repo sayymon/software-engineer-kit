@@ -125,7 +125,7 @@
       "anyOf": [
         {
           "type": "string",
-          "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+          "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
         },
         {
           "type": "string",
@@ -137,14 +137,14 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "categorias": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "criteriosDesempate": {
@@ -196,7 +196,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+              "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
             }
           },
           "excecao": {

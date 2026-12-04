@@ -142,7 +142,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "dominio": {
@@ -177,7 +177,7 @@
           },
           "categoria": {
             "type": "string",
-            "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+            "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
           },
           "obrigatorio": {
             "type": "boolean"
@@ -187,7 +187,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
+              "pattern": "^(\\[\\[[^[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
             }
           },
           "custoBeneficio": {
@@ -195,7 +195,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
+              "pattern": "^(\\[\\[[^[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
             }
           },
           "qualidadeMaxima": {
@@ -203,7 +203,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
+              "pattern": "^(\\[\\[[^[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
             }
           },
           "lacuna": {
@@ -244,7 +244,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
+              "pattern": "^(\\[\\[[^[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
             }
           },
           "fonte_ids": {
@@ -287,7 +287,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -323,7 +323,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -359,7 +359,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -395,7 +395,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -431,7 +431,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -467,7 +467,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -503,7 +503,7 @@
               "type": "array",
               "items": {
                 "type": "string",
-                "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+                "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
               }
             },
             "semAlternativa": {
@@ -536,7 +536,7 @@
         "properties": {
           "stack": {
             "type": "string",
-            "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+            "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
           },
           "quando": {
             "type": "string",
@@ -608,7 +608,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "casosDeUso": {
@@ -616,7 +616,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "variacoes": {
@@ -629,7 +629,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^(\\[\\[[^\\[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
+        "pattern": "^(\\[\\[[^[\\]\\n]+\\]\\]|tabela:[a-z0-9_-]+)$"
       }
     }
   },

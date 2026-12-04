@@ -1,0 +1,59 @@
+{
+  "title": "api/ecossistema/fatos/*.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "versao": {
+      "type": "number",
+      "const": 1
+    },
+    "tipo": {
+      "type": "string"
+    },
+    "itens": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rotulo": {
+              "type": "string"
+            },
+            "valor": {
+              "type": "string"
+            },
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "fonte": {
+              "type": "string"
+            },
+            "data": {
+              "type": "string"
+            },
+            "naoVerificado": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "rotulo"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "required": [
+    "versao",
+    "tipo",
+    "itens"
+  ],
+  "additionalProperties": false
+}

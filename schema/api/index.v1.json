@@ -1,0 +1,65 @@
+{
+  "title": "api/index.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "locale": {
+      "type": "string",
+      "enum": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "tipo",
+          "layer",
+          "nome",
+          "descricao",
+          "url",
+          "fallback"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "locale",
+    "count",
+    "items"
+  ],
+  "additionalProperties": false
+}

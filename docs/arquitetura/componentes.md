@@ -42,6 +42,7 @@ As regras estão no `.dependency-cruiser.cjs` e, desde a tarefa 4.6, são todas 
 | `ecossistema/` | `experience/ecosystem/` | Feito na 4.3. A URL segue `/ecossistema/` até a spec do ADR 0011. Usa o `catalog` por `lib/catalog/navegador.ts`, a entrada leve para código de navegador, sem os schemas. |
 | `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. `common/texto` (normalização de busca) entrou na 4.3. |
 | (novo) | `kit/` | Feito na 4.2b. Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e `FsContentRepository` já ligados aos tipos e ao derivador do guia. |
+| (novo) | `common/api.ts` | Feito na 5.1a. Contrato Zod do `index` e do `graph` da API estática. A lista dos endpoints fica em `tools/schema/api.ts`, acima da experiência, e dela saem `schema/api/` e a validação do smoke ([contrato da API](api.md)). |
 
 ## Tipos de entidade por contexto
 

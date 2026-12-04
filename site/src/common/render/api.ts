@@ -4,9 +4,10 @@
 import { construirFatos } from '@lib/experience/ecosystem/fatos';
 import { construirJornadas } from '@lib/journeys';
 import { construirPayload, construirShards } from '@lib/experience/ecosystem/payload';
+import type { GraphApi, IndexApi } from '@lib/common/api';
 import type { Ctx } from './util';
 
-export function indexJson(ctx: Ctx) {
+export function indexJson(ctx: Ctx): IndexApi {
   return {
     locale: ctx.locale,
     count: ctx.index.pages.length,
@@ -15,14 +16,14 @@ export function indexJson(ctx: Ctx) {
       tipo: p.tipo,
       layer: p.layer,
       nome: p.nome,
-      descricao: p.entity.data.descricao ?? '',
+      descricao: typeof p.entity.data.descricao === 'string' ? p.entity.data.descricao : '',
       url: ctx.href(p.route),
       fallback: p.entity.fallback,
     })),
   };
 }
 
-export function graphJson(ctx: Ctx) {
+export function graphJson(ctx: Ctx): GraphApi {
   return {
     locale: ctx.locale,
     nodes: ctx.index.pages.map((p) => ({ id: p.id, tipo: p.tipo, layer: p.layer, nome: p.nome })),
