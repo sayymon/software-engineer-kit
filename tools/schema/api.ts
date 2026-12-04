@@ -33,7 +33,14 @@ export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'ecossistema-fatos', versao: 1, caminho: 'ecossistema/fatos/*.json', schema: FatosSchema },
 ];
 
-const padrao = (caminho: string): RegExp => new RegExp(`^${caminho.replace(/[.]/g, '\\.').replace(/\*/g, '[^/]+')}$`);
+/** `flows/*.json` -> /^flows\/[^/]+\.json$/: every regex metacharacter of the path is escaped, and `*` is one segment. */
+const padrao = (caminho: string): RegExp =>
+  new RegExp(
+    `^${caminho
+      .split('*')
+      .map((parte) => parte.replace(/[\\^$.*+?()[\]{}|/]/g, '\\$&'))
+      .join('[^/]+')}$`,
+  );
 
 /** The endpoint that owns a path under `/{locale}/api/`, or undefined when no endpoint declares it. */
 export function endpointDoCaminho(caminho: string): EndpointDaApi | undefined {
