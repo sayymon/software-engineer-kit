@@ -1,7 +1,7 @@
 # Implementation Plan
 
 - [x] 1. Revisão do rascunho com o dono em 2026-12-04: ordem, papéis `mentor` e `mentorado` (opção A), cargo como conceito, projeto e programa como orquestradoras, tabela de gates aprovada _(R1, R2, R3, R3C)_
-- [ ] 2. Aprovar com o dono as demandas candidatas (`formacao_de_time`, `criacao_de_area`, `sustentacao_de_produto`) e a tabela de gates de `projeto` e `programa` _(R3C.3, R4.2)_
+- [ ] 2. Aprovar com o dono as demandas candidatas (`formacao_de_time`, `criacao_de_unidade`, `sustentacao_de_produto`) e a tabela de gates de `projeto` e `programa` (tabela escrita no design, aguardando aprovação) _(R3C.3, R4.2)_
 - [ ] 3. Variável `contexto_de_atuacao` e leitura nos gates de aprovação de escopo e de entrega _(R2)_
 - [ ] 4. Demanda `proposta`: raias, tarefas, subtarefas, playbooks, perguntas, artefatos, RACI e categorias; registro em `ordem_das_demandas`; ligação com `spike` e `feature` _(R1)_
 - [ ] 5. Demanda `apresentacao`, no mesmo molde _(R1)_

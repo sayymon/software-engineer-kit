@@ -70,10 +70,10 @@ Objetivo: fazer um conjunto de projetos servir a um objetivo de negócio comum, 
 |---|---|---|---|
 | Objetivo | Definir o objetivo de negócio e o benefício esperado | O objetivo é mensurável? | `apresentacao` |
 | Portfólio | Escolher e priorizar projetos, reservar capacidade | O portfólio cabe na capacidade? | `projeto`, `formacao_de_time` (candidata) |
-| Coordenação | Gerir dependências entre projetos, riscos comuns, estrutura de área | Há dependência que bloqueia vários projetos? | `projeto`, criação de área (candidata) |
+| Coordenação | Gerir dependências entre projetos, riscos comuns, estrutura de área | Há dependência que bloqueia vários projetos? | `projeto`, `criacao_de_unidade` (candidata) |
 | Benefício | Medir o benefício, ajustar o portfólio | Manter, parar ou criar projeto? | `projeto`, `descontinuacao` |
 
-Demandas candidatas que o projeto e o programa precisam acionar e hoje não existem (aguardam aprovação do dono): `formacao_de_time` (criar time ou squad), `criacao_de_area` (estrutura para cuidar dos projetos de um programa) e `sustentacao_de_produto` (operar um produto novo depois de entregue).
+Demandas candidatas que o projeto e o programa precisam acionar e hoje não existem (aguardam aprovação do dono): `formacao_de_time` (criar time ou squad), `criacao_de_unidade` (estrutura organizacional para cuidar dos projetos de um programa; departamento, área, business unit ou tribo entram como valores da variável `tipo_de_unidade`, e não como nomes de demanda) e `sustentacao_de_produto` (operar um produto novo depois de entregue).
 
 ## Cargo (conceito novo)
 
@@ -103,3 +103,24 @@ Efeito esperado: nos gates de aprovação de escopo e de entrega, o `exemplo` e 
 - Conteúdo de proposta e de mentoria depende de contexto local (moeda, contrato, lei). Mitigação: D8, exemplo local e regra agnóstica.
 - A variável `contexto_de_atuacao` pode inflar os gates. Mitigação: só os gates de aprovação e de entrega a leem, e a ligação entra por tabela aprovada.
 - Duplicar o que já existe: a proposta se parece com o lado oposto de `com_dcs` e `com_frn`. Mitigação: reaproveitar artefatos de custo e de risco já existentes e checar a ligação no relatório de artefatos.
+
+## Tabela de gates de `projeto` e `programa` (para aprovação)
+
+| Demanda | Gate | Pergunta de decisão | Quem decide | Apoio / consultado | Ramos |
+|---|---|---|---|---|---|
+| projeto | `prj_ini_g1` | Vale a pena começar (objetivo, escopo e orçamento justificam)? | gerente_de_engenharia (aprova: stakeholder) | pm, tech_lead / rte | sim: planejar; não: encerrar com motivo |
+| projeto | `prj_ini_g2` | Falta resposta técnica para prometer escopo e prazo? | tech_lead | arquiteto / pm | sim: aciona `spike` e volta; não: planejar |
+| projeto | `prj_pla_g1` | O plano cabe no orçamento, no prazo e na capacidade? | pm | tech_lead, gerente_de_engenharia / stakeholder | sim: executar; não: replanejar |
+| projeto | `prj_pla_g2` | O time existe e cobre os papéis necessários? | gerente_de_engenharia | tech_lead / rte | sim: executar; não: aciona `formacao_de_time` |
+| projeto | `prj_exe_g1` | O marco foi cumprido? | pm | tech_lead, qa / stakeholder | sim: próximo marco; não: ajustar |
+| projeto | `prj_exe_g2` | O desvio de prazo, custo ou escopo exige replanejar? | pm (aprova: stakeholder) | tech_lead, rte | sim: volta ao planejamento; não: seguir |
+| projeto | `prj_enc_g1` | O resultado foi entregue e aceito? | pm | stakeholder, qa | sim: balanço; não: prorrogar ou corrigir |
+| projeto | `prj_enc_g2` | O produto entregue precisa de sustentação contínua? | gerente_de_engenharia | sre, tech_lead | sim: aciona `sustentacao_de_produto`; não: encerrar |
+| programa | `prg_obj_g1` | O objetivo de negócio é mensurável e tem dono? | stakeholder | pm, gerente_de_engenharia | sim: portfólio; não: refinar |
+| programa | `prg_por_g1` | O portfólio cabe na capacidade e serve ao objetivo? | gerente_de_engenharia | rte, pm / stakeholder | sim: coordenar; não: repriorizar |
+| programa | `prg_por_g2` | Falta estrutura (time ou unidade) para tocar os projetos? | gerente_de_engenharia (aprova: stakeholder) | rte, tech_lead | formar time: `formacao_de_time`; criar unidade: `criacao_de_unidade`; não: seguir |
+| programa | `prg_coo_g1` | Há dependência ou risco comum que bloqueia vários projetos? | rte | tech_lead, arquiteto / gerente_de_engenharia | sim: resolver no nível do programa; não: seguir |
+| programa | `prg_ben_g1` | O benefício esperado está aparecendo? | stakeholder | pm, gerente_de_engenharia | sim: manter; não: ajustar o portfólio |
+| programa | `prg_ben_g2` | Manter, parar ou criar projeto? | gerente_de_engenharia (aprova: stakeholder) | rte, pm | manter / parar (`descontinuacao`) / criar (`projeto`) |
+
+Ponto de design em aberto, que o desenho da hierarquia precisa resolver: hoje a `chamada` só aciona **raias** (da própria demanda ou do `comum`), e a ligação entre demandas é feita por `fim` com `retorno` (como `bug` para `feature`). Para o projeto acionar uma `feature` inteira, há três caminhos: (a) estender a `chamada` para apontar a raia orquestradora de outra demanda; (b) o projeto cria a demanda filha por um `fim` de retorno e acompanha por um artefato (`demanda_de_feature`, como já faz o `bug`); (c) a variável `pertence_a` na demanda filha, sem chamada. A recomendação é (b) mais (c): não muda o motor do guia e dá a hierarquia pela variável. Decisão do dono na spec `hierarquia-de-demandas`.
