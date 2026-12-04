@@ -5,7 +5,7 @@ import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flows/graph';
 import { configDoGuia } from '@lib/flows/decisor';
 import { type Ctx, esc, label, section, table, dl, val } from '../../common/render/util';
-import { resumoDasRaias, type DestinoApi } from '../../common/render/api';
+import { resumoDasRaias, type DestinoApi } from './api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flows/mermaid/vistas';
 
 type Item = Record<string, any>;

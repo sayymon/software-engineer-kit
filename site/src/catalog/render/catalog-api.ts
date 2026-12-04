@@ -12,7 +12,7 @@ import { classificar } from '@lib/catalog/precos/classificacao-preco';
 import type { Plano } from '@lib/catalog/schema/planos';
 import type { Ctx } from '../../common/render/util';
 import { AREA_DE_CAMADA } from '../../common/render/routes';
-import { faixasDaCategoria } from '../../common/render/preco';
+import { faixasDaCategoria } from './preco';
 
 export type AtalhoDoCatalogo = { tipo: 'empresa' | 'guia' | 'stack' | 'padrao'; id: string; nome: string; url: string };
 export type OpcaoDeFaixa = {

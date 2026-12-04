@@ -15,3 +15,4 @@ export type {
 
 export * from './schema';
 export { derivadorDoGuia } from './derivador';
+export { visoesDoGuia } from './mermaid';

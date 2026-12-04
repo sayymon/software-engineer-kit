@@ -48,8 +48,11 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
 - [x] 4.4 `lib/flow-graph` e `lib/flow-mermaid` em `lib/flows/{graph,mermaid}`. _Requirement 4_
   - Evidência: 2026-12-03, feito junto com o contexto `flows` na 4.3, com o build idêntico.
 - [ ] 4.5 Dividir `render/entity.ts` (estratégia por tipo), `catalog-app/island.ts`, `ecossistema/main.ts` e `flow-mermaid/index.ts`. _Requirement 4_
+  - Parte 1 (feita em 2026-12-03): a nota por estratégia. `site/src/common/render/entity.ts` ficou com o esqueleto da nota e recebe as estratégias por tipo (`Notas`); cada contexto registra as suas em `render/notas.ts` (`NOTAS_CATALOG`, `NOTAS_JOURNEYS`, `NOTAS_FLOWS`) e `site/src/notas.ts` junta, como o `lib/kit`. A API de um fluxo saiu de `common/render/api.ts` para `site/src/flows/render/api.ts`, e o `preco.ts` foi para `site/src/catalog/render/`. Build idêntico ao de referência (0 diferenças), 1.630 testes, `validate` e smoke passam. Sem nenhum aviso de `site-common-sem-contexto`.
+  - Parte 2: dividir `catalog/client/island.ts`, `experience/ecosystem/main.ts` e `lib/flows/mermaid/index.ts`.
 - [ ] 4.5b Áreas de teste com os nomes dos contextos (`flows`, `catalog`, `journeys`) e `telas-largas` distribuída nas áreas a que pertence (ADR 0006). _Requirements 4, 7_
 - [ ] 4.6 Regras de dependência do modo relatório para erro, mais o teste do mapa de componentes. _Requirements 2, 4_
+  - Antes de passar a erro, resolver os 5 avisos de `sem-ciclo-de-tipo` que já estavam na `main`: 4 em `site/src/flows/client` (`renderer.ts` com `perspectives/` e `expansao.ts`) e 1 em `lib/flows/guide` (`index.ts`, `rastreio.ts`, `validate/dados.ts`).
 - [ ] 4.7 ADR 0008 e visão geral atualizados com a estrutura final. _Requirement 5_
   - Incluir nos docs de arquitetura e no README a explicação da estrutura com a analogia de Java pedida pelo dono: `lib/` como módulo de domínio de um projeto multi-módulo, contextos como *package by feature*, `index.ts` como API pública do pacote, `lib/kit` como composition root (o `@Configuration` do Spring) e o dependency-cruiser como o ArchUnit.
 

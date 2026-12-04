@@ -9,7 +9,7 @@
 // Related items (role, technique, artefact, variable, rito, key question) are buttons wired to `ctx.abrirItem`; their detail (modal-itens.ts)
 // is pushed on the Historico_do_Modal. Each Nó also offers "Destacar no Diagrama" (Requirement 8.3).
 import type { NoDoGrafo, SubtarefaGrafo } from '@lib/flows/schema/grafo';
-import type { LetrasRaci, NoApi, RefDado, RefTecnica, SubtarefaApi } from '../../common/render/api';
+import type { LetrasRaci, NoApi, RefDado, RefTecnica, SubtarefaApi } from '../render/api';
 import type { DecisaoJson, FatosDaPagina, FluxoJson, PlaybookJson } from './loader';
 import { resolverNo, TIPO_NO, type ContextoDoModal, type RenderizarConteudo } from './modal';
 import { botaoItem, el, juntar, limpar, lista, meta, secao, secaoDeDestinos, semWikilinks } from './modal-dom';

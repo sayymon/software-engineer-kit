@@ -3,7 +3,7 @@
 // answer it, the artifacts where the answer is recorded and the tool categories (with the catalog's picks) of the steps that use
 // those techniques; then the Subtarefas as cards. A missing link reads "não mapeado": the map never invents a relation.
 // Every guide string reaches the DOM through `textContent`.
-import type { CategoriaApi, DestinoApi, NoApi, SubtarefaApi } from '../../common/render/api';
+import type { CategoriaApi, DestinoApi, NoApi, SubtarefaApi } from '../render/api';
 import type { FluxoJson, PlaybookJson } from './loader';
 import { TIPO_NO, type ContextoDoModal } from './modal';
 import { botaoItem, el, limpar, secao } from './modal-dom';
