@@ -3,10 +3,11 @@
 // Runs the unit tests (Vitest) and the browser specs (Playwright) of one area of tests/areas.ts. Without an area, lists the
 // areas. The browser specs test site/dist: build it first (`npm run build`).
 import { spawnSync } from 'node:child_process';
-import { AREAS_DE_TESTE, type NomeDaArea } from '../../tests/areas';
+import { AREAS_DE_TESTE, NOMES_ANTIGOS, type NomeDaArea } from '../../tests/areas';
 
 const argv = process.argv.slice(2);
-const nome = argv.find((a) => !a.startsWith('--'));
+const pedido = argv.find((a) => !a.startsWith('--'));
+const nome = pedido && !Object.hasOwn(AREAS_DE_TESTE, pedido) && Object.hasOwn(NOMES_ANTIGOS, pedido) ? NOMES_ANTIGOS[pedido] : pedido;
 const soUnit = argv.includes('--unit');
 const soBrowser = argv.includes('--browser');
 
@@ -28,6 +29,7 @@ function main(): number {
     listar();
     return 0;
   }
+  if (nome !== pedido) console.log(`A área "${pedido}" agora se chama "${nome}".`);
   if (!Object.hasOwn(AREAS_DE_TESTE, nome)) {
     console.error(`Área desconhecida: ${nome}\n`);
     listar();

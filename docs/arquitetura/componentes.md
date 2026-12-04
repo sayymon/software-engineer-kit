@@ -79,4 +79,4 @@ Dentro de um contexto de `site/src/`: `index.ts` (API pública), `components/` (
 
 ## Testes
 
-As áreas de `tests/areas.ts` passam a seguir os contextos (tarefa 4.5b, ADR 0006): `flows`, `catalog`, `journeys`, `experience` (home e Ecossistema), `common` e `arquitetura`. `telas-largas` é distribuída nas áreas a que cada spec pertence.
+As áreas de `tests/areas.ts` seguem os contextos desde a tarefa 4.5b (ADR 0006): `flows`, `catalog`, `journeys`, `experience` (Home e Ecossistema) e `common` (menu, rotas, listagens, nota, telas largas e som), mais `arquitetura` e `conteudo`, que cobrem o repositório e o conteúdo. `npm run test:area` ainda aceita os nomes antigos (`home`, `catalogo`, `fluxos`, `jornadas`, `navegacao`, `telas-largas`).

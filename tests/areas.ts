@@ -5,6 +5,8 @@
 //
 // `unit`: Vitest filters, a file path or a folder ending in `/` (the filter is a substring of the path).
 // `browser`: file names under tests/browser.
+// The areas follow the code contexts (ADR 0008, task 4.5b): experience, catalog, flows, journeys and common, plus
+// arquitetura and conteudo, which cover the repository and the content rather than a context.
 
 export interface AreaDeTeste {
   descricao: string;
@@ -13,18 +15,18 @@ export interface AreaDeTeste {
 }
 
 export const AREAS_DE_TESTE = {
-  home: {
-    descricao: 'Home imersiva e ecossistema 3D',
+  experience: {
+    descricao: 'Contexto experience: Home imersiva e Ecossistema 3D',
     unit: ['tests/home/', 'tests/ecossistema/'],
     browser: ['home.spec.ts', 'ecossistema.spec.ts'],
   },
-  catalogo: {
-    descricao: 'Área Catálogo: ilha, facetas, API do catálogo e decisor',
+  catalog: {
+    descricao: 'Contexto catalog: ilha do Catálogo, facetas, API do catálogo e decisor',
     unit: ['tests/catalog-app/', 'tests/facets/', 'tests/site/catalog-api.test.ts', 'tests/decisor.test.ts'],
     browser: ['catalogo-area.spec.ts'],
   },
-  fluxos: {
-    descricao: 'Área Fluxos: cena, página de demanda, diagrama, modal de playbook e Mermaid',
+  flows: {
+    descricao: 'Contexto flows: cena, página de demanda, diagrama, modal de playbook e Mermaid',
     unit: [
       'tests/flow-app/',
       'tests/flow-graph/',
@@ -54,25 +56,20 @@ export const AREAS_DE_TESTE = {
       'subtarefas.spec.ts',
     ],
   },
-  jornadas: {
-    descricao: 'Área Jornadas: ilha, cartões e certificações',
+  journeys: {
+    descricao: 'Contexto journeys: ilha de Jornadas, cartões e certificações',
     unit: ['tests/jornadas-app/', 'tests/site/jornadas.test.ts'],
     browser: ['jornadas.spec.ts'],
   },
-  'telas-largas': {
-    descricao: 'Telas largas, título da nota e som ambiente',
-    unit: ['tests/telas-largas/'],
-    browser: ['telas-largas.spec.ts'],
+  common: {
+    descricao: 'Partes comuns do site: menu das Áreas, rotas, listagens, mapas, 404, nota, telas largas e som',
+    unit: ['tests/site/areas.test.ts', 'tests/site/rotas.test.ts', 'tests/site/listagens.test.ts', 'tests/site/notas-diagrama.test.ts', 'tests/telas-largas/'],
+    browser: ['areas-menu.spec.ts', 'listagens.spec.ts', 'telas-largas.spec.ts'],
   },
   arquitetura: {
     descricao: 'Organização do repositório: índice das specs e regras de arquitetura',
     unit: ['tests/arquitetura/'],
     browser: [],
-  },
-  navegacao: {
-    descricao: 'Menu das Áreas, rotas, listagens, mapas e 404',
-    unit: ['tests/site/areas.test.ts', 'tests/site/rotas.test.ts', 'tests/site/listagens.test.ts', 'tests/site/notas-diagrama.test.ts'],
-    browser: ['areas-menu.spec.ts', 'listagens.spec.ts'],
   },
   conteudo: {
     descricao: 'Conteúdo, esquemas, ids, guia, governança, licenças, termos, i18n e validate',
@@ -96,6 +93,16 @@ export const AREAS_DE_TESTE = {
 } as const satisfies Record<string, AreaDeTeste>;
 
 export type NomeDaArea = keyof typeof AREAS_DE_TESTE;
+
+/** Area names before task 4.5b, still accepted by `npm run test:area` (specs and notes written before the rename use them). */
+export const NOMES_ANTIGOS: Readonly<Record<string, NomeDaArea>> = {
+  home: 'experience',
+  catalogo: 'catalog',
+  fluxos: 'flows',
+  jornadas: 'journeys',
+  navegacao: 'common',
+  'telas-largas': 'common',
+};
 
 /**
  * Measurement specs, out of the default run: the spikes need packages installed outside the repository and
