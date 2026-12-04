@@ -1,11 +1,14 @@
 # Implementation Plan
 
-- [ ] 1. Revisão do rascunho com o dono: confirmar as 3 demandas, a ordem (D2), a variável de contexto (D3, D4) e a decisão de papel (D5) _(R1, R2, R3)_
-- [ ] 2. Tabela de gates das três demandas e da variável de contexto, para o dono aprovar antes do YAML _(R4.2)_
-- [ ] 3. Variável `contexto_de_atuacao` no catálogo de variáveis e leitura nos gates de aprovação de escopo e de entrega das demandas que o dono escolher _(R2)_
+- [x] 1. Revisão do rascunho com o dono em 2026-12-04: ordem, papéis `mentor` e `mentorado` (opção A), cargo como conceito, projeto e programa como orquestradoras, tabela de gates aprovada _(R1, R2, R3, R3C)_
+- [ ] 2. Aprovar com o dono as demandas candidatas (`formacao_de_time`, `criacao_de_area`, `sustentacao_de_produto`) e a tabela de gates de `projeto` e `programa` _(R3C.3, R4.2)_
+- [ ] 3. Variável `contexto_de_atuacao` e leitura nos gates de aprovação de escopo e de entrega _(R2)_
 - [ ] 4. Demanda `proposta`: raias, tarefas, subtarefas, playbooks, perguntas, artefatos, RACI e categorias; registro em `ordem_das_demandas`; ligação com `spike` e `feature` _(R1)_
 - [ ] 5. Demanda `apresentacao`, no mesmo molde _(R1)_
-- [ ] 6. Papéis `mentor` e `mentorado` (se a opção A de D5 for escolhida) e demanda `mentoria`, no mesmo molde _(R1, R3)_
-- [ ] 7. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) apoiada nas demandas _(R2.4)_
-- [ ] 8. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
-- [ ] 9. Fechamento: `relatorio:fluxos` sem lacuna nas demandas novas, `npm run guide:expected`, `npm run validate` e `npm test` verdes, spec marcada concluída _(R4.1)_
+- [ ] 6. Conceito de cargo: `cargos.yaml`, schema, validação, página e ligação com as jornadas; sem RACI _(R3.3 a R3.5)_
+- [ ] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde _(R1, R3.1, R3.2)_
+- [ ] 8. Spec de implementação da hierarquia demanda, projeto e programa (`pertence_a`, schema, API, site) _(R3C.4)_
+- [ ] 9. Demandas `projeto` e `programa` (orquestradoras) e as candidatas aprovadas _(R3C)_
+- [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
+- [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
+- [ ] 12. Fechamento: `relatorio:fluxos` sem lacuna, `npm run guide:expected`, `npm run validate` e `npm test` verdes, spec concluída _(R4.1)_

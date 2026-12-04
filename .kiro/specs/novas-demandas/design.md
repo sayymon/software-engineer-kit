@@ -5,10 +5,14 @@
 | # | Decisão | Motivo |
 |---|---|---|
 | D1 | Três demandas novas (`apresentacao`, `mentoria`, `proposta`) e nenhuma demanda por contexto de atuação | As três têm entrada, saída, artefatos e gates próprios; freelance, startup e consultoria repetiriam os 12 fluxos |
-| D2 | Ordem de entrega: `proposta`, `apresentacao`, `mentoria`, uma por PR | `proposta` fecha a ponta de quem vende e liga com `com_dcs`; `mentoria` é a que pode pedir papel novo e fica por último |
+| D2 | Ordem de entrega: `proposta`, `apresentacao`, cargo (conceito), `mentoria`, `projeto`, `programa`, uma por PR | `proposta` fecha a ponta de quem vende; o cargo vem antes da `mentoria` porque ela usa mentor e mentorado; projeto e programa dependem da hierarquia e chamam todas as outras |
 | D3 | Contexto de atuação vira variável do guia (`contexto_de_atuacao`: `empresa_de_produto`, `startup`, `consultoria`, `freelance`), lida por gates, e não ramo por contexto | Uma nota, um tipo; o contexto muda quem decide, não as etapas |
 | D4 | `contexto_de_atuacao` convive com `modelo_de_trabalho`: o primeiro diz quem atua e quem paga, o segundo diz como o time se organiza | Evita estender o enum atual com valores que não são modelo de time |
-| D5 | Mentor e mentorado: decisão do dono. Opção A: criar os dois papéis (`atuacao_de_agente: apoio`). Opção B: usar `dev`, `tech_lead` e `pm` com a função de mentor no `exemplo`, sem papel novo | A regra atual é "sem papel novo"; A modela melhor, B respeita a regra e a mentoria nem sempre é entre papéis técnicos |
+| D5 | Criar os papéis `mentor` e `mentorado` (`atuacao_de_agente: apoio`). Decidido pelo dono em 2026-12-04 | Mentor é papel, não cargo: vários cargos podem exercê-lo |
+| D9 | Cargo é um catálogo próprio (`cargos.yaml`): `id`, `nome`, `descricao`, `papeis` (lista de ids de papel) e trilha. Não entra no RACI e o papel não aponta para ele | Dono: "o cargo não aparece na RACI, só o papel". Evita acoplar o RACI a nomes que mudam por empresa |
+| D10 | Cargos genéricos por trilha e senioridade (por exemplo, engenheiro júnior, pleno, sênior, staff, gerente), sem a nomenclatura de empresa | Regra de conteúdo agnóstico |
+| D11 | `projeto` e `programa` são demandas de orquestração: só raias de orquestração com `chamada` para as outras demandas | O guia já modela assim (`feat_orq`); não duplica trabalho |
+| D12 | Hierarquia por referência: a demanda filha declara `pertence_a` (projeto ou programa) como variável de contexto, sem copiar fluxo | Uma nota, um tipo; a decisão de schema fica para a spec de implementação |
 | D6 | Molde das demandas novas é o da spec `fluxos-e-casos-de-uso`: objetivo, perguntas, subtarefas, artefatos, RACI, categorias, gates | O molde está provado nas 12 demandas e o `relatorio:fluxos` mede |
 | D7 | Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas`; o nó só aponta categorias existentes | Evita ferramenta concreta no nó |
 | D8 | Conteúdo agnóstico: a apresentação não cita ferramenta de slides nem empresa; a proposta não cita moeda ou lei de um país | Regra de conteúdo agnóstico; o contexto local entra como exemplo, não como regra |
@@ -49,6 +53,39 @@ Objetivo: ajudar uma pessoa a chegar a uma meta de carreira ou de habilidade, co
 | Acompanhamento | Encontros periódicos, revisão do plano, registro do que mudou | O plano continua certo ou precisa mudar? | `registro_dos_encontros` |
 | Encerramento | Avaliar o resultado, registrar aprendizados, decidir continuar ou encerrar | A meta foi atingida ou a mentoria deve acabar? | `balanco_da_mentoria` |
 
+### `projeto` (orquestradora)
+Objetivo: levar um conjunto de demandas, com começo, fim, escopo e orçamento, até um resultado entregue.
+
+| Raia | Tarefas principais | Gates | Chama |
+|---|---|---|---|
+| Iniciação | Definir objetivo, escopo, orçamento e patrocinador | Vale a pena começar? | `proposta` (quando há cliente), `spike` |
+| Planejamento | Marcos, riscos, dependências, formação do time | O plano cabe no orçamento e no prazo? | `formacao_de_time` (candidata) |
+| Execução | Acompanhar as demandas filhas, replanejar | O marco foi cumprido? Há desvio que exige replanejar? | `feature`, `bug`, `chore`, `infraestrutura`, `seguranca`, `teste_qa`, `documentacao`, `migracao` |
+| Encerramento | Balanço, lições, passagem para a sustentação | Encerrar ou prorrogar? | `sustentacao_de_produto` (candidata), `descontinuacao` |
+
+### `programa` (orquestradora)
+Objetivo: fazer um conjunto de projetos servir a um objetivo de negócio comum, medindo o benefício.
+
+| Raia | Tarefas principais | Gates | Chama |
+|---|---|---|---|
+| Objetivo | Definir o objetivo de negócio e o benefício esperado | O objetivo é mensurável? | `apresentacao` |
+| Portfólio | Escolher e priorizar projetos, reservar capacidade | O portfólio cabe na capacidade? | `projeto`, `formacao_de_time` (candidata) |
+| Coordenação | Gerir dependências entre projetos, riscos comuns, estrutura de área | Há dependência que bloqueia vários projetos? | `projeto`, criação de área (candidata) |
+| Benefício | Medir o benefício, ajustar o portfólio | Manter, parar ou criar projeto? | `projeto`, `descontinuacao` |
+
+Demandas candidatas que o projeto e o programa precisam acionar e hoje não existem (aguardam aprovação do dono): `formacao_de_time` (criar time ou squad), `criacao_de_area` (estrutura para cuidar dos projetos de um programa) e `sustentacao_de_produto` (operar um produto novo depois de entregue).
+
+## Cargo (conceito novo)
+
+| Cargo genérico | Papéis que pode exercer |
+|---|---|
+| Engenheiro júnior ou pleno | dev, qa, mentorado |
+| Engenheiro sênior | dev, tech_lead, arquiteto, qa, mentor, mentorado |
+| Staff engineer | dev, tech_lead, arquiteto, mentor |
+| Gerente de engenharia | gerente_de_engenharia, mentor, stakeholder |
+
+O cargo descreve pessoas e jornadas (destino de `jornada_staff`, por exemplo). Não aparece no RACI.
+
 ## Contextos de atuação (a variável)
 
 | Valor | Quem acumula papéis | Quem aprova | Cliente pagante | Processo que cabe |
@@ -61,7 +98,8 @@ Objetivo: ajudar uma pessoa a chegar a uma meta de carreira ou de habilidade, co
 Efeito esperado: nos gates de aprovação de escopo e de entrega, o `exemplo` e o `apoio` mudam com a variável; a variável não cria ramo novo.
 
 ## Riscos
-- Papel novo (D5) muda `papeis.yaml`, o RACI e a API de papéis. Mitigação: decisão do dono antes de escrever `mentoria`.
+- Papéis novos (D5) e o catálogo de cargos mudam `papeis.yaml`, a API e o schema. Mitigação: cargo em PR próprio, antes da `mentoria`.
+- Hierarquia demanda, projeto e programa (D12) é mudança de modelo. Mitigação: decidir o schema numa spec de implementação antes de escrever `projeto` e `programa`.
 - Conteúdo de proposta e de mentoria depende de contexto local (moeda, contrato, lei). Mitigação: D8, exemplo local e regra agnóstica.
 - A variável `contexto_de_atuacao` pode inflar os gates. Mitigação: só os gates de aprovação e de entrega a leem, e a ligação entra por tabela aprovada.
 - Duplicar o que já existe: a proposta se parece com o lado oposto de `com_dcs` e `com_frn`. Mitigação: reaproveitar artefatos de custo e de risco já existentes e checar a ligação no relatório de artefatos.

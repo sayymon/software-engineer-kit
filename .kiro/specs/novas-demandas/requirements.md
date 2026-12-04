@@ -1,6 +1,6 @@
-# Novas demandas: apresentação, mentoria e proposta
+# Novas demandas: proposta, apresentação, mentoria, projeto e programa
 
-Estado: rascunho em 2026-12-04, para revisão do dono. Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde).
+Estado: rascunho em 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde).
 
 ## Contexto
 
@@ -24,9 +24,20 @@ Estado: rascunho em 2026-12-04, para revisão do dono. Nenhum conteúdo do guia 
 3. WHEN um gate depende do contexto (por exemplo, quem aprova o escopo), THE gate SHALL ler a variável em vez de ganhar um ramo por contexto.
 4. THE jornadas SHALL poder se apoiar no contexto (por exemplo, "primeiro projeto como freelance"), reaproveitando as demandas existentes.
 
-### Requirement 3: Papéis (Frente B)
-1. THE demanda `mentoria` SHALL descrever quem orienta e quem é orientado; a decisão entre criar os papéis `mentor` e `mentorado` ou usar os existentes é do dono (ver D5 do design).
-2. THE papel novo, se criado, SHALL seguir o molde de `papeis.yaml` (responsabilidades, `atuacao_de_agente`), e o RACI das tarefas SHALL passar sem `SEM_PAPEL`, `RACI_CONFLITO` ou `APROVA_FORA_DE_GATEWAY`.
+### Requirement 3: Papéis e cargos (Frente B)
+1. THE kit SHALL criar os papéis `mentor` e `mentorado` (decisão do dono, opção A); a demanda `mentoria` SHALL usá-los.
+2. THE papel novo SHALL seguir o molde de `papeis.yaml` (responsabilidades, `atuacao_de_agente`), e o RACI das tarefas SHALL passar sem `SEM_PAPEL`, `RACI_CONFLITO` ou `APROVA_FORA_DE_GATEWAY`.
+
+3. THE kit SHALL ganhar o conceito de **cargo** (catálogo `cargos.yaml`): o que a pessoa é na empresa, com a lista dos papéis que ela pode exercer (por exemplo, um staff engineer ou um gerente de engenharia pode ser mentor).
+4. THE cargo SHALL descrever pessoas e jornadas; SHALL NOT aparecer no RACI. O papel não referencia o cargo; só o cargo aponta para papéis. Os cargos SHALL ser genéricos (senioridade e trilha), sem a nomenclatura de uma empresa, para manter o conteúdo agnóstico.
+5. THE cargo SHALL poder ser destino de uma jornada (por exemplo, `jornada_staff`).
+
+### Requirement 3C: Projeto e programa como demandas orquestradoras (Frente C)
+1. THE guia SHALL ganhar as demandas `projeto` e `programa`. Elas não executam trabalho: orquestram, chamando as demais demandas por `chamada`.
+2. THE `projeto` SHALL cobrir iniciação (objetivo, escopo, orçamento), planejamento (marcos, riscos, dependências), execução (acompanhar as demandas filhas) e encerramento (balanço e lições); THE `programa` SHALL cobrir o objetivo de negócio, a escolha e a priorização de projetos, a coordenação de dependências entre eles e a medição do benefício.
+3. THE projeto e o programa SHALL poder acionar praticamente todas as demais demandas mapeadas, incluindo criar um time ou squad, criar uma área para cuidar dos projetos de um programa e sustentar um novo produto. As demandas que faltarem para isso (por exemplo, `formacao_de_time` e `sustentacao_de_produto`) SHALL ser listadas como candidatas para o dono aprovar, sem entrar sem aprovação.
+4. THE modelo SHALL representar a hierarquia: uma demanda pode pertencer a um projeto, e um projeto a um programa. Este é o ponto novo de design (hoje uma demanda não pertence a outra).
+5. THE papéis naturais SHALL ser o RTE, o gerente de engenharia, o PM e o tech lead; o engenheiro SHALL conhecer essas demandas para entender os processos e as responsabilidades de quem organiza o trabalho de engenharia.
 
 ### Requirement 4: Ordem e controle
 1. THE trabalho SHALL entrar em PRs pequenos, uma demanda por vez, com `npm run validate`, `npm test` e `npm run relatorio:fluxos` verdes, e os resultados esperados regerados por `npm run guide:expected`.
