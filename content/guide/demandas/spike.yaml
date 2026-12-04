@@ -73,6 +73,14 @@ artefatos:
     destinatarios: [stakeholder, times_dependentes]
     status: rascunho
     publico: false
+  - id: levantamento_de_fontes_existentes
+    nome: "Levantamento de fontes existentes"
+    descricao: "O que a documentação, os benchmarks e outras equipes já respondem sobre a pergunta, para evitar código quando a resposta já existe"
+    exemplo: "Benchmark público cobre 100 consultas por segundo; a equipe de dados já testou 150"
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
 
 raias:
   - id: spk_orq
@@ -105,7 +113,7 @@ raias:
     cor: '#CC6677'
     status: rascunho
     publico: false
-    entradas: [resultado_do_spike, pergunta_do_spike]
+    entradas: [resultado_do_spike, pergunta_do_spike, levantamento_de_fontes_existentes]
 
 decisoes:
   - id: spk_def_s0
@@ -126,22 +134,67 @@ decisoes:
     rotulo: "Escrever a pergunta e o critério de sucesso"
     condicao: ''
     proximo:
-    - para: spk_def_t2
-      condicao: ""
+    - para: spk_def_g1
+      condicao: ''
     estado: {}
-    saidas: [pergunta_do_spike]
-    papel: tech_lead
-    apoio: [pm]
-    consultado: [arquiteto]
+    saidas: [pergunta_do_spike, levantamento_de_fontes_existentes]
+    subtarefas:
+      - id: spk_def_t1_st1
+        sem_ferramenta: true
+        rotulo: "Escrever a pergunta em uma frase, com a hipótese"
+        papel: tech_lead
+        apoio: [pm]
+        saidas: [pergunta_do_spike]
+        tecnicas:
+          - tecnica: tec_x5_whys
+            uso: recomendada
+            porque: "chega à pergunta real por trás da incerteza"
+        exemplo: "Pergunta: o provedor de busca aguenta 200 consultas por segundo com latência abaixo de 300 ms? Hipótese: sim, com índice particionado."
+        status: rascunho
+      - id: spk_def_t1_st2
+        sem_ferramenta: true
+        rotulo: "Definir o critério de sucesso: que resultado diz sim e que resultado diz não"
+        papel: tech_lead
+        consultado: [arquiteto]
+        entradas: [pergunta_do_spike]
+        saidas: [pergunta_do_spike]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: obrigatoria
+            porque: "sem critério o spike não termina em resposta"
+        exemplo: "Sim: p95 abaixo de 300 ms a 200 consultas por segundo. Não: acima de 600 ms ou erro em mais de 1% das consultas."
+        status: rascunho
+      - id: spk_def_t1_st3
+        categorias_ferramenta: [cf_base_de_conhecimento]
+        rotulo: "Levantar o que documentação, benchmarks e outras equipes já respondem"
+        papel: arquiteto
+        apoio: [tech_lead]
+        entradas: [pergunta_do_spike]
+        saidas: [levantamento_de_fontes_existentes]
+        tecnicas:
+          - tecnica: tec_avaliacao_de_fornecedores
+            uso: recomendada
+            porque: "separa o que o fornecedor afirma do que foi medido por alguém"
+        exemplo: "O benchmark público do fornecedor cobre 100 consultas por segundo; a equipe de dados já testou 150 com índice maior."
+        status: rascunho
     playbook: pb_spk_def_t1
-    sem_ferramenta: true
-    tecnicas:
-    - tecnica: tec_x5_whys
-      uso: recomendada
-      porque: "responde à pergunta-chave: Qual é a pergunta, em uma frase"
-    - tecnica: tec_criterios_aceitacao
-      uso: recomendada
-      porque: "responde à pergunta-chave: Que resultado diz sim e que resultado diz não"
+    status: rascunho
+    publico: false
+  - id: spk_def_g1
+    raia: spk_def
+    tipo: bifurcacao
+    rotulo: "A pergunta já tem resposta em fonte existente (documentação, benchmark ou outra equipe)?"
+    condicao: "A pergunta já tem resposta em fonte existente (documentação, benchmark ou outra equipe)?"
+    proximo:
+    - para: spk_def_e2
+      condicao: "sim, registrar a recomendação sem POC"
+    - para: spk_def_t2
+      condicao: "não"
+    estado: {}
+    entradas: [pergunta_do_spike, levantamento_de_fontes_existentes]
+    papel: tech_lead
+    apoio: [arquiteto]
+    playbook: pb_spk_def_g1
     status: rascunho
     publico: false
   - id: spk_def_t2
@@ -150,18 +203,89 @@ decisoes:
     rotulo: "Definir o timebox e o que fica fora"
     condicao: ''
     proximo:
-    - para: spk_def_e1
-      condicao: ""
+    - para: spk_def_g2
+      condicao: ''
     estado: {}
-    entradas: [pergunta_do_spike]
     saidas: [timebox_do_spike]
-    papel: tech_lead
-    tecnicas:
-    - tecnica: tec_timebox
-      uso: obrigatoria
-      porque: "o prazo fixo obriga a investigar só o que responde à pergunta"
+    entradas: [pergunta_do_spike]
+    subtarefas:
+      - id: spk_def_t2_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Estimar quanto tempo a resposta vale"
+        papel: tech_lead
+        entradas: [pergunta_do_spike]
+        saidas: [timebox_do_spike]
+        tecnicas:
+          - tecnica: tec_timebox
+            uso: obrigatoria
+            porque: "o tempo fixo impede a pesquisa sem fim"
+        exemplo: "Dois dias de uma pessoa: a decisão de fornecedor trava a feature, mais que isso custa mais que o erro."
+        status: rascunho
+      - id: spk_def_t2_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Registrar o que fica fora do spike e quem decide com o resultado"
+        papel: tech_lead
+        apoio: [pm]
+        consultado: [stakeholder]
+        entradas: [pergunta_do_spike, timebox_do_spike]
+        saidas: [timebox_do_spike]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "mostra quem decide e quem precisa ouvir o resultado"
+        exemplo: "Fora: custo de migração e testes de segurança. Decide: o PM da busca, na revisão de quinta."
+        status: rascunho
     playbook: pb_spk_def_t2
-    categorias_ferramenta: [cf_rastreio_de_tarefas]
+    status: rascunho
+    publico: false
+  - id: spk_def_g2
+    raia: spk_def
+    tipo: bifurcacao
+    rotulo: "Está definido quem decide com base no resultado e até quando?"
+    condicao: "Está definido quem decide com base no resultado e até quando?"
+    proximo:
+    - para: spk_def_e1
+      condicao: sim
+    - para: spk_def_t3
+      condicao: "não, definir o decisor antes de começar"
+    estado: {}
+    entradas: [pergunta_do_spike, timebox_do_spike]
+    papel: tech_lead
+    apoio: [pm]
+    consultado: [stakeholder]
+    playbook: pb_spk_def_g2
+    status: rascunho
+    publico: false
+  - id: spk_def_t3
+    raia: spk_def
+    tipo: tarefa
+    rotulo: "Definir quem decide com o resultado e até quando"
+    condicao: ''
+    proximo:
+    - para: spk_def_g2
+      condicao: ''
+    estado: {}
+    entradas: [pergunta_do_spike, timebox_do_spike]
+    saidas: [timebox_do_spike]
+    subtarefas:
+      - id: spk_def_t3_st1
+        sem_ferramenta: true
+        rotulo: "Combinar com quem decide a data limite e o que ele fará com cada resposta"
+        papel: pm
+        apoio: [tech_lead]
+        consultado: [stakeholder]
+        entradas: [pergunta_do_spike, timebox_do_spike]
+        saidas: [timebox_do_spike]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: obrigatoria
+            porque: "identifica quem decide"
+          - tecnica: tec_timebox
+            uso: recomendada
+            porque: "prende a decisão a uma data"
+        exemplo: "O PM da busca decide na revisão de quinta: com sim, entra na feature; com não, mantém o provedor atual."
+        status: rascunho
+    playbook: pb_spk_def_t3
     status: rascunho
     publico: false
   - id: spk_def_e1
@@ -174,6 +298,18 @@ decisoes:
     retorno: definido
     saidas: [pergunta_do_spike, timebox_do_spike]
     playbook: pb_spk_def_e1
+    status: rascunho
+    publico: false
+  - id: spk_def_e2
+    raia: spk_def
+    tipo: fim
+    rotulo: "Respondido sem POC"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: respondido_sem_poc
+    saidas: [levantamento_de_fontes_existentes]
+    playbook: pb_spk_def_e2
     status: rascunho
     publico: false
   - id: spk_poc_s0
@@ -195,21 +331,49 @@ decisoes:
     condicao: ''
     proximo:
     - para: spk_poc_t2
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [pergunta_do_spike, timebox_do_spike]
     saidas: [poc]
-    papel: dev
-    apoio: [arquiteto]
-    tecnicas:
-    - tecnica: tec_poc
-      uso: obrigatoria
-      porque: "demonstra só o necessário para responder"
-    - tecnica: tec_prototipacao
-      uso: recomendada
-      porque: "protótipo rápido de interface quando a dúvida é de experiência"
+    entradas: [pergunta_do_spike, timebox_do_spike]
+    subtarefas:
+      - id: spk_poc_t1_st1
+        categorias_ferramenta: [cf_ambientes_de_experimento]
+        rotulo: "Escolher o menor experimento que responde à pergunta"
+        papel: dev
+        apoio: [arquiteto]
+        entradas: [pergunta_do_spike, timebox_do_spike]
+        saidas: [poc]
+        tecnicas:
+          - tecnica: tec_poc
+            uso: obrigatoria
+            porque: "a POC existe só para responder à pergunta"
+        exemplo: "Um script que indexa 50 mil documentos e dispara 200 consultas por segundo, sem tela nem autenticação."
+        status: rascunho
+      - id: spk_poc_t1_st2
+        categorias_ferramenta: [cf_ambientes_de_experimento]
+        rotulo: "Montar o ambiente descartável sem dados reais"
+        papel: dev
+        entradas: [poc]
+        saidas: [poc]
+        tecnicas:
+          - tecnica: tec_mascaramento_de_dados
+            uso: recomendada
+            porque: "evita levar dado pessoal para um ambiente sem controle"
+        exemplo: "Ambiente isolado com dados sintéticos gerados a partir do formato real, destruído ao fim do spike."
+        status: rascunho
+      - id: spk_poc_t1_st3
+        categorias_ferramenta: [cf_ide_e_editor]
+        rotulo: "Construir a POC dentro do timebox"
+        papel: dev
+        entradas: [poc, timebox_do_spike]
+        saidas: [poc]
+        tecnicas:
+          - tecnica: tec_prototipacao
+            uso: recomendada
+            porque: "prioriza o que é preciso medir sobre o que é bonito"
+        exemplo: "Duas manhãs de trabalho; ao fim da segunda a POC roda a carga completa."
+        status: rascunho
     playbook: pb_spk_poc_t1
-    categorias_ferramenta: [cf_ide_e_editor]
     status: rascunho
     publico: false
   - id: spk_poc_t2
@@ -219,18 +383,49 @@ decisoes:
     condicao: ''
     proximo:
     - para: spk_poc_g1
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [poc, pergunta_do_spike]
     saidas: [resultado_do_spike]
-    papel: dev
-    apoio: [qa]
+    entradas: [poc, pergunta_do_spike]
+    subtarefas:
+      - id: spk_poc_t2_st1
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Rodar a POC e medir contra o critério de sucesso"
+        papel: dev
+        apoio: [qa]
+        entradas: [poc, pergunta_do_spike]
+        saidas: [resultado_do_spike]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: obrigatoria
+            porque: "mede o que o critério pede, nada além"
+        exemplo: "p95 de 240 ms a 200 consultas por segundo; 0,2% de erro; medidas em 3 execuções."
+        status: rascunho
+      - id: spk_poc_t2_st2
+        sem_ferramenta: true
+        rotulo: "Anotar o que deu errado e as surpresas"
+        papel: dev
+        entradas: [resultado_do_spike]
+        saidas: [resultado_do_spike]
+        tecnicas:
+          - tecnica: tec_teste_exploratorio
+            uso: recomendada
+            porque: "a surpresa costuma valer mais que o número esperado"
+        exemplo: "O índice particionado piora a latência acima de 250 consultas por segundo; a documentação não avisa."
+        status: rascunho
+      - id: spk_poc_t2_st3
+        sem_ferramenta: true
+        rotulo: "Conferir se o resultado responde à pergunta inteira ou só à parte fácil"
+        papel: qa
+        entradas: [resultado_do_spike, pergunta_do_spike]
+        saidas: [resultado_do_spike]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: obrigatoria
+            porque: "compara o que foi medido com o que foi perguntado"
+        exemplo: "O resultado cobre a carga de leitura; a de escrita contínua não foi medida e fica registrada como limite."
+        status: rascunho
     playbook: pb_spk_poc_t2
-    categorias_ferramenta: [cf_testes_automatizados]
-    tecnicas:
-    - tecnica: tec_criterios_aceitacao
-      uso: recomendada
-      porque: "responde à pergunta-chave: O resultado responde à pergunta ou só à parte fácil dela"
     status: rascunho
     publico: false
   - id: spk_poc_g1
@@ -292,18 +487,50 @@ decisoes:
     condicao: ''
     proximo:
     - para: spk_rec_t2
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [resultado_do_spike, pergunta_do_spike]
     saidas: [recomendacao_do_spike]
-    papel: tech_lead
-    apoio: [arquiteto]
+    entradas: [resultado_do_spike, pergunta_do_spike, levantamento_de_fontes_existentes]
+    subtarefas:
+      - id: spk_rec_t1_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Resumir o que foi aprendido e o que ficou sem resposta"
+        papel: tech_lead
+        entradas: [resultado_do_spike, pergunta_do_spike, levantamento_de_fontes_existentes]
+        saidas: [recomendacao_do_spike]
+        tecnicas:
+          - tecnica: tec_design_docs
+            uso: recomendada
+            porque: "dá um formato único para registrar o aprendizado"
+        exemplo: "Aguenta 200 consultas por segundo com índice não particionado; escrita contínua não foi medida."
+        status: rascunho
+      - id: spk_rec_t1_st2
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Recomendar o que fazer, com os riscos e as alternativas"
+        papel: tech_lead
+        apoio: [arquiteto]
+        entradas: [recomendacao_do_spike]
+        saidas: [recomendacao_do_spike]
+        tecnicas:
+          - tecnica: tec_adrs
+            uso: recomendada
+            porque: "registra a decisão e o que foi descartado"
+        exemplo: "Recomendação: adotar o provedor com índice único; risco: custo de memória; alternativa: manter o atual."
+        status: rascunho
+      - id: spk_rec_t1_st3
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Estimar o que o spike tornou possível"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [recomendacao_do_spike]
+        saidas: [recomendacao_do_spike]
+        tecnicas:
+          - tecnica: tec_planning_poker
+            uso: recomendada
+            porque: "a estimativa sai do time, com a incerteza à vista"
+        exemplo: "A feature de busca passa de \"não sei\" para 8 pontos, com a incerteza de escrita registrada."
+        status: rascunho
     playbook: pb_spk_rec_t1
-    categorias_ferramenta: [cf_documentacao_e_diagramas]
-    tecnicas:
-    - tecnica: tec_planning_poker
-      uso: recomendada
-      porque: "responde à pergunta-chave: Qual estimativa este spike tornou possível"
     status: rascunho
     publico: false
   - id: spk_rec_t2
@@ -313,15 +540,38 @@ decisoes:
     condicao: ''
     proximo:
     - para: spk_rec_g1
-      condicao: ""
+      condicao: ''
     estado: {}
-    entradas: [recomendacao_do_spike]
     saidas: [comunicado_do_spike]
-    papel: tech_lead
-    apoio: [pm]
-    consultado: [stakeholder]
+    entradas: [recomendacao_do_spike]
+    subtarefas:
+      - id: spk_rec_t2_st1
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Montar a apresentação com a resposta, a recomendação e os riscos"
+        papel: tech_lead
+        entradas: [recomendacao_do_spike]
+        saidas: [comunicado_do_spike]
+        tecnicas:
+          - tecnica: tec_roam
+            uso: recomendada
+            porque: "classifica cada risco: resolvido, aceito, mitigado ou próprio de outro"
+        exemplo: "Três slides: resposta em uma frase, recomendação e os dois riscos que mais pesam."
+        status: rascunho
+      - id: spk_rec_t2_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Apresentar a quem decide e registrar as dúvidas"
+        papel: tech_lead
+        apoio: [pm]
+        consultado: [stakeholder]
+        entradas: [comunicado_do_spike]
+        saidas: [comunicado_do_spike]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "garante que quem decide estava na sala"
+        exemplo: "Apresentação na revisão de quinta; duas dúvidas viram itens no rastreador."
+        status: rascunho
     playbook: pb_spk_rec_t2
-    categorias_ferramenta: [cf_comunicacao_da_equipe]
     status: rascunho
     publico: false
   - id: spk_rec_g1
@@ -334,11 +584,13 @@ decisoes:
       condicao: "sim, seguir para a feature"
     - para: spk_rec_e2
       condicao: "não, descartar e registrar a alternativa"
+    - para: spk_rec_e3
+      condicao: "inconclusivo, fazer um novo spike com timebox menor ou decidir com o risco registrado"
     estado: {}
-    entradas: [recomendacao_do_spike]
     papel: pm
     consultado: [tech_lead]
     aprova: stakeholder
+    entradas: [recomendacao_do_spike]
     playbook: pb_spk_rec_g1
     status: rascunho
     publico: false
@@ -366,6 +618,18 @@ decisoes:
     playbook: pb_spk_rec_e2
     status: rascunho
     publico: false
+  - id: spk_rec_e3
+    raia: spk_rec
+    tipo: fim
+    rotulo: Inconclusivo
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: inconclusivo
+    saidas: [recomendacao_do_spike]
+    playbook: pb_spk_rec_e3
+    status: rascunho
+    publico: false
   - id: spk_orq_s0
     raia: spk_orq
     tipo: inicio
@@ -387,6 +651,8 @@ decisoes:
     proximo:
     - para: spk_orq_c2
       condicao: definido
+    - para: spk_orq_c3
+      condicao: respondido_sem_poc
     estado: {}
     playbook: pb_spk_orq_c1
     status: rascunho
@@ -418,8 +684,9 @@ decisoes:
       condicao: viavel
     - para: spk_orq_e2
       condicao: inviavel
+    - para: spk_orq_e4
+      condicao: inconclusivo
     estado: {}
-    entradas: [resultado_do_spike]
     playbook: pb_spk_orq_c3
     status: rascunho
     publico: false
@@ -465,6 +732,18 @@ decisoes:
     playbook: pb_spk_orq_e3
     status: rascunho
     publico: false
+  - id: spk_orq_e4
+    raia: spk_orq
+    tipo: fim
+    rotulo: "Inconclusivo: novo spike menor ou decidir com o risco registrado"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: inconclusivo
+    saidas: [recomendacao_do_spike]
+    playbook: pb_spk_orq_e4
+    status: rascunho
+    publico: false
 
 playbooks:
   - id: pb_spk_def_s0
@@ -473,15 +752,30 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_def_t1
-    exemplo: "Tech Lead entrega Pergunta do spike. Pergunta do spike: Dá para validar o cupom em menos de 50 ms com o cache distribuído? Sim se o p95 ficar abaixo de 50 ms com 2 mil chamadas por minuto."
-    resumo: "Spike sem pergunta vira pesquisa sem fim. Escreva a pergunta, a hipótese e o que conta como resposta."
-    perguntas_chave: [pq_spk_def_t1_1, pq_spk_def_t1_2]
+    exemplo: "Pergunta: o provedor de busca aguenta 200 consultas por segundo com latência abaixo de 300 ms? Hipótese: sim, com índice particionado. Sim: p95 abaixo de 300 ms a 200 consultas por segundo. Não: acima de 600 ms ou erro em mais de 1% das consultas. O benchmark público do fornecedor cobre 100 consultas por segundo; a equipe de dados já testou 150 com índice maior."
+    resumo: "Objetivo: escrever a pergunta, o critério de sucesso e o que já se sabe, para o spike não virar pesquisa sem fim."
+    perguntas_chave: [pq_spk_def_t1_1, pq_spk_def_t1_2, pq_spk_def_t1_3]
+    fazer:
+    - "Escreva a pergunta em uma frase, com a hipótese"
+    - "Diga que resultado conta como sim e qual conta como não"
+    - "Veja antes o que já foi respondido por outros"
+    evitar:
+    - "Começar a experimentar sem pergunta escrita"
+    - "Critério de sucesso que só se define depois de ver o resultado"
+    tecnicas: [tec_x5_whys, tec_criterios_aceitacao, tec_avaliacao_de_fornecedores]
     status: rascunho
     publico: false
   - id: pb_spk_def_t2
-    exemplo: "Tech Lead entrega Timebox do spike. Timebox do spike: 3 dias; fora: tela, autenticação e dados reais."
-    resumo: "O timebox é o contrato do spike: quando acaba, o time decide com o que tem."
-    perguntas_chave: [pq_spk_def_t2_1]
+    exemplo: "Dois dias de uma pessoa: a decisão de fornecedor trava a feature, mais que isso custa mais que o erro. Fora: custo de migração e testes de segurança. Decide: o PM da busca, na revisão de quinta."
+    resumo: "Objetivo: fixar o tempo que a resposta vale e o que fica fora, porque o timebox é o contrato do spike."
+    perguntas_chave: [pq_spk_def_t2_1, pq_spk_def_t2_2]
+    fazer:
+    - "Fixe o tempo antes de começar"
+    - "Liste o que o spike não vai investigar"
+    evitar:
+    - "Timebox sem data de fim"
+    - "Deixar o escopo crescer durante o experimento"
+    tecnicas: [tec_timebox, tec_mapa_de_interessados]
     status: rascunho
     publico: false
   - id: pb_spk_def_e1
@@ -495,17 +789,31 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_poc_t1
-    exemplo: "Dev entrega Prova de conceito (POC). Prova de conceito (POC): Serviço mínimo com o cache distribuído e um script de carga, numa branch que não vai para produção."
-    resumo: "A POC é descartável: sem testes completos, sem tela polida, sem dados reais. Ela existe para responder à pergunta."
-    perguntas_chave: [pq_spk_poc_t1_1]
+    exemplo: "Um script que indexa 50 mil documentos e dispara 200 consultas por segundo, sem tela nem autenticação. Ambiente isolado com dados sintéticos gerados a partir do formato real, destruído ao fim do spike. Duas manhãs de trabalho; ao fim da segunda a POC roda a carga completa."
+    resumo: "Objetivo: construir a menor prova de conceito descartável que responde à pergunta, dentro do timebox."
+    perguntas_chave: [pq_spk_poc_t1_1, pq_spk_poc_t1_2]
+    fazer:
+    - "Escolha o experimento mais barato que responde"
+    - "Use ambiente isolado e dados sintéticos"
+    - "Pare quando o timebox acabar"
     evitar:
     - "Transformar a POC em produção"
+    - "Usar dados reais sem mascarar"
+    tecnicas: [tec_poc, tec_mascaramento_de_dados, tec_prototipacao]
     status: rascunho
     publico: false
   - id: pb_spk_poc_t2
-    exemplo: "Dev entrega Resultado do spike. Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
-    resumo: "Meça o que o critério pede, do jeito mais simples que dá confiança."
-    perguntas_chave: [pq_spk_poc_t2_1]
+    exemplo: "p95 de 240 ms a 200 consultas por segundo; 0,2% de erro; medidas em 3 execuções. O índice particionado piora a latência acima de 250 consultas por segundo; a documentação não avisa. O resultado cobre a carga de leitura; a de escrita contínua não foi medida e fica registrada como limite."
+    resumo: "Objetivo: medir a POC contra o critério de sucesso e dizer se o resultado responde à pergunta inteira."
+    perguntas_chave: [pq_spk_poc_t2_1, pq_spk_poc_t2_2, pq_spk_poc_t2_3]
+    fazer:
+    - "Meça só o que o critério pede"
+    - "Registre as surpresas e os limites"
+    - "Confira se a parte difícil da pergunta foi coberta"
+    evitar:
+    - "Medir só o caso fácil"
+    - "Mudar o critério depois de ver o número"
+    tecnicas: [tec_criterios_aceitacao, tec_teste_exploratorio]
     status: rascunho
     publico: false
   - id: pb_spk_poc_g1
@@ -529,19 +837,35 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_rec_t1
-    exemplo: "Tech Lead entrega Recomendação do spike. Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
-    resumo: "A recomendação diz o que fazer, por que, os riscos e a estimativa que agora é possível."
-    perguntas_chave: [pq_spk_rec_t1_1]
+    exemplo: "Aguenta 200 consultas por segundo com índice não particionado; escrita contínua não foi medida. Recomendação: adotar o provedor com índice único; risco: custo de memória; alternativa: manter o atual. A feature de busca passa de \"não sei\" para 8 pontos, com a incerteza de escrita registrada."
+    resumo: "Objetivo: transformar o resultado em recomendação: o que fazer, por que, os riscos e a estimativa que agora é possível."
+    perguntas_chave: [pq_spk_rec_t1_1, pq_spk_rec_t1_2, pq_spk_rec_t1_3]
+    fazer:
+    - "Diga o que foi aprendido e o que ficou sem resposta"
+    - "Recomende, com riscos e alternativas"
+    - "Estime a feature que o spike destravou"
+    evitar:
+    - "Recomendar sem citar a evidência"
+    - "Esconder o que ficou sem resposta"
+    tecnicas: [tec_design_docs, tec_adrs, tec_planning_poker]
     status: rascunho
     publico: false
   - id: pb_spk_rec_t2
-    exemplo: "Tech Lead entrega Comunicado do spike. Comunicado do spike: Spike do cache de cupons: viável, p95 de 38 ms; recomendação e riscos no link."
-    resumo: "Quem decide ouve a resposta, a recomendação e os riscos antes de seguir."
+    exemplo: "Três slides: resposta em uma frase, recomendação e os dois riscos que mais pesam. Apresentação na revisão de quinta; duas dúvidas viram itens no rastreador."
+    resumo: "Objetivo: levar a resposta, a recomendação e os riscos a quem decide, antes de a feature seguir."
+    perguntas_chave: [pq_spk_rec_t2_1, pq_spk_rec_t2_2]
+    fazer:
+    - "Comece pela resposta em uma frase"
+    - "Mostre os riscos e o que ficou sem resposta"
+    - "Registre as dúvidas como itens"
+    evitar:
+    - "Apresentar só o lado favorável"
+    tecnicas: [tec_roam, tec_mapa_de_interessados]
     status: rascunho
     publico: false
   - id: pb_spk_rec_g1
-    exemplo: "PM decide com Recomendação do spike: «sim, seguir para a feature» leva a «Viável»; «não, descartar e registrar a alternativa» leva a «Inviável». Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
-    resumo: "Viável vai para a feature com a estimativa; inviável fica registrado para ninguém repetir a investigação."
+    exemplo: "O PM decide com a Recomendação do spike, aprovada pelo stakeholder: «sim, seguir para a feature» leva a «Viável»; «não, descartar e registrar a alternativa» leva a «Inviável»; «inconclusivo» leva a «Inconclusivo»."
+    resumo: "Viável vai para a feature com a estimativa; inviável fica registrado para ninguém repetir a investigação; inconclusivo volta como spike menor ou segue com o risco registrado."
     status: rascunho
     publico: false
   - id: pb_spk_rec_e1
@@ -588,6 +912,43 @@ playbooks:
   - id: pb_spk_orq_e3
     exemplo: "A demanda termina em «timebox_esgotado»: timebox esgotado: decidir se estende ou encerra, com Resultado do spike. Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
     resumo: "Timebox esgotado: decidir se estende ou encerra. Fim da demanda."
+    status: rascunho
+    publico: false
+  - id: pb_spk_def_g1
+    exemplo: "O time confere o Levantamento de fontes existentes: «sim, registrar a recomendação sem POC» leva a «Respondido sem POC»; «não» leva a «Definir o timebox e o que fica fora». Por exemplo, a equipe de dados já testou a mesma carga."
+    resumo: "O spike mais barato é o que não precisa de código: se a resposta já existe, vá direto à recomendação."
+    status: rascunho
+    publico: false
+  - id: pb_spk_def_g2
+    exemplo: "O time confere o Plano de timebox: «sim» leva a «Spike definido»; «não, definir o decisor antes de começar» leva a «Definir quem decide com o resultado e até quando»."
+    resumo: "Spike sem decisor produz recomendação que ninguém usa: confirme quem decide e até quando antes de começar."
+    status: rascunho
+    publico: false
+  - id: pb_spk_def_t3
+    exemplo: "O PM da busca decide na revisão de quinta: com sim, entra na feature; com não, mantém o provedor atual."
+    resumo: "Objetivo: combinar com quem decide a data limite e o que ele fará com cada resposta possível."
+    perguntas_chave: [pq_spk_def_t3_1, pq_spk_def_t3_2]
+    fazer:
+    - "Converse com quem decide antes de começar"
+    - "Registre a data no plano do timebox"
+    evitar:
+    - "Começar o spike sem saber quem vai usar a resposta"
+    tecnicas: [tec_mapa_de_interessados, tec_timebox]
+    status: rascunho
+    publico: false
+  - id: pb_spk_def_e2
+    exemplo: "A raia devolve «respondido_sem_poc» entregando o Levantamento de fontes existentes."
+    resumo: "Retorno «respondido_sem_poc» da raia de definição: a pergunta já tinha resposta em fonte existente. Quem chamou a raia segue direto para a recomendação."
+    status: rascunho
+    publico: false
+  - id: pb_spk_rec_e3
+    exemplo: "A raia devolve «inconclusivo» entregando a Recomendação do spike."
+    resumo: "Retorno «inconclusivo» da raia de recomendação: o spike não bastou para decidir. Quem chamou a raia escolhe entre um novo spike menor e decidir com o risco registrado."
+    status: rascunho
+    publico: false
+  - id: pb_spk_orq_e4
+    exemplo: "O fluxo termina em «Inconclusivo» entregando a Recomendação do spike."
+    resumo: "Spike inconclusivo: abra um novo spike com timebox menor ou decida com o risco registrado."
     status: rascunho
     publico: false
 
@@ -675,5 +1036,82 @@ perguntas:
   - id: pq_spk_orq_s0_1
     texto: "Qual decisão está travada por esta incerteza?"
     depende_de: [spk_orq_s0]
+    status: rascunho
+    publico: false
+  - id: pq_spk_def_t1_3
+    responde_com: [tec_avaliacao_de_fornecedores]
+    registra_em: [levantamento_de_fontes_existentes]
+    texto: "Que parte da pergunta documentação, benchmark ou outra equipe já respondem?"
+    depende_de: [spk_def_t1]
+    status: rascunho
+    publico: false
+  - id: pq_spk_def_t2_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [timebox_do_spike]
+    texto: "O que fica fora do spike, e quem decide com o resultado?"
+    depende_de: [spk_def_t2]
+    status: rascunho
+    publico: false
+  - id: pq_spk_def_t3_1
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [timebox_do_spike]
+    texto: "Quem decide com base no resultado?"
+    depende_de: [spk_def_t3]
+    status: rascunho
+    publico: false
+  - id: pq_spk_def_t3_2
+    responde_com: [tec_timebox]
+    registra_em: [timebox_do_spike]
+    texto: "Até que data a decisão precisa sair?"
+    depende_de: [spk_def_t3]
+    status: rascunho
+    publico: false
+  - id: pq_spk_poc_t1_2
+    responde_com: [tec_mascaramento_de_dados]
+    registra_em: [poc]
+    texto: "O ambiente da POC está isolado e sem dados reais?"
+    depende_de: [spk_poc_t1]
+    status: rascunho
+    publico: false
+  - id: pq_spk_poc_t2_2
+    responde_com: [tec_teste_exploratorio]
+    registra_em: [resultado_do_spike]
+    texto: "Que surpresa ou limite apareceu e não estava no critério?"
+    depende_de: [spk_poc_t2]
+    status: rascunho
+    publico: false
+  - id: pq_spk_poc_t2_3
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [resultado_do_spike]
+    texto: "As medidas foram repetidas, ou foi uma execução só?"
+    depende_de: [spk_poc_t2]
+    status: rascunho
+    publico: false
+  - id: pq_spk_rec_t1_2
+    responde_com: [tec_design_docs]
+    registra_em: [recomendacao_do_spike]
+    texto: "O que ficou sem resposta e como isso muda o risco?"
+    depende_de: [spk_rec_t1]
+    status: rascunho
+    publico: false
+  - id: pq_spk_rec_t1_3
+    responde_com: [tec_adrs]
+    registra_em: [recomendacao_do_spike]
+    texto: "Que alternativa foi descartada e por quê?"
+    depende_de: [spk_rec_t1]
+    status: rascunho
+    publico: false
+  - id: pq_spk_rec_t2_1
+    responde_com: [tec_roam]
+    registra_em: [comunicado_do_spike]
+    texto: "Quais riscos precisam estar claros para quem decide?"
+    depende_de: [spk_rec_t2]
+    status: rascunho
+    publico: false
+  - id: pq_spk_rec_t2_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [comunicado_do_spike]
+    texto: "Quem decide estava na apresentação, e que dúvidas levantou?"
+    depende_de: [spk_rec_t2]
     status: rascunho
     publico: false

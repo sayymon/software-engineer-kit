@@ -7,7 +7,7 @@
 - [x] 2c. Varredura de gates que faltam nas 12 demandas, com as categorias de ferramenta e os artefatos que faltam. As 4 sem nenhum gate (11 gates) estão em `docs/reviews/gates-propostos-demandas-sem-gate.md`, aprovada pelo dono em 2026-12-03 com 2 perguntas reescritas; as outras 8 (21 gates, 19 categorias de ferramenta e 15 artefatos) estão em `docs/reviews/gates-propostos-demais-demandas.md`, aprovada pelo dono em 2026-12-03 _(R3A, R3B)_
 - [ ] 3. Molde: enriquecer `seguranca` (objetivo, playbooks, perguntas-chave, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R2A, R3A, R5.2)_
   - Feito em `seguranca`: 10 tarefas e gates reescritos, 6 nós novos (4 gates e 2 tarefas), 3 artefatos novos, 25 perguntas-chave, 22 subtarefas. Falta a aprovação do dono sobre tom e tamanho, A separação de `cf_seguranca_de_codigo` e `cf_documentacao_e_diagramas` foi feita no PR seguinte.
-- [ ] 4. Enriquecer `spike` _(R2)_
+- [x] 4. Enriquecer `spike` _(R2)_
 - [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
 - [ ] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
 - [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_
