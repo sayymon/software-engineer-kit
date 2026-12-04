@@ -5,13 +5,11 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import Ajv2020, { type ValidateFunction } from 'ajv/dist/2020.js';
-import { arquivoDoSchema, endpointDoCaminho, type EndpointDaApi } from '../schema/api';
+import { SCHEMA_DO_GUIA, arquivoDoSchema, endpointDoCaminho, type EndpointDaApi } from '../schema/api';
 
 export interface ResultadoDaApi {
   /** Files checked against a schema, per endpoint name. */
   validados: Map<string, number>;
-  /** Files of endpoints that have no schema yet (task 5.1c). */
-  semSchema: Map<string, number>;
   erros: string[];
 }
 
@@ -21,7 +19,10 @@ function arquivos(dir: string): string[] {
 
 /** Checks `<outDir>/<locale>/api/**` for each locale against `<schemaDir>/<endpoint>.v<n>.json`. */
 export function validarApi(outDir: string, locales: readonly string[], schemaDir: string): ResultadoDaApi {
-  const ajv = new Ajv2020({ strict: false, allErrors: false });
+  // The guide schema is loaded too: raw guide items of the flow API point at its `$defs`. Its `date` formats are checked by the
+  // `flows` check of npm run validate, not here.
+  const ajv = new Ajv2020({ strict: false, allErrors: false, validateFormats: false });
+  ajv.addSchema(JSON.parse(readFileSync(SCHEMA_DO_GUIA, 'utf8')));
   const compilados = new Map<string, ValidateFunction | undefined>();
   const validador = (e: EndpointDaApi): ValidateFunction | undefined => {
     if (!compilados.has(e.nome)) {
@@ -30,7 +31,7 @@ export function validarApi(outDir: string, locales: readonly string[], schemaDir
     }
     return compilados.get(e.nome);
   };
-  const resultado: ResultadoDaApi = { validados: new Map(), semSchema: new Map(), erros: [] };
+  const resultado: ResultadoDaApi = { validados: new Map(), erros: [] };
   const somar = (mapa: Map<string, number>, nome: string): void => void mapa.set(nome, (mapa.get(nome) ?? 0) + 1);
   for (const locale of locales) {
     const base = join(outDir, locale, 'api');
@@ -43,10 +44,6 @@ export function validarApi(outDir: string, locales: readonly string[], schemaDir
       const endpoint = endpointDoCaminho(caminho);
       if (!endpoint) {
         resultado.erros.push(`${locale} api/${caminho}: nenhum endpoint declara este caminho (tools/schema/api.ts)`);
-        continue;
-      }
-      if (!endpoint.schema) {
-        somar(resultado.semSchema, endpoint.nome);
         continue;
       }
       const validar = validador(endpoint);

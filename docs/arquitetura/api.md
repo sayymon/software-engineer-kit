@@ -10,7 +10,7 @@ O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo
 | `graph` | `graph.json` | 1 | `schema/api/graph.v1.json` | `lib/common/api.ts` | Nenhuma ilha hoje; agentes e o servidor MCP |
 | `catalog` | `catalog.json` | 1 | `schema/api/catalog.v1.json` | `lib/catalog/api.ts` | Ilha do Catálogo |
 | `facets` | `facets.json` | 1 | `schema/api/facets.v1.json` | `lib/catalog/api.ts` | Ilha do Catálogo |
-| `flow` | `flows/<id>.json` | 1 | pendente (tarefa 5.1c) | `site/src/flows/render/api.ts` | Ilha dos Fluxos |
+| `flow` | `flows/<id>.json` | 1 | `schema/api/flow.v1.json` | `lib/flows/api.ts`; `raias`, `decisoes` e `playbooks` seguem `schema/flows.schema.json` | Ilha dos Fluxos |
 | `flow-graph` | `flows/<id>.graph.json` | 1 | `schema/api/flow-graph.v1.json` | `lib/flows/schema/grafo.ts` (Modelo_de_Grafo) | Nenhuma ilha hoje; é o mesmo grafo que gera o Mermaid |
 | `home-jornadas` | `home/jornadas.json` | 1 | `schema/api/home-jornadas.v1.json` | `lib/journeys/jornadas.ts` | Cena de jornadas da Home |
 | `ecossistema` | `ecossistema/index.json` | 1 | `schema/api/ecossistema.v1.json` | `lib/experience/ecosystem/payload.ts` | Ecossistema 3D |
@@ -25,6 +25,15 @@ A lista fica em `tools/schema/api.ts` (`ENDPOINTS_DA_API`) e junta os contratos 
 - **Os schemas são fechados.** Todo objeto sai com `additionalProperties: false` (o JSON Schema é gerado para a saída do build, com `io: 'output'`). Nada vai para a API sem estar no contrato.
 - **O smoke valida o build.** `npm run smoke` lê cada arquivo de `site/dist/<locale>/api/`, encontra o endpoint pelo caminho e valida o arquivo contra o schema. Falha quando um arquivo está fora do schema ou quando nenhum endpoint declara o caminho (`tools/preview/api.ts`).
 - **Os schemas não envelhecem.** `tests/arquitetura/schemas-gerados.test.ts` falha quando `schema/api/` ou `schema/json/` difere do que o Zod gera, e quando uma rota de `site/src/pages/[locale]/api/` não pertence a nenhum endpoint.
+
+## Partes do guia no fluxo
+
+O `flows/<id>.json` publica itens crus do YAML do guia (`raias`, `decisoes`, `playbooks` e `comuns.playbooks`). O guia já tem contrato fechado próprio, o `schema/flows.schema.json`, que o check `flows` do `npm run validate` aplica ao conteúdo. O schema da API não repete esses campos: ele aponta (`$ref`) para os `$defs` `Raia`, `Decisao` e `Playbook` do guia. No Zod, a marca é o `paraOGuia` de `lib/flows/api.ts`, e o gerador troca a marca pelo `$ref`.
+
+Na prática:
+
+- **Campo novo no YAML do guia:** entra no `schema/flows.schema.json`, como já acontece hoje. A API acompanha sozinha, sem mudar o contrato dela.
+- **Campo novo que o site calcula** (em `nos`, `perguntas`, `papeis`, `dados`, `ritos`, `externos`, `skills` ou `diagrams`): entra no Zod de `lib/flows/api.ts` e roda `npm run schema:gen`. Sem isso, o smoke falha e aponta o campo.
 
 ## Política de versões
 

@@ -217,7 +217,6 @@ function checkApiContract(): void {
   if (r.erros.length > 30) fail(`api contract: ... and ${r.erros.length - 30} more`);
   const listar = (m: Map<string, number>): string => [...m].map(([nome, n]) => `${nome} ${n}`).join(', ');
   if (!r.erros.length) pass(`api contract: ${listar(r.validados)} file(s) valid against schema/api`);
-  if (r.semSchema.size) console.log(`  note: api endpoints without schema yet: ${listar(r.semSchema)}`);
 }
 
 async function main() {

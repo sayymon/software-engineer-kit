@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // The smoke check of the static API (tools/preview/api.ts) against planted builds: a valid file passes, and an
 // undeclared field, a wrong type, a missing field and a path no endpoint declares each fail (ADR 0005, Requirement 6).
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
@@ -55,5 +55,58 @@ describe('contrato da API estática no smoke', () => {
 
   it('JSON inválido falha', () => {
     expect(validarApi(build({ 'index.json': '{' }), ['pt-BR'], schemaDir).erros.join()).toMatch(/não é JSON/);
+  });
+
+  describe('fluxo: partes do guia seguem schema/flows.schema.json, o resto é fechado aqui', () => {
+    // The smallest valid flow: one lane, nothing computed. Built from the published shape, not from the build.
+    const raia = {
+      id: 'x_orq',
+      nome: 'Orquestração',
+      demanda: 'x',
+      responsabilidade: 'Conduzir',
+      cor: '#607D8B',
+      orquestradora: true,
+      status: 'rascunho',
+      publico: false,
+    };
+    const fluxo = {
+      id: 'x',
+      tipo: 'demanda',
+      locale: 'pt-BR',
+      nome: 'X',
+      sigla: null,
+      biblioteca: false,
+      raias: [raia],
+      decisoes: [],
+      playbooks: [],
+      fallback: false,
+      perguntas: {},
+      comuns: { decisoes: [], playbooks: [] },
+      diagrams: {},
+      papeis: [],
+      nos: [],
+      dados: {},
+      ritos: {},
+      externos: {},
+      skills: {},
+    };
+    const erros = (json: unknown) => validarApi(build({ 'flows/x.json': json }), ['pt-BR'], schemaDir).erros;
+
+    it('fluxo dentro do contrato passa', () => {
+      expect(erros(fluxo)).toEqual([]);
+    });
+
+    it('campo que o guia não declara numa raia falha pelo $ref ao schema do guia', () => {
+      expect(erros({ ...fluxo, raias: [{ ...raia, inventado: 1 }] }).join()).toMatch(/flows\/x\.json: fora do schema flow v1: \/raias\/0/);
+    });
+
+    it('campo novo numa parte calculada pelo site falha (fechada em lib/flows/api.ts)', () => {
+      expect(erros({ ...fluxo, comuns: { ...fluxo.comuns, extra: [] } }).join()).toMatch(/\(extra\)/);
+    });
+
+    it('o schema publicado aponta para o $id do schema do guia', () => {
+      const guia = JSON.parse(readFileSync(join(schemaDir, '..', 'flows.schema.json'), 'utf8')) as { $id: string };
+      expect(readFileSync(join(schemaDir, 'flow.v1.json'), 'utf8')).toContain(`"$ref": "${guia.$id}#/$defs/Raia"`);
+    });
   });
 });

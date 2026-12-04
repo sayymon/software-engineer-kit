@@ -1,0 +1,899 @@
+{
+  "title": "api/flows/*.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tipo": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "string",
+      "enum": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    "nome": {
+      "type": "string"
+    },
+    "sigla": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "biblioteca": {
+      "type": "boolean"
+    },
+    "raias": {
+      "type": "array",
+      "items": {
+        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Raia"
+      }
+    },
+    "decisoes": {
+      "type": "array",
+      "items": {
+        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Decisao"
+      }
+    },
+    "playbooks": {
+      "type": "array",
+      "items": {
+        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Playbook"
+      }
+    },
+    "fallback": {
+      "type": "boolean"
+    },
+    "perguntas": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "texto": {
+            "type": "string"
+          },
+          "respondeCom": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "registraEm": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "texto"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "comuns": {
+      "type": "object",
+      "properties": {
+        "decisoes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "playbook": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "playbook"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "playbooks": {
+          "type": "array",
+          "items": {
+            "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Playbook"
+          }
+        }
+      },
+      "required": [
+        "decisoes",
+        "playbooks"
+      ],
+      "additionalProperties": false
+    },
+    "diagrams": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "papeis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "nome",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "nos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "raia": {
+            "type": "string"
+          },
+          "raci": {
+            "type": "object",
+            "properties": {
+              "R": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "A": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "C": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "I": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "R",
+              "A",
+              "C",
+              "I"
+            ],
+            "additionalProperties": false
+          },
+          "entradas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string",
+                  "enum": [
+                    "artefato",
+                    "variavel"
+                  ]
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "tipo",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "saidas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "tipo": {
+                  "type": "string",
+                  "enum": [
+                    "artefato",
+                    "variavel"
+                  ]
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "tipo",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "tecnicas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "uso": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "categorias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "catalogo": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "nome": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "nome",
+                    "url"
+                  ],
+                  "additionalProperties": false
+                },
+                "ferramentas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "nome": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "nome",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "guias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "nome",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "subtarefas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "rotulo": {
+                  "type": "string"
+                },
+                "porque": {
+                  "type": "string"
+                },
+                "quando": {
+                  "type": "string"
+                },
+                "semFerramenta": {
+                  "type": "boolean"
+                },
+                "raci": {
+                  "type": "object",
+                  "properties": {
+                    "R": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "A": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "C": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "I": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "R",
+                    "A",
+                    "C",
+                    "I"
+                  ],
+                  "additionalProperties": false
+                },
+                "entradas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "tipo": {
+                        "type": "string",
+                        "enum": [
+                          "artefato",
+                          "variavel"
+                        ]
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "tipo",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "saidas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "tipo": {
+                        "type": "string",
+                        "enum": [
+                          "artefato",
+                          "variavel"
+                        ]
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "tipo",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "tecnicas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "nome": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "uso": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "nome",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "categorias": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "nome": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "catalogo": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "nome": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "nome",
+                          "url"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "ferramentas": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "nome": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "nome",
+                            "url"
+                          ],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "nome",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "guias": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "nome": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "nome",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "raci",
+                "entradas",
+                "saidas",
+                "tecnicas"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "semFerramenta": {
+            "type": "boolean"
+          },
+          "diagrama": {
+            "type": "object",
+            "properties": {
+              "tipo": {
+                "type": "string"
+              },
+              "texto": {
+                "type": "string"
+              },
+              "porque": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "tipo",
+              "texto"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "tipo",
+          "raia",
+          "raci",
+          "entradas",
+          "saidas",
+          "tecnicas",
+          "subtarefas"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "dados": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "type": "string",
+            "enum": [
+              "artefato",
+              "variavel"
+            ]
+          },
+          "nome": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tipoArtefato": {
+            "type": "string"
+          },
+          "subtipo": {
+            "type": "string"
+          },
+          "produzidoPor": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "consumidoPor": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "semProdutor": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "tipo",
+          "nome",
+          "url",
+          "produzidoPor",
+          "consumidoPor",
+          "semProdutor"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ritos": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "nos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "nome",
+          "url",
+          "nos"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "externos": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "nome": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tipo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "nome",
+          "url",
+          "tipo"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "skills": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "nome": {
+              "type": "string"
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "nome",
+            "url"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "required": [
+    "id",
+    "tipo",
+    "locale",
+    "nome",
+    "sigla",
+    "biblioteca",
+    "raias",
+    "decisoes",
+    "playbooks",
+    "fallback",
+    "perguntas",
+    "comuns",
+    "diagrams",
+    "papeis",
+    "nos",
+    "dados",
+    "ritos",
+    "externos",
+    "skills"
+  ],
+  "additionalProperties": false
+}
