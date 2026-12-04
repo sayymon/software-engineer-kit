@@ -7,7 +7,8 @@
 - [ ] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
 - [x] 3. Remover o endpoint `api/home/jornadas.json`, as funções mortas da Home antiga e a `matrizTable`, com os testes delas. `api.md` com a exceção registrada, DT-10 paga. Build: só os dois `home/jornadas.json` a menos. _Requirements 3, 5.2_
   - Evidência: 2026-12-04. Além do previsto, saíram `carregarFluxo` (o arquivo `site/src/experience/home/dados.ts` inteiro não tinha importador) e os desenhos privados da cena antiga de jornadas em `lib/common/palco/layouts-cena.ts` (cérebro, livros, bots e `COR_AREA`), que só o `layoutJornadas` usava; o arquivo foi de ~300 para 54 linhas. `tsc`, `validate` e as áreas afetadas passam.
-- [ ] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
+- [x] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
+  - Evidência: 2026-12-04. As três rotas de `api/ecossistema/` importam de `experience/render/api.ts`; `common/render/api.ts` ficou com `index`, `graph` e o endpoint da Home (que sai no grupo 3). Build idêntico ao da `main` (`diff -rq`: 0). Teste do mapa e `validate` passam.
 - [ ] 5. DT-20 aberta renumerada para DT-27, referência em `lacunas-do-catalogo-e-fundamentos` atualizada. _Requirement 5.1_
 - [ ] 6. No fim: `Estado: concluída` e `npm run specs`. _Requirement 6_
 
