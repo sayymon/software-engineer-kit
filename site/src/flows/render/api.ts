@@ -10,69 +10,40 @@ import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Ctx } from '../../common/render/util';
 import { faixasDaCategoria } from '../../catalog';
 
-export type LetrasRaci = { R: string[]; A: string[]; C: string[]; I: string[] };
-export type RefDado = { id: string; tipo: 'artefato' | 'variavel'; url: string | null };
-/** Technique cited by a node or Subtarefa: reference plus the name shown in the Modal_de_Playbook (text stays on the entity page). */
-export type RefTecnica = { id: string; nome: string; url: string | null; uso?: string };
-/** Subtarefa as the task map shows it (spec fluxo-de-demanda, 3): label, when it applies and why, besides the links. */
-export type SubtarefaApi = {
-  id: string;
-  rotulo?: string;
-  porque?: string;
-  /** Readable condition (`quando` of the guide), empty when the Subtarefa always applies. */
-  quando?: string;
-  /** The guide states that no tool helps this step. */
-  semFerramenta?: boolean;
-  raci: LetrasRaci;
-  entradas: RefDado[];
-  saidas: RefDado[];
-  tecnicas: RefTecnica[];
-  categorias?: CategoriaApi[];
-  guias?: DestinoApi[];
-};
-/** Guide tool category with its kit catalog category and up to three of its editorial picks (never invented). */
-export type CategoriaApi = DestinoApi & { catalogo?: DestinoApi; ferramentas?: DestinoApi[] };
-export type NoApi = {
-  id: string;
-  tipo: string;
-  raia: string;
-  raci: LetrasRaci;
-  entradas: RefDado[];
-  saidas: RefDado[];
-  /** Techniques of the node and of its Subtarefas, deduplicated, in guide order. */
-  tecnicas: RefTecnica[];
-  /** Tool categories and practical guides of the Nó (subtasks carry their own). */
-  categorias?: CategoriaApi[];
-  guias?: DestinoApi[];
-  subtarefas: SubtarefaApi[];
-  /** The guide states that no tool helps this Nó (a task without Subtarefas). */
-  semFerramenta?: boolean;
-  /** Own diagram of the task (spec fluxo-de-demanda, 4): its kind, the Mermaid text and why it is there. */
-  diagrama?: { tipo: string; texto: string; porque?: string };
-};
-export type DadoApi = {
-  tipo: 'artefato' | 'variavel';
-  nome: string;
-  url: string | null;
-  tipoArtefato?: string;
-  subtipo?: string;
-  produzidoPor: string[];
-  consumidoPor: string[];
-  semProdutor: boolean;
-};
-export type PapelApi = { id: string; nome: string; url: string | null };
-/** Rito cited by the demand: name, page and the Nós (and Subtarefas) of this demand where it happens. Text stays on the rito page. */
-export type RitoApi = { nome: string; url: string | null; nos: string[] };
-/** Producer or consumer outside this demand (a Nó of another Demanda): never drawn here, so only name, page and kind. */
-export type ExternoApi = { nome: string; url: string | null; tipo: string };
-/** Link to the page of a technique, an artifact or a skill. */
-export type DestinoApi = { id: string; nome: string; url: string | null };
-/**
- * Key question of a playbook: the API carries the text once, keyed by id, plus the techniques that answer it and the artifacts
- * where the answer is recorded (present only when the guide declares them).
- */
-export type PerguntaApi = { texto: string; respondeCom?: DestinoApi[]; registraEm?: DestinoApi[] };
+// The types of the payload come from the contract in lib/flows/api.ts (Zod is the source; schema/api has the JSON Schema).
+export type {
+  CategoriaApi,
+  DadoApi,
+  DestinoApi,
+  ExternoApi,
+  FluxoApi,
+  LetrasRaci,
+  NoApi,
+  PapelApi,
+  PerguntaApi,
+  RefDado,
+  RefTecnica,
+  RitoApi,
+  SubtarefaApi,
+} from '@lib/flows/api';
+import type {
+  CategoriaApi,
+  DadoApi,
+  DestinoApi,
+  ExternoApi,
+  FluxoApi,
+  LetrasRaci,
+  NoApi,
+  PapelApi,
+  PerguntaApi,
+  RefDado,
+  RefTecnica,
+  RitoApi,
+  SubtarefaApi,
+} from '@lib/flows/api';
 
+/** A list of raw guide items, as the guide schema validated it. */
+const doGuia = (v: unknown): Array<Record<string, unknown>> => (Array.isArray(v) ? (v as Array<Record<string, unknown>>) : []);
 const strs = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []);
 const uniq = (xs: string[]): string[] => [...new Set(xs)];
 
@@ -331,7 +302,7 @@ function perguntasDoFluxo(ctx: Ctx, playbooks: unknown): Record<string, Pergunta
   return saida;
 }
 
-export function flowJson(ctx: Ctx, page: Page) {
+export function flowJson(ctx: Ctx, page: Page): FluxoApi {
   const d = page.entity.data;
   const library = d.biblioteca === true;
   const raias = Array.isArray(d.raias) ? d.raias : [];
@@ -353,11 +324,12 @@ export function flowJson(ctx: Ctx, page: Page) {
     tipo: page.tipo,
     locale: ctx.locale,
     nome: page.nome,
-    sigla: d.sigla ?? null,
+    sigla: typeof d.sigla === 'string' ? d.sigla : null,
     biblioteca: library,
     raias,
-    decisoes: d.decisoes ?? [],
-    playbooks: d.playbooks ?? [],
+    // Raw guide items: their shape is the contract of schema/flows.schema.json, which the `flows` check validates.
+    decisoes: doGuia(d.decisoes),
+    playbooks: doGuia(d.playbooks),
     /** True when this locale has no translation of the guide content and the pt-BR text is served (Requirements 6.12, 15.5). */
     fallback: page.entity.fallback,
     perguntas: !library && raias.length ? perguntasDoFluxo(ctx, [...(Array.isArray(d.playbooks) ? d.playbooks : []), ...comuns.playbooks]) : {},

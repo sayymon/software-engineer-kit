@@ -3,12 +3,15 @@
 // contract, owned by each context. The list lives in tools, above lib/experience, because the Ecossistema uses lib/kit:
 // a registry in lib/kit would close a cycle (kit -> experience -> kit). `npm run schema:gen` writes schema/api/<nome>.v<versao>.json,
 // and the smoke validates every JSON of the build against the schema of its endpoint.
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { CatalogoApiSchema, FacetasApiSchema } from '@lib/catalog/api';
 import { GraphApiSchema, IndexApiSchema } from '@lib/common/api';
 import { FatosSchema } from '@lib/experience/ecosystem/fatos';
 import { PayloadSchema, ShardSchema } from '@lib/experience/ecosystem/payload';
 import { ModeloDeGrafo } from '@lib/flows';
+import { FluxoApiSchema, MARCA_DO_GUIA } from '@lib/flows/api';
 import { JornadasHomeSchema } from '@lib/journeys';
 
 export interface EndpointDaApi {
@@ -16,8 +19,8 @@ export interface EndpointDaApi {
   versao: number;
   /** Path under `/{locale}/api/`; `*` stands for one path segment (an id). */
   caminho: string;
-  /** The contract. `undefined` while the endpoint has no schema yet (task 5.1c). */
-  schema?: z.ZodType;
+  /** The contract. */
+  schema: z.ZodType;
 }
 
 /** In matching order: the first endpoint whose path matches a file owns it (`flows/*.graph.json` before `flows/*.json`). */
@@ -27,7 +30,7 @@ export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'catalog', versao: 1, caminho: 'catalog.json', schema: CatalogoApiSchema },
   { nome: 'facets', versao: 1, caminho: 'facets.json', schema: FacetasApiSchema },
   { nome: 'flow-graph', versao: 1, caminho: 'flows/*.graph.json', schema: ModeloDeGrafo },
-  { nome: 'flow', versao: 1, caminho: 'flows/*.json' },
+  { nome: 'flow', versao: 1, caminho: 'flows/*.json', schema: FluxoApiSchema },
   { nome: 'home-jornadas', versao: 1, caminho: 'home/jornadas.json', schema: JornadasHomeSchema },
   { nome: 'ecossistema', versao: 1, caminho: 'ecossistema/index.json', schema: PayloadSchema },
   { nome: 'ecossistema-detalhe', versao: 1, caminho: 'ecossistema/detalhe/*.json', schema: ShardSchema },
@@ -55,8 +58,20 @@ export const arquivoDoSchema = (e: EndpointDaApi): string => `${e.nome}.v${e.ver
  * JSON Schema (draft 2020-12) of an endpoint. Generated for the output of the build (`io: 'output'`), so every object is
  * closed (`additionalProperties: false`): a field the schema does not declare fails the smoke.
  */
-export function jsonSchemaDoEndpoint(e: EndpointDaApi): Record<string, unknown> | undefined {
-  if (!e.schema) return undefined;
+export function jsonSchemaDoEndpoint(e: EndpointDaApi): Record<string, unknown> {
   const schema = z.toJSONSchema(e.schema, { io: 'output', unrepresentable: 'any' }) as Record<string, unknown>;
-  return { title: `api/${e.caminho} v${e.versao}`, ...schema };
+  return { title: `api/${e.caminho} v${e.versao}`, ...(refsDoGuia(schema) as Record<string, unknown>) };
+}
+
+/** The guide schema (schema/flows.schema.json): raw guide items of the API point at its `$defs`. */
+export const SCHEMA_DO_GUIA = fileURLToPath(new URL('../../schema/flows.schema.json', import.meta.url));
+const idDoGuia = (): string => (JSON.parse(readFileSync(SCHEMA_DO_GUIA, 'utf8')) as { $id: string }).$id;
+
+/** Replaces every node marked with MARCA_DO_GUIA (lib/flows/api.ts) by a `$ref` to that `$defs` entry of the guide schema. */
+function refsDoGuia(no: unknown): unknown {
+  if (Array.isArray(no)) return no.map(refsDoGuia);
+  if (!no || typeof no !== 'object') return no;
+  const def = (no as Record<string, unknown>)[MARCA_DO_GUIA];
+  if (typeof def === 'string') return { $ref: `${idDoGuia()}#/$defs/${def}` };
+  return Object.fromEntries(Object.entries(no).map(([k, v]) => [k, refsDoGuia(v)]));
 }
