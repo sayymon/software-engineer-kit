@@ -132,7 +132,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+              "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
             }
           }
         },
@@ -147,14 +147,14 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "competencias": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     }
   },

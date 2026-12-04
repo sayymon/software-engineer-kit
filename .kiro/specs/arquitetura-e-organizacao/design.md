@@ -169,6 +169,14 @@ ADRs a escrever, curtos e com data da decisão original (achada no `git log`). C
 
 `schema/api/<endpoint>.v1.json` (JSON Schema 2020, gerado do Zod que o renderizador já usa quando possível). O smoke valida cada JSON de `site/dist/*/api/` contra o schema com o Ajv que já está nas dependências. `docs/arquitetura/api.md` lista os endpoints, a versão e a política de quebra.
 
+Decisões do dono (2026-12-04):
+- **Zod é a fonte.** Cada endpoint tem um schema Zod no contexto dono do dado (`lib/<contexto>/api.ts` ou junto do construtor que já existe, como `lib/experience/ecosystem/payload.ts`). O tipo TypeScript da função que monta o JSON vem dele (`z.infer`), e o JSON Schema é gerado por `npm run schema:gen`. Não há dependência nova.
+- **Schemas fechados.** O JSON Schema é gerado com `io: 'output'`, e todo objeto sai com `additionalProperties: false`. Um campo novo atualiza a v1 no mesmo PR, porque não quebra quem consome. Remover, renomear ou mudar o tipo de um campo cria a v2.
+
+O `tools/schema/api.ts` junta os endpoints (nome, padrão do caminho e schema). A lista não fica no `lib/kit` porque a experiência usa o `kit` e também tem endpoints: o `kit` importar a experiência fecharia um ciclo. O smoke mapeia cada arquivo de `site/dist/<locale>/api/` para um endpoint pelo padrão: arquivo sem endpoint falha, e arquivo fora do schema também. Um teste falha quando `schema/api/` não bate com o que o Zod gera.
+
+Endpoints: `index`, `graph`, `catalog`, `facets`, `flow` (`flows/<id>.json`), `flow-graph` (`flows/<id>.graph.json`), `home-jornadas`, `ecossistema`, `ecossistema-detalhe` e `ecossistema-fatos`.
+
 ## Testes
 
 Área nova `arquitetura` em `tests/areas.ts`, unitária:

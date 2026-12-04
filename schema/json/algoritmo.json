@@ -243,21 +243,21 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "algoritmosRelacionados": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "padroes": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "implementacao": {

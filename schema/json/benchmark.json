@@ -152,21 +152,21 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "casosDeUso": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "modelosAvaliados": {
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "resultados": {
@@ -176,7 +176,7 @@
         "properties": {
           "modelo": {
             "type": "string",
-            "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+            "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
           },
           "valor": {
             "anyOf": [

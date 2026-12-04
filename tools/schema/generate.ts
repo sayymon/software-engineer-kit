@@ -1,16 +1,15 @@
 // SPDX-License-Identifier: MIT
-// Writes schema/json/<tipo>.json from the Zod schemas joined in lib/kit (npm run schema:gen).
+// Writes schema/json/<tipo>.json and schema/api/<endpoint>.v<n>.json from the Zod schemas (npm run schema:gen).
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { TIPOS, jsonSchemaFor } from '@lib/kit';
-import { jsonSchemaGrafo } from '@lib/flows/schema/grafo';
+import { schemasGerados } from './gerar';
 
-const outDir = join(fileURLToPath(new URL('../../', import.meta.url)), 'schema/json');
-mkdirSync(outDir, { recursive: true });
-for (const tipo of TIPOS) {
-  writeFileSync(join(outDir, `${tipo}.json`), JSON.stringify(jsonSchemaFor(tipo), null, 2) + '\n');
+const raiz = fileURLToPath(new URL('../../', import.meta.url));
+const arquivos = schemasGerados();
+for (const [caminho, conteudo] of arquivos) {
+  mkdirSync(dirname(join(raiz, caminho)), { recursive: true });
+  writeFileSync(join(raiz, caminho), conteudo);
 }
-// Modelo_de_Grafo (contrato dos Renderizadores), não é uma entidade do kit.
-writeFileSync(join(outDir, 'grafo-fluxo.json'), JSON.stringify(jsonSchemaGrafo(), null, 2) + '\n');
-console.log(`schema:gen wrote ${TIPOS.length + 1} files to schema/json`);
+const contar = (pasta: string): number => [...arquivos.keys()].filter((c) => c.startsWith(pasta)).length;
+console.log(`schema:gen wrote ${contar('schema/json/')} files to schema/json and ${contar('schema/api/')} to schema/api`);

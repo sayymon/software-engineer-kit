@@ -5,9 +5,9 @@
 // the View, the zoom and the scroll kept when it flips. `page.url()` is checked after every interaction.
 // The overlap with Subtarefas (5.7) lives in label-overlap.spec.ts. Requires a built site: npm run build.
 import { expect, test, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { abrir, coletarErros, grafoDe, palco, pronto } from './helpers/demandas';
+import { abasDeRaia, abrir, coletarErros, grafoDe, palco, pronto } from './helpers/demandas';
 import { chamadas, instrumentarMermaid, totalDeChamadas } from './helpers/mermaid';
 
 const URL_FEATURE = '/pt-BR/flows/feature/';
@@ -90,11 +90,37 @@ test('o alternador fica oculto quando a View não tem tarefa com Subtarefas (5.6
   expect(erros).toEqual([]);
 });
 
-test('a Demanda sem nenhuma Subtarefa nunca mostra o alternador (5.6)', async ({ page }) => {
-  const erros = await abrirInstrumentado(page, '/pt-BR/flows/spike/#view=completo');
-  await expect(palco(page)).toHaveAttribute('data-view', 'completo');
+/**
+ * A lane View of the build with no Subtarefa: a Demanda whose graph has none, or else a lane whose Nós have none (the
+ * orchestrating lanes, which only call the others). Read from the build, not fixed: the guide gains Subtarefas demand by demand,
+ * and spike, the fixed Demanda of this test until PR #116, now has them.
+ */
+const viewSemSubtarefa = ((): { demanda: string; view: string } | undefined => {
+  const demandas = readdirSync(join('site', 'dist', 'pt-BR', 'api', 'flows'))
+    .filter((f) => f.endsWith('.graph.json'))
+    .map((f) => f.replace(/\.graph\.json$/, ''))
+    .sort();
+  for (const demanda of demandas) {
+    const g = grafoDe(demanda);
+    const nos = g.nos as unknown as NoComSub[];
+    if (nos.every((n) => !n.subtarefas?.length)) return { demanda, view: 'completo' };
+    const raia = [...g.raias]
+      .sort((a, b) => Number(b.orquestradora) - Number(a.orquestradora) || a.ordem - b.ordem)
+      .find(
+        (r) => abasDeRaia(demanda).includes(`raia:${r.id}`) && nos.some((n) => n.raia === r.id) && nos.every((n) => n.raia !== r.id || !n.subtarefas?.length),
+      );
+    if (raia) return { demanda, view: `raia:${raia.id}` };
+  }
+  return undefined;
+})();
+
+test('uma View sem nenhuma Subtarefa nunca mostra o alternador (5.6)', async ({ page }) => {
+  test.skip(!viewSemSubtarefa, 'toda View do guia já tem Subtarefa');
+  const { demanda, view } = viewSemSubtarefa!;
+  const erros = await abrirInstrumentado(page, `/pt-BR/flows/${demanda}/#view=${view}`);
+  await expect(palco(page)).toHaveAttribute('data-view', view);
   await expect(barra(page)).toBeHidden();
-  expect(hash(page)).toBe('#view=completo');
+  expect(hash(page)).toBe(`#view=${view}`);
   expect(erros).toEqual([]);
 });
 

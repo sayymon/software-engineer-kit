@@ -115,7 +115,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "tipo": {
@@ -186,6 +186,13 @@
     },
     "retorno": {
       "type": "string"
+    },
+    "diagrama": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {}
     },
     "papel": {
       "type": "string",

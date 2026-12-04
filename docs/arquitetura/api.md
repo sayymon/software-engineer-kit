@@ -1,0 +1,40 @@
+# Contrato da API estática
+
+O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo `SiteIndex` que monta as páginas ([ADR 0005](../adr/0005-api-estatica-como-contrato.md)). Esses arquivos são o contrato do kit com quem consome o conteúdo: as ilhas do site, os agentes de IA e o servidor MCP ([ADR 0012](../adr/0012-conteudo-legivel-por-modelos.md)). A chave de tudo é o id estável (`content/ids.lock.json`). URLs e textos podem mudar sem quebrar o contrato.
+
+## Endpoints
+
+| Endpoint | Caminho em `/{locale}/api/` | Versão | Schema | Fonte (Zod) | Quem lê |
+|---|---|---|---|---|---|
+| `index` | `index.json` | 1 | `schema/api/index.v1.json` | `lib/common/api.ts` | Busca das listas, termos do palco |
+| `graph` | `graph.json` | 1 | `schema/api/graph.v1.json` | `lib/common/api.ts` | Nenhuma ilha hoje; agentes e o servidor MCP |
+| `catalog` | `catalog.json` | 1 | pendente (tarefa 5.1b) | tipos em `site/src/catalog/render/catalog-api.ts` | Ilha do Catálogo |
+| `facets` | `facets.json` | 1 | pendente (tarefa 5.1b) | tipos em `site/src/catalog/render/catalog-api.ts` | Ilha do Catálogo |
+| `flow` | `flows/<id>.json` | 1 | pendente (tarefa 5.1c) | `site/src/flows/render/api.ts` | Ilha dos Fluxos |
+| `flow-graph` | `flows/<id>.graph.json` | 1 | `schema/api/flow-graph.v1.json` | `lib/flows/schema/grafo.ts` (Modelo_de_Grafo) | Nenhuma ilha hoje; é o mesmo grafo que gera o Mermaid |
+| `home-jornadas` | `home/jornadas.json` | 1 | `schema/api/home-jornadas.v1.json` | `lib/journeys/jornadas.ts` | Cena de jornadas da Home |
+| `ecossistema` | `ecossistema/index.json` | 1 | `schema/api/ecossistema.v1.json` | `lib/experience/ecosystem/payload.ts` | Ecossistema 3D |
+| `ecossistema-detalhe` | `ecossistema/detalhe/<demanda>.json` | 1 | `schema/api/ecossistema-detalhe.v1.json` | `lib/experience/ecosystem/payload.ts` | Ecossistema 3D, ao abrir uma demanda |
+| `ecossistema-fatos` | `ecossistema/fatos/<tipo>.json` | 1 | `schema/api/ecossistema-fatos.v1.json` | `lib/experience/ecosystem/fatos.ts` | Painel lateral do Ecossistema |
+
+A lista fica em `tools/schema/api.ts` (`ENDPOINTS_DA_API`) e junta os contratos dos contextos. Ela não fica no `lib/kit` porque o Ecossistema, que usa o `kit`, também tem endpoints: o `kit` importar o Ecossistema fecharia um ciclo, e a regra `sem-ciclo-de-tipo` acusou isso.
+
+## Como o contrato é garantido
+
+- **O Zod é a fonte.** A função que monta o JSON tem o tipo do schema (`z.infer`), então o TypeScript acusa quando o código e o contrato divergem. `npm run schema:gen` gera o JSON Schema (draft 2020-12) em `schema/api/<endpoint>.v<versão>.json`.
+- **Os schemas são fechados.** Todo objeto sai com `additionalProperties: false` (o JSON Schema é gerado para a saída do build, com `io: 'output'`). Nada vai para a API sem estar no contrato.
+- **O smoke valida o build.** `npm run smoke` lê cada arquivo de `site/dist/<locale>/api/`, encontra o endpoint pelo caminho e valida o arquivo contra o schema. Falha quando um arquivo está fora do schema ou quando nenhum endpoint declara o caminho (`tools/preview/api.ts`).
+- **Os schemas não envelhecem.** `tests/arquitetura/schemas-gerados.test.ts` falha quando `schema/api/` ou `schema/json/` difere do que o Zod gera, e quando uma rota de `site/src/pages/[locale]/api/` não pertence a nenhum endpoint.
+
+## Política de versões
+
+Decidida pelo dono no ADR 0005.
+
+| Mudança | O que fazer |
+|---|---|
+| Campo novo, opcional ou obrigatório | Atualiza o Zod e roda `npm run schema:gen`. A versão não muda, porque quem consome ignora o campo que não conhece. |
+| Remover ou renomear campo, mudar tipo, tornar obrigatório um campo opcional | Quebra: cria a versão seguinte (`schema/api/<endpoint>.v2.json`). A v1 continua publicada ao lado da v2 até a próxima versão maior do kit. O caminho da v2 se decide na primeira quebra. |
+
+Quando uma versão for sair, a data de saída fica anotada nesta página, na linha do endpoint.
+
+Hoje todos os endpoints estão na v1, e nenhuma versão está para sair.

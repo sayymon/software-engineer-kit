@@ -225,7 +225,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^\\[\\[[^\\[\\]\\n]+\\]\\]$"
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
     },
     "requisitos": {
@@ -255,6 +255,13 @@
         "type": "string",
         "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
       }
+    },
+    "estrategia_de_branch": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {}
     }
   },
   "required": [
