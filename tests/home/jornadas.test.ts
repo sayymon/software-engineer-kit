@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 import { gzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { NAO_VERIFICADO, construirJornadas, JornadasHomeSchema } from '@lib/journeys';
+import { construirJornadas, JornadasHomeSchema } from '@lib/journeys';
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import { index } from '../ecossistema/dados';
 
 const dados = construirJornadas(index, (r) => `/pt-BR/${r}/`);

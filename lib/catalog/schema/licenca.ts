@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
+import { NAO_VERIFICADO } from '../../common/verificacao';
 import { z } from 'zod';
 import { baseShape, BASE_TRANSLATABLE, httpsUrl, statusEditorial, text, wikilinks } from '../../common/schema/common';
 /** Marker for facts the official sources did not confirm. */
-export const UNVERIFIED = 'não verificado';
 export const TIPOS_LICENCA = [
   'permissiva',
   'copyleft forte',
@@ -12,7 +12,7 @@ export const TIPOS_LICENCA = [
   'source-available',
   'Creative Commons',
 ] as const;
-const aprovacao = z.union([z.boolean(), z.literal(UNVERIFIED)]);
+const aprovacao = z.union([z.boolean(), z.literal(NAO_VERIFICADO)]);
 /** Software and content license entity (fundamentals/licenses). Facts that were not confirmed use "não verificado". */
 export const Licenca = z.strictObject({
   ...baseShape,

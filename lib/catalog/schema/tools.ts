@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { NAO_VERIFICADO } from '../../common/verificacao';
 import { z } from 'zod';
 import { BASE_TRANSLATABLE, baseShape, httpsUrl, isoDate, numberOrUnverified, text, wikilink, wikilinks } from '../../common/schema/common';
 import { Destaques } from './destaques';
@@ -119,7 +120,7 @@ const resultado = z.strictObject({
   modelo: wikilink,
   valor: numberOrUnverified,
   unidade: z.string().optional(),
-  origem: z.enum(['autodeclarado-fornecedor', 'tabela-oficial-benchmark', 'leaderboard-oficial', 'artigo', 'terceiro-independente', 'não verificado']),
+  origem: z.enum(['autodeclarado-fornecedor', 'tabela-oficial-benchmark', 'leaderboard-oficial', 'artigo', 'terceiro-independente', NAO_VERIFICADO]),
   fonte: z.string(),
   data: z.string(),
   nota: z.string().optional(),
@@ -134,7 +135,7 @@ export const Benchmark = z.strictObject({
   metrica: z.string().optional(),
   escala: z.string().optional(),
   limitacoes: z.string().optional(),
-  saturacao: z.enum(['baixa', 'media', 'alta', 'não verificado']).optional(),
+  saturacao: z.enum(['baixa', 'media', 'alta', NAO_VERIFICADO]).optional(),
   contaminacao: z.string().optional(),
   mantenedor: z.string().optional(),
   website: z.string().optional(),

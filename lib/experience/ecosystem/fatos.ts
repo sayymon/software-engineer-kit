@@ -1,12 +1,11 @@
 // SPDX-License-Identifier: MIT
 // Facts shown in the side panel, per tipo. Loaded on demand, so the main payload stays small.
 // Every volatile value (price, cost) carries its source and date, or the "não verificado" marker.
+import { NAO_VERIFICADO } from '../../common/verificacao';
 import { z } from 'zod';
 import { linkTarget } from '../../common/wikilinks';
 import { classificar, type Plano } from '../../catalog/navegador';
 import type { Page, SiteIndex } from '../../common/content/site';
-
-export const NAO_VERIFICADO = 'não verificado';
 
 export const FatoSchema = z.object({
   rotulo: z.string(),

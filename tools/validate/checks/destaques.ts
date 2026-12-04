@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 import { relative } from 'node:path';
-import { CRITERIO_NAO_VERIFICADO, type Destaque } from '@lib/catalog/schema/destaques';
+import type { Destaque } from '@lib/catalog/schema/destaques';
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import { tabelaRows } from '@lib/kit';
 import { fail, na, ok, type Check } from '../types';
 
@@ -33,7 +34,7 @@ export const destaques: Check = {
       const vistos = new Set<string>();
       for (const d of lista) {
         total++;
-        if (d.criterio === CRITERIO_NAO_VERIFICADO) pendentes++;
+        if (d.criterio === NAO_VERIFICADO) pendentes++;
         const alvo = d.categoria ?? d.casoDeUso ?? '';
         const esperado = d.categoria ? 'categoria' : 'caso-de-uso';
         if (tipoDe.get(alvo) !== esperado)
@@ -44,6 +45,6 @@ export const destaques: Check = {
         vistos.add(chave);
       }
     }
-    return problems.length ? fail(problems) : ok(`aviso: ${total} destaque(s), ${pendentes} com critério "${CRITERIO_NAO_VERIFICADO}" (DT-13)`);
+    return problems.length ? fail(problems) : ok(`aviso: ${total} destaque(s), ${pendentes} com critério "${NAO_VERIFICADO}" (DT-13)`);
   },
 };

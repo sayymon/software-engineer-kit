@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { z } from 'zod';
+import { NAO_VERIFICADO } from '../verificacao';
 
 /** Stable id: lowercase ascii snake_case. Same regex as the guide `Id` and the kit contracts. */
 export const ID_RE = /^[a-z][a-z0-9]*(_[a-z0-9]+)*$/;
@@ -10,7 +11,7 @@ export const isoDate = z.string().regex(ISO_DATE_RE, 'date must be ISO (YYYY-MM-
 export const text = z.string().min(1);
 export const httpsUrl = z.string().regex(/^https:\/\/\S+$/, 'url must start with https://');
 /** Number or the literal marker used when the official source did not confirm the value. */
-export const numberOrUnverified = z.union([z.number(), z.literal('não verificado')]);
+export const numberOrUnverified = z.union([z.number(), z.literal(NAO_VERIFICADO)]);
 
 /** `[[id]]`, `[[id|label]]`, `[[id#section]]` (kit form) or `[[Title]]` (title form, migration input). */
 export const wikilink = z.string().regex(/^\[\[[^[\]\n]+\]\]$/, 'expected a [[wikilink]]');
