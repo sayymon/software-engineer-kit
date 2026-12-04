@@ -1,0 +1,212 @@
+// SPDX-License-Identifier: MIT
+// Results of the Catalogo island: the list drawn in windows (an IntersectionObserver extends it as the reader scrolls),
+// the "nenhum item" state with its undo button and, in the category view, the folds for the other tools, the guides,
+// the other content and the use cases of the listed items.
+import type { ItemDoCatalogo } from '../render/catalog-api';
+import type { BaseDaIlha } from './base';
+import type { EngineDoCatalogo } from './contexto';
+import { el } from './dom';
+
+/** How many list items each render window draws (the IntersectionObserver extends it; without one, everything renders). */
+export const JANELA = 120;
+
+export interface AcoesDaLista {
+  /** A plain click on an item or card asks for the summary modal. */
+  abrir(id: string): void;
+  /** The ids of the last result, redrawn when the window grows. */
+  idsDoResultado(): readonly string[] | undefined;
+}
+
+export interface ListaDaIlha {
+  /** The results column: category detail, list, folds and the "nenhum item" state. */
+  readonly principal: HTMLElement;
+  /** The undo button of the "nenhum item" state; island.ts fills its data with the Filtro to remove. */
+  readonly desfazer: HTMLButtonElement;
+  /** Draws the ids from the first window, for the selected category (folds) or for the whole catalog. */
+  mostrar(ids: readonly string[], categoria: ItemDoCatalogo | undefined): void;
+  destruir(): void;
+}
+
+/** Items marked as essential in some category. Without any declared essential, returns the whole list. */
+export function filtrarEssenciais(engine: EngineDoCatalogo, ids: readonly string[]): string[] {
+  const essenciais = new Set<string>();
+  for (const item of engine.itens.values()) {
+    if (item.tipo === 'categoria' && item.faixas) {
+      for (const id of item.faixas.essenciais ?? []) essenciais.add(id);
+    }
+  }
+  return essenciais.size ? ids.filter((id) => essenciais.has(id)) : [...ids];
+}
+
+export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoes: AcoesDaLista): ListaDaIlha {
+  const { doc, t, engine, win } = base;
+  let vivo = true;
+
+  const lista = el(doc, 'ul', 'catalog-lista');
+  lista.dataset.catalogList = '';
+
+  const vazio = el(doc, 'p', 'catalog-vazio');
+  vazio.dataset.catalogEmpty = '';
+  vazio.hidden = true;
+  vazio.append(el(doc, 'span', undefined, t('catalog.empty')));
+  const desfazer = el(doc, 'button', 'catalog-desfazer', t('catalog.empty.undo'));
+  desfazer.type = 'button';
+  desfazer.dataset.catalogUndo = '';
+  desfazer.hidden = true;
+  vazio.append(desfazer);
+
+  const sentinela = el(doc, 'div', 'catalog-sentinela');
+  sentinela.dataset.catalogSentinel = '';
+  sentinela.hidden = true;
+
+  const principal = el(doc, 'section', 'catalog-main');
+  principal.dataset.catalogMain = '';
+  const tituloResultados = el(doc, 'h2', 'catalog-results-heading', t('catalog.results.title'));
+  tituloResultados.dataset.catalogResultsHeading = '';
+  // With a category selected the full list is folded under "Demais ferramentas"; use cases get their own fold.
+  const demais = doc.createElement('details');
+  demais.className = 'catalog-dobra';
+  demais.dataset.catalogDemais = '';
+  const demaisTitulo = el(doc, 'summary', undefined, t('catalog.others'));
+  demais.append(demaisTitulo);
+  const usos = doc.createElement('details');
+  usos.className = 'catalog-dobra';
+  usos.dataset.catalogUsos = '';
+  const usosTitulo = el(doc, 'summary', undefined, t('catalog.usecases'));
+  const usosLista = el(doc, 'ul', 'catalog-usos');
+  usos.append(usosTitulo, usosLista);
+  const dobraComLista = (marca: string): { dobra: HTMLDetailsElement; titulo: HTMLElement; ul: HTMLUListElement } => {
+    const dobra = doc.createElement('details');
+    dobra.className = 'catalog-dobra';
+    dobra.dataset[marca] = '';
+    dobra.hidden = true;
+    const titulo = el(doc, 'summary');
+    const ul = el(doc, 'ul', 'catalog-lista');
+    dobra.append(titulo, ul);
+    return { dobra, titulo, ul };
+  };
+  const guias = dobraComLista('catalogGuias');
+  const outros = dobraComLista('catalogOutros');
+  const resultados = el(doc, 'div', 'catalog-results');
+  resultados.append(lista, sentinela);
+  principal.append(detalheCategoria, tituloResultados, resultados, demais, guias.dobra, outros.dobra, usos, vazio);
+
+  let janela = JANELA;
+  let observador: IntersectionObserver | undefined;
+  if (typeof win.IntersectionObserver === 'function') {
+    observador = new win.IntersectionObserver(
+      (entradas) => {
+        const ids = acoes.idsDoResultado();
+        if (!vivo || !ids || !entradas.some((e) => e.isIntersecting)) return;
+        janela += JANELA;
+        desenharLista(ids);
+      },
+      { rootMargin: '600px' },
+    );
+    observador.observe(sentinela);
+  }
+
+  function itemLi(item: ItemDoCatalogo): HTMLLIElement {
+    const li = el(doc, 'li');
+    li.dataset.itemId = item.id;
+    const a = el(doc, 'a', undefined, item.nome);
+    a.href = item.url;
+    a.dataset.catalogOpen = item.id;
+    li.append(a, ' ', el(doc, 'span', 'badge', t.has(`tipo.${item.tipo}`) ? t(`tipo.${item.tipo}`) : item.tipo));
+    const texto = item.resumo || item.descricao;
+    if (texto) li.append(el(doc, 'span', 'muted', texto.length > 160 ? `${texto.slice(0, 157)}...` : texto));
+    return li;
+  }
+
+  function desenharLista(ids: readonly string[]): void {
+    const mostrar = observador ? ids.slice(0, janela) : ids;
+    const fragmento = doc.createDocumentFragment();
+    for (const id of mostrar) {
+      const item = engine.itens.get(id);
+      if (item) fragmento.append(itemLi(item));
+    }
+    lista.replaceChildren(fragmento);
+    sentinela.hidden = !observador || ids.length <= janela;
+  }
+
+  /** Category view: the list goes inside "Demais ferramentas" and the use cases of its items get a fold of their own. */
+  function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
+    // What already appears in a tier is not repeated under "Demais".
+    const nasFaixas = new Set(
+      categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : [],
+    );
+    const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
+    const tipoDe = (id: string): string => engine.itens.get(id)?.tipo ?? '';
+    const ferramentas = ids.filter((id) => tipoDe(id) === 'ferramenta');
+    if (categoria) {
+      desenharLista(ferramentas);
+      demais.append(resultados);
+      demaisTitulo.textContent = `${t('catalog.others')} (${ferramentas.length})`;
+    } else principal.insertBefore(resultados, demais);
+    demais.hidden = !categoria || ferramentas.length === 0;
+    tituloResultados.hidden = !!categoria;
+    const preencher = (alvo: ReturnType<typeof dobraComLista>, chave: string, lista_: string[]): void => {
+      alvo.dobra.hidden = !categoria || lista_.length === 0;
+      alvo.titulo.textContent = `${t(chave)} (${lista_.length})`;
+      alvo.ul.replaceChildren(...(categoria ? lista_ : []).map((id) => itemLi(engine.itens.get(id)!)));
+    };
+    preencher(
+      guias,
+      'catalog.guides',
+      ids.filter((id) => tipoDe(id) === 'guia-pratico'),
+    );
+    preencher(
+      outros,
+      'catalog.otherContent',
+      ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))),
+    );
+    const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
+    if (categoria)
+      for (const id of todos) {
+        const item = engine.itens.get(id);
+        for (const c of item?.detalhe?.casosDeUso ?? []) {
+          const atual = casos.get(c.nome) ?? casos.set(c.nome, { ...c, ferramentas: [] }).get(c.nome)!;
+          atual.ferramentas.push(item!.nome);
+        }
+      }
+    usos.hidden = casos.size === 0;
+    usosTitulo.textContent = `${t('catalog.usecases')} (${casos.size})`;
+    usosLista.replaceChildren(
+      ...[...casos.values()]
+        .sort((a, b) => a.nome.localeCompare(b.nome))
+        .map((c) => {
+          const li = el(doc, 'li');
+          const nome = c.url ? el(doc, 'a', undefined, c.nome) : el(doc, 'strong', undefined, c.nome);
+          if (c.url) (nome as HTMLAnchorElement).href = c.url;
+          li.append(nome, el(doc, 'span', 'muted', c.ferramentas.join(', ')));
+          return li;
+        }),
+    );
+  }
+
+  // Plain click opens the summary modal; modified clicks keep the browser behaviour (new tab).
+  const aoAbrir = (ev: MouseEvent): void => {
+    const alvo = (ev.target as Element).closest<HTMLElement>('[data-catalog-open]');
+    if (!alvo || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+    ev.preventDefault();
+    acoes.abrir(alvo.dataset.catalogOpen!);
+  };
+  principal.addEventListener('click', aoAbrir);
+
+  return {
+    principal,
+    desfazer,
+    mostrar(ids, categoria) {
+      tituloResultados.textContent = categoria ? t('catalog.results.inCategory', { name: categoria.nome }) : t('catalog.results.title');
+      janela = JANELA;
+      desenharLista(ids);
+      organizar(categoria, ids);
+      vazio.hidden = ids.length > 0;
+    },
+    destruir() {
+      vivo = false;
+      observador?.disconnect();
+      principal.removeEventListener('click', aoAbrir);
+    },
+  };
+}
