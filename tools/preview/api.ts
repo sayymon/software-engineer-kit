@@ -10,7 +10,7 @@ import { arquivoDoSchema, endpointDoCaminho, type EndpointDaApi } from '../schem
 export interface ResultadoDaApi {
   /** Files checked against a schema, per endpoint name. */
   validados: Map<string, number>;
-  /** Files of endpoints that have no schema yet (tasks 5.1b and 5.1c). */
+  /** Files of endpoints that have no schema yet (task 5.1c). */
   semSchema: Map<string, number>;
   erros: string[];
 }

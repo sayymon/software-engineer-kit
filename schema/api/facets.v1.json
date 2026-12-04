@@ -1,0 +1,110 @@
+{
+  "title": "api/facets.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "locale": {
+      "type": "string",
+      "enum": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "campoDeTipo": {
+      "type": "string",
+      "const": "tipo"
+    },
+    "facetas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "campo": {
+            "type": "string"
+          },
+          "tipoValor": {
+            "type": "string",
+            "enum": [
+              "enum",
+              "booleano",
+              "id",
+              "string",
+              "lista-de-enum",
+              "lista-de-ids",
+              "lista-de-strings"
+            ]
+          },
+          "aplicavelA": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rotuloChaveI18n": {
+            "type": "string"
+          },
+          "universo": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "valores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "valor": {
+                  "type": "string"
+                },
+                "contagem": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "rotulo": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "valor",
+                "contagem"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "campo",
+          "tipoValor",
+          "aplicavelA",
+          "rotuloChaveI18n",
+          "universo",
+          "valores"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "descartadas": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "locale",
+    "total",
+    "campoDeTipo",
+    "facetas",
+    "descartadas"
+  ],
+  "additionalProperties": false
+}
