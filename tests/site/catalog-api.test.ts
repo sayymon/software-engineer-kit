@@ -154,6 +154,10 @@ describe('declared filter dimensions', () => {
     for (const campo of ['formasDeEntrega', 'plataformas', 'linguagens', 'porte', 'segmentos', 'modeloContratacao'])
       for (const { valor } of facetas.facetas.find((f) => f.campo === campo)!.valores)
         for (const textos of [pt, en]) expect((textos as Record<string, string>)[`facet.valor.${valor}`], `${campo}:${valor}`).toBeTruthy();
-    expect(facetas.facetas.find((f) => f.campo === 'categorias')!.valores.every((v) => v.rotulo)).toBe(true);
+    for (const campo of ['categorias', 'casosDeUso'])
+      expect(
+        facetas.facetas.find((f) => f.campo === campo)!.valores.every((v) => v.rotulo),
+        campo,
+      ).toBe(true);
   });
 });

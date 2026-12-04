@@ -28,10 +28,12 @@ As notas do kit têm 155 campos de front matter em 1.594 arquivos, e o Catálogo
 ### Requirement 3: Filtros declarados
 **User Story:** Como visitante do Catálogo, quero poucos filtros úteis.
 1. THE lista de dimensões SHALL ser declarada em um só lugar, e nenhum campo SHALL virar filtro por derivação automática.
-2. THE dimensões SHALL ser: tipo, categorias, forma de entrega, plataformas, linguagens, porte, segmentos, contratação, faixa de preço, licença, empresa, e para skills papéis, técnicas e coleção.
+2. THE dimensões SHALL ser: tipo, categorias, casos de uso, forma de entrega, plataformas, linguagens, porte, segmentos, contratação, faixa de preço, licença, empresa, e para skills papéis, técnicas e coleção.
 3. WHEN uma dimensão tiver menos de dois valores no resultado atual THE painel SHALL ocultá-la.
 4. THE valores SHALL ter rótulo legível em pt-BR e en.
 5. WHEN um endereço salvo usar um nome de filtro antigo THE Catálogo SHALL aplicar o equivalente novo.
+
+Emenda de 2026-12-03 (decisão do dono): casos de uso voltam como dimensão, logo depois de categorias. A lista do PR #13 os deixou de fora sem decisão registrada; é a pergunta "o que quero resolver?", central no kit.
 
 ### Requirement 4: Uma ferramenta, uma fonte
 1. WHEN uma linha de tabela tiver nota equivalente THE linha SHALL ser removida e as referências `tabela:` SHALL apontar para a nota.
