@@ -1,6 +1,6 @@
 # Gates, categorias de ferramenta e artefatos propostos para as 8 demandas restantes
 
-Rascunho de 2026-12-03 para o dono aprovar (spec `fluxos-e-casos-de-uso`, tarefa 2c, Requirements 3A e 3B). Continua `gates-propostos-demandas-sem-gate.md`, que já cobre `documentacao`, `infraestrutura`, `migracao` e `teste_qa`. Nada daqui está no YAML: gate muda o caminho do fluxo, e categoria ou artefato novo muda o catálogo, então só entram depois da sua decisão.
+Estado: **aprovado pelo dono em 2026-12-03** (decisões no fim do documento). Spec `fluxos-e-casos-de-uso`, tarefa 2c, Requirements 3A e 3B. Continua `gates-propostos-demandas-sem-gate.md`, que já cobre `documentacao`, `infraestrutura`, `migracao` e `teste_qa`. Nada daqui está no YAML: gate muda o caminho do fluxo, e categoria ou artefato novo muda o catálogo, então só entram depois da sua decisão.
 
 ## Como foi feita a varredura
 
@@ -89,7 +89,7 @@ O guia tem 17 `cf_*`. As tarefas das 12 demandas pedem as categorias abaixo, **t
 | `cf_seguranca_da_nuvem` | `seguranca_nuvem` | `inf_pla_g1`, `inf_pla_g2` |
 | `cf_custos_de_nuvem` | `precos_custos_nuvem_ia` | `inf_pla_g4` |
 | `cf_gerenciamento_de_segredos` | `gerenciamento_de_segredos` | `sec_tri_g3`, `sec_con_t1` |
-| `cf_resposta_a_vulnerabilidades` | `sca_resposta_cve` | `sec_tri_t2`, dependências na `chore`, `dvt_ava_t1` |
+| ~~`cf_resposta_a_vulnerabilidades`~~ (reusa `cf_seguranca_de_codigo`) | `sca_resposta_cve` | `sec_tri_t2`, dependências na `chore`, `dvt_ava_t1` |
 | `cf_seguranca_ofensiva` | `seguranca_ofensiva` | `sec_tri_t2`, `sec_cor_t1` |
 | `cf_gestao_de_incidentes` | `gestao_incidentes_on_call` | `inc_cmd`, `inc_esc`, `sec_con_t1` |
 | `cf_pagina_de_status` | `status_incidentes` | `inc_com`, `dsc_avi_t1` |
@@ -97,14 +97,14 @@ O guia tem 17 `cf_*`. As tarefas das 12 demandas pedem as categorias abaixo, **t
 | `cf_testes_de_api_e_contrato` | `testes_documentacao_apis` | `mig_orq_c4`, `dsc_avi` |
 | `cf_migracao_de_banco` | `migracao_administracao_banco` | `mig_ava_t2`, `bug_cor_g1`, `inc_mit_g3` |
 | `cf_gateway_de_api` | `gateway_api_service_mesh` | `dsc_avi_t2` (versão, cota, desligamento gradual) |
-| `cf_logs_e_evidencias` | `logs_estruturados` | `bug_cor_t1`, `inc_tri_t1`, `sec_tri_t1` |
+| ~~`cf_logs_e_evidencias`~~ (reusa `cf_observabilidade`) | `logs_estruturados` | `bug_cor_t1`, `inc_tri_t1`, `sec_tri_t1` |
 | `cf_qualidade_estatica_de_codigo` | `build_lint_formatacao` | `dvt_ava_t1`, `dvt_pla_g1` |
 | `cf_ambientes_de_experimento` | `playgrounds_utilitarios_online` | `spk_poc_t1` |
 | `cf_design_e_prototipacao` | `design_para_codigo` | `feat_spc_g3` |
 | `cf_suporte_e_atendimento` | `suporte_atendimento` | `doc_esc_g1`, `bug_tri_g6`, `inc_com_g2`, `dsc_avi` |
-| `cf_publicacao_de_documentacao` | `documentacao_referencia` | `doc_pub_t1` |
+| ~~`cf_publicacao_de_documentacao`~~ (reusa `cf_documentacao_e_diagramas`) | `documentacao_referencia` | `doc_pub_t1` |
 
-São 19 candidatas, e seguem a regra do repositório: o nó aponta a categoria, e a categoria lista quem a declara. Nenhuma ferramenta concreta entra no fluxo.
+Das 19 candidatas, 3 foram reusadas e 16 criadas (ver decisões). A regra do repositório segue: o nó aponta a categoria, e a categoria lista quem a declara. Nenhuma ferramenta concreta entra no fluxo.
 
 ## Artefatos que faltam ou não estão citados
 
@@ -146,11 +146,11 @@ Ids propostos, com `tipo` e `subtipo` da taxonomia fechada. Nenhum existe hoje n
 
 Somando as 4 demandas do documento anterior (11 gates), são **32 gates propostos** nas 12 demandas, 18 deles de prioridade A.
 
-## O que preciso de você
+## Decisões do dono (2026-12-03)
 
-Para cada gate: **aprovar**, **ajustar** ou **recusar**. Pontos que merecem sua atenção:
+1. **Ponte para segurança:** aprovada. `bug_tri_g7` e `inc_tri_g2` encaminham para o fluxo de `seguranca`, como o `bug` já faz com `feature` e `incidente`.
+2. **Categorias de ferramenta:** criar todas as novas, reusando a que já existir para não duplicar. Na conferência, 3 das 19 já eram cobertas e foram **reusadas**: `cf_logs_e_evidencias` virou `cf_observabilidade` (já coleta logs, métricas e rastros), `cf_resposta_a_vulnerabilidades` virou `cf_seguranca_de_codigo` (já cobre dependências inseguras) e `cf_publicacao_de_documentacao` virou `cf_documentacao_e_diagramas` (`documentacao_referencia` é site de referência, não de publicação). As **16 restantes foram criadas** em `content/guide/catalogos/ferramentas.yaml`, cada descrição dizendo o que a separa da vizinha. O guia passa de 17 para 33 categorias.
+3. **Ramo "inconclusivo"** no `spk_rec_g1`: aprovado (novo spike com timebox menor, ou decidir com o risco registrado).
+4. **Papel jurídico:** não se cria. Em `dsc_avi_g1` o `pm` decide e consulta o `stakeholder`, que pode ser a pessoa do jurídico.
 
-1. **`bug_tri_g7` e `inc_tri_g2`** mandam o fluxo para o de segurança. Hoje não há ponte entre `bug`, `incidente` e `seguranca`. Aprovando, a ponte vira uma chamada ou um encaminhamento, como o `bug` já faz para `feature` e `incidente`.
-2. **Categorias de ferramenta:** as 19 viram `cf_*` novos no guia. Aprova criar todas, ou prefere começar só pelas que mais aparecem (`cf_suporte_e_atendimento`, `cf_logs_e_evidencias`, `cf_gerenciamento_de_segredos`, `cf_infraestrutura_como_codigo`)?
-3. **Ramo "inconclusivo"** do spike: entra como proposto?
-4. **Papel de decisão**: em `dsc_avi_g1` (contrato e obrigação legal) não há papel jurídico no catálogo, então fica `pm` decidindo com `stakeholder` consultado. Isso serve, ou quer criar um papel?
+Os gates entram no YAML no PR de cada demanda (Frente A), com `npm run validate` conferindo `SEM_PAPEL`, `RACI_CONFLITO` e `APROVA_FORA_DE_GATEWAY`.

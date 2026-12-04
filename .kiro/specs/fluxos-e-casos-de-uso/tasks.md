@@ -4,7 +4,7 @@
 - [ ] 2. Elos tarefa, artefato, técnica e categoria de ferramenta: aviso de rastreabilidade no `validate` e cadeia na página da tarefa _(R3)_
 - [x] 2a. `relatorio:fluxos` mede objetivo, quantidade de perguntas por tarefa (2 a 5) e `registra_em` que não é saída do nó _(R2A.6, D15)_
 - [x] 2b. `relatorio:fluxos` passa a medir também subtarefas por tarefa, RACI (`papel`, `apoio`, `consultado`, `informado`, `aprova`) e gates por demanda _(R1, R3A, R3B)_
-- [x] 2c. Varredura de gates que faltam nas 12 demandas, com as categorias de ferramenta e os artefatos que faltam. As 4 sem nenhum gate (11 gates) estão em `docs/reviews/gates-propostos-demandas-sem-gate.md`, aprovada pelo dono em 2026-12-03 com 2 perguntas reescritas; as outras 8 (21 gates, 19 categorias de ferramenta e 15 artefatos) estão em `docs/reviews/gates-propostos-demais-demandas.md`, aguardando aprovação _(R3A, R3B)_
+- [x] 2c. Varredura de gates que faltam nas 12 demandas, com as categorias de ferramenta e os artefatos que faltam. As 4 sem nenhum gate (11 gates) estão em `docs/reviews/gates-propostos-demandas-sem-gate.md`, aprovada pelo dono em 2026-12-03 com 2 perguntas reescritas; as outras 8 (21 gates, 19 categorias de ferramenta e 15 artefatos) estão em `docs/reviews/gates-propostos-demais-demandas.md`, aprovada pelo dono em 2026-12-03 _(R3A, R3B)_
 - [ ] 3. Molde: enriquecer `seguranca` (objetivo, playbooks, perguntas-chave, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R2A, R3A, R5.2)_
 - [ ] 4. Enriquecer `spike` _(R2)_
 - [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
@@ -13,5 +13,5 @@
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
 - [ ] 9. Aplicar a reclassificação aprovada (renomeação com redirecionamento no `ids.lock.json`) _(R4.1, R4.2)_
 - [ ] 10. Completar funcionalidades e categorias dos casos sem elas, e definir cada funcionalidade _(R4.3, R4.4)_
-- [ ] 10b. Registrar na `expandir-catalogo-ferramentas` as categorias de ferramenta que as subtarefas pedirem e o catálogo não tiver _(R3A.4, D12)_
+- [x] 10b. Categorias de ferramenta que o catálogo não tinha: 16 criadas em `ferramentas.yaml` (3 das 19 propostas foram reusadas), de 17 para 33 _(R3A.4, D12)_
 - [ ] 11. Transformar o aviso de rastreabilidade em erro nas demandas fechadas _(R3.3, D5)_
