@@ -10,7 +10,7 @@ Checklist para acompanhar o que a fase 0 muda e pode afetar o Ecossistema 3D. Ú
 | `lib/guide/entities.ts` e `lib/guide/load.ts` leem `catalogos/*.yaml` | Sim, indiretamente (origem dos nós `papel`, `artefato`, `variavel`, `tecnica`) | Mesmo teste acima. Se um id mudar, `ids.lock.json` falha antes |
 | `tools/validate/checks/terms.ts`: ignora `.worktrees`, prefixo `appsec-` e e-mails de exemplo | Sim: em worktree o arquivo `.git` (com caminho absoluto) quebra o check `terms` | Incluir `.git` em `SKIP_FILES` do `terms.ts`, ou rodar `validate` fora de worktrees |
 | `vitest.config.ts`: `testTimeout` e `hookTimeout` de 30 s | Ajuda: os testes do payload calculam o layout (cerca de 15 s) | Manter. Os testes do 3D já definem timeout próprio onde precisam |
-| `docs`: `comum.yaml` linha 2007 (papéis) | Não | Atualizar a referência em `docs/prd.md` para `content/guide/catalogos/papeis.yaml` |
+| `docs`: `comum.yaml` linha 2007 (papéis) | Não | Atualizar a referência em `docs/produto/prd.md` para `content/guide/catalogos/papeis.yaml` |
 | Specs `experiencia-fluxos-catalogo` (`tasks.md` e `tasks.meta.json`) | Sim: define o Catálogo e o módulo de facetas | Quando o módulo de facetas existir, `lib/ecossistema/filtro.ts` passa a usá-lo, e a página vira modo do Catálogo |
 
 ## Segunda checagem (HEAD da fase 0: `b51d2e1`, com trabalho novo não commitado)

@@ -14,7 +14,7 @@ Implementar, após aprovação do mantenedor, o núcleo do engenheiro: o tipo `s
 ### Fase 1: Tipo `skill`
 
 - [x] 1.1 Criar `lib/schema/skills.ts` com o schema `Skill`, registrar em `TYPES` e rodar `npm run schema:gen`. _Requirements 6.1, 6.2_
-- [x] 1.2 Atualizar `docs/content-contract.md` com o tipo `skill` e a pasta `content/pt-BR/ai/skills/`. _Requirement 6.1_
+- [x] 1.2 Atualizar `docs/arquitetura/contrato-de-conteudo.md` com o tipo `skill` e a pasta `content/pt-BR/ai/skills/`. _Requirement 6.1_
 - [x] 1.3 Criar o check `tools/validate/checks/skills.ts`, com erro por tipo de alvo errado e aviso sem tarefa ou técnica, e os testes dele. _Requirement 6.7_
 - [x] 1.4 Renderizar a seção "Skills" em `site/src/render/entity.ts` a partir das relações inversas, com as chaves i18n em pt-BR e en. _Requirement 6.6_
 - [x] 1.5 Incluir o tipo `skill` em `api/catalog.json` e as facetas papel, técnica e coleção em `lib/facets`. _Requirement 6.8_
@@ -22,7 +22,7 @@ Implementar, após aprovação do mantenedor, o núcleo do engenheiro: o tipo `s
 ### Fase 2: Pergunta-chave → técnica e artefato
 
 - [x] 2.1 Aceitar `responde_com` e `registra_em` em `schema/flows.schema.json` e `lib/schema/guide.ts`. _Requirement 5.1_
-- [x] 2.2 Derivar as relações em `lib/guide/entities.ts`, tratar id inexistente como `REF_QUEBRADA` e criar o aviso `PERGUNTA_SEM_DESTINO`, registrados em `docs/guide-rules-parity.md`. _Requirements 5.3, 5.5_
+- [x] 2.2 Derivar as relações em `lib/guide/entities.ts`, tratar id inexistente como `REF_QUEBRADA` e criar o aviso `PERGUNTA_SEM_DESTINO`, registrados em `docs/operacao/paridade-das-regras-do-guia.md`. _Requirements 5.3, 5.5_
 - [x] 2.3 Mostrar "Como responder" e "Onde registrar" no item `pergunta` do modal (`site/src/flow-app/modal-itens.ts`). _Requirement 5.4_
 - [x] 2.4 Atualizar `tests/guide/expected/parity.json` e os testes de entidades. _Requirement 8.3_
 

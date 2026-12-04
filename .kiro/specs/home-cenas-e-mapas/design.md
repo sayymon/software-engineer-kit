@@ -6,7 +6,7 @@ As três cenas usam o mesmo mecanismo da cena de fluxos: um ícone em partícula
 
 - **Foco, não clique.** `pointerenter` e `focus` num chip trocam o ícone da cena e mostram a legenda (`.flow-legenda`, uma por cena). O clique segue o link. Some o `aria-pressed`, o `preventDefault` e os botões de ação que dependiam da escolha.
 - **Ícone inicial.** Fluxos: o ícone neutro de hoje. Catálogo: camadas empilhadas. Jornadas: um cérebro. Cores: a do grupo no Ecossistema 3D quando existe, senão o azul do kit.
-- **Fora:** `layoutCatalogo` e `layoutJornadas` deixam de ser usados pela home, assim como o carregamento de `api/catalog.json` e `api/home/jornadas.json` na rolagem. As funções e o endpoint ficam (têm testes e podem servir ao 3D); a limpeza vai para `docs/dividas-tecnicas.md`.
+- **Fora:** `layoutCatalogo` e `layoutJornadas` deixam de ser usados pela home, assim como o carregamento de `api/catalog.json` e `api/home/jornadas.json` na rolagem. As funções e o endpoint ficam (têm testes e podem servir ao 3D); a limpeza vai para `docs/registros/dividas-tecnicas.md`.
 - **Textos novos (pt-BR e en):** `home.flows.eyebrow` ("Software & AI"), `home.journeys.eyebrow` ("Carreira e Aprendizado"), legendas `home.catalog.cap.<grupo>`, `home.catalog.cap.3d` e `home.journeys.cap.<tipo>`.
 - **3D no catálogo:** o botão "Ver em 3D" vira um chip com legenda própria; o foco nele mostra o ícone de globo.
 

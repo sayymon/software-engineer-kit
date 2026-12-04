@@ -46,9 +46,9 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - _Requisitos: 15.7_
 - [x] 0.5 Atualizar os textos que citam o caminho
   - `AGENTS.md` (mapa do repositório), prompts de `.agents/roles/*.md` (`papeis` agora em `content/guide/catalogos/papeis.yaml`) e depois `npm run agents:sync`
-  - `docs/content-contract.md`, `docs/prd.md`, `docs/reviews/guia-demandas-review.md` onde nomeia o caminho, e `.kiro/steering/product.md`
+  - `docs/arquitetura/contrato-de-conteudo.md`, `docs/produto/prd.md`, `docs/registros/reviews/guia-demandas-review.md` onde nomeia o caminho, e `.kiro/steering/product.md`
   - nesta spec: tarefas 2.5 a 2.9, `design.md` e `requirements.md`, em toda menção a `comum.yaml` que agora significa um catálogo (por exemplo `categorias_ferramenta` em `catalogos/ferramentas.yaml`)
-  - adendo curto "Atualização: catálogos em arquivos" em `docs/adr/0001-yaml-como-fonte-unica.md`: o YAML segue como fonte única e o loader mescla os arquivos
+  - adendo curto "Atualização: catálogos em arquivos" em `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`: o YAML segue como fonte única e o loader mescla os arquivos
   - verificação: `npm run validate` e o check `public-terms` verdes
   - agentes: executor `dev`, revisores `arquiteto` e `qa`
   - _Requisitos: 15.7_
@@ -59,30 +59,30 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 
 - [x] 1.1 Criar o harness de medição em `tests/browser/performance.spec.ts` (sem asserção ainda) e `tests/browser/helpers/medicao.ts`
   - CPU 4x via CDP `Emulation.setCPUThrottlingRate`, p95 de 10 execuções, tamanho gzip nível 9 por grupo (carga inicial e carga do Diagrama) e `du -sk site/dist`
-  - registrar a linha de base atual como JSON em `docs/spike-fluxos/baseline.json`
+  - registrar a linha de base atual como JSON em `docs/registros/spikes/fluxos/baseline.json`
   - verificação: `npm run build` e `npx playwright test tests/browser/performance.spec.ts` produzem o JSON
   - _Requisitos: 15.8, 20.13_
 - [x] 1.2 Medir S1 e S2 em `tests/browser/spike/s1-s2.spec.ts`
   - S1: um `mermaid.render` por Conjunto_Expandido (Visão geral sintética, 1 raia, 5 raias, `completo`) e verificação do modelo linear previsto
   - S2: `maxTextSize` e `maxEdges` elevados, `layout: 'elk'` contra dagre (com custo em kB gzip), `htmlLabels: false` e `flowchart.curve`, com efeito no tempo, no SVG e no `label-overlap`
-  - gravar os números em `docs/spike-fluxos/s1-s2.json`
+  - gravar os números em `docs/registros/spikes/fluxos/s1-s2.json`
   - _Requisitos: 20.13, 20.9, 20.10_
 - [x] 1.3 Medir S3 e S4 em `tests/browser/spike/s3-s4.spec.ts`
   - S3: Mermaid em iframe com `sandbox` sem `allow-same-origin` e tentativa em Worker, medindo a resposta do mouse (alvo: menos de 100 ms durante um render de 3 s)
   - S4: cache de SVG por conjunto, render antecipado com `requestIdleCallback`, custo de memória e de CPU
-  - gravar os números em `docs/spike-fluxos/s3-s4.json`
+  - gravar os números em `docs/registros/spikes/fluxos/s3-s4.json`
   - _Requisitos: 20.9, 20.13_
 - [x] 1.4 Medir S5 em `tests/browser/spike/s5.spec.ts`: protótipo descartável do Renderizador próprio (`@dagrejs/dagre` em Worker, SVG gerado pelo kit) para 224 nós
   - medir tempo, kB gzip e diferença visual contra o golden `feature.completo.mmd`
   - o protótipo vive só em `tests/browser/spike/` e não entra no build
-  - gravar os números em `docs/spike-fluxos/s5.json`
+  - gravar os números em `docs/registros/spikes/fluxos/s5.json`
   - _Requisitos: 20.13, 19.2_
 - [x] 1.5 Medir S6 em `tests/browser/spike/s6.spec.ts`: build ESM dividida do Mermaid 11.17.2 (flowchart e dagre por `import()`) servida por `tests/browser/serve.ts`
   - provar SVG idêntico ao do bundle único para `feature.completo`, `feature.feat_orq` e a Visão geral sintética
   - medir kB gzip pela rede, número de requisições e `label-overlap`
-  - gravar os números em `docs/spike-fluxos/s6.json`
+  - gravar os números em `docs/registros/spikes/fluxos/s6.json`
   - _Requisitos: 15.8, 15.12, 20.13_
-- [x] 1.6 Escrever `docs/spike-fluxos-desempenho.md` com as tabelas de S1 a S6 e a seção "Resultado do spike" no `design.md`
+- [x] 1.6 Escrever `docs/registros/spikes/desempenho-dos-fluxos.md` com as tabelas de S1 a S6 e a seção "Resultado do spike" no `design.md`
   - decisão registrada para: Mermaid (ESM dividida, bundle único como fallback ou Renderizador próprio), estratégia de expansão (um render por conjunto com cache e fila, ou outra) e confirmação ou ajuste dos tetos de 15.8
   - cada decisão traz o número que a sustenta e o critério de go/no-go
   - verificação: `npm run validate` e `validate_spec_format` do `design.md` sem erros
@@ -107,7 +107,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - a completude lê a constante `DEMANDAS_COM_LIGACAO_OBRIGATORIA`, que nasce vazia (a tarefa 2.9 inclui `feature`)
   - defeitos plantados e teste de que demandas sem os campos seguem válidas
   - _Requisitos: 10.4, 10.16, 18.3, 18.6_
-- [x] 2.4 Escrever o adendo "Atualização da etapa 3" em `docs/adr/0001-yaml-como-fonte-unica.md` e o teste de guarda de `content/ids.lock.json`
+- [x] 2.4 Escrever o adendo "Atualização da etapa 3" em `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md` e o teste de guarda de `content/ids.lock.json`
   - o adendo registra a extensão do schema e a regra de que a ligação tarefa para ferramenta e guia vive no Guia_YAML
   - o teste compara o lock atual com o da `main` e falha se um id sumir
   - _Requisitos: 10.5, 10.6_
@@ -171,7 +171,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 - [x] 4.4 Implementar `textoAcessivel(grafo)` em `lib/flow-graph/` e usá-lo em `site/src/render/flow.ts` para a lista ordenada de Nós por Raia com as transições, mantendo os playbooks em `<details>`
   - teste unitário da função e do HTML gerado para a `feature`
   - _Requisitos: 2.10, 19.7_
-- [x] 4.5 Remover do build o caminho que lê o YAML direto, deixando-o só como oráculo de teste em `tests/`, e documentar no `docs/architecture.md` que o grafo é a fonte do Texto_Mermaid
+- [x] 4.5 Remover do build o caminho que lê o YAML direto, deixando-o só como oráculo de teste em `tests/`, e documentar no `docs/arquitetura/visao-geral.md` que o grafo é a fonte do Texto_Mermaid
   - verificação: `npm run build`, `npm test` e `npm run smoke` verdes
   - _Requisitos: 19.6, 19.10_
 - [x] 4.6 Commit `refactor(fluxos): texto mermaid derivado do modelo de grafo`
@@ -367,9 +367,9 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 
 ### Fase 12: documentação
 
-- [x] ~~12.1 Escrever `docs/flow-graph-contract.md` (contrato do Modelo_de_Grafo, versão, campos, regras de ordem, interface de Renderizador e Perspectiva para a experiência 3D) e atualizar `docs/content-contract.md` com `categorias_ferramenta`, `guias_praticos` e o marcador de "sem ferramenta aplicável"~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
+- [x] ~~12.1 Escrever `docs/flow-graph-contract.md` (contrato do Modelo_de_Grafo, versão, campos, regras de ordem, interface de Renderizador e Perspectiva para a experiência 3D) e atualizar `docs/arquitetura/contrato-de-conteudo.md` com `categorias_ferramenta`, `guias_praticos` e o marcador de "sem ferramenta aplicável"~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - _Requisitos: 17.1, 17.10, 19.2, 10.1_
-- [x] ~~12.2 Atualizar `docs/architecture.md` (diagramas C4 com `lib/flow-graph` e a ilha `flow-app`), `docs/site-map.md`, `docs/pages.md`, `docs/guide-browser-tests.md` (os 7 critérios da etapa 3 com o spec de cada um) e os READMEs~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
+- [x] ~~12.2 Atualizar `docs/arquitetura/visao-geral.md` (diagramas C4 com `lib/flow-graph` e a ilha `flow-app`), `docs/produto/mapa-do-site.md`, `docs/operacao/github-pages.md`, `docs/operacao/testes-no-navegador.md` (os 7 critérios da etapa 3 com o spec de cada um) e os READMEs~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - _Requisitos: 16.2, 1.5, 18.1_
 - [x] ~~12.3 Rodar todas as verificações num clone limpo: `npm ci`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`~~ (vai para a fase 3 da spec arquitetura-e-organizacao)
   - conferir que nenhum id saiu de `content/ids.lock.json` e que as 11 Demandas fora da piloto não regrediram

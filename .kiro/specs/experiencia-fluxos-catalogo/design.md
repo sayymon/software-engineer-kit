@@ -10,7 +10,7 @@ A entrega cobre só a Demanda_Piloto (`feature`) nos critérios de aceite e na c
 
 1. Um único contrato de dados (Modelo_de_Grafo) sustenta o Diagrama de hoje (Mermaid) e o de depois (3D), sem reescrever o gerador quando a Perspectiva mudar.
 2. O Texto_Mermaid deixa de ter duas fontes (YAML direto e, depois desta spec, o Modelo_de_Grafo). A paridade byte a byte contra os goldens de `tests/fixtures/mermaid` prova que o caminho novo não perde nada do caminho antigo, e só então o caminho antigo recua a oráculo.
-3. Toda interatividade nova roda com JavaScript do navegador sobre JSON estático do build, sem servidor, preservando o que `docs/architecture.md` já garante (offline, bilíngue, ids estáveis).
+3. Toda interatividade nova roda com JavaScript do navegador sobre JSON estático do build, sem servidor, preservando o que `docs/arquitetura/visao-geral.md` já garante (offline, bilíngue, ids estáveis).
 4. O código da UI (facetas, filtros, modal) não conhece os atributos específicos de cada tipo de Entidade. Eles vêm do schema (`schema/json/*.json` e `schema/flows.schema.json`), como o Requirement 11.3 exige.
 5. Reaproveitar o que já existe sempre que possível: `lib/flow-mermaid` (ordem, cores, ids, escapes), `lib/guide/*` (carga, validação, rastreio), `lib/content/site.ts` (`SiteIndex`, relações inversas, grafo de arestas), a convenção de ilha (`data-island`), `site/src/render/*`, Pagefind, i18n.
 
@@ -48,7 +48,7 @@ A view `completo` da Demanda_Piloto tem 224 nós e domina o tempo de interativid
 
 ### Fontes consultadas no repositório
 
-`lib/guide/entities.ts`, `lib/guide/load.ts`, `lib/guide/rastreio.ts`, `lib/guide/validate/*`, `lib/flow-mermaid/index.ts` e `order.ts`, `lib/content/site.ts` e `lib/content/index.ts`, `site/src/render/{flow,api,entity,layers,routes,util}.ts`, `site/src/components/{Diagram,Header}.astro`, `site/src/pages/[locale]/[...slug].astro`, `tools/site/build.ts`, `tools/schema/generate.ts`, `schema/flows.schema.json`, `schema/json/*.json`, `tests/browser/*`, `tests/mermaid-parity/parity.test.ts`, `tests/fixtures/mermaid/*`, `docs/architecture.md`, `docs/site-map.md`, `docs/pages.md`, `docs/guide-browser-tests.md`, `docs/adr/0001-yaml-como-fonte-unica.md`.
+`lib/guide/entities.ts`, `lib/guide/load.ts`, `lib/guide/rastreio.ts`, `lib/guide/validate/*`, `lib/flow-mermaid/index.ts` e `order.ts`, `lib/content/site.ts` e `lib/content/index.ts`, `site/src/render/{flow,api,entity,layers,routes,util}.ts`, `site/src/components/{Diagram,Header}.astro`, `site/src/pages/[locale]/[...slug].astro`, `tools/site/build.ts`, `tools/schema/generate.ts`, `schema/flows.schema.json`, `schema/json/*.json`, `tests/browser/*`, `tests/mermaid-parity/parity.test.ts`, `tests/fixtures/mermaid/*`, `docs/arquitetura/visao-geral.md`, `docs/produto/mapa-do-site.md`, `docs/operacao/github-pages.md`, `docs/operacao/testes-no-navegador.md`, `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`.
 
 ## Architecture
 
@@ -264,7 +264,7 @@ O spike registra o resultado também como `tests/browser/performance.spec.ts` in
 
 #### Resultado do spike
 
-**Estado: decisão APROVADA pelo dono (tarefa 1.7).** O relatório completo, com as tabelas de S1 a S6, a máquina e o load average de cada medição, as limitações e o que não foi verificado, está em [`docs/spike-fluxos-desempenho.md`](../../../docs/spike-fluxos-desempenho.md). Os dados brutos estão em `docs/spike-fluxos/*.json`. Todos os números são locais, medidos com a máquina carregada (load average de 1 minuto entre 2,6 e 7,0 em 8 CPUs, 0,1 GB de memória livre no fim) e **indicativos: não validam o orçamento**. O CI valida (Fase 8).
+**Estado: decisão APROVADA pelo dono (tarefa 1.7).** O relatório completo, com as tabelas de S1 a S6, a máquina e o load average de cada medição, as limitações e o que não foi verificado, está em [`docs/registros/spikes/desempenho-dos-fluxos.md`](../../../docs/registros/spikes/desempenho-dos-fluxos.md). Os dados brutos estão em `docs/registros/spikes/fluxos/*.json`. Todos os números são locais, medidos com a máquina carregada (load average de 1 minuto entre 2,6 e 7,0 em 8 CPUs, 0,1 GB de memória livre no fim) e **indicativos: não validam o orçamento**. O CI valida (Fase 8).
 
 | Spike | Resultado (CPU 4x, p95 de 10 execuções, salvo indicação) |
 |---|---|
@@ -298,7 +298,7 @@ Não verificado: a carga inicial da página nova, o indicador de progresso em 10
 
 ### Ilha `flow-app` (cliente, nova)
 
-Substitui o carregamento automático de `Diagram.astro` nas páginas de Demanda por uma ilha maior, que monta uma vez por página e governa Diagrama, Modal, Catalogo_da_Demanda, Matriz_RACI e o Fragmento_de_Estado. Reaproveita a convenção `data-island` que `docs/architecture.md` já documenta (seção "Island convention").
+Substitui o carregamento automático de `Diagram.astro` nas páginas de Demanda por uma ilha maior, que monta uma vez por página e governa Diagrama, Modal, Catalogo_da_Demanda, Matriz_RACI e o Fragmento_de_Estado. Reaproveita a convenção `data-island` que `docs/arquitetura/visao-geral.md` já documenta (seção "Island convention").
 
 ```html
 <section data-island="flow" data-flow-id="feature" data-flow-base="/software-engineer-kit">...</section>
@@ -320,9 +320,9 @@ Responsabilidades (módulos sob `site/src/flow-app/`, todos TypeScript sem frame
 
 | Alternativa | A favor | Contra | Decisão |
 |---|---|---|---|
-| Vanilla TS + Astro `client:*` script | Zero runtime de framework; `docs/architecture.md` já define a convenção `data-island`; o JavaScript do kit cabe folgado na carga inicial de 300 kB gzip (o Mermaid fica na carga do Diagrama e é o maior item do orçamento, não a camada de interação) | Estado e DOM manuais, sem reatividade declarativa | **Escolhida** |
+| Vanilla TS + Astro `client:*` script | Zero runtime de framework; `docs/arquitetura/visao-geral.md` já define a convenção `data-island`; o JavaScript do kit cabe folgado na carga inicial de 300 kB gzip (o Mermaid fica na carga do Diagrama e é o maior item do orçamento, não a camada de interação) | Estado e DOM manuais, sem reatividade declarativa | **Escolhida** |
 | Preact (ou `@astrojs/preact` com `client:visible`) | Reatividade declarativa para modal e filtros, ~4 kB gzip de runtime | Mais uma dependência e convenção de componente a manter; o projeto é 100% Astro sem framework hoje (ver `astro.config.mjs`, sem integração de framework) | Descartada: ganho pequeno frente ao custo de introduzir uma segunda convenção de UI |
-| React | Ecossistema maduro | ~45 kB gzip de runtime, desproporcional ao problema, muda a stack documentada em `docs/architecture.md` ("Decisions": Node e TypeScript só) | Descartada |
+| React | Ecossistema maduro | ~45 kB gzip de runtime, desproporcional ao problema, muda a stack documentada em `docs/arquitetura/visao-geral.md` ("Decisions": Node e TypeScript só) | Descartada |
 
 Trade-off aceito: sem reatividade declarativa, o código de `flow-app` escreve DOM à mão nos pontos de atualização (troca de View, de Filtro, de Subtarefas). Isso é viável porque o Requirement 15.8 limita a granularidade das atualizações (200 ms para View/Subtarefas, 100 ms para Filtro), e manipulação direta de DOM bate esse orçamento com folga em qualquer framework.
 
@@ -644,13 +644,13 @@ Revisão das propriedades candidatas antes da lista final:
 
 - **Testes de propriedade** (`tests/flow-graph/*.props.test.ts`, novo, seguindo o padrão de `tests/guide/properties/`): cobrem as Properties 1 a 14 acima, mínimo 100 execuções cada, com `fast-check` (já é dependência: `fast-check: ^4.11.0`). Cada teste cita a propriedade do design no comentário, no formato **Feature: experiencia-fluxos-catalogo, Property N: <enunciado>**.
 - **Testes unitários** (Vitest, `tests/flow-graph/*.test.ts`, `tests/facets/*.test.ts`): casos específicos (grafo de uma Demanda real como `feature`, exemplo de Faceta com valor ausente, exemplo de Filtro combinado) e casos de borda (Demanda biblioteca não gera grafo, nó sem Subtarefa não aparece na lista de Subtarefas).
-- **Testes de navegador** (Playwright, `tests/browser/*.spec.ts`): cobrem interação (clique, arraste, zoom, teclado), navegação sem recarregar, Fragmento_de_Estado, e a tabela de paridade de `docs/guide-browser-tests.md`.
+- **Testes de navegador** (Playwright, `tests/browser/*.spec.ts`): cobrem interação (clique, arraste, zoom, teclado), navegação sem recarregar, Fragmento_de_Estado, e a tabela de paridade de `docs/operacao/testes-no-navegador.md`.
 - **Teste de orçamento** (Playwright, `tests/browser/performance.spec.ts`, novo): mede as métricas do Requirement 15.8 contra `site/dist` com CPU 4x (CDP `Emulation.setCPUThrottlingRate`): tamanho gzip da carga inicial, da carga do Diagrama e do total (pela regra de medição do orçamento), Modelo_de_Grafo, Visão geral interativa, expansão de uma Raia, retorno a estado em cache, Expandir tudo, Expandir tudo com Subtarefas, filtro e crescimento de `site/dist`. Falha acima do teto e avisa acima da meta ou do limite marcado como aviso (Requirement 15.9). Usa a mesma técnica de medição já validada nesta sessão (`waitForFunction` sobre `data-rendered`, `performance.getEntriesByType('resource')` para o tamanho transferido, `du -sk site/dist` em um passo de shell do teste ou script auxiliar).
 - **Testes de acessibilidade**: dentro dos specs de Playwright de interação, não um spec isolado: foco visível, `aria-current`, prender foco no Modal (`page.keyboard.press('Tab')` em loop e asserção de que o foco não escapa), rótulos de gesto (Requirement 3.10).
 
-### Mapa de testes de navegador por critério de aceite (segue a convenção de `docs/guide-browser-tests.md`)
+### Mapa de testes de navegador por critério de aceite (segue a convenção de `docs/operacao/testes-no-navegador.md`)
 
-| Critério (`docs/guide-browser-tests.md`) | Requirement | Teste |
+| Critério (`docs/operacao/testes-no-navegador.md`) | Requirement | Teste |
 |---|---|---|
 | 1, 2, 3 (clique, arraste, zoom, `data-id`) | 3.1 a 3.11 | `tests/browser/diagrama-interacao.spec.ts`, `tests/browser/diagrama-ids.spec.ts` |
 | 4 (catálogo da demanda) | 9.1 a 9.9 | `tests/browser/catalogo-demanda.spec.ts` |
@@ -708,7 +708,7 @@ A entrega segue esta ordem. As fases 1 e 2 reduzem o risco de desempenho antes d
 Este documento usa os termos já definidos no Glossary de `requirements.md` (Area, Demanda, Diagrama, Modelo_de_Grafo, Perspectiva, Fragmento_de_Estado, Renderizador, Faceta, Filtro, Catalogo_da_Demanda, Item_da_Demanda, Guia_Pratico, Categoria_de_Ferramenta, Guia_YAML, Validador_do_Guia, ID_de_No). Termos adicionados por este design:
 
 - **Contexto (`Contexto`, tipo interno)**: estrutura intermediária hoje privada a `lib/flow-mermaid/index.ts` (raias, nós, ordens calculadas de uma Demanda), extraída para `lib/flow-graph/contexto.ts` nesta spec e compartilhada entre o gerador de grafo e o gerador de Mermaid.
-- **Ilha `flow-app`**: o componente de cliente desta spec, seguindo a convenção `data-island` de `docs/architecture.md`, que concentra Diagrama, Modal, Catalogo_da_Demanda, Matriz_RACI e Fragmento_de_Estado de uma Pagina_de_Demanda.
+- **Ilha `flow-app`**: o componente de cliente desta spec, seguindo a convenção `data-island` de `docs/arquitetura/visao-geral.md`, que concentra Diagrama, Modal, Catalogo_da_Demanda, Matriz_RACI e Fragmento_de_Estado de uma Pagina_de_Demanda.
 - **DefinicaoDeFaceta / IndiceDeFacetas**: estruturas do módulo `lib/facets`, que derivam as Facetas do Catalogo a partir dos schemas JSON gerados de `lib/schema/*.ts`, sem a interface conhecer nomes de campo fixos.
 - **ConjuntoExpandido / GrafoVisivel / ClusterDeRaia**: tipos do módulo puro `lib/flow-graph/expansao.ts`, que descrevem o estado de expansão do Diagrama, o grafo derivado dele (Clusters_de_Raia, Nós expandidos e arestas agregadas) e o resumo de uma Raia recolhida.
 - **Visão geral (`geral`)**: View inicial, com todas as Raias recolhidas em Clusters_de_Raia. O `visao` legado (raia orquestradora) segue gerado só para a paridade com os goldens.
@@ -734,7 +734,7 @@ Ver "Components and Interfaces" e Property 5. Decisão: `lib/flow-mermaid` deixa
 | Layout próprio (SVG desenhado à mão a partir do Modelo_de_Grafo, sem motor de terceiro) | Controle total de `data-id`, zero dependência de parser Mermaid no cliente | Reimplementa o algoritmo de posicionamento de `dagre` (usado internamente pelo Mermaid) do zero; alto risco de regressão visual frente às goldens existentes; esforço grande sem ganho correspondente nesta spec, que já exige Mermaid como Perspectiva de primeira classe (Decisão 9 do dono) | Descartada |
 | Biblioteca de grafo genérica (ex.: Cytoscape.js, d3-dagre direto) | Mais controle de interação nativo (zoom, arraste, seleção) do que instrumentar o SVG do Mermaid | Duas fontes de layout (uma para a Perspectiva Mermaid, outra para a biblioteca) quebra a garantia de "a mesma Perspectiva sempre mostrada" e duplica o trabalho de paridade visual; o Requirement 19 já define Mermaid como a Perspectiva ativa nesta spec, então a biblioteca entraria sem um papel claro agora | Descartada para esta spec; pode reaparecer como base da Perspectiva 3D futura, fora de escopo aqui |
 
-Interação (clique, arraste, zoom, teclado) é implementada na camada de instrumentação DOM (`interaction.ts`), por cima do SVG renderizado, não dentro do Mermaid: listeners de `pointerdown`/`pointermove`/`pointerup` no container (distinção de clique vs. arraste pelo limiar de 3 px do Requirement 3.3/3.4), `wheel` com `ctrlKey`/`metaKey` para zoom (Requirement 3.7/3.8), `keydown` de setas no container focável (Requirement 3.6), e `tabindex` mais `keydown` Enter/Espaço em cada `g.node` (Requirement 3.11). Isso é equivalente em espírito ao oráculo `cdp_arraste.mjs` descrito em `docs/guide-browser-tests.md`, reimplementado sobre DOM real em vez de CDP.
+Interação (clique, arraste, zoom, teclado) é implementada na camada de instrumentação DOM (`interaction.ts`), por cima do SVG renderizado, não dentro do Mermaid: listeners de `pointerdown`/`pointermove`/`pointerup` no container (distinção de clique vs. arraste pelo limiar de 3 px do Requirement 3.3/3.4), `wheel` com `ctrlKey`/`metaKey` para zoom (Requirement 3.7/3.8), `keydown` de setas no container focável (Requirement 3.6), e `tabindex` mais `keydown` Enter/Espaço em cada `g.node` (Requirement 3.11). Isso é equivalente em espírito ao oráculo `cdp_arraste.mjs` descrito em `docs/operacao/testes-no-navegador.md`, reimplementado sobre DOM real em vez de CDP.
 
 ### 4. Arquitetura de cliente, modal, navegação por raia, subtarefas, Fragmento de Estado
 
@@ -754,13 +754,13 @@ Ver "Catálogo (facetas geradas do schema)" e Properties 6 a 9. Decisão: índic
 
 ### 6. Arquitetura de informação, rotas e menu
 
-Ver `docs/site-map.md` como referência de rotas por Entidade (inalteradas: Requirement 1.5 exige preservá-las). Três entradas de menu substituem as 8 de `LAYER_PAGES` hoje (`site/src/render/routes.ts`): `flows` continua apontando para Fluxos_de_Demandas; `journeys` mais `certifications` se fundem visualmente em Jornadas_e_Competencias (a rota `certifications` continua existindo como alias, Requirement 1.5); as seis camadas restantes (`tools`, `ai`, `fundamentals`, `stacks`, `guides`, e a futura seção de Catálogo_da_Demanda) se apresentam como seções dentro da Area Catalogo, do mesmo jeito que `renderLayer` hoje lista seções dentro de uma camada (`sectionsOf`, já genérico por `SiteLayer`).
+Ver `docs/produto/mapa-do-site.md` como referência de rotas por Entidade (inalteradas: Requirement 1.5 exige preservá-las). Três entradas de menu substituem as 8 de `LAYER_PAGES` hoje (`site/src/render/routes.ts`): `flows` continua apontando para Fluxos_de_Demandas; `journeys` mais `certifications` se fundem visualmente em Jornadas_e_Competencias (a rota `certifications` continua existindo como alias, Requirement 1.5); as seis camadas restantes (`tools`, `ai`, `fundamentals`, `stacks`, `guides`, e a futura seção de Catálogo_da_Demanda) se apresentam como seções dentro da Area Catalogo, do mesmo jeito que `renderLayer` hoje lista seções dentro de uma camada (`sectionsOf`, já genérico por `SiteLayer`).
 
 Implementação: um novo mapeamento `AREA_DE_CAMADA: Record<SiteLayer, 'flows' | 'journeys' | 'catalog'>` (ou nome final decidido na fase de tasks) substitui `LAYER_PAGES` como fonte do menu (`Header.astro`), mas `SITE_LAYERS` e `siteRoutes` continuam gerando as mesmas rotas de hoje: a Area é uma camada de apresentação sobre as rotas existentes, não uma reescrita de rota. `aria-current="page"` (Requirement 1.2) usa `AREA_DE_CAMADA[page.layer]` em vez do `layer` direto.
 
 ### 7. Extensão do YAML, schema, validador e completude
 
-Ver "Data Models" (extensão de schema) e "Error Handling" (regras novas). A extensão soma campos opcionais a `Decisao` e `Subtarefa` em `schema/flows.schema.json`, reaproveita a regra `REF_QUEBRADA` já existente (adicionando `categorias_ferramenta` e `guias_praticos` a `REF_FIELDS` em `lib/guide/entities.ts`, hoje ausentes desse mapa apesar do campo já existir noutro contexto), acrescenta um aviso novo de duplicidade (`CATEGORIA_FERRAMENTA_DUPLICADA`/`GUIA_PRATICO_DUPLICADO`, nomes a confirmar na fase de tasks) e um item de completude (`SEM_FERRAMENTA_OU_GUIA`, nível aviso, só ativo com `avisos && completude`, igual ao padrão de `checarCompletude`). O adendo ao ADR 0001 (Requirement 10.5) registra essa extensão e a regra de que a ligação tarefa→ferramenta/guia vive no Guia_YAML, como uma seção nova "Atualização da etapa 3" no arquivo existente `docs/adr/0001-yaml-como-fonte-unica.md`, no mesmo estilo da seção "Atualização da etapa 2" já presente nele.
+Ver "Data Models" (extensão de schema) e "Error Handling" (regras novas). A extensão soma campos opcionais a `Decisao` e `Subtarefa` em `schema/flows.schema.json`, reaproveita a regra `REF_QUEBRADA` já existente (adicionando `categorias_ferramenta` e `guias_praticos` a `REF_FIELDS` em `lib/guide/entities.ts`, hoje ausentes desse mapa apesar do campo já existir noutro contexto), acrescenta um aviso novo de duplicidade (`CATEGORIA_FERRAMENTA_DUPLICADA`/`GUIA_PRATICO_DUPLICADO`, nomes a confirmar na fase de tasks) e um item de completude (`SEM_FERRAMENTA_OU_GUIA`, nível aviso, só ativo com `avisos && completude`, igual ao padrão de `checarCompletude`). O adendo ao ADR 0001 (Requirement 10.5) registra essa extensão e a regra de que a ligação tarefa→ferramenta/guia vive no Guia_YAML, como uma seção nova "Atualização da etapa 3" no arquivo existente `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`, no mesmo estilo da seção "Atualização da etapa 2" já presente nele.
 
 ## Decisões do dono adotadas por padrão
 O dono decidiu que o orçamento inclui o Mermaid (Decisão 13), que o `completo` existe e é alcançado por expansão progressiva (Decisão 14) e que abrir por `file://` não é requisito (Decisão 15). Os itens abaixo estão ADOTADOS POR PADRÃO e abertos a veto do dono:

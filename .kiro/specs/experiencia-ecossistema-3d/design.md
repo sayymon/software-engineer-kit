@@ -28,7 +28,7 @@ O Ecossistema 3D é um modo de visualização do Catálogo (`ecossistema`, ao la
 ### Referências
 
 - `3d-force-graph`: https://github.com/vasturiano/3d-force-graph
-- `docs/architecture.md` (convenção de ilhas, API estática) e `docs/site-map.md`.
+- `docs/arquitetura/visao-geral.md` (convenção de ilhas, API estática) e `docs/produto/mapa-do-site.md`.
 - Medições: `site/dist/pt-BR/api/graph.json` (2.182 nós, 23.164 arestas, 180 kB gzip) e bundle de `3d-force-graph` com esbuild (ver Orçamento de desempenho).
 
 ## Architecture

@@ -16,6 +16,6 @@
 - [ ] `npm run validate` passes
 - [ ] `npm test` passes
 - [ ] `npm run build` and `npm run smoke` pass
-- [ ] For translations: overlay under `content/en` with the right `source_hash` (see `docs/i18n.md`)
+- [ ] For translations: overlay under `content/en` with the right `source_hash` (see `docs/arquitetura/i18n.md`)
 - [ ] No personal data, local paths, emails or secrets
 - [ ] The PR title follows Conventional Commits (squash merge uses it)

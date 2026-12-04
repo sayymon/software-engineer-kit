@@ -23,7 +23,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 ### DT-06 · Medição de desempenho regrava um arquivo versionado
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29
-- **Evidência:** `tests/browser/performance.spec.ts` grava `docs/spike-fluxos/baseline.json` a cada execução. Desde a spec `testes-por-area` ele só roda com `KIT_MEDIR=1`.
+- **Evidência:** `tests/browser/performance.spec.ts` grava `docs/registros/spikes/fluxos/baseline.json` a cada execução. Desde a spec `testes-por-area` ele só roda com `KIT_MEDIR=1`.
 - **Proposta:** gravar a medição fora do repositório (ou em `private/`) e só atualizar o baseline com um comando explícito.
 
 ### DT-07 · Specs de spike dependem de pacotes fora do repositório
@@ -88,7 +88,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 ### DT-16 · Orçamentos de desempenho sem asserção no CI
 - **Prioridade:** média
 - **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefa 4.3 de `experiencia-home-imersiva`, 6.2 e 6.3 de `experiencia-ecossistema-3d`, 11.2 e 11.3 de `experiencia-fluxos-catalogo`)
-- **Evidência:** os limites estão escritos (`docs/reviews/home-imersiva-orcamento.md`: 60 kB de JavaScript inicial, 450 kB adiado, 10 kB de `jornadas.json`, 3,0 s no primeiro quadro), mas só o payload principal do Ecossistema tem teste (`tests/browser/ecossistema.spec.ts`). `performance.spec.ts` só mede com `KIT_MEDIR=1` (DT-06). Não há medição de quadros por segundo registrada.
+- **Evidência:** os limites estão escritos (`docs/registros/reviews/home-imersiva-orcamento.md`: 60 kB de JavaScript inicial, 450 kB adiado, 10 kB de `jornadas.json`, 3,0 s no primeiro quadro), mas só o payload principal do Ecossistema tem teste (`tests/browser/ecossistema.spec.ts`). `performance.spec.ts` só mede com `KIT_MEDIR=1` (DT-06). Não há medição de quadros por segundo registrada.
 - **Proposta:** asserções de tamanho (gzip) da home, do Ecossistema e dos Fluxos num teste que roda no CI; tempo e quadros por segundo seguem como medição manual registrada em `docs/`.
 
 ### DT-17 · Integridade de i18n e de arestas sem teste
@@ -101,7 +101,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Prioridade:** média
 - **Observado em:** 2026-12-01, fase 0 da spec `arquitetura-e-organizacao` (tarefas 3.6, 4.1 e 4.4 de `security-context-catalog`)
 - **Evidência:** as quatro listas OWASP (`fundamentals/patterns/owasp_*`) têm 10 itens cada, mas nada testa a completude das tabelas, a tag primária única, as fontes e datas, nem que RBAC aponta para `[[middleware]]` e não para `[[chain_of_responsibility|Middleware]]`. A revisão humana do conteúdo não foi registrada.
-- **Proposta:** teste estrutural das notas de segurança (área de conteúdo) e uma revisão humana registrada em `docs/reviews/`.
+- **Proposta:** teste estrutural das notas de segurança (área de conteúdo) e uma revisão humana registrada em `docs/registros/reviews/`.
 
 ### DT-19 · Notas sem atalho para o Ecossistema 3D
 - **Prioridade:** baixa

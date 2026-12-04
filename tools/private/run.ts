@@ -12,7 +12,7 @@ if (!target) {
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const file = join(root, 'private', target);
 if (!existsSync(file)) {
-  console.error('private/ folder not found: migration and link-back need the private inputs (see docs/publishing.md)');
+  console.error('private/ folder not found: migration and link-back need the private inputs (see docs/operacao/publicacao.md)');
   process.exit(2);
 }
 // The target reads its own flags from process.argv, so drop this runner and the target path.

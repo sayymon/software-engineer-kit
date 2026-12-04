@@ -37,7 +37,7 @@ npm run guide -- decidir --objetivo <id> --notas notas.yaml
 
 ### How the code is organized
 
-The code follows the site's navigation contexts, named as in the URL ([ADR 0008](docs/adr/0008-codigo-organizado-por-contexto.md)). For readers coming from Java:
+The code follows the site's navigation contexts, named as in the URL ([ADR 0008](docs/arquitetura/adr/0008-codigo-organizado-por-contexto.md)). For readers coming from Java:
 
 | Here | In Java |
 |---|---|
@@ -71,7 +71,7 @@ Folder-level mapping lives in `REUSE.toml`. New code files carry the `SPDX-Licen
 4. The required checks run on their own: `build-test`, `dependency-review`, `npm-audit`, `codeql`, `secret-scan`, `public-terms`, `reuse` and `actionlint`.
 5. The PR needs a review from the code owner (CODEOWNERS: @sayymon). The merge is a squash merge.
 
-`main` does not accept direct pushes. Translations arrive as files under `content/en`, as described in [CONTRIBUTING.md](CONTRIBUTING.md) and `docs/i18n.md`. Code of conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Vulnerabilities: [SECURITY.md](SECURITY.md).
+`main` does not accept direct pushes. Translations arrive as files under `content/en`, as described in [CONTRIBUTING.md](CONTRIBUTING.md) and `docs/arquitetura/i18n.md`. Code of conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Vulnerabilities: [SECURITY.md](SECURITY.md).
 
 ## Release flow
-Only the owner creates releases, with SemVer tags (`vX.Y.Z`) on commits that are already on `main`. Pushing the tag starts the `release` workflow. It checks the actor and the tag, runs validation, tests, build and smoke, creates the GitHub Release with generated notes and the site zip, and deploys GitHub Pages from the release. A merge to `main` does not publish the site. Details in `docs/pages.md` and `docs/governance.md`.
+Only the owner creates releases, with SemVer tags (`vX.Y.Z`) on commits that are already on `main`. Pushing the tag starts the `release` workflow. It checks the actor and the tag, runs validation, tests, build and smoke, creates the GitHub Release with generated notes and the site zip, and deploys GitHub Pages from the release. A merge to `main` does not publish the site. Details in `docs/operacao/github-pages.md` and `docs/operacao/governanca.md`.

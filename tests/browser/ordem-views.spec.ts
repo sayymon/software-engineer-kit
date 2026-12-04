@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Ordem horizontal dos Nós em cada View e em cada Conjunto_Expandido (Requirement 2.6, from criterion 6 of stage 3 in
-// docs/guide-browser-tests.md, the old `cdp_ordem.mjs`): in every Demanda, the Nós of one Raia are laid out left to right in the order of
+// docs/operacao/testes-no-navegador.md, the old `cdp_ordem.mjs`): in every Demanda, the Nós of one Raia are laid out left to right in the order of
 // the Modelo_de_Grafo (`ordem`, read from api/flows/<id>.graph.json). Measured on the real Mermaid layout, per View: `completo`, each
 // `raia:<id>`, and the Visão geral with a Conjunto_Expandido (the orchestrator plus the largest lane, and the two largest lanes).
 //

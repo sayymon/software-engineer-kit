@@ -8,11 +8,11 @@ Relatório da Fase 1 da spec `experiencia-fluxos-catalogo` (tarefa 1.6). Reúne 
 
 | Spike | Arquivo de dados | Harness |
 |---|---|---|
-| Linha de base | `docs/spike-fluxos/baseline.json` | build atual do site, página `/pt-BR/flows/feature/` |
-| S1 e S2 | `docs/spike-fluxos/s1-s2.json` | `tests/browser/spike/s1-s2.spec.ts` |
-| S3 e S4 | `docs/spike-fluxos/s3-s4.json` | `tests/browser/spike/s3-s4.spec.ts` |
-| S5 | `docs/spike-fluxos/s5.json` | `tests/browser/spike/s5.spec.ts` (protótipo em `tests/browser/spike/s5/`, fora do build) |
-| S6 | `docs/spike-fluxos/s6.json` | `tests/browser/spike/s6.spec.ts` |
+| Linha de base | `docs/registros/spikes/fluxos/baseline.json` | build atual do site, página `/pt-BR/flows/feature/` |
+| S1 e S2 | `docs/registros/spikes/fluxos/s1-s2.json` | `tests/browser/spike/s1-s2.spec.ts` |
+| S3 e S4 | `docs/registros/spikes/fluxos/s3-s4.json` | `tests/browser/spike/s3-s4.spec.ts` |
+| S5 | `docs/registros/spikes/fluxos/s5.json` | `tests/browser/spike/s5.spec.ts` (protótipo em `tests/browser/spike/s5/`, fora do build) |
+| S6 | `docs/registros/spikes/fluxos/s6.json` | `tests/browser/spike/s6.spec.ts` |
 
 - Demanda medida: `feature` (Demanda_Piloto). Mermaid 11.17.2, tema `default`, `securityLevel: strict`, `flowchart.useMaxWidth: false`.
 - CPU limitada a 4x por `Emulation.setCPUThrottlingRate` (CDP). O throttling vale para a thread principal. O Worker do S5 não sofre o 4x (a calibragem do próprio JSON mede razão 1,03 no Worker contra 4,13 na thread principal).
@@ -195,7 +195,7 @@ Servidor estático próprio do spec, resposta com gzip nível 9 e `Cache-Control
 
 ## Linha de base (página atual, antes de qualquer código da spec)
 
-`docs/spike-fluxos/baseline.json`, 10 execuções, CPU 4x. **Sem load average nem dados da máquina no arquivo.**
+`docs/registros/spikes/fluxos/baseline.json`, 10 execuções, CPU 4x. **Sem load average nem dados da máquina no arquivo.**
 
 | Medida | Valor |
 |---|---|
@@ -326,4 +326,4 @@ Ajustes propostos ao design: (1) o modelo linear da tabela "Tempos por passo" ("
 
 ## Reprodução
 
-Os dados de cada spike estão em `docs/spike-fluxos/`. Os specs estão em `tests/browser/spike/`. As bibliotecas externas dos spikes (`mermaid@11.17.2` em ESM, `@mermaid-js/layout-elk` 0.2.3 e `@dagrejs/dagre` 3.1.4) foram instaladas fora do repositório, e o `package.json` do kit ficou intocado.
+Os dados de cada spike estão em `docs/registros/spikes/fluxos/`. Os specs estão em `tests/browser/spike/`. As bibliotecas externas dos spikes (`mermaid@11.17.2` em ESM, `@mermaid-js/layout-elk` 0.2.3 e `@dagrejs/dagre` 3.1.4) foram instaladas fora do repositório, e o `package.json` do kit ficou intocado.

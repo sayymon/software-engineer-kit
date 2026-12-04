@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Spike S5. Modelo_de_Grafo + Conjunto_Expandido -> dagre input (nodes with estimated sizes, clusters, edges).
 // Text is measured by a character-count estimate: a Worker has no DOM to measure text, and measuring in the main thread
-// would add a layout pass per node. The estimate is one of the fidelity gaps recorded in docs/spike-fluxos/s5.json.
+// would add a layout pass per node. The estimate is one of the fidelity gaps recorded in docs/registros/spikes/fluxos/s5.json.
 import { projetar } from '@lib/flows/graph/expansao';
 import type { ConjuntoExpandido } from '@lib/flows/graph/expansao';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';

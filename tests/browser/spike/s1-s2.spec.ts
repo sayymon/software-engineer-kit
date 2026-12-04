@@ -2,7 +2,7 @@
 // Spike S1 and S2 (Requirements 20.13, 20.9, 20.10). Measures, with CPU 4x and p95 of 10 runs (harness of
 // tests/browser/helpers/medicao.ts), one `mermaid.render` per Conjunto_Expandido of the real `feature` demand, and the
 // effect of Mermaid configuration (limits, ELK against dagre, htmlLabels, flowchart.curve). No limit is asserted: the
-// numbers go to docs/spike-fluxos/s1-s2.json. Failures (maxTextSize, maxEdges, timeout) are recorded as results.
+// numbers go to docs/registros/spikes/fluxos/s1-s2.json. Failures (maxTextSize, maxEdges, timeout) are recorded as results.
 //
 // Requires a built site (the vendored Mermaid in site/dist/vendor/mermaid): KIT_LOCALES=pt-BR npm run build
 // ELK is not a dependency of the kit. For the ELK and dagre-in-ESM measurements install the packages outside the repo:
@@ -21,7 +21,7 @@ import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flows/mermaid/lim
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, gzipBytes, p95, round, throttleCpu } from '../helpers/medicao';
 
-const SAIDA = 'docs/spike-fluxos/s1-s2.json';
+const SAIDA = 'docs/registros/spikes/fluxos/s1-s2.json';
 const DEMANDA = 'feature';
 const RUNS = Number(process.env.SPIKE_RUNS ?? RUNS_PADRAO);
 const ONLY = process.env.SPIKE_ONLY;

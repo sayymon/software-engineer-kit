@@ -106,6 +106,6 @@ export const NOMES_ANTIGOS: Readonly<Record<string, NomeDaArea>> = {
 
 /**
  * Measurement specs, out of the default run: the spikes need packages installed outside the repository and
- * performance.spec.ts rewrites docs/spike-fluxos/baseline.json. `KIT_MEDIR=1` adds them as the `medicao` project.
+ * performance.spec.ts rewrites docs/registros/spikes/fluxos/baseline.json. `KIT_MEDIR=1` adds them as the `medicao` project.
  */
 export const MEDICAO: readonly string[] = ['spike/*.spec.ts', 'performance.spec.ts'];

@@ -9,7 +9,7 @@
 O kit tem três tipos de consumidor do mesmo conteúdo:
 
 1. As ilhas do próprio site. O catálogo lê `catalog.json` e `facets.json`, os fluxos leem `flows/<id>.graph.json`, e o Ecossistema e a home leem os seus.
-2. Agentes de IA que vão executar os fluxos e medir a qualidade do kit em projetos emulados (`docs/prd.md` e o C4 em `docs/architecture.md`).
+2. Agentes de IA que vão executar os fluxos e medir a qualidade do kit em projetos emulados (`docs/produto/prd.md` e o C4 em `docs/arquitetura/visao-geral.md`).
 3. Produtos futuros, como a área logada, que serão aplicações à parte, ligadas ao kit (ADR 0002).
 
 O site é estático e não tem servidor (ADR 0002). O repositório é público, mas o conteúdo bruto (Markdown e YAML) não traz o que o pipeline calcula: relações inversas, overlays aplicados, rotas, links resolvidos e os grafos dos fluxos (ADR 0003).

@@ -91,7 +91,7 @@ export const SKILL_TRANSLATABLE = [...BASE_TRANSLATABLE] as const;
 
 - **Schema:** `schema/flows.schema.json` e `lib/schema/guide.ts` aceitam, na pergunta, os campos `responde_com: string[]` (ids de `tecnicas`) e `registra_em: string[]` (ids de `artefatos`).
 - **Derivação:** `lib/guide/entities.ts` acrescenta as duas listas às `relacoes` da entidade `pergunta`, e as páginas de técnica e artefato passam a listar as perguntas pelo índice inverso.
-- **Regras do guia:** registradas em `docs/guide-rules-parity.md` como regras próprias do kit.
+- **Regras do guia:** registradas em `docs/operacao/paridade-das-regras-do-guia.md` como regras próprias do kit.
   - Um id inexistente em `responde_com` ou `registra_em` é um `REF_QUEBRADA` (erro), o mesmo código das outras referências.
   - `PERGUNTA_SEM_DESTINO` (aviso) acusa uma pergunta de playbook sem nenhum dos dois campos. Vale para as demandas de `DEMANDAS_COM_DESTINO_OBRIGATORIO`, lista que começa vazia e recebe `comum` e `feature` na Fase 4, quando os dados estiverem preenchidos. Assim a saída gravada do guia real não muda antes da hora.
 - **API e modal:** a pergunta em `api/flows/<id>.json` passa a levar `respondeCom` e `registraEm`, com id, nome e página de cada item. O item `pergunta` do modal (`site/src/flow-app/modal-itens.ts`) ganha as seções "Como responder" (técnicas) e "Onde registrar" (artefatos), antes de "Citada em". Cada item é um link para a página canônica, ou texto simples quando não tem página.

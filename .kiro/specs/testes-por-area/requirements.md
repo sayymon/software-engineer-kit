@@ -4,7 +4,7 @@ Estado: concluída em 2026-11-29 (PR #17).
 
 ## Objetivo
 
-Rodar só os testes da parte do site que mudou, com a mesma confiança da suíte completa. Hoje `npm test` (Vitest) leva cerca de 35 s e `npm run test:browser` (Playwright) não chega a começar: os specs de `tests/browser/spike/` exigem pacotes instalados fora do repositório. A suíte de navegador sem eles leva cerca de 3 min, e `performance.spec.ts` regrava `docs/spike-fluxos/baseline.json` a cada execução.
+Rodar só os testes da parte do site que mudou, com a mesma confiança da suíte completa. Hoje `npm test` (Vitest) leva cerca de 35 s e `npm run test:browser` (Playwright) não chega a começar: os specs de `tests/browser/spike/` exigem pacotes instalados fora do repositório. A suíte de navegador sem eles leva cerca de 3 min, e `performance.spec.ts` regrava `docs/registros/spikes/fluxos/baseline.json` a cada execução.
 
 ## Requisitos
 
@@ -23,4 +23,4 @@ Rodar só os testes da parte do site que mudou, com a mesma confiança da suíte
 - THE arquivos que misturam áreas SHALL ser divididos (os testes da spec `palco-nas-paginas`).
 
 ### 4. Fora do escopo
-- Rodar no CI só as áreas afetadas pelo PR fica registrado em `docs/dividas-tecnicas.md`.
+- Rodar no CI só as áreas afetadas pelo PR fica registrado em `docs/registros/dividas-tecnicas.md`.

@@ -2,7 +2,7 @@
 
 ## Contexto
 
-A Fase 7 da spec previa um README curto do guia e um ADR. O ADR está feito: [0001](../../../docs/adr/0001-yaml-como-fonte-unica.md). Falta o README que ensina uma pessoa nova a usar e editar o guia dentro do kit. Hoje as informações estão espalhadas entre `docs/content-contract.md`, `docs/architecture.md` e `docs/guide-rules-parity.md`.
+A Fase 7 da spec previa um README curto do guia e um ADR. O ADR está feito: [0001](../../../docs/arquitetura/adr/0001-yaml-como-fonte-unica.md). Falta o README que ensina uma pessoa nova a usar e editar o guia dentro do kit. Hoje as informações estão espalhadas entre `docs/arquitetura/contrato-de-conteudo.md`, `docs/arquitetura/visao-geral.md` e `docs/operacao/paridade-das-regras-do-guia.md`.
 
 ## Escopo
 
@@ -19,4 +19,4 @@ A Fase 7 da spec previa um README curto do guia e um ADR. O ADR está feito: [00
 
 ## Origem
 
-Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, tarefas 7.2 (README curto) e 7.3 (ADR, concluída em `docs/adr/0001-yaml-como-fonte-unica.md`), requisitos 14.3, 14.4 e 12.7.
+Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, tarefas 7.2 (README curto) e 7.3 (ADR, concluída em `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`), requisitos 14.3, 14.4 e 12.7.

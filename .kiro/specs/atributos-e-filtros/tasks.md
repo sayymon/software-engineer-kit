@@ -17,7 +17,7 @@ Começar só depois da revisão de requirements, design e inventário.
 ### Fase 3: Migração
 - [x] 3.1 Script `tools/migrate-attrs/` com execução sem gravação. _Requirement 5.1_
 - [x] 3.2 Esquemas, notas, overlay e consumidores, um grupo de campos por commit. _Requirement 2, 5.2_
-- [x] 3.3 Check `atributos` e convenção em `docs/content-contract.md`. _Requirement 2.1, 2.3_
+- [x] 3.3 Check `atributos` e convenção em `docs/arquitetura/contrato-de-conteudo.md`. _Requirement 2.1, 2.3_
 - [x] 3.4 Equivalência de nomes antigos no endereço do Catálogo. _Requirement 3.5_
 
 ### Fase 4: Linhas duplicadas

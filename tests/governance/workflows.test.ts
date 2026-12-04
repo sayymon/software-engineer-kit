@@ -74,7 +74,7 @@ describe('workflows', () => {
     for (const nao of [
       'content/data/precos/snowflake.json',
       'content/pt-BR/tools/catalog/x.md',
-      'docs/prd.md',
+      'docs/produto/prd.md',
       '.kiro/specs/a/tasks.md',
       'tools/precos/importar.ts',
       'tests/content/a.test.ts',

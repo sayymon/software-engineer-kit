@@ -4,7 +4,7 @@ Estado: rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. N
 
 ## Contexto
 
-O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([ADR 0012](../../../docs/adr/0012-conteudo-legivel-por-modelos.md)). A API estática do ADR 0005 tem o índice (2.513 itens), as relações e os 13 fluxos, mas não o texto das notas. O texto está no Markdown do repositório público, com wikilinks `[[id]]` que só se resolvem pelo índice.
+O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([ADR 0012](../../../docs/arquitetura/adr/0012-conteudo-legivel-por-modelos.md)). A API estática do ADR 0005 tem o índice (2.513 itens), as relações e os 13 fluxos, mas não o texto das notas. O texto está no Markdown do repositório público, com wikilinks `[[id]]` que só se resolvem pelo índice.
 
 ## Escopo
 

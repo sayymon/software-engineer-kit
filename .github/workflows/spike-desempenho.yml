@@ -1,6 +1,6 @@
 name: spike-desempenho
 # Medições do spike de desempenho (spec experiencia-fluxos-catalogo, fase 1). Roda só sob demanda,
-# sempre no mesmo tipo de runner, e publica os JSON de docs/spike-fluxos/ como artefato.
+# sempre no mesmo tipo de runner, e publica os JSON de docs/registros/spikes/fluxos/ como artefato.
 on:
   workflow_dispatch:
 permissions: {}
@@ -28,7 +28,7 @@ jobs:
         env:
           RUNS_ON: ubuntu-latest
         run: |
-          mkdir -p docs/spike-fluxos
+          mkdir -p docs/registros/spikes/fluxos
           {
             echo "runs-on label: $RUNS_ON"
             echo "RUNNER_OS: $RUNNER_OS"
@@ -41,7 +41,7 @@ jobs:
           } | tee "$RUNNER_TEMP/runner-info.txt"
           RUNNER_INFO="$(cat "$RUNNER_TEMP/runner-info.txt")" node -e '
             const info = Object.fromEntries(process.env.RUNNER_INFO.split("\n").map((l) => l.split(/: (.*)/s).slice(0, 2)));
-            require("node:fs").writeFileSync("docs/spike-fluxos/runner.json", JSON.stringify(info, null, 2) + "\n");
+            require("node:fs").writeFileSync("docs/registros/spikes/fluxos/runner.json", JSON.stringify(info, null, 2) + "\n");
           '
       - run: npm run build
         env:
@@ -59,5 +59,5 @@ jobs:
         if: ${{ !cancelled() }}
         with:
           name: spike-fluxos-json
-          path: docs/spike-fluxos/*.json
+          path: docs/registros/spikes/fluxos/*.json
           if-no-files-found: error

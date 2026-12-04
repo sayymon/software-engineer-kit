@@ -191,7 +191,7 @@ Cada fase termina com `npm run validate` e `npm run relatorio:nivel` passando. F
   - _Requisitos: 10.1_
 - [x] 9.4 Contar as referências `tabela:` restantes e comparar com as 337 da medição inicial (310 restantes)
   - _Requisitos: 11.3_
-- [x] 9.5 Registrar em `docs/dividas-tecnicas.md` a dívida estrutural que sobrar, com data e evidência (DT-20)
+- [x] 9.5 Registrar em `docs/registros/dividas-tecnicas.md` a dívida estrutural que sobrar, com data e evidência (DT-20)
   - _Requisitos: 11.2_
 - [x] 9.6 Abrir o PR com o resumo das fases, os números antes e depois e o que ficou no Lote B e C
   - _Requisitos: 11.1_

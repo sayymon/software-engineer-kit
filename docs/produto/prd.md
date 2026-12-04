@@ -72,11 +72,11 @@ Site visual, navegável, interativo e imersivo, com:
 ## Artefatos de documentação
 
 - PRD: este arquivo.
-- Arquitetura: `docs/architecture.md`, com diagramas C4 (contexto, contêineres e componentes).
-- Modelo de domínio: `docs/domain-model.md`, com contextos delimitados, linguagem ubíqua e diagramas de classes.
-- Estrutura do site: `docs/site-map.md`, com mapa de navegação e relação entre entidades e páginas.
-- Casos de uso e funcionalidades: `docs/use-cases.md`.
-- Decisões: ADRs em `docs/adr/`.
+- Arquitetura: `docs/arquitetura/visao-geral.md`, com diagramas C4 (contexto, contêineres e componentes).
+- Modelo de domínio: `docs/arquitetura/modelo-de-dominio.md`, com contextos delimitados, linguagem ubíqua e diagramas de classes.
+- Estrutura do site: `docs/produto/mapa-do-site.md`, com mapa de navegação e relação entre entidades e páginas.
+- Casos de uso e funcionalidades: `docs/produto/casos-de-uso.md`.
+- Decisões: ADRs em `docs/arquitetura/adr/`.
 
 ## Fora do escopo por enquanto
 

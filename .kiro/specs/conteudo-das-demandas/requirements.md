@@ -23,4 +23,4 @@ A Fase 4 da spec do guia calibrou o conteúdo das células (demanda por requisit
 
 ## Origem
 
-Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, Fase 4 (tarefas 4.1 a 4.12), com o checkpoint 4.12 ("aprovar o conteúdo de cada célula da matriz") ainda aberto para as demandas novas. Relacionado à revisão das demandas regeneradas em `docs/reviews/`.
+Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, Fase 4 (tarefas 4.1 a 4.12), com o checkpoint 4.12 ("aprovar o conteúdo de cada célula da matriz") ainda aberto para as demandas novas. Relacionado à revisão das demandas regeneradas em `docs/registros/reviews/`.

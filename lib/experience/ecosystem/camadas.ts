@@ -9,7 +9,7 @@ export type Camada = (typeof CAMADAS)[number];
 export const GRUPOS = ['fluxos', 'artefatos', 'catalogo', 'fundamentos', 'aprendizado', 'hubs'] as const;
 export type Grupo = (typeof GRUPOS)[number];
 
-/** Areas of the Site (see docs/site-map.md). The 3D clusters follow them. */
+/** Areas of the Site (see docs/produto/mapa-do-site.md). The 3D clusters follow them. */
 export const AREAS = ['fluxos', 'jornadas', 'catalogo'] as const;
 export type Area = (typeof AREAS)[number];
 

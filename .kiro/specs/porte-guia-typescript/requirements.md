@@ -4,19 +4,19 @@ Estado: concluída em 2026-11-25 (PR #8).
 
 ## Introduction
 
-Esta spec cobre a etapa 2 de 3 da migração do guia de engenharia para o kit. A etapa 1 (PR #7) trouxe o YAML do guia para `content/guide/` como fonte única e manteve o validador Python como oráculo temporário em `tools/guide-oracle/`, rodando no job de CI `guide-oracle`. Hoje 15 das 44 regras do validador estão portadas para TypeScript, 2 estão parciais e 27 existem só no Python (`docs/guide-rules-parity.md`).
+Esta spec cobre a etapa 2 de 3 da migração do guia de engenharia para o kit. A etapa 1 (PR #7) trouxe o YAML do guia para `content/guide/` como fonte única e manteve o validador Python como oráculo temporário em `tools/guide-oracle/`, rodando no job de CI `guide-oracle`. Hoje 15 das 44 regras do validador estão portadas para TypeScript, 2 estão parciais e 27 existem só no Python (`docs/operacao/paridade-das-regras-do-guia.md`).
 
 O objetivo desta etapa é ter uma única toolchain (Node e TypeScript) que valida, rastreia e decide sobre o guia com o mesmo resultado do oráculo, para então remover o Python. A estratégia é Strangler Fig: cada regra portada é provada por um teste diferencial contra o oráculo sobre o mesmo documento real, e o oráculo só sai quando a paridade for total.
 
 Decisões já tomadas pelo dono do projeto:
 
-- O modelo do Decisor que vale é o do guia: orçamento é um portão (`com_dcs_g1`) e o contexto financeiro (custos por prazo, ROI, custo de não fazer) entra na justificativa sem mudar a nota (`docs/decisor-conflict.md`, opção 1).
+- O modelo do Decisor que vale é o do guia: orçamento é um portão (`com_dcs_g1`) e o contexto financeiro (custos por prazo, ROI, custo de não fazer) entra na justificativa sem mudar a nota (`docs/registros/decisor-conflito.md`, opção 1).
 - O rastreio de dados (`rastreio.py`) continua como ferramenta do projeto, para rastrear com precisão os recursos que o oráculo cobre.
 - A auditoria de cobertura de notas do cofre de notas (`audit.py`, `regras_cobertura.py`) foi descartada e fica fora.
 
 A visão de produto (kit dinâmico, imersivo e navegável, com tudo clicável e diagramas interativos) é requisito do produto inteiro e fica na spec da etapa 3 e no steering de produto. Esta etapa não muda a experiência do site.
 
-Fora de escopo: a nova arquitetura de informação do site (catálogo único, ordem do menu, guias práticos dentro das tarefas, certificações em jornadas, grafo 3D), que é a etapa 3, e os achados de conteúdo de `docs/reviews/guia-demandas-review.md`, que são decisões editoriais.
+Fora de escopo: a nova arquitetura de informação do site (catálogo único, ordem do menu, guias práticos dentro das tarefas, certificações em jornadas, grafo 3D), que é a etapa 3, e os achados de conteúdo de `docs/registros/reviews/guia-demandas-review.md`, que são decisões editoriais.
 
 ## Glossary
 
@@ -44,7 +44,7 @@ Fora de escopo: a nova arquitetura de informação do site (catálogo único, or
 
 #### Acceptance Criteria
 
-1. THE Validador_TS SHALL implementar os 44 códigos de Regra listados em `docs/guide-rules-parity.md`, com o mesmo tipo (Erro ou Aviso) do Oráculo.
+1. THE Validador_TS SHALL implementar os 44 códigos de Regra listados em `docs/operacao/paridade-das-regras-do-guia.md`, com o mesmo tipo (Erro ou Aviso) do Oráculo.
 2. WHEN o Validador_TS e o Oráculo validam o mesmo Documento, THE Teste_Diferencial SHALL encontrar o mesmo conjunto de Problemas, comparando código, tipo, caminho e id do item.
 3. WHEN um Defeito_Plantado é aplicado para uma Regra, THE Validador_TS SHALL emitir o código dessa Regra e THE Oráculo SHALL emitir o mesmo código para o mesmo caminho.
 4. THE suíte de testes SHALL conter pelo menos um Defeito_Plantado por código de Regra, incluindo os 9 códigos que hoje não têm teste no Oráculo.
@@ -59,8 +59,8 @@ Fora de escopo: a nova arquitetura de informação do site (catálogo único, or
 #### Acceptance Criteria
 
 1. THE etapa SHALL ser entregue em um único PR, com um commit por grupo de regras no padrão Conventional Commits.
-2. THE porte SHALL seguir a ordem de grupos de `docs/guide-rules-parity.md`: parciais, erros estruturais, erros de dados e subtarefas, fluxo de dados, RACI e papéis, perguntas e playbooks, taxonomia, e por fim Modo_Estrito e CLI.
-3. WHEN um grupo é concluído, THE `docs/guide-rules-parity.md` SHALL mostrar o status `portado` para cada código do grupo, com a linha do código no kit e o teste que o prova.
+2. THE porte SHALL seguir a ordem de grupos de `docs/operacao/paridade-das-regras-do-guia.md`: parciais, erros estruturais, erros de dados e subtarefas, fluxo de dados, RACI e papéis, perguntas e playbooks, taxonomia, e por fim Modo_Estrito e CLI.
+3. WHEN um grupo é concluído, THE `docs/operacao/paridade-das-regras-do-guia.md` SHALL mostrar o status `portado` para cada código do grupo, com a linha do código no kit e o teste que o prova.
 4. WHILE existir código com status diferente de `portado`, THE job de CI `guide-oracle` SHALL continuar obrigatório.
 5. IF um Teste_Diferencial falha, THEN THE CI SHALL reprovar o PR e mostrar os Problemas presentes em só um dos dois validadores.
 
@@ -105,7 +105,7 @@ Fora de escopo: a nova arquitetura de informação do site (catálogo único, or
 3. THE testes diferenciais SHALL ser convertidos em testes de regressão com os resultados esperados gravados, para que a proteção continue sem o Python.
 4. THE kit SHALL manter os testes de propriedade do Oráculo (Hypothesis) como testes de propriedade em TypeScript (fast-check), cobrindo as mesmas propriedades.
 5. WHEN o Oráculo tiver sido removido, THE `npm run validate` em Modo_Estrito SHALL passar no Documento real, sem dependência de Python.
-6. THE documentação (`docs/guide-rules-parity.md`, `docs/architecture.md`, ADR 0001, `README.pt-BR.md`, `README.en.md`, `CONTRIBUTING.md`) SHALL refletir a toolchain única.
+6. THE documentação (`docs/operacao/paridade-das-regras-do-guia.md`, `docs/arquitetura/visao-geral.md`, ADR 0001, `README.pt-BR.md`, `README.en.md`, `CONTRIBUTING.md`) SHALL refletir a toolchain única.
 
 ### Requirement 6: Testes de navegador do guia
 

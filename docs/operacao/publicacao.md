@@ -46,4 +46,4 @@ Code is MIT (`LICENSE`). Content and docs are CC BY 4.0 (`LICENSE-CONTENT`). `RE
 1. `npm ci`, `npm run validate`, `npm test`, `npm run build` and `npm run smoke` pass on a fresh clone.
 2. The terms scan reports 0 hits.
 3. The README licensing section matches `REUSE.toml`.
-4. GitHub Pages is enabled with source GitHub Actions (see `docs/pages.md`).
+4. GitHub Pages is enabled with source GitHub Actions (see `docs/operacao/github-pages.md`).

@@ -31,7 +31,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - Página isolada (fora do site) que carrega o `graph.json` real (2.112 nós sem gateways, cerca de 12,6 mil pares), desenha nós com `3d-force-graph` e arestas em um único `LineSegments`
   - Medir quadros por segundo na rotação da câmera e tempo até o primeiro quadro, em hardware de referência (anotar o modelo)
   - Medir também a alternativa de arestas nativas da biblioteca, para o registro de decisão
-  - Registrar o resultado em `docs/reviews/ecossistema-3d-spike.md`. Se ficar abaixo de 30 quadros por segundo, parar e revisar o design (arestas só da vizinhança, ou nível de detalhe por distância)
+  - Registrar o resultado em `docs/registros/reviews/ecossistema-3d-spike.md`. Se ficar abaixo de 30 quadros por segundo, parar e revisar o design (arestas só da vizinhança, ou nível de detalhe por distância)
   - _R9.5, R9.6; D3_
 
 ### Fase 2: Dados no build
@@ -139,13 +139,13 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - _R12.1 a R12.5_
 - [x] ~~6.2 Verificar o orçamento no CI~~ (movida para DT-16)
   - Falhar quando o bundle adiado passar de 450 kB gzip, o carregador de 5 kB, o payload principal de 200 kB gzip ou o primeiro quadro interativo de 3,0 s (p95, CPU 4 vezes mais lenta)
-  - Registrar a linha de base medida em `docs/reviews/ecossistema-3d-orcamento.md`
+  - Registrar a linha de base medida em `docs/registros/reviews/ecossistema-3d-orcamento.md`
   - _R9.3, R9.4, R9.5, R9.7, R9.10, R12.8_
 - [x] ~~6.3 Medir quadros por segundo e anexar à PR~~ (movida para DT-16)
   - Medição local no hardware de referência (rotação da câmera, entrada em Foco). Anexar o resultado à PR, com o modelo do equipamento
   - _R9.6, R9.7_
 - [x] ~~6.4 Atualizar a documentação e fechar~~ (a documentação vai para a fase 3 da spec arquitetura-e-organizacao)
-  - Atualizar `docs/architecture.md` (convenção de ilhas, API estática de `api/ecossistema/`, C4) e `docs/site-map.md`
+  - Atualizar `docs/arquitetura/visao-geral.md` (convenção de ilhas, API estática de `api/ecossistema/`, C4) e `docs/produto/mapa-do-site.md`
   - Rodar `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`
   - Marcar as questões em aberto do design como resolvidas
   - _R1.4; todos_

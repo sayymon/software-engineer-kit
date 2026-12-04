@@ -25,7 +25,7 @@ O dono pediu mudar o foco dos preços para o que mais enriquece o kit: os fluxos
 ### Requirement 2: Playbooks e perguntas completos nas 12 demandas (Frente A)
 1. WHEN uma demanda for fechada, ENTÃO todo nó de tarefa SHALL ter objetivo e resumo, "fazer" e "evitar", e perguntas-chave nos termos do Requirement 2A.
 2. THE texto SHALL seguir o molde das demandas calibradas (`feature`, `bug`, `incidente`) e as regras do repositório (português, sem travessões, sem emojis, agnóstico no abstrato).
-3. THE demanda SHALL continuar `publico: false` até a revisão humana registrada em `docs/reviews/`.
+3. THE demanda SHALL continuar `publico: false` até a revisão humana registrada em `docs/registros/reviews/`.
 
 ### Requirement 3: Tarefa, artefato, técnica e ferramenta ligados (Frente B)
 1. THE tarefa e a subtarefa SHALL declarar o que consomem e o que produzem (artefato) e quais técnicas aplicam; quando o artefato existe no catálogo, a referência SHALL ser por id; artefato novo SHALL nascer no catálogo de artefatos com `tipo` e `subtipo`.
@@ -44,7 +44,7 @@ O dono pediu mudar o foco dos preços para o que mais enriquece o kit: os fluxos
 ### Requirement 3A: Subtarefas e RACI completos (Frente B)
 1. WHEN uma demanda for fechada, ENTÃO toda tarefa SHALL ter subtarefas, e toda subtarefa SHALL declarar `papel` (responsável), as entradas e saídas de artefato e as categorias de ferramenta possíveis (ou `sem_ferramenta` com o motivo).
 2. THE subtarefa SHALL ser a menor unidade que um papel executa em uma sentada; a tarefa que couber em uma só fica sem subtarefa extra, para não inflar.
-3. THE RACI SHALL seguir `docs/content-contract.md`: `papel` (R), `apoio`, `consultado`, `informado` (vindo das comunicações, sem outra letra no mesmo item) e `aprova` só em gate de qualidade; os avisos `SEM_PAPEL`, `RACI_CONFLITO`, `APROVA_FORA_DE_GATEWAY` e `APROVA_REDUNDANTE` SHALL ficar zerados nas demandas fechadas.
+3. THE RACI SHALL seguir `docs/arquitetura/contrato-de-conteudo.md`: `papel` (R), `apoio`, `consultado`, `informado` (vindo das comunicações, sem outra letra no mesmo item) e `aprova` só em gate de qualidade; os avisos `SEM_PAPEL`, `RACI_CONFLITO`, `APROVA_FORA_DE_GATEWAY` e `APROVA_REDUNDANTE` SHALL ficar zerados nas demandas fechadas.
 4. THE categorias de ferramenta da subtarefa SHALL ser as que o catálogo realmente tem; WHEN faltar categoria para uma tarefa real, o gap SHALL ser registrado para a spec `expandir-catalogo-ferramentas`, e a ferramenta concreta nunca entra no nó.
 
 ### Requirement 3B: Gates que faltam (Frente B)

@@ -73,7 +73,7 @@ flowchart LR
 - `content/pt-BR/tools/categories/frameworks_testes.md` e `gateway_api_service_mesh.md` (padrão de categoria com faixas e `tabela:`).
 - `content/pt-BR/tools/catalog/axum.md` (padrão de nota open-source).
 - `content/pt-BR/stacks/api_transacional_eventos.md` (padrão de stack com fontes e lacuna).
-- `docs/prd.md` e `.kiro/steering/product.md` (visão de produto; o kit dinâmico e navegável exige que faixas levem a notas reais).
+- `docs/produto/prd.md` e `.kiro/steering/product.md` (visão de produto; o kit dinâmico e navegável exige que faixas levem a notas reais).
 
 ## Consequences
 

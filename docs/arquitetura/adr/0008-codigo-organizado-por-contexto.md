@@ -61,6 +61,6 @@ Números e garantias:
 
 - "Fluxo de demanda" mora em `content/guide`, `lib/flows` e `site/src/flows`, mais a rota da API em `site/src/pages/[locale]/api/flows`, que é só rota.
 - As 10 regras do `.dependency-cruiser.cjs` são erro desde a tarefa 4.6, com 0 violações em 445 módulos. Um import que fure a fronteira faz o `npm run validate` e a CI falharem.
-- `tests/arquitetura/mapa-de-componentes.test.ts` falha quando uma pasta de `lib/` ou `site/src/` não está no [mapa de componentes](../arquitetura/componentes.md).
+- `tests/arquitetura/mapa-de-componentes.test.ts` falha quando uma pasta de `lib/` ou `site/src/` não está no [mapa de componentes](../componentes.md).
 - Os ciclos de `import type` (DT-20) foram desfeitos na tarefa 4.6.
 - As áreas de teste seguem os contextos desde a tarefa 4.5b (ADR 0006). As pastas de `tests/` ainda usam os nomes antigos (`flow-app`, `catalog-app`, `jornadas-app`).

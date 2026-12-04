@@ -1,7 +1,7 @@
 # ADR 0003: Pipeline de Markdown próprio
 
 - Status: aceita
-- Data da decisão: na fundação, antes de 2026-11-24 (o primeiro commit público já tem `lib/content` e o registro em `docs/architecture.md`). Registrada em 2026-12-02.
+- Data da decisão: na fundação, antes de 2026-11-24 (o primeiro commit público já tem `lib/content` e o registro em `docs/arquitetura/visao-geral.md`). Registrada em 2026-12-02.
 - Escrito por: dono do projeto, com o agente
 
 ## Contexto

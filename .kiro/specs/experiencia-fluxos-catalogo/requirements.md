@@ -4,7 +4,7 @@ Estado: concluída em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz R
 
 ## Introduction
 
-Esta spec define a apresentação e a experiência do site do kit, a partir da visão de fluxo por demanda e da correlação dela com as ferramentas. Ela é a etapa 3 da migração do guia (as etapas 1 e 2 trouxeram o YAML para `content/guide/` e a toolchain Node e TypeScript; ver `docs/architecture.md`).
+Esta spec define a apresentação e a experiência do site do kit, a partir da visão de fluxo por demanda e da correlação dela com as ferramentas. Ela é a etapa 3 da migração do guia (as etapas 1 e 2 trouxeram o YAML para `content/guide/` e a toolchain Node e TypeScript; ver `docs/arquitetura/visao-geral.md`).
 
 O site passa a ser um **Catálogo filtrável e navegável em três áreas**:
 
@@ -47,7 +47,7 @@ Verificado no repositório na data desta spec.
 
 | Capacidade | Estado | Evidência |
 |---|---|---|
-| Dados do guia (12 demandas mais a biblioteca comum, 71 raias, 151 tarefas, 70 decisões, 544 playbooks, 451 perguntas, 124 técnicas, 16 papéis, 201 artefatos, 83 variáveis) | **Já existe** | `content/guide/`, `lib/guide/entities.ts`, `docs/content-contract.md` |
+| Dados do guia (12 demandas mais a biblioteca comum, 71 raias, 151 tarefas, 70 decisões, 544 playbooks, 451 perguntas, 124 técnicas, 16 papéis, 201 artefatos, 83 variáveis) | **Já existe** | `content/guide/`, `lib/guide/entities.ts`, `docs/arquitetura/contrato-de-conteudo.md` |
 | Gerador Mermaid com views `visao`, `raia:<id>`, `completo` e opção `subtarefas` | **Já existe** (paridade testada) | `lib/flow-mermaid/index.ts`, `tests/mermaid-parity` |
 | Página de demanda com 2 figuras (`Visão geral`, `Fluxo completo`), playbooks em `<details>`, tabela de raias, papéis e matriz do Decisor | **Já existe** | `site/src/render/flow.ts` |
 | Páginas derivadas por raia, tarefa, decisão, papel, rito, artefato, variável, técnica | **Já existe** | `flows/raias/<id>`, `flows/tarefas/<id>` etc. |
@@ -57,7 +57,7 @@ Verificado no repositório na data desta spec.
 | Página de jornadas, 4 competências, 6 jornadas, 45 certificações | **Já existe** como listagem estática | `content/pt-BR/journeys`, `content/pt-BR/certifications`, `site/src/render/layers.ts` |
 | Playwright e teste de sobreposição de rótulos | **Já existe** | `playwright.config.ts`, `tests/browser/label-overlap.spec.ts` |
 | Menu com as três áreas | **Novo** (hoje o menu tem 8 camadas) | `site/src/components/Header.astro`, `LAYER_PAGES` |
-| Diagrama interativo (clique, arraste, zoom, `data-id`, abas por raia, subtarefas, modal) | **Novo** | `docs/guide-browser-tests.md` |
+| Diagrama interativo (clique, arraste, zoom, `data-id`, abas por raia, subtarefas, modal) | **Novo** | `docs/operacao/testes-no-navegador.md` |
 | Catálogo da demanda e Catálogo único com filtros interativos | **Novo** (hoje só listas agrupadas, sem filtro) | `layers.ts` (`groupedList`) |
 | Correlação tarefa para categoria de ferramenta e guia prático | **Novo e sem dados de origem** (`categorias_ferramenta` está vazio na fonte; ver Decisão do dono 1 e Requirement 10) | `content/guide/catalogos/ferramentas.yaml` |
 | Visão geral com Raias recolhidas em clusters e expansão progressiva até o `completo` | **Novo** (hoje `visao` é só a raia orquestradora e `completo` renderiza os 224 nós de uma vez, em 3,58 s com CPU 4x) | `lib/flow-mermaid/index.ts`, `tests/fixtures/mermaid/golden/feature.completo.mmd` |
@@ -70,16 +70,16 @@ Verificado no repositório na data desta spec.
 - A experiência 3D imersiva (WebGL, Three.js): é spec posterior. O contrato de dados que ela consome (Requirement 17) e a interface de Renderizador e Perspectiva (Requirement 19) estão no escopo desta spec.
 - Critérios de aceite e completude de dados das demandas diferentes de `feature`: specs posteriores (Requirement 18).
 - Contas de usuário, progresso salvo e backend (ver `product.md`).
-- Alterações no conteúdo editorial do guia (`docs/reviews/guia-demandas-review.md`).
+- Alterações no conteúdo editorial do guia (`docs/registros/reviews/guia-demandas-review.md`).
 - Tradução do conteúdo do guia para inglês (Decisão 10). O guia cai no fallback pt-BR em `en`, com marcador visível, e a tradução vem em esforço separado logo depois.
 
-### Decisões já tomadas (vêm de `product.md`, do brief e de `docs/guide-browser-tests.md`)
+### Decisões já tomadas (vêm de `product.md`, do brief e de `docs/operacao/testes-no-navegador.md`)
 
 - Site estático, sem backend, funcionando offline e sem conta.
 - Bilíngue (pt-BR e en), pt-BR primeiro.
 - Um conceito, uma nota, um tipo. Fluxos, stacks e guias apontam para a nota e não copiam o conteúdo.
 - Os passos e as checklists são agnósticos. Os comandos concretos ficam em blocos "Como fazer hoje", com versão e data.
-- Os 7 critérios de aceite da etapa 3 de `docs/guide-browser-tests.md` entram como requisitos, verificados com Playwright (`tests/browser`, `npm run test:browser`).
+- Os 7 critérios de aceite da etapa 3 de `docs/operacao/testes-no-navegador.md` entram como requisitos, verificados com Playwright (`tests/browser`, `npm run test:browser`).
 
 ## Glossary
 
@@ -121,7 +121,7 @@ Verificado no repositório na data desta spec.
 - **Faceta**: dimensão filtrável de um item (tipo, categoria, linguagem, caso de uso, empresa, raia, papel, letra RACI, tipo de artefato, subtipo).
 - **Visao_de_Ferramentas_e_Guias**: painel de uma tarefa que lista as categorias de ferramenta aplicáveis, as ferramentas de cada categoria e os guias práticos relacionados.
 - **Guia_Pratico**: nota existente do tipo `guia-pratico`, em `content/pt-BR/guides/`, com os passos detalhados de "como fazer" um objetivo. A tarefa a referencia pelo id no campo `guias_praticos`.
-- **Entidade**: nota do kit com `id`, `tipo` e `nome` (ver `docs/content-contract.md`).
+- **Entidade**: nota do kit com `id`, `tipo` e `nome` (ver `docs/arquitetura/contrato-de-conteudo.md`).
 - **Pagina_Canonica**: a única página de uma Entidade. Todo link para a Entidade aponta para ela.
 - **Referencias_de_Entrada**: lista, na Pagina_Canonica, das páginas que citam a Entidade.
 - **Fonte_e_Data**: a fonte oficial e a data de verificação de um dado volátil (preço, versão, benchmark).
@@ -305,7 +305,7 @@ Verificado no repositório na data desta spec.
 2. THE schema do guia SHALL validar o formato dos campos de ligação novos, e THE campos SHALL ser opcionais, para que as Demandas sem a ligação continuem válidas.
 3. THE Validador_do_Guia SHALL emitir uma regra de erro, no estilo de `REF_QUEBRADA`, para cada id de Categoria_de_Ferramenta que não resolve para uma Entidade existente e para cada id de `guias_praticos` que não resolve para uma nota do tipo `guia-pratico`, com o id da tarefa, o campo e o id não resolvido na mensagem.
 4. THE Validador_do_Guia SHALL emitir um aviso para cada Categoria_de_Ferramenta ou Guia_Pratico repetido na mesma tarefa.
-5. THE entrega SHALL incluir um adendo ao ADR 0001 (`docs/adr/0001-yaml-como-fonte-unica.md`) que registra a extensão do schema e a regra de que a ligação tarefa para ferramenta e guia vive no Guia_YAML.
+5. THE entrega SHALL incluir um adendo ao ADR 0001 (`docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`) que registra a extensão do schema e a regra de que a ligação tarefa para ferramenta e guia vive no Guia_YAML.
 6. THE `content/ids.lock.json` SHALL conter todos os ids que continha antes desta spec, e IF um id existente deixa de constar, THEN THE verificação de ids SHALL falhar.
 7. THE Modal_de_Playbook SHALL exibir, para cada tarefa, a Visao_de_Ferramentas_e_Guias com três grupos: categorias de ferramenta, ferramentas e Guias_Praticos.
 8. THE passos da tarefa no Modal_de_Playbook SHALL permanecer agnósticos de ferramenta, referenciando somente Categorias_de_Ferramenta, e THE Guia_Pratico SHALL concentrar o detalhe específico de ferramenta.
@@ -329,7 +329,7 @@ Verificado no repositório na data desta spec.
 #### Acceptance Criteria
 
 1. THE Catalogo SHALL oferecer uma lista única filtrável de todas as Entidades da Area Catalogo, com nome, tipo, descrição curta e link para a Pagina_Canonica.
-2. THE Catalogo SHALL oferecer busca por texto e uma Faceta para cada atributo declarado no modelo de Entidade (`lib/guide/entities.ts` e `docs/content-contract.md`) que tenha valores enumeráveis, incluindo no mínimo: tipo, categoria, linguagem, caso de uso, empresa, domínio, licença e subtipo.
+2. THE Catalogo SHALL oferecer busca por texto e uma Faceta para cada atributo declarado no modelo de Entidade (`lib/guide/entities.ts` e `docs/arquitetura/contrato-de-conteudo.md`) que tenha valores enumeráveis, incluindo no mínimo: tipo, categoria, linguagem, caso de uso, empresa, domínio, licença e subtipo.
 3. THE Catalogo SHALL gerar a lista de Facetas a partir do modelo de Entidade, de modo que um atributo novo no modelo apareça como Faceta sem alteração do código da interface.
 4. WHEN o usuário seleciona valores em Facetas diferentes, THE Catalogo SHALL exibir somente as Entidades que atendem a todas as Facetas selecionadas.
 5. WHEN o usuário seleciona mais de um valor na mesma Faceta, THE Catalogo SHALL exibir as Entidades que atendem a ao menos um dos valores.
@@ -423,7 +423,7 @@ Verificado no repositório na data desta spec.
 
 **User Story:** Como mantenedor, quero que cada comportamento interativo tenha um teste de navegador, para que eu mude o site sem quebrar o que foi construído.
 
-**Estado:** parcial. Playwright e `label-overlap.spec.ts` já existem. Os 7 critérios de aceite da etapa 3 de `docs/guide-browser-tests.md` ainda não têm teste.
+**Estado:** parcial. Playwright e `label-overlap.spec.ts` já existem. Os 7 critérios de aceite da etapa 3 de `docs/operacao/testes-no-navegador.md` ainda não têm teste.
 
 #### Acceptance Criteria
 
@@ -440,7 +440,7 @@ Verificado no repositório na data desta spec.
 
 Mapa dos critérios de aceite da etapa 3 para requisitos e testes:
 
-| # | Critério (`docs/guide-browser-tests.md`) | Requisito | Teste de navegador |
+| # | Critério (`docs/operacao/testes-no-navegador.md`) | Requisito | Teste de navegador |
 |---|---|---|---|
 | 1 | Clique no nó abre o playbook; até 3 px é clique | 3.2, 3.3 | `tests/browser/diagrama-interacao.spec.ts` |
 | 2 | Arraste rola sem abrir; setas rolam; Ctrl com roda dá zoom, roda comum não | 3.4 a 3.8 | `tests/browser/diagrama-interacao.spec.ts` |

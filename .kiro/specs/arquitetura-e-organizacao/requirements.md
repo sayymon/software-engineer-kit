@@ -29,7 +29,7 @@ Segurança do HTML:
 - `site/src/render/*.ts` monta HTML concatenando strings e chamando `esc()` valor a valor. O alerta CodeQL `js/incomplete-multi-character-sanitization` do PR #25 saiu desse padrão: um valor entrou no HTML sem escape.
 
 Documentação:
-- `docs/architecture.md` está desatualizado: fala em "15 arquivos YAML do guia" (hoje `comum.yaml` + `catalogos/`), em 7 checks (são 14), omite `lib/home`, `ecossistema`, `facets`, `flows`, `decisor` e `routes`, trata a "Wave B" como futura e não cita Playwright, áreas de teste nem o release por tag.
+- `docs/arquitetura/visao-geral.md` está desatualizado: fala em "15 arquivos YAML do guia" (hoje `comum.yaml` + `catalogos/`), em 7 checks (são 14), omite `lib/home`, `ecossistema`, `facets`, `flows`, `decisor` e `routes`, trata a "Wave B" como futura e não cita Playwright, áreas de teste nem o release por tag.
 - Há um único ADR (0001). Decisões estruturais sem registro: Astro com ilhas, pipeline de Markdown próprio, Mermaid vendorizado, Ecossistema 3D, API estática como contrato, testes por área, release por tag, rádio sem cookies.
 - `docs/` é plana e mistura produto (`prd`, `use-cases`, `site-map`), referência (`content-contract`, `i18n`, `domain-model`), operação (`publishing`, `governance`, `guide-browser-tests`) e registros (`reviews/`, `spike-fluxos/`, `backlog/`, `dividas-tecnicas`). Quatro documentos estão em inglês (`architecture`, `i18n`, `publishing`, `pages`), os demais em português.
 
@@ -83,7 +83,7 @@ Specs e backlog (tarefas abertas que já existem no código):
 - THE `site/src/` SHALL organizar o código por área (home, fluxos, catálogo, ecossistema, jornadas, nota, som, busca), cada área com seus componentes, ilha, renderizadores, estilos e lógica pura, e uma API pública em `index.ts`.
 - THE peças usadas por mais de uma área (cabeçalho, rodapé, palco de fundo, diagrama, lista com busca, template de HTML, i18n, tokens e estilos de base) SHALL ficar em uma pasta de compartilhados.
 - THE repositório SHALL ter um mapa de componentes (`docs/arquitetura/componentes.md`) com cada módulo de `lib/`, cada área e cada componente compartilhado: responsabilidade, API pública, quem usa e onde estão os testes. Um teste SHALL falhar quando uma área ou módulo novo não estiver no mapa.
-- THE nomes de pasta SHALL seguir uma regra escrita em `docs/domain-model.md`: termo do domínio em português (como `fluxos`, `catalogo`, `palco`), termo técnico genérico em inglês (como `render`, `i18n`, `styles`, `components`, `client`, `shared`).
+- THE nomes de pasta SHALL seguir uma regra escrita em `docs/arquitetura/modelo-de-dominio.md`: termo do domínio em português (como `fluxos`, `catalogo`, `palco`), termo técnico genérico em inglês (como `render`, `i18n`, `styles`, `components`, `client`, `shared`).
 - A regra vale para o código. As pastas de `docs/` seguem o idioma da documentação.
 - THE arquivos acima de 500 linhas SHALL ser divididos por responsabilidade; o renderizador de entidade SHALL ter um módulo por grupo de tipo (estratégia por tipo) no lugar do `SPEC` único.
 - THE mudança de pastas SHALL preservar o histórico (`git mv`), as rotas e o HTML publicado.

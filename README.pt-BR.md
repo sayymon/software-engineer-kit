@@ -37,7 +37,7 @@ npm run guide -- decidir --objetivo <id> --notas notas.yaml
 
 ### Como o código está organizado
 
-O código segue os contextos da navegação do site, com o mesmo nome da URL ([ADR 0008](docs/adr/0008-codigo-organizado-por-contexto.md)). Para quem vem de Java:
+O código segue os contextos da navegação do site, com o mesmo nome da URL ([ADR 0008](docs/arquitetura/adr/0008-codigo-organizado-por-contexto.md)). Para quem vem de Java:
 
 | Aqui | Em Java |
 |---|---|
@@ -71,7 +71,7 @@ O mapeamento por pasta fica em `REUSE.toml`. Arquivos de código novos levam o c
 4. Os checks obrigatórios rodam sozinhos: `build-test`, `dependency-review`, `npm-audit`, `codeql`, `secret-scan`, `public-terms`, `reuse` e `actionlint`.
 5. O PR precisa da revisão do responsável pelo código (CODEOWNERS: @sayymon). O merge é por squash.
 
-`main` não aceita push direto. Traduções entram como arquivos em `content/en`, como descrito em [CONTRIBUTING.md](CONTRIBUTING.md) e `docs/i18n.md`. Regras de conduta: [CODE_OF_CONDUCT.pt-BR.md](CODE_OF_CONDUCT.pt-BR.md). Vulnerabilidades: [SECURITY.md](SECURITY.md).
+`main` não aceita push direto. Traduções entram como arquivos em `content/en`, como descrito em [CONTRIBUTING.md](CONTRIBUTING.md) e `docs/arquitetura/i18n.md`. Regras de conduta: [CODE_OF_CONDUCT.pt-BR.md](CODE_OF_CONDUCT.pt-BR.md). Vulnerabilidades: [SECURITY.md](SECURITY.md).
 
 ## Fluxo de release
-Somente o responsável cria releases, com tags SemVer (`vX.Y.Z`) em commits que já estão em `main`. O push da tag dispara o workflow `release`, que confere o autor e a tag, roda validação, testes, build e smoke, cria o GitHub Release com notas geradas e o zip do site, e publica o GitHub Pages a partir da release. Um merge em `main` não publica o site. Detalhes em `docs/pages.md` e `docs/governance.md`.
+Somente o responsável cria releases, com tags SemVer (`vX.Y.Z`) em commits que já estão em `main`. O push da tag dispara o workflow `release`, que confere o autor e a tag, roda validação, testes, build e smoke, cria o GitHub Release com notas geradas e o zip do site, e publica o GitHub Pages a partir da release. Um merge em `main` não publica o site. Detalhes em `docs/operacao/github-pages.md` e `docs/operacao/governanca.md`.

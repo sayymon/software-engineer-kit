@@ -1,6 +1,6 @@
 # Mapa de componentes
 
-Estado atual e destino do código de `lib/` e `site/src/`, pela organização em contextos do [ADR 0008](../adr/0008-codigo-organizado-por-contexto.md). Levantado em 2026-12-03 sobre a `main` (`55219060`), com o dono (tarefa 4.1 da spec `arquitetura-e-organizacao`). Este arquivo é mantido à mão e muda no mesmo PR que move ou cria um componente.
+Estado atual e destino do código de `lib/` e `site/src/`, pela organização em contextos do [ADR 0008](adr/0008-codigo-organizado-por-contexto.md). Levantado em 2026-12-03 sobre a `main` (`55219060`), com o dono (tarefa 4.1 da spec `arquitetura-e-organizacao`). Este arquivo é mantido à mão e muda no mesmo PR que move ou cria um componente.
 
 ## Regra de dependência
 
