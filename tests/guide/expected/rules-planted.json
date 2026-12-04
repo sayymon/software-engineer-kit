@@ -336,7 +336,7 @@
    "item_id": "dvt_orq_c5",
    "message": "as saídas de 'dvt_orq_c5' não casam com os retornos da raia 'com_pub': sobram ['falha_na_publicacao']",
    "nivel": "erro",
-   "path": "decisoes[462].proximo"
+   "path": "decisoes[468].proximo"
   }
  ],
  "RAIA_SEM_INICIO and ORFA": [
