@@ -3,6 +3,7 @@
 // values already extracted) and `api/facets.json` (Facet definitions, values and base counts). The client builds the controls and
 // runs the filter engine (`lib/catalog/facets/filtrar.ts`) from these two files, without reprocessing schemas or the full `api/index.json`.
 // Facets come from the shape of `schema/json/*.json` (`derivarFacetas`); no field name is fixed here.
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import { join } from 'node:path';
 import { construirIndice, derivarFacetas, type DefinicaoDeFaceta, type EntidadeFacetavel, type IndiceDeFacetas } from '@lib/catalog/facets';
 import { FACETAS_DECLARADAS } from '@lib/catalog/facets/declaradas';
@@ -190,7 +191,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
         ...(row.url ? { urlExterna: row.url } : {}),
         ...(row.empresa ? { empresa: row.empresa } : {}),
         ...((row as { nota?: string }).nota ? { resumo: (row as { nota?: string }).nota } : {}),
-        preco: precoDosPlanos(ctx.planos?.get(row.id)) ?? 'não verificado',
+        preco: precoDosPlanos(ctx.planos?.get(row.id)) ?? NAO_VERIFICADO,
         facetas,
         ...(companyPage ? { atalhos: [{ tipo: 'empresa' as const, id: companyPage.id, nome: companyPage.nome, url: ctx.href(companyPage.route) }] } : {}),
       };
@@ -208,7 +209,7 @@ export function catalogJson(ctx: Ctx): CatalogoApi {
       tipo: page.tipo,
       url: ctx.href(page.route),
       ...(empresaNome ? { empresa: empresaNome } : {}),
-      ...(page.tipo === 'ferramenta' ? { preco: precoDosPlanos(ctx.planos?.get(page.id)) ?? 'não verificado' } : {}),
+      ...(page.tipo === 'ferramenta' ? { preco: precoDosPlanos(ctx.planos?.get(page.id)) ?? NAO_VERIFICADO } : {}),
       facetas: f,
       ...(page.tipo === 'ferramenta' ? { atalhos: atalhosDeFerramenta(page.id) } : {}),
     };

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import type { LoadedEntity } from '@lib/kit';
-import { UNVERIFIED } from '@lib/catalog/schema/licenca';
+import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import { fail, na, ok, type Check } from '../types';
 
 /** The license notes the kit must carry: note id to the exact SPDX identifier from spdx.org. */
@@ -84,7 +84,7 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
     }
     for (const k of ['aprovacaoOSI', 'aprovacaoFSF'] as const) {
       const v = note.data[k];
-      if (typeof v !== 'boolean' && v !== UNVERIFIED) problems.push(`${where}: ${k} must be true, false or "${UNVERIFIED}"`);
+      if (typeof v !== 'boolean' && v !== NAO_VERIFICADO) problems.push(`${where}: ${k} must be true, false or "${NAO_VERIFICADO}"`);
     }
     const url = String(note.data.website ?? '');
     try {
@@ -100,7 +100,7 @@ export function checkLicenses(entities: LoadedEntity[]): string[] {
     const ids = (note.data.fonte_ids as string[] | undefined) ?? [];
     for (const f of fontes) if (!ids.includes(f.id)) problems.push(`${where}: source ${f.id} is missing from fonte_ids`);
     for (const t of strings(note))
-      if (HEDGES.test(t) && !t.includes(UNVERIFIED)) problems.push(`${where}: a guess without the "${UNVERIFIED}" marker: "${t.slice(0, 80)}"`);
+      if (HEDGES.test(t) && !t.includes(NAO_VERIFICADO)) problems.push(`${where}: a guess without the "${NAO_VERIFICADO}" marker: "${t.slice(0, 80)}"`);
   }
   // Decision guide with the visible legal notice, and the kit's own license choice.
   const guide = entities.find((e) => e.id === DECISION_GUIDE_ID);
