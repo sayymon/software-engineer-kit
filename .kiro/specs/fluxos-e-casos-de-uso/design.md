@@ -13,6 +13,11 @@
 | D7 | Funcionalidade vira nota com definição e lista de quem a usa; as de uso único passam por decisão (manter, fundir, promover) | 8 de 27 só têm 1 uso: ou são específicas demais ou faltam outros casos |
 | D8 | Conteúdo editorial sai como proposta em rascunho; quem aprova é o dono (ADRs e revisões seguem `adrs-escritos-com-o-dono`) | Texto de orientação é opinião de autor |
 
+| D9 | Subtarefa segue o molde das calibradas: `papel`, `entradas`, `saidas`, `categorias_ferramenta` ou `sem_ferramenta`, `tecnicas` e `exemplo`; vem junto com o playbook da tarefa, no mesmo PR | Evita playbook e subtarefas desencontrados |
+| D10 | Gate novo só entra por tabela aprovada (R3B.3); a tabela sai de uma varredura por demanda com as 6 perguntas de R3B.1 | Gate muda o caminho do fluxo, é decisão de autor |
+| D11 | Artefato que falta nasce no catálogo (id, `tipo`, `subtipo`, descrição, exemplo) no mesmo PR da tarefa que o usa | O check de rastreabilidade só fecha com o artefato existindo |
+| D12 | Categoria de ferramenta que falta vira item da spec `expandir-catalogo-ferramentas`, não improviso no nó | Uma nota, um tipo |
+
 ## Riscos
 - Volume: 9 demandas por vezes dezenas de nós. Mitigação: PR por demanda e molde aprovado na primeira.
 - Mudança de ids dos casos de uso quebra links. Mitigação: D6 e teste de links.

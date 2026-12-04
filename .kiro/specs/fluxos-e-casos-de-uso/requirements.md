@@ -9,6 +9,9 @@ O dono pediu mudar o foco dos preços para o que mais enriquece o kit: os fluxos
 - 12 demandas, 403 nós, 101 tarefas e 102 chamadas. Das 243 tarefas dos playbooks, todas têm resumo e exemplo, mas só 155 têm "fazer" e 93 têm "evitar". `seguranca` e `spike` têm 0 playbooks com "fazer"; `chore`, `descontinuacao`, `infraestrutura`, `migracao`, `teste_qa` e `documentacao` têm quase tudo vazio (de 1 a 7 perguntas por demanda, contra 126 em `feature`).
 - Nenhum nó cita uma ferramenta concreta (`ferramentas`: 0). Só 45 nós têm categoria de ferramenta e 53 têm técnica. Entradas e saídas de artefato existem em 171 e 150 nós, mas as 9 demandas novas têm 2 a 9 nós com entrada.
 - Só `feature` tem nós públicos (20); as 11 demandas restantes estão em rascunho.
+- Subtarefas: as 3 demandas calibradas têm 175 subtarefas (todas com `papel` e saída, 140 com entrada, 145 com categoria de ferramenta e 115 com técnica); as 9 demandas novas têm 33 tarefas e **nenhuma subtarefa**, com `papel` só no nível da tarefa.
+- Gates (nós `bifurcacao`): 40 no total, todos com `papel`, mas só 20 com `apoio`, 17 com `consultado` e 11 com saída. `documentacao`, `infraestrutura`, `migracao` e `teste_qa` não têm nenhum gate; `chore`, `descontinuacao` e `divida_tecnica` têm um cada.
+- RACI: `consultado` aparece em 5 das 33 tarefas das demandas novas e `informado` em 1; nas calibradas o RACI vive nas subtarefas.
 - 75 casos de uso: 47 sem `funcionalidadesNecessarias` (27 funcionalidades distintas no total, 8 usadas uma vez) e 15 sem categorias. 32 casos são nomeados por setor e porte (`industria_media_empresa`), o que mistura dois eixos num mesmo tipo: o que se quer fazer e para quem.
 
 ## Requirements
@@ -23,10 +26,22 @@ O dono pediu mudar o foco dos preços para o que mais enriquece o kit: os fluxos
 3. THE demanda SHALL continuar `publico: false` até a revisão humana registrada em `docs/reviews/`.
 
 ### Requirement 3: Tarefa, artefato, técnica e ferramenta ligados (Frente B)
-1. THE tarefa SHALL declarar o que consome e o que produz (artefato) e quais técnicas aplica; quando o artefato existe no catálogo, a referência SHALL ser por id.
+1. THE tarefa e a subtarefa SHALL declarar o que consomem e o que produzem (artefato) e quais técnicas aplicam; quando o artefato existe no catálogo, a referência SHALL ser por id; artefato novo SHALL nascer no catálogo de artefatos com `tipo` e `subtipo`.
 2. THE tarefa SHALL apontar categorias de ferramenta; as ferramentas concretas SHALL vir pelas categorias e pelos casos de uso, nunca por lista copiada no nó (uma nota, um tipo).
 3. WHEN um artefato for produzido por uma tarefa e não for consumido por nenhuma, ou consumido sem ser produzido, o `validate` SHALL avisar (rastreabilidade quebrada), sem bloquear no começo.
 4. A página da tarefa SHALL mostrar a cadeia entrada, técnica, ferramenta e saída a partir desses elos.
+
+### Requirement 3A: Subtarefas e RACI completos (Frente B)
+1. WHEN uma demanda for fechada, ENTÃO toda tarefa SHALL ter subtarefas, e toda subtarefa SHALL declarar `papel` (responsável), as entradas e saídas de artefato e as categorias de ferramenta possíveis (ou `sem_ferramenta` com o motivo).
+2. THE subtarefa SHALL ser a menor unidade que um papel executa em uma sentada; a tarefa que couber em uma só fica sem subtarefa extra, para não inflar.
+3. THE RACI SHALL seguir `docs/content-contract.md`: `papel` (R), `apoio`, `consultado`, `informado` (vindo das comunicações, sem outra letra no mesmo item) e `aprova` só em gate de qualidade; os avisos `SEM_PAPEL`, `RACI_CONFLITO`, `APROVA_FORA_DE_GATEWAY` e `APROVA_REDUNDANTE` SHALL ficar zerados nas demandas fechadas.
+4. THE categorias de ferramenta da subtarefa SHALL ser as que o catálogo realmente tem; WHEN faltar categoria para uma tarefa real, o gap SHALL ser registrado para a spec `expandir-catalogo-ferramentas`, e a ferramenta concreta nunca entra no nó.
+
+### Requirement 3B: Gates que faltam (Frente B)
+1. THE revisão SHALL procurar, em cada demanda, decisões que o fluxo hoje assume sem gate: aprovação de escopo, prontidão (DoR), qualidade e segurança antes de entregar, janela crítica, rollback e orçamento.
+2. EACH gate novo SHALL ter pergunta clara, `papel` que decide, `apoio` e `consultado`, entradas (a evidência que a decisão consulta), saída quando o resultado vira artefato, `aprova` quando for gate de qualidade e o que acontece em cada ramo (inclusive o retorno).
+3. THE proposta de gate SHALL ser uma tabela (demanda, onde entra, pergunta, papéis, evidência, ramos, motivo) aprovada pelo dono antes de entrar no YAML, porque gate muda o fluxo.
+4. THE demandas sem gate (`documentacao`, `infraestrutura`, `migracao`, `teste_qa`) SHALL ser avaliadas primeiro, e a conclusão "não precisa de gate" SHALL ser registrada com motivo.
 
 ### Requirement 4: Casos de uso reclassificados (Frente C)
 1. THE caso de uso SHALL descrever o que se quer fazer; setor e porte SHALL ser atributos (`segmentos`, `porte`), não parte do nome nem do id.

@@ -2,7 +2,9 @@
 
 - [ ] 1. `npm run relatorio:fluxos` com a medição de 2026-12-03 como linha de base _(R1)_
 - [ ] 2. Elos tarefa, artefato, técnica e categoria de ferramenta: aviso de rastreabilidade no `validate` e cadeia na página da tarefa _(R3)_
-- [ ] 3. Molde: enriquecer `seguranca` e aprovar com o dono (tom, tamanho, exemplo) _(R2, R5.2)_
+- [ ] 2b. `relatorio:fluxos` passa a medir também subtarefas por tarefa, RACI (`papel`, `apoio`, `consultado`, `informado`, `aprova`) e gates por demanda _(R1, R3A, R3B)_
+- [ ] 2c. Varredura de gates que faltam nas 12 demandas e tabela de proposta para o dono aprovar, começando por `documentacao`, `infraestrutura`, `migracao` e `teste_qa` _(R3B)_
+- [ ] 3. Molde: enriquecer `seguranca` (playbooks, perguntas, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R3A, R5.2)_
 - [ ] 4. Enriquecer `spike` _(R2)_
 - [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
 - [ ] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
@@ -10,4 +12,5 @@
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_
 - [ ] 9. Aplicar a reclassificação aprovada (renomeação com redirecionamento no `ids.lock.json`) _(R4.1, R4.2)_
 - [ ] 10. Completar funcionalidades e categorias dos casos sem elas, e definir cada funcionalidade _(R4.3, R4.4)_
+- [ ] 10b. Registrar na `expandir-catalogo-ferramentas` as categorias de ferramenta que as subtarefas pedirem e o catálogo não tiver _(R3A.4, D12)_
 - [ ] 11. Transformar o aviso de rastreabilidade em erro nas demandas fechadas _(R3.3, D5)_
