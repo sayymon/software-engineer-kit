@@ -3,7 +3,8 @@
 ## Tasks
 
 - [ ] 1. Marcador único `NAO_VERIFICADO` em `lib/common/verificacao.ts`, com as cinco constantes e os literais trocados. Build idêntico. _Requirement 1_
-- [ ] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
+- [x] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
+  - Evidência: 2026-12-04. `git mv` da tabela; `tools/migrate-attrs/` não existe mais; o teste do check ficou. Com `precoMedio: 10` plantado numa ferramenta, o `validate` falha com `o campo 'precoMedio' foi removido`. Nada em `site/src` importa `@lib/catalog`, então o build não muda.
 - [ ] 3. Remover o endpoint `api/home/jornadas.json`, as funções mortas da Home antiga e a `matrizTable`, com os testes delas. `api.md` com a exceção registrada, DT-10 paga. Build: só os dois `home/jornadas.json` a menos. _Requirements 3, 5.2_
 - [ ] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
 - [ ] 5. DT-20 aberta renumerada para DT-27, referência em `lacunas-do-catalogo-e-fundamentos` atualizada. _Requirement 5.1_

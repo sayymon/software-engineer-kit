@@ -27,7 +27,7 @@ The Zod schemas of each context (`lib/flows/schema`, `lib/catalog/schema`, `lib/
 - A relation is named after the target type, in the plural (`categorias`, `ferramentas`, `padroes`, `casosDeUso`). A suffix appears only when the meaning changes (`funcionalidadesNecessarias`, `modelosAvaliados`).
 - A name never holds links in some notes and free text in others (`casosDeUso` is a relation; free sentences are `exemplosDeUso`).
 - Catalog filters come only from `lib/catalog/facets/declaradas.ts`.
-- Replaced names live in `tools/migrate-attrs/rules.ts`; the `atributos` check refuses them.
+- Replaced names live in `lib/catalog/atributos.ts`; the `atributos` check refuses them.
 
 ## Skills
 
