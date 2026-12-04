@@ -6,6 +6,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
+### DT-26 · Sem comando para regerar as saídas gravadas do guia
+- **Prioridade:** média
+- **Observado em:** 2026-12-04, tarefa 3.4 da spec `arquitetura-e-organizacao` (guia de engenharia)
+- **Evidência:** toda mudança intencional no YAML do guia faz falhar 4 testes de paridade (`tests/guide/catalogos.test.ts` e `tests/guide/oracle-parity.test.ts`) até que `tests/guide/expected/` seja atualizado. Não há comando no repositório. Os PRs da spec `fluxos-e-casos-de-uso` (#124, #126 e #127) regeram os arquivos com um teste Vitest temporário, não commitado, e mudam mais de 10 mil linhas por PR. Sem a ordenação de chaves e o indent de 1 espaço, o diff vira formatação.
+- **Proposta:** `npm run guide:expected`, que regera `parity.json`, `defects-*.json`, `rules-planted.json` e `rastreio.json` no formato estável e imprime um resumo do diff (o que mudou por demanda e por coleção). A sessão que enriquece o guia já tem o script e pode trazê-lo para `tools/`.
+
 ### DT-01 · CI roda só as áreas afetadas pelo PR
 - **Prioridade:** média
 - **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)

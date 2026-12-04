@@ -1,6 +1,6 @@
 # Documentação
 
-Organizada pelo que você quer fazer. Para rodar o projeto e contribuir, comece pelo [README](../README.pt-BR.md) e pelo [CONTRIBUTING](../CONTRIBUTING.md).
+Organizada pelo que você quer fazer. Para rodar o projeto e mexer no conteúdo, comece por [como trabalhar no kit](operacao/como-trabalhar-no-kit.md).
 
 ## Produto: o que o kit é e para quem
 
@@ -26,6 +26,8 @@ Organizada pelo que você quer fazer. Para rodar o projeto e contribuir, comece 
 
 | Documento | O que tem |
 |---|---|
+| [como-trabalhar-no-kit.md](operacao/como-trabalhar-no-kit.md) | Rodar, ver o preview, adicionar conteúdo e testar antes do pull request |
+| [guia-de-engenharia.md](operacao/guia-de-engenharia.md) | Editar uma demanda do guia, validar e ver a página |
 | [publicacao.md](operacao/publicacao.md) | Como uma versão chega ao ar |
 | [github-pages.md](operacao/github-pages.md) | Configuração do GitHub Pages |
 | [governanca.md](operacao/governanca.md) | Proteção da `main`, checks obrigatórios e permissões |
