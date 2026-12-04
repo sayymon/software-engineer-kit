@@ -42,7 +42,7 @@ test('o mapa da tarefa liga pergunta, técnica, registro e ferramentas, e as sub
   const cartao = secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st7"]');
   await expect(cartao).toContainText('Há dados disponíveis');
   await expect(cartao.locator('a', { hasText: 'PostHog' })).toHaveAttribute('href', /\/tools\/catalog\/posthog\/$/);
-  await expect(secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st5"]')).toContainText('nenhuma ferramenta');
+  await expect(secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st5"]')).toContainText('Análise de uso do produto');
 });
 
 test('a visão geral traz a linha da demanda e a estratégia de branch; as raias não têm vista extra', async ({ page }) => {
