@@ -9,6 +9,7 @@
   - Feito em `seguranca`: 10 tarefas e gates reescritos, 6 nós novos (4 gates e 2 tarefas), 3 artefatos novos, 25 perguntas-chave, 22 subtarefas. Falta a aprovação do dono sobre tom e tamanho, A separação de `cf_seguranca_de_codigo` e `cf_documentacao_e_diagramas` foi feita no PR seguinte.
 - [x] 4. Enriquecer `spike` _(R2)_
 - [ ] 5. Enriquecer `chore`, `infraestrutura` e `teste_qa` _(R2)_
+  - `chore` feita. Faltam `infraestrutura` e `teste_qa`.
 - [ ] 6. Enriquecer `documentacao`, `descontinuacao`, `migracao` e `divida_tecnica` _(R2)_
 - [ ] 7. Fechar `feature`, `bug` e `incidente` (campos "fazer" e "evitar" que faltam) _(R2)_
 - [ ] 8. Tabela de reclassificação dos 75 casos de uso e das 27 funcionalidades, para o dono aprovar _(R4.2, R4.4)_

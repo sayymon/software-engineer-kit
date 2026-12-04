@@ -61,22 +61,65 @@ decisoes:
   - id: cho_ent_t1
     raia: cho_ent
     tipo: tarefa
-    rotulo: Descrever a tarefa e o critério de pronto
+    rotulo: "Descrever a tarefa e o critério de pronto"
     condicao: ''
     proximo:
-      - para: cho_ent_g1
-        condicao: ''
+    - para: cho_ent_g1
+      condicao: ''
     estado: {}
-    saidas:
-      - descricao_da_tarefa
-    papel: dev
-    apoio: [tech_lead]
+    saidas: [descricao_da_tarefa]
+    subtarefas:
+      - id: cho_ent_t1_st1
+        categorias_ferramenta: [cf_seguranca_de_dependencias]
+        rotulo: "Levantar o que será feito e o que isso alcança"
+        papel: dev
+        apoio: [tech_lead]
+        saidas: [descricao_da_tarefa]
+        tecnicas:
+          - tecnica: tec_analise_de_dependencias
+            uso: recomendada
+            porque: "mostra todos os serviços que dependem do que vai mudar"
+        exemplo: "Atualizar a biblioteca de datas da versão 4.2 para a 4.5; ela é usada por 6 serviços."
+        status: rascunho
+      - id: cho_ent_t1_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Escrever por que agora e o que acontece se esperar"
+        papel: dev
+        apoio: [tech_lead]
+        entradas: [descricao_da_tarefa]
+        saidas: [descricao_da_tarefa]
+        tecnicas:
+          - tecnica: tec_classes_de_servi_o
+            uso: recomendada
+            porque: "diz se a tarefa tem prazo firme ou cabe na fila normal"
+        exemplo: "A 4.2 sai de suporte no fim do mês e a varredura já avisa de uma falha conhecida."
+        status: rascunho
+      - id: cho_ent_t1_st3
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Definir o critério de pronto"
+        papel: dev
+        entradas: [descricao_da_tarefa]
+        saidas: [descricao_da_tarefa]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: obrigatoria
+            porque: "sem critério ninguém sabe quando a chore termina"
+        exemplo: "Pronto quando os 6 serviços compilam, a suíte passa e nenhuma chamada a datas mudou de resultado."
+        status: rascunho
+      - id: cho_ent_t1_st4
+        sem_ferramenta: true
+        rotulo: "Conferir se há sinal de que não é uma chore"
+        papel: tech_lead
+        consultado: [arquiteto]
+        entradas: [descricao_da_tarefa]
+        saidas: [descricao_da_tarefa]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: obrigatoria
+            porque: "a lista de sinais evita enquadrar mudança de comportamento como rotina"
+        exemplo: "A 4.5 muda o formato de data devolvido por uma função usada em relatório: vira migração, não chore."
+        status: rascunho
     playbook: pb_cho_ent_t1
-    categorias_ferramenta: [cf_rastreio_de_tarefas]
-    tecnicas:
-    - tecnica: tec_criterios_aceitacao
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para descrever a tarefa e o critério de pronto"
     status: rascunho
     publico: false
   - id: cho_ent_g1
@@ -418,9 +461,18 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_cho_ent_t1
-    exemplo: "Dev entrega Descrição da tarefa. Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: 'Descrever a tarefa e o critério de pronto. Entrega: card com o que fazer, por que agora e como saber que terminou.'
-    perguntas_chave: [pq_cho_ent_t1_1]
+    exemplo: "Atualizar a biblioteca de datas da versão 4.2 para a 4.5; ela é usada por 6 serviços. A 4.2 sai de suporte no fim do mês e a varredura já avisa de uma falha conhecida. Pronto quando os 6 serviços compilam, a suíte passa e nenhuma chamada a datas mudou de resultado. A 4.5 muda o formato de data devolvido por uma função usada em relatório: vira migração, não chore."
+    resumo: "Objetivo: descrever a tarefa operacional e o critério de pronto, e confirmar que ela é rotina e não uma mudança de comportamento disfarçada."
+    perguntas_chave: [pq_cho_ent_t1_1, pq_cho_ent_t1_2, pq_cho_ent_t1_3, pq_cho_ent_t1_4]
+    fazer:
+    - "Diga o que será feito e quais serviços isso alcança"
+    - "Escreva por que agora e o que acontece se esperar"
+    - "Defina o critério de pronto antes de começar"
+    - "Confira os sinais de que não é chore"
+    evitar:
+    - "Chamar de chore uma mudança que altera o comportamento para o usuário"
+    - "Tarefa sem critério de pronto"
+    tecnicas: [tec_analise_de_dependencias, tec_classes_de_servi_o, tec_criterios_aceitacao, tec_checklist_revisao]
     status: rascunho
     publico: false
   - id: pb_cho_ent_g1
@@ -579,9 +631,30 @@ celulas:
     publico: false
 perguntas:
   - id: pq_cho_ent_t1_1
+    responde_com: [tec_analise_de_dependencias]
+    registra_em: [descricao_da_tarefa]
+    texto: "O que exatamente será feito, e quais serviços isso alcança?"
+    depende_de: [cho_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_cho_ent_t1_2
+    responde_com: [tec_classes_de_servi_o]
+    registra_em: [descricao_da_tarefa]
+    texto: "Por que agora, e o que acontece se esperar?"
+    depende_de: [cho_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_cho_ent_t1_3
     responde_com: [tec_criterios_aceitacao]
     registra_em: [descricao_da_tarefa]
-    texto: "O que precisa estar claro para descrever a tarefa e o critério de pronto?"
+    texto: "Como saber que terminou?"
+    depende_de: [cho_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_cho_ent_t1_4
+    responde_com: [tec_checklist_revisao]
+    registra_em: [descricao_da_tarefa]
+    texto: "Há sinal de mudança de comportamento, quebra de compatibilidade, consumidores ou invasão?"
     depende_de: [cho_ent_t1]
     status: rascunho
     publico: false
