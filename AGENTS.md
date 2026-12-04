@@ -37,6 +37,7 @@ npm run deps         # fronteiras de import (dependency-cruiser), lista erros e 
 npm run test:browser # Playwright (todas as áreas; medição só com KIT_MEDIR=1)
 npm run test:area -- <área> [--unit | --browser]  # testes de uma área; sem área, lista as áreas
 npm run guide        # CLI do guia
+npm run guide:expected # regera tests/guide/expected/ depois de mudar o guia (formato estável) e mostra o diff
 npm run specs        # regenera o índice das specs (.kiro/specs/README.md)
 npm run ids:lock     # trava no content/ids.lock.json os ids de notas novas
 npm run precos:importar   # lê as APIs oficiais da AWS, da Azure e da GCP (esta exige GCP_BILLING_API_KEY) pelo tools/precos/mapeamento.yaml e compara com os planos (-- --gravar cria só arquivo de produto sem plano; -- --explorar aws|azure|gcp <oferta> <termos separados por |> ajuda a achar a dimensão)
