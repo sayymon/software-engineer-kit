@@ -1,0 +1,30 @@
+# Implementation Plan
+
+## Tasks
+
+### Fase 0: exploração
+
+- [ ] 1. `npm run relatorio:precos -- --mecanismos` (e `--json`) com as cinco perguntas do design, reproduzindo os números da linha de base de 2026-12-04. Teste na área de preços. _Requirement 1_
+- [ ] 2. Conferência na página oficial da amostra de 30 produtos: medida, período, planos públicos e custo à parte, com fonte e data; o que não abrir fica "não verificado". _Requirement 1_
+- [ ] 3. Registro `docs/registros/reviews/precos-exploracao.md` com os números, a amostra e a proposta para as decisões 1 a 6. Revisão do dono. _Requirement 1_
+
+### Fase 1: modelo
+
+- [ ] 4. Schema de plano com a unidade decidida (par ou lista), `sob-consulta`, `cobertura` e `aParte`; `mes` sozinho fora. Schemas JSON regerados. _Requirements 2, 4, 5, 6_
+- [ ] 5. Migração de uma vez dos 1536 planos, com o relatório antes e depois; script apagado no mesmo PR. _Requirement 7_
+- [ ] 6. Check `precos`: observação que carrega medida falha; só gratuito com contratação paga avisa; plano pago sem nome e plano único sem `cobertura` avisam; categoria da lista do requisito 6 sem componente à parte avisa. Casos plantados no `--self-test`. _Requirements 2, 4, 5, 6_
+
+### Fase 2: comparação e exibição
+
+- [ ] 7. `classificar` e `agruparPorPreco` com as classes novas, a chave `medida/periodo` e o plano principal declarado. _Requirements 3, 4_
+- [ ] 8. Página de categoria: "menor preço" só com dois ou mais, bloco "Não comparável", freemium sob consulta separado. Faixa "mais barata" revista. _Requirement 3_
+- [ ] 9. Faceta `faixaPreco`: só assinatura em faixas, "por uso" para o resto, sem fallback de `modeloContratacao`. _Requirements 3, 4_
+- [ ] 10. Página da ferramenta: medida e período, sob consulta, custo à parte, lista parcial. Textos em pt-BR e en. _Requirements 5, 6_
+- [ ] 11. API do catálogo com `unidade` e `comparavel`, contrato em versão nova e `docs/arquitetura/api.md` atualizado. _Requirement 7_
+
+### Fase 3: preenchimento
+
+- [ ] 12. Leitura na página oficial dos planos que a migração deixou "não verificado", começando pelos produtos citados em fluxos e stacks, pela fila de `precos:fila`. _Requirements 5, 7_
+- [ ] 13. No fim: relatório `--mecanismos` sem plano `mes`, sem grupo de um item com selo e sem freemium como gratuito; `Estado: concluída` e `npm run specs`. _Requirement 7_
+
+As tarefas 4 a 13 esperam a revisão do dono na tarefa 3. A 7 depende da 5; 8 a 11 dependem da 7.
