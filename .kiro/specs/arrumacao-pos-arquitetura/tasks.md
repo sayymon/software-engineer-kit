@@ -12,6 +12,7 @@
   - Evidência: 2026-12-04. As três rotas de `api/ecossistema/` importam de `experience/render/api.ts`; `common/render/api.ts` ficou com `index`, `graph` e o endpoint da Home (que sai no grupo 3). Build idêntico ao da `main` (`diff -rq`: 0). Teste do mapa e `validate` passam.
 - [x] 5. DT-20 aberta renumerada para DT-27, referência em `lacunas-do-catalogo-e-fundamentos` atualizada. _Requirement 5.1_
   - Evidência: 2026-12-04. Nenhum número de dívida aparece duas vezes (`grep -o "^### DT-[0-9]*" | sort | uniq -d` vazio). A DT-20 paga (ciclos), citada no ADR 0008, manteve o número.
-- [ ] 6. No fim: `Estado: concluída` e `npm run specs`. _Requirement 6_
+- [x] 6. No fim: `Estado: concluída` e `npm run specs`. _Requirement 6_
+  - Evidência: 2026-12-04. Grupos 1 a 5 nos PRs #138, #139, #140, #141 e #142, cada um com `validate`, suíte e build comparado com a `main`. A única diferença de build da spec inteira é a ausência de `api/home/jornadas.json`, além do hash do bundle dos fluxos no grupo 1.
 
 Os grupos 1, 2, 4 e 5 são independentes. O 3 vem depois do 1, porque mexe em `lib/journeys/jornadas.ts`, que também perde a constante.
