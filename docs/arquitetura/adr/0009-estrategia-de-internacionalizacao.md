@@ -1,7 +1,7 @@
 # ADR 0009: Estratégia de internacionalização
 
 - Status: aceita. A tradução do conteúdo fica para a spec de internacionalização, com a participação do dono.
-- Data da decisão: modelo de overlay na fundação, antes de 2026-11-24 (`docs/i18n.md`). Regra de nomes decidida pelo dono em 2026-12-01 e revista no ADR 0008. Registrada em 2026-12-02.
+- Data da decisão: modelo de overlay na fundação, antes de 2026-11-24 (`docs/arquitetura/i18n.md`). Regra de nomes decidida pelo dono em 2026-12-01 e revista no ADR 0008. Registrada em 2026-12-02.
 - Escrito por: o agente, revisado pelo dono
 
 ## Contexto

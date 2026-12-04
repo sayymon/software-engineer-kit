@@ -15,7 +15,7 @@ Thanks for helping. Contributions go through Pull Requests.
 Required checks: `build-test`, `dependency-review`, `npm-audit`, `codeql`, `secret-scan`, `public-terms`, `reuse`, `actionlint`.
 
 ### Contributing an English translation
-`content/pt-BR/**` is the source. An English overlay lives at the same relative path under `content/en/**` and carries only the translatable fields plus `source_hash`. Read `docs/i18n.md` for the overlay format and the field list. Keep ids and structural fields out of the overlay. `npm run validate` flags a stale overlay when the pt-BR source changes.
+`content/pt-BR/**` is the source. An English overlay lives at the same relative path under `content/en/**` and carries only the translatable fields plus `source_hash`. Read `docs/arquitetura/i18n.md` for the overlay format and the field list. Keep ids and structural fields out of the overlay. `npm run validate` flags a stale overlay when the pt-BR source changes.
 
 ### Rules of the repository
 - Keep the repository free of personal data, absolute local paths, email addresses and secrets. The `public-terms` check enforces this.
@@ -36,7 +36,7 @@ Obrigado por ajudar. Toda contribuição entra por Pull Request.
 Checks obrigatórios: `build-test`, `dependency-review`, `npm-audit`, `codeql`, `secret-scan`, `public-terms`, `reuse`, `actionlint`.
 
 ### Contribuir com uma tradução para inglês
-`content/pt-BR/**` é a fonte. A camada em inglês fica no mesmo caminho relativo em `content/en/**` e traz apenas os campos traduzíveis mais `source_hash`. Leia `docs/i18n.md` para o formato e a lista de campos. Mantenha ids e campos estruturais fora da camada. O `npm run validate` sinaliza uma tradução desatualizada quando a fonte pt-BR muda.
+`content/pt-BR/**` é a fonte. A camada em inglês fica no mesmo caminho relativo em `content/en/**` e traz apenas os campos traduzíveis mais `source_hash`. Leia `docs/arquitetura/i18n.md` para o formato e a lista de campos. Mantenha ids e campos estruturais fora da camada. O `npm run validate` sinaliza uma tradução desatualizada quando a fonte pt-BR muda.
 
 ### Regras do repositório
 - Mantenha o repositório livre de dados pessoais, caminhos locais absolutos, emails e segredos. O check `public-terms` garante isso.

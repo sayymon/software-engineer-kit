@@ -180,6 +180,6 @@ A medição que sustenta o mapa:
 #### Acceptance Criteria
 
 1. THE lacunas não executadas SHALL aparecer em `tasks.md` com prioridade e motivo.
-2. THE dívida estrutural que sobrar SHALL ser registrada em `docs/dividas-tecnicas.md`, com data e evidência.
+2. THE dívida estrutural que sobrar SHALL ser registrada em `docs/registros/dividas-tecnicas.md`, com data e evidência.
 3. THE referências `tabela:` restantes SHALL ser contadas no fechamento e comparadas com as 337 da medição inicial.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Applies the GitHub settings described in docs/governance.md.
+# Applies the GitHub settings described in docs/operacao/governanca.md.
 # DRY-RUN by default: prints every API call. Pass --apply to run them.
 # Usage: bash tools/github/apply-settings.sh [--apply] [--repo owner/name]
 set -euo pipefail

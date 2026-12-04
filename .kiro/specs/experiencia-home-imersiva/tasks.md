@@ -30,7 +30,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 - [x] 1.3 Criar o Palco e o spike de desempenho (site/src/home/palco.ts; o spike não foi registrado)
   - `site/src/home/palco.ts`: um renderer, câmera, laço com pausa por visibilidade, resize e descarte
   - `lib/home/qualidade.ts` e regra de descer de nível por tempo de quadro (testes: só desce)
-  - Spike: 2.400 partículas com morph entre dois layouts sob rolagem. Medir quadros por segundo e primeiro quadro em hardware de referência. Registrar em `docs/reviews/home-imersiva-spike.md`
+  - Spike: 2.400 partículas com morph entre dois layouts sob rolagem. Medir quadros por segundo e primeiro quadro em hardware de referência. Registrar em `docs/registros/reviews/home-imersiva-spike.md`
   - Se ficar abaixo de 30 quadros por segundo, parar e revisar o design
   - _R7.5 a R7.7, R7.9; propriedades 8 e 9; D1, D6_
 - [x] 1.4 Implementar as partículas em morph
@@ -89,10 +89,10 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
   - _R10.1 a R10.5_
 - [x] ~~4.3 Orçamento de desempenho no CI~~ (movida para DT-16)
   - Falhar acima de 60 kB de JavaScript inicial, 450 kB adiado, 10 kB do `jornadas.json` ou 3,0 s no primeiro quadro
-  - Registrar a linha de base em `docs/reviews/home-imersiva-orcamento.md`
+  - Registrar a linha de base em `docs/registros/reviews/home-imersiva-orcamento.md`
   - _R7.1 a R7.3, R10.7_
 - [x] ~~4.4 Medição local e documentação~~ (a documentação vai para a fase 3 da spec arquitetura-e-organizacao)
-  - Quadros por segundo no hardware de referência, anexados à PR. Atualizar `docs/architecture.md` e `docs/site-map.md`
+  - Quadros por segundo no hardware de referência, anexados à PR. Atualizar `docs/arquitetura/visao-geral.md` e `docs/produto/mapa-do-site.md`
   - Rodar `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e `npm run test:browser`
   - _R7.7_
 
@@ -117,7 +117,7 @@ Conferido em 2026-12-01 contra a `main` (`ad65ade`): ver as anotações em cada 
 
 - **Estado da implementação (branch `feat/ecossistema-3d`):** feitas as tarefas 1.1, 1.2, 1.4, 2.2 a 2.5, 3.1, 3.3, 4.1 e 4.2. As cenas foram revisadas pelo dono (ver "Revisões após a revisão do dono" no design): tema tecnológico, título elétrico, ícones nas demandas, cérebro e livros nas jornadas, termos do catálogo e nenhum menu no topo.
 - **Pendências:** 1.3 (spike formal: o dono mediu cerca de 50 quadros por segundo no nível alto, falta registrar o modelo do equipamento), 2.1 (o título continua em canvas próprio), 3.2 (tooltips por hover e toque nos nós), 4.3 (orçamento no CI) e 4.4 (documentação do site).
-- **Medidas (gzip):** ver `docs/reviews/home-imersiva-orcamento.md`. JavaScript inicial cerca de 4 kB e adiado cerca de 160 kB.
+- **Medidas (gzip):** ver `docs/registros/reviews/home-imersiva-orcamento.md`. JavaScript inicial cerca de 4 kB e adiado cerca de 160 kB.
 
 - **Portão do spike:** a tarefa 1.3 decide se o palco único sustenta o morph. Se não sustentar, o design muda (menos partículas, ou um canvas por Cena) antes da wave 3.
 - **Lacuna de dados:** jornadas e competências não têm ligações hoje. A Cena 4 funciona por área e nível, e a tarefa 2.6 preenche as relações com revisão humana.

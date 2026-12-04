@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Port of the former Python oracle (see docs/guide-browser-tests.md):
+// Port of the former Python oracle (see docs/operacao/testes-no-navegador.md):
 // no g.node may cover the label of a g.cluster (subgraph) in the Visão geral and in the full flow of each demand page (island data-island="flow").
 // Requires a built site: KIT_LOCALES=pt-BR npm run build
 import { expect, test } from '@playwright/test';

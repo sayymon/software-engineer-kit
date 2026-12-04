@@ -21,7 +21,7 @@ As notas do kit têm 155 campos de front matter em 1.594 arquivos, e o Catálogo
 
 ### Requirement 2: Convenção de nomes
 **User Story:** Como quem escreve uma nota, quero saber o nome certo do campo, para não criar um quase igual.
-1. THE `docs/content-contract.md` SHALL descrever a convenção: um nome por conceito; relação nomeada pelo tipo do alvo no plural; sufixo só quando o sentido muda (por exemplo, curadoria `Recomendadas`).
+1. THE `docs/arquitetura/contrato-de-conteudo.md` SHALL descrever a convenção: um nome por conceito; relação nomeada pelo tipo do alvo no plural; sufixo só quando o sentido muda (por exemplo, curadoria `Recomendadas`).
 2. THE campo SHALL ter um só tipo de valor em todos os tipos de nota: relação com wikilink ou texto livre, nunca os dois sob o mesmo nome.
 3. WHEN uma nota usar um nome antigo THEN `npm run validate` SHALL falhar indicando o nome novo.
 

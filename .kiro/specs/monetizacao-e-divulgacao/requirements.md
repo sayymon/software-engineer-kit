@@ -35,4 +35,4 @@ As Fases 6.1 a 6.3 da spec (verificador de termos e exportador da versão públi
 
 ### Origem
 
-Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, tarefas 6.4 a 6.6, requisitos 11.6, 11.7, 11.9 e 12.7. As tarefas 6.1 a 6.3 estão aposentadas no ADR [0001](../../../docs/adr/0001-yaml-como-fonte-unica.md).
+Spec do guia, `.kiro/specs/guia-decisao-engenharia/tasks.md`, tarefas 6.4 a 6.6, requisitos 11.6, 11.7, 11.9 e 12.7. As tarefas 6.1 a 6.3 estão aposentadas no ADR [0001](../../../docs/arquitetura/adr/0001-yaml-como-fonte-unica.md).

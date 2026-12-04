@@ -27,7 +27,7 @@ A Home passa a ser uma narrativa de rolagem com quatro Cenas em tela cheia, dese
 
 ### Referências
 
-- `docs/site-map.md`, `.kiro/specs/experiencia-ecossistema-3d/design.md` (renderizador, cores e formas por tipo, orçamento).
+- `docs/produto/mapa-do-site.md`, `.kiro/specs/experiencia-ecossistema-3d/design.md` (renderizador, cores e formas por tipo, orçamento).
 - `site/src/scripts/hero-title.ts` (shader atual do título).
 - Hubtown (https://hubtown.co.in/): cenas fixas, cena 3D conduzida pelo scroll.
 

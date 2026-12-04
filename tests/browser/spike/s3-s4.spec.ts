@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Spike S3 and S4 (Requirements 20.9, 20.13). Same harness as tests/browser/spike/s1-s2.spec.ts: real Mermaid texts of the
 // `feature` demand (gerarGrafo + gerarDiagramaExpandido), CPU 4x, fresh browser context per run, p95 over the runs.
-// No limit is asserted: the numbers go to docs/spike-fluxos/s3-s4.json.
+// No limit is asserted: the numbers go to docs/registros/spikes/fluxos/s3-s4.json.
 //
 // S3: does the main page keep answering the mouse while Mermaid renders? Cases: Mermaid on the main thread (control of the
 //     problem), Mermaid in a `sandbox="allow-scripts"` iframe (no allow-same-origin) and Mermaid in a Worker (expected: not viable).
@@ -24,7 +24,7 @@ import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flows/mermaid/lim
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, p95, round, throttleCpu } from '../helpers/medicao';
 
-const SAIDA = 'docs/spike-fluxos/s3-s4.json';
+const SAIDA = 'docs/registros/spikes/fluxos/s3-s4.json';
 const DEMANDA = 'feature';
 const RUNS = Number(process.env.SPIKE_RUNS ?? RUNS_PADRAO);
 const RUNS_PESADO = Math.min(RUNS, 3);

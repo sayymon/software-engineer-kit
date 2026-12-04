@@ -1,6 +1,6 @@
 # Contrato da API estática
 
-O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo `SiteIndex` que monta as páginas ([ADR 0005](../adr/0005-api-estatica-como-contrato.md)). Esses arquivos são o contrato do kit com quem consome o conteúdo: as ilhas do site, os agentes de IA e o servidor MCP ([ADR 0012](../adr/0012-conteudo-legivel-por-modelos.md)). A chave de tudo é o id estável (`content/ids.lock.json`). URLs e textos podem mudar sem quebrar o contrato.
+O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo `SiteIndex` que monta as páginas ([ADR 0005](adr/0005-api-estatica-como-contrato.md)). Esses arquivos são o contrato do kit com quem consome o conteúdo: as ilhas do site, os agentes de IA e o servidor MCP ([ADR 0012](adr/0012-conteudo-legivel-por-modelos.md)). A chave de tudo é o id estável (`content/ids.lock.json`). URLs e textos podem mudar sem quebrar o contrato.
 
 ## Endpoints
 

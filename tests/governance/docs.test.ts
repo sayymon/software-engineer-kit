@@ -22,7 +22,7 @@ describe('community files', () => {
       'CODE_OF_CONDUCT.md',
       'CODE_OF_CONDUCT.pt-BR.md',
       'SECURITY.md',
-      'docs/governance.md',
+      'docs/operacao/governanca.md',
       'tools/github/apply-settings.sh',
       '.github/CODEOWNERS',
       '.github/PULL_REQUEST_TEMPLATE.md',
@@ -42,7 +42,7 @@ describe('community files', () => {
   });
 
   it('keeps em dashes out of the community files', () => {
-    for (const f of ['README.md', 'README.pt-BR.md', 'README.en.md', 'CONTRIBUTING.md', 'SECURITY.md', 'docs/governance.md']) {
+    for (const f of ['README.md', 'README.pt-BR.md', 'README.en.md', 'CONTRIBUTING.md', 'SECURITY.md', 'docs/operacao/governanca.md']) {
       expect(read(f), f).not.toContain('\u2014');
     }
   });

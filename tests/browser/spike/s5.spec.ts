@@ -4,12 +4,12 @@
 // of tests/browser/spike/s1-s2.spec.ts and s3-s4.spec.ts (real Modelo_de_Grafo from gerarGrafo, CPU 4x, fresh browser context per
 // run, p95 over the runs):
 //   1. total time (conversion + layout in the worker + SVG generation + DOM insertion) for Visão geral, 5 raias, completo and
-//      completo with Subtarefas, against the Mermaid p95 recorded by S1 (docs/spike-fluxos/s1-s2.json);
+//      completo with Subtarefas, against the Mermaid p95 recorded by S1 (docs/registros/spikes/fluxos/s1-s2.json);
 //   2. mouse response while the prototype renders (target < 100 ms), worker against the layout on the main thread (control);
 //   3. kB gzip (level 9) of the prototype + dagre;
 //   4. visual difference against the Mermaid render of the same set: counts of nodes, edges and clusters, label-overlap,
 //      text overflow, and a coarse pixel comparison of screenshots. The `completo` text is checked against the golden file.
-// No limit is asserted: the numbers go to docs/spike-fluxos/s5.json.
+// No limit is asserted: the numbers go to docs/registros/spikes/fluxos/s5.json.
 //
 // Requires a built site (vendored Mermaid in site/dist/vendor/mermaid): KIT_LOCALES=pt-BR npm run build
 // dagre is NOT a dependency of the kit. Install it outside the repo and point SPIKE_DAGRE_DIR to it:
@@ -28,7 +28,7 @@ import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flows/mermaid/lim
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, gzipBytes, p95, round, throttleCpu } from '../helpers/medicao';
 
-const SAIDA = 'docs/spike-fluxos/s5.json';
+const SAIDA = 'docs/registros/spikes/fluxos/s5.json';
 const DEMANDA = 'feature';
 const RUNS = Number(process.env.SPIKE_RUNS ?? RUNS_PADRAO);
 const RUNS_CONTROLE = Math.min(RUNS, 5);
@@ -37,7 +37,7 @@ const DAGRE_DIR = process.env.SPIKE_DAGRE_DIR ?? join(os.tmpdir(), 'spike-dagre'
 const DAGRE_MIN = join(DAGRE_DIR, 'node_modules', '@dagrejs', 'dagre', 'dist', 'dagre.min.js');
 const VENDOR = 'site/dist/vendor/mermaid/mermaid.min.js';
 const GOLDEN = 'tests/fixtures/mermaid/golden/feature.completo.mmd';
-const S1 = 'docs/spike-fluxos/s1-s2.json';
+const S1 = 'docs/registros/spikes/fluxos/s1-s2.json';
 const ALVO_MS = 100;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -127,7 +127,7 @@ async function prepararBundles() {
     total_menos_projetar_nota:
       'o total inclui `projetar` (lib/flow-graph/expansao.ts), código que a expansão progressiva já leva ao cliente; veja `partes` para a parte de cada módulo isolada',
     partes: Object.fromEntries(Object.entries(partes).map(([k, t]) => [k, tam(t)])),
-    comparacao: 'mermaid.min.js vendorizado: ver `referencia.mermaid_vendorizado_gzip_kb` em docs/spike-fluxos/s1-s2.json',
+    comparacao: 'mermaid.min.js vendorizado: ver `referencia.mermaid_vendorizado_gzip_kb` em docs/registros/spikes/fluxos/s1-s2.json',
   };
 }
 
@@ -360,7 +360,7 @@ test('S5: tempo total (layout no Worker, SVG e DOM) com CPU 4x', async ({ browse
       layout_no_worker_ms: resumo(rodadas.map((r) => r.primeira_visao_geral.layout_no_worker_ms ?? 0)),
     },
     por_conjunto: porConjunto,
-    referencia_mermaid: `p95 de docs/spike-fluxos/s1-s2.json (${S1}), mesmo harness, CPU 4x, 10 execuções; o Mermaid completo roda na thread principal`,
+    referencia_mermaid: `p95 de docs/registros/spikes/fluxos/s1-s2.json (${S1}), mesmo harness, CPU 4x, 10 execuções; o Mermaid completo roda na thread principal`,
   };
   fechar(browser.version());
   expect(rodadas.length).toBeGreaterThan(0);

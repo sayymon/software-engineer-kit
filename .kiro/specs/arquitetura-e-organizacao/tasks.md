@@ -29,11 +29,14 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
   - Evidência: 2026-12-04. `site/src/common/render/html.ts` (`html`, `raw`, `juntar`, `vazio`) com 13 testes; os 9 renderizadores migrados (310 `esc(` a menos); `tests/arquitetura/template-html.test.ts` falha com `esc(` ou `raw` de origem desconhecida plantados. Build: 98 páginas mudam no bruto, 0 depois de normalizar `&#39;` para `'` nos dois lados (decisão do dono: escapar o apóstrofo); API e índice da busca idênticos. A origem temporária `legado` não foi usada.
 
 ### Fase 3: documentação
-- [ ] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
+- [x] 3.1 Reorganizar `docs/` nas quatro pastas com `git mv`, criar `docs/README.md`, atualizar `AGENTS.md`, READMEs e steering. _Requirement 5_
+  - Evidência: 2026-12-04. 37 arquivos movidos com `git mv` (`produto/`, `arquitetura/` com `adr/`, `operacao/`, `registros/`) e referências atualizadas em 85 arquivos, inclusive os testes de medição que gravam em `docs/registros/spikes/fluxos/`. Achado: `pages.md` é a configuração do GitHub Pages, não as páginas do produto, e foi para `operacao/github-pages.md`. Índice em `docs/README.md`.
 - [ ] 3.2 Reescrever a visão geral (`architecture`, em inglês por enquanto, decisão do dono 3) com o estado atual. _Requirement 5_
-- [ ] 3.3 ADRs 0002 a 0009. _Requirement 5_
+- [x] 3.3 ADRs 0002 a 0009. _Requirement 5_
+  - Evidência: escritos em 2026-12-02 e 2026-12-03 com o dono (0002 a 0012), em `docs/arquitetura/adr/`.
 - [ ] 3.4 `docs/operacao/guia-de-engenharia.md`, executando cada comando do texto (antigo `fase-7-readme-do-guia`). _Requirement 5_
-- [ ] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
+- [x] 3.5 Teste dos links relativos de Markdown na área `arquitetura`. _Requirement 5_
+  - Evidência: 2026-12-04. `tests/arquitetura/links-markdown.test.ts` confere todo link relativo de `docs/`, `.kiro/`, `.agents/` e dos `.md` da raiz; falhou com um link plantado.
 
 ### Fase 4: pastas por domínio (sem branch de feature aberta)
 
@@ -60,7 +63,7 @@ Uma fase por PR. Cada PR roda `validate`, `npm test`, a suíte de navegador inte
   - Evidência: 2026-12-04. Os 5 ciclos de tipo saíram: `lib/flows/guide/validate/dados.ts` importa `GuideDoc` de `load.ts` em vez do `index.ts` da pasta; no cliente dos fluxos, o contrato das perspectivas foi para `contrato.ts` e o cache de SVG para `cache-svg.ts` (o `renderer.ts` e o `expansao.ts` reexportam, então os imports de fora não mudaram). As 10 regras do `.dependency-cruiser.cjs` são erro, com 0 violações em 445 módulos; um import plantado de `site/src/common` para `site/src/flows` faz o `validate` falhar. `tests/arquitetura/mapa-de-componentes.test.ts` cobre 18 componentes e falha com uma pasta nova fora do mapa (testado com `lib/novo-contexto` e `site/src/experience/novo`).
 - [x] 4.7 ADR 0008 e visão geral atualizados com a estrutura final. _Requirement 5_
   - Incluir nos docs de arquitetura e no README a explicação da estrutura com a analogia de Java pedida pelo dono: `lib/` como módulo de domínio de um projeto multi-módulo, contextos como *package by feature*, `index.ts` como API pública do pacote, `lib/kit` como composition root (o `@Configuration` do Spring) e o dependency-cruiser como o ArchUnit.
-  - Evidência: 2026-12-04. ADR 0008 com status executada e a seção Resultado (estrutura final, desvios do alvo e garantias); `docs/architecture.md` com a seção Code organization, os caminhos novos e os diagramas C4 nível 2 e 3 atualizados; `README.pt-BR.md` e `README.en.md` com a estrutura e a tabela da analogia com Java; caminhos de `lib/` corrigidos em `docs/content-contract.md` e `docs/guide-rules-parity.md`; DT-20 movida para as pagas.
+  - Evidência: 2026-12-04. ADR 0008 com status executada e a seção Resultado (estrutura final, desvios do alvo e garantias); `docs/arquitetura/visao-geral.md` com a seção Code organization, os caminhos novos e os diagramas C4 nível 2 e 3 atualizados; `README.pt-BR.md` e `README.en.md` com a estrutura e a tabela da analogia com Java; caminhos de `lib/` corrigidos em `docs/arquitetura/contrato-de-conteudo.md` e `docs/operacao/paridade-das-regras-do-guia.md`; DT-20 movida para as pagas.
 
 ### Fase 5: contrato da API
 - [x] 5.1 Schemas `schema/api/*.v1.json`, validação no smoke e `docs/arquitetura/api.md`. _Requirement 6_

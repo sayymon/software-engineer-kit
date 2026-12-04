@@ -2,7 +2,7 @@
 
 ## Overview
 
-Este plano executa o `design.md` em 13 commits de um único PR, na branch `feat/porte-guia-typescript`, criada a partir da `main`. Cada fase corresponde a um commit em Conventional Commits. Ao fim de cada fase, `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e o teste diferencial (com `GUIDE_ORACLE_PYTHON`) passam, e `docs/guide-rules-parity.md` mostra o status atualizado dos códigos da fase.
+Este plano executa o `design.md` em 13 commits de um único PR, na branch `feat/porte-guia-typescript`, criada a partir da `main`. Cada fase corresponde a um commit em Conventional Commits. Ao fim de cada fase, `npm run validate`, `npm test`, `npm run build`, `npm run smoke` e o teste diferencial (com `GUIDE_ORACLE_PYTHON`) passam, e `docs/operacao/paridade-das-regras-do-guia.md` mostra o status atualizado dos códigos da fase.
 
 Convenções:
 
@@ -33,7 +33,7 @@ Convenções:
 - [x] 1.1 Completar `REF_QUEBRADA` (fontes e itens, `fonte_ids`, ligações, dados e RACI) e `ID_DUPLICADO` (papéis, perguntas, ritos)
   - um defeito plantado por caminho de origem
   - _Requisitos: 1.1, 1.3, 1.4_
-- [x] 1.2 Atualizar `docs/guide-rules-parity.md` e fazer o commit `feat(guia): completa REF_QUEBRADA e ID_DUPLICADO`
+- [x] 1.2 Atualizar `docs/operacao/paridade-das-regras-do-guia.md` e fazer o commit `feat(guia): completa REF_QUEBRADA e ID_DUPLICADO`
   - _Requisitos: 2.3_
 
 ### Fase 2: erros estruturais
@@ -80,7 +80,7 @@ Convenções:
   - _Requisitos: 1.1, 1.3, 1.4_
 - [x] 7.2 Ligar `avisos` e `completude` em `tools/validate/checks/flows.ts`, para que `npm run validate` seja estrito
   - _Requisitos: 1.5, 1.6_
-- [x] 7.3 Confirmar que os 44 códigos estão `portado` em `docs/guide-rules-parity.md` e fazer o commit `feat(guia): avisos de taxonomia e validação estrita`
+- [x] 7.3 Confirmar que os 44 códigos estão `portado` em `docs/operacao/paridade-das-regras-do-guia.md` e fazer o commit `feat(guia): avisos de taxonomia e validação estrita`
   - _Requisitos: 1.1, 2.3_
 
 ### Fase 8: Decisor no modelo do guia
@@ -114,7 +114,7 @@ Convenções:
 
 ### Fase 11: testes de navegador
 
-- [x] 11.1 Escrever `docs/guide-browser-tests.md` com o comportamento de cada `cdp_*.mjs` e se ele existe no site
+- [x] 11.1 Escrever `docs/operacao/testes-no-navegador.md` com o comportamento de cada `cdp_*.mjs` e se ele existe no site
   - _Requisitos: 6.1_
 - [x] 11.2 Criar testes Playwright contra o build para os comportamentos que já existem e registrar os demais como critério de aceite da etapa 3. Commit `test(guia): mapa dos testes de navegador`
   - _Requisitos: 6.2, 6.3_
@@ -125,7 +125,7 @@ Convenções:
   - _Requisitos: 5.3_
 - [x] 12.2 Remover `tools/guide-oracle/`, o job `guide-oracle` e as anotações REUSE dele, e ajustar `tools/github/apply-settings.sh` para o novo conjunto de checks obrigatórios
   - _Requisitos: 5.1, 5.2_
-- [x] 12.3 Atualizar `docs/guide-rules-parity.md`, `docs/architecture.md`, ADR 0001, os READMEs e o `CONTRIBUTING.md` para a toolchain única
+- [x] 12.3 Atualizar `docs/operacao/paridade-das-regras-do-guia.md`, `docs/arquitetura/visao-geral.md`, ADR 0001, os READMEs e o `CONTRIBUTING.md` para a toolchain única
   - _Requisitos: 5.6_
 - [x] 12.4 Rodar todas as verificações num clone limpo sem `private/`, sem Python instalado, e fazer o commit `chore(guia): remove o oráculo Python`
   - _Requisitos: 5.5, 7.3, 7.4_
@@ -134,7 +134,7 @@ Convenções:
 
 - [~] 13.1 Abrir o PR único, aguardar todos os checks obrigatórios e pedir a aprovação do dono
   - _Requisitos: 7.1, 7.5_
-- [~] 13.2 Depois do merge, aplicar no ruleset da `main` a troca do check `guide-oracle` e registrar a mudança em `docs/governance.md`
+- [~] 13.2 Depois do merge, aplicar no ruleset da `main` a troca do check `guide-oracle` e registrar a mudança em `docs/operacao/governanca.md`
   - _Requisitos: 5.2_
 
 ## Task Dependency Graph

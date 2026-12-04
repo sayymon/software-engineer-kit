@@ -4,7 +4,7 @@ Guia para agentes de IA (Claude Code, OpenCode, Kiro e outros) que trabalham nes
 
 ## O que é o projeto
 
-software-engineer-kit é o guia de trabalho de quem constrói software na era da IA: fluxos de demanda, catálogo de ferramentas, guias práticos, jornadas e decisão (construir, comprar ou assinar). Leia `.kiro/steering/product.md` (visão de produto) e `docs/prd.md` antes de decidir algo de produto.
+software-engineer-kit é o guia de trabalho de quem constrói software na era da IA: fluxos de demanda, catálogo de ferramentas, guias práticos, jornadas e decisão (construir, comprar ou assinar). Leia `.kiro/steering/product.md` (visão de produto) e `docs/produto/prd.md` antes de decidir algo de produto.
 
 ## Mapa do repositório
 
@@ -16,7 +16,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 | `content/ids.lock.json` | Ids estáveis dos conceitos |
 | `schema/`, `tools/` | Esquemas, validação, build e CLI do guia |
 | `site/` | Site estático em Astro |
-| `docs/` | PRD, arquitetura (C4), ADRs, contratos de conteúdo, dívidas técnicas (`docs/dividas-tecnicas.md`) |
+| `docs/` | PRD, arquitetura (C4), ADRs, contratos de conteúdo, dívidas técnicas (`docs/registros/dividas-tecnicas.md`) |
 | `.kiro/specs/` | Specs por entrega (requirements, design, tasks) |
 
 ## Comandos
@@ -65,7 +65,7 @@ npm run skills:restore # restaura as versões fixadas no skills-lock.json
 - Commits e título de PR em Conventional Commits. Merge por squash para `main`.
 - Segurança: siga `.kiro/steering/appsec-rules.md` (espelhado em `.claude/rules/`). O gate `.appsec/` roda a cada escrita.
 - Testes: rode a área que você mudou (`npm run test:area -- <área>`, mapa em `tests/areas.ts`). Teste novo entra numa área do mapa, senão `tests/areas.test.ts` falha. A suíte completa roda antes do PR.
-- Dívida técnica encontrada e não paga vai para `docs/dividas-tecnicas.md`, com data e evidência.
+- Dívida técnica encontrada e não paga vai para `docs/registros/dividas-tecnicas.md`, com data e evidência.
 - Trabalho novo segue spec primeiro: `.kiro/specs/<nome>/` com requirements, design e tasks revisados antes do código. Cada spec declara a linha `Estado:` no `requirements.md`, e o índice `.kiro/specs/README.md` é gerado por `npm run specs`.
 
 ## Agentes por papel

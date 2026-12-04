@@ -11,7 +11,7 @@ Objetivos de design:
 3. **Uma fonte por conceito.** O Decisor lê só o bloco do guia, e o rastreio é uma biblioteca única usada pelas regras e pelo comando de linha.
 4. **Saída do Python sem perder proteção.** Antes de remover o oráculo, os resultados dele viram arquivos de expectativa versionados, e os testes de propriedade migram para fast-check.
 
-Referências: `docs/guide-rules-parity.md` (44 códigos, ordem dos grupos), `docs/decisor-conflict.md` (opção 1), `docs/adr/0001-yaml-como-fonte-unica.md`, `tools/guide-oracle/src/guia_decisao/validator.py`, `rastreio.py` e `decisor.py`.
+Referências: `docs/operacao/paridade-das-regras-do-guia.md` (44 códigos, ordem dos grupos), `docs/registros/decisor-conflito.md` (opção 1), `docs/arquitetura/adr/0001-yaml-como-fonte-unica.md`, `tools/guide-oracle/src/guia_decisao/validator.py`, `rastreio.py` e `decisor.py`.
 
 ## Architecture
 
@@ -210,7 +210,7 @@ Formato lido do guia: `criterios: string[]`, `opcoes: string[]`, `escala: { min,
 - **Unitário (Vitest):** cada arquivo de `lib/guide/validate/` tem testes com documentos mínimos, e o Decisor tem casos de empate, desempate, escala e contexto.
 - **Propriedades (fast-check):** as 32 propriedades de `tests/properties/` portadas uma a uma, com geradores equivalentes a `strategies.py` em `tests/guide/properties/geradores.ts`, mais as propriedades 3, 4, 5 e 8 deste documento.
 - **Regressão (Vitest sem Python):** a partir do commit 12, os testes comparam com `tests/guide/expected/`.
-- **Navegador:** cada `cdp_*.mjs` ganha uma linha em `docs/guide-browser-tests.md` com o comportamento, se ele existe no site e onde será testado. O que já existe vira teste Playwright contra o build. O resto vira critério de aceite da etapa 3.
+- **Navegador:** cada `cdp_*.mjs` ganha uma linha em `docs/operacao/testes-no-navegador.md` com o comportamento, se ele existe no site e onde será testado. O que já existe vira teste Playwright contra o build. O resto vira critério de aceite da etapa 3.
 - **CI:** `build-test` roda `validate` estrito, testes, build e smoke. O check `guide-oracle` sai no commit 12 e o ruleset da `main` passa a exigir `build-test` sem o oráculo, com a remoção feita pelo script `tools/github/apply-settings.sh`.
 
 ## Glossary

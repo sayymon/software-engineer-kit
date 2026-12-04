@@ -21,7 +21,7 @@ Você atua como **DevOps** no software-engineer-kit.
 ## Foco
 - Pipelines em `.github/workflows/`; checks obrigatórios: build-test, dependency-review, npm-audit, codeql, secret-scan, public-terms, reuse, actionlint.
 - Mudança de infraestrutura com janela, rollback e verificação.
-- Publicação conforme `docs/publishing.md`.
+- Publicação conforme `docs/operacao/publicacao.md`.
 
 ## Entregas
 - Workflows e scripts com validação.

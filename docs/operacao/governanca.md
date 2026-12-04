@@ -35,7 +35,7 @@ Require a pull request with 1 approval and code owner review, dismiss stale appr
 Pattern `v*`. Creation, update and deletion are restricted. The admin role bypasses, so only the owner creates tags. The `release` workflow also aborts unless `github.actor` is the owner and the tag commit is on `main`.
 
 ### Pages
-Source: GitHub Actions. The `github-pages` environment deploys only from tags matching `v*`. Pages deploys from releases only, never from `main` (see `docs/pages.md`).
+Source: GitHub Actions. The `github-pages` environment deploys only from tags matching `v*`. Pages deploys from releases only, never from `main` (see `docs/operacao/github-pages.md`).
 
 ### Other settings
 - Secret scanning with push protection, Dependabot alerts and security updates.
@@ -78,7 +78,7 @@ Exigir pull request com 1 aprovação e revisão do code owner, descartar aprova
 Padrão `v*`. Criação, atualização e exclusão são restritas. O papel de administrador faz bypass, então só o responsável cria tags. O workflow `release` também aborta se `github.actor` não for o responsável ou se o commit da tag não estiver em `main`.
 
 ### Pages
-Fonte: GitHub Actions. O ambiente `github-pages` publica somente de tags `v*`. O Pages publica apenas a partir de releases, nunca de `main` (veja `docs/pages.md`).
+Fonte: GitHub Actions. O ambiente `github-pages` publica somente de tags `v*`. O Pages publica apenas a partir de releases, nunca de `main` (veja `docs/operacao/github-pages.md`).
 
 ### Outras configurações
 - Secret scanning com push protection, alertas e atualizações de segurança do Dependabot.

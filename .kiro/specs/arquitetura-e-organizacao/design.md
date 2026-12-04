@@ -144,17 +144,17 @@ Ele nasce do levantamento da Fase 4 e é mantido à mão. O teste da área `arqu
 ```
 docs/
   README.md                 # índice: o que tem em cada pasta
-  produto/      prd.md  casos-de-uso.md  mapa-do-site.md  paginas.md
+  produto/      prd.md  casos-de-uso.md  mapa-do-site.md
   arquitetura/  visao-geral.md (C4, atual)  componentes.md  modelo-de-dominio.md
                 contrato-de-conteudo.md  i18n.md  api.md (contrato da API estática)
                 adr/ 0001 … 0009
-  operacao/     publicacao.md  governanca.md  testes-no-navegador.md
+  operacao/     publicacao.md  github-pages.md  governanca.md  testes-no-navegador.md
                 paridade-das-regras-do-guia.md  guia-de-engenharia.md
   registros/    dividas-tecnicas.md  reviews/  spikes/ (desempenho dos fluxos e os JSON)
                 decisor-conflito.md
 ```
 
-ADRs a escrever, curtos e com data da decisão original (achada no `git log`). Cada ADR é escrito com o dono: o agente pergunta o contexto e as opções, mede o que der para medir, o dono escreve a Decisão e o agente revisa. Modelo: [0010](../../../docs/adr/0010-biome-como-formatador-e-linter.md).
+ADRs a escrever, curtos e com data da decisão original (achada no `git log`). Cada ADR é escrito com o dono: o agente pergunta o contexto e as opções, mede o que der para medir, o dono escreve a Decisão e o agente revisa. Modelo: [0010](../../../docs/arquitetura/adr/0010-biome-como-formatador-e-linter.md).
 
 | ADR | Decisão |
 |---|---|

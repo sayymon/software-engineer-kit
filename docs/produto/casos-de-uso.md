@@ -1,6 +1,6 @@
 # Casos de uso e funcionalidades
 
-Lista o que o kit faz, para quem, e como cada funcionalidade se liga à entrega. Atores e papéis seguem `docs/prd.md`: persona é quem usa o kit, papel é a função exercida em uma demanda.
+Lista o que o kit faz, para quem, e como cada funcionalidade se liga à entrega. Atores e papéis seguem `docs/produto/prd.md`: persona é quem usa o kit, papel é a função exercida em uma demanda.
 
 ## Atores
 

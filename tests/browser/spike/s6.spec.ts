@@ -7,7 +7,7 @@
 //   2. kB gzip over the network, number of requests: ESM core, first diagram (Visão geral, where the flowchart/dagre chunks come on
 //      demand), and the single bundle through the same server and the same compression;
 //   3. label-overlap of the ESM render (same oracle as tests/browser/label-overlap.spec.ts).
-// No limit is asserted: the numbers go to docs/spike-fluxos/s6.json.
+// No limit is asserted: the numbers go to docs/registros/spikes/fluxos/s6.json.
 //
 // Server: own static server on a free port (not 4321: the Playwright webServer may be reused from another worktree). It is the same
 // idea as tests/browser/serve.ts (static, 127.0.0.1) but serves three roots (the ESM package outside the repo, the vendored bundle
@@ -30,7 +30,7 @@ import { MERMAID_MAX_EDGES, MERMAID_MAX_TEXT_SIZE } from '@lib/flows/mermaid/lim
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { CPU_RATE, RUNS as RUNS_PADRAO, gravarJson, p95, round, throttleCpu } from '../helpers/medicao';
 
-const SAIDA = 'docs/spike-fluxos/s6.json';
+const SAIDA = 'docs/registros/spikes/fluxos/s6.json';
 const DEMANDA = 'feature';
 const RUNS = Number(process.env.SPIKE_RUNS ?? RUNS_PADRAO);
 const VENDOR = 'site/dist/vendor/mermaid/mermaid.min.js';

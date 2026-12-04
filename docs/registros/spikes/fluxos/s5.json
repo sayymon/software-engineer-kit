@@ -105,7 +105,7 @@
         "gzip_kb": 1.68
       }
     },
-    "comparacao": "mermaid.min.js vendorizado: ver `referencia.mermaid_vendorizado_gzip_kb` em docs/spike-fluxos/s1-s2.json",
+    "comparacao": "mermaid.min.js vendorizado: ver `referencia.mermaid_vendorizado_gzip_kb` em docs/registros/spikes/fluxos/s1-s2.json",
     "mermaid_vendorizado_gzip_kb_medido_aqui": 960.63,
     "razao_prototipo_sobre_mermaid": 0.022
   },
@@ -1233,7 +1233,7 @@
         "ganho_sobre_mermaid_worker_estimado_4x_x": 4.2
       }
     },
-    "referencia_mermaid": "p95 de docs/spike-fluxos/s1-s2.json (docs/spike-fluxos/s1-s2.json), mesmo harness, CPU 4x, 10 execuções; o Mermaid completo roda na thread principal"
+    "referencia_mermaid": "p95 de docs/registros/spikes/fluxos/s1-s2.json (docs/registros/spikes/fluxos/s1-s2.json), mesmo harness, CPU 4x, 10 execuções; o Mermaid completo roda na thread principal"
   },
   "calibragem_do_cpu_4x": {
     "laco_fixo_ms": {

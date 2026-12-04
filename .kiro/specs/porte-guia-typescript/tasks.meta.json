@@ -103,7 +103,7 @@
         "timestamp": 1795629897901
       }
     ],
-    "1.2 Atualizar `docs/guide-rules-parity.md` e fazer o commit `feat(guia): completa REF_QUEBRADA e ID_DUPLICADO`": [
+    "1.2 Atualizar `docs/operacao/paridade-das-regras-do-guia.md` e fazer o commit `feat(guia): completa REF_QUEBRADA e ID_DUPLICADO`": [
       {
         "executionId": "dcdf5ca1-5772-4a42-8585-ad3140ca9706",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
@@ -331,7 +331,7 @@
         "timestamp": 1795631066901
       }
     ],
-    "7.3 Confirmar que os 44 códigos estão `portado` em `docs/guide-rules-parity.md` e fazer o commit `feat(guia): avisos de taxonomia e validação estrita`": [
+    "7.3 Confirmar que os 44 códigos estão `portado` em `docs/operacao/paridade-das-regras-do-guia.md` e fazer o commit `feat(guia): avisos de taxonomia e validação estrita`": [
       {
         "executionId": "dcdf5ca1-5772-4a42-8585-ad3140ca9706",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
@@ -536,7 +536,7 @@
         "timestamp": 1795637576068
       }
     ],
-    "11.1 Escrever `docs/guide-browser-tests.md` com o comportamento de cada `cdp_*.mjs` e se ele existe no site": [
+    "11.1 Escrever `docs/operacao/testes-no-navegador.md` com o comportamento de cada `cdp_*.mjs` e se ele existe no site": [
       {
         "executionId": "dcdf5ca1-5772-4a42-8585-ad3140ca9706",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
@@ -604,7 +604,7 @@
         "timestamp": 1795638894300
       }
     ],
-    "12.3 Atualizar `docs/guide-rules-parity.md`, `docs/architecture.md`, ADR 0001, os READMEs e o `CONTRIBUTING.md` para a toolchain única": [
+    "12.3 Atualizar `docs/operacao/paridade-das-regras-do-guia.md`, `docs/arquitetura/visao-geral.md`, ADR 0001, os READMEs e o `CONTRIBUTING.md` para a toolchain única": [
       {
         "executionId": "dcdf5ca1-5772-4a42-8585-ad3140ca9706",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
@@ -645,7 +645,7 @@
         "timestamp": 1795628683794
       }
     ],
-    "13.2 Depois do merge, aplicar no ruleset da `main` a troca do check `guide-oracle` e registrar a mudança em `docs/governance.md`": [
+    "13.2 Depois do merge, aplicar no ruleset da `main` a troca do check `guide-oracle` e registrar a mudança em `docs/operacao/governanca.md`": [
       {
         "executionId": "dcdf5ca1-5772-4a42-8585-ad3140ca9706",
         "chatSessionId": "sess_15cceb7a-fa78-4c7b-98f4-c95386c9b4b9",
