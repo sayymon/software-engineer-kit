@@ -71,45 +71,166 @@ decisoes:
   - id: tqa_est_t1
     raia: tqa_est
     tipo: tarefa
-    rotulo: Mapear as lacunas de cobertura
+    rotulo: "Mapear as lacunas de cobertura"
     condicao: ''
     proximo:
-      - para: tqa_est_t2
-        condicao: ''
+    - para: tqa_est_t2
+      condicao: ''
     estado: {}
-    saidas:
-      - mapa_de_cobertura
-    papel: qa
-    apoio: [dev]
+    saidas: [mapa_de_cobertura]
+    subtarefas:
+      - id: tqa_est_t1_st1
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Levantar o que não tem teste, por nível da pirâmide"
+        papel: qa
+        apoio: [dev]
+        saidas: [mapa_de_cobertura]
+        tecnicas:
+          - tecnica: tec_piramide_de_testes
+            uso: obrigatoria
+            porque: "mostra em que nível a cobertura é fina"
+        exemplo: "O módulo de cobrança tem 90% de testes unitários, nenhum de integração e um de ponta a ponta."
+        status: rascunho
+      - id: tqa_est_t1_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Levantar onde mais falhou nos últimos meses"
+        papel: qa
+        entradas: [mapa_de_cobertura]
+        saidas: [mapa_de_cobertura]
+        tecnicas:
+          - tecnica: tec_pareto
+            uso: recomendada
+            porque: "separa as poucas áreas que concentram a maior parte das falhas"
+        exemplo: "Dos 14 defeitos de produção do trimestre, 9 estavam no cálculo de descontos."
+        status: rascunho
+      - id: tqa_est_t1_st3
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Medir se os testes que existem pegam defeitos de verdade"
+        papel: qa
+        apoio: [dev]
+        entradas: [mapa_de_cobertura]
+        saidas: [mapa_de_cobertura]
+        tecnicas:
+          - tecnica: tec_mutation_testing
+            uso: recomendada
+            porque: "troca o código de propósito para ver se algum teste reclama"
+        exemplo: "A mutação de operadores no cálculo de descontos sobreviveu em 40% dos casos: os testes passam sem checar o valor."
+        status: rascunho
     playbook: pb_tqa_est_t1
-    categorias_ferramenta: [cf_testes_automatizados]
-    tecnicas:
-    - tecnica: tec_piramide_de_testes
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para mapear as lacunas de cobertura"
     status: rascunho
     publico: false
   - id: tqa_est_t2
     raia: tqa_est
     tipo: tarefa
-    rotulo: Priorizar pelo risco e escolher os níveis de teste
+    rotulo: "Priorizar pelo risco e escolher os níveis de teste"
     condicao: ''
     proximo:
-      - para: tqa_est_e1
-        condicao: ''
+    - para: tqa_est_g1
+      condicao: ''
     estado: {}
-    entradas:
-      - mapa_de_cobertura
-    saidas:
-      - estrategia_de_testes
-    papel: qa
-    apoio: [tech_lead, pm]
+    saidas: [estrategia_de_testes]
+    entradas: [mapa_de_cobertura]
+    subtarefas:
+      - id: tqa_est_t2_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Priorizar as lacunas pelo risco"
+        papel: qa
+        apoio: [tech_lead, pm]
+        entradas: [mapa_de_cobertura]
+        saidas: [estrategia_de_testes]
+        tecnicas:
+          - tecnica: tec_risk_based_testing
+            uso: obrigatoria
+            porque: "põe o esforço onde a falha custa mais"
+        exemplo: "Primeiro desconto e cobrança recorrente, que concentram falhas e dinheiro; relatórios ficam para depois."
+        status: rascunho
+      - id: tqa_est_t2_st2
+        categorias_ferramenta: [cf_testes_automatizados]
+        rotulo: "Escolher o nível de cada teste a criar"
+        papel: qa
+        apoio: [dev]
+        entradas: [mapa_de_cobertura, estrategia_de_testes]
+        saidas: [estrategia_de_testes]
+        tecnicas:
+          - tecnica: tec_piramide_de_testes
+            uso: obrigatoria
+            porque: "empurra cada verificação para o nível mais barato que a pega"
+        exemplo: "Regras de desconto em testes unitários; fluxo de cobrança recorrente em um teste de integração."
+        status: rascunho
+      - id: tqa_est_t2_st3
+        sem_ferramenta: true
+        rotulo: "Definir os casos de entrada de cada teste"
+        papel: qa
+        entradas: [estrategia_de_testes]
+        saidas: [estrategia_de_testes]
+        tecnicas:
+          - tecnica: tec_equivalence_partitioning
+            uso: recomendada
+            porque: "cobre cada classe de entrada com um caso"
+          - tecnica: tec_boundary_value_analysis
+            uso: recomendada
+            porque: "os defeitos moram nas bordas"
+        exemplo: "Descontos de 0%, 1%, 100% e 101% (limites) e as classes: cliente novo, recorrente e inativo."
+        status: rascunho
     playbook: pb_tqa_est_t2
-    sem_ferramenta: true
-    tecnicas:
-    - tecnica: tec_piramide_de_testes
-      uso: recomendada
-      porque: "responde à pergunta-chave: O que precisa estar claro para priorizar pelo risco e escolher os níveis de teste"
+    status: rascunho
+    publico: false
+  - id: tqa_est_g1
+    raia: tqa_est
+    tipo: bifurcacao
+    rotulo: "Alguma lacuna de risco alto exige mudar o código para ficar testável?"
+    condicao: "Alguma lacuna de risco alto exige mudar o código para ficar testável?"
+    proximo:
+    - para: tqa_est_t3
+      condicao: "sim, abrir a dívida técnica e seguir com o que for testável"
+    - para: tqa_est_e1
+      condicao: "não"
+    estado: {}
+    entradas: [mapa_de_cobertura, estrategia_de_testes]
+    papel: qa
+    apoio: [dev]
+    consultado: [arquiteto]
+    playbook: pb_tqa_est_g1
+    status: rascunho
+    publico: false
+  - id: tqa_est_t3
+    raia: tqa_est
+    tipo: tarefa
+    rotulo: "Registrar as lacunas que exigem mudar o código e abrir a dívida técnica"
+    condicao: ''
+    proximo:
+    - para: tqa_est_e1
+      condicao: ''
+    estado: {}
+    entradas: [mapa_de_cobertura, estrategia_de_testes]
+    saidas: [estrategia_de_testes]
+    subtarefas:
+      - id: tqa_est_t3_st1
+        categorias_ferramenta: [cf_qualidade_estatica_de_codigo]
+        rotulo: "Listar as lacunas de risco alto sem testabilidade e o que mudar no código"
+        papel: dev
+        apoio: [arquiteto, qa]
+        entradas: [mapa_de_cobertura, estrategia_de_testes]
+        saidas: [estrategia_de_testes]
+        tecnicas:
+          - tecnica: tec_analise_estatica
+            uso: recomendada
+            porque: "acha acoplamentos que impedem o teste"
+        exemplo: "O cálculo de desconto lê o relógio do sistema direto; precisa receber a data para ser testável."
+        status: rascunho
+      - id: tqa_est_t3_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Abrir a demanda de dívida técnica com o risco justificado"
+        papel: tech_lead
+        entradas: [estrategia_de_testes]
+        saidas: [estrategia_de_testes]
+        tecnicas:
+          - tecnica: tec_caso_de_negocio
+            uso: recomendada
+            porque: "justifica o trabalho pelo custo das falhas que ele evita"
+        exemplo: "Dívida aberta: isolar o relógio do cálculo de desconto; o risco é de 9 defeitos no trimestre."
+        status: rascunho
+    playbook: pb_tqa_est_t3
     status: rascunho
     publico: false
   - id: tqa_est_e1
@@ -203,17 +324,35 @@ decisoes:
     raia: tqa_orq
     tipo: chamada
     raia_chamada: com_prf
-    rotulo: Testes de performance
+    rotulo: "Testes de performance"
     condicao: ''
     proximo:
-      - para: tqa_orq_c6
-        condicao: aprovado
-      - para: tqa_orq_c2
-        condicao: reprovado
-      - para: tqa_orq_c6
-        condicao: nao_aplicavel
+    - para: tqa_orq_g1
+      condicao: aprovado
+    - para: tqa_orq_c2
+      condicao: reprovado
+    - para: tqa_orq_g1
+      condicao: nao_aplicavel
     estado: {}
     playbook: pb_tqa_orq_c5
+    status: rascunho
+    publico: false
+  - id: tqa_orq_g1
+    raia: tqa_orq
+    tipo: bifurcacao
+    rotulo: "As lacunas priorizadas foram cobertas e a suíte segue estável, sem teste instável novo?"
+    condicao: "As lacunas priorizadas foram cobertas e a suíte segue estável, sem teste instável novo?"
+    proximo:
+    - para: tqa_orq_c6
+      condicao: sim
+    - para: tqa_orq_c2
+      condicao: "não, voltar à execução"
+    estado: {}
+    entradas: [estrategia_de_testes]
+    papel: qa
+    apoio: [dev]
+    aprova: tech_lead
+    playbook: pb_tqa_orq_g1
     status: rascunho
     publico: false
   - id: tqa_orq_c6
@@ -249,15 +388,31 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_tqa_est_t1
-    exemplo: "QA entrega Mapa de cobertura. Mapa de cobertura: Pagamentos sem teste de contrato; 60% das falhas do semestre vieram do cálculo de frete sem teste de integração."
-    resumo: 'Mapear as lacunas de cobertura. Entrega: o que não tem teste, por nível da pirâmide, e o histórico de falhas.'
-    perguntas_chave: [pq_tqa_est_t1_1]
+    exemplo: "O módulo de cobrança tem 90% de testes unitários, nenhum de integração e um de ponta a ponta. Dos 14 defeitos de produção do trimestre, 9 estavam no cálculo de descontos. A mutação de operadores no cálculo de descontos sobreviveu em 40% dos casos: os testes passam sem checar o valor."
+    resumo: "Objetivo: mapear onde a cobertura é fina, por nível da pirâmide, e onde o sistema mais falhou."
+    perguntas_chave: [pq_tqa_est_t1_1, pq_tqa_est_t1_2, pq_tqa_est_t1_3]
+    fazer:
+    - "Mapeie o que não tem teste, nível por nível"
+    - "Cruze com o histórico de falhas"
+    - "Cheque se os testes existentes pegam defeitos de verdade"
+    evitar:
+    - "Medir só a porcentagem de cobertura de linhas"
+    - "Ignorar o histórico de falhas"
+    tecnicas: [tec_piramide_de_testes, tec_pareto, tec_mutation_testing]
     status: rascunho
     publico: false
   - id: pb_tqa_est_t2
-    exemplo: "QA entrega Estratégia de testes. Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
-    resumo: 'Priorizar pelo risco e escolher os níveis de teste. Entrega: lista priorizada de testes a criar, com o nível de cada um.'
-    perguntas_chave: [pq_tqa_est_t2_1]
+    exemplo: "Primeiro desconto e cobrança recorrente, que concentram falhas e dinheiro; relatórios ficam para depois. Regras de desconto em testes unitários; fluxo de cobrança recorrente em um teste de integração. Descontos de 0%, 1%, 100% e 101% (limites) e as classes: cliente novo, recorrente e inativo."
+    resumo: "Objetivo: priorizar as lacunas pelo risco e escolher, para cada teste a criar, o nível e os casos de entrada."
+    perguntas_chave: [pq_tqa_est_t2_1, pq_tqa_est_t2_2, pq_tqa_est_t2_3]
+    fazer:
+    - "Priorize onde a falha custa mais"
+    - "Escolha o nível mais barato que pega o defeito"
+    - "Defina classes e limites de entrada"
+    evitar:
+    - "Priorizar pelo que é mais fácil de testar"
+    - "Testar tudo no nível de ponta a ponta"
+    tecnicas: [tec_risk_based_testing, tec_piramide_de_testes, tec_equivalence_partitioning, tec_boundary_value_analysis]
     status: rascunho
     publico: false
   - id: pb_tqa_est_e1
@@ -317,6 +472,29 @@ playbooks:
     resumo: Cobertura ampliada nas áreas de risco. Fim da demanda.
     status: rascunho
     publico: false
+  - id: pb_tqa_est_g1
+    exemplo: "O QA confere o Mapa de cobertura e a Estratégia de testes: «sim, abrir a dívida técnica» leva a «Registrar as lacunas que exigem mudar o código»; «não» leva a «Estratégia definida»."
+    resumo: "Lacuna de risco alto sem testabilidade não se resolve escrevendo teste: abra a dívida técnica e siga com o que for testável."
+    status: rascunho
+    publico: false
+  - id: pb_tqa_est_t3
+    exemplo: "O cálculo de desconto lê o relógio do sistema direto; precisa receber a data para ser testável. Dívida aberta: isolar o relógio do cálculo de desconto; o risco é de 9 defeitos no trimestre."
+    resumo: "Objetivo: registrar o que precisa mudar no código para ficar testável e abrir a dívida técnica com o risco justificado."
+    perguntas_chave: [pq_tqa_est_t3_1, pq_tqa_est_t3_2]
+    fazer:
+    - "Diga o que mudar no código e por quê"
+    - "Abra a dívida com o custo das falhas"
+    - "Siga com os testes que já são possíveis"
+    evitar:
+    - "Escrever teste frágil para contornar código impossível de testar"
+    tecnicas: [tec_analise_estatica, tec_caso_de_negocio]
+    status: rascunho
+    publico: false
+  - id: pb_tqa_orq_g1
+    exemplo: "O QA confere a Estratégia de testes, com aprovação do tech lead: «sim» leva a «Review humano»; «não, voltar à execução» leva a «Execução das tarefas». Por exemplo, um teste novo que falha de forma intermitente."
+    resumo: "Passar nos testes não prova que o que a estratégia pediu foi coberto: confira as lacunas priorizadas e a estabilidade da suíte antes do review."
+    status: rascunho
+    publico: false
 celulas:
   - demanda: teste_qa
     requisito: funcional
@@ -358,14 +536,56 @@ perguntas:
   - id: pq_tqa_est_t1_1
     responde_com: [tec_piramide_de_testes]
     registra_em: [mapa_de_cobertura]
-    texto: "O que precisa estar claro para mapear as lacunas de cobertura?"
+    texto: "O que não tem teste, em que nível da pirâmide?"
     depende_de: [tqa_est_t1]
     status: rascunho
     publico: false
   - id: pq_tqa_est_t2_1
+    responde_com: [tec_risk_based_testing]
+    registra_em: [estrategia_de_testes]
+    texto: "Qual lacuna custa mais se falhar?"
+    depende_de: [tqa_est_t2]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t1_2
+    responde_com: [tec_pareto]
+    registra_em: [mapa_de_cobertura]
+    texto: "Em que áreas o sistema mais falhou nos últimos meses?"
+    depende_de: [tqa_est_t1]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t1_3
+    responde_com: [tec_mutation_testing]
+    registra_em: [mapa_de_cobertura]
+    texto: "Os testes que existem pegam defeitos de verdade?"
+    depende_de: [tqa_est_t1]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t2_2
     responde_com: [tec_piramide_de_testes]
     registra_em: [estrategia_de_testes]
-    texto: "O que precisa estar claro para priorizar pelo risco e escolher os níveis de teste?"
+    texto: "Em que nível cada teste deve rodar?"
     depende_de: [tqa_est_t2]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t2_3
+    responde_com: [tec_equivalence_partitioning]
+    registra_em: [estrategia_de_testes]
+    texto: "Que casos de entrada cobrem as classes e os limites?"
+    depende_de: [tqa_est_t2]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t3_1
+    responde_com: [tec_analise_estatica]
+    registra_em: [estrategia_de_testes]
+    texto: "Que mudança no código torna a lacuna testável?"
+    depende_de: [tqa_est_t3]
+    status: rascunho
+    publico: false
+  - id: pq_tqa_est_t3_2
+    responde_com: [tec_caso_de_negocio]
+    registra_em: [estrategia_de_testes]
+    texto: "A dívida técnica foi aberta, com o risco justificado em custo de falhas?"
+    depende_de: [tqa_est_t3]
     status: rascunho
     publico: false
