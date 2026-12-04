@@ -66,7 +66,7 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` (feito na 4.3) |
 | `home/particulas.ts`, `circuito.ts`, `titulo.ts`, `termos.ts`, `icones.ts` | `common/palco/` (feito na 4.3): motor do palco, usado pela home, pelos fluxos, pelas notas e pela página de erro |
-| `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` (feito na 4.3) |
+| `ecossistema/`, `styles/ecossistema.css` | `experience/ecosystem/` (feito na 4.3). Na 4.5, o `main.ts` ficou com a orquestração, e o painel, a legenda e a busca foram para `painel.ts`, `legenda.ts` e `busca.ts`. |
 | `layouts/Base.astro` | `layouts/` (fica fora de `common`: monta as ilhas de todos os contextos, então é composição de página, como `pages/`) |
 | `components/Header.astro`, `Footer.astro`, `PalcoDeFundo.astro`, `Diagram.astro`, `ListaBusca.astro`, `SomAmbiente.astro` | `common/components/` |
 | `i18n/`, `kit.ts`, `som/`, `erro/`, `nota/`, `lista/`, `scripts/search.ts` | `common/` (feito na tarefa 4.2) |

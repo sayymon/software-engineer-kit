@@ -1,24 +1,19 @@
 // SPDX-License-Identifier: MIT
-// Orchestrates the Ecossistema page: data, filters, focus, side panel, legend and URL state.
+// Orchestrates the Ecossistema page: data, state in the URL, filters, focus, toolbar, keyboard and history.
+// The side panel (painel.ts), the legend (legenda.ts) and the node search (busca.ts) are modules of their own.
 // The renderer is loaded last, by dynamic import, so the page shell stays small.
-import { GRUPOS, COR_DO_GRUPO, corDe, formaDe, grupoDe } from '@lib/experience/ecosystem/camadas';
-import { icone } from './icones';
 import { ESTADO_PADRAO, ler, serializar, type EstadoEcossistema } from '@lib/experience/ecosystem/estado';
-import type { Fato } from '@lib/experience/ecosystem/fatos';
-import { contarFaceta, filtrarNos, normalizar, type CriterioFiltro } from '@lib/experience/ecosystem/filtro';
+import { filtrarNos, type CriterioFiltro } from '@lib/experience/ecosystem/filtro';
 import { arranjoEmCasca, calcularFoco, raioDaCasca, type EstadoDeFoco } from '@lib/experience/ecosystem/foco';
-import type { ShardDetalhe } from '@lib/experience/ecosystem/payload';
-import { carregarFatos, carregarIndice, carregarModelo, carregarShard, type ItemIndice, type Modelo } from './dados';
+import { $, type BaseDoEcossistema, criarLinkBotao } from './base';
+import { criarBusca } from './busca';
+import { carregarModelo, type Modelo } from './dados';
+import { criarLegenda } from './legenda';
+import { criarPainel } from './painel';
 import type { CameraSalva, EcossistemaRenderer } from './renderer';
 
 const raiz = document.querySelector<HTMLElement>('[data-island="ecossistema"]');
 if (raiz) void iniciar(raiz);
-
-function $<T extends HTMLElement>(id: string): T {
-  const el = document.getElementById(id);
-  if (!el) throw new Error(`ecossistema: elemento #${id} ausente`);
-  return el as T;
-}
 
 function webglDisponivel(): boolean {
   try {
@@ -68,8 +63,6 @@ async function iniciar(host: HTMLElement): Promise<void> {
   let emFoco: EstadoDeFoco | null = null;
   const expandidos = new Set<string>();
   const historico: string[] = [];
-  let indice: Map<string, ItemIndice> | null = null;
-  const fatosCache = new Map<string, Record<string, Fato[]> | null>();
 
   const criterio = (): CriterioFiltro => ({ camadas: estado.camadas, hubs: estado.hubs, texto: estado.texto, facetas: estado.facetas });
   const total = modelo.n;
@@ -93,16 +86,16 @@ async function iniciar(host: HTMLElement): Promise<void> {
     for (let k = 0; k < pares.length; k += 2) if (visivel[pares[k]] && visivel[pares[k + 1]]) ligacoes++;
     $('eco-count').textContent = tr('eco.count', { visible: quantos, total, edges: ligacoes });
     $('eco-empty').hidden = quantos > 0;
-    atualizarLegenda();
+    legenda.atualizar(criterio(), estado.facetas);
     // The focus follows the filters: neighbors are recomputed against the new visible set, in both directions
     // (a filter that hides neighbors, and the filter being removed). The camera stays where it is.
     if (emFoco && estado.foco !== null) {
       const i = modelo.porId.get(estado.foco);
       if (i === undefined || !visivel[i]) sairDoFoco(false);
       else {
-        const rolagem = painel.scrollTop;
+        const rolagem = painel.elemento.scrollTop;
         focarNo(i, { empilhar: false, animar: false, manterCamera: true });
-        painel.scrollTop = rolagem;
+        painel.elemento.scrollTop = rolagem;
       }
     }
   }
@@ -129,7 +122,7 @@ async function iniciar(host: HTMLElement): Promise<void> {
     else if (!opcoes.manterCamera) renderer.enquadrar(i, { animar: opcoes.animar ?? true });
     host.dataset.foco = modelo.ids[i];
     host.dataset.vizinhos = String(ordenados.length);
-    abrirPainel(i, f);
+    painel.abrir(i, f);
     $('eco-back').hidden = historico.length === 0;
     $('eco-exit').hidden = false;
     ao.textContent = tr('eco.focusLive', { name: modelo.nomes[i], type: tipoRotulo(modelo.tipos[modelo.tipoDoNo[i]]), n: f.totalDiretos });
@@ -155,229 +148,13 @@ async function iniciar(host: HTMLElement): Promise<void> {
     gravarHash('push');
   }
 
-  // ---- side panel ----
-  const painel = $<HTMLElement>('eco-panel');
-  const corpo = $('eco-panel-body');
-  function linkBotao(i: number, rotulo?: string): HTMLButtonElement {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'eco-chip';
-    b.dataset.idx = String(i);
-    const t = modelo.tipos[modelo.tipoDoNo[i]];
-    b.append(icone(formaDe(t), corDe(t), 14), document.createTextNode(rotulo ?? modelo.nomes[i]));
-    b.onclick = () => irPara(i);
-    return b;
-  }
-
-  function abrirPainel(i: number, f: EstadoDeFoco): void {
-    const tipo = modelo.tipos[modelo.tipoDoNo[i]];
-    const grupo = GRUPOS[modelo.grupoDoNo[i]];
-    painel.hidden = false;
-    painel.style.setProperty('--eco-accent', corDe(tipo));
-    corpo.replaceChildren();
-    const h = document.createElement('h2');
-    h.textContent = modelo.nomes[i];
-    h.id = 'eco-panel-title';
-    const selo = document.createElement('p');
-    selo.className = 'eco-kind';
-    selo.append(icone(formaDe(tipo), corDe(tipo), 16), document.createTextNode(` ${tipoRotulo(tipo)} · ${tr(`eco.group.${grupo}`)}`));
-    const desc = document.createElement('p');
-    desc.className = 'eco-desc';
-    desc.textContent = '…';
-    const acoes = document.createElement('p');
-    acoes.className = 'eco-actions';
-    corpo.append(selo, h, desc, acoes);
-    void (async () => {
-      indice ??= await carregarIndice(base, locale).catch(() => new Map<string, ItemIndice>());
-      if (modelo.ids[i] !== estado.foco) return;
-      const item = indice.get(modelo.ids[i]);
-      desc.textContent = item?.descricao || tr('eco.noDescription');
-      if (item?.fallback) {
-        const m = document.createElement('span');
-        m.className = 'eco-fallback-mark';
-        m.textContent = ` ${tr('eco.fallbackMark')}`;
-        desc.append(m);
-      }
-      if (item) {
-        const a = document.createElement('a');
-        a.href = item.url;
-        a.className = 'eco-btn eco-btn-primary';
-        a.textContent = tr('eco.open');
-        acoes.append(a);
-      }
-      const demanda = await demandaDoNo(i);
-      if (demanda && (tipo === 'tarefa' || tipo === 'raia')) {
-        const alvo = indice.get(demanda);
-        if (alvo && modelo.ids[i] === estado.foco) {
-          const a = document.createElement('a');
-          a.href = alvo.url;
-          a.className = 'eco-btn';
-          a.textContent = tr('eco.openFlow');
-          acoes.append(a);
-        }
-      }
-    })();
-    const vizTitulo = document.createElement('h3');
-    vizTitulo.textContent = `${tr('eco.neighbors')} · ${tr('eco.neighborsCount', { n: f.totalDiretos })}`;
-    void (async () => {
-      const mapa = await fatosDoTipo(tipo);
-      const fatos = mapa?.[modelo.ids[i]];
-      if (!fatos?.length || modelo.ids[i] !== estado.foco) return;
-      const dl = document.createElement('dl');
-      dl.className = 'eco-facts';
-      for (const fato of fatos) {
-        const dt = document.createElement('dt');
-        dt.textContent = fato.rotulo;
-        const dd = document.createElement('dd');
-        if (fato.valor) dd.textContent = fato.valor;
-        if (fato.fonte) {
-          const s = document.createElement('small');
-          s.textContent = ` (${fato.fonte}${fato.data ? `, ${fato.data}` : ''})`;
-          dd.append(s);
-        }
-        for (const id of fato.ids ?? []) {
-          const idx = modelo.porId.get(id);
-          if (idx !== undefined) dd.append(linkBotao(idx));
-        }
-        dl.append(dt, dd);
-      }
-      const titulo = document.createElement('h3');
-      titulo.textContent = tr('eco.facts');
-      corpo.insertBefore(titulo, vizTitulo);
-      corpo.insertBefore(dl, vizTitulo);
-    })();
-    corpo.append(vizTitulo);
-    if (f.grupos.length) {
-      for (const g of f.grupos) {
-        const bloco = document.createElement('div');
-        bloco.className = 'eco-group';
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'eco-btn';
-        b.setAttribute('aria-expanded', String(g.expandido));
-        b.textContent = g.expandido
-          ? tr('eco.hideGroup', { type: tipoRotulo(g.tipo) })
-          : tr('eco.showGroup', { n: g.membros.length, type: tipoRotulo(g.tipo) });
-        b.onclick = () => {
-          if (g.expandido) expandidos.delete(g.tipo);
-          else expandidos.add(g.tipo);
-          focarNo(i, { empilhar: false, animar: false });
-        };
-        bloco.append(b);
-        if (g.expandido) {
-          const ul = document.createElement('ul');
-          ul.className = 'eco-list';
-          for (const k of g.membros.slice(0, 80)) {
-            const li = document.createElement('li');
-            li.append(linkBotao(k));
-            ul.append(li);
-          }
-          bloco.append(ul);
-        }
-        corpo.append(bloco);
-      }
-    } else {
-      const porTipo = new Map<string, number[]>();
-      for (const k of f.vizinhos)
-        (porTipo.get(modelo.tipos[modelo.tipoDoNo[k]]) ?? porTipo.set(modelo.tipos[modelo.tipoDoNo[k]], []).get(modelo.tipos[modelo.tipoDoNo[k]])!).push(k);
-      for (const [t, lista] of [...porTipo.entries()].sort((a, b) => b[1].length - a[1].length)) {
-        const det = document.createElement('details');
-        det.open = lista.length <= 12;
-        const sum = document.createElement('summary');
-        sum.textContent = `${tipoRotulo(t)} (${lista.length})`;
-        const ul = document.createElement('ul');
-        ul.className = 'eco-list';
-        for (const k of lista) {
-          const li = document.createElement('li');
-          li.append(linkBotao(k));
-          ul.append(li);
-        }
-        det.append(sum, ul);
-        corpo.append(det);
-      }
-    }
-    if (f.omitidos > 0) {
-      const p = document.createElement('p');
-      p.className = 'muted';
-      p.textContent = tr('eco.omitted', { n: f.omitidos });
-      corpo.append(p);
-    }
-    corpo.append(detalhesBloco(i));
-    painel.scrollTop = 0;
-    (h as HTMLElement).tabIndex = -1;
-  }
-
-  async function demandaDoNo(i: number): Promise<string | null> {
-    const tipo = modelo.tipos[modelo.tipoDoNo[i]];
-    if (tipo === 'demanda') return modelo.ids[i];
-    const mapa = await fatosDoTipo(tipo);
-    const dem = mapa?.[modelo.ids[i]]?.find((f) => f.rotulo === 'Demanda')?.ids?.[0];
-    return dem ?? null;
-  }
-
-  async function fatosDoTipo(tipo: string): Promise<Record<string, Fato[]> | null> {
-    if (!fatosCache.has(tipo)) fatosCache.set(tipo, await carregarFatos(base, locale, tipo));
-    return fatosCache.get(tipo) ?? null;
-  }
-
-  function detalhesBloco(i: number): HTMLElement {
-    const bloco = document.createElement('div');
-    bloco.className = 'eco-detail';
-    const tipo = modelo.tipos[modelo.tipoDoNo[i]];
-    if (!['demanda', 'raia', 'tarefa'].includes(tipo)) return bloco;
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'eco-btn';
-    b.textContent = tr('eco.details');
-    const saida = document.createElement('div');
-    saida.setAttribute('aria-live', 'polite');
-    b.onclick = async () => {
-      b.disabled = true;
-      saida.textContent = tr('eco.detailsLoading');
-      try {
-        const dem = (await demandaDoNo(i)) ?? 'comum';
-        const shard: ShardDetalhe = await carregarShard(base, locale, dem);
-        const id = modelo.ids[i];
-        const ligados = new Set<string>();
-        for (const n of shard.nos) if (n[3] === id) ligados.add(n[0]);
-        for (const [s, t] of shard.arestas) {
-          if (s === id) ligados.add(t);
-          if (t === id) ligados.add(s);
-        }
-        const nos = shard.nos.filter((n) => ligados.has(n[0]));
-        saida.replaceChildren();
-        if (!nos.length) {
-          saida.textContent = tr('eco.detailsNone');
-          return;
-        }
-        const porTipo = new Map<string, string[]>();
-        for (const n of nos) (porTipo.get(shard.tipos[n[1]]) ?? porTipo.set(shard.tipos[n[1]], []).get(shard.tipos[n[1]])!).push(n[2]);
-        for (const [t, nomes] of porTipo) {
-          const det = document.createElement('details');
-          const sum = document.createElement('summary');
-          sum.textContent = `${tipoRotulo(t)} (${nomes.length})`;
-          const ul = document.createElement('ul');
-          ul.className = 'eco-plain';
-          for (const nome of nomes) {
-            const li = document.createElement('li');
-            li.textContent = nome;
-            ul.append(li);
-          }
-          det.append(sum, ul);
-          saida.append(det);
-        }
-      } catch {
-        saida.textContent = tr('eco.detailsFail');
-        b.disabled = false;
-      }
-    };
-    bloco.append(b, saida);
-    return bloco;
-  }
-
-  // ---- legend: groups with their tipos, each with its own icon, color, count and filter ----
-  const legenda = $('eco-legend-list');
-  const alternar = (faceta: 'grupo' | 'tipo', valor: string) => {
+  // ---- parts of the page ----
+  const b0: BaseDoEcossistema = { base, locale, modelo, tr, tipoRotulo, linkBotao: criarLinkBotao(modelo, irPara) };
+  const painel = criarPainel(b0, expandidos, {
+    atual: () => estado.foco,
+    refocar: (i) => focarNo(i, { empilhar: false, animar: false }),
+  });
+  const legenda = criarLegenda(b0, (faceta, valor) => {
     const atual = new Set(estado.facetas[faceta] ?? []);
     if (atual.has(valor)) atual.delete(valor);
     else atual.add(valor);
@@ -386,79 +163,15 @@ async function iniciar(host: HTMLElement): Promise<void> {
     estado = { ...estado, facetas };
     aplicarFiltros();
     gravarHash('replace');
-  };
-  function montarLegenda(): void {
-    legenda.replaceChildren();
-    const presentes = [...new Set(modelo.tipos)];
-    for (const g of GRUPOS) {
-      if (g === 'hubs') continue;
-      const tipos = presentes.filter((t) => grupoDe(t) === g).sort((a, b) => tipoRotulo(a).localeCompare(tipoRotulo(b), locale));
-      if (!tipos.length) continue;
-      const det = document.createElement('details');
-      det.className = 'eco-legend-group';
-      det.open = true;
-      const sum = document.createElement('summary');
-      const seta = document.createElement('span');
-      seta.className = 'eco-chevron';
-      seta.setAttribute('aria-hidden', 'true');
-      sum.title = tr('eco.toggleGroup');
-      const cabeca = document.createElement('button');
-      cabeca.type = 'button';
-      cabeca.className = 'eco-legend-item eco-legend-head';
-      cabeca.dataset.grupo = g;
-      cabeca.setAttribute('aria-pressed', 'false');
-      const nome = document.createElement('span');
-      nome.textContent = tr(`eco.group.${g}`);
-      nome.style.color = COR_DO_GRUPO[g];
-      const cont = document.createElement('span');
-      cont.className = 'eco-legend-count';
-      cont.dataset.cont = g;
-      cabeca.append(nome, cont);
-      cabeca.onclick = (e) => {
-        e.preventDefault();
-        alternar('grupo', g);
-      };
-      sum.append(seta, cabeca);
-      const ul = document.createElement('ul');
-      for (const t of tipos) {
-        const li = document.createElement('li');
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'eco-legend-item';
-        b.dataset.tipo = t;
-        b.setAttribute('aria-pressed', 'false');
-        const n = document.createElement('span');
-        n.textContent = tipoRotulo(t);
-        const c = document.createElement('span');
-        c.className = 'eco-legend-count';
-        c.dataset.contTipo = t;
-        b.append(icone(formaDe(t), corDe(t), 16), n, c);
-        b.onclick = () => alternar('tipo', t);
-        li.append(b);
-        ul.append(li);
-      }
-      det.append(sum, ul);
-      legenda.append(det);
-    }
-  }
-  const grupos = () => [...legenda.querySelectorAll<HTMLDetailsElement>('details.eco-legend-group')];
-  const alternarTodos = $<HTMLButtonElement>('eco-legend-toggle');
-  alternarTodos.onclick = () => {
-    const abrir = grupos().some((d) => !d.open);
-    for (const d of grupos()) d.open = abrir;
-    alternarTodos.textContent = abrir ? tr('eco.collapseAll') : tr('eco.expandAll');
-  };
-  legenda.addEventListener('toggle', () => (alternarTodos.textContent = grupos().every((d) => d.open) ? tr('eco.collapseAll') : tr('eco.expandAll')), true);
-  function atualizarLegenda(): void {
-    const porGrupo = contarFaceta(modelo.filtro, criterio(), 'grupo');
-    const porTipo = contarFaceta(modelo.filtro, criterio(), 'tipo');
-    for (const el of legenda.querySelectorAll<HTMLElement>('[data-cont]')) el.textContent = String(porGrupo.get(el.dataset.cont ?? '') ?? 0);
-    for (const el of legenda.querySelectorAll<HTMLElement>('[data-cont-tipo]')) el.textContent = String(porTipo.get(el.dataset.contTipo ?? '') ?? 0);
-    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-grupo]'))
-      b.setAttribute('aria-pressed', String(estado.facetas.grupo?.has(b.dataset.grupo ?? '') ?? false));
-    for (const b of legenda.querySelectorAll<HTMLButtonElement>('[data-tipo]'))
-      b.setAttribute('aria-pressed', String(estado.facetas.tipo?.has(b.dataset.tipo ?? '') ?? false));
-  }
+  });
+  const { campo: busca, resultados } = criarBusca(b0, estado.texto, {
+    comHubs: () => estado.hubs,
+    escolher: (i) => {
+      estado = { ...estado, texto: '' };
+      aplicarFiltros();
+      irPara(i);
+    },
+  });
 
   // ---- toolbar ----
   const maisBtn = $<HTMLButtonElement>('eco-more');
@@ -507,74 +220,11 @@ async function iniciar(host: HTMLElement): Promise<void> {
     gravarHash('replace');
   };
 
-  // ---- search ----
-  const busca = $<HTMLInputElement>('eco-q');
-  const resultados = $('eco-results');
-  busca.value = estado.texto;
-  function resultadosDaBusca(termo: string): number[] {
-    const t = normalizar(termo);
-    if (!t) return [];
-    const achados: Array<{ i: number; r: number }> = [];
-    for (let i = 0; i < total; i++) {
-      if (modelo.hubDoNo[i] && !estado.hubs) continue;
-      const n = modelo.filtro.texto[i];
-      const p = n.indexOf(t);
-      if (p < 0) continue;
-      achados.push({ i, r: (p === 0 ? 0 : 1000) - modelo.grau[i] });
-    }
-    return achados
-      .sort((a, b) => a.r - b.r)
-      .slice(0, 8)
-      .map((a) => a.i);
-  }
-  function mostrarResultados(): void {
-    const lista = resultadosDaBusca(busca.value);
-    resultados.replaceChildren();
-    resultados.hidden = !busca.value.trim();
-    if (!lista.length && busca.value.trim()) {
-      const li = document.createElement('li');
-      li.className = 'muted';
-      li.textContent = tr('eco.search.none');
-      resultados.append(li);
-      return;
-    }
-    for (const i of lista) {
-      const li = document.createElement('li');
-      li.append(linkBotao(i, `${modelo.nomes[i]} · ${tipoRotulo(modelo.tipos[modelo.tipoDoNo[i]])}`));
-      const b = li.querySelector('button')!;
-      b.onclick = () => {
-        resultados.hidden = true;
-        busca.value = '';
-        estado = { ...estado, texto: '' };
-        aplicarFiltros();
-        irPara(i);
-      };
-      resultados.append(li);
-    }
-  }
-  resultados.onmousedown = (e) => e.preventDefault();
-  busca.oninput = mostrarResultados;
-  busca.onkeydown = (e) => {
-    if (e.key === 'Enter') {
-      const primeiro = resultados.querySelector<HTMLButtonElement>('button');
-      if (primeiro) {
-        e.preventDefault();
-        primeiro.click();
-      }
-    } else if (e.key === 'ArrowDown') {
-      resultados.querySelector<HTMLButtonElement>('button')?.focus();
-      e.preventDefault();
-    } else if (e.key === 'Escape') {
-      busca.value = '';
-      mostrarResultados();
-    }
-  };
-
   // ---- keyboard ----
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && estado.foco !== null && document.activeElement !== busca) sairDoFoco();
-    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && (painel.contains(document.activeElement) || resultados.contains(document.activeElement))) {
-      const escopo = resultados.contains(document.activeElement) ? resultados : painel;
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && (painel.elemento.contains(document.activeElement) || resultados.contains(document.activeElement))) {
+      const escopo = resultados.contains(document.activeElement) ? resultados : painel.elemento;
       const botoes = [...escopo.querySelectorAll<HTMLButtonElement>('button.eco-chip')];
       const k = botoes.indexOf(document.activeElement as HTMLButtonElement);
       if (k >= 0) {
@@ -632,8 +282,7 @@ async function iniciar(host: HTMLElement): Promise<void> {
   });
 
   // ---- boot ----
-  montarLegenda();
-  alternarTodos.textContent = tr('eco.collapseAll');
+  legenda.montar();
   aplicarFiltros();
   if (estado.foco) {
     const i = modelo.porId.get(estado.foco);
@@ -644,6 +293,4 @@ async function iniciar(host: HTMLElement): Promise<void> {
       estado = { ...estado, foco: null };
     }
   }
-  $('eco-q').addEventListener('blur', () => setTimeout(() => (resultados.hidden = true), 150));
-  void giro;
 }
