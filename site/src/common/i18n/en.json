@@ -898,6 +898,7 @@
   "flow.mapa.quando": "When",
   "flow.mapa.sempre": "always",
   "flow.mapa.quem": "Who does it",
+  "flow.mapa.recebe": "Receives",
   "flow.mapa.entrega": "Delivers",
   "flow.mapa.sem_ferramenta": "no tool: conversation or analysis work",
   "flow.mapa.ver_catalogo": "see in the Catalog",

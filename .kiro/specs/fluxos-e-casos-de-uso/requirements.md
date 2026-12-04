@@ -1,6 +1,6 @@
 # Fluxos de demanda e casos de uso enriquecidos
 
-Estado: ativa desde 2026-12-03, aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03.
+Estado: concluída em 2026-12-04 (PRs #114 a #145), aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03.
 
 ## Contexto
 
