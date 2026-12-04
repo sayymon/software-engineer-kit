@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Refuses front matter names that the convention replaced (spec atributos-e-filtros, Requirement 2.3).
 import { relative } from 'node:path';
-import { regrasDoTipo } from '../../migrate-attrs/rules';
+import { regrasDoTipo } from '@lib/catalog';
 import { fail, ok, type Check } from '../types';
 
 export function nomesAntigos(tipo: string, dados: Record<string, unknown>): string[] {

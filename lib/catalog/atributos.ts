@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
-// Old front matter names and what replaces them (spec atributos-e-filtros). The migration script and the `atributos` check
-// share this table. `tipos` limits a rule to the note types where the name had that meaning.
+// Old front matter names and what replaces them (spec atributos-e-filtros). The `atributos` check of npm run validate refuses
+// them, so a replaced name cannot come back. The notes were migrated once in PR #14; the script left with spec
+// arrumacao-pos-arquitetura and lives in the git history. `tipos` limits a rule to the note types where the name had that meaning.
 export type Regra = { de: string; para: string | null; tipos?: readonly string[] };
 
 export const REGRAS: readonly Regra[] = [

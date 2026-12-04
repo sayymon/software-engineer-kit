@@ -4,7 +4,8 @@
 
 - [x] 1. Marcador único `NAO_VERIFICADO` em `lib/common/verificacao.ts`, com as cinco constantes e os literais trocados. Build idêntico. _Requirement 1_
   - Evidência: 2026-12-04. `git grep "'não verificado'" -- lib site/src tools` só acha a constante (e o texto de i18n). Build igual ao da `main`, exceto o bundle da ilha dos fluxos: o literal virou variável na minificação (+6 bytes), e as 24 páginas de fluxo apontam para o hash novo. Testes de navegador dos fluxos passam.
-- [ ] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
+- [x] 2. Tabela de atributos em `lib/catalog/atributos.ts` (`git mv`), check `atributos` importando de lá, script de migração e o teste dele removidos, contrato de conteúdo atualizado. Check plantado com `precoMedio`. _Requirement 2_
+  - Evidência: 2026-12-04. `git mv` da tabela; `tools/migrate-attrs/` não existe mais; o teste do check ficou. Com `precoMedio: 10` plantado numa ferramenta, o `validate` falha com `o campo 'precoMedio' foi removido`. Nada em `site/src` importa `@lib/catalog`, então o build não muda.
 - [ ] 3. Remover o endpoint `api/home/jornadas.json`, as funções mortas da Home antiga e a `matrizTable`, com os testes delas. `api.md` com a exceção registrada, DT-10 paga. Build: só os dois `home/jornadas.json` a menos. _Requirements 3, 5.2_
 - [x] 4. Endpoints do Ecossistema em `site/src/experience/render/api.ts`, mapa de componentes atualizado. Build idêntico. _Requirement 4_
   - Evidência: 2026-12-04. As três rotas de `api/ecossistema/` importam de `experience/render/api.ts`; `common/render/api.ts` ficou com `index`, `graph` e o endpoint da Home (que sai no grupo 3). Build idêntico ao da `main` (`diff -rq`: 0). Teste do mapa e `validate` passam.
