@@ -61,7 +61,7 @@ Um tipo tem um dono só. Os casos ambíguos foram decididos pelo dono em 2026-12
 | Hoje | Destino |
 |---|---|
 | `flow-app/` (21 arquivos), `fluxos/palco.ts`, `components/FlowIsland.astro`, `components/FluxosPalco.astro`, `render/flow.ts` | `flows/{client,components,render}` e `flows/index.ts` (feito na 4.3) |
-| `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3) |
+| `catalog-app/`, `components/CatalogIsland.astro`, `render/catalog-api.ts`, `styles/catalog.css` | `catalog/{client,components,render}`, `catalog/styles.css` e `catalog/index.ts` (feito na 4.3). Na 4.5, a ilha (`client/island.ts`) ficou só com o controlador, e a tela foi para `facetas.ts`, `categorias.ts`, `lista.ts` e `modal.ts`. |
 | `render/preco.ts` | `catalog/render/preco.ts` (feito na 4.5). A API dos fluxos lê as faixas de uma categoria pelo `site/src/catalog/index.ts`. |
 | `jornadas-app/`, `components/JourneysIsland.astro`, `renderJourneys` de `render/layers.ts` | `journeys/{client,components,render}` e `journeys/index.ts` (feito na 4.3) |
 | `home/`, `scripts/hero-title.ts`, `styles/home.css` | `experience/home/` (feito na 4.3) |
