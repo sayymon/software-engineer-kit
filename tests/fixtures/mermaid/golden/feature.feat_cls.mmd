@@ -7,18 +7,23 @@ flowchart LR
     direction LR
     feat_cls_s0(["<small><b>feat_cls_s0</b></small><br/>Requisitos claros, classificar"])
     feat_cls_t1["<small><b>feat_cls_t1</b></small><br/>Classificar os requisitos e delimitar o escopo<br/><i>▸ 6 subtarefas</i>"]
+    feat_cls_g1{"<small><b>feat_cls_g1</b></small><br/>O escopo cabe numa<br/>entrega só, ou<br/>precisa de fatias<br/>com valor próprio?"}
     feat_cls_c2[["<small><b>feat_cls_c2</b></small><br/>Decidir construir, comprar ou assinar"]]
+    feat_cls_t2["<small><b>feat_cls_t2</b></small><br/>Fatiar o escopo e priorizar a primeira fatia<br/><i>▸ 3 subtarefas</i>"]
     feat_cls_c1[["<small><b>feat_cls_c1</b></small><br/>Verificar a prontidão (Definition of Ready)"]]
     feat_cls_c3[["<small><b>feat_cls_c3</b></small><br/>Escolher e contratar o fornecedor"]]
     feat_cls_e2(["<small><b>feat_cls_e2</b></small><br/>Todas as opções fora do orçamento<br/><i>retorno: fora_do_orcamento</i>"])
     feat_cls_e1(["<small><b>feat_cls_e1</b></small><br/>Escopo delimitado e pronto para especificar<br/><i>retorno: pronto_para_especificar</i>"])
   end
   feat_cls_s0 --> feat_cls_t1
-  feat_cls_t1 --> feat_cls_c2
+  feat_cls_t1 --> feat_cls_g1
+  feat_cls_g1 -->|"cabe numa entrega só"| feat_cls_c2
+  feat_cls_g1 -->|"não cabe, fatiar e priorizar a primeira fatia"| feat_cls_t2
   feat_cls_c2 -->|"construir"| feat_cls_c1
   feat_cls_c2 -->|"comprar"| feat_cls_c3
   feat_cls_c2 -->|"assinar"| feat_cls_c3
   feat_cls_c2 -->|"fora_do_orcamento"| feat_cls_e2
+  feat_cls_t2 --> feat_cls_t1
   feat_cls_c1 -->|"pronto_para_iniciar"| feat_cls_e1
   feat_cls_c3 -->|"contratado"| feat_cls_c1
   feat_cls_c3 -->|"nenhum_atende"| feat_cls_c2
@@ -64,5 +69,6 @@ flowchart LR
   class feat_cls_c2 z_C_3_20
   class feat_cls_c1 z_C_3_21
   class feat_cls_c3 z_C_3_22
-  class feat_cls_s0,feat_cls_t1,feat_cls_e2,feat_cls_e1 z_R_3
+  class feat_cls_s0,feat_cls_t1,feat_cls_g1,feat_cls_t2,feat_cls_e2,feat_cls_e1 z_R_3
+  class feat_cls_g1 gw
   style z_SG_feat_cls fill:#F7E8EB,stroke:#CC6677,stroke-width:3px,color:#000000
