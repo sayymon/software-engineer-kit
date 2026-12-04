@@ -1,9 +1,9 @@
 # Implementation Plan
 
-- [ ] 1. `npm run relatorio:fluxos` com a medição de 2026-12-03 como linha de base _(R1)_
+- [x] 1. `npm run relatorio:fluxos` com a medição de 2026-12-03 como linha de base _(R1)_
 - [ ] 2. Elos tarefa, artefato, técnica e categoria de ferramenta: aviso de rastreabilidade no `validate` e cadeia na página da tarefa _(R3)_
-- [ ] 2a. `relatorio:fluxos` mede objetivo, quantidade de perguntas por tarefa (2 a 5) e `registra_em` que não é saída do nó _(R2A.6, D15)_
-- [ ] 2b. `relatorio:fluxos` passa a medir também subtarefas por tarefa, RACI (`papel`, `apoio`, `consultado`, `informado`, `aprova`) e gates por demanda _(R1, R3A, R3B)_
+- [x] 2a. `relatorio:fluxos` mede objetivo, quantidade de perguntas por tarefa (2 a 5) e `registra_em` que não é saída do nó _(R2A.6, D15)_
+- [x] 2b. `relatorio:fluxos` passa a medir também subtarefas por tarefa, RACI (`papel`, `apoio`, `consultado`, `informado`, `aprova`) e gates por demanda _(R1, R3A, R3B)_
 - [ ] 2c. Varredura de gates que faltam nas 12 demandas e tabela de proposta para o dono aprovar, começando por `documentacao`, `infraestrutura`, `migracao` e `teste_qa` _(R3B)_
 - [ ] 3. Molde: enriquecer `seguranca` (objetivo, playbooks, perguntas-chave, subtarefas com artefato de entrada e saída, RACI e categorias de ferramenta, e os gates aprovados) e aprovar com o dono (tom, tamanho, exemplo) _(R2, R2A, R3A, R5.2)_
 - [ ] 4. Enriquecer `spike` _(R2)_
