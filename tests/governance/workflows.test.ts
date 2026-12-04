@@ -9,7 +9,13 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const dir = join(root, '.github/workflows');
 // appsec-*.yml belong to the appsec gate and are out of scope of these checks.
 const files = readdirSync(dir).filter((f) => f.endsWith('.yml') && !f.startsWith('appsec-'));
-type Job = { name?: string; permissions?: Record<string, string>; needs?: string | string[]; steps?: { uses?: string; run?: string }[] };
+type Job = {
+  name?: string;
+  permissions?: Record<string, string>;
+  needs?: string | string[];
+  steps?: { id?: string; if?: string; uses?: string; run?: string }[];
+  if?: string;
+};
 type Workflow = { on: Record<string, unknown>; permissions?: unknown; jobs: Record<string, Job> };
 const load = (f: string): Workflow => YAML.parse(readFileSync(join(dir, f), 'utf8')) as Workflow;
 const raw = (f: string): string => readFileSync(join(dir, f), 'utf8');
@@ -42,6 +48,40 @@ describe('workflows', () => {
   it('runs the PR workflow on pull_request only', () => {
     const on = load('pr.yml').on;
     expect(Object.keys(on).sort()).toEqual(['pull_request', 'workflow_dispatch']);
+  });
+
+  it('runs the browser suite only when the site or the lib change, and always reports the check', () => {
+    const job = load('pr.yml').jobs.browser;
+    // The job itself never has `if`: a skipped job would leave the required check pending. Only the steps are conditional.
+    expect(job.if).toBeUndefined();
+    const escopo = job.steps?.find((s) => s.id === 'escopo');
+    expect(escopo?.run).toBeDefined();
+    const pesados = job.steps?.filter((s) => s.run?.match(/^(npm ci|npm run build|npx playwright|npm run test:browser)/)) ?? [];
+    expect(pesados.length).toBe(4);
+    for (const s of pesados) expect(s.if, s.run).toBe("steps.escopo.outputs.rodar == 'sim'");
+    const padrao = new RegExp(escopo?.run?.match(/grep -qE '([^']+)'/)?.[1] ?? '(?!)');
+    for (const mudou of [
+      'site/src/pages/index.astro',
+      'lib/kit/index.ts',
+      'schema/json/ferramenta.json',
+      'tests/browser/home.spec.ts',
+      'package-lock.json',
+      '.github/workflows/pr.yml',
+      'tools/site/build.ts',
+    ]) {
+      expect(padrao.test(mudou), mudou).toBe(true);
+    }
+    for (const nao of [
+      'content/data/precos/snowflake.json',
+      'content/pt-BR/tools/catalog/x.md',
+      'docs/prd.md',
+      '.kiro/specs/a/tasks.md',
+      'tools/precos/importar.ts',
+      'tests/content/a.test.ts',
+      'AGENTS.md',
+    ]) {
+      expect(padrao.test(nao), nao).toBe(false);
+    }
   });
 
   it('releases on version tags with an owner guard', () => {
