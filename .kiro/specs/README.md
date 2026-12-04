@@ -4,11 +4,10 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (3)
+## Ativa (2)
 
 | Spec | Detalhe |
 |---|---|
-| [fluxos-e-casos-de-uso](fluxos-e-casos-de-uso/) | desde 2026-12-03, aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
@@ -29,7 +28,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
 | [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
-## Concluída (21)
+## Concluída (22)
 
 | Spec | Detalhe |
 |---|---|
@@ -44,6 +43,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [experiencia-fluxos-catalogo](experiencia-fluxos-catalogo/) | em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz RACI superados por `fluxo-de-demanda`. Pendências movidas para as dívidas DT-15 (navegador no CI), DT-16 (desempenho) e DT-17 (i18n e arestas). |
 | [experiencia-home-imersiva](experiencia-home-imersiva/) | em 2026-11-27 (PR #9) e refeita por `home-cenas-e-mapas`. O orçamento no CI foi para a dívida DT-16. |
 | [fluxo-de-demanda](fluxo-de-demanda/) | em 2026-11-30 (PR #20, v2.1.0). Aprovada em 2026-11-29 com todos os diagramas do Requisito 4 e a revisão dos elos das 12 demandas. |
+| [fluxos-e-casos-de-uso](fluxos-e-casos-de-uso/) | em 2026-12-04 (PRs #114 a #145), aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03. |
 | [home-cenas-e-mapas](home-cenas-e-mapas/) | em 2026-11-29 (PR #17). |
 | [nucleo-do-engenheiro](nucleo-do-engenheiro/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [palco-nas-paginas](palco-nas-paginas/) | em 2026-11-29 (PR #17). |

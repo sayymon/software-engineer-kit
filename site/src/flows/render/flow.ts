@@ -152,6 +152,7 @@ export const CHAVES_DO_CLIENTE = [
   'flow.mapa.pergunta',
   'flow.mapa.tecnicas',
   'flow.mapa.registra',
+  'flow.mapa.recebe',
   'flow.mapa.ferramentas',
   'flow.mapa.nao_mapeado',
   'flow.mapa.subtarefas',

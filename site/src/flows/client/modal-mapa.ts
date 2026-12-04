@@ -163,6 +163,16 @@ function cartaoDeSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, s:
   };
   linha(ctx.t('flow.mapa.quando'), doc.createTextNode(s.quando ? limpar(s.quando) : ctx.t('flow.mapa.sempre')));
   if (s.raci.R.length) linha(ctx.t('flow.mapa.quem'), doc.createTextNode(s.raci.R.map((p) => nomeDoPapel(f, p)).join(', ')));
+  // The chain of the step: what it receives, the techniques, the tools and what it delivers.
+  const entradas = s.entradas.filter((d) => d.tipo === 'artefato');
+  if (entradas.length)
+    linha(
+      ctx.t('flow.mapa.recebe'),
+      separados(
+        doc,
+        entradas.map((d) => botaoItem(doc, ctx, 'artefato', d.id, f.dados[d.id]?.nome ?? d.id)),
+      ),
+    );
   if (s.tecnicas.length)
     linha(
       ctx.t('flow.mapa.tecnicas'),

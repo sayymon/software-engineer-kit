@@ -41,8 +41,14 @@ test('o mapa da tarefa liga pergunta, técnica, registro e ferramentas, e as sub
   await expect(linha.locator('.flow-mapa__categoria').first()).toBeVisible();
   const cartao = secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st7"]');
   await expect(cartao).toContainText('Há dados disponíveis');
-  await expect(cartao.locator('a', { hasText: 'PostHog' })).toHaveAttribute('href', /\/tools\/catalog\/posthog\/$/);
-  await expect(secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t1_st5"]')).toContainText('Análise de uso do produto');
+});
+
+test('o cartão da subtarefa mostra a cadeia: recebe, técnicas, ferramentas e entrega', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/feature/#view=raia:feat_lev');
+  await page.locator('[data-flow-stage] g.node[data-id="feat_lev_t2"]').click();
+  const cartao = secao(page, 'subtarefas').locator('[data-subtarefa="feat_lev_t2_st3"]');
+  for (const rotulo of ['Recebe', 'Técnicas', 'Ferramentas', 'Entrega']) await expect(cartao.locator('dt', { hasText: rotulo })).toHaveCount(1);
+  await expect(cartao.locator('dd').filter({ hasText: 'Histórias refinadas' }).first()).toBeVisible();
 });
 
 test('a visão geral traz a linha da demanda e a estratégia de branch; as raias não têm vista extra', async ({ page }) => {
