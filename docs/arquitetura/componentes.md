@@ -36,7 +36,7 @@ As regras estão no `.dependency-cruiser.cjs` e, desde a tarefa 4.6, são todas 
 | `flow-graph/`, `flow-mermaid/` | `flows/graph/`, `flows/mermaid/` | Feito na 4.3 (era a tarefa 4.4). Na 4.5, `flows/mermaid/index.ts` virou só a API pública, com o código em `texto`, `cores`, `pecas`, `montar`, `grafo`, `expandido` e `guia`. |
 | `flows/index.ts` (reexport legado) | API pública de `flows` | Desde a 4.2b exporta também `TIPOS_FLOWS` e `derivadorDoGuia` (`flows/derivador.ts`). |
 | `facets/` | `catalog/facets/` | Feito na 4.3. `normalizarTexto` saiu das facetas para `common/texto`, porque a busca das listas e as jornadas também usam. |
-| `home/jornadas.ts` | `journeys/jornadas.ts` | Feito na 4.3. Dados de jornadas, competências e certificações. |
+| `home/jornadas.ts` | removido | Foi para `journeys/jornadas.ts` na 4.3 e saiu na spec `arrumacao-pos-arquitetura`, com o endpoint `api/home/jornadas.json`, que não tinha leitor. |
 | `home/progresso.ts` | `experience/home/` | Feito na 4.3. Progresso de rolagem da home imersiva. |
 | `home/layouts.ts`, `layouts-cena.ts`, `qualidade.ts` | `common/palco/` | Feito na 4.3. O mapa dizia `experience/home`, mas o palco é usado também pelos palcos dos fluxos, das notas e da página de erro. |
 | `ecossistema/` | `experience/ecosystem/` | Feito na 4.3. A URL segue `/ecossistema/` até a spec do ADR 0011. Usa o `catalog` por `lib/catalog/navegador.ts`, a entrada leve para código de navegador, sem os schemas. |

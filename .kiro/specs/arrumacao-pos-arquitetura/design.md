@@ -39,6 +39,8 @@ Remoção, sem substituto:
 
 Antes de remover, cada símbolo é procurado com `git grep` em `lib`, `site`, `tools` e `tests`. O que tiver outro uso fica, e o motivo entra nesta seção.
 
+Achado na execução: `site/src/experience/home/dados.ts` não tinha nenhum importador, então saiu inteiro, com o `carregarFluxo`. Em `lib/common/palco/layouts-cena.ts`, os desenhos da cena antiga de jornadas (cérebro, livros, bots, `COR_AREA`, `AreaCert` e `NivelCert`) eram usados só pelo `layoutJornadas` e saíram com ele.
+
 - O `lib/journeys/jornadas.ts` perde o construtor. Se sobrar só o `NAO_VERIFICADO` (requisito 1), o arquivo sai, e o `lib/journeys/index.ts` exporta só os schemas.
 - `docs/arquitetura/api.md`: a linha do endpoint sai da tabela, e uma nota em "Política de versões" registra a exceção: removido em 2026-12-04, sem leitor no site, por decisão do dono.
 - O smoke e o teste `schemas-gerados` acompanham sozinhos: o endpoint sai da lista, e um arquivo `home/jornadas.json` que voltasse ao build falharia por não ter endpoint.

@@ -50,12 +50,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run test:area -- fluxos` levou 146 s, com 128 dos 180 testes de navegador (2,3 min). As outras áreas levaram de 7 s a 44 s.
 - **Proposta:** dividir a área em subáreas (diagrama, ilha e modal, cena) em `tests/areas.ts`, ou paralelizar mais os specs que medem ordem e sobreposição em todas as demandas.
 
-### DT-10 · Código da home antiga sem uso
-- **Prioridade:** baixa
-- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
-- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/common/palco/layouts.ts`), `layoutJornadas` (`lib/common/palco/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/experience/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
-- **Proposta:** confirmar que o Ecossistema 3D não precisa deles e remover funções, testes e endpoint juntos.
-
 ### DT-11 · Critério de modelo "flagship"
 - **Prioridade:** média
 - **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
@@ -134,6 +128,13 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Proposta:** na página com `fallback`, marcar o bloco de texto com `lang="pt-BR"`, apontar o `canonical` para a versão pt-BR e tirar a página do `hreflang`. Um teste do build confere a regra numa página traduzida e numa sem tradução.
 
 ## Pagas
+
+### DT-10 · Código da home antiga sem uso
+- **Prioridade:** baixa
+- **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
+- **Evidência:** as cenas de catálogo e jornadas da home passaram a desenhar ícones. `layoutCatalogo` (`lib/common/palco/layouts.ts`), `layoutJornadas` (`lib/common/palco/layouts-cena.ts`), `carregarCatalogo` e `carregarJornadas` (`site/src/experience/home/dados.ts`) e o endpoint `api/home/jornadas.json` ficaram sem uso no site, só com testes.
+- **Proposta:** confirmar que o Ecossistema 3D não precisa deles e remover funções, testes e endpoint juntos.
+- **Paga em:** 2026-12-04, spec `arrumacao-pos-arquitetura` (grupo 3): saíram o endpoint, `construirJornadas` e o `JornadasHomeSchema`, `site/src/experience/home/dados.ts` inteiro (também o `carregarFluxo`, sem importador), `layoutCatalogo` e o layout antigo da cena de jornadas (`layoutJornadas` e seus desenhos), com os testes.
 
 ### DT-26 · Sem comando para regerar as saídas gravadas do guia
 - **Prioridade:** média

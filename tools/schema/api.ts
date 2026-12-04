@@ -12,7 +12,6 @@ import { FatosSchema } from '@lib/experience/ecosystem/fatos';
 import { PayloadSchema, ShardSchema } from '@lib/experience/ecosystem/payload';
 import { ModeloDeGrafo } from '@lib/flows';
 import { FluxoApiSchema, MARCA_DO_GUIA } from '@lib/flows/api';
-import { JornadasHomeSchema } from '@lib/journeys';
 
 export interface EndpointDaApi {
   nome: string;
@@ -31,7 +30,6 @@ export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'facets', versao: 1, caminho: 'facets.json', schema: FacetasApiSchema },
   { nome: 'flow-graph', versao: 1, caminho: 'flows/*.graph.json', schema: ModeloDeGrafo },
   { nome: 'flow', versao: 1, caminho: 'flows/*.json', schema: FluxoApiSchema },
-  { nome: 'home-jornadas', versao: 1, caminho: 'home/jornadas.json', schema: JornadasHomeSchema },
   { nome: 'ecossistema', versao: 1, caminho: 'ecossistema/index.json', schema: PayloadSchema },
   { nome: 'ecossistema-detalhe', versao: 1, caminho: 'ecossistema/detalhe/*.json', schema: ShardSchema },
   { nome: 'ecossistema-fatos', versao: 1, caminho: 'ecossistema/fatos/*.json', schema: FatosSchema },

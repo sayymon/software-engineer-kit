@@ -2,7 +2,6 @@
 // Static JSON API payloads shared by the site: the index, the graph, the Ecossistema and the Home journeys.
 // A backend can replace these endpoints later; ids stay the keys. The flow API is in site/src/flows/render/api.ts.
 import { construirFatos } from '@lib/experience/ecosystem/fatos';
-import { construirJornadas } from '@lib/journeys';
 import { construirPayload, construirShards } from '@lib/experience/ecosystem/payload';
 import type { GraphApi, IndexApi } from '@lib/common/api';
 import type { Ctx } from './util';
@@ -40,9 +39,4 @@ export function ecossistemaShards(ctx: Ctx) {
 }
 export function ecossistemaFatos(ctx: Ctx) {
   return construirFatos(ctx.index, ctx.planos);
-}
-
-/** Journeys, competencies and certifications for the immersive Home. */
-export function jornadasHomeJson(ctx: Ctx) {
-  return construirJornadas(ctx.index, ctx.href);
 }

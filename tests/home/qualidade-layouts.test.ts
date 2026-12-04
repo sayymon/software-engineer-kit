@@ -59,8 +59,8 @@ describe('layouts', () => {
   });
 });
 
-import { camadasDoFluxo, layoutCatalogo, layoutFluxo, layoutTitulo, hexParaRgb, type Area, type FluxoDados } from '@lib/common/palco/layouts';
-import { layoutIcone, layoutJornadas } from '@lib/common/palco/layouts-cena';
+import { camadasDoFluxo, layoutFluxo, layoutTitulo, hexParaRgb, type Area, type FluxoDados } from '@lib/common/palco/layouts';
+import { layoutIcone } from '@lib/common/palco/layouts-cena';
 
 const area: Area = { largura: 19, altura: 12, desloc: 0.2 };
 const finito = (l: { posicoes: Float32Array; cores: Float32Array }) => {
@@ -111,26 +111,6 @@ describe('layouts das cenas', () => {
     expect(a.posicoes.length).toBe(900 * 4);
     finito(a);
     for (let i = 0; i < 900; i++) expect(a.posicoes[i * 4 + 3]).toBeGreaterThan(0);
-  });
-  it('o catálogo mantém uma partícula por entidade visível e esconde hubs', () => {
-    const nos = Array.from({ length: 300 }, (_, i) => ({ x: i * 3 - 450, y: (i % 17) * 20, z: (i % 7) * 30, grau: i % 40, cor: '#E69F00', hub: i === 0 }));
-    const l = layoutCatalogo(nos, area, 400, 3);
-    finito(l);
-    const grandes = Array.from({ length: 400 }, (_, i) => l.posicoes[i * 4 + 3]).filter((s) => s >= 0.8).length;
-    expect(grandes).toBeGreaterThanOrEqual(299);
-  });
-  it('as jornadas colocam cada certificação em uma das áreas e níveis', () => {
-    const certs = Array.from({ length: 45 }, (_, i) => ({
-      area: (['tecnica', 'soft-skill', 'ia'] as const)[i % 3],
-      nivel: (['fundamental', 'associado', 'profissional', 'especialista'] as const)[i % 4],
-    }));
-    for (const n of [900, 1600, 2400]) {
-      const l = layoutJornadas({ jornadas: 6, competencias: 4, certificacoes: certs }, area, n, 2);
-      finito(l);
-      const b = layoutJornadas({ jornadas: 6, competencias: 4, certificacoes: certs }, area, n, 2);
-      expect(Array.from(b.posicoes)).toEqual(Array.from(l.posicoes));
-      for (let i = 0; i < n; i++) expect(l.posicoes[i * 4 + 3]).toBeGreaterThan(0);
-    }
   });
   it('o ícone da demanda vira partículas ao redor do centro', () => {
     const pts: Array<[number, number]> = Array.from({ length: 400 }, (_, i) => [(i % 20) / 20, Math.floor(i / 20) / 20]);

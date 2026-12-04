@@ -232,33 +232,3 @@ export function layoutFluxo(d: FluxoDados, a: Area, n: number, seed: number): La
 }
 
 // ----- Scene 3: the catalog as a cloud ------------------------------------------------------------------------------
-
-export interface NoCatalogo {
-  x: number;
-  y: number;
-  z: number;
-  grau: number;
-  cor: string;
-  hub: boolean;
-  /** Visual group of the entity (fluxos, artefatos, catalogo, fundamentos, aprendizado). */
-  grupo?: string;
-}
-
-/** `destaque` is a visual group: its nodes shine and the rest fades, so a choice in the scene changes the picture. */
-export function layoutCatalogo(nos: ReadonlyArray<NoCatalogo>, a: Area, n: number, seed: number, destaque?: string | null): Layout {
-  const l = layoutVazio(n);
-  const uteis = nos.filter((x) => !x.hub);
-  // Scale the precomputed 3D positions (about +-700 units) to the visible world.
-  const escala = Math.min(a.altura * 0.0125, (a.largura * 0.62) / 1500);
-  const cx = a.largura * a.desloc;
-  const passo = uteis.length / Math.min(n, uteis.length);
-  const total = Math.min(n, uteis.length);
-  for (let i = 0; i < total; i++) {
-    const no = uteis[Math.floor(i * passo)];
-    const aceso = !destaque || no.grupo === destaque;
-    const tam = (0.8 + Math.min(1.7, Math.log2(1 + no.grau) * 0.3)) * (destaque && aceso ? 1.25 : 1);
-    pôr(l, i, cx + no.x * escala, no.y * escala, no.z * escala, tam, hexParaRgb(no.cor), aceso ? (destaque ? 1.05 : 0.62) : 0.14);
-  }
-  preencherPoeira(l, total, seed, [0.4, 0.5, 0.8]);
-  return l;
-}
