@@ -49,9 +49,18 @@ categorias_ferramenta:
     status: rascunho
     publico: false
   - id: cf_seguranca_de_codigo
-    nome: Segurança do código e das dependências
+    nome: Segurança do código
     categoria_catalogo: seguranca_codigo
-    descricao: Procura vulnerabilidades, segredos expostos e dependências inseguras no código e no processo de entrega.
+    descricao: Procura vulnerabilidades e segredos expostos no código que o time escreve e no processo de entrega. Para componentes de terceiros e versões afetadas, veja segurança das dependências.
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_seguranca_de_dependencias
+    nome: Segurança das dependências
+    categoria_catalogo: sca_resposta_cve
+    descricao: Acha vulnerabilidades e licenças nos componentes de terceiros, diz quais serviços usam a versão afetada e acompanha a resposta a cada CVE. Para falhas no código próprio, veja segurança do código.
     custo: medio
     beneficio: alto
     dependencia_fornecedor: medio
@@ -85,9 +94,18 @@ categorias_ferramenta:
     status: rascunho
     publico: false
   - id: cf_documentacao_e_diagramas
-    nome: Documentação e diagramas
+    nome: Documentação
     categoria_catalogo: documentacao_diagramas
-    descricao: Escreve documentos técnicos e desenha diagramas de arquitetura e de fluxo que ficam versionados junto do código.
+    descricao: Escreve e publica documentos técnicos, sites e bases de texto que ficam versionados junto do código. Para desenhar arquitetura e fluxos, veja diagramas.
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_diagramas
+    nome: Diagramas
+    categoria_catalogo: diagramas
+    descricao: Desenha arquitetura, domínio, sequência e modelo de dados, de preferência como código versionado. Para o texto que acompanha o desenho, veja documentação.
     custo: baixo
     beneficio: medio
     dependencia_fornecedor: baixo

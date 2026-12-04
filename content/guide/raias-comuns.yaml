@@ -2728,6 +2728,7 @@ decisoes:
     tipo: tarefa
     categorias_ferramenta:
     - cf_seguranca_de_codigo
+    - cf_seguranca_de_dependencias
     guias_praticos:
     - proteger_codigo_dependencias_segredos
     rotulo: Analisar o código, as dependências e os segredos
@@ -2758,7 +2759,7 @@ decisoes:
       exemplo: Nenhuma injeção; um log com dado pessoal corrigido.
       status: rascunho
     - id: com_seg_t1_st2
-      categorias_ferramenta: [cf_seguranca_de_codigo]
+      categorias_ferramenta: [cf_seguranca_de_dependencias]
       rotulo: Verificar vulnerabilidades e licenças das dependências
       papel: seguranca
       saidas:
