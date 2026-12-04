@@ -203,8 +203,9 @@ export type ResumoDaRaia = {
   responsabilidade: string;
   /** Roles of the lane Nós: who does (R), who approves (A), who is consulted (C). */
   papeis: { R: DestinoApi[]; A: DestinoApi[]; C: DestinoApi[] };
-  /** Artifacts the lane needs from outside it, and the artifacts it produces. */
-  entradas: DestinoApi[];
+  /** Artifacts the lane needs that it does not produce itself, each with the names of the lanes of the demand that produce it
+   *  (empty when nothing in the demand produces it), and the artifacts the lane produces. */
+  entradas: Array<DestinoApi & { de: string[] }>;
   saidas: DestinoApi[];
 };
 
@@ -222,11 +223,16 @@ export function resumoDasRaias(ctx: Ctx, demandaId: string): Record<string, Resu
     const artefatos = (lista: RefDado[]) => lista.filter((d) => d.tipo === 'artefato').map((d) => d.id);
     const produz = uniq(itens.flatMap((i) => artefatos(i.saidas)));
     const precisa = uniq(itens.flatMap((i) => artefatos(i.entradas))).filter((id) => !produz.includes(id));
+    const produtoras = (id: string) =>
+      raias
+        .filter((o) => o.id !== r.id && o.orquestradora !== true)
+        .filter((o) => nos.filter((n) => n.raia === o.id).some((n) => [n, ...n.subtarefas].some((i) => artefatos(i.saidas).includes(id))))
+        .map((o) => (typeof o.nome === 'string' ? o.nome : String(o.id)));
     const papel = (letra: 'R' | 'A' | 'C') => uniq(daRaia.flatMap((n) => n.raci[letra])).map(destino);
     saida[String(r.id)] = {
       responsabilidade: typeof r.responsabilidade === 'string' ? r.responsabilidade : '',
       papeis: { R: papel('R'), A: papel('A'), C: papel('C') },
-      entradas: precisa.map(destino),
+      entradas: precisa.map((id) => ({ ...destino(id), de: produtoras(id) })),
       saidas: produz.map(destino),
     };
   }
