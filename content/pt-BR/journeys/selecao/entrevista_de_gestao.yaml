@@ -1,0 +1,37 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: entrevista_de_gestao
+tipo: etapa_de_selecao
+nome: Entrevista de gestão
+descricao: Conversas sobre liderança de pessoas, entrega e parceria com outras áreas, para cargos de coordenação, gerência e acima.
+publico: false
+aliases:
+- Management interview
+- Entrevista de liderança
+modalidade: conversa
+formato: Uma sequência de conversas com a gestão contratante, com pares de gestão e com áreas parceiras (produto, design), com cenários de pessoas e de entrega.
+duracaoUsual: Cerca de 60 minutos por conversa
+oQueAvalia:
+- Como contrata, desenvolve, dá feedback e lida com baixo desempenho
+- Como planeja e protege a entrega do time
+- Parceria com produto e com outras áreas
+- Decisões difíceis sobre pessoas e prioridades
+comoSePreparar:
+- Prepare histórias reais de feedback difícil, de promoção, de desligamento e de conflito entre pessoas do time
+- "Tenha números do seu time: entrega, qualidade, rotatividade, engajamento"
+- Explique como mede a saúde do time e o que faz quando ela cai
+- Pergunte sobre o time que vai herdar e o que se espera nos primeiros 90 dias
+exemplos:
+- tipo: pergunta
+  enunciado: Uma pessoa sênior do seu time entrega bem, mas os colegas evitam trabalhar com ela. O que você faz nas próximas semanas?
+  oQueObservar: Coleta de fatos, feedback direto e específico, plano com prazo e cuidado com o resto do time.
+- tipo: pergunta
+  enunciado: Produto quer uma funcionalidade nova para o fim do mês e o time está apagando incêndios de estabilidade. Como você conduz?
+  oQueObservar: Dados sobre o custo da instabilidade, negociação com produto e uma decisão explícita, não um time sobrecarregado.
+armadilhas:
+- Falar só de processo e nada de pessoas
+- Histórias em que a gestão resolve tudo sozinha
+verificacao: verificado
+referencias:
+- titulo: GitLab Job Description Library, Engineering Manager
+  url: https://handbook.gitlab.com/job-description-library/engineering/development/management/engineering-manager/
+  acesso: '2026-12-05'

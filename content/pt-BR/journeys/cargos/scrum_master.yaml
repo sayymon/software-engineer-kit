@@ -30,6 +30,9 @@ niveis:
     nivel: senior
   - cargo: '[[product_owner|Product Owner]]'
     nivel: pleno
+selecao:
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
 verificacao: nao_verificado
 referencias:
 - titulo: Scrum Guide 2020

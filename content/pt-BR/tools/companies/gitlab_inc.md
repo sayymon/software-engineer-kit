@@ -188,6 +188,55 @@ cargos:
     niveisPublicados: ["VP of Development", "Executive VP of Engineering"]
     fonte: https://handbook.gitlab.com/job-families/engineering/
     acesso: "2026-12-05"
+processoSeletivo:
+  - titulo: Engenharia, processo generalista
+    etapas:
+      - "[[take_home|Take-home]]"
+      - "[[entrevista_tecnica|Entrevista técnica]]"
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+    fonte: https://handbook.gitlab.com/handbook/engineering/workflow/hiring/generalist-hiring/
+    publicadoEm: "2026-10-20"
+    acesso: "2026-12-05"
+  - titulo: Engenharia, entrevista técnica por time
+    etapas:
+      - "[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]"
+      - "[[entrevista_tecnica|Entrevista técnica]]"
+    fonte: https://handbook.gitlab.com/handbook/hiring/interviewing/technical/
+    acesso: "2026-12-05"
+  - titulo: Infraestrutura e SRE
+    etapas:
+      - "[[entrevista_tecnica|Entrevista técnica]]"
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+    fonte: https://handbook.gitlab.com/handbook/hiring/interviewing/infrastructure-interview/
+    acesso: "2026-12-05"
+  - titulo: Gestão de engenharia
+    etapas:
+      - "[[entrevista_de_gestao|Entrevista de gestão]]"
+    fonte: https://handbook.gitlab.com/job-description-library/engineering/development/management/engineering-manager/
+    acesso: "2026-12-05"
+  - titulo: Produto
+    etapas:
+      - "[[case_de_produto|Case de produto]]"
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+    fonte: https://handbook.gitlab.com/job-description-library/product/product-manager/
+    acesso: "2026-12-05"
+  - titulo: Design de produto
+    etapas:
+      - "[[portfolio|Apresentação de portfólio]]"
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+    fonte: https://handbook.gitlab.com/handbook/product/ux/product-design/hiring-product-designers
+    acesso: "2026-12-05"
+  - titulo: Pesquisa de UX
+    etapas:
+      - "[[portfolio|Apresentação de portfólio]]"
+    fonte: https://handbook.gitlab.com/job-description-library/product/ux-researcher/
+    acesso: "2026-12-05"
+  - titulo: Suporte
+    etapas:
+      - "[[take_home|Take-home]]"
+      - "[[entrevista_tecnica|Entrevista técnica]]"
+    fonte: https://handbook.gitlab.com/handbook/hiring/interviewing/customer-support-interviewing/
+    acesso: "2026-12-05"
 ---
 # GitLab Inc
 ## Informações Básicas

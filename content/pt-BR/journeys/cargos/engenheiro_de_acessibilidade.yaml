@@ -24,6 +24,10 @@ niveis:
   proximos:
   - cargo: '[[arquiteto_ux|Arquiteto de UX]]'
     nivel: staff
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/accessibility-engineer

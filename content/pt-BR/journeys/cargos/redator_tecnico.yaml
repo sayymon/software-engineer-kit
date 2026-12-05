@@ -31,6 +31,12 @@ niveis:
 - nivel: gerencia
   escopo: time
   descricao: Responde pelos resultados de um ou dois times de design e pelo crescimento das pessoas.
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/technical-writer

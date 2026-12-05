@@ -1,0 +1,38 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: case_de_produto
+tipo: etapa_de_selecao
+nome: Case de produto
+descricao: Discussão de um problema de produto ou de negócio, do entendimento do usuário à proposta, às métricas e à priorização.
+publico: false
+aliases:
+- Product case
+- Product sense
+- Deep dive de produto
+modalidade: conversa
+formato: Um problema de produto apresentado na hora ou com antecedência, discutido em conversa, às vezes seguido de respostas escritas; nas etapas de liderança inclui o caso de negócio.
+duracaoUsual: 45 a 60 minutos
+oQueAvalia:
+- Entendimento do problema e do usuário antes da solução
+- Definição de métricas de sucesso e de efeitos colaterais
+- Priorização e corte de escopo para a menor entrega que aprende algo
+- Escrita e reação a feedback
+comoSePreparar:
+- "Treine um roteiro: objetivo, usuários, dores, opções, escolha, métrica, riscos"
+- Pratique cortar uma ideia grande na primeira entrega que já gera aprendizado
+- Leve exemplos de produtos que você usa e o que mudaria neles, com a métrica que usaria
+- "Escreva bem: o case costuma continuar por escrito"
+exemplos:
+- tipo: exercicio
+  enunciado: O número de pessoas que abandonam o cadastro na segunda tela subiu no último mês. Como você investiga e o que propõe?
+  oQueObservar: Hipóteses antes de soluções, dados para separar causas e um experimento pequeno para decidir.
+- tipo: exercicio
+  enunciado: Você tem recursos para uma de três iniciativas neste trimestre. Como decide e como comunica para quem ficou sem a sua?
+  oQueObservar: Critérios explícitos, custo de oportunidade e comunicação honesta.
+armadilhas:
+- Pular direto para a solução favorita
+- Métrica de vaidade, sem ligação com o objetivo
+verificacao: verificado
+referencias:
+- titulo: GitLab Job Description Library, Product Manager
+  url: https://handbook.gitlab.com/job-description-library/product/product-manager/
+  acesso: '2026-12-05'

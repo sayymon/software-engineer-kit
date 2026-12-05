@@ -17,6 +17,10 @@ niveis:
 - nivel: c_level
   escopo: empresa
   descricao: 'Responde pela tecnologia da informação corporativa: sistemas internos, infraestrutura e serviços ao negócio.'
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

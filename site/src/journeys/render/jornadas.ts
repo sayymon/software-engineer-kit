@@ -102,6 +102,13 @@ export function renderJourneys(ctx: Ctx): Html {
     });
     return html`<h3><a href="${ctx.href(rotaDaTrilha(trilha))}">${rotulo('trilha', trilha)}</a> <span class="count">${daTrilha.length}</span></h3><ul class="cards jornadas-cargos">${itens}</ul>`;
   });
+  const etapas = ctx.index.ofTipo('etapa_de_selecao').sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale));
+  const etapasHtml = etapas.map((e) => {
+    const d = e.entity.data;
+    return html`<li data-jornadas-item data-tipo="etapa_de_selecao" data-q="${textoDeBusca(d)}">${anchor(ctx, e)}<span class="badge">${ctx.t(
+      `selecao.modalidade.${String(d.modalidade)}`,
+    )}</span><span class="muted">${String(d.duracaoUsual ?? '')}</span></li>`;
+  });
   const comp = ctx.data<{ autoavaliacao?: Autoavaliacao; regraInvestimento?: RegraInvestimento }>('competencias.json');
 
   const jornadaHtml = jornadas.map((j) => {
@@ -194,7 +201,12 @@ export function renderJourneys(ctx: Ctx): Html {
       ctx.t('s.competencies'),
       competencias.length,
       html`<div class="jornadas-grade">${competenciaHtml}</div>`,
-    )}${secao('cargos', ctx.t('s.cargos'), cargos.length, juntar(cargosHtml))}${secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, html`${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`)}${section(
+    )}${secao('cargos', ctx.t('s.cargos'), cargos.length, juntar(cargosHtml))}${secao(
+      'selecao',
+      ctx.t('s.selecao'),
+      etapas.length,
+      html`<p class="muted">${ctx.t('selecao.lede')}</p><ul class="cards jornadas-cargos">${etapasHtml}</ul>`,
+    )}${secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, html`${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`)}${section(
       ctx.t('s.investmentRule'),
       rules.length ? html`<ul class="links">${rules}</ul>` : html``,
     )}${section(ctx.t('s.selfAssessment'), juntar(self))}`,

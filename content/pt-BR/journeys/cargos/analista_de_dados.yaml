@@ -48,6 +48,11 @@ niveis:
   proximos:
   - cargo: '[[gerente_de_dados|Gerente de dados]]'
     nivel: gerencia
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, marketing/enterprise-data/data-analyst

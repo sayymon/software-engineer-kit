@@ -33,6 +33,9 @@ niveis:
   proximos:
   - cargo: '[[ciso|CISO (diretor de segurança da informação)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

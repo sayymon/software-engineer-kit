@@ -8,6 +8,8 @@ import {
   Cargo,
   Certificacao,
   Competencia,
+  ETAPA_DE_SELECAO_TRANSLATABLE,
+  EtapaDeSelecao,
   JORNADA_TRANSLATABLE,
   Jornada,
 } from './jornadas';
@@ -19,4 +21,5 @@ export const TIPOS_JOURNEYS = {
   jornada: { schema: Jornada, translatable: JORNADA_TRANSLATABLE },
   competencia: { schema: Competencia, translatable: COMPETENCIA_TRANSLATABLE },
   cargo: { schema: Cargo, translatable: CARGO_TRANSLATABLE },
+  etapa_de_selecao: { schema: EtapaDeSelecao, translatable: ETAPA_DE_SELECAO_TRANSLATABLE },
 } as const satisfies Registro;

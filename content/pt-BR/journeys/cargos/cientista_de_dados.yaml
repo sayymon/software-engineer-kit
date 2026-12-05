@@ -29,6 +29,8 @@ niveis:
     nivel: senior
   - cargo: '[[gerente_de_dados|Gerente de dados]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
@@ -39,6 +41,11 @@ niveis:
   escopo: organizacao
   descricao: Define a visão de dados entre departamentos para os problemas mais difíceis, que não têm resposta única.
   competenciaEsperada: avancado
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, marketing/enterprise-data/data-science

@@ -18,12 +18,20 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: diretoria
   escopo: organizacao
   descricao: Lidera uma organização de vários times e gestores de segurança; responde por estratégia, orçamento e pessoas.
   proximos:
   - cargo: '[[ciso|CISO (diretor de segurança da informação)]]'
     nivel: c_level
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, security/ai-security

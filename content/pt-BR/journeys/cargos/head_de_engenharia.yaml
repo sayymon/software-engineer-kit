@@ -18,4 +18,8 @@ niveis:
   proximos:
   - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
     nivel: diretoria
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: nao_verificado

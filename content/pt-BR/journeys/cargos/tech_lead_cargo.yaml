@@ -22,6 +22,8 @@ niveis:
     nivel: coordenacao
   - cargo: '[[engineering_manager|Gerente de engenharia]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera tecnicamente um grupo de times num mesmo problema, alinhando a direção e a execução entre eles.
@@ -33,6 +35,13 @@ niveis:
     nivel: senior_staff
   - cargo: '[[principal_engineer|Principal engineer]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: StaffEng, Staff archetypes

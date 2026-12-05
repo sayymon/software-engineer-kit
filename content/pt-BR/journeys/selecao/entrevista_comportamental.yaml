@@ -1,0 +1,47 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: entrevista_comportamental
+tipo: etapa_de_selecao
+nome: Entrevista comportamental (STAR)
+descricao: Perguntas sobre situações reais vividas pela pessoa, respondidas com contexto, tarefa, ação e resultado.
+publico: false
+aliases:
+- Behavioral interview
+- STAR
+- Entrevista por competências
+modalidade: conversa
+formato: Perguntas do tipo "conte uma vez em que", respondidas no formato STAR (situação, tarefa, ação e resultado), com perguntas de aprofundamento sobre a sua parte e o que aprendeu.
+duracaoUsual: 45 a 60 minutos
+oQueAvalia:
+- Como a pessoa trabalha com outras, discorda e resolve conflitos
+- Contribuição pessoal e resultados, de preferência medidos
+- "Autoconsciência: erros reconhecidos e o que mudou depois"
+- Alinhamento com os valores e o momento do time
+comoSePreparar:
+- Monte de seis a oito histórias reais que cubram conflito, erro, prazo apertado, influência sem autoridade e entrega difícil
+- Escreva cada história no formato STAR, com um número no resultado sempre que houver
+- Use "eu" para a sua parte e "nós" para a do time
+- Prepare perguntas para fazer ao time sobre como ele trabalha
+exemplos:
+- tipo: pergunta
+  enunciado: Conte uma vez em que você discordou de uma decisão técnica de alguém mais experiente. O que você fez e como terminou?
+  oQueObservar: Argumento com dados, respeito, e se soube discordar e seguir em frente quando a decisão não foi a sua.
+- tipo: pergunta
+  enunciado: Fale de um erro seu que chegou até os usuários. Como você soube, o que fez nas primeiras horas e o que mudou depois?
+  oQueObservar: Responsabilidade sem culpa, foco em conter o impacto e mudança no processo, não só no código.
+- tipo: pergunta
+  enunciado: Conte uma situação em que o prazo não cabia no escopo. Como você negociou?
+  oQueObservar: Transparência cedo, opções de corte de escopo e acordo com quem decide.
+armadilhas:
+- Histórias genéricas, sem situação concreta
+- Resultado sem a sua ação, ou ação sem resultado
+verificacao: verificado
+referencias:
+- titulo: About Amazon, How to prepare for an interview using the leadership principles
+  url: https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview
+  acesso: '2026-12-05'
+- titulo: Meta Careers, Preparing for your software engineering interview at Meta
+  url: https://www.metacareers.com/blog/preparing-for-your-software-engineering-interview-at-meta/
+  acesso: '2026-12-05'
+- titulo: Shopify Engineering, How to nail your technical interview
+  url: https://shopify.engineering/nail-your-technical-shopify-interview
+  acesso: '2026-12-05'

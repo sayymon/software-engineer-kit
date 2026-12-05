@@ -39,6 +39,9 @@ niveis:
   escopo: empresa
   descricao: Referência de design da empresa inteira e do setor, com impacto de vários anos.
   competenciaEsperada: avancado
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-designer

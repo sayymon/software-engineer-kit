@@ -35,6 +35,12 @@ niveis:
     nivel: senior
   - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
     nivel: senior
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

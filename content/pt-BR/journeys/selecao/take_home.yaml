@@ -1,0 +1,41 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: take_home
+tipo: etapa_de_selecao
+nome: Take-home
+descricao: Exercício feito pela pessoa candidata no próprio tempo e entregue por escrito, que depois costuma ser discutido numa conversa.
+publico: false
+aliases:
+- Desafio técnico
+- Teste para casa
+- Case técnico
+modalidade: exercicio_assincrono
+formato: Enunciado enviado com prazo de entrega; a entrega pode ser código, uma análise, respostas escritas a cenários de cliente ou um documento curto, e serve de base para a entrevista seguinte.
+duracaoUsual: Prazo de alguns dias para entregar; o tempo de trabalho esperado varia por empresa (não verificado)
+oQueAvalia:
+- Qualidade da entrega sem a pressão do relógio
+- Organização, testes e explicação das escolhas por escrito
+- Capacidade de seguir o que foi pedido e de declarar o que ficou de fora
+- Comunicação escrita, essencial em times distribuídos
+comoSePreparar:
+- Pergunte o tempo esperado e o que será avaliado antes de começar
+- Entregue um leia-me com como rodar, decisões, limitações e próximos passos
+- Prefira escopo menor bem feito a escopo grande pela metade
+- Declare se e como usou assistentes de IA, quando o processo permitir
+exemplos:
+- tipo: exercicio
+  enunciado: Construa uma API que recebe leituras de sensores, guarda as últimas 24 horas e devolve média, mínimo e máximo por sensor. Explique o que mudaria com mil vezes mais sensores.
+  oQueObservar: Separação de responsabilidades, testes dos cálculos e uma resposta honesta sobre escala.
+- tipo: exercicio
+  enunciado: Responda por escrito a um cliente que diz que o sistema apagou os dados dele, sem saber ainda se foi falha do sistema ou erro de uso.
+  oQueObservar: Empatia sem prometer o que não sabe, perguntas para diagnosticar e próximos passos claros.
+armadilhas:
+- Gastar muito mais tempo do que o combinado e esconder isso
+- Entregar sem instruções de execução
+verificacao: verificado
+referencias:
+- titulo: GitLab Handbook, Generalist hiring
+  url: https://handbook.gitlab.com/handbook/engineering/workflow/hiring/generalist-hiring/
+  acesso: '2026-12-05'
+- titulo: GitLab Handbook, Customer support interviewing
+  url: https://handbook.gitlab.com/handbook/hiring/interviewing/customer-support-interviewing/
+  acesso: '2026-12-05'

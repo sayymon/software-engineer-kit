@@ -1,0 +1,43 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: entrevista_tecnica
+tipo: etapa_de_selecao
+nome: Entrevista técnica
+descricao: Conversa aprofundada sobre conhecimento técnico e projetos que a pessoa já fez, com perguntas que sobem de nível até achar o limite.
+publico: false
+aliases:
+- Technical interview
+- Technical deep dive
+modalidade: conversa
+formato: Conversa com uma ou duas pessoas do time sobre um projeto real da pessoa candidata ou sobre cenários da especialidade, com perguntas de aprofundamento e, às vezes, um trecho curto de código ou de comando.
+duracaoUsual: 60 a 90 minutos
+oQueAvalia:
+- Profundidade no conhecimento da especialidade, além do vocabulário
+- Decisões técnicas tomadas e os trade-offs considerados em projetos passados
+- Impacto pessoal, separado do impacto do time
+- Clareza ao explicar um sistema para quem não o conhece
+comoSePreparar:
+- Escolha dois ou três projetos e ensaie contar cada um em cinco minutos, do problema ao resultado medido
+- Para cada projeto, liste uma decisão que você tomaria diferente hoje e o porquê
+- Revise os fundamentos da vaga (rede, banco de dados, concorrência, testes) pelos tópicos do anúncio
+- Diga quando não sabe e mostre como chegaria à resposta
+exemplos:
+- tipo: pergunta
+  enunciado: Conte sobre um sistema que você ajudou a construir. Onde ele quebrava primeiro quando o volume dobrava, e o que vocês fizeram?
+  oQueObservar: Se a pessoa conhece o gargalo real, se mede antes de mudar e se separa o que fez do que o time fez.
+- tipo: pergunta
+  enunciado: Um serviço responde rápido na maior parte do tempo, mas um em cada cem pedidos leva dez segundos. Por onde você começa a investigar?
+  oQueObservar: Hipóteses ordenadas, uso de métricas por percentil e de rastreamento, e cuidado para não mudar duas coisas ao mesmo tempo.
+- tipo: pergunta
+  enunciado: Qual foi a decisão técnica mais difícil de desfazer em que você esteve envolvido? O que tornaria a reversão mais barata?
+  oQueObservar: Noção de portas de mão única e de mão dupla e de como reduzir o custo de errar.
+armadilhas:
+- Narrar só o que o time fez, sem dizer qual foi a sua parte
+- Responder com termos da moda sem explicar o mecanismo
+verificacao: verificado
+referencias:
+- titulo: GitLab Handbook, Technical interviews
+  url: https://handbook.gitlab.com/handbook/hiring/interviewing/technical/
+  acesso: '2026-12-05'
+- titulo: Shopify Engineering, How to nail your technical interview
+  url: https://shopify.engineering/nail-your-technical-shopify-interview
+  acesso: '2026-12-05'

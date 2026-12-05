@@ -34,6 +34,12 @@ niveis:
     nivel: senior
   - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
     nivel: senior
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

@@ -28,6 +28,8 @@ niveis:
   proximos:
   - cargo: '[[gerente_de_ia|Gerente de IA ou de engenharia de ML]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de IA e aprendizado de máquina que atravessam times e deixa os times mais capazes depois deles.
@@ -39,6 +41,11 @@ niveis:
     nivel: staff
   - cargo: '[[principal_engineer|Principal engineer]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

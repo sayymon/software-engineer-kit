@@ -97,8 +97,8 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const page = String(renderJourneys(ctxOf(locale)));
-      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(140);
-      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(4);
+      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(150);
+      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(5);
       // Normalized: no accents, lower case.
       expect(page).toContain('data-q="aws certified cloud practitioner (clf-c02)');
     }
@@ -127,7 +127,7 @@ describe('Jornadas cards (spec palco-nas-paginas, Requirement 4)', () => {
   const html = String(renderJourneys(ctx));
 
   it('keeps the island hooks on every item', () => {
-    const total = ['jornada', 'competencia', 'certificacao', 'cargo'].reduce((n, t) => n + ctx.index.ofTipo(t).length, 0);
+    const total = ['jornada', 'competencia', 'certificacao', 'cargo', 'etapa_de_selecao'].reduce((n, t) => n + ctx.index.ofTipo(t).length, 0);
     expect(html.match(/data-jornadas-item/g)).toHaveLength(total);
   });
 
@@ -260,5 +260,79 @@ describe('Roteiro de carreira (spec cargos-e-carreira, R5)', () => {
     const j = String(NOTAS_JOURNEYS.jornada.corpo?.(ctx, jornada, NOTAS_JOURNEYS.jornada.campos));
     expect(j).toContain(ctx.t('f.cargoDestino'));
     expect(j).toContain('/staff_engineer/#nivel-staff');
+  });
+});
+
+describe('Processo seletivo (spec cargos-e-carreira, R6)', () => {
+  const ctx = ctxOf('pt-BR');
+  const etapas = ctx.index.ofTipo('etapa_de_selecao');
+  const id = (w: string) => w.slice(2).split(/[|\]]/)[0];
+
+  it('has the ten hiring steps, each with what it assesses, how to prepare, examples and a primary source', () => {
+    expect(etapas.map((e) => e.id).sort()).toEqual([
+      'case_de_produto',
+      'entrevista_comportamental',
+      'entrevista_de_gestao',
+      'entrevista_tecnica',
+      'exercicio_de_revisao_de_codigo',
+      'live_coding',
+      'pair_programming',
+      'portfolio',
+      'system_design',
+      'take_home',
+    ]);
+    for (const e of etapas) {
+      const d = e.entity.data;
+      expect((d.exemplos as unknown[]).length, e.id).toBeGreaterThanOrEqual(2);
+      expect((d.referencias as unknown[] | undefined)?.length ?? 0, e.id).toBeGreaterThan(0);
+    }
+  });
+
+  it('keeps the examples original and agnostic: no company or tool names in the text (R6.4)', () => {
+    for (const e of etapas) {
+      const { referencias: _r, ...texto } = e.entity.data;
+      expect(JSON.stringify(texto), e.id).not.toMatch(/GitLab|Shopify|Meta\b|Amazon|Google|Stripe|CodeSignal|CoderPad|GitHub|LeetCode|HackerRank/);
+    }
+  });
+
+  it('gives every cargo its usual steps, adds system design from senior on and the management interview to management', () => {
+    for (const c of ctx.index.ofTipo('cargo')) {
+      const s = (c.entity.data.selecao as string[] | undefined) ?? [];
+      expect(s.length, c.id).toBeGreaterThan(0);
+      for (const w of s) expect(ctx.index.byId.get(id(w))?.tipo, `${c.id} -> ${w}`).toBe('etapa_de_selecao');
+    }
+    const dev = ctx.index.byId.get('engenheiro_de_software')!.entity.data;
+    const senior = (dev.niveis as Array<{ nivel: string; selecao?: string[] }>).find((n) => n.nivel === 'senior');
+    expect(senior?.selecao?.map(id)).toEqual(['system_design']);
+    const em = ctx.index.byId.get('engineering_manager')!.entity.data.selecao as string[];
+    expect(em.map(id)).toContain('entrevista_de_gestao');
+    const pm = ctx.index.byId.get('product_manager')!.entity.data.selecao as string[];
+    expect(pm.map(id)).toContain('case_de_produto');
+  });
+
+  it('renders the step page with the cargos that use it and the companies that publish it', () => {
+    const nota = NOTAS_JOURNEYS.etapa_de_selecao;
+    const sd = ctx.index.byId.get('system_design')!;
+    const corpo = String(nota.corpo?.(ctx, sd, nota.campos));
+    expect(corpo).toContain(ctx.t('selecao.cargosQueUsam'));
+    expect(corpo).toContain('/engenheiro_de_software/');
+    expect(corpo).toContain(`${ctx.t('selecao.aPartirDe')} ${ctx.t('cargo.nivel.senior')}`);
+    expect(corpo).toContain('/meta_platforms/');
+    expect(corpo).toContain(ctx.t('selecao.exemplo.exercicio'));
+    const cargo = String(NOTAS_JOURNEYS.cargo.corpo?.(ctx, ctx.index.byId.get('engenheiro_de_software')!, NOTAS_JOURNEYS.cargo.campos));
+    expect(cargo).toContain(ctx.t('selecao.doCargo'));
+    expect(cargo).toContain('/journeys/selecao/live_coding/');
+    expect(String(renderJourneys(ctx))).toContain('data-tipo="etapa_de_selecao"');
+  });
+
+  it('points company hiring processes to existing steps, with a source and a date (R6.3)', () => {
+    const com = ctx.index.ofTipo('empresa').filter((e) => Array.isArray(e.entity.data.processoSeletivo));
+    expect(com.map((e) => e.id).sort()).toEqual(['gitlab_inc', 'meta_platforms', 'shopify_inc']);
+    for (const e of com)
+      for (const p of e.entity.data.processoSeletivo as Array<{ etapas: string[]; fonte: string; acesso: string }>) {
+        for (const w of p.etapas) expect(ctx.index.byId.get(id(w))?.tipo, `${e.id} -> ${w}`).toBe('etapa_de_selecao');
+        expect(p.fonte).toMatch(/^https:\/\//);
+        expect(p.acesso).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      }
   });
 });

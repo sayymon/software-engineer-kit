@@ -21,4 +21,7 @@ niveis:
   escopo: varios_times
   descricao: Lidera problemas de agilidade que atravessam times e deixa os times mais capazes depois deles.
   competenciaEsperada: avancado
+selecao:
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
 verificacao: nao_verificado

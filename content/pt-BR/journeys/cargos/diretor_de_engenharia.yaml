@@ -25,6 +25,10 @@ niveis:
   proximos:
   - cargo: '[[vp_de_engenharia|VP de engenharia]]'
     nivel: vp
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

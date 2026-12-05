@@ -29,6 +29,11 @@ niveis:
     nivel: fellow
   - cargo: '[[cto|CTO (diretor de tecnologia)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia

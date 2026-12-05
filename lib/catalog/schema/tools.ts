@@ -99,6 +99,22 @@ export const Empresa = z.strictObject({
       }),
     )
     .optional(),
+  /**
+   * Official pages where the company describes its hiring process (spec cargos-e-carreira, R6.3): which hiring steps of
+   * the kit it uses, the source, when it was published (if the page says) and the access date. Candidate reports are not
+   * primary sources and stay out.
+   */
+  processoSeletivo: z
+    .array(
+      z.strictObject({
+        titulo: z.string().min(1),
+        etapas: z.array(wikilink).min(1),
+        fonte: httpsUrl,
+        publicadoEm: isoDate.optional(),
+        acesso: isoDate,
+      }),
+    )
+    .optional(),
 });
 export const EMPRESA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'setor'] as const;
 

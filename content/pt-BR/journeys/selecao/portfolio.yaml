@@ -1,0 +1,41 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: portfolio
+tipo: etapa_de_selecao
+nome: Apresentação de portfólio
+descricao: A pessoa apresenta casos do próprio trabalho, contando o problema, o seu papel, o processo e o resultado.
+publico: false
+aliases:
+- Portfolio review
+- Case study
+- Apresentação de estudo
+modalidade: apresentacao
+formato: Apresentação de um ou dois casos para pessoas do time, ao vivo ou pré-gravada, seguida de perguntas sobre decisões, pesquisa e resultado.
+duracaoUsual: Cerca de 30 minutos de apresentação dentro de uma conversa de 1 hora
+oQueAvalia:
+- Clareza sobre o problema e sobre o seu papel no trabalho
+- "Processo: esboços, protótipos, pesquisa e o que mudou com o que se aprendeu"
+- Escolha de método (na pesquisa) e rigor nas conclusões
+- Impacto do trabalho e o que faria diferente
+comoSePreparar:
+- Escolha poucos casos e conte cada um como uma história com começo, conflito e resultado
+- "Mostre o processo e não só a tela final: hipóteses descartadas também contam"
+- Deixe claro o que foi seu e o que foi do time
+- Corte a apresentação para caber no tempo e deixe espaço para perguntas
+exemplos:
+- tipo: pergunta
+  enunciado: Neste caso, qual decisão de design foi mais contestada e o que fez você mudar ou manter a posição?
+  oQueObservar: Argumento com evidência de usuário e abertura para mudar.
+- tipo: pergunta
+  enunciado: Se você tivesse metade do tempo neste projeto, o que cortaria primeiro?
+  oQueObservar: Noção do que é essencial para resolver o problema.
+armadilhas:
+- Mostrar só telas bonitas, sem problema e sem resultado
+- Apresentar trabalho de time como individual
+verificacao: verificado
+referencias:
+- titulo: GitLab Handbook, Hiring product designers
+  url: https://handbook.gitlab.com/handbook/product/ux/product-design/hiring-product-designers
+  acesso: '2026-12-05'
+- titulo: GitLab Job Description Library, UX Researcher
+  url: https://handbook.gitlab.com/job-description-library/product/ux-researcher/
+  acesso: '2026-12-05'

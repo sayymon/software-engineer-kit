@@ -28,6 +28,9 @@ niveis:
     nivel: vp
   - cargo: '[[cio|CIO (diretor de TI)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

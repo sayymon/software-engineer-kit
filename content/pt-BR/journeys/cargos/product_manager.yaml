@@ -34,6 +34,9 @@ niveis:
   proximos:
   - cargo: '[[diretor_de_produto|Diretor de produto]]'
     nivel: diretoria
+selecao:
+- '[[case_de_produto|Case de produto]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-manager
