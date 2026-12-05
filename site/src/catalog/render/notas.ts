@@ -412,11 +412,28 @@ function licenca(ctx: Ctx, page: Page): Html {
   }${relations(ctx, d, CAMPOS.licenca.rels)}`;
 }
 
+/**
+ * Company note: the facts and relations, plus the job titles it publishes in a public career ladder (spec
+ * cargos-e-carreira, R4), each with the level names as the company writes them and the source with its date.
+ */
+function empresa(ctx: Ctx, page: Page): Html {
+  const d = page.entity.data;
+  const cargos = Array.isArray(d.cargos) ? (d.cargos as Array<{ cargo: string; niveisPublicados?: string[]; fonte: string; acesso: string }>) : [];
+  const linhas = cargos.map(
+    (c) =>
+      html`<tr><td>${inline(ctx, c.cargo)}</td><td>${(c.niveisPublicados ?? []).join(', ')}</td><td><a href="${c.fonte}" rel="noopener">${new URL(c.fonte).hostname}</a> <span class="muted">(${c.acesso})</span></td></tr>`,
+  );
+  const tabela = linhas.length
+    ? html`<div class="table-wrap"><table><thead><tr><th>${ctx.t('tipo.cargo')}</th><th>${ctx.t('empresa.niveisPublicados')}</th><th>${ctx.t('empresa.fonteDaEscada')}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
+    : html``;
+  return html`${facts(ctx, d, CAMPOS.empresa.facts)}${relations(ctx, d, CAMPOS.empresa.rels)}${section(ctx.t('empresa.cargosPublicados'), tabela)}`;
+}
+
 export const NOTAS_CATALOG: NotasPorTipo = {
   ferramenta: { campos: CAMPOS.ferramenta, corpo: ferramenta },
   categoria: { campos: CAMPOS.categoria, corpo: categoria },
   'caso-de-uso': { campos: CAMPOS['caso-de-uso'], corpo: casoDeUso },
-  empresa: { campos: CAMPOS.empresa },
+  empresa: { campos: CAMPOS.empresa, corpo: empresa },
   modelo: { campos: CAMPOS.modelo },
   benchmark: { campos: CAMPOS.benchmark, corpo: benchmark },
   funcionalidade: { campos: CAMPOS.funcionalidade },

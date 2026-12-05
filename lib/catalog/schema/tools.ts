@@ -85,6 +85,20 @@ export const Empresa = z.strictObject({
   sede: z.string().optional(),
   ferramentas: wikilinks.optional(),
   modelos: wikilinks.optional(),
+  /**
+   * Job titles the company publishes in its own career ladder (spec cargos-e-carreira, R4): the cargo of the kit, the
+   * level names as the company writes them, and the primary source with the access date. The cargo never lists companies.
+   */
+  cargos: z
+    .array(
+      z.strictObject({
+        cargo: wikilink,
+        niveisPublicados: z.array(z.string().min(1)).min(1).optional(),
+        fonte: httpsUrl,
+        acesso: isoDate,
+      }),
+    )
+    .optional(),
 });
 export const EMPRESA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'setor'] as const;
 

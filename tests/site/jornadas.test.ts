@@ -173,3 +173,31 @@ describe('Cargos (spec cargos-e-carreira, R1 to R3)', () => {
       }
   });
 });
+
+describe('Empresas que publicam o cargo (spec cargos-e-carreira, R4)', () => {
+  const ctx = ctxOf('pt-BR');
+
+  it('shows the companies on the cargo page through the inbound links, never in the cargo itself', () => {
+    const quem = ctx.index.inbound('staff_engineer').map((i) => i.page.id);
+    expect(quem).toEqual(expect.arrayContaining(['gitlab_inc', 'dropbox_inc', 'etsy_inc', 'monzo_bank', 'nubank']));
+    for (const c of ctx.index.ofTipo('cargo')) expect(JSON.stringify(c.entity.data), c.id).not.toMatch(/_inc\b|monzo_bank|nubank|\bkovi\b/);
+  });
+
+  it('gives every company entry a primary source with a date, and only companies point to cargos', () => {
+    for (const e of ctx.index.ofTipo('empresa')) {
+      const cargos = (e.entity.data.cargos as Array<{ cargo: string; fonte: string; acesso: string }> | undefined) ?? [];
+      for (const c of cargos) {
+        expect(ctx.index.byId.get(c.cargo.slice(2).split('|')[0])?.tipo, `${e.id} -> ${c.cargo}`).toBe('cargo');
+        expect(c.fonte, e.id).toMatch(/^https:\/\//);
+        expect(c.acesso, e.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      }
+    }
+    expect(
+      ctx.index
+        .ofTipo('empresa')
+        .filter((e) => Array.isArray(e.entity.data.cargos))
+        .map((e) => e.id)
+        .sort(),
+    ).toEqual(['circleci_inc', 'dropbox_inc', 'etsy_inc', 'gitlab_inc', 'kovi', 'monzo_bank', 'nubank']);
+  });
+});

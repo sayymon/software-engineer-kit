@@ -1004,5 +1004,8 @@
   "cargo.escopo.setor": "Industry",
   "cargo.competencia.fundamental": "Foundational",
   "cargo.competencia.intermediario": "Intermediate",
-  "cargo.competencia.avancado": "Advanced"
+  "cargo.competencia.avancado": "Advanced",
+  "empresa.cargosPublicados": "Job titles in the public career ladder",
+  "empresa.niveisPublicados": "Levels as the company publishes them",
+  "empresa.fonteDaEscada": "Source"
 }
