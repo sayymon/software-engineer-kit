@@ -103,7 +103,7 @@ A D18 cita o radar de tecnologia da ThoughtWorks. Na spec ele é chamado de "rad
 - THE validação SHALL falhar quando um item marcado negativamente aparecer com selo positivo (destaque) na mesma categoria.
 - THE marca negativa SHALL aplicar-se a ferramenta, modelo, técnica e padrão; o esquema do tipo `antipadrao` (AQ2) fica em `areas/arquitetura.md`, e esta spec só define como a alternativa é referenciada (reuso do campo `corrigidoPor`).
 - THE texto abstrato (técnica, padrão) SHALL permanecer agnóstico: a marca negativa de conteúdo abstrato cita critério e alternativa conceitual, nunca ferramenta ou versão.
-- WHILE os selos positivos estiverem escondidos THE marca negativa SHALL seguir o mesmo regime (escondida), até o critério de volta (requisito 9) ser cumprido para ela também. Decisão 4 pergunta se a negativa pode voltar antes.
+- WHILE os selos positivos estiverem escondidos THE marca negativa de uma categoria SHALL poder voltar antes deles, depois da revisão por agente com critério, alternativa, fonte e data (decisão do dono em 2026-12-05, D40).
 
 ### 5. Agentes revisores e registro da revisão
 - THE spec SHALL nomear os papéis que revisam recomendações, lidos de `atuacao_de_agente` em `content/guide/catalogos/papeis.yaml`: só papéis com `execucao` editam; `apoio` só propõe. Lista inicial proposta na decisão 2.
@@ -158,6 +158,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: A na fase 1 (a D18 é sobre a tela); revisar depois da decisão 5.
 
 ### 4. A opinião negativa volta à tela antes dos selos positivos?
+- **Decidido em 2026-12-05 (D40): opção B.** A marca negativa volta primeiro, por categoria, depois que um agente revisar o critério, com critério, alternativa, fonte e data. Nunca em lote automático.
 - A. Segue o mesmo regime (escondida até o critério de volta). B. Volta primeiro, quando tiver critério e alternativa.
 - Recomendação: B por categoria, depois que o critério for revisado: a marca negativa só aparece com critério, alternativa, fonte e data, o que já cumpre o que o selo positivo ainda não cumpre. Contra: a D18 trata de selos de recomendação e o dono pode preferir esperar tudo.
 

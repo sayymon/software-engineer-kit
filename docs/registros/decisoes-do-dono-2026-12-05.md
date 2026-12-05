@@ -47,7 +47,8 @@ Regra deste registro: só entra como decidido o que o dono respondeu de forma ex
 | D36 | Estimativa por pontos de função vale para feature e projeto. Confirmado: "projeto" é um novo tipo de demanda orquestradora de features, em construção em outra sessão, e um programa orquestra projetos | `estimativa-por-pontos-de-funcao` (E5) |
 | D37 | Renomeação por completo, sem esperar o domínio: etapas 1 e 2 seguem em sequência, porque o kit não está em uso nem foi divulgado. Altera D22 (duas etapas por causa do domínio). O domínio próprio entra depois só pela troca de `SITE_BASE` e `SITE_URL` | `renomeacao-software-engineering-kit` |
 | D38 | Pontos de função moram num artefato (com a variável `faixa_de_pontos`), sem campo novo no esquema. O artefato é um relatório de entidades, integrações e atributos (bancos de dados e recursos) para dimensionar o custo | `estimativa-por-pontos-de-funcao` (E4) |
-| D39 | Selos: revisão por agentes em piloto de 3 categorias. A marca negativa exige critério verificável, como o selo positivo. Em aberto: se a marca negativa pode voltar antes dos positivos | `recomendacao-e-selos` (decisão 2 e requisito de critério) |
+| D39 | Selos: revisão por agentes em piloto de 3 categorias. A marca negativa exige critério verificável, como o selo positivo. | `recomendacao-e-selos` (decisão 2 e requisito de critério) |
+| D40 | A marca negativa dos selos volta à tela antes dos positivos, por categoria, depois da revisão por agente, com critério, alternativa, fonte e data; nunca em lote automático. Fecha a decisão 4 da spec de selos | `recomendacao-e-selos` (decisão 4 e requisito 4) |
 | D13 | Escopo: o agente que executa o guia continua fora, como produto futuro. Entra agora uma tool no servidor MCP que guia as demandas pelos fluxos | `servidor-mcp`, `.kiro/steering/product.md` (rever o "fora do escopo") |
 
 ## 2. Direções do dono (ideia dada, escolha de formato ainda aberta)
