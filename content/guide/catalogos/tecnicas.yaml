@@ -467,6 +467,40 @@ tecnicas:
     resultado_esperado: Estimativa ancorada em entrega real, com as diferenças que a ajustaram registradas.
     status: rascunho
     publico: false
+  - id: tec_principio_da_piramide
+    nome: Princípio da pirâmide
+    descricao: Organiza uma fala ou um texto começando pela conclusão e pelo pedido, seguidos dos poucos argumentos que os sustentam e, abaixo de cada um, da evidência.
+    quando_usar:
+    - Apresentação ou documento que pede uma decisão de quem tem pouco tempo
+    - Material que vai circular sem o autor para explicar
+    quando_evitar:
+    - Público que precisa construir o raciocínio junto, como numa aula ou numa oficina
+    exemplo: "Abre com: aprovar a troca do serviço de busca. Três argumentos: resultados mais relevantes, custo menor, migração em duas semanas. Cada um com o número que o sustenta."
+    como_aplicar:
+    - Escreva a conclusão ou o pedido em uma frase
+    - Liste de dois a quatro argumentos que respondem «por quê?» para essa frase
+    - Coloque sob cada argumento a evidência que o sustenta
+    - Confira se cada nível resume o de baixo e se nada do nível de baixo fica sem lugar
+    resultado_esperado: Roteiro em que o pedido vem primeiro e cada argumento tem evidência, legível mesmo se a fala for cortada.
+    status: rascunho
+    publico: false
+  - id: tec_ensaio_com_plateia
+    nome: Ensaio com plateia de teste
+    descricao: Apresenta a fala inteira, no tempo real e com o material do dia, para poucas pessoas parecidas com o público, e registra onde elas se perderam.
+    quando_usar:
+    - Apresentação que pede uma decisão ou que tem demonstração ao vivo
+    - Público novo para quem apresenta
+    quando_evitar:
+    - Conversa informal em que o público pode interromper e perguntar à vontade
+    exemplo: "Ensaio com três colegas de outra área: a parte de custo estourou quatro minutos e ninguém entendeu o gráfico de latência, que saiu da versão final."
+    como_aplicar:
+    - Escolha duas ou três pessoas que não conhecem o assunto tanto quanto você
+    - Apresente tudo, no tempo combinado, com a demonstração e o equipamento do dia
+    - Peça que anotem onde se perderam e as perguntas que fariam
+    - Registre o tempo real de cada parte e ajuste o material antes da data
+    resultado_esperado: Lista dos pontos que confundem, das perguntas prováveis e do tempo real de cada parte, com os ajustes decididos.
+    status: rascunho
+    publico: false
   - id: tec_prompt_engineering
     nome: Prompt engineering
     descricao: Escrever instruções, contexto e exemplos para que o modelo ou o agente produza a saída esperada de forma estável.

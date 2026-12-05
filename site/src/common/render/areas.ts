@@ -158,6 +158,7 @@ const ICONE_DEMANDA: Record<string, string> = {
   migracao: 'M4 8h14 M14 4l4 4-4 4 M20 16H6 M10 12l-4 4 4 4',
   descontinuacao: 'M12 3v8 M7 6.5a8 8 0 1 0 10 0',
   proposta: 'M6 3h9l4 4v14H6z M15 3v4h4 M9 10h7 M9 13h7 M9 18c1-1.5 2-1.5 3 0s2 1.5 3 0',
+  apresentacao: 'M3 4h18 M5 4v10h14V4 M12 14v3 M8 21l4-4 4 4 M8 11l3-3 2 2 3-3',
 };
 const svgIcone = (id: string): Html =>
   html`<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${ICONE_DEMANDA[id] ?? ICONE_DEMANDA.feature}"/></svg>`;

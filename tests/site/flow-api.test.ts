@@ -52,6 +52,13 @@ describe('api/flows/feature.json', () => {
     expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: [] } });
   });
 
+  it('a presentation gate keeps the stakeholder approval and drops it for a single person (apresentacao, objective gate)', () => {
+    const apresentacao = flowJson(ctx, index.byId.get('apresentacao')!);
+    const g1 = apresentacao.nos.find((n) => n.id === 'apr_pub_g1')!;
+    expect(g1.raci.A).toEqual(['stakeholder']);
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: [] } });
+  });
+
   it('lists inputs and outputs as references and traces producers and consumers', () => {
     const t1 = json.nos.find((n) => n.id === 'feat_ent_t1')!;
     expect(t1.saidas[0]).toMatchObject({ id: 'registro_da_necessidade', tipo: 'artefato' });

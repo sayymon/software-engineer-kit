@@ -4,7 +4,7 @@
 - [x] 2. Aprovar com o dono as demandas candidatas (`formacao_de_time`, `criacao_de_unidade`, `sustentacao_de_produto`) e a tabela de gates de `projeto` e `programa` (as três candidatas e a tabela aprovadas em 2026-12-05) _(R3C.3, R4.2)_
 - [x] 3. Variáveis de contexto do fluxo (D14: `porte`, `ponto_de_partida`, `jurisdicao`, `estrutura_do_time`, mais `relacao_com_cliente`) e leitura nos gates de aprovação de escopo e de entrega, pelo campo `por_contexto` do gateway (opção B, aprovada pelo dono em 2026-12-05) _(R2)_
 - [x] 4. Demanda `proposta`: raias, tarefas, subtarefas, playbooks, perguntas, artefatos, RACI e categorias; registro em `ordem_das_demandas`; ligação com `spike` e `feature` (decisões do dono de 2026-12-05 no design) _(R1)_
-- [ ] 5. Demanda `apresentacao`, no mesmo molde _(R1)_
+- [x] 5. Demanda `apresentacao`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1)_
 - [ ] 6. Conceito de cargo: `cargos.yaml`, schema, validação, página e ligação com as jornadas; sem RACI _(R3.3 a R3.5)_
 - [ ] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde _(R1, R3.1, R3.2)_
 - [ ] 8. Spec de implementação da hierarquia demanda, projeto e programa (`pertence_a`, schema, API, site) _(R3C.4)_
