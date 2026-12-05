@@ -11,7 +11,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (17)
+## Rascunho (18)
 
 | Spec | Detalhe |
 |---|---|
@@ -22,6 +22,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [estimativa-por-pontos-de-funcao](estimativa-por-pontos-de-funcao/) |  |
 | [experiencia-por-papel](experiencia-por-papel/) |  |
 | [glossario-de-engenharia](glossario-de-engenharia/) |  |
+| [guia-juridico](guia-juridico/) |  |
 | [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-02, junta o plano P0 com o mapa P1. |
 | [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
