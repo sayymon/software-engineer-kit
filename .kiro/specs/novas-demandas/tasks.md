@@ -6,7 +6,7 @@
 - [x] 4. Demanda `proposta`: raias, tarefas, subtarefas, playbooks, perguntas, artefatos, RACI e categorias; registro em `ordem_das_demandas`; ligação com `spike` e `feature` (decisões do dono de 2026-12-05 no design) _(R1)_
 - [x] 5. Demanda `apresentacao`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1)_
 - [x] 6. Conceito de cargo: passou para a spec `cargos-e-carreira` (decisão do dono de 2026-12-05); fechada com o catálogo de 85 cargos (#156) _(R3.3 a R3.5)_
-- [ ] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde _(R1, R3.1, R3.2)_
+- [x] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1, R3.1, R3.2)_
 - [ ] 8. Spec de implementação da hierarquia demanda, projeto e programa (`pertence_a`, schema, API, site) _(R3C.4)_
 - [ ] 9. Demandas `projeto` e `programa` (orquestradoras) e as candidatas aprovadas _(R3C)_
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_

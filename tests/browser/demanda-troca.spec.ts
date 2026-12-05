@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Troca de Demanda e de View na Pagina_de_Demanda (Requirements 2.2, 2.4, 2.5, 2.7, 16.4): the 14 Demandas through the selector (order of
+// Troca de Demanda e de View na Pagina_de_Demanda (Requirements 2.2, 2.4, 2.5, 2.7, 16.4): the 15 Demandas through the selector (order of
 // `ordem_das_demandas`) and every View of each one, without a page load and without an uncaught exception or console error; and the
 // Pagina_de_Demanda opened by URL already in the View of the URL. Filter the Demandas with PLAYWRIGHT_DEMANDS=feature,bug.
 // The click/drag/zoom/keyboard and expansion cases live in flow-ilha.spec.ts and diagrama-interacao.spec.ts. Requires a built site: npm run build.
@@ -11,8 +11,8 @@ const idDaDemanda = (valor: string) => valor.replace(/\/$/, '').split('/').pop()
 const hash = (page: Page) => new URL(page.url()).hash;
 const nosDesenhados = (page: Page) => palco(page).locator('svg g.node[data-id]').count();
 
-test('o seletor lista as 14 Demandas na ordem do guia', async ({ page }) => {
-  expect(ordemDasDemandas).toHaveLength(14);
+test('o seletor lista as 15 Demandas na ordem do guia', async ({ page }) => {
+  expect(ordemDasDemandas).toHaveLength(15);
   await abrir(page, `/pt-BR/flows/${ordemDasDemandas[0]}/`);
   const valores = await page.locator('[data-flow-select] option').evaluateAll((os) => os.map((o) => (o as HTMLOptionElement).value));
   expect(valores.map(idDaDemanda)).toEqual(ordemDasDemandas);
