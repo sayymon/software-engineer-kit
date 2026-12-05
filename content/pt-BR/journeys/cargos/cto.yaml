@@ -17,6 +17,10 @@ niveis:
 - nivel: c_level
   escopo: empresa
   descricao: Responde pela tecnologia e pela estratégia técnica da empresa no nível executivo.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Monzo, Engineering Manager Progression Framework v2.0

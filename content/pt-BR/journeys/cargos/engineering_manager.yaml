@@ -20,6 +20,10 @@ niveis:
   proximos:
   - cargo: '[[senior_engineering_manager|Gerente de engenharia sênior]]'
     nivel: gerencia_senior
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

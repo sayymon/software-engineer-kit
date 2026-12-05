@@ -37,6 +37,12 @@ niveis:
   proximos:
   - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
     nivel: diretoria
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[case_de_produto|Case de produto]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

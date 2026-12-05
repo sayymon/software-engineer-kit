@@ -1,0 +1,37 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: exercicio_de_revisao_de_codigo
+tipo: etapa_de_selecao
+nome: Exercício de revisão de código
+descricao: A pessoa candidata recebe uma mudança de código com antecedência, revisa como faria no time e depois discute e melhora o código ao vivo.
+publico: false
+aliases:
+- Code review interview
+- Revisão de pull request
+modalidade: exercicio_ao_vivo
+formato: Uma mudança de código (pedido de merge) enviada dias antes para revisão assíncrona, seguida de uma conversa em que a pessoa explica os comentários e escreve parte das melhorias.
+duracaoUsual: 90 minutos de conversa, com a mudança enviada cerca de 72 horas antes
+oQueAvalia:
+- Olhar para correção, segurança, desempenho, legibilidade e testes
+- Tom dos comentários e prioridade entre o que bloqueia e o que é sugestão
+- Conhecimento da linguagem e do framework da vaga
+- Capacidade de transformar o comentário em código
+comoSePreparar:
+- Revise mudanças de projetos abertos e compare seus comentários com os dos mantenedores
+- "Separe comentários por gravidade: bloqueia, deveria mudar, sugestão"
+- Para cada problema, proponha a correção e o teste que o pegaria
+- Escreva os comentários como escreveria para uma colega de time
+exemplos:
+- tipo: exercicio
+  enunciado: Revise uma mudança que adiciona paginação a uma listagem e monta a consulta ao banco concatenando o texto recebido do usuário.
+  oQueObservar: Se identifica a injeção como bloqueante, propõe consulta parametrizada e pede teste para o limite da última página.
+- tipo: exercicio
+  enunciado: Revise uma mudança que move um cálculo para um laço e passa a chamar um serviço externo a cada item da lista.
+  oQueObservar: Percepção do custo por item, sugestão de chamada em lote e atenção a falhas parciais.
+armadilhas:
+- Listar só detalhes de estilo e deixar passar o problema grave
+- Comentários ríspidos ou sem explicar o porquê
+verificacao: verificado
+referencias:
+- titulo: GitLab Handbook, Technical interviews
+  url: https://handbook.gitlab.com/handbook/hiring/interviewing/technical/
+  acesso: '2026-12-05'

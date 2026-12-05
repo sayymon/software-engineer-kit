@@ -35,6 +35,12 @@ niveis:
     nivel: senior
   - cargo: '[[staff_engineer|Staff engineer]]'
     nivel: staff
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor

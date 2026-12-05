@@ -27,6 +27,9 @@ niveis:
 - nivel: vp
   escopo: organizacao
   descricao: Responde por uma organização grande de suporte técnico e pela ligação dela com a estratégia da empresa.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/support-management

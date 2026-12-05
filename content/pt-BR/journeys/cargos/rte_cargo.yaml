@@ -19,6 +19,9 @@ niveis:
   proximos:
   - cargo: '[[technical_program_manager|Technical program manager (TPM)]]'
     nivel: staff
+selecao:
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
 verificacao: verificado
 referencias:
 - titulo: Scaled Agile Framework, Release Train Engineer

@@ -15,6 +15,11 @@ niveis:
   escopo: setor
   descricao: 'Topo da trilha técnica: define o rumo técnico da empresa e a representa no setor.'
   competenciaEsperada: avancado
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/fellow

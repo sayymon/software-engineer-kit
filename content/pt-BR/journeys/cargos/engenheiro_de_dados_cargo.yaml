@@ -32,6 +32,8 @@ niveis:
     nivel: senior
   - cargo: '[[gerente_de_dados|Gerente de dados]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
@@ -45,6 +47,11 @@ niveis:
   proximos:
   - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
     nivel: distinguished
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

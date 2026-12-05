@@ -34,6 +34,12 @@ niveis:
     nivel: senior
   - cargo: '[[gerente_de_qualidade|Gerente de qualidade de software]]'
     nivel: gerencia
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

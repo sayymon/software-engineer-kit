@@ -8,6 +8,15 @@ tags:
   - empresa
   - ferramenta
   - tecnologia
+processoSeletivo:
+  - titulo: Engenharia de software
+    etapas:
+      - "[[live_coding|Live coding]]"
+      - "[[system_design|System design]]"
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+    fonte: https://www.metacareers.com/blog/preparing-for-your-software-engineering-interview-at-meta/
+    publicadoEm: "2022-10-06"
+    acesso: "2026-12-05"
 ---
 # Meta
 ## Informações Básicas

@@ -18,6 +18,10 @@ niveis:
   proximos:
   - cargo: '[[engineering_manager|Gerente de engenharia]]'
     nivel: gerencia
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: StaffEng, Staff archetypes

@@ -26,6 +26,11 @@ niveis:
   proximos:
   - cargo: '[[principal_engineer|Principal engineer]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
 verificacao: verificado
 referencias:
 - titulo: StaffEng, Staff archetypes

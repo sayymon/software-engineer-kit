@@ -108,6 +108,8 @@ export const Competencia = z.strictObject({
 });
 export const COMPETENCIA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'area', 'niveis', 'meiaVida', 'estudo', 'itens'] as const;
 
+const referencia = z.strictObject({ titulo: text, url: httpsUrl, acesso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) });
+
 const nivelDoCargo = z.strictObject({
   nivel: z.enum(NIVEIS_DE_CARGO),
   escopo: z.enum(ESCOPOS_DE_CARGO),
@@ -118,6 +120,8 @@ const nivelDoCargo = z.strictObject({
   competenciaEsperada: z.enum(['fundamental', 'intermediario', 'avancado']).optional(),
   /** Career steps out of this level into another cargo (the next level of the same cargo is implicit), R5.1. */
   proximos: z.array(passoDeCarreira).min(1).optional(),
+  /** Hiring steps this level adds to the usual steps of the cargo (for example, system design from senior on), R6.2. */
+  selecao: wikilinks.min(1).optional(),
 });
 
 /** A market job title with its levels and the roles it plays; never part of a RACI (spec cargos-e-carreira). */
@@ -131,8 +135,40 @@ export const Cargo = z.strictObject({
   cbo: z.array(z.string().regex(/^\d{4}-\d{2}$/, 'CBO code like 2124-05')).optional(),
   papeis: wikilinks.min(1),
   niveis: z.array(nivelDoCargo).min(1),
+  /** Usual hiring steps of the cargo (R6.2). */
+  selecao: wikilinks.min(1).optional(),
   verificacao: z.enum(['verificado', 'nao_verificado']),
   /** Primary sources of the title and its levels (a public career ladder, a framework, the CBO files). */
-  referencias: z.array(z.strictObject({ titulo: text, url: httpsUrl, acesso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) })).optional(),
+  referencias: z.array(referencia).optional(),
 });
 export const CARGO_TRANSLATABLE = [...BASE_TRANSLATABLE, 'niveis'] as const;
+
+export const MODALIDADES_DE_SELECAO = ['conversa', 'exercicio_ao_vivo', 'exercicio_assincrono', 'apresentacao'] as const;
+
+/**
+ * A hiring step format (spec cargos-e-carreira, R6): what it assesses, how to prepare and original, tool-agnostic examples.
+ * Abstract: companies that use it point here from their own note (`processoSeletivo`), with the source and the date.
+ */
+export const EtapaDeSelecao = z.strictObject({
+  ...baseShape,
+  tipo: z.literal('etapa_de_selecao'),
+  modalidade: z.enum(MODALIDADES_DE_SELECAO),
+  formato: text,
+  /** Usual length as the sources describe it; "não verificado" when no primary source gives it. */
+  duracaoUsual: text,
+  oQueAvalia: z.array(text).min(1),
+  comoSePreparar: z.array(text).min(1),
+  exemplos: z.array(z.strictObject({ tipo: z.enum(['pergunta', 'exercicio']), enunciado: text, oQueObservar: text.optional() })).min(1),
+  armadilhas: z.array(text).optional(),
+  verificacao: z.enum(['verificado', 'nao_verificado']),
+  referencias: z.array(referencia).optional(),
+});
+export const ETAPA_DE_SELECAO_TRANSLATABLE = [
+  ...BASE_TRANSLATABLE,
+  'formato',
+  'duracaoUsual',
+  'oQueAvalia',
+  'comoSePreparar',
+  'exemplos',
+  'armadilhas',
+] as const;

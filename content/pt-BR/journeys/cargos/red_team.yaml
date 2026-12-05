@@ -40,6 +40,12 @@ niveis:
   proximos:
   - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
     nivel: gerencia_senior
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, security/red-team

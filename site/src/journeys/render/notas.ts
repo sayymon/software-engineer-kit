@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Notes of the journeys tipos (journey, competency, certification). Registered in site/src/notas.ts (task 4.5).
 import type { Page } from '@lib/kit';
-import { type Html, html } from '../../common/render/html';
+import { type Html, html, juntar } from '../../common/render/html';
 import { type Ctx, anchor, dl, inline, label, section } from '../../common/render/util';
 import { type Campos, type NotasPorTipo, facts, linkList, relations } from '../../common/render/entity';
 import { ancoraDoNivel, jornadasQueLevam, linkDoPasso, listaDePassos, rotaDaTrilha } from './carreira';
@@ -29,6 +29,7 @@ const CAMPOS: Record<string, Campos> = {
   jornada: { facts: ['perfil'], rels: ['certificacoes', 'competencias'] },
   competencia: { facts: ['area', 'meiaVida', 'estudo'], rels: ['habilidades', 'certificacoes'] },
   cargo: { facts: [], rels: ['papeis'] },
+  etapa_de_selecao: { facts: [], rels: [] },
 };
 
 function certificacao(ctx: Ctx, page: Page): Html {
@@ -121,10 +122,108 @@ function cargo(ctx: Ctx, page: Page): Html {
         return html`<li>${anchor(ctx, j)}${nivel ? html` <span class="muted">(${rotuloDeCargo(ctx, 'nivel', nivel)})</span>` : null}</li>`;
       })}</ul>`
     : html``;
-  return html`${fatos}${relations(ctx, d, CAMPOS.cargo.rels)}${section(label(ctx, 'niveis'), tabela)}${section(ctx.t('cargo.jornadasQueLevam'), levam)}${section(
+  const extras = niveis.filter((n) => Array.isArray(n.selecao) && n.selecao.length > 0);
+  const selecao = Array.isArray(d.selecao)
+    ? html`${linkList(ctx, d.selecao)}${
+        extras.length
+          ? html`<ul class="links">${extras.map(
+              (n) =>
+                html`<li><span class="muted">${ctx.t('selecao.aPartirDe')} ${rotuloDeCargo(ctx, 'nivel', n.nivel)}:</span> ${juntar(
+                  (n.selecao as string[]).map((w) => inline(ctx, w)),
+                  ', ',
+                )}</li>`,
+            )}</ul>`
+          : null
+      }`
+    : html``;
+  return html`${fatos}${relations(ctx, d, CAMPOS.cargo.rels)}${section(label(ctx, 'niveis'), tabela)}${section(ctx.t('selecao.doCargo'), selecao)}${section(ctx.t('cargo.jornadasQueLevam'), levam)}${section(
     label(ctx, 'referencias'),
     referencias,
   )}`;
+}
+
+type Exemplo = { tipo: 'pergunta' | 'exercicio'; enunciado: string; oQueObservar?: string };
+type Processo = { titulo: string; etapas: string[]; fonte: string; publicadoEm?: string; acesso: string };
+const idDoLink = (w: string): string => w.slice(2).split(/[|#\]]/)[0];
+
+/**
+ * Page of a hiring step (spec cargos-e-carreira, R6): format, usual length, what it assesses, how to prepare, original
+ * examples, the cargos where it is usual (or from which level) and the companies whose official process uses it.
+ */
+function etapaDeSelecao(ctx: Ctx, page: Page): Html {
+  const d = page.entity.data;
+  const lista = (k: string): string[] => (Array.isArray(d[k]) ? (d[k] as string[]) : []);
+  const ul = (itens: string[]): Html => (itens.length ? html`<ul class="links">${itens.map((i) => html`<li>${inline(ctx, i)}</li>`)}</ul>` : html``);
+  const exemplos = Array.isArray(d.exemplos) ? (d.exemplos as Exemplo[]) : [];
+  const refs = Array.isArray(d.referencias) ? (d.referencias as Array<Record<string, string>>) : [];
+  const verificado = d.verificacao === 'verificado';
+  const fatos = dl([
+    [label(ctx, 'modalidade'), html`${ctx.t(`selecao.modalidade.${String(d.modalidade)}`)}`],
+    [label(ctx, 'formato'), inline(ctx, String(d.formato ?? ''))],
+    [label(ctx, 'duracaoUsual'), inline(ctx, String(d.duracaoUsual ?? ''))],
+    [
+      label(ctx, 'verificacao'),
+      html`<span class="badge${verificado ? '' : ' badge-strong'}">${ctx.t(verificado ? 'selecao.verificado' : 'selecao.naoVerificado')}</span>`,
+    ],
+  ]);
+  const exemplosHtml = exemplos.length
+    ? html`<ol class="steps">${exemplos.map(
+        (e) =>
+          html`<li><span class="badge">${ctx.t(`selecao.exemplo.${e.tipo}`)}</span> ${inline(ctx, e.enunciado)}${
+            e.oQueObservar ? html`<p><span class="muted">${ctx.t('selecao.oQueObservar')}:</span> ${inline(ctx, e.oQueObservar)}</p>` : null
+          }</li>`,
+      )}</ol>`
+    : html``;
+  // Cargos where the step is usual, grouped by track; a level-only step shows the first level that adds it.
+  const usos: Array<{ cargo: Page; nivel?: string }> = [];
+  for (const c of ctx.index.ofTipo('cargo')) {
+    const cd = c.entity.data;
+    if (((cd.selecao as string[] | undefined) ?? []).some((w) => idDoLink(w) === page.id)) usos.push({ cargo: c });
+    else {
+      const n = ((cd.niveis as Array<{ nivel: string; selecao?: string[] }> | undefined) ?? []).find((x) => x.selecao?.some((w) => idDoLink(w) === page.id));
+      if (n) usos.push({ cargo: c, nivel: n.nivel });
+    }
+  }
+  const porTrilha = new Map<string, typeof usos>();
+  for (const u of usos.sort((a, b) => a.cargo.nome.localeCompare(b.cargo.nome, ctx.locale))) {
+    const t = String(u.cargo.entity.data.trilha);
+    porTrilha.set(t, [...(porTrilha.get(t) ?? []), u]);
+  }
+  const cargosHtml = usos.length
+    ? html`<dl class="facts">${[...porTrilha].map(
+        ([t, us]) =>
+          html`<dt>${rotuloDeCargo(ctx, 'trilha', t)}</dt><dd>${juntar(
+            us.map(
+              (u) =>
+                html`${anchor(ctx, u.cargo)}${u.nivel ? html` <span class="muted">(${ctx.t('selecao.aPartirDe')} ${rotuloDeCargo(ctx, 'nivel', u.nivel)})</span>` : null}`,
+            ),
+            ', ',
+          )}</dd>`,
+      )}</dl>`
+    : html``;
+  const empresas = ctx.index
+    .ofTipo('empresa')
+    .flatMap((e) =>
+      ((e.entity.data.processoSeletivo as Processo[] | undefined) ?? []).filter((p) => p.etapas.some((w) => idDoLink(w) === page.id)).map((p) => ({ e, p })),
+    );
+  const empresasHtml = empresas.length
+    ? html`<ul class="links">${empresas.map(
+        ({ e, p }) =>
+          html`<li>${anchor(ctx, e)}: ${p.titulo} <span class="muted">(<a href="${p.fonte}" rel="noopener">${new URL(p.fonte).hostname}</a>${
+            p.publicadoEm ? html`, ${ctx.t('selecao.publicadoEm')} ${p.publicadoEm}` : null
+          }, ${ctx.t('selecao.acesso')} ${p.acesso})</span></li>`,
+      )}</ul>`
+    : html``;
+  const referencias = refs.length
+    ? html`<ul class="links">${refs.map((r) => html`<li><a href="${r.url}" rel="noopener">${r.titulo}</a> <span class="muted">(${r.acesso})</span></li>`)}</ul>`
+    : html``;
+  return html`${fatos}${section(label(ctx, 'oQueAvalia'), ul(lista('oQueAvalia')))}${section(label(ctx, 'comoSePreparar'), ul(lista('comoSePreparar')))}${section(
+    label(ctx, 'exemplos'),
+    exemplosHtml,
+  )}${section(label(ctx, 'armadilhas'), ul(lista('armadilhas')))}${section(ctx.t('selecao.cargosQueUsam'), cargosHtml)}${section(
+    ctx.t('selecao.empresasQuePublicam'),
+    empresasHtml,
+  )}${section(label(ctx, 'referencias'), referencias)}`;
 }
 
 export const NOTAS_JOURNEYS: NotasPorTipo = {
@@ -132,4 +231,5 @@ export const NOTAS_JOURNEYS: NotasPorTipo = {
   jornada: { campos: CAMPOS.jornada, corpo: jornada },
   competencia: { campos: CAMPOS.competencia, corpo: competencia },
   cargo: { campos: CAMPOS.cargo, corpo: cargo },
+  etapa_de_selecao: { campos: CAMPOS.etapa_de_selecao, corpo: etapaDeSelecao },
 };

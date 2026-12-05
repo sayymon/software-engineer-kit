@@ -18,6 +18,9 @@ niveis:
   proximos:
   - cargo: '[[product_manager|Product manager (PM)]]'
     nivel: senior
+selecao:
+- '[[case_de_produto|Case de produto]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Scrum Guide 2020

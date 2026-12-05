@@ -17,6 +17,9 @@ niveis:
 - nivel: c_level
   escopo: empresa
   descricao: Responde por segurança da empresa no nível executivo.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families

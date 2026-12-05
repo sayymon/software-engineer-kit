@@ -24,6 +24,10 @@ niveis:
   proximos:
   - cargo: '[[cto|CTO (diretor de tecnologia)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia

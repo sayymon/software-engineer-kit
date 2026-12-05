@@ -426,7 +426,21 @@ function empresa(ctx: Ctx, page: Page): Html {
   const tabela = linhas.length
     ? html`<div class="table-wrap"><table><thead><tr><th>${ctx.t('tipo.cargo')}</th><th>${ctx.t('empresa.niveisPublicados')}</th><th>${ctx.t('empresa.fonteDaEscada')}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
     : html``;
-  return html`${facts(ctx, d, CAMPOS.empresa.facts)}${relations(ctx, d, CAMPOS.empresa.rels)}${section(ctx.t('empresa.cargosPublicados'), tabela)}`;
+  type Processo = { titulo: string; etapas: string[]; fonte: string; publicadoEm?: string; acesso: string };
+  const processos = Array.isArray(d.processoSeletivo) ? (d.processoSeletivo as Processo[]) : [];
+  const processoHtml = processos.length
+    ? html`<div class="table-wrap"><table><thead><tr><th>${ctx.t('empresa.processo')}</th><th>${ctx.t('empresa.etapas')}</th><th>${ctx.t('empresa.fonteDaEscada')}</th></tr></thead><tbody>${processos.map(
+        (p) =>
+          html`<tr><td>${p.titulo}</td><td>${juntar(
+            p.etapas.map((w) => inline(ctx, w)),
+            ', ',
+          )}</td><td><a href="${p.fonte}" rel="noopener">${new URL(p.fonte).hostname}</a> <span class="muted">(${p.publicadoEm ? `${ctx.t('selecao.publicadoEm')} ${p.publicadoEm}, ` : ''}${ctx.t('selecao.acesso')} ${p.acesso})</span></td></tr>`,
+      )}</tbody></table></div>`
+    : html``;
+  return html`${facts(ctx, d, CAMPOS.empresa.facts)}${relations(ctx, d, CAMPOS.empresa.rels)}${section(ctx.t('empresa.cargosPublicados'), tabela)}${section(
+    ctx.t('empresa.processoSeletivo'),
+    processoHtml,
+  )}`;
 }
 
 export const NOTAS_CATALOG: NotasPorTipo = {

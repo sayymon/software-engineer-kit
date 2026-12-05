@@ -30,6 +30,8 @@ niveis:
     nivel: senior
   - cargo: '[[engineering_manager|Gerente de engenharia]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de software que atravessam times e deixa os times mais capazes depois deles.
@@ -40,6 +42,13 @@ niveis:
   proximos:
   - cargo: '[[principal_engineer|Principal engineer]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/development/backend

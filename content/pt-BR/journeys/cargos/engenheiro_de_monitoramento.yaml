@@ -24,6 +24,12 @@ niveis:
   proximos:
   - cargo: '[[sre_cargo|SRE (engenheiro de confiabilidade)]]'
     nivel: senior
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/monitoring-engineer

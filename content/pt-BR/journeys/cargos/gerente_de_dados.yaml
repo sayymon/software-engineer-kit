@@ -20,6 +20,9 @@ niveis:
 - nivel: diretoria
   escopo: organizacao
   descricao: Lidera uma organização de vários times e gestores de dados; responde por estratégia, orçamento e pessoas.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Robert Half, Guia Salarial Tecnologia

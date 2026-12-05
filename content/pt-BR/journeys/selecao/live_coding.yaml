@@ -1,0 +1,43 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: live_coding
+tipo: etapa_de_selecao
+nome: Live coding
+descricao: Exercício de programação resolvido ao vivo, com a pessoa entrevistadora acompanhando o raciocínio enquanto o código nasce.
+publico: false
+aliases:
+- Coding interview
+- Exercício de código ao vivo
+modalidade: exercicio_ao_vivo
+formato: Um ou dois problemas curtos de algoritmo ou de lógica, resolvidos num editor compartilhado, na linguagem que a pessoa escolher, com perguntas sobre complexidade e casos de borda.
+duracaoUsual: 40 a 45 minutos por problema
+oQueAvalia:
+- Pensamento algorítmico e escolha de estruturas de dados
+- Código correto, legível e testável em pouco tempo
+- Comunicação do raciocínio enquanto resolve
+- Reação a dicas e a mudanças no enunciado
+comoSePreparar:
+- Pratique problemas de listas, mapas, filas, árvores e grafos falando em voz alta
+- Antes de codar, repita o problema com suas palavras e combine um exemplo de entrada e saída
+- Comece pela solução simples que funciona e só depois otimize, dizendo o custo de cada versão
+- Teste à mão com um caso comum e um de borda antes de dizer que terminou
+exemplos:
+- tipo: exercicio
+  enunciado: Dada uma lista de eventos com horário de início e de fim, devolva o maior número de eventos que acontecem ao mesmo tempo.
+  oQueObservar: Se ordena os pontos de início e fim em vez de comparar todos os pares, e como trata eventos que terminam no mesmo instante em que outro começa.
+- tipo: exercicio
+  enunciado: Escreva uma função que recebe um texto e devolve as dez palavras mais frequentes, ignorando maiúsculas e pontuação.
+  oQueObservar: Contagem com mapa, critério de desempate, custo da ordenação e o que muda se o texto não couber na memória.
+- tipo: exercicio
+  enunciado: Implemente um limitador que aceita no máximo N pedidos por usuário a cada minuto e diga o que acontece na virada do minuto.
+  oQueObservar: Janela fixa contra janela deslizante, memória por usuário e limpeza de dados antigos.
+armadilhas:
+- Ficar em silêncio por vários minutos
+- Começar a codar antes de entender o enunciado
+verificacao: verificado
+referencias:
+- titulo: Meta Careers, Preparing for your software engineering interview at Meta
+  url: https://www.metacareers.com/blog/preparing-for-your-software-engineering-interview-at-meta/
+  acesso: '2026-12-05'
+- titulo: Shopify Engineering, How to nail your technical interview
+  url: https://shopify.engineering/nail-your-technical-shopify-interview
+  acesso: '2026-12-05'

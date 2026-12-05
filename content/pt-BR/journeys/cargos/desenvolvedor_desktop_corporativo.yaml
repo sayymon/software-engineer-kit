@@ -35,6 +35,15 @@ niveis:
     nivel: senior
   - cargo: '[[engineering_manager|Gerente de engenharia]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor

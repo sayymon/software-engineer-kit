@@ -20,6 +20,10 @@ niveis:
     nivel: pleno
   - cargo: '[[engenheiro_de_suporte|Engenheiro de suporte]]'
     nivel: junior
+selecao:
+- '[[take_home|Take-home]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/support-engineer

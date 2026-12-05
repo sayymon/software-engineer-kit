@@ -26,6 +26,8 @@ niveis:
   proximos:
   - cargo: '[[gerente_de_qualidade|Gerente de qualidade de software]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de qualidade e testes que atravessam times e deixa os times mais capazes depois deles.
@@ -35,6 +37,12 @@ niveis:
   proximos:
   - cargo: '[[principal_engineer|Principal engineer]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

@@ -22,6 +22,8 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
@@ -34,6 +36,11 @@ niveis:
   escopo: empresa
   descricao: Referência de dados da empresa inteira e do setor, com impacto de vários anos.
   competenciaEsperada: avancado
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, marketing/enterprise-data/data-architect

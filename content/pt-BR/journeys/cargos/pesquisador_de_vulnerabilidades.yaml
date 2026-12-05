@@ -27,6 +27,10 @@ niveis:
   proximos:
   - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
     nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/vulnerability-research-engineer

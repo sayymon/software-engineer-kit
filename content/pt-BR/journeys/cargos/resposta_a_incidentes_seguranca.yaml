@@ -27,6 +27,10 @@ niveis:
     nivel: staff
   - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
     nivel: coordenacao
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, security/security-incident-response-team

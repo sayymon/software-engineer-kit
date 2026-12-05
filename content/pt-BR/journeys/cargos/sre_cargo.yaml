@@ -30,6 +30,8 @@ niveis:
   proximos:
   - cargo: '[[gerente_de_infraestrutura|Gerente ou coordenador de infraestrutura]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de infraestrutura e operação que atravessam times e deixa os times mais capazes depois deles.
@@ -43,6 +45,10 @@ niveis:
   proximos:
   - cargo: '[[distinguished_engineer|Distinguished engineer]]'
     nivel: distinguished
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

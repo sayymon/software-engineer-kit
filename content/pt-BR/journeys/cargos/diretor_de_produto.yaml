@@ -18,6 +18,9 @@ niveis:
   proximos:
   - cargo: '[[cpo|CPO (diretor executivo de produto)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-management-leadership

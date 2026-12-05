@@ -33,6 +33,8 @@ niveis:
     nivel: senior
   - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
     nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
@@ -50,6 +52,10 @@ niveis:
   proximos:
   - cargo: '[[ciso|CISO (diretor de segurança da informação)]]'
     nivel: c_level
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

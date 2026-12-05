@@ -34,6 +34,10 @@ niveis:
     nivel: pleno
   - cargo: '[[gerente_de_suporte|Gerente ou coordenador de suporte]]'
     nivel: gerencia
+selecao:
+- '[[take_home|Take-home]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
