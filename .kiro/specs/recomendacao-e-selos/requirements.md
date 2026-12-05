@@ -169,7 +169,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: A agora, B depois da licença verificada, C fora do escopo.
 
 ### 6. Meta de cobertura para religar um selo
-- **Decidido em 2026-12-05 (D43): A com B, meta inicial de 33%.** Selo volta por categoria quando os destaques dela tiverem critério verificado (A). A tela inicial do catálogo volta quando 33% das categorias mais usadas (hoje 24, ou seja 8) estiverem verificadas (B). Leitura da base do percentual pelo orquestrador, a confirmar com o dono: 33% das 24 categorias mais usadas, e não 33% dos 3.579 destaques.
+- **Decidido em 2026-12-05 (D43): A com B, meta inicial de 33%.** Selo volta por categoria quando os destaques dela tiverem critério verificado (A). A tela inicial do catálogo volta quando a meta de 33% for atingida (B). **Base corrigida pelo dono: os 33% são sobre todas as categorias, e não sobre 8 categorias completas.** A cobertura se espalha pelo catálogo inteiro. Ponto de design a fechar: medir como 33% dos destaques de cada categoria, ou 33% dos 3.579 destaques no total (cerca de 1.180).
 - Hoje 56 de 3.579 têm critério escrito (1,6%).
 - A. Por categoria, sem meta global (só o requisito 9). B. Meta global, por exemplo metade das 24 categorias mais usadas verificadas. C. Todas.
 - Recomendação: A, com B como porta para religar a tela inicial. O número da meta é NÃO VERIFICADO: o dono define, sem base medida.
@@ -178,6 +178,10 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - A. Só aviso (hoje). B. Erro para destaque novo, aviso para o legado. C. Erro para todos.
 - Recomendação: B depois da fase 2.
 - **Decidido em 2026-12-05 (D44): B.** Erro só para destaque novo, aviso para o legado (3.523 sem critério). A data de corte marca os existentes. Depois de religar a tela inicial (33%, D43), uma rodada de classificação leva a meta para pelo menos 66%, registrada como dívida técnica (DT-13). Os mecanismos de frescor e de preços (DT-21) podem disparar a análise do selo das ferramentas, ou um mecanismo próprio roda uma vez por semana, de forma contínua. Escolha entre os dois: a definir no design.
+
+### 8. O que o painel da tarefa mostra sem selo
+- A. Só o link para a categoria. B. Nada.
+- **Decidido em 2026-12-05 (D45): A.** O painel não lista ferramentas com selo. Manda um link para a categoria, onde a pessoa vê a lista completa, e não carrega recomendação sem critério. Isso substitui a regra neutra do requisito 1 para o painel.
 
 ## Fora do escopo
 
