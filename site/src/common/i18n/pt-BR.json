@@ -1004,5 +1004,8 @@
   "cargo.escopo.setor": "Setor",
   "cargo.competencia.fundamental": "Fundamental",
   "cargo.competencia.intermediario": "Intermediário",
-  "cargo.competencia.avancado": "Avançado"
+  "cargo.competencia.avancado": "Avançado",
+  "empresa.cargosPublicados": "Cargos na escada de carreira pública",
+  "empresa.niveisPublicados": "Níveis como a empresa publica",
+  "empresa.fonteDaEscada": "Fonte"
 }
