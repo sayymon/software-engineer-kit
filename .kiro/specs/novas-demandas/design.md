@@ -49,6 +49,13 @@ Objetivo: fazer um público específico entender e decidir algo (apoiar, adotar,
 | Ensaio e entrega | Ensaiar com plateia de teste, ajustar, apresentar | O ensaio mostrou um ponto que quebra a fala? | `feedback_do_ensaio` |
 | Retorno | Coletar perguntas e feedback; registrar decisões e próximos passos | Houve decisão ou pedido que vira demanda? (liga com `feature`, `spike` ou `documentacao`) | `registro_das_decisoes` |
 
+Decisões do dono para a apresentação (2026-12-05):
+
+- As cinco raias do esqueleto ficam, com a orquestradora `apr_orq`. Os retornos que voltam (rever objetivo, rever narrativa, ajustar material) levam a orquestração para a raia anterior.
+- Quem apresenta decide: o PM conduz por padrão, o arquiteto entra na evidência, na demonstração e nas perguntas técnicas. O stakeholder aprova o objetivo (`apr_pub_g1`) e o tech lead aprova a narrativa e a demonstração (`apr_nar_g1`, `apr_mat_g1`). Com `estrutura_do_time = uma_pessoa`, o `por_contexto` tira a aprovação separada com `aprova: null` nos três.
+- O retorno liga com `feature` (`feat_orq_s0`), `spike` (`spk_orq_s0`) e `documentacao` (`doc_orq_s0`); a `proposta` fica fora.
+- Técnicas novas: `tec_principio_da_piramide` e `tec_ensaio_com_plateia`. A demonstração exige `tec_mascaramento_de_dados`: a tela projetada não mostra dado real de cliente.
+
 ### `mentoria`
 Objetivo: ajudar uma pessoa a chegar a uma meta de carreira ou de habilidade, com plano, acompanhamento e encerramento combinados.
 
