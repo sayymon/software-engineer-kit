@@ -47,7 +47,7 @@ Quem chega com uma decisão de arquitetura encontra hoje padrões táticos bem c
 ### A5. Stacks: arquétipo separado do preenchimento
 - THE kit SHALL separar o arquétipo (os papéis no sistema, a categoria de cada papel, a condição em que o papel é necessário, os padrões, as condições e o checklist) do preenchimento (as ferramentas que ocupam cada papel).
 - THE obrigatoriedade do slot SHALL deixar de ser booleana sempre que depender de contexto: o slot diz "necessário quando" com o sinal (por exemplo, CDC e saga só quando o processo atravessa mais de um serviço).
-- THE preenchimento por faixa (`maisBarata`, `custoBeneficio`, `qualidadeMaxima`) SHALL vir do catálogo (destaques declarados pela ferramenta e preços por plano, mesma unidade), não de lista à mão na stack. Exemplos concretos nomeados continuam em `instancias`.
+- THE preenchimento por faixa (`maisBarata`, `custoBeneficio`, `qualidadeMaxima`) SHALL vir do catálogo (destaques declarados pela ferramenta e preços por plano, mesma unidade), não de lista à mão na stack. Exemplos concretos nomeados continuam em `instancias`. Esta parte espera a spec de selos e a de preços (D28, AQ4 dividida); o restante de A5 não espera.
 - THE arquétipo SHALL ter fontes do arquétipo (livro, guia de arquitetura), não só documentação de um produto.
 - THE `api_transacional_eventos` SHALL ser a primeira migrada, já com as correções do lote 1 da spec `sessao-editorial`.
 
@@ -104,20 +104,21 @@ Nas duas, o slot troca `obrigatorio: boolean` por `necessario: sempre | quando` 
 
 ## Decisões para o dono
 
-- **AQ1. Onde mora o DDD estratégico.** A: abordagem `ddd_estrategico` mais padrão `bounded_context` (proposta). B: só enriquecer a técnica `tec_ddd_estrategico`. Recomendação: A. A técnica é ficha de como fazer no fluxo; o conceito precisa de nota que padrões e stacks possam ligar, como já acontece com `ddd_tatico`.
-- **AQ2. Antipadrão como tipo.** A: tipo `antipadrao` (recomendado). B: marca em `padrao`. Recomendação: A, junto com a spec de selos ("a evitar"), para que antipadrões, técnicas e ferramentas a evitar usem a mesma forma de alternativa.
-- **AQ3. Decisor.** A: reversibilidade como sexto critério, subdomínio como entrada com aviso, custo de saída como evidência (proposta). B: os três como critérios com nota. C: só o aviso de subdomínio, sem mexer nos pesos. Recomendação: A, decidido dentro da spec `decisor-no-site`.
-- **AQ4. Stacks.** A: duas notas, arquétipo e stack. B: uma nota, preenchimento calculado pelo catálogo. Recomendação: B. Tira a lista de "mais barata" escolhida à mão, que contradiz a regra de que o preço é calculado pelos planos na mesma unidade (`.kiro/steering/conteudo-agnostico.md`, regra 5), e não dobra o número de notas. Os exemplos nomeados ficam em `instancias`. Se o dono quiser o arquétipo citável fora da stack (por exemplo, numa jornada), A.
+- **AQ1. Onde mora o DDD estratégico.** Decidido em 2026-12-05: opção A (lote aprovado, D19), com revisão no PR. A: abordagem `ddd_estrategico` mais padrão `bounded_context` (proposta). B: só enriquecer a técnica `tec_ddd_estrategico`. Recomendação: A. A técnica é ficha de como fazer no fluxo; o conceito precisa de nota que padrões e stacks possam ligar, como já acontece com `ddd_tatico`.
+- **AQ2. Antipadrão como tipo.** Decidido em 2026-12-05: D28, opção A (tipo `antipadrao`) sem depender de selos. A camada de conteúdo (sintoma, causa, consequência, saída, `corrigidoPor`) destrava A2 e A3 agora; só o componente de tela "a evitar" e a regra de alternativa ficam com a spec de selos. A frase "junto com a spec de selos" da recomendação abaixo não vale mais para o conteúdo. A: tipo `antipadrao` (recomendado). B: marca em `padrao`. Recomendação: A, junto com a spec de selos ("a evitar"), para que antipadrões, técnicas e ferramentas a evitar usem a mesma forma de alternativa.
+- **AQ3. Decisor.** Decidido em 2026-12-05: opção A, aceita como direção (D19, grupo com recomendação e sem conflito), decidida dentro da spec `decisor-no-site`. Muda critérios e resultado visível do decisor: sinalizar no PR. A: reversibilidade como sexto critério, subdomínio como entrada com aviso, custo de saída como evidência (proposta). B: os três como critérios com nota. C: só o aviso de subdomínio, sem mexer nos pesos. Recomendação: A, decidido dentro da spec `decisor-no-site`.
+- **AQ4. Stacks.** Decidido em 2026-12-05: D28, dividir. Já: separar arquétipo de preenchimento e trocar `obrigatorio` por `necessario` com `quando` (requisito A5, itens do slot e fontes do arquétipo), na opção B (uma nota). Espera a spec de selos (e a de preços): o preenchimento calculado das três faixas por slot, que lê destaques e preço. Enquanto isso, as faixas escolhidas à mão ficam como estão e não ganham nota nova. Muda o modelo de dados das stacks: sinalizar no PR. A: duas notas, arquétipo e stack. B: uma nota, preenchimento calculado pelo catálogo. Recomendação: B. Tira a lista de "mais barata" escolhida à mão, que contradiz a regra de que o preço é calculado pelos planos na mesma unidade (`.kiro/steering/conteudo-agnostico.md`, regra 5), e não dobra o número de notas. Os exemplos nomeados ficam em `instancias`. Se o dono quiser o arquétipo citável fora da stack (por exemplo, numa jornada), A.
 
 ## Tarefas
 
-- [ ] A0. Dono responde AQ1 a AQ4. _Requirements A1, A2, A4, A5_
+- [x] A0. Dono respondeu AQ1 a AQ4 em 2026-12-05 (D19 e D28). _Requirements A1, A2, A4, A5_
 - [ ] A1. `ddd_estrategico` e `bounded_context` com fonte relida e data; `anti_corruption_layer`, `tec_ddd_estrategico`, `mapa_de_contextos` e as subtarefas da feature ligados; `npm run ids:lock`. _Requirement A1_
 - [ ] A2. Esquema de antipadrão (forma da AQ2), renderizador e faceta, contrato de conteúdo atualizado. Self-test com nota plantada. _Requirement A2_
 - [ ] A3. Seis antipadrões com fonte e data, ligados pelos padrões que os corrigem. _Requirement A2_
 - [ ] A4. Campo `sinais` no `Padrao`, seção na página, e os 37 padrões sem `tradeoffs` completados; sinais nos padrões mais ligados pelos fluxos e stacks primeiro (ordem do `relatorio:editorial`). _Requirement A3_
 - [ ] A5. Decisor: critério `reversibilidade`, `subdominio` com aviso, `custos.saida`, pesos e ADR, oráculo dos testes atualizado. Dentro ou depois da spec `decisor-no-site`. _Requirement A4_
-- [ ] A6. Stacks: slot com `necessario` e `quando`, forma da AQ4, `api_transacional_eventos` primeiro, depois as outras 16; fontes do arquétipo nas 9 sem fonte. _Requirement A5_
+- [ ] A6a. Stacks, parte já liberada (D28): slot com `necessario` e `quando`, arquétipo separado, `api_transacional_eventos` primeiro, depois as outras 16; fontes do arquétipo nas 9 sem fonte. _Requirement A5_
+- [ ] A6b. Stacks, preenchimento das três faixas calculado pelo catálogo. Espera a spec de selos e a de preços (D28). _Requirement A5_
 - [ ] A7. Cada tarefa com `npm run validate`, área tocada e smoke verdes. _Requirement A6_
 
-A1 não depende de nada. A3 depende de A2. A5 depende de A1 (subdomínio) e da spec `decisor-no-site`. A6 depende do lote 1 da spec `sessao-editorial` (correções de `api_transacional_eventos`) e, na opção B, das specs de preço e de selos.
+A1 não depende de nada. A3 depende de A2. A5 depende de A1 (subdomínio) e da spec `decisor-no-site`. A2 e A3 não esperam a spec de selos (D28). A6a depende do lote 1 da spec `sessao-editorial` (correções de `api_transacional_eventos`); A6b depende das specs de preço e de selos.

@@ -89,7 +89,8 @@ Contado com um script de leitura do front matter, com `grep` e com `npm run vali
 ### IA4. Evals com amostra, intervalo e re-eval
 - THE técnica `tec_evals` SHALL ganhar `como_aplicar` e `resultado_esperado` com: conjunto por tipo de caso, parte reservada, tamanho de amostra pela precisão desejada (tabela com 50, 140 e 385 casos e a largura do intervalo de cada um), intervalo de confiança de 95% (Wilson para proporção; reamostragem para métrica contínua) e aceite pelo limite inferior do intervalo, não pela taxa observada (decisão IA-5).
 - THE artefatos `evals`, `resultado_dos_evals` e `requisitos_de_ia` SHALL pedir: número de casos, taxa observada, intervalo, limiar, versão fixada do modelo e do prompt, data e custo da rodada. Os exemplos com "50 casos, 90%" SHALL mostrar o intervalo ou passar para um tamanho que sustente o limiar.
-- THE fluxos SHALL ter re-eval na troca de modelo, de versão do modelo, de prompt ou de índice: variável `muda_modelo_ou_prompt` (decisão IA-4) e uma subtarefa que roda o conjunto reservado nos dois lados e compara par a par, no mesmo caso. A troca passa quando a perda fica abaixo da tolerância escrita na spec, medida pelo intervalo da diferença.
+- THE fluxos SHALL ter re-eval na troca de modelo, de versão do modelo, de prompt ou de índice: variável de evento da demanda `muda_modelo_ou_prompt` (decisão IA-4, D33) e uma subtarefa que roda o conjunto reservado nos dois lados e compara par a par, no mesmo caso. A subtarefa só aparece quando a demanda declara a mudança. A troca passa quando a perda fica abaixo da tolerância escrita na spec, medida pelo intervalo da diferença.
+- THE variável `muda_modelo_ou_prompt` SHALL ser independente de `usa_ia` e SHALL ficar fora do conjunto de variáveis de contexto (`porte`, `ponto_de_partida`, `jurisdicao`, `estrutura_do_time`, D14 e D33): descreve um evento do trabalho, não o contexto nem a aplicabilidade de IA. Se a revisão de D14 e D17 tirar `usa_ia`, esta variável não muda.
 - THE spec da feature com IA SHALL fixar a versão do modelo (id com data quando o provedor oferece) e dizer o que acontece quando o provedor aposenta a versão.
 - THE guia `avaliar_modelo_ou_prompt` SHALL apontar para a técnica e trocar "ao menos cinquenta" pela regra de tamanho.
 
@@ -159,7 +160,7 @@ medicoes:
 | 385 | cerca de ±3 pontos |
 
 - Os números da tabela vêm da fórmula, não de fonte externa; a técnica cita a fonte da fórmula (livro ou artigo de estatística), a escolher na tarefa.
-- Variável `muda_modelo_ou_prompt` em `content/guide/catalogos/variaveis.yaml`, usada na feature (raia de especificação) e no chore. Subtarefa nova com papel `engenheiro_de_ia`, apoio `qa`, saída `resultado_dos_evals`.
+- Variável de evento `muda_modelo_ou_prompt` em `content/guide/catalogos/variaveis.yaml` (D33: independente de `usa_ia`, fora das variáveis de contexto), usada em `feature.yaml` (raia de especificação) e no `chore`. Subtarefa nova com papel `engenheiro_de_ia`, apoio `qa`, saída `resultado_dos_evals`, visível só quando a demanda declara a mudança. O texto da subtarefa traz a forma manual e a forma com IA, como as demais (D14, D17).
 
 ### IA5
 - Categoria de ferramenta do guia `cf_evals_de_ia`, com `categoria_catalogo: evals_observabilidade`. `feat_spc_t1_st1` passa a usá-la no lugar de `cf_testes_automatizados`.
@@ -171,43 +172,45 @@ medicoes:
 
 ## Decisões para o dono
 
-- **IA-1. Onde mora a latência medida.**
+- **IA-1. Onde mora a latência medida.** Decidido em 2026-12-05: opção A, aceita como direção (D19, grupo com recomendação e sem conflito). Novo conjunto de dados e check `medicoes`: sinalizar no PR.
   - A. Dado estruturado em `content/data/medicoes/`, por modelo e provedor, como os planos de preço.
   - B. Campos no próprio modelo.
   - Recomendação: A. Latência depende do provedor e da data, e um modelo tem vários provedores; no front matter viraria lista dentro de lista, e o `precos:fila` já sabe tratar dado com data e validade.
-- **IA-2. Forma da comparação.**
+- **IA-2. Forma da comparação.** Decidido em 2026-12-05: opção A, aceita como direção (D19). Página nova visível; o desenho segue o catálogo mais limpo e os menus laterais de D20. Sinalizar no PR.
   - A. Página própria de comparação de modelos.
   - B. Visão em tabela dentro do catálogo, filtrada pelo tipo modelo.
   - C. Só o endpoint, sem página.
   - Recomendação: A. O catálogo é por categoria e mostra cards; a comparação precisa de colunas fixas e de 60 linhas, e é a entrada que a persona procurou primeiro.
-- **IA-3. Onde ler a medição independente.**
+- **IA-3. Onde ler a medição independente.** Decidido em 2026-12-05: opção A (lote aprovado, D19), com a licença lida antes de republicar (decisão 6 de `criterios-de-recomendacao`).
   - A. Fontes públicas de medição com método publicado, uma por métrica, com licença lida antes de republicar números.
   - B. O kit mede com chave própria.
   - Recomendação: A. B exige credencial, orçamento e um processo de medição que o kit não tem, e fica fora desta área.
-- **IA-4. Onde entra o re-eval na troca de modelo.**
+- **IA-4. Onde entra o re-eval na troca de modelo.** Decidido em 2026-12-05: D33, opção A ajustada. Variável de evento da demanda (nome sugerido `muda_modelo_ou_prompt`), independente de `usa_ia` e fora do conjunto de variáveis de contexto, em `feature.yaml` e `chore`; a subtarefa de re-eval só aparece quando a demanda declara a mudança. A opção B (demanda própria) segue descartada.
   - A. Variável nova nas demandas feature e chore.
   - B. Demanda própria "troca de modelo".
   - Recomendação: A. A troca costuma ser parte de uma feature ou de uma manutenção, e a demanda nova repetiria raias. Se a spec `novas-demandas` abrir espaço, B pode ser revista.
-- **IA-5. Regra de aceite dos evals.**
+- **IA-5. Regra de aceite dos evals.** Decidido em 2026-12-05: opção A (lote aprovado, D19).
   - A. Aceite pelo limite inferior do intervalo de 95%.
   - B. Aceite pela taxa observada, com o intervalo só informado.
   - Recomendação: A. Com B, o exemplo atual (50 casos, 90%) aceita um sistema que pode estar em 79%.
 
 ## Tarefas
 
-- [ ] IA0. Dono responde IA-1 a IA-5. _Requirements IA1, IA2, IA4_
+- [x] IA0. Dono respondeu IA-1 a IA-5 em 2026-12-05 (D19 e D33). _Requirements IA1, IA2, IA4_
 - [ ] IA1. Checks de coerência: lista de links sem repetição e `modalidadesExigidas` no caso de uso; correção dos 7 modelos de voz sem áudio e da repetição no Sonnet. Self-test por regra. _Requirement IA7_
 - [ ] IA2. Origem do resultado (`origemDoResultado`, `quemMediu`), `margem` na nota de benchmark, medições de latência na forma de IA-1 com o check `medicoes`, e a primeira leva de resultados independentes com licença lida, começando pelos benchmarks dos casos de uso mais usados nos fluxos. _Requirement IA2_
 - [ ] IA3. Construtor `lib/catalog/modelos.ts`, página de comparação (forma de IA-2) e endpoint `api/ai/modelos.json` com schema v1; teste de navegador da tabela sem JavaScript, do filtro e da URL compartilhável; teste do schema gerado. Pedido da linha no `llms.txt` à spec `servidor-mcp`. _Requirements IA1, IA6_
 - [ ] IA4. Guia `escolher_modelo_ia` lendo latência e benchmark do dado estruturado, "verificado" só para resultado independente. _Requirement IA2_
 - [ ] IA5. `porque` no eixo de condição das stacks; categorias `modelo_de_embedding` e `reranking`; RAG com os três slots e os eixos corrigidos; agente com `compliance_dados`, `latencia` e `memoria` corrigidos; corpo e fontes das duas stacks. Entra como lote da spec `sessao-editorial`. _Requirement IA3_
-- [ ] IA6. `tec_evals` com `como_aplicar`, tabela de tamanho e regra de aceite; artefatos `evals`, `resultado_dos_evals` e `requisitos_de_ia` com os campos novos e exemplos corrigidos; variável `muda_modelo_ou_prompt` e subtarefa de re-eval na feature e no chore; guia `avaliar_modelo_ou_prompt` apontando para a técnica. `npm run guide:expected` depois de mudar o guia. _Requirement IA4_
+- [ ] IA6. `tec_evals` com `como_aplicar`, tabela de tamanho e regra de aceite; artefatos `evals`, `resultado_dos_evals` e `requisitos_de_ia` com os campos novos e exemplos corrigidos; variável de evento `muda_modelo_ou_prompt` (D33) e subtarefa de re-eval condicional na feature e no chore; guia `avaliar_modelo_ou_prompt` apontando para a técnica. `npm run guide:expected` depois de mudar o guia. _Requirement IA4_
 - [ ] IA7. Bloco `probabilistico_ia` da feature preenchido; `cf_evals_de_ia`; `tec_teste_de_injecao_de_prompt` com direta e indireta; `com_seg_t2_st3` e o conjunto de evals com casos indiretos; nota `prompt_injection` separando as duas formas. _Requirement IA5_
 - [ ] IA8. Cada tarefa com `npm run validate`, área tocada e smoke verdes. _Requirement IA8_
 
 IA1 não depende de nada. IA3 depende de IA2. IA4 depende de IA2. IA5 depende do lote 0 da spec `sessao-editorial` e, para o preenchimento dos slots, da AQ4 e da spec `criterios-de-recomendacao`. IA6 e IA7 são independentes entre si e das demais. O lote de modelos da spec `criterios-de-recomendacao` (tarefa 8) depende de IA2.
 
 ## Fora do escopo
+
+- Trilha ou jornada própria de IA: a IA aparece dentro das subtarefas de cada demanda, com a variação manual e com IA, e nenhuma etapa é cortada (D5 e D17).
 
 - O `llms.txt`, o caminho-fonte na API e o servidor MCP: spec `servidor-mcp` (ADR 0012). Esta área só entrega o endpoint de modelos e pede a linha no `llms.txt`.
 - Critério dos selos de modelo (custo-benefício e qualidade máxima) e "a evitar": spec `criterios-de-recomendacao`. Esta área entrega o dado que os critérios leem.

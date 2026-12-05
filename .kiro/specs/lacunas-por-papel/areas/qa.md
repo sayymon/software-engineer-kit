@@ -71,6 +71,14 @@ Estado: rascunho.
 
 As tarefas Q4 a Q6 dependem de Q2 e Q3. A Q6 só mostra a ferramenta certa depois de D22 (`correcoes-da-avaliacao`, tarefa 3.4). A publicação (`status` e `publico`) segue o critério da `sessao-editorial`.
 
+## Notas do registro de 2026-12-05
+
+QA não tem decisões abertas. Conferido contra `docs/registros/decisoes-do-dono-2026-12-05.md`, duas ideias novas pedem registro nesta área, sem requisito novo:
+
+- N4 (teste de invariante em `tests/guide/`: o fluxo com IA nunca perde gate nem critério obrigatório do fluxo completo, e com D5 vale para o piso de cada demanda). Entra como critério de pronto da tarefa Q9, na verificação dos fluxos, e na tarefa Q4 quando as raias de teste ganharem variação manual ou com IA (D14 e D17). O teste em si é da spec que tocar `tests/guide/`.
+- N5 (os snapshots de `guide:expected` multiplicam com cada eixo novo: 13 arquivos e 4,2 MB hoje; estratégia por combinação não medida). As tarefas Q4 a Q6 mudam fluxos e regeram snapshots: antes de criar combinações novas, medir o tamanho e escolher uma estratégia. Fica como risco registrado, não como requisito.
+- D21 e R4 (jornadas e competências como checklist por nível): a `jornada_qualidade` (QA5) segue o formato das jornadas existentes e deve apontar para uma competência de qualidade quando a spec de cargos definir os níveis. Não muda esta área agora.
+
 ## Fora do escopo
 
 - Defeitos de interface achados pela QA: estão em `correcoes-da-avaliacao/defeitos.md`.

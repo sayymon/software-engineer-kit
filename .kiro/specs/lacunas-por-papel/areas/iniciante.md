@@ -55,11 +55,13 @@ Cheguei sabendo programar um pouco e querendo saber por onde começar. A Home me
   9. A primeira demanda: o fluxo `bug`, com a lente de Dev e o caminho mínimo da `experiencia-por-papel`.
 - THE cada etapa SHALL dizer, em até 4 itens verificáveis, como a pessoa sabe que terminou (decisão IN-3). Exemplo da etapa 7: "abri um PR de uma mudança só, com descrição e teste, e respondi a cada comentário".
 - THE jornada SHALL citar em `certificacoes` só as certificações de nível fundamental que comprovam algo da trilha, sem recomendar compra.
-- THE jornada SHALL ser a fonte da trilha que a página `/comece/` mostra (decisão IN-2).
+- THE jornada SHALL apontar para a competência `competencia_fundamentos` no nível `fundamental` (D21), e SHALL ser a trilha, em ordem e com critério de saída, que a página `/comece/` mostra (decisão IN-2). A competência continua sendo o mapa do que se sabe em cada nível.
+- THE competência SHALL ser tratada como competência, nunca como "fonte": "fonte" fica só para origem de informação (D21).
 
 ### IN4. A competência aponta para as notas
 - THE item de `competencia_fundamentos` SHALL poder ter `nota` (wikilink), e cada um dos 9 itens SHALL apontar para a nota que o cobre.
 - THE esquema `Competencia` SHALL aceitar `itens[].nota` opcional, e o render das Jornadas SHALL mostrar o item como link quando houver.
+- THE checklist por nível SHALL ler o campo `niveis`, que a competência já tem como tipo existente (D21). Esta área só preenche o nível `fundamental`.
 - WHEN um item não tem nota (lógica e resolução de problemas, hoje) THE item SHALL ficar sem link e entrar na lista de lacunas, sem link quebrado.
 
 ### IN5. Preparar o PR e receber review
@@ -88,33 +90,33 @@ Cheguei sabendo programar um pouco e querendo saber por onde começar. A Home me
 
 ## Decisões para o dono
 
-- **IN-1. Onde mora Git.**
+- **IN-1. Onde mora Git.** Decidido em 2026-12-05: opção A (lote aprovado, D19), com revisão no PR.
   - A. Nota abstrata "Controle de versão" e nota de ferramenta `git`, que aponta para ela.
   - B. Só o guia `configurar_git_github`, ampliado com os conceitos.
   - Recomendação: A. Respeita a regra de conteúdo agnóstico, e o guia continua sendo sobre configurar. B mistura conceito e configuração num guia de 698 linhas.
-- **IN-2. Fonte da trilha.**
+- **IN-2. Origem da trilha.** Decidido em 2026-12-05: D21, opção A com ajuste. A trilha é a jornada `jornada_primeiros_passos`, que aponta para `competencia_fundamentos` no nível `fundamental`; a competência é tipo existente, com `niveis`, e o checklist por nível usa esse campo. O texto "continua sendo o mapa" da opção A vale como está, e o design da `experiencia-por-papel` lê a jornada e a competência no nível `fundamental`.
   - A. A jornada nova `jornada_primeiros_passos`, em ordem e com critério de saída. A competência ganha links, mas continua sendo o mapa.
   - B. A competência `competencia_fundamentos`, com os itens ligados, como o design da `experiencia-por-papel` (seção 8) prevê hoje.
   - Recomendação: A. A competência é um mapa sem ordem nem critério de saída, e a jornada já tem etapas com wikilinks no esquema. Se o dono aceitar, o design da `experiencia-por-papel` passa a ler a jornada.
-- **IN-3. Critério de saída por etapa.**
+- **IN-3. Critério de saída por etapa.** Decidido em 2026-12-05: opção A, aceita como direção (D19, grupo com recomendação e sem conflito). Muda o esquema `Jornada`: sinalizar no PR.
   - A. Campo `pronto_quando` na etapa da jornada.
   - B. Texto livre na `descricao` da etapa.
   - Recomendação: A. Vira lista verificável na interface e serve às outras jornadas quando forem preenchidas.
-- **IN-4. Prática dentro do kit.**
+- **IN-4. Prática dentro do kit.** Decidido em 2026-12-05: opção A, com B como complemento, aceita como direção (D19, grupo com recomendação e sem conflito). Seção nova visível nas notas: sinalizar no PR.
   - A. Seção "Pratique" com um exercício curto em cada nota da trilha.
   - B. Só apontar para cursos e exercícios externos, como fonte.
   - Recomendação: A, com B como complemento. A prática foi o que mais faltou na comparação com as referências de iniciante, e um exercício curto não exige plataforma.
 
 ## Tarefas
 
-- [ ] IN-a. Decisões IN-1 a IN-4 respondidas. Ids propostos conferidos no `content/ids.lock.json`. _Requirements IN1 a IN4_
+- [x] IN-a. Decisões IN-1 a IN-4 respondidas em 2026-12-05 (D19 e D21). Ids propostos conferidos no `content/ids.lock.json`. _Requirements IN1 a IN4_
 - [ ] IN-b. Esquemas: `itens[].nota` em `Competencia` e `etapas[].pronto_quando` em `Jornada`, com teste da área `journeys` e JSON Schema regerado. _Requirements IN3, IN4_
 - [ ] IN-c. Notas `controle_de_versao` e `git` (com plano por `precos:licencas` ou motivo em `sem-plano.json`), links de `github`, `gitlab` e `configurar_git_github`. _Requirements IN1, IN2_
 - [ ] IN-d. Notas `http_e_rest` e `consultas_sql`, com a consulta parametrizada como padrão. _Requirement IN1_
 - [ ] IN-e. Nota `depuracao_sistematica`, ligada às técnicas e ao guia `investigar_bug`. _Requirement IN1_
 - [ ] IN-f. Técnica `tec_preparar_pull_request` e a etapa de quem abre o PR no guia `fazer_code_review`, depois do esquema de checklist da área Tech Lead (TL-b). _Requirement IN5_
 - [ ] IN-g. `competencia_fundamentos` com `nota` em cada item que tem nota. _Requirement IN4_
-- [ ] IN-h. Jornada `jornada_primeiros_passos` com as 9 etapas, `pronto_quando` e certificações de nível fundamental. _Requirement IN3_
+- [ ] IN-h. Jornada `jornada_primeiros_passos` com as 9 etapas, `pronto_quando`, certificações de nível fundamental e o apontamento para `competencia_fundamentos` no nível `fundamental` (D21). _Requirement IN3_
 - [ ] IN-i. `preRequisitos` e "Se é a primeira vez" nos 6 guias da trilha; os guias entram na fila da revisão editorial. _Requirement IN6_
 - [ ] IN-j. Overlay `en` de `nome` e `descricao` das notas novas e da jornada. _Requirement IN7_
 
@@ -126,4 +128,6 @@ IN-b vem antes de IN-g e IN-h. IN-c, IN-d e IN-e vêm antes de IN-h. IN-f espera
 - O glossário e os links de jargão. Ficam com a `glossario-de-engenharia`.
 - Preencher as outras 6 jornadas, que hoje têm só a etapa de foco. A jornada de QA está na área QA; as demais ficam para as áreas de cada papel.
 - Conteúdo de linguagem de programação específica. A trilha é de fundamentos; a linguagem entra por guia ou stack.
+- Níveis acima de avançado (staff e especialista, em algumas empresas principal) e os nomes e a quantidade de níveis do esquema: D21 deixa para a spec de cargos, em conjunto. Esta área cobre só o nível `fundamental`.
+- Soft e hard skills como competências por papel: seguem em sincronia com a futura spec de cargos (D21).
 - Progresso salvo e marcação de etapa feita. O site continua estático (`docs/produto/prd.md`).

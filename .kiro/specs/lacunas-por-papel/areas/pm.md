@@ -46,17 +46,18 @@ Conferido nas páginas oficiais em 2026-12-04, só para categoria (preço segue 
 - THE `prd` SHALL ser saída da raia de entendimento ou de levantamento da feature e entrada de `feat_spc` (especificação).
 - THE template do PRD (o arquivo preenchível) SHALL ser da spec `artefatos-utilizaveis`. Esta área só cria o artefato e a ligação.
 
-### PM-3. Gate de resultado em `com_mon`
-- THE raia `com_mon` SHALL ter um gate depois de `com_mon_t3`: "As metas foram atingidas? Iterar, pivotar ou encerrar", papel `pm`, apoio `stakeholder` e `tech_lead`.
+### PM-3. Gate de resultado na feature
+- THE fluxo da feature (`feature.yaml`) SHALL ter um gate de resultado depois de `feat_orq_c18`, na fase de monitoramento: "As metas foram atingidas? Iterar, pivotar ou encerrar", papel `pm`, apoio `stakeholder` e `tech_lead`. Confere se OKRs, KPIs e critérios de aceitação foram atendidos (D31).
+- THE raia `com_mon` SHALL ficar como está, só com `metas_atingidas`. Bug, incidente e demais demandas que passam por `com_mon` não ganham o gate (D31).
 - THE gate SHALL ter quatro saídas:
   - **metas atingidas:** segue para `com_mon_e1`.
   - **iterar** (meta parcial, a hipótese se mantém): ligação `aciona` para uma nova demanda de feature (`feat_orq_s0`), com o resultado como entrada.
-  - **pivotar** (a hipótese caiu, o problema continua): ligação `aciona` para o entendimento (`feat_ent_s0`), com o aprendizado como entrada.
-  - **encerrar** (o problema não vale o custo): tarefa de descontinuar a feature (remover flag, código e comunicar), papel `pm` com `dev` e `suporte`.
+  - **pivotar** (a hipótese caiu, o problema continua): vira solicitação de mudança, aberta como demanda nova de evolução que começa no entendimento (`feat_ent_s0`), com o aprendizado (`decisao_de_produto`) como entrada. A primeira demanda fecha com o desfecho de pivotada, pelo campo único `desfecho_principal` (C5) (D30; o texto anterior, que voltava ao entendimento da mesma demanda, cedeu).
+  - **encerrar** (o problema não vale o custo): abre a demanda `descontinuacao` (remover flag, código e comunicar), papel `pm` com `dev` e `suporte`, em vez de criar tarefa nova.
 - THE gate SHALL usar a variável `metas_atingidas` e uma variável nova `decisao_pos_validacao` (`iterar`, `pivotar`, `encerrar`).
 - THE decisão SHALL gerar o artefato `decisao_de_produto` com o dado que a sustenta, para ser auditável.
 - THE técnica `tec_okrs` e uma técnica nova `tec_criterio_de_parada` (definir antes do lançamento o limiar que leva a cada saída) SHALL ser citadas no gate.
-- THE `relatorio:fluxos` SHALL continuar sem perdas para `comum` depois da mudança.
+- THE `relatorio:fluxos` SHALL continuar sem perdas para `comum` depois da mudança, e só `feature.yaml` e seus snapshots de `guide:expected` mudam.
 
 ### PM-4. Fundamentos de produto
 - THE `content/pt-BR/fundamentals/product/` SHALL ganhar notas agnósticas para: discovery contínuo, descoberta e entrega em duas trilhas, resultado contra entrega (outcome e output), hipótese de produto e experimento, métricas norte e de guardrail (ligada a `metricas_de_produto` e `tec_guardrail_metrics`), priorização (visão de conjunto que aponta para RICE, WSJF, Kano e MoSCoW), roadmap por resultado, e ciclo de vida da feature até a descontinuação.
@@ -64,7 +65,7 @@ Conferido nas páginas oficiais em 2026-12-04, só para categoria (preço segue 
 - THE página de `metricas_de_produto` SHALL apontar para as notas novas e ser apontada por elas.
 
 ### PM-5. Ferramentas de produto
-- THE catálogo SHALL ter categorias para as funções que faltam: pesquisa com usuário e repositório de insights, teste de usabilidade e protótipo, gestão de produto (ideias, priorização, roadmap) e adoção dentro do produto (guias e feedback). Mapa de calor e gravação de sessão SHALL entrar como funcionalidade de analytics de produto se o dono não quiser categoria própria.
+- THE catálogo SHALL ter categorias para as funções que faltam: pesquisa com usuário e repositório de insights, teste de usabilidade e protótipo, gestão de produto (ideias, priorização, roadmap) e adoção dentro do produto (guias e feedback). Mapa de calor e gravação de sessão SHALL entrar como funcionalidade de analytics de produto, sem categoria própria (Q3, lote aprovado em D19).
 - THE `ferramentas.yaml` SHALL ter as categorias de ferramenta correspondentes (por exemplo `cf_pesquisa_com_usuario`, `cf_gestao_de_produto`) e elas SHALL ser citadas nas subtarefas de PM-1 e PM-3.
 - THE catálogo SHALL ter notas de ferramenta para Productboard, Dovetail, Maze, Jira Product Discovery, Pendo, Hotjar e Mixpanel, cada uma com empresa, categoria, casos de uso, `dataVerificacao` e plano em `content/data/precos` ou o motivo em `tools/precos/sem-plano.json`.
 - WHEN a página oficial redireciona para outra empresa (Hotjar) THE nota SHALL registrar a empresa atual com fonte e data, e a categoria SHALL ser conferida de novo antes de gravar.
@@ -93,7 +94,7 @@ Conferido nas páginas oficiais em 2026-12-04, só para categoria (preço segue 
 - [ ] PM.2 Ligar `tec_opportunity_solution_tree`, `tec_entrevista_com_usuario`, `tec_story_mapping` e `tec_rice` às subtarefas `feat_ent_t3_st2`, `feat_lev_t1_st5`, `feat_lev_t2_st1`, `feat_cls_t2_st1` e `feat_cls_t1_st2`, com `porque`. `relatorio:fluxos` sem perda. _Requirement PM-1_
 - [ ] PM.3 Subtarefa de validar protótipo com `tec_teste_de_usabilidade` no caminho "muda a interface". _Requirement PM-1_
 - [ ] PM.4 Artefato `prd` em `artefatos.yaml`, saída do entendimento ou levantamento e entrada de `feat_spc`; ligação ao template quando `artefatos-utilizaveis` o entregar. _Requirement PM-2_
-- [ ] PM.5 Gate de resultado em `com_mon` com as quatro saídas, variável `decisao_pos_validacao`, artefato `decisao_de_produto`, técnica `tec_criterio_de_parada`, ligações para `feat_orq_s0` e `feat_ent_s0`, tarefa de descontinuar. `npm run guide:expected` revisado. _Requirement PM-3_
+- [ ] PM.5 Gate de resultado só na feature, depois de `feat_orq_c18` (D31), com as quatro saídas, variável `decisao_pos_validacao`, artefato `decisao_de_produto`, técnica `tec_criterio_de_parada`, ligações para `feat_orq_s0` (iterar) e para demanda nova de evolução começando em `feat_ent_s0` (pivotar, D30), e ligação para `descontinuacao` (encerrar). `npm run guide:expected` revisado só em `feature`. _Requirement PM-3_
 - [ ] PM.6 Notas de fundamentos de produto (oito) com `npm run ids:lock`, ligadas a `metricas_de_produto`. _Requirement PM-4_
 - [ ] PM.7 Categorias de ferramenta de produto e as `cf_` correspondentes, citadas nas subtarefas de PM.2, PM.3 e PM.5. _Requirement PM-5_
 - [ ] PM.8 Notas de Productboard, Dovetail, Maze, Jira Product Discovery, Pendo, Hotjar e Mixpanel, com empresa, plano ou motivo em `sem-plano.json`, e links nas menções de Mixpanel. _Requirement PM-5_
@@ -104,7 +105,7 @@ PM.1 vem antes de PM.2 e PM.3. PM.7 vem antes de PM.8. PM.9 é independente e po
 
 ## Perguntas para o dono
 
-1. O gate de resultado entra em `com_mon` (vale para toda demanda que valida em produção) ou só na feature?
-2. "Pivotar" volta ao entendimento da mesma demanda ou abre uma demanda nova? A proposta abre nova, para o histórico ficar limpo.
-3. Mapa de calor e gravação de sessão: categoria própria ou funcionalidade de analytics de produto?
-4. As ferramentas de produto entram nesta área ou na spec `expandir-catalogo-ferramentas`?
+1. O gate de resultado entra em `com_mon` (vale para toda demanda que valida em produção) ou só na feature? Decidido em 2026-12-05: D31, só na feature, depois de `feat_orq_c18`. Opção histórica: em `com_mon`, nas sete demandas que a chamam (descartada: iterar e pivotar não fazem sentido em bug, segurança, migração e infraestrutura).
+2. "Pivotar" volta ao entendimento da mesma demanda ou abre uma demanda nova? Decidido em 2026-12-05: D30, abre demanda nova de evolução, com o aprendizado como entrada. O requisito PM-3 cedeu e foi reescrito. Opção histórica: voltar à mesma demanda.
+3. Mapa de calor e gravação de sessão: categoria própria ou funcionalidade de analytics de produto? Decidido em 2026-12-05: funcionalidade de analytics de produto (lote, D19, recomendação do PM). Opção histórica: categoria própria.
+4. As ferramentas de produto entram nesta área ou na spec `expandir-catalogo-ferramentas`? Em aberto: o levantamento classifica como lote, mas não traz recomendação escrita, e o registro de decisões não a decide. Por enquanto os requisitos PM-5 e as tarefas PM.7 e PM.8 seguem nesta área, como já estavam escritos.

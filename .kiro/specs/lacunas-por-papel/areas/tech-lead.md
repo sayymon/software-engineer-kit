@@ -54,7 +54,8 @@ Quem lidera o time chega com perguntas de todo dia: abro hotfix ou não? Como re
 - THE Definition of Ready SHALL recomendar um checklist curto (critério de aceite com exemplo, dependência confirmada, cabe numa iteração, risco conhecido) e alertar contra virar portão burocrático.
 
 ### TL4. Quem decide o hotfix
-- THE gate `bug_tri_g5` SHALL ter o RACI coerente com o papel. A proposta está na decisão TL-1.
+- THE gate `bug_tri_g5` SHALL ter o RACI coerente com o papel: responde o tech lead ou a pessoa desenvolvedora que atua no ticket de origem (incidente ou bug), para subir em produção com urgência (decisão TL-1, D27). O PM continua consultado sobre o impacto no negócio e deixa de ser o responsável pelo gate.
+- THE mesma regra SHALL valer no gate de hotfix de `incidente.yaml`.
 - THE playbook do gate SHALL citar o critério de TL3 e a técnica `tec_hotfix`.
 
 ### TL5. Critério de tarefa delegável a agente
@@ -104,11 +105,11 @@ Quem lidera o time chega com perguntas de todo dia: abro hotfix ou não? Como re
 
 ## Tarefas
 
-- [ ] TL-a. Decisões TL-1 a TL-3 respondidas pelo dono. _Requirements TL4, TL5, TL6_
+- [ ] TL-a. Decisões TL-1 a TL-3 respondidas pelo dono. TL-1 respondida em 2026-12-05 (D27); TL-2 e TL-3 seguem abertas, porque o levantamento de 2026-12-05 não as lista e o registro não as decide. _Requirements TL4, TL5, TL6_
 - [ ] TL-b. Campos `checklist` e `recomendacao_padrao` no esquema, no JSON Schema e na página da técnica, com teste da área do guia. _Requirement TL1_
 - [ ] TL-c. Conteúdo das três técnicas de review, com a fronteira de TL2 e fonte lida. _Requirements TL1, TL2, TL3_
 - [ ] TL-d. Conteúdo de `tec_hotfix`, `tec_estrategia_de_branches` (com `tec_trunk_based_development` como recomendação) e `tec_definition_of_ready`. _Requirements TL1, TL3_
-- [ ] TL-e. RACI e playbook do gate `bug_tri_g5`. _Requirement TL4_
+- [ ] TL-e. RACI e playbook do gate `bug_tri_g5` (e o gate de hotfix do incidente) com a resposta de D27. _Requirement TL4_
 - [ ] TL-f. Critério de delegação em `tec_matriz_de_alocacao`, `tec_agente_de_codigo` apontando para ele, e `plano_de_alocacao` na fila de modelos. _Requirement TL5_
 - [ ] TL-g. Conteúdo de `tec_blameless_postmortem` e `tec_acoes_corretivas`, acertado com o agente SRE e com o modelo de `post_mortem`. _Requirement TL1_
 - [ ] TL-h. Caminho mínimo de bug, feature e incidente, depois das outras nove demandas, quando o campo da `experiencia-por-papel` existir. _Requirement TL6_
@@ -118,16 +119,16 @@ TL-b vem antes de TL-c, TL-d, TL-f e TL-g. TL-h espera a `experiencia-por-papel`
 
 ## Decisões para o dono
 
-- **TL-1. Quem decide o hotfix.**
+- **TL-1. Quem decide o hotfix.** Decidido em 2026-12-05: D27, resposta própria, que difere da recomendação do agente. Responde o tech lead ou a pessoa desenvolvedora do ticket de origem (incidente ou bug). A opção A (tech lead responde) é a mais próxima; a recomendação B (PM responde, tech lead aprova) não foi a escolhida.
   - A. Tech Lead responde (`papel: tech_lead`), PM consultado sobre o impacto no negócio.
   - B. PM responde pela prioridade e o Tech Lead aprova (`aprova: tech_lead`), porque o critério é técnico.
   - C. Manter PM e tirar "Decidir hotfix" da descrição do papel.
   - Recomendação: B. A prioridade é do produto, mas o critério de hotfix (bloqueante, dados, segurança) é técnico, e quem aprova precisa entender o risco da mudança fora do ciclo.
-- **TL-2. Recomendação padrão como opinião do kit.**
+- **TL-2. Recomendação padrão como opinião do kit.** Em aberto. D28 mantém a opinião negativa do kit como visão, mas não decide este campo; não entrou no lote nem no registro.
   - A. Campo `recomendacao_padrao` com uma opinião clara, como um radar de tecnologia faz, e o "quando não seguir" junto.
   - B. Sem opinião: só quando usar e quando evitar, como hoje.
   - Recomendação: A. A avaliação cobrou opinião clara, e quem está perdido precisa de um padrão para começar.
-- **TL-3. Critério de delegação no fluxo.**
+- **TL-3. Critério de delegação no fluxo.** Em aberto, fora do levantamento do lote. Se virar o campo por subtarefa (opção B), a variação manual ou com IA de D17 mora na mesma subtarefa.
   - A. Só na técnica, aplicado na tarefa `com_set_t3` como hoje.
   - B. Também um campo opcional por subtarefa com a delegação sugerida (agente, híbrida, pessoa) e o porquê, mostrado no painel.
   - Recomendação: A agora e B depois de testar o critério na raia de execução da feature. Marcar 317 subtarefas antes de o critério ser validado gera retrabalho.
