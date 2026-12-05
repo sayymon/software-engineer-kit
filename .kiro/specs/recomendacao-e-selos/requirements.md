@@ -154,6 +154,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: A, limitado ao piloto, ampliado só depois de um lote aprovado.
 
 ### 3. O que fazer com `faixas` na API v1
+- **Decidido em 2026-12-05 (D41): opção A.** O campo `faixas` continua na API v1 na fase 1, com ressalva na documentação da API de que ainda não tem critério verificado. Rever depois da decisão sobre a fonte externa.
 - A. Manter como está. B. Publicar vazio. C. Criar `catalog.v2` sem o campo.
 - Recomendação: A na fase 1 (a D18 é sobre a tela); revisar depois da decisão 5.
 
