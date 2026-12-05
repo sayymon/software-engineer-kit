@@ -92,14 +92,14 @@ Estado em 2026-12-05 (D19, lote): APROVADAS pelo dono as recomendações de Segu
 
 | Área | Decisão | Recomendação |
 |---|---|---|
-| Segurança | Decisão 2, raia de dados pessoais: raia comum `com_dpd`, chamada por segurança e por incidente | Opção (a). Com D11, rever o nome da raia |
+| Segurança | Decisão 2, raia de dados pessoais: raia comum `com_dpd`, chamada por segurança e por incidente | Recomendação do agente: opção (a). DECIDIDO em D26: raia comum com nome ligado a privacidade |
 | Segurança | Decisão 3, retorno do aceite de risco: retorno explícito `aprovado_com_risco_aceito` | Recomendado |
-| Segurança | Decisão 4, quem aprova o aceite de risco | Gerente de engenharia aprova e a segurança só recomenda. No freelance, o dono do produto. Depende de D7 |
+| Segurança | Decisão 4, quem aprova o aceite de risco | Recomendação do agente: gerente de engenharia aprova. DECIDIDO em D25: o responsável pela demanda, sponsor ou PM aprova, e a segurança só recomenda |
 | Dados | DD3, destino do id `pipelines_orquestracao_dados` | Categoria mãe, se o esquema aceitar mãe e filhas, senão redirecionamento |
 | DevOps | Decisão 3, drift como raia comum de operação (DevOps e SRE) | Recomendado |
 | DevOps | Decisão 5, aviso de porte em "Quando NÃO utilizar" | Começar pelas categorias de DevOps |
 | SRE | SRE-2, origem da lista do modo plantão | Lista curada em `modo_plantao` |
-| Tech Lead | TL-1, quem responde pelo hotfix | Opção B, o PM responde e o tech lead aprova |
+| Tech Lead | TL-1, quem responde pelo hotfix | Recomendação do agente: opção B (PM responde). DECIDIDO em D27: tech lead ou dev do ticket de origem |
 | Suporte | Decisões 3, 4 e 5 | Já têm recomendação no arquivo da área |
 
 ### 3.4 Ideias novas que ninguém decidiu
@@ -133,6 +133,10 @@ Estado da triagem das 57 decisões abertas (levantamento em `lote-de-decisoes-pe
 | 7 superados pela D18 | Decididos em D28, o restante vai à spec de selos |
 | 6 sem recomendação | Decididos em D29, D30 e D31; preços 1 e PM Q3 seguem a recomendação do PM como lote |
 | 5 com conflito | IA-4 em D33 e experiência 5 em D32. Para sessão editorial 3, glossário 6 e experiência 4 há recomendação harmonizadora do Designer (selo "Curado", aviso de rascunho pelo selo da D16, pergunta do papel dentro da cena 1 da Home), sem aprovação explícita do dono: revisar no PR |
+
+Os 17 itens aceitos como direção (rastreabilidade, conforme o levantamento): sessão editorial 1 e 2; referências 1; glossário 1, 2, 4 e 5; iniciante IN-3 e IN-4; arquitetura AQ3; IA-1 e IA-2; escala E-4; experiência 1, 2, 6 e 7.
+
+Em aberto que as atualizações das specs revelaram e que o registro não decide: Tech Lead TL-2 (recomendação padrão como opinião do kit) e TL-3 (critério de delegação no fluxo), que não estavam no levantamento; PM Q4 (ferramentas de produto nesta área ou em `expandir-catalogo-ferramentas`), sem recomendação escrita; e o resíduo da decisão 3 de Suporte (pasta da nota "bug, incidente ou melhoria"). Os arquivos `pm.md`, `escala.md` e `qa.md` não têm a linha `Estado:` padrão, situação anterior a esta reunião.
 
 ## 4.1 Impacto das decisões por frente
 
