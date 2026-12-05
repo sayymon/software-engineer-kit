@@ -57,6 +57,7 @@ Regra deste registro: só entra como decidido o que o dono respondeu de forma ex
 | D46 | Renomeação, perguntas menores: repositório `software-engineering-kit` (A), chave de localStorage trocada sem migrar (A), atribuição CC BY só com o nome novo (A) | `renomeacao-software-engineering-kit` (requisitos 16 a 18) |
 | D47 | Pontos de função: descrever as técnicas de medição e estimativa (COCOMO, IFPUG, PERT e outras) conforme o artigo da UDS, usar o PDF MetricViews da IFPUG como fonte, e considerar uma skill futura de estimativa e acurácia. Atendido em `tecnicas.md`; E1 a E7 seguem abertas | `estimativa-por-pontos-de-funcao` (`tecnicas.md`) |
 | D48 | Pontos de função: entrada manual agora e derivada do contrato de dados depois (E1 C); resultado em faixa de mínimo a máximo, com nível de confiança como evolução (E2 B com C) | `estimativa-por-pontos-de-funcao` (E1 e E2) |
+| D49 | Pontos de função: dinheiro só com preço e produtividade verificados (E3 B); nome público "análise de pontos de função" (E6); estimativa relativa convive como alternativa (E7 A) | `estimativa-por-pontos-de-funcao` (E3, E6 e E7) |
 | D13 | Escopo: o agente que executa o guia continua fora, como produto futuro. Entra agora uma tool no servidor MCP que guia as demandas pelos fluxos | `servidor-mcp`, `.kiro/steering/product.md` (rever o "fora do escopo") |
 
 ## 2. Direções do dono (ideia dada, escolha de formato ainda aberta)
