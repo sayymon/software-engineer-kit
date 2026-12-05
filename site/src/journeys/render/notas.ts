@@ -2,8 +2,9 @@
 // Notes of the journeys tipos (journey, competency, certification). Registered in site/src/notas.ts (task 4.5).
 import type { Page } from '@lib/kit';
 import { type Html, html } from '../../common/render/html';
-import { type Ctx, dl, inline, label, section } from '../../common/render/util';
+import { type Ctx, anchor, dl, inline, label, section } from '../../common/render/util';
 import { type Campos, type NotasPorTipo, facts, linkList, relations } from '../../common/render/entity';
+import { ancoraDoNivel, jornadasQueLevam, linkDoPasso, listaDePassos, rotaDaTrilha } from './carreira';
 
 const CAMPOS: Record<string, Campos> = {
   certificacao: {
@@ -44,7 +45,9 @@ function jornada(ctx: Ctx, page: Page): Html {
         Array.isArray(e.itens) && e.itens.length > 0 && linkList(ctx, e.itens)
       }</li>`,
   );
-  return html`${facts(ctx, d, CAMPOS.jornada.facts)}${section(label(ctx, 'etapas'), passos.length ? html`<ol class="steps">${passos}</ol>` : html``)}${relations(ctx, d, CAMPOS.jornada.rels)}`;
+  const destino = d.cargoDestino as { cargo: string; nivel?: string } | undefined;
+  const fatoDestino = destino ? dl([[label(ctx, 'cargoDestino'), linkDoPasso(ctx, destino)]]) : html``;
+  return html`${facts(ctx, d, CAMPOS.jornada.facts)}${fatoDestino}${section(label(ctx, 'etapas'), passos.length ? html`<ol class="steps">${passos}</ol>` : html``)}${relations(ctx, d, CAMPOS.jornada.rels)}`;
 }
 
 function competencia(ctx: Ctx, page: Page): Html {
@@ -81,7 +84,10 @@ function cargo(ctx: Ctx, page: Page): Html {
   const refs = Array.isArray(d.referencias) ? (d.referencias as Array<Record<string, string>>) : [];
   const verificado = d.verificacao === 'verificado';
   const fatos = dl([
-    [label(ctx, 'trilha'), html`${rotuloDeCargo(ctx, 'trilha', d.trilha)}`],
+    [
+      label(ctx, 'trilha'),
+      html`<a href="${ctx.href(rotaDaTrilha(String(d.trilha)))}">${rotuloDeCargo(ctx, 'trilha', d.trilha)}</a> <span class="muted">(${ctx.t('cargo.roteiroDaTrilha')})</span>`,
+    ],
     [label(ctx, 'nomesDeMercado'), html`${nomes.join(', ')}`],
     [label(ctx, 'cbo'), cbo.length ? html`${cbo.join(', ')} <span class="muted">(${ctx.t('cargo.cboNota')})</span>` : html``],
     [
@@ -89,22 +95,36 @@ function cargo(ctx: Ctx, page: Page): Html {
       html`<span class="badge${verificado ? '' : ' badge-strong'}">${ctx.t(verificado ? 'cargo.verificado' : 'cargo.naoVerificado')}</span>`,
     ],
   ]);
+  const vistos = new Set<string>();
   const linhas = niveis.map(
     (n) =>
-      html`<tr><td><strong>${rotuloDeCargo(ctx, 'nivel', n.nivel)}</strong></td><td>${rotuloDeCargo(ctx, 'escopo', n.escopo)}</td><td>${inline(ctx, String(n.descricao ?? ''))}${
+      html`<tr${vistos.has(String(n.nivel)) || !vistos.add(String(n.nivel)) ? '' : html` id="${ancoraDoNivel(String(n.nivel))}"`}><td><strong>${rotuloDeCargo(ctx, 'nivel', n.nivel)}</strong></td><td>${rotuloDeCargo(ctx, 'escopo', n.escopo)}</td><td>${inline(ctx, String(n.descricao ?? ''))}${
         Array.isArray(n.papeis) && n.papeis.length > 0 ? html`<br><span class="muted">${ctx.t('cargo.papeisDoNivel')}:</span> ${linkList(ctx, n.papeis)}` : null
-      }</td><td>${n.competenciaEsperada ? rotuloDeCargo(ctx, 'competencia', n.competenciaEsperada) : ''}</td></tr>`,
+      }</td><td>${n.competenciaEsperada ? rotuloDeCargo(ctx, 'competencia', n.competenciaEsperada) : ''}</td><td>${listaDePassos(
+        ctx,
+        n.proximos as Array<{ cargo: string; nivel?: string }> | undefined,
+      )}</td></tr>`,
   );
   const tabela = niveis.length
     ? html`<div class="table-wrap"><table class="cargo-niveis"><thead><tr><th>${label(ctx, 'nivel')}</th><th>${label(ctx, 'escopo')}</th><th>${label(ctx, 'descricao')}</th><th>${label(
         ctx,
         'competenciaEsperada',
-      )}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
+      )}</th><th>${ctx.t('cargo.proximos')}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
     : html``;
   const referencias = refs.length
     ? html`<ul class="links">${refs.map((r) => html`<li><a href="${r.url}" rel="noopener">${r.titulo}</a> <span class="muted">(${r.acesso})</span></li>`)}</ul>`
     : html``;
-  return html`${fatos}${relations(ctx, d, CAMPOS.cargo.rels)}${section(label(ctx, 'niveis'), tabela)}${section(label(ctx, 'referencias'), referencias)}`;
+  const jornadas = jornadasQueLevam(ctx, page.id);
+  const levam = jornadas.length
+    ? html`<ul class="links">${jornadas.map((j) => {
+        const nivel = (j.entity.data.cargoDestino as { nivel?: string }).nivel;
+        return html`<li>${anchor(ctx, j)}${nivel ? html` <span class="muted">(${rotuloDeCargo(ctx, 'nivel', nivel)})</span>` : null}</li>`;
+      })}</ul>`
+    : html``;
+  return html`${fatos}${relations(ctx, d, CAMPOS.cargo.rels)}${section(label(ctx, 'niveis'), tabela)}${section(ctx.t('cargo.jornadasQueLevam'), levam)}${section(
+    label(ctx, 'referencias'),
+    referencias,
+  )}`;
 }
 
 export const NOTAS_JOURNEYS: NotasPorTipo = {

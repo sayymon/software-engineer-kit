@@ -15,6 +15,17 @@ niveis:
   escopo: tarefa
   descricao: Aprende o ofício com tarefas guiadas e revisão próxima de alguém mais experiente.
   competenciaEsperada: fundamental
+  proximos:
+  - cargo: '[[engenheiro_de_software|Engenheiro de software]]'
+    nivel: junior
+  - cargo: '[[engenheiro_frontend|Desenvolvedor front-end]]'
+    nivel: junior
+  - cargo: '[[engenheiro_backend|Desenvolvedor back-end]]'
+    nivel: junior
+  - cargo: '[[analista_de_testes|Analista de testes]]'
+    nivel: junior
+  - cargo: '[[engenheiro_de_dados_cargo|Engenheiro de dados]]'
+    nivel: junior
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/software-engineer-intern

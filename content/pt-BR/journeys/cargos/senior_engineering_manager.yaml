@@ -14,6 +14,11 @@ niveis:
 - nivel: gerencia_senior
   escopo: varios_times
   descricao: Lidera uma área de dois a quatro times, normalmente com gestores abaixo, e equilibra entrega, investimento técnico e pessoas.
+  proximos:
+  - cargo: '[[head_de_engenharia|Head de engenharia]]'
+    nivel: head
+  - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
+    nivel: diretoria
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

@@ -32,12 +32,22 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[analytics_engineer|Analytics engineer]]'
+    nivel: senior
+  - cargo: '[[cientista_de_dados|Cientista de dados]]'
+    nivel: senior
+  - cargo: '[[analista_de_produto_dados|Analista de produto]]'
+    nivel: senior
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, marketing/enterprise-data/data-analyst

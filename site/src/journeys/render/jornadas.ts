@@ -6,6 +6,7 @@ import { renderArea } from '../../common/render/areas';
 import { type Html, html, juntar } from '../../common/render/html';
 import { NAO_VERIFICADO } from '@lib/common/verificacao';
 import { NIVEIS_DE_CARGO, TRILHAS_DE_CARGO } from '@lib/kit';
+import { rotaDaTrilha } from './carreira';
 import { type Ctx, anchor, dl, inline, label, linkList, section, val } from '../../common/render/util';
 
 type Autoavaliacao = Array<{ nome: string; itens: string[] }>;
@@ -99,7 +100,7 @@ export function renderJourneys(ctx: Ctx): Html {
         faixa ? html`<span class="muted">${faixa}</span>` : null
       }${d.verificacao === 'nao_verificado' ? html`<span class="badge">${ctx.t('unverified')}</span>` : null}</li>`;
     });
-    return html`<h3>${rotulo('trilha', trilha)} <span class="count">${daTrilha.length}</span></h3><ul class="cards jornadas-cargos">${itens}</ul>`;
+    return html`<h3><a href="${ctx.href(rotaDaTrilha(trilha))}">${rotulo('trilha', trilha)}</a> <span class="count">${daTrilha.length}</span></h3><ul class="cards jornadas-cargos">${itens}</ul>`;
   });
   const comp = ctx.data<{ autoavaliacao?: Autoavaliacao; regraInvestimento?: RegraInvestimento }>('competencias.json');
 

@@ -19,6 +19,11 @@ niveis:
   escopo: time
   descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[arquiteto_ux|Arquiteto de UX]]'
+    nivel: staff
+  - cargo: '[[gerente_de_design|Gerente de design de produto]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/service-designer

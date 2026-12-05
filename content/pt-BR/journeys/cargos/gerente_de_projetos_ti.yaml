@@ -20,6 +20,11 @@ niveis:
 - nivel: gerencia
   escopo: time
   descricao: Responde pelos resultados de um ou dois times de produto e pelo crescimento das pessoas.
+  proximos:
+  - cargo: '[[technical_program_manager|Technical program manager (TPM)]]'
+    nivel: senior
+  - cargo: '[[rte_cargo|Release train engineer (RTE)]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

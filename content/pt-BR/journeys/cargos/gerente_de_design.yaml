@@ -21,6 +21,9 @@ niveis:
 - nivel: diretoria
   escopo: organizacao
   descricao: Lidera uma organização de vários times e gestores de design; responde por estratégia, orçamento e pessoas.
+  proximos:
+  - cargo: '[[cpo|CPO (diretor executivo de produto)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-design-management

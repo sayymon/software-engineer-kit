@@ -30,6 +30,9 @@ niveis:
 - nivel: vp
   escopo: organizacao
   descricao: Responde por uma organização grande de segurança e pela ligação dela com a estratégia da empresa.
+  proximos:
+  - cargo: '[[ciso|CISO (diretor de segurança da informação)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

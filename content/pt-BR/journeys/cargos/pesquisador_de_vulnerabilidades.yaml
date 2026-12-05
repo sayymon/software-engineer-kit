@@ -24,6 +24,9 @@ niveis:
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/vulnerability-research-engineer

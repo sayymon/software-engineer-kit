@@ -16,6 +16,9 @@ niveis:
   escopo: varios_times
   descricao: Facilita o planejamento de incremento, acompanha a execução e as dependências entre os times de um trem e remove impedimentos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[technical_program_manager|Technical program manager (TPM)]]'
+    nivel: staff
 verificacao: verificado
 referencias:
 - titulo: Scaled Agile Framework, Release Train Engineer

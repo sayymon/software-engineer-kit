@@ -15,4 +15,7 @@ niveis:
 - nivel: head
   escopo: area
   descricao: Lidera engenharia de uma unidade ou de uma empresa menor, do desenho dos times à contratação.
+  proximos:
+  - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
+    nivel: diretoria
 verificacao: nao_verificado

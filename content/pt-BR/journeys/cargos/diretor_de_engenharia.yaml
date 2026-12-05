@@ -16,9 +16,15 @@ niveis:
 - nivel: diretoria
   escopo: organizacao
   descricao: Lidera uma organização de vários times e gestores de engenharia; responde por estratégia, orçamento e pessoas.
+  proximos:
+  - cargo: '[[vp_de_engenharia|VP de engenharia]]'
+    nivel: vp
 - nivel: diretoria
   escopo: empresa
   descricao: 'Diretoria sênior: responde por várias organizações de engenharia e pelo plano de longo prazo delas.'
+  proximos:
+  - cargo: '[[vp_de_engenharia|VP de engenharia]]'
+    nivel: vp
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

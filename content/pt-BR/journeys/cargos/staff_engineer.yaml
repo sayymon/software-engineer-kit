@@ -23,6 +23,9 @@ niveis:
   escopo: area
   descricao: Define a direção técnica de uma área inteira e responde por decisões com efeito de anos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: StaffEng, Staff archetypes

@@ -30,6 +30,11 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[dbre|Engenheiro de confiabilidade de banco de dados]]'
+    nivel: senior
+  - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

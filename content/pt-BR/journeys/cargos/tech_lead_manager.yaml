@@ -15,6 +15,9 @@ niveis:
 - nivel: coordenacao
   escopo: time
   descricao: Acumula a liderança técnica e a gestão das pessoas de um time pequeno; costuma ser a transição entre a trilha técnica e a de gestão.
+  proximos:
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: StaffEng, Staff archetypes

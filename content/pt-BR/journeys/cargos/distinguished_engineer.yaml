@@ -15,10 +15,20 @@ niveis:
   escopo: empresa
   descricao: Referência de software da empresa inteira e do setor, com impacto de vários anos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engineering_fellow|Engineering fellow]]'
+    nivel: fellow
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
 - nivel: distinguished
   escopo: setor
   descricao: 'Senior distinguished: referência técnica reconhecida fora da empresa, com efeito sobre o setor.'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engineering_fellow|Engineering fellow]]'
+    nivel: fellow
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia

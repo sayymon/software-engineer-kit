@@ -15,6 +15,9 @@ niveis:
   escopo: time
   descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
   competenciaEsperada: intermediario
+  proximos:
+  - cargo: '[[gerente_de_design|Gerente de design de produto]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/ux-research-operations-specialist

@@ -4,6 +4,9 @@ nome: "O ciclo ágil: comportamentos por cerimônia"
 descricao: Dailies, planning, review, retro e refinement
 publico: false
 perfil: Engenheiro de software
+cargoDestino:
+  cargo: '[[engenheiro_de_software|Engenheiro de software]]'
+  nivel: junior
 etapas:
   - id: foco
     titulo: Foco da jornada

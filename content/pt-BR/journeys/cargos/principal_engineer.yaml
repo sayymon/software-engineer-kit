@@ -17,10 +17,16 @@ niveis:
   descricao: Define a visão técnica entre departamentos para os problemas mais difíceis e faz escolhas sem resposta única com efeito amplo na
     organização.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[distinguished_engineer|Distinguished engineer]]'
+    nivel: distinguished
 - nivel: principal
   escopo: empresa
   descricao: 'Senior principal: responde pela direção técnica de várias organizações da empresa.'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[distinguished_engineer|Distinguished engineer]]'
+    nivel: distinguished
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

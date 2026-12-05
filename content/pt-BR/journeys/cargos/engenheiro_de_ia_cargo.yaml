@@ -26,6 +26,13 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[cientista_aplicado|Cientista aplicado]]'
+    nivel: senior
+  - cargo: '[[engenheiro_de_ml|Engenheiro de machine learning]]'
+    nivel: staff
+  - cargo: '[[gerente_de_ia|Gerente de IA ou de engenharia de ML]]'
+    nivel: gerencia
 verificacao: nao_verificado
 referencias:
 - titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor

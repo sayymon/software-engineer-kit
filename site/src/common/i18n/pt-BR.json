@@ -1007,5 +1007,20 @@
   "cargo.competencia.avancado": "Avançado",
   "empresa.cargosPublicados": "Cargos na escada de carreira pública",
   "empresa.niveisPublicados": "Níveis como a empresa publica",
-  "empresa.fonteDaEscada": "Fonte"
+  "empresa.fonteDaEscada": "Fonte",
+  "f.cargoDestino": "Cargo de destino",
+  "f.proximos": "Próximos passos",
+  "cargo.proximos": "Próximos passos",
+  "cargo.jornadasQueLevam": "Jornadas que levam a este cargo",
+  "cargo.roteiroDaTrilha": "ver o roteiro da trilha",
+  "carreira.titulo": "Roteiro de carreira",
+  "carreira.lede": "Do primeiro emprego ao topo da trilha: cada cargo com seus níveis, o escopo e a competência esperada de cada um, os papéis que a pessoa exerce, as jornadas que preparam para o nível e os próximos passos, no mesmo cargo ou em outro.",
+  "carreira.porOndeComecar": "Por onde começar",
+  "carreira.primeirosPassos": "Antes do primeiro cargo, comece pela jornada",
+  "carreira.semEntrada": "Esta trilha não tem cargo de entrada; chega-se a ela vindo de outra trilha (veja abaixo).",
+  "carreira.cargosDaTrilha": "Cargos da trilha, do primeiro nível ao topo",
+  "carreira.papeis": "Papéis",
+  "carreira.vindoDeOutras": "Vindo de outras trilhas",
+  "carreira.semChegadas": "Nenhum cargo de outra trilha leva a esta.",
+  "carreira.outrasTrilhas": "Outras trilhas"
 }

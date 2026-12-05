@@ -20,6 +20,9 @@ niveis:
   escopo: time
   descricao: Responde por uma área do produto, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[group_product_manager|Group product manager (GPM)]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de produto que atravessam times e deixa os times mais capazes depois deles.
@@ -28,6 +31,9 @@ niveis:
   escopo: organizacao
   descricao: Define a visão de produto entre departamentos para os problemas mais difíceis, que não têm resposta única.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[diretor_de_produto|Diretor de produto]]'
+    nivel: diretoria
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-manager

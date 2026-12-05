@@ -30,6 +30,15 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[staff_engineer|Staff engineer]]'
+    nivel: staff
+  - cargo: '[[tech_lead_cargo|Tech lead]]'
+    nivel: senior
+  - cargo: '[[arquiteto_de_software|Arquiteto de software ou de soluções]]'
+    nivel: senior
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

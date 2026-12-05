@@ -24,6 +24,11 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_ml|Engenheiro de machine learning]]'
+    nivel: senior
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.

@@ -15,6 +15,11 @@ niveis:
   escopo: tarefa
   descricao: 'Primeiro contato com o cliente: entende o relato, faz a triagem e encaminha com o contexto certo.'
   competenciaEsperada: fundamental
+  proximos:
+  - cargo: '[[analista_de_service_desk|Analista de service desk]]'
+    nivel: pleno
+  - cargo: '[[engenheiro_de_suporte|Engenheiro de suporte]]'
+    nivel: junior
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/support-engineer

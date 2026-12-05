@@ -30,6 +30,13 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_cloud|Engenheiro de cloud]]'
+    nivel: senior
+  - cargo: '[[engenheiro_devops|Engenheiro DevOps]]'
+    nivel: senior
+  - cargo: '[[sre_cargo|SRE (engenheiro de confiabilidade)]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

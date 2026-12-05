@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Types of the journeys context: journey, competency and certification.
 import { z } from 'zod';
-import { BASE_TRANSLATABLE, baseShape, httpsUrl, id, numberOrUnverified, text, wikilinks } from '../../common/schema/common';
+import { BASE_TRANSLATABLE, baseShape, httpsUrl, id, numberOrUnverified, text, wikilink, wikilinks } from '../../common/schema/common';
 
 export const Certificacao = z.strictObject({
   ...baseShape,
@@ -34,40 +34,6 @@ export const CERTIFICACAO_TRANSLATABLE = [
   'paraQuem',
   'observacoes',
 ] as const;
-
-const etapa = z.strictObject({
-  id,
-  titulo: text,
-  descricao: z.string().optional(),
-  itens: wikilinks.optional(),
-});
-
-export const Jornada = z.strictObject({
-  ...baseShape,
-  tipo: z.literal('jornada'),
-  perfil: z.string().optional(),
-  etapas: z.array(etapa).min(1),
-  certificacoes: wikilinks.optional(),
-  competencias: wikilinks.optional(),
-});
-export const JORNADA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'perfil', 'etapas'] as const;
-
-export const Competencia = z.strictObject({
-  ...baseShape,
-  tipo: z.literal('competencia'),
-  area: z.string(),
-  niveis: z
-    .array(z.strictObject({ nivel: z.enum(['fundamental', 'intermediario', 'avancado']), descricao: text, evidencias: z.array(text).optional() }))
-    .min(1)
-    .optional(),
-  /** Half-life layer of the competency map (fundamentos, distribuida, ia, soft skills). */
-  meiaVida: z.string().optional(),
-  estudo: z.string().optional(),
-  itens: z.array(z.strictObject({ nome: text, detalhe: z.string().optional() })).optional(),
-  habilidades: wikilinks.optional(),
-  certificacoes: wikilinks.optional(),
-});
-export const COMPETENCIA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'area', 'niveis', 'meiaVida', 'estudo', 'itens'] as const;
 
 /** Level of a cargo: a rung on the kit's own scale, with the scope of impact it expects (spec cargos-e-carreira, R2). */
 export const NIVEIS_DE_CARGO = [
@@ -103,6 +69,45 @@ export const TRILHAS_DE_CARGO = [
   'agilidade',
 ] as const;
 
+/** A step of a career: a cargo, optionally at one of its levels (spec cargos-e-carreira, R5). */
+export const passoDeCarreira = z.strictObject({ cargo: wikilink, nivel: z.enum(NIVEIS_DE_CARGO).optional() });
+
+const etapa = z.strictObject({
+  id,
+  titulo: text,
+  descricao: z.string().optional(),
+  itens: wikilinks.optional(),
+});
+
+export const Jornada = z.strictObject({
+  ...baseShape,
+  tipo: z.literal('jornada'),
+  perfil: z.string().optional(),
+  etapas: z.array(etapa).min(1),
+  certificacoes: wikilinks.optional(),
+  competencias: wikilinks.optional(),
+  /** The cargo (and level) this journey prepares for; the cargo page lists the journeys that lead to it (R5.2). */
+  cargoDestino: passoDeCarreira.optional(),
+});
+export const JORNADA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'perfil', 'etapas'] as const;
+
+export const Competencia = z.strictObject({
+  ...baseShape,
+  tipo: z.literal('competencia'),
+  area: z.string(),
+  niveis: z
+    .array(z.strictObject({ nivel: z.enum(['fundamental', 'intermediario', 'avancado']), descricao: text, evidencias: z.array(text).optional() }))
+    .min(1)
+    .optional(),
+  /** Half-life layer of the competency map (fundamentos, distribuida, ia, soft skills). */
+  meiaVida: z.string().optional(),
+  estudo: z.string().optional(),
+  itens: z.array(z.strictObject({ nome: text, detalhe: z.string().optional() })).optional(),
+  habilidades: wikilinks.optional(),
+  certificacoes: wikilinks.optional(),
+});
+export const COMPETENCIA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'area', 'niveis', 'meiaVida', 'estudo', 'itens'] as const;
+
 const nivelDoCargo = z.strictObject({
   nivel: z.enum(NIVEIS_DE_CARGO),
   escopo: z.enum(ESCOPOS_DE_CARGO),
@@ -111,6 +116,8 @@ const nivelDoCargo = z.strictObject({
   papeis: wikilinks.optional(),
   /** Competency level of the kit this rung asks for; above `avancado` the scope makes the difference (D-C4). */
   competenciaEsperada: z.enum(['fundamental', 'intermediario', 'avancado']).optional(),
+  /** Career steps out of this level into another cargo (the next level of the same cargo is implicit), R5.1. */
+  proximos: z.array(passoDeCarreira).min(1).optional(),
 });
 
 /** A market job title with its levels and the roles it plays; never part of a RACI (spec cargos-e-carreira). */

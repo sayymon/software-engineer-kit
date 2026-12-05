@@ -18,6 +18,9 @@ niveis:
 - nivel: gerencia_senior
   escopo: area
   descricao: Lidera uma área de vários times de produto, com gestores abaixo.
+  proximos:
+  - cargo: '[[diretor_de_produto|Diretor de produto]]'
+    nivel: diretoria
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-management-leadership

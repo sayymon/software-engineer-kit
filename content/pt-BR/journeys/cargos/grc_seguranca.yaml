@@ -28,6 +28,11 @@ niveis:
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[encarregado_de_dados|Encarregado de proteção de dados (DPO)]]'
+    nivel: senior
+  - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, security/security-assurance-job-family

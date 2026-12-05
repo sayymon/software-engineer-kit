@@ -17,6 +17,9 @@ niveis:
   escopo: time
   descricao: 'Responde pelos resultados técnicos e de entrega de um ou dois times e pelo desenvolvimento das pessoas: contratação, feedback, carreira
     e saúde do time.'
+  proximos:
+  - cargo: '[[senior_engineering_manager|Gerente de engenharia sênior]]'
+    nivel: gerencia_senior
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

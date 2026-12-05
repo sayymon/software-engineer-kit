@@ -27,6 +27,9 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_infraestrutura|Gerente ou coordenador de infraestrutura]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de infraestrutura e operação que atravessam times e deixa os times mais capazes depois deles.
@@ -37,6 +40,9 @@ niveis:
   escopo: organizacao
   descricao: Define a visão de infraestrutura e operação entre departamentos para os problemas mais difíceis, que não têm resposta única.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[distinguished_engineer|Distinguished engineer]]'
+    nivel: distinguished
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

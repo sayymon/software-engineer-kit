@@ -23,6 +23,11 @@ niveis:
 - nivel: diretoria
   escopo: organizacao
   descricao: Lidera uma organização de vários times e gestores de infraestrutura e operação; responde por estratégia, orçamento e pessoas.
+  proximos:
+  - cargo: '[[vp_de_engenharia|VP de engenharia]]'
+    nivel: vp
+  - cargo: '[[cio|CIO (diretor de TI)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

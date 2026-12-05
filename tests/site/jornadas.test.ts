@@ -6,8 +6,8 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SITE_LAYERS, SiteIndex, readData } from '@lib/kit';
-import { siteRoutes } from '../../site/src/common/render/routes';
-import { renderJourneys } from '../../site/src/journeys';
+import { areaDeRota, siteRoutes } from '../../site/src/common/render/routes';
+import { renderJourneys, renderTrilha } from '../../site/src/journeys';
 import { NOTAS_JOURNEYS } from '../../site/src/journeys/render/notas';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
@@ -144,7 +144,7 @@ describe('Cargos (spec cargos-e-carreira, R1 to R3)', () => {
   it('lists the 85 cargos grouped by track, with the level range and the unverified marker', () => {
     expect(ctx.index.ofTipo('cargo')).toHaveLength(85);
     expect(area).toContain('data-jornadas-secao="cargos" data-jornadas-total="85"');
-    expect(area).toContain(`<h3>${ctx.t('cargo.trilha.qualidade')} <span class="count">`);
+    expect(area).toContain(`<h3><a href="/pt-BR/journeys/carreira/qualidade/">${ctx.t('cargo.trilha.qualidade')}</a> <span class="count">`);
     // Ordered by the first level on the kit scale: the intern opens the engineering track.
     const eng = area.slice(area.indexOf(ctx.t('cargo.trilha.engenharia')));
     expect(eng.indexOf('estagiario_de_engenharia')).toBeLessThan(eng.indexOf('staff_engineer'));
@@ -199,5 +199,66 @@ describe('Empresas que publicam o cargo (spec cargos-e-carreira, R4)', () => {
         .map((e) => e.id)
         .sort(),
     ).toEqual(['circleci_inc', 'dropbox_inc', 'etsy_inc', 'gitlab_inc', 'kovi', 'monzo_bank', 'nubank']);
+  });
+});
+
+describe('Roteiro de carreira (spec cargos-e-carreira, R5)', () => {
+  const ctx = ctxOf('pt-BR');
+  const cargos = ctx.index.ofTipo('cargo');
+  type Passo = { cargo: string; nivel?: string };
+  const alvo = (p: Passo) => p.cargo.slice(2).split(/[|\]]/)[0];
+  const niveisDe = (id: string) => ((ctx.index.byId.get(id)?.entity.data.niveis as Array<{ nivel: string }> | undefined) ?? []).map((n) => n.nivel);
+
+  it('points every next step and every target of a journey to a level the cargo has', () => {
+    let passos = 0;
+    for (const c of cargos)
+      for (const n of c.entity.data.niveis as Array<{ nivel: string; proximos?: Passo[] }>)
+        for (const p of n.proximos ?? []) {
+          passos++;
+          expect(alvo(p), `${c.id}#${n.nivel}`).not.toBe(c.id);
+          expect(niveisDe(alvo(p)), `${c.id}#${n.nivel} -> ${p.cargo}`).toContain(p.nivel);
+        }
+    expect(passos).toBeGreaterThan(150);
+    const destinos = ctx.index.ofTipo('jornada').map((j) => j.entity.data.cargoDestino as Passo | undefined);
+    expect(destinos.every(Boolean)).toBe(true);
+    for (const d of destinos as Passo[]) expect(niveisDe(alvo(d)), d.cargo).toContain(d.nivel);
+  });
+
+  it('has one career page per track, in the Jornadas Area', () => {
+    const rotas = siteRoutes(ctx.index).filter((r) => r.kind === 'carreira');
+    expect(rotas.map((r) => r.slug)).toHaveLength(11);
+    expect(rotas[0]).toEqual({ slug: 'journeys/carreira/engenharia', kind: 'carreira', trilha: 'engenharia' });
+    for (const r of rotas) expect(areaDeRota(ctx.index, r.slug)).toBe('journeys');
+    expect(String(renderJourneys(ctx))).toContain('href="/pt-BR/journeys/carreira/dados/"');
+  });
+
+  it('walks the track from the first job to the top, with roles, journeys and next steps', () => {
+    const html = String(renderTrilha(ctx, 'engenharia'));
+    const pos = (id: string) => html.indexOf(`id="${id}"`);
+    expect(pos('estagiario_de_engenharia')).toBeGreaterThan(-1);
+    expect(pos('estagiario_de_engenharia')).toBeLessThan(pos('engenheiro_de_software'));
+    expect(pos('staff_engineer')).toBeLessThan(pos('principal_engineer'));
+    expect(pos('principal_engineer')).toBeLessThan(pos('engineering_fellow'));
+    expect(html).toContain('href="/pt-BR/journeys/jornada_staff/"');
+    expect(html).toContain('/staff_engineer/#nivel-staff');
+    expect(html).toContain(ctx.t('carreira.papeis'));
+    const gestao = String(renderTrilha(ctx, 'gestao_de_engenharia'));
+    expect(gestao).toContain(ctx.t('carreira.semEntrada'));
+    expect(gestao.split(ctx.t('carreira.vindoDeOutras'))[1]).toContain('/engenheiro_de_software/');
+  });
+
+  it('shows the next steps on the cargo page and the journeys that lead to it', () => {
+    const nota = NOTAS_JOURNEYS.cargo;
+    const dev = ctx.index.byId.get('engenheiro_de_software')!;
+    const corpo = String(nota.corpo?.(ctx, dev, nota.campos));
+    expect(corpo).toContain(ctx.t('cargo.proximos'));
+    expect(corpo).toContain('/engineering_manager/#nivel-gerencia');
+    expect(corpo).toContain('id="nivel-senior"');
+    expect(corpo).toContain('href="/pt-BR/journeys/carreira/engenharia/"');
+    expect(corpo).toContain('/jornada_system_design/');
+    const jornada = ctx.index.byId.get('jornada_staff')!;
+    const j = String(NOTAS_JOURNEYS.jornada.corpo?.(ctx, jornada, NOTAS_JOURNEYS.jornada.campos));
+    expect(j).toContain(ctx.t('f.cargoDestino'));
+    expect(j).toContain('/staff_engineer/#nivel-staff');
   });
 });

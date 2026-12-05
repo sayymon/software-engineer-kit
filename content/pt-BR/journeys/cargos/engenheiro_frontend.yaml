@@ -26,6 +26,11 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[tech_lead_cargo|Tech lead]]'
+    nivel: senior
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de software que atravessam times e deixa os times mais capazes depois deles.
@@ -33,6 +38,9 @@ niveis:
   - '[[tech_lead|Tech Lead]]'
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/development/frontend

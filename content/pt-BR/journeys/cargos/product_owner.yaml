@@ -15,6 +15,9 @@ niveis:
   descricao: 'Cuida do backlog de um time: ordena os itens, escreve critérios de aceite e decide o que entra em cada entrega para maximizar o
     valor do produto.'
   competenciaEsperada: intermediario
+  proximos:
+  - cargo: '[[product_manager|Product manager (PM)]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: Scrum Guide 2020
