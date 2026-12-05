@@ -44,6 +44,7 @@ Conferido no conteúdo em 2026-12-04:
 - THE `inc_com_t1_st2` SHALL ter o rótulo "Publicar o comunicado interno a cada 30 minutos". A troca de `tec_status_page` para a subtarefa nova SHALL constar no `porque`.
 - THE `inc_com_t4_st2` (comunicado formal) SHALL continuar com a PM, que responde por contrato e lei, e o suporte SHALL continuar como apoio.
 - THE `inc_enc_t2` SHALL separar o comunicado de resolução interno (PM) do comunicado de resolução ao cliente (suporte), em duas subtarefas.
+- THE aprovação do comunicado ao cliente SHALL ser da PM só no SEV1, inclusive na indisponibilidade geral (`aprova: pm` na subtarefa do SEV1); no SEV2 e no SEV3 o suporte publica sem aprovação da PM, com o IC como `consultado` (decidido em 2026-12-05, D10). No freelance, com uma ou duas pessoas, quem comunica é o dono do produto (papel PM), sem aprovação de terceiros. Os níveis são SEV1 a SEV3 (D8).
 - THE cadência ao cliente SHALL ser a mesma da severidade (30 minutos no SEV1, 60 no SEV2), e cada atualização SHALL dizer a hora da próxima.
 
 ### U3. Fases do comunicado ao cliente
@@ -156,15 +157,22 @@ Conferido no conteúdo em 2026-12-04:
 - [ ] U.10 Nota "bug, incidente ou pedido de melhoria" com a tabela, os sinais de incidente e os links para `bug_tri_g1`, `bug_tri_g2`, `bug_tri_g7`, `inc_tri_g1` e `tec_coleta_de_relato`, com `npm run ids:lock`. Pronto quando a página existe e cada linha leva ao nó certo. _Requirement U8_
 - [ ] U.11 `npm run validate`, `npm run test:area -- flows`, `npm run guide:expected` revisado e a suíte completa antes do PR. _Requirement U10_
 
-U.1 vem antes de U.3, U.4 e U.5. U.2 vem antes de U.3 e U.10. U.8 espera a decisão 2. U.6 pode ir em paralelo.
+U.1 vem antes de U.3, U.4 e U.5. U.2 vem antes de U.3 e U.10. U.8 espera a decisão 2, já respondida em 2026-12-05 (D9, duas subtarefas). U.6 pode ir em paralelo.
 
 ## Decisões para o dono
 
+Estado em 2026-12-05, segundo `docs/registros/decisoes-do-dono-2026-12-05.md`: as cinco decisões estão decididas (1 em D10, 2 em D9, 3 a 5 no lote D19). O histórico das opções fica abaixo.
+
 1. **Quem aprova o comunicado ao cliente.** (a) O suporte publica e o IC só confirma os fatos (`consultado: [sre]`). (b) A PM aprova cada comunicado (`aprova: pm`). (c) A PM aprova só no SEV1. **Recomendo (c):** no SEV1 o risco de imagem pede um segundo olhar. No SEV2, a aprovação atrasa a cadência de 60 minutos.
+   - **Decidido em 2026-12-05 (D10):** opção (c). A PM aprova só no SEV1, inclusive na indisponibilidade geral. No freelance, quem comunica é o dono do produto (papel PM), sem aprovação de terceiros.
 2. **Correção de D30.** (a) Só trocar o responsável e deixar o suporte como informado, como está em `correcoes-da-avaliacao`. (b) Dividir em duas subtarefas: o dev passa a nota ao suporte, e o suporte avisa o cliente. **Recomendo (b):** com (a), o aviso ao cliente fica sem dono.
+   - **Decidido em 2026-12-05 (D9):** opção (b). O dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. Fecha o conflito C3.
 3. **Onde fica a tabela "bug, incidente ou melhoria".** (a) Nota própria do tipo `abordagem` nos fundamentos. (b) Seção da página do papel suporte (`experiencia-por-papel`). **Recomendo (a):** é um conceito com link próprio que a página do papel pode apontar. Falta escolher a pasta: `fundamentals/product/` ou uma pasta nova para atendimento.
+   - **Decidido em 2026-12-05 (lote D19, seção 3.3 do registro):** recomendação (a), nota própria. A escolha da pasta segue aberta, por não constar no registro.
 4. **Atalho para o incidente no bug.** (a) Ligação `aciona` em `bug_rep_t1`, sem nó novo. (b) Gate novo em `bug_orq` antes da reprodução ("Muitos clientes relatam o mesmo agora?"). **Recomendo (a):** resolve o atraso sem mais um nó num fluxo que já é grande.
+   - **Decidido em 2026-12-05 (lote D19):** recomendação (a), ligação `aciona` em `bug_rep_t1`.
 5. **Destinatário externo.** `destinatarios` só aceita papéis, e quem reportou não é papel. (a) Manter `[suporte]` como quem envia. (b) Criar um campo para público externo. **Recomendo (a)** nesta rodada e registrar a limitação em `docs/registros/dividas-tecnicas.md`.
+   - **Decidido em 2026-12-05 (lote D19):** recomendação (a), `[suporte]` como quem envia, com a limitação registrada como dívida.
 
 ## Dependências
 

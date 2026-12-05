@@ -29,11 +29,13 @@ Quem trabalha com dados chega ao kit e não acha a própria demanda: backfill, f
 - THE demanda SHALL reaproveitar as raias comuns (`com_pro`, execução, review humano, implantação e monitoramento) como as demandas de infraestrutura e dívida técnica já fazem, sem copiar nós.
 - THE demanda SHALL entrar em `ordem_das_demandas`, depois de `migracao`.
 
-### D2. Gates de privacidade (LGPD)
+### D2. Gates de privacidade (lei de proteção de dados aplicável)
 - WHEN a demanda toca dado pessoal THE fluxo SHALL passar por três gates antes de carregar ou reprocessar: base legal e finalidade registradas, prazo de retenção definido e regra de descarte definida e testável.
-- THE gate SHALL ter `papel: engenheiro_de_dados`, `consultado: [seguranca]` e um aprovador humano (decisão DD2), e SHALL bloquear: sem os três registros o fluxo volta à tarefa de registro, não segue.
+- THE gate SHALL ter `papel: engenheiro_de_dados`, `consultado: [seguranca]` e um aprovador humano, a PM com base em dados, apoiada pelo papel de privacidade (DPO) quando o `porte` é média ou grande (DD2, decidida em 2026-12-05 por D11, D15 e D32), e SHALL bloquear: sem os três registros o fluxo volta à tarefa de registro, não segue.
 - THE registro SHALL ser um artefato novo da demanda (`registro_de_tratamento`), e o gate SHALL aceitar a `avaliacao_de_dados_pessoais` da demanda de segurança como entrada, sem duplicá-la.
 - THE texto dos gates SHALL ser agnóstico: cita a lei e a autoridade pelo nome oficial e por fonte com data, sem ferramenta. Prazo legal ou número só com fonte; sem fonte, "não verificado".
+- THE kit SHALL NOT afirmar "a lei exige" sem fonte primária com data (D11). THE jurisdição do projeto SHALL ser variável de contexto (`jurisdicao`, D12 e D14) que decide quais leis o gate cita (Brasil, internacional, país a país). Dados pessoais não é variável do diagrama: é descoberto no ciclo de refinamento (D14).
+- WHEN o `porte` é freelance, startup, pequena ou a demanda é direta de cliente THE engenheiro SHALL assumir as tarefas do papel de privacidade: classificar o dado sensível, armazenar com proteção e garantir o apagamento (D15). O insight de agente não é parecer jurídico (D11).
 
 ### D3. Ligações da demanda
 - WHEN o incidente de qualidade afeta cliente, cobrança ou relatório externo THE demanda SHALL acionar o incidente (`inc_orq_s0`) por `ligacoes`, como o bug já faz.
@@ -145,13 +147,15 @@ Ids conferidos como livres no `ids.lock` antes de gravar. A plataforma de lakeho
 
 - **DD1. Uma demanda ou quatro.** A: uma demanda `dados` com quatro situações na triagem (proposta). B: quatro demandas. Recomendação: A. As quatro dividem triagem, privacidade e backfill; separar repetiria raias.
 - **DD2. Quem aprova os gates de privacidade.** A: novo papel humano de encarregado de dados (DPO), sem agente, como stakeholder. B: `seguranca` aprova e `stakeholder` é consultado. Recomendação: A. A lei pede um encarregado, e a decisão de base legal não é técnica; o papel novo segue humano (`atuacao_de_agente: nao`).
+  - **Decidido em 2026-12-05 (D11 e D15, nome da raia em D26, seletor em D32):** a opção A, refinada. O DPO é papel de apoio à decisão, humano ou agente de apoio, que traz insights; o decisor é a PM, com base em dados. O papel é condicionado ao contexto: recomendado em média e grande empresa (e só aparece no seletor nesses portes); nos demais portes o engenheiro assume as tarefas. A frase "a lei pede um encarregado" da recomendação original fica sem fonte no kit: não afirmar até a pesquisa jurídica (`docs/registros/reviews/privacidade-encarregado-e-jurisdicoes.md`) trazer fonte. A raia de privacidade usa o nome ligado a privacidade (id sugerido `com_privacidade`).
 - **DD3. Destino do id antigo da categoria.** A: `pipelines_orquestracao_dados` vira categoria mãe que agrupa as seis. B: vira redirecionamento para `orquestracao_pipelines_dados`. Recomendação: A, se o esquema de categoria aceitar mãe e filhas; senão B.
+  - **Decidido em 2026-12-05 (lote D19, seção 3.3 do registro):** a recomendação, categoria mãe se o esquema aceitar mãe e filhas, senão redirecionamento.
 - **DD4. Linha `pyspark`.** A: renomear o id para o nome do motor, com redirecionamento. B: manter o id e criar a nota com alias. Recomendação: B, para não mexer em preço e referências; o nome exibido já é o do motor.
 - **DD5. Ordem.** Recomendação: D7 e D8 primeiro (pequenos e sem dependência), depois D6, D5, D4 e por fim D1 a D3, que usam tudo isso.
 
 ## Tarefas
 
-- [ ] D0. Dono responde DD1 a DD5. _Requisitos D1, D2, D5_
+- [ ] D0. Dono responde DD1 a DD5. Respondidas em 2026-12-05: DD2 (D11, D15) e DD3 (lote D19). Abertas: DD1, DD4 e DD5. _Requisitos D1, D2, D5_
 - [ ] D1. Generalizar `tec_mascaramento_de_dados` (nome, descrição, `quando_usar`, `como_aplicar`, link para a nota de privacidade quando existir). Pronto: `npm run validate` verde e as subtarefas que já usam a técnica sem alteração. _Requisito D7_
 - [ ] D2. Papel de dados em `infraestrutura`, `divida_tecnica` e `teste_qa`. Pronto: `engenheiro_de_dados` aparece nas três (contagem maior que zero), `npm run relatorio:fluxos` sem perda de completude, `npm run guide:expected` revisado. _Requisito D8_
 - [ ] D3. Notas de modelagem dimensional, privacidade no ciclo de vida e observabilidade de dados, com fonte relida e data; contratos e `tokenizacao_pii` ligados. Pronto: check `nivel` verde, `npm run ids:lock` com os ids novos, nenhuma ferramenta citada nas notas. _Requisito D6_
@@ -170,4 +174,4 @@ D1 e D2 não dependem de nada. D5 depende de D4. D6 depende de D4 e, para as fai
 - `criterios-de-recomendacao`: os selos dos slots das stacks e das categorias novas seguem os critérios dessa spec; até lá, a seleção por faixa fica como está, marcada "não verificado" onde já estiver.
 - `experiencia-por-papel`: a visão por papel mostra a demanda `dados` e destaca os nós de `engenheiro_de_dados` nas demandas de D8; a demanda nova precisa estar no filtro por papel quando ele existir.
 - Área de arquitetura desta spec (`areas/arquitetura.md`): forma do slot condicional e preenchimento por catálogo (A5 e AQ4).
-- Área de segurança desta spec, quando escrita: a avaliação de LGPD em paralelo à triagem de segurança usa o mesmo `registro_de_tratamento` e a mesma nota de privacidade.
+- Área de segurança desta spec, quando escrita: a avaliação de dados pessoais em paralelo à triagem de segurança usa o mesmo `registro_de_tratamento` e a mesma nota de privacidade.

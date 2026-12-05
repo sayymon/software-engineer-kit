@@ -42,9 +42,10 @@ Contagens feitas com scripts de leitura sobre `content/pt-BR/tools`, `content/da
 - THE stack SHALL dizer quando NÃO usar GitOps (por exemplo, poucos serviços sem cluster, ou time sem quem opere o controlador), com critério concreto.
 
 ### DO5. Porte e "Quando NÃO utilizar" como dado
+- THE vocabulário de porte SHALL seguir o registro de decisões (D3: freelance, startup, pequena, média e grande empresa), e não os quatro valores atuais (pessoa física, pequena, média, grande); a unificação do vocabulário é a pendência P6 do registro, a resolver na spec `experiencia-por-papel`. Até lá, o aviso de DO5 conta os valores no vocabulário que estiver vigente.
 - THE porte de uma ferramenta SHALL refletir um critério escrito (custo de entrada, esforço de operação, recursos que só fazem sentido em escala) e SHALL NOT ser os quatro portes por padrão.
 - THE seção "Quando NÃO utilizar" SHALL trazer pelo menos um motivo específico da ferramenta (limite técnico, custo que cresce com a escala, dependência de fornecedor, alternativa melhor num cenário nomeado).
-- THE check `estilo` (ou um check novo) SHALL avisar quando a seção só tiver as linhas de modelo e quando o porte tiver os quatro valores sem justificativa. O aviso SHALL valer primeiro para as categorias de DevOps (CI/CD, IaC, contêineres, registro de artefatos, segredos) e depois crescer.
+- THE check `estilo` (ou um check novo) SHALL avisar quando a seção só tiver as linhas de modelo e quando o porte tiver os quatro valores sem justificativa. O aviso SHALL valer primeiro para as categorias de DevOps (CI/CD, IaC, contêineres, registro de artefatos, segredos) e depois crescer (decidido em 2026-12-05, lote D19, decisão 5).
 
 ### DO6. Critério de entrada para repositórios
 - THE kit SHALL ter um critério escrito para entrar repositório no catálogo: licença declarada, atividade nos últimos 12 meses (commit ou release), e pelo menos um entre mais de um mantenedor, organização responsável ou uso citado por fonte independente. Exceção: repositório citado por fluxo, stack ou guia.
@@ -54,17 +55,21 @@ Contagens feitas com scripts de leitura sobre `content/pt-BR/tools`, `content/da
 ### DO7. Verificação pós-aplicação e drift no fluxo de infraestrutura
 - THE fluxo `infraestrutura` SHALL ter, depois da implantação, uma tarefa de verificação pós-aplicação: nova simulação que não mostra diferença, checagem do recurso alterado (saúde, acesso, permissões) e comparação com o que o plano previu.
 - THE fluxo SHALL ter um gate "a simulação depois da aplicação está vazia?", com o caminho de volta pelo rollback já exercitado quando não estiver.
-- THE kit SHALL tratar drift como trabalho recorrente: simulação agendada contra o ambiente, alerta quando houver diferença, e a decisão entre trazer a mudança para o código ou desfazê-la, com dono e prazo. Isso entra como tarefa no fluxo (ou numa raia comum de operação) e aponta para `tec_deteccao_de_drift`.
+- THE kit SHALL tratar drift como trabalho recorrente: simulação agendada contra o ambiente, alerta quando houver diferença, e a decisão entre trazer a mudança para o código ou desfazê-la, com dono e prazo. Isso entra como raia comum de operação, usada por DevOps e SRE (decidido em 2026-12-05, lote D19, decisão 3), e aponta para `tec_deteccao_de_drift`.
 - THE retorno da validação em produção SHALL ter rótulo que sirva a infraestrutura (por exemplo "mudança validada"), sem `feature_validada` no fluxo de infraestrutura.
 - THE artefato `plano_de_mudanca` SHALL ganhar o critério de verificação pós-aplicação (o que conferir e o resultado esperado).
 
 ## Decisões para o dono
 
+Estado em 2026-12-05, segundo `docs/registros/decisoes-do-dono-2026-12-05.md` (seção 3.3, lote D19): as decisões 3 e 5 estão decididas; 1, 2 e 4 seguem abertas. O histórico das opções fica abaixo.
+
 1. Registro de artefatos: uma categoria só (imagens e pacotes) ou duas (registro de contêiner e repositório de artefatos).
 2. Dagger: id e nome do motor de pipeline (por exemplo `dagger-ci`) e renomear ou não a linha de injeção de dependência.
 3. Drift: tarefa dentro do fluxo `infraestrutura` ou raia comum de operação usada também por SRE (modo plantão, change freeze).
+   - **Decidido em 2026-12-05 (lote D19):** raia comum de operação, compartilhada por DevOps e SRE.
 4. Limiares do critério de repositório: 12 meses de atividade e "mais de um mantenedor" bastam, ou entra número de estrelas.
 5. O aviso de porte e "Quando NÃO utilizar" vale para todo o catálogo de uma vez ou cresce por categoria.
+   - **Decidido em 2026-12-05 (lote D19):** começar pelas categorias de DevOps e crescer depois.
 
 ## Tarefas
 
@@ -74,12 +79,12 @@ Contagens feitas com scripts de leitura sobre `content/pt-BR/tools`, `content/da
 - [ ] D4. Fundir as duas linhas do Drone, renomear `flux-ci-cd-e-depl`, redirecionamentos; check `duplicates` por URL com lista de exceções e caso plantado no `--self-test`. _DO3_
 - [ ] D5. Página de categoria e grupos de preço só com quem declara a categoria; conferir no build que `kiro_ide` sai de IaC e que nenhuma categoria perde item declarado. _DO3_
 - [ ] D6. Técnicas `tec_gitops` e `tec_deteccao_de_drift` e a stack `entrega_continua_gitops`, com "Quando NÃO usar" concreto. _DO4_
-- [ ] D7. Verificação pós-aplicação, gate de simulação vazia e tarefa de drift no `infraestrutura.yaml`, com RACI (DevOps responsável, SRE consultado), entradas, saídas, perguntas e playbook; retorno da validação renomeado; `plano_de_mudanca` com o critério. `npm run guide:expected` e `relatorio:fluxos` conferidos. _DO7_
+- [ ] D7. Verificação pós-aplicação, gate de simulação vazia e tarefa de drift na raia comum de operação (decisão 3, lote D19; a infraestrutura e o SRE a chamam), com RACI (DevOps responsável, SRE consultado), entradas, saídas, perguntas e playbook; retorno da validação renomeado; `plano_de_mudanca` com o critério. `npm run guide:expected` e `relatorio:fluxos` conferidos. _DO7_
 - [ ] D8. Critério de repositório escrito no contrato de conteúdo, campos na linha de tabela e conferência dos 47. _DO6_
 - [ ] D9. Aviso de porte e "Quando NÃO utilizar" de modelo; reescrita das notas de CI/CD, IaC, contêineres, registro e segredos. _DO5_
 - [ ] D10. `npm run validate`, `npm run test:area -- conteudo` e `npm run test:area -- flows` verdes; painel do fluxo de infraestrutura conferido no navegador. _todos_
 
-D4 e D5 independem das outras. D7 usa a técnica de D6. D9 espera a decisão 5. Os planos de preço das ferramentas novas seguem as unidades da spec `precos-revisao-dos-mecanismos` se ela entrar antes.
+D4 e D5 independem das outras. D7 usa a técnica de D6. D9 espera a decisão 5, já respondida em 2026-12-05 (começa pelas categorias de DevOps). Os planos de preço das ferramentas novas seguem as unidades da spec `precos-revisao-dos-mecanismos` se ela entrar antes.
 
 ## Fora do escopo
 

@@ -53,9 +53,11 @@ Quem está de plantão abre o fluxo do incidente e encontra 85 nós em 11 raias,
 
 - THE os exemplos de SEV2 e SEV3 SHALL usar o mesmo número com e sem contorno, para mostrar que o contorno decide. O exemplo atual do playbook (12% com contorno como SEV2) SHALL mudar para SEV3.
 - THE as cadências SHALL ser as do fluxo (`inc_com_t1`: 30 minutos; `inc_com_t2`: 60 minutos). Os prazos da primeira comunicação (15 e 30 minutos) são proposta do kit, marcada "não verificado" até haver fonte lida que os sustente.
-- THE "quem é acionado" SHALL ser escrito por função (plantão primário, secundário, incident commander, dono do serviço), e o modo plantão SHALL traduzir pela `estrutura_time` (on-call, you-build-you-run, time pequeno, follow-the-sun), como fazem `inc_cmd_t2` a `inc_cmd_t5`. No follow-the-sun, quem está no turno atende e ninguém acorda.
+- THE "quem é acionado" SHALL ser escrito por função (plantão primário, secundário, incident commander, dono do serviço), e o modo plantão SHALL traduzir pela `estrutura_time` (no catálogo o nome de exibição passou a "Modelo de plantão", com o mesmo id, segundo o PR #152 ainda não verificado; pendência P8 do registro de decisões, e a variável de contexto `estrutura_do_time` de D14 é outra coisa) (on-call, you-build-you-run, time pequeno, follow-the-sun), como fazem `inc_cmd_t2` a `inc_cmd_t5`. No follow-the-sun, quem está no turno atende e ninguém acorda.
 - THE a matriz SHALL trazer três regras: em dúvida entre dois níveis, adote o mais alto e reveja no post-mortem; janela crítica ativa sobe no mínimo um nível (como `inc_cls_t2` já faz); rebaixar exige justificativa na linha do tempo.
 - THE a matriz SHALL dizer como o bug se liga a ela: bug que atinge o critério de SEV1 ou SEV2 é um incidente (saída `potencial_incidente` da triagem do bug). Abaixo de SEV3, segue como bug.
+- THE a matriz SHALL ter exatamente três níveis, SEV1 a SEV3 (decidido em 2026-12-05, D8). Não existe SEV4: o "sem impacto ao cliente" é um bug no modelo do kit e segue o fluxo de bug. A `artefatos-utilizaveis` (requisito 6 e tarefa 6) ajusta de quatro para três níveis.
+- THE aprovação do comunicado no incidente SHALL ser da PM só no SEV1, inclusive na indisponibilidade geral; nos demais níveis o comunicado sai sem aprovação da PM. No freelance, com uma ou duas pessoas, quem comunica é o dono do produto (papel PM), sem aprovação de terceiros (D10). A coluna "Comunicação" da matriz reflete isso.
 - THE a técnica SHALL ganhar `como_aplicar` (de 3 a 5 passos: medir o raio de impacto, achar a linha, aplicar as regras, registrar a justificativa) e `resultado_esperado`, com fonte lida e data.
 
 ### R3. Infraestrutura: execução na janela e verificação pós-mudança
@@ -162,7 +164,7 @@ modo_plantao:
 
 ## Tarefas
 
-- [ ] SRE-a. Decisões SRE-1 a SRE-5 respondidas pelo dono. _Requirements R1, R2, R3, R6, R7_. Pronto: decisões registradas nesta seção.
+- [ ] SRE-a. Decisões SRE-1 a SRE-5 respondidas pelo dono. Respondidas em 2026-12-05: SRE-1 (D8) e SRE-2 (lote D19). Abertas: SRE-3, SRE-4 e SRE-5. _Requirements R1, R2, R3, R6, R7_. Pronto: decisões registradas nesta seção.
 - [ ] SRE-b. Ler as fontes pendentes de R8 e registrar título, endereço e data em `content/guide/catalogos/fontes.yaml`, junto com as duas já lidas. _Requirement R8_. Pronto: cada número da matriz e da política com fonte ou "não verificado".
 - [ ] SRE-c. Matriz de severidade: conteúdo de `tec_matriz_severidade` com a tabela de R2, `como_aplicar` e regras; `pb_inc_cls_t1` aponta para ela e perde a definição copiada; exemplos de `inc_cls_t1_st2`, `inc_cls_t1_st3` e do playbook alinhados (12% com contorno vira SEV3). Feito junto com a tarefa 6 da `artefatos-utilizaveis`, que dá o recipiente. _Requirement R2_. Pronto: `rg "SEV2:" content/guide` acha a definição só na matriz; `npm run validate` passa; `npm run guide:expected` mostra só os textos esperados.
 - [ ] SRE-d. Campo `modo_plantao` no esquema e no incidente, e check `plantao` com caso plantado. _Requirement R1_. Pronto: `npm run validate -- --self-test` falha com id inexistente e com 36 itens; `npm run test:area -- flows` passa.
@@ -182,10 +184,12 @@ Ordem: SRE-a e SRE-b primeiro. SRE-c antes de SRE-e (a página mostra a matriz).
   - A. Três (SEV1 a SEV3), como o fluxo inteiro já usa. O que fica abaixo de SEV3 é bug.
   - B. Quatro (SEV1 a SEV4), como pede a `artefatos-utilizaveis` (requisito 6), com SEV4 sem impacto ao cliente.
   - Recomendação: A. Todos os nós do incidente bifurcam em três níveis, e um SEV4 sem impacto ao cliente já tem fluxo, o de bug. B obriga a mexer em dezenas de nós e no estado `severidade`. Se o dono escolher A, a `artefatos-utilizaveis` ajusta o requisito 6.
+  - **Decidido em 2026-12-05 (D8):** opção A, três níveis (SEV1 a SEV3). SEV4 sai, e o requisito 6 e a tarefa 6 da `artefatos-utilizaveis` precisam ser ajustados.
 - **SRE-2. De onde vem a lista do modo plantão.**
   - A. Lista curada de ids no guia (`modo_plantao`), conferida pelo `validate`.
   - B. Derivada do caminho mínimo da `experiencia-por-papel`, mais os nós por severidade, sem campo novo.
   - Recomendação: A, com o check exigindo que o caminho mínimo esteja contido. Só a derivação não escolhe o que cabe em 2 folhas nem agrupa por severidade.
+  - **Decidido em 2026-12-05 (lote D19, seção 3.3 do registro):** opção A, lista curada em `modo_plantao`.
 - **SRE-3. Quando o orçamento de erro congela mudanças.**
   - A. Ao esgotar (100%), como na política de exemplo da fonte.
   - B. Antes de esgotar, num limiar que o time escolhe (o exemplo atual usa 70%).

@@ -84,7 +84,7 @@ Notas e catálogo:
 - THE `com_seg_g1` SHALL ter três ramos: sem alta ou crítica aberta (aprova); alta ou crítica com aceite de risco válido (aprova com risco aceito); alta ou crítica sem aceite (reprova).
 - THE aceite SHALL ser o artefato novo `aceite_de_risco`: achado, severidade efetiva, justificativa de negócio, controle compensatório, dono do risco (pessoa, não time), quem aprovou, data de validade e critério de reavaliação.
 - THE aceite SHALL ser recusado WHEN o achado está no catálogo de exploradas, há exploração ativa ou há segredo exposto: esses casos vão para contenção.
-- THE aprovação SHALL ter `aprova` com um papel humano (ver "Decisões para o dono") e `seguranca` como quem recomenda.
+- THE aprovação SHALL ter `aprova` com quem responde pela demanda, o sponsor ou a PM (decidido em 2026-12-05, D25); em empresa grande, com o acordo do time de segurança ou do jurídico. THE `seguranca` SHALL só recomendar e nunca decidir. No freelance, quem aprova é o dono do produto (papel PM).
 - WHEN a validade vence THE risco SHALL voltar como demanda de segurança; o playbook diz isso e a ligação `aciona` aponta para `sec_orq_s0`.
 
 ### S8. Dados pessoais avaliados logo após a triagem
@@ -92,7 +92,9 @@ Notas e catálogo:
 - WHEN a triagem devolve `vulnerabilidade_confirmada` ou `ataque_em_andamento` e `dados_pessoais_no_alcance` é `sim` THE avaliação de dados pessoais SHALL começar logo, em paralelo à contenção e à correção, e não depois da correção em produção.
 - THE avaliação SHALL registrar a data da ciência, de onde conta o prazo legal, e ser atualizada no fim com o que a correção e os logs mostraram. A notificação (`sec_div_t2`) continua na divulgação, lendo a avaliação já pronta.
 - WHEN a exploração é ativa e o fluxo vira incidente THE incidente SHALL ter a mesma avaliação e o mesmo ramo de notificação, sem copiar a tarefa: os dois fluxos chamam a mesma raia.
-- THE texto SHALL falar em "lei de proteção de dados aplicável" e "autoridade de proteção de dados", sem fixar prazo em horas, com o jurídico como `consultado`.
+- THE texto SHALL falar em "lei de proteção de dados aplicável" e "autoridade de proteção de dados", sem fixar prazo em horas, com o jurídico como `consultado`. THE kit SHALL NOT afirmar "a lei exige" sem fonte primária com data (D11, D15); o que não tem fonte fica "não verificado".
+- THE jurisdição do projeto SHALL ser variável de contexto (`jurisdicao`, D12 e D14) que decide quais leis o texto cita. Dados pessoais não é variável do diagrama: é descoberto no refinamento (D14).
+- THE tarefas de privacidade SHALL ser do papel de privacidade (DPO) só quando o `porte` é média ou grande empresa; nos demais portes o engenheiro assume classificar o dado sensível, armazenar com proteção e garantir o apagamento (D15, D32). O insight de agente de privacidade não é parecer jurídico (D11); a decisão é da PM, com base em dados.
 
 ### S9. Categoria `seguranca_codigo` separada por função
 - THE catálogo SHALL ter uma categoria por função: análise estática de segurança (SAST), detecção de segredos (`deteccao_de_segredos`, já existe), dependências e resposta a CVE (`sca_resposta_cve`, já existe), cadeia de suprimentos e SBOM, teste dinâmico (DAST), varredura de infraestrutura como código, detecção em execução e firewall de aplicação web.
@@ -126,7 +128,7 @@ Notas e catálogo:
 | `aceite_de_risco` | artefato | `artefatos.yaml` |
 | `trata_dados_pessoais` | variável | `content/guide/catalogos/variaveis.yaml`, nasce em `feat_cls_t1` junto de `exige_seguranca_reforcada` |
 | `dados_pessoais_no_alcance` | variável | `variaveis.yaml`, nasce em `sec_tri_t2_st3` |
-| `sec_dpd` | raia "Avaliação de dados pessoais" | `content/guide/raias-comuns.yaml` como raia comum (`com_dpd`) ou em `seguranca.yaml`, ver decisão 2 |
+| `sec_privacidade` (nome provisório, antes `sec_dpd`) | raia "Avaliação de dados pessoais" | `content/guide/raias-comuns.yaml` como raia comum, com nome ligado a privacidade e não a DPO (D26; id sugerido `com_privacidade`, definido na spec), chamada por segurança e por incidente |
 | categorias de S9 | categoria | `content/pt-BR/tools/categories/` e `cf_*` em `ferramentas.yaml` |
 
 ### Feature
@@ -161,7 +163,7 @@ Notas e catálogo:
 - [ ] T4. Artefatos `modelo_de_ameacas`, `politica_de_prazos_de_correcao` e `aceite_de_risco`, e variáveis `trata_dados_pessoais` e `dados_pessoais_no_alcance`. Ler a fonte dos prazos e gravar com data, ou marcar "não verificado". _S2, S6, S7, S8_. Pronto: ids travados; os campos de cada artefato entregues à `artefatos-utilizaveis` para o modelo copiável.
 - [ ] T5. Feature: `feat_spc_t2_st5`, `feat_spc_t4_st7`, `trata_dados_pessoais` em `feat_cls_t1`, `porque` de `feat_lev_t3` e `feat_alo_t2_st2`, pergunta-chave do `pb_feat_spc_t4`. _S1, S2_. Pronto: painel da tarefa no navegador mostra a subtarefa com papel, técnica e artefato; `npm run guide:expected` com diff só nos nós tocados.
 - [ ] T6. Raias comuns: `com_set_t1_st2`, `com_set_t1_st4`, `com_exe_t1_st1`, `com_seg_t1`, `com_seg_t2_st4` e os três ramos de `com_seg_g1` com o fim novo e os retornos tratados nas demandas que chamam `com_seg`. _S2, S3, S6, S7_. Pronto: `npm run validate` sem retorno órfão; um exemplo de aceite de risco com validade no playbook.
-- [ ] T7. Segurança: `sec_tri_t2` com S5, raia de dados pessoais chamada após a triagem, `sec_div_t1` e `sec_div_g1` reescritos, `classificacao_de_risco` com os campos novos, `tec_cvss` sem o prazo fixo. _S5, S6, S8_. Pronto: o diagrama do fluxo mostra a avaliação antes da contenção; `npm run test:area` de fluxos verde.
+- [ ] T7. Segurança: `sec_tri_t2` com S5, raia de privacidade (`com_privacidade`, D26) chamada após a triagem, `sec_div_t1` e `sec_div_g1` reescritos, `classificacao_de_risco` com os campos novos, `tec_cvss` sem o prazo fixo. _S5, S6, S8_. Pronto: o diagrama do fluxo mostra a avaliação antes da contenção; `npm run test:area` de fluxos verde.
 - [ ] T8. Bug e incidente: ligações em `bug_orq_e6` e `inc_tri_t3_st1`, chamada de `com_seg` no bug, raia de dados pessoais e subtarefa de post-mortem no incidente. _S8, S10_. Pronto: `rg "demanda_destino: seguranca" content/guide/demandas` acha bug, chore e incidente; nenhum caminho de correção de bug chega à implantação sem passar por `com_seg`.
 - [ ] T9. Categorias: notas novas de S9, `seguranca_codigo` redefinida com redirecionamento, front matter das 18 ferramentas com fonte e data, `cf_*` novos e as 15 referências de `cf_seguranca_de_codigo` revistas. _S9_. Pronto: nenhuma subtarefa de DAST, CVSS ou menor privilégio aponta para `cf_seguranca_de_codigo`; `npm run smoke` sem link quebrado; a contagem por categoria no PR.
 - [ ] T10. Fechamento: `npm run validate`, `npm run test:area` das áreas tocadas, `npm run guide:expected` com o diff explicado no PR e a suíte completa antes do PR. _S11_. Pronto: CI verde e o gate `.appsec/` sem achado.
@@ -178,10 +180,15 @@ T5 a T8 dependem de T3 e T4. T9 é independente e pode ir em PR próprio. T6 mud
 
 ## Decisões para o dono
 
+Estado em 2026-12-05, segundo `docs/registros/decisoes-do-dono-2026-12-05.md`: as decisões 2, 3 e 4 estão decididas; as demais seguem abertas. O histórico das opções fica abaixo.
+
 1. Nível do padrão de verificação: básico para toda feature e intermediário com `exige_seguranca_reforcada` (proposta), ou só quando a feature expõe interface externa?
 2. Paralelo da avaliação de dados pessoais: (a) raia chamada logo após a triagem, com o paralelo explicado no playbook (proposta, sem mudar o esquema); ou (b) nó paralelo novo no esquema `flows.schema.json`, que vale para todos os fluxos e muda o renderizador. E a raia fica comum (`com_dpd`, chamada por segurança e incidente) ou em `seguranca.yaml` com o incidente chamando uma raia de outra demanda?
+   - **Decidido em 2026-12-05 (D26, com D11 e D15; lote D19 para a opção a):** raia comum, chamada por segurança e por incidente, com nome ligado a privacidade no lugar de `com_dpd`; id sugerido `com_privacidade`, definido na spec. Paralelo no playbook (opção a), sem nó novo no esquema. O papel de DPO só aparece quando o `porte` é média ou grande (D32).
 3. Aceite de risco: retorno novo `aprovado_com_risco_aceito` (explícito no diagrama, muda três demandas) ou `aprovado` com `aceite_de_risco` na saída (menos mudança, menos visível)?
+   - **Decidido em 2026-12-05 (lote D19, seção 3.3 do registro):** retorno explícito `aprovado_com_risco_aceito`.
 4. Quem aprova o aceite: `gerente_de_engenharia` (humano no catálogo) ou `stakeholder` como dono do risco de negócio? O papel `seguranca` recomenda e não aprova sozinho, porque a autonomia do agente é execução com review humano.
+   - **Decidido em 2026-12-05 (D25):** nenhuma das duas opções. Aprova o responsável pela demanda, o sponsor ou a PM; em empresa grande, com o acordo do time de segurança ou do jurídico. A segurança recomenda e não decide. A recomendação anterior do agente (gerente de engenharia aprova) foi superada.
 5. `seguranca_codigo`: vira a categoria de SAST (mesmo id, descrição nova) ou sai e redireciona para as novas? A proposta é manter o id como SAST, porque é o nome que as 18 ferramentas já ligam.
 6. Prazos de correção: o kit publica valores de partida com fonte (proposta) ou só a estrutura da tabela, deixando os números para o time?
 7. `chore` e `migracao` não chamam `com_seg` (atualização de dependência é chore típico). Entra nesta área ou fica registrado como dívida?
