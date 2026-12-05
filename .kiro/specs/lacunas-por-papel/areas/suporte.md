@@ -169,6 +169,7 @@ Estado em 2026-12-05, segundo `docs/registros/decisoes-do-dono-2026-12-05.md`: a
    - **Decidido em 2026-12-05 (D9):** opção (b). O dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. Fecha o conflito C3.
 3. **Onde fica a tabela "bug, incidente ou melhoria".** (a) Nota própria do tipo `abordagem` nos fundamentos. (b) Seção da página do papel suporte (`experiencia-por-papel`). **Recomendo (a):** é um conceito com link próprio que a página do papel pode apontar. Falta escolher a pasta: `fundamentals/product/` ou uma pasta nova para atendimento.
    - **Decidido em 2026-12-05 (lote D19, seção 3.3 do registro):** recomendação (a), nota própria. A escolha da pasta segue aberta, por não constar no registro.
+   - **Decidido em 2026-12-05 (D50): pasta `fundamentals/product/`.** Se o suporte ganhar mais fundamentos, a nota se move depois com `ids:lock`, pois o id é estável.
 4. **Atalho para o incidente no bug.** (a) Ligação `aciona` em `bug_rep_t1`, sem nó novo. (b) Gate novo em `bug_orq` antes da reprodução ("Muitos clientes relatam o mesmo agora?"). **Recomendo (a):** resolve o atraso sem mais um nó num fluxo que já é grande.
    - **Decidido em 2026-12-05 (lote D19):** recomendação (a), ligação `aciona` em `bug_rep_t1`.
 5. **Destinatário externo.** `destinatarios` só aceita papéis, e quem reportou não é papel. (a) Manter `[suporte]` como quem envia. (b) Criar um campo para público externo. **Recomendo (a)** nesta rodada e registrar a limitação em `docs/registros/dividas-tecnicas.md`.

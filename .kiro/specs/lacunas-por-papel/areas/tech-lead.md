@@ -125,10 +125,12 @@ TL-b vem antes de TL-c, TL-d, TL-f e TL-g. TL-h espera a `experiencia-por-papel`
   - C. Manter PM e tirar "Decidir hotfix" da descrição do papel.
   - Recomendação: B. A prioridade é do produto, mas o critério de hotfix (bloqueante, dados, segurança) é técnico, e quem aprova precisa entender o risco da mudança fora do ciclo.
 - **TL-2. Recomendação padrão como opinião do kit.** Em aberto. D28 mantém a opinião negativa do kit como visão, mas não decide este campo; não entrou no lote nem no registro.
+  - **Decidido em 2026-12-05 (D50): A, com a exigência de critério.** A `recomendacao_padrao` leva fonte e data, como todo selo (D28, D40), e nasce dentro da spec `recomendacao-e-selos`, não como campo solto do tech lead.
   - A. Campo `recomendacao_padrao` com uma opinião clara, como um radar de tecnologia faz, e o "quando não seguir" junto.
   - B. Sem opinião: só quando usar e quando evitar, como hoje.
   - Recomendação: A. A avaliação cobrou opinião clara, e quem está perdido precisa de um padrão para começar.
 - **TL-3. Critério de delegação no fluxo.** Em aberto, fora do levantamento do lote. Se virar o campo por subtarefa (opção B), a variação manual ou com IA de D17 mora na mesma subtarefa.
+  - **Decidido em 2026-12-05 (D50): A agora e B depois.** Só na técnica por enquanto. O campo por subtarefa volta depois de testar o critério na raia de execução da feature.
   - A. Só na técnica, aplicado na tarefa `com_set_t3` como hoje.
   - B. Também um campo opcional por subtarefa com a delegação sugerida (agente, híbrida, pessoa) e o porquê, mostrado no painel.
   - Recomendação: A agora e B depois de testar o critério na raia de execução da feature. Marcar 317 subtarefas antes de o critério ser validado gera retrabalho.

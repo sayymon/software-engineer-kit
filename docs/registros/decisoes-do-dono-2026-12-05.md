@@ -58,6 +58,7 @@ Regra deste registro: só entra como decidido o que o dono respondeu de forma ex
 | D47 | Pontos de função: descrever as técnicas de medição e estimativa (COCOMO, IFPUG, PERT e outras) conforme o artigo da UDS, usar o PDF MetricViews da IFPUG como fonte, e considerar uma skill futura de estimativa e acurácia. Atendido em `tecnicas.md`; E1 a E7 seguem abertas | `estimativa-por-pontos-de-funcao` (`tecnicas.md`) |
 | D48 | Pontos de função: entrada manual agora e derivada do contrato de dados depois (E1 C); resultado em faixa de mínimo a máximo, com nível de confiança como evolução (E2 B com C) | `estimativa-por-pontos-de-funcao` (E1 e E2) |
 | D49 | Pontos de função: dinheiro só com preço e produtividade verificados (E3 B); nome público "análise de pontos de função" (E6); estimativa relativa convive como alternativa (E7 A) | `estimativa-por-pontos-de-funcao` (E3, E6 e E7) |
+| D50 | Pendências do registro: TL-2 recomendação padrão como campo, com critério verificável e dentro de `recomendacao-e-selos` (A); TL-3 delegação só na técnica agora e por subtarefa depois (A); PM Q4 ferramentas de produto na área do PM (A); nota "bug, incidente ou pedido de melhoria" em `fundamentals/product/` (A) | `lacunas-por-papel` (tech-lead, pm, suporte), `recomendacao-e-selos` |
 | D13 | Escopo: o agente que executa o guia continua fora, como produto futuro. Entra agora uma tool no servidor MCP que guia as demandas pelos fluxos | `servidor-mcp`, `.kiro/steering/product.md` (rever o "fora do escopo") |
 
 ## 2. Direções do dono (ideia dada, escolha de formato ainda aberta)
@@ -152,7 +153,7 @@ Estado da triagem das 57 decisões abertas (levantamento em `lote-de-decisoes-pe
 
 Os 17 itens aceitos como direção (rastreabilidade, conforme o levantamento): sessão editorial 1 e 2; referências 1; glossário 1, 2, 4 e 5; iniciante IN-3 e IN-4; arquitetura AQ3; IA-1 e IA-2; escala E-4; experiência 1, 2, 6 e 7.
 
-Em aberto que as atualizações das specs revelaram e que o registro não decide: Tech Lead TL-2 (recomendação padrão como opinião do kit) e TL-3 (critério de delegação no fluxo), que não estavam no levantamento; PM Q4 (ferramentas de produto nesta área ou em `expandir-catalogo-ferramentas`), sem recomendação escrita; e o resíduo da decisão 3 de Suporte (pasta da nota "bug, incidente ou melhoria"). Os arquivos `pm.md`, `escala.md` e `qa.md` não têm a linha `Estado:` padrão, situação anterior a esta reunião.
+Resolvidos em D50 (TL-2, TL-3, PM Q4 e o resíduo da decisão 3 de Suporte). Texto original, mantido como histórico: Em aberto que as atualizações das specs revelaram e que o registro não decide: Tech Lead TL-2 (recomendação padrão como opinião do kit) e TL-3 (critério de delegação no fluxo), que não estavam no levantamento; PM Q4 (ferramentas de produto nesta área ou em `expandir-catalogo-ferramentas`), sem recomendação escrita; e o resíduo da decisão 3 de Suporte (pasta da nota "bug, incidente ou melhoria"). Os arquivos `pm.md`, `escala.md` e `qa.md` não têm a linha `Estado:` padrão, situação anterior a esta reunião.
 
 ## 4.1 Impacto das decisões por frente
 
