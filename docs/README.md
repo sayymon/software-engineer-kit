@@ -42,3 +42,4 @@ Organizada pelo que você quer fazer. Para rodar o projeto e mexer no conteúdo,
 | [reviews/](registros/reviews/) | Revisões de propostas feitas com o dono |
 | [spikes/](registros/spikes/) | Medições de desempenho e os dados brutos |
 | [decisor-conflito.md](registros/decisor-conflito.md) | Histórico da unificação do Decisor |
+| [marcos/](registros/marcos/) | Marcos da cronologia do kit, como a PI Planning simulada com os agentes por papel |

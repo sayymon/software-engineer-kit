@@ -12,14 +12,27 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (4)
+## Rascunho (17)
 
 | Spec | Detalhe |
 |---|---|
+| [artefatos-utilizaveis](artefatos-utilizaveis/) | Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 2 e direção 4 do dono). |
+| [correcoes-da-avaliacao](correcoes-da-avaliacao/) |  |
+| [criterios-de-recomendacao](criterios-de-recomendacao/) |  |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
+| [estimativa-por-pontos-de-funcao](estimativa-por-pontos-de-funcao/) |  |
+| [experiencia-por-papel](experiencia-por-papel/) |  |
+| [glossario-de-engenharia](glossario-de-engenharia/) |  |
+| [guia-juridico](guia-juridico/) |  |
+| [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
+| [precos-revisao-dos-mecanismos](precos-revisao-dos-mecanismos/) |  |
+| [recomendacao-e-selos](recomendacao-e-selos/) |  |
+| [referencias-e-concorrentes](referencias-e-concorrentes/) |  |
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
+| [renomeacao-software-engineering-kit](renomeacao-software-engineering-kit/) |  |
 | [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
+| [sessao-editorial](sessao-editorial/) |  |
 
 ## Pausada (2)
 
