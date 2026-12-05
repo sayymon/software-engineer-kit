@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: rascunho em 2026-12-02, junta o plano P0 com o mapa P1.
+Estado: concluída em 2026-12-05 (PR #70). Junta o plano P0 com o mapa P1; Lotes B e C aceitos pelo dono depois da entrega. As referências `tabela:` restantes seguem na dívida DT-27.
 
 ## Medição de 2026-12-02
 
