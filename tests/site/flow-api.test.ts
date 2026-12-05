@@ -59,6 +59,14 @@ describe('api/flows/feature.json', () => {
     expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: [] } });
   });
 
+  it('a mentoring gate needs both people: one decides and the other approves (mentoria, plan and goal gates)', () => {
+    const mentoria = flowJson(ctx, index.byId.get('mentoria')!);
+    const plano = mentoria.nos.find((n) => n.id === 'men_pla_g1')!;
+    expect(plano.raci).toMatchObject({ R: ['mentor'], A: ['mentorado'] });
+    const meta = mentoria.nos.find((n) => n.id === 'men_dia_g1')!;
+    expect(meta.raci).toMatchObject({ R: ['mentorado'], A: ['mentor'] });
+  });
+
   it('lists inputs and outputs as references and traces producers and consumers', () => {
     const t1 = json.nos.find((n) => n.id === 'feat_ent_t1')!;
     expect(t1.saidas[0]).toMatchObject({ id: 'registro_da_necessidade', tipo: 'artefato' });

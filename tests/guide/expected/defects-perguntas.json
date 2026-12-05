@@ -48,7 +48,7 @@
    "item_id": "playbook_orfao_plantado",
    "message": "o playbook 'playbook_orfao_plantado' não é usado por nenhum nó; funda o conteúdo no playbook do nó correspondente e remova",
    "nivel": "aviso",
-   "path": "playbooks[691]"
+   "path": "playbooks[731]"
   }
  ],
  "PLAYBOOK_SEM_NO: nó deixa de usar o playbook": [
@@ -8257,6 +8257,321 @@
    "message": "'apr_ret_g1' referencia id inexistente 'stakeholder' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[686].consultado[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t1_st1",
+   "message": "'men_com_t1_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[701].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t1_st1",
+   "message": "'men_com_t1_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[701].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t1_st2",
+   "message": "'men_com_t1_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[701].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t1_st2",
+   "message": "'men_com_t1_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[701].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t2_st1",
+   "message": "'men_com_t2_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[702].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t2_st1",
+   "message": "'men_com_t2_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[702].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_t2_st2",
+   "message": "'men_com_t2_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[702].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_g1",
+   "message": "'men_com_g1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[703].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_com_g1",
+   "message": "'men_com_g1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[703].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t1_st1",
+   "message": "'men_dia_t1_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[707].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t1_st1",
+   "message": "'men_dia_t1_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[707].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t1_st2",
+   "message": "'men_dia_t1_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[707].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t1_st2",
+   "message": "'men_dia_t1_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[707].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t2_st1",
+   "message": "'men_dia_t2_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[708].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t2_st1",
+   "message": "'men_dia_t2_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[708].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t2_st2",
+   "message": "'men_dia_t2_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[708].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_t2_st2",
+   "message": "'men_dia_t2_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[708].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_g1",
+   "message": "'men_dia_g1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[709].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_dia_g1",
+   "message": "'men_dia_g1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[709].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t1_st1",
+   "message": "'men_pla_t1_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[713].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t1_st1",
+   "message": "'men_pla_t1_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[713].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t1_st2",
+   "message": "'men_pla_t1_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[713].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t1_st2",
+   "message": "'men_pla_t1_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[713].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t2_st1",
+   "message": "'men_pla_t2_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[714].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t2_st1",
+   "message": "'men_pla_t2_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[714].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_t2_st2",
+   "message": "'men_pla_t2_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[714].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_g1",
+   "message": "'men_pla_g1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[715].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_pla_g1",
+   "message": "'men_pla_g1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[715].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t1_st1",
+   "message": "'men_aco_t1_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[719].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t1_st1",
+   "message": "'men_aco_t1_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[719].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t1_st2",
+   "message": "'men_aco_t1_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[719].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t2_st1",
+   "message": "'men_aco_t2_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[720].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t2_st2",
+   "message": "'men_aco_t2_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[720].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_t2_st2",
+   "message": "'men_aco_t2_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[720].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_g1",
+   "message": "'men_aco_g1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[721].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_aco_g1",
+   "message": "'men_aco_g1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[721].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t1_st1",
+   "message": "'men_enc_t1_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[725].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t1_st1",
+   "message": "'men_enc_t1_st1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[725].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t1_st2",
+   "message": "'men_enc_t1_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[725].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t1_st2",
+   "message": "'men_enc_t1_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[725].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t2_st1",
+   "message": "'men_enc_t2_st1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[726].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t2_st2",
+   "message": "'men_enc_t2_st2' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[726].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_t2_st2",
+   "message": "'men_enc_t2_st2' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[726].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_g1",
+   "message": "'men_enc_g1' referencia id inexistente 'mentor' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[727].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "men_enc_g1",
+   "message": "'men_enc_g1' referencia id inexistente 'mentorado' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[727].aprova"
   },
   {
    "code": "REF_QUEBRADA",

@@ -71,7 +71,7 @@ npm run skills:restore # restaura as versões fixadas no skills-lock.json
 
 ## Agentes por papel
 
-Cada papel de `papeis` em `content/guide/catalogos/papeis.yaml` com `atuacao_de_agente` diferente de `nao` tem um agente. Stakeholder, times dependentes e gerente de engenharia seguem humanos.
+Cada papel de `papeis` em `content/guide/catalogos/papeis.yaml` com `atuacao_de_agente` diferente de `nao` tem um agente. Stakeholder, times dependentes, gerente de engenharia e pessoa mentorada seguem humanos.
 
 | Papel | Agente | Autonomia | MCPs |
 |---|---|---|---|
@@ -88,6 +88,7 @@ Cada papel de `papeis` em `content/guide/catalogos/papeis.yaml` com `atuacao_de_
 | DevOps | `devops` | execução | github, context7 |
 | Engenharia de IA | `engenheiro-de-ia` | execução | context7, github |
 | RTE | `rte` | apoio | github |
+| Mentor | `mentor` | apoio | nenhum |
 
 - **apoio**: somente leitura. Propõe, a pessoa decide e aplica.
 - **execução**: edita arquivos e roda comandos (pede confirmação no OpenCode). O resultado passa por review humano.

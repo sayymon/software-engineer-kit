@@ -501,6 +501,74 @@ tecnicas:
     resultado_esperado: Lista dos pontos que confundem, das perguntas prováveis e do tempo real de cada parte, com os ajustes decididos.
     status: rascunho
     publico: false
+  - id: tec_modelo_grow
+    nome: Modelo GROW
+    descricao: Conduz uma conversa de desenvolvimento em quatro passos, objetivo, realidade, opções e próxima ação, para que a própria pessoa chegue ao que vai fazer.
+    quando_usar:
+    - Encontro de mentoria ou de acompanhamento em que a pessoa traz um problema ou uma meta
+    - Conversa que costuma terminar sem uma ação clara
+    quando_evitar:
+    - Situação urgente em que a pessoa precisa de uma resposta direta, não de perguntas
+    exemplo: "Objetivo: liderar o desenho de um serviço novo. Realidade: nunca escreveu um documento de desenho. Opções: copiar a estrutura de um documento do time, pedir para revisar o de um colega, propor um desenho pequeno. Próxima ação: escrever o rascunho até quinta e pedir revisão."
+    como_aplicar:
+    - Peça que a pessoa diga o objetivo da conversa em uma frase
+    - Pergunte o que já aconteceu e com quais evidências, antes de opinar
+    - Levante pelo menos três opções antes de escolher
+    - Termine com uma ação, um prazo e como vocês vão saber que ela aconteceu
+    resultado_esperado: Uma próxima ação com prazo, escolhida pela própria pessoa, e o registro do que a sustentou.
+    status: rascunho
+    publico: false
+  - id: tec_metas_smart
+    nome: Metas SMART
+    descricao: Escreve uma meta específica, mensurável, alcançável, relevante e com prazo, para que as duas partes saibam quando ela foi atingida.
+    quando_usar:
+    - Definir a meta de uma mentoria, de um plano de desenvolvimento ou de um ciclo de avaliação
+    - Meta que hoje é um desejo vago, como "crescer na carreira"
+    quando_evitar:
+    - Exploração aberta em que ainda não se sabe o que medir; comece por um prazo curto de descoberta
+    exemplo: "Em seis meses, conduzir sozinha o desenho de dois serviços do time, com o documento aprovado na revisão de arquitetura, como evidência para a promoção a sênior."
+    como_aplicar:
+    - Troque o desejo por um resultado observável
+    - Diga a evidência que mostra que a meta foi atingida
+    - Confira se a meta cabe no tempo e no contexto da pessoa
+    - Ligue a meta a algo que importa para a pessoa, como o cargo ou a competência de destino
+    resultado_esperado: Meta escrita em uma frase, com evidência de sucesso e prazo, aceita pelas duas partes.
+    status: rascunho
+    publico: false
+  - id: tec_feedback_sbi
+    nome: Feedback situação, comportamento e impacto
+    descricao: Dá feedback descrevendo uma situação concreta, o comportamento observado e o impacto que ele teve, sem julgar a pessoa.
+    quando_usar:
+    - Feedback de mentoria, de liderança ou entre colegas sobre algo que aconteceu
+    - Feedback positivo que precisa ser repetível, não só um elogio
+    quando_evitar:
+    - Assunto que pede escalada ou registro formal, como assédio ou violação de política
+    exemplo: "Na revisão de ontem (situação), você explicou o trade-off de cache antes de mostrar o código (comportamento), e o time aprovou sem voltar ao assunto (impacto)."
+    como_aplicar:
+    - Escolha uma situação recente e específica, com hora e lugar
+    - Descreva o que a pessoa fez ou disse, sem adjetivos sobre ela
+    - Diga o impacto que você viu no trabalho ou nas pessoas
+    - Pergunte como a pessoa viu a situação antes de sugerir mudança
+    resultado_esperado: A pessoa entende o que repetir ou mudar, por quê, e a conversa termina com uma combinação concreta.
+    status: rascunho
+    publico: false
+  - id: tec_pratica_deliberada
+    nome: Prática deliberada
+    descricao: Desenvolve uma habilidade com prática curta e focada no ponto fraco, com feedback logo depois de cada tentativa, em vez de repetir o que já se sabe fazer.
+    quando_usar:
+    - Plano de desenvolvimento que precisa sair da leitura e virar habilidade
+    - Competência que a pessoa entende na teoria e não consegue aplicar sob pressão
+    quando_evitar:
+    - Primeiro contato com um assunto, quando ainda falta o básico para praticar
+    exemplo: "Para melhorar a revisão de código, revisar duas mudanças por semana com dez minutos de limite e comparar os comentários com os da revisão do mentor."
+    como_aplicar:
+    - Isole a parte da habilidade que mais falha
+    - Defina uma prática curta, repetível e com critério de acerto
+    - Busque feedback logo após cada tentativa
+    - Aumente a dificuldade quando o acerto ficar fácil
+    resultado_esperado: Evolução visível na parte praticada, com as tentativas e o feedback registrados.
+    status: rascunho
+    publico: false
   - id: tec_prompt_engineering
     nome: Prompt engineering
     descricao: Escrever instruções, contexto e exemplos para que o modelo ou o agente produza a saída esperada de forma estável.
