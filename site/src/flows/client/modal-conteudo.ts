@@ -210,9 +210,9 @@ function conteudoDoGateway(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no
 }
 
 /**
- * Who decides and approves the gateway in each work context (spec novas-demandas, R2.3): one line per context, with its
- * roles and the example of how the decision happens there. The flow has no branch per context, so this is the only place
- * the difference shows.
+ * Who decides and approves the gateway under each context condition (spec novas-demandas, R2.3; owner decision D14): one line
+ * per condition, with its roles and the example of how the decision happens there. The flow has no branch per context, so this
+ * is the only place the difference shows.
  */
 function porContexto(doc: Document, ctx: ContextoDoModal, f: FluxoJson, api: NoApi | undefined): HTMLElement | undefined {
   const itens = api?.porContexto ?? [];
@@ -221,10 +221,10 @@ function porContexto(doc: Document, ctx: ContextoDoModal, f: FluxoJson, api: NoA
     ids.length ? [` · ${rotulo} `, ...ids.flatMap((id, i) => [...(i ? [', '] : []), botaoItem(doc, ctx, 'papel', id, nomeDoPapel(f, id))])] : [];
   const linhas = itens.map((pc) => {
     const linha = el(doc, 'span', 'flow-modal__contexto');
-    linha.dataset.contexto = pc.contexto;
+    linha.dataset.variaveis = pc.variaveis.join(' ');
     const apoio = pc.raci.R.filter((id) => id !== pc.decide);
     linha.append(
-      el(doc, 'strong', undefined, pc.nome),
+      el(doc, 'strong', undefined, limpar(pc.quando)),
       ...papeis(ctx.t('flow.modal.por_contexto.decide'), pc.decide ? [pc.decide] : []),
       ...papeis(ctx.t('flow.modal.por_contexto.aprova'), pc.raci.A),
       ...papeis(ctx.t('flow.modal.por_contexto.apoio'), apoio),

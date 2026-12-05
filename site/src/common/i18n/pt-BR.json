@@ -486,7 +486,7 @@
   "flow.modal.saidas_condicao": "Saídas possíveis",
   "flow.modal.sem_condicao": "sem condição",
   "flow.modal.decide": "Quem decide",
-  "flow.modal.por_contexto": "Por contexto de atuação",
+  "flow.modal.por_contexto": "Por contexto",
   "flow.modal.por_contexto.decide": "decide",
   "flow.modal.por_contexto.aprova": "aprova",
   "flow.modal.por_contexto.apoio": "apoio",

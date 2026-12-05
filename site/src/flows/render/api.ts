@@ -58,17 +58,21 @@ function raciDe(item: Record<string, unknown>): LetrasRaci {
   };
 }
 
-/** A gateway's RACI per work context (spec novas-demandas, R2.3); absent when the gateway does not vary by context. */
-function porContextoDe(no: Record<string, unknown>): { porContexto?: NonNullable<NoApi['porContexto']> } {
-  const itens = doGuia(no.por_contexto).filter((pc) => typeof pc.contexto === 'string');
+/**
+ * A gateway's RACI per context condition (spec novas-demandas, R2.3; owner decision D14); absent when the gateway does not
+ * vary. `legivel` turns the condition into the text people read (variable names instead of ids).
+ */
+function porContextoDe(no: Record<string, unknown>, legivel: (texto: string) => string): { porContexto?: NonNullable<NoApi['porContexto']> } {
+  const itens = doGuia(no.por_contexto).filter((pc) => isMap(pc.quando));
   if (!itens.length) return {};
   return {
     porContexto: itens.map((pc) => {
       const efetivo = raciDoContexto(no, pc) as Record<string, unknown>;
-      const contexto = String(pc.contexto);
+      const quando = pc.quando as Record<string, unknown>;
+      const termos = doGuia([...(Array.isArray(quando.todos) ? quando.todos : []), ...(Array.isArray(quando.algum) ? quando.algum : [])]);
       return {
-        contexto,
-        nome: contexto.replace(/_/g, ' '),
+        quando: legivel(descreverCondicao(quando)),
+        variaveis: uniq(termos.map((t) => t.var).filter((v): v is string => typeof v === 'string')),
         raci: raciDe(efetivo),
         ...(typeof efetivo.papel === 'string' && efetivo.papel ? { decide: efetivo.papel } : {}),
         ...(typeof pc.exemplo === 'string' && pc.exemplo ? { exemplo: pc.exemplo } : {}),
@@ -186,7 +190,7 @@ function dadosDoFluxo(
       subtarefas,
       ...(no.sem_ferramenta === true ? { semFerramenta: true } : {}),
       ...diagramaDe(no),
-      ...porContextoDe(no),
+      ...porContextoDe(no, condicaoLegivel),
     };
   });
   // Roles that only take part in one work context still need a name on the page.

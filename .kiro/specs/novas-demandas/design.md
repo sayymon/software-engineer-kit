@@ -6,8 +6,8 @@
 |---|---|---|
 | D1 | Três demandas novas (`apresentacao`, `mentoria`, `proposta`) e nenhuma demanda por contexto de atuação | As três têm entrada, saída, artefatos e gates próprios; freelance, startup e consultoria repetiriam os 12 fluxos |
 | D2 | Ordem de entrega: `proposta`, `apresentacao`, cargo (conceito), `mentoria`, `projeto`, `programa`, uma por PR | `proposta` fecha a ponta de quem vende; o cargo vem antes da `mentoria` porque ela usa mentor e mentorado; projeto e programa dependem da hierarquia e chamam todas as outras |
-| D3 | Contexto de atuação vira variável do guia (`contexto_de_atuacao`: `empresa_de_produto`, `startup`, `consultoria`, `freelance`), lida por gates, e não ramo por contexto | Uma nota, um tipo; o contexto muda quem decide, não as etapas |
-| D4 | `contexto_de_atuacao` convive com `modelo_de_trabalho`: o primeiro diz quem atua e quem paga, o segundo diz como o time se organiza | Evita estender o enum atual com valores que não são modelo de time |
+| D3 | Contexto vira dado lido pelos gates, e não ramo: as variáveis de contexto do fluxo da D14 (`porte`, `ponto_de_partida`, `jurisdicao`, `estrutura_do_time`) mais `relacao_com_cliente` | Uma nota, um tipo; o contexto muda quem decide, não as etapas |
+| D4 | As variáveis de contexto convivem com `modelo_de_trabalho` por enquanto; a sobreposição com `estrutura_do_time` foi levada à sessão de arquitetura | Evita estender o enum atual com valores que não são modelo de time |
 | D5 | Criar os papéis `mentor` e `mentorado` (`atuacao_de_agente: apoio`). Decidido pelo dono em 2026-12-04 | Mentor é papel, não cargo: vários cargos podem exercê-lo |
 | D9 | Cargo é um catálogo próprio (`cargos.yaml`): `id`, `nome`, `descricao`, `papeis` (lista de ids de papel) e trilha. Não entra no RACI e o papel não aponta para ele | Dono: "o cargo não aparece na RACI, só o papel". Evita acoplar o RACI a nomes que mudam por empresa |
 | D10 | Cargos genéricos por trilha e senioridade (por exemplo, engenheiro júnior, pleno, sênior, staff, gerente), sem a nomenclatura de empresa | Regra de conteúdo agnóstico |
@@ -29,7 +29,7 @@ Objetivo: transformar um pedido de cliente em escopo, estimativa e preço acorda
 | Preço e condições | Escolher o modelo de preço e as condições; montar a proposta | Preço cobre custo, risco e margem? (aprova a pessoa que responde pelo negócio) | `modelo_de_preco`, `proposta_comercial` |
 | Acordo | Apresentar, negociar e fechar; registrar o acordo | O cliente aceitou o escopo, o preço e as condições? | `acordo_fechado` |
 
-Ligações: `acordo_fechado` pode abrir uma `feature` (o trabalho vendido); retorno "recusada" e "adiada" encerram com motivo registrado. `contexto_de_atuacao` decide quem aprova o preço (a própria pessoa no freelance, a liderança na consultoria).
+Ligações: `acordo_fechado` pode abrir uma `feature` (o trabalho vendido); retorno "recusada" e "adiada" encerram com motivo registrado. `estrutura_do_time` e `relacao_com_cliente` decidem quem aprova o preço (a própria pessoa no freelance, a liderança na consultoria).
 
 ### `apresentacao` (de um projeto ou de uma tecnologia)
 Objetivo: fazer um público específico entender e decidir algo (apoiar, adotar, aprender) a partir de uma fala ou demonstração.
@@ -86,42 +86,60 @@ Demandas candidatas que o projeto e o programa precisam acionar e hoje não exis
 
 O cargo descreve pessoas e jornadas (destino de `jornada_staff`, por exemplo). Não aparece no RACI.
 
-## Contextos de atuação (a variável)
+## Variáveis de contexto do fluxo (decisão D14 do dono, 2026-12-05)
 
-| Valor | Quem acumula papéis | Quem aprova | Cliente pagante | Processo que cabe |
-|---|---|---|---|---|
-| `empresa_de_produto` | cada papel por pessoa ou time | gate de cada demanda | não (usuário final) | o do guia, completo |
-| `startup` | poucas pessoas com vários papéis | fundador ou tech lead | usuário e investidor | enxuto, com gates de risco e de caixa |
-| `consultoria` | time do cliente e time da consultoria | gerente do projeto e o cliente | sim | completo, com a `proposta` na frente |
-| `freelance` | uma pessoa acumula PM, dev, QA e suporte | a própria pessoa e o cliente | sim | mínimo, mas com a `proposta` e o aceite do cliente |
+A primeira versão desta seção propunha uma variável só, `contexto_de_atuacao` (`empresa_de_produto`, `startup`, `consultoria`, `freelance`). Na mesma data, a reunião de planejamento da avaliação por papel (registro `docs/registros/decisoes-do-dono-2026-12-05.md`, na worktree de arquitetura) fechou a D14: as variáveis de contexto do fluxo são `porte`, `ponto_de_partida`, `jurisdicao` e `estrutura_do_time`. A `contexto_de_atuacao` misturava essas dimensões e saiu antes do merge. O dono acrescentou `relacao_com_cliente`, porque nenhuma das quatro diz quem contrata e aprova.
 
-Efeito esperado: nos gates de aprovação de escopo e de entrega, o `exemplo` e o `apoio` mudam com a variável; a variável não cria ramo novo.
+| Variável | Valores | O que muda | Decisão |
+|---|---|---|---|
+| `porte` | `freelance`, `startup`, `pequena`, `media`, `grande` | rigor, técnicas e ferramentas por tamanho; piso de segurança vale em todos | D3 |
+| `ponto_de_partida` | `projeto_novo` (greenfield), `projeto_existente` (brownfield) | busca de reuso, engenharia reversa, testes de caracterização | D14, dono em 2026-12-05 |
+| `jurisdicao` | texto (países ou blocos) | leis que se aplicam; pede fonte primária, nunca "a lei exige" sem fonte | D12, D15 |
+| `estrutura_do_time` | `uma_pessoa`, `papeis_acumulados`, `papel_por_pessoa`, `pessoas_com_agentes`, `agentes_com_revisao` | quem acumula papéis e onde agentes executam com revisão humana | D7, R2, dono em 2026-12-05 |
+| `relacao_com_cliente` | `produto_proprio`, `cliente_contratante` | quem aprova escopo e entrega; a `proposta` vem antes quando há contrato | dono em 2026-12-05 |
+
+Freelance, startup e consultoria são combinações, não valores: freelance é `porte: freelance`, `estrutura_do_time: uma_pessoa`, `relacao_com_cliente: cliente_contratante`; consultoria é `relacao_com_cliente: cliente_contratante` com o porte da consultoria. As variáveis levam `contexto: true` no catálogo e nascem no refinamento: a subtarefa `feat_ent_t1_st2` as registra. A `jurisdicao` ainda não varia nenhum gate: a pesquisa jurídica (D12) está aberta.
+
+Efeito esperado: nos gates de aprovação de escopo e de entrega, o RACI e o exemplo mudam com o contexto; o contexto não cria ramo novo (D4: a condição vive nos dados, o texto do kit não vira "se for freelance").
 
 ### Mecanismo: `por_contexto` no gateway (tarefa 3, opção B escolhida pelo dono em 2026-12-05)
 
-Os gateways não tinham como variar por valor de variável (só os artefatos têm `variantes`). A opção A (só texto na `condicao` e no playbook) deixaria o site com um RACI único e esconderia justamente o que muda entre os contextos: quem aprova. O dono escolheu a opção B, um campo novo no gateway:
+Os gateways não tinham como variar por contexto (só os artefatos têm `variantes`). A opção A (só texto na `condicao` e no playbook) deixaria o site com um RACI único e esconderia o que muda: quem aprova. O dono escolheu a opção B, um campo novo no gateway, cujo `quando` usa o mesmo formato de condição das subtarefas:
 
 ```yaml
+entradas: [..., estrutura_do_time, relacao_com_cliente]
+papel: qa
+aprova: pm
 por_contexto:
-- contexto: freelance        # valor de contexto_de_atuacao
+- quando: {todos: [{var: estrutura_do_time, em: [uma_pessoa, papeis_acumulados]}]}
   papel: dev                 # opcional; campo omitido herda o do gateway
+  exemplo: "Sem QA dedicado, quem desenvolveu roda os testes integrados e demonstra a feature."
+- quando: {todos: [{var: relacao_com_cliente, igual: cliente_contratante}]}
   aprova: stakeholder
-  apoio: []
-  exemplo: "Quem desenvolveu roda os testes integrados e demonstra; o cliente aprova a entrega."
+  apoio: [pm]
+  exemplo: "O cliente aprova a entrega no termo de aceite previsto no contrato."
 ```
 
-- Schema: `$defs/PorContexto` em `schema/flows.schema.json` (campos `contexto`, `papel`, `aprova`, `apoio`, `consultado`, `exemplo`).
-- Validação (erro): `CONTEXTO_FORA_DE_GATEWAY`, `CONTEXTO_SEM_ENTRADA` (o gateway precisa ler `contexto_de_atuacao` nas `entradas`), `CONTEXTO_DESCONHECIDO`, `CONTEXTO_DUPLICADO` e `REF_QUEBRADA` para papel inexistente. Aviso: `RACI_CONFLITO` e `APROVA_REDUNDANTE` sobre o RACI efetivo de cada contexto.
-- API: `nos[].porContexto` com o RACI efetivo, quem decide e o exemplo de cada contexto.
-- Site: seção "Por contexto de atuação" no painel do gateway.
-- Primeiros gates: `feat_ent_g2` (aprovação de escopo) e `com_hml_g2` (aprovação da entrega, nas raias comuns). O stakeholder passa a cobrir o cliente que contrata, em consultoria e freelance.
-- A `proposta` (tarefa 4) e a hierarquia (tarefa 8) reusam o mesmo campo.
+Se mais de um item vale ao mesmo tempo (freelance com cliente), os de baixo sobrescrevem os campos dos de cima.
+
+- Schema: `$defs/PorContexto` (`quando` obrigatório, `papel`, `aprova`, `apoio`, `consultado`, `exemplo`) e `contexto` na variável.
+- Validação (erro): `CONTEXTO_FORA_DE_GATEWAY`, `CONTEXTO_VARIAVEL_NAO_CONTEXTUAL` (o `quando` só lê variável com `contexto: true`), `CONTEXTO_SEM_ENTRADA` (o gateway lê nas `entradas` cada variável do `quando`), `CONTEXTO_DUPLICADO`, `CONDICAO_INVALIDA` (o validador de condições de sempre) e `REF_QUEBRADA` para papel inexistente. Aviso: `RACI_CONFLITO` e `APROVA_REDUNDANTE` sobre o RACI efetivo de cada item.
+- API: `nos[].porContexto` com a condição em texto, as variáveis lidas (para o filtro por contexto da D4), o RACI efetivo, quem decide e o exemplo.
+- Site: seção "Por contexto" no painel do gateway.
+- Primeiros gates: `feat_ent_g2` (escopo) e `com_hml_g2` (entrega, nas raias comuns). O stakeholder passa a cobrir o cliente que contrata.
+- A `proposta` (tarefa 4), a D10 (comunicado do incidente no freelance) e a hierarquia (tarefa 8) reusam o mesmo campo.
+
+### Pontos levados à sessão de arquitetura
+
+- O atributo `porte` de ferramentas e casos de uso (cerca de 650 notas) usa `pessoa-fisica`, `pequena`, `media` e `grande`, sem `freelance` nem `startup` e com hífen. O filtro da D4 precisa de um vocabulário só.
+- `modelo_de_trabalho` (`produto_com_pm`, `squad_de_projeto`, ...) se sobrepõe em parte a `estrutura_do_time`.
+- A variável antiga `estrutura_time` do incidente (modelo de plantão) passou a se chamar "Modelo de plantão" na exibição, para não repetir o nome.
 
 ## Riscos
 - Papéis novos (D5) e o catálogo de cargos mudam `papeis.yaml`, a API e o schema. Mitigação: cargo em PR próprio, antes da `mentoria`.
 - Hierarquia demanda, projeto e programa (D12) é mudança de modelo. Mitigação: decidir o schema numa spec de implementação antes de escrever `projeto` e `programa`.
 - Conteúdo de proposta e de mentoria depende de contexto local (moeda, contrato, lei). Mitigação: D8, exemplo local e regra agnóstica.
-- A variável `contexto_de_atuacao` pode inflar os gates. Mitigação: só os gates de aprovação e de entrega a leem, e a ligação entra por tabela aprovada.
+- As variáveis de contexto podem inflar os gates. Mitigação: só os gates de aprovação e de entrega as leem, cada `por_contexto` declara as variáveis nas `entradas`, e a ligação entra por tabela aprovada.
 - Duplicar o que já existe: a proposta se parece com o lado oposto de `com_dcs` e `com_frn`. Mitigação: reaproveitar artefatos de custo e de risco já existentes e checar a ligação no relatório de artefatos.
 
 ## Tabela de gates de `projeto` e `programa` (aprovada em 2026-12-05)

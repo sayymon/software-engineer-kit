@@ -84,7 +84,8 @@ test.describe('conteúdo por tipo de Nó', () => {
     await expect(perguntas).toHaveCount(5);
     await expect(perguntas.first()).toContainText('É necessidade de usuário, oportunidade de negócio');
     await expect(perguntas.nth(1)).toContainText('Qual time vai atender');
-    await expect(secao(page, 'saidas').locator('li')).toHaveCount(6);
+    // Six outputs of its own plus the five context variables of the flow (owner decision D14).
+    await expect(secao(page, 'saidas').locator('li')).toHaveCount(11);
     await expect(secao(page, 'saidas').locator('[data-tipo-dado="artefato"]').first()).toContainText('artefato');
     await expect(secao(page, 'saidas').locator('[data-tipo-dado="variavel"]').first()).toContainText('variável');
     await expect(dialogo(page).locator('button[data-flow-item="tecnica"]').first()).toBeVisible();
@@ -107,16 +108,15 @@ test.describe('conteúdo por tipo de Nó', () => {
     await expect(secao(page, 'decide').locator('button')).toHaveText('Arquiteto de Software');
   });
 
-  test('[novas-demandas R2.3] gateway que varia por contexto de atuação mostra quem decide e aprova em cada um', async ({ page }) => {
+  test('[novas-demandas R2.3] gateway que varia por contexto mostra quem decide e aprova em cada condição', async ({ page }) => {
     await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
     await clicarNo(page, 'feat_ent_g2');
     const linhas = secao(page, 'por-contexto').locator('.flow-modal__contexto');
-    await expect(linhas).toHaveCount(4);
-    const startup = secao(page, 'por-contexto').locator('[data-contexto="startup"]');
-    await expect(startup).toContainText('startup');
-    await expect(startup.locator('button[data-id="tech_lead"]')).toBeVisible();
-    await expect(startup.locator('button[data-id="stakeholder"]')).toBeVisible();
-    await expect(secao(page, 'por-contexto').locator('[data-contexto="freelance"] .flow-modal__contexto-exemplo')).toContainText('cliente');
+    await expect(linhas).toHaveCount(3);
+    await expect(linhas.nth(0)).toContainText('Estrutura do time = uma pessoa');
+    await expect(linhas.nth(0).locator('button[data-id="pm"]')).toBeVisible();
+    await expect(linhas.nth(0).locator('button[data-id="stakeholder"]')).toBeVisible();
+    await expect(secao(page, 'por-contexto').locator('[data-variaveis="relacao_com_cliente"] .flow-modal__contexto-exemplo')).toContainText('cliente aprova');
     // A gateway without por_contexto has no such section.
     await page.keyboard.press('Escape');
     await clicarNo(page, 'feat_ent_g1');

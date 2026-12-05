@@ -173,7 +173,8 @@ raias:
     - metricas_de_sucesso
     - risco_de_liberacao
     - precisa_de_experimento
-    - contexto_de_atuacao
+    - estrutura_do_time
+    - relacao_com_cliente
     status: rascunho
     publico: false
   - id: com_etg
@@ -3391,27 +3392,21 @@ decisoes:
     entradas:
     - resultado_homologacao
     - aceite_do_negocio
-    - contexto_de_atuacao
+    - estrutura_do_time
+    - relacao_com_cliente
     papel: qa
     apoio: [stakeholder]
     aprova: pm
     por_contexto:
-    - contexto: empresa_de_produto
-      exemplo: "O QA confirma os testes integrados, o negócio vê a demonstração e o PM aprova a entrega."
-    - contexto: startup
+    - quando: {todos: [{var: estrutura_do_time, em: [uma_pessoa, papeis_acumulados]}]}
       papel: dev
-      aprova: stakeholder
-      apoio: []
-      exemplo: "Sem QA dedicado, os testes integrados rodam no pipeline e quem desenvolveu demonstra; o fundador aprova a liberação."
-    - contexto: consultoria
+      exemplo: "Sem QA dedicado, quem desenvolveu roda os testes integrados, guarda a evidência e demonstra a feature."
+    - quando: {todos: [{var: estrutura_do_time, igual: agentes_com_revisao}]}
+      exemplo: "Os agentes rodam os testes integrados e montam a evidência; o QA revisa antes da demonstração e o PM aprova."
+    - quando: {todos: [{var: relacao_com_cliente, igual: cliente_contratante}]}
       aprova: stakeholder
       apoio: [pm]
-      exemplo: "O cliente aprova a entrega no termo de aceite previsto na proposta; o gerente do projeto conduz a demonstração."
-    - contexto: freelance
-      papel: dev
-      aprova: stakeholder
-      apoio: []
-      exemplo: "Quem desenvolveu roda os testes integrados e demonstra; o cliente aprova a entrega e libera o pagamento do marco."
+      exemplo: "O cliente aprova a entrega no termo de aceite previsto no contrato; no freelance, o aceite libera o pagamento do marco."
     playbook: pb_com_hml_g2
     layout:
       coluna: 5

@@ -400,7 +400,7 @@
           "$ref": "#/$defs/DiagramaDaTarefa"
         },
         "por_contexto": {
-          "description": "Variação do gateway por contexto de atuação (spec novas-demandas, R2.3): cada item vale para um valor da variável `contexto_de_atuacao` e sobrescreve o RACI e o exemplo do gateway, sem criar ramo novo no fluxo. Campo omitido herda o do gateway.",
+          "description": "Variação do gateway pelas variáveis de contexto do fluxo (spec novas-demandas, R2.3; decisão D14 do dono): cada item vale quando a sua condição `quando` é verdadeira e sobrescreve o RACI e o exemplo do gateway, sem criar ramo novo no fluxo. Campo omitido herda o do gateway; se mais de um item vale, os de baixo sobrescrevem os de cima.",
           "type": "array",
           "minItems": 1,
           "items": {
@@ -451,13 +451,13 @@
     "PorContexto": {
       "type": "object",
       "required": [
-        "contexto"
+        "quando"
       ],
       "additionalProperties": false,
       "properties": {
-        "contexto": {
-          "$ref": "#/$defs/Id",
-          "description": "Valor da variável `contexto_de_atuacao`."
+        "quando": {
+          "$ref": "#/$defs/Condicao",
+          "description": "Condição sobre variáveis de contexto (`contexto: true`) que o gateway lê nas `entradas`."
         },
         "papel": {
           "$ref": "#/$defs/Id",
@@ -619,6 +619,10 @@
             "integer",
             "boolean"
           ]
+        },
+        "contexto": {
+          "type": "boolean",
+          "description": "Variável de contexto do fluxo (decisão D14): descreve onde a demanda acontece (porte, ponto de partida, jurisdição, estrutura do time, relação com o cliente), é definida no refinamento e é a única que um `por_contexto` pode ler."
         },
         "status": {
           "$ref": "#/$defs/Status"

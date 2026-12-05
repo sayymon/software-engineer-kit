@@ -52,7 +52,6 @@ raias:
     publico: false
     entradas:
     - resultado_da_validacao
-    - contexto_de_atuacao
   - id: feat_lev
     nome: Levantamento e enriquecimento de requisitos
     demanda: feature
@@ -68,6 +67,7 @@ raias:
     - nivel_de_incerteza
     - mapa_de_impacto
     - caso_de_negocio
+    - jurisdicao
   - id: feat_cls
     nome: Classificação, escopo, fornecimento e prontidão
     demanda: feature
@@ -82,6 +82,7 @@ raias:
     - tipo_de_feature
     - caso_de_negocio
     - metricas_de_sucesso
+    - porte
   - id: feat_spc
     nome: 'Especificação (SDD): requirements e design'
     demanda: feature
@@ -635,7 +636,7 @@ decisoes:
     - para: feat_ent_t2
       condicao: ''
     estado: {}
-    saidas: [registro_da_necessidade, origem_da_demanda, modelo_de_trabalho, modelo_de_trabalho_complementar, nivel_de_incerteza, tipo_de_feature]
+    saidas: [registro_da_necessidade, origem_da_demanda, modelo_de_trabalho, modelo_de_trabalho_complementar, nivel_de_incerteza, tipo_de_feature, porte, ponto_de_partida, jurisdicao, estrutura_do_time, relacao_com_cliente]
     subtarefas:
       - id: feat_ent_t1_st1
         rotulo: "Abrir o registro com a origem e quem traz a demanda"
@@ -645,13 +646,13 @@ decisoes:
         exemplo: "Registro aberto: oportunidade de negócio trazida pela liderança comercial, aumentar a conversão de compradores recorrentes."
         status: rascunho
       - id: feat_ent_t1_st2
-        rotulo: "Classificar o modelo de trabalho e a incerteza"
+        rotulo: "Classificar o modelo de trabalho, a incerteza e o contexto"
         papel: pm
         categorias_ferramenta: [cf_rastreio_de_tarefas]
         apoio: [tech_lead]
         entradas: [registro_da_necessidade]
-        saidas: [registro_da_necessidade, modelo_de_trabalho, modelo_de_trabalho_complementar, nivel_de_incerteza, tipo_de_feature]
-        exemplo: "Time de produto com PM, apoio do time de dados; incerteza média, porque o público é conhecido e a solução não; tipo melhoria_funcional."
+        saidas: [registro_da_necessidade, modelo_de_trabalho, modelo_de_trabalho_complementar, nivel_de_incerteza, tipo_de_feature, porte, ponto_de_partida, jurisdicao, estrutura_do_time, relacao_com_cliente]
+        exemplo: "Time de produto com PM, apoio do time de dados; incerteza média, porque o público é conhecido e a solução não; tipo melhoria_funcional. Contexto: empresa média, sistema já em produção, usuários no Brasil, um papel por pessoa, produto próprio."
         status: rascunho
       - id: feat_ent_t1_st3
         rotulo: "Escolher o formato do registro conforme o modelo do time"
@@ -692,7 +693,7 @@ decisoes:
     - para: feat_ent_g1
       condicao: ''
     estado: {}
-    entradas: [registro_da_necessidade]
+    entradas: [registro_da_necessidade, ponto_de_partida]
     saidas: [levantamento_de_reuso, existe_solucao_reutilizavel]
     subtarefas:
       - id: feat_ent_t2_st1
@@ -908,22 +909,18 @@ decisoes:
       condicao: "não"
     estado:
       alinhada_aos_objetivos: sim
-    entradas: [alinhada_aos_objetivos, metricas_de_sucesso, contexto_de_atuacao]
+    entradas: [alinhada_aos_objetivos, metricas_de_sucesso, estrutura_do_time, relacao_com_cliente]
     papel: pm
     aprova: stakeholder
     apoio: [tech_lead]
     por_contexto:
-    - contexto: empresa_de_produto
-      exemplo: "O PM confere a iniciativa contra os OKRs da área e a liderança que pediu aprova."
-    - contexto: startup
-      papel: tech_lead
+    - quando: {todos: [{var: estrutura_do_time, igual: uma_pessoa}]}
       apoio: []
-      exemplo: "Sem PM dedicado, o tech lead confere a iniciativa contra a meta do trimestre e o fundador aprova olhando o caixa."
-    - contexto: consultoria
-      exemplo: "O escopo é o da proposta assinada: o gerente do projeto confere que a iniciativa cabe nela e o cliente aprova; o que sair dela vira aditivo."
-    - contexto: freelance
-      apoio: []
-      exemplo: "A própria pessoa compara o pedido com a proposta aceita e o cliente confirma por escrito antes de começar."
+      exemplo: "A mesma pessoa faz o papel de PM: compara o pedido com o objetivo de quem pediu e registra a confirmação antes de seguir."
+    - quando: {todos: [{var: estrutura_do_time, em: [pessoas_com_agentes, agentes_com_revisao]}]}
+      exemplo: "Um agente cruza o pedido com os OKRs e o histórico de decisões e aponta o desalinhamento; o PM decide e o stakeholder aprova."
+    - quando: {todos: [{var: relacao_com_cliente, igual: cliente_contratante}]}
+      exemplo: "O escopo é o do contrato ou da proposta aceita: confere que o pedido cabe nela e o cliente aprova por escrito; o que sair dela vira aditivo."
     playbook: pb_feat_ent_g2
     status: rascunho
     publico: false
@@ -1087,6 +1084,7 @@ decisoes:
     - nivel_de_incerteza
     - mapa_de_impacto
     - caso_de_negocio
+    - jurisdicao
     saidas:
     - requisitos_levantados
     - tipo_de_contexto
@@ -1470,7 +1468,7 @@ decisoes:
       condicao: ''
     estado: {}
     categorias_ferramenta: [cf_rastreio_de_tarefas, cf_documentacao_e_diagramas]
-    entradas: [requisitos_levantados, historias_refinadas, contrato_funcional_e_tecnico, tipo_de_feature]
+    entradas: [requisitos_levantados, historias_refinadas, contrato_funcional_e_tecnico, tipo_de_feature, porte]
     saidas: [requisitos_classificados, escopo_da_feature, tem_requisito_de_performance, precisa_de_experimento, tem_integracao, tem_requisito_de_acessibilidade, exige_seguranca_reforcada, altera_comportamento_existente, e_epico, card_do_epico]
     subtarefas:
       - id: feat_cls_t1_st1

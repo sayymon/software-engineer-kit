@@ -140,6 +140,8 @@ export const Variavel = z.strictObject({
   exemplo: z.string().optional(),
   valores: raw.optional(),
   inicial: z.union([z.string(), z.number(), z.boolean()]).optional(),
+  /** Context variable of the flow (owner decision D14), the only kind a gateway's `por_contexto` reads. */
+  contexto: z.boolean().optional(),
 });
 
 export const Papel = z.strictObject({

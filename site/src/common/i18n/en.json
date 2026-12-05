@@ -486,7 +486,7 @@
   "flow.modal.saidas_condicao": "Possible outcomes",
   "flow.modal.sem_condicao": "no condition",
   "flow.modal.decide": "Decided by",
-  "flow.modal.por_contexto": "By work context",
+  "flow.modal.por_contexto": "By context",
   "flow.modal.por_contexto.decide": "decides",
   "flow.modal.por_contexto.aprova": "approves",
   "flow.modal.por_contexto.apoio": "support",

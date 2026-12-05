@@ -714,11 +714,14 @@
             "items": {
               "type": "object",
               "properties": {
-                "contexto": {
+                "quando": {
                   "type": "string"
                 },
-                "nome": {
-                  "type": "string"
+                "variaveis": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 },
                 "raci": {
                   "type": "object",
@@ -764,8 +767,8 @@
                 }
               },
               "required": [
-                "contexto",
-                "nome",
+                "quando",
+                "variaveis",
                 "raci"
               ],
               "additionalProperties": false

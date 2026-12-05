@@ -25,13 +25,46 @@ variaveis:
     exemplo: "sim (janela de alta demanda, preferir feature flag a rollback grande)"
     tipo: booleano
     status: rascunho
-  - id: contexto_de_atuacao
-    nome: "Contexto de atuação"
-    descricao: "Onde o trabalho acontece. Muda quem acumula papéis, quem aprova, se há cliente pagante e quanto processo cabe, sem mudar as etapas da demanda"
-    exemplo: "freelance (uma pessoa faz PM, dev e QA, e o cliente aceita o escopo e a entrega)"
+  # Variáveis de contexto do fluxo (decisão D14 do dono, 2026-12-05). Definidas no refinamento da demanda; só elas variam
+  # um gateway pelo `por_contexto`.
+  - id: porte
+    nome: "Porte"
+    descricao: "Tamanho de quem faz o software, da pessoa que trabalha sozinha à grande empresa"
+    exemplo: "startup"
     tipo: enum
-    valores: [empresa_de_produto, startup, consultoria, freelance]
-    inicial: empresa_de_produto
+    valores: [freelance, startup, pequena, media, grande]
+    contexto: true
+    status: rascunho
+  - id: ponto_de_partida
+    nome: "Ponto de partida"
+    descricao: "Se a demanda começa num projeto novo, sem código nem usuários (greenfield), ou num projeto que já existe e está em uso (brownfield)"
+    exemplo: "projeto_existente (o sistema de pedidos já roda em produção)"
+    tipo: enum
+    valores: [projeto_novo, projeto_existente]
+    contexto: true
+    status: rascunho
+  - id: jurisdicao
+    nome: "Jurisdição"
+    descricao: "Países ou blocos cujas leis se aplicam ao projeto, pelo lugar dos usuários, dos dados e de quem opera. Orienta as decisões jurídicas, que pedem fonte primária"
+    exemplo: "Brasil e União Europeia"
+    tipo: texto
+    contexto: true
+    status: rascunho
+  - id: estrutura_do_time
+    nome: "Estrutura do time"
+    descricao: "Como as pessoas e os agentes se dividem entre os papéis: uma pessoa em todos, papéis acumulados num time pequeno, um papel por pessoa, pessoas em par com agentes ou agentes com revisão humana"
+    exemplo: "uma_pessoa (no freelance, a mesma pessoa faz PM, dev, QA e suporte)"
+    tipo: enum
+    valores: [uma_pessoa, papeis_acumulados, papel_por_pessoa, pessoas_com_agentes, agentes_com_revisao]
+    contexto: true
+    status: rascunho
+  - id: relacao_com_cliente
+    nome: "Relação com o cliente"
+    descricao: "Se o software é produto de quem o faz ou é feito para um cliente que contrata, como na consultoria e no freelance. Com cliente contratante, o cliente aprova escopo e entrega"
+    exemplo: "cliente_contratante (consultoria que entrega o portal de um banco)"
+    tipo: enum
+    valores: [produto_proprio, cliente_contratante]
+    contexto: true
     status: rascunho
   - id: corrigido_em_producao
     nome: "Corrigido em produção"
@@ -52,7 +85,7 @@ variaveis:
     tipo: booleano
     status: rascunho
   - id: estrutura_time
-    nome: "Estrutura do time"
+    nome: "Modelo de plantão"
     descricao: "Modelo de plantão e comando do time dono do serviço"
     exemplo: "you_build_you_run"
     tipo: enum
