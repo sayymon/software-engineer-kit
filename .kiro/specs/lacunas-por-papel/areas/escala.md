@@ -145,6 +145,6 @@ Ordem: E-b vem antes de E-c, E-d e E-e. E-g vem antes do RACI final de E-f. E-i 
 - **Área Tech Lead, TL1.** Campos `checklist` e `recomendacao_padrao` da técnica, usados em E4.
 - **Spec `artefatos-utilizaveis`.** Modelos de `dependencia_entre_times` e `metricas_de_fluxo`.
 - **Spec `experiencia-por-papel`.** O filtro por papel precisa conhecer os papéis novos de E6. O seletor lê os papéis dos dados, sem total fixo (D32).
-- **Variável de plantão (P8).** A variável `estrutura_time` do incidente passou a ter o nome de exibição "Modelo de plantão", com o mesmo id; conferir se algum texto desta área a cita pelo nome antigo. Não confundir com `estrutura_do_time` (D14).
+- **Variável de plantão (P8).** A variável `estrutura_time` do incidente passou a ter o nome de exibição "Modelo de plantão", com o mesmo id; conferir se algum texto desta área a cita pelo nome antigo. Não confundir com `estrutura_do_time` (D14). **Decidido em 2026-12-05 (D52): renomear o id para `modelo_de_plantao`**, no próximo PR que tocar o `incidente.yaml` (onda 2 do C7), com as specs de SRE e de escala atualizadas junto.
 - **Sessão editorial (direção 5).** Decide quando os ritos de programa e os novos saem de `publico: false`.
 - **Agente RTE (apoio).** Propõe o conteúdo. A gravação fica com quem tem execução, depois da revisão do dono.
