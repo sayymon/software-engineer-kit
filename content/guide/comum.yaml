@@ -176,4 +176,4 @@
 
 versao: 1
 
-ordem_das_demandas: [feature, bug, incidente, chore, seguranca, spike, divida_tecnica, infraestrutura, teste_qa, documentacao, migracao, descontinuacao]
+ordem_das_demandas: [feature, bug, incidente, chore, seguranca, spike, divida_tecnica, infraestrutura, teste_qa, documentacao, migracao, descontinuacao, proposta]

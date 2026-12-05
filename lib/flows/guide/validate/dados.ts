@@ -251,7 +251,7 @@ export function checarDados(doc: Doc, add: AddIssue): void {
       if (vistas.has(canonica)) add('CONTEXTO_DUPLICADO', `${path}.quando`, `'${d.id}' repete a mesma condição em \`por_contexto\``, d.id);
       vistas.add(canonica);
       for (const campo of ['papel', 'aprova']) {
-        if (campo in pc && !papeis.has(pc[campo])) broken(`${path}.${campo}`, pc[campo], 'papeis', d.id);
+        if (campo in pc && pc[campo] !== null && !papeis.has(pc[campo])) broken(`${path}.${campo}`, pc[campo], 'papeis', d.id);
       }
       for (const campo of ['apoio', 'consultado']) {
         strs(pc[campo]).forEach((alvo, j) => {

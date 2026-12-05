@@ -31,6 +31,13 @@ Objetivo: transformar um pedido de cliente em escopo, estimativa e preço acorda
 
 Ligações: `acordo_fechado` pode abrir uma `feature` (o trabalho vendido); retorno "recusada" e "adiada" encerram com motivo registrado. `estrutura_do_time` e `relacao_com_cliente` decidem quem aprova o preço (a própria pessoa no freelance, a liderança na consultoria).
 
+Decisões do dono para a escrita (2026-12-05), aplicadas em `content/guide/demandas/proposta.yaml`:
+- As 4 raias do esqueleto, mais a raia de orquestração (`prp_orq`). O preço que não fecha volta para o escopo (`rever_escopo`), nunca para a margem.
+- Estimativa por faixa e analogia: técnicas novas `tec_estimativa_tres_pontos` e `tec_estimativa_por_analogia`. Pontos de função entram quando a pendência P5 da sessão de arquitetura decidir de onde vêm os dados (direção R2).
+- O PM monta o preço e o gerente de engenharia aprova (`prp_pre_g1`); o stakeholder fica com o lado do cliente (`prp_aco_g1`). Com `estrutura_do_time = uma_pessoa`, o `por_contexto` tira a aprovação separada com `aprova: null`, valor novo aceito pelo mecanismo; o mesmo vale para o gate de aderência (`prp_ent_g1`).
+- O acordo fechado aciona a `feature` (`feat_orq_s0`); quando a demanda `projeto` existir (tarefa 9), a ligação passa para ela. A incerteza grande aciona o `spike`.
+- A proposta registra o contexto da demanda na `prp_ent_t1_st3`, como a `feat_ent_t1_st2` faz na feature.
+
 ### `apresentacao` (de um projeto ou de uma tecnologia)
 Objetivo: fazer um público específico entender e decidir algo (apoiar, adotar, aprender) a partir de uma fala ou demonstração.
 
