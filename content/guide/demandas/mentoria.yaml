@@ -1,0 +1,1599 @@
+# Demanda: Mentoria. Spec novas-demandas, tarefa 7. Status rascunho. Gerado a partir do desenho aprovado pelo dono em 2026-12-05.
+
+demandas:
+- id: mentoria
+  nome: Mentoria
+  sigla: men
+  publico: false
+  estrategia_de_branch:
+    porque: 'O plano de desenvolvimento e o registro dos encontros vivem versionados no espaço da pessoa mentorada: cada revisão do plano é uma versão, e o balanço fecha o ciclo na main.'
+    passos:
+    - acao: commit
+      rotulo: combinado
+    - acao: branch
+      ramo: mentoria/ciclo-1
+    - acao: checkout
+      ramo: mentoria/ciclo-1
+    - acao: commit
+      rotulo: diagnóstico e meta
+    - acao: commit
+      rotulo: plano
+    - acao: commit
+      rotulo: registro dos encontros
+    - acao: checkout
+      ramo: main
+    - acao: merge
+      ramo: mentoria/ciclo-1
+      rotulo: balanço do ciclo
+artefatos:
+- id: combinado_da_mentoria
+  nome: Combinado da mentoria
+  descricao: O que cada lado espera, o formato, a cadência, o canal, a duração e o que fica entre as duas pessoas
+  exemplo: Encontros de 45 minutos a cada duas semanas, por seis meses, por vídeo. A pauta é da pessoa mentorada. O conteúdo fica entre as duas; só a meta pode ser compartilhada com a gestão, se a pessoa
+    quiser.
+  tipo: documento
+  subtipo: especificacao
+  status: rascunho
+  publico: false
+- id: diagnostico_de_partida
+  nome: Diagnóstico de partida
+  descricao: 'Onde a pessoa está hoje: o cargo e o nível atuais, a autoavaliação nas competências do kit e as evidências do trabalho recente'
+  exemplo: 'Engenheira de software pleno. Autoavaliação: fundamentos e entrega avançados; desenho de sistemas e comunicação escrita intermediários. Evidências: duas entregas de ponta a ponta no último semestre,
+    nenhum documento de desenho escrito.'
+  tipo: documento
+  subtipo: analise
+  status: rascunho
+  publico: false
+- id: meta_da_mentoria
+  nome: Meta da mentoria
+  descricao: O cargo e o nível de destino no roteiro da trilha, as competências que faltam e a meta em uma frase, com evidência e prazo
+  exemplo: 'Destino: engenheira de software sênior. Competências a desenvolver: desenho de sistemas e comunicação escrita. Meta: em seis meses, conduzir o desenho de dois serviços com o documento aprovado
+    na revisão de arquitetura.'
+  tipo: documento
+  subtipo: especificacao
+  status: rascunho
+  publico: false
+- id: plano_de_desenvolvimento
+  nome: Plano de desenvolvimento
+  descricao: As ações, a prática no trabalho real, as jornadas e leituras e os marcos com data e evidência esperada, encaixados na agenda da pessoa
+  exemplo: 'Mês 1: jornada de system design e revisão de dois documentos do time. Mês 2 e 3: escrever o desenho de um serviço pequeno com revisão do mentor. Mês 4 a 6: conduzir o desenho de um serviço novo.
+    Três horas por semana.'
+  tipo: documento
+  subtipo: plano
+  status: rascunho
+  publico: false
+- id: registro_dos_encontros
+  nome: Registro dos encontros
+  descricao: 'Por encontro: o que foi feito, as evidências, os bloqueios, o feedback recebido e a próxima ação com prazo'
+  exemplo: 'Encontro 5: rascunho do documento de desenho pronto; bloqueio na estimativa de volume; feedback sobre explicar o trade-off antes da solução. Próxima ação: refazer a estimativa e pedir revisão
+    do arquiteto até sexta.'
+  tipo: documento
+  subtipo: registro
+  status: rascunho
+  publico: false
+- id: balanco_da_mentoria
+  nome: Balanço da mentoria
+  descricao: A meta comparada com as evidências, o que funcionou na mentoria, os aprendizados e a decisão sobre o próximo passo
+  exemplo: 'Meta atingida em parte: um desenho aprovado, o segundo em revisão. Funcionou: prática com revisão rápida. Não funcionou: encontros cancelados em semana de entrega. Próximo passo: nova meta de
+    três meses para o segundo desenho.'
+  tipo: documento
+  subtipo: relatorio
+  status: rascunho
+  publico: false
+raias:
+- id: men_orq
+  nome: 'Orquestração: mentoria'
+  demanda: mentoria
+  responsabilidade: Ajudar uma pessoa a chegar a uma meta de carreira ou de habilidade, com combinado, plano, acompanhamento e encerramento
+  cor: '#607D8B'
+  orquestradora: true
+  status: rascunho
+  publico: false
+- id: men_com
+  nome: Combinado
+  demanda: mentoria
+  responsabilidade: Alinhar expectativas, formato, cadência e confidencialidade, e decidir juntos se a mentoria começa
+  cor: '#332288'
+  status: rascunho
+  publico: false
+- id: men_dia
+  nome: Diagnóstico
+  demanda: mentoria
+  responsabilidade: Mapear o ponto de partida e a meta, apoiados no roteiro de carreira da trilha, no cargo de destino e nas competências do kit
+  cor: '#117733'
+  status: rascunho
+  publico: false
+  entradas:
+  - combinado_da_mentoria
+- id: men_pla
+  nome: Plano
+  demanda: mentoria
+  responsabilidade: Definir ações, prática, jornadas e marcos que levam à meta e cabem na agenda da pessoa
+  cor: '#CC6677'
+  status: rascunho
+  publico: false
+  entradas:
+  - diagnostico_de_partida
+  - meta_da_mentoria
+- id: men_aco
+  nome: Acompanhamento
+  demanda: mentoria
+  responsabilidade: Conduzir os encontros, dar feedback sobre situações reais e revisar o plano com o que mudou
+  cor: '#DDAA33'
+  status: rascunho
+  publico: false
+  entradas:
+  - meta_da_mentoria
+  - plano_de_desenvolvimento
+- id: men_enc
+  nome: Balanço e encerramento
+  demanda: mentoria
+  responsabilidade: Avaliar o resultado contra a meta, registrar os aprendizados e decidir entre concluir, renovar a meta ou encerrar
+  cor: '#88CCEE'
+  status: rascunho
+  publico: false
+  entradas:
+  - meta_da_mentoria
+  - plano_de_desenvolvimento
+  - registro_dos_encontros
+decisoes:
+- id: men_orq_s0
+  raia: men_orq
+  tipo: inicio
+  rotulo: Pedido de mentoria recebido
+  condicao: ''
+  proximo:
+  - para: men_orq_c1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_orq_s0
+  status: rascunho
+  publico: false
+- id: men_orq_c1
+  raia: men_orq
+  tipo: chamada
+  raia_chamada: men_com
+  rotulo: Combinado
+  condicao: ''
+  proximo:
+  - para: men_orq_c2
+    condicao: combinado
+  - para: men_orq_e2
+    condicao: sem_acordo
+  estado: {}
+  playbook: pb_men_orq_c1
+  status: rascunho
+  publico: false
+- id: men_orq_c2
+  raia: men_orq
+  tipo: chamada
+  raia_chamada: men_dia
+  rotulo: Diagnóstico
+  condicao: ''
+  proximo:
+  - para: men_orq_c3
+    condicao: meta_definida
+  - para: men_orq_c1
+    condicao: rever_combinado
+  estado: {}
+  entradas:
+  - combinado_da_mentoria
+  playbook: pb_men_orq_c2
+  status: rascunho
+  publico: false
+- id: men_orq_c3
+  raia: men_orq
+  tipo: chamada
+  raia_chamada: men_pla
+  rotulo: Plano
+  condicao: ''
+  proximo:
+  - para: men_orq_c4
+    condicao: planejado
+  - para: men_orq_c2
+    condicao: rever_meta
+  estado: {}
+  entradas:
+  - diagnostico_de_partida
+  - meta_da_mentoria
+  playbook: pb_men_orq_c3
+  status: rascunho
+  publico: false
+- id: men_orq_c4
+  raia: men_orq
+  tipo: chamada
+  raia_chamada: men_aco
+  rotulo: Acompanhamento
+  condicao: ''
+  proximo:
+  - para: men_orq_c5
+    condicao: ciclo_concluido
+  - para: men_orq_c3
+    condicao: replanejar
+  estado: {}
+  entradas:
+  - meta_da_mentoria
+  - plano_de_desenvolvimento
+  playbook: pb_men_orq_c4
+  status: rascunho
+  publico: false
+- id: men_orq_c5
+  raia: men_orq
+  tipo: chamada
+  raia_chamada: men_enc
+  rotulo: Balanço e encerramento
+  condicao: ''
+  proximo:
+  - para: men_orq_e1
+    condicao: meta_atingida
+  - para: men_orq_c2
+    condicao: nova_meta
+  - para: men_orq_e3
+    condicao: encerrada
+  estado: {}
+  entradas:
+  - meta_da_mentoria
+  - registro_dos_encontros
+  playbook: pb_men_orq_c5
+  status: rascunho
+  publico: false
+- id: men_orq_e1
+  raia: men_orq
+  tipo: fim
+  rotulo: Meta atingida, mentoria concluída
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: meta_atingida
+  entradas:
+  - balanco_da_mentoria
+  playbook: pb_men_orq_e1
+  status: rascunho
+  publico: false
+- id: men_orq_e2
+  raia: men_orq
+  tipo: fim
+  rotulo: 'Mentoria não começou: sem acordo no combinado'
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: sem_acordo
+  entradas:
+  - combinado_da_mentoria
+  playbook: pb_men_orq_e2
+  status: rascunho
+  publico: false
+- id: men_orq_e3
+  raia: men_orq
+  tipo: fim
+  rotulo: Mentoria encerrada antes da meta, com aprendizados registrados
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: encerrada
+  entradas:
+  - balanco_da_mentoria
+  playbook: pb_men_orq_e3
+  status: rascunho
+  publico: false
+- id: men_com_s0
+  raia: men_com
+  tipo: inicio
+  rotulo: Combinar a mentoria
+  condicao: ''
+  proximo:
+  - para: men_com_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_com_s0
+  status: rascunho
+  publico: false
+- id: men_com_t1
+  raia: men_com
+  tipo: tarefa
+  rotulo: Alinhar expectativas e formato
+  condicao: ''
+  proximo:
+  - para: men_com_t2
+    condicao: ''
+  estado: {}
+  saidas:
+  - combinado_da_mentoria
+  subtarefas:
+  - id: men_com_t1_st1
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Dizer o que cada lado espera da mentoria e o que ela não é
+    papel: mentorado
+    apoio:
+    - mentor
+    saidas:
+    - combinado_da_mentoria
+    tecnicas:
+    - tecnica: tec_modelo_grow
+      uso: recomendada
+      porque: começar pelo objetivo da pessoa evita uma mentoria que responde a pergunta errada
+    exemplo: A pessoa mentorada quer chegar a sênior; o mentor deixa claro que ajuda com desenho de sistemas e carreira, mas não decide promoção.
+    status: rascunho
+  - id: men_com_t1_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Combinar formato, cadência, canal e duração
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - combinado_da_mentoria
+    saidas:
+    - combinado_da_mentoria
+    tecnicas:
+    - tecnica: tec_timebox
+      uso: recomendada
+      porque: uma duração fechada obriga a revisar a mentoria em vez de deixá-la morrer aos poucos
+    exemplo: Encontros de 45 minutos a cada duas semanas, por seis meses, por vídeo, com revisão do combinado no terceiro mês.
+    status: rascunho
+  playbook: pb_men_com_t1
+  status: rascunho
+  publico: false
+- id: men_com_t2
+  raia: men_com
+  tipo: tarefa
+  rotulo: Combinar confidencialidade e limites
+  condicao: ''
+  proximo:
+  - para: men_com_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - combinado_da_mentoria
+  saidas:
+  - combinado_da_mentoria
+  subtarefas:
+  - id: men_com_t2_st1
+    sem_ferramenta: true
+    rotulo: Combinar o que fica entre as duas pessoas e o que pode ser compartilhado, e com quem
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - combinado_da_mentoria
+    saidas:
+    - combinado_da_mentoria
+    tecnicas:
+    - tecnica: tec_mapa_de_interessados
+      uso: opcional
+      porque: deixa claro quem mais acompanha a meta, como a gestão, e o que essas pessoas podem saber
+    exemplo: O conteúdo dos encontros fica entre as duas pessoas; a meta pode ser compartilhada com a gestão se a pessoa mentorada quiser; nada vai para avaliação de desempenho.
+    status: rascunho
+  - id: men_com_t2_st2
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Registrar o combinado num lugar que as duas pessoas acessam
+    papel: mentorado
+    entradas:
+    - combinado_da_mentoria
+    saidas:
+    - combinado_da_mentoria
+    exemplo: Uma página curta com expectativas, formato, duração, confidencialidade e a data de revisão, compartilhada só entre as duas.
+    status: rascunho
+  playbook: pb_men_com_t2
+  status: rascunho
+  publico: false
+- id: men_com_g1
+  raia: men_com
+  tipo: bifurcacao
+  rotulo: Os dois querem seguir com este combinado?
+  condicao: O combinado serve às duas pessoas, cabe na agenda de ambas e a confidencialidade está clara?
+  proximo:
+  - para: men_com_e1
+    condicao: sim
+  - para: men_com_e2
+    condicao: não
+  estado: {}
+  entradas:
+  - combinado_da_mentoria
+  papel: mentor
+  aprova: mentorado
+  playbook: pb_men_com_g1
+  status: rascunho
+  publico: false
+- id: men_com_e1
+  raia: men_com
+  tipo: fim
+  rotulo: Combinado aceito
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: combinado
+  saidas:
+  - combinado_da_mentoria
+  playbook: pb_men_com_e1
+  status: rascunho
+  publico: false
+- id: men_com_e2
+  raia: men_com
+  tipo: fim
+  rotulo: Sem acordo no combinado
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: sem_acordo
+  saidas:
+  - combinado_da_mentoria
+  playbook: pb_men_com_e2
+  status: rascunho
+  publico: false
+- id: men_dia_s0
+  raia: men_dia
+  tipo: inicio
+  rotulo: Diagnosticar o ponto de partida e a meta
+  condicao: ''
+  proximo:
+  - para: men_dia_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_dia_s0
+  status: rascunho
+  publico: false
+- id: men_dia_t1
+  raia: men_dia
+  tipo: tarefa
+  rotulo: Mapear o ponto de partida
+  condicao: ''
+  proximo:
+  - para: men_dia_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - combinado_da_mentoria
+  saidas:
+  - diagnostico_de_partida
+  subtarefas:
+  - id: men_dia_t1_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Fazer a autoavaliação nas competências do kit, nível a nível
+    papel: mentorado
+    apoio:
+    - mentor
+    entradas:
+    - combinado_da_mentoria
+    saidas:
+    - diagnostico_de_partida
+    tecnicas:
+    - tecnica: tec_pratica_deliberada
+      uso: opcional
+      porque: separar o que a pessoa sabe na teoria do que aplica sob pressão mostra onde a prática vai render
+    exemplo: Fundamentos e entrega em avançado; desenho de sistemas e comunicação escrita em intermediário, pelo checklist de competências do kit.
+    status: rascunho
+  - id: men_dia_t1_st2
+    sem_ferramenta: true
+    rotulo: 'Reunir evidências do trabalho recente: entregas, revisões e feedbacks recebidos'
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - diagnostico_de_partida
+    saidas:
+    - diagnostico_de_partida
+    tecnicas:
+    - tecnica: tec_feedback_sbi
+      uso: recomendada
+      porque: evidência concreta corrige a autoavaliação para cima ou para baixo
+    exemplo: 'Duas entregas de ponta a ponta no semestre; feedback da última revisão: explica bem o código, mas não os trade-offs; nenhum documento de desenho escrito.'
+    status: rascunho
+  playbook: pb_men_dia_t1
+  status: rascunho
+  publico: false
+- id: men_dia_t2
+  raia: men_dia
+  tipo: tarefa
+  rotulo: Definir a meta pelo cargo e pelas competências de destino
+  condicao: ''
+  proximo:
+  - para: men_dia_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - diagnostico_de_partida
+  saidas:
+  - meta_da_mentoria
+  subtarefas:
+  - id: men_dia_t2_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Escolher no roteiro de carreira da trilha o cargo e o nível de destino, e as competências que faltam
+    papel: mentorado
+    apoio:
+    - mentor
+    entradas:
+    - diagnostico_de_partida
+    saidas:
+    - meta_da_mentoria
+    tecnicas:
+    - tecnica: tec_metas_smart
+      uso: recomendada
+      porque: o roteiro da trilha mostra o próximo degrau e o que ele pede, e a meta deixa de ser um desejo vago
+    exemplo: 'No roteiro da trilha de engenharia, o próximo degrau é engenheira de software sênior, que pede desenho de sistemas e comunicação escrita em avançado. Uma bifurcação possível depois: tech lead
+      ou staff.'
+    status: rascunho
+  - id: men_dia_t2_st2
+    sem_ferramenta: true
+    rotulo: Escrever a meta em uma frase, com evidência de sucesso e prazo
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - meta_da_mentoria
+    saidas:
+    - meta_da_mentoria
+    tecnicas:
+    - tecnica: tec_metas_smart
+      uso: recomendada
+      porque: uma meta com evidência e prazo diz às duas pessoas quando a mentoria cumpriu o papel
+    exemplo: Em seis meses, conduzir o desenho de dois serviços, com o documento aprovado na revisão de arquitetura.
+    status: rascunho
+  playbook: pb_men_dia_t2
+  status: rascunho
+  publico: false
+- id: men_dia_g1
+  raia: men_dia
+  tipo: bifurcacao
+  rotulo: A meta é concreta e medível?
+  condicao: A meta diz o cargo ou a competência de destino, a evidência de sucesso e o prazo, e cabe no combinado?
+  proximo:
+  - para: men_dia_e1
+    condicao: sim
+  - para: men_dia_e2
+    condicao: não, a meta não cabe no combinado
+  estado: {}
+  entradas:
+  - diagnostico_de_partida
+  - meta_da_mentoria
+  papel: mentorado
+  aprova: mentor
+  playbook: pb_men_dia_g1
+  status: rascunho
+  publico: false
+- id: men_dia_e1
+  raia: men_dia
+  tipo: fim
+  rotulo: Meta definida
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: meta_definida
+  saidas:
+  - diagnostico_de_partida
+  - meta_da_mentoria
+  playbook: pb_men_dia_e1
+  status: rascunho
+  publico: false
+- id: men_dia_e2
+  raia: men_dia
+  tipo: fim
+  rotulo: Meta não cabe no combinado, rever
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: rever_combinado
+  saidas:
+  - meta_da_mentoria
+  playbook: pb_men_dia_e2
+  status: rascunho
+  publico: false
+- id: men_pla_s0
+  raia: men_pla
+  tipo: inicio
+  rotulo: Montar o plano de desenvolvimento
+  condicao: ''
+  proximo:
+  - para: men_pla_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_pla_s0
+  status: rascunho
+  publico: false
+- id: men_pla_t1
+  raia: men_pla
+  tipo: tarefa
+  rotulo: Definir ações, prática e jornadas
+  condicao: ''
+  proximo:
+  - para: men_pla_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - diagnostico_de_partida
+  - meta_da_mentoria
+  saidas:
+  - plano_de_desenvolvimento
+  subtarefas:
+  - id: men_pla_t1_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Escolher as jornadas do kit que levam ao cargo de destino e as competências a desenvolver
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - meta_da_mentoria
+    saidas:
+    - plano_de_desenvolvimento
+    tecnicas:
+    - tecnica: tec_roadmap
+      uso: recomendada
+      porque: as jornadas do kit já ordenam o que estudar para o cargo de destino, e o plano não começa do zero
+    exemplo: Jornada de system design, ligada ao nível sênior de engenharia de software no roteiro, mais a de requisitos para a escrita.
+    status: rascunho
+  - id: men_pla_t1_st2
+    sem_ferramenta: true
+    rotulo: 'Escolher prática no trabalho real: um projeto, uma responsabilidade ou uma revisão'
+    papel: mentorado
+    apoio:
+    - mentor
+    entradas:
+    - plano_de_desenvolvimento
+    saidas:
+    - plano_de_desenvolvimento
+    tecnicas:
+    - tecnica: tec_pratica_deliberada
+      uso: recomendada
+      porque: a competência aparece no trabalho, não na leitura; a prática focada no ponto fraco acelera
+    exemplo: Escrever o desenho de um serviço pequeno do time com revisão do mentor; depois, revisar dois documentos de desenho de colegas por mês.
+    status: rascunho
+  playbook: pb_men_pla_t1
+  status: rascunho
+  publico: false
+- id: men_pla_t2
+  raia: men_pla
+  tipo: tarefa
+  rotulo: Definir marcos e encaixar na agenda
+  condicao: ''
+  proximo:
+  - para: men_pla_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_de_desenvolvimento
+  - meta_da_mentoria
+  saidas:
+  - plano_de_desenvolvimento
+  subtarefas:
+  - id: men_pla_t2_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Definir marcos com data e a evidência esperada em cada um
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - plano_de_desenvolvimento
+    - meta_da_mentoria
+    saidas:
+    - plano_de_desenvolvimento
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: opcional
+      porque: marcos com evidência mostram cedo se a meta está no caminho
+    exemplo: 'Mês 1: jornada concluída e dois documentos revisados. Mês 3: primeiro desenho aprovado. Mês 6: segundo desenho conduzido.'
+    status: rascunho
+  - id: men_pla_t2_st2
+    sem_ferramenta: true
+    rotulo: Conferir as horas por semana que a pessoa tem de verdade e cortar o que não cabe
+    papel: mentorado
+    entradas:
+    - plano_de_desenvolvimento
+    saidas:
+    - plano_de_desenvolvimento
+    tecnicas:
+    - tecnica: tec_timebox
+      uso: recomendada
+      porque: um plano maior que a agenda vira culpa, não progresso
+    exemplo: Três horas por semana fora das entregas; a segunda jornada saiu do plano e ficou para o próximo ciclo.
+    status: rascunho
+  playbook: pb_men_pla_t2
+  status: rascunho
+  publico: false
+- id: men_pla_g1
+  raia: men_pla
+  tipo: bifurcacao
+  rotulo: O plano cabe na agenda da pessoa?
+  condicao: O plano leva à meta, tem prática real e cabe nas horas que a pessoa tem?
+  proximo:
+  - para: men_pla_e1
+    condicao: sim
+  - para: men_pla_e2
+    condicao: não, rever a meta
+  estado: {}
+  entradas:
+  - plano_de_desenvolvimento
+  - meta_da_mentoria
+  papel: mentor
+  aprova: mentorado
+  playbook: pb_men_pla_g1
+  status: rascunho
+  publico: false
+- id: men_pla_e1
+  raia: men_pla
+  tipo: fim
+  rotulo: Plano aceito
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: planejado
+  saidas:
+  - plano_de_desenvolvimento
+  playbook: pb_men_pla_e1
+  status: rascunho
+  publico: false
+- id: men_pla_e2
+  raia: men_pla
+  tipo: fim
+  rotulo: Plano não cabe, rever a meta
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: rever_meta
+  saidas:
+  - plano_de_desenvolvimento
+  playbook: pb_men_pla_e2
+  status: rascunho
+  publico: false
+- id: men_aco_s0
+  raia: men_aco
+  tipo: inicio
+  rotulo: Acompanhar o plano
+  condicao: ''
+  proximo:
+  - para: men_aco_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_aco_s0
+  status: rascunho
+  publico: false
+- id: men_aco_t1
+  raia: men_aco
+  tipo: tarefa
+  rotulo: Conduzir os encontros
+  condicao: ''
+  proximo:
+  - para: men_aco_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - meta_da_mentoria
+  - plano_de_desenvolvimento
+  saidas:
+  - registro_dos_encontros
+  subtarefas:
+  - id: men_aco_t1_st1
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: 'Conduzir o encontro pela pauta da pessoa mentorada: progresso, bloqueio e próxima ação'
+    papel: mentorado
+    apoio:
+    - mentor
+    entradas:
+    - plano_de_desenvolvimento
+    saidas:
+    - registro_dos_encontros
+    tecnicas:
+    - tecnica: tec_modelo_grow
+      uso: recomendada
+      porque: a pessoa chega à própria ação, e o encontro não vira aula
+    exemplo: 'Objetivo do encontro: destravar a estimativa de volume. Opções: pedir dados ao time de dados, usar um serviço parecido como base. Ação: estimar pela base até sexta.'
+    status: rascunho
+  - id: men_aco_t1_st2
+    sem_ferramenta: true
+    rotulo: Dar feedback sobre uma situação real que aconteceu desde o último encontro
+    papel: mentor
+    entradas:
+    - registro_dos_encontros
+    saidas:
+    - registro_dos_encontros
+    tecnicas:
+    - tecnica: tec_feedback_sbi
+      uso: recomendada
+      porque: feedback ligado a uma situação concreta diz o que repetir ou mudar
+    exemplo: Na revisão de terça, você mostrou a solução antes do trade-off, e o time pediu outra rodada. Na próxima, abra pelo trade-off.
+    status: rascunho
+  playbook: pb_men_aco_t1
+  status: rascunho
+  publico: false
+- id: men_aco_t2
+  raia: men_aco
+  tipo: tarefa
+  rotulo: Registrar o que mudou e revisar o plano
+  condicao: ''
+  proximo:
+  - para: men_aco_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - registro_dos_encontros
+  - plano_de_desenvolvimento
+  saidas:
+  - registro_dos_encontros
+  - plano_de_desenvolvimento
+  subtarefas:
+  - id: men_aco_t2_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: 'Registrar o encontro: feito, evidência, bloqueio e próxima ação com prazo'
+    papel: mentorado
+    entradas:
+    - registro_dos_encontros
+    saidas:
+    - registro_dos_encontros
+    exemplo: 'Encontro 5: rascunho pronto; bloqueio na estimativa; próxima ação até sexta.'
+    status: rascunho
+  - id: men_aco_t2_st2
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Comparar o andamento com os marcos e ajustar o plano
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - registro_dos_encontros
+    - plano_de_desenvolvimento
+    saidas:
+    - plano_de_desenvolvimento
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: olhar para trás a cada marco separa atraso pontual de plano errado
+    exemplo: Marco do mês 3 atrasou duas semanas por causa de uma entrega urgente; o plano ganha duas semanas, a meta não muda.
+    status: rascunho
+  playbook: pb_men_aco_t2
+  status: rascunho
+  publico: false
+- id: men_aco_g1
+  raia: men_aco
+  tipo: bifurcacao
+  rotulo: O plano continua certo ou precisa mudar?
+  condicao: O ciclo de encontros chegou ao fim com o plano de pé, ou a meta, a agenda ou a prática mudaram a ponto de pedir outro plano?
+  proximo:
+  - para: men_aco_e1
+    condicao: o plano segue até o fim do ciclo
+  - para: men_aco_e2
+    condicao: precisa mudar
+  estado: {}
+  entradas:
+  - registro_dos_encontros
+  - plano_de_desenvolvimento
+  papel: mentorado
+  aprova: mentor
+  playbook: pb_men_aco_g1
+  status: rascunho
+  publico: false
+- id: men_aco_e1
+  raia: men_aco
+  tipo: fim
+  rotulo: Ciclo de acompanhamento concluído
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: ciclo_concluido
+  saidas:
+  - registro_dos_encontros
+  playbook: pb_men_aco_e1
+  status: rascunho
+  publico: false
+- id: men_aco_e2
+  raia: men_aco
+  tipo: fim
+  rotulo: Plano precisa mudar
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: replanejar
+  saidas:
+  - registro_dos_encontros
+  playbook: pb_men_aco_e2
+  status: rascunho
+  publico: false
+- id: men_enc_s0
+  raia: men_enc
+  tipo: inicio
+  rotulo: Encerrar a mentoria
+  condicao: ''
+  proximo:
+  - para: men_enc_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_men_enc_s0
+  status: rascunho
+  publico: false
+- id: men_enc_t1
+  raia: men_enc
+  tipo: tarefa
+  rotulo: Avaliar o resultado contra a meta
+  condicao: ''
+  proximo:
+  - para: men_enc_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - meta_da_mentoria
+  - registro_dos_encontros
+  saidas:
+  - balanco_da_mentoria
+  subtarefas:
+  - id: men_enc_t1_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Comparar as evidências com a meta e com as competências do cargo de destino
+    papel: mentorado
+    apoio:
+    - mentor
+    entradas:
+    - meta_da_mentoria
+    - registro_dos_encontros
+    saidas:
+    - balanco_da_mentoria
+    tecnicas:
+    - tecnica: tec_metas_smart
+      uso: recomendada
+      porque: a evidência combinada no começo decide se a meta foi atingida, sem discussão de impressão
+    exemplo: Um desenho aprovado e o segundo em revisão; desenho de sistemas subiu para avançado no checklist; escrita ainda intermediária.
+    status: rascunho
+  - id: men_enc_t1_st2
+    sem_ferramenta: true
+    rotulo: Pedir e dar feedback sobre a própria mentoria
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - balanco_da_mentoria
+    saidas:
+    - balanco_da_mentoria
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: 'a mentoria também melhora: o que ajudou e o que atrapalhou serve para a próxima'
+    exemplo: 'Ajudou: prática com revisão rápida. Atrapalhou: encontros cancelados em semana de entrega. Mudança: encontro curto assíncrono nessas semanas.'
+    status: rascunho
+  playbook: pb_men_enc_t1
+  status: rascunho
+  publico: false
+- id: men_enc_t2
+  raia: men_enc
+  tipo: tarefa
+  rotulo: Registrar aprendizados e decidir o próximo passo
+  condicao: ''
+  proximo:
+  - para: men_enc_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - balanco_da_mentoria
+  saidas:
+  - balanco_da_mentoria
+  subtarefas:
+  - id: men_enc_t2_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: 'Escrever o balanço: meta, evidências, aprendizados e o que a pessoa leva sozinha'
+    papel: mentorado
+    entradas:
+    - balanco_da_mentoria
+    saidas:
+    - balanco_da_mentoria
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: olhar o ciclo inteiro separa o aprendizado que fica do que foi circunstância
+    exemplo: 'Balanço de uma página: meta atingida em parte, dois aprendizados sobre desenho e um hábito de revisão que fica.'
+    status: rascunho
+  - id: men_enc_t2_st2
+    sem_ferramenta: true
+    rotulo: 'Decidir o próximo passo: concluir, renovar com uma meta nova ou encerrar, e indicar a próxima jornada ou o próximo degrau do roteiro'
+    papel: mentor
+    apoio:
+    - mentorado
+    entradas:
+    - balanco_da_mentoria
+    saidas:
+    - balanco_da_mentoria
+    tecnicas:
+    - tecnica: tec_modelo_grow
+      uso: opcional
+      porque: a decisão sai da própria pessoa, olhando para o próximo degrau do roteiro de carreira
+    exemplo: Renovar por três meses com a meta do segundo desenho; depois, olhar a bifurcação entre tech lead e staff no roteiro.
+    status: rascunho
+  playbook: pb_men_enc_t2
+  status: rascunho
+  publico: false
+- id: men_enc_g1
+  raia: men_enc
+  tipo: bifurcacao
+  rotulo: A meta foi atingida ou a mentoria deve acabar?
+  condicao: A meta foi atingida, há uma meta nova que vale outro ciclo, ou a mentoria deve acabar mesmo sem a meta?
+  proximo:
+  - para: men_enc_e1
+    condicao: meta atingida
+  - para: men_enc_e2
+    condicao: nova meta
+  - para: men_enc_e3
+    condicao: encerrar sem a meta
+  estado: {}
+  entradas:
+  - balanco_da_mentoria
+  - meta_da_mentoria
+  papel: mentor
+  aprova: mentorado
+  playbook: pb_men_enc_g1
+  status: rascunho
+  publico: false
+- id: men_enc_e1
+  raia: men_enc
+  tipo: fim
+  rotulo: Meta atingida
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: meta_atingida
+  saidas:
+  - balanco_da_mentoria
+  playbook: pb_men_enc_e1
+  status: rascunho
+  publico: false
+- id: men_enc_e2
+  raia: men_enc
+  tipo: fim
+  rotulo: Nova meta, novo ciclo
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: nova_meta
+  saidas:
+  - balanco_da_mentoria
+  playbook: pb_men_enc_e2
+  status: rascunho
+  publico: false
+- id: men_enc_e3
+  raia: men_enc
+  tipo: fim
+  rotulo: Encerrada sem a meta
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: encerrada
+  saidas:
+  - balanco_da_mentoria
+  playbook: pb_men_enc_e3
+  status: rascunho
+  publico: false
+playbooks:
+- id: pb_men_orq_s0
+  resumo: Alguém pediu mentoria ou foi indicado a ela. O fluxo leva do combinado ao balanço, com a meta apoiada no roteiro de carreira e nas competências do kit.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_c1
+  resumo: Combinar expectativas, formato e confidencialidade. Se as duas pessoas não chegam a um acordo, a mentoria não começa.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_c2
+  resumo: Mapear o ponto de partida e escolher o cargo, o nível e as competências de destino. Se a meta não cabe no combinado, o combinado volta para revisão.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_c3
+  resumo: Montar o plano com prática, jornadas e marcos. Se nenhum plano cabe na agenda, a meta encolhe.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_c4
+  resumo: Conduzir os encontros e registrar o que mudou. Se o plano deixou de servir, ele volta para revisão.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_c5
+  resumo: Avaliar o resultado. A meta atingida conclui a mentoria; uma meta nova volta ao diagnóstico; sem meta, a mentoria encerra com os aprendizados registrados.
+  status: rascunho
+  publico: false
+- id: pb_men_orq_e1
+  resumo: 'Meta atingida: o balanço registra as evidências e a próxima jornada ou o próximo cargo do roteiro, se houver.'
+  status: rascunho
+  publico: false
+- id: pb_men_orq_e2
+  resumo: 'Sem acordo sobre o combinado: avise com cuidado e, se fizer sentido, indique outra pessoa ou uma jornada do kit para começar sozinho.'
+  status: rascunho
+  publico: false
+- id: pb_men_orq_e3
+  resumo: 'Encerrada antes da meta: o balanço registra o que foi aprendido e por que parar, sem culpa.'
+  status: rascunho
+  publico: false
+- id: pb_men_com_s0
+  resumo: Início da raia Combinado. Alinhar expectativas, formato, cadência e confidencialidade, e decidir juntos se a mentoria começa.
+  status: rascunho
+  publico: false
+- id: pb_men_com_t1
+  exemplo: A pessoa mentorada quer chegar a sênior; o mentor ajuda com desenho de sistemas e carreira. Encontros quinzenais de 45 minutos por seis meses.
+  resumo: 'Objetivo: deixar claro o que cada lado espera e como a mentoria vai funcionar, antes do primeiro conselho.'
+  perguntas_chave:
+  - pq_men_com_t1_1
+  - pq_men_com_t1_2
+  fazer:
+  - Comece pelo que a pessoa mentorada quer
+  - Feche uma duração com data de revisão
+  evitar:
+  - Mentoria sem prazo, que acaba por abandono
+  - Prometer o que não está nas suas mãos, como uma promoção
+  tecnicas:
+  - tec_modelo_grow
+  - tec_timebox
+  status: rascunho
+  publico: false
+- id: pb_men_com_t2
+  exemplo: O conteúdo fica entre as duas pessoas; a meta pode ir para a gestão se a pessoa mentorada quiser; nada entra em avaliação de desempenho.
+  resumo: 'Objetivo: proteger a confiança, combinando o que é confidencial e os limites de cada lado.'
+  perguntas_chave:
+  - pq_men_com_t2_1
+  - pq_men_com_t2_2
+  fazer:
+  - Combine por escrito o que é confidencial
+  - Diga os limites, como horários e assuntos fora do escopo
+  evitar:
+  - Contar à gestão algo dito em confiança
+  - Guardar o registro num lugar que outras pessoas leem
+  tecnicas:
+  - tec_mapa_de_interessados
+  status: rascunho
+  publico: false
+- id: pb_men_com_g1
+  exemplo: O mentor só tinha horário mensal e a pessoa queria encontros quinzenais; combinaram encontros mensais com troca assíncrona no meio, e os dois aceitaram.
+  resumo: Os dois aceitam o combinado e a mentoria começa; sem acordo, ela não começa.
+  status: rascunho
+  publico: false
+- id: pb_men_com_e1
+  resumo: 'Retorno «combinado»: o combinado está aceito pelas duas pessoas.'
+  status: rascunho
+  publico: false
+- id: pb_men_com_e2
+  resumo: 'Retorno «sem acordo»: o combinado registra o que não fechou.'
+  status: rascunho
+  publico: false
+- id: pb_men_dia_s0
+  resumo: Início da raia Diagnóstico. Mapear o ponto de partida e a meta, apoiados no roteiro de carreira da trilha, no cargo de destino e nas competências do kit.
+  status: rascunho
+  publico: false
+- id: pb_men_dia_t1
+  exemplo: Pleno com fundamentos e entrega fortes; desenho de sistemas e escrita intermediários; nenhum documento de desenho no semestre.
+  resumo: 'Objetivo: saber onde a pessoa está hoje, pela autoavaliação nas competências do kit e por evidências do trabalho, não por impressão.'
+  perguntas_chave:
+  - pq_men_dia_t1_1
+  - pq_men_dia_t1_2
+  fazer:
+  - Use o checklist de competências do kit
+  - Traga evidências, não só impressões
+  evitar:
+  - Diagnóstico só pela opinião do mentor
+  - Confundir tempo de casa com nível
+  tecnicas:
+  - tec_pratica_deliberada
+  - tec_feedback_sbi
+  status: rascunho
+  publico: false
+- id: pb_men_dia_t2
+  exemplo: 'Destino: engenheira de software sênior; competências: desenho de sistemas e escrita. Meta: dois desenhos aprovados em seis meses.'
+  resumo: 'Objetivo: transformar a vontade de crescer numa meta concreta, ligada a um cargo e a competências de destino do roteiro de carreira.'
+  perguntas_chave:
+  - pq_men_dia_t2_1
+  - pq_men_dia_t2_2
+  fazer:
+  - Use o roteiro da trilha para ver o próximo degrau
+  - Escreva a evidência que prova a meta
+  evitar:
+  - Meta do tipo «crescer na carreira»
+  - Mirar três degraus acima numa mentoria de seis meses
+  tecnicas:
+  - tec_metas_smart
+  status: rascunho
+  publico: false
+- id: pb_men_dia_g1
+  exemplo: A meta era «virar staff em seis meses» saindo de pleno; o mentor pediu um degrau por vez, e a meta virou chegar a sênior com dois desenhos aprovados.
+  resumo: Meta concreta, medível e dentro do combinado segue para o plano; meta que não cabe no combinado volta para ele.
+  status: rascunho
+  publico: false
+- id: pb_men_dia_e1
+  resumo: 'Retorno «meta definida»: diagnóstico e meta prontos para o plano.'
+  status: rascunho
+  publico: false
+- id: pb_men_dia_e2
+  resumo: 'Retorno «rever combinado»: a meta registra o que não cabe no formato ou na duração combinados.'
+  status: rascunho
+  publico: false
+- id: pb_men_pla_s0
+  resumo: Início da raia Plano. Definir ações, prática, jornadas e marcos que levam à meta e cabem na agenda da pessoa.
+  status: rascunho
+  publico: false
+- id: pb_men_pla_t1
+  exemplo: Jornada de system design e de requisitos; prática com o desenho de um serviço pequeno revisado pelo mentor.
+  resumo: 'Objetivo: juntar estudo e prática no trabalho real, apoiados nas jornadas do kit que levam ao cargo de destino.'
+  perguntas_chave:
+  - pq_men_pla_t1_1
+  - pq_men_pla_t1_2
+  fazer:
+  - Use as jornadas que o roteiro liga ao cargo de destino
+  - Coloque prática real em todo mês do plano
+  evitar:
+  - Plano só de leituras e cursos
+  - Prática sem feedback
+  tecnicas:
+  - tec_roadmap
+  - tec_pratica_deliberada
+  status: rascunho
+  publico: false
+- id: pb_men_pla_t2
+  exemplo: Três marcos em seis meses, cada um com evidência; três horas por semana; a segunda jornada ficou para depois.
+  resumo: 'Objetivo: ter marcos que mostram o progresso e um plano que cabe nas horas reais da pessoa.'
+  perguntas_chave:
+  - pq_men_pla_t2_1
+  - pq_men_pla_t2_2
+  fazer:
+  - Dê uma evidência a cada marco
+  - Corte o plano para caber na agenda real
+  evitar:
+  - Marco sem data ou sem evidência
+  - Plano que conta com fins de semana
+  tecnicas:
+  - tec_okrs
+  - tec_timebox
+  status: rascunho
+  publico: false
+- id: pb_men_pla_g1
+  exemplo: O plano pedia seis horas por semana num trimestre de entregas; a pessoa mentorada disse que não cabia, e a meta passou de dois desenhos para um.
+  resumo: Plano que cabe na agenda segue para o acompanhamento; se nenhum plano cabe, a meta encolhe.
+  status: rascunho
+  publico: false
+- id: pb_men_pla_e1
+  resumo: 'Retorno «planejado»: plano de desenvolvimento aceito pelas duas pessoas.'
+  status: rascunho
+  publico: false
+- id: pb_men_pla_e2
+  resumo: 'Retorno «rever meta»: o plano registra por que nenhuma versão cabe na agenda.'
+  status: rascunho
+  publico: false
+- id: pb_men_aco_s0
+  resumo: Início da raia Acompanhamento. Conduzir os encontros, dar feedback sobre situações reais e revisar o plano com o que mudou.
+  status: rascunho
+  publico: false
+- id: pb_men_aco_t1
+  exemplo: 'Encontro sobre a estimativa de volume, com feedback da revisão de terça; ação: refazer a estimativa até sexta.'
+  resumo: 'Objetivo: fazer de cada encontro um passo do plano, com a pauta da pessoa mentorada e feedback sobre algo real.'
+  perguntas_chave:
+  - pq_men_aco_t1_1
+  - pq_men_aco_t1_2
+  fazer:
+  - Deixe a pauta com a pessoa mentorada
+  - Traga feedback de uma situação concreta
+  evitar:
+  - Encontro que vira aula do mentor
+  - Elogio ou crítica sem situação
+  tecnicas:
+  - tec_modelo_grow
+  - tec_feedback_sbi
+  status: rascunho
+  publico: false
+- id: pb_men_aco_t2
+  exemplo: Registro do encontro 5 com a próxima ação; o marco do mês 3 atrasou duas semanas e o plano foi ajustado.
+  resumo: 'Objetivo: manter o registro dos encontros e o plano em dia, para que a próxima conversa comece do ponto certo.'
+  perguntas_chave:
+  - pq_men_aco_t2_1
+  - pq_men_aco_t2_2
+  fazer:
+  - Registre a próxima ação com prazo em todo encontro
+  - Compare com os marcos a cada mês
+  evitar:
+  - Encontros sem registro
+  - Mudar a meta a cada atraso
+  tecnicas:
+  - tec_retrospectiva
+  status: rascunho
+  publico: false
+- id: pb_men_aco_g1
+  exemplo: No quarto mês a pessoa mudou de time e perdeu o serviço que ia desenhar; o plano voltou para revisão com outro projeto de prática.
+  resumo: Plano de pé até o fim do ciclo leva ao encerramento; plano que deixou de servir volta para revisão.
+  status: rascunho
+  publico: false
+- id: pb_men_aco_e1
+  resumo: 'Retorno «ciclo concluído»: o registro dos encontros leva as evidências ao encerramento.'
+  status: rascunho
+  publico: false
+- id: pb_men_aco_e2
+  resumo: 'Retorno «replanejar»: o registro diz o que mudou e por quê.'
+  status: rascunho
+  publico: false
+- id: pb_men_enc_s0
+  resumo: Início da raia Balanço e encerramento. Avaliar o resultado contra a meta, registrar os aprendizados e decidir entre concluir, renovar a meta ou encerrar.
+  status: rascunho
+  publico: false
+- id: pb_men_enc_t1
+  exemplo: Um desenho aprovado, o segundo em revisão; desenho de sistemas em avançado. A prática revisada ajudou; os cancelamentos atrapalharam.
+  resumo: 'Objetivo: decidir pela evidência se a meta foi atingida e aprender com a própria mentoria.'
+  perguntas_chave:
+  - pq_men_enc_t1_1
+  - pq_men_enc_t1_2
+  fazer:
+  - Compare com a evidência combinada no começo
+  - Peça feedback sobre a mentoria, não só sobre a pessoa
+  evitar:
+  - Declarar sucesso porque os encontros aconteceram
+  - Encerrar sem conversar sobre o que funcionou
+  tecnicas:
+  - tec_metas_smart
+  - tec_retrospectiva
+  status: rascunho
+  publico: false
+- id: pb_men_enc_t2
+  exemplo: Balanço de uma página; renovação de três meses para o segundo desenho; depois, a bifurcação entre tech lead e staff.
+  resumo: 'Objetivo: registrar o que fica e decidir junto o próximo passo, olhando para o roteiro de carreira.'
+  perguntas_chave:
+  - pq_men_enc_t2_1
+  - pq_men_enc_t2_2
+  fazer:
+  - Registre o que a pessoa leva sozinha
+  - Olhe o próximo degrau no roteiro antes de decidir
+  evitar:
+  - Renovar por hábito, sem meta nova
+  - Encerrar sem registrar o aprendizado
+  tecnicas:
+  - tec_retrospectiva
+  - tec_modelo_grow
+  status: rascunho
+  publico: false
+- id: pb_men_enc_g1
+  exemplo: A meta foi atingida em parte; as duas pessoas renovaram por três meses com a meta do segundo desenho, em vez de encerrar.
+  resumo: Meta atingida conclui; meta nova volta ao diagnóstico; sem meta que valha outro ciclo, a mentoria encerra.
+  status: rascunho
+  publico: false
+- id: pb_men_enc_e1
+  resumo: 'Retorno «meta atingida»: o balanço registra as evidências e o próximo degrau.'
+  status: rascunho
+  publico: false
+- id: pb_men_enc_e2
+  resumo: 'Retorno «nova meta»: o balanço leva o que muda para o novo diagnóstico.'
+  status: rascunho
+  publico: false
+- id: pb_men_enc_e3
+  resumo: 'Retorno «encerrada»: o balanço registra os aprendizados e o motivo de parar.'
+  status: rascunho
+  publico: false
+celulas:
+- demanda: mentoria
+  requisito: funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: mentoria
+  requisito: nao_funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: mentoria
+  requisito: restricao
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: mentoria
+  requisito: probabilistico_ia
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+perguntas:
+- id: pq_men_com_t1_1
+  responde_com:
+  - tec_modelo_grow
+  registra_em:
+  - combinado_da_mentoria
+  texto: O que a pessoa mentorada espera da mentoria, e o que ela não é?
+  depende_de:
+  - men_com_t1
+  status: rascunho
+  publico: false
+- id: pq_men_com_t1_2
+  responde_com:
+  - tec_timebox
+  registra_em:
+  - combinado_da_mentoria
+  texto: Qual é o formato, a cadência e a duração, e quando o combinado será revisto?
+  depende_de:
+  - men_com_t1
+  status: rascunho
+  publico: false
+- id: pq_men_com_t2_1
+  responde_com:
+  - tec_mapa_de_interessados
+  registra_em:
+  - combinado_da_mentoria
+  texto: O que fica entre as duas pessoas, e o que pode ser compartilhado com a gestão?
+  depende_de:
+  - men_com_t2
+  status: rascunho
+  publico: false
+- id: pq_men_com_t2_2
+  responde_com:
+  - tec_mapa_de_interessados
+  registra_em:
+  - combinado_da_mentoria
+  texto: Onde o combinado fica registrado, e quem tem acesso?
+  depende_de:
+  - men_com_t2
+  status: rascunho
+  publico: false
+- id: pq_men_dia_t1_1
+  responde_com:
+  - tec_pratica_deliberada
+  registra_em:
+  - diagnostico_de_partida
+  texto: Em que nível a pessoa está em cada competência do kit?
+  depende_de:
+  - men_dia_t1
+  status: rascunho
+  publico: false
+- id: pq_men_dia_t1_2
+  responde_com:
+  - tec_feedback_sbi
+  registra_em:
+  - diagnostico_de_partida
+  texto: Que evidências do trabalho recente confirmam ou corrigem a autoavaliação?
+  depende_de:
+  - men_dia_t1
+  status: rascunho
+  publico: false
+- id: pq_men_dia_t2_1
+  responde_com:
+  - tec_metas_smart
+  registra_em:
+  - meta_da_mentoria
+  texto: Qual é o cargo e o nível de destino no roteiro da trilha, e que competências faltam?
+  depende_de:
+  - men_dia_t2
+  status: rascunho
+  publico: false
+- id: pq_men_dia_t2_2
+  responde_com:
+  - tec_metas_smart
+  registra_em:
+  - meta_da_mentoria
+  texto: Que evidência mostra que a meta foi atingida, e em quanto tempo?
+  depende_de:
+  - men_dia_t2
+  status: rascunho
+  publico: false
+- id: pq_men_pla_t1_1
+  responde_com:
+  - tec_roadmap
+  registra_em:
+  - plano_de_desenvolvimento
+  texto: Que jornadas do kit levam ao cargo e às competências de destino?
+  depende_de:
+  - men_pla_t1
+  status: rascunho
+  publico: false
+- id: pq_men_pla_t1_2
+  responde_com:
+  - tec_pratica_deliberada
+  registra_em:
+  - plano_de_desenvolvimento
+  texto: Que prática no trabalho real exercita a competência que mais falta?
+  depende_de:
+  - men_pla_t1
+  status: rascunho
+  publico: false
+- id: pq_men_pla_t2_1
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - plano_de_desenvolvimento
+  texto: Que marcos, com data e evidência, mostram que a meta está no caminho?
+  depende_de:
+  - men_pla_t2
+  status: rascunho
+  publico: false
+- id: pq_men_pla_t2_2
+  responde_com:
+  - tec_timebox
+  registra_em:
+  - plano_de_desenvolvimento
+  texto: Quantas horas por semana a pessoa tem de verdade, e o que sai do plano?
+  depende_de:
+  - men_pla_t2
+  status: rascunho
+  publico: false
+- id: pq_men_aco_t1_1
+  responde_com:
+  - tec_modelo_grow
+  registra_em:
+  - registro_dos_encontros
+  texto: O que avançou, o que travou e qual é a próxima ação desde o último encontro?
+  depende_de:
+  - men_aco_t1
+  status: rascunho
+  publico: false
+- id: pq_men_aco_t1_2
+  responde_com:
+  - tec_feedback_sbi
+  registra_em:
+  - registro_dos_encontros
+  texto: Que situação real merece feedback, e qual foi o impacto?
+  depende_de:
+  - men_aco_t1
+  status: rascunho
+  publico: false
+- id: pq_men_aco_t2_1
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - registro_dos_encontros
+  texto: O que foi feito, com que evidência, e qual é a próxima ação?
+  depende_de:
+  - men_aco_t2
+  status: rascunho
+  publico: false
+- id: pq_men_aco_t2_2
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - plano_de_desenvolvimento
+  texto: O andamento bate com os marcos, ou o plano precisa mudar?
+  depende_de:
+  - men_aco_t2
+  status: rascunho
+  publico: false
+- id: pq_men_enc_t1_1
+  responde_com:
+  - tec_metas_smart
+  registra_em:
+  - balanco_da_mentoria
+  texto: As evidências mostram a meta atingida, e em que nível estão as competências de destino?
+  depende_de:
+  - men_enc_t1
+  status: rascunho
+  publico: false
+- id: pq_men_enc_t1_2
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - balanco_da_mentoria
+  texto: O que na mentoria ajudou, e o que atrapalhou?
+  depende_de:
+  - men_enc_t1
+  status: rascunho
+  publico: false
+- id: pq_men_enc_t2_1
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - balanco_da_mentoria
+  texto: O que a pessoa aprendeu e leva sozinha daqui para frente?
+  depende_de:
+  - men_enc_t2
+  status: rascunho
+  publico: false
+- id: pq_men_enc_t2_2
+  responde_com:
+  - tec_modelo_grow
+  registra_em:
+  - balanco_da_mentoria
+  texto: 'Concluir, renovar com meta nova ou encerrar: qual é o próximo passo no roteiro de carreira?'
+  depende_de:
+  - men_enc_t2
+  status: rascunho
+  publico: false

@@ -67,6 +67,15 @@ Objetivo: ajudar uma pessoa a chegar a uma meta de carreira ou de habilidade, co
 | Acompanhamento | Encontros periódicos, revisão do plano, registro do que mudou | O plano continua certo ou precisa mudar? | `registro_dos_encontros` |
 | Encerramento | Avaliar o resultado, registrar aprendizados, decidir continuar ou encerrar | A meta foi atingida ou a mentoria deve acabar? | `balanco_da_mentoria` |
 
+Decisões do dono para a mentoria (2026-12-05):
+
+- As cinco raias do esqueleto ficam, com a orquestradora `men_orq`; a última se chama "Balanço e encerramento" porque "Encerramento" já é raia do incidente. Os retornos levam a orquestração para trás: `rever_combinado`, `rever_meta`, `replanejar` e `nova_meta` (que volta ao diagnóstico para um novo ciclo).
+- Os dois aprovam: em cada gate uma pessoa decide e a outra aprova (o schema tem um aprovador por gate). A pessoa mentorada aprova o que a compromete (combinado, plano e o próximo passo do balanço) e o mentor aprova a qualidade (meta concreta e plano ainda certo no acompanhamento).
+- O diagnóstico e o plano miram em cargos e competências: a meta sai do roteiro de carreira da trilha (cargo e nível de destino) e das competências que faltam, e o plano usa as jornadas que levam ao cargo de destino.
+- A `formacao_de_time` (candidata) poderá chamar a `mentoria`, por exemplo para a pessoa nova do time; a ligação entra quando a demanda existir.
+- Papéis: `mentor` com `atuacao_de_agente: apoio` (ganhou o agente `mentor`) e `mentorado` (nome "Pessoa mentorada") com `atuacao_de_agente: nao`. A D5 previa `apoio` para os dois; um agente que faz o papel da pessoa mentorada não ajuda ninguém, e a pessoa é dona do próprio plano.
+- Técnicas novas: `tec_modelo_grow`, `tec_metas_smart`, `tec_feedback_sbi` e `tec_pratica_deliberada`.
+
 ### `projeto` (orquestradora)
 Objetivo: levar um conjunto de demandas, com começo, fim, escopo e orçamento, até um resultado entregue.
 

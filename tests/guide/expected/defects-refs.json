@@ -5,7 +5,7 @@
    "item_id": "alerta_de_falha",
    "message": "id 'alerta_de_falha' duplicado: já existe em artefatos[0]; artefatos e variáveis dividem o mesmo espaço de ids",
    "nivel": "erro",
-   "path": "artefatos[232].id"
+   "path": "artefatos[238].id"
   }
  ],
  "artefatos.destinatarios": [
@@ -140,7 +140,7 @@
    "item_id": "pm",
    "message": "id de papel 'pm' duplicado",
    "nivel": "erro",
-   "path": "papeis[16].id"
+   "path": "papeis[18].id"
   }
  ],
  "perguntas duplicada": [
@@ -149,7 +149,7 @@
    "item_id": "pq_com_pub_s0_1",
    "message": "id 'pq_com_pub_s0_1' duplicado em perguntas",
    "nivel": "erro",
-   "path": "perguntas[649].id"
+   "path": "perguntas[669].id"
   }
  ],
  "perguntas.depende_de": [
