@@ -1,0 +1,1365 @@
+# Demanda: Proposta de serviço (quem vende o trabalho). Spec novas-demandas, tarefa 4. Status rascunho.
+
+demandas:
+  - id: proposta
+    nome: "Proposta de serviço"
+    sigla: prp
+    publico: false
+    estrategia_de_branch:
+      porque: "A proposta é um documento versionado: cada versão enviada ao cliente fica registrada, e a que foi aceita entra na main junto com o acordo."
+      passos:
+      - acao: commit
+        rotulo: "base"
+      - acao: branch
+        ramo: proposta/agendamento-clinicas
+      - acao: checkout
+        ramo: proposta/agendamento-clinicas
+      - acao: commit
+        rotulo: "escopo e estimativa"
+      - acao: commit
+        rotulo: "proposta v1"
+      - acao: commit
+        rotulo: "proposta v2 negociada"
+      - acao: checkout
+        ramo: main
+      - acao: merge
+        ramo: proposta/agendamento-clinicas
+        rotulo: "acordo fechado"
+
+artefatos:
+  - id: briefing_do_cliente
+    nome: "Briefing do cliente"
+    descricao: "O problema do cliente, o resultado que ele espera, quem decide, quem usa e quem paga, nas palavras dele"
+    exemplo: "Rede de clínicas quer agendamento online; hoje 40% das ligações são para marcar consulta. Decide a diretora de operações; paga o financeiro; usam pacientes e recepção."
+    tipo: documento
+    subtipo: especificacao
+    status: rascunho
+    publico: false
+  - id: analise_de_aderencia
+    nome: "Análise de aderência"
+    descricao: "Se o pedido cabe no que a pessoa ou o time sabe fazer e na agenda, com as lacunas de competência e de capacidade apontadas"
+    exemplo: "Sabemos fazer agenda e integração de calendário; não temos experiência com o sistema de prontuário deles. Capacidade livre a partir do mês que vem."
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
+  - id: escopo_da_proposta
+    nome: "Escopo da proposta"
+    descricao: "O que entra, o que fica fora e o que fica para depois, quebrado em entregas e marcos"
+    exemplo: "Entra: agendamento web, lembrete por mensagem, painel da recepção. Fora: aplicativo nativo e integração com o prontuário. Depois: pagamento online."
+    tipo: documento
+    subtipo: especificacao
+    status: rascunho
+    publico: false
+  - id: estimativa_com_faixa
+    nome: "Estimativa com faixa"
+    descricao: "Esforço de cada entrega em faixa (otimista, provável e pessimista), a faixa total e as entregas que concentram a incerteza"
+    exemplo: "Total entre 7 e 12 semanas, provável 9. A integração com o calendário das clínicas responde por metade da faixa."
+    tipo: documento
+    subtipo: plano
+    status: rascunho
+    publico: false
+  - id: riscos_e_premissas
+    nome: "Riscos e premissas"
+    descricao: "As premissas que sustentam a estimativa e os riscos, cada um com quem cuida e o que acontece se ele se confirmar"
+    exemplo: "Premissa: o cliente libera acesso ao ambiente de testes na semana 1. Risco: o calendário das clínicas não tem API; quem cuida: tech lead; se confirmar, a entrega 2 vira importação diária."
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
+  - id: modelo_de_preco
+    nome: "Modelo de preço"
+    descricao: "O modelo de cobrança escolhido, o cálculo de custo, reserva de risco e margem, e as condições (pagamento, validade, mudança de escopo)"
+    exemplo: "Preço fechado por entrega; custo pela estimativa provável, reserva de risco de 20% sobre a entrega da integração, margem de 25%. Pagamento por marco; validade de 30 dias."
+    tipo: documento
+    subtipo: analise
+    status: rascunho
+    publico: false
+  - id: proposta_comercial
+    nome: "Proposta comercial"
+    descricao: "O documento que vai ao cliente: problema, escopo, fora de escopo, entregas, prazo em faixa, preço, condições e premissas"
+    exemplo: "Proposta v2 para a rede de clínicas: 3 entregas em 9 a 12 semanas, preço por entrega, pagamento por marco, premissas e o que conta como mudança de escopo."
+    tipo: documento
+    subtipo: especificacao
+    status: rascunho
+    publico: false
+  - id: acordo_fechado
+    nome: "Acordo fechado"
+    descricao: "O aceite do cliente registrado, com a versão da proposta, o escopo, o preço e as condições acordados"
+    exemplo: "Aceite da proposta v2 em 12/03 pela diretora de operações; início em 01/04; mudança de escopo por aditivo."
+    tipo: documento
+    subtipo: registro
+    status: rascunho
+    publico: false
+
+raias:
+  - id: prp_orq
+    nome: "Orquestração: proposta de serviço"
+    demanda: proposta
+    responsabilidade: "Transformar um pedido de cliente em escopo, estimativa e preço acordados, sem prometer o que não dá para entregar"
+    cor: '#607D8B'
+    orquestradora: true
+    status: rascunho
+    publico: false
+  - id: prp_ent
+    nome: "Entendimento do pedido"
+    demanda: proposta
+    responsabilidade: "Entender o problema e o resultado esperado pelo cliente e checar se o pedido cabe no que sabemos fazer e na agenda"
+    cor: '#332288'
+    status: rascunho
+    publico: false
+  - id: prp_esc
+    nome: "Escopo e estimativa"
+    demanda: proposta
+    responsabilidade: "Delimitar o que entra e o que fica fora, estimar o esforço com faixa de incerteza e listar riscos e premissas"
+    cor: '#117733'
+    status: rascunho
+    publico: false
+    entradas: [briefing_do_cliente, analise_de_aderencia, ponto_de_partida]
+  - id: prp_pre
+    nome: "Preço e condições"
+    demanda: proposta
+    responsabilidade: "Escolher o modelo de preço e as condições, conferir se o preço cobre custo, risco e margem e montar a proposta"
+    cor: '#CC6677'
+    status: rascunho
+    publico: false
+    entradas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas, estrutura_do_time, relacao_com_cliente]
+  - id: prp_aco
+    nome: "Acordo"
+    demanda: proposta
+    responsabilidade: "Apresentar, negociar e fechar a proposta, e registrar o acordo para o trabalho começar"
+    cor: '#DDAA33'
+    status: rascunho
+    publico: false
+    entradas: [proposta_comercial]
+
+decisoes:
+  # Orquestração
+  - id: prp_orq_s0
+    raia: prp_orq
+    tipo: inicio
+    rotulo: "Pedido de cliente recebido"
+    condicao: ''
+    proximo:
+    - para: prp_orq_c1
+      condicao: ""
+    estado: {}
+    playbook: pb_prp_orq_s0
+    status: rascunho
+    publico: false
+  - id: prp_orq_c1
+    raia: prp_orq
+    tipo: chamada
+    raia_chamada: prp_ent
+    rotulo: "Entendimento do pedido"
+    condicao: ''
+    proximo:
+    - para: prp_orq_c2
+      condicao: aderente
+    - para: prp_orq_e3
+      condicao: nao_aderente
+    estado: {}
+    playbook: pb_prp_orq_c1
+    status: rascunho
+    publico: false
+  - id: prp_orq_c2
+    raia: prp_orq
+    tipo: chamada
+    raia_chamada: prp_esc
+    rotulo: "Escopo e estimativa"
+    condicao: ''
+    proximo:
+    - para: prp_orq_c3
+      condicao: estimado
+    - para: prp_orq_e4
+      condicao: precisa_de_spike
+    estado: {}
+    entradas: [briefing_do_cliente, analise_de_aderencia]
+    playbook: pb_prp_orq_c2
+    status: rascunho
+    publico: false
+  - id: prp_orq_c3
+    raia: prp_orq
+    tipo: chamada
+    raia_chamada: prp_pre
+    rotulo: "Preço e condições"
+    condicao: ''
+    proximo:
+    - para: prp_orq_c4
+      condicao: precificada
+    - para: prp_orq_c2
+      condicao: rever_escopo
+    estado: {}
+    entradas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas]
+    playbook: pb_prp_orq_c3
+    status: rascunho
+    publico: false
+  - id: prp_orq_c4
+    raia: prp_orq
+    tipo: chamada
+    raia_chamada: prp_aco
+    rotulo: "Acordo"
+    condicao: ''
+    proximo:
+    - para: prp_orq_e1
+      condicao: aceita
+    - para: prp_orq_e2
+      condicao: recusada
+    - para: prp_orq_e5
+      condicao: adiada
+    estado: {}
+    entradas: [proposta_comercial]
+    playbook: pb_prp_orq_c4
+    status: rascunho
+    publico: false
+  - id: prp_orq_e1
+    raia: prp_orq
+    tipo: fim
+    rotulo: "Acordo fechado, o trabalho vendido começa"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: aceita
+    entradas: [acordo_fechado]
+    ligacoes:
+    - demanda_destino: feature
+      para: feat_orq_s0
+      condicao: "o cliente aceitou a proposta e o trabalho vendido começa"
+      tipo: aciona
+      rotulo: "Proposta aceita vira feature"
+    playbook: pb_prp_orq_e1
+    status: rascunho
+    publico: false
+  - id: prp_orq_e2
+    raia: prp_orq
+    tipo: fim
+    rotulo: "Proposta recusada, motivo registrado"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: recusada
+    entradas: [proposta_comercial]
+    playbook: pb_prp_orq_e2
+    status: rascunho
+    publico: false
+  - id: prp_orq_e3
+    raia: prp_orq
+    tipo: fim
+    rotulo: "Pedido declinado: não cabe no que sabemos fazer ou na agenda"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: declinada
+    entradas: [analise_de_aderencia]
+    playbook: pb_prp_orq_e3
+    status: rascunho
+    publico: false
+  - id: prp_orq_e4
+    raia: prp_orq
+    tipo: fim
+    rotulo: "Encaminhada para spike antes de prometer"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: precisa_de_spike
+    entradas: [riscos_e_premissas]
+    ligacoes:
+    - demanda_destino: spike
+      para: spk_orq_s0
+      condicao: "a incerteza da estimativa é grande demais para prometer prazo e preço"
+      tipo: aciona
+      rotulo: "Proposta pede spike"
+    playbook: pb_prp_orq_e4
+    status: rascunho
+    publico: false
+  - id: prp_orq_e5
+    raia: prp_orq
+    tipo: fim
+    rotulo: "Proposta adiada pelo cliente, data de retomada registrada"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: adiada
+    entradas: [proposta_comercial]
+    playbook: pb_prp_orq_e5
+    status: rascunho
+    publico: false
+
+  # Entendimento do pedido
+  - id: prp_ent_s0
+    raia: prp_ent
+    tipo: inicio
+    rotulo: "Entender o pedido"
+    condicao: ''
+    proximo:
+    - para: prp_ent_t1
+      condicao: ""
+    estado: {}
+    playbook: pb_prp_ent_s0
+    status: rascunho
+    publico: false
+  - id: prp_ent_t1
+    raia: prp_ent
+    tipo: tarefa
+    rotulo: "Entender o problema e o resultado esperado pelo cliente"
+    condicao: ''
+    proximo:
+    - para: prp_ent_t2
+      condicao: ''
+    estado: {}
+    saidas: [briefing_do_cliente, porte, ponto_de_partida, jurisdicao, estrutura_do_time, relacao_com_cliente]
+    subtarefas:
+      - id: prp_ent_t1_st1
+        categorias_ferramenta: [cf_base_de_conhecimento]
+        rotulo: "Ouvir o pedido e registrar o problema e o resultado esperado, nas palavras do cliente"
+        papel: pm
+        apoio: [tech_lead]
+        saidas: [briefing_do_cliente]
+        tecnicas:
+          - tecnica: tec_jobs_to_be_done
+            uso: recomendada
+            porque: "separa o resultado que o cliente quer da solução que ele já imaginou"
+          - tecnica: tec_x5_whys
+            uso: opcional
+            porque: "chega ao problema por trás do pedido"
+        exemplo: "O pedido é um aplicativo de agendamento; o problema é a recepção afogada em ligações; o resultado esperado é cortar pela metade as ligações para marcar consulta."
+        status: rascunho
+      - id: prp_ent_t1_st2
+        sem_ferramenta: true
+        rotulo: "Mapear quem decide, quem usa e quem paga do lado do cliente"
+        papel: pm
+        entradas: [briefing_do_cliente]
+        saidas: [briefing_do_cliente]
+        tecnicas:
+          - tecnica: tec_mapa_de_interessados
+            uso: recomendada
+            porque: "a proposta convence quem decide e quem paga, que nem sempre é quem pediu"
+        exemplo: "Pediu: o gerente de TI. Decide: a diretora de operações. Paga: o financeiro, que compara com o preço por paciente atendido."
+        status: rascunho
+      - id: prp_ent_t1_st3
+        sem_ferramenta: true
+        rotulo: "Registrar o contexto: porte, ponto de partida, jurisdição, estrutura do time e relação com o cliente"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [briefing_do_cliente]
+        saidas: [briefing_do_cliente, porte, ponto_de_partida, jurisdicao, estrutura_do_time, relacao_com_cliente]
+        exemplo: "Consultoria pequena, sistema novo, pacientes no Brasil, papéis acumulados no time, cliente contratante."
+        status: rascunho
+    playbook: pb_prp_ent_t1
+    status: rascunho
+    publico: false
+  - id: prp_ent_t2
+    raia: prp_ent
+    tipo: tarefa
+    rotulo: "Checar se o pedido cabe no que sabemos fazer e na agenda"
+    condicao: ''
+    proximo:
+    - para: prp_ent_g1
+      condicao: ''
+    estado: {}
+    entradas: [briefing_do_cliente]
+    saidas: [analise_de_aderencia]
+    subtarefas:
+      - id: prp_ent_t2_st1
+        categorias_ferramenta: [cf_base_de_conhecimento]
+        rotulo: "Comparar o pedido com as competências e os trabalhos já entregues"
+        papel: tech_lead
+        apoio: [arquiteto]
+        entradas: [briefing_do_cliente]
+        saidas: [analise_de_aderencia]
+        tecnicas:
+          - tecnica: tec_tech_radar
+            uso: recomendada
+            porque: "mostra o que o time domina, está testando ou evita"
+        exemplo: "Agenda e lembretes: dominamos. Integração com prontuário: nunca fizemos; vira risco ou fica fora."
+        status: rascunho
+      - id: prp_ent_t2_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Checar a capacidade para o prazo que o cliente pede"
+        papel: pm
+        apoio: [gerente_de_engenharia]
+        entradas: [briefing_do_cliente]
+        saidas: [analise_de_aderencia]
+        tecnicas:
+          - tecnica: tec_matriz_de_alocacao
+            uso: recomendada
+            porque: "mostra quem está livre e quando, antes de prometer data"
+        exemplo: "Duas pessoas livres a partir do mês que vem; o cliente quer começar já. Ou começa depois, ou o escopo da primeira entrega encolhe."
+        status: rascunho
+    playbook: pb_prp_ent_t2
+    status: rascunho
+    publico: false
+  - id: prp_ent_g1
+    raia: prp_ent
+    tipo: bifurcacao
+    rotulo: "O pedido cabe no que sabemos fazer e na agenda?"
+    condicao: "O pedido cabe nas competências e na capacidade, com as lacunas tratáveis?"
+    proximo:
+    - para: prp_ent_e1
+      condicao: "sim"
+    - para: prp_ent_e2
+      condicao: "não"
+    estado: {}
+    entradas: [analise_de_aderencia, estrutura_do_time]
+    papel: pm
+    apoio: [tech_lead]
+    aprova: gerente_de_engenharia
+    por_contexto:
+    - quando: {todos: [{var: estrutura_do_time, igual: uma_pessoa}]}
+      aprova: null
+      apoio: []
+      exemplo: "A própria pessoa decide se aceita: conhece a agenda e o que sabe fazer. Recusar cedo custa menos que entregar mal."
+    playbook: pb_prp_ent_g1
+    status: rascunho
+    publico: false
+  - id: prp_ent_e1
+    raia: prp_ent
+    tipo: fim
+    rotulo: "Pedido aderente"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: aderente
+    saidas: [briefing_do_cliente, analise_de_aderencia]
+    playbook: pb_prp_ent_e1
+    status: rascunho
+    publico: false
+  - id: prp_ent_e2
+    raia: prp_ent
+    tipo: fim
+    rotulo: "Pedido não aderente"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: nao_aderente
+    saidas: [analise_de_aderencia]
+    playbook: pb_prp_ent_e2
+    status: rascunho
+    publico: false
+
+  # Escopo e estimativa
+  - id: prp_esc_s0
+    raia: prp_esc
+    tipo: inicio
+    rotulo: "Delimitar e estimar"
+    condicao: ''
+    proximo:
+    - para: prp_esc_t1
+      condicao: ""
+    estado: {}
+    playbook: pb_prp_esc_s0
+    status: rascunho
+    publico: false
+  - id: prp_esc_t1
+    raia: prp_esc
+    tipo: tarefa
+    rotulo: "Delimitar o que entra, o que fica fora e o que fica para depois"
+    condicao: ''
+    proximo:
+    - para: prp_esc_t2
+      condicao: ''
+    estado: {}
+    entradas: [briefing_do_cliente, analise_de_aderencia]
+    saidas: [escopo_da_proposta]
+    subtarefas:
+      - id: prp_esc_t1_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Separar o que entra, o que fica fora e o que fica para depois"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [briefing_do_cliente, analise_de_aderencia]
+        saidas: [escopo_da_proposta]
+        tecnicas:
+          - tecnica: tec_moscow
+            uso: recomendada
+            porque: "deixa explícito o que fica fora, que é o que evita a discussão no meio do projeto"
+        exemplo: "Deve: agendamento web e lembrete. Deveria: painel da recepção. Poderia: pagamento online. Não agora: aplicativo nativo."
+        status: rascunho
+      - id: prp_esc_t1_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Quebrar o escopo em entregas e marcos que o cliente reconhece"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [escopo_da_proposta]
+        saidas: [escopo_da_proposta]
+        tecnicas:
+          - tecnica: tec_wbs
+            uso: recomendada
+            porque: "estima e cobra por partes que se entregam, não por um bloco só"
+        exemplo: "Entrega 1: agendamento web. Entrega 2: lembretes. Entrega 3: painel da recepção. Cada uma termina numa demonstração."
+        status: rascunho
+    playbook: pb_prp_esc_t1
+    status: rascunho
+    publico: false
+  - id: prp_esc_t2
+    raia: prp_esc
+    tipo: tarefa
+    rotulo: "Estimar o esforço com faixa de incerteza"
+    condicao: ''
+    proximo:
+    - para: prp_esc_t3
+      condicao: ''
+    estado: {}
+    entradas: [escopo_da_proposta]
+    saidas: [estimativa_com_faixa]
+    subtarefas:
+      - id: prp_esc_t2_st1
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Estimar cada entrega por analogia com trabalhos parecidos já entregues"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [escopo_da_proposta]
+        saidas: [estimativa_com_faixa]
+        tecnicas:
+          - tecnica: tec_estimativa_por_analogia
+            uso: recomendada
+            porque: "ancora o número em esforço real, não em otimismo"
+        exemplo: "O agendamento do cliente anterior levou 4 semanas reais; este tem menos regras de convênio, então começa em 3."
+        status: rascunho
+      - id: prp_esc_t2_st2
+        sem_ferramenta: true
+        rotulo: "Dar três valores por entrega, otimista, provável e pessimista, e somar a faixa total"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [estimativa_com_faixa]
+        saidas: [estimativa_com_faixa]
+        tecnicas:
+          - tecnica: tec_estimativa_tres_pontos
+            uso: obrigatoria
+            porque: "a faixa mostra a incerteza que um número só esconde, e é ela que vira reserva de risco no preço"
+        exemplo: "Entrega 1: 2, 3 e 5 semanas. Entrega 2: 1, 2 e 3. Entrega 3: 2, 4 e 8. Total entre 7 e 12, provável 9."
+        status: rascunho
+    playbook: pb_prp_esc_t2
+    status: rascunho
+    publico: false
+  - id: prp_esc_t3
+    raia: prp_esc
+    tipo: tarefa
+    rotulo: "Listar riscos e premissas da estimativa"
+    condicao: ''
+    proximo:
+    - para: prp_esc_g1
+      condicao: ''
+    estado: {}
+    entradas: [escopo_da_proposta, estimativa_com_faixa]
+    saidas: [riscos_e_premissas]
+    subtarefas:
+      - id: prp_esc_t3_st1
+        sem_ferramenta: true
+        rotulo: "Escrever as premissas que, se falharem, mudam o prazo ou o preço"
+        papel: tech_lead
+        apoio: [pm]
+        entradas: [estimativa_com_faixa]
+        saidas: [riscos_e_premissas]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: opcional
+            porque: "premissa escrita como condição verificável vira cláusula, não desculpa"
+        exemplo: "O cliente libera o ambiente de testes na semana 1; o calendário das clínicas tem API documentada; uma pessoa do cliente responde dúvidas em até 2 dias."
+        status: rascunho
+      - id: prp_esc_t3_st2
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Classificar os riscos e dizer quem cuida de cada um"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [riscos_e_premissas]
+        saidas: [riscos_e_premissas]
+        tecnicas:
+          - tecnica: tec_roam
+            uso: recomendada
+            porque: "cada risco sai com destino: resolvido, com dono, aceito ou mitigado"
+        exemplo: "Calendário sem API: com dono (tech lead), mitigação por importação diária. Atraso do cliente na homologação: aceito, com prazo que anda junto."
+        status: rascunho
+    playbook: pb_prp_esc_t3
+    status: rascunho
+    publico: false
+  - id: prp_esc_g1
+    raia: prp_esc
+    tipo: bifurcacao
+    rotulo: "A incerteza exige um spike antes de prometer?"
+    condicao: "A faixa da estimativa ou um risco sem resposta impede prometer prazo e preço?"
+    proximo:
+    - para: prp_esc_e2
+      condicao: "sim"
+    - para: prp_esc_e1
+      condicao: "não"
+    estado: {}
+    entradas: [estimativa_com_faixa, riscos_e_premissas, ponto_de_partida]
+    papel: tech_lead
+    apoio: [arquiteto]
+    consultado: [pm]
+    playbook: pb_prp_esc_g1
+    status: rascunho
+    publico: false
+  - id: prp_esc_e1
+    raia: prp_esc
+    tipo: fim
+    rotulo: "Escopo estimado"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: estimado
+    saidas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas]
+    playbook: pb_prp_esc_e1
+    status: rascunho
+    publico: false
+  - id: prp_esc_e2
+    raia: prp_esc
+    tipo: fim
+    rotulo: "Precisa de spike"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: precisa_de_spike
+    saidas: [riscos_e_premissas]
+    playbook: pb_prp_esc_e2
+    status: rascunho
+    publico: false
+
+  # Preço e condições
+  - id: prp_pre_s0
+    raia: prp_pre
+    tipo: inicio
+    rotulo: "Precificar"
+    condicao: ''
+    proximo:
+    - para: prp_pre_t1
+      condicao: ""
+    estado: {}
+    playbook: pb_prp_pre_s0
+    status: rascunho
+    publico: false
+  - id: prp_pre_t1
+    raia: prp_pre
+    tipo: tarefa
+    rotulo: "Escolher o modelo de preço e calcular o valor"
+    condicao: ''
+    proximo:
+    - para: prp_pre_g1
+      condicao: ''
+    estado: {}
+    entradas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas, relacao_com_cliente]
+    saidas: [modelo_de_preco]
+    subtarefas:
+      - id: prp_pre_t1_st1
+        sem_ferramenta: true
+        rotulo: "Escolher o modelo de preço: preço fechado, por tempo e material ou por resultado"
+        papel: pm
+        apoio: [gerente_de_engenharia]
+        entradas: [escopo_da_proposta, riscos_e_premissas]
+        saidas: [modelo_de_preco]
+        tecnicas:
+          - tecnica: tec_caso_de_negocio
+            uso: recomendada
+            porque: "o modelo que faz sentido depende de quanto do risco o cliente aceita carregar"
+        exemplo: "Escopo claro e risco concentrado numa entrega: preço fechado por entrega, com a integração em tempo e material."
+        status: rascunho
+      - id: prp_pre_t1_st2
+        sem_ferramenta: true
+        rotulo: "Calcular custo, reserva de risco e margem a partir da faixa estimada"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [estimativa_com_faixa, modelo_de_preco]
+        saidas: [modelo_de_preco]
+        tecnicas:
+          - tecnica: tec_tco
+            uso: recomendada
+            porque: "soma o custo inteiro, não só as horas: ferramentas, infraestrutura, gestão e garantia"
+          - tecnica: tec_estimativa_tres_pontos
+            uso: recomendada
+            porque: "a distância entre o provável e o pessimista dá o tamanho da reserva de risco"
+        exemplo: "Custo pelo provável (9 semanas), reserva de 20% sobre a entrega da integração, margem de 25%, garantia de 30 dias incluída."
+        status: rascunho
+      - id: prp_pre_t1_st3
+        sem_ferramenta: true
+        rotulo: "Definir as condições: pagamento por marco, validade da proposta e o que conta como mudança de escopo"
+        papel: pm
+        apoio: [gerente_de_engenharia]
+        entradas: [modelo_de_preco, escopo_da_proposta]
+        saidas: [modelo_de_preco]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: recomendada
+            porque: "cada marco pago termina num aceite com critério, não numa data"
+        exemplo: "30% na assinatura, o resto por entrega aceita; validade de 30 dias; item fora da lista de escopo entra por aditivo."
+        status: rascunho
+    playbook: pb_prp_pre_t1
+    status: rascunho
+    publico: false
+  - id: prp_pre_g1
+    raia: prp_pre
+    tipo: bifurcacao
+    rotulo: "O preço cobre custo, risco e margem?"
+    condicao: "O preço cobre o custo inteiro, a reserva de risco e a margem, dentro do que o cliente pode pagar?"
+    proximo:
+    - para: prp_pre_t2
+      condicao: "sim"
+    - para: prp_pre_e2
+      condicao: "não, rever o escopo"
+    estado: {}
+    entradas: [modelo_de_preco, estrutura_do_time]
+    papel: pm
+    apoio: [tech_lead]
+    aprova: gerente_de_engenharia
+    por_contexto:
+    - quando: {todos: [{var: estrutura_do_time, igual: uma_pessoa}]}
+      aprova: null
+      apoio: []
+      exemplo: "A própria pessoa decide o preço. Antes de enviar, confere se o valor por hora que sobra depois dos impostos e da reserva ainda vale o trabalho."
+    playbook: pb_prp_pre_g1
+    status: rascunho
+    publico: false
+  - id: prp_pre_t2
+    raia: prp_pre
+    tipo: tarefa
+    rotulo: "Montar a proposta"
+    condicao: ''
+    proximo:
+    - para: prp_pre_e1
+      condicao: ''
+    estado: {}
+    entradas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas, modelo_de_preco]
+    saidas: [proposta_comercial]
+    subtarefas:
+      - id: prp_pre_t2_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Escrever a proposta: problema, escopo, fora de escopo, entregas, prazo em faixa, preço, condições e premissas"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [escopo_da_proposta, estimativa_com_faixa, riscos_e_premissas, modelo_de_preco]
+        saidas: [proposta_comercial]
+        tecnicas:
+          - tecnica: tec_jobs_to_be_done
+            uso: recomendada
+            porque: "abre pela mudança que o cliente quer, não pela lista de telas"
+        exemplo: "Página 1: menos ligações para marcar consulta. Página 2: as 3 entregas e o que fica fora. Página 3: prazo de 9 a 12 semanas, preço por entrega e premissas."
+        status: rascunho
+      - id: prp_pre_t2_st2
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Revisar a proposta com quem vai executar antes de enviar"
+        papel: tech_lead
+        apoio: [dev]
+        entradas: [proposta_comercial]
+        saidas: [proposta_comercial]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "pega a promessa que o time não reconhece antes de ela ir ao cliente"
+        exemplo: "O dev aponta que o lembrete por mensagem depende de um provedor pago; a premissa entra e o custo mensal vai para o cliente."
+        status: rascunho
+    playbook: pb_prp_pre_t2
+    status: rascunho
+    publico: false
+  - id: prp_pre_e1
+    raia: prp_pre
+    tipo: fim
+    rotulo: "Proposta precificada"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: precificada
+    saidas: [proposta_comercial, modelo_de_preco]
+    playbook: pb_prp_pre_e1
+    status: rascunho
+    publico: false
+  - id: prp_pre_e2
+    raia: prp_pre
+    tipo: fim
+    rotulo: "Preço não fecha, rever o escopo"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: rever_escopo
+    saidas: [modelo_de_preco]
+    playbook: pb_prp_pre_e2
+    status: rascunho
+    publico: false
+
+  # Acordo
+  - id: prp_aco_s0
+    raia: prp_aco
+    tipo: inicio
+    rotulo: "Levar a proposta ao cliente"
+    condicao: ''
+    proximo:
+    - para: prp_aco_t1
+      condicao: ""
+    estado: {}
+    playbook: pb_prp_aco_s0
+    status: rascunho
+    publico: false
+  - id: prp_aco_t1
+    raia: prp_aco
+    tipo: tarefa
+    rotulo: "Apresentar e negociar a proposta"
+    condicao: ''
+    proximo:
+    - para: prp_aco_g1
+      condicao: ''
+    estado: {}
+    entradas: [proposta_comercial]
+    saidas: [proposta_comercial]
+    subtarefas:
+      - id: prp_aco_t1_st1
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Apresentar a proposta começando pelo problema e pelo resultado"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [proposta_comercial]
+        saidas: [proposta_comercial]
+        tecnicas:
+          - tecnica: tec_demo_driven_development
+            uso: opcional
+            porque: "um protótipo ou uma demonstração curta vale mais que a lista de funcionalidades"
+        exemplo: "Dez minutos: o número de ligações de hoje, um protótipo clicável do agendamento e só então o prazo e o preço."
+        status: rascunho
+      - id: prp_aco_t1_st2
+        sem_ferramenta: true
+        rotulo: "Negociar trocando escopo por prazo ou preço, sem baixar o preço do mesmo escopo"
+        papel: pm
+        apoio: [gerente_de_engenharia]
+        entradas: [proposta_comercial]
+        saidas: [proposta_comercial]
+        tecnicas:
+          - tecnica: tec_moscow
+            uso: recomendada
+            porque: "toda redução de preço sai de algo que deixa o escopo, e a lista mostra o quê"
+        exemplo: "O cliente pede 15% a menos: o painel da recepção vai para uma segunda fase e o preço cai 18%. O preço do mesmo escopo não muda."
+        status: rascunho
+    playbook: pb_prp_aco_t1
+    status: rascunho
+    publico: false
+  - id: prp_aco_g1
+    raia: prp_aco
+    tipo: bifurcacao
+    rotulo: "O cliente aceitou o escopo, o preço e as condições?"
+    condicao: "O cliente aceitou o escopo, o preço e as condições da versão final da proposta?"
+    proximo:
+    - para: prp_aco_t2
+      condicao: "aceitou"
+    - para: prp_aco_e2
+      condicao: "recusou"
+    - para: prp_aco_e3
+      condicao: "adiou"
+    estado: {}
+    entradas: [proposta_comercial]
+    papel: stakeholder
+    apoio: [pm]
+    playbook: pb_prp_aco_g1
+    status: rascunho
+    publico: false
+  - id: prp_aco_t2
+    raia: prp_aco
+    tipo: tarefa
+    rotulo: "Registrar o acordo"
+    condicao: ''
+    proximo:
+    - para: prp_aco_e1
+      condicao: ''
+    estado: {}
+    entradas: [proposta_comercial]
+    saidas: [acordo_fechado]
+    subtarefas:
+      - id: prp_aco_t2_st1
+        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        rotulo: "Registrar o aceite com a versão da proposta, o escopo, o preço e as condições"
+        papel: pm
+        apoio: [stakeholder]
+        entradas: [proposta_comercial]
+        saidas: [acordo_fechado]
+        tecnicas:
+          - tecnica: tec_criterios_aceitacao
+            uso: recomendada
+            porque: "o acordo diz como cada entrega será aceita, e é isso que libera cada pagamento"
+        exemplo: "Aceite da proposta v2 em 12/03 pela diretora de operações, com a lista de escopo e os critérios de aceite de cada entrega anexados."
+        status: rascunho
+      - id: prp_aco_t2_st2
+        categorias_ferramenta: [cf_rastreio_de_tarefas]
+        rotulo: "Abrir a demanda do trabalho vendido com o escopo acordado"
+        papel: pm
+        apoio: [tech_lead]
+        entradas: [acordo_fechado]
+        saidas: [acordo_fechado]
+        tecnicas:
+          - tecnica: tec_definition_of_ready
+            uso: recomendada
+            porque: "o trabalho começa com o que foi vendido, não com uma nova rodada de descoberta"
+        exemplo: "Três cards de feature, um por entrega, com o escopo e as premissas do acordo; o primeiro entra pronto no próximo ciclo."
+        status: rascunho
+    playbook: pb_prp_aco_t2
+    status: rascunho
+    publico: false
+  - id: prp_aco_e1
+    raia: prp_aco
+    tipo: fim
+    rotulo: "Proposta aceita"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: aceita
+    saidas: [acordo_fechado]
+    playbook: pb_prp_aco_e1
+    status: rascunho
+    publico: false
+  - id: prp_aco_e2
+    raia: prp_aco
+    tipo: fim
+    rotulo: "Proposta recusada"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: recusada
+    saidas: [proposta_comercial]
+    playbook: pb_prp_aco_e2
+    status: rascunho
+    publico: false
+  - id: prp_aco_e3
+    raia: prp_aco
+    tipo: fim
+    rotulo: "Proposta adiada"
+    condicao: ''
+    proximo: []
+    estado: {}
+    retorno: adiada
+    saidas: [proposta_comercial]
+    playbook: pb_prp_aco_e3
+    status: rascunho
+    publico: false
+
+playbooks:
+  # Orquestração
+  - id: pb_prp_orq_s0
+    resumo: "Um cliente pediu um trabalho. A proposta transforma o pedido em escopo, estimativa e preço acordados antes de qualquer promessa."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_c1
+    resumo: "Entender o pedido e checar se ele cabe no que sabemos fazer e na agenda. Se não cabe, declinar cedo."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_c2
+    resumo: "Delimitar o escopo e estimar com faixa. Se a incerteza for grande demais para prometer, o pedido vai para um spike."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_c3
+    resumo: "Precificar e montar a proposta. Se o preço não fecha, o escopo volta para revisão, em vez de baixar a margem."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_c4
+    resumo: "Apresentar, negociar e fechar. O desfecho é aceite, recusa ou adiamento, sempre registrado."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_e1
+    resumo: "Acordo fechado: o trabalho vendido começa como feature, com o escopo e as premissas do acordo."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_e2
+    resumo: "Proposta recusada: registre o motivo (preço, prazo, escopo ou concorrente) para a próxima proposta aprender."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_e3
+    resumo: "Pedido declinado: diga ao cliente por que não cabe e, se puder, indique quem faz."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_e4
+    resumo: "A incerteza impede prometer: um spike responde a pergunta e a proposta volta com a estimativa que agora é possível."
+    status: rascunho
+    publico: false
+  - id: pb_prp_orq_e5
+    resumo: "Proposta adiada: registre a data de retomada e o que precisa mudar na proposta até lá, como a validade do preço."
+    status: rascunho
+    publico: false
+
+  # Entendimento do pedido
+  - id: pb_prp_ent_s0
+    resumo: "Início da raia Entendimento do pedido. Entender o problema e o resultado esperado e checar se o pedido cabe no que sabemos fazer."
+    status: rascunho
+    publico: false
+  - id: pb_prp_ent_t1
+    exemplo: "O pedido é um aplicativo de agendamento; o problema é a recepção afogada em ligações. Pediu o gerente de TI, decide a diretora de operações, paga o financeiro. Contexto: consultoria pequena, sistema novo, cliente contratante."
+    resumo: "Objetivo: entender o problema e o resultado que o cliente espera, quem decide e quem paga, antes de falar de solução ou de preço."
+    perguntas_chave: [pq_prp_ent_t1_1, pq_prp_ent_t1_2, pq_prp_ent_t1_3]
+    fazer:
+    - "Registre o problema nas palavras do cliente"
+    - "Pergunte que resultado mostra que deu certo"
+    - "Descubra quem decide e quem paga"
+    evitar:
+    - "Orçar a solução que o cliente imaginou sem entender o problema"
+    - "Conversar só com quem pediu"
+    tecnicas: [tec_jobs_to_be_done, tec_x5_whys, tec_mapa_de_interessados]
+    status: rascunho
+    publico: false
+  - id: pb_prp_ent_t2
+    exemplo: "Agenda e lembretes: dominamos. Integração com prontuário: nunca fizemos. Duas pessoas livres a partir do mês que vem."
+    resumo: "Objetivo: dizer com honestidade se o pedido cabe nas competências e na agenda, antes de gastar tempo com escopo e preço."
+    perguntas_chave: [pq_prp_ent_t2_1, pq_prp_ent_t2_2]
+    fazer:
+    - "Compare o pedido com o que o time já entregou"
+    - "Confira a capacidade real para o prazo pedido"
+    evitar:
+    - "Aceitar tudo para não perder o cliente"
+    - "Esconder a lacuna de competência e descobrir no meio do projeto"
+    tecnicas: [tec_tech_radar, tec_matriz_de_alocacao]
+    status: rascunho
+    publico: false
+  - id: pb_prp_ent_g1
+    exemplo: "Cabe com uma lacuna: a integração com prontuário fica fora do escopo ou entra como risco com dono. O gerente de engenharia aprova seguir."
+    resumo: "Lacuna tratável segue com o risco escrito; lacuna que muda o projeto encerra a proposta cedo, quando recusar ainda é barato."
+    status: rascunho
+    publico: false
+  - id: pb_prp_ent_e1
+    resumo: "Retorno «aderente»: briefing e análise de aderência prontos para delimitar o escopo."
+    status: rascunho
+    publico: false
+  - id: pb_prp_ent_e2
+    resumo: "Retorno «não aderente»: a análise registra por que o pedido não cabe."
+    status: rascunho
+    publico: false
+
+  # Escopo e estimativa
+  - id: pb_prp_esc_s0
+    resumo: "Início da raia Escopo e estimativa. Delimitar o que entra e o que fica fora, estimar com faixa e listar riscos e premissas."
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_t1
+    exemplo: "Deve: agendamento web e lembrete. Deveria: painel da recepção. Não agora: aplicativo nativo. Três entregas, cada uma termina numa demonstração."
+    resumo: "Objetivo: escrever o que entra, o que fica fora e o que fica para depois, em entregas que o cliente reconhece."
+    perguntas_chave: [pq_prp_esc_t1_1, pq_prp_esc_t1_2]
+    fazer:
+    - "Escreva o que fica fora com o mesmo cuidado do que entra"
+    - "Quebre em entregas que terminam em algo visível"
+    evitar:
+    - "Escopo aberto do tipo «e o que mais for necessário»"
+    - "Uma entrega só, no fim do projeto"
+    tecnicas: [tec_moscow, tec_wbs]
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_t2
+    exemplo: "Por analogia, o agendamento começa em 3 semanas. Três pontos por entrega dão um total entre 7 e 12 semanas, provável 9; a integração responde por metade da faixa."
+    resumo: "Objetivo: estimar cada entrega em faixa, ancorada em trabalho parecido já entregue, para o prazo e o preço mostrarem a incerteza."
+    perguntas_chave: [pq_prp_esc_t2_1, pq_prp_esc_t2_2, pq_prp_esc_t2_3]
+    fazer:
+    - "Parta de um trabalho parecido com esforço real conhecido"
+    - "Dê três valores por entrega e some a faixa"
+    - "Aponte as entregas que mais abrem a faixa"
+    evitar:
+    - "Prometer o valor otimista como prazo"
+    - "Estimar sem quem vai executar"
+    tecnicas: [tec_estimativa_por_analogia, tec_estimativa_tres_pontos]
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_t3
+    exemplo: "Premissa: o cliente libera o ambiente de testes na semana 1. Risco: o calendário das clínicas não tem API; dono: tech lead; mitigação: importação diária."
+    resumo: "Objetivo: escrever as premissas que sustentam a estimativa e dar um destino a cada risco, para que eles virem cláusula e não surpresa."
+    perguntas_chave: [pq_prp_esc_t3_1, pq_prp_esc_t3_2]
+    fazer:
+    - "Escreva cada premissa como condição verificável"
+    - "Dê um dono a cada risco"
+    evitar:
+    - "Premissa genérica que não muda nada se falhar"
+    - "Risco listado sem dono nem plano"
+    tecnicas: [tec_criterios_aceitacao, tec_roam]
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_g1
+    exemplo: "A faixa da integração vai de 1 a 6 semanas e ninguém sabe se o calendário tem API: um spike de 3 dias responde antes de prometer."
+    resumo: "Quando um risco sem resposta abre demais a faixa, um spike curto sai mais barato que uma promessa errada."
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_e1
+    resumo: "Retorno «estimado»: escopo, estimativa com faixa, riscos e premissas prontos para precificar."
+    status: rascunho
+    publico: false
+  - id: pb_prp_esc_e2
+    resumo: "Retorno «precisa de spike»: os riscos registram a pergunta que o spike vai responder."
+    status: rascunho
+    publico: false
+
+  # Preço e condições
+  - id: pb_prp_pre_s0
+    resumo: "Início da raia Preço e condições. Escolher o modelo de preço, conferir se ele cobre custo, risco e margem e montar a proposta."
+    status: rascunho
+    publico: false
+  - id: pb_prp_pre_t1
+    exemplo: "Preço fechado por entrega, com a integração em tempo e material. Custo pelo provável, reserva de 20% sobre a integração, margem de 25%. Pagamento por marco aceito; validade de 30 dias."
+    resumo: "Objetivo: escolher como cobrar e calcular um valor que cobre o custo inteiro, a reserva de risco e a margem, com condições claras."
+    perguntas_chave: [pq_prp_pre_t1_1, pq_prp_pre_t1_2, pq_prp_pre_t1_3]
+    fazer:
+    - "Escolha o modelo pelo risco que cada lado carrega"
+    - "Transforme a faixa da estimativa em reserva de risco"
+    - "Amarre cada pagamento a um aceite"
+    evitar:
+    - "Preço fechado com escopo aberto"
+    - "Preço calculado pelo valor otimista"
+    tecnicas: [tec_caso_de_negocio, tec_tco, tec_estimativa_tres_pontos, tec_criterios_aceitacao]
+    status: rascunho
+    publico: false
+  - id: pb_prp_pre_g1
+    exemplo: "O valor passa do que a clínica pode pagar: o painel da recepção sai da primeira fase e o escopo volta para revisão, sem cortar a margem."
+    resumo: "Preço que não fecha volta para o escopo, nunca para a margem ou para a reserva de risco."
+    status: rascunho
+    publico: false
+  - id: pb_prp_pre_t2
+    exemplo: "Página 1: menos ligações para marcar consulta. Página 2: as 3 entregas e o que fica fora. Página 3: prazo de 9 a 12 semanas, preço por entrega e premissas. O dev revisa e acrescenta o custo do provedor de mensagens."
+    resumo: "Objetivo: escrever a proposta que o cliente lê e o time reconhece, com escopo, prazo em faixa, preço, condições e premissas."
+    perguntas_chave: [pq_prp_pre_t2_1, pq_prp_pre_t2_2]
+    fazer:
+    - "Abra pelo resultado que o cliente quer"
+    - "Mostre o prazo em faixa e as premissas"
+    - "Peça a quem vai executar para revisar antes de enviar"
+    evitar:
+    - "Esconder o que fica fora no fim do documento"
+    - "Enviar sem a revisão de quem vai executar"
+    tecnicas: [tec_jobs_to_be_done, tec_checklist_revisao]
+    status: rascunho
+    publico: false
+  - id: pb_prp_pre_e1
+    resumo: "Retorno «precificada»: proposta comercial e modelo de preço prontos para levar ao cliente."
+    status: rascunho
+    publico: false
+  - id: pb_prp_pre_e2
+    resumo: "Retorno «rever escopo»: o preço não fecha e o escopo volta para revisão."
+    status: rascunho
+    publico: false
+
+  # Acordo
+  - id: pb_prp_aco_s0
+    resumo: "Início da raia Acordo. Apresentar, negociar e fechar a proposta e registrar o acordo."
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_t1
+    exemplo: "Dez minutos com o protótipo do agendamento antes do preço. O cliente pede 15% a menos; o painel da recepção vai para uma segunda fase e o preço cai 18%."
+    resumo: "Objetivo: apresentar a proposta pelo problema e negociar trocando escopo por prazo ou preço, sem baixar o preço do mesmo escopo."
+    perguntas_chave: [pq_prp_aco_t1_1, pq_prp_aco_t1_2]
+    fazer:
+    - "Comece pelo problema e pelo resultado"
+    - "Troque escopo por preço ou prazo, nunca só o preço"
+    evitar:
+    - "Desconto sem tirar nada do escopo"
+    - "Aceitar mudança de escopo verbal sem nova versão da proposta"
+    tecnicas: [tec_demo_driven_development, tec_moscow]
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_g1
+    exemplo: "A diretora de operações aceita a versão 2 com o painel em segunda fase; o financeiro confirma o pagamento por marco."
+    resumo: "Quem decide do lado do cliente aceita, recusa ou adia; aceite verbal só vale depois de registrado com a versão da proposta."
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_t2
+    exemplo: "Aceite da proposta v2 em 12/03, com escopo e critérios de aceite anexados. Três cards de feature abertos, um por entrega."
+    resumo: "Objetivo: registrar o que foi aceito, em que versão, e abrir o trabalho vendido sem perder o escopo e as premissas."
+    perguntas_chave: [pq_prp_aco_t2_1, pq_prp_aco_t2_2]
+    fazer:
+    - "Registre a versão da proposta que foi aceita"
+    - "Leve o escopo e as premissas para o card do trabalho"
+    evitar:
+    - "Começar o trabalho antes do aceite registrado"
+    - "Abrir o trabalho com escopo diferente do vendido"
+    tecnicas: [tec_criterios_aceitacao, tec_definition_of_ready]
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_e1
+    resumo: "Retorno «aceita»: acordo fechado e registrado."
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_e2
+    resumo: "Retorno «recusada»: a proposta guarda o motivo da recusa."
+    status: rascunho
+    publico: false
+  - id: pb_prp_aco_e3
+    resumo: "Retorno «adiada»: a proposta guarda a data de retomada."
+    status: rascunho
+    publico: false
+
+celulas:
+  - demanda: proposta
+    requisito: funcional
+    perguntas_chave: []
+    tecnicas: []
+    abordagens: []
+    padroes: []
+    estrategias: []
+    categorias_ferramenta: []
+    publico: false
+  - demanda: proposta
+    requisito: nao_funcional
+    perguntas_chave: []
+    tecnicas: []
+    abordagens: []
+    padroes: []
+    estrategias: []
+    categorias_ferramenta: []
+    publico: false
+  - demanda: proposta
+    requisito: restricao
+    perguntas_chave: []
+    tecnicas: []
+    abordagens: []
+    padroes: []
+    estrategias: []
+    categorias_ferramenta: []
+    publico: false
+  - demanda: proposta
+    requisito: probabilistico_ia
+    perguntas_chave: []
+    tecnicas: []
+    abordagens: []
+    padroes: []
+    estrategias: []
+    categorias_ferramenta: []
+    publico: false
+
+perguntas:
+  # Entendimento do pedido
+  - id: pq_prp_ent_t1_1
+    responde_com: [tec_jobs_to_be_done]
+    registra_em: [briefing_do_cliente]
+    texto: "Qual problema o cliente quer resolver e que resultado mostra que deu certo?"
+    depende_de: [prp_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_ent_t1_2
+    responde_com: [tec_mapa_de_interessados]
+    registra_em: [briefing_do_cliente]
+    texto: "Quem decide, quem usa e quem paga do lado do cliente?"
+    depende_de: [prp_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_ent_t1_3
+    responde_com: [tec_x5_whys]
+    registra_em: [briefing_do_cliente]
+    texto: "O que o cliente pediu é a solução ou o problema?"
+    depende_de: [prp_ent_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_ent_t2_1
+    responde_com: [tec_tech_radar]
+    registra_em: [analise_de_aderencia]
+    texto: "Já entregamos algo parecido, ou parte do pedido é nova para nós?"
+    depende_de: [prp_ent_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_ent_t2_2
+    responde_com: [tec_matriz_de_alocacao]
+    registra_em: [analise_de_aderencia]
+    texto: "Quem estaria livre para o prazo que o cliente pede?"
+    depende_de: [prp_ent_t2]
+    status: rascunho
+    publico: false
+
+  # Escopo e estimativa
+  - id: pq_prp_esc_t1_1
+    responde_com: [tec_moscow]
+    registra_em: [escopo_da_proposta]
+    texto: "O que fica fora desta proposta, por escrito?"
+    depende_de: [prp_esc_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t1_2
+    responde_com: [tec_wbs]
+    registra_em: [escopo_da_proposta]
+    texto: "Em que entregas o trabalho se divide, e como o cliente reconhece que cada uma terminou?"
+    depende_de: [prp_esc_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t2_1
+    responde_com: [tec_estimativa_por_analogia]
+    registra_em: [estimativa_com_faixa]
+    texto: "Que trabalho já entregue se parece com este, e quanto ele levou de verdade?"
+    depende_de: [prp_esc_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t2_2
+    responde_com: [tec_estimativa_tres_pontos]
+    registra_em: [estimativa_com_faixa]
+    texto: "Qual é o valor otimista, o provável e o pessimista de cada entrega?"
+    depende_de: [prp_esc_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t2_3
+    responde_com: [tec_estimativa_tres_pontos]
+    registra_em: [estimativa_com_faixa]
+    texto: "Que entrega abre mais a faixa, e por quê?"
+    depende_de: [prp_esc_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t3_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [riscos_e_premissas]
+    texto: "Que premissa, se falhar, muda o prazo ou o preço?"
+    depende_de: [prp_esc_t3]
+    status: rascunho
+    publico: false
+  - id: pq_prp_esc_t3_2
+    responde_com: [tec_roam]
+    registra_em: [riscos_e_premissas]
+    texto: "Quem cuida de cada risco, e o que acontece se ele se confirmar?"
+    depende_de: [prp_esc_t3]
+    status: rascunho
+    publico: false
+
+  # Preço e condições
+  - id: pq_prp_pre_t1_1
+    responde_com: [tec_caso_de_negocio]
+    registra_em: [modelo_de_preco]
+    texto: "Quanto do risco o cliente aceita carregar: preço fechado, tempo e material ou por resultado?"
+    depende_de: [prp_pre_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_pre_t1_2
+    responde_com: [tec_tco, tec_estimativa_tres_pontos]
+    registra_em: [modelo_de_preco]
+    texto: "O valor cobre o custo inteiro, a reserva de risco e a margem?"
+    depende_de: [prp_pre_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_pre_t1_3
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [modelo_de_preco]
+    texto: "O que libera cada pagamento, e o que conta como mudança de escopo?"
+    depende_de: [prp_pre_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_pre_t2_1
+    responde_com: [tec_jobs_to_be_done]
+    registra_em: [proposta_comercial]
+    texto: "A proposta abre pelo resultado que o cliente quer?"
+    depende_de: [prp_pre_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_pre_t2_2
+    responde_com: [tec_checklist_revisao]
+    registra_em: [proposta_comercial]
+    texto: "Quem vai executar reconhece cada promessa da proposta?"
+    depende_de: [prp_pre_t2]
+    status: rascunho
+    publico: false
+
+  # Acordo
+  - id: pq_prp_aco_t1_1
+    responde_com: [tec_demo_driven_development]
+    registra_em: [proposta_comercial]
+    texto: "O que mostrar ao cliente antes de falar do preço?"
+    depende_de: [prp_aco_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_aco_t1_2
+    responde_com: [tec_moscow]
+    registra_em: [proposta_comercial]
+    texto: "Se o cliente pedir desconto, que parte do escopo sai?"
+    depende_de: [prp_aco_t1]
+    status: rascunho
+    publico: false
+  - id: pq_prp_aco_t2_1
+    responde_com: [tec_criterios_aceitacao]
+    registra_em: [acordo_fechado]
+    texto: "Que versão da proposta foi aceita, por quem e quando?"
+    depende_de: [prp_aco_t2]
+    status: rascunho
+    publico: false
+  - id: pq_prp_aco_t2_2
+    responde_com: [tec_definition_of_ready]
+    registra_em: [acordo_fechado]
+    texto: "O trabalho vendido está pronto para começar com o escopo e as premissas do acordo?"
+    depende_de: [prp_aco_t2]
+    status: rascunho
+    publico: false
