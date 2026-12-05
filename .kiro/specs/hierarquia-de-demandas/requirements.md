@@ -1,6 +1,6 @@
 # Hierarquia de demandas: demanda, projeto e programa
 
-Estado: rascunho em 2026-12-05, aguardando as decisões do dono (P1 a P5 no design). Nenhum código foi escrito. Nasce da tarefa 8 da spec `novas-demandas` (R3C.4) e prepara as demandas orquestradoras `projeto` e `programa` (tarefa 9 de lá).
+Estado: aprovada em 2026-12-05 com as decisões do dono (P1 a P5 no design): ligação `orquestra` no nó do pai, programa orquestra projetos e algumas demandas de execução, chips com link no site e entrega junto com a demanda `projeto`. Nenhum código foi escrito. Nasce da tarefa 8 da spec `novas-demandas` (R3C.4) e prepara as demandas orquestradoras `projeto` e `programa` (tarefa 9 de lá).
 
 ## Contexto
 
@@ -57,7 +57,7 @@ Estado: rascunho em 2026-12-05, aguardando as decisões do dono (P1 a P5 no desi
 
 ### Requirement 6: Qualidade e entrega
 1. THE entrega SHALL manter `npm run validate`, `npm test`, `npm run test:browser`, `npm run smoke` e `npm run guide:expected` verdes, com testes novos na área `fluxos`.
-2. THE entrega SHALL seguir a ordem decidida pelo dono (P5).
+2. THE entrega SHALL vir num PR só com a demanda `projeto` (P5, decisão do dono); a demanda `programa` vem depois, no mesmo modelo.
 
 ## Fora de escopo
 

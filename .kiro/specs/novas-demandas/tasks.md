@@ -7,7 +7,7 @@
 - [x] 5. Demanda `apresentacao`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1)_
 - [x] 6. Conceito de cargo: passou para a spec `cargos-e-carreira` (decisão do dono de 2026-12-05); fechada com o catálogo de 85 cargos (#156) _(R3.3 a R3.5)_
 - [x] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1, R3.1, R3.2)_
-- [ ] 8. Spec de implementação da hierarquia demanda, projeto e programa: rascunho em `.kiro/specs/hierarquia-de-demandas/` (2026-12-05), aguardando as decisões do dono _(R3C.4)_
+- [x] 8. Spec de implementação da hierarquia demanda, projeto e programa: spec `.kiro/specs/hierarquia-de-demandas/`, aprovada pelo dono em 2026-12-05; o modelo entra junto com a demanda `projeto` _(R3C.4)_
 - [ ] 9. Demandas `projeto` e `programa` (orquestradoras) e as candidatas aprovadas _(R3C)_
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
 - [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_

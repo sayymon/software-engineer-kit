@@ -1,8 +1,18 @@
 # Design: hierarquia de demandas
 
-## Perguntas para o dono
+## Decisões do dono (2026-12-05)
 
-Cada pergunta traz as opções, o que cada uma custa e a recomendação.
+| # | Decisão |
+|---|---|
+| P1 | Opção C: `tipo: orquestra` em `ligacoes`, no nó do pai, com `espera` (os retornos da filha que o pai trata). A filha não muda; filhas e pais são calculados |
+| P2 | Opção A, a recomendação do rascunho (não foi perguntada em separado): campo `nivel` na demanda, padrão `execucao`. O dono pode revê-la na revisão do PR |
+| P3 | Opção B: o programa orquestra projetos e demandas de execução; o projeto orquestra só demandas de execução; nenhum ciclo |
+| P4 | Opção A: chips com link no cabeçalho, ligação no nó e grupos "Demandas" e "Projeto e programa" no seletor e na home |
+| P5 | Opção B: o modelo entra junto com a demanda `projeto`, num PR só, testado pelos dados reais (e por casos de validação no `tests/guide`) |
+
+## Perguntas que estavam abertas
+
+Cada pergunta traz as opções, o que cada uma custa e a recomendação do rascunho.
 
 ### P1. Onde mora a ligação de pai para filha
 
