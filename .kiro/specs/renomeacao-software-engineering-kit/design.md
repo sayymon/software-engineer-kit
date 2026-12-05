@@ -33,7 +33,9 @@ Hoje `astro.config.mjs` já lê `SITE_BASE` e `SITE_URL` do ambiente, mas `pr.ym
 - Esquema: gerar `$id` e `$ref` a partir de `SITE_URL` no build, ou manter literal e ter um teste que compara com `SITE_URL`. Recomendação: teste de consistência (menos magia, o arquivo continua legível).
 - Compatibilidade de base: sem o prefixo `/software-engineer-kit`, links absolutos internos precisam vir de `import.meta.env.BASE_URL` (`site/src/common/kit.ts`) e o smoke deve cobrir base `/` e base com prefixo.
 
-### Página-ponte
+### Página-ponte (descartada, D34)
+
+Decisão do dono em 2026-12-05: não haverá página-ponte, porque o kit ainda não foi divulgado e não há links externos a preservar. O texto abaixo fica como histórico e só volta a valer se o kit for divulgado antes da etapa 2.
 
 GitHub Pages de projeto continua servindo em `sayymon.github.io/software-engineer-kit` enquanto o repositório tiver esse nome. Se o repositório for renomeado, esse endereço deixa de responder (ver runbook). Duas formas de manter a ponte:
 
@@ -46,7 +48,7 @@ Observação: o redirecionamento do GitHub Pages para o domínio personalizado �
 
 Fonte oficial: https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository, consultada em 2026-12-05.
 
-Pré-condições: permissão de admin no repositório; domínio próprio já servindo o site; release com a ponte publicado; nenhum PR aberto crítico (os PRs abertos continuam, mas avise).
+Pré-condições: permissão de admin no repositório; domínio próprio já servindo o site; nenhum PR aberto crítico (os PRs abertos continuam, mas avise).
 
 Passos:
 
@@ -62,12 +64,12 @@ Passos:
    - Rulesets e checks obrigatórios por nome de repositório (`tools/github/apply-settings.sh`), integrações externas, webhooks, Dependabot e CodeQL (não verificado como cada um reage ao renome; conferir após o passo 2).
    - Variáveis `SITE_BASE` e `SITE_URL` e o ambiente `github-pages` (restrição de tags `v*`).
 6. Abrir PR com as trocas de identificador e publicar um release (`vX.Y.Z`), que roda o `release.yml` e faz o deploy.
-7. Validar: abrir a URL nova, a ponte, `git ls-remote` pelo endereço antigo e pelo novo, a execução do `pr.yml` e do `release.yml`, e o link de advisories.
+7. Validar: abrir a URL nova, `git ls-remote` pelo endereço antigo e pelo novo, a execução do `pr.yml` e do `release.yml`, e o link de advisories.
 
 Reversão: repetir o passo 2 com o nome antigo (o redirecionamento se ajusta ao novo estado), repor `git remote set-url`, reverter o PR de identificadores e republicar o release anterior ou uma tag nova. Não criar nenhum repositório com o nome antigo ou com o novo enquanto a reversão for possível, porque a documentação oficial avisa que isso derruba os redirecionamentos. Se o domínio próprio já estiver no ar, a reversão não precisa mexer no endereço do site.
 
 ## Testes e URLs estáveis
 
 - Etapa 1 não muda URL nenhuma, então `tests/guide/expected/`, ids e links de notas ficam iguais.
-- Etapa 2 muda a raiz de todas as URLs de notas e o `$id`; os ids de conceito e o caminho relativo `/<locale>/<caminho>/` permanecem, e a ponte os mapeia.
-- Testes novos entram numa área de `tests/areas.ts` (sugestão: a de governança): consistência entre `SITE_URL`, `$id` e `DEFAULT_SITE_URL`; ausência da URL antiga fora da lista permitida; teste unitário do gerador de páginas-ponte.
+- Etapa 2 muda a raiz de todas as URLs de notas e o `$id`; os ids de conceito e o caminho relativo `/<locale>/<caminho>/` permanecem, e, sem ponte (D34), nenhum redirecionamento os preserva.
+- Testes novos entram numa área de `tests/areas.ts` (sugestão: a de governança): consistência entre `SITE_URL`, `$id` e `DEFAULT_SITE_URL`; ausência da URL antiga fora da lista permitida.

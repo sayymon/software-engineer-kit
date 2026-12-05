@@ -139,6 +139,7 @@ A D18 cita o radar de tecnologia da ThoughtWorks. Na spec ele é chamado de "rad
 Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (D19).
 
 ### 1. Forma da opinião negativa (pergunta central, D28)
+- **Decidido em 2026-12-05 (D35): opção C**, eixo positivo e eixo negativo separados, com o negativo em dois valores (`cautela` e `evitar`) e o campo `posicao` com lista fechada, para acrescentar `testar` e `avaliar` depois sem migração. As demais opções ficam como histórico.
 - A. Dois níveis: `cautela` e `evitar`. Simples, cabe no esquema, sem acompanhar experimentos.
 - B. Quatro anéis estilo radar: `adotar`, `testar`, `avaliar`, `evitar`. Simétrico e casa com a fonte externa, mas os anéis do meio exigem evidência de experimento que o kit não tem e substituem o vocabulário dos selos.
 - C. Eixo positivo e eixo negativo separados, com negativo em dois valores.

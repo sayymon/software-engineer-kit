@@ -56,9 +56,9 @@ Totais aproximados: 19 ocorrências em `.kiro`, 13 em cada espelho de agente, 11
 9. WHEN a etapa 2 começar THE dono SHALL ter reservado o domínio e o site SHALL responder nele (condição de entrada, fora do escopo da spec).
 10. THE base e a URL do site SHALL vir de variáveis de repositório do GitHub (`vars.SITE_BASE` e `vars.SITE_URL`) lidas por `pr.yml` e `release.yml`, sem literal no YAML; `site/astro.config.mjs` e `DEFAULT_SITE_URL` SHALL ler a mesma fonte, sem a URL antiga como padrão.
 11. THE `$id` e os `$ref` do esquema SHALL apontar para a URL nova, e um teste SHALL falhar se `$id` divergir de `SITE_URL`.
-12. WHEN o endereço antigo do site for aberto THE página-ponte SHALL redirecionar para a URL equivalente no endereço novo (meta refresh e link visível), preservando o caminho e o idioma, enquanto a ponte existir.
+12. THE etapa 2 SHALL NOT criar página-ponte no endereço antigo: o kit ainda não foi divulgado e não há links externos a preservar (decisão do dono em 2026-12-05, D34). Se o kit for divulgado antes da etapa 2, esta decisão SHALL ser reaberta.
 13. THE etapa 2 SHALL ser reversível pelo runbook do design, sem perda de issues, estrelas nem histórico.
-14. THE repositório SHALL ser renomeado e a URL do site trocada no mesmo release, e após o release nenhum arquivo rastreado SHALL conter a URL antiga, exceto a página-ponte, o runbook e o registro de decisões.
+14. THE repositório SHALL ser renomeado e a URL do site trocada no mesmo release, e após o release nenhum arquivo rastreado SHALL conter a URL antiga, exceto o runbook e o registro de decisões.
 15. THE `package.json` `name`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh` e o teste de governança SHALL usar o nome novo do repositório.
 
 ## Fora do escopo
