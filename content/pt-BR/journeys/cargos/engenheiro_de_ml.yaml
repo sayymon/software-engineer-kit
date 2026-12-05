@@ -25,12 +25,20 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_ia|Gerente de IA ou de engenharia de ML]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de IA e aprendizado de máquina que atravessam times e deixa os times mais capazes depois deles.
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[cientista_aplicado|Cientista aplicado]]'
+    nivel: staff
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

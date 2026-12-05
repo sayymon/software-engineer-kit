@@ -26,10 +26,16 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_infraestrutura|Gerente ou coordenador de infraestrutura]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de infraestrutura e operação que atravessam times e deixa os times mais capazes depois deles.
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: nao_verificado

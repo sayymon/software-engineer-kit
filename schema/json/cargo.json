@@ -203,6 +203,44 @@
               "intermediario",
               "avancado"
             ]
+          },
+          "proximos": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "cargo": {
+                  "type": "string",
+                  "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
+                },
+                "nivel": {
+                  "type": "string",
+                  "enum": [
+                    "estagio",
+                    "junior",
+                    "pleno",
+                    "senior",
+                    "staff",
+                    "senior_staff",
+                    "principal",
+                    "distinguished",
+                    "fellow",
+                    "coordenacao",
+                    "gerencia",
+                    "gerencia_senior",
+                    "head",
+                    "diretoria",
+                    "vp",
+                    "c_level"
+                  ]
+                }
+              },
+              "required": [
+                "cargo"
+              ],
+              "additionalProperties": false
+            }
           }
         },
         "required": [

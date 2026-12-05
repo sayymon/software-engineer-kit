@@ -22,6 +22,11 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
+    nivel: staff
+  - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
+    nivel: coordenacao
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, security/security-incident-response-team

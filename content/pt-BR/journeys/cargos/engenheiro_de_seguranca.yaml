@@ -26,6 +26,13 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_appsec|Engenheiro de segurança de aplicações]]'
+    nivel: senior
+  - cargo: '[[red_team|Engenheiro de red team]]'
+    nivel: senior
+  - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
@@ -40,6 +47,9 @@ niveis:
   escopo: empresa
   descricao: Referência de segurança da empresa inteira e do setor, com impacto de vários anos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[ciso|CISO (diretor de segurança da informação)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

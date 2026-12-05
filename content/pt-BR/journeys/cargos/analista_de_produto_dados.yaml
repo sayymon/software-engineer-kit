@@ -31,6 +31,9 @@ niveis:
 - nivel: gerencia
   escopo: time
   descricao: Responde pelos resultados de um ou dois times de dados e pelo crescimento das pessoas.
+  proximos:
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: diretoria
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, product/product-analyst

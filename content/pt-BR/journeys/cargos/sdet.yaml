@@ -23,12 +23,18 @@ niveis:
   escopo: time
   descricao: Responde pela estratégia de qualidade de um produto, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_qualidade|Gerente de qualidade de software]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de qualidade e testes que atravessam times e deixa os times mais capazes depois deles.
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

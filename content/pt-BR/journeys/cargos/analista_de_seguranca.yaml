@@ -24,12 +24,22 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
+    nivel: senior
+  - cargo: '[[resposta_a_incidentes_seguranca|Engenheiro de resposta a incidentes de segurança]]'
+    nivel: senior
+  - cargo: '[[grc_seguranca|Analista de GRC em segurança]]'
+    nivel: senior
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_seguranca|Gerente ou coordenador de segurança da informação]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

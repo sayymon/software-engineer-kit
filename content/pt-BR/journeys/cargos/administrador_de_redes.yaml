@@ -29,6 +29,11 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_cloud|Engenheiro de cloud]]'
+    nivel: senior
+  - cargo: '[[engenheiro_de_seguranca|Engenheiro de segurança]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

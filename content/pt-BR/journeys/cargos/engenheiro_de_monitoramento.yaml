@@ -21,6 +21,9 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[sre_cargo|SRE (engenheiro de confiabilidade)]]'
+    nivel: senior
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/monitoring-engineer

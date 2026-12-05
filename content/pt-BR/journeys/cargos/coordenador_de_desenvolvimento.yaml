@@ -16,6 +16,9 @@ niveis:
 - nivel: coordenacao
   escopo: time
   descricao: 'Coordena um ou mais times de desenvolvimento: prioridades, entregas, rotina e pessoas. É o primeiro nível de gestão.'
+  proximos:
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

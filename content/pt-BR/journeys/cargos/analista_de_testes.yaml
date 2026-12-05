@@ -27,6 +27,13 @@ niveis:
   escopo: time
   descricao: Responde pela estratégia de qualidade de um produto, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[quality_engineer|Engenheiro de qualidade]]'
+    nivel: senior
+  - cargo: '[[sdet|SDET (engenheiro de software em teste)]]'
+    nivel: senior
+  - cargo: '[[gerente_de_qualidade|Gerente de qualidade de software]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

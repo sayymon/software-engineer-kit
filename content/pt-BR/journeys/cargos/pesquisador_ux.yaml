@@ -20,6 +20,9 @@ niveis:
   escopo: time
   descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_design|Gerente de design de produto]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de design que atravessam times e deixa os times mais capazes depois deles.

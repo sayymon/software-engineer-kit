@@ -1007,5 +1007,20 @@
   "cargo.competencia.avancado": "Advanced",
   "empresa.cargosPublicados": "Job titles in the public career ladder",
   "empresa.niveisPublicados": "Levels as the company publishes them",
-  "empresa.fonteDaEscada": "Source"
+  "empresa.fonteDaEscada": "Source",
+  "f.cargoDestino": "Target job title",
+  "f.proximos": "Next steps",
+  "cargo.proximos": "Next steps",
+  "cargo.jornadasQueLevam": "Journeys that lead to this job title",
+  "cargo.roteiroDaTrilha": "see the track's career path",
+  "carreira.titulo": "Career path",
+  "carreira.lede": "From the first job to the top of the track: each job title with its levels, the scope and expected competency of each, the roles the person plays, the journeys that prepare for the level and the next steps, in the same title or another one.",
+  "carreira.porOndeComecar": "Where to start",
+  "carreira.primeirosPassos": "Before the first job, start with the journey",
+  "carreira.semEntrada": "This track has no entry-level title; people reach it from another track (see below).",
+  "carreira.cargosDaTrilha": "Job titles of the track, from the first level to the top",
+  "carreira.papeis": "Roles",
+  "carreira.vindoDeOutras": "Coming from other tracks",
+  "carreira.semChegadas": "No job title of another track leads here.",
+  "carreira.outrasTrilhas": "Other tracks"
 }

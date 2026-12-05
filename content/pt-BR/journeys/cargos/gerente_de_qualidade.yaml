@@ -15,6 +15,9 @@ niveis:
 - nivel: gerencia
   escopo: time
   descricao: Responde pelos resultados de um ou dois times de qualidade e testes e pelo crescimento das pessoas.
+  proximos:
+  - cargo: '[[senior_engineering_manager|Gerente de engenharia sênior]]'
+    nivel: gerencia_senior
 verificacao: verificado
 referencias:
 - titulo: Michael Page, Guia Salarial 2026 Tecnologia

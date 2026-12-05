@@ -27,6 +27,13 @@ niveis:
   escopo: time
   descricao: Responde por uma linha de produto no suporte, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_suporte|Engenheiro de suporte]]'
+    nivel: senior
+  - cargo: '[[administrador_de_sistemas|Administrador de sistemas]]'
+    nivel: pleno
+  - cargo: '[[gerente_de_suporte|Gerente ou coordenador de suporte]]'
+    nivel: gerencia
 verificacao: verificado
 referencias:
 - titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego

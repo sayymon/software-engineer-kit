@@ -15,9 +15,15 @@ niveis:
 - nivel: vp
   escopo: organizacao
   descricao: Responde por uma organização grande de engenharia e pela ligação dela com a estratégia da empresa.
+  proximos:
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
 - nivel: vp
   escopo: empresa
   descricao: 'VP executivo: responde pela engenharia inteira de uma empresa grande, junto da liderança executiva.'
+  proximos:
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia

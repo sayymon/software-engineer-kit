@@ -25,6 +25,9 @@ niveis:
   papeis:
   - '[[tech_lead|Tech Lead]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: gerencia
 - nivel: staff
   escopo: varios_times
   descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
@@ -35,6 +38,9 @@ niveis:
   escopo: organizacao
   descricao: Define a visão de dados entre departamentos para os problemas mais difíceis, que não têm resposta única.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
+    nivel: distinguished
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families, marketing/enterprise-data/analytics-engineer

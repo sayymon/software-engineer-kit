@@ -23,6 +23,13 @@ niveis:
   escopo: time
   descricao: Responde pela forma de trabalho de um conjunto de times, decide o como, orienta o time e influencia times vizinhos.
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[agile_coach|Agile coach]]'
+    nivel: senior
+  - cargo: '[[rte_cargo|Release train engineer (RTE)]]'
+    nivel: senior
+  - cargo: '[[product_owner|Product Owner]]'
+    nivel: pleno
 verificacao: nao_verificado
 referencias:
 - titulo: Scrum Guide 2020

@@ -34,6 +34,9 @@ niveis:
 - nivel: gerencia
   escopo: time
   descricao: Responde pelos resultados de um ou dois times de produto e pelo crescimento das pessoas.
+  proximos:
+  - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
+    nivel: diretoria
 verificacao: verificado
 referencias:
 - titulo: Dropbox Engineering Career Framework

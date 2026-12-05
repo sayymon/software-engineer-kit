@@ -28,6 +28,9 @@ niveis:
   papeis:
   - '[[arquiteto|Arquiteto de Software]]'
   competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
 verificacao: verificado
 referencias:
 - titulo: GitLab, job families de engenharia, engineering/infrastructure/database-reliability-engineer
