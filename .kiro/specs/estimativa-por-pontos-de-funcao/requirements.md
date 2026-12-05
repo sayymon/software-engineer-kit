@@ -27,6 +27,8 @@ Verificação em 2026-12-05: as tentativas de abrir `https://www.ifpug.org/about
 - Ajuste: o método tem um fator de ajuste por características gerais do sistema; se o manual vigente o mantém, e como, é não verificado.
 - Esta spec não define fórmula nem peso. Todo número vem do manual.
 
+**Fontes adicionais (pedido do dono em 2026-12-05):** o artigo da UDS sobre medir o tamanho do software e o PDF MetricViews de novembro de 2024 do IFPUG foram lidos e resumidos em [tecnicas.md](tecnicas.md), com COCOMO, IFPUG, PERT, CPM, story points, VAMOS-R3 e o caso de acurácia da NTT DATA. A UDS é blog (fonte secundária) e os artigos do MetricViews não são endossados pelo IFPUG. Uma skill de estimativa fica como proposta futura.
+
 ## Requisitos
 
 ### 1. A técnica no catálogo

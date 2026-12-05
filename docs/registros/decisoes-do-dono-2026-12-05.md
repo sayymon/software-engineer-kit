@@ -55,6 +55,7 @@ Regra deste registro: só entra como decidido o que o dono respondeu de forma ex
 | D44 | `validate` erra só para destaque novo sem critério e avisa para o legado (B). Depois dos 33%, rodada de classificação para chegar a pelo menos 66% (dívida técnica DT-13). Frescor e preços podem disparar a análise do selo, ou um mecanismo próprio semanal e contínuo | `recomendacao-e-selos` (decisão 7), `docs/registros/dividas-tecnicas.md` (DT-13, DT-21) |
 | D45 | Painel da tarefa sem selo mostra só o link para a categoria, sem listar ferramentas recomendadas (A) | `recomendacao-e-selos` (decisão 8 e requisito 1) |
 | D46 | Renomeação, perguntas menores: repositório `software-engineering-kit` (A), chave de localStorage trocada sem migrar (A), atribuição CC BY só com o nome novo (A) | `renomeacao-software-engineering-kit` (requisitos 16 a 18) |
+| D47 | Pontos de função: descrever as técnicas de medição e estimativa (COCOMO, IFPUG, PERT e outras) conforme o artigo da UDS, usar o PDF MetricViews da IFPUG como fonte, e considerar uma skill futura de estimativa e acurácia. Atendido em `tecnicas.md`; E1 a E7 seguem abertas | `estimativa-por-pontos-de-funcao` (`tecnicas.md`) |
 | D13 | Escopo: o agente que executa o guia continua fora, como produto futuro. Entra agora uma tool no servidor MCP que guia as demandas pelos fluxos | `servidor-mcp`, `.kiro/steering/product.md` (rever o "fora do escopo") |
 
 ## 2. Direções do dono (ideia dada, escolha de formato ainda aberta)
