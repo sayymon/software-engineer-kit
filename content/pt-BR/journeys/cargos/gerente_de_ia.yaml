@@ -1,0 +1,27 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_ia
+tipo: cargo
+nome: Gerente de IA ou de engenharia de ML
+descricao: Lidera times de ML ou IA.
+publico: false
+trilha: ia
+nomesDeMercado:
+- Gerente de IA ou de engenharia de ML
+- AI Manager
+- Engineering Manager
+- Machine Learning
+papeis:
+- '[[engenheiro_de_ia|Engenharia de IA]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de IA e aprendizado de máquina e pelo crescimento das pessoas.
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia
+  url: https://handbook.gitlab.com/job-families/engineering/
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

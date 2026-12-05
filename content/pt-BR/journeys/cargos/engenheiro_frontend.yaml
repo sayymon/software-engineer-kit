@@ -1,0 +1,43 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_frontend
+tipo: cargo
+nome: Desenvolvedor front-end
+descricao: Desenvolve a interface web e a experiência no navegador.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Desenvolvedor front-end
+- Frontend Engineer
+papeis:
+- '[[dev|Dev]]'
+- '[[designer|Designer]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de software com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de software de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema ou uma parte do produto, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de software que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/development/frontend
+  url: https://handbook.gitlab.com/job-description-library/engineering/development/frontend/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

@@ -1,0 +1,26 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: service_designer
+tipo: cargo
+nome: Designer de serviço
+descricao: Desenha o serviço de ponta a ponta, incluindo bastidores.
+publico: false
+trilha: design
+nomesDeMercado:
+- Designer de serviço
+- Service Designer
+papeis:
+- '[[designer|Designer]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/service-designer
+  url: https://handbook.gitlab.com/job-description-library/product/service-designer/
+  acesso: '2026-12-05'

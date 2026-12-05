@@ -1,0 +1,42 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analytics_engineer
+tipo: cargo
+nome: Analytics engineer
+descricao: Modela dados para consumo analítico, entre a engenharia de dados e a análise.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Engenheiro de analytics
+- Analytics Engineer
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de dados com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de dados entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, marketing/enterprise-data/analytics-engineer
+  url: https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/analytics-engineer/
+  acesso: '2026-12-05'

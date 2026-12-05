@@ -1,0 +1,41 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_appsec
+tipo: cargo
+nome: Engenheiro de segurança de aplicações
+descricao: Revisa código e arquitetura, trata vulnerabilidades e treina times em desenvolvimento seguro.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Engenheiro de segurança de aplicações
+- Application Security Engineer
+papeis:
+- '[[seguranca_papel|Segurança]]'
+- '[[dev|Dev]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de segurança de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de segurança e pelo crescimento das pessoas.
+- nivel: gerencia_senior
+  escopo: varios_times
+  descricao: Lidera uma área de vários times de segurança, com gestores abaixo.
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, security/application-security
+  url: https://handbook.gitlab.com/job-description-library/security/application-security/
+  acesso: '2026-12-05'

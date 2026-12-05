@@ -1,0 +1,33 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: cto
+tipo: cargo
+nome: CTO (diretor de tecnologia)
+descricao: Responde pela tecnologia da empresa e pela estratégia técnica no nível executivo.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Diretor de tecnologia
+- CTO
+- Chief Technology Officer
+cbo:
+- 1236-05
+papeis:
+- '[[stakeholder|Stakeholder]]'
+niveis:
+- nivel: c_level
+  escopo: empresa
+  descricao: Responde pela tecnologia e pela estratégia técnica da empresa no nível executivo.
+verificacao: verificado
+referencias:
+- titulo: Monzo, Engineering Manager Progression Framework v2.0
+  url: https://monzo.com/documents/engineering-manager-framework-v2-0.pdf
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

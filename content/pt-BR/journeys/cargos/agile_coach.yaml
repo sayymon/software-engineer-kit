@@ -1,0 +1,21 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: agile_coach
+tipo: cargo
+nome: Agile coach
+descricao: Apoia times e lideranças na adoção de práticas ágeis em mais de um time.
+publico: false
+trilha: agilidade
+nomesDeMercado:
+- Agile coach
+papeis:
+- '[[rte|Release Train Engineer (RTE)]]'
+niveis:
+- nivel: senior
+  escopo: time
+  descricao: Responde pela forma de trabalho de um conjunto de times, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de agilidade que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+verificacao: nao_verificado

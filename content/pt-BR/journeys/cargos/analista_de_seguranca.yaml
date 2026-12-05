@@ -1,0 +1,43 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analista_de_seguranca
+tipo: cargo
+nome: Analista de segurança da informação
+descricao: Opera controles, monitora eventos, conformidade e antiabuso.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Analista de segurança da informação
+- Security Analyst
+- Information Security Analyst
+cbo:
+- 2123-20
+papeis:
+- '[[seguranca_papel|Segurança]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de segurança de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, security/security-analyst
+  url: https://handbook.gitlab.com/job-description-library/security/security-analyst/
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'

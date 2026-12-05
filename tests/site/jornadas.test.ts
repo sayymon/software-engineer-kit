@@ -8,6 +8,7 @@ import { loadContent } from '@lib/kit';
 import { SITE_LAYERS, SiteIndex, readData } from '@lib/kit';
 import { siteRoutes } from '../../site/src/common/render/routes';
 import { renderJourneys } from '../../site/src/journeys';
+import { NOTAS_JOURNEYS } from '../../site/src/journeys/render/notas';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
@@ -96,8 +97,8 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const page = String(renderJourneys(ctxOf(locale)));
-      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(55);
-      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(3);
+      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(140);
+      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(4);
       // Normalized: no accents, lower case.
       expect(page).toContain('data-q="aws certified cloud practitioner (clf-c02)');
     }
@@ -126,12 +127,49 @@ describe('Jornadas cards (spec palco-nas-paginas, Requirement 4)', () => {
   const html = String(renderJourneys(ctx));
 
   it('keeps the island hooks on every item', () => {
-    const total = ctx.index.ofTipo('jornada').length + ctx.index.ofTipo('competencia').length + ctx.index.ofTipo('certificacao').length;
+    const total = ['jornada', 'competencia', 'certificacao', 'cargo'].reduce((n, t) => n + ctx.index.ofTipo(t).length, 0);
     expect(html.match(/data-jornadas-item/g)).toHaveLength(total);
   });
 
   it('shows journeys and competencies as cards with the steps folded', () => {
     expect(html.match(/class="variant jornada-card"/g)).toHaveLength(ctx.index.ofTipo('jornada').length + ctx.index.ofTipo('competencia').length);
     expect(html).toContain('<details class="jornada-mais"><summary>');
+  });
+});
+
+describe('Cargos (spec cargos-e-carreira, R1 to R3)', () => {
+  const ctx = ctxOf('pt-BR');
+  const area = String(renderJourneys(ctx));
+
+  it('lists the 85 cargos grouped by track, with the level range and the unverified marker', () => {
+    expect(ctx.index.ofTipo('cargo')).toHaveLength(85);
+    expect(area).toContain('data-jornadas-secao="cargos" data-jornadas-total="85"');
+    expect(area).toContain(`<h3>${ctx.t('cargo.trilha.qualidade')} <span class="count">`);
+    // Ordered by the first level on the kit scale: the intern opens the engineering track.
+    const eng = area.slice(area.indexOf(ctx.t('cargo.trilha.engenharia')));
+    expect(eng.indexOf('estagiario_de_engenharia')).toBeLessThan(eng.indexOf('staff_engineer'));
+    expect(area).toMatch(/data-trilha="engenharia"[^>]*>.*?engenheiro_mobile.*?<span class="badge">/s);
+  });
+
+  it('renders a cargo page with roles, levels, scope and sources, and never cites a company in the cargo text', () => {
+    const page = ctx.index.byId.get('staff_engineer')!;
+    const nota = NOTAS_JOURNEYS.cargo;
+    const corpo = String(nota.corpo?.(ctx, page, nota.campos));
+    expect(corpo).toContain(ctx.t('cargo.escopo.varios_times'));
+    expect(corpo).toContain(ctx.t('cargo.competencia.avancado'));
+    expect(corpo).toContain('href="https://staffeng.com/guides/staff-archetypes/"');
+    for (const c of ctx.index.ofTipo('cargo')) {
+      const d = c.entity.data;
+      const texto = [d.nome, d.descricao, ...((d.niveis as Array<{ descricao: string }>) ?? []).map((n) => n.descricao)].join(' ');
+      expect(texto, c.id).not.toMatch(/GitLab|Dropbox|Etsy|Monzo|Nubank|Spotify|CircleCI|Kovi|StaffEng|Google|Amazon|Meta\b/);
+    }
+  });
+
+  it('points every role of a cargo to an existing role', () => {
+    for (const c of ctx.index.ofTipo('cargo'))
+      for (const w of c.entity.data.papeis as string[]) {
+        const id = w.slice(2).split('|')[0];
+        expect(ctx.index.byId.get(id)?.tipo, `${c.id} -> ${id}`).toBe('papel');
+      }
   });
 });

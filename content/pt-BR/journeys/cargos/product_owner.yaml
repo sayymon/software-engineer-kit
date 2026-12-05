@@ -1,0 +1,25 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: product_owner
+tipo: cargo
+nome: Product Owner
+descricao: No Scrum, responde por maximizar o valor do produto resultante do trabalho do time. No Brasil também aparece como cargo.
+publico: false
+trilha: produto
+nomesDeMercado:
+- Product Owner
+papeis:
+- '[[pm|PM]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: 'Cuida do backlog de um time: ordena os itens, escreve critérios de aceite e decide o que entra em cada entrega para maximizar o
+    valor do produto.'
+  competenciaEsperada: intermediario
+verificacao: verificado
+referencias:
+- titulo: Scrum Guide 2020
+  url: https://www.scrumguides.org/scrum-guide.html
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

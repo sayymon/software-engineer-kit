@@ -1,0 +1,46 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_seguranca
+tipo: cargo
+nome: Gerente ou coordenador de segurança da informação
+descricao: Lidera times e programa de segurança.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Gerente ou coordenador de segurança da informação
+- Security Manager
+- Director of Security
+cbo:
+- 1425-25
+papeis:
+- '[[seguranca_papel|Segurança]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: coordenacao
+  escopo: time
+  descricao: 'Coordena um time de segurança: prioridades, rotina, entregas e o desenvolvimento das pessoas.'
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de segurança e pelo crescimento das pessoas.
+- nivel: gerencia_senior
+  escopo: varios_times
+  descricao: Lidera uma área de vários times de segurança, com gestores abaixo.
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de segurança; responde por estratégia, orçamento e pessoas.
+- nivel: vp
+  escopo: organizacao
+  descricao: Responde por uma organização grande de segurança e pela ligação dela com a estratégia da empresa.
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, security/security-leadership
+  url: https://handbook.gitlab.com/job-description-library/security/security-leadership/
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

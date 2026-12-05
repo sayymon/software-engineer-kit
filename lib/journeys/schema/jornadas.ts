@@ -68,3 +68,64 @@ export const Competencia = z.strictObject({
   certificacoes: wikilinks.optional(),
 });
 export const COMPETENCIA_TRANSLATABLE = [...BASE_TRANSLATABLE, 'area', 'niveis', 'meiaVida', 'estudo', 'itens'] as const;
+
+/** Level of a cargo: a rung on the kit's own scale, with the scope of impact it expects (spec cargos-e-carreira, R2). */
+export const NIVEIS_DE_CARGO = [
+  'estagio',
+  'junior',
+  'pleno',
+  'senior',
+  'staff',
+  'senior_staff',
+  'principal',
+  'distinguished',
+  'fellow',
+  'coordenacao',
+  'gerencia',
+  'gerencia_senior',
+  'head',
+  'diretoria',
+  'vp',
+  'c_level',
+] as const;
+export const ESCOPOS_DE_CARGO = ['tarefa', 'time', 'varios_times', 'area', 'organizacao', 'empresa', 'setor'] as const;
+export const TRILHAS_DE_CARGO = [
+  'engenharia',
+  'gestao_de_engenharia',
+  'qualidade',
+  'dados',
+  'infraestrutura',
+  'seguranca',
+  'produto',
+  'design',
+  'ia',
+  'suporte',
+  'agilidade',
+] as const;
+
+const nivelDoCargo = z.strictObject({
+  nivel: z.enum(NIVEIS_DE_CARGO),
+  escopo: z.enum(ESCOPOS_DE_CARGO),
+  descricao: text,
+  /** Roles this level adds to the roles of the cargo (for example, a senior engineer also acts as tech lead). */
+  papeis: wikilinks.optional(),
+  /** Competency level of the kit this rung asks for; above `avancado` the scope makes the difference (D-C4). */
+  competenciaEsperada: z.enum(['fundamental', 'intermediario', 'avancado']).optional(),
+});
+
+/** A market job title with its levels and the roles it plays; never part of a RACI (spec cargos-e-carreira). */
+export const Cargo = z.strictObject({
+  ...baseShape,
+  tipo: z.literal('cargo'),
+  trilha: z.enum(TRILHAS_DE_CARGO),
+  /** Names used in job ads: the English term and the synonyms of the official occupation code. */
+  nomesDeMercado: z.array(text).min(1),
+  /** Codes of the Brazilian occupation classification (CBO), when there is one. */
+  cbo: z.array(z.string().regex(/^\d{4}-\d{2}$/, 'CBO code like 2124-05')).optional(),
+  papeis: wikilinks.min(1),
+  niveis: z.array(nivelDoCargo).min(1),
+  verificacao: z.enum(['verificado', 'nao_verificado']),
+  /** Primary sources of the title and its levels (a public career ladder, a framework, the CBO files). */
+  referencias: z.array(z.strictObject({ titulo: text, url: httpsUrl, acesso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) })).optional(),
+});
+export const CARGO_TRANSLATABLE = [...BASE_TRANSLATABLE, 'niveis'] as const;

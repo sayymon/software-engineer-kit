@@ -1,0 +1,25 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: group_product_manager
+tipo: cargo
+nome: Group product manager (GPM)
+descricao: Lidera vários PMs e uma área de produto.
+publico: false
+trilha: produto
+nomesDeMercado:
+- Gerente de grupo de produto
+- Group Product Manager (GPM)
+papeis:
+- '[[pm|PM]]'
+- '[[stakeholder|Stakeholder]]'
+niveis:
+- nivel: gerencia
+  escopo: varios_times
+  descricao: Lidera vários PMs e uma área de produto, com a estratégia e as métricas da área.
+- nivel: gerencia_senior
+  escopo: area
+  descricao: Lidera uma área de vários times de produto, com gestores abaixo.
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-management-leadership
+  url: https://handbook.gitlab.com/job-description-library/product/product-management-leadership/
+  acesso: '2026-12-05'

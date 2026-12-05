@@ -1,0 +1,36 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: administrador_de_redes
+tipo: cargo
+nome: Administrador ou analista de redes
+descricao: Projeta e opera redes e comunicação de dados.
+publico: false
+trilha: infraestrutura
+nomesDeMercado:
+- Administrador ou analista de redes
+- Network Administrator
+- Network Engineer
+cbo:
+- 2123-10
+- 2124-10
+papeis:
+- '[[devops|DevOps]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de infraestrutura e operação com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de infraestrutura e operação de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um conjunto de serviços em produção, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

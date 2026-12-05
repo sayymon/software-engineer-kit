@@ -1,0 +1,32 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: quality_engineer
+tipo: cargo
+nome: Engenheiro de qualidade
+descricao: Define estratégia de qualidade e testes de um produto ou sistema.
+publico: false
+trilha: qualidade
+nomesDeMercado:
+- Engenheiro de qualidade
+- Quality Engineer (QE)
+papeis:
+- '[[qa|QA]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de qualidade e testes de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela estratégia de qualidade de um produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de qualidade e testes que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'

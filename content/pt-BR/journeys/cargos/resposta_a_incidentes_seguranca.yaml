@@ -1,0 +1,29 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: resposta_a_incidentes_seguranca
+tipo: cargo
+nome: Engenheiro de resposta a incidentes de segurança
+descricao: Detecta, investiga e contém incidentes de segurança.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Engenheiro de resposta a incidentes de segurança
+- Security Incident Response Engineer (SIRT)
+papeis:
+- '[[seguranca_papel|Segurança]]'
+- '[[sre|SRE]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de segurança de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, security/security-incident-response-team
+  url: https://handbook.gitlab.com/job-description-library/security/security-incident-response-team/
+  acesso: '2026-12-05'

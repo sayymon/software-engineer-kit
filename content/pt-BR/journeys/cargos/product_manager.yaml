@@ -1,0 +1,44 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: product_manager
+tipo: cargo
+nome: Product manager (PM)
+descricao: Define problema, público, métricas e prioridade; decide o quê e por quê.
+publico: false
+trilha: produto
+nomesDeMercado:
+- Gerente de produto
+- PM
+- Product Manager
+papeis:
+- '[[pm|PM]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de produto de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de produto que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de produto entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-manager
+  url: https://handbook.gitlab.com/job-description-library/product/product-manager/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'

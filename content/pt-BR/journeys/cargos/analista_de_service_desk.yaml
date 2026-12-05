@@ -1,0 +1,34 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analista_de_service_desk
+tipo: cargo
+nome: Analista de service desk
+descricao: Atende usuários internos, registra e resolve chamados de primeiro nível.
+publico: false
+trilha: suporte
+nomesDeMercado:
+- Analista de service desk
+- Técnico de suporte
+- Service Desk Analyst
+- IT Support Technician
+cbo:
+- 3172-10
+papeis:
+- '[[suporte|Suporte e atendimento]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de suporte técnico com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de suporte técnico de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por uma linha de produto no suporte, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

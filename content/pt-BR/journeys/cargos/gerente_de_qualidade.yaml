@@ -1,0 +1,22 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_qualidade
+tipo: cargo
+nome: Gerente de qualidade de software
+descricao: Lidera times de qualidade e a política de testes.
+publico: false
+trilha: qualidade
+nomesDeMercado:
+- Gerente de qualidade de software
+- Quality Engineering Manager
+papeis:
+- '[[qa|QA]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de qualidade e testes e pelo crescimento das pessoas.
+verificacao: verificado
+referencias:
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'
