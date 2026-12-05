@@ -73,7 +73,7 @@ Objetivo: fazer um conjunto de projetos servir a um objetivo de negócio comum, 
 | Coordenação | Gerir dependências entre projetos, riscos comuns, estrutura de área | Há dependência que bloqueia vários projetos? | `projeto`, `criacao_de_unidade` (candidata) |
 | Benefício | Medir o benefício, ajustar o portfólio | Manter, parar ou criar projeto? | `projeto`, `descontinuacao` |
 
-Demandas candidatas que o projeto e o programa precisam acionar e hoje não existem (aguardam aprovação do dono): `formacao_de_time` (criar time ou squad), `criacao_de_unidade` (estrutura organizacional para cuidar dos projetos de um programa; departamento, área, business unit ou tribo entram como valores da variável `tipo_de_unidade`, e não como nomes de demanda) e `sustentacao_de_produto` (operar um produto novo depois de entregue).
+Demandas candidatas que o projeto e o programa precisam acionar e hoje não existem (aprovadas pelo dono em 2026-12-05): `formacao_de_time` (criar time ou squad), `criacao_de_unidade` (estrutura organizacional para cuidar dos projetos de um programa; departamento, área, business unit ou tribo entram como valores da variável `tipo_de_unidade`, e não como nomes de demanda) e `sustentacao_de_produto` (operar um produto novo depois de entregue).
 
 ## Cargo (conceito novo)
 
@@ -104,7 +104,7 @@ Efeito esperado: nos gates de aprovação de escopo e de entrega, o `exemplo` e 
 - A variável `contexto_de_atuacao` pode inflar os gates. Mitigação: só os gates de aprovação e de entrega a leem, e a ligação entra por tabela aprovada.
 - Duplicar o que já existe: a proposta se parece com o lado oposto de `com_dcs` e `com_frn`. Mitigação: reaproveitar artefatos de custo e de risco já existentes e checar a ligação no relatório de artefatos.
 
-## Tabela de gates de `projeto` e `programa` (para aprovação)
+## Tabela de gates de `projeto` e `programa` (aprovada em 2026-12-05)
 
 | Demanda | Gate | Pergunta de decisão | Quem decide | Apoio / consultado | Ramos |
 |---|---|---|---|---|---|
