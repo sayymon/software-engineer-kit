@@ -12,7 +12,7 @@ papeis:
     status: rascunho
   - id: stakeholder
     nome: Stakeholder
-    descricao: 'Pessoa ou área fora do time que executa e que pede, aprova ou é afetada pela demanda: liderança, área de negócio ou cliente interno.'
+    descricao: 'Pessoa ou área fora do time que executa e que pede, aprova ou é afetada pela demanda: liderança, área de negócio, cliente interno ou, em consultoria e freelance, o cliente que contrata.'
     responsabilidades:
     - Trazer a necessidade e o resultado esperado
     - Aprovar decisões de escopo, prazo e risco

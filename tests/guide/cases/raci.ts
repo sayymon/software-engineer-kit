@@ -81,6 +81,22 @@ export const cases: Case[] = [
     doc.decisoes[i].aprova = papelA(doc);
     return [{ code: 'APROVA_REDUNDANTE', path: `decisoes[${i}].aprova`, itemId: doc.decisoes[i].id }];
   }],
+  ['APROVA_REDUNDANTE num contexto de atuação', (doc) => {
+    const i = find(doc.decisoes, (d: D) => d.por_contexto?.length);
+    const pc = doc.decisoes[i].por_contexto[0];
+    pc.papel = papelA(doc);
+    pc.aprova = papelA(doc);
+    pc.apoio = [];
+    return [{ code: 'APROVA_REDUNDANTE', path: `decisoes[${i}].por_contexto[0]`, itemId: doc.decisoes[i].id }];
+  }],
+  ['RACI_CONFLITO num contexto de atuação: aprova também no apoio', (doc) => {
+    const i = find(doc.decisoes, (d: D) => d.por_contexto?.length);
+    const pc = doc.decisoes[i].por_contexto[0];
+    pc.papel = papelA(doc);
+    pc.aprova = papelB(doc);
+    pc.apoio = [papelB(doc)];
+    return [{ code: 'RACI_CONFLITO', path: `decisoes[${i}].por_contexto[0]`, itemId: doc.decisoes[i].id }];
+  }],
   ['sem o catálogo `papeis` nenhum aviso de papel', (doc) => {
     delete doc.papeis;
     return [];

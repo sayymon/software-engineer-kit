@@ -215,6 +215,7 @@ html body .flow-modal__cabecalho { flex-wrap: wrap; }
 .flow-modal__vizinhos .muted { min-width: 6.5rem; font-size: 0.85rem; }
 html body .flow-modal__vizinhos .flow-modal__item { padding: 0.2rem 0.7rem; border: 1px solid var(--color-border); border-radius: 999px; text-decoration: none; }
 html body .flow-modal__vizinhos .flow-modal__item:hover { border-color: var(--color-accent); }
+.flow-modal__contexto-exemplo { display: block; margin-top: 0.15rem; font-size: 0.9rem; }
 html body.palco-demanda .flow-modal { width: min(64rem, calc(100vw - 2rem)); }
 .flow-mapa__tabela { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.92rem; }
 .flow-mapa__tabela th { padding: 0.5rem 0.6rem; text-align: left; color: var(--color-muted); font-weight: 600; border-bottom: 1px solid var(--color-border); }

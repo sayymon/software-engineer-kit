@@ -708,6 +708,71 @@
               "texto"
             ],
             "additionalProperties": false
+          },
+          "porContexto": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "quando": {
+                  "type": "string"
+                },
+                "variaveis": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "raci": {
+                  "type": "object",
+                  "properties": {
+                    "R": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "A": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "C": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "I": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "R",
+                    "A",
+                    "C",
+                    "I"
+                  ],
+                  "additionalProperties": false
+                },
+                "decide": {
+                  "type": "string"
+                },
+                "exemplo": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "quando",
+                "variaveis",
+                "raci"
+              ],
+              "additionalProperties": false
+            }
           }
         },
         "required": [

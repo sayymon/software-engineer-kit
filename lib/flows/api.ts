@@ -64,6 +64,22 @@ export const NoApiSchema = z.object({
   semFerramenta: z.boolean().optional(),
   /** Own diagram of the task (spec fluxo-de-demanda, 4): its kind, the Mermaid text and why it is there. */
   diagrama: z.object({ tipo: z.string(), texto: z.string(), porque: z.string().optional() }).optional(),
+  /**
+   * A gateway that varies by the flow's context variables (spec novas-demandas, R2.3; owner decision D14): for each condition,
+   * the readable condition, the variables it reads (for filters by context), who decides and approves there (the gateway's
+   * RACI with the item's overrides) and how the decision happens.
+   */
+  porContexto: z
+    .array(
+      z.object({
+        quando: z.string(),
+        variaveis: z.array(z.string()),
+        raci: LetrasRaciSchema,
+        decide: z.string().optional(),
+        exemplo: z.string().optional(),
+      }),
+    )
+    .optional(),
 });
 export type NoApi = z.infer<typeof NoApiSchema>;
 

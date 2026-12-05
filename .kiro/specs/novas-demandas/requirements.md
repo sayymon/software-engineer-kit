@@ -20,7 +20,7 @@ Estado: ativa desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de
 
 ### Requirement 2: Contextos de atuação como variante, não como demanda (Frente B)
 1. THE kit SHALL tratar freelance, startup e consultoria como contexto de atuação, sem criar uma demanda por contexto.
-2. THE contexto SHALL ser descrito em uma variável do guia (proposta: `contexto_de_atuacao`), com a diferença que ele faz: quem acumula papéis, quem aprova, se há cliente pagante e quanto processo cabe.
+2. THE contexto SHALL ser descrito pelas variáveis de contexto do fluxo da decisão D14 (`porte`, `ponto_de_partida`, `jurisdicao`, `estrutura_do_time`) e por `relacao_com_cliente`, com a diferença que fazem: quem acumula papéis, quem aprova, se há cliente pagante e quanto processo cabe. Freelance, startup e consultoria são combinações desses valores.
 3. WHEN um gate depende do contexto (por exemplo, quem aprova o escopo), THE gate SHALL ler a variável em vez de ganhar um ramo por contexto.
 4. THE jornadas SHALL poder se apoiar no contexto (por exemplo, "primeiro projeto como freelance"), reaproveitando as demandas existentes.
 

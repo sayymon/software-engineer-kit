@@ -7553,6 +7553,27 @@
   },
   {
    "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
    "item_id": "rito_refinamento",
    "message": "'rito_refinamento' referencia id inexistente 'pm' (esperado em papeis)",
    "nivel": "erro",
