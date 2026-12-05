@@ -13,12 +13,12 @@ Separar nome de exibição (o que a pessoa lê) de identificador técnico (o que
 | `.kiro/steering/*`, `docs/**` (diagramas C4, casos de uso, github-pages em texto) | URLs `github.com/sayymon/...` em `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml` |
 | Fontes de agentes em `.agents/roles/*.md` e saída gerada por `agents:sync` | `SITE_BASE` e `SITE_URL` em `pr.yml` e `release.yml`; padrão em `astro.config.mjs`; `DEFAULT_SITE_URL` |
 | Especs com menção ao nome (texto) | `$id` e `$ref` do esquema; `REPO` de `apply-settings.sh`; teste `required-checks` |
-| Testes de browser que leem o texto de exibição | chave `software-engineer-kit:flow:perspectiva` (decisão ao dono, abaixo) |
+| Testes de browser que leem o texto de exibição | chave `software-engineer-kit:flow:perspectiva` (decidido em D46: troca na etapa 2, sem migrar) |
 
 ## Etapa 1
 
 1. Alterar as fontes, não os gerados: i18n, READMEs, AGENTS.md, docs, steering e `.agents/roles/*.md`, e rodar `npm run agents:sync`.
-2. Nos READMEs e em `AGENTS.md`, o primeiro uso diz "Software Engineering Kit (repositório `software-engineer-kit`)" para que quem busca o repositório entenda a diferença. A atribuição sugerida vira "Software Engineering Kit, de <autor>, CC BY 4.0".
+2. Nos READMEs e em `AGENTS.md`, o primeiro uso diz "Software Engineering Kit (repositório `software-engineering-kit`)". Decidido em D46: sem citar o nome antigo, que nunca foi divulgado. A atribuição sugerida vira "Software Engineering Kit, de <autor>, CC BY 4.0".
 3. Texto corrido em minúsculas ("o kit") continua como substantivo comum e não é alterado.
 4. Atualizar `tests/browser/ecossistema.spec.ts` e `listagens.spec.ts`.
 5. Diagramas Mermaid em `docs/arquitetura/visao-geral.md` e `docs/produto/casos-de-uso.md` trocam só o rótulo.

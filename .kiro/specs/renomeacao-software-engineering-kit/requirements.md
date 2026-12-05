@@ -60,6 +60,9 @@ Totais aproximados: 19 ocorrências em `.kiro`, 13 em cada espelho de agente, 11
 13. THE etapa 2 SHALL ser reversível pelo runbook do design, sem perda de issues, estrelas nem histórico.
 14. THE repositório SHALL ser renomeado e a URL do site trocada no mesmo release, e após o release nenhum arquivo rastreado SHALL conter a URL antiga, exceto o runbook e o registro de decisões.
 15. THE `package.json` `name`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh` e o teste de governança SHALL usar o nome novo do repositório.
+16. **Decidido em 2026-12-05 (D46): o repositório passa a se chamar `software-engineering-kit`.** O `REPO` de `apply-settings.sh`, as URLs de `github.com` e de `github.io` e o `$id` do esquema usam esse nome.
+17. **Decidido em 2026-12-05 (D46): a chave de localStorage passa a `software-engineering-kit:flow:perspectiva`, sem migrar a chave antiga.** Quem já escolheu uma perspectiva volta ao padrão uma vez (o kit não está em uso). `tests/browser/perspectiva.spec.ts` troca a chave junto.
+18. **Decidido em 2026-12-05 (D46): a atribuição CC BY e o primeiro uso nos READMEs citam só o nome novo**, sem "antes software-engineer-kit".
 
 ## Fora do escopo
 
