@@ -51,6 +51,7 @@ Regra deste registro: só entra como decidido o que o dono respondeu de forma ex
 | D40 | A marca negativa dos selos volta à tela antes dos positivos, por categoria, depois da revisão por agente, com critério, alternativa, fonte e data; nunca em lote automático. Fecha a decisão 4 da spec de selos | `recomendacao-e-selos` (decisão 4 e requisito 4) |
 | D41 | O campo `faixas` da API v1 do catálogo continua publicado na fase 1 (opção A), com ressalva na documentação da API de que ainda não tem critério verificado. Rever depois da decisão sobre a fonte externa | `recomendacao-e-selos` (decisão 3), `docs/arquitetura/api.md` |
 | D42 | Fonte externa de radar nos selos: entra como sinal no relatório agora (A) e, depois de verificada a licença e a forma de uso, como evidência independente dentro de um critério (B). Anel exibido na tela fica fora do escopo | `recomendacao-e-selos` (decisão 5) |
+| D43 | Cobertura para religar selos: por categoria (A), e a tela inicial do catálogo volta com meta inicial de 33% (B). Em aberto: a base do percentual; a leitura adotada é 33% das 24 categorias mais usadas (8 categorias), a confirmar | `recomendacao-e-selos` (decisão 6 e requisito 9) |
 | D13 | Escopo: o agente que executa o guia continua fora, como produto futuro. Entra agora uma tool no servidor MCP que guia as demandas pelos fluxos | `servidor-mcp`, `.kiro/steering/product.md` (rever o "fora do escopo") |
 
 ## 2. Direções do dono (ideia dada, escolha de formato ainda aberta)

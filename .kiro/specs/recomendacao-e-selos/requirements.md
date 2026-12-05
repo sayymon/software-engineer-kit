@@ -169,6 +169,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: A agora, B depois da licença verificada, C fora do escopo.
 
 ### 6. Meta de cobertura para religar um selo
+- **Decidido em 2026-12-05 (D43): A com B, meta inicial de 33%.** Selo volta por categoria quando os destaques dela tiverem critério verificado (A). A tela inicial do catálogo volta quando 33% das categorias mais usadas (hoje 24, ou seja 8) estiverem verificadas (B). Leitura da base do percentual pelo orquestrador, a confirmar com o dono: 33% das 24 categorias mais usadas, e não 33% dos 3.579 destaques.
 - Hoje 56 de 3.579 têm critério escrito (1,6%).
 - A. Por categoria, sem meta global (só o requisito 9). B. Meta global, por exemplo metade das 24 categorias mais usadas verificadas. C. Todas.
 - Recomendação: A, com B como porta para religar a tela inicial. O número da meta é NÃO VERIFICADO: o dono define, sem base medida.
