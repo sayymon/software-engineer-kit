@@ -68,7 +68,7 @@ Métrica de sucesso: as 50 referências do levantamento cadastradas, cada uma co
 ## Fora do escopo
 
 - Trazer o conteúdo das referências (templates, técnicas, trilhas). Cada "Trazer" do levantamento vai para a spec indicada na tabela de oportunidades ou vira issue.
-- Os selos e a lista "a evitar": spec `criterios-de-recomendacao`.
+- Os selos e a lista "a evitar": spec dedicada de selos `recomendacao-e-selos` (D18, D28), que considera também fontes externas que mapeiam o que foi usado e o que não foi (como o radar de tecnologia do levantamento, item 12). Esta spec só cadastra essas fontes. "Fonte" fica só para origem de informação (D21).
 - Preço de referência paga (assinaturas e cursos citados): segue `precos-refinados` e `precos-revisao-dos-mecanismos`, se o dono decidir que fonte paga entra no comparador.
 - Benchmark de modelos como dado estruturado. O levantamento o deixa sem dono.
 - Afiliação com qualquer referência: segue a política do PRD.

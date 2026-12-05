@@ -2,6 +2,8 @@
 
 Estado: rascunho.
 
+> Escopo transferido em 2026-12-05 (D18, D28): os selos de recomendação saem da tela por enquanto e o tema passa à spec dedicada de selos, `recomendacao-e-selos`. Ela trata os critérios, a opinião negativa (o que evitar e o que não é recomendado, com anéis estilo radar), os agentes revisores e as fontes externas que mapeiam o que foi usado e o que não foi (por exemplo o Radar da ThoughtWorks). Esta spec fica como insumo, sem apagar o conteúdo: requisitos, medições e opções valem como histórico até a spec de selos assumir. Os requisitos 3, 4, 6 e 7 e as tarefas de tela (5 a 9) ficam suspensos até lá; o selo de estado de curadoria (D16) segue na spec `sessao-editorial`.
+
 Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 5 e item 7 da direção do dono): "spec para os argumentos e critérios de 'qualidade máxima', e também ferramentas, conceitos e técnicas a evitar, com critério e alternativa". Paga a DT-13 (`docs/registros/dividas-tecnicas.md`).
 
 ## Objetivo
@@ -94,7 +96,7 @@ O efeito: a pessoa vê "Qualidade máxima" no card e no painel, sem saber que ni
 - THE faixa (categoria, caso de uso, modal do catálogo, painel da tarefa, stack e API) SHALL mostrar só destaques verificados e dentro da validade (decisão 1).
 - THE item cujo destaque saiu da faixa SHALL continuar visível na lista neutra de quem declara a categoria, sem selo.
 - WHEN uma faixa ficar vazia THE site SHALL dizer isso em texto ("Sem recomendação verificada nesta faixa") e apontar a lista neutra.
-- THE destaque verificado SHALL mostrar, junto ao selo, o porquê: o nome do critério, a evidência principal e "Verificado em <data>", em texto e não só cor (WCAG 1.4.1), com o mesmo componente de selo da spec `sessao-editorial` ("Revisado em <data>").
+- THE destaque verificado SHALL mostrar, junto ao selo, o porquê: o nome do critério, a evidência principal e "Verificado em <data>", em texto e não só cor (WCAG 1.4.1), com o mesmo componente de selo da spec `sessao-editorial` ("Curado em <data>", D16).
 - THE painel da tarefa SHALL escolher primeiro ferramentas com destaque verificado; sem nenhuma, SHALL mostrar a categoria com o link para o catálogo e a frase de faixa vazia, em vez de 3 nomes sem critério.
 - THE API do catálogo SHALL trazer em cada opção de faixa `criterio`, `verificadoEm` e `evidencia` (campos novos e opcionais, compatíveis com a v1 do ADR 0005).
 
@@ -129,29 +131,37 @@ O efeito: a pessoa vê "Qualidade máxima" no card e no painel, sem saber que ni
 
 ## Decisões para o dono
 
+Estado em 2026-12-05: as decisões 1, 3 e 5 estão adiadas para a spec de selos (D28), a 4 está decidida no princípio (D28) com a forma adiada, e as 2 e 6 seguem como direção aceita em lote (D19). O histórico das opções fica.
+
 1. **Destaque sem critério verificado na tela.**
+   - Adiado para a spec de selos (D28). Com D18 os selos já saem da tela; a opção A segue como proposta de entrada para a spec dedicada.
    - A. Sai da faixa e fica na lista neutra da categoria, sem selo. A faixa vazia diz isso em texto.
    - B. Fica na faixa com o rótulo "Indicação sem critério verificado".
    - C. Apagar os destaques sem critério.
    - Recomendação: A. Com B, 98% dos selos carregariam o mesmo aviso e o selo perde o sentido; com C, perde-se a pista de onde revisar. Efeito medido: hoje só 24 das 170 categorias teriam alguma faixa preenchida.
 2. **Os 2.372 destaques de caso de uso.**
+   - Direção aceita em lote (D19), opção B (apagar os 2.372 destaques de caso de uso, reversível pelo git). Dado fora da tela por D18; a execução fica sob revisão do dono no PR.
    - A. Mantê-los no arquivo, fora da tela, e revisá-los nos lotes.
    - B. Apagá-los num PR só, e recriar por caso de uso apenas o que for verificado.
    - Recomendação: B. Nenhum tem critério, vieram de uma migração mecânica e repetem por variação o que a categoria já responde. Revisar 2.372 itens custaria cerca de 40 lotes de 60. O histórico do git guarda a lista.
 3. **Modelo pode ser "Essencial"?**
+   - Adiado para a spec de selos (D28). A recomendação A fica como proposta de entrada.
    - A. Não: modelos trocam de geração em meses, e "essencial" é para o que a categoria não dispensa.
    - B. Sim, com o mesmo critério de adoção das ferramentas.
    - Recomendação: A. Os 20 destaques de modelo em categoria incluem "essencial" sem critério, e não há pesquisa de adoção por modelo com método publicada que o kit possa citar (não verificado).
 4. **Forma da opinião negativa.**
+   - Decidido em 2026-12-05 (D28) no princípio: o kit mantém a visão do que evitar e do que não é recomendado (opinião negativa), porque ferramentas, técnicas e padrões nasceram antes de alternativas melhores. A forma (quatro anéis estilo radar, `cautela`, `evitar`) e o esquema ficam para a spec de selos. As opções A, B e C ficam como histórico.
    - A. Dois níveis: `cautela` e `evitar`.
    - B. Só `evitar`.
    - C. Quatro anéis (adotar, experimentar, avaliar, cautela), como o radar de tecnologia do levantamento (`referencias-e-concorrentes`, item 12).
    - Recomendação: A. O lado positivo já tem as faixas e a `recomendacao_padrao` (TL-2). O kit não acompanha experimentos de times, então "experimentar" e "avaliar" não teriam evidência. `cautela` cobre o "use só se".
 5. **Margem de empate em "Qualidade máxima".**
+   - Adiado para a spec de selos (D28). A recomendação A fica como proposta de entrada.
    - A. Margem fixa por benchmark, escrita na nota do benchmark (por exemplo, o intervalo publicado pelo mantenedor).
    - B. Sem margem: só o primeiro.
    - Recomendação: A. Diferenças de 1 ponto em benchmark saturado não separam qualidade; sem margem o selo muda a cada publicação.
 6. **Número de medição independente de terceiros.**
+   - Direção aceita em lote (D19), opção A depois de ler a licença de cada fonte; até lá, B (só o link).
    - A. Republicar o número com fonte e data, se a licença do site de medição permitir.
    - B. Só o link, sem o número.
    - Recomendação: A depois de ler a licença de cada fonte; até lá, B. A licença do site de medição independente do levantamento (item 45) está "não verificado".

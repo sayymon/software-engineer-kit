@@ -2,7 +2,7 @@
 
 ## Tasks
 
-- [ ] 0. Dono responde as decisões 1 a 6 do `requirements.md`. As tarefas 5, 6 e 7 dependem das decisões 1 e 2; a 2 depende das decisões 3 a 5. _Requirements 4, 6, 7_
+- [ ] 0. Escopo passa à spec dedicada de selos `recomendacao-e-selos` (D18, D28): decisões 1, 3 e 5 adiadas, 4 decidida só no princípio (forma na spec de selos), 2 e 6 em lote (D19). Tarefas 2 a 4 e 6 a 10 ficam suspensas até essa spec; a 1 (relatório) e a 5 (lote 0, apagar destaques de caso de uso) podem seguir sob revisão do dono. As tarefas 5, 6 e 7 dependem das decisões 1 e 2; a 2 depende das decisões 3 a 5. _Requirements 4, 6, 7_
 - [ ] 1. Relatório `npm run relatorio:destaques` (texto, `--json`, `--lote <n>`), com estado, uso nos fluxos, papel sugerido, faixas que ficariam vazias e a seção "a evitar". A primeira saída bate com a "Situação medida" (3.579 destaques, 3.523 não verificados, 24 categorias com algum critério escrito). Teste na área do relatório. _Requirement 1_
 - [ ] 2. Catálogo de critérios em `content/data/recomendacao/criterios.yaml` com schema em `lib/catalog/schema/recomendacao.ts` e os 11 critérios iniciais; `docs/operacao/criterios-de-recomendacao.md` com um exemplo por critério e a diferença entre `evitar` e `quando_evitar`. Texto agnóstico (check `nivel` e `estilo`). _Requirements 2, 4, 5_
 - [ ] 3. Esquema do destaque com `evidencias` e `decidido`, `estadoDoDestaque` em `lib/catalog/recomendacao.ts`, check `destaques` com as regras 1 a 6 do design e a catraca em `tools/recomendacao/pendentes.json`. Self-test com uma nota plantada por regra. Build idêntico (nenhum destaque muda). _Requirements 3, 8_

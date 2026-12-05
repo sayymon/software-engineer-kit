@@ -96,8 +96,9 @@ Todas as 333 têm `publico: false`, exceto 2 guias e as 33 skills. As notas de c
 - THE `validate -- --self-test` SHALL ter um caso para cada regra, com uma nota plantada que falha.
 
 ### 4. Estado visível no site
-- WHEN a página é de um item em `rascunho` THE site SHALL mostrar, no topo, o selo "Rascunho" e uma frase curta ("Conteúdo em revisão. Pode ter erros."), nos dois idiomas, com texto (não só cor).
-- WHEN o item está `revisado` ou `publicado` THE site SHALL mostrar "Revisado em <data>" com a data do lote.
+- WHEN a página é de um item em `rascunho` THE site SHALL mostrar, no topo, o selo "Rascunho" e uma frase curta ("Conteúdo em revisão. Pode ter erros."), nos dois idiomas, com texto (não só cor). O kit segue publicado com o selo (D16).
+- WHEN o item está `publicado` THE site SHALL mostrar "Curado em <data>" com a data do lote.
+- WHEN o item está `revisado` THE site SHALL mostrar "Curado em <data>" com o aviso "com pendência" ao lado, em texto, abrindo a pendência registrada no lote. O selo tem dois estados visíveis (D16), e os dados mantêm três. Recomendação harmonizadora do Designer, sem aprovação explícita do dono, para revisão no PR.
 - WHEN a página é de um fluxo de demanda THE selo SHALL valer para a demanda inteira, e o painel da tarefa SHALL marcar a técnica e o artefato que ainda estão em rascunho.
 - THE catálogo SHALL ter o estado editorial como faceta declarada (`lib/catalog/facets/declaradas.ts`) para os tipos que têm o campo.
 - THE API (`index.json`, ADR 0005) SHALL trazer `status` e `revisadoEm` em cada item que tem estado editorial. É campo novo e opcional, compatível com a v1.
@@ -123,29 +124,36 @@ Todas as 333 têm `publico: false`, exceto 2 guias e as 33 skills. As notas de c
 
 ## Decisões para o dono
 
+Estado em 2026-12-05: as decisões 1, 2, 4, 5 e 6 seguem a recomendação do agente como direção aceita em lote (D19), com revisão no PR. A decisão 3 tem recomendação harmonizadora do Designer, sem aprovação explícita do dono (conflito com D16). Decisão que mude esquema ou o que a pessoa vê volta ao dono na revisão do PR.
+
 1. **O que fazer com `publico`.**
+   - Direção aceita em lote (D19), opção A: tirar `publico`. O histórico das opções abaixo fica.
    - A. Tirar o campo: o `status` é o único estado. A medição de tarefas públicas passa a contar `publicado`.
    - B. Manter como "aparece no site": quase tudo sumiria do site hoje.
    - C. Manter, derivado do `status` (`publicado` implica `publico: true`), e o check recusa divergência.
    - Recomendação: A. Dois campos de estado sem definição já divergem hoje (220 itens da feature com `publico: true` e `status: rascunho`), e o site não usa nenhum dos dois.
 2. **Estado dos nós dos fluxos.**
+   - Direção aceita em lote (D19), opção B: o nó herda o estado da demanda. O histórico das opções abaixo fica.
    - A. Cada nó, subtarefa, pergunta e playbook guarda o próprio `status` (2.866 linhas hoje).
    - B. O nó herda o estado da demanda. Só os catálogos (técnicas, artefatos, papéis, variáveis, ritos, categorias) têm estado por item.
    - Recomendação: B. A revisão de um fluxo é da demanda inteira, e 2.866 linhas iguais escondem o que importa. Exige mudar o esquema dos derivados e remover as linhas.
 3. **Para que serve `revisado`.**
+   - Recomendação harmonizadora do Designer, sem aprovação explícita do dono, para revisão no PR: opção B com o selo de D16. Três estados nos dados (`rascunho`, `revisado`, `publicado`) e dois selos na tela, "Rascunho" e "Curado", com o aviso "com pendência" quando o estado for `revisado`. A opção A segue descartada. Falta o dono confirmar o rótulo "Curado" no lugar de "Revisado" e se a faceta mostra dois ou três valores.
    - A. Passo intermediário: o papel revisou e o dono ainda não aceitou.
    - B. Item que passou na revisão com pendência registrada (por exemplo, overlay `en` faltando). `publicado` é sem pendência.
    - Recomendação: B. O merge já é o aceite do dono, então o estado A nunca ficaria na `main`.
 4. **Onde fica o registro da revisão.**
+   - Direção aceita em lote (D19), opção B: livro de lotes. O histórico das opções abaixo fica.
    - A. Campos na nota (`revisadoEm`, `revisadoPor`).
    - B. Livro de lotes em `content/data/editorial/lotes/`, e o site lê a data de lá.
    - Recomendação: B. Os itens do guia vivem em YAML compartilhado, e um campo por item repetiria a data em milhares de linhas. O lote também guarda a evidência, que não caberia na nota.
-5. **Fonte para itens do guia.** Nenhum dos 2.887 itens tem fonte hoje.
+5. **Fonte para itens do guia.**
+   - Direção aceita em lote (D19), opção A: `fonte_ids` em técnica, artefato e rito. O histórico das opções abaixo fica. Nenhum dos 2.887 itens tem fonte hoje.
    - A. Técnica, artefato e rito precisam de `fonte_ids` para `catalogos/fontes.yaml`; nós, raias, papéis e variáveis são o modelo do kit e ficam dispensados.
    - B. Dispensar fonte em todo o guia.
    - C. Exigir fonte em todo item do guia.
    - Recomendação: A. A técnica e o artefato são conhecimento de fora (livro, guia de prática), e a falta de fonte é o que deixou as fichas rasas. O nó do fluxo é desenho do kit, e a fonte dele é a spec.
-6. **Selo no `/en/` em fallback.** O registro mostra 2.760 páginas `en` em fallback para pt-BR. Recomendação: o selo de tradução fica para a spec de i18n; esta spec só garante que o estado editorial seja o mesmo nos dois idiomas.
+6. **Selo no `/en/` em fallback.** Direção aceita em lote (D19): o selo de tradução fica para a spec de i18n. O registro mostra 2.760 páginas `en` em fallback para pt-BR. Recomendação: o selo de tradução fica para a spec de i18n; esta spec só garante que o estado editorial seja o mesmo nos dois idiomas.
 
 ## Fora do escopo
 

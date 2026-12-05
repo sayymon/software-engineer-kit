@@ -2,7 +2,7 @@
 
 ## Tasks
 
-- [ ] 1. Decisões do dono registradas no `requirements.md` (perguntas 1 a 5 do design). _Requirements 1, 2, 7_
+- [ ] 1. Decisões 1 a 5 do design aceitas em lote (D19), revisão no PR; registrar no `requirements.md` o que o PR mudar. _Requirements 1, 2, 7_
 - [ ] 2. Schema de `fonte-guia` com os tipos novos e os campos `publicador`, `consultado_em`, `edicao`, `acesso`, `licenca`, `papel_no_kit`, `papeis`, `ferramenta`, `descricao`, `diferencial` e `uso_no_kit`; `itens` removido; `Fonte` inline com o mesmo enum; contrato JSON regenerado e `contrato-de-conteudo.md` atualizado. _Requirements 1, 2, 8_
   - 2.1 Teste de schema: cada `fonte_tipo` aceito; `edicao` exigida para livro e norma; `diferencial` exigido em `comparacao`.
 - [ ] 3. `fonte_ids` resolvido no catálogo para notas, técnicas, padrões, abordagens, estratégias, nós, subtarefas, ritos e artefatos; check `licenses` aceitando o catálogo. _Requirement 3_

@@ -33,19 +33,20 @@ Medida na branch desta spec com scripts de leitura sobre `content/data/precos/**
 - THE resultado SHALL virar um registro em `docs/registros/reviews/` e SHALL fechar as decisões 1 a 4 antes de qualquer mudança de schema.
 
 ### 2. Unidade que diz o que se paga
-- THE plano pago SHALL declarar a medida cobrada (conta, usuário, host, recurso, nó, execução, GB, TB, token, DBU, crédito e as demais que a fase exploratória achar) e o período (mês, ano, hora, minuto, por uso), não um `mes` genérico.
+- THE plano pago SHALL declarar a medida cobrada (conta, usuário, host, recurso, nó, execução, GB, TB, token, DBU, crédito e as demais que a fase exploratória achar) e o período (mês, ano, hora, minuto, por uso), não um `mes` genérico. A unidade é uma lista fechada nomeada `<medida>-<periodo>` (por exemplo `conta-mes`, `usuario-ano`), decisão 1 em lote (D19), de modo que possa virar par depois sem perder dado. Mensal e anual seguem como unidades distintas (D29).
 - THE valor fixo da conta por mês SHALL ter unidade própria, distinta de "por mês de alguma coisa".
 - IF a medida não estiver na página oficial THEN o plano SHALL ficar com a medida "não verificado" e SHALL sair de toda comparação.
 - THE observação SHALL deixar de carregar a unidade: o check `precos` SHALL falhar quando a observação de um plano descrever uma medida (por host, por recurso, por usuário, por DBU, por crédito) que a unidade não declara.
 
 ### 3. Comparação só entre iguais e "não comparável" explícito
 - THE ranking de preço (grupo da página de categoria, faixa "mais barata", faceta `faixaPreco`, ordenação do catálogo e API) SHALL comparar só planos com a mesma medida e o mesmo período.
-- THE rótulo "menor preço" SHALL aparecer só num grupo com dois ou mais itens comparáveis.
+- THE grupo comparável SHALL ser ordenado por preço sem selo "menor preço" (decisão 5, adiada para a spec de selos, D28; a direção é ordenar sem selo). Qualquer selo de recomendação sai da tela por enquanto (D18).
 - THE item sem par de mesma unidade SHALL aparecer como "não comparável", com a unidade dele, e SHALL NOT receber posição em ranking.
-- THE faceta `faixaPreco` SHALL cortar valores só para unidades de assinatura (conta por mês e usuário por mês, com o anual convertido e marcado). As outras unidades SHALL ir para "por uso", sem faixa de valor.
+- THE faceta `faixaPreco` SHALL cortar valores só para unidades de assinatura (conta por mês e usuário por mês, com o anual mostrado como equivalente mensal e marcado como cobrança anual, D29). As outras unidades SHALL ir para "por uso", sem faixa de valor.
 - THE menor plano de um produto com mais de uma unidade SHALL ser escolhido por regra declarada (plano principal ou unidade de referência), nunca pela ordem do arquivo.
 
 ### 4. Gratuito separado de freemium
+- THE produto com plano gratuito e oferta paga (freemium, créditos, recursos avançados, inclusive licença livre com nuvem paga do mesmo autor) SHALL manter os dois planos no mesmo produto (D29, decisão 3, opção A); `precos:licencas` SHALL NOT sobrescrever plano pago já gravado.
 - THE classificação SHALL distinguir: gratuito (sem camada paga conhecida), gratuito com camada paga de preço publicado, gratuito com camada paga sob consulta, pago e não verificado.
 - THE produto com camada paga sem preço público SHALL declarar isso em dado estruturado (por exemplo cobrança `sob-consulta`), não só na observação.
 - THE faceta `faixaPreco` SHALL NOT marcar "gratuito" a partir de `modeloContratacao`: sem plano, o item é "não verificado".
@@ -68,12 +69,14 @@ Medida na branch desta spec com scripts de leitura sobre `content/data/precos/**
 
 ## Decisões para o dono
 
-1. Formato da unidade: um par `medida` e `periodo` (mais expressivo, mais migração) ou a lista fechada atual crescendo com `host-mes`, `recurso-mes`, `conta-mes` e afins (menos migração, lista longa).
-2. Preço anual na faceta: converter para mensal e marcar, ou separar numa faixa própria.
-3. Gratuito sob licença livre com oferta paga hospedada (por exemplo bibliotecas com nuvem do mesmo autor): um produto com dois planos ou dois produtos.
-4. Completude: exigir todos os planos públicos só para produtos pagos e freemium referenciados por fluxo ou stack, ou para todos.
-5. Selo "menor preço": manter só com dois ou mais comparáveis, ou trocar por ordenação sem selo.
-6. Lista de categorias em que o custo à parte é obrigatório.
+Estado em 2026-12-05: 1 em lote (D19) e D29; 2 e 3 decididas em D29; 4 e 6 em lote (D19), com a resposta vinda da amostra de 30 produtos; 5 adiada para a spec de selos (D28). As opções originais ficam abaixo como histórico.
+
+1. Direção aceita em lote (D19) e D29: lista fechada nomeada `<medida>-<periodo>` (opção B), podendo virar par depois. Opções: formato da unidade: um par `medida` e `periodo` (mais expressivo, mais migração) ou a lista fechada atual crescendo com `host-mes`, `recurso-mes`, `conta-mes` e afins (menos migração, lista longa).
+2. Decidido em 2026-12-05 (D29): manter a divisão mensal e anual (em algumas ferramentas o anual sai mais barato); na faceta, equivalente mensal com marcação de cobrança anual. Opções: preço anual na faceta: converter para mensal e marcar, ou separar numa faixa própria.
+3. Decidido em 2026-12-05 (D29): o produto freemium mantém os dois planos no mesmo produto (opção A, um produto com dois planos). Opções: gratuito sob licença livre com oferta paga hospedada (por exemplo bibliotecas com nuvem do mesmo autor): um produto com dois planos ou dois produtos.
+4. Direção aceita em lote (D19): a regra sai da amostra de 30 produtos (tarefa 3), sem recomendação prévia do agente. Opções: completude: exigir todos os planos públicos só para produtos pagos e freemium referenciados por fluxo ou stack, ou para todos.
+5. Adiado para a spec de selos (D28), com a direção de ordenar sem selo "menor preço" (D18). Opções: selo "menor preço": manter só com dois ou mais comparáveis, ou trocar por ordenação sem selo.
+6. Direção aceita em lote (D19): lista interna citada no relatório, proposta pela amostra de 30 produtos. Opções: lista de categorias em que o custo à parte é obrigatório.
 
 ## Fora do escopo
 

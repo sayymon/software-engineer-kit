@@ -1,6 +1,6 @@
 # Design: critérios de recomendação
 
-As decisões para o dono estão em `requirements.md`. Este design segue as recomendações (A, B, A, A, A e B até a licença). Onde a escolha muda o desenho, a seção diz o que muda.
+Escopo transferido em 2026-12-05 para a spec dedicada de selos `recomendacao-e-selos` (D18, D28); este design fica como insumo e histórico, sem apagar o conteúdo. As decisões para o dono estão em `requirements.md`. Este design segue as recomendações (A, B, A, A, A e B até a licença). Onde a escolha muda o desenho, a seção diz o que muda.
 
 ## 1. Relatório
 

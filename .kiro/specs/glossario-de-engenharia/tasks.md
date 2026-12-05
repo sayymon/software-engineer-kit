@@ -2,11 +2,11 @@
 
 ## Tasks
 
-- [ ] 1. Conferir o inventário (`design.md`, seção 1) contra `content/ids.lock.json` e o build: ids propostos livres, notas de destino existentes, número real de rótulos com termo. Registrar as decisões do dono no `requirements.md`. _Requirements 1, 2_
+- [ ] 1. Conferir o inventário (`design.md`, seção 1) contra `content/ids.lock.json` e o build: ids propostos livres, notas de destino existentes, número real de rótulos com termo. Decisões 1 a 5 aceitas em lote (D19); a 6 aguarda confirmação do dono (selo da D16 como aviso de rascunho). Registrar no `requirements.md` o que o PR mudar. _Requirements 1, 2_
 - [ ] 2. Campo `glossario` em `baseShape` (e por herança em `derived`), com teste de esquema. `lib/common/glossario/index.ts` com `indexar` e `ligarPrimeiraMencao`, testes primeiro. _Requirements 2, 6_
 - [ ] 3. Check `glossario` no `validate` (itens 1 a 4 do `design.md`, seção 7) com `--self-test`. Nesta tarefa o mapa `TERMOS` nasce vazio e `SEM_TERMO` lista as chaves de hoje, para o check entrar verde. _Requirement 9_
 - [ ] 4. Apelidos e `glossario: true` nas notas que já existem (seções 1.2 a 1.5, coluna "apelido"), com `descricao` encurtada quando passa de 160 caracteres. Sem nota nova. _Requirements 1, 2_
-- [ ] 5. Notas novas do modelo do fluxo (seção 1.1) em `content/pt-BR/fundamentals/processo/`, com fonte, overlay `en` de `nome` e `descricao`, `ids:lock` e entrada no `hub_fundamentals`. _Requirements 1, 10_
+- [ ] 5. Notas novas do modelo do fluxo (seção 1.1), nascendo em rascunho e só curadas por lote da `sessao-editorial` (D16), em `content/pt-BR/fundamentals/processo/`, com fonte, overlay `en` de `nome` e `descricao`, `ids:lock` e entrada no `hub_fundamentals`. _Requirements 1, 10_
 - [ ] 6. Notas novas de dia a dia, incidente, segurança e produto (seções 1.2 a 1.5, coluna "nova"), cada uma na pasta da área ou em `tecnicas.yaml`. Coordenar EPSS, KEV e ART com as lacunas de Segurança e de Escala antes de escrever, para não nascer nota duplicada. _Requirement 1_
 - [ ] 7. Endpoint `api/glossario.json` v1 com schema, entrada em `tools/schema/api.ts`, smoke e `docs/arquitetura/api.md`. _Requirement 7_
 - [ ] 8. Página `/[locale]/glossario/` com índice de letras e a seção "Como ler o kit" (chaves `glossario.kit.*` em pt-BR e en), link no rodapé, `docs/produto/mapa-do-site.md`. Teste de navegador sem JS. _Requirement 3_

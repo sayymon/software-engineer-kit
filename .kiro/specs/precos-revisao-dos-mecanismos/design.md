@@ -24,6 +24,8 @@ A amostra de 30 produtos do requisito 1 é lida na página oficial, com `precos:
 
 ### Unidade (decisão 1)
 
+Decidida como direção em lote (D19): a opção B, lista fechada nomeada `<medida>-<periodo>`. A opção A fica como histórico e como caminho futuro, porque o nome permite virar par sem perder dado.
+
 Opção A, par `medida` e `periodo`:
 
 ```ts
@@ -66,9 +68,9 @@ Produto com mais de uma unidade marca o plano de referência (`principal: true`)
 | Lugar | Hoje | Depois |
 |---|---|---|
 | `agruparPorPreco` | agrupa por unidade; o primeiro do grupo é "menor" | agrupa por `medida/periodo`; grupo de um item vai para "não comparável" |
-| `classificacaoPorPreco` | "menor preço" em todo grupo | só em grupo com dois ou mais; bloco "Não comparável" com a unidade de cada item |
+| `classificacaoPorPreco` | "menor preço" em todo grupo | ordenação sem selo "menor preço" (decisão 5, D28); bloco "Não comparável" com a unidade de cada item |
 | `faixasDaCategoria.maisBarata` | gratuitos, freemium em ordem alfabética, e o grupo pago mais comum | gratuitos puros e o grupo pago comparável mais comum; freemium entra pelo menor preço pago quando a unidade bate |
-| `faixaDePreco` (faceta) | corta qualquer valor em 10 e 50 | corta só assinatura (conta e usuário por mês, anual convertido); outras unidades em "por uso"; sem plano é "não verificado" |
+| `faixaDePreco` (faceta) | corta qualquer valor em 10 e 50 | corta só assinatura (conta e usuário por mês, anual como equivalente mensal com marcação de cobrança anual, D29); outras unidades em "por uso"; sem plano é "não verificado" |
 | `planosDaFerramenta` | lista os planos | mostra medida e período, "sob consulta", custo à parte e "lista parcial" |
 | API do catálogo | `preco` numérico | ganha `unidade` e `comparavel`; versão nova do contrato |
 

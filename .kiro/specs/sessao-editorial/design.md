@@ -63,7 +63,7 @@ excecoes_regra_5: []
 
 ## 4. Estado na tela
 
-- `site/src/common/render/entity.ts` mostra o selo no topo de toda página de entidade com estado editorial. Rascunho: selo com texto e a frase de aviso. Revisado ou publicado: "Revisado em <data>", com a data lida do livro de lotes (o `SiteIndex` junta o lote ao item na carga).
+- `site/src/common/render/entity.ts` mostra o selo no topo de toda página de entidade com estado editorial. Rascunho: selo com texto e a frase de aviso. Publicado: "Curado em <data>". Revisado: "Curado em <data>" com o aviso "com pendência" (recomendação do Designer para D16, sem aprovação explícita do dono). A data é lida do livro de lotes (o `SiteIndex` junta o lote ao item na carga).
 - Fluxo de demanda: o selo vale para a demanda. No painel da tarefa, técnica e artefato em rascunho ganham a marca "rascunho" ao lado do nome. O painel já lê os dados do item; só falta o campo.
 - Faceta "Estado editorial" em `lib/catalog/facets/declaradas.ts`, só para tipos que têm o campo.
 - `index.json`: `status` e `revisadoEm` opcionais. O `schema/api/index.v1.json` ganha os dois campos; o teste `schemas-gerados` acompanha.

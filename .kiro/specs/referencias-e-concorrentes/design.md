@@ -135,7 +135,7 @@ Novo check `fontes` em `tools/validate/checks/`:
 ## 6. Página
 
 - `site/src/flows/render/notas.ts`: fatos de `fonte-guia` passam a `fonte_tipo`, `publicador`, `edicao`, `acesso`, `licenca`, `consultado_em`, `proxima_revisao`; texto `descricao`, `diferencial`, `uso_no_kit`; relações `ferramenta`, `papeis` e "Referenciado por".
-- Fonte `comparacao` mostra o selo "Referência de comparação" e o `diferencial`, para a pessoa ver onde o kit perde.
+- Fonte `comparacao` mostra o selo "Referência de comparação" (marca de tipo de fonte, não selo de recomendação, que saiu da tela por D18) e o `diferencial`, para a pessoa ver onde o kit perde.
 - Catálogo: filtro de tipo "Fonte" já existe pelo tipo; ganha a faceta `fonte_tipo`.
 - Rótulos dos valores (`livre`, `comparacao`) vêm do i18n, nunca o valor cru (problema 6 da avaliação).
 
@@ -150,8 +150,10 @@ Novo check `fontes` em `tools/validate/checks/`:
 
 ## Perguntas para o dono
 
-1. Opção C (estender `fonte-guia` e migrar) ou só A (sem migrar o inline)?
-2. Um `fontes.yaml` ou a pasta `fontes/` com arquivos por grupo?
-3. Fonte de empresa com interesse comercial (blog de fornecedor, comparador com avaliação paga) entra como `citada` ou só como `comparacao`? Proposta: só `comparacao`, salvo guia técnico com licença aberta.
-4. `npm run fontes:links` entra no agendamento semanal com `precos:fila`?
-5. Referência descontinuada (Snyk Learn) fica cadastrada como histórico ou sai?
+Estado em 2026-12-05: todas aceitas em lote (D19), com revisão no PR. A pergunta 1 tem recomendação (C, em duas fases) e entra como direção; as perguntas 2 a 5 são de lote e o texto abaixo registra o padrão que o design já segue. As opções originais ficam como histórico.
+
+1. Direção aceita em lote (D19), opção C em duas fases: primeiro o tipo e as 50 referências, depois a migração do inline (a fase 1 não depende da 2). Opções: C (estender `fonte-guia` e migrar) ou só A (sem migrar o inline)?
+2. Direção aceita em lote (D19), sem recomendação escrita: o design mantém o arquivo único, lido pelo mesmo `load.ts`, e a pasta por grupo fica como alternativa se o arquivo crescer. Opções: um `fontes.yaml` ou a pasta `fontes/` com arquivos por grupo?
+3. Fonte de empresa com interesse comercial (blog de fornecedor, comparador com avaliação paga) entra como `citada` ou só como `comparacao`? Proposta: só `comparacao`, salvo guia técnico com licença aberta. Direção aceita em lote (D19), com a proposta.
+4. Direção aceita em lote (D19), sem recomendação escrita; a spec não fixa o agendamento e o comando nasce manual (tarefa 6), com o agendamento semanal a confirmar na revisão do PR. Opções: `npm run fontes:links` entra no agendamento semanal com `precos:fila`?
+5. Direção aceita em lote (D19), sem recomendação escrita: fica cadastrada como histórico, com `status_revisao: pendente` e aviso de descontinuação (tarefa 8.2). Opções: fica cadastrada como histórico ou sai?
