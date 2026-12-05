@@ -398,6 +398,14 @@
         },
         "diagrama": {
           "$ref": "#/$defs/DiagramaDaTarefa"
+        },
+        "por_contexto": {
+          "description": "Variação do gateway por contexto de atuação (spec novas-demandas, R2.3): cada item vale para um valor da variável `contexto_de_atuacao` e sobrescreve o RACI e o exemplo do gateway, sem criar ramo novo no fluxo. Campo omitido herda o do gateway.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/PorContexto"
+          }
         }
       },
       "allOf": [
@@ -439,6 +447,40 @@
           }
         }
       ]
+    },
+    "PorContexto": {
+      "type": "object",
+      "required": [
+        "contexto"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "contexto": {
+          "$ref": "#/$defs/Id",
+          "description": "Valor da variável `contexto_de_atuacao`."
+        },
+        "papel": {
+          "$ref": "#/$defs/Id",
+          "description": "Papel que decide neste contexto."
+        },
+        "aprova": {
+          "$ref": "#/$defs/Id",
+          "description": "RACI A neste contexto, só quando é diferente de quem decide."
+        },
+        "apoio": {
+          "$ref": "#/$defs/IdLista",
+          "description": "Papéis que apoiam a decisão neste contexto."
+        },
+        "consultado": {
+          "$ref": "#/$defs/IdLista",
+          "description": "RACI C neste contexto."
+        },
+        "exemplo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Como a decisão acontece neste contexto."
+        }
+      }
     },
     "Artefato": {
       "description": "Coisa produzida ou consumida pelo fluxo. `tipo` classifica o artefato; `subtipo` é um texto livre que o refina (ex.: design doc, PRD, teste de contrato). `acao` é algo que se faz sem produzir objeto durável (ex.: card atualizado, email enviado). `variantes` descreve o mesmo artefato em formatos diferentes conforme o contexto.",

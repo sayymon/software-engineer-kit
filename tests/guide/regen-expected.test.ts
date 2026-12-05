@@ -8,6 +8,7 @@ import { guideDir, loadGuideDoc, lacunasDeDados, rastrearDados, usosEmCondicoes 
 import { gerarTodos } from '@lib/flows/mermaid';
 import { collectionHashes } from './cases/parity';
 import { entries as eAv } from './cases/avisos';
+import { entries as eDa } from './cases/dados';
 import { entries as ePe } from './cases/perguntas';
 import { entries as eRa } from './cases/raci';
 import { entries as eRe } from './cases/refs';
@@ -40,6 +41,7 @@ it.runIf(process.env.GUIDE_EXPECTED === '1')('regenerates the expected outputs o
   w('parity.json', parity);
   for (const [f, es] of [
     ['defects-avisos.json', eAv],
+    ['defects-dados.json', eDa],
     ['defects-perguntas.json', ePe],
     ['defects-raci.json', eRa],
     ['defects-refs.json', eRe],

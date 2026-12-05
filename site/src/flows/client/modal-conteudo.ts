@@ -200,7 +200,39 @@ function conteudoDoGateway(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no
     secao(doc, ctx.t('flow.modal.pergunta_decisao'), 'pergunta', pergunta),
     saidas.length ? secao(doc, ctx.t('flow.modal.saidas_condicao'), 'saidas-condicao', lista(doc, saidas)) : undefined,
     decide ? secao(doc, ctx.t('flow.modal.decide'), 'decide', decide) : undefined,
+    porContexto(
+      doc,
+      ctx,
+      f,
+      f.nos.find((n) => n.id === no.id),
+    ),
   );
+}
+
+/**
+ * Who decides and approves the gateway in each work context (spec novas-demandas, R2.3): one line per context, with its
+ * roles and the example of how the decision happens there. The flow has no branch per context, so this is the only place
+ * the difference shows.
+ */
+function porContexto(doc: Document, ctx: ContextoDoModal, f: FluxoJson, api: NoApi | undefined): HTMLElement | undefined {
+  const itens = api?.porContexto ?? [];
+  if (!itens.length) return undefined;
+  const papeis = (rotulo: string, ids: string[]): Array<Node | string> =>
+    ids.length ? [` · ${rotulo} `, ...ids.flatMap((id, i) => [...(i ? [', '] : []), botaoItem(doc, ctx, 'papel', id, nomeDoPapel(f, id))])] : [];
+  const linhas = itens.map((pc) => {
+    const linha = el(doc, 'span', 'flow-modal__contexto');
+    linha.dataset.contexto = pc.contexto;
+    const apoio = pc.raci.R.filter((id) => id !== pc.decide);
+    linha.append(
+      el(doc, 'strong', undefined, pc.nome),
+      ...papeis(ctx.t('flow.modal.por_contexto.decide'), pc.decide ? [pc.decide] : []),
+      ...papeis(ctx.t('flow.modal.por_contexto.aprova'), pc.raci.A),
+      ...papeis(ctx.t('flow.modal.por_contexto.apoio'), apoio),
+    );
+    if (pc.exemplo) linha.append(el(doc, 'span', 'flow-modal__contexto-exemplo muted', limpar(pc.exemplo)));
+    return linha;
+  });
+  return secao(doc, ctx.t('flow.modal.por_contexto'), 'por-contexto', lista(doc, linhas));
 }
 
 function acaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: string): HTMLElement | undefined {

@@ -173,6 +173,7 @@ raias:
     - metricas_de_sucesso
     - risco_de_liberacao
     - precisa_de_experimento
+    - contexto_de_atuacao
     status: rascunho
     publico: false
   - id: com_etg
@@ -3390,9 +3391,27 @@ decisoes:
     entradas:
     - resultado_homologacao
     - aceite_do_negocio
+    - contexto_de_atuacao
     papel: qa
     apoio: [stakeholder]
     aprova: pm
+    por_contexto:
+    - contexto: empresa_de_produto
+      exemplo: "O QA confirma os testes integrados, o negócio vê a demonstração e o PM aprova a entrega."
+    - contexto: startup
+      papel: dev
+      aprova: stakeholder
+      apoio: []
+      exemplo: "Sem QA dedicado, os testes integrados rodam no pipeline e quem desenvolveu demonstra; o fundador aprova a liberação."
+    - contexto: consultoria
+      aprova: stakeholder
+      apoio: [pm]
+      exemplo: "O cliente aprova a entrega no termo de aceite previsto na proposta; o gerente do projeto conduz a demonstração."
+    - contexto: freelance
+      papel: dev
+      aprova: stakeholder
+      apoio: []
+      exemplo: "Quem desenvolveu roda os testes integrados e demonstra; o cliente aprova a entrega e libera o pagamento do marco."
     playbook: pb_com_hml_g2
     layout:
       coluna: 5

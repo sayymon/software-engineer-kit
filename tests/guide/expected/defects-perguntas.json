@@ -1596,6 +1596,48 @@
   },
   {
    "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[1].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[3].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[3].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
    "item_id": "com_pub_t1_st1",
    "message": "'com_pub_t1_st1' referencia id inexistente 'dev' (esperado em papeis)",
    "nivel": "erro",
@@ -2461,6 +2503,13 @@
    "message": "'feat_ent_g2' referencia id inexistente 'tech_lead' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[171].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "feat_ent_g2",
+   "message": "'feat_ent_g2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[171].por_contexto[1].papel"
   },
   {
    "code": "REF_QUEBRADA",

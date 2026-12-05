@@ -15,6 +15,8 @@ const strs = (v: unknown): string[] => (Array.isArray(v) ? (v as string[]) : [])
 const OPERADORES = ['igual', 'diferente', 'em', 'maior_que', 'maior_ou_igual', 'menor_que', 'menor_ou_igual'] as const;
 const OPERADORES_NUMERICOS: readonly string[] = ['maior_que', 'maior_ou_igual', 'menor_que', 'menor_ou_igual'];
 const DOMINIO_BOOLEANO = ['sim', 'nao'];
+/** The variable a gateway reads to vary its RACI and example by work context (spec novas-demandas, R2). */
+export const CONTEXTO_DE_ATUACAO = 'contexto_de_atuacao';
 const escapeRegex = (s: string): string => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Python `repr()` of a JSON value, so messages match the oracle (e.g. 'a', True, None, ['x', 'y']). */
@@ -163,6 +165,49 @@ export function checarDados(doc: Doc, add: AddIssue): void {
     });
   });
 
+  /**
+   * `por_contexto` (spec novas-demandas, R2.3): only in a gateway that reads `contexto_de_atuacao`, one item per value of that
+   * enum, and every role it names exists.
+   */
+  const contextos = new Set<string>(strs(variaveis.get(CONTEXTO_DE_ATUACAO)?.valores));
+  const checarPorContexto = (d: Doc, i: number): void => {
+    const itens = list(d.por_contexto);
+    if (!itens.length) return;
+    if (d.tipo !== 'bifurcacao') {
+      add(
+        'CONTEXTO_FORA_DE_GATEWAY',
+        `decisoes[${i}].por_contexto`,
+        `'${d.id}' declara \`por_contexto\`, mas só um gateway varia por contexto de atuação`,
+        d.id,
+      );
+    } else if (!strs(d.entradas).includes(CONTEXTO_DE_ATUACAO)) {
+      add(
+        'CONTEXTO_SEM_ENTRADA',
+        `decisoes[${i}].entradas`,
+        `o gateway '${d.id}' declara \`por_contexto\`, mas não lê '${CONTEXTO_DE_ATUACAO}' nas \`entradas\``,
+        d.id,
+      );
+    }
+    const vistos = new Set<string>();
+    itens.forEach((pc, k) => {
+      const path = `decisoes[${i}].por_contexto[${k}]`;
+      if (!contextos.has(pc.contexto)) {
+        add('CONTEXTO_DESCONHECIDO', `${path}.contexto`, `'${d.id}': '${pc.contexto}' não é valor da variável '${CONTEXTO_DE_ATUACAO}'`, d.id);
+      } else if (vistos.has(pc.contexto)) {
+        add('CONTEXTO_DUPLICADO', `${path}.contexto`, `'${d.id}' repete o contexto '${pc.contexto}' em \`por_contexto\``, d.id);
+      }
+      vistos.add(pc.contexto);
+      for (const campo of ['papel', 'aprova']) {
+        if (campo in pc && !papeis.has(pc[campo])) broken(`${path}.${campo}`, pc[campo], 'papeis', d.id);
+      }
+      for (const campo of ['apoio', 'consultado']) {
+        strs(pc[campo]).forEach((alvo, j) => {
+          if (!papeis.has(alvo)) broken(`${path}.${campo}[${j}]`, alvo, 'papeis', d.id);
+        });
+      }
+    });
+  };
+
   const decisoes = list(doc.decisoes);
   decisoes.forEach((d, i) => {
     for (const campo of ['papel', 'aprova']) {
@@ -173,6 +218,7 @@ export function checarDados(doc: Doc, add: AddIssue): void {
         if (!papeis.has(alvo)) broken(`decisoes[${i}].${campo}[${j}]`, alvo, 'papeis', d.id);
       });
     }
+    checarPorContexto(d, i);
     if (d.subtarefas != null && d.tipo !== 'tarefa') {
       add(
         'SUBTAREFA_EM_NAO_TAREFA',

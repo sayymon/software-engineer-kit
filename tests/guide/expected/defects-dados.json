@@ -2,10 +2,10 @@
  "CONDICAO_AUSENTE em uso condicional de técnica sem `quando`": [
   {
    "code": "CONDICAO_AUSENTE",
-   "nivel": "erro",
-   "path": "decisoes[2].tecnicas[0]",
    "item_id": "com_set_t2",
-   "message": "o uso condicional da técnica 'tec_adrs' em 'com_set_t2' exige `quando`"
+   "message": "o uso condicional da técnica 'tec_adrs' em 'com_set_t2' exige `quando`",
+   "nivel": "erro",
+   "path": "decisoes[2].tecnicas[0]"
   }
  ],
  "CONDICAO_INVALIDA \"em\" com lista vazia": [
@@ -78,6 +78,42 @@
    "message": "condição de 'com_set_t1_st4': valor fora do domínio: 'valor_que_nao_existe' não está em ['agente', 'pessoa', 'hibrida'] (variável 'alocacao')",
    "nivel": "erro",
    "path": "decisoes[1].subtarefas[3].quando.todos[0].igual"
+  }
+ ],
+ "CONTEXTO_DESCONHECIDO": [
+  {
+   "code": "CONTEXTO_DESCONHECIDO",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2': 'cooperativa' não é valor da variável 'contexto_de_atuacao'",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].contexto"
+  }
+ ],
+ "CONTEXTO_DUPLICADO": [
+  {
+   "code": "CONTEXTO_DUPLICADO",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' repete o contexto 'empresa_de_produto' em `por_contexto`",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[4].contexto"
+  }
+ ],
+ "CONTEXTO_FORA_DE_GATEWAY": [
+  {
+   "code": "CONTEXTO_FORA_DE_GATEWAY",
+   "item_id": "com_set_t1",
+   "message": "'com_set_t1' declara `por_contexto`, mas só um gateway varia por contexto de atuação",
+   "nivel": "erro",
+   "path": "decisoes[1].por_contexto"
+  }
+ ],
+ "CONTEXTO_SEM_ENTRADA": [
+  {
+   "code": "CONTEXTO_SEM_ENTRADA",
+   "item_id": "com_hml_g2",
+   "message": "o gateway 'com_hml_g2' declara `por_contexto`, mas não lê 'contexto_de_atuacao' nas `entradas`",
+   "nivel": "erro",
+   "path": "decisoes[90].entradas"
   }
  ],
  "SUBTAREFA_EM_NAO_TAREFA": [

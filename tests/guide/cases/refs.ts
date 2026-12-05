@@ -32,6 +32,8 @@ export const cases: Case[] = [
   // papéis (RACI) em nós e subtarefas
   ['decisoes.papel', (doc) => { const i = find(doc.decisoes, (d) => d.papel); doc.decisoes[i].papel = BAD; return ref(`decisoes[${i}].papel`, doc.decisoes[i].id); }],
   ['decisoes.aprova', (doc) => { const i = find(doc.decisoes, (d) => d.aprova); doc.decisoes[i].aprova = BAD; return ref(`decisoes[${i}].aprova`, doc.decisoes[i].id); }],
+  ['decisoes.por_contexto.aprova', (doc) => { const i = find(doc.decisoes, (d) => d.por_contexto?.length); doc.decisoes[i].por_contexto[0].aprova = BAD; return ref(`decisoes[${i}].por_contexto[0].aprova`, doc.decisoes[i].id); }],
+  ['decisoes.por_contexto.apoio', (doc) => { const i = find(doc.decisoes, (d) => d.por_contexto?.length); doc.decisoes[i].por_contexto[0].apoio = [BAD]; return ref(`decisoes[${i}].por_contexto[0].apoio[0]`, doc.decisoes[i].id); }],
   ['decisoes.apoio', (doc) => { const i = find(doc.decisoes, (d) => d.apoio?.length); doc.decisoes[i].apoio.push(BAD); return ref(`decisoes[${i}].apoio[${doc.decisoes[i].apoio.length - 1}]`, doc.decisoes[i].id); }],
   ['subtarefas.papel', (doc) => { const { i, k, s } = withSub(doc, (x) => x.papel); s.papel = BAD; return ref(`decisoes[${i}].subtarefas[${k}].papel`, s.id); }],
   ['subtarefas.informado', (doc) => { const { i, k, s } = withSub(doc); s.informado = [BAD]; return ref(`decisoes[${i}].subtarefas[${k}].informado[0]`, s.id); }],

@@ -3,7 +3,7 @@
 // Each case mutates a copy of the real guide document. Single source: do not duplicate these in the tests.
 export type Flags = { avisos?: boolean; completude?: boolean };
 type D = any; // eslint-disable-line @typescript-eslint/no-explicit-any
-export const CODES = ['CONDICAO_INVALIDA', 'CONDICAO_AUSENTE', 'VARIAVEL_ENUM_SEM_VALORES', 'VARIANTE_DUPLICADA', 'SUBTAREFA_EM_NAO_TAREFA', 'SUBTAREFA_ID_PADRAO'];
+export const CODES = ['CONDICAO_INVALIDA', 'CONDICAO_AUSENTE', 'VARIAVEL_ENUM_SEM_VALORES', 'VARIANTE_DUPLICADA', 'SUBTAREFA_EM_NAO_TAREFA', 'SUBTAREFA_ID_PADRAO', 'CONTEXTO_FORA_DE_GATEWAY', 'CONTEXTO_SEM_ENTRADA', 'CONTEXTO_DESCONHECIDO', 'CONTEXTO_DUPLICADO'];
 export type Expected = { code: string; path: string; itemId: string };
 export type Case = [name: string, plant: (doc: D) => Expected];
 
@@ -12,6 +12,8 @@ export const find = <T>(list: T[], pred: (x: T) => boolean): number => {
   if (i < 0) throw new Error('no item in the real document for this planted defect');
   return i;
 };
+/** A gateway of the real guide that varies by work context. */
+export const idxComContexto = (doc: D) => find(doc.decisoes, (d: D) => d.por_contexto?.length);
 export const varDe = (doc: D, tipo: string): D => doc.variaveis.find((v: D) => v.tipo === tipo && (tipo !== 'enum' || v.valores?.length));
 
 /** Replaces the `quando` of the first subtask that has one with a single term; returns its coordinates. */
@@ -62,6 +64,28 @@ export const cases: Case[] = [
     const sub = doc.decisoes[i].subtarefas[0];
     sub.id = `${doc.decisoes[i].id}_st0`;
     return { code: 'SUBTAREFA_ID_PADRAO', path: `decisoes[${i}].subtarefas[0].id`, itemId: sub.id };
+  }],
+  ['CONTEXTO_FORA_DE_GATEWAY', (doc) => {
+    const i = find(doc.decisoes, (d: D) => d.tipo === 'tarefa');
+    doc.decisoes[i].por_contexto = [{ contexto: 'freelance' }];
+    return { code: 'CONTEXTO_FORA_DE_GATEWAY', path: `decisoes[${i}].por_contexto`, itemId: doc.decisoes[i].id };
+  }],
+  ['CONTEXTO_SEM_ENTRADA', (doc) => {
+    const i = idxComContexto(doc);
+    const d = doc.decisoes[i];
+    d.entradas = d.entradas.filter((e: string) => e !== 'contexto_de_atuacao');
+    return { code: 'CONTEXTO_SEM_ENTRADA', path: `decisoes[${i}].entradas`, itemId: d.id };
+  }],
+  ['CONTEXTO_DESCONHECIDO', (doc) => {
+    const i = idxComContexto(doc);
+    doc.decisoes[i].por_contexto[0].contexto = 'cooperativa';
+    return { code: 'CONTEXTO_DESCONHECIDO', path: `decisoes[${i}].por_contexto[0].contexto`, itemId: doc.decisoes[i].id };
+  }],
+  ['CONTEXTO_DUPLICADO', (doc) => {
+    const i = idxComContexto(doc);
+    const pc = doc.decisoes[i].por_contexto;
+    pc.push({ contexto: pc[0].contexto });
+    return { code: 'CONTEXTO_DUPLICADO', path: `decisoes[${i}].por_contexto[${pc.length - 1}].contexto`, itemId: doc.decisoes[i].id };
   }],
 ];
 

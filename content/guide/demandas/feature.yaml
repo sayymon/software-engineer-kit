@@ -52,6 +52,7 @@ raias:
     publico: false
     entradas:
     - resultado_da_validacao
+    - contexto_de_atuacao
   - id: feat_lev
     nome: Levantamento e enriquecimento de requisitos
     demanda: feature
@@ -907,10 +908,22 @@ decisoes:
       condicao: "não"
     estado:
       alinhada_aos_objetivos: sim
-    entradas: [alinhada_aos_objetivos, metricas_de_sucesso]
+    entradas: [alinhada_aos_objetivos, metricas_de_sucesso, contexto_de_atuacao]
     papel: pm
     aprova: stakeholder
     apoio: [tech_lead]
+    por_contexto:
+    - contexto: empresa_de_produto
+      exemplo: "O PM confere a iniciativa contra os OKRs da área e a liderança que pediu aprova."
+    - contexto: startup
+      papel: tech_lead
+      apoio: []
+      exemplo: "Sem PM dedicado, o tech lead confere a iniciativa contra a meta do trimestre e o fundador aprova olhando o caixa."
+    - contexto: consultoria
+      exemplo: "O escopo é o da proposta assinada: o gerente do projeto confere que a iniciativa cabe nela e o cliente aprova; o que sair dela vira aditivo."
+    - contexto: freelance
+      apoio: []
+      exemplo: "A própria pessoa compara o pedido com a proposta aceita e o cliente confirma por escrito antes de começar."
     playbook: pb_feat_ent_g2
     status: rascunho
     publico: false

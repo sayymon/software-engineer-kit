@@ -2,7 +2,7 @@
 
 - [x] 1. Revisão do rascunho com o dono em 2026-12-04: ordem, papéis `mentor` e `mentorado` (opção A), cargo como conceito, projeto e programa como orquestradoras, tabela de gates aprovada _(R1, R2, R3, R3C)_
 - [x] 2. Aprovar com o dono as demandas candidatas (`formacao_de_time`, `criacao_de_unidade`, `sustentacao_de_produto`) e a tabela de gates de `projeto` e `programa` (as três candidatas e a tabela aprovadas em 2026-12-05) _(R3C.3, R4.2)_
-- [ ] 3. Variável `contexto_de_atuacao` e leitura nos gates de aprovação de escopo e de entrega _(R2)_
+- [x] 3. Variável `contexto_de_atuacao` e leitura nos gates de aprovação de escopo e de entrega, pelo campo `por_contexto` do gateway (opção B, aprovada pelo dono em 2026-12-05) _(R2)_
 - [ ] 4. Demanda `proposta`: raias, tarefas, subtarefas, playbooks, perguntas, artefatos, RACI e categorias; registro em `ordem_das_demandas`; ligação com `spike` e `feature` _(R1)_
 - [ ] 5. Demanda `apresentacao`, no mesmo molde _(R1)_
 - [ ] 6. Conceito de cargo: `cargos.yaml`, schema, validação, página e ligação com as jornadas; sem RACI _(R3.3 a R3.5)_

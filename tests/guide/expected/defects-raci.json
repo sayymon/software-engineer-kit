@@ -17,6 +17,15 @@
    "path": "decisoes[4].aprova"
   }
  ],
+ "APROVA_REDUNDANTE num contexto de atuação": [
+  {
+   "code": "APROVA_REDUNDANTE",
+   "item_id": "com_hml_g2",
+   "message": "o gateway 'com_hml_g2' aprova com o mesmo papel que decide no contexto 'empresa_de_produto'; omita `aprova`",
+   "nivel": "aviso",
+   "path": "decisoes[90].por_contexto[0]"
+  }
+ ],
  "RACI_CONFLITO em rito": [
   {
    "code": "RACI_CONFLITO",
@@ -24,6 +33,15 @@
    "message": "'rito_refinamento': o papel 'pm' é responsável e consultado ao mesmo tempo",
    "nivel": "aviso",
    "path": "ritos[0]"
+  }
+ ],
+ "RACI_CONFLITO num contexto de atuação: aprova também no apoio": [
+  {
+   "code": "RACI_CONFLITO",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2': o papel 'stakeholder' aprova e também está no apoio; deixe só em `aprova`",
+   "nivel": "aviso",
+   "path": "decisoes[90].por_contexto[0]"
   }
  ],
  "RACI_CONFLITO: aprova também no apoio": [
@@ -1667,6 +1685,48 @@
   },
   {
    "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[1].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[2].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[3].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[3].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
    "item_id": "com_pub_t1_st1",
    "message": "'com_pub_t1_st1' referencia id inexistente 'dev' (esperado em papeis)",
    "nivel": "erro",
@@ -2532,6 +2592,13 @@
    "message": "'feat_ent_g2' referencia id inexistente 'tech_lead' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[171].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "feat_ent_g2",
+   "message": "'feat_ent_g2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[171].por_contexto[1].papel"
   },
   {
    "code": "REF_QUEBRADA",

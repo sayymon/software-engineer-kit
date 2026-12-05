@@ -55,6 +55,8 @@ const nodeShape = {
   retorno: z.string().optional(),
   /** Own diagram of a task: ishikawa, cynefin or agentflow (validated by flows.schema.json, DiagramaDaTarefa). */
   diagrama: rawMap.optional(),
+  /** RACI and example of a gateway per work context (validated by flows.schema.json, PorContexto; spec novas-demandas, R2.3). */
+  por_contexto: raw.optional(),
   ...raci,
   ...ferramentas,
 };

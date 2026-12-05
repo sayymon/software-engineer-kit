@@ -25,6 +25,14 @@ variaveis:
     exemplo: "sim (janela de alta demanda, preferir feature flag a rollback grande)"
     tipo: booleano
     status: rascunho
+  - id: contexto_de_atuacao
+    nome: "Contexto de atuação"
+    descricao: "Onde o trabalho acontece. Muda quem acumula papéis, quem aprova, se há cliente pagante e quanto processo cabe, sem mudar as etapas da demanda"
+    exemplo: "freelance (uma pessoa faz PM, dev e QA, e o cliente aceita o escopo e a entrega)"
+    tipo: enum
+    valores: [empresa_de_produto, startup, consultoria, freelance]
+    inicial: empresa_de_produto
+    status: rascunho
   - id: corrigido_em_producao
     nome: "Corrigido em produção"
     descricao: "A correção foi verificada em produção"

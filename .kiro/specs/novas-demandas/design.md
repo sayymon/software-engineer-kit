@@ -97,6 +97,26 @@ O cargo descreve pessoas e jornadas (destino de `jornada_staff`, por exemplo). N
 
 Efeito esperado: nos gates de aprovação de escopo e de entrega, o `exemplo` e o `apoio` mudam com a variável; a variável não cria ramo novo.
 
+### Mecanismo: `por_contexto` no gateway (tarefa 3, opção B escolhida pelo dono em 2026-12-05)
+
+Os gateways não tinham como variar por valor de variável (só os artefatos têm `variantes`). A opção A (só texto na `condicao` e no playbook) deixaria o site com um RACI único e esconderia justamente o que muda entre os contextos: quem aprova. O dono escolheu a opção B, um campo novo no gateway:
+
+```yaml
+por_contexto:
+- contexto: freelance        # valor de contexto_de_atuacao
+  papel: dev                 # opcional; campo omitido herda o do gateway
+  aprova: stakeholder
+  apoio: []
+  exemplo: "Quem desenvolveu roda os testes integrados e demonstra; o cliente aprova a entrega."
+```
+
+- Schema: `$defs/PorContexto` em `schema/flows.schema.json` (campos `contexto`, `papel`, `aprova`, `apoio`, `consultado`, `exemplo`).
+- Validação (erro): `CONTEXTO_FORA_DE_GATEWAY`, `CONTEXTO_SEM_ENTRADA` (o gateway precisa ler `contexto_de_atuacao` nas `entradas`), `CONTEXTO_DESCONHECIDO`, `CONTEXTO_DUPLICADO` e `REF_QUEBRADA` para papel inexistente. Aviso: `RACI_CONFLITO` e `APROVA_REDUNDANTE` sobre o RACI efetivo de cada contexto.
+- API: `nos[].porContexto` com o RACI efetivo, quem decide e o exemplo de cada contexto.
+- Site: seção "Por contexto de atuação" no painel do gateway.
+- Primeiros gates: `feat_ent_g2` (aprovação de escopo) e `com_hml_g2` (aprovação da entrega, nas raias comuns). O stakeholder passa a cobrir o cliente que contrata, em consultoria e freelance.
+- A `proposta` (tarefa 4) e a hierarquia (tarefa 8) reusam o mesmo campo.
+
 ## Riscos
 - Papéis novos (D5) e o catálogo de cargos mudam `papeis.yaml`, a API e o schema. Mitigação: cargo em PR próprio, antes da `mentoria`.
 - Hierarquia demanda, projeto e programa (D12) é mudança de modelo. Mitigação: decidir o schema numa spec de implementação antes de escrever `projeto` e `programa`.

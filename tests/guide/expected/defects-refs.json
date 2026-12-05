@@ -62,6 +62,24 @@
    "path": "decisoes[4].papel"
   }
  ],
+ "decisoes.por_contexto.apoio": [
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'id_inexistente_xyz' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].apoio[0]"
+  }
+ ],
+ "decisoes.por_contexto.aprova": [
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'id_inexistente_xyz' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].aprova"
+  }
+ ],
  "decisoes.saidas": [
   {
    "code": "REF_QUEBRADA",

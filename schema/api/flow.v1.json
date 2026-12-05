@@ -708,6 +708,68 @@
               "texto"
             ],
             "additionalProperties": false
+          },
+          "porContexto": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "contexto": {
+                  "type": "string"
+                },
+                "nome": {
+                  "type": "string"
+                },
+                "raci": {
+                  "type": "object",
+                  "properties": {
+                    "R": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "A": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "C": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "I": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "R",
+                    "A",
+                    "C",
+                    "I"
+                  ],
+                  "additionalProperties": false
+                },
+                "decide": {
+                  "type": "string"
+                },
+                "exemplo": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "contexto",
+                "nome",
+                "raci"
+              ],
+              "additionalProperties": false
+            }
           }
         },
         "required": [

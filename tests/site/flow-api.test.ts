@@ -30,6 +30,20 @@ describe('api/flows/feature.json', () => {
     expect(t1.subtarefas[0].raci.R).toEqual(['pm']);
   });
 
+  it('gives a gateway that varies by work context its effective RACI per context (spec novas-demandas, R2.3)', () => {
+    const g2 = json.nos.find((n) => n.id === 'feat_ent_g2')!;
+    expect(g2.porContexto?.map((pc) => pc.contexto)).toEqual(['empresa_de_produto', 'startup', 'consultoria', 'freelance']);
+    const porId = Object.fromEntries((g2.porContexto ?? []).map((pc) => [pc.contexto, pc]));
+    // Without overrides the context keeps the gateway's RACI.
+    expect(porId.empresa_de_produto.raci).toEqual(g2.raci);
+    // The startup replaces who decides and drops the support; the approver is inherited.
+    expect(porId.startup).toMatchObject({ decide: 'tech_lead', raci: { R: ['tech_lead'], A: ['stakeholder'] } });
+    expect(porId.freelance.raci.R).toEqual(['pm']);
+    expect(porId.freelance.exemplo).toMatch(/cliente/);
+    // A gateway that does not vary has no porContexto.
+    expect(json.nos.find((n) => n.id === 'feat_ent_g1')).not.toHaveProperty('porContexto');
+  });
+
   it('lists inputs and outputs as references and traces producers and consumers', () => {
     const t1 = json.nos.find((n) => n.id === 'feat_ent_t1')!;
     expect(t1.saidas[0]).toMatchObject({ id: 'registro_da_necessidade', tipo: 'artefato' });

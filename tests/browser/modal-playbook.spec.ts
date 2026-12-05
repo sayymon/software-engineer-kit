@@ -107,6 +107,22 @@ test.describe('conteúdo por tipo de Nó', () => {
     await expect(secao(page, 'decide').locator('button')).toHaveText('Arquiteto de Software');
   });
 
+  test('[novas-demandas R2.3] gateway que varia por contexto de atuação mostra quem decide e aprova em cada um', async ({ page }) => {
+    await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
+    await clicarNo(page, 'feat_ent_g2');
+    const linhas = secao(page, 'por-contexto').locator('.flow-modal__contexto');
+    await expect(linhas).toHaveCount(4);
+    const startup = secao(page, 'por-contexto').locator('[data-contexto="startup"]');
+    await expect(startup).toContainText('startup');
+    await expect(startup.locator('button[data-id="tech_lead"]')).toBeVisible();
+    await expect(startup.locator('button[data-id="stakeholder"]')).toBeVisible();
+    await expect(secao(page, 'por-contexto').locator('[data-contexto="freelance"] .flow-modal__contexto-exemplo')).toContainText('cliente');
+    // A gateway without por_contexto has no such section.
+    await page.keyboard.press('Escape');
+    await clicarNo(page, 'feat_ent_g1');
+    await expect(secao(page, 'por-contexto')).toHaveCount(0);
+  });
+
   test('[6.3] Subtarefa condicional mostra "Executar quando"; a comum não', async ({ page }) => {
     await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent&sub=1`);
     await clicarNo(page, 'feat_ent_t3_st2');
