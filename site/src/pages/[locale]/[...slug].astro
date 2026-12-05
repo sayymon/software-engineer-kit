@@ -6,7 +6,7 @@ import { buildLocales, ctxFor, redirecionamentos, siteIndex } from '../../common
 import { areaDeRota, rotasDeRedirecionamento, siteRoutes } from '../../common/render/routes';
 import { renderEntity } from '../../notas';
 import { renderLayer, renderLicenses, renderSection } from '../../common/render/layers';
-import { renderJourneys } from '../../journeys';
+import { renderJourneys, renderTrilha } from '../../journeys';
 import { renderArea, renderFluxos } from '../../common/render/areas';
 export function getStaticPaths() {
   return buildLocales().flatMap((locale) =>
@@ -71,6 +71,13 @@ switch (route.kind) {
     tipo = 'redirect';
     break;
   }
+  case 'carreira':
+    html = String(renderTrilha(ctx, route.trilha));
+    title = `${ctx.t('carreira.titulo')}: ${ctx.t(`cargo.trilha.${route.trilha}`)}`;
+    description = ctx.t('carreira.lede');
+    layer = 'journeys';
+    tipo = 'carreira';
+    break;
   case 'area':
     html = String(route.area === 'journeys' ? renderJourneys(ctx) : route.area === 'flows' ? renderFluxos(ctx) : renderArea(ctx, route.area));
     title = ctx.t(`nav.area.${route.area}`);

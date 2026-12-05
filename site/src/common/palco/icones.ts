@@ -15,6 +15,8 @@ export const COR_DEMANDA: Record<string, string> = {
   documentacao: '#7aa8ff',
   migracao: '#E69F00',
   descontinuacao: '#aab3c5',
+  proposta: '#DDAA33',
+  apresentacao: '#44AA99',
 };
 /** Neutral branching icon shown before a demand is chosen. */
 export const ICONE_PADRAO = 'M6 3v12 M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 9a9 9 0 0 1-9 9';

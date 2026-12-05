@@ -1,0 +1,34 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: designer_de_design_system
+tipo: cargo
+nome: Designer de design system
+descricao: Mantém componentes, padrões e diretrizes de interface.
+publico: false
+trilha: design
+nomesDeMercado:
+- Designer de design system
+- Product Designer
+- Design System
+papeis:
+- '[[designer|Designer]]'
+- '[[dev|Dev]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[arquiteto_ux|Arquiteto de UX]]'
+    nivel: staff
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-designer-design-system
+  url: https://handbook.gitlab.com/job-description-library/product/product-designer-design-system/
+  acesso: '2026-12-05'

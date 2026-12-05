@@ -6,6 +6,7 @@ import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
 import { contexto, isMap } from '@lib/flows/graph/contexto';
 import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/flows/guide/rastreio';
+import { raciDoContexto } from '@lib/flows/guide/validate/raci';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Ctx } from '../../common/render/util';
 import { faixasDaCategoria } from '../../catalog';
@@ -54,6 +55,29 @@ function raciDe(item: Record<string, unknown>): LetrasRaci {
     A: typeof item.aprova === 'string' && item.aprova ? [item.aprova] : [],
     C: uniq(strs(item.consultado)),
     I: uniq(strs(item.informado)),
+  };
+}
+
+/**
+ * A gateway's RACI per context condition (spec novas-demandas, R2.3; owner decision D14); absent when the gateway does not
+ * vary. `legivel` turns the condition into the text people read (variable names instead of ids).
+ */
+function porContextoDe(no: Record<string, unknown>, legivel: (texto: string) => string): { porContexto?: NonNullable<NoApi['porContexto']> } {
+  const itens = doGuia(no.por_contexto).filter((pc) => isMap(pc.quando));
+  if (!itens.length) return {};
+  return {
+    porContexto: itens.map((pc) => {
+      const efetivo = raciDoContexto(no, pc) as Record<string, unknown>;
+      const quando = pc.quando as Record<string, unknown>;
+      const termos = doGuia([...(Array.isArray(quando.todos) ? quando.todos : []), ...(Array.isArray(quando.algum) ? quando.algum : [])]);
+      return {
+        quando: legivel(descreverCondicao(quando)),
+        variaveis: uniq(termos.map((t) => t.var).filter((v): v is string => typeof v === 'string')),
+        raci: raciDe(efetivo),
+        ...(typeof efetivo.papel === 'string' && efetivo.papel ? { decide: efetivo.papel } : {}),
+        ...(typeof pc.exemplo === 'string' && pc.exemplo ? { exemplo: pc.exemplo } : {}),
+      };
+    }),
   };
 }
 
@@ -166,9 +190,11 @@ function dadosDoFluxo(
       subtarefas,
       ...(no.sem_ferramenta === true ? { semFerramenta: true } : {}),
       ...diagramaDe(no),
+      ...porContextoDe(no, condicaoLegivel),
     };
   });
-  const comPapel = new Set(nos.flatMap((n) => Object.values(n.raci).flat()));
+  // Roles that only take part in one work context still need a name on the page.
+  const comPapel = new Set(nos.flatMap((n) => [n.raci, ...(n.porContexto ?? []).map((pc) => pc.raci)].flatMap((r) => Object.values(r).flat())));
   const papeis: PapelApi[] = (Array.isArray(doc.papeis) ? doc.papeis : [])
     .filter((p) => isMap(p) && typeof p.id === 'string' && comPapel.has(p.id))
     .map((p) => ({

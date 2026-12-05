@@ -1,0 +1,28 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: research_ops
+tipo: cargo
+nome: Especialista em operações de pesquisa
+descricao: Viabiliza recrutamento, ferramentas e governança da pesquisa.
+publico: false
+trilha: design
+nomesDeMercado:
+- Especialista em operações de pesquisa
+- UX Research Operations Specialist
+papeis:
+- '[[designer|Designer]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+  proximos:
+  - cargo: '[[gerente_de_design|Gerente de design de produto]]'
+    nivel: gerencia
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/ux-research-operations-specialist
+  url: https://handbook.gitlab.com/job-description-library/product/ux-research-operations-specialist/
+  acesso: '2026-12-05'

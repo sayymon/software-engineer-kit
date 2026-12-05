@@ -30,6 +30,35 @@ describe('api/flows/feature.json', () => {
     expect(t1.subtarefas[0].raci.R).toEqual(['pm']);
   });
 
+  it('gives a gateway that varies by context its effective RACI per condition (spec novas-demandas, R2.3; D14)', () => {
+    const g2 = json.nos.find((n) => n.id === 'feat_ent_g2')!;
+    const itens = g2.porContexto ?? [];
+    expect(itens.map((pc) => pc.variaveis)).toEqual([['estrutura_do_time'], ['estrutura_do_time'], ['relacao_com_cliente']]);
+    // The condition reads as text, with the variable's name instead of its id.
+    expect(itens[0].quando).toBe('quando Estrutura do time = uma pessoa');
+    // The item drops the support and keeps who decides and approves from the gateway.
+    expect(itens[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: ['stakeholder'] } });
+    // Without overrides the item keeps the gateway's RACI.
+    expect(itens[1].raci).toEqual(g2.raci);
+    expect(itens[2].exemplo).toMatch(/cliente aprova/);
+    // A gateway that does not vary has no porContexto.
+    expect(json.nos.find((n) => n.id === 'feat_ent_g1')).not.toHaveProperty('porContexto');
+  });
+
+  it('a context item with aprova: null drops the separate approval (proposta, pricing gate)', () => {
+    const proposta = flowJson(ctx, index.byId.get('proposta')!);
+    const g1 = proposta.nos.find((n) => n.id === 'prp_pre_g1')!;
+    expect(g1.raci.A).toEqual(['gerente_de_engenharia']);
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: [] } });
+  });
+
+  it('a presentation gate keeps the stakeholder approval and drops it for a single person (apresentacao, objective gate)', () => {
+    const apresentacao = flowJson(ctx, index.byId.get('apresentacao')!);
+    const g1 = apresentacao.nos.find((n) => n.id === 'apr_pub_g1')!;
+    expect(g1.raci.A).toEqual(['stakeholder']);
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { R: ['pm'], A: [] } });
+  });
+
   it('lists inputs and outputs as references and traces producers and consumers', () => {
     const t1 = json.nos.find((n) => n.id === 'feat_ent_t1')!;
     expect(t1.saidas[0]).toMatchObject({ id: 'registro_da_necessidade', tipo: 'artefato' });

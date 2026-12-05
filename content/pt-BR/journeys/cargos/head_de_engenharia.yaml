@@ -1,0 +1,25 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: head_de_engenharia
+tipo: cargo
+nome: Head de engenharia
+descricao: Lidera a engenharia de uma unidade ou de uma empresa menor. Título usado em vagas no Brasil; não aparece como nível nas escadas públicas
+  lidas.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Head de engenharia
+- Head of Engineering
+papeis:
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: head
+  escopo: area
+  descricao: Lidera engenharia de uma unidade ou de uma empresa menor, do desenho dos times à contratação.
+  proximos:
+  - cargo: '[[diretor_de_engenharia|Diretor de engenharia]]'
+    nivel: diretoria
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: nao_verificado

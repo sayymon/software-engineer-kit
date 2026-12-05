@@ -1,0 +1,34 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_design
+tipo: cargo
+nome: Gerente de design de produto
+descricao: Lidera designers e a qualidade de design de uma área.
+publico: false
+trilha: design
+nomesDeMercado:
+- Gerente de design de produto
+- Product Design Manager
+papeis:
+- '[[designer|Designer]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de design e pelo crescimento das pessoas.
+- nivel: gerencia_senior
+  escopo: varios_times
+  descricao: Lidera uma área de vários times de design, com gestores abaixo.
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de design; responde por estratégia, orçamento e pessoas.
+  proximos:
+  - cargo: '[[cpo|CPO (diretor executivo de produto)]]'
+    nivel: c_level
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-design-management
+  url: https://handbook.gitlab.com/job-description-library/product/product-design-management/
+  acesso: '2026-12-05'

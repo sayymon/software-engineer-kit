@@ -1,0 +1,40 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_suporte
+tipo: cargo
+nome: Gerente ou coordenador de suporte
+descricao: Lidera times de suporte, SLAs e capacidade.
+publico: false
+trilha: suporte
+nomesDeMercado:
+- Gerente ou coordenador de suporte
+- Support Engineering Manager
+- Director of Support
+cbo:
+- 1425-30
+papeis:
+- '[[suporte|Suporte e atendimento]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de suporte técnico e pelo crescimento das pessoas.
+- nivel: gerencia_senior
+  escopo: varios_times
+  descricao: Lidera uma área de vários times de suporte técnico, com gestores abaixo.
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de suporte técnico; responde por estratégia, orçamento e pessoas.
+- nivel: vp
+  escopo: organizacao
+  descricao: Responde por uma organização grande de suporte técnico e pela ligação dela com a estratégia da empresa.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/support-management
+  url: https://handbook.gitlab.com/job-description-library/engineering/support-management/
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

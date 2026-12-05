@@ -1,0 +1,50 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analista_de_produto_dados
+tipo: cargo
+nome: Analista de produto
+descricao: Mede uso e impacto do produto e apoia decisões de produto.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Analista de produto
+- Product Analyst
+papeis:
+- '[[pm|PM]]'
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de dados e pelo crescimento das pessoas.
+  proximos:
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: diretoria
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[case_de_produto|Case de produto]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-analyst
+  url: https://handbook.gitlab.com/job-description-library/product/product-analyst/
+  acesso: '2026-12-05'

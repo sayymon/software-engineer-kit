@@ -1,0 +1,47 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: distinguished_engineer
+tipo: cargo
+nome: Distinguished engineer
+descricao: Referência técnica da empresa inteira e do setor, com impacto de vários anos.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Engenheiro distinto
+- Distinguished Engineer
+papeis:
+- '[[arquiteto|Arquiteto de Software]]'
+niveis:
+- nivel: distinguished
+  escopo: empresa
+  descricao: Referência de software da empresa inteira e do setor, com impacto de vários anos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engineering_fellow|Engineering fellow]]'
+    nivel: fellow
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
+- nivel: distinguished
+  escopo: setor
+  descricao: 'Senior distinguished: referência técnica reconhecida fora da empresa, com efeito sobre o setor.'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engineering_fellow|Engineering fellow]]'
+    nivel: fellow
+  - cargo: '[[cto|CTO (diretor de tecnologia)]]'
+    nivel: c_level
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia
+  url: https://handbook.gitlab.com/job-families/engineering/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Progression Framework v4.0
+  url: https://monzo.com/documents/engineering-progression-framework-v4-0.pdf
+  acesso: '2026-12-05'
+- titulo: Nubank Engineering, carreira em plataforma e arquitetura
+  url: https://building.nu.com/meetup-platform-architecture-career-growth/
+  acesso: '2026-12-05'

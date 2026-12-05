@@ -1,0 +1,56 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_ml
+tipo: cargo
+nome: Engenheiro de machine learning
+descricao: 'Leva modelos para produção: treino, avaliação, servir e monitorar.'
+publico: false
+trilha: ia
+nomesDeMercado:
+- Engenheiro de machine learning
+- Machine Learning Engineer
+papeis:
+- '[[engenheiro_de_ia|Engenharia de IA]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de IA e aprendizado de máquina com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de IA e aprendizado de máquina de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema com modelos em produção, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[gerente_de_ia|Gerente de IA ou de engenharia de ML]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de IA e aprendizado de máquina que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[cientista_aplicado|Cientista aplicado]]'
+    nivel: staff
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/development/data-science/machine-learning
+  url: https://handbook.gitlab.com/job-description-library/engineering/development/data-science/machine-learning/
+  acesso: '2026-12-05'

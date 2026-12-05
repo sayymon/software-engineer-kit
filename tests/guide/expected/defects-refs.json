@@ -5,7 +5,7 @@
    "item_id": "alerta_de_falha",
    "message": "id 'alerta_de_falha' duplicado: já existe em artefatos[0]; artefatos e variáveis dividem o mesmo espaço de ids",
    "nivel": "erro",
-   "path": "artefatos[217].id"
+   "path": "artefatos[232].id"
   }
  ],
  "artefatos.destinatarios": [
@@ -60,6 +60,24 @@
    "message": "'com_set_g1' referencia id inexistente 'id_inexistente_xyz' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[4].papel"
+  }
+ ],
+ "decisoes.por_contexto.apoio": [
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'id_inexistente_xyz' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].apoio[0]"
+  }
+ ],
+ "decisoes.por_contexto.aprova": [
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "com_hml_g2",
+   "message": "'com_hml_g2' referencia id inexistente 'id_inexistente_xyz' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[90].por_contexto[0].aprova"
   }
  ],
  "decisoes.saidas": [
@@ -131,7 +149,7 @@
    "item_id": "pq_com_pub_s0_1",
    "message": "id 'pq_com_pub_s0_1' duplicado em perguntas",
    "nivel": "erro",
-   "path": "perguntas[608].id"
+   "path": "perguntas[649].id"
   }
  ],
  "perguntas.depende_de": [

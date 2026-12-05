@@ -1,0 +1,37 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: pair_programming
+tipo: etapa_de_selecao
+nome: Pair programming
+descricao: A pessoa candidata e alguém do time programam juntas num problema próximo do trabalho real, dividindo teclado e decisões.
+publico: false
+aliases:
+- Programação em par
+- Pairing interview
+modalidade: exercicio_ao_vivo
+formato: Sessão de programação em dupla sobre uma pequena funcionalidade ou correção num projeto preparado, com acesso à documentação e liberdade para perguntar.
+duracaoUsual: 75 a 90 minutos
+oQueAvalia:
+- Raciocínio em voz alta e colaboração com a outra pessoa
+- Cuidado com casos de borda e com testes
+- Como lê código que não escreveu
+- Como recebe e dá sugestões durante o trabalho
+comoSePreparar:
+- Pratique programar em dupla com alguém, alternando quem digita
+- "Treine ler um projeto desconhecido: ponto de entrada, testes existentes e como rodar"
+- Escreva o teste do comportamento antes de mudar o código, quando fizer sentido
+- Combine com o par o plano antes de começar e revise o plano quando algo surpreender
+exemplos:
+- tipo: exercicio
+  enunciado: Num pequeno serviço de pedidos, acrescente um desconto por cupom que não pode deixar o total negativo e que vale uma vez por cliente.
+  oQueObservar: Se pergunta as regras que faltam, se escreve testes para os limites e se divide o trabalho com o par.
+- tipo: exercicio
+  enunciado: Um teste automatizado falha de vez em quando. Juntos, descubram a causa e corrijam sem desligar o teste.
+  oQueObservar: Método para reproduzir, suspeita de tempo ou de ordem de execução e correção na causa.
+armadilhas:
+- Tratar o par como plateia em vez de colega
+- Recusar ajuda para provar autonomia
+verificacao: verificado
+referencias:
+- titulo: Shopify Engineering, How to nail your technical interview
+  url: https://shopify.engineering/nail-your-technical-shopify-interview
+  acesso: '2026-12-05'

@@ -4,6 +4,9 @@ nome: System Design end-to-end
 descricao: Do requisito à produção, com ramo probabilístico para IA
 publico: false
 perfil: Engenheiro de software
+cargoDestino:
+  cargo: '[[engenheiro_de_software|Engenheiro de software]]'
+  nivel: senior
 etapas:
   - id: foco
     titulo: Foco da jornada

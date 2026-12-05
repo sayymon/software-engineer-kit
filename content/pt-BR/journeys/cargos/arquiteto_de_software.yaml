@@ -1,0 +1,55 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: arquiteto_de_software
+tipo: cargo
+nome: Arquiteto de software ou de soluções
+descricao: Cuida da saúde técnica de um domínio crítico e das decisões de arquitetura e integração. Em muitas empresas o título deu lugar a staff
+  ou principal.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Arquiteto de software ou de soluções
+- Software Architect
+- Solutions Architect
+cbo:
+- 2124-25
+papeis:
+- '[[arquiteto|Arquiteto de Software]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Desenha soluções e integrações de um sistema, registra as decisões e revisa o encaixe arquitetural do time.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: varios_times
+  descricao: Cuida da saúde técnica de um domínio crítico, das decisões de arquitetura e das integrações entre times.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[staff_engineer|Staff engineer]]'
+    nivel: staff
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: StaffEng, Staff archetypes
+  url: https://staffeng.com/guides/staff-archetypes/
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

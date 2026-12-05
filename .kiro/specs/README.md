@@ -4,14 +4,15 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (2)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
+| [novas-demandas](novas-demandas/) | desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde). |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (18)
+## Rascunho (17)
 
 | Spec | Detalhe |
 |---|---|
@@ -23,7 +24,6 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [experiencia-por-papel](experiencia-por-papel/) |  |
 | [glossario-de-engenharia](glossario-de-engenharia/) |  |
 | [guia-juridico](guia-juridico/) |  |
-| [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-02, junta o plano P0 com o mapa P1. |
 | [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
 | [precos-revisao-dos-mecanismos](precos-revisao-dos-mecanismos/) |  |
@@ -41,7 +41,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
 | [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
-## Concluída (22)
+## Concluída (24)
 
 | Spec | Detalhe |
 |---|---|
@@ -49,6 +49,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [arrumacao-pos-arquitetura](arrumacao-pos-arquitetura/) | em 2026-12-04 (PRs #137 a #142). Planejada e aprovada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono. |
 | [atributos-e-filtros](atributos-e-filtros/) | em 2026-11-29 (PRs #13, #14 e #17). |
 | [authorization-techniques](authorization-techniques/) | em 2026-11-28 (PR #12, v2.0.0). |
+| [cargos-e-carreira](cargos-e-carreira/) | em 2026-12-05 (PRs #155 a #159 e o PR de fechamento). Spec, catálogo de 85 cargos em 11 trilhas, empresas com escada e processo seletivo públicos, roteiro de carreira por trilha e as dez etapas de seleção. Ficam para outras specs: a `jornada_primeiros_passos` (D21, a página da trilha aponta para ela quando existir), o overlay `en` do conteúdo e a revisão das transições de carreira e das etapas por cargo pelo dono, trilha a trilha. Seis decisões do dono tomadas em 2026-12-05 (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1). |
 | [catalogo-visual](catalogo-visual/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [engenharia-reversa](engenharia-reversa/) | em 2026-11-30 (PR #18). |
 | [expandir-catalogo-ferramentas](expandir-catalogo-ferramentas/) | em 2026-11-28 (PR #10, v1.0.0). |
@@ -58,6 +59,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [fluxo-de-demanda](fluxo-de-demanda/) | em 2026-11-30 (PR #20, v2.1.0). Aprovada em 2026-11-29 com todos os diagramas do Requisito 4 e a revisão dos elos das 12 demandas. |
 | [fluxos-e-casos-de-uso](fluxos-e-casos-de-uso/) | em 2026-12-04 (PRs #114 a #145), aprovada pelo dono (objetivo no `resumo`, sem campo novo). Substitui o escopo de `conteudo-das-demandas` (as 9 demandas novas passam a ser a Frente A daqui) e entra no lugar do esforço de cobertura de preços, congelada em 76,0% por decisão do dono em 2026-12-03. |
 | [home-cenas-e-mapas](home-cenas-e-mapas/) | em 2026-11-29 (PR #17). |
+| [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-05 (PR #70). Junta o plano P0 com o mapa P1; Lotes B e C aceitos pelo dono depois da entrega. As referências `tabela:` restantes seguem na dívida DT-27. |
 | [nucleo-do-engenheiro](nucleo-do-engenheiro/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [palco-nas-paginas](palco-nas-paginas/) | em 2026-11-29 (PR #17). |
 | [porte-guia-typescript](porte-guia-typescript/) | em 2026-11-25 (PR #8). |

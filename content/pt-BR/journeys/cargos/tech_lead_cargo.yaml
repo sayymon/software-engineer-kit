@@ -1,0 +1,58 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: tech_lead_cargo
+tipo: cargo
+nome: Tech lead
+descricao: Define a direção técnica e a execução de um time, delegando e destravando. Em várias escadas é papel, não nível.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Líder técnico
+- Tech lead
+papeis:
+- '[[tech_lead|Tech Lead]]'
+- '[[dev|Dev]]'
+niveis:
+- nivel: senior
+  escopo: time
+  descricao: 'Define a direção técnica e a execução de um time: decompõe, delega, destrava e garante a qualidade técnica. Em várias escadas é
+    papel exercido por um sênior, não um nível.'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[tech_lead_manager|Tech lead manager (TLM)]]'
+    nivel: coordenacao
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera tecnicamente um grupo de times num mesmo problema, alinhando a direção e a execução entre eles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[staff_engineer|Staff engineer]]'
+    nivel: senior_staff
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: StaffEng, Staff archetypes
+  url: https://staffeng.com/guides/staff-archetypes/
+  acesso: '2026-12-05'
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: Nubank Engineering, carreira em plataforma e arquitetura
+  url: https://building.nu.com/meetup-platform-architecture-career-growth/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Progression Framework v4.0
+  url: https://monzo.com/documents/engineering-progression-framework-v4-0.pdf
+  acesso: '2026-12-05'

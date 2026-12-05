@@ -1,0 +1,34 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: cio
+tipo: cargo
+nome: CIO (diretor de TI)
+descricao: Responde por TI corporativa, sistemas internos e infraestrutura do negócio.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Diretor de tecnologia da informação
+- CIO
+- Chief Information Officer
+cbo:
+- 1236-05
+papeis:
+- '[[stakeholder|Stakeholder]]'
+niveis:
+- nivel: c_level
+  escopo: empresa
+  descricao: 'Responde pela tecnologia da informação corporativa: sistemas internos, infraestrutura e serviços ao negócio.'
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

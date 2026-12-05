@@ -1,0 +1,62 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: cientista_de_dados
+tipo: cargo
+nome: Cientista de dados
+descricao: Usa estatística e modelos para prever, explicar e otimizar.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Cientista de dados
+- Data Scientist
+cbo:
+- 2112-20
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+- '[[engenheiro_de_ia|Engenharia de IA]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[engenheiro_de_ml|Engenheiro de machine learning]]'
+    nivel: senior
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de dados entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, marketing/enterprise-data/data-science
+  url: https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-science/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'

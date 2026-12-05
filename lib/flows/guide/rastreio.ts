@@ -155,6 +155,7 @@ export function usosEmCondicoes(doc: unknown): Record<string, UsoEmCondicao[]> {
       if (eMapa(uso)) registrar(id, uso.quando, 'tecnica', pyStr(uso.tecnica ?? ''), pyStr(uso.uso ?? ''));
     }
     if (subtarefa) registrar(id, d.quando, 'subtarefa');
+    else for (const pc of lista(d.por_contexto)) if (eMapa(pc)) registrar(id, pc.quando, 'contexto');
   };
   for (const no of lista(data.decisoes)) {
     varrer(no);

@@ -55,6 +55,8 @@ const nodeShape = {
   retorno: z.string().optional(),
   /** Own diagram of a task: ishikawa, cynefin or agentflow (validated by flows.schema.json, DiagramaDaTarefa). */
   diagrama: rawMap.optional(),
+  /** RACI and example of a gateway per work context (validated by flows.schema.json, PorContexto; spec novas-demandas, R2.3). */
+  por_contexto: raw.optional(),
   ...raci,
   ...ferramentas,
 };
@@ -138,6 +140,8 @@ export const Variavel = z.strictObject({
   exemplo: z.string().optional(),
   valores: raw.optional(),
   inicial: z.union([z.string(), z.number(), z.boolean()]).optional(),
+  /** Context variable of the flow (owner decision D14), the only kind a gateway's `por_contexto` reads. */
+  contexto: z.boolean().optional(),
 });
 
 export const Papel = z.strictObject({

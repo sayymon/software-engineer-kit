@@ -206,6 +206,10 @@
       },
       "additionalProperties": {}
     },
+    "por_contexto": {
+      "type": "array",
+      "items": {}
+    },
     "papel": {
       "type": "string",
       "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"

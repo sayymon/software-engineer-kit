@@ -88,9 +88,9 @@ describe('Areas (Requirement 1)', () => {
 });
 
 describe('Fluxos home (task 8.5: Demandas grouped and totaled in the site standard)', () => {
-  it('lists the twelve Demandas in the guide order (`ordem_das_demandas`) with the shared-lane library last', () => {
+  it('lists the fourteen Demandas in the guide order (`ordem_das_demandas`) with the shared-lane library last', () => {
     const ordem = (index.byId.get('comum')!.entity.data.ordem_das_demandas as string[]).map((id) => index.byId.get(id)!.nome);
-    expect(ordem).toHaveLength(12);
+    expect(ordem).toHaveLength(14);
     const pages = areaGroups(ctxOf('pt-BR'), 'flows').find((g) => g.id === 'demands')!.rows[0].pages;
     const ordered = ordemDasDemandas(ctxOf('pt-BR'), pages);
     expect(ordered.map((p) => p.id)).toEqual([...(index.byId.get('comum')!.entity.data.ordem_das_demandas as string[]), 'comum']);

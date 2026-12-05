@@ -1,0 +1,30 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: arquiteto_ux
+tipo: cargo
+nome: Arquiteto de UX
+descricao: Cuida da coerência estrutural da experiência entre áreas do produto.
+publico: false
+trilha: design
+nomesDeMercado:
+- Arquiteto de UX
+- UX Architect
+papeis:
+- '[[designer|Designer]]'
+- '[[arquiteto|Arquiteto de Software]]'
+niveis:
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de design que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/ux-architect
+  url: https://handbook.gitlab.com/job-description-library/product/ux-architect/
+  acesso: '2026-12-05'

@@ -1,0 +1,50 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analista_de_testes
+tipo: cargo
+nome: Analista de testes
+descricao: Planeja e executa testes, registra defeitos com evidência.
+publico: false
+trilha: qualidade
+nomesDeMercado:
+- Analista de testes
+- Analista de QA
+- QA Analyst
+- Tester
+cbo:
+- 2124-30
+papeis:
+- '[[qa|QA]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de qualidade e testes com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de qualidade e testes de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela estratégia de qualidade de um produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[quality_engineer|Engenheiro de qualidade]]'
+    nivel: senior
+  - cargo: '[[sdet|SDET (engenheiro de software em teste)]]'
+    nivel: senior
+  - cargo: '[[gerente_de_qualidade|Gerente de qualidade de software]]'
+    nivel: gerencia
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

@@ -1,0 +1,70 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_software
+tipo: cargo
+nome: Engenheiro de software
+descricao: Projeta, implementa, testa e opera software. Júnior trabalha no escopo do time com orientação específica; pleno com orientação de alto
+  nível; sênior entrega impacto contínuo em um time ou sistema e começa a influenciar outros times.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Engenheiro de software
+- Desenvolvedor
+- Software Engineer
+- Developer
+cbo:
+- 2124-05
+papeis:
+- '[[dev|Dev]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de software com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de software de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema ou uma parte do produto, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[staff_engineer|Staff engineer]]'
+    nivel: staff
+  - cargo: '[[tech_lead_cargo|Tech lead]]'
+    nivel: senior
+  - cargo: '[[arquiteto_de_software|Arquiteto de software ou de soluções]]'
+    nivel: senior
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, Engineering Career Framework
+  url: https://handbook.gitlab.com/handbook/engineering/careers/matrix/
+  acesso: '2026-12-05'
+- titulo: Etsy Engineering Career Ladder
+  url: https://etsy.github.io/Etsy-Engineering-Career-Ladder/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Progression Framework v4.0
+  url: https://monzo.com/documents/engineering-progression-framework-v4-0.pdf
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

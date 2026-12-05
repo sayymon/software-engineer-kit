@@ -209,6 +209,58 @@ export function checarDados(doc: Doc, add: AddIssue): void {
     });
   };
 
+  /**
+   * `por_contexto` (spec novas-demandas, R2.3; owner decision D14): only in a gateway; each `quando` is a valid condition that
+   * reads only context variables the gateway lists in `entradas`; no two items share a condition; every role named exists.
+   */
+  const checarPorContexto = (d: Doc, i: number): void => {
+    const itens = list(d.por_contexto);
+    if (!itens.length) return;
+    if (d.tipo !== 'bifurcacao') {
+      add('CONTEXTO_FORA_DE_GATEWAY', `decisoes[${i}].por_contexto`, `'${d.id}' declara \`por_contexto\`, mas só um gateway varia por contexto`, d.id);
+    }
+    const lidas = new Set<string>(strs(d.entradas));
+    const semEntrada = new Set<string>();
+    const vistas = new Set<string>();
+    itens.forEach((pc, k) => {
+      const path = `decisoes[${i}].por_contexto[${k}]`;
+      if (pc.quando == null) return;
+      condicao(pc.quando, `${path}.quando`, d.id);
+      const chave = 'todos' in pc.quando ? 'todos' : 'algum';
+      list(pc.quando[chave]).forEach((termo, m) => {
+        const variavel = variaveis.get(termo.var);
+        if (variavel === undefined) return;
+        if (variavel.contexto !== true) {
+          add(
+            'CONTEXTO_VARIAVEL_NAO_CONTEXTUAL',
+            `${path}.quando.${chave}[${m}].var`,
+            `'${d.id}': '${termo.var}' não é variável de contexto (\`contexto: true\`) e não pode variar o gateway`,
+            d.id,
+          );
+        } else if (!lidas.has(termo.var) && !semEntrada.has(termo.var)) {
+          semEntrada.add(termo.var);
+          add(
+            'CONTEXTO_SEM_ENTRADA',
+            `decisoes[${i}].entradas`,
+            `o gateway '${d.id}' varia por '${termo.var}', mas não lê essa variável nas \`entradas\``,
+            d.id,
+          );
+        }
+      });
+      const canonica = JSON.stringify(pc.quando);
+      if (vistas.has(canonica)) add('CONTEXTO_DUPLICADO', `${path}.quando`, `'${d.id}' repete a mesma condição em \`por_contexto\``, d.id);
+      vistas.add(canonica);
+      for (const campo of ['papel', 'aprova']) {
+        if (campo in pc && pc[campo] !== null && !papeis.has(pc[campo])) broken(`${path}.${campo}`, pc[campo], 'papeis', d.id);
+      }
+      for (const campo of ['apoio', 'consultado']) {
+        strs(pc[campo]).forEach((alvo, j) => {
+          if (!papeis.has(alvo)) broken(`${path}.${campo}[${j}]`, alvo, 'papeis', d.id);
+        });
+      }
+    });
+  };
+
   decisoes.forEach((d, i) => {
     const donos: Array<[string, Doc]> = [[`decisoes[${i}]`, d], ...list(d.subtarefas).map((s, k): [string, Doc] => [`decisoes[${i}].subtarefas[${k}]`, s])];
     donos.forEach(([base, dono], idx) => {
@@ -227,6 +279,7 @@ export function checarDados(doc: Doc, add: AddIssue): void {
       });
       if (idx > 0 && dono.quando != null) condicao(dono.quando, `${base}.quando`, dono.id);
     });
+    checarPorContexto(d, i);
   });
 
   const perguntas = new Set<string>();

@@ -1,0 +1,53 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: staff_engineer
+tipo: cargo
+nome: Staff engineer
+descricao: 'Multiplicador técnico de um ou mais times: lidera problemas complexos e pouco definidos e define a direção técnica de um domínio.
+  Costuma atuar como líder técnico, arquiteto, solucionador ou braço direito de uma liderança.'
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Engenheiro staff
+- Staff Engineer
+papeis:
+- '[[dev|Dev]]'
+- '[[tech_lead|Tech Lead]]'
+- '[[arquiteto|Arquiteto de Software]]'
+niveis:
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera um problema técnico complexo e pouco definido que atravessa times, como líder técnico, arquiteto, solucionador ou braço direito
+    de uma liderança, e deixa os times mais capazes depois dele.
+  competenciaEsperada: avancado
+- nivel: senior_staff
+  escopo: area
+  descricao: Define a direção técnica de uma área inteira e responde por decisões com efeito de anos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
+verificacao: verificado
+referencias:
+- titulo: StaffEng, Staff archetypes
+  url: https://staffeng.com/guides/staff-archetypes/
+  acesso: '2026-12-05'
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, Engineering Career Framework
+  url: https://handbook.gitlab.com/handbook/engineering/careers/matrix/
+  acesso: '2026-12-05'
+- titulo: Etsy Engineering Career Ladder
+  url: https://etsy.github.io/Etsy-Engineering-Career-Ladder/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Progression Framework v4.0
+  url: https://monzo.com/documents/engineering-progression-framework-v4-0.pdf
+  acesso: '2026-12-05'
+- titulo: Nubank Engineering, carreira em plataforma e arquitetura
+  url: https://building.nu.com/meetup-platform-architecture-career-growth/
+  acesso: '2026-12-05'

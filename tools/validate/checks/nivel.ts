@@ -18,6 +18,8 @@ export const TIPOS_ABSTRATOS: ReadonlySet<string> = new Set([
   'caso-de-uso',
   'artefato',
   'tipo-de-artefato',
+  'cargo',
+  'etapa_de_selecao',
 ]);
 const TIPOS_CONCRETOS: ReadonlySet<string> = new Set(['ferramenta', 'modelo', 'skill', 'empresa', 'stack']);
 /** Guides may name categories and companies, but not tools or model versions. */

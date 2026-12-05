@@ -1,0 +1,36 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_dados
+tipo: cargo
+nome: Gerente de dados
+descricao: Lidera times de engenharia de dados, de análise ou de ciência de dados.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Gerente de dados
+- De engenharia de dados ou de data science
+- Data Engineering Manager
+- Data Science Manager
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de dados e pelo crescimento das pessoas.
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de dados; responde por estratégia, orçamento e pessoas.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, marketing/enterprise-data/manager-data
+  url: https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/manager-data/
+  acesso: '2026-12-05'

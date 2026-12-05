@@ -27,6 +27,13 @@ function raci(aviso: Avisar, item: Doc, path: string, itemId: string): void {
     aviso('RACI_CONFLITO', path, `'${itemId}': o papel '${pid}' é informado e também tem outra letra no RACI`, itemId);
   }
 }
+const CAMPOS_DO_CONTEXTO = ['papel', 'aprova', 'apoio', 'consultado'] as const;
+/** The RACI of a gateway in one work context (`por_contexto`): each field the context declares replaces the gateway's. */
+export function raciDoContexto(gateway: Doc, contexto: Doc): Doc {
+  const efetivo: Doc = { papel: gateway.papel, aprova: gateway.aprova, apoio: gateway.apoio, consultado: gateway.consultado, informado: gateway.informado };
+  for (const campo of CAMPOS_DO_CONTEXTO) if (campo in contexto) efetivo[campo] = contexto[campo];
+  return efetivo;
+}
 /**
  * Role warnings, only with the `papeis` catalog declared. `porPergunta` runs for each question before its RACI check,
  * so the question rules (phase 6) keep the Python order.
@@ -63,6 +70,15 @@ export function checarPapeis(doc: Doc, aviso: Avisar, porPergunta?: (pergunta: D
       }
     }
     raci(aviso, d, `decisoes[${i}]`, d.id);
+    // Each work context is checked on its effective RACI: the gateway's, with the fields the context overrides.
+    list(d.por_contexto).forEach((pc, k) => {
+      const efetivo = raciDoContexto(d, pc);
+      const path = `decisoes[${i}].por_contexto[${k}]`;
+      if (truthy(efetivo.aprova) && efetivo.aprova === efetivo.papel) {
+        aviso('APROVA_REDUNDANTE', path, `o gateway '${d.id}' aprova com o mesmo papel que decide no contexto '${pc.contexto}'; omita \`aprova\``, d.id);
+      }
+      raci(aviso, efetivo, path, d.id);
+    });
     list(d.subtarefas).forEach((sub, k) => {
       raci(aviso, sub, `decisoes[${i}].subtarefas[${k}]`, sub.id);
     });

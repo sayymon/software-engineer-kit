@@ -1,0 +1,231 @@
+{
+  "title": "etapa_de_selecao",
+  "x-translatable": [
+    "nome",
+    "descricao",
+    "body",
+    "formato",
+    "duracaoUsual",
+    "oQueAvalia",
+    "comoSePreparar",
+    "exemplos",
+    "armadilhas"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "publico": {
+      "default": false,
+      "type": "boolean"
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+          },
+          "tipo": {
+            "type": "string",
+            "enum": [
+              "livro",
+              "artigo",
+              "curso"
+            ]
+          },
+          "titulo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "link": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status_revisao": {
+            "type": "string",
+            "enum": [
+              "pendente",
+              "em_revisao",
+              "revisada"
+            ]
+          },
+          "proxima_revisao": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "id",
+          "tipo",
+          "titulo",
+          "link",
+          "status_revisao",
+          "proxima_revisao"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "fonte_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dataVerificacao": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "guia_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+      }
+    },
+    "tipo": {
+      "type": "string",
+      "const": "etapa_de_selecao"
+    },
+    "modalidade": {
+      "type": "string",
+      "enum": [
+        "conversa",
+        "exercicio_ao_vivo",
+        "exercicio_assincrono",
+        "apresentacao"
+      ]
+    },
+    "formato": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duracaoUsual": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oQueAvalia": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "comoSePreparar": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "exemplos": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "type": "string",
+            "enum": [
+              "pergunta",
+              "exercicio"
+            ]
+          },
+          "enunciado": {
+            "type": "string",
+            "minLength": 1
+          },
+          "oQueObservar": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "tipo",
+          "enunciado"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "armadilhas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "verificacao": {
+      "type": "string",
+      "enum": [
+        "verificado",
+        "nao_verificado"
+      ]
+    },
+    "referencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/\\S+$"
+          },
+          "acesso": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "titulo",
+          "url",
+          "acesso"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "id",
+    "nome",
+    "tipo",
+    "modalidade",
+    "formato",
+    "duracaoUsual",
+    "oQueAvalia",
+    "comoSePreparar",
+    "exemplos",
+    "verificacao"
+  ],
+  "additionalProperties": false
+}

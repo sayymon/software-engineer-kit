@@ -1,0 +1,44 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: dbre
+tipo: cargo
+nome: Engenheiro de confiabilidade de banco de dados
+descricao: SRE especializado em bancos de dados.
+publico: false
+trilha: infraestrutura
+nomesDeMercado:
+- Engenheiro de confiabilidade de banco de dados
+- Database Reliability Engineer (DBRE)
+papeis:
+- '[[sre|SRE]]'
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de infraestrutura e operação de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um conjunto de serviços em produção, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de infraestrutura e operação que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[principal_engineer|Principal engineer]]'
+    nivel: principal
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/infrastructure/database-reliability-engineer
+  url: https://handbook.gitlab.com/job-description-library/engineering/infrastructure/database-reliability-engineer/
+  acesso: '2026-12-05'

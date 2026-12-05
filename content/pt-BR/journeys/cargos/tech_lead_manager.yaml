@@ -1,0 +1,29 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: tech_lead_manager
+tipo: cargo
+nome: Tech lead manager (TLM)
+descricao: Acumula liderança técnica e gestão de pessoas de um time pequeno.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Líder técnico com gestão de pessoas
+- Tech Lead Manager (TLM)
+papeis:
+- '[[tech_lead|Tech Lead]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: coordenacao
+  escopo: time
+  descricao: Acumula a liderança técnica e a gestão das pessoas de um time pequeno; costuma ser a transição entre a trilha técnica e a de gestão.
+  proximos:
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: StaffEng, Staff archetypes
+  url: https://staffeng.com/guides/staff-archetypes/
+  acesso: '2026-12-05'

@@ -1,0 +1,33 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: ciso
+tipo: cargo
+nome: CISO (diretor de segurança da informação)
+descricao: Responde pela segurança da empresa no nível executivo.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Diretor de segurança da informação
+- CISO
+- Chief Information Security Officer
+- CSO
+papeis:
+- '[[stakeholder|Stakeholder]]'
+- '[[seguranca_papel|Segurança]]'
+niveis:
+- nivel: c_level
+  escopo: empresa
+  descricao: Responde por segurança da empresa no nível executivo.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families
+  url: https://handbook.gitlab.com/job-families/
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

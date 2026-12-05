@@ -1,0 +1,40 @@
+# Etapa de processo seletivo (spec cargos-e-carreira, R6). Base: docs/registros/pesquisas/cargos-de-mercado.md, seção 4.
+id: system_design
+tipo: etapa_de_selecao
+nome: System design
+descricao: Desenho de um sistema a partir de um enunciado aberto, dos requisitos à arquitetura, com os trade-offs de cada escolha.
+publico: false
+aliases:
+- Design de sistemas
+- Entrevista de arquitetura
+modalidade: conversa
+formato: Enunciado aberto discutido num quadro compartilhado; a pessoa levanta requisitos, estima volume, propõe a arquitetura e aprofunda as partes que a entrevistadora escolher. Comum a partir de sênior.
+duracaoUsual: 45 a 60 minutos
+oQueAvalia:
+- Levantamento de requisitos funcionais e não funcionais antes de desenhar
+- Estimativa de volume e uso dos números para escolher a arquitetura
+- Trade-offs entre consistência, disponibilidade, custo e complexidade
+- Alternância entre a visão geral e o detalhe de uma parte
+comoSePreparar:
+- Treine um roteiro fixo, requisitos, estimativa, desenho de alto nível, aprofundamento e riscos, e use o tempo de cada parte
+- Estude os blocos comuns (cache, fila, particionamento, replicação, limites de taxa) e quando cada um vale o custo
+- Desenhe sistemas que você já usa e compare com o que se sabe deles
+- "Termine dizendo como operaria o sistema: métricas, alertas e o que faria numa falha"
+exemplos:
+- tipo: exercicio
+  enunciado: Desenhe um serviço que encurta endereços web e mostra quantos cliques cada endereço curto recebeu por dia.
+  oQueObservar: Geração de identificadores sem colisão, leitura muito maior que escrita e contagem de cliques sem travar o redirecionamento.
+- tipo: exercicio
+  enunciado: Desenhe o envio de notificações para milhões de pessoas quando uma partida esportiva termina, com entrega em menos de um minuto.
+  oQueObservar: Pico concentrado, fila e distribuição, falhas de entrega e prioridade entre canais.
+- tipo: exercicio
+  enunciado: Desenhe um assistente que responde dúvidas de clientes a partir da documentação da empresa usando um modelo de linguagem.
+  oQueObservar: Recuperação de trechos relevantes, avaliação de qualidade das respostas, custo por pergunta e o que fazer quando o modelo não sabe.
+armadilhas:
+- Desenhar antes de perguntar os requisitos
+- Escolher a tecnologia da moda sem dizer o que ela resolve
+verificacao: verificado
+referencias:
+- titulo: Meta Careers, Preparing for your software engineering interview at Meta
+  url: https://www.metacareers.com/blog/preparing-for-your-software-engineering-interview-at-meta/
+  acesso: '2026-12-05'

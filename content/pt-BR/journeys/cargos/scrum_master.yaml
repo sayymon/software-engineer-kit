@@ -1,0 +1,40 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: scrum_master
+tipo: cargo
+nome: Scrum Master
+descricao: No Scrum, responde por estabelecer o Scrum como definido no guia, ajudando o time e a organização a entendê-lo e praticá-lo.
+publico: false
+trilha: agilidade
+nomesDeMercado:
+- Scrum Master
+papeis:
+- '[[rte|Release Train Engineer (RTE)]]'
+- '[[tech_lead|Tech Lead]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de agilidade com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de agilidade de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela forma de trabalho de um conjunto de times, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[agile_coach|Agile coach]]'
+    nivel: senior
+  - cargo: '[[rte_cargo|Release train engineer (RTE)]]'
+    nivel: senior
+  - cargo: '[[product_owner|Product Owner]]'
+    nivel: pleno
+selecao:
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[entrevista_tecnica|Entrevista técnica]]'
+verificacao: nao_verificado
+referencias:
+- titulo: Scrum Guide 2020
+  url: https://www.scrumguides.org/scrum-guide.html
+  acesso: '2026-12-05'

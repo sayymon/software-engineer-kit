@@ -1,0 +1,52 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: product_designer
+tipo: cargo
+nome: Product designer
+descricao: Desenha jornadas e interfaces, valida com usuários e colabora com PM e engenharia.
+publico: false
+trilha: design
+nomesDeMercado:
+- Designer de produto
+- UX/UI designer
+- Product Designer
+papeis:
+- '[[designer|Designer]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[designer_de_design_system|Designer de design system]]'
+    nivel: senior
+  - cargo: '[[arquiteto_ux|Arquiteto de UX]]'
+    nivel: senior
+  - cargo: '[[gerente_de_design|Gerente de design de produto]]'
+    nivel: gerencia
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de design que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de design entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+- nivel: distinguished
+  escopo: empresa
+  descricao: Referência de design da empresa inteira e do setor, com impacto de vários anos.
+  competenciaEsperada: avancado
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/product-designer
+  url: https://handbook.gitlab.com/job-description-library/product/product-designer/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

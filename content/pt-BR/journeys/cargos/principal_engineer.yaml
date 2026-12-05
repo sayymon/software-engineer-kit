@@ -1,0 +1,57 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: principal_engineer
+tipo: cargo
+nome: Principal engineer
+descricao: Define visão técnica entre departamentos para os problemas mais difíceis; faz escolhas sem resposta única com efeito amplo na organização.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Engenheiro principal
+- Principal Engineer
+papeis:
+- '[[arquiteto|Arquiteto de Software]]'
+- '[[tech_lead|Tech Lead]]'
+niveis:
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão técnica entre departamentos para os problemas mais difíceis e faz escolhas sem resposta única com efeito amplo na
+    organização.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[distinguished_engineer|Distinguished engineer]]'
+    nivel: distinguished
+- nivel: principal
+  escopo: empresa
+  descricao: 'Senior principal: responde pela direção técnica de várias organizações da empresa.'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[distinguished_engineer|Distinguished engineer]]'
+    nivel: distinguished
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+- '[[system_design|System design]]'
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/engineering-management
+  url: https://handbook.gitlab.com/job-description-library/engineering/engineering-management/
+  acesso: '2026-12-05'
+- titulo: Etsy Engineering Career Ladder
+  url: https://etsy.github.io/Etsy-Engineering-Career-Ladder/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Progression Framework v4.0
+  url: https://monzo.com/documents/engineering-progression-framework-v4-0.pdf
+  acesso: '2026-12-05'
+- titulo: Nubank Engineering, carreira em plataforma e arquitetura
+  url: https://building.nu.com/meetup-platform-architecture-career-growth/
+  acesso: '2026-12-05'
+- titulo: CircleCI, Why we re-designed our engineering career paths
+  url: https://circleci.com/blog/why-we-re-designed-our-engineering-career-paths-at-circleci/
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'

@@ -1,0 +1,25 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: cpo
+tipo: cargo
+nome: CPO (diretor executivo de produto)
+descricao: Responde por produto, design e pesquisa no nível executivo.
+publico: false
+trilha: produto
+nomesDeMercado:
+- Diretor executivo de produto
+- CPO
+- Chief Product Officer
+papeis:
+- '[[stakeholder|Stakeholder]]'
+niveis:
+- nivel: c_level
+  escopo: empresa
+  descricao: Responde por produto, design e pesquisa com usuários no nível executivo.
+selecao:
+- '[[entrevista_de_gestao|Entrevista de gestão]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/chief-product-officer
+  url: https://handbook.gitlab.com/job-description-library/product/chief-product-officer/
+  acesso: '2026-12-05'

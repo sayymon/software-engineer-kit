@@ -130,6 +130,79 @@
         "type": "string",
         "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
       }
+    },
+    "cargos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cargo": {
+            "type": "string",
+            "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
+          },
+          "niveisPublicados": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "fonte": {
+            "type": "string",
+            "pattern": "^https:\\/\\/\\S+$"
+          },
+          "acesso": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "cargo",
+          "fonte",
+          "acesso"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "processoSeletivo": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titulo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "etapas": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
+            }
+          },
+          "fonte": {
+            "type": "string",
+            "pattern": "^https:\\/\\/\\S+$"
+          },
+          "publicadoEm": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "acesso": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        },
+        "required": [
+          "titulo",
+          "etapas",
+          "fonte",
+          "acesso"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

@@ -1,0 +1,54 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: desenvolvedor_desktop_corporativo
+tipo: cargo
+nome: Desenvolvedor de aplicações corporativas e desktop
+descricao: Desenvolve e sustenta sistemas corporativos e aplicações desktop.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Desenvolvedor de aplicações corporativas e desktop
+- Desktop or Enterprise Applications Developer
+cbo:
+- 2124-05
+- 3171-10
+papeis:
+- '[[dev|Dev]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de software com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de software de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema ou uma parte do produto, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[staff_engineer|Staff engineer]]'
+    nivel: staff
+  - cargo: '[[tech_lead_cargo|Tech lead]]'
+    nivel: senior
+  - cargo: '[[engineering_manager|Gerente de engenharia]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[live_coding|Live coding]]'
+- '[[pair_programming|Pair programming]]'
+- '[[take_home|Take-home]]'
+- '[[exercicio_de_revisao_de_codigo|Exercício de revisão de código]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

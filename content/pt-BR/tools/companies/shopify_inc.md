@@ -8,6 +8,16 @@ tags:
   - empresa
   - ferramenta
   - tecnologia
+processoSeletivo:
+  - titulo: Engenharia
+    etapas:
+      - "[[entrevista_comportamental|Entrevista comportamental (STAR)]]"
+      - "[[live_coding|Live coding]]"
+      - "[[pair_programming|Pair programming]]"
+      - "[[entrevista_tecnica|Entrevista técnica]]"
+    fonte: https://shopify.engineering/nail-your-technical-shopify-interview
+    publicadoEm: "2022-07-07"
+    acesso: "2026-12-05"
 ---
 # Shopify Inc
 ## Informações Básicas

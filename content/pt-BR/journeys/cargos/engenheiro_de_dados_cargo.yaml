@@ -1,0 +1,68 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_dados_cargo
+tipo: cargo
+nome: Engenheiro de dados
+descricao: Constrói e opera pipelines, modelos e plataformas de dados.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Engenheiro de dados
+- Data Engineer
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de dados com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
+    nivel: senior
+  - cargo: '[[engenheiro_de_ml|Engenheiro de machine learning]]'
+    nivel: senior
+  - cargo: '[[gerente_de_dados|Gerente de dados]]'
+    nivel: gerencia
+  selecao:
+  - '[[system_design|System design]]'
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de dados entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+  proximos:
+  - cargo: '[[arquiteto_de_dados|Arquiteto de dados]]'
+    nivel: distinguished
+selecao:
+- '[[entrevista_tecnica|Entrevista técnica]]'
+- '[[take_home|Take-home]]'
+- '[[live_coding|Live coding]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, marketing/enterprise-data/data-engineer
+  url: https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-engineer/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'

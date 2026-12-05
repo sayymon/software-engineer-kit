@@ -1,0 +1,44 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: redator_tecnico
+tipo: cargo
+nome: Redator técnico
+descricao: Escreve e mantém documentação de produto e técnica.
+publico: false
+trilha: design
+nomesDeMercado:
+- Redator técnico
+- Technical Writer
+papeis:
+- '[[dev|Dev]]'
+- '[[suporte|Suporte e atendimento]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de design que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de design entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de design e pelo crescimento das pessoas.
+  selecao:
+  - '[[entrevista_de_gestao|Entrevista de gestão]]'
+selecao:
+- '[[portfolio|Apresentação de portfólio]]'
+- '[[take_home|Take-home]]'
+- '[[entrevista_comportamental|Entrevista comportamental (STAR)]]'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/technical-writer
+  url: https://handbook.gitlab.com/job-description-library/product/technical-writer/
+  acesso: '2026-12-05'

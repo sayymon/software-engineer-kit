@@ -30,7 +30,7 @@ Cada fase termina com `npm run validate` e `npm run relatorio:nivel` passando. F
   - _Requisitos: 1.1, 1.2, 1.3, 1.4_
 - [x] 0.2 Confirmar o enquadramento do Antigravity (CLI, IDE ou plataforma) em fonte oficial. Sem confirmação, registrar `não verificado`
   - _Requisitos: 2.3_
-- [ ] 0.3 Revisar a lista do Lote B e do Lote C com o dono do produto antes de executar o Lote A
+- [x] 0.3 Revisar a lista do Lote B e do Lote C com o dono do produto antes de executar o Lote A (a revisão foi pulada antes da execução; o dono aceitou os lotes entregues no PR #70 em 2026-12-05)
   - _Requisitos: 9.1, 9.2_
 - [x] 0.4 Manter a linha `Estado:` no `requirements.md` e regenerar `.kiro/specs/README.md` com `npm run specs`
   - _Requisitos: 10.7_
