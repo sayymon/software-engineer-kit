@@ -1,0 +1,56 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_seguranca
+tipo: cargo
+nome: Engenheiro de segurança
+descricao: Protege produtos e infraestrutura. Costuma se especializar em segurança de aplicações, de produto, detecção, resposta a incidentes,
+  confiança e segurança, conformidade ou arquitetura de segurança.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Engenheiro de segurança
+- Security Engineer
+papeis:
+- '[[seguranca_papel|Segurança]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de segurança com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de segurança de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de segurança entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+- nivel: distinguished
+  escopo: empresa
+  descricao: Referência de segurança da empresa inteira e do setor, com impacto de vários anos.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: StaffEng, Staff archetypes
+  url: https://staffeng.com/guides/staff-archetypes/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, security/security-engineer
+  url: https://handbook.gitlab.com/job-description-library/security/security-engineer/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

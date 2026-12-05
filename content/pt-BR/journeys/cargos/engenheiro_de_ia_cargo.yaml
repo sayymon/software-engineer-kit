@@ -1,0 +1,36 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_ia_cargo
+tipo: cargo
+nome: Engenheiro de IA
+descricao: Constrói aplicações e agentes sobre modelos de IA, com avaliação, custo e observabilidade.
+publico: false
+trilha: ia
+nomesDeMercado:
+- Engenheiro de IA
+- AI Engineer
+- AI/ML Engineer
+papeis:
+- '[[engenheiro_de_ia|Engenharia de IA]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de IA e aprendizado de máquina com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de IA e aprendizado de máquina de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema com modelos em produção, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: nao_verificado
+referencias:
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

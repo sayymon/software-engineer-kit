@@ -17,6 +17,8 @@ O catálogo do guia (`content/guide/catalogos/`) existe para os fluxos: papéis,
 
 ## Modelo
 
+Implementado na tarefa 2 com nomes em camelCase, como o resto do contexto de jornadas (`nomesDeMercado`, `competenciaEsperada`, `referencias`), o nível `senior_staff` na escala e o sufixo `_cargo` nos ids que colidiam com papéis (`tech_lead_cargo`, `sre_cargo`, `rte_cargo`, `engenheiro_de_dados_cargo`, `engenheiro_de_ia_cargo`), como o kit faz com `seguranca_papel`. O esboço abaixo é o da revisão.
+
 Schema Zod novo em `lib/journeys/schema/jornadas.ts`, ao lado de `Jornada` e `Competencia`:
 
 ```ts

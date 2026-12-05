@@ -24,11 +24,11 @@ Estado: ativa desde 2026-12-05, com seis decisões do dono tomadas no mesmo dia 
 ### Requirement 1: Catálogo de cargos com os termos do mercado
 **User Story:** Como pessoa que trabalha ou quer trabalhar com software, quero ver os cargos com os nomes que aparecem nas vagas, para saber o que cada um faz e onde me encaixo.
 
-1. THE kit SHALL ter um tipo `cargo`, com `id`, `nome` (termo de mercado em pt-BR), `nomes_de_mercado` (sinônimos usados em vagas, incluindo o termo em inglês e os sinônimos da CBO), `trilha`, `descricao` (uma ou duas frases), `niveis`, `papeis`, `cbo` (quando houver código oficial), `fontes` e `verificacao` (`verificado` ou `nao_verificado`).
+1. THE kit SHALL ter um tipo `cargo`, com `id`, `nome` (termo de mercado usado nas vagas no Brasil), `nomesDeMercado` (sinônimos usados em vagas, incluindo o termo em inglês e os sinônimos da CBO), `trilha`, `descricao` (uma ou duas frases), `niveis`, `papeis`, `cbo` (quando houver código oficial), `referencias` e `verificacao` (`verificado` ou `nao_verificado`).
 2. THE catálogo SHALL nascer com os 84 cargos da pesquisa, mais o encarregado de proteção de dados (CBO 1421-35), pedido pela decisão D15. O cargo sem escada pública ou fonte primária SHALL entrar com `verificacao: nao_verificado`.
 3. THE cargo SHALL ser abstrato: SHALL NOT citar empresa, ferramenta ou versão, nem no texto, nem em campo de relação. O termo de mercado (por exemplo, "Staff Engineer") não é nome de empresa e é aceito.
 4. THE página do cargo SHALL mostrar nome, sinônimos, trilha, descrição, níveis com o escopo de cada um, papéis exercidos (com link), CBO, fontes e, em "Referenciado por", as empresas, jornadas e etapas de seleção que apontam para ele.
-5. THE cargo SHALL ter overlay `en`, com o nome e a descrição em inglês; ids e campos estruturais ficam fora do overlay.
+5. THE cargo SHALL ter os rótulos da página nas duas línguas e o termo em inglês em `nomesDeMercado`; o overlay `en` do texto segue a regra geral do conteúdo (hoje nenhum conteúdo tem overlay), com ids e campos estruturais fora dele.
 
 ### Requirement 2: Níveis com escopo, numa escala própria do kit
 **User Story:** Como iniciante, quero entender o que muda de júnior a principal, para saber o que se espera de mim em cada degrau.

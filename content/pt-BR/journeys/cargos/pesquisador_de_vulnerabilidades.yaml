@@ -1,0 +1,34 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: pesquisador_de_vulnerabilidades
+tipo: cargo
+nome: Pesquisador de vulnerabilidades
+descricao: Pesquisa falhas novas e técnicas de exploração.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Pesquisador de vulnerabilidades
+- Vulnerability Research Engineer
+- Security Research Engineer
+papeis:
+- '[[seguranca_papel|Segurança]]'
+niveis:
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de segurança que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/vulnerability-research-engineer
+  url: https://handbook.gitlab.com/job-description-library/engineering/vulnerability-research-engineer/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families, security/security-research
+  url: https://handbook.gitlab.com/job-description-library/security/security-research/
+  acesso: '2026-12-05'

@@ -1,0 +1,29 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: encarregado_de_dados
+tipo: cargo
+nome: Encarregado de proteção de dados (DPO)
+descricao: Orienta a empresa sobre o tratamento de dados pessoais, atende titulares e autoridade e acompanha a conformidade com a lei de proteção
+  de dados da jurisdição.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Encarregado de proteção de dados pessoais
+- DPO
+- Data Protection Officer (DPO)
+cbo:
+- 1421-35
+papeis:
+- '[[seguranca_papel|Segurança]]'
+- '[[stakeholder|Stakeholder]]'
+niveis:
+- nivel: senior
+  escopo: empresa
+  descricao: Responde pela orientação de proteção de dados da empresa inteira; em empresa pequena a função costuma ser acumulada por outra pessoa.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

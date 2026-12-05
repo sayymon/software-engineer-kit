@@ -1,0 +1,38 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_cloud
+tipo: cargo
+nome: Engenheiro de cloud
+descricao: Projeta e opera infraestrutura em nuvem e contêineres.
+publico: false
+trilha: infraestrutura
+nomesDeMercado:
+- Engenheiro de cloud
+- De infraestrutura cloud
+- Cloud Infrastructure Engineer
+- Cloud Native Engineer
+papeis:
+- '[[devops|DevOps]]'
+- '[[sre|SRE]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de infraestrutura e operação com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de infraestrutura e operação de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um conjunto de serviços em produção, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/cloud-native-engineer
+  url: https://handbook.gitlab.com/job-description-library/engineering/cloud-native-engineer/
+  acesso: '2026-12-05'

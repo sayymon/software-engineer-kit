@@ -1,0 +1,42 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: sdet
+tipo: cargo
+nome: SDET (engenheiro de software em teste)
+descricao: Escreve código de automação de testes e ferramentas de qualidade. Algumas empresas trocaram o título por engenheiro de software com
+  foco em qualidade.
+publico: false
+trilha: qualidade
+nomesDeMercado:
+- Engenheiro de software em teste
+- SDET
+- Software Development Engineer in Test
+- Software Engineer in Test
+papeis:
+- '[[qa|QA]]'
+- '[[dev|Dev]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de qualidade e testes de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela estratégia de qualidade de um produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de qualidade e testes que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/software-engineer-in-test
+  url: https://handbook.gitlab.com/job-description-library/engineering/software-engineer-in-test/
+  acesso: '2026-12-05'
+- titulo: GitLab, Engineering Career Framework
+  url: https://handbook.gitlab.com/handbook/engineering/careers/matrix/
+  acesso: '2026-12-05'

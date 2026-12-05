@@ -1,0 +1,47 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: technical_program_manager
+tipo: cargo
+nome: Technical program manager (TPM)
+descricao: Coordena programas técnicos entre times, com dependências, riscos e cronograma.
+publico: false
+trilha: produto
+nomesDeMercado:
+- Gerente de programas técnicos
+- TPM
+- Technical Program Manager
+cbo:
+- 1425-20
+papeis:
+- '[[rte|Release Train Engineer (RTE)]]'
+- '[[tech_lead|Tech Lead]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de produto de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de produto que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de produto entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de produto e pelo crescimento das pessoas.
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/technical-program-management
+  url: https://handbook.gitlab.com/job-description-library/engineering/technical-program-management/
+  acesso: '2026-12-05'
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'

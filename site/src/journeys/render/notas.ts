@@ -2,7 +2,7 @@
 // Notes of the journeys tipos (journey, competency, certification). Registered in site/src/notas.ts (task 4.5).
 import type { Page } from '@lib/kit';
 import { type Html, html } from '../../common/render/html';
-import { type Ctx, inline, label, section } from '../../common/render/util';
+import { type Ctx, dl, inline, label, section } from '../../common/render/util';
 import { type Campos, type NotasPorTipo, facts, linkList, relations } from '../../common/render/entity';
 
 const CAMPOS: Record<string, Campos> = {
@@ -27,6 +27,7 @@ const CAMPOS: Record<string, Campos> = {
   },
   jornada: { facts: ['perfil'], rels: ['certificacoes', 'competencias'] },
   competencia: { facts: ['area', 'meiaVida', 'estudo'], rels: ['habilidades', 'certificacoes'] },
+  cargo: { facts: [], rels: ['papeis'] },
 };
 
 function certificacao(ctx: Ctx, page: Page): Html {
@@ -61,8 +62,54 @@ function competencia(ctx: Ctx, page: Page): Html {
   )}${relations(ctx, d, CAMPOS.competencia.rels)}`;
 }
 
+/** Label of an enum value of a cargo (trilha, nivel, escopo), falling back to the raw value. */
+function rotuloDeCargo(ctx: Ctx, grupo: string, valor: unknown): string {
+  const chave = `cargo.${grupo}.${String(valor)}`;
+  return ctx.t.has(chave) ? ctx.t(chave) : String(valor);
+}
+
+/**
+ * Page of a cargo (spec cargos-e-carreira, R1 to R3): market names, track, official occupation code, the roles it plays,
+ * the levels with their scope, expected competency and extra roles, and the primary sources. Companies that publish the
+ * title point here from their own note and show up in "Referenciado por" (R4).
+ */
+function cargo(ctx: Ctx, page: Page): Html {
+  const d = page.entity.data;
+  const nomes = Array.isArray(d.nomesDeMercado) ? (d.nomesDeMercado as string[]) : [];
+  const cbo = Array.isArray(d.cbo) ? (d.cbo as string[]) : [];
+  const niveis = Array.isArray(d.niveis) ? (d.niveis as Array<Record<string, unknown>>) : [];
+  const refs = Array.isArray(d.referencias) ? (d.referencias as Array<Record<string, string>>) : [];
+  const verificado = d.verificacao === 'verificado';
+  const fatos = dl([
+    [label(ctx, 'trilha'), html`${rotuloDeCargo(ctx, 'trilha', d.trilha)}`],
+    [label(ctx, 'nomesDeMercado'), html`${nomes.join(', ')}`],
+    [label(ctx, 'cbo'), cbo.length ? html`${cbo.join(', ')} <span class="muted">(${ctx.t('cargo.cboNota')})</span>` : html``],
+    [
+      label(ctx, 'verificacao'),
+      html`<span class="badge${verificado ? '' : ' badge-strong'}">${ctx.t(verificado ? 'cargo.verificado' : 'cargo.naoVerificado')}</span>`,
+    ],
+  ]);
+  const linhas = niveis.map(
+    (n) =>
+      html`<tr><td><strong>${rotuloDeCargo(ctx, 'nivel', n.nivel)}</strong></td><td>${rotuloDeCargo(ctx, 'escopo', n.escopo)}</td><td>${inline(ctx, String(n.descricao ?? ''))}${
+        Array.isArray(n.papeis) && n.papeis.length > 0 ? html`<br><span class="muted">${ctx.t('cargo.papeisDoNivel')}:</span> ${linkList(ctx, n.papeis)}` : null
+      }</td><td>${n.competenciaEsperada ? rotuloDeCargo(ctx, 'competencia', n.competenciaEsperada) : ''}</td></tr>`,
+  );
+  const tabela = niveis.length
+    ? html`<div class="table-wrap"><table class="cargo-niveis"><thead><tr><th>${label(ctx, 'nivel')}</th><th>${label(ctx, 'escopo')}</th><th>${label(ctx, 'descricao')}</th><th>${label(
+        ctx,
+        'competenciaEsperada',
+      )}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
+    : html``;
+  const referencias = refs.length
+    ? html`<ul class="links">${refs.map((r) => html`<li><a href="${r.url}" rel="noopener">${r.titulo}</a> <span class="muted">(${r.acesso})</span></li>`)}</ul>`
+    : html``;
+  return html`${fatos}${relations(ctx, d, CAMPOS.cargo.rels)}${section(label(ctx, 'niveis'), tabela)}${section(label(ctx, 'referencias'), referencias)}`;
+}
+
 export const NOTAS_JOURNEYS: NotasPorTipo = {
   certificacao: { campos: CAMPOS.certificacao, corpo: certificacao },
   jornada: { campos: CAMPOS.jornada, corpo: jornada },
   competencia: { campos: CAMPOS.competencia, corpo: competencia },
+  cargo: { campos: CAMPOS.cargo, corpo: cargo },
 };

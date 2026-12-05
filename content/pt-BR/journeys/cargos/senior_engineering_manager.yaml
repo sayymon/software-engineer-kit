@@ -1,0 +1,27 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: senior_engineering_manager
+tipo: cargo
+nome: Gerente de engenharia sênior
+descricao: Lidera uma área de 2 a 4 times, normalmente com gestores abaixo.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Gerente de engenharia sênior
+- Senior Engineering Manager
+papeis:
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: gerencia_senior
+  escopo: varios_times
+  descricao: Lidera uma área de dois a quatro times, normalmente com gestores abaixo, e equilibra entrega, investimento técnico e pessoas.
+verificacao: verificado
+referencias:
+- titulo: Dropbox Engineering Career Framework
+  url: https://dropbox.github.io/dbx-career-framework/
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia
+  url: https://handbook.gitlab.com/job-families/engineering/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Manager Progression Framework v2.0
+  url: https://monzo.com/documents/engineering-manager-framework-v2-0.pdf
+  acesso: '2026-12-05'

@@ -1,0 +1,28 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: seguranca_de_ia
+tipo: cargo
+nome: Especialista em segurança de IA
+descricao: Trata riscos de segurança específicos de sistemas com IA.
+publico: false
+trilha: seguranca
+nomesDeMercado:
+- Especialista em segurança de IA
+- AI Security
+papeis:
+- '[[seguranca_papel|Segurança]]'
+- '[[engenheiro_de_ia|Engenharia de IA]]'
+niveis:
+- nivel: senior
+  escopo: time
+  descricao: Responde pela segurança de um produto ou sistema, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de segurança; responde por estratégia, orçamento e pessoas.
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, security/ai-security
+  url: https://handbook.gitlab.com/job-description-library/security/ai-security/
+  acesso: '2026-12-05'

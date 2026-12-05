@@ -1,0 +1,35 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: pesquisador_ux
+tipo: cargo
+nome: Pesquisador de UX
+descricao: Planeja e conduz pesquisa com usuários e traduz achados em decisões.
+publico: false
+trilha: design
+nomesDeMercado:
+- Pesquisador de UX
+- UX Researcher
+papeis:
+- '[[designer|Designer]]'
+- '[[pm|PM]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de design que atravessam times e deixa os times mais capazes depois deles.
+  competenciaEsperada: avancado
+- nivel: principal
+  escopo: organizacao
+  descricao: Define a visão de design entre departamentos para os problemas mais difíceis, que não têm resposta única.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/ux-researcher
+  url: https://handbook.gitlab.com/job-description-library/product/ux-researcher/
+  acesso: '2026-12-05'

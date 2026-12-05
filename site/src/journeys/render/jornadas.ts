@@ -5,6 +5,7 @@ import { normalizarTexto } from '@lib/common/texto';
 import { renderArea } from '../../common/render/areas';
 import { type Html, html, juntar } from '../../common/render/html';
 import { NAO_VERIFICADO } from '@lib/common/verificacao';
+import { NIVEIS_DE_CARGO, TRILHAS_DE_CARGO } from '@lib/kit';
 import { type Ctx, anchor, dl, inline, label, linkList, section, val } from '../../common/render/util';
 
 type Autoavaliacao = Array<{ nome: string; itens: string[] }>;
@@ -27,6 +28,7 @@ function tx(ctx: Ctx, chave: string, ptBr: string, en: string): string {
 function textoDeBusca(d: Record<string, unknown>): string {
   const partes: string[] = [String(d.nome ?? ''), String(d.descricao ?? '')];
   for (const a of Array.isArray(d.aliases) ? (d.aliases as unknown[]) : []) partes.push(String(a));
+  for (const a of Array.isArray(d.nomesDeMercado) ? (d.nomesDeMercado as unknown[]) : []) partes.push(String(a));
   for (const e of Array.isArray(d.etapas) ? (d.etapas as Array<Record<string, unknown>>) : []) partes.push(String(e.titulo ?? ''), String(e.descricao ?? ''));
   for (const i of Array.isArray(d.itens) ? (d.itens as Array<Record<string, unknown>>) : []) partes.push(String(i.nome ?? ''), String(i.detalhe ?? ''));
   for (const k of ['estudo', 'oQueComprova', 'paraQuem']) if (d[k]) partes.push(String(d[k]));
@@ -75,6 +77,30 @@ export function renderJourneys(ctx: Ctx): Html {
   const jornadas = ctx.index.ofTipo('jornada').sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale));
   const competencias = ctx.index.ofTipo('competencia').sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale));
   const certificacoes = ctx.index.ofTipo('certificacao').sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale));
+  const cargos = ctx.index.ofTipo('cargo');
+  const rotulo = (grupo: string, v: unknown): string => (ctx.t.has(`cargo.${grupo}.${String(v)}`) ? ctx.t(`cargo.${grupo}.${String(v)}`) : String(v));
+  // Order inside a track: by the first level of the cargo on the kit scale (intern first), then by name.
+  const primeiroNivel = (p: Page): number => {
+    const n = (p.entity.data.niveis as Array<{ nivel: string }> | undefined)?.[0]?.nivel ?? '';
+    const i = (NIVEIS_DE_CARGO as readonly string[]).indexOf(n);
+    return i < 0 ? 99 : i;
+  };
+  const cargosHtml = TRILHAS_DE_CARGO.map((trilha) => {
+    const daTrilha = cargos
+      .filter((c) => c.entity.data.trilha === trilha)
+      .sort((a, b) => primeiroNivel(a) - primeiroNivel(b) || a.nome.localeCompare(b.nome, ctx.locale));
+    if (daTrilha.length === 0) return html``;
+    const itens = daTrilha.map((c) => {
+      const d = c.entity.data;
+      const niveis = (d.niveis as Array<{ nivel: string }> | undefined) ?? [];
+      const [de, ate] = [niveis[0]?.nivel, niveis[niveis.length - 1]?.nivel];
+      const faixa = de ? (de === ate ? rotulo('nivel', de) : `${rotulo('nivel', de)} ${ctx.locale === 'en' ? 'to' : 'a'} ${rotulo('nivel', ate)}`) : '';
+      return html`<li data-jornadas-item data-tipo="cargo" data-trilha="${trilha}" data-q="${textoDeBusca(d)}">${anchor(ctx, c)}${
+        faixa ? html`<span class="muted">${faixa}</span>` : null
+      }${d.verificacao === 'nao_verificado' ? html`<span class="badge">${ctx.t('unverified')}</span>` : null}</li>`;
+    });
+    return html`<h3>${rotulo('trilha', trilha)} <span class="count">${daTrilha.length}</span></h3><ul class="cards jornadas-cargos">${itens}</ul>`;
+  });
   const comp = ctx.data<{ autoavaliacao?: Autoavaliacao; regraInvestimento?: RegraInvestimento }>('competencias.json');
 
   const jornadaHtml = jornadas.map((j) => {
@@ -167,7 +193,7 @@ export function renderJourneys(ctx: Ctx): Html {
       ctx.t('s.competencies'),
       competencias.length,
       html`<div class="jornadas-grade">${competenciaHtml}</div>`,
-    )}${secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, html`${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`)}${section(
+    )}${secao('cargos', ctx.t('s.cargos'), cargos.length, juntar(cargosHtml))}${secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, html`${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`)}${section(
       ctx.t('s.investmentRule'),
       rules.length ? html`<ul class="links">${rules}</ul>` : html``,
     )}${section(ctx.t('s.selfAssessment'), juntar(self))}`,

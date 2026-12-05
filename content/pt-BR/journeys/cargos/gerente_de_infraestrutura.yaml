@@ -1,0 +1,39 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: gerente_de_infraestrutura
+tipo: cargo
+nome: Gerente ou coordenador de infraestrutura
+descricao: Lidera times de infraestrutura e operação.
+publico: false
+trilha: infraestrutura
+nomesDeMercado:
+- Gerente ou coordenador de infraestrutura
+- Infrastructure Manager
+cbo:
+- 1425-05
+papeis:
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+- '[[sre|SRE]]'
+niveis:
+- nivel: coordenacao
+  escopo: time
+  descricao: 'Coordena um time de infraestrutura e operação: prioridades, rotina, entregas e o desenvolvimento das pessoas.'
+- nivel: gerencia
+  escopo: time
+  descricao: Responde pelos resultados de um ou dois times de infraestrutura e operação e pelo crescimento das pessoas.
+- nivel: diretoria
+  escopo: organizacao
+  descricao: Lidera uma organização de vários times e gestores de infraestrutura e operação; responde por estratégia, orçamento e pessoas.
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/infrastructure/engineering-management
+  url: https://handbook.gitlab.com/job-description-library/engineering/infrastructure/engineering-management/
+  acesso: '2026-12-05'

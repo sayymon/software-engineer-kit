@@ -1,0 +1,28 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_de_acessibilidade
+tipo: cargo
+nome: Engenheiro de acessibilidade
+descricao: Garante conformidade e boas práticas de acessibilidade.
+publico: false
+trilha: design
+nomesDeMercado:
+- Engenheiro de acessibilidade
+- Accessibility Engineer
+papeis:
+- '[[designer|Designer]]'
+- '[[dev|Dev]]'
+- '[[qa|QA]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de design de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde pela experiência de uma área do produto, decide o como, orienta o time e influencia times vizinhos.
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, product/accessibility-engineer
+  url: https://handbook.gitlab.com/job-description-library/product/accessibility-engineer/
+  acesso: '2026-12-05'

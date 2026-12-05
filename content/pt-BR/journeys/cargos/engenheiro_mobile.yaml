@@ -1,0 +1,33 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engenheiro_mobile
+tipo: cargo
+nome: Desenvolvedor mobile
+descricao: Desenvolve aplicativos para celulares e tablets, nas plataformas móveis.
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Desenvolvedor mobile
+- Mobile Developer
+- Mobile Engineer
+papeis:
+- '[[dev|Dev]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de software com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de software de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um sistema ou uma parte do produto, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: nao_verificado
+referencias:
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

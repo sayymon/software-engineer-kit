@@ -32,6 +32,7 @@ export const CAMADA_DO_TIPO: Record<Tipo, Camada> = {
   demanda: 'nucleo',
   jornada: 'nucleo',
   competencia: 'nucleo',
+  cargo: 'nucleo',
   tecnica: 'nucleo',
   abordagem: 'nucleo',
   estrategia: 'nucleo',
@@ -94,6 +95,7 @@ export const GRUPO_DO_TIPO: Record<Tipo, Grupo> = {
   skill: 'fundamentos',
   jornada: 'aprendizado',
   competencia: 'aprendizado',
+  cargo: 'aprendizado',
   certificacao: 'aprendizado',
   hub: 'hubs',
 };
@@ -149,6 +151,7 @@ export const FORMA_DO_TIPO: Record<Tipo, Forma> = {
   skill: 'prisma',
   jornada: 'cone',
   competencia: 'octaedro',
+  cargo: 'prisma',
   certificacao: 'dodecaedro',
   hub: 'anel',
 };

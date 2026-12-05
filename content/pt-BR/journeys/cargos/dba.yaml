@@ -1,0 +1,43 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: dba
+tipo: cargo
+nome: DBA (administrador de banco de dados)
+descricao: Administra, ajusta e protege bancos de dados.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Administrador de banco de dados
+- DBA
+- Database Administrator
+- Database Engineer
+cbo:
+- 2123-05
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+- '[[sre|SRE]]'
+niveis:
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de dados com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: GitLab, job families de engenharia, engineering/database-engineer
+  url: https://handbook.gitlab.com/job-description-library/engineering/database-engineer/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'

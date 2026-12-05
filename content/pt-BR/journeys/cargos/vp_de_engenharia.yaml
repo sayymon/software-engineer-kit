@@ -1,0 +1,31 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: vp_de_engenharia
+tipo: cargo
+nome: VP de engenharia
+descricao: Responde por uma organização de engenharia grande e materialmente importante.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- VP de engenharia
+- VP of Engineering
+papeis:
+- '[[stakeholder|Stakeholder]]'
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: vp
+  escopo: organizacao
+  descricao: Responde por uma organização grande de engenharia e pela ligação dela com a estratégia da empresa.
+- nivel: vp
+  escopo: empresa
+  descricao: 'VP executivo: responde pela engenharia inteira de uma empresa grande, junto da liderança executiva.'
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia
+  url: https://handbook.gitlab.com/job-families/engineering/
+  acesso: '2026-12-05'
+- titulo: Monzo, Engineering Manager Progression Framework v2.0
+  url: https://monzo.com/documents/engineering-manager-framework-v2-0.pdf
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'

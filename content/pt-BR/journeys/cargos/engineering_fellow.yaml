@@ -1,0 +1,22 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: engineering_fellow
+tipo: cargo
+nome: Engineering fellow
+descricao: 'Topo da trilha técnica: define rumo técnico da empresa e representa a empresa externamente.'
+publico: false
+trilha: engenharia
+nomesDeMercado:
+- Fellow de engenharia
+- Engineering Fellow
+papeis:
+- '[[arquiteto|Arquiteto de Software]]'
+niveis:
+- nivel: fellow
+  escopo: setor
+  descricao: 'Topo da trilha técnica: define o rumo técnico da empresa e a representa no setor.'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/fellow
+  url: https://handbook.gitlab.com/job-description-library/engineering/fellow/
+  acesso: '2026-12-05'

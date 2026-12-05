@@ -1,0 +1,54 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: analista_de_dados
+tipo: cargo
+nome: Analista de dados
+descricao: Responde perguntas de negócio com dados, painéis e relatórios.
+publico: false
+trilha: dados
+nomesDeMercado:
+- Analista de dados
+- Analista de BI
+- Data Analyst
+- BI Analyst
+papeis:
+- '[[engenheiro_de_dados|Engenharia de dados]]'
+- '[[pm|PM]]'
+niveis:
+- nivel: estagio
+  escopo: tarefa
+  descricao: Aprende o ofício com tarefas guiadas e revisão próxima de alguém mais experiente.
+  competenciaEsperada: fundamental
+- nivel: junior
+  escopo: tarefa
+  descricao: Entrega tarefas bem definidas de dados com orientação específica e aprende as práticas do time.
+  competenciaEsperada: fundamental
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de dados de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+- nivel: senior
+  escopo: time
+  descricao: Responde por um domínio de dados, decide o como, orienta o time e influencia times vizinhos.
+  papeis:
+  - '[[tech_lead|Tech Lead]]'
+  competenciaEsperada: avancado
+- nivel: staff
+  escopo: varios_times
+  descricao: Lidera problemas de dados que atravessam times e deixa os times mais capazes depois deles.
+  papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  competenciaEsperada: avancado
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families, marketing/enterprise-data/data-analyst
+  url: https://handbook.gitlab.com/job-description-library/marketing/enterprise-data/data-analyst/
+  acesso: '2026-12-05'
+- titulo: Stack Overflow Developer Survey 2025, tipo de desenvolvedor
+  url: https://survey.stackoverflow.co/2025/developers
+  acesso: '2026-12-05'
+- titulo: Robert Half, Guia Salarial Tecnologia
+  url: https://www.roberthalf.com/br/pt/insights/guia-salarial/tecnologia
+  acesso: '2026-12-05'
+- titulo: Kovi, Career Ladder
+  url: https://github.com/kovihq/CareerLadder
+  acesso: '2026-12-05'

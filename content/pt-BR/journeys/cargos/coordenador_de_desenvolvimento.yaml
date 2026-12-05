@@ -1,0 +1,26 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: coordenador_de_desenvolvimento
+tipo: cargo
+nome: Coordenador de desenvolvimento ou de tecnologia
+descricao: Coordena um ou mais times de desenvolvimento. Título comum no Brasil; nas escadas internacionais corresponde ao primeiro nível de gestão.
+publico: false
+trilha: gestao_de_engenharia
+nomesDeMercado:
+- Coordenador de desenvolvimento ou de tecnologia
+- Engineering Supervisor
+cbo:
+- 1425-10
+papeis:
+- '[[gerente_de_engenharia|Gerente de engenharia]]'
+niveis:
+- nivel: coordenacao
+  escopo: time
+  descricao: 'Coordena um ou mais times de desenvolvimento: prioridades, entregas, rotina e pessoas. É o primeiro nível de gestão.'
+verificacao: verificado
+referencias:
+- titulo: CBO 2002, arquivos oficiais do Ministério do Trabalho e Emprego
+  url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads
+  acesso: '2026-12-05'
+- titulo: Michael Page, Guia Salarial 2026 Tecnologia
+  url: https://sindpd.org.br/wp-content/uploads/2026/06/guia-salarial-2026-tecnologia-michael-page-brasil.pdf
+  acesso: '2026-12-05'

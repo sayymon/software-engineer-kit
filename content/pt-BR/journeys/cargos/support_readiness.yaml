@@ -1,0 +1,22 @@
+# Cargo de mercado (spec cargos-e-carreira). Base: docs/registros/pesquisas/cargos-de-mercado.md.
+id: support_readiness
+tipo: cargo
+nome: Especialista em prontidão de suporte
+descricao: Prepara ferramentas, processos e conhecimento do time de suporte.
+publico: false
+trilha: suporte
+nomesDeMercado:
+- Especialista em prontidão de suporte
+- Support Readiness Specialist
+papeis:
+- '[[suporte|Suporte e atendimento]]'
+niveis:
+- nivel: pleno
+  escopo: time
+  descricao: Entrega trabalho de suporte técnico de ponta a ponta com orientação de alto nível e revisa o trabalho de colegas.
+  competenciaEsperada: intermediario
+verificacao: verificado
+referencias:
+- titulo: GitLab, job families de engenharia, engineering/support-readiness-specialist
+  url: https://handbook.gitlab.com/job-description-library/engineering/support-readiness-specialist/
+  acesso: '2026-12-05'
