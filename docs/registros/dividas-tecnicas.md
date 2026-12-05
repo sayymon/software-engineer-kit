@@ -72,6 +72,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** as faixas das categorias (`custoBeneficio`, `qualidadeMaxima`, `essenciais`) dizem quais ferramentas foram escolhidas, mas não por qual critério.
 - **Efeito:** os destaques migrados para as ferramentas ficam com o critério "não verificado", e a pessoa leitora não sabe por que a ferramenta foi destacada.
 - **Proposta:** spec própria para definir os critérios por destaque e por categoria, e então revisar os destaques pendentes.
+- **Atualização 2026-12-05 (D44):** a spec `recomendacao-e-selos` cuida disso. Depois de a tela inicial do catálogo religar (meta inicial de 33%, D43), fazer uma rodada para classificar mais destaques e dobrar a meta para pelo menos 66%. A revisão dos selos das ferramentas pode ser disparada pelos mecanismos de frescor e de preços (DT-21), ou ter um mecanismo próprio que rode uma vez por semana, de forma contínua. A escolha entre os dois fica para a spec.
 
 ### DT-14 · Esquemas JSON gerados estão desatualizados
 - **Prioridade:** baixa
@@ -108,6 +109,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
 - **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
 - **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
+- **Atualização 2026-12-05 (D44):** os mecanismos de frescor e de preços podem também disparar a revisão do selo da ferramenta (ver DT-13). Alternativa: rotina própria semanal e contínua. A decisão fica na spec `recomendacao-e-selos`.
 
 ### DT-23 · Comentários `eslint-disable` sem ESLint
 - **Prioridade:** baixa

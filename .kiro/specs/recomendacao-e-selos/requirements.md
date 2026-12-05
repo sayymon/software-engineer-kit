@@ -177,6 +177,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 ### 7. `validate` falha ou avisa para destaque sem critério verificado?
 - A. Só aviso (hoje). B. Erro para destaque novo, aviso para o legado. C. Erro para todos.
 - Recomendação: B depois da fase 2.
+- **Decidido em 2026-12-05 (D44): B.** Erro só para destaque novo, aviso para o legado (3.523 sem critério). A data de corte marca os existentes. Depois de religar a tela inicial (33%, D43), uma rodada de classificação leva a meta para pelo menos 66%, registrada como dívida técnica (DT-13). Os mecanismos de frescor e de preços (DT-21) podem disparar a análise do selo das ferramentas, ou um mecanismo próprio roda uma vez por semana, de forma contínua. Escolha entre os dois: a definir no design.
 
 ## Fora do escopo
 
