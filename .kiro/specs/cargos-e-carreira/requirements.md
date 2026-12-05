@@ -1,6 +1,6 @@
 # Cargos e carreira
 
-Estado: ativa desde 2026-12-05, com seis decisões do dono tomadas no mesmo dia (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Nenhum conteúdo foi escrito. Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1).
+Estado: concluída em 2026-12-05 (PRs #155 a #159 e o PR de fechamento). Spec, catálogo de 85 cargos em 11 trilhas, empresas com escada e processo seletivo públicos, roteiro de carreira por trilha e as dez etapas de seleção. Ficam para outras specs: a `jornada_primeiros_passos` (D21, a página da trilha aponta para ela quando existir), o overlay `en` do conteúdo e a revisão das transições de carreira e das etapas por cargo pelo dono, trilha a trilha. Seis decisões do dono tomadas em 2026-12-05 (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1).
 
 ## Contexto
 

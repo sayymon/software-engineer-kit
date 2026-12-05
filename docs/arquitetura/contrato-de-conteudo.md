@@ -10,7 +10,7 @@
 
 ## Entity
 
-Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `categoria`, `caso-de-uso`, `empresa`, `modelo`, `benchmark`, `funcionalidade`, `padrao`, `algoritmo`, `estrutura-de-dados`, `stack`, `guia-pratico`, `certificacao`, `licenca`, `hub`, `demanda`, `jornada`, `competencia`, `tecnica`, `abordagem`, `estrategia`, `requisito`, `skill`, plus the tipos derived from the guide listed under Guide source.
+Every entity has `id`, `tipo` and `nome`. The `tipo` values: `ferramenta`, `categoria`, `caso-de-uso`, `empresa`, `modelo`, `benchmark`, `funcionalidade`, `padrao`, `algoritmo`, `estrutura-de-dados`, `stack`, `guia-pratico`, `certificacao`, `licenca`, `hub`, `demanda`, `jornada`, `competencia`, `cargo`, `etapa_de_selecao`, `tecnica`, `abordagem`, `estrategia`, `requisito`, `skill`, plus the tipos derived from the guide listed under Guide source.
 
 - `id`: lowercase ascii snake_case, regex `^[a-z][a-z0-9]*(_[a-z0-9]+)*$`, unique across all types.
 - `publico`: boolean. Kept as in the source (all `false` in Wave A).
