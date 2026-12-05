@@ -1,4 +1,6 @@
-# PRD: software-engineer-kit
+# PRD: Software Engineering Kit
+
+"Software Engineering Kit" é o nome de exibição (D22, decidido em 2026-12-05). O repositório e os identificadores técnicos mantêm `software-engineer-kit` até a etapa 2 da renomeação.
 
 Este documento define o problema, o objetivo, as métricas e o escopo do kit. A visão de produto e os princípios de experiência ficam em `.kiro/steering/product.md`. Cada entrega detalha seus requisitos em `.kiro/specs/<nome>/`.
 
@@ -12,7 +14,7 @@ A dúvida vale também para os demais envolvidos no ciclo de engenharia. Cada pa
 
 Persona e papel são conceitos diferentes. A persona é quem usa o kit. O papel é a função que a pessoa exerce dentro de uma demanda, e uma mesma pessoa exerce vários papéis ao longo do ciclo.
 
-- **Persona primária:** engenheiro de software.
+- **Persona primária:** engenheiro de software (D1, decidido em 2026-12-05). Pessoas que constroem com IA (vibe coders) vêm depois, como caminho natural até "vibe engineer".
 - **Personas secundárias:** QA, PM, gerente de engenharia, tech lead e demais participantes do ciclo.
 - **Papéis:** definidos em `content/guide/catalogos/papeis.yaml` (chave `papeis`) e compartilhados entre as personas. Os fluxos, o RACI e os ritos apontam para esses papéis, e o kit nunca os duplica.
 
@@ -63,6 +65,8 @@ A métrica primária de utilidade para o mantenedor (lacunas abertas por mês) c
 
 ## Escopo
 
+Entra agora uma tool no servidor MCP que só lê o conteúdo e guia as demandas pelos fluxos (D13, decidido em 2026-12-05). O servidor MCP com escrita, evidências e acompanhamento de projetos continua abaixo, no fora do escopo.
+
 Site visual, navegável, interativo e imersivo, com:
 
 - fluxos de demanda (tarefas, subtarefas, gateways, papéis e ritos);
@@ -80,6 +84,6 @@ Site visual, navegável, interativo e imersivo, com:
 
 ## Fora do escopo por enquanto
 
-- Um módulo pago para equipes, agentes que acompanham projetos, integrações com Jira, MCP e clientes ou marketplaces de IA. Essas capacidades dependem de evidência de uso, definição de permissões, segurança, privacidade, contratos de plataforma e uma entrega futura própria. O conteúdo já nasce estruturado para que agentes possam consumi-lo.
+- Um agente que executa o guia (D13, decidido em 2026-12-05: segue fora, como produto futuro), um módulo pago para equipes, agentes que acompanham projetos, integrações com Jira e clientes ou marketplaces de IA. Essas capacidades dependem de evidência de uso, definição de permissões, segurança, privacidade, contratos de plataforma e uma entrega futura própria. O conteúdo já nasce estruturado para que agentes possam consumi-lo.
 - Contas de usuário, progresso salvo, cobrança, dados privados e backend. O site público continua estático até uma necessidade concreta de colaboração, personalização ou integração justificar esses componentes.
 - Publicidade ou afiliação sem uma política editorial, identificação explícita, critérios de qualidade e métricas que comprovem que a experiência do leitor permanece protegida.

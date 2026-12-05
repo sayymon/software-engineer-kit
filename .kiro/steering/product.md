@@ -2,7 +2,9 @@
 inclusion: always
 ---
 
-# Visão de produto: software-engineer-kit
+# Visão de produto: Software Engineering Kit
+
+Nome de exibição: "Software Engineering Kit" (decidido em 2026-12-05, D2 e D22). A etapa 1 troca só o nome de exibição no conteúdo, no site e na documentação; o repositório (`software-engineer-kit`) e os identificadores técnicos ficam como estão. A renomeação do repositório e da URL é a etapa 2, em spec dedicada.
 
 ## Missão
 
@@ -14,6 +16,7 @@ O kit é mais que um catálogo. Cada página responde a uma pergunta prática ("
 
 Persona e papel são conceitos diferentes. A persona é quem usa o kit. O papel (PM, QA, tech lead e os demais, definidos em `content/guide/catalogos/papeis.yaml`) é a função exercida em uma demanda, e a mesma pessoa exerce vários. O problema, o objetivo e as métricas estão em `docs/produto/prd.md`.
 
+0. **Ordem do público (D1, decidido em 2026-12-05).** Engenheiros de software primeiro. Pessoas que constroem com IA (vibe coders) vêm depois, como caminho natural até "vibe engineer". O ouro do kit é o conteúdo de engenharia: passos, técnicas, fundamentos e ferramentas.
 1. **Primeiro usuário: o mantenedor.** O kit é o guia que ele consulta para trabalhar e continuar relevante como engenheiro de software e de IA. Toda decisão de produto passa primeiro por esta pergunta: isso torna o kit mais útil no trabalho real do mantenedor?
 2. **Engenheiros de software e de IA** em qualquer nível (persona primária), que querem uma referência aberta, comparável e atualizada. Como personas secundárias entram QA, PM, gerentes de engenharia e tech leads.
 3. **Contribuidores**, que ampliam o conteúdo e as traduções por Pull Request.
@@ -54,7 +57,9 @@ Secundários, que mostram alcance:
 ## Fora do escopo por enquanto
 
 - Contas de usuário, progresso salvo e backend. O site é estático até uma necessidade concreta justificar um backend.
-- Um agente que executa o guia e emula projetos, features e bugs para medir a qualidade do kit (gera artefatos e aponta lacunas). É uma entrega posterior planejada. O conteúdo deve ser estruturado para que agentes possam consumi-lo, mas o agente não faz parte das entregas atuais.
+- Um agente que executa o guia e emula projetos, features e bugs para medir a qualidade do kit (gera artefatos e aponta lacunas). Segue fora das entregas atuais, como produto futuro (D13, decidido em 2026-12-05). O conteúdo deve ser estruturado para que agentes possam consumi-lo.
+
+Entra no escopo (D13, decidido em 2026-12-05): uma tool no servidor MCP que só lê o conteúdo e guia as demandas pelos fluxos. Ela não executa o guia, não escreve em projeto de terceiros e não exige conta; o contrato fica na spec `servidor-mcp`.
 
 ## Como o trabalho é organizado
 

@@ -60,7 +60,7 @@ Corrigir os defeitos de interface e de dado que os 13 papéis acharam, cada um c
 ### 7. Lote conteúdo (área `conteudo`)
 - THE texto do guia SHALL citar retorno e condição pelo rótulo, nunca no formato `«id_cru»`. O `validate` SHALL recusar id de nó, retorno ou condição entre aspas angulares no texto. (D05)
 - THE ritos de programa (`rito_pi_planning`, `rito_inspect_adapt`) SHALL ter `acontece_em` só em nós comuns de cadência, não em nó de uma feature ou de um bug. O check `flows` SHALL recusar rito de `nivel: programa` ligado a nó de demanda. (D29)
-- THE subtarefa que avisa o suporte SHALL ter outro papel como responsável, com o suporte como informado. O check `flows` SHALL recusar subtarefa cujo rótulo avisa um papel que é o próprio responsável. (D30)
+- THE aviso de correção SHALL ser dividido em duas subtarefas: o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados (D9, decidido em 2026-12-05; antes: trocar só o responsável da subtarefa). Nenhuma subtarefa SHALL ter como responsável o papel que ela mesma avisa. O check `flows` SHALL recusar subtarefa cujo rótulo avisa um papel que é o próprio responsável. (D30)
 - THE linhas de tabela com o mesmo produto SHALL virar uma só, com um arquivo de preço; a empresa SHALL apontar para a nota de empresa que existe. O check `duplicates` SHALL comparar também `url` normalizada das linhas de tabela. (D24)
 - THE check `estilo` SHALL recusar `` `= this. `` em `content/` e o smoke SHALL procurar `= this.` no HTML gerado. A correção do conteúdo é da `sessao-editorial` (lote 0). (D01)
 - THE smoke SHALL procurar valor de `familia` e id de variação crus nas páginas de padrão, depois do lote 0 da `sessao-editorial`. (D02)

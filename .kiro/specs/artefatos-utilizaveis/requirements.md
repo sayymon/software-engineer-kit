@@ -64,7 +64,7 @@ Hoje o artefato diz o que é, mas não ajuda a fazê-lo. Sete dos 13 papéis da 
   10. `entrega_integrada` (44), a descrição do pull request
 - THE lista SHALL ser conferida com a contagem que inclui os ritos (requisito 7) antes da escrita. Se a ordem dos dois últimos mudar, vale a contagem.
 - THE cada modelo SHALL ser escrito ou revisado pelo agente do papel responsável pelo artefato no RACI e aprovado por uma pessoa antes de sair de rascunho.
-- THE matriz de severidade e os modelos do incidente SHALL usar uma definição única de SEV1 a SEV4. A divergência de SEV2 entre a matriz e o playbook do incidente, apontada pelo SRE, SHALL ser resolvida antes.
+- THE matriz de severidade e os modelos do incidente SHALL usar uma definição única de SEV1 a SEV3, sem SEV4, porque "sem impacto ao cliente" é bug no modelo do kit. A divergência de SEV2 entre a matriz e o playbook do incidente, apontada pelo SRE, SHALL ser resolvida antes. Decidido em 2026-12-05 (D8); antes pedia SEV1 a SEV4.
 - THE estratégia de branch, citada na mesma dor, SHALL ser tratada como técnica (seção do Tech Lead em `lacunas-por-papel`), porque não é um documento que o time preenche. O diagrama já existe no campo `estrategia_de_branch` das demandas.
 
 ### 7. Critério das próximas levas

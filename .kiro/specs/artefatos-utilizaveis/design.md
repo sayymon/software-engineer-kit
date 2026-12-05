@@ -108,7 +108,7 @@ No cartão da subtarefa (cadeia recebe, técnicas, ferramentas, entrega), a saí
 | `registro_da_necessidade` | documento | PRD, documento de visão, termo de abertura | as do nó que o produz |
 | `definition_of_done` | checklist | critérios de aceite, gates de qualidade e segurança, testes, documentação, operação | `tec_criterios_aceitacao`, `tec_piramide_de_testes` |
 | `revisao_dos_prs` | documento | um registro por comentário: gravidade, nível, risco, sugestão; e a validação dos bloqueantes | `tec_revisao_de_pr` |
-| matriz de severidade | tabela | SEV1 a SEV4: impacto, alcance, exemplo, resposta esperada, prazo da primeira comunicação | `tec_matriz_severidade` |
+| matriz de severidade | tabela | SEV1 a SEV3 (D8, decidido em 2026-12-05): impacto, alcance, exemplo, resposta esperada, prazo da primeira comunicação | `tec_matriz_severidade` |
 | `relato_do_bug` | documento | o que aconteceu, o esperado, passos, ambiente, evidência, impacto | `tec_reproducao_minima` |
 | `entrega_integrada` | documento | descrição do pull request: porquê, o que muda, como testar, riscos, reversão | `tec_revisao_de_pr`, `tec_rollback` |
 

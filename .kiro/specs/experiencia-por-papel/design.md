@@ -108,9 +108,17 @@ Relatório: `tools/relatorio-fluxos/index.ts` (o do `npm run relatorio:fluxos`) 
 
 ## 8. Home e porta do iniciante
 
-- A cena de apresentação (montada em `site/src/common/render/layers.ts`, cena `apresentacao`) ganha a pergunta "Qual é o seu papel?" e uma grade de cartões: 12 papéis do time (os 16 de `papeis.yaml` menos stakeholder, times dependentes, gerente de engenharia e RTE, que entram no link "outros papéis" para o índice) e "Estou começando". É HTML estático, funciona sem WebGL e sem JavaScript. O clique só guarda o papel (quando há JS) e navega.
+- Pelo registro de 2026-12-05 a pergunta mora dentro da cena 1, como recomendação do Designer ainda sem aprovação explícita do dono, e a imersão da Home é mantida (D20). A cena de apresentação (montada em `site/src/common/render/layers.ts`, cena `apresentacao`) ganha a pergunta "Qual é o seu papel?" e uma grade de cartões: os papéis do time lidos de `papeis.yaml` (sem constante de total; os papéis sem agente e os de apoio, como stakeholder, times dependentes, gerente de engenharia e RTE, entram no link "outros papéis" para o índice; o DPO só aparece com `porte` média ou grande, D32). A conta original era "12 de 16", que fica como histórico e envelhece com D15 e D24 e "Estou começando". É HTML estático, funciona sem WebGL e sem JavaScript. O clique só guarda o papel (quando há JS) e navega.
 - Página nova `/[locale]/comece/` (`site/src/pages/[locale]/comece.astro`), com os quatro blocos do requisito 8. A demanda sugerida é a menor com Dev: documentação (26 nós, 11 passos de Dev) ou bug, a escolher na tarefa 11 com o dono. O link entra como `/flows/<demanda>/#papel=dev&min=1`.
+- Decidido em 2026-12-05 (D21): a trilha é a jornada `jornada_primeiros_passos`, que aponta para `competencia_fundamentos` no nível `fundamental`. A interface lê o campo `niveis` da competência e monta o checklist por nível, do iniciante ao topo da carreira técnica, sem fixar a quantidade de níveis (a spec de cargos define os nomes acima de avançado).
 - Os itens da trilha de fundamentos saem de `competencia_fundamentos` e ganham links para notas existentes (`configurar_git_github`, `fazer_code_review`, `depuracao_e_correcao_de_bugs` e as de testes em `content/pt-BR/fundamentals/testing/`). O que não tem nota aparece como "ainda sem nota no kit", com link para abrir a issue `lacuna`.
+
+### Contexto e catálogo (D14, D20, D32)
+
+- O filtro lê as variáveis `porte`, `ponto_de_partida`, `jurisdicao` e `estrutura_do_time` dos dados do guia (campo `por_contexto` do gateway, relatado pelo PR #152 da sessão novas-demandas, não verificado por esta sessão). O texto do kit não ganha "se for freelance"; a condição vive nos dados (D4).
+- O seletor de papéis lê os papéis de `papeis.yaml` e a condição por `porte`: o DPO só entra quando `porte` é média ou grande (D32). Nenhum número de papéis fica em constante.
+- No catálogo, o design fica mais limpo, com menus laterais ("referenciado por") e o como fazer em categoria e ferramenta. A chave `software-engineer-kit:papel` e as preferências decidem o que aparece primeiro (D20). Selos de recomendação ficam fora da tela (D18) e o selo de curadoria entra (D16).
+- Histórico: o texto original desta seção mencionava 16 papéis e 12 cartões na Home.
 
 ## 9. Acessibilidade
 

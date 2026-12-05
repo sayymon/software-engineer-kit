@@ -30,7 +30,7 @@
   - [ ] 7.1 Testes vermelhos de D05, D24, D29 e D30 nos checks `flows` e `duplicates`. _Requirements 1, 7_
   - [ ] 7.2 Troca das 320 citações `«id»` pelo rótulo e check que as recusa. _Requirement 7_
   - [ ] 7.3 Ritos de programa fora dos nós de feature e de bug; lacuna de nó de cadência anotada em `lacunas-por-papel` se faltar. _Requirement 7_
-  - [ ] 7.4 Responsável da subtarefa de aviso ao suporte trocado, com o agente de suporte consultado. _Requirement 7_
+  - [ ] 7.4 Dividir em duas subtarefas, conforme D9 (decidido em 2026-12-05): o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. O agente de suporte já foi consultado pela área suporte. Antes: só trocar o responsável da subtarefa. _Requirement 7_
   - [ ] 7.5 Drone numa linha só, empresa ligada, preço único; `duplicates` comparando `url`. _Requirement 7_
 - [ ] 8. Regressão de D01 e D02 no `estilo` e no smoke, depois do lote 0 da `sessao-editorial`. _Requirement 7_
 - [ ] 9. No fim: `defeitos.md` com PR e data em cada linha, pendências em `docs/registros/dividas-tecnicas.md`, `Estado: concluída` e `npm run specs`. _Requirement 1_
