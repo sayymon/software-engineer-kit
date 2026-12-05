@@ -147,6 +147,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: C com o vocabulário negativo de A, e o campo `posicao` com lista fechada, para acrescentar `testar` e `avaliar` depois sem migração. Motivo: atende D28 agora e não depende de licença não verificada.
 
 ### 2. Quais agentes revisam primeiro
+- **Decidido em 2026-12-05 (D39):** opção A, revisão em piloto de 3 categorias. Marca negativa exige critério verificável, igual ao selo positivo (D39).
 - A. Os da tabela do design (um por domínio), em lote piloto de 2 ou 3 categorias.
 - B. Só `seguranca` e `devops`, as áreas de maior risco de recomendar mal.
 - C. Todos de uma vez.

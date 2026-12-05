@@ -19,8 +19,8 @@
 - [x] 2.4 Gerador de páginas-ponte: descartado (D34), o kit ainda não foi divulgado. _Requirement 12_
 - [ ] 2.5 Smoke com base `/` e com base prefixada. _Requirement 10_
 
-### Fase 3: etapa 2, renome do repositório e da URL (bloqueada: espera o domínio do dono)
-- [ ] 3.1 Condição de entrada: domínio reservado, DNS e Pages com domínio personalizado funcionando. _Requirement 9_
+### Fase 3: etapa 2, renome do repositório e da URL (liberada, D37: não espera o domínio)
+- [ ] 3.1 Condição de entrada: etapa 1 e a Fase 2 (parametrização) concluídas; o domínio próprio não é mais condição (D37). _Requirement 9_
 - [x] 3.2 Release com a ponte: descartado (D34).
 - [ ] 3.3 Executar o runbook do design (renome, `git remote set-url`, variáveis, ambiente `github-pages`). _Requirement 13_
 - [ ] 3.4 PR com os identificadores: `package.json`, `package-lock.json`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh`, teste de governança, `$id` e `$ref`. _Requirement 15_
@@ -36,6 +36,6 @@
 | 3 | Nome do repositório na etapa 2 | `software-engineering-kit` ou outro | `software-engineering-kit`, igual ao domínio sugerido |
 | 4 | Ponte | A: repositório novo com o nome antigo; B: release de ponte antes do renome | Decidido em 2026-12-05 (D34): sem ponte, o kit ainda não foi divulgado |
 | 5 | Prazo da ponte | 6 meses, 12 meses, indefinida | Não se aplica (D34) |
-| 6 | Etapa 2 e domínio | Esperar o domínio, ou renomear só o repositório antes | Esperar: o renome do repositório sozinho já quebra a URL do Pages |
+| 6 | Etapa 2 e domínio | Esperar o domínio, ou renomear só o repositório antes | Decidido em 2026-12-05 (D37): renomear por completo agora, sem esperar o domínio, porque o kit não está em uso nem foi divulgado |
 | 7 | Atribuição CC BY 4.0 dos READMEs | Trocar para o nome novo já na etapa 1 | Sim, é texto de exibição |
 | 8 | Registro histórico em `docs/registros/` com o nome antigo | Manter como está | Manter, é histórico |

@@ -48,7 +48,7 @@ Observação: o redirecionamento do GitHub Pages para o domínio personalizado �
 
 Fonte oficial: https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository, consultada em 2026-12-05.
 
-Pré-condições: permissão de admin no repositório; domínio próprio já servindo o site; nenhum PR aberto crítico (os PRs abertos continuam, mas avise).
+Pré-condições: permissão de admin no repositório; domínio próprio não é mais pré-condição (D37); nenhum PR aberto crítico (os PRs abertos continuam, mas avise).
 
 Passos:
 

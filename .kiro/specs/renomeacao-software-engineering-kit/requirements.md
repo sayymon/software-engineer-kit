@@ -51,9 +51,9 @@ Totais aproximados: 19 ocorrências em `.kiro`, 13 em cada espelho de agente, 11
 7. THE `npm run guide:expected` SHALL terminar sem diff.
 8. WHEN o `<title>` de qualquer página for lido THE texto SHALL conter o nome novo, nas duas línguas.
 
-### Etapa 2: repositório e URL (bloqueada pelo domínio)
+### Etapa 2: repositório e URL (liberada em 2026-12-05, D37)
 
-9. WHEN a etapa 2 começar THE dono SHALL ter reservado o domínio e o site SHALL responder nele (condição de entrada, fora do escopo da spec).
+9. THE etapa 2 SHALL poder começar sem o domínio próprio (decisão do dono em 2026-12-05, D37: renomear por completo, porque o kit não está em uso nem foi divulgado). A URL do site passa para o endereço do repositório renomeado, e o domínio próprio entra depois só pela troca de `SITE_BASE` e `SITE_URL`.
 10. THE base e a URL do site SHALL vir de variáveis de repositório do GitHub (`vars.SITE_BASE` e `vars.SITE_URL`) lidas por `pr.yml` e `release.yml`, sem literal no YAML; `site/astro.config.mjs` e `DEFAULT_SITE_URL` SHALL ler a mesma fonte, sem a URL antiga como padrão.
 11. THE `$id` e os `$ref` do esquema SHALL apontar para a URL nova, e um teste SHALL falhar se `$id` divergir de `SITE_URL`.
 12. THE etapa 2 SHALL NOT criar página-ponte no endereço antigo: o kit ainda não foi divulgado e não há links externos a preservar (decisão do dono em 2026-12-05, D34). Se o kit for divulgado antes da etapa 2, esta decisão SHALL ser reaberta.
