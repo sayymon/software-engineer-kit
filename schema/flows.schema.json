@@ -464,8 +464,15 @@
           "description": "Papel que decide neste contexto."
         },
         "aprova": {
-          "$ref": "#/$defs/Id",
-          "description": "RACI A neste contexto, só quando é diferente de quem decide."
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "RACI A nesta condição, só quando é diferente de quem decide. `null` tira a aprovação separada (por exemplo, quando uma pessoa acumula todos os papéis)."
         },
         "apoio": {
           "$ref": "#/$defs/IdLista",

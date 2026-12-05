@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Shared helpers of demanda-troca.spec.ts and ordem-views.spec.ts: the 12 Demandas in the order of `ordem_das_demandas`
+// Shared helpers of demanda-troca.spec.ts and ordem-views.spec.ts: the Demandas in the order of `ordem_das_demandas`
 // (filterable with PLAYWRIGHT_DEMANDS=feature,bug), the Modelo_de_Grafo of the build and the stage selectors.
 import { expect, type Page } from '@playwright/test';
 import { existsSync, readFileSync } from 'node:fs';

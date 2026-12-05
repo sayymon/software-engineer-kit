@@ -432,6 +432,41 @@ tecnicas:
     resultado_esperado: Estimativa acordada e dúvidas registradas.
     status: rascunho
     publico: false
+  - id: tec_estimativa_tres_pontos
+    nome: Estimativa de três pontos
+    descricao: Estima cada item com três valores, otimista, provável e pessimista, e combina os três numa faixa que mostra a incerteza em vez de esconder num número só.
+    quando_usar:
+    - Proposta ou plano em que o prazo e o preço dependem da estimativa
+    - Itens com incerteza diferente entre si
+    quando_evitar:
+    - Trabalho repetitivo com histórico de vazão estável, em que a média basta
+    exemplo: "Integração com o meio de pagamento: 3, 5 e 12 dias. A faixa larga mostra que o risco está na documentação do parceiro, não no código."
+    como_aplicar:
+    - Para cada item, peça o valor otimista, o provável e o pessimista
+    - Combine os três com peso maior no provável, por exemplo (otimista + 4 × provável + pessimista) / 6
+    - Some os itens e apresente a faixa total, não só o valor central
+    - Aponte os itens com a maior distância entre otimista e pessimista
+    resultado_esperado: Estimativa em faixa, com os itens que concentram a incerteza identificados.
+    status: rascunho
+    publico: false
+  - id: tec_estimativa_por_analogia
+    nome: Estimativa por analogia
+    descricao: Estima um trabalho novo comparando com trabalhos parecidos já entregues, ajustando pelo que é diferente.
+    quando_usar:
+    - Há histórico de trabalhos parecidos com o esforço real registrado
+    - Estimativa inicial, antes de quebrar o escopo em detalhe
+    quando_evitar:
+    - Primeiro trabalho do tipo, sem referência comparável
+    - Referência sem o esforço real anotado, só o estimado
+    exemplo: "O portal do cliente anterior levou 9 semanas; este tem metade das telas e uma integração a mais, então começa em 6 semanas."
+    como_aplicar:
+    - Escolha uma ou duas referências parecidas com o esforço real conhecido
+    - Liste o que é maior, menor ou novo em relação à referência
+    - Ajuste o esforço da referência por essas diferenças
+    - Registre a referência usada, para conferir depois da entrega
+    resultado_esperado: Estimativa ancorada em entrega real, com as diferenças que a ajustaram registradas.
+    status: rascunho
+    publico: false
   - id: tec_prompt_engineering
     nome: Prompt engineering
     descricao: Escrever instruções, contexto e exemplos para que o modelo ou o agente produza a saída esperada de forma estável.
