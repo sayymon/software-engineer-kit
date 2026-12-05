@@ -103,6 +103,58 @@ export function checarLigacoes(doc: Doc, ids: Record<string, Set<string>>, broke
   for (const r of list(doc.raias)) demandaDaRaia.set(r.id, r.demanda);
   // Effective demand: the lane's (source of truth) or, failing that, the node's own `demanda`.
   const demandaDe = (dec: Doc): string | undefined => (demandaDaRaia.has(dec.raia) ? demandaDaRaia.get(dec.raia) : dec.demanda);
+  const nivelDe = new Map<string, string>(list(doc.demandas).map((x) => [x.id, x.nivel ?? 'execucao']));
+  const orquestradoras = new Set(
+    list(doc.raias)
+      .filter((r) => r.orquestradora === true)
+      .map((r) => r.id),
+  );
+  // Hierarchy (spec hierarquia-de-demandas): only projeto and programa orquestrate; projeto reaches execution demands,
+  // programa reaches projetos and execution demands. Those two rules alone rule out any cycle. The link enters at the start of
+  // the child's orchestrating lane and `espera` names returns of that lane.
+  const checarOrquestra = (d: Doc, lig: Doc, base: string, destino: string | undefined, alvo: Doc | undefined): void => {
+    const espera = strs(lig.espera);
+    if (lig.tipo !== 'orquestra') {
+      if (lig.espera !== undefined) add('LIGACAO_INCONSISTENTE', `${base}.espera`, `ligação de '${d.id}': \`espera\` só vale em \`tipo: orquestra\``, d.id);
+      return;
+    }
+    const nivelOrigem = nivelDe.get(demandaDe(d) ?? '') ?? 'execucao';
+    if (nivelOrigem !== 'projeto' && nivelOrigem !== 'programa') {
+      add('LIGACAO_INCONSISTENTE', `${base}.tipo`, `ligação de '${d.id}': só demanda de nível projeto ou programa orquestra (esta é '${nivelOrigem}')`, d.id);
+      return;
+    }
+    if (destino !== undefined) {
+      const nivelAlvo = nivelDe.get(destino) ?? 'execucao';
+      const permitidos = nivelOrigem === 'projeto' ? ['execucao'] : ['execucao', 'projeto'];
+      if (!permitidos.includes(nivelAlvo))
+        add(
+          'LIGACAO_INCONSISTENTE',
+          `${base}.demanda_destino`,
+          `ligação de '${d.id}': ${nivelOrigem} não orquestra demanda de nível '${nivelAlvo}' ('${destino}')`,
+          d.id,
+        );
+    }
+    if (alvo === undefined) return;
+    if (alvo.tipo !== 'inicio' || !orquestradoras.has(alvo.raia))
+      add(
+        'LIGACAO_INCONSISTENTE',
+        `${base}.para`,
+        `ligação de '${d.id}': \`orquestra\` entra pelo início da raia orquestradora da filha, não por '${alvo.id}'`,
+        d.id,
+      );
+    if (espera.length === 0) {
+      add('LIGACAO_INCONSISTENTE', `${base}.espera`, `ligação de '${d.id}': \`orquestra\` lista em \`espera\` os retornos da filha que o pai trata`, d.id);
+      return;
+    }
+    const retornos = new Set(
+      list(doc.decisoes)
+        .filter((x) => x.raia === alvo.raia && x.tipo === 'fim' && x.retorno)
+        .map((x) => x.retorno),
+    );
+    espera.forEach((r, k) => {
+      if (!retornos.has(r)) add('LIGACAO_INCONSISTENTE', `${base}.espera[${k}]`, `ligação de '${d.id}': '${r}' não é retorno da raia '${alvo.raia}'`, d.id);
+    });
+  };
   list(doc.decisoes).forEach((d, i) => {
     list(d.ligacoes).forEach((lig, j) => {
       const base = `decisoes[${i}].ligacoes[${j}]`;
@@ -126,6 +178,7 @@ export function checarLigacoes(doc: Doc, ids: Record<string, Set<string>>, broke
           add('LIGACAO_INCONSISTENTE', `${base}.para`, `ligação de '${d.id}': '${alvo}' pertence à demanda '${demandaAlvo}', não a '${destino}'`, d.id);
         }
       }
+      checarOrquestra(d, lig, base, demandaOk ? destino : undefined, alvoDecisao);
     });
   });
 }

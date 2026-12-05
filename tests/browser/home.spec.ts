@@ -63,7 +63,7 @@ test('na cena de fluxos o foco num chip mostra a legenda e o clique abre o fluxo
   await expect(page.locator('[data-cena="fluxos"] .eyebrow')).toHaveText('Software & AI');
   await expect(page.locator('[data-cena="fluxos"] .flow-dica, [data-cena="fluxos"] .cena-acao')).toHaveCount(0);
   await expect(page.locator('[data-cena="fluxos"] .flow-legenda')).toBeHidden();
-  expect(await page.locator('[data-cena="fluxos"] .home-chips a svg').count()).toBe(15);
+  expect(await page.locator('[data-cena="fluxos"] .home-chips a svg').count()).toBe(16);
   const bug = page.locator('[data-demanda="bug"]');
   await bug.hover();
   await expect(bug).toHaveClass(/em-foco/);

@@ -262,6 +262,14 @@
         "type": "string"
       },
       "additionalProperties": {}
+    },
+    "nivel": {
+      "type": "string",
+      "enum": [
+        "execucao",
+        "projeto",
+        "programa"
+      ]
     }
   },
   "required": [

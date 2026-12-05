@@ -36,6 +36,7 @@ export const AREAS_DE_TESTE = {
       'tests/site/flow-api.test.ts',
       'tests/site/mermaid-esm.test.ts',
       'tests/site/fluxos-cena.test.ts',
+      'tests/site/hierarquia.test.ts',
     ],
     browser: [
       'fluxos-cena.spec.ts',

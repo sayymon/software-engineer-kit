@@ -29,6 +29,26 @@
     "biblioteca": {
       "type": "boolean"
     },
+    "nivel": {
+      "type": "string",
+      "enum": [
+        "execucao",
+        "projeto",
+        "programa"
+      ]
+    },
+    "filhas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pais": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "raias": {
       "type": "array",
       "items": {
@@ -946,6 +966,9 @@
     "nome",
     "sigla",
     "biblioteca",
+    "nivel",
+    "filhas",
+    "pais",
     "raias",
     "decisoes",
     "playbooks",

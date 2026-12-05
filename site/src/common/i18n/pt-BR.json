@@ -773,6 +773,7 @@
   "home.flows.cap.proposta": "Vender o serviço: escopo, estimativa com faixa, preço e acordo.",
   "home.flows.cap.apresentacao": "Fazer o público entender e decidir: objetivo, narrativa, ensaio e retorno.",
   "home.flows.cap.mentoria": "Ajudar alguém a chegar a uma meta de carreira: combinado, meta pelo cargo de destino, plano, encontros e balanço.",
+  "home.flows.cap.projeto": "Levar várias entregas a um objetivo com orçamento e prazo: iniciação, plano, marcos e encerramento.",
   "home.view3d": "Ver em 3D",
   "home.chip.jornada": "Jornadas",
   "home.chip.competencia": "Competências",
@@ -1052,5 +1053,9 @@
   "selecao.acesso": "acesso em",
   "empresa.processoSeletivo": "Processo seletivo publicado",
   "empresa.processo": "Processo",
-  "empresa.etapas": "Etapas"
+  "empresa.etapas": "Etapas",
+  "flow.grupo.demandas": "Demandas",
+  "flow.grupo.projetos": "Projeto e programa",
+  "flow.hierarquia.orquestra": "Orquestra",
+  "flow.hierarquia.parte_de": "Pode fazer parte de"
 }

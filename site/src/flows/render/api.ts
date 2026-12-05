@@ -2,6 +2,7 @@
 // Static JSON API of a flow (/api/flows/<id>.json): lanes, nodes, roles, data, rites and questions, read by the flow island.
 import type { Page } from '@lib/kit';
 import { gerarGrafo } from '@lib/flows/graph';
+import { type Hierarquia, hierarquiaDoGuia } from '@lib/flows/hierarquia';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
 import { contexto, isMap } from '@lib/flows/graph/contexto';
@@ -334,6 +335,19 @@ function perguntasDoFluxo(ctx: Ctx, playbooks: unknown): Record<string, Pergunta
   return saida;
 }
 
+const hierarquias = new WeakMap<object, Map<string, Hierarquia>>();
+
+/** Level, children and parents of a demand (spec hierarquia-de-demandas), computed once per guide document. */
+export function hierarquia(ctx: Ctx, demandaId: string): Hierarquia {
+  const doc = ctx.doc() as object;
+  let mapa = hierarquias.get(doc);
+  if (!mapa) {
+    mapa = hierarquiaDoGuia(doc as Record<string, unknown>);
+    hierarquias.set(doc, mapa);
+  }
+  return mapa.get(demandaId) ?? { nivel: 'execucao', filhas: [], pais: [] };
+}
+
 export function flowJson(ctx: Ctx, page: Page): FluxoApi {
   const d = page.entity.data;
   const library = d.biblioteca === true;
@@ -358,6 +372,7 @@ export function flowJson(ctx: Ctx, page: Page): FluxoApi {
     nome: page.nome,
     sigla: typeof d.sigla === 'string' ? d.sigla : null,
     biblioteca: library,
+    ...hierarquia(ctx, page.id),
     raias,
     // Raw guide items: their shape is the contract of schema/flows.schema.json, which the `flows` check validates.
     decisoes: doGuia(d.decisoes),

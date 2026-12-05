@@ -67,6 +67,22 @@ describe('api/flows/feature.json', () => {
     expect(meta.raci).toMatchObject({ R: ['mentorado'], A: ['mentor'] });
   });
 
+  it('carries the hierarchy: a projeto orchestrates execution demands and each of them can be part of it (spec hierarquia-de-demandas)', () => {
+    const projeto = flowJson(ctx, index.byId.get('projeto')!);
+    expect(projeto.nivel).toBe('projeto');
+    expect(projeto.filhas).toEqual(['feature', 'bug', 'chore', 'infraestrutura', 'seguranca', 'teste_qa', 'documentacao', 'migracao']);
+    expect(projeto.pais).toEqual([]);
+    expect(json).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
+    // aciona links (proposta, spike, descontinuacao) are not orchestration.
+    expect(flowJson(ctx, index.byId.get('spike')!).pais).toEqual([]);
+  });
+
+  it('a projeto gate drops the approval for a single person (projeto, start gate)', () => {
+    const g1 = flowJson(ctx, index.byId.get('projeto')!).nos.find((n) => n.id === 'prj_ini_g1')!;
+    expect(g1.raci).toMatchObject({ R: ['pm'], A: ['stakeholder'] });
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { A: [] } });
+  });
+
   it('lists inputs and outputs as references and traces producers and consumers', () => {
     const t1 = json.nos.find((n) => n.id === 'feat_ent_t1')!;
     expect(t1.saidas[0]).toMatchObject({ id: 'registro_da_necessidade', tipo: 'artefato' });

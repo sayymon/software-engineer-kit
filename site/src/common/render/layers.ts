@@ -7,7 +7,7 @@ import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/experience/ecosystem/camadas';
 import { messages } from '../i18n';
-import { chipsDeDemanda, renderArea } from './areas';
+import { listasDeChips, renderArea } from './areas';
 
 /** Sections of a layer: the sub folders that hold entities, in a stable order. */
 export function sectionsOf(ctx: Ctx, layer: SiteLayer): Array<{ dir: string; key: string; pages: Page[] }> {
@@ -157,7 +157,7 @@ export function renderLicenses(ctx: Ctx): Html {
 export function renderHome(ctx: Ctx): Html {
   const t = ctx.t;
   const other = ctx.locale === 'pt-BR' ? 'en' : 'pt-BR';
-  const demandaLinks = chipsDeDemanda(ctx);
+  const demandaLinks = listasDeChips(ctx, 'home-chips');
   // Chips of the scenes (spec home-cenas-e-mapas): the pointer or the focus on a chip draws its icon in particles and shows its
   // caption; the click follows the link. Without JavaScript they are plain links.
   const svg = (d: string): Html =>
@@ -253,7 +253,7 @@ export function renderHome(ctx: Ctx): Html {
     '340vh',
     html`<p class="eyebrow">${t('home.flows.eyebrow')}</p><h2 id="titulo-fluxos">${t('home.flows.title')}</h2><p class="lede">${t(
       'home.flows.lede',
-    )}</p><ul class="home-chips" role="list" aria-label="${t('home.flows.select')}">${demandaLinks}</ul>`,
+    )}</p>${demandaLinks}`,
     legenda,
     html` data-icone-inicial="${ICONE.fluxos as string}" data-cor-inicial="#7aa8ff"`,
   )}${cena(

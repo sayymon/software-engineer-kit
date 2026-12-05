@@ -14,7 +14,7 @@ const rawCount = (list: string) =>
     .map((f) => parse(readFileSync(`${guideDir(`${root}content`)}/${f}`, 'utf8')) as Record<string, unknown>)
     .reduce((n, data) => n + (Array.isArray(data?.[list]) ? (data[list] as unknown[]).length : 0), 0);
 describe('guide flows', () => {
-  it('has the common library plus the 15 demands, in the declared order', () => {
+  it('has the common library plus the 16 demands, in the declared order', () => {
     const d = doc();
     expect(d.demandas.map((x: Doc) => x.id)).toEqual([
       'comum',
@@ -33,6 +33,7 @@ describe('guide flows', () => {
       'proposta',
       'apresentacao',
       'mentoria',
+      'projeto',
     ]);
   });
   it('validates against the vendored JSON Schema and the cross-reference rules', () => {

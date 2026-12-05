@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex, readData } from '@lib/kit';
-import { chipsDeDemanda, renderFluxos } from '../../site/src/common/render/areas';
+import { chipsDeDemanda, listasDeChips, renderFluxos } from '../../site/src/common/render/areas';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
@@ -34,7 +34,13 @@ describe('Fluxos Area scene (Requirement 6)', () => {
 
   it('chips are links to the flows, the same chips of the Home', () => {
     for (const d of demandas) expect(String(chipsDeDemanda(ctx))).toContain(`href="/pt-BR/${d.route}/" data-demanda="${d.id}"`);
-    expect(html).toContain(String(chipsDeDemanda(ctx)));
+    expect(html).toContain(String(listasDeChips(ctx, 'home-chips fluxos-chips')));
+  });
+
+  it('splits the chips into "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4)', () => {
+    expect(html).toContain('<ul class="home-chips fluxos-chips" role="list" aria-label="Demandas">');
+    const grupo = html.slice(html.indexOf('aria-label="Projeto e programa"'));
+    expect(grupo.slice(0, grupo.indexOf('</ul>'))).toContain('data-demanda="projeto"');
   });
 
   it('keeps the three Area groups below the scene', () => {

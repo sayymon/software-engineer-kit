@@ -217,3 +217,7 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 .jornadas-vazia { color: var(--color-muted); }
 /* Note tags read as tags, not footnotes (spec telas-largas, Requirement 4). */
 .entity-head .chips li { font-size: 0.85rem; padding: 0.1rem 0.65rem; }
+/* Hierarchy chips of a demand page (spec hierarquia-de-demandas, P4) */
+.demanda-hierarquia { display: grid; gap: var(--space-1); margin: var(--space-2) 0; }
+.demanda-hierarquia__linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
+.demanda-hierarquia__linha .chips { margin: 0; }

@@ -773,6 +773,7 @@
   "home.flows.cap.proposta": "Sell the service: scope, ranged estimate, price and agreement.",
   "home.flows.cap.apresentacao": "Get an audience to understand and decide: goal, story, rehearsal and follow-up.",
   "home.flows.cap.mentoria": "Help someone reach a career goal: agreement, goal by target job title, plan, meetings and review.",
+  "home.flows.cap.projeto": "Take several deliveries to a goal with budget and deadline: initiation, plan, milestones and closing.",
   "home.view3d": "View in 3D",
   "home.chip.jornada": "Journeys",
   "home.chip.competencia": "Competencies",
@@ -1052,5 +1053,9 @@
   "selecao.acesso": "accessed on",
   "empresa.processoSeletivo": "Published hiring process",
   "empresa.processo": "Process",
-  "empresa.etapas": "Steps"
+  "empresa.etapas": "Steps",
+  "flow.grupo.demandas": "Demands",
+  "flow.grupo.projetos": "Project and program",
+  "flow.hierarquia.orquestra": "Orchestrates",
+  "flow.hierarquia.parte_de": "Can be part of"
 }
