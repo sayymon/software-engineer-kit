@@ -164,6 +164,7 @@ Todas mudam esquema ou comportamento visível, então voltam ao dono uma a uma (
 - Recomendação: B por categoria, depois que o critério for revisado: a marca negativa só aparece com critério, alternativa, fonte e data, o que já cumpre o que o selo positivo ainda não cumpre. Contra: a D18 trata de selos de recomendação e o dono pode preferir esperar tudo.
 
 ### 5. Como a fonte externa entra
+- **Decidido em 2026-12-05 (D42): A agora e B depois.** A fonte externa entra como sinal no relatório de destaques. Depois que a licença e a forma de uso forem verificadas, passa a ser evidência independente dentro de um critério. O anel exibido na tela (C) fica fora do escopo.
 - A. Sinal no relatório. B. Evidência independente. C. Anel exibido.
 - Recomendação: A agora, B depois da licença verificada, C fora do escopo.
 
