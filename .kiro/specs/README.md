@@ -4,10 +4,11 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (3)
+## Ativa (4)
 
 | Spec | Detalhe |
 |---|---|
+| [cargos-e-carreira](cargos-e-carreira/) | desde 2026-12-05, com seis decisões do dono tomadas no mesmo dia (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Nenhum conteúdo foi escrito. Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1). |
 | [novas-demandas](novas-demandas/) | desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde). |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |

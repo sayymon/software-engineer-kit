@@ -100,6 +100,8 @@ Demandas candidatas que o projeto e o programa precisam acionar e hoje não exis
 
 O cargo descreve pessoas e jornadas (destino de `jornada_staff`, por exemplo). Não aparece no RACI.
 
+Em 2026-12-05 o dono levou o cargo para a spec própria `cargos-e-carreira`, com os termos do mercado, níveis, empresas e processo seletivo. A tabela acima vira ponto de partida; lá o cargo é proposto como conteúdo de jornadas, no lugar do `cargos.yaml` da D9.
+
 ## Variáveis de contexto do fluxo (decisão D14 do dono, 2026-12-05)
 
 A primeira versão desta seção propunha uma variável só, `contexto_de_atuacao` (`empresa_de_produto`, `startup`, `consultoria`, `freelance`). Na mesma data, a reunião de planejamento da avaliação por papel (registro `docs/registros/decisoes-do-dono-2026-12-05.md`, na worktree de arquitetura) fechou a D14: as variáveis de contexto do fluxo são `porte`, `ponto_de_partida`, `jurisdicao` e `estrutura_do_time`. A `contexto_de_atuacao` misturava essas dimensões e saiu antes do merge. O dono acrescentou `relacao_com_cliente`, porque nenhuma das quatro diz quem contrata e aprova.
