@@ -125,6 +125,12 @@ export const FluxoApiSchema = z.object({
   sigla: z.string().nullable(),
   /** The common library (`comum`): lanes other demands call, without a diagram of its own. */
   biblioteca: z.boolean(),
+  /** Level in the hierarchy (spec hierarquia-de-demandas): execucao, projeto or programa. */
+  nivel: z.enum(['execucao', 'projeto', 'programa']),
+  /** Demands this one orchestrates (targets of its `orquestra` links), in guide order. */
+  filhas: z.array(z.string()),
+  /** Projetos and programas that can orchestrate this demand. */
+  pais: z.array(z.string()),
   raias: z.array(paraOGuia('Raia')),
   decisoes: z.array(paraOGuia('Decisao')),
   playbooks: z.array(paraOGuia('Playbook')),

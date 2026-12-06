@@ -4,8 +4,9 @@
 import type { Page } from '@lib/kit';
 import { gerarGrafo, textoAcessivel } from '@lib/flows/graph';
 import { type Html, html, juntar } from '../../common/render/html';
-import { type Ctx, label, section, dl, val } from '../../common/render/util';
-import { resumoDasRaias, type DestinoApi } from './api';
+import { type Ctx, anchor, label, section, dl, val } from '../../common/render/util';
+import { gruposDeDemanda } from '../../common/render/areas';
+import { hierarquia, resumoDasRaias, type DestinoApi } from './api';
 import { gerarEstrategiaDeBranch, gerarLinhaDaDemanda } from '@lib/flows/mermaid/vistas';
 
 type Item = Record<string, any>;
@@ -193,6 +194,19 @@ export function demandasDoSeletor(ctx: Ctx): Page[] {
   return pages;
 }
 
+/** Chips "Orquestra" and "Pode fazer parte de" of a demand page (spec hierarquia-de-demandas, P4), each a link to the demand. */
+function chipsDaHierarquia(ctx: Ctx, demandaId: string): Html | null {
+  const h = hierarquia(ctx, demandaId);
+  const linha = (chave: string, ids: string[]): Html | null => {
+    const pages = ids.map((id) => ctx.index.byId.get(id)).filter((p): p is Page => p !== undefined);
+    return pages.length
+      ? html`<div class="demanda-hierarquia__linha"><span class="muted">${ctx.t(chave)}:</span><ul class="chips">${pages.map((p) => html`<li>${anchor(ctx, p)}</li>`)}</ul></div>`
+      : null;
+  };
+  const linhas = [linha('flow.hierarquia.orquestra', h.filhas), linha('flow.hierarquia.parte_de', h.pais)].filter((l): l is Html => l !== null);
+  return linhas.length ? html`<div class="demanda-hierarquia" data-demanda-hierarquia>${linhas}</div>` : null;
+}
+
 /** Island of the Diagrama. Server HTML only: the controls start `hidden` and the island shows them once it runs, so without
  *  JavaScript the page keeps the textual alternative and the playbooks (Requirement 2.10). The initially selected tab follows
  *  `viewInicial`: the orchestration lane when the Demanda has one (the owner asked the flow to always start there), the Visão
@@ -270,7 +284,11 @@ function vistasExtras(ctx: Ctx, demandaId: string): Html {
 
 function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): Html {
   const demandas = demandasDoSeletor(ctx);
-  const opcoes = demandas.map((p) => html`<option value="${ctx.href(p.route)}"${p.id === page.id && html` selected`}>${p.nome}</option>`);
+  const opcao = (p: Page): Html => html`<option value="${ctx.href(p.route)}"${p.id === page.id && html` selected`}>${p.nome}</option>`;
+  // Groups "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4), only when the guide has an orchestrating demand.
+  const grupos = gruposDeDemanda(demandas);
+  const opcoes =
+    grupos.length > 1 ? grupos.map(([g, ps]) => html`<optgroup label="${ctx.t(`flow.grupo.${g}`)}">${ps.map(opcao)}</optgroup>`) : demandas.map(opcao);
   const orquestradora = raias.find((r) => r.orquestradora === true);
   const viewInicial = orquestradora ? `raia:${String(orquestradora.id)}` : 'geral';
   const aba = (view: string, texto: string, n: number, cor?: string): Html => {
@@ -308,7 +326,7 @@ export function renderDemand(ctx: Ctx, page: Page): { html: Html; diagrams: numb
   // The page is the diagram (spec fluxo-de-demanda): the text flow, the lanes table, the playbooks, the roles and the matrix
   // left the page, since the task panel shows each step with its roles and the "Texto" perspective reads the flow as text.
   const diagrama = !library && raias.length > 0 ? ilhaDoDiagrama(ctx, page, raias) : null;
-  const corpo = html`${dl([
+  const corpo = html`${library ? null : chipsDaHierarquia(ctx, page.id)}${dl([
     [label(ctx, 'sigla'), val(ctx, d.sigla)],
     [ctx.t('col.nodes'), html`${decisoes.length}`],
     [ctx.t('col.lanes'), html`${raias.length}`],

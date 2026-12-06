@@ -289,3 +289,6 @@ html body.palco-demanda .entity-body .cards li::before { display: none; }
 @media (min-width: 160rem) {
   .prose ul.lista-longa { columns: 3 16rem; }
 }
+/* Group label of the demand chips: "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4) */
+.chips-grupo { margin: 1rem 0 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c3e6; }
+.chips-grupo + .home-chips, .chips-grupo + .fluxos-chips { margin-top: 0.4rem; }

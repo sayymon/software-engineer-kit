@@ -160,6 +160,7 @@ const ICONE_DEMANDA: Record<string, string> = {
   proposta: 'M6 3h9l4 4v14H6z M15 3v4h4 M9 10h7 M9 13h7 M9 18c1-1.5 2-1.5 3 0s2 1.5 3 0',
   apresentacao: 'M3 4h18 M5 4v10h14V4 M12 14v3 M8 21l4-4 4 4 M8 11l3-3 2 2 3-3',
   mentoria: 'M8 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3 15a5 5 0 0 1 10 0 M17 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z M13.5 21a3.5 3.5 0 0 1 7 0 M12 9l3 1',
+  projeto: 'M3 7h18v13H3z M8 7V4h8v3 M3 12h18 M10 12v2h4v-2',
 };
 const svgIcone = (id: string): Html =>
   html`<svg class="chip-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${ICONE_DEMANDA[id] ?? ICONE_DEMANDA.feature}"/></svg>`;
@@ -168,13 +169,38 @@ const svgIcone = (id: string): Html =>
  * Demand chips of the Home flows scene and of the Fluxos Area scene: a link to each flow with its icon, name and caption.
  * Without JavaScript they are plain links.
  */
-export function chipsDeDemanda(ctx: Ctx): Html {
+export function chipsDeDemanda(ctx: Ctx, demandas: Page[] = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true)): Html {
   const t = ctx.t;
-  const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
   return juntar(
     demandas.map(
       (p) =>
         html`<li><a href="${ctx.href(p.route)}" data-demanda="${p.id}" data-nome="${p.nome}" data-legenda="${t.has(`home.flows.cap.${p.id}`) ? t(`home.flows.cap.${p.id}`) : ''}">${svgIcone(p.id)}<span>${p.nome}</span></a></li>`,
+    ),
+  );
+}
+
+/** Demands split by level: execution demands first, then projetos and programas; empty groups left out. */
+export function gruposDeDemanda(demandas: Page[]): Array<['demandas' | 'projetos', Page[]]> {
+  const orquestra = (p: Page): boolean => p.entity.data.nivel === 'projeto' || p.entity.data.nivel === 'programa';
+  const grupos: Array<['demandas' | 'projetos', Page[]]> = [
+    ['demandas', demandas.filter((p) => !orquestra(p))],
+    ['projetos', demandas.filter(orquestra)],
+  ];
+  return grupos.filter(([, ps]) => ps.length > 0);
+}
+
+/**
+ * Demand chips split into "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4): one list per group, each with its
+ * own accessible name; a single list when the guide has no orchestrating demand.
+ */
+export function listasDeChips(ctx: Ctx, classe: string): Html {
+  const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
+  const grupos = gruposDeDemanda(demandas);
+  if (grupos.length < 2) return html`<ul class="${classe}" role="list" aria-label="${ctx.t('home.flows.select')}">${chipsDeDemanda(ctx, demandas)}</ul>`;
+  return juntar(
+    grupos.map(
+      ([g, ps]) =>
+        html`<p class="chips-grupo">${ctx.t(`flow.grupo.${g}`)}</p><ul class="${classe}" role="list" aria-label="${ctx.t(`flow.grupo.${g}`)}">${chipsDeDemanda(ctx, ps)}</ul>`,
     ),
   );
 }
@@ -186,7 +212,7 @@ export function chipsDeDemanda(ctx: Ctx): Html {
 export function renderFluxos(ctx: Ctx): Html {
   const t = ctx.t;
   const total = areaGroups(ctx, 'flows').reduce((n, g) => n + g.total, 0);
-  return html`<section class="fluxos-cena" data-fluxos-cena aria-labelledby="titulo-fluxos"><div class="fluxos-texto"><p class="eyebrow">${t('areas.eyebrow')}</p><h1 id="titulo-fluxos">${t('nav.area.flows')}</h1><p class="lede">${t('areadesc.flows')} <span class="count" data-area-total="${total}">${t('count.items', { n: total })}</span></p><ul class="home-chips fluxos-chips" role="list" aria-label="${t('home.flows.select')}">${chipsDeDemanda(ctx)}</ul></div><div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div></section>${renderArea(ctx, 'flows', { cabecalho: false })}`;
+  return html`<section class="fluxos-cena" data-fluxos-cena aria-labelledby="titulo-fluxos"><div class="fluxos-texto"><p class="eyebrow">${t('areas.eyebrow')}</p><h1 id="titulo-fluxos">${t('nav.area.flows')}</h1><p class="lede">${t('areadesc.flows')} <span class="count" data-area-total="${total}">${t('count.items', { n: total })}</span></p>${listasDeChips(ctx, 'home-chips fluxos-chips')}</div><div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div></section>${renderArea(ctx, 'flows', { cabecalho: false })}`;
 }
 
 export function renderArea(ctx: Ctx, area: Area, opts: { extra?: Html; inline?: boolean; cabecalho?: boolean } = {}): Html {

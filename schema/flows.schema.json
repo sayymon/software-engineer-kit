@@ -204,6 +204,15 @@
         },
         "estrategia_de_branch": {
           "$ref": "#/$defs/EstrategiaDeBranch"
+        },
+        "nivel": {
+          "enum": [
+            "execucao",
+            "projeto",
+            "programa"
+          ],
+          "default": "execucao",
+          "description": "Nível da demanda na hierarquia: execução (entrega uma coisa), projeto (orquestra demandas de execução) ou programa (orquestra projetos e demandas de execução). Só projeto e programa usam ligação `orquestra`."
         }
       }
     },
@@ -826,7 +835,7 @@
       ]
     },
     "Ligacao": {
-      "description": "aciona: o fluxo de origem dispara o de destino. alimenta: a saída do fluxo de origem gera entrada do outro.",
+      "description": "aciona: o fluxo de origem dispara o de destino. alimenta: a saída do fluxo de origem gera entrada do outro. orquestra: o projeto ou o programa aciona a demanda filha e trata os retornos listados em `espera`.",
       "type": "object",
       "required": [
         "demanda_destino",
@@ -847,9 +856,14 @@
         "tipo": {
           "enum": [
             "aciona",
-            "alimenta"
+            "alimenta",
+            "orquestra"
           ],
           "default": "aciona"
+        },
+        "espera": {
+          "$ref": "#/$defs/IdLista",
+          "description": "Só em `tipo: orquestra`: retornos da orquestradora da filha que o pai trata."
         },
         "rotulo": {
           "type": "string"

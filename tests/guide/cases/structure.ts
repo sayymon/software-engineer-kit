@@ -13,6 +13,13 @@ export const find = (list: D[], pred: (x: D) => boolean): number => {
 };
 export const demandaDaRaia = (doc: D, raiaId: string): string => doc.raias.find((r: D) => r.id === raiaId).demanda;
 export const comLigacao = (doc: D) => find(doc.decisoes, (d) => d.ligacoes?.length);
+/** First `orquestra` link of the real document (spec hierarquia-de-demandas): node index, link index and the node. */
+export const orquestra = (doc: D) => {
+  const i = find(doc.decisoes, (d) => d.ligacoes?.some((l: D) => l.tipo === 'orquestra'));
+  const d = doc.decisoes[i];
+  const j = d.ligacoes.findIndex((l: D) => l.tipo === 'orquestra');
+  return { i, j, d, lig: d.ligacoes[j], base: `decisoes[${i}].ligacoes[${j}]` };
+};
 
 export const cases: Case[] = [
   ['DEMANDA_INCONSISTENTE', (doc) => {
@@ -49,6 +56,39 @@ export const cases: Case[] = [
     const destino = d.ligacoes[0].demanda_destino;
     d.ligacoes[0].para = doc.decisoes[find(doc.decisoes, (x) => demandaDaRaia(doc, x.raia) !== destino)].id;
     return { code: 'LIGACAO_INCONSISTENTE', path: `decisoes[${i}].ligacoes[0].para`, itemId: d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE orquestra de demanda de execução', (doc) => {
+    const o = orquestra(doc);
+    doc.demandas.find((x: D) => x.id === demandaDaRaia(doc, o.d.raia)).nivel = 'execucao';
+    return { code: 'LIGACAO_INCONSISTENTE', path: `${o.base}.tipo`, itemId: o.d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE projeto orquestra projeto', (doc) => {
+    const o = orquestra(doc);
+    doc.demandas.find((x: D) => x.id === o.lig.demanda_destino).nivel = 'projeto';
+    return { code: 'LIGACAO_INCONSISTENTE', path: `${o.base}.demanda_destino`, itemId: o.d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE orquestra fora do início da filha', (doc) => {
+    const o = orquestra(doc);
+    const inicio = doc.decisoes.find((x: D) => x.id === o.lig.para);
+    o.lig.para = doc.decisoes[find(doc.decisoes, (x) => x.raia === inicio.raia && x.tipo === 'fim')].id;
+    return { code: 'LIGACAO_INCONSISTENTE', path: `${o.base}.para`, itemId: o.d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE espera com retorno que a filha não tem', (doc) => {
+    const o = orquestra(doc);
+    o.lig.espera = ['retorno_que_nao_existe'];
+    return { code: 'LIGACAO_INCONSISTENTE', path: `${o.base}.espera[0]`, itemId: o.d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE orquestra sem espera', (doc) => {
+    const o = orquestra(doc);
+    delete o.lig.espera;
+    return { code: 'LIGACAO_INCONSISTENTE', path: `${o.base}.espera`, itemId: o.d.id };
+  }],
+  ['LIGACAO_INCONSISTENTE espera fora de orquestra', (doc) => {
+    const i = find(doc.decisoes, (d) => d.ligacoes?.some((l: D) => l.tipo !== 'orquestra'));
+    const d = doc.decisoes[i];
+    const j = d.ligacoes.findIndex((l: D) => l.tipo !== 'orquestra');
+    d.ligacoes[j].espera = ['qualquer'];
+    return { code: 'LIGACAO_INCONSISTENTE', path: `decisoes[${i}].ligacoes[${j}].espera`, itemId: d.id };
   }],
 ];
 

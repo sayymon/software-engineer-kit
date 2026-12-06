@@ -247,6 +247,13 @@
    "message": "a raia 'feat_orq' não é orquestradora e nenhuma raia a chama",
    "nivel": "erro",
    "path": "raias[19]"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': `orquestra` entra pelo início da raia orquestradora da filha, não por 'feat_orq_s0'",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].para"
   }
  ],
  "ORQUESTRADORA twice": [

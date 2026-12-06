@@ -1,6 +1,6 @@
 # Hierarquia de demandas: demanda, projeto e programa
 
-Estado: aprovada em 2026-12-05 com as decisões do dono (P1 a P5 no design): ligação `orquestra` no nó do pai, programa orquestra projetos e algumas demandas de execução, chips com link no site e entrega junto com a demanda `projeto`. Nenhum código foi escrito. Nasce da tarefa 8 da spec `novas-demandas` (R3C.4) e prepara as demandas orquestradoras `projeto` e `programa` (tarefa 9 de lá).
+Estado: ativa desde 2026-12-05, com as decisões do dono (P1 a P5 no design): ligação `orquestra` no nó do pai, programa orquestra projetos e algumas demandas de execução, chips com link no site e entrega junto com a demanda `projeto`. Nenhum código foi escrito. Nasce da tarefa 8 da spec `novas-demandas` (R3C.4) e prepara as demandas orquestradoras `projeto` e `programa` (tarefa 9 de lá).
 
 ## Contexto
 

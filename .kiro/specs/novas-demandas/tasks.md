@@ -9,6 +9,9 @@
 - [x] 7. Papéis `mentor` e `mentorado` e demanda `mentoria`, no mesmo molde (decisões do dono de 2026-12-05 no design) _(R1, R3.1, R3.2)_
 - [x] 8. Spec de implementação da hierarquia demanda, projeto e programa: spec `.kiro/specs/hierarquia-de-demandas/`, aprovada pelo dono em 2026-12-05; o modelo entra junto com a demanda `projeto` _(R3C.4)_
 - [ ] 9. Demandas `projeto` e `programa` (orquestradoras) e as candidatas aprovadas _(R3C)_
+  - [x] 9.1 `projeto` no modelo da spec `hierarquia-de-demandas` (tarefa 2 de lá): iniciação, planejamento, execução e encerramento; a execução orquestra feature, bug, chore, infraestrutura, segurança, teste e qualidade, documentação e migração; a iniciação aciona proposta e spike e o encerramento aciona descontinuação. Gates aprovados pelo dono em 2026-12-05. A chamada a `formacao_de_time` e a `sustentacao_de_produto` espera essas candidatas existirem
+  - [ ] 9.2 `programa` (tarefa 3 de `hierarquia-de-demandas`)
+  - [ ] 9.3 Candidatas aprovadas
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
 - [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
 - [ ] 12. Fechamento: `relatorio:fluxos` sem lacuna, `npm run guide:expected`, `npm run validate` e `npm test` verdes, spec concluída _(R4.1)_

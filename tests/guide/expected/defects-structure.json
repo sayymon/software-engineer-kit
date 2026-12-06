@@ -35,6 +35,100 @@
    "path": "decisoes[116].ligacoes[0].para"
   }
  ],
+ "LIGACAO_INCONSISTENTE espera com retorno que a filha não tem": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': 'retorno_que_nao_existe' não é retorno da raia 'feat_orq'",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].espera[0]"
+  }
+ ],
+ "LIGACAO_INCONSISTENTE espera fora de orquestra": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "com_mon_t2",
+   "message": "ligação de 'com_mon_t2': `espera` só vale em `tipo: orquestra`",
+   "nivel": "erro",
+   "path": "decisoes[116].ligacoes[0].espera"
+  }
+ ],
+ "LIGACAO_INCONSISTENTE orquestra de demanda de execução": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[1].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[2].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[3].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[4].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[5].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[6].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[7].tipo"
+  }
+ ],
+ "LIGACAO_INCONSISTENTE orquestra fora do início da filha": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': `orquestra` entra pelo início da raia orquestradora da filha, não por 'feat_orq_e1'",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].para"
+  }
+ ],
+ "LIGACAO_INCONSISTENTE orquestra sem espera": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': `orquestra` lista em `espera` os retornos da filha que o pai trata",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].espera"
+  }
+ ],
  "LIGACAO_INCONSISTENTE para a própria demanda": [
   {
    "code": "LIGACAO_INCONSISTENTE",
@@ -49,6 +143,15 @@
    "message": "ligação de 'com_mon_t2': 'inc_orq_s0' pertence à demanda 'incidente', não a 'comum'",
    "nivel": "erro",
    "path": "decisoes[116].ligacoes[0].para"
+  }
+ ],
+ "LIGACAO_INCONSISTENTE projeto orquestra projeto": [
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_exe_t1",
+   "message": "ligação de 'prj_exe_t1': projeto não orquestra demanda de nível 'projeto' ('feature')",
+   "nivel": "erro",
+   "path": "decisoes[751].ligacoes[0].demanda_destino"
   }
  ]
 }
