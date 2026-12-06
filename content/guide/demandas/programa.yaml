@@ -1,0 +1,1381 @@
+# Demanda: Programa. Specs novas-demandas (tarefa 9.2) e hierarquia-de-demandas (tarefa 3). Status rascunho. Gerado a partir do desenho e dos gates aprovados pelo dono em 2026-12-05.
+
+demandas:
+- id: programa
+  nome: Programa
+  sigla: prg
+  publico: false
+  nivel: programa
+  estrategia_de_branch:
+    porque: 'O programa não tem código próprio: cada projeto e demanda que ele aciona segue a sua estratégia de branch. A visão, o plano de cada incremento e o status vivem versionados, e cada incremento
+      fecha uma versão na main.'
+    passos:
+    - acao: commit
+      rotulo: visão
+    - acao: branch
+      ramo: programa/incremento-1
+    - acao: checkout
+      ramo: programa/incremento-1
+    - acao: commit
+      rotulo: plano do incremento
+    - acao: commit
+      rotulo: status do incremento
+    - acao: checkout
+      ramo: main
+    - acao: merge
+      ramo: programa/incremento-1
+      rotulo: incremento cumprido
+    - acao: commit
+      rotulo: balanço
+artefatos:
+- id: visao_do_programa
+  nome: Visão do programa
+  descricao: Objetivo estratégico, benefícios esperados com medida, roadmap por incremento, patrocinador, orçamento e os projetos candidatos
+  exemplo: 'Programa Pagamentos 2027. Benefícios: conversão de pagamento de 82% para 87% e custo de conciliação 40% menor até dezembro. Roadmap: checkout novo no primeiro trimestre, carteira digital no
+    segundo, conciliação automática no terceiro. Patrocinador: vice-presidente de produto.'
+  tipo: documento
+  subtipo: especificacao
+  status: rascunho
+  publico: false
+- id: plano_do_incremento
+  nome: Plano do incremento
+  descricao: Objetivos do incremento, os projetos e demandas que entram nele por prioridade, as dependências entre times e a capacidade de cada time
+  exemplo: 'Incremento 1 (trimestre 1): objetivo, checkout novo para 50% do tráfego. Entram o projeto do checkout e a apresentação do roadmap à diretoria. Dependência: o time de plataforma entrega o gateway
+    até a semana 6. Capacidade: três times, 80% alocados ao programa.'
+  tipo: documento
+  subtipo: plano
+  status: rascunho
+  publico: false
+- id: registro_de_riscos_do_programa
+  nome: Registro de riscos do programa
+  descricao: Riscos que cruzam projetos e times, cada um com dono e tratamento, revistos a cada incremento
+  exemplo: 'Risco: o gateway da plataforma atrasar e travar dois projetos. Dono: RTE. Tratamento: mitigado, com integração pelo ambiente de testes do fornecedor e revisão quinzenal com a plataforma.'
+  tipo: documento
+  subtipo: registro
+  status: rascunho
+  publico: false
+- id: status_do_programa
+  nome: Status do programa
+  descricao: Andamento de cada projeto, objetivos do incremento cumpridos, benefícios medidos até aqui, dependências em aberto e decisões
+  exemplo: 'Incremento 1: checkout novo em 50% do tráfego, conversão de 82% para 84%. Projeto da carteira não iniciado: o caso de negócio não fechou. Decisão: adiantar a conciliação automática para o incremento
+    2.'
+  tipo: documento
+  subtipo: relatorio
+  status: rascunho
+  publico: false
+- id: balanco_do_programa
+  nome: Balanço do programa
+  descricao: Benefícios realizados contra os esperados, custo e prazo reais, lições aprendidas e quem sustenta cada entrega
+  exemplo: 'Conversão chegou a 86,5% (meta: 87%) e o custo de conciliação caiu 45%. Um ano e um mês, 5% acima do orçamento. Lição: validar o caso de negócio dos projetos antes do incremento. Sustentação:
+    times de pagamentos e de finanças.'
+  tipo: documento
+  subtipo: relatorio
+  status: rascunho
+  publico: false
+raias:
+- id: prg_orq
+  nome: 'Orquestração: programa'
+  demanda: programa
+  responsabilidade: Coordenar, em incrementos, um conjunto de projetos e demandas ligados a um objetivo estratégico, até os benefícios aparecerem
+  cor: '#607D8B'
+  orquestradora: true
+  status: rascunho
+  publico: false
+- id: prg_con
+  nome: Concepção do programa
+  demanda: programa
+  responsabilidade: Definir o objetivo estratégico, os benefícios esperados, o roadmap e o patrocínio, e decidir se o programa existe
+  cor: '#332288'
+  status: rascunho
+  publico: false
+- id: prg_pla
+  nome: Planejamento do incremento
+  demanda: programa
+  responsabilidade: Escolher os projetos e demandas do próximo incremento, alinhar as dependências entre times e conferir que cabe na capacidade
+  cor: '#117733'
+  status: rascunho
+  publico: false
+  entradas:
+  - visao_do_programa
+  - estrutura_do_time
+- id: prg_aco
+  nome: Acompanhamento do incremento
+  demanda: programa
+  responsabilidade: Acionar e acompanhar os projetos do incremento, tratar as dependências e os riscos, e medir os objetivos e os benefícios
+  cor: '#CC6677'
+  status: rascunho
+  publico: false
+  entradas:
+  - visao_do_programa
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+- id: prg_enc
+  nome: Encerramento do programa
+  demanda: programa
+  responsabilidade: Comparar os benefícios realizados com os esperados e decidir entre encerrar o programa e abrir outro incremento
+  cor: '#DDAA33'
+  status: rascunho
+  publico: false
+  entradas:
+  - visao_do_programa
+  - status_do_programa
+decisoes:
+- id: prg_orq_s0
+  raia: prg_orq
+  tipo: inicio
+  rotulo: Objetivo estratégico recebido
+  condicao: ''
+  proximo:
+  - para: prg_orq_c1
+    condicao: ''
+  estado: {}
+  playbook: pb_prg_orq_s0
+  status: rascunho
+  publico: false
+- id: prg_orq_c1
+  raia: prg_orq
+  tipo: chamada
+  raia_chamada: prg_con
+  rotulo: Concepção
+  condicao: ''
+  proximo:
+  - para: prg_orq_c2
+    condicao: aprovado
+  - para: prg_orq_e2
+    condicao: nao_vale_a_pena
+  estado: {}
+  playbook: pb_prg_orq_c1
+  status: rascunho
+  publico: false
+- id: prg_orq_c2
+  raia: prg_orq
+  tipo: chamada
+  raia_chamada: prg_pla
+  rotulo: Planejamento do incremento
+  condicao: ''
+  proximo:
+  - para: prg_orq_c3
+    condicao: incremento_planejado
+  - para: prg_orq_c1
+    condicao: rever_visao
+  estado: {}
+  entradas:
+  - visao_do_programa
+  playbook: pb_prg_orq_c2
+  status: rascunho
+  publico: false
+- id: prg_orq_c3
+  raia: prg_orq
+  tipo: chamada
+  raia_chamada: prg_aco
+  rotulo: Acompanhamento do incremento
+  condicao: ''
+  proximo:
+  - para: prg_orq_c4
+    condicao: objetivos_cumpridos
+  - para: prg_orq_c2
+    condicao: replanejar
+  estado: {}
+  entradas:
+  - visao_do_programa
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+  playbook: pb_prg_orq_c3
+  status: rascunho
+  publico: false
+- id: prg_orq_c4
+  raia: prg_orq
+  tipo: chamada
+  raia_chamada: prg_enc
+  rotulo: Encerramento
+  condicao: ''
+  proximo:
+  - para: prg_orq_e1
+    condicao: encerrado
+  - para: prg_orq_c2
+    condicao: novo_incremento
+  estado: {}
+  entradas:
+  - visao_do_programa
+  - status_do_programa
+  playbook: pb_prg_orq_c4
+  status: rascunho
+  publico: false
+- id: prg_orq_e1
+  raia: prg_orq
+  tipo: fim
+  rotulo: Programa encerrado com os benefícios medidos
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: programa_encerrado
+  entradas:
+  - balanco_do_programa
+  playbook: pb_prg_orq_e1
+  status: rascunho
+  publico: false
+- id: prg_orq_e2
+  raia: prg_orq
+  tipo: fim
+  rotulo: Programa não criado, decisão registrada
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: programa_nao_criado
+  entradas:
+  - visao_do_programa
+  playbook: pb_prg_orq_e2
+  status: rascunho
+  publico: false
+- id: prg_con_s0
+  raia: prg_con
+  tipo: inicio
+  rotulo: Conceber o programa
+  condicao: ''
+  proximo:
+  - para: prg_con_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_prg_con_s0
+  status: rascunho
+  publico: false
+- id: prg_con_t1
+  raia: prg_con
+  tipo: tarefa
+  rotulo: Definir o objetivo estratégico e os benefícios
+  condicao: ''
+  proximo:
+  - para: prg_con_t2
+    condicao: ''
+  estado: {}
+  saidas:
+  - visao_do_programa
+  subtarefas:
+  - id: prg_con_t1_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: 'Escrever o caso do programa: objetivo estratégico, benefícios esperados, custo estimado e custo de não fazer'
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    - stakeholder
+    saidas:
+    - visao_do_programa
+    tecnicas:
+    - tecnica: tec_caso_de_negocio
+      uso: recomendada
+      porque: um programa compromete vários times por trimestres; o caso compara benefício, custo e risco antes desse compromisso
+    exemplo: Pagamentos perde 18% das tentativas e a conciliação manual custa seis pessoas; o programa custa três times por um ano e deve se pagar em dezoito meses.
+    status: rascunho
+  - id: prg_con_t1_st2
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Medir cada benefício com um resultado-chave e um prazo
+    papel: pm
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - visao_do_programa
+    saidas:
+    - visao_do_programa
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: benefício sem medida não diz no encerramento se o programa valeu
+    exemplo: 'Resultado-chave 1: conversão de pagamento de 82% para 87% até dezembro. Resultado-chave 2: custo de conciliação 40% menor.'
+    status: rascunho
+  playbook: pb_prg_con_t1
+  status: rascunho
+  publico: false
+- id: prg_con_t2
+  raia: prg_con
+  tipo: tarefa
+  rotulo: Desenhar o roadmap e o patrocínio
+  condicao: ''
+  proximo:
+  - para: prg_con_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - visao_do_programa
+  saidas:
+  - visao_do_programa
+  subtarefas:
+  - id: prg_con_t2_st1
+    categorias_ferramenta:
+    - cf_documentacao_e_diagramas
+    rotulo: Ligar cada benefício às entregas que o movem, para achar os projetos candidatos
+    papel: pm
+    apoio:
+    - arquiteto
+    entradas:
+    - visao_do_programa
+    saidas:
+    - visao_do_programa
+    tecnicas:
+    - tecnica: tec_impact_mapping
+      uso: recomendada
+      porque: o mapa de impacto mostra que projeto move que benefício, e o que não move nenhum fica fora
+    exemplo: 'Conversão: checkout novo e carteira digital. Custo de conciliação: conciliação automática. Relatório novo para a diretoria não move nenhum dos dois e sai.'
+    status: rascunho
+  - id: prg_con_t2_st2
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Ordenar os projetos em incrementos no roadmap e nomear patrocinador e interessados
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    - rte
+    entradas:
+    - visao_do_programa
+    saidas:
+    - visao_do_programa
+    tecnicas:
+    - tecnica: tec_roadmap
+      uso: recomendada
+      porque: o roadmap por incremento mostra a ordem de valor e deixa o detalhe para o planejamento de cada incremento
+    exemplo: 'Trimestre 1: checkout novo. Trimestre 2: carteira digital. Trimestre 3: conciliação automática. Patrocinador: vice-presidente de produto; interessados: finanças, atendimento e plataforma.'
+    status: rascunho
+  playbook: pb_prg_con_t2
+  status: rascunho
+  publico: false
+- id: prg_con_g1
+  raia: prg_con
+  tipo: bifurcacao
+  rotulo: Vale criar o programa?
+  condicao: O caso do programa se sustenta, os benefícios têm medida, o roadmap liga projetos a benefícios e há patrocinador?
+  proximo:
+  - para: prg_con_e1
+    condicao: sim
+  - para: prg_con_e2
+    condicao: não
+  estado: {}
+  entradas:
+  - visao_do_programa
+  papel: gerente_de_engenharia
+  apoio:
+  - pm
+  aprova: stakeholder
+  playbook: pb_prg_con_g1
+  status: rascunho
+  publico: false
+- id: prg_con_e1
+  raia: prg_con
+  tipo: fim
+  rotulo: Programa aprovado
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: aprovado
+  saidas:
+  - visao_do_programa
+  playbook: pb_prg_con_e1
+  status: rascunho
+  publico: false
+- id: prg_con_e2
+  raia: prg_con
+  tipo: fim
+  rotulo: Não vale a pena agora
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: nao_vale_a_pena
+  saidas:
+  - visao_do_programa
+  playbook: pb_prg_con_e2
+  status: rascunho
+  publico: false
+- id: prg_pla_s0
+  raia: prg_pla
+  tipo: inicio
+  rotulo: Planejar o incremento
+  condicao: ''
+  proximo:
+  - para: prg_pla_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_prg_pla_s0
+  status: rascunho
+  publico: false
+- id: prg_pla_t1
+  raia: prg_pla
+  tipo: tarefa
+  rotulo: Escolher o que entra no incremento
+  condicao: ''
+  proximo:
+  - para: prg_pla_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - visao_do_programa
+  saidas:
+  - plano_do_incremento
+  subtarefas:
+  - id: prg_pla_t1_st1
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Definir os objetivos do incremento a partir dos benefícios do programa
+    papel: pm
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - visao_do_programa
+    saidas:
+    - plano_do_incremento
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: objetivos de incremento ligados aos benefícios dizem no fim do trimestre se o programa avançou
+    exemplo: 'Objetivo do incremento 1: checkout novo para 50% do tráfego, com conversão de pelo menos 84% nesse grupo.'
+    status: rascunho
+  - id: prg_pla_t1_st2
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Priorizar os projetos e demandas candidatos pelo custo do atraso sobre o tamanho
+    papel: pm
+    apoio:
+    - rte
+    - stakeholder
+    entradas:
+    - visao_do_programa
+    - plano_do_incremento
+    saidas:
+    - plano_do_incremento
+    tecnicas:
+    - tecnica: tec_wsjf
+      uso: recomendada
+      porque: o WSJF põe primeiro o que perde mais valor esperando, em vez do que tem o patrocinador mais insistente
+    exemplo: 'Checkout novo: custo do atraso 21, tamanho 8, WSJF 2,6. Carteira: 13 sobre 13, WSJF 1. O checkout entra no incremento 1.'
+    status: rascunho
+  playbook: pb_prg_pla_t1
+  status: rascunho
+  publico: false
+- id: prg_pla_t2
+  raia: prg_pla
+  tipo: tarefa
+  rotulo: Alinhar dependências e capacidade dos times
+  condicao: ''
+  proximo:
+  - para: prg_pla_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_do_incremento
+  saidas:
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+  subtarefas:
+  - id: prg_pla_t2_st1
+    categorias_ferramenta:
+    - cf_documentacao_e_diagramas
+    rotulo: Mapear as dependências entre os times e os projetos do incremento
+    papel: rte
+    apoio:
+    - tech_lead
+    - arquiteto
+    entradas:
+    - plano_do_incremento
+    saidas:
+    - plano_do_incremento
+    tecnicas:
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: a dependência entre times é o que mais derruba um incremento; à vista no plano, ela ganha data e dono
+    exemplo: O checkout depende do gateway da plataforma na semana 6; a conciliação depende de uma exportação do time de finanças.
+    status: rascunho
+  - id: prg_pla_t2_st2
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Comparar a carga do incremento com a capacidade de cada time
+    papel: gerente_de_engenharia
+    apoio:
+    - rte
+    - tech_lead
+    entradas:
+    - plano_do_incremento
+    saidas:
+    - plano_do_incremento
+    tecnicas:
+    - tecnica: tec_matriz_de_alocacao
+      uso: recomendada
+      porque: a matriz mostra que time está acima da capacidade antes do incremento começar
+    exemplo: Time de checkout a 95%, plataforma a 110% por causa do gateway, finanças a 40%. A plataforma precisa cortar ou receber ajuda.
+    status: rascunho
+  - id: prg_pla_t2_st3
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Levantar os riscos que cruzam times, com dono e tratamento
+    papel: rte
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - plano_do_incremento
+    saidas:
+    - registro_de_riscos_do_programa
+    tecnicas:
+    - tecnica: tec_roam
+      uso: recomendada
+      porque: cada risco do incremento sai resolvido, assumido, mitigado ou aceito, com dono, em vez de ficar numa lista
+    exemplo: 'Gateway atrasar: mitigado. Pico de vendas no fim do trimestre: resolvido com congelamento na última semana. Saída de pessoa-chave: aceito.'
+    status: rascunho
+  playbook: pb_prg_pla_t2
+  status: rascunho
+  publico: false
+- id: prg_pla_g1
+  raia: prg_pla
+  tipo: bifurcacao
+  rotulo: O incremento cabe na capacidade dos times?
+  condicao: A carga do incremento cabe na capacidade de cada time, com as dependências datadas e os riscos tratados?
+  proximo:
+  - para: prg_pla_e1
+    condicao: sim
+  - para: prg_pla_e2
+    condicao: não, rever a visão
+  estado: {}
+  entradas:
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+  - visao_do_programa
+  - estrutura_do_time
+  papel: rte
+  apoio:
+  - tech_lead
+  aprova: gerente_de_engenharia
+  por_contexto:
+  - quando:
+      todos:
+      - var: estrutura_do_time
+        igual: papeis_acumulados
+    papel: gerente_de_engenharia
+    aprova: stakeholder
+    apoio:
+    - tech_lead
+    exemplo: Sem RTE, o gerente de engenharia confere a capacidade com os tech leads e leva o incremento ao patrocinador, que aprova o corte de escopo quando não cabe.
+  playbook: pb_prg_pla_g1
+  status: rascunho
+  publico: false
+- id: prg_pla_e1
+  raia: prg_pla
+  tipo: fim
+  rotulo: Incremento planejado
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: incremento_planejado
+  saidas:
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+  playbook: pb_prg_pla_e1
+  status: rascunho
+  publico: false
+- id: prg_pla_e2
+  raia: prg_pla
+  tipo: fim
+  rotulo: Não cabe, rever a visão
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: rever_visao
+  saidas:
+  - plano_do_incremento
+  playbook: pb_prg_pla_e2
+  status: rascunho
+  publico: false
+- id: prg_aco_s0
+  raia: prg_aco
+  tipo: inicio
+  rotulo: Acompanhar o incremento
+  condicao: ''
+  proximo:
+  - para: prg_aco_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_prg_aco_s0
+  status: rascunho
+  publico: false
+- id: prg_aco_t1
+  raia: prg_aco
+  tipo: tarefa
+  rotulo: Acionar e acompanhar os projetos do incremento
+  condicao: ''
+  proximo:
+  - para: prg_aco_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_do_incremento
+  - registro_de_riscos_do_programa
+  saidas:
+  - status_do_programa
+  - registro_de_riscos_do_programa
+  ligacoes:
+  - demanda_destino: projeto
+    para: prj_orq_s0
+    condicao: o incremento inclui um projeto
+    tipo: orquestra
+    espera:
+    - projeto_encerrado
+    - projeto_nao_iniciado
+    rotulo: Programa orquestra projeto
+  subtarefas:
+  - id: prg_aco_t1_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Acionar os projetos do incremento, cada um no seu fluxo, e acompanhar o retorno de cada um
+    papel: rte
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - plano_do_incremento
+    saidas:
+    - status_do_programa
+    tecnicas:
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: 'o programa não executa: ele acompanha o retorno dos projetos e as dependências que um projeto tem do outro'
+    exemplo: Projeto do checkout em execução; o projeto da carteira voltou como não iniciado porque o caso de negócio não fechou.
+    status: rascunho
+  - id: prg_aco_t1_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Rever os riscos do programa a cada retorno de projeto
+    papel: rte
+    apoio:
+    - tech_lead
+    entradas:
+    - status_do_programa
+    - registro_de_riscos_do_programa
+    saidas:
+    - registro_de_riscos_do_programa
+    tecnicas:
+    - tecnica: tec_roam
+      uso: recomendada
+      porque: o retorno de um projeto muda os riscos dos outros; a revisão mantém o registro vivo
+    exemplo: 'O gateway saiu na semana 5: risco resolvido. A carteira não iniciada abre capacidade para adiantar a conciliação.'
+    status: rascunho
+  playbook: pb_prg_aco_t1
+  status: rascunho
+  publico: false
+- id: prg_aco_t2
+  raia: prg_aco
+  tipo: tarefa
+  rotulo: Medir o incremento e apresentar o resultado
+  condicao: ''
+  proximo:
+  - para: prg_aco_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - status_do_programa
+  - plano_do_incremento
+  - visao_do_programa
+  saidas:
+  - status_do_programa
+  ligacoes:
+  - demanda_destino: apresentacao
+    para: apr_orq_s0
+    condicao: o resultado do incremento precisa ser apresentado à diretoria ou aos interessados
+    tipo: orquestra
+    espera:
+    - vira_feature
+    - vira_spike
+    - vira_documentacao
+    - encerrada
+    - cancelada
+    rotulo: Programa orquestra apresentação
+  subtarefas:
+  - id: prg_aco_t2_st1
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Comparar os objetivos do incremento e os benefícios medidos com o planejado
+    papel: pm
+    apoio:
+    - rte
+    entradas:
+    - status_do_programa
+    - plano_do_incremento
+    - visao_do_programa
+    saidas:
+    - status_do_programa
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: o incremento cumprido é o que move os benefícios, não o que fechou projetos
+    exemplo: 'Objetivo do incremento 1 cumprido: checkout em 50% do tráfego. Conversão no grupo novo: 84%, a caminho dos 87%.'
+    status: rascunho
+  - id: prg_aco_t2_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Rever com os times o que ajudou e o que atrapalhou o incremento
+    papel: rte
+    apoio:
+    - gerente_de_engenharia
+    - tech_lead
+    entradas:
+    - status_do_programa
+    saidas:
+    - status_do_programa
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: a revisão entre times melhora o próximo incremento, que é onde o programa ganha ou perde ritmo
+    exemplo: 'Ajudou: dependência do gateway com data. Atrapalhou: caso da carteira avaliado tarde. Próximo incremento: validar o caso antes de planejar.'
+    status: rascunho
+  playbook: pb_prg_aco_t2
+  status: rascunho
+  publico: false
+- id: prg_aco_g1
+  raia: prg_aco
+  tipo: bifurcacao
+  rotulo: Os objetivos do incremento foram cumpridos?
+  condicao: O incremento cumpriu os objetivos sem desvio que mude o plano, ou o desvio exige replanejar?
+  proximo:
+  - para: prg_aco_e1
+    condicao: sim
+  - para: prg_aco_e2
+    condicao: não, replanejar
+  estado: {}
+  entradas:
+  - status_do_programa
+  - plano_do_incremento
+  papel: pm
+  apoio:
+  - rte
+  aprova: stakeholder
+  playbook: pb_prg_aco_g1
+  status: rascunho
+  publico: false
+- id: prg_aco_e1
+  raia: prg_aco
+  tipo: fim
+  rotulo: Objetivos do incremento cumpridos
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: objetivos_cumpridos
+  saidas:
+  - status_do_programa
+  playbook: pb_prg_aco_e1
+  status: rascunho
+  publico: false
+- id: prg_aco_e2
+  raia: prg_aco
+  tipo: fim
+  rotulo: Desvio exige replanejar
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: replanejar
+  saidas:
+  - status_do_programa
+  playbook: pb_prg_aco_e2
+  status: rascunho
+  publico: false
+- id: prg_enc_s0
+  raia: prg_enc
+  tipo: inicio
+  rotulo: Decidir o encerramento
+  condicao: ''
+  proximo:
+  - para: prg_enc_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_prg_enc_s0
+  status: rascunho
+  publico: false
+- id: prg_enc_t1
+  raia: prg_enc
+  tipo: tarefa
+  rotulo: Fazer o balanço dos benefícios
+  condicao: ''
+  proximo:
+  - para: prg_enc_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - visao_do_programa
+  - status_do_programa
+  saidas:
+  - balanco_do_programa
+  subtarefas:
+  - id: prg_enc_t1_st1
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Comparar os benefícios realizados, o custo e o prazo com a visão do programa
+    papel: pm
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - visao_do_programa
+    - status_do_programa
+    saidas:
+    - balanco_do_programa
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: os resultados-chave da concepção decidem se o programa já entregou o que prometeu
+    exemplo: 'Conversão em 86,5% (meta: 87%); conciliação 45% mais barata (meta: 40%); um ano e um mês; 5% acima do orçamento.'
+    status: rascunho
+  - id: prg_enc_t1_st2
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Registrar as lições do programa para os próximos
+    papel: gerente_de_engenharia
+    apoio:
+    - rte
+    - pm
+    entradas:
+    - balanco_do_programa
+    saidas:
+    - balanco_do_programa
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: a lição registrada vale para o próximo programa; a que fica na memória dos times se perde
+    exemplo: 'Funcionou: incrementos trimestrais com dependências datadas. Não funcionou: caso da carteira validado tarde.'
+    status: rascunho
+  playbook: pb_prg_enc_t1
+  status: rascunho
+  publico: false
+- id: prg_enc_t2
+  raia: prg_enc
+  tipo: tarefa
+  rotulo: Passar as entregas e comunicar a decisão
+  condicao: ''
+  proximo:
+  - para: prg_enc_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - balanco_do_programa
+  saidas:
+  - balanco_do_programa
+  subtarefas:
+  - id: prg_enc_t2_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Confirmar quem sustenta cada entrega do programa, com runbook e painel
+    papel: tech_lead
+    apoio:
+    - sre
+    entradas:
+    - balanco_do_programa
+    saidas:
+    - balanco_do_programa
+    tecnicas:
+    - tecnica: tec_runbook
+      uso: recomendada
+      porque: sem dono e runbook, o que o programa entregou volta para quem já saiu dele no primeiro incidente
+    exemplo: Pagamentos sustenta o checkout; finanças sustenta a conciliação automática, com runbook de falha da exportação.
+    status: rascunho
+  - id: prg_enc_t2_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Comunicar aos interessados a decisão e o resultado que importa para cada um
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    entradas:
+    - balanco_do_programa
+    saidas:
+    - balanco_do_programa
+    tecnicas:
+    - tecnica: tec_mapa_de_interessados
+      uso: opcional
+      porque: cada interessado mapeado na concepção recebe o resultado e a decisão que o afetam
+    exemplo: 'Diretoria: benefícios e custo. Finanças: conciliação automática em produção. Atendimento: o que mudou no pagamento.'
+    status: rascunho
+  playbook: pb_prg_enc_t2
+  status: rascunho
+  publico: false
+- id: prg_enc_g1
+  raia: prg_enc
+  tipo: bifurcacao
+  rotulo: Encerrar o programa ou abrir outro incremento?
+  condicao: Os benefícios foram realizados ou deixaram de valer o custo, ou ainda vale abrir outro incremento?
+  proximo:
+  - para: prg_enc_e1
+    condicao: encerrar
+  - para: prg_enc_e2
+    condicao: abrir outro incremento
+  estado: {}
+  entradas:
+  - balanco_do_programa
+  - visao_do_programa
+  papel: gerente_de_engenharia
+  apoio:
+  - pm
+  aprova: stakeholder
+  playbook: pb_prg_enc_g1
+  status: rascunho
+  publico: false
+- id: prg_enc_e1
+  raia: prg_enc
+  tipo: fim
+  rotulo: Programa encerrado
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: encerrado
+  saidas:
+  - balanco_do_programa
+  playbook: pb_prg_enc_e1
+  status: rascunho
+  publico: false
+- id: prg_enc_e2
+  raia: prg_enc
+  tipo: fim
+  rotulo: Outro incremento
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: novo_incremento
+  saidas:
+  - balanco_do_programa
+  playbook: pb_prg_enc_e2
+  status: rascunho
+  publico: false
+playbooks:
+- id: pb_prg_orq_s0
+  resumo: Um objetivo estratégico pede mais de um projeto e mais de um time ao longo de vários trimestres. O programa decide se vale, planeja um incremento por vez, aciona os projetos de cada incremento
+    e só encerra quando os benefícios aparecem ou deixam de valer o custo.
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_c1
+  resumo: Definir objetivo, benefícios esperados, roadmap e patrocínio. Se não vale a pena, o programa não existe e a decisão fica registrada.
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_c2
+  resumo: Escolher os projetos do incremento, alinhar dependências e conferir a capacidade dos times. Se não cabe nem cortando, a visão volta para a concepção.
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_c3
+  resumo: Acionar os projetos do incremento, tratar dependências e riscos e medir os objetivos. Desvio que muda o incremento volta para o planejamento.
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_c4
+  resumo: Comparar benefícios realizados com os esperados. Se ainda vale continuar, o programa abre outro incremento; senão, encerra.
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_e1
+  resumo: 'Programa encerrado: o balanço registra os benefícios realizados, o custo, as lições e quem sustenta cada entrega.'
+  status: rascunho
+  publico: false
+- id: pb_prg_orq_e2
+  resumo: 'Programa não criado: a visão registra por que não vale a pena agora e o que mudaria a decisão.'
+  status: rascunho
+  publico: false
+- id: pb_prg_con_s0
+  resumo: Início da raia Concepção do programa. Definir o objetivo estratégico, os benefícios esperados, o roadmap e o patrocínio, e decidir se o programa existe.
+  status: rascunho
+  publico: false
+- id: pb_prg_con_t1
+  exemplo: 'Programa Pagamentos 2027: conversão de 82% para 87% e conciliação 40% mais barata em um ano.'
+  resumo: 'Objetivo: saber por que o programa existe, que benefícios ele traz e como cada um se mede, antes de escolher projetos.'
+  perguntas_chave:
+  - pq_prg_con_t1_1
+  - pq_prg_con_t1_2
+  fazer:
+  - Escreva o custo de não fazer
+  - Meça cada benefício
+  evitar:
+  - Programa que é só um nome para projetos que já existiam
+  - Benefício sem medida nem prazo
+  tecnicas:
+  - tec_caso_de_negocio
+  - tec_okrs
+  status: rascunho
+  publico: false
+- id: pb_prg_con_t2
+  exemplo: Três projetos em três trimestres, cada um ligado a um benefício, com patrocinador definido.
+  resumo: 'Objetivo: saber que projetos movem os benefícios, em que ordem, e quem responde pelo programa.'
+  perguntas_chave:
+  - pq_prg_con_t2_1
+  - pq_prg_con_t2_2
+  fazer:
+  - Ligue cada projeto a um benefício
+  - Detalhe só o próximo incremento
+  evitar:
+  - Roadmap com datas firmes para o ano inteiro
+  - Projeto no programa que não move benefício nenhum
+  tecnicas:
+  - tec_impact_mapping
+  - tec_roadmap
+  status: rascunho
+  publico: false
+- id: pb_prg_con_g1
+  exemplo: A carteira digital não tinha benefício medido; o patrocinador aceitou o programa com dois projetos e deixou a carteira como candidata para um incremento futuro.
+  resumo: 'Caso de pé, benefícios medidos e patrocinador com nome: o programa nasce. Sem isso, os projetos seguem soltos e a decisão fica registrada.'
+  status: rascunho
+  publico: false
+- id: pb_prg_con_e1
+  resumo: 'Retorno «aprovado»: a visão segue para o planejamento do primeiro incremento.'
+  status: rascunho
+  publico: false
+- id: pb_prg_con_e2
+  resumo: 'Retorno «não vale a pena»: a visão registra o motivo e o que mudaria a decisão.'
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_s0
+  resumo: Início da raia Planejamento do incremento. Escolher os projetos e demandas do próximo incremento, alinhar as dependências entre times e conferir que cabe na capacidade.
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_t1
+  exemplo: Incremento 1 com o projeto do checkout e a apresentação do roadmap, priorizados por WSJF.
+  resumo: 'Objetivo: fechar o que o incremento entrega e por que essa ordem, antes de olhar a capacidade.'
+  perguntas_chave:
+  - pq_prg_pla_t1_1
+  - pq_prg_pla_t1_2
+  fazer:
+  - Ligue cada objetivo do incremento a um benefício
+  - Priorize pelo custo do atraso
+  evitar:
+  - Incremento com todos os projetos ao mesmo tempo
+  - Objetivo de incremento que é uma lista de tarefas
+  tecnicas:
+  - tec_okrs
+  - tec_wsjf
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_t2
+  exemplo: Plataforma a 110% e o gateway como risco mitigado; o incremento só fecha depois de ajustar a carga.
+  resumo: 'Objetivo: saber se os times dão conta do incremento, com as dependências e os riscos tratados.'
+  perguntas_chave:
+  - pq_prg_pla_t2_1
+  - pq_prg_pla_t2_2
+  - pq_prg_pla_t2_3
+  fazer:
+  - Planeje com os times que vão fazer
+  - Dê data e dono a cada dependência
+  evitar:
+  - Plano que ignora a capacidade da plataforma
+  - Dependência combinada só no corredor
+  tecnicas:
+  - tec_analise_de_dependencias
+  - tec_matriz_de_alocacao
+  - tec_roam
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_g1
+  exemplo: A plataforma estava a 110%; o gerente aprovou o incremento depois de mover a conciliação para o incremento seguinte e emprestar uma pessoa do time de finanças.
+  resumo: Incremento que cabe na capacidade segue para o acompanhamento; incremento que não cabe nem cortando volta para a concepção rever a visão.
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_e1
+  resumo: 'Retorno «incremento planejado»: plano e riscos seguem para o acompanhamento.'
+  status: rascunho
+  publico: false
+- id: pb_prg_pla_e2
+  resumo: 'Retorno «rever visão»: o plano registra quanto passa da capacidade e o que precisaria mudar no roadmap.'
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_s0
+  resumo: Início da raia Acompanhamento do incremento. Acionar e acompanhar os projetos do incremento, tratar as dependências e os riscos, e medir os objetivos e os benefícios.
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_t1
+  exemplo: Checkout em execução, carteira não iniciada; o gateway saiu antes e o risco foi resolvido.
+  resumo: 'Objetivo: fazer os projetos do incremento andarem e saber, pelo retorno de cada um, como está o programa.'
+  perguntas_chave:
+  - pq_prg_aco_t1_1
+  - pq_prg_aco_t1_2
+  fazer:
+  - Leia o retorno de cada projeto
+  - Revise os riscos a cada retorno
+  evitar:
+  - Programa que microgerencia as tarefas dos projetos
+  - Status do programa como soma de percentuais
+  tecnicas:
+  - tec_analise_de_dependencias
+  - tec_roam
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_t2
+  exemplo: Objetivo cumprido, conversão em 84%; a diretoria vê o resultado numa apresentação.
+  resumo: 'Objetivo: saber se o incremento cumpriu os objetivos, se os benefícios estão aparecendo e mostrar isso a quem patrocina.'
+  perguntas_chave:
+  - pq_prg_aco_t2_1
+  - pq_prg_aco_t2_2
+  fazer:
+  - Meça pelos benefícios, não pelos projetos fechados
+  - Apresente o resultado ao patrocinador
+  evitar:
+  - Declarar sucesso porque os projetos entregaram
+  - Revisão do incremento sem os times
+  tecnicas:
+  - tec_okrs
+  - tec_retrospectiva
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_g1
+  exemplo: O checkout cumpriu o objetivo, mas a carteira não iniciou; o patrocinador aceitou fechar o incremento e levar a decisão sobre a carteira para o encerramento.
+  resumo: Objetivos cumpridos levam ao encerramento, que decide entre encerrar e abrir outro incremento; desvio que muda o plano volta para o planejamento.
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_e1
+  resumo: 'Retorno «objetivos cumpridos»: o status leva os benefícios medidos ao encerramento.'
+  status: rascunho
+  publico: false
+- id: pb_prg_aco_e2
+  resumo: 'Retorno «replanejar»: o status registra o desvio e a causa.'
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_s0
+  resumo: Início da raia Encerramento do programa. Comparar os benefícios realizados com os esperados e decidir entre encerrar o programa e abrir outro incremento.
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_t1
+  exemplo: Conversão quase na meta, conciliação acima da meta, 5% acima do orçamento.
+  resumo: 'Objetivo: dizer com evidência se o programa entregou os benefícios e quanto custou.'
+  perguntas_chave:
+  - pq_prg_enc_t1_1
+  - pq_prg_enc_t1_2
+  fazer:
+  - Compare com os benefícios da visão
+  - Registre o que repetir e o que mudar
+  evitar:
+  - Encerrar porque o ano acabou
+  - Balanço que lista projetos em vez de benefícios
+  tecnicas:
+  - tec_okrs
+  - tec_retrospectiva
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_t2
+  exemplo: Pagamentos e finanças assumem as entregas; diretoria recebe benefícios e custo.
+  resumo: 'Objetivo: deixar cada entrega com dono e todos os interessados sabendo se o programa encerra ou continua.'
+  perguntas_chave:
+  - pq_prg_enc_t2_1
+  - pq_prg_enc_t2_2
+  fazer:
+  - Tenha dono para cada entrega antes de encerrar
+  - Comunique a decisão, não só o resultado
+  evitar:
+  - Programa que acaba sem dono para o que entregou
+  - Programa que continua por inércia
+  tecnicas:
+  - tec_runbook
+  - tec_mapa_de_interessados
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_g1
+  exemplo: Faltava meio ponto de conversão; o patrocinador preferiu encerrar o programa e deixar a otimização como uma feature do time de pagamentos.
+  resumo: Benefícios realizados, ou que não valem mais o custo, encerram o programa; benefício que ainda vale perseguir abre outro incremento.
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_e1
+  resumo: 'Retorno «encerrado»: o balanço registra os benefícios, as lições e a sustentação.'
+  status: rascunho
+  publico: false
+- id: pb_prg_enc_e2
+  resumo: 'Retorno «novo incremento»: o balanço registra o benefício que falta e o que entra no próximo incremento.'
+  status: rascunho
+  publico: false
+celulas:
+- demanda: programa
+  requisito: funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: programa
+  requisito: nao_funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: programa
+  requisito: restricao
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: programa
+  requisito: probabilistico_ia
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+perguntas:
+- id: pq_prg_con_t1_1
+  responde_com:
+  - tec_caso_de_negocio
+  registra_em:
+  - visao_do_programa
+  texto: Que objetivo estratégico o programa serve, e que benefícios mostram que deu certo?
+  depende_de:
+  - prg_con_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_con_t1_2
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - visao_do_programa
+  texto: Como cada benefício se mede, e até quando?
+  depende_de:
+  - prg_con_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_con_t2_1
+  responde_com:
+  - tec_impact_mapping
+  registra_em:
+  - visao_do_programa
+  texto: Que entregas movem cada benefício, e o que fica fora por não mover nenhum?
+  depende_de:
+  - prg_con_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_con_t2_2
+  responde_com:
+  - tec_roadmap
+  registra_em:
+  - visao_do_programa
+  texto: Em que ordem os projetos entram, e quem patrocina e acompanha?
+  depende_de:
+  - prg_con_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_pla_t1_1
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - plano_do_incremento
+  texto: Que objetivos este incremento persegue, e que benefício cada um move?
+  depende_de:
+  - prg_pla_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_pla_t1_2
+  responde_com:
+  - tec_wsjf
+  registra_em:
+  - plano_do_incremento
+  texto: Que projetos e demandas entram primeiro, pelo custo do atraso sobre o tamanho?
+  depende_de:
+  - prg_pla_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_pla_t2_1
+  responde_com:
+  - tec_analise_de_dependencias
+  registra_em:
+  - plano_do_incremento
+  texto: Que dependências entre times o incremento tem, e com que data e dono?
+  depende_de:
+  - prg_pla_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_pla_t2_2
+  responde_com:
+  - tec_matriz_de_alocacao
+  registra_em:
+  - plano_do_incremento
+  texto: Algum time está acima da capacidade com este incremento?
+  depende_de:
+  - prg_pla_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_pla_t2_3
+  responde_com:
+  - tec_roam
+  registra_em:
+  - registro_de_riscos_do_programa
+  texto: Que riscos cruzam os times, e como cada um foi tratado?
+  depende_de:
+  - prg_pla_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_aco_t1_1
+  responde_com:
+  - tec_analise_de_dependencias
+  registra_em:
+  - status_do_programa
+  texto: O que cada projeto devolveu, e que dependência isso libera ou trava?
+  depende_de:
+  - prg_aco_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_aco_t1_2
+  responde_com:
+  - tec_roam
+  registra_em:
+  - registro_de_riscos_do_programa
+  texto: Que riscos do programa mudaram com esse retorno?
+  depende_de:
+  - prg_aco_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_aco_t2_1
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - status_do_programa
+  texto: O incremento cumpriu os objetivos, e os benefícios estão aparecendo?
+  depende_de:
+  - prg_aco_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_aco_t2_2
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - status_do_programa
+  texto: O que o próximo incremento deve repetir, e o que deve mudar?
+  depende_de:
+  - prg_aco_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_enc_t1_1
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - balanco_do_programa
+  texto: Os benefícios realizados cumpriram a visão, a que custo e em que prazo?
+  depende_de:
+  - prg_enc_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_enc_t1_2
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - balanco_do_programa
+  texto: O que o próximo programa deve repetir, e o que deve mudar?
+  depende_de:
+  - prg_enc_t1
+  status: rascunho
+  publico: false
+- id: pq_prg_enc_t2_1
+  responde_com:
+  - tec_runbook
+  registra_em:
+  - balanco_do_programa
+  texto: Quem sustenta cada entrega, com que runbook?
+  depende_de:
+  - prg_enc_t2
+  status: rascunho
+  publico: false
+- id: pq_prg_enc_t2_2
+  responde_com:
+  - tec_mapa_de_interessados
+  registra_em:
+  - balanco_do_programa
+  texto: Quem precisa saber da decisão, e o que importa para cada um?
+  depende_de:
+  - prg_enc_t2
+  status: rascunho
+  publico: false
