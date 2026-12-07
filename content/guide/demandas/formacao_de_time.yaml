@@ -401,6 +401,7 @@ decisoes:
   - id: ftm_com_t1_st1
     categorias_ferramenta:
     - cf_rastreio_de_tarefas
+    - cf_recrutamento_e_selecao
     rotulo: Decidir quem vem de times atuais e o que precisa de contratação
     papel: gerente_de_engenharia
     apoio:
