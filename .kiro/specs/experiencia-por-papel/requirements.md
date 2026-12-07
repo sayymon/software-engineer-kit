@@ -158,6 +158,11 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 ### 13. Comece por aqui
 - THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
 
+### 15. Cor por papel, visão em texto e RACI na decisão (pedidos do dono em 2026-12-07)
+- WHEN há mais de um papel selecionado, THE nó SHALL ter um selo por papel que participa, com a cor do papel e a letra, sem sigla, até três e depois `+n`. O nome fica na legenda, na dica e no texto para leitor de tela.
+- THE perspectiva em texto SHALL receber as mesmas marcas e ser legível sobre o fundo da página.
+- THE modal de decisão SHALL mostrar o RACI abaixo das perguntas-chave.
+
 ### 14. Seleção por vários papéis, cargo ou área (proposta do dono, aprovada em 2026-12-07)
 - THE preferências SHALL poder guardar mais de um papel, um cargo ou uma área inteira (trilha de cargos, como dados, IA ou segurança), e a lente SHALL usar a união dos papéis da seleção.
 - THE seleção guardada SHALL ser uma lista de papéis. Cargo e área são atalhos que marcam os papéis, e a pessoa ajusta. O cargo marca os papéis que declara; a área marca os papéis presentes em pelo menos metade dos seus cargos.

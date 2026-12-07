@@ -8,11 +8,12 @@ test('a lente marca os nós do papel, explica na legenda e "Ver tudo" desliga', 
   await page.goto('/pt-BR/flows/bug/#papel=dev');
   await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
   await expect(page.locator('.flow-lente__status')).toContainText('Vendo como Dev');
-  await expect(page.locator('.flow-lente__legenda')).toContainText('você faz');
+  await expect(page.locator('.flow-lente__legenda:not(.flow-lente__cores)')).toContainText('você faz');
   await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toBeVisible();
   await expect(page.locator('[data-flow-stage] .flow-selo').first()).toBeVisible();
   await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toHaveAttribute('aria-label', /você faz$/);
   await expect(page).toHaveURL(/papel=dev/);
+  await expect(page.locator('[data-flow-stage] + .flow-lente + .flow-legend')).toBeVisible();
   await page.getByRole('button', { name: 'Ver tudo' }).click();
   await expect(page.locator('.flow-lente')).toBeHidden();
   await expect(page.locator('[data-flow-stage] .flow-selo')).toHaveCount(0);
@@ -32,4 +33,18 @@ test('o papel guardado vale sem URL, muda pela caixa de preferências e segue na
   await page.locator('[data-flow-select]').selectOption({ label: 'Incidente' });
   await expect(page).toHaveURL(/incidente\/.*papel=dev,qa/);
   await expect(page.locator('.flow-lente__status')).toContainText('Dev, QA');
+});
+
+test('dois papéis têm um selo de cada cor, na legenda e na visão em texto', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/#papel=dev,qa');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('[data-flow-stage] .flow-selo[data-papel="dev"]').first()).toBeVisible();
+  await expect(page.locator('[data-flow-stage] .flow-selo[data-papel="qa"]').first()).toBeVisible();
+  await expect(page.locator('.flow-lente__cores li')).toHaveCount(2);
+  await page.goto('about:blank');
+  await page.goto('/pt-BR/flows/bug/#persp=texto&papel=dev,qa');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('.flow-texto .flow-selos-texto').first()).toBeVisible();
+  const fundo = await page.locator('[data-flow-stage]').evaluate((e) => [getComputedStyle(e).backgroundColor, getComputedStyle(e).color]);
+  expect(fundo[0]).not.toBe('rgb(238, 241, 247)');
 });
