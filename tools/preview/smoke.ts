@@ -138,9 +138,10 @@ function probes(index: SiteIndex): Probe[] {
   const licenseGuide = index.byId.get('guia_de_escolha_de_licenca');
   if (licenseGuide)
     list.push({ kind: 'license decision guide', route: licenseGuide.route, expect: ['Não é aconselhamento jurídico', 'data-tipo="abordagem"'] });
+  // The new branch shows on the call's edge by the label of the end it returns (spec correcoes-da-avaliacao, D04), not by its id.
   for (const [gid, mark] of [
-    ['criar_site', 'site_3d_webgl'],
-    ['configurar_git_github', 'ssh_identidades_por_remoto'],
+    ['criar_site', 'Stack de site 3D com WebGL e three.js'],
+    ['configurar_git_github', 'SSH com identidades selecionadas pela URL do remoto'],
   ] as const) {
     const g = index.byId.get(gid);
     if (g) list.push({ kind: `guide ${gid} new branch`, route: g.route, expect: ['data-island="mermaid"', mark] });
