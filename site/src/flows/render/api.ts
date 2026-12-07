@@ -218,8 +218,14 @@ function dadosDoFluxo(
     };
     const art = artefatos.get(id);
     if (r.tipo === 'artefato' && art) {
-      if (typeof art.tipo === 'string') dado.tipoArtefato = art.tipo;
-      if (typeof art.subtipo === 'string') dado.subtipo = art.subtipo;
+      if (typeof art.tipo === 'string') {
+        dado.tipoArtefato = art.tipo;
+        if (ctx.t?.has(`v.artefato_tipo.${art.tipo}`)) dado.rotuloTipoArtefato = ctx.t(`v.artefato_tipo.${art.tipo}`);
+      }
+      if (typeof art.subtipo === 'string') {
+        dado.subtipo = art.subtipo;
+        if (ctx.t?.has(`v.subtipo.${art.subtipo}`)) dado.rotuloSubtipo = ctx.t(`v.subtipo.${art.subtipo}`);
+      }
     }
     dados[id] = dado;
   }

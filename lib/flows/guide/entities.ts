@@ -5,7 +5,7 @@
 // (`guia_ids`) get no entity: their id stays an alias of the kit note.
 import { dirname, join } from 'node:path';
 import { ARQUIVO_COMUM, ARQUIVO_RAIAS_COMUNS, ARQUIVO_RITOS, PASTA_CATALOGOS, PASTA_DEMANDAS, type GuideFile } from './load';
-import { SUBTIPOS, TIPOS, TIPOS_LEGADOS } from './taxonomia';
+import { ROTULOS_TIPO, SUBTIPOS, TIPOS, TIPOS_LEGADOS } from './taxonomia';
 
 type Obj = Record<string, any>;
 export type KitRef = { id: string; tipo: string; data: Obj };
@@ -331,7 +331,7 @@ export function deriveGuideEntities(files: GuideFile[], kit: KitRef[], contentRo
       case 'fonte-guia':
         return String(i.titulo);
       default:
-        return p.tipo === 'tipo-de-artefato' ? `Tipo de artefato: ${String(i.tipo)}` : String(i.id);
+        return p.tipo === 'tipo-de-artefato' ? `Tipo de artefato: ${ROTULOS_TIPO[String(i.tipo)] ?? String(i.tipo)}` : String(i.id);
     }
   };
   for (const p of plan) {
