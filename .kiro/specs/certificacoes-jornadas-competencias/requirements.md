@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: pausada em 2026-12-01: nenhuma tarefa começou.
+Estado: rascunho, planejada: vai acontecer (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: nenhuma tarefa começou.
 
 ## Introduction
 
