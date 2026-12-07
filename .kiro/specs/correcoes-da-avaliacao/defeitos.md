@@ -62,6 +62,9 @@ Build da `main` em `904e588e`, mesmo método (Chromium do Playwright em 1400x900
 | D17 | mudou: no Catálogo só o botão "Filtros" fica fixo; "Som" não aparece fixo | conferir o "Filtros" no lote interface comum |
 | D27 | encolheu: os selos saíram da tela (#167, D18 de `recomendacao-e-selos`); fica a repetição entre faixas de preço | reduzido à repetição entre faixas, segue esperando `precos-revisao-dos-mecanismos` |
 | D29 | igual: `rito_pi_planning` em `[feat_orq_c6, com_set_t3]` e `rito_inspect_adapt` em `[com_mon_g2, bug_pre_t1]` | apontar para a demanda `programa`: PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2` |
+| D06 | corrigido em #193 (2026-12-07): órbita como padrão, "Modo acessibilidade" nas preferências e `prefers-reduced-motion` deixam o menu estático | decisão do dono: manter a órbita com controle para parar |
+| D07 | corrigido em #195 (2026-12-07): o item da área atual aparece com `aria-current`, parado e destacado | decisão do dono: mostrar o item |
+| D03, D04, D08, D22, D23 | corrigidos em #187, #188 e #191 (2026-12-07) | lote fluxos fechado |
 | Demais | iguais aos da tabela acima | sem mudança |
 
 ## Encaminhados a outras specs
