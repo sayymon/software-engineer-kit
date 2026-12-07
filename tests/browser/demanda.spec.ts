@@ -186,6 +186,7 @@ test('papel, artefato e tipo de artefato mostram rótulos, não valores crus (D2
   await expect(page.locator('h1')).toHaveText('Tipo de artefato: Ação');
   await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_documento/');
   await expect(fato('Subtipos').locator('li')).toContainText(['Especificação', 'Plano', 'Análise ou mapeamento']);
+});
 
 // Spec correcoes-da-avaliacao, D22: the mutation testing Subtarefa suggested the tools of the category (Jest, JUnit 5, pytest).
 // The tool linked to the technique comes first now.
