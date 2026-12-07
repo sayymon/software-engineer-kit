@@ -70,7 +70,17 @@ describe('api/flows/feature.json', () => {
   it('carries the hierarchy: a projeto orchestrates execution demands and each of them can be part of it (spec hierarquia-de-demandas)', () => {
     const projeto = flowJson(ctx, index.byId.get('projeto')!);
     expect(projeto.nivel).toBe('projeto');
-    expect(projeto.filhas).toEqual(['feature', 'bug', 'chore', 'infraestrutura', 'seguranca', 'teste_qa', 'documentacao', 'migracao']);
+    expect(projeto.filhas).toEqual([
+      'feature',
+      'bug',
+      'chore',
+      'infraestrutura',
+      'seguranca',
+      'teste_qa',
+      'documentacao',
+      'migracao',
+      'sustentacao_de_produto',
+    ]);
     expect(projeto.pais).toEqual(['programa']);
     expect(json).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
     // aciona links (proposta, spike, descontinuacao) are not orchestration.
@@ -93,6 +103,14 @@ describe('api/flows/feature.json', () => {
     const g1 = flowJson(ctx, index.byId.get('programa')!).nos.find((n) => n.id === 'prg_pla_g1')!;
     expect(g1.raci).toMatchObject({ R: ['rte', 'tech_lead'], A: ['gerente_de_engenharia'] });
     expect(g1.porContexto?.[0]).toMatchObject({ decide: 'gerente_de_engenharia', raci: { A: ['stakeholder'] } });
+  });
+
+  it('sustentacao_de_produto is part of a projeto and only triggers (aciona) its peers', () => {
+    const sus = flowJson(ctx, index.byId.get('sustentacao_de_produto')!);
+    expect(sus).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
+    const g1 = sus.nos.find((n) => n.id === 'sus_rev_g1')!;
+    expect(g1.raci).toMatchObject({ A: ['stakeholder'] });
+    expect(g1.porContexto?.[0]).toMatchObject({ raci: { A: [] } });
   });
 
   it('lists inputs and outputs as references and traces producers and consumers', () => {

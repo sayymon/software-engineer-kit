@@ -27,7 +27,7 @@ flowchart TD
   home --> catal["Catálogo"]
   home --> busca["Busca offline"]
 
-  fluxos --> pdem["Página de demanda (17 demandas)"]
+  fluxos --> pdem["Página de demanda (18 demandas)"]
   pdem --> vis["View: visão geral"]
   pdem --> vraia["View: uma raia"]
   pdem --> vcomp["View: fluxo completo"]
@@ -88,7 +88,7 @@ flowchart LR
 
 | Elemento | Comportamento |
 |---|---|
-| Seletor de demanda | 17 demandas na ordem de `ordem_das_demandas`, em dois grupos: "Demandas" e "Projeto e programa". Atualiza a URL |
+| Seletor de demanda | 18 demandas na ordem de `ordem_das_demandas`, em dois grupos: "Demandas" e "Projeto e programa". Atualiza a URL |
 | Abas de View | `visao`, uma aba por raia na ordem do guia, `completo`. A aba da raia usa a cor da raia |
 | Diagrama | Desenhado no navegador a partir do Modelo de Grafo. Arrasta, amplia e responde ao teclado. Cada nó tem `data-id` |
 | Alternadores | "Raias" (agrupamentos na View completa) e "Subtarefas" (inclui as condicionais) |
