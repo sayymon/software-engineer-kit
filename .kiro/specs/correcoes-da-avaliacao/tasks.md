@@ -2,17 +2,17 @@
 
 ## Tasks
 
-- [ ] 1. Revisar `defeitos.md` com o dono: severidade, D18, D21 e D28 (parciais) mantidos ou fechados, e a ordem dos lotes. _Requirement 1_
+- [x] 1. Revisar `defeitos.md` com o dono: severidade, D18, D21 e D28 (parciais) mantidos ou fechados, e a ordem dos lotes. _Requirement 1_: reconferido e decidido em 2026-12-07 (seção "Reconferência" do `defeitos.md`). Ordem: 3 (fluxos), 2 (interface comum), 5 (busca), 7 (conteúdo), 8 (com o lote 0 da `sessao-editorial` feito aqui), 6 (i18n) e 4 (catálogo, que espera os preços). Os parciais D18, D21 e D28 seguem abertos; D11 fechado; D27 reduzido à repetição entre faixas de preço.
 - [ ] 2. Lote interface comum (área `common`, mais `experience` para a Home).
   - [ ] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_
   - [ ] 2.2 Menu com movimento que para ou com botão de pausa; item atual visível. _Requirement 2_
   - [ ] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_
 - [ ] 3. Lote fluxos (área `flows`).
   - [ ] 3.1 Testes vermelhos de D03, D04, D08, D22 e D23. _Requirements 1, 3_
-  - [ ] 3.2 Rótulos legíveis nas arestas e nos nós dos diagramas de fluxo e de guia, com `data-id` preservado. _Requirement 3_
-  - [ ] 3.3 Piso de zoom medido nos três fluxos maiores e aplicado. _Requirement 3_
+  - [x] 3.2 Rótulos legíveis nas arestas e nos nós dos diagramas de fluxo e de guia, com `data-id` preservado. _Requirement 3_: `comRotulosLegiveis` em `lib/flows/graph/rotulos.ts`, aplicada na ilha, na API e nos guias (`visoesDoGuia(fm, false, true)`); o grafo publicado mantém os ids e a paridade com o gerador antigo. Medido em 2026-12-07: 0 ids nas arestas de feature, bug, incidente e programa (eram 52 no feature).
+  - [x] 3.3 Piso de zoom medido nos três fluxos maiores e aplicado. _Requirement 3_: a View abre ajustada à largura com piso de 62,5% (rótulo de 16 px fica em 10 px); antes, 25% a 41% em 1400 px e 25% em 390 px. "Ajustar" segue mostrando o desenho inteiro.
   - [ ] 3.4 Campo de ligação técnica e ferramenta decidido com o Arquiteto; painel mostra a ferramenta da técnica antes da categoria. _Requirement 3_
-  - [ ] 3.5 Rótulo de i18n para os enums mostrados em papel, artefato e painel. _Requirement 3_
+  - [x] 3.5 Rótulo de i18n para os enums mostrados em papel, artefato e painel. _Requirement 3_: chaves `v.<campo>.<valor>` nos dois idiomas, lidas pelo renderizador de fatos; o painel recebe `rotuloTipoArtefato` e `rotuloSubtipo` da API; título do tipo de artefato pelo rótulo. Medido em 2026-12-07: 0 valores crus nas páginas de papel, artefato e tipo de artefato (eram 66).
 - [ ] 4. Lote catálogo (área `catalog`).
   - [ ] 4.1 Testes vermelhos de D19, D20, D25, D26, D27 e D28. _Requirements 1, 4_
   - [ ] 4.2 Um total no Catálogo e uma taxonomia entre barra lateral e faceta. _Requirement 4_
@@ -29,10 +29,10 @@
 - [ ] 7. Lote conteúdo (área `conteudo`, com casos do check `flows` na área `flows`).
   - [ ] 7.1 Testes vermelhos de D05, D24, D29 e D30 nos checks `flows` e `duplicates`. _Requirements 1, 7_
   - [ ] 7.2 Troca das 320 citações `«id»` pelo rótulo e check que as recusa. _Requirement 7_
-  - [ ] 7.3 Ritos de programa fora dos nós de feature e de bug; lacuna de nó de cadência anotada em `lacunas-por-papel` se faltar. _Requirement 7_
+  - [ ] 7.3 Ritos de programa fora dos nós de feature e de bug, nos nós da demanda `programa` (PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2`). _Requirement 7_
   - [ ] 7.4 Dividir em duas subtarefas, conforme D9 (decidido em 2026-12-05): o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. O agente de suporte já foi consultado pela área suporte. Antes: só trocar o responsável da subtarefa. _Requirement 7_
   - [ ] 7.5 Drone numa linha só, empresa ligada, preço único; `duplicates` comparando `url`. _Requirement 7_
-- [ ] 8. Regressão de D01 e D02 no `estilo` e no smoke, depois do lote 0 da `sessao-editorial`. _Requirement 7_
+- [ ] 8. Lote 0 da `sessao-editorial` feito aqui (decisão de 2026-12-07) e regressão de D01 e D02 no `estilo` e no smoke. _Requirement 7_
 - [ ] 9. No fim: `defeitos.md` com PR e data em cada linha, pendências em `docs/registros/dividas-tecnicas.md`, `Estado: concluída` e `npm run specs`. _Requirement 1_
 
 Os lotes 2 a 7 são independentes entre si. O 4.4 espera `precos-revisao-dos-mecanismos`. O 8 espera o lote 0 da `sessao-editorial`. O 3.4 mexe no contrato de conteúdo e passa pelo Arquiteto antes do código.

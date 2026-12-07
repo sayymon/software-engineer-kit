@@ -84,7 +84,9 @@ function dados(
     ponto.setAttribute('aria-hidden', 'true');
     botao.prepend(ponto);
     linha.appendChild(botao);
-    const detalhe = [ctx.t(`flow.modal.${r.tipo}`), d?.tipoArtefato, d?.subtipo].filter((x): x is string => !!x).join(' · ');
+    const detalhe = [ctx.t(`flow.modal.${r.tipo}`), d?.rotuloTipoArtefato ?? d?.tipoArtefato, d?.rotuloSubtipo ?? d?.subtipo]
+      .filter((x): x is string => !!x)
+      .join(' · ');
     linha.append(' ', el(doc, 'span', 'muted', `(${detalhe})`));
     if (avisarSemProdutor && d?.semProdutor) {
       const aviso = el(doc, 'span', 'flow-modal__aviso', ctx.t('flow.modal.sem_produtor'));

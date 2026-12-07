@@ -72,8 +72,15 @@ export function val(ctx: Ctx, value: unknown, key = ''): Html {
     const n = value.toLocaleString(ctx.locale === 'en' ? 'en-US' : 'pt-BR', { maximumFractionDigits: 6 });
     return MONEY.has(key) ? html`US$ ${n}` : html`${n}`;
   }
-  if (typeof value === 'string') return inline(ctx, value);
+  // An enum value shows its label (spec correcoes-da-avaliacao, D23): `v.<field>.<value>` in the i18n files.
+  if (typeof value === 'string') return key && ctx.t.has(`v.${key}.${value}`) ? html`${ctx.t(`v.${key}.${value}`)}` : inline(ctx, value);
   if (Array.isArray(value)) {
+    // The subtipos of an artifact tipo are `{ id, rotulo }`: the label is enough (D23).
+    if (key === 'subtipos')
+      return html`<ul>${value.map((v) => {
+        const id = String((v as Record<string, unknown>).id ?? '');
+        return html`<li>${ctx.t.has(`v.subtipo.${id}`) ? ctx.t(`v.subtipo.${id}`) : String((v as Record<string, unknown>).rotulo ?? id)}</li>`;
+      })}</ul>`;
     const items = value.map((v) => val(ctx, v, key)).filter((i) => !vazio(i));
     if (items.length === 0) return html``;
     return html`<ul>${items.map((i) => html`<li>${i}</li>`)}</ul>`;

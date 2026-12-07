@@ -104,6 +104,31 @@ export const TIPOS = [
 ] as const;
 export const TIPOS_LEGADOS = ['dado', 'decisao', 'card', 'comunicacao', 'configuracao'] as const;
 
+/** Display label of each tipo, for the name of its page (spec correcoes-da-avaliacao, D23). */
+export const ROTULOS_TIPO: Record<string, string> = {
+  documento: 'Documento',
+  diagrama: 'Diagrama',
+  teste: 'Teste',
+  ambiente: 'Ambiente',
+  acao: 'Ação',
+  evidencia: 'Evidência',
+  sinal: 'Sinal',
+  dashboard: 'Dashboard',
+  codigo: 'Código',
+  commit: 'Commit',
+  pull_request: 'Pull request',
+  adr: 'ADR',
+  biblioteca: 'Biblioteca',
+  agente: 'Agente',
+  skill: 'Skill',
+  script: 'Script',
+  dado: 'Dado',
+  decisao: 'Decisão',
+  card: 'Card',
+  comunicacao: 'Comunicação',
+  configuracao: 'Configuração',
+};
+
 /** Display label of a subtipo. Free text (old documents) comes back unchanged. */
 export function rotuloSubtipo(tipo: unknown, subtipo: unknown): string {
   const s = String(subtipo ?? '');

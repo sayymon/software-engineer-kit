@@ -19,8 +19,7 @@ const CAMPOS: Record<string, Campos> = {
   celula: { facts: ['perguntas_chave'], rels: [] },
   artefato: { facts: ['artefato_tipo', 'subtipo', 'exemplo'], rels: ['relacoes'] },
   variavel: { facts: ['variavel_tipo', 'exemplo', 'inicial'], rels: ['relacoes'] },
-  // `atuacao_de_agente` is not a raw fact: the role page shows it as a readable label.
-  papel: { facts: ['exemplo', 'responsabilidades'], rels: ['relacoes'] },
+  papel: { facts: ['atuacao_de_agente', 'exemplo', 'responsabilidades'], rels: ['relacoes'] },
   rito: { facts: ['nivel', 'ordem', 'cadencia', 'duracao', 'objetivo', 'premissas', 'comportamentos_esperados', 'evitar', 'exemplo'], rels: ['relacoes'] },
   'tipo-de-artefato': { facts: ['artefato_tipo', 'legado', 'subtipos'], rels: ['relacoes'] },
   'categoria-ferramenta': { facts: ['custo', 'beneficio', 'dependencia_fornecedor'], rels: ['relacoes'] },

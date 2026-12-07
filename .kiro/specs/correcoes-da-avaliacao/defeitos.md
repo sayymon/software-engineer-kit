@@ -46,6 +46,24 @@ Lista única dos defeitos e inconsistências levantados pelos 13 papéis em `doc
 | D29 | Ritos de programa presos a nós de uma feature e de um bug | `content/guide/ritos.yaml` | Ler `acontece_em` | Ritos de programa ligados à cadência, não a um nó de uma demanda | `rito_pi_planning` em `[feat_orq_c6, com_set_t3]` (o mesmo do Sprint Planning); `rito_inspect_adapt` em `[com_mon_g2, bug_pre_t1]` | média | RTE | confirmado na fonte |
 | D30 | "Avisar quem reportou e o suporte" com o suporte como responsável | `content/guide/demandas/bug.yaml`, `bug_ent_t6_st2` | Abrir o painel de `bug_ent_t6` | Responsável que avisa o suporte (Tech Lead ou Dev), com o suporte informado | `papel: suporte` na subtarefa que avisa o suporte; o checklist do playbook ("Avise o reporter e o suporte") e a pergunta de saída repetem | média | Suporte | confirmado na fonte |
 
+## Reconferência de 2026-12-07
+
+Build da `main` em `904e588e`, mesmo método (Chromium do Playwright em 1400x900, `grep` no `site/dist/` e no conteúdo). Decisões do dono no mesmo dia, na revisão da tarefa 1.
+
+| Id | Situação em 2026-12-07 | Decisão |
+|---|---|---|
+| D01, D02 | iguais: `= this.` em 244 páginas; família crua em 76 padrões e `arq-` em 18 | o lote 0 da `sessao-editorial` passa a ser feito aqui, antes da regressão (tarefa 8) |
+| D03 | igual: 52 ids crus nas arestas do fluxo de feature | lote fluxos |
+| D05 | pior: 524 citações `«id»` (eram 320), com as demandas criadas depois | lote conteúdo |
+| D06, D07 | iguais: `orbitar` com repetição infinita; item atual com largura 0 | lote interface comum |
+| D08 | igual: o fluxo de feature abre em 25% | lote fluxos |
+| D09, D10 | iguais: `xyzzyqwe` traz 53 resultados; `RACI` traz "Raciocínio" primeiro e `gate`, gateways | lote busca |
+| D11 | resolvido sem PR desta spec: as páginas de área saíram do topo; `RACI` e `gate` abrem com notas de conteúdo | fechado em 2026-12-07 |
+| D17 | mudou: no Catálogo só o botão "Filtros" fica fixo; "Som" não aparece fixo | conferir o "Filtros" no lote interface comum |
+| D27 | encolheu: os selos saíram da tela (#167, D18 de `recomendacao-e-selos`); fica a repetição entre faixas de preço | reduzido à repetição entre faixas, segue esperando `precos-revisao-dos-mecanismos` |
+| D29 | igual: `rito_pi_planning` em `[feat_orq_c6, com_set_t3]` e `rito_inspect_adapt` em `[com_mon_g2, bug_pre_t1]` | apontar para a demanda `programa`: PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2` |
+| Demais | iguais aos da tabela acima | sem mudança |
+
 ## Encaminhados a outras specs
 
 Aparecem na avaliação, mas a correção é de outra spec. Esta spec só registra a dependência.

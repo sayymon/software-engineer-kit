@@ -46,7 +46,6 @@ function porDemanda(ctx: Ctx, papel: string): PorDemanda[] {
 export function corpoDoPapel(ctx: Ctx, page: Page, campos: Campos): Html {
   const d = page.entity.data;
   const papel = idDoGuiaDoPapel(page.id);
-  const agente = String(d.atuacao_de_agente ?? '');
   const demandas = porDemanda(ctx, papel);
   const com = demandas.filter((x) => x.passos.length);
   const sem = demandas.filter((x) => !x.passos.length);
@@ -58,7 +57,7 @@ export function corpoDoPapel(ctx: Ctx, page: Page, campos: Campos): Html {
     `${ctx.href(x.pagina.route)}#${passo ? `no=${passo}&` : ''}papel=${papel}${passo ? '' : '&vista=passos'}`;
   const item = (x: PorDemanda, p: Passo): Html =>
     html`<li><a href="${link(x, p.id)}">${p.rotulo}</a> <span class="muted">${ctx.t(p.decide ? 'flow.passos.decide' : `flow.lente.${p.letra}`)}</span></li>`;
-  return html`${agente && html`<p class="badge">${ctx.t(`papel.agente.${agente}`)}</p>`}${facts(ctx, d, campos.facts)}<section class="papel-passos"><h2 id="meus-passos">${ctx.t(
+  return html`${facts(ctx, d, campos.facts)}<section class="papel-passos"><h2 id="meus-passos">${ctx.t(
     'papel.passos',
   )}</h2>${com.length === 0 && html`<p>${ctx.t('papel.sem_passos')}</p>`}${juntar(
     com.map(
