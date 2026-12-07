@@ -16,6 +16,7 @@ import FlowIsland from '../flows/components/FlowIsland.astro';
 import CatalogIsland from '../catalog/components/CatalogIsland.astro';
 import JourneysIsland from '../journeys/components/JourneysIsland.astro';
 import SomAmbiente from '../common/components/SomAmbiente.astro';
+import Preferencias from '../common/components/Preferencias.astro';
 import { makeT } from '../common/i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -115,6 +116,7 @@ const palco = nota
     {palco === 'fluxos' && <FluxosPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
+    {!immersive && <Preferencias locale={locale} auto={home} />}
     <SomAmbiente locale={locale} />
   </body>
 </html>
