@@ -46,3 +46,26 @@ test('rotas antigas ainda resolvem', async ({ page }) => {
   await expect(page.locator('h1')).toContainText(/certif/i);
   expect(erros).toEqual([]);
 });
+
+// Spec correcoes-da-avaliacao, D07: on an Area home its own item was hidden (width 0). The owner chose to show it, marked as
+// the current page and still, while the other two Areas orbit.
+for (const [rota, area] of [
+  ['/pt-BR/catalog/', 'catalog'],
+  ['/pt-BR/flows/', 'flows'],
+  ['/pt-BR/journeys/', 'journeys'],
+] as const) {
+  test(`o item da área atual aparece marcado e parado: ${area} (D07)`, async ({ page }) => {
+    await page.goto(rota);
+    const item = page.locator(`.palco-topo .site-nav li[data-satelite="${area}"]`);
+    await expect(item).toBeVisible();
+    expect((await item.boundingBox())?.width ?? 0).toBeGreaterThan(0);
+    await expect(item.locator('a')).toHaveAttribute('aria-current', 'page');
+    expect(await item.evaluate((li) => getComputedStyle(li).animationName)).toBe('none');
+    expect(
+      await page
+        .locator('.palco-topo .site-nav li:not([data-satelite="' + area + '"])')
+        .first()
+        .evaluate((li) => getComputedStyle(li).animationName),
+    ).toBe('orbitar');
+  });
+}
