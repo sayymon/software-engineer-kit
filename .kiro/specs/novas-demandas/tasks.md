@@ -12,6 +12,9 @@
   - [x] 9.1 `projeto` no modelo da spec `hierarquia-de-demandas` (tarefa 2 de lá): iniciação, planejamento, execução e encerramento; a execução orquestra feature, bug, chore, infraestrutura, segurança, teste e qualidade, documentação e migração; a iniciação aciona proposta e spike e o encerramento aciona descontinuação. Gates aprovados pelo dono em 2026-12-05. A chamada a `formacao_de_time` e a `sustentacao_de_produto` espera essas candidatas existirem
   - [x] 9.2 `programa` (tarefa 3 de `hierarquia-de-demandas`), com os gates aprovados pelo dono em 2026-12-05 e a variação `papeis_acumulados` no gate de capacidade; orquestra `projeto` e `apresentacao`. Faltam as ligações com `formacao_de_time` e `criacao_de_unidade`, que entram quando essas demandas existirem
   - [ ] 9.3 Candidatas aprovadas
+    - [x] 9.3.1 `sustentacao_de_produto`, com os gates aprovados pelo dono em 2026-12-07 e a variação `uma_pessoa`; o encerramento do `projeto` a orquestra, e ela aciona `incidente`, `bug`, `feature`, `divida_tecnica`, `projeto` e `descontinuacao`
+    - [ ] 9.3.2 `formacao_de_time`
+    - [ ] 9.3.3 `criacao_de_unidade`
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
 - [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
 - [ ] 12. Fechamento: `relatorio:fluxos` sem lacuna, `npm run guide:expected`, `npm run validate` e `npm test` verdes, spec concluída _(R4.1)_

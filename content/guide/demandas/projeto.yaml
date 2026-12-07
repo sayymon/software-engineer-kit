@@ -918,6 +918,15 @@ decisoes:
   saidas:
   - balanco_do_projeto
   ligacoes:
+  - demanda_destino: sustentacao_de_produto
+    para: sus_orq_s0
+    condicao: o projeto entregou um produto que precisa de operação contínua
+    tipo: orquestra
+    espera:
+    - passagem_pendente
+    - vira_projeto
+    - produto_descontinuado
+    rotulo: Projeto orquestra sustentação de produto
   - demanda_destino: descontinuacao
     para: dsc_orq_s0
     condicao: o projeto substituiu uma funcionalidade ou um sistema que deve ser desligado
