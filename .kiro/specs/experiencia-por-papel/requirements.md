@@ -55,6 +55,7 @@ Nada disso pede conta, backend ou dado pessoal. O papel vive na URL e, se o nave
 ### 3. Lente de papel no fluxo da demanda
 - WHEN um papel está escolhido na página da demanda, THE diagrama SHALL destacar os nós em que o papel é R ou A e esmaecer os demais. Nó em que o papel só é C ou I SHALL ter marca própria, diferente de R e A e de "fora do papel".
 - THE destaque SHALL usar forma e texto além da cor: uma letra (R, A) junto ao nó e um nome acessível que diz "você faz" ou "você aprova".
+- WHEN a lente está ativa, THE legenda do diagrama SHALL explicar cada marca por extenso: R é "você faz", A é "você aprova", a marca de consultado ou informado e o nó esmaecido, que não é com a pessoa. (Pedido do dono em 2026-12-07.)
 - THE abas de raia SHALL mostrar quantos passos do papel cada raia tem. THE resumo da raia (Faz, Aprova, Consulta) SHALL marcar o papel escolhido.
 - THE página SHALL ganhar a vista "Meus passos": uma lista ordenada (`<ol>`) das tarefas do papel, agrupada por raia na ordem em que a orquestração chama as raias e, dentro da raia, pela ordem do nó no grafo. Cada item SHALL trazer a raia, o passo, a letra, a condição quando houver (`quando`), o que recebe e o que entrega, e dois botões: abrir o painel do passo e mostrar no diagrama.
 - THE vista "Meus passos" SHALL listar também as decisões cujo `papel` é o escolhido, como "Você decide", na posição em que acontecem.
@@ -156,6 +157,12 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 
 ### 13. Comece por aqui
 - THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
+
+### 14. Seleção por vários papéis, cargo ou área (proposta do dono, aprovada em 2026-12-07)
+- THE preferências SHALL poder guardar mais de um papel, um cargo ou uma área inteira (trilha de cargos, como dados, IA ou segurança), e a lente SHALL usar a união dos papéis da seleção.
+- THE seleção guardada SHALL ser uma lista de papéis. Cargo e área são atalhos que marcam os papéis, e a pessoa ajusta. O cargo marca os papéis que declara; a área marca os papéis presentes em pelo menos metade dos seus cargos.
+- THE URL SHALL continuar reproduzindo a mesma visão, com `papel=` e os ids separados por vírgula (premissa do agente).
+- Já pronto: `lib/flows/papel.ts` recebe um conjunto de papéis.
 
 ## Fora do escopo
 

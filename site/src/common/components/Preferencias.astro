@@ -1,6 +1,7 @@
 ---
 // SPDX-License-Identifier: MIT
 // Preferences dialog (spec experiencia-por-papel, Requirement 12). Opened by the gear and, once, by itself on the Home.
+import { idDoGuiaDoPapel } from '@lib/flows/papel';
 import { ctxFor } from '../kit';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -16,7 +17,7 @@ const papeis = ctx.index.ofTipo('papel').sort((a, b) => a.nome.localeCompare(b.n
   <label for="prefs-papel">{t('prefs.papel')}</label>
   <select id="prefs-papel">
     <option value="">{t('prefs.papel.todos')}</option>
-    {papeis.map((p) => <option value={p.id.replace(/_papel$/, '')} data-href={ctx.href(p.route)}>{p.nome}</option>)}
+    {papeis.map((p) => <option value={idDoGuiaDoPapel(p.id)} data-href={ctx.href(p.route)}>{p.nome}</option>)}
   </select>
   <p class="muted">{t('prefs.nota')}</p>
   <p class="prefs-acoes">
