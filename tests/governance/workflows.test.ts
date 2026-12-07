@@ -56,7 +56,8 @@ describe('workflows', () => {
     expect(job.if).toBeUndefined();
     const escopo = job.steps?.find((s) => s.id === 'escopo');
     expect(escopo?.run).toBeDefined();
-    const pesados = job.steps?.filter((s) => s.run?.match(/^(npm ci|npm run build|npx playwright|npm run test:browser)/)) ?? [];
+    // The Playwright run is a script that picks the affected areas (DT-01), so it is found by its command anywhere in the step.
+    const pesados = job.steps?.filter((s) => s.run?.match(/^(npm ci|npm run build|npx playwright|npm run test:browser)|npx playwright test/m)) ?? [];
     expect(pesados.length).toBe(4);
     for (const s of pesados) expect(s.if, s.run).toBe("steps.escopo.outputs.rodar == 'sim'");
     const padrao = new RegExp(escopo?.run?.match(/grep -qE '([^']+)'/)?.[1] ?? '(?!)');
@@ -68,6 +69,7 @@ describe('workflows', () => {
       'package-lock.json',
       '.github/workflows/pr.yml',
       'tools/site/build.ts',
+      'tools/test-area/afetadas.ts',
     ]) {
       expect(padrao.test(mudou), mudou).toBe(true);
     }
