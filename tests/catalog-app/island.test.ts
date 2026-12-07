@@ -456,13 +456,27 @@ describe('visão de categoria e modal', () => {
     const raiz = await montarCategoria();
     const demais = raiz.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!;
     expect(demais.hidden).toBe(false);
-    expect(demais.open).toBe(false);
+    // Few tools and no "Principais" above them: the list opens by default.
+    expect(demais.open).toBe(true);
     expect(raiz.querySelector('[data-catalog-tiers]')).toBeNull();
     expect(raiz.querySelector('[data-catalog-tier]')).toBeNull();
     expect(raiz.querySelector('.catalog-recommendation-card')).toBeNull();
     expect(raiz.querySelector('.catalog-essential')).toBeNull();
     expect(idsDaLista(raiz)).toContain('git');
     expect(raiz.querySelector('[data-catalog-usos] li')?.textContent).toContain('Versionar');
+  });
+
+  it('a linha de contagem da categoria diz onde estão os itens, e a categoria grande fica recolhida', async () => {
+    const raiz = await montarCategoria();
+    const contagem = raiz.querySelector('[data-catalog-category-counts]');
+    expect(contagem?.textContent).toContain('catalog.others: 3');
+    expect(contagem?.textContent).toContain('catalog.usecases: 1');
+    expect(contagem?.hasAttribute('hidden')).toBe(false);
+    const muitos = Array.from({ length: 25 }, (_, i) => item(`f${i}`, 'ferramenta', `Ferramenta ${i}`, 'x', { categorias: ['cat'] }));
+    comCategoria.items.push(...muitos);
+    const grande = await montarCategoria();
+    comCategoria.items.splice(comCategoria.items.length - 25, 25);
+    expect(grande.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!.open).toBe(false);
   });
 
   it('separa os guias das ferramentas e não tira da lista o que está nas faixas do dado', async () => {

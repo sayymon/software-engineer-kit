@@ -11,6 +11,9 @@ import { el } from './dom';
 /** How many list items each render window draws (the IntersectionObserver extends it; without one, everything renders). */
 export const JANELA = 120;
 
+/** A category with at most this many tools opens its tool list by default; bigger ones stay folded. */
+export const LIMITE_PARA_ABRIR = 20;
+
 export interface AcoesDaLista {
   /** A plain click on an item or card asks for the summary modal. */
   abrir(id: string): void;
@@ -132,7 +135,11 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
     sentinela.hidden = !observador || ids.length <= janela;
   }
 
-  /** Category view: the list goes inside "Demais ferramentas" and the use cases of its items get a fold of their own. */
+  const resumo = el(doc, 'p', 'catalog-category-head__counts');
+  resumo.dataset.catalogCategoryCounts = '';
+  let categoriaAberta: string | undefined;
+
+  /** Category view: the list goes inside the "Ferramentas" fold and the use cases of its items get a fold of their own. */
   function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
     // What already appears in a tier is not repeated under "Demais".
     const nasFaixas = new Set(
@@ -149,6 +156,12 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
       demaisTitulo.textContent = `${t('catalog.others')} (${ferramentas.length})`;
     } else principal.insertBefore(resultados, demais);
     demais.hidden = !categoria || ferramentas.length === 0;
+    // Without seals there is no "Principais" above the list: a small category shows its tools open. Only when the category
+    // changes, so the reader's own fold choice survives a filter.
+    if (categoria?.id !== categoriaAberta) {
+      categoriaAberta = categoria?.id;
+      demais.open = !!categoria && ferramentas.length > 0 && ferramentas.length <= LIMITE_PARA_ABRIR;
+    }
     tituloResultados.hidden = !!categoria;
     const preencher = (alvo: ReturnType<typeof dobraComLista>, chave: string, lista_: string[]): void => {
       alvo.dobra.hidden = !categoria || lista_.length === 0;
@@ -174,6 +187,17 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
           atual.ferramentas.push(item!.nome);
         }
       }
+    const partes = [
+      [ferramentas.length, 'catalog.others'],
+      [ids.filter((id) => tipoDe(id) === 'guia-pratico').length, 'catalog.guides'],
+      [ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))).length, 'catalog.otherContent'],
+      [casos.size, 'catalog.usecases'],
+    ] as const;
+    // The sidebar counts every item of the category; this line says where they went, so the numbers add up.
+    resumo.textContent = partes.filter(([n]) => n > 0).map(([n, chave]) => `${t(chave)}: ${n}`).join(' · ');
+    resumo.hidden = !categoria || !resumo.textContent;
+    if (categoria) detalheCategoria.append(resumo);
+    else resumo.remove();
     usos.hidden = casos.size === 0;
     usosTitulo.textContent = `${t('catalog.usecases')} (${casos.size})`;
     usosLista.replaceChildren(
