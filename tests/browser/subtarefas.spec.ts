@@ -7,6 +7,8 @@
 import { expect, test, type Page } from '@playwright/test';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { comRotulosLegiveis, type ModeloDeGrafo } from '@lib/flows/graph';
+import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
 import { abasDeRaia, abrir, coletarErros, grafoDe, palco, pronto } from './helpers/demandas';
 import { chamadas, instrumentarMermaid, totalDeChamadas } from './helpers/mermaid';
 
@@ -25,13 +27,25 @@ const grafo = grafoDe('feature');
 const nos = grafo.nos as unknown as NoComSub[];
 // The site draws a Nó without its id in the label and without the legend inside the drawing (spec fluxo-de-demanda); everything else
 // equals the golden byte for byte.
-const golden = (nome: string) =>
+const goldenCru = (nome: string) =>
   readFileSync(join('tests', 'fixtures', 'mermaid', 'golden', nome), 'utf8')
     .replace(/<small><b>[^<]*<\/b><\/small><br\/>/g, '')
     .replace(/\n {2}subgraph z_LEG\[[\s\S]*?\n {2}end(?=\n)/, '')
     .split('\n')
     .filter((l) => !/^\s*(classDef leg|classDef legc|classDef legcond|class z_LEG|style z_LEG)/.test(l))
     .join('\n');
+// The golden keeps the ids in the edge labels (parity with the old generator); the site draws the graph with the guide labels
+// (spec correcoes-da-avaliacao, D03). So: the text from the raw graph equals the golden, and the site draws the readable one.
+const golden = (nome: string): string => {
+  const sub = nome.includes('.subtarefas.');
+  mostrarIdNoRotulo(false);
+  try {
+    expect(gerarDiagramaDoGrafo(grafo as unknown as ModeloDeGrafo, 'completo', false, sub).texto).toBe(goldenCru(nome));
+    return gerarDiagramaDoGrafo(comRotulosLegiveis(grafo as unknown as ModeloDeGrafo), 'completo', false, sub).texto;
+  } finally {
+    mostrarIdNoRotulo(true);
+  }
+};
 
 /** The lane of the tests: four tasks with Subtarefas, one of them (feat_ent_t3) with conditional ones. */
 const RAIA = 'feat_ent';
