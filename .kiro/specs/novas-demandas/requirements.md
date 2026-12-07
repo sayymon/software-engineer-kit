@@ -1,6 +1,6 @@
 # Novas demandas: proposta, apresentação, mentoria, projeto e programa
 
-Estado: ativa desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde).
+Estado: concluída em 2026-12-07 (demandas de proposta a criação de unidade, jornada de freelance e spec filha `categorias-de-gestao-e-pessoas`). Ativa desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde).
 
 ## Contexto
 

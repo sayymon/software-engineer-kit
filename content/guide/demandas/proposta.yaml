@@ -337,7 +337,7 @@ decisoes:
         exemplo: "Pediu: o gerente de TI. Decide: a diretora de operações. Paga: o financeiro, que compara com o preço por paciente atendido."
         status: rascunho
       - id: prp_ent_t1_st3
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_relacionamento_com_cliente]
         rotulo: "Registrar o contexto: porte, ponto de partida, jurisdição, estrutura do time e relação com o cliente"
         papel: pm
         apoio: [tech_lead]
