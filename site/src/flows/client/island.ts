@@ -7,6 +7,7 @@
 // The View opens on the orchestration lane (`viewInicial`); an explicit `geral` (the Visão geral) only comes from the URL, from a
 // tab or from Back. `visao` (old name of the Visão geral) is an alias.
 import { mostrarVista } from './vistas';
+import { comRotulosLegiveis } from '@lib/flows/graph';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
@@ -174,7 +175,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     const base = `${raiz.dataset.flowBase ?? ''}/${raiz.dataset.flowLocale ?? ''}`;
     let grafo: ModeloDeGrafo;
     try {
-      grafo = await deps.carregarGrafo(raiz.dataset.flowId ?? '', base);
+      // D03: edge labels from the guide, not ids (the graph JSON keeps the ids for the contract and the parity).
+      grafo = comRotulosLegiveis(await deps.carregarGrafo(raiz.dataset.flowId ?? '', base));
     } catch {
       mostrarErro(raiz, t, 'flow.error.graph');
       return;
@@ -299,8 +301,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
         palco.scrollLeft = esq;
         palco.scrollTop = topo;
       } else if (!destacado && escolhida !== PERSPECTIVA_TEXTO) {
-        // A new View opens with the whole drawing in sight; zoom and scroll are the user's from then on.
-        interacao.ajustarATela();
+        // A new View opens readable, fitted to the width with a floor (D08); zoom and scroll are the user's from then on.
+        interacao.abrirLegivel();
       }
       if (focar) instancia?.focarNo(focar);
       else if (focoAntes && (doc.activeElement === doc.body || !doc.activeElement?.isConnected)) instancia?.focarNo(focoAntes);

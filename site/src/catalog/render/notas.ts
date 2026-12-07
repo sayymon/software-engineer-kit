@@ -361,7 +361,7 @@ function stack(ctx: Ctx, page: Page): Html {
 
 function guia(ctx: Ctx, page: Page): { html: Html; diagrams: number } {
   const d = page.entity.data;
-  const views = visoesDoGuia(d).filter((v) => v.visao === 'visao' || v.visao === 'completo');
+  const views = visoesDoGuia(d, false, true).filter((v) => v.visao === 'visao' || v.visao === 'completo');
   const diagrams = views.map((v) => diagram(ctx, `${page.id}.${v.visao}`, ctx.t(`view.${v.visao}`), v.mmd));
   const perguntas = Array.isArray(d.perguntasDecisao) ? (d.perguntasDecisao as Array<Record<string, string>>) : [];
   const passos = Array.isArray(d.passos) ? (d.passos as Array<Record<string, unknown>>) : [];
