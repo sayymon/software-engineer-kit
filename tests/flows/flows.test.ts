@@ -39,7 +39,7 @@ describe('guide flows', () => {
     ]);
   });
   it('lists execution demands before projeto and programa, as the grouped selector shows them (spec hierarquia-de-demandas, P4)', () => {
-    const niveis = doc()
+    const niveis: string[] = doc()
       .demandas.filter((x: Doc) => x.id !== 'comum')
       .map((x: Doc) => (x.nivel ?? 'execucao') as string);
     const primeiraOrquestradora = niveis.findIndex((n) => n !== 'execucao');
