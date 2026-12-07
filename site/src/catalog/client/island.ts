@@ -128,12 +128,12 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
     const cabecalhoDaArea = raiz.parentElement?.querySelector<HTMLElement>(':scope > header.entity-head') ?? undefined;
     if (cabecalhoDaArea) coluna.append(cabecalhoDaArea);
     coluna.append(controles, lista.principal);
-    layout.append(categorias.lateral, coluna);
+    layout.append(coluna);
 
     raiz.classList.add('catalog-app');
     raiz.dataset.catalogTotal = String(M);
-    raiz.replaceChildren(layout, facetas.menu, modal.elemento);
-    if (win.matchMedia?.('(max-width: 80rem)').matches) categorias.recolherSidebar();
+    // Both floating panels (categories on the left, filters on the right) live outside the grid: they take no room from the text.
+    raiz.replaceChildren(layout, categorias.lateral, facetas.menu, modal.elemento);
 
     // With the island running, the static groups are redundant: hide them (destruir restores them, and a failed load
     // never reaches this point, so the no-JavaScript fallback keeps working).
@@ -312,7 +312,7 @@ export function criarControlador(deps: DependenciasDaIlha = {}, win: Window & ty
         // The page returns to what the server rendered: the island hides, the static groups come back.
         if (cabecalhoDaArea) raiz.before(cabecalhoDaArea);
         raiz.hidden = true;
-        raiz.classList.remove('catalog-app', 'catalog-sidebar-collapsed');
+        raiz.classList.remove('catalog-app');
         delete raiz.dataset.catalogTotal;
         delete raiz.dataset.catalogResultado;
         for (const g of escondidos) g.hidden = false;

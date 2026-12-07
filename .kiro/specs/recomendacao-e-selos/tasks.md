@@ -3,14 +3,14 @@
 ## Tasks
 
 ### Fase 1: esconder os selos mantendo os dados (executável já, sem esperar as decisões 1 a 7, exceto a 3 e a regra neutra)
-- [ ] 1.1 Confirmar com o dono a opção para a API (decisão 3) e a regra neutra do painel da tarefa (decisão 2 do design). Enquanto isso, trabalhar com a opção A. _Requirement 1_
-- [ ] 1.2 Criar o interruptor `selosVisiveis` em `lib/catalog/` (sempre falso) e conferir `npm run deps`. _Requirement 1_
-- [ ] 1.3 Render de notas: `destaquesDe` (categoria e caso de uso) e tiers da `stack` deixam de desenhar os selos. _Requirement 1_
-- [ ] 1.4 Ilha do catálogo: tirar as três colunas e a marca de essencial em `categorias.ts`, ajustar `organizar` em `lista.ts` e a tela inicial (regra neutra). Designer valida a categoria sem colunas. _Requirement 1_
-- [ ] 1.5 Fluxos: trocar `escolhasDoCatalogo` em `site/src/flows/render/api.ts` pela regra neutra. _Requirement 1_
-- [ ] 1.6 Reescrever os testes de `tests/site/catalog-api.test.ts`, `tests/catalog-app/island.test.ts`, `tests/flow-app/modal-itens.test.ts` e `tests/browser/entradas-saidas.spec.ts` (ler antes: uso exato das faixas não verificado), e rodar `npm run test:area -- <área>` das áreas tocadas. _Requirement 1_
-- [ ] 1.7 Teste de regressão: o diff da fase 1 não toca `content/`; `npm run validate`, `build` e `smoke` verdes. _Requirement 1_
-- [ ] 1.8 Atualizar `docs/registros/dividas-tecnicas.md` (DT-13: efeito visível encerrado, dado ainda pendente). _Requirement 1_
+- [x] 1.1 Confirmar com o dono a opção para a API (decisão 3) e a regra neutra do painel da tarefa (decisão 2 do design). Enquanto isso, trabalhar com a opção A. _Requirement 1_
+- [x] 1.2 Criar o interruptor `selosVisiveis` em `lib/catalog/` (sempre falso) e conferir `npm run deps`. _Requirement 1_
+- [x] 1.3 Render de notas: `destaquesDe` (categoria e caso de uso) e tiers da `stack` deixam de desenhar os selos. _Requirement 1_
+- [x] 1.4 Ilha do catálogo: tirar as três colunas e a marca de essencial em `categorias.ts`, ajustar `organizar` em `lista.ts` e a tela inicial (regra neutra). Designer valida a categoria sem colunas. _Requirement 1_
+- [x] 1.5 Fluxos: trocar `escolhasDoCatalogo` em `site/src/flows/render/api.ts` pela regra neutra. _Requirement 1_
+- [x] 1.6 Reescrever os testes de `tests/site/catalog-api.test.ts`, `tests/catalog-app/island.test.ts`, `tests/flow-app/modal-itens.test.ts` e `tests/browser/entradas-saidas.spec.ts` (ler antes: uso exato das faixas não verificado), e rodar `npm run test:area -- <área>` das áreas tocadas. _Requirement 1_
+- [x] 1.7 Teste de regressão: o diff da fase 1 não toca `content/`; `npm run validate`, `build` e `smoke` verdes. _Requirement 1_
+- [x] 1.8 Atualizar `docs/registros/dividas-tecnicas.md` (DT-13: efeito visível encerrado, dado ainda pendente). _Requirement 1_
 
 ### Fase 2: medir e definir critério
 - [ ] 2.1 Criar `npm run relatorio:destaques` (texto e `--json`) e conferir 3.579, 3.523 e 56. Registrar a divisão por dono e as categorias com critério (não verificadas hoje). _Requirement 2_

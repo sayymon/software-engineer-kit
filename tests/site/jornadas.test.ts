@@ -29,12 +29,19 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   const ctx = ctxOf('pt-BR');
   const html = String(renderJourneys(ctx));
 
+  it('a journey can lean on a working context and link the existing demands (spec novas-demandas, R2.4)', () => {
+    const j = ctx.index.byId.get('jornada_primeiro_projeto_freelance')!;
+    const itens = (j.entity.data.etapas as Array<{ itens?: string[] }>).flatMap((e) => e.itens ?? []);
+    for (const demanda of ['proposta', 'spike', 'feature', 'apresentacao', 'sustentacao_de_produto']) expect(itens).toContain(`[[${demanda}]]`);
+    for (const item of itens) expect(ctx.index.resolve(item.slice(2, -2)), item).toBeDefined();
+  });
+
   it('lists the three groups with the total of each one (Requirement 12.1)', () => {
-    expect(ctx.index.ofTipo('jornada')).toHaveLength(6);
+    expect(ctx.index.ofTipo('jornada')).toHaveLength(7);
     expect(ctx.index.ofTipo('competencia')).toHaveLength(4);
     expect(ctx.index.ofTipo('certificacao')).toHaveLength(45);
     for (const [secao, total] of [
-      ['jornadas', 6],
+      ['jornadas', 7],
       ['competencias', 4],
       ['certificacoes', 45],
     ] as const) {
@@ -97,7 +104,7 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const page = String(renderJourneys(ctxOf(locale)));
-      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(150);
+      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(151);
       expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(5);
       // Normalized: no accents, lower case.
       expect(page).toContain('data-q="aws certified cloud practitioner (clf-c02)');
@@ -219,9 +226,13 @@ describe('Roteiro de carreira (spec cargos-e-carreira, R5)', () => {
           expect(niveisDe(alvo(p)), `${c.id}#${n.nivel} -> ${p.cargo}`).toContain(p.nivel);
         }
     expect(passos).toBeGreaterThan(150);
-    const destinos = ctx.index.ofTipo('jornada').map((j) => j.entity.data.cargoDestino as Passo | undefined);
-    expect(destinos.every(Boolean)).toBe(true);
-    for (const d of destinos as Passo[]) expect(niveisDe(alvo(d)), d.cargo).toContain(d.nivel);
+    // Career journeys aim at a cargo level; a journey built on a working context (freelance) has no cargo to aim at.
+    const destinos = ctx.index
+      .ofTipo('jornada')
+      .map((j) => j.entity.data.cargoDestino as Passo | undefined)
+      .filter((d): d is Passo => !!d);
+    expect(destinos).toHaveLength(6);
+    for (const d of destinos) expect(niveisDe(alvo(d)), d.cargo).toContain(d.nivel);
   });
 
   it('has one career page per track, in the Jornadas Area', () => {

@@ -2,6 +2,7 @@
 // Results of the Catalogo island: the list drawn in windows (an IntersectionObserver extends it as the reader scrolls),
 // the "nenhum item" state with its undo button and, in the category view, the folds for the other tools, the guides,
 // the other content and the use cases of the listed items.
+import { selosVisiveis } from '@lib/catalog/selos';
 import type { ItemDoCatalogo } from '../render/catalog-api';
 import type { BaseDaIlha } from './base';
 import type { EngineDoCatalogo } from './contexto';
@@ -9,6 +10,9 @@ import { el } from './dom';
 
 /** How many list items each render window draws (the IntersectionObserver extends it; without one, everything renders). */
 export const JANELA = 120;
+
+/** A category with at most this many tools opens its tool list by default; bigger ones stay folded. */
+export const LIMITE_PARA_ABRIR = 20;
 
 export interface AcoesDaLista {
   /** A plain click on an item or card asks for the summary modal. */
@@ -29,6 +33,8 @@ export interface ListaDaIlha {
 
 /** Items marked as essential in some category. Without any declared essential, returns the whole list. */
 export function filtrarEssenciais(engine: EngineDoCatalogo, ids: readonly string[]): string[] {
+  // Seals are off the screen (spec recomendacao-e-selos, D18): the neutral rule is the whole list.
+  if (!selosVisiveis('essencial')) return [...ids];
   const essenciais = new Set<string>();
   for (const item of engine.itens.values()) {
     if (item.tipo === 'categoria' && item.faixas) {
@@ -85,11 +91,19 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
     dobra.append(titulo, ul);
     return { dobra, titulo, ul };
   };
-  const guias = dobraComLista('catalogGuias');
+  // One fold per type that carries meaning on its own. "Outros conteúdos" only holds what is left, and use cases are not
+  // there: they are listed (once) in their own fold, together with the use cases the tools declare.
+  const POR_TIPO = [
+    { tipo: 'guia-pratico', chave: 'catalog.guides', marca: 'catalogGuias' },
+    { tipo: 'stack', chave: 'catalog.stacks', marca: 'catalogStacks' },
+    { tipo: 'modelo', chave: 'catalog.models', marca: 'catalogModelos' },
+    { tipo: 'padrao', chave: 'catalog.patterns', marca: 'catalogPadroes' },
+  ] as const;
+  const dobrasPorTipo = POR_TIPO.map((d) => ({ ...d, ...dobraComLista(d.marca) }));
   const outros = dobraComLista('catalogOutros');
   const resultados = el(doc, 'div', 'catalog-results');
   resultados.append(lista, sentinela);
-  principal.append(detalheCategoria, tituloResultados, resultados, demais, guias.dobra, outros.dobra, usos, vazio);
+  principal.append(detalheCategoria, tituloResultados, resultados, demais, ...dobrasPorTipo.map((d) => d.dobra), outros.dobra, usos, vazio);
 
   let janela = JANELA;
   let observador: IntersectionObserver | undefined;
@@ -129,11 +143,17 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
     sentinela.hidden = !observador || ids.length <= janela;
   }
 
-  /** Category view: the list goes inside "Demais ferramentas" and the use cases of its items get a fold of their own. */
+  const resumo = el(doc, 'p', 'catalog-category-head__counts');
+  resumo.dataset.catalogCategoryCounts = '';
+  let categoriaAberta: string | undefined;
+
+  /** Category view: the list goes inside the "Ferramentas" fold and the use cases of its items get a fold of their own. */
   function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
     // What already appears in a tier is not repeated under "Demais".
     const nasFaixas = new Set(
-      categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : [],
+      selosVisiveis() && categoria?.faixas
+        ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id)
+        : [],
     );
     const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
     const tipoDe = (id: string): string => engine.itens.get(id)?.tipo ?? '';
@@ -144,31 +164,53 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
       demaisTitulo.textContent = `${t('catalog.others')} (${ferramentas.length})`;
     } else principal.insertBefore(resultados, demais);
     demais.hidden = !categoria || ferramentas.length === 0;
+    // Without seals there is no "Principais" above the list: a small category shows its tools open. Only when the category
+    // changes, so the reader's own fold choice survives a filter.
+    if (categoria?.id !== categoriaAberta) {
+      categoriaAberta = categoria?.id;
+      demais.open = !!categoria && ferramentas.length > 0 && ferramentas.length <= LIMITE_PARA_ABRIR;
+    }
     tituloResultados.hidden = !!categoria;
     const preencher = (alvo: ReturnType<typeof dobraComLista>, chave: string, lista_: string[]): void => {
       alvo.dobra.hidden = !categoria || lista_.length === 0;
       alvo.titulo.textContent = `${t(chave)} (${lista_.length})`;
       alvo.ul.replaceChildren(...(categoria ? lista_ : []).map((id) => itemLi(engine.itens.get(id)!)));
     };
-    preencher(
-      guias,
-      'catalog.guides',
-      ids.filter((id) => tipoDe(id) === 'guia-pratico'),
-    );
-    preencher(
-      outros,
-      'catalog.otherContent',
-      ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))),
-    );
+    const tiposComDobra = new Set<string>(POR_TIPO.map((d) => d.tipo));
+    const doTipo = (tipo: string): string[] => ids.filter((id) => tipoDe(id) === tipo);
+    for (const d of dobrasPorTipo) preencher(d, d.chave, doTipo(d.tipo));
+    const restantes = ids.filter((id) => !['ferramenta', 'caso-de-uso'].includes(tipoDe(id)) && !tiposComDobra.has(tipoDe(id)));
+    preencher(outros, 'catalog.otherContent', restantes);
+    // Use cases: the ones the tools declare plus the use case notes of the category, one line per name (the note gives the link).
     const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
     if (categoria)
       for (const id of todos) {
         const item = engine.itens.get(id);
-        for (const c of item?.detalhe?.casosDeUso ?? []) {
+        if (!item) continue;
+        if (item.tipo === 'caso-de-uso') {
+          const atual = casos.get(item.nome) ?? casos.set(item.nome, { nome: item.nome, ferramentas: [] }).get(item.nome)!;
+          atual.url = item.url;
+        }
+        for (const c of item.detalhe?.casosDeUso ?? []) {
           const atual = casos.get(c.nome) ?? casos.set(c.nome, { ...c, ferramentas: [] }).get(c.nome)!;
-          atual.ferramentas.push(item!.nome);
+          if (!atual.url && c.url) atual.url = c.url;
+          atual.ferramentas.push(item.nome);
         }
       }
+    const partes = [
+      [ferramentas.length, 'catalog.others'],
+      ...dobrasPorTipo.map((d) => [doTipo(d.tipo).length, d.chave] as const),
+      [restantes.length, 'catalog.otherContent'],
+      [casos.size, 'catalog.usecases'],
+    ] as const;
+    // The sidebar counts every item of the category; this line says where they went, so the numbers add up.
+    resumo.textContent = partes
+      .filter(([n]) => n > 0)
+      .map(([n, chave]) => `${t(chave)}: ${n}`)
+      .join(' · ');
+    resumo.hidden = !categoria || !resumo.textContent;
+    if (categoria) detalheCategoria.append(resumo);
+    else resumo.remove();
     usos.hidden = casos.size === 0;
     usosTitulo.textContent = `${t('catalog.usecases')} (${casos.size})`;
     usosLista.replaceChildren(
