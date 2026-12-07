@@ -171,6 +171,8 @@ export function renderHome(ctx: Ctx): Html {
     jornada: 'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',
     competencia: 'M5 8h14v10H5z M12 4v4 M9 13h.01 M15 13h.01 M3 12v3 M21 12v3',
     certificacao: 'M12 14a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M8.5 13.5L7 21l5-3 5 3-1.5-7.5',
+    cargo: 'M4 8h16v12H4z M9 8V5h6v3 M4 13h16',
+    etapa_de_selecao: 'M9 4h6v3H9z M9 5H5v16h14V5h-4 M8 13l2 2 5-5',
     tresD: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18',
     estante: 'M4 4h16v4H4z M4 10h16v4H4z M4 16h16v4H4z',
     cerebro:
@@ -186,19 +188,35 @@ export function renderHome(ctx: Ctx): Html {
     jornada: '#CC79A7',
     competencia: '#56B4E9',
     certificacao: '#E69F00',
+    cargo: '#009E73',
+    etapa_de_selecao: '#F0E442',
     tresD: '#7aa8ff',
   };
   const chip = (href: string, icone: string, cor: string, nome: string, legenda: string, extra: Html) =>
     html`<li><a href="${href}" data-chip data-nome="${nome}" data-legenda="${legenda}" data-cor="${cor}"${extra}>${svg(icone)}<span>${nome}</span></a></li>`;
   const LISTA_GRUPO: Record<string, string> = { fluxos: 'flows', artefatos: 'flows', catalogo: 'tools', fundamentos: 'fundamentals', aprendizado: 'journeys' };
-  const grupos = html`${GRUPOS.filter((g) => g !== 'hubs').map((g) =>
-    chip(ctx.href(LISTA_GRUPO[g] as string), ICONE[g] as string, COR[g] as string, t(`eco.group.${g}`), t(`home.catalog.cap.${g}`), html` data-grupo="${g}"`),
+  // The catalog group is labelled by what it lists (tools), followed by the other things the Catalog filters by tipo.
+  const ROTULO_GRUPO: Record<string, string> = { catalogo: 'home.chip.ferramenta', artefatos: 'home.chip.artefato' };
+  const TIPOS_DO_CATALOGO: Array<[string, string, string]> = [
+    ['caso-de-uso', '#E69F00', 'M9 18h6 M10 21h4 M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z'],
+    ['funcionalidade', '#56B4E9', 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z'],
+    ['empresa', '#CC79A7', 'M4 21V5l8-2v18 M12 8h8v13 M3 21h18 M8 8h.01 M8 12h.01 M8 16h.01 M16 12h.01 M16 16h.01'],
+    ['benchmark', '#D55E00', 'M4 20h16 M7 20v-7 M12 20V5 M17 20v-11'],
+  ];
+  const porTipo = TIPOS_DO_CATALOGO.map(([tipo, cor, icone]) =>
+    chip(`${ctx.href('catalog')}#tipo=${tipo}`, icone, cor, t(`home.chip.${tipo}`), t(`home.catalog.cap.${tipo}`), html` data-tipo-home="${tipo}"`),
+  );
+  const grupos = html`${GRUPOS.filter((g) => g !== 'hubs').map(
+    (g) =>
+      html`${chip(ctx.href(LISTA_GRUPO[g] as string), ICONE[g] as string, COR[g] as string, t(ROTULO_GRUPO[g] ?? `eco.group.${g}`), t(`home.catalog.cap.${g}`), html` data-grupo="${g}"`)}${g === 'catalogo' && porTipo}`,
   )}${chip(ctx.href('ecossistema'), ICONE.tresD as string, COR.tresD as string, t('home.view3d'), t('home.catalog.cap.3d'), html` data-acao="3d"`)}`;
   const tiposJornada = (
     [
       ['jornada', 'journeys', 'home.chip.jornada'],
       ['competencia', 'journeys', 'home.chip.competencia'],
       ['certificacao', 'certifications', 'home.chip.certificacao'],
+      ['cargo', 'journeys/cargos', 'home.chip.cargo'],
+      ['etapa_de_selecao', 'journeys/selecao', 'home.chip.selecao'],
     ] as const
   ).map(([tipo, lista, rotulo]) =>
     chip(ctx.href(lista), ICONE[tipo] as string, COR[tipo] as string, t(rotulo), t(`home.journeys.cap.${tipo}`), html` data-tipo-home="${tipo}"`),
@@ -241,13 +259,13 @@ export function renderHome(ctx: Ctx): Html {
   )}"><ol>${indicador}</ol></nav>${cena(
     'apresentacao',
     '230vh',
-    html`<p class="eyebrow">${t('site.tagline')}</p><h1 class="hero-title" id="titulo-apresentacao" data-hero-title><span class="hero-title-text">${t(
+    html`<div class="hero-marca"><p class="eyebrow">${t('site.tagline')}</p><h1 class="hero-title" id="titulo-apresentacao" data-hero-title><span class="hero-title-text">${t(
       'site.title',
-    )}</span></h1><p class="lede">${t('home.lede')}</p><div class="hero-actions"><form class="search-box hero-search" role="search" action="${ctx.href(
+    )}</span></h1><p class="lede">${t('home.lede')}</p></div><div class="hero-actions"><form class="search-box hero-search" role="search" action="${ctx.href(
       'search',
     )}" method="get"><label class="sr-only" for="hero-q">${t('search.label')}</label><input id="hero-q" type="search" name="q" placeholder="${t(
-      'search.placeholder',
-    )}" autocomplete="off"><button type="submit">${t('search.button')}</button></form><a class="glass-btn" href="${ctx.href('ecossistema')}">${t('home.ecosystem')}</a></div>`,
+      'home.search.placeholder',
+    )}" autocomplete="off"><button type="submit">${t('search.button')}</button></form><a class="glass-btn" href="${ctx.href('ecossistema')}" aria-label="${t('home.ecosystem')}" title="${t('home.ecosystem')}">3D</a></div>`,
   )}${cena(
     'fluxos',
     '340vh',

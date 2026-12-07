@@ -192,20 +192,11 @@ export function gruposDeDemanda(demandas: Page[]): Array<['demandas' | 'projetos
   return grupos.filter(([, ps]) => ps.length > 0);
 }
 
-/**
- * Demand chips split into "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4): one list per group, each with its
- * own accessible name; a single list when the guide has no orchestrating demand.
- */
+/** Demand chips: one list under the "Demandas" label, orchestrating demands included (the owner dropped the separate group). */
 export function listasDeChips(ctx: Ctx, classe: string): Html {
   const demandas = ctx.index.ofTipo('demanda').filter((p) => p.entity.data.biblioteca !== true);
-  const grupos = gruposDeDemanda(demandas);
-  if (grupos.length < 2) return html`<ul class="${classe}" role="list" aria-label="${ctx.t('home.flows.select')}">${chipsDeDemanda(ctx, demandas)}</ul>`;
-  return juntar(
-    grupos.map(
-      ([g, ps]) =>
-        html`<p class="chips-grupo">${ctx.t(`flow.grupo.${g}`)}</p><ul class="${classe}" role="list" aria-label="${ctx.t(`flow.grupo.${g}`)}">${chipsDeDemanda(ctx, ps)}</ul>`,
-    ),
-  );
+  const nome = ctx.t('home.flows.select');
+  return html`<p class="chips-grupo">${nome}</p><ul class="${classe}" role="list" aria-label="${nome}">${chipsDeDemanda(ctx, demandas)}</ul>`;
 }
 
 /**

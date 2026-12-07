@@ -37,10 +37,10 @@ describe('Fluxos Area scene (Requirement 6)', () => {
     expect(html).toContain(String(listasDeChips(ctx, 'home-chips fluxos-chips')));
   });
 
-  it('splits the chips into "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4)', () => {
-    expect(html).toContain('<ul class="home-chips fluxos-chips" role="list" aria-label="Demandas">');
-    const grupo = html.slice(html.indexOf('aria-label="Projeto e programa"'));
-    expect(grupo.slice(0, grupo.indexOf('</ul>'))).toContain('data-demanda="projeto"');
+  it('lists every demand under "Demandas", orchestrating ones included', () => {
+    const lista = html.slice(html.indexOf('<ul class="home-chips fluxos-chips" role="list" aria-label="Demandas">'));
+    expect(lista.slice(0, lista.indexOf('</ul>'))).toContain('data-demanda="projeto"');
+    expect(html).not.toContain('Projeto e programa');
   });
 
   it('keeps the three Area groups below the scene', () => {
