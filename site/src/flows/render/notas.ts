@@ -3,6 +3,7 @@
 // anchored on the page that hosts them. Registered in site/src/notas.ts (task 4.5).
 import { type Campos, type NotasPorTipo, notaConceitual } from '../../common/render/entity';
 import { renderDemand } from './flow';
+import { corpoDoPapel, ferramentasDoPapel } from './papel';
 
 const CAMPOS: Record<string, Campos> = {
   tecnica: { facts: [], rels: ['relacoes'] },
@@ -18,7 +19,8 @@ const CAMPOS: Record<string, Campos> = {
   celula: { facts: ['perguntas_chave'], rels: [] },
   artefato: { facts: ['artefato_tipo', 'subtipo', 'exemplo'], rels: ['relacoes'] },
   variavel: { facts: ['variavel_tipo', 'exemplo', 'inicial'], rels: ['relacoes'] },
-  papel: { facts: ['atuacao_de_agente', 'exemplo', 'responsabilidades'], rels: ['relacoes'] },
+  // `atuacao_de_agente` is not a raw fact: the role page shows it as a readable label.
+  papel: { facts: ['exemplo', 'responsabilidades'], rels: ['relacoes'] },
   rito: { facts: ['nivel', 'ordem', 'cadencia', 'duracao', 'objetivo', 'premissas', 'comportamentos_esperados', 'evitar', 'exemplo'], rels: ['relacoes'] },
   'tipo-de-artefato': { facts: ['artefato_tipo', 'legado', 'subtipos'], rels: ['relacoes'] },
   'categoria-ferramenta': { facts: ['custo', 'beneficio', 'dependencia_fornecedor'], rels: ['relacoes'] },
@@ -31,4 +33,5 @@ const CONCEITUAIS = new Set(['tecnica', 'estrategia', 'requisito']);
 export const NOTAS_FLOWS: NotasPorTipo = {
   demanda: { campos: { facts: [], rels: [] }, corpo: renderDemand, soCorpo: true },
   ...Object.fromEntries(Object.entries(CAMPOS).map(([tipo, campos]) => [tipo, CONCEITUAIS.has(tipo) ? { campos, corpo: notaConceitual } : { campos }])),
+  papel: { campos: CAMPOS.papel!, corpo: corpoDoPapel, depoisDasSkills: ferramentasDoPapel },
 };

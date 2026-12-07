@@ -1137,5 +1137,17 @@
   "flow.passos.vazio": "Nenhum passo seu nesta demanda.",
   "flow.passos.decide": "decide",
   "flow.passos.abrir": "Abrir",
-  "flow.passos.ver": "Ver no diagrama"
+  "flow.passos.ver": "Ver no diagrama",
+  "papel.agente.execucao": "Agente executa",
+  "papel.agente.apoio": "Agente apoia",
+  "papel.agente.nao": "Só pessoas",
+  "papel.passos": "O que este papel faz, por demanda",
+  "papel.sem_passos": "Este papel não tem passos nos fluxos de demanda.",
+  "papel.sem_passos_em": "Sem passos em",
+  "papel.ver_no_fluxo": "Ver no fluxo",
+  "papel.recebe_entrega": "O que recebe e o que entrega",
+  "flow.passos.outras": "Ver em que demandas {nome} tem passos",
+  "papel.ferramentas": "Ferramentas que uso",
+  "papel.categoria": "Categoria",
+  "papel.categoria.todas": "Todas as categorias"
 }

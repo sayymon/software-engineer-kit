@@ -265,3 +265,5 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 /* The list replaces the drawing: what only serves the drawing leaves with it. */
 .flow-app[data-lista] :is(.flow-raias, .flow-subtarefas, .flow-raia-resumo, .flow-legend, .flow-zoom, .flow-ajuda, .flow-lente__legenda:not(.flow-lente__cores)) { display: none; }
 @media print { .flow-app[data-lista] :is(.flow-toolbar, .flow-tabs, .flow-lente, .flow-passos__acoes) { display: none; } }
+.papel-passos details, .papel-passos ol { margin: 0.4rem 0; }
+.papel-passos summary { cursor: pointer; font-weight: 600; min-height: 2rem; }

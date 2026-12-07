@@ -80,3 +80,26 @@ test('sem papel a opção fica desabilitada e vem antes de Texto', async ({ page
   await expect(page.locator('#flow-perspectiva option[value="passos"]')).toBeDisabled();
   await expect(page.locator('#flow-perspectiva option')).toHaveText(['Mermaid', 'Meus passos', 'Fluxo em texto']);
 });
+
+test('a página do papel lista os passos por demanda e leva ao passo com a lente', async ({ page }) => {
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  await expect(page.getByRole('heading', { name: 'O que este papel faz, por demanda' })).toBeVisible();
+  await expect(page.locator('.papel-passos details[open]')).toHaveCount(3);
+  const passo = page.locator('.papel-passos details[open] li a').first();
+  await expect(passo).toHaveAttribute('href', /#no=\w+&papel=qa$/);
+  await passo.click();
+  await expect(page.getByRole('dialog').first()).toBeVisible({ timeout: 60_000 });
+});
+
+test('as ferramentas do papel vêm depois das skills e filtram por categoria', async ({ page }) => {
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  const secao = page.locator('[data-ferramentas-do-papel]');
+  await expect(secao.getByRole('heading', { name: 'Ferramentas que uso' })).toBeVisible();
+  const grupos = secao.locator('[data-categoria]');
+  expect(await grupos.count()).toBeGreaterThan(1);
+  const valor = await secao.locator('select option').nth(1).getAttribute('value');
+  await secao.getByLabel('Categoria').selectOption(valor!);
+  await expect(secao.locator('[data-categoria]:visible')).toHaveCount(1);
+  await secao.getByLabel('Categoria').selectOption('');
+  await expect(secao.locator('[data-categoria]:visible')).toHaveCount(await grupos.count());
+});
