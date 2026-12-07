@@ -18,7 +18,8 @@ const pagina = (id: string): string => String(renderDemand(ctx, index.byId.get(i
 describe('hierarchy of demands', () => {
   it('computes children and parents from the orquestra links only', () => {
     const h = hierarquiaDoGuia(doc);
-    expect(h.get('projeto')).toMatchObject({ nivel: 'projeto', pais: [] });
+    expect(h.get('projeto')).toMatchObject({ nivel: 'projeto', pais: ['programa'] });
+    expect(h.get('programa')).toEqual({ nivel: 'programa', filhas: ['projeto', 'apresentacao'], pais: [] });
     expect(h.get('projeto')?.filhas).toContain('migracao');
     expect(h.get('feature')).toEqual({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
     expect(h.get('proposta')?.pais).toEqual([]);
@@ -28,7 +29,12 @@ describe('hierarchy of demands', () => {
     const html = pagina('projeto');
     expect(html).toContain('Orquestra:');
     expect(html).toContain('href="/pt-BR/flows/feature/"');
-    expect(html).not.toContain('Pode fazer parte de:');
+  });
+
+  it('the projeto page shows both chips: what it orchestrates and the programa it can be part of', () => {
+    const html = pagina('projeto');
+    expect(html).toContain('Pode fazer parte de:');
+    expect(html).toContain('href="/pt-BR/flows/programa/"');
   });
 
   it('a child page says it can be part of a projeto; a demand outside the hierarchy shows no chips', () => {
@@ -40,6 +46,8 @@ describe('hierarchy of demands', () => {
     const html = pagina('feature');
     expect(html).toContain('<optgroup label="Demandas">');
     const grupo = html.slice(html.indexOf('<optgroup label="Projeto e programa">'));
-    expect(grupo.slice(0, grupo.indexOf('</optgroup>'))).toContain('/pt-BR/flows/projeto/');
+    const opcoes = grupo.slice(0, grupo.indexOf('</optgroup>'));
+    expect(opcoes).toContain('/pt-BR/flows/projeto/');
+    expect(opcoes).toContain('/pt-BR/flows/programa/');
   });
 });

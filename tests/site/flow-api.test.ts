@@ -71,7 +71,7 @@ describe('api/flows/feature.json', () => {
     const projeto = flowJson(ctx, index.byId.get('projeto')!);
     expect(projeto.nivel).toBe('projeto');
     expect(projeto.filhas).toEqual(['feature', 'bug', 'chore', 'infraestrutura', 'seguranca', 'teste_qa', 'documentacao', 'migracao']);
-    expect(projeto.pais).toEqual([]);
+    expect(projeto.pais).toEqual(['programa']);
     expect(json).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
     // aciona links (proposta, spike, descontinuacao) are not orchestration.
     expect(flowJson(ctx, index.byId.get('spike')!).pais).toEqual([]);
@@ -81,6 +81,18 @@ describe('api/flows/feature.json', () => {
     const g1 = flowJson(ctx, index.byId.get('projeto')!).nos.find((n) => n.id === 'prj_ini_g1')!;
     expect(g1.raci).toMatchObject({ R: ['pm'], A: ['stakeholder'] });
     expect(g1.porContexto?.[0]).toMatchObject({ decide: 'pm', raci: { A: [] } });
+  });
+
+  it('a programa orchestrates a projeto and an execution demand (spec hierarquia-de-demandas, P3)', () => {
+    const programa = flowJson(ctx, index.byId.get('programa')!);
+    expect(programa).toMatchObject({ nivel: 'programa', filhas: ['projeto', 'apresentacao'], pais: [] });
+    expect(flowJson(ctx, index.byId.get('apresentacao')!).pais).toEqual(['programa']);
+  });
+
+  it('the programa capacity gate moves to the engineering manager when roles are accumulated (no RTE)', () => {
+    const g1 = flowJson(ctx, index.byId.get('programa')!).nos.find((n) => n.id === 'prg_pla_g1')!;
+    expect(g1.raci).toMatchObject({ R: ['rte', 'tech_lead'], A: ['gerente_de_engenharia'] });
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'gerente_de_engenharia', raci: { A: ['stakeholder'] } });
   });
 
   it('lists inputs and outputs as references and traces producers and consumers', () => {
