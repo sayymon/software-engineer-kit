@@ -38,6 +38,13 @@ describe('guide flows', () => {
       'programa',
     ]);
   });
+  it('lists execution demands before projeto and programa, as the grouped selector shows them (spec hierarquia-de-demandas, P4)', () => {
+    const niveis = doc()
+      .demandas.filter((x: Doc) => x.id !== 'comum')
+      .map((x: Doc) => (x.nivel ?? 'execucao') as string);
+    const primeiraOrquestradora = niveis.findIndex((n) => n !== 'execucao');
+    expect(niveis.slice(primeiraOrquestradora).every((n) => n !== 'execucao')).toBe(true);
+  });
   it('validates against the vendored JSON Schema and the cross-reference rules', () => {
     const d = doc();
     expect(validateAgainstSchema(d, schema)).toEqual([]);
