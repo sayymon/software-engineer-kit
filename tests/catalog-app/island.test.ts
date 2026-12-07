@@ -21,8 +21,7 @@ const textos: Record<string, string> = {
   'catalog.categories.title': 'Categorias',
   'catalog.results.title': 'Itens do catálogo',
   'catalog.results.inCategory': 'Itens em {name}',
-  'catalog.sidebar.collapse': 'Recolher categorias',
-  'catalog.sidebar.expand': 'Mostrar categorias',
+  'catalog.categories.search': 'Buscar categoria',
   'catalog.filter.add': 'Filtrar por {field}: {value}',
   'catalog.tier.cheapest': 'Mais barata',
   'catalog.tier.value': 'Melhor custo-benefício',
@@ -392,8 +391,8 @@ describe('histórico', () => {
 const linguagensSummary = (raiz: HTMLElement, campo: string): string =>
   raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
 
-describe('tela inicial com essenciais', () => {
-  it('sem busca nem Filtro mostra só os essenciais; ao buscar mostra todo o resultado', async () => {
+describe('tela inicial sem selos (spec recomendacao-e-selos, D18)', () => {
+  it('sem busca nem Filtro mostra o resultado inteiro, mesmo com essenciais no dado; ao buscar filtra', async () => {
     const comCategoria: CatalogoApi = {
       ...catalogo,
       items: [
@@ -404,7 +403,10 @@ describe('tela inicial com essenciais', () => {
     const raiz = document.querySelector<HTMLElement>('[data-island="catalog"]')!;
     controlador = criarControlador({ ...deps, carregarCatalogo: async () => comCategoria });
     await controlador.montar(raiz, { locale: 'pt-BR', base: '', textos, atrasoDaBusca: 0 });
-    expect(idsDaLista(raiz)).toEqual(['git']);
+    expect(idsDaLista(raiz)).toContain('git');
+    expect(idsDaLista(raiz)).toContain('docker');
+    expect(idsDaLista(raiz).length).toBeGreaterThan(1);
+    expect(raiz.querySelector('.catalog-essential')).toBeNull();
     const busca = raiz.querySelector<HTMLInputElement>('[data-catalog-search]')!;
     busca.value = 'docker';
     busca.dispatchEvent(new Event('input'));
@@ -449,17 +451,84 @@ describe('visão de categoria e modal', () => {
     return raiz;
   };
 
-  it('recolhe o que não está nas faixas e lista os casos de uso', async () => {
+  it('sem selos, a categoria não desenha faixas nem cards e lista todas as ferramentas e os casos de uso', async () => {
     const raiz = await montarCategoria();
     const demais = raiz.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!;
     expect(demais.hidden).toBe(false);
-    expect(demais.open).toBe(false);
-    expect(idsDaLista(raiz)).not.toContain('git');
+    // Few tools and no "Principais" above them: the list opens by default.
+    expect(demais.open).toBe(true);
+    expect(raiz.querySelector('[data-catalog-tiers]')).toBeNull();
+    expect(raiz.querySelector('[data-catalog-tier]')).toBeNull();
+    expect(raiz.querySelector('.catalog-recommendation-card')).toBeNull();
+    expect(raiz.querySelector('.catalog-essential')).toBeNull();
+    expect(idsDaLista(raiz)).toContain('git');
     expect(raiz.querySelector('[data-catalog-usos] li')?.textContent).toContain('Versionar');
-    expect(raiz.querySelector('.catalog-recommendation-card__text')?.textContent).toBe('Resumo de Git');
   });
 
-  it('separa os guias das ferramentas e não repete o que está nas faixas', async () => {
+  it('o menu lateral lista grupos e categorias sem números de quantidade', async () => {
+    const raiz = await montarCategoria();
+    const botao = raiz.querySelector<HTMLElement>('[data-catalog-category="cat"]')!;
+    expect(botao.textContent?.trim()).toBe('Categoria');
+    expect(raiz.querySelector('.catalog-sidebar__category-count')).toBeNull();
+    expect(raiz.querySelector('.catalog-sidebar__group-count')).toBeNull();
+  });
+
+  it('as categorias ficam num painel flutuante: o botão abre, a busca filtra e escolher uma categoria fecha', async () => {
+    const raiz = await montarCategoria();
+    const painel = raiz.querySelector<HTMLElement>('[data-catalog-sidebar]')!;
+    const botao = raiz.querySelector<HTMLButtonElement>('[data-catalog-sidebar-toggle]')!;
+    expect(painel.hidden).toBe(true);
+    expect(botao.getAttribute('aria-expanded')).toBe('false');
+    botao.click();
+    expect(painel.hidden).toBe(false);
+    expect(botao.getAttribute('aria-expanded')).toBe('true');
+    expect(document.activeElement).toBe(painel.querySelector('.catalog-sidebar__search'));
+    // Search by name, without caring for case or accents: a group without a match goes away.
+    const busca = painel.querySelector<HTMLInputElement>('.catalog-sidebar__search')!;
+    busca.value = 'CATEGORIA';
+    busca.dispatchEvent(new Event('input'));
+    expect(painel.querySelector<HTMLElement>('[data-catalog-category="cat"]')!.closest('li')!.hidden).toBe(false);
+    busca.value = 'nada disso existe';
+    busca.dispatchEvent(new Event('input'));
+    expect(painel.querySelector<HTMLElement>('[data-catalog-category="cat"]')!.closest('li')!.hidden).toBe(true);
+    expect([...painel.querySelectorAll<HTMLElement>('details.catalog-sidebar__group')].every((g) => g.hidden)).toBe(true);
+    busca.value = '';
+    busca.dispatchEvent(new Event('input'));
+    painel.querySelector<HTMLButtonElement>('[data-catalog-category="cat"]')!.click();
+    expect(painel.hidden).toBe(true);
+    expect(botao.getAttribute('aria-expanded')).toBe('false');
+  });
+
+  it('a linha de contagem da categoria diz onde estão os itens, e a categoria grande fica recolhida', async () => {
+    const raiz = await montarCategoria();
+    const contagem = raiz.querySelector('[data-catalog-category-counts]');
+    expect(contagem?.textContent).toContain('catalog.others: 3');
+    expect(contagem?.textContent).toContain('catalog.usecases: 1');
+    expect(contagem?.hasAttribute('hidden')).toBe(false);
+    const muitos = Array.from({ length: 25 }, (_, i) => item(`f${i}`, 'ferramenta', `Ferramenta ${i}`, 'x', { categorias: ['cat'] }));
+    comCategoria.items.push(...muitos);
+    const grande = await montarCategoria();
+    comCategoria.items.splice(comCategoria.items.length - 25, 25);
+    expect(grande.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!.open).toBe(false);
+  });
+
+  it('caso de uso e stack não caem em "Outros conteúdos": o caso de uso entra uma vez só em "Casos de uso" e a stack tem dobra própria', async () => {
+    const uc = item('uc_versionar', 'caso-de-uso', 'Versionar', 'x', { categorias: ['cat'] });
+    const stack = item('stack_x', 'stack', 'Stack X', 'x', { categorias: ['cat'] });
+    comCategoria.items.push(uc, stack);
+    const raiz = await montarCategoria();
+    comCategoria.items.splice(comCategoria.items.length - 2, 2);
+    const ids = (sel: string) => [...raiz.querySelectorAll<HTMLElement>(`${sel} li[data-item-id]`)].map((l) => l.dataset.itemId);
+    expect(ids('[data-catalog-outros]')).not.toContain('uc_versionar');
+    expect(ids('[data-catalog-outros]')).not.toContain('stack_x');
+    expect(ids('[data-catalog-stacks]')).toEqual(['stack_x']);
+    // The tools declare "Versionar" and the note exists: one line, with the link of the note.
+    const linhas = [...raiz.querySelectorAll<HTMLElement>('[data-catalog-usos] li')].filter((l) => l.textContent?.includes('Versionar'));
+    expect(linhas).toHaveLength(1);
+    expect(linhas[0]?.querySelector('a')?.getAttribute('href')).toBe(uc.url);
+  });
+
+  it('separa os guias das ferramentas e não tira da lista o que está nas faixas do dado', async () => {
     const guia = { ...item('guia_x', 'guia-pratico', 'Guia X', 'x', { categorias: ['cat'] }) };
     comCategoria.items.push(guia);
     const raiz = await montarCategoria();
@@ -467,12 +536,12 @@ describe('visão de categoria e modal', () => {
     const ids = (sel: string) => [...raiz.querySelectorAll<HTMLElement>(`${sel} li[data-item-id]`)].map((l) => l.dataset.itemId);
     expect(ids('[data-catalog-guias]')).toEqual(['guia_x']);
     expect(ids('[data-catalog-demais]')).not.toContain('guia_x');
-    expect(ids('[data-catalog-demais]')).not.toContain('git');
+    expect(ids('[data-catalog-demais]')).toContain('git');
   });
 
-  it('o clique no card abre o modal com o link da página, sem navegar', async () => {
+  it('o clique no item da lista abre o modal com o link da página, sem navegar', async () => {
     const raiz = await montarCategoria();
-    raiz.querySelector<HTMLButtonElement>('.catalog-recommendation-card')!.click();
+    raiz.querySelector<HTMLElement>('[data-catalog-demais] [data-catalog-open="git"]')!.click();
     const modal = raiz.querySelector('[data-catalog-modal]')!;
     expect(modal.querySelector('h2')?.textContent).toBe('Git');
     expect(modal.querySelector('.catalog-modal__abrir')?.getAttribute('href')).toBe('/pt-BR/x/git/');
