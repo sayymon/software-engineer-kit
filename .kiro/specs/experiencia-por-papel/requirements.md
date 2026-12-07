@@ -1,6 +1,6 @@
 # Requirements: experiência por papel
 
-Estado: rascunho.
+Estado: ativa desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07").
 
 Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), problema 1 da tabela "Problemas que se repetem" e item 3 da "Direção do dono". Escrita pelo agente Designer, com a visão de PM e do iniciante.
 
@@ -137,6 +137,25 @@ Fonte: `docs/registros/decisoes-do-dono-2026-12-05.md`. Os sete itens de "Decis�
 - **Curadoria (D16, D18).** O estado de curadoria aparece como selo, rascunho ou curado. Os selos de recomendação de ferramenta saem da tela por enquanto, então o Catálogo por papel não depende deles.
 - **Pergunta do papel na Home, decisão 4 (sem aprovação explícita do dono).** Recomendação do Designer em `docs/registros/visao-conflitos-2026-12-05.md`, ainda para revisão no PR: ler a opção (a) como "dentro da cena 1" (cena de apresentação, HTML estático, sem bloco novo acima das cenas), mantendo as quatro cenas e a rolagem normal, o que respeita a imersão (D20). A redação da decisão 4 acima ("abre a Home, antes da cena dos fluxos") fica como histórico até o dono aceitar. Falta conferir em teste visual que a grade não empurra título e cena 3D para fora da primeira tela.
 - **Itens LOTE e itens com recomendação (D19).** Aceitos como direção, com revisão no PR: decisão 3 (caminho mínimo, `desfecho_principal`, também confirmada em C5). As decisões 1, 2, 4, 5, 6 e 7 tinham recomendação e foram classificadas como DONO no levantamento (`docs/registros/lote-de-decisoes-pendentes-2026-12-05.md`); a recomendação da spec vale como direção de trabalho e nada que mude esquema ou o que a pessoa vê é tratado como decidido além do que está acima. Nos 17 itens do levantamento que têm recomendação aceita em bloco, vale o mesmo.
+
+## Decisões do dono em 2026-12-07
+
+Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a recomendação do Designer para a decisão 4.
+
+- **Decisões 1, 2 e 7:** aceitas as recomendações (página do papel em `/flows/papeis/<id>/`; URL e armazenamento local, com a URL vencendo; ferramenta sem passo fica sem papel).
+- **Decisão 4:** a Home não ganha grade nem seletor na primeira cena. A pergunta do papel é um popup (requisito 12).
+- **Decisão 6:** a porta de quem está começando é uma página pronta, `/comece/`, aceita com a entrada por "Comece por aqui" na seção "Mapas do kit" da Home (requisito 13), sem cartão na primeira cena.
+
+### 12. Popup de primeira visita e preferências
+- WHEN a pessoa está na primeira tela do site e não há preferência guardada, THE kit SHALL abrir, cerca de 10 segundos depois, um popup que pergunta o papel.
+- THE popup SHALL poder ser fechado e ignorado, sem bloquear a página nem tirar o foco do que a pessoa está fazendo, e fecha com Esc.
+- THE popup SHALL aparecer só quando a informação não foi preenchida, ou quando o kit passar a precisar de uma informação nova que ainda não foi respondida.
+- THE cabeçalho SHALL ter, ao lado da escolha de idioma, um ícone de engrenagem que abre as preferências de visualização do kit, na Home e nas páginas internas.
+- THE preferências SHALL ficar só no navegador. Sem armazenamento disponível, o kit funciona igual e o popup não insiste na mesma visita.
+- Premissa do agente, para o dono revisar: fechar o popup conta como resposta "ignorar" e ele não volta sozinho; a engrenagem continua disponível. A primeira versão das preferências tem só o papel.
+
+### 13. Comece por aqui
+- THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
 
 ## Fora do escopo
 

@@ -221,3 +221,15 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 .demanda-hierarquia { display: grid; gap: var(--space-1); margin: var(--space-2) 0; }
 .demanda-hierarquia__linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
 .demanda-hierarquia__linha .chips { margin: 0; }
+
+/* Preferences: the gear next to the language switch and its non-modal dialog (spec experiencia-por-papel, Requirement 12) */
+.prefs-engrenagem { display: inline-flex; align-items: center; justify-content: center; min-width: 2.2rem; min-height: 2.2rem; padding: 0.3rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 999px; background: rgba(10, 13, 26, 0.55); color: #fff; cursor: pointer; }
+.prefs-engrenagem[hidden] { display: none; }
+.prefs { position: fixed; z-index: 60; inset: auto 1rem 4.5rem auto; margin: 0; width: min(22rem, calc(100% - 2rem)); padding: 1rem 1.2rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 16px; background: #0d1122; color: #eef1ff; box-shadow: 0 18px 50px -20px #000; text-align: left; }
+.prefs h2 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.prefs label { display: block; margin-bottom: 0.3rem; font-weight: 600; }
+.prefs select { width: 100%; min-height: 2.75rem; padding: 0.4rem 0.6rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 10px; background: #161b33; color: inherit; }
+.prefs .muted { color: #b8c1e0; font-size: 0.85rem; }
+.prefs-acoes { display: flex; gap: 0.8rem; align-items: center; justify-content: flex-end; margin: 0.6rem 0 0; }
+.prefs-acoes a { margin-right: auto; color: #9ec1ff; }
+.prefs-acoes button { min-height: 2.75rem; padding: 0.4rem 1rem; border: 0; border-radius: 999px; background: linear-gradient(135deg, #5b8def, #b078c9); color: #fff; font-weight: 600; cursor: pointer; }

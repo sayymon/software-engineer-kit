@@ -18,7 +18,7 @@ export const AREAS_DE_TESTE = {
   experience: {
     descricao: 'Contexto experience: Home imersiva e Ecossistema 3D',
     unit: ['tests/home/', 'tests/ecossistema/'],
-    browser: ['home.spec.ts', 'ecossistema.spec.ts'],
+    browser: ['home.spec.ts', 'preferencias.spec.ts', 'ecossistema.spec.ts'],
   },
   catalog: {
     descricao: 'Contexto catalog: ilha do Catálogo, facetas, API do catálogo e decisor',
@@ -116,4 +116,4 @@ export const NOMES_ANTIGOS: Readonly<Record<string, NomeDaArea>> = {
  * Measurement specs, out of the default run: the spikes need packages installed outside the repository and
  * performance.spec.ts rewrites docs/registros/spikes/fluxos/baseline.json. `KIT_MEDIR=1` adds them as the `medicao` project.
  */
-export const MEDICAO: readonly string[] = ['spike/*.spec.ts', 'performance.spec.ts'];
+export const MEDICAO: readonly string[] = ['spike/*.spec.ts', 'performance.spec.ts', 'medicao-papel.spec.ts'];

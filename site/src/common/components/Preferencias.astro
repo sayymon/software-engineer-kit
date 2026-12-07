@@ -1,0 +1,30 @@
+---
+// SPDX-License-Identifier: MIT
+// Preferences dialog (spec experiencia-por-papel, Requirement 12). Opened by the gear and, once, by itself on the Home.
+import { ctxFor } from '../kit';
+interface Props {
+  locale: 'pt-BR' | 'en';
+  auto: boolean;
+}
+const { locale, auto } = Astro.props;
+const ctx = ctxFor(locale);
+const t = ctx.t;
+const papeis = ctx.index.ofTipo('papel').sort((a, b) => a.nome.localeCompare(b.nome, locale));
+---
+<dialog class="prefs" data-prefs data-auto={auto ? 'sim' : 'nao'} aria-labelledby="prefs-titulo" data-pagefind-ignore>
+  <h2 id="prefs-titulo">{t('prefs.titulo')}</h2>
+  <label for="prefs-papel">{t('prefs.papel')}</label>
+  <select id="prefs-papel">
+    <option value="">{t('prefs.papel.todos')}</option>
+    {papeis.map((p) => <option value={p.id.replace(/_papel$/, '')} data-href={ctx.href(p.route)}>{p.nome}</option>)}
+  </select>
+  <p class="muted">{t('prefs.nota')}</p>
+  <p class="prefs-acoes">
+    <a data-prefs-pagina href="#" hidden>{t('prefs.pagina')}</a>
+    <button type="button" data-prefs-fechar>{t('prefs.fechar')}</button>
+  </p>
+</dialog>
+<script>
+  import { iniciarPreferencias } from '../scripts/preferencias';
+  iniciarPreferencias();
+</script>
