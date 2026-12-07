@@ -372,3 +372,12 @@ categorias_ferramenta:
     dependencia_fornecedor: medio
     status: rascunho
     publico: false
+  - id: cf_engajamento_do_time
+    nome: Engajamento do time
+    categoria_catalogo: engajamento_time
+    descricao: "Roda pesquisas de clima e de pulso, guarda a pauta e o registro dos 1:1, o feedback e o reconhecimento, e liga as metas individuais a essas conversas. Difere da comunicação da equipe, que é o canal do dia a dia."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false

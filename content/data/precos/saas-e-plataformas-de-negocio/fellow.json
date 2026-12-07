@@ -1,0 +1,40 @@
+{
+  "produto": "fellow",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "5 notas e 5 gravações de IA por usuário no total",
+      "fonte": "https://fellow.ai/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 7,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual (US$ 11 no mensal); a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://fellow.ai/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual (US$ 23 no mensal)",
+      "fonte": "https://fellow.ai/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Enterprise",
+      "cobranca": "assinatura",
+      "valorUSD": 25,
+      "unidade": "usuario-mes",
+      "observacao": "cobrança anual, a partir de 10 usuários",
+      "fonte": "https://fellow.ai/pricing",
+      "data": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "produto": "bonusly",
+  "planos": [
+    {
+      "nome": "Team",
+      "cobranca": "assinatura",
+      "valorUSD": 3,
+      "unidade": "usuario-mes",
+      "observacao": "sem o assistente Bizy; US$ 30 por usuário por ano; a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://bonusly.com/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Team + Bizy",
+      "cobranca": "assinatura",
+      "valorUSD": 5,
+      "unidade": "usuario-mes",
+      "observacao": "US$ 50 por usuário por ano",
+      "fonte": "https://bonusly.com/pricing",
+      "data": "2026-12-07"
+    }
+  ]
+}

@@ -9132,7 +9132,8 @@
     "id": "formbricks",
     "nome": "Formbricks",
     "categorias": [
-      "Formulários e bancos no-code"
+      "Formulários e bancos no-code",
+      "Engajamento do time"
     ],
     "empresa": "Formbricks GmbH",
     "url": "https://formbricks.com",
@@ -9159,6 +9160,14 @@
       "automacao_no_code_de_fluxos",
       "controlar_financas_pessoais",
       "planilhas_e_relatorios"
+    ],
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "essencial",
+        "criterio": "licença lida no repositório oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "Community Edition auto-hospedada, AGPLv3 e assentos ilimitados; cobre a pesquisa de clima e pulso, sem 1:1 nem feedback"
+      }
     ]
   },
   {
@@ -9627,5 +9636,189 @@
       "geral"
     ],
     "nota": "Automação de pedidos de titulares e gestão de consentimento e preferências; preço sob consulta."
+  },
+  {
+    "id": "bonusly",
+    "nome": "Bonusly",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "Bonusly",
+    "url": "https://bonusly.com",
+    "plataformas": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Reconhecimento entre pares e celebrações, com pauta de 1:1 no plano Team.",
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "essencial",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "preço público por usuário na página oficial, sem limite de usuários"
+      }
+    ]
+  },
+  {
+    "id": "15five",
+    "nome": "15Five",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "15Five",
+    "url": "https://www.15five.com",
+    "plataformas": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "media"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Pesquisas e eNPS (Engage) e 1:1, check-ins semanais, feedback e OKRs (Perform); a Total Platform junta os dois.",
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "custo-beneficio",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "cobre o escopo inteiro na Total Platform, sem mínimo informado"
+      }
+    ]
+  },
+  {
+    "id": "leapsome",
+    "nome": "Leapsome",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "Leapsome",
+    "url": "https://www.leapsome.com",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pequena",
+      "media"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Pesquisas de engajamento, 1:1 com pauta colaborativa, feedback e OKRs; os módulos exigem o plano de plataforma e o preço sai em EUR.",
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "custo-beneficio",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "preço público por pessoa em EUR na página oficial"
+      }
+    ]
+  },
+  {
+    "id": "qulture-rocks",
+    "nome": "Qulture.Rocks",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "Qulture.Rocks",
+    "url": "https://www.qulture.rocks",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Plataforma brasileira com clima e cultura, 1:1, feedback e elogios, metas e OKRs, PDI e avaliação de desempenho; preço sob consulta. App móvel citado no FAQ, plataforma não verificada.",
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "qualidade-maxima",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "página oficial descreve o escopo inteiro, com atendimento no Brasil"
+      }
+    ]
+  },
+  {
+    "id": "workleap-officevibe",
+    "nome": "Workleap Officevibe",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "Workleap",
+    "url": "https://workleap.com/officevibe",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Pesquisas de pulso, 1:1, feedback anônimo, reconhecimento e metas, hoje parte da plataforma Workleap.",
+    "destaques": [
+      {
+        "categoria": "engajamento_time",
+        "nivel": "qualidade-maxima",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-engajamento-do-time, 2026-12-07)",
+        "justificativa": "página oficial descreve o escopo inteiro"
+      }
+    ]
+  },
+  {
+    "id": "feedz",
+    "nome": "Feedz (TOTVS RH Clima e Engajamento)",
+    "categorias": [
+      "Engajamento do time"
+    ],
+    "empresa": "TOTVS",
+    "url": "https://www.totvs.com/feedz/",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Pesquisa de clima, humor diário, ouvidoria, reconhecimento e metas, a partir de 25 pessoas; 1:1 não verificado; preço sob consulta."
   }
 ]
