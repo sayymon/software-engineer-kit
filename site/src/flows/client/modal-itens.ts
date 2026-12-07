@@ -207,8 +207,8 @@ function detalheDoDado(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item: 
   const tipoDado = item.tipo === 'variavel' ? 'variavel' : 'artefato';
   ctx.titular(d?.nome ?? item.id);
   const pares: Array<[string, string]> = [[ctx.t('flow.modal.tipo'), ctx.t(`flow.modal.${tipoDado}`)]];
-  if (d?.tipoArtefato) pares.push([ctx.t('f.artefato_tipo'), d.tipoArtefato]); // Requirement 8.7
-  if (d?.subtipo) pares.push([ctx.t('f.subtipo'), d.subtipo]);
+  if (d?.tipoArtefato) pares.push([ctx.t('f.artefato_tipo'), d.rotuloTipoArtefato ?? d.tipoArtefato]); // Requirement 8.7
+  if (d?.subtipo) pares.push([ctx.t('f.subtipo'), d.rotuloSubtipo ?? d.subtipo]);
   const fatos = el(doc, 'div', 'flow-modal__fatos');
   fatos.dataset.fatos = 'carregando';
   if (d?.url && fontes.carregarFatos) {

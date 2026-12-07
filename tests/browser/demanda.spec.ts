@@ -155,3 +155,19 @@ test('as tarefas com diagrama próprio o desenham no painel', async ({ page }) =
     await page.keyboard.press('Escape');
   }
 });
+
+// Spec correcoes-da-avaliacao, D23: a role, an artifact and its tipo show labels, not the enum values.
+test('papel, artefato e tipo de artefato mostram rótulos, não valores crus (D23)', async ({ page }) => {
+  const fato = (rotulo: string) => page.locator('dl.facts dt', { hasText: rotulo }).locator('xpath=following-sibling::dd[1]');
+  await page.goto('/pt-BR/flows/papeis/dev/');
+  await expect(fato('Atuação de agente')).toHaveText('Execução');
+  await page.goto('/pt-BR/flows/artefatos/acao_de_contencao/');
+  await expect(fato('Tipo de artefato')).toHaveText('Ação');
+  await expect(fato('Subtipo')).toHaveText('Contenção');
+  await page.goto('/en/flows/papeis/dev/');
+  await expect(page.locator('dl.facts dd').first()).toHaveText('Execution');
+  await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_acao/');
+  await expect(page.locator('h1')).toHaveText('Tipo de artefato: Ação');
+  await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_documento/');
+  await expect(fato('Subtipos').locator('li')).toContainText(['Especificação', 'Plano', 'Análise ou mapeamento']);
+});
