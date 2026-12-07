@@ -11199,7 +11199,7 @@
      "com_set_t2",
      "feat_alo",
      "feat_spc_t5_st2",
-     "prg_pla_t2",
+     "prj_pla_t1_st2",
      "rito_revisao_arquitetura"
     ],
     "nome": "ADRs da feature",
@@ -11725,9 +11725,8 @@
    },
    "backlog_de_sustentacao": {
     "consumido_por": [
-     "sus_evo_g1",
      "sus_evo_t1_st2",
-     "sus_evo_t2_st1",
+     "sus_evo_t2",
      "sus_evo_t2_st2",
      "sus_orq_c4",
      "sus_rev",
@@ -11736,9 +11735,12 @@
     ],
     "nome": "Backlog de sustentação",
     "produzido_por": [
-     "inc_tri_e1",
      "sus_evo_e1",
      "sus_evo_e2",
+     "sus_evo_t1",
+     "sus_evo_t1_st1",
+     "sus_evo_t1_st2",
+     "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2"
     ],
@@ -11776,17 +11778,19 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
+     "prg_enc_g1",
+     "prg_enc_t2_st1",
      "prg_enc_t2_st2",
-     "prg_orq_e1"
+     "sus_evo_t1"
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
-     "prg_enc_e1",
      "prg_enc_e2",
      "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
+     "prg_enc_t2_st1",
      "prg_enc_t2_st2"
     ],
     "tipo": "artefato"
@@ -11794,19 +11798,18 @@
    "balanco_do_projeto": {
     "consumido_por": [
      "prj_enc_g1",
-     "prj_enc_t1_st2",
-     "prj_enc_t2",
      "prj_enc_t2_st1",
-     "prj_enc_t2_st2",
-     "prj_orq_e1"
+     "tqa_est_t1_st3"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
      "prj_enc_e1",
+     "prj_enc_e2",
      "prj_enc_t1",
+     "prj_enc_t1_st1",
      "prj_enc_t1_st2",
-     "prj_enc_t2",
-     "prj_enc_t2_st1"
+     "prj_enc_t2_st1",
+     "prj_enc_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -11958,7 +11961,7 @@
     "consumido_por": [
      "bug_cor_t3_st1",
      "com_pro_g1",
-     "prg_pla_t1_st2"
+     "prj_pla_t1_st1"
     ],
     "nome": "Checklist de prontidão",
     "produzido_por": [
@@ -11968,7 +11971,7 @@
      "feat_cls_c1",
      "feat_cls_e1",
      "feat_orq_c3",
-     "prg_aco_t2_st1"
+     "prj_exe_t2"
     ],
     "tipo": "artefato"
    },
@@ -12097,7 +12100,7 @@
     "produzido_por": [
      "feat_spc_t5",
      "feat_spc_t5_st3",
-     "prg_con_t1_st2"
+     "prj_ini_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -12267,7 +12270,7 @@
    "contrato_do_fornecedor": {
     "consumido_por": [
      "feat_cls_c1",
-     "prg_aco_g1",
+     "prj_exe_t2_st2",
      "rito_desenvolvimento"
     ],
     "nome": "Contrato do fornecedor",
@@ -12465,7 +12468,7 @@
      "feat_lev_e1",
      "feat_lev_t2",
      "feat_orq_c2",
-     "prj_ini_t2_st1"
+     "sus_pas_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -12616,7 +12619,7 @@
      "bug_tri_t4_st1",
      "feat_spc_t4_st6",
      "feat_spc_t5",
-     "prg_pla_t2_st2"
+     "prj_pla_t2_st1"
     ],
     "nome": "Diagrama de entidade e relacionamento (DER)",
     "produzido_por": [
@@ -13543,13 +13546,13 @@
      "com_set_t4",
      "com_set_t4_st1",
      "com_set_t4_st2",
-     "prj_enc_e1"
+     "sus_rev_e1"
     ],
     "tipo": "artefato"
    },
    "mapa_de_cobertura": {
     "consumido_por": [
-     "sus_evo_t2_st1",
+     "prg_aco_t2_st1",
      "tqa_est_t1_st2",
      "tqa_est_t1_st3",
      "tqa_est_t2",
@@ -13634,7 +13637,7 @@
     "consumido_por": [
      "feat_lev",
      "feat_lev_t1",
-     "prj_orq_e1"
+     "sus_orq_e1"
     ],
     "nome": "Mapa de impacto",
     "produzido_por": [
@@ -13862,7 +13865,7 @@
      "inc_esc_t1",
      "inc_esc_t1_st1",
      "inc_orq_c7",
-     "prg_pla_e2"
+     "prj_pla_e1"
     ],
     "tipo": "variavel"
    },
@@ -14023,14 +14026,14 @@
    },
    "objetivos_do_pi": {
     "consumido_por": [
+     "prg_enc_t2_st2",
      "rito_inspect_adapt",
      "rito_iteracoes_time",
-     "rito_solution_demo",
-     "sus_rev_t2_st2"
+     "rito_solution_demo"
     ],
     "nome": "Objetivos do PI",
     "produzido_por": [
-     "prg_enc_t2",
+     "prj_enc_t1_st2",
      "rito_pi_planning"
     ],
     "tipo": "artefato"
@@ -14126,14 +14129,17 @@
    },
    "pacote_de_passagem": {
     "consumido_por": [
+     "bug_tri_t8_st1",
+     "men_orq_c3",
+     "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_ope",
      "sus_ope_t1",
-     "sus_ope_t1_st1",
      "sus_ope_t1_st2",
      "sus_orq_c2",
      "sus_orq_c3",
+     "sus_pas_g1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
      "sus_pas_t2_st1",
@@ -14142,13 +14148,16 @@
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
+     "bug_tri_t1_st2",
      "sus_pas_e1",
      "sus_pas_e2",
      "sus_pas_t1",
+     "sus_pas_t1_st1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
      "sus_pas_t2_st1",
-     "sus_pas_t2_st2"
+     "sus_pas_t2_st2",
+     "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -14395,7 +14404,7 @@
      "com_set_t8",
      "com_set_t8_st2",
      "feat_orq_c6",
-     "prj_ini_t1_st1"
+     "sus_pas_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -14450,9 +14459,9 @@
     ],
     "nome": "Plano de divulgação coordenada",
     "produzido_por": [
+     "prg_enc_t2_st2",
      "sec_div_t4",
-     "sec_div_t4_st1",
-     "sus_rev_e1"
+     "sec_div_t4_st1"
     ],
     "tipo": "artefato"
    },
@@ -14602,23 +14611,21 @@
     "consumido_por": [
      "prg_aco",
      "prg_aco_g1",
+     "prg_aco_t1",
      "prg_aco_t1_st1",
-     "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
      "prg_pla_g1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
-     "prg_pla_t2_st2",
-     "prg_pla_t2_st3"
+     "prg_pla_t2_st1",
+     "prg_pla_t2_st2"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
-     "prg_pla_e1",
-     "prg_pla_e2",
      "prg_pla_t1",
+     "prg_pla_t1_st1",
      "prg_pla_t1_st2",
-     "prg_pla_t2",
      "prg_pla_t2_st1",
      "prg_pla_t2_st2"
     ],
@@ -14626,28 +14633,31 @@
    },
    "plano_do_projeto": {
     "consumido_por": [
+     "feat_cls_t2_st1",
      "prj_enc",
      "prj_enc_t2",
      "prj_exe",
      "prj_exe_g1",
+     "prj_exe_t1",
      "prj_exe_t1_st1",
      "prj_exe_t2",
+     "prj_exe_t2_st2",
      "prj_orq_c3",
      "prj_orq_c4",
-     "prj_pla_g1",
      "prj_pla_t1_st2",
-     "prj_pla_t2",
      "prj_pla_t2_st1",
      "prj_pla_t2_st2",
      "prj_pla_t2_st3"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
-     "com_frn_t1_st3",
+     "prj_pla_e1",
      "prj_pla_e2",
-     "prj_pla_t1",
+     "prj_pla_t1_st1",
+     "prj_pla_t1_st2",
      "prj_pla_t2",
-     "prj_pla_t2_st1"
+     "prj_pla_t2_st1",
+     "prj_pla_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -14669,9 +14679,9 @@
     "consumido_por": [
      "feat_ent_t2",
      "feat_orq_c15",
+     "prg_pla_t2_st1",
      "prp_esc",
-     "prp_esc_g1",
-     "sus_ope_t2"
+     "prp_esc_g1"
     ],
     "nome": "Ponto de partida",
     "produzido_por": [
@@ -14943,7 +14953,7 @@
      "feat_lev_t1",
      "feat_orq_e4",
      "feat_spc_t2",
-     "prj_ini_g1"
+     "sus_pas_t2_st2"
     ],
     "nome": "Registro da necessidade",
     "produzido_por": [
@@ -15013,6 +15023,7 @@
    },
    "registro_de_riscos_do_programa": {
     "consumido_por": [
+     "dsc_orq_c3",
      "prg_aco",
      "prg_aco_t1",
      "prg_aco_t1_st2",
@@ -15022,7 +15033,6 @@
     "nome": "Registro de riscos do programa",
     "produzido_por": [
      "prg_aco_t1",
-     "prg_aco_t1_st2",
      "prg_pla_e1",
      "prg_pla_t2",
      "prg_pla_t2_st3"
@@ -15226,28 +15236,27 @@
    },
    "relatorio_de_operacao": {
     "consumido_por": [
-     "dsc_orq_c3",
      "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_evo_t2_st1",
-     "sus_ope_g1",
+     "sus_evo_t2",
      "sus_ope_t2",
      "sus_ope_t2_st1",
+     "sus_ope_t2_st2",
      "sus_orq_c3",
      "sus_orq_c4",
      "sus_rev",
      "sus_rev_t1",
-     "sus_rev_t1_st1"
+     "sus_rev_t1_st1",
+     "sus_rev_t1_st2"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
-     "sus_ope_e1",
-     "sus_ope_t1",
-     "sus_ope_t1_st1",
+     "com_frn_t1_st3",
+     "sus_ope_e2",
      "sus_ope_t1_st2",
-     "sus_ope_t2_st1",
-     "sus_ope_t2_st2"
+     "sus_ope_t2",
+     "sus_ope_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -15612,22 +15621,18 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
-     "prj_exe_t1_st1",
      "sus_orq_e1",
-     "sus_orq_e3",
-     "sus_rev_g1",
+     "sus_rev_t2",
      "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
      "sus_rev_e1",
-     "sus_rev_e3",
-     "sus_rev_t1_st1",
+     "sus_rev_t1",
      "sus_rev_t1_st2",
      "sus_rev_t2",
-     "sus_rev_t2_st1",
-     "sus_rev_t2_st2"
+     "sus_rev_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -15693,9 +15698,9 @@
    },
    "roadmap": {
     "consumido_por": [
-     "prj_pla_t1_st1",
      "rito_pi_planning",
-     "rito_refinamento"
+     "rito_refinamento",
+     "sus_pas_g1"
     ],
     "nome": "Roadmap",
     "produzido_por": [
@@ -15952,20 +15957,18 @@
     "consumido_por": [
      "prg_aco_g1",
      "prg_aco_t1_st2",
-     "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_aco_t2_st2",
      "prg_enc",
      "prg_enc_t1",
      "prg_enc_t1_st1",
-     "prg_orq_c4",
-     "tqa_est_t1_st3"
+     "prg_orq_c4"
     ],
     "nome": "Status do programa",
     "produzido_por": [
+     "inc_tri_e1",
      "prg_aco_e1",
-     "prg_aco_t1",
-     "prg_aco_t1_st1",
+     "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_aco_t2_st2"
     ],
@@ -15976,19 +15979,17 @@
      "prj_enc",
      "prj_enc_t1",
      "prj_enc_t1_st1",
-     "prj_exe_g1",
      "prj_exe_t1_st2",
      "prj_exe_t2",
      "prj_exe_t2_st1",
+     "prj_exe_t2_st2",
      "prj_orq_c4"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
-     "prj_exe_e1",
      "prj_exe_e2",
      "prj_exe_t1",
      "prj_exe_t1_st1",
-     "prj_exe_t1_st2",
      "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_exe_t2_st2"
@@ -16272,21 +16273,17 @@
    },
    "termo_de_abertura": {
     "consumido_por": [
-     "bug_tri_t8_st1",
-     "men_orq_c3",
      "prj_enc",
      "prj_enc_g1",
-     "prj_enc_t1_st1",
-     "prj_exe",
+     "prj_enc_t1",
      "prj_exe_t2",
      "prj_exe_t2_st1",
-     "prj_ini_g1",
-     "prj_ini_t2",
+     "prj_ini_t1_st2",
      "prj_ini_t2_st1",
      "prj_ini_t2_st2",
      "prj_orq_c2",
-     "prj_orq_c3",
      "prj_orq_c4",
+     "prj_orq_e2",
      "prj_pla",
      "prj_pla_g1",
      "prj_pla_t1",
@@ -16294,15 +16291,12 @@
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
-     "bug_tri_t1_st2",
      "prj_ini_e1",
      "prj_ini_e2",
      "prj_ini_t1",
      "prj_ini_t1_st1",
      "prj_ini_t1_st2",
-     "prj_ini_t2",
-     "prj_ini_t2_st1",
-     "prj_ini_t2_st2"
+     "prj_ini_t2"
     ],
     "tipo": "artefato"
    },
@@ -16511,7 +16505,7 @@
    },
    "tipo_de_contexto": {
     "consumido_por": [
-     "sus_orq_c4"
+     "prg_orq_c3"
     ],
     "nome": "Tipo de contexto",
     "produzido_por": [
@@ -16532,7 +16526,7 @@
     "produzido_por": [
      "feat_ent_t1",
      "feat_ent_t1_st2",
-     "prg_pla_t2_st1"
+     "prj_pla_t2"
     ],
     "tipo": "variavel"
    },
@@ -16687,16 +16681,20 @@
    },
    "visao_do_programa": {
     "consumido_por": [
-     "feat_cls_t2_st1",
-     "prg_aco",
-     "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_con_g1",
      "prg_con_t1_st2",
      "prg_con_t2",
+     "prg_con_t2_st1",
      "prg_con_t2_st2",
+     "prg_enc",
+     "prg_enc_g1",
+     "prg_enc_t1",
      "prg_enc_t1_st1",
+     "prg_orq_c2",
      "prg_orq_c3",
+     "prg_orq_c4",
+     "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
      "prg_pla_t1_st1",
@@ -16704,6 +16702,7 @@
     ],
     "nome": "Visão do programa",
     "produzido_por": [
+     "prg_con_e1",
      "prg_con_e2",
      "prg_con_t1_st1",
      "prg_con_t1_st2",
@@ -19976,7 +19975,7 @@
      "com_mel_t2_st1",
      "com_set_t6",
      "com_set_t6_st1",
-     "prg_pla_t2"
+     "prj_pla_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -20202,7 +20201,7 @@
     "produzido_por": [
      "com_hml_t1",
      "com_hml_t1_st1",
-     "prj_pla_t2_st3"
+     "sus_ope_t2_st2"
     ],
     "tipo": "variavel"
    },
@@ -20237,7 +20236,7 @@
     "produzido_por": [
      "com_set_t1",
      "com_set_t1_st6",
-     "sus_ope_t2_st2"
+     "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -20417,7 +20416,7 @@
      "bug_tri_t7_st1",
      "bug_tri_t9",
      "bug_tri_t9_st1",
-     "prj_exe_t1_st1"
+     "sus_evo_t1"
     ],
     "nome": "Avaliação de impacto",
     "produzido_por": [
@@ -20479,8 +20478,6 @@
    },
    "backlog_de_sustentacao": {
     "consumido_por": [
-     "cho_orq_c2",
-     "sus_evo_t1_st2",
      "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2",
@@ -20492,10 +20489,11 @@
     "nome": "Backlog de sustentação",
     "produzido_por": [
      "sus_evo_e1",
+     "sus_evo_e2",
      "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_evo_t1_st2",
      "sus_evo_t2",
+     "sus_evo_t2_st1",
      "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
@@ -20535,7 +20533,7 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
-     "men_enc_g1",
+     "prg_enc_g1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
      "prg_enc_t2_st1",
@@ -20543,29 +20541,25 @@
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
+     "doc_esc_t2_st2",
+     "prg_enc_e1",
      "prg_enc_e2",
      "prg_enc_t1",
      "prg_enc_t2_st1",
-     "tqa_est_t2_st3"
+     "prg_enc_t2_st2"
     ],
     "tipo": "artefato"
    },
    "balanco_do_projeto": {
     "consumido_por": [
-     "bug_tri_t4_st3",
-     "com_mon",
-     "prj_enc_g1",
-     "prj_enc_t2_st1",
-     "prj_enc_t2_st2"
+     "prj_enc_t1_st2",
+     "prj_enc_t2",
+     "prj_enc_t2_st1"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
-     "com_exe_t1_st2",
      "prj_enc_e1",
-     "prj_enc_e2",
-     "prj_enc_t1",
-     "prj_enc_t2_st1",
-     "prj_enc_t2_st2"
+     "prj_enc_t2"
     ],
     "tipo": "artefato"
    },
@@ -20604,7 +20598,7 @@
    },
    "cadencia_do_time": {
     "consumido_por": [
-     "prg_pla_t1"
+     "prj_ini_g1"
     ],
     "nome": "Cadência do time",
     "produzido_por": [],
@@ -20646,7 +20640,7 @@
     "produzido_por": [
      "feat_ent_e1",
      "feat_ent_t3",
-     "prg_pla_t1_st2"
+     "prj_pla_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -21186,7 +21180,7 @@
    },
    "decisao_sobre_a_divida": {
     "consumido_por": [
-     "sus_rev_t2_st2"
+     "prg_enc_t2_st2"
     ],
     "nome": "Decisão sobre a dívida",
     "produzido_por": [
@@ -21253,7 +21247,7 @@
     "consumido_por": [
      "bug_tri_e4",
      "bug_tri_t2_st2",
-     "prj_pla"
+     "sus_ope"
     ],
     "nome": "Demanda de feature",
     "produzido_por": [
@@ -21359,7 +21353,7 @@
      "bug_cor_t1_st3",
      "inc_pos_t2",
      "inc_pos_t2_st1",
-     "prg_enc_t2_st1"
+     "prj_enc_t2"
     ],
     "nome": "Diagrama de Ishikawa (espinha de peixe)",
     "produzido_por": [
@@ -21379,7 +21373,7 @@
     "nome": "Diagrama de sequência",
     "produzido_por": [
      "feat_spc_t4",
-     "prj_pla_t2_st1"
+     "sus_ope_t2"
     ],
     "tipo": "artefato"
    },
@@ -21661,11 +21655,12 @@
      "prj_exe_g1",
      "prj_ini",
      "prj_ini_g1",
-     "prj_pla",
+     "prj_pla_g1",
      "prp_ent_g1",
      "prp_pre",
      "prp_pre_g1",
      "sus_evo",
+     "sus_evo_g1",
      "sus_pas",
      "sus_pas_g1",
      "sus_rev",
@@ -22688,8 +22683,8 @@
      "inf_pla_t2_st3",
      "inf_pla_t3",
      "inf_pla_t3_st1",
-     "prj_orq_c2",
-     "rito_art_sync"
+     "rito_art_sync",
+     "sus_orq_c2"
     ],
     "nome": "Infraestrutura como código da mudança",
     "produzido_por": [
@@ -22813,7 +22808,7 @@
    "objetivo_do_demandante": {
     "consumido_por": [
      "com_dcs_t2_st2",
-     "prj_enc_t2_st1"
+     "sus_rev_t2"
     ],
     "nome": "Objetivo do demandante",
     "produzido_por": [
@@ -22929,21 +22924,26 @@
      "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_ope",
-     "sus_ope_t1",
      "sus_ope_t1_st1",
      "sus_ope_t1_st2",
+     "sus_orq_c2",
      "sus_orq_c3",
+     "sus_orq_e2",
      "sus_pas_g1",
      "sus_pas_t1_st2",
-     "sus_pas_t2",
      "sus_pas_t2_st1",
+     "sus_pas_t2_st2",
      "sus_pas_t2_st3"
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
-     "sus_pas_e1",
      "sus_pas_e2",
+     "sus_pas_t1",
      "sus_pas_t1_st1",
+     "sus_pas_t1_st2",
+     "sus_pas_t2",
+     "sus_pas_t2_st1",
+     "sus_pas_t2_st2",
      "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
@@ -23154,7 +23154,7 @@
      "apr_mat_e2",
      "apr_mat_t2_st1",
      "apr_mat_t2_st2",
-     "prg_aco_t2_st2"
+     "prj_exe_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -23391,7 +23391,7 @@
    },
    "plano_do_incremento": {
     "consumido_por": [
-     "prg_aco_g1",
+     "prg_aco",
      "prg_aco_t1",
      "prg_aco_t1_st1",
      "prg_aco_t2",
@@ -23406,15 +23406,9 @@
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
-     "prg_pla_e1",
      "prg_pla_e2",
-     "prg_pla_t1",
-     "prg_pla_t1_st1",
-     "prg_pla_t1_st2",
-     "prg_pla_t2",
      "prg_pla_t2_st1",
-     "prg_pla_t2_st2",
-     "prj_pla_t1_st2"
+     "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -23430,13 +23424,15 @@
      "prj_exe_t2_st2",
      "prj_orq_c3",
      "prj_orq_c4",
+     "prj_pla_g1",
+     "prj_pla_t1_st2",
      "prj_pla_t2",
      "prj_pla_t2_st1",
+     "prj_pla_t2_st2",
      "prj_pla_t2_st3"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
-     "inc_tri_e1",
      "prj_pla_e1",
      "prj_pla_e2",
      "prj_pla_t1",
@@ -23516,7 +23512,7 @@
      "bug_tri_t3",
      "bug_tri_t3_st1",
      "bug_tri_t4",
-     "prg_aco_t2"
+     "prj_exe_t1_st2"
     ],
     "nome": "Potencial incidente",
     "produzido_por": [
@@ -23608,7 +23604,7 @@
    "prototipo_da_interface": {
     "consumido_por": [
      "feat_spc_t2",
-     "prj_orq_e2"
+     "sus_orq_e2"
     ],
     "nome": "Protótipo da interface",
     "produzido_por": [
@@ -23820,6 +23816,7 @@
    },
    "registro_de_riscos_do_programa": {
     "consumido_por": [
+     "prg_aco",
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_orq_c3",
@@ -23827,13 +23824,10 @@
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
-     "men_enc_t2_st2",
-     "men_pla_t1_st2",
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_pla_e1",
-     "prg_pla_t2",
-     "prg_pla_t2_st3"
+     "prg_pla_t2"
     ],
     "tipo": "artefato"
    },
@@ -23842,15 +23836,15 @@
      "prj_exe",
      "prj_exe_t1",
      "prj_exe_t1_st2",
-     "prj_orq_c3"
+     "prj_orq_c3",
+     "prj_pla_g1"
     ],
     "nome": "Registro de riscos do projeto",
     "produzido_por": [
-     "prj_exe_t1",
-     "prj_exe_t1_st2",
      "prj_pla_e1",
      "prj_pla_t2",
-     "prj_pla_t2_st2"
+     "prj_pla_t2_st2",
+     "sus_ope_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -24033,16 +24027,20 @@
      "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_ope_g1",
-     "sus_ope_t2",
      "sus_ope_t2_st1",
-     "sus_ope_t2_st2",
      "sus_orq_c3",
      "sus_rev",
-     "sus_rev_t1_st1",
-     "sus_rev_t1_st2"
+     "sus_rev_t1"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
+     "inc_tri_e1",
+     "sus_ope_e1",
+     "sus_ope_e2",
+     "sus_ope_t1",
+     "sus_ope_t1_st1",
+     "sus_ope_t1_st2",
+     "sus_ope_t2",
      "sus_ope_t2_st1",
      "sus_ope_t2_st2"
     ],
@@ -24386,7 +24384,7 @@
     "consumido_por": [
      "com_prf_g2",
      "com_prf_t2_st2",
-     "sus_orq_e1"
+     "prg_orq_c4"
     ],
     "nome": "Resultado de performance",
     "produzido_por": [
@@ -24414,7 +24412,6 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
-     "sus_orq_e1",
      "sus_orq_e3",
      "sus_rev_g1",
      "sus_rev_t2",
@@ -24423,12 +24420,11 @@
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
-     "doc_esc_t2_st2",
      "sus_rev_e1",
      "sus_rev_e2",
      "sus_rev_e3",
      "sus_rev_t1",
-     "sus_rev_t1_st1",
+     "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "tipo": "artefato"
@@ -24487,12 +24483,12 @@
     ],
     "nome": "Riscos e premissas",
     "produzido_por": [
+     "prg_enc_t2_st1",
      "prp_esc_e1",
      "prp_esc_e2",
      "prp_esc_t3",
      "prp_esc_t3_st1",
-     "prp_esc_t3_st2",
-     "sus_rev_t2_st2"
+     "prp_esc_t3_st2"
     ],
     "tipo": "artefato"
    },
@@ -24563,7 +24559,7 @@
      "inc_mit_t2",
      "inc_mit_t2_st1",
      "inc_orq_c6",
-     "sus_rev_e1"
+     "prg_enc_t2_st2"
     ],
     "tipo": "variavel"
    },
@@ -24754,10 +24750,11 @@
    },
    "status_do_programa": {
     "consumido_por": [
-     "prg_aco_g1",
+     "cho_orq_c2",
      "prg_aco_t1_st2",
      "prg_aco_t2",
      "prg_aco_t2_st1",
+     "prg_aco_t2_st2",
      "prg_enc",
      "prg_enc_t1",
      "prg_enc_t1_st1",
@@ -24767,6 +24764,8 @@
     "produzido_por": [
      "prg_aco_e2",
      "prg_aco_t1",
+     "prg_aco_t1_st1",
+     "prg_aco_t2_st1",
      "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
@@ -24778,19 +24777,18 @@
      "prj_enc_t1_st1",
      "prj_exe_g1",
      "prj_exe_t1_st2",
-     "prj_exe_t2_st1",
+     "prj_exe_t2",
      "prj_exe_t2_st2",
      "prj_orq_c4"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
+     "men_enc_t2_st2",
+     "men_pla_t1_st2",
      "prj_exe_e1",
      "prj_exe_e2",
-     "prj_exe_t1",
      "prj_exe_t1_st1",
-     "prj_exe_t2",
-     "prj_exe_t2_st1",
-     "prj_exe_t2_st2"
+     "prj_exe_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -24866,7 +24864,7 @@
    },
    "tem_ambiente_efemero": {
     "consumido_por": [
-     "prj_ini_t2"
+     "sus_pas_t1_st2"
     ],
     "nome": "Tem ambiente efêmero por PR",
     "produzido_por": [
@@ -24917,7 +24915,7 @@
     "produzido_por": [
      "com_hml_t3_st1",
      "inc_orq_s0",
-     "prg_enc_t1"
+     "prj_exe_e2"
     ],
     "tipo": "variavel"
    },
@@ -25061,34 +25059,35 @@
     "nome": "Tentativas de preparação dos agentes",
     "produzido_por": [
      "com_set_t7_st2",
-     "prj_exe_e2"
+     "sus_evo_e2"
     ],
     "tipo": "variavel"
    },
    "termo_de_abertura": {
     "consumido_por": [
+     "bug_tri_t4_st3",
+     "com_mon",
      "prj_enc",
      "prj_enc_g1",
+     "prj_enc_t1",
      "prj_enc_t1_st1",
      "prj_exe",
      "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_ini_g1",
-     "prj_ini_t1_st2",
-     "prj_ini_t2",
      "prj_ini_t2_st2",
      "prj_orq_c2",
      "prj_orq_c3",
      "prj_orq_e2",
-     "prj_pla",
-     "prj_pla_t1",
+     "prj_pla_g1",
      "prj_pla_t1_st1",
      "prj_pla_t2"
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
+     "com_exe_t1_st2",
      "prj_ini_e1",
-     "prj_ini_t1",
+     "prj_ini_e2",
      "prj_ini_t1_st1",
      "prj_ini_t1_st2",
      "prj_ini_t2",
@@ -25488,20 +25487,24 @@
    },
    "visao_do_programa": {
     "consumido_por": [
+     "men_enc_g1",
+     "prg_aco",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_con_g1",
      "prg_con_t1_st2",
+     "prg_con_t2",
+     "prg_con_t2_st1",
      "prg_enc",
      "prg_enc_g1",
-     "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_orq_c2",
-     "prg_orq_c3",
      "prg_orq_c4",
+     "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
      "prg_pla_t1",
+     "prg_pla_t1_st1",
      "prg_pla_t1_st2"
     ],
     "nome": "Visão do programa",
@@ -25509,10 +25512,8 @@
      "prg_con_e1",
      "prg_con_e2",
      "prg_con_t1",
-     "prg_con_t1_st2",
-     "prg_con_t2",
-     "prg_con_t2_st1",
-     "prg_con_t2_st2"
+     "prg_con_t2_st2",
+     "tqa_est_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -28688,7 +28689,7 @@
     ],
     "nome": "Achado de segurança",
     "produzido_por": [
-     "prg_con_t1_st1",
+     "prj_ini_t1",
      "sec_tri_e1",
      "sec_tri_e2",
      "sec_tri_t1",
@@ -28765,7 +28766,7 @@
      "com_dcs_e2",
      "com_dcs_e3",
      "com_dcs_t3",
-     "prg_enc_t2"
+     "prj_enc_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -29297,20 +29298,20 @@
    "backlog_de_sustentacao": {
     "consumido_por": [
      "sus_evo_g1",
+     "sus_evo_t1_st2",
      "sus_evo_t2",
-     "sus_evo_t2_st1",
-     "sus_orq_c4",
+     "sus_evo_t2_st2",
      "sus_rev",
      "sus_rev_t1",
      "sus_rev_t1_st2"
     ],
     "nome": "Backlog de sustentação",
     "produzido_por": [
+     "spk_def_t1",
      "sus_evo_e1",
      "sus_evo_e2",
      "sus_evo_t1",
      "sus_evo_t1_st2",
-     "sus_evo_t2",
      "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
@@ -29348,28 +29349,26 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
-     "com_seg_t2_st4",
+     "prg_enc_g1",
+     "prg_enc_t1_st2",
      "prg_enc_t2",
-     "prg_enc_t2_st1",
+     "prg_enc_t2_st2",
      "prg_orq_e1"
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
-     "prg_enc_e1",
      "prg_enc_e2",
+     "prg_enc_t1",
      "prg_enc_t1_st1",
-     "prg_enc_t1_st2",
-     "prg_enc_t2",
-     "prg_enc_t2_st1",
-     "prg_enc_t2_st2"
+     "prg_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
    "balanco_do_projeto": {
     "consumido_por": [
+     "prj_enc_g1",
      "prj_enc_t1_st2",
      "prj_enc_t2",
-     "prj_enc_t2_st1",
      "prj_orq_e1"
     ],
     "nome": "Balanço do projeto",
@@ -29417,7 +29416,7 @@
    },
    "cadencia_do_time": {
     "consumido_por": [
-     "prg_enc_t1_st1"
+     "prj_enc_t1"
     ],
     "nome": "Cadência do time",
     "produzido_por": [],
@@ -29969,7 +29968,7 @@
      "feat_alo_t3",
      "feat_alo_t3_st4",
      "feat_orq_c6",
-     "prg_pla_t2_st2",
+     "prj_pla_t2_st1",
      "rito_pi_planning"
     ],
     "tipo": "artefato"
@@ -30221,7 +30220,7 @@
     "produzido_por": [
      "feat_spc_t4",
      "feat_spc_t4_st3",
-     "prj_ini_e2"
+     "sus_pas_e1"
     ],
     "tipo": "artefato"
    },
@@ -30484,15 +30483,16 @@
      "prj_enc",
      "prj_enc_g1",
      "prj_exe",
-     "prj_exe_g1",
      "prj_ini",
      "prj_ini_g1",
      "prj_pla",
+     "prj_pla_g1",
      "prp_ent_g1",
      "prp_pre",
      "prp_pre_g1",
      "sus_evo",
      "sus_evo_g1",
+     "sus_pas",
      "sus_pas_g1",
      "sus_rev",
      "sus_rev_g1"
@@ -30787,8 +30787,8 @@
     ],
     "nome": "Impedimentos",
     "produzido_por": [
-     "rito_daily",
-     "sus_ope_t2_st2"
+     "prg_pla_t2_st2",
+     "rito_daily"
     ],
     "tipo": "artefato"
    },
@@ -31637,7 +31637,7 @@
     ],
     "nome": "Objetivos do PI",
     "produzido_por": [
-     "prg_pla_e1",
+     "prj_pla_t2_st3",
      "rito_pi_planning"
     ],
     "tipo": "artefato"
@@ -31670,7 +31670,7 @@
      "com_dcs_t2",
      "com_dcs_t2_st3",
      "feat_cls_c2",
-     "prj_enc_t1"
+     "sus_rev_t1"
     ],
     "tipo": "variavel"
    },
@@ -31731,8 +31731,7 @@
    },
    "pacote_de_passagem": {
     "consumido_por": [
-     "com_val_t2",
-     "inc_cls_t2_st3",
+     "com_evl_g2",
      "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
@@ -31740,20 +31739,22 @@
      "sus_ope_t1",
      "sus_ope_t1_st1",
      "sus_ope_t1_st2",
-     "sus_orq_c2",
+     "sus_orq_c3",
      "sus_orq_e2",
      "sus_pas_g1",
      "sus_pas_t1_st2",
+     "sus_pas_t2",
      "sus_pas_t2_st1",
+     "sus_pas_t2_st2",
      "sus_pas_t2_st3"
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
+     "sus_pas_e1",
      "sus_pas_e2",
-     "sus_pas_t1",
      "sus_pas_t1_st2",
+     "sus_pas_t2",
      "sus_pas_t2_st1",
-     "sus_pas_t2_st2",
      "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
@@ -32197,25 +32198,28 @@
    },
    "plano_do_incremento": {
     "consumido_por": [
+     "com_val_t2",
+     "inc_cls_t2_st3",
      "prg_aco",
      "prg_aco_g1",
+     "prg_aco_t1",
+     "prg_aco_t1_st1",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
      "prg_pla_g1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
-     "prg_pla_t2_st1",
-     "prg_pla_t2_st3"
+     "prg_pla_t2_st2"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
-     "com_hml_t3_st2",
      "prg_pla_e1",
      "prg_pla_e2",
      "prg_pla_t1",
      "prg_pla_t1_st1",
-     "prg_pla_t2_st1",
+     "prg_pla_t1_st2",
+     "prg_pla_t2",
      "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
@@ -32225,23 +32229,23 @@
      "prj_enc",
      "prj_enc_t2",
      "prj_exe",
-     "prj_exe_g1",
+     "prj_exe_t1_st1",
      "prj_exe_t2",
      "prj_exe_t2_st2",
      "prj_orq_c3",
+     "prj_orq_c4",
      "prj_pla_t1_st2",
      "prj_pla_t2",
-     "prj_pla_t2_st1",
      "prj_pla_t2_st2",
-     "prj_pla_t2_st3"
+     "prj_pla_t2_st3",
+     "sus_rev_t1_st2"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
      "prj_pla_e1",
      "prj_pla_e2",
      "prj_pla_t1",
-     "prj_pla_t1_st1",
-     "prj_pla_t1_st2",
+     "prj_pla_t2",
      "prj_pla_t2_st1",
      "prj_pla_t2_st3"
     ],
@@ -32402,7 +32406,7 @@
      "feat_spc_t6_st2",
      "feat_spc_t6_st3",
      "inc_cmd_t4",
-     "prg_enc",
+     "prj_exe",
      "prp_aco_t1_st1"
     ],
     "nome": "Protótipo da interface",
@@ -32613,15 +32617,14 @@
     "consumido_por": [
      "prg_aco",
      "prg_aco_t1",
-     "prg_aco_t1_st2",
      "prg_orq_c3",
      "prg_pla_g1"
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
-     "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_pla_e1",
+     "prg_pla_t2",
      "prg_pla_t2_st3"
     ],
     "tipo": "artefato"
@@ -32631,15 +32634,17 @@
      "prj_exe",
      "prj_exe_t1",
      "prj_exe_t1_st2",
-     "prj_orq_c3"
+     "prj_orq_c3",
+     "prj_pla_g1"
     ],
     "nome": "Registro de riscos do projeto",
     "produzido_por": [
+     "com_hml_t3_st2",
      "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_pla_e1",
      "prj_pla_t2",
-     "spk_def_t1"
+     "prj_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -32817,14 +32822,12 @@
    "relatorio_de_operacao": {
     "consumido_por": [
      "sus_evo",
-     "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_evo_t2",
      "sus_evo_t2_st1",
-     "sus_ope_g1",
+     "sus_ope_t2",
      "sus_ope_t2_st1",
      "sus_orq_c3",
-     "sus_orq_c4",
      "sus_rev",
      "sus_rev_t1",
      "sus_rev_t1_st1",
@@ -32836,7 +32839,6 @@
      "sus_ope_e2",
      "sus_ope_t1",
      "sus_ope_t1_st1",
-     "sus_ope_t1_st2",
      "sus_ope_t2",
      "sus_ope_t2_st2"
     ],
@@ -32930,7 +32932,7 @@
      "feat_spc_t2_st4",
      "feat_spc_t3",
      "feat_spc_t4",
-     "prj_pla"
+     "sus_ope"
     ],
     "nome": "requirements.md",
     "produzido_por": [
@@ -33013,8 +33015,8 @@
      "feat_cls_t1",
      "feat_lev_g1",
      "feat_lev_t2",
-     "rito_refinamento",
-     "sus_evo_g1"
+     "prg_aco_g1",
+     "rito_refinamento"
     ],
     "nome": "Requisitos levantados",
     "produzido_por": [
@@ -33069,7 +33071,7 @@
    "resultado_da_validacao": {
     "consumido_por": [
      "feat_ent",
-     "sus_orq_c4"
+     "prg_orq_c3"
     ],
     "nome": "Resultado da validação em produção",
     "produzido_por": [
@@ -33153,7 +33155,7 @@
    },
    "resultado_e2e": {
     "consumido_por": [
-     "prj_exe_t2"
+     "sus_evo_t1_st2"
     ],
     "nome": "Resultado dos testes E2E",
     "produzido_por": [
@@ -33210,17 +33212,21 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
+     "sus_orq_e1",
      "sus_orq_e3",
      "sus_rev_g1",
-     "sus_rev_t2",
-     "sus_rev_t2_st2"
+     "sus_rev_t2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
+     "sus_rev_e1",
+     "sus_rev_e2",
      "sus_rev_e3",
      "sus_rev_t1",
      "sus_rev_t1_st1",
      "sus_rev_t1_st2",
+     "sus_rev_t2",
+     "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "tipo": "artefato"
@@ -33540,18 +33546,20 @@
    "status_do_programa": {
     "consumido_por": [
      "prg_aco_g1",
-     "prg_aco_t1_st2",
+     "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_enc",
+     "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_orq_c4"
     ],
     "nome": "Status do programa",
     "produzido_por": [
-     "prg_aco_t1",
+     "prg_aco_e1",
+     "prg_aco_e2",
      "prg_aco_t1_st1",
-     "prg_aco_t2",
-     "prg_aco_t2_st1"
+     "prg_aco_t2_st1",
+     "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -33560,18 +33568,16 @@
      "prj_enc",
      "prj_enc_t1",
      "prj_enc_t1_st1",
-     "prj_exe_g1",
-     "prj_exe_t1_st2",
      "prj_exe_t2",
-     "prj_exe_t2_st1"
+     "prj_exe_t2_st2",
+     "prj_orq_c4"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
-     "prj_exe_e1",
-     "prj_exe_e2",
      "prj_exe_t1",
+     "prj_exe_t1_st1",
      "prj_exe_t1_st2",
-     "prj_exe_t2_st2"
+     "prj_exe_t2"
     ],
     "tipo": "artefato"
    },
@@ -33600,7 +33606,7 @@
      "feat_ite_t3_st1",
      "feat_ite_t4",
      "feat_ite_t4_st2",
-     "prg_pla_t1_st1"
+     "prj_pla_t1"
     ],
     "tipo": "artefato"
    },
@@ -33850,11 +33856,8 @@
    },
    "termo_de_abertura": {
     "consumido_por": [
-     "com_evl_g2",
-     "prj_enc",
      "prj_enc_g1",
      "prj_enc_t1",
-     "prj_enc_t1_st1",
      "prj_exe",
      "prj_exe_t2",
      "prj_exe_t2_st1",
@@ -33863,20 +33866,25 @@
      "prj_ini_t2",
      "prj_ini_t2_st1",
      "prj_ini_t2_st2",
+     "prj_orq_c2",
      "prj_orq_c3",
+     "prj_orq_c4",
      "prj_orq_e2",
      "prj_pla",
+     "prj_pla_g1",
      "prj_pla_t1",
-     "prj_pla_t1_st1",
      "prj_pla_t2"
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
      "prj_ini_e1",
      "prj_ini_e2",
+     "prj_ini_t1",
+     "prj_ini_t1_st1",
      "prj_ini_t1_st2",
      "prj_ini_t2",
-     "prj_ini_t2_st1"
+     "prj_ini_t2_st1",
+     "prj_ini_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -34088,7 +34096,7 @@
    "tipo_de_contexto": {
     "consumido_por": [
      "com_mon_g2",
-     "sus_evo_t1_st1"
+     "prg_aco_t1_st1"
     ],
     "nome": "Tipo de contexto",
     "produzido_por": [
@@ -34272,34 +34280,29 @@
    },
    "visao_do_programa": {
     "consumido_por": [
+     "com_seg_t2_st4",
      "prg_aco",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_con_g1",
      "prg_con_t1_st2",
-     "prg_con_t2",
      "prg_con_t2_st1",
-     "prg_con_t2_st2",
      "prg_enc",
      "prg_enc_g1",
+     "prg_enc_t1",
      "prg_enc_t1_st1",
-     "prg_orq_c2",
      "prg_orq_c3",
-     "prg_orq_c4",
      "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
      "prg_pla_t1",
      "prg_pla_t1_st1",
-     "prj_enc_t2"
+     "prg_pla_t1_st2"
     ],
     "nome": "Visão do programa",
     "produzido_por": [
-     "prg_con_e1",
      "prg_con_e2",
-     "prg_con_t1",
      "prg_con_t1_st1",
-     "prg_con_t1_st2",
      "prg_con_t2",
      "prg_con_t2_st1",
      "prg_con_t2_st2"
@@ -38045,7 +38048,7 @@
    "aviso_de_correcao": {
     "consumido_por": [
      "bug_orq_e4",
-     "prj_orq_c3"
+     "sus_orq_c3"
     ],
     "nome": "Aviso de correção",
     "produzido_por": [
@@ -38096,9 +38099,7 @@
    },
    "backlog_de_sustentacao": {
     "consumido_por": [
-     "sus_evo_g1",
-     "sus_evo_t1_st2",
-     "sus_evo_t2",
+     "inc_pos_t4_st2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2",
      "sus_orq_c4",
@@ -38108,11 +38109,13 @@
     ],
     "nome": "Backlog de sustentação",
     "produzido_por": [
-     "com_prf_e2",
      "sus_evo_e1",
+     "sus_evo_e2",
+     "sus_evo_t1_st1",
      "sus_evo_t1_st2",
      "sus_evo_t2",
-     "sus_evo_t2_st1"
+     "sus_evo_t2_st1",
+     "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -38144,6 +38147,7 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
+     "com_set_t5_st2",
      "prg_enc_g1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
@@ -38152,10 +38156,12 @@
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
+     "bug_pre_e1",
+     "prg_enc_e1",
      "prg_enc_e2",
      "prg_enc_t1",
      "prg_enc_t1_st1",
-     "prg_enc_t1_st2",
+     "prg_enc_t2",
      "prg_enc_t2_st1",
      "prg_enc_t2_st2"
     ],
@@ -38165,18 +38171,19 @@
     "consumido_por": [
      "prj_enc_g1",
      "prj_enc_t1_st2",
-     "prj_enc_t2",
      "prj_enc_t2_st1",
      "prj_enc_t2_st2",
      "prj_orq_e1"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
+     "bug_tri_t3_st1",
      "prj_enc_e1",
      "prj_enc_e2",
+     "prj_enc_t1",
      "prj_enc_t1_st1",
-     "prj_enc_t2_st1",
-     "prj_enc_t2_st2"
+     "prj_enc_t2",
+     "prj_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -38471,7 +38478,7 @@
     "produzido_por": [
      "feat_spc_t5",
      "feat_spc_t5_st3",
-     "prj_ini_e1"
+     "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -38886,7 +38893,7 @@
     "consumido_por": [
      "com_exe",
      "com_exe_g1",
-     "prj_orq_c4"
+     "sus_orq_c4"
     ],
     "nome": "Dependência humana bloqueia o agente",
     "produzido_por": [
@@ -38943,7 +38950,7 @@
      "feat_spc_t4_st3",
      "feat_spc_t4_st5",
      "feat_spc_t4_st6",
-     "sus_rev_e2"
+     "prg_enc_e1"
     ],
     "tipo": "artefato"
    },
@@ -39394,8 +39401,8 @@
    "grafico_de_pareto": {
     "consumido_por": [
      "bug_pre_g1",
-     "rito_pi_retro",
-     "sus_ope_t1_st1"
+     "prg_pla_t1_st2",
+     "rito_pi_retro"
     ],
     "nome": "Gráfico de Pareto",
     "produzido_por": [
@@ -39633,7 +39640,7 @@
      "mig_lim_g1",
      "mig_lim_t2",
      "mig_lim_t2_st1",
-     "prg_aco_t2_st1"
+     "prj_exe_t2"
     ],
     "nome": "Inventário da migração",
     "produzido_por": [
@@ -39939,7 +39946,7 @@
      "dvt_ava_t1_st1",
      "dvt_ava_t1_st2",
      "dvt_ava_t1_st3",
-     "prg_aco_t2_st1"
+     "prj_exe_t2"
     ],
     "tipo": "artefato"
    },
@@ -40395,8 +40402,8 @@
      "apr_pub_t2_st2",
      "apr_ret",
      "apr_ret_t1",
-     "prp_esc_g1",
-     "sus_pas_t2"
+     "prg_con_t2",
+     "prp_esc_g1"
     ],
     "nome": "Objetivo da apresentação",
     "produzido_por": [
@@ -40534,7 +40541,6 @@
      "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_ope",
      "sus_ope_t1",
      "sus_ope_t1_st1",
      "sus_ope_t1_st2",
@@ -40550,14 +40556,13 @@
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
-     "prg_enc_t2_st2",
      "sus_pas_e1",
      "sus_pas_e2",
-     "sus_pas_t1",
-     "sus_pas_t1_st1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
-     "sus_pas_t2_st2"
+     "sus_pas_t2_st1",
+     "sus_pas_t2_st2",
+     "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -40615,7 +40620,7 @@
      "inc_cmd_t5_st1",
      "inc_cmd_t5_st2",
      "inc_orq_c3",
-     "sus_ope_t2_st2"
+     "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -41011,29 +41016,28 @@
    },
    "plano_do_incremento": {
     "consumido_por": [
-     "mig_ava_t3_st2",
      "prg_aco",
      "prg_aco_g1",
+     "prg_aco_t1",
      "prg_aco_t1_st1",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
+     "prg_pla_g1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
-     "prg_pla_t2_st2",
-     "prg_pla_t2_st3",
-     "rito_daily"
+     "prg_pla_t2_st2"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
      "prg_pla_e1",
-     "prg_pla_e2",
-     "prg_pla_t1",
      "prg_pla_t1_st1",
+     "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
-     "prg_pla_t2_st2"
+     "prg_pla_t2_st2",
+     "prj_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -41044,21 +41048,22 @@
      "prj_exe",
      "prj_exe_g1",
      "prj_exe_t1",
-     "prj_exe_t1_st1",
+     "prj_exe_t2",
      "prj_exe_t2_st2",
      "prj_orq_c3",
      "prj_orq_c4",
-     "prj_pla_g1",
      "prj_pla_t1_st2",
      "prj_pla_t2",
      "prj_pla_t2_st1",
-     "prj_pla_t2_st2",
-     "prj_pla_t2_st3"
+     "prj_pla_t2_st2"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
+     "prj_pla_e1",
      "prj_pla_e2",
      "prj_pla_t1",
+     "prj_pla_t1_st2",
+     "prj_pla_t2",
      "prj_pla_t2_st1",
      "prj_pla_t2_st3"
     ],
@@ -41357,7 +41362,7 @@
      "feat_orq_e4",
      "feat_spc",
      "feat_spc_t2",
-     "sus_rev_t1_st1"
+     "prg_enc_t1_st1"
     ],
     "nome": "Registro da necessidade",
     "produzido_por": [
@@ -41424,6 +41429,7 @@
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
+     "bug_tri_t1",
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_pla_e1",
@@ -41434,15 +41440,17 @@
    },
    "registro_de_riscos_do_projeto": {
     "consumido_por": [
-     "inc_pos_t4_st2",
+     "mig_ava_t3_st2",
      "prj_exe",
      "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_orq_c3",
-     "prj_pla_g1"
+     "prj_pla_g1",
+     "rito_daily"
     ],
     "nome": "Registro de riscos do projeto",
     "produzido_por": [
+     "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_pla_e1",
      "prj_pla_t2",
@@ -41468,7 +41476,7 @@
      "men_enc",
      "men_enc_t1_st1",
      "men_orq_c5",
-     "sus_evo"
+     "prg_aco"
     ],
     "nome": "Registro dos encontros",
     "produzido_por": [
@@ -41618,11 +41626,11 @@
      "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_ope_g1",
      "sus_ope_t2",
      "sus_ope_t2_st1",
+     "sus_ope_t2_st2",
      "sus_orq_c3",
      "sus_orq_c4",
      "sus_rev",
@@ -41632,11 +41640,7 @@
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
-     "bug_tri_t1",
-     "sus_ope_e1",
      "sus_ope_e2",
-     "sus_ope_t1_st1",
-     "sus_ope_t1_st2",
      "sus_ope_t2",
      "sus_ope_t2_st1",
      "sus_ope_t2_st2"
@@ -41656,7 +41660,7 @@
      "mig_lim_t2",
      "mig_lim_t2_st1",
      "mig_lim_t2_st2",
-     "prg_aco_t2",
+     "prj_exe_t1_st2",
      "rito_planning"
     ],
     "tipo": "artefato"
@@ -42008,22 +42012,16 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
-     "com_set_t5_st2",
      "sus_orq_e1",
-     "sus_orq_e3",
-     "sus_rev_g1",
      "sus_rev_t2",
+     "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
-     "bug_pre_e1",
      "sus_rev_e1",
      "sus_rev_e2",
-     "sus_rev_e3",
-     "sus_rev_t1",
      "sus_rev_t1_st1",
-     "sus_rev_t1_st2",
      "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
@@ -42255,7 +42253,7 @@
    "severidade_mudou": {
     "consumido_por": [
      "inc_com",
-     "prj_exe_t1_st1"
+     "sus_evo_t1"
     ],
     "nome": "Severidade mudou",
     "produzido_por": [
@@ -42335,16 +42333,18 @@
     "produzido_por": [
      "feat_orq_c4",
      "feat_spc_e1",
-     "prj_exe_t1_st1",
-     "sec_tri_t1_st3"
+     "sec_tri_t1_st3",
+     "sus_evo_t1_st1"
     ],
     "tipo": "artefato"
    },
    "status_do_programa": {
     "consumido_por": [
      "prg_aco_g1",
+     "prg_aco_t1_st2",
      "prg_aco_t2",
      "prg_aco_t2_st1",
+     "prg_aco_t2_st2",
      "prg_enc",
      "prg_enc_t1",
      "prg_enc_t1_st1",
@@ -42352,12 +42352,11 @@
     ],
     "nome": "Status do programa",
     "produzido_por": [
-     "bug_tri_t3_st1",
-     "prg_aco_e1",
+     "com_prf_e2",
      "prg_aco_e2",
-     "prg_aco_t1",
+     "prg_aco_t1_st1",
      "prg_aco_t2",
-     "prg_aco_t2_st1"
+     "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -42368,6 +42367,7 @@
      "prj_enc_t1_st1",
      "prj_exe_g1",
      "prj_exe_t1_st2",
+     "prj_exe_t2",
      "prj_exe_t2_st2",
      "prj_orq_c4"
     ],
@@ -42378,7 +42378,6 @@
      "prj_exe_t1_st1",
      "prj_exe_t1_st2",
      "prj_exe_t2",
-     "prj_exe_t2_st1",
      "prj_exe_t2_st2"
     ],
     "tipo": "artefato"
@@ -42406,7 +42405,7 @@
      "feat_ite_t3",
      "feat_ite_t3_st1",
      "feat_ite_t4",
-     "sus_pas_t2"
+     "prg_con_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -42651,16 +42650,20 @@
     "consumido_por": [
      "prj_enc",
      "prj_enc_g1",
+     "prj_enc_t1",
      "prj_enc_t1_st1",
      "prj_exe",
+     "prj_exe_t2",
+     "prj_exe_t2_st1",
      "prj_ini_g1",
+     "prj_ini_t1_st2",
      "prj_ini_t2",
      "prj_ini_t2_st1",
      "prj_ini_t2_st2",
      "prj_orq_c2",
-     "prj_orq_c3",
      "prj_orq_c4",
      "prj_orq_e2",
+     "prj_pla",
      "prj_pla_g1",
      "prj_pla_t1",
      "prj_pla_t1_st1",
@@ -42670,6 +42673,8 @@
     "produzido_por": [
      "prj_ini_e1",
      "prj_ini_e2",
+     "prj_ini_t1",
+     "prj_ini_t1_st1",
      "prj_ini_t1_st2",
      "prj_ini_t2",
      "prj_ini_t2_st1",
@@ -42801,7 +42806,7 @@
    "testes_de_seguranca": {
     "consumido_por": [
      "com_seg_g1",
-     "sus_evo_t2_st2"
+     "prg_aco_t2_st2"
     ],
     "nome": "Testes de segurança",
     "produzido_por": [
@@ -43076,7 +43081,9 @@
      "prg_enc_g1",
      "prg_enc_t1",
      "prg_enc_t1_st1",
+     "prg_orq_c2",
      "prg_orq_c3",
+     "prg_orq_c4",
      "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
@@ -43088,11 +43095,10 @@
     "produzido_por": [
      "prg_con_e1",
      "prg_con_e2",
+     "prg_con_t1",
      "prg_con_t1_st1",
      "prg_con_t1_st2",
-     "prg_con_t2",
-     "prg_con_t2_st1",
-     "prg_con_t2_st2"
+     "prg_con_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -46784,7 +46790,7 @@
      "bug_ent_t6",
      "bug_ent_t6_st2",
      "bug_orq_c7",
-     "sus_rev_t2_st1"
+     "prg_enc_t2"
     ],
     "tipo": "artefato"
    },
@@ -46796,7 +46802,7 @@
     "produzido_por": [
      "dsc_avi_t1",
      "dsc_avi_t1_st3",
-     "sus_rev_t2_st2"
+     "prg_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -46833,7 +46839,6 @@
      "sus_evo_g1",
      "sus_evo_t1_st2",
      "sus_evo_t2",
-     "sus_evo_t2_st1",
      "sus_evo_t2_st2",
      "sus_orq_c4",
      "sus_rev",
@@ -46848,7 +46853,8 @@
      "sus_evo_t1_st1",
      "sus_evo_t1_st2",
      "sus_evo_t2",
-     "sus_evo_t2_st1"
+     "sus_evo_t2_st1",
+     "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -46888,6 +46894,7 @@
    "balanco_do_programa": {
     "consumido_por": [
      "prg_enc_g1",
+     "prg_enc_t1_st2",
      "prg_enc_t2",
      "prg_enc_t2_st1",
      "prg_enc_t2_st2",
@@ -46895,30 +46902,31 @@
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
+     "prg_enc_e1",
      "prg_enc_e2",
-     "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_enc_t2",
-     "prg_enc_t2_st1",
-     "prg_enc_t2_st2"
+     "prg_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
    "balanco_do_projeto": {
     "consumido_por": [
      "prj_enc_g1",
+     "prj_enc_t1_st2",
      "prj_enc_t2",
+     "prj_enc_t2_st1",
      "prj_enc_t2_st2",
      "prj_orq_e1"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
+     "prj_enc_e1",
      "prj_enc_e2",
      "prj_enc_t1",
-     "prj_enc_t1_st1",
      "prj_enc_t1_st2",
      "prj_enc_t2",
-     "prj_enc_t2_st2"
+     "prj_enc_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -47155,7 +47163,7 @@
    "codigo_da_feature": {
     "consumido_por": [
      "com_exe_t1",
-     "sus_pas_t2_st3"
+     "prg_con_g1"
     ],
     "nome": "Código da feature",
     "produzido_por": [
@@ -47328,7 +47336,7 @@
     ],
     "nome": "Contenção de segurança",
     "produzido_por": [
-     "prg_con_t1_st2",
+     "prj_ini_t1_st1",
      "sec_con_t1",
      "sec_con_t1_st1",
      "sec_con_t1_st2"
@@ -47432,7 +47440,7 @@
     "produzido_por": [
      "bug_ent_t5",
      "bug_ent_t5_st1",
-     "prg_enc_t1"
+     "prj_exe_e2"
     ],
     "tipo": "variavel"
    },
@@ -47526,7 +47534,7 @@
      "dvt_ava_t2_st2",
      "dvt_ava_t2_st3",
      "dvt_orq_c1",
-     "prj_ini_t1_st2"
+     "sus_pas_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -47747,7 +47755,7 @@
    "documentacao_da_feature": {
     "consumido_por": [
      "com_exe_t1",
-     "sus_evo_t2"
+     "prg_aco_t2"
     ],
     "nome": "Documentação da feature",
     "produzido_por": [
@@ -47763,7 +47771,7 @@
      "doc_esc_t1_st2",
      "doc_esc_t1_st3",
      "doc_esc_t2_st2",
-     "prg_aco_t2_st2"
+     "prj_exe_t2_st1"
     ],
     "nome": "Documentação escrita",
     "produzido_por": [
@@ -47787,7 +47795,7 @@
      "doc_esc_e1",
      "doc_esc_t2",
      "doc_esc_t2_st1",
-     "prj_exe_t1_st1"
+     "sus_evo_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -47843,10 +47851,10 @@
      "com_exe_t1_st3",
      "com_exe_t1_st4",
      "feat_orq_c7",
+     "prg_pla_t2_st2",
      "rito_desenvolvimento",
      "rito_iteracoes_time",
-     "sec_cor_t2",
-     "sus_ope_t2_st2"
+     "sec_cor_t2"
     ],
     "tipo": "artefato"
    },
@@ -48442,7 +48450,7 @@
     "consumido_por": [
      "inc_cls_t2",
      "inc_cls_t2_st3",
-     "sus_rev_t1"
+     "prg_enc_t1"
     ],
     "nome": "Justificativa da severidade",
     "produzido_por": [
@@ -49269,27 +49277,30 @@
    },
    "pacote_de_passagem": {
     "consumido_por": [
-     "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_ope",
+     "sus_ope_t1",
      "sus_ope_t1_st1",
+     "sus_ope_t1_st2",
      "sus_orq_c2",
      "sus_orq_c3",
      "sus_orq_e2",
+     "sus_pas_g1",
+     "sus_pas_t1_st2",
+     "sus_pas_t2"
+    ],
+    "nome": "Pacote de passagem para a sustentação",
+    "produzido_por": [
+     "apr_pub_t1_st1",
+     "prj_enc_t2_st1",
+     "sus_pas_t1",
+     "sus_pas_t1_st1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
      "sus_pas_t2_st1",
      "sus_pas_t2_st2",
      "sus_pas_t2_st3"
-    ],
-    "nome": "Pacote de passagem para a sustentação",
-    "produzido_por": [
-     "sus_pas_t1",
-     "sus_pas_t1_st1",
-     "sus_pas_t1_st2",
-     "sus_pas_t2",
-     "sus_pas_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -49436,14 +49447,14 @@
      "apr_pub_t1",
      "apr_pub_t1_st1",
      "apr_pub_t1_st2",
-     "prj_enc_t2"
+     "sus_rev_t2"
     ],
     "tipo": "artefato"
    },
    "pergunta_do_spike": {
     "consumido_por": [
      "inc_com_t1_st2",
-     "prg_orq_e2",
+     "prj_orq_e1",
      "rito_solution_demo",
      "spk_def_g1",
      "spk_def_g2",
@@ -49489,7 +49500,7 @@
      "apr_mat_g1",
      "apr_mat_t2_st2",
      "apr_orq_c4",
-     "sus_evo_t1"
+     "prg_aco_t1"
     ],
     "nome": "Plano B da demonstração",
     "produzido_por": [
@@ -49585,7 +49596,7 @@
    },
    "plano_de_divulgacao_coordenada": {
     "consumido_por": [
-     "prg_enc_g1"
+     "prj_enc_t2_st2"
     ],
     "nome": "Plano de divulgação coordenada",
     "produzido_por": [
@@ -49721,13 +49732,13 @@
     "consumido_por": [
      "com_hml_t3",
      "com_set_g3",
-     "sus_ope_t2_st2"
+     "prg_pla_t2_st3"
     ],
     "nome": "Plano de teste A/B",
     "produzido_por": [
      "com_hml_t1",
      "com_hml_t1_st3",
-     "sus_ope_t1_st2"
+     "prg_pla_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -49748,22 +49759,20 @@
      "prg_aco",
      "prg_aco_g1",
      "prg_aco_t1",
-     "prg_aco_t1_st1",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
-     "prg_pla_g1",
      "prg_pla_t1_st2",
-     "prg_pla_t2",
-     "prg_pla_t2_st1",
+     "prg_pla_t2_st2",
      "prg_pla_t2_st3"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
-     "prg_pla_e1",
+     "prg_pla_e2",
      "prg_pla_t1",
+     "prg_pla_t1_st1",
+     "prg_pla_t1_st2",
      "prg_pla_t2",
-     "prg_pla_t2_st1",
      "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
@@ -49775,20 +49784,25 @@
      "prj_exe",
      "prj_exe_g1",
      "prj_exe_t1",
+     "prj_exe_t1_st1",
      "prj_exe_t2",
+     "prj_exe_t2_st2",
      "prj_orq_c3",
      "prj_orq_c4",
+     "prj_pla_g1",
      "prj_pla_t1_st2",
      "prj_pla_t2",
-     "prj_pla_t2_st1",
-     "prj_pla_t2_st2"
+     "prj_pla_t2_st2",
+     "prj_pla_t2_st3"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
-     "prj_pla_e1",
+     "com_etg_t4",
+     "feat_spc_t3_st2",
      "prj_pla_e2",
      "prj_pla_t1_st2",
      "prj_pla_t2",
+     "prj_pla_t2_st1",
      "prj_pla_t2_st3"
     ],
     "tipo": "artefato"
@@ -49908,7 +49922,7 @@
      "bug_tri_t5_st2",
      "bug_tri_t7",
      "bug_tri_t7_st2",
-     "sus_evo_t1_st1"
+     "prg_aco_t1"
     ],
     "tipo": "variavel"
    },
@@ -49961,7 +49975,7 @@
     "nome": "Protótipo da interface",
     "produzido_por": [
      "feat_spc_t6_st1",
-     "prj_pla_e2"
+     "sus_ope_e2"
     ],
     "tipo": "artefato"
    },
@@ -50159,7 +50173,7 @@
    },
    "registro_de_riscos_do_programa": {
     "consumido_por": [
-     "dvt_ava_t2_st3",
+     "inc_enc_g1",
      "prg_aco",
      "prg_aco_t1",
      "prg_aco_t1_st2",
@@ -50168,9 +50182,8 @@
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
-     "inc_pos_e2",
      "prg_aco_t1",
-     "prg_pla_e1",
+     "prg_aco_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st3"
     ],
@@ -50186,10 +50199,10 @@
     ],
     "nome": "Registro de riscos do projeto",
     "produzido_por": [
-     "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_pla_e1",
-     "prj_pla_t2"
+     "prj_pla_t2",
+     "prj_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -50245,12 +50258,12 @@
      "bug_pre_t7",
      "bug_pre_t7_st1",
      "mig_lim_t2_st1",
-     "prg_pla_t1_st2"
+     "prj_pla_t1_st1"
     ],
     "nome": "Regra de revisão",
     "produzido_por": [
      "bug_pre_t4_st1",
-     "prj_pla_t2_st3"
+     "sus_ope_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -50369,26 +50382,22 @@
    },
    "relatorio_de_operacao": {
     "consumido_por": [
-     "inc_enc_g1",
      "sus_evo",
-     "sus_evo_t1",
+     "sus_evo_t1_st1",
      "sus_evo_t2",
-     "sus_evo_t2_st1",
-     "sus_ope_t2_st1",
-     "sus_ope_t2_st2",
+     "sus_ope_g1",
+     "sus_ope_t1_st2",
+     "sus_ope_t2",
      "sus_orq_c3",
      "sus_rev",
-     "sus_rev_t1",
-     "sus_rev_t1_st1",
      "sus_rev_t1_st2"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
      "sus_ope_e1",
-     "sus_ope_t1",
+     "sus_ope_e2",
      "sus_ope_t1_st1",
      "sus_ope_t1_st2",
-     "sus_ope_t2",
      "sus_ope_t2_st2"
     ],
     "tipo": "artefato"
@@ -50676,7 +50685,7 @@
      "com_evl_t2_st1",
      "com_evl_t2_st2",
      "feat_lev_t1_st4",
-     "sus_pas_t1"
+     "prj_enc_e2"
     ],
     "tipo": "artefato"
    },
@@ -50772,17 +50781,18 @@
      "sus_orq_e1",
      "sus_orq_e3",
      "sus_rev_g1",
-     "sus_rev_t2",
      "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
+     "men_com_t1",
      "sus_rev_e2",
      "sus_rev_e3",
      "sus_rev_t1",
+     "sus_rev_t1_st1",
      "sus_rev_t1_st2",
-     "sus_rev_t2_st1",
+     "sus_rev_t2",
      "sus_rev_t2_st2"
     ],
     "tipo": "artefato"
@@ -51120,14 +51130,17 @@
     "nome": "Status do programa",
     "produzido_por": [
      "prg_aco_e1",
+     "prg_aco_e2",
      "prg_aco_t1",
-     "prg_aco_t2_st1",
+     "prg_aco_t1_st1",
+     "prg_aco_t2",
      "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
    "status_do_projeto": {
     "consumido_por": [
+     "dvt_ava_t2_st3",
      "prj_enc",
      "prj_enc_t1",
      "prj_enc_t1_st1",
@@ -51135,16 +51148,13 @@
      "prj_exe_t1_st2",
      "prj_exe_t2",
      "prj_exe_t2_st1",
+     "prj_exe_t2_st2",
      "prj_orq_c4"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
-     "men_com_t1",
-     "prj_exe_e1",
+     "inc_pos_e2",
      "prj_exe_e2",
-     "prj_exe_t1",
-     "prj_exe_t1_st1",
-     "prj_exe_t1_st2",
      "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_exe_t2_st2"
@@ -51306,7 +51316,7 @@
      "com_prf",
      "com_prf_g1",
      "inc_rcl",
-     "prg_aco_t2_st1"
+     "prj_exe_t2"
     ],
     "nome": "Tem requisito de performance",
     "produzido_por": [
@@ -51428,25 +51438,28 @@
     "consumido_por": [
      "prj_enc",
      "prj_enc_g1",
-     "prj_enc_t1",
+     "prj_exe",
      "prj_exe_t2",
      "prj_exe_t2_st1",
+     "prj_ini_g1",
      "prj_ini_t1_st2",
      "prj_ini_t2",
      "prj_ini_t2_st1",
+     "prj_ini_t2_st2",
      "prj_orq_c2",
      "prj_orq_c3",
+     "prj_orq_c4",
      "prj_orq_e2",
      "prj_pla",
      "prj_pla_g1",
+     "prj_pla_t1",
      "prj_pla_t1_st1",
      "prj_pla_t2"
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
-     "apr_pub_t1_st1",
-     "prg_enc_t2_st2",
      "prj_ini_e1",
+     "prj_ini_e2",
      "prj_ini_t1",
      "prj_ini_t1_st1",
      "prj_ini_t1_st2",
@@ -51853,35 +51866,27 @@
      "prg_enc",
      "prg_enc_g1",
      "prg_enc_t1",
+     "prg_enc_t1_st1",
      "prg_orq_c2",
-     "prg_orq_c3",
      "prg_orq_c4",
      "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
-     "prg_pla_t1",
-     "prg_pla_t1_st1",
      "prg_pla_t1_st2"
     ],
     "nome": "Visão do programa",
     "produzido_por": [
-     "com_etg_t4",
-     "feat_spc_t3_st2",
-     "prg_con_e1",
-     "prg_con_e2",
      "prg_con_t1",
      "prg_con_t1_st1",
      "prg_con_t1_st2",
-     "prg_con_t2",
-     "prg_con_t2_st1",
-     "prg_con_t2_st2"
+     "prg_con_t2_st1"
     ],
     "tipo": "artefato"
    },
    "wbs": {
     "consumido_por": [
      "feat_alo_t3_st3",
-     "prg_pla_t2_st1"
+     "prj_pla_t2"
     ],
     "nome": "Estrutura analítica do trabalho (WBS/EAP)",
     "produzido_por": [
@@ -55302,7 +55307,7 @@
     "produzido_por": [
      "com_hml_t3",
      "com_hml_t3_st4",
-     "prg_aco_e1"
+     "prj_exe_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -55510,8 +55515,8 @@
     "nome": "Aprendizado do incidente",
     "produzido_por": [
      "inc_pos_t3",
-     "prj_ini_e1",
-     "sus_rev_t1_st1"
+     "prg_enc_t1",
+     "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -55565,7 +55570,7 @@
      "bug_tri_t5",
      "bug_tri_t7_st1",
      "bug_tri_t9",
-     "sus_ope_t1_st2"
+     "prg_pla_t2"
     ],
     "nome": "Avaliação de impacto",
     "produzido_por": [
@@ -55630,24 +55635,22 @@
    },
    "backlog_de_sustentacao": {
     "consumido_por": [
-     "sus_evo_g1",
      "sus_evo_t1_st2",
      "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2",
      "sus_orq_c4",
      "sus_rev",
-     "sus_rev_t1",
-     "sus_rev_t1_st2"
+     "sus_rev_t1"
     ],
     "nome": "Backlog de sustentação",
     "produzido_por": [
      "sus_evo_e1",
      "sus_evo_e2",
-     "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_evo_t1_st2",
-     "sus_evo_t2"
+     "sus_evo_t2_st1",
+     "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -55679,17 +55682,15 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
-     "feat_spc_t1",
-     "prg_enc_g1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
      "prg_enc_t2_st1",
-     "prg_orq_e1"
+     "prg_enc_t2_st2"
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
-     "prg_enc_e1",
-     "prg_enc_e2",
+     "prg_enc_t1",
+     "prg_enc_t1_st1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
      "prg_enc_t2_st2"
@@ -55699,15 +55700,16 @@
    "balanco_do_projeto": {
     "consumido_por": [
      "prj_enc_g1",
-     "prj_enc_t2_st1"
+     "prj_enc_t1_st2",
+     "prj_enc_t2",
+     "prj_enc_t2_st2"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
+     "prj_enc_e1",
      "prj_enc_e2",
-     "prj_enc_t1",
      "prj_enc_t1_st1",
      "prj_enc_t1_st2",
-     "prj_enc_t2",
      "prj_enc_t2_st1",
      "prj_enc_t2_st2"
     ],
@@ -55728,13 +55730,13 @@
    "briefing_do_cliente": {
     "consumido_por": [
      "com_pub_g1",
+     "prg_aco_t2_st1",
      "prp_ent_t1_st3",
      "prp_ent_t2_st1",
      "prp_ent_t2_st2",
      "prp_esc",
      "prp_esc_t1_st1",
-     "prp_orq_c2",
-     "sus_evo_t2_st1"
+     "prp_orq_c2"
     ],
     "nome": "Briefing do cliente",
     "produzido_por": [
@@ -55749,7 +55751,7 @@
     "consumido_por": [],
     "nome": "Cadência do time",
     "produzido_por": [
-     "prg_pla_t2_st2"
+     "prj_pla_t2_st1"
     ],
     "tipo": "variavel"
    },
@@ -55869,7 +55871,7 @@
      "com_pro_t1_st1",
      "feat_cls_e1",
      "feat_orq_c3",
-     "prg_con_e2"
+     "prj_ini_e1"
     ],
     "tipo": "artefato"
    },
@@ -56110,7 +56112,7 @@
      "inc_mit_t1",
      "inc_mit_t1_st1",
      "inc_orq_c6",
-     "prj_orq_c4"
+     "sus_orq_c4"
     ],
     "nome": "Postura de contenção",
     "produzido_por": [
@@ -56660,7 +56662,7 @@
      "feat_cls_t2_st1",
      "feat_cls_t2_st2",
      "feat_orq_c3",
-     "prg_pla_t2"
+     "prj_pla_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -56782,6 +56784,7 @@
      "prj_enc_g1",
      "prj_exe",
      "prj_exe_g1",
+     "prj_ini",
      "prj_ini_g1",
      "prj_pla",
      "prj_pla_g1",
@@ -56790,7 +56793,6 @@
      "prp_pre_g1",
      "sus_evo",
      "sus_evo_g1",
-     "sus_pas",
      "sus_pas_g1",
      "sus_rev",
      "sus_rev_g1"
@@ -57078,7 +57080,7 @@
    "impedimentos": {
     "consumido_por": [
      "inc_tri_t1_st3",
-     "prg_aco_t2_st2",
+     "prj_exe_t2_st1",
      "rito_art_sync",
      "rito_retrospectiva"
     ],
@@ -57188,7 +57190,7 @@
      "inc_cls_e3",
      "inc_cls_g1",
      "inc_orq_c2",
-     "prg_enc_t2"
+     "prj_enc_t1_st2"
     ],
     "tipo": "variavel"
    },
@@ -57344,8 +57346,8 @@
      "inc_tri_t2",
      "inc_tri_t2_st1",
      "men_orq_c2",
-     "prj_enc_g1",
-     "rito_war_room"
+     "rito_war_room",
+     "sus_rev_t2_st2"
     ],
     "nome": "Linha do tempo do incidente",
     "produzido_por": [
@@ -57600,7 +57602,7 @@
      "apr_mat_e1",
      "apr_mat_t1",
      "apr_mat_t1_st1",
-     "sus_evo_t1_st1"
+     "prg_aco_t1"
     ],
     "tipo": "artefato"
    },
@@ -57760,7 +57762,7 @@
      "feat_ent_e1",
      "feat_ent_t1",
      "feat_ent_t1_st2",
-     "prj_pla_t1"
+     "sus_pas_e2"
     ],
     "tipo": "variavel"
    },
@@ -58026,7 +58028,7 @@
    "origem_escape": {
     "consumido_por": [
      "bug_pre_g1",
-     "prj_exe_t1_st1"
+     "sus_evo_t1"
     ],
     "nome": "Origem do escape",
     "produzido_por": [
@@ -58041,25 +58043,26 @@
      "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_ope",
-     "sus_ope_t1",
      "sus_ope_t1_st1",
-     "sus_ope_t1_st2",
      "sus_orq_c2",
      "sus_orq_c3",
+     "sus_orq_e2",
      "sus_pas_g1",
-     "sus_pas_t1_st2",
-     "sus_pas_t2_st2",
+     "sus_pas_t2_st1",
      "sus_pas_t2_st3"
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
-     "sus_pas_e1",
+     "inf_pla_t2_st1",
+     "men_enc_t1_st1",
+     "sus_pas_e2",
      "sus_pas_t1",
      "sus_pas_t1_st1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
      "sus_pas_t2_st1",
-     "sus_pas_t2_st2"
+     "sus_pas_t2_st2",
+     "sus_pas_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -58119,7 +58122,7 @@
    "parecer_do_review": {
     "consumido_por": [
      "com_rev_g1",
-     "sus_pas_t2_st3"
+     "prg_con_g1"
     ],
     "nome": "Parecer do review",
     "produzido_por": [
@@ -58217,6 +58220,7 @@
    },
    "pergunta_do_spike": {
     "consumido_por": [
+     "prg_pla_t1",
      "spk_def_g1",
      "spk_def_g2",
      "spk_def_t1_st2",
@@ -58233,8 +58237,7 @@
      "spk_poc_t2_st3",
      "spk_rec",
      "spk_rec_t1",
-     "spk_rec_t1_st1",
-     "sus_pas_g1"
+     "spk_rec_t1_st1"
     ],
     "nome": "Pergunta do spike",
     "produzido_por": [
@@ -58387,7 +58390,7 @@
      "mig_lim_t2",
      "mig_lim_t2_st1",
      "mig_orq_c2",
-     "sus_evo_t1"
+     "prg_aco_t1"
     ],
     "nome": "Plano de migração",
     "produzido_por": [
@@ -58477,7 +58480,7 @@
      "inc_mit_g2",
      "inc_mit_t4_st2",
      "inc_mit_t4_st3",
-     "prj_orq_e2"
+     "sus_orq_e2"
     ],
     "nome": "Plano de restauração de dados",
     "produzido_por": [
@@ -58518,26 +58521,28 @@
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
-     "prg_orq_c4",
+     "prg_pla_g1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
-     "prg_pla_t2_st3"
+     "prg_pla_t2_st2"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
-     "prg_pla_e1",
      "prg_pla_e2",
+     "prg_pla_t1",
+     "prg_pla_t1_st1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
-     "prg_pla_t2_st2",
-     "sus_pas_t1_st2"
+     "prg_pla_t2_st1",
+     "prg_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
    "plano_do_projeto": {
     "consumido_por": [
      "prj_enc",
+     "prj_enc_t2",
      "prj_exe",
      "prj_exe_g1",
      "prj_exe_t1",
@@ -58546,15 +58551,16 @@
      "prj_exe_t2_st2",
      "prj_orq_c3",
      "prj_orq_c4",
+     "prj_pla_g1",
+     "prj_pla_t1_st2",
      "prj_pla_t2",
-     "prj_pla_t2_st2",
-     "prj_pla_t2_st3"
+     "prj_pla_t2_st2"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
      "prj_pla_e1",
      "prj_pla_e2",
-     "prj_pla_t1",
+     "prj_pla_t1_st1",
      "prj_pla_t1_st2",
      "prj_pla_t2_st1",
      "prj_pla_t2_st3"
@@ -58628,7 +58634,7 @@
      "bug_tri_t3",
      "bug_tri_t3_st1",
      "bug_tri_t4",
-     "prg_con_t1_st2"
+     "prj_orq_e2"
     ],
     "nome": "Potencial incidente",
     "produzido_por": [
@@ -58916,7 +58922,7 @@
      "com_mel_t1",
      "com_mel_t1_st1",
      "com_mel_t1_st2",
-     "sus_pas_t1_st1"
+     "prg_con_t1"
     ],
     "tipo": "artefato"
    },
@@ -58926,8 +58932,7 @@
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_orq_c3",
-     "prg_pla_g1",
-     "sec_orq_e3"
+     "prg_pla_g1"
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
@@ -58948,6 +58953,7 @@
     ],
     "nome": "Registro de riscos do projeto",
     "produzido_por": [
+     "prg_con_t1_st1",
      "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_pla_e1",
@@ -59125,7 +59131,6 @@
     "consumido_por": [
      "sus_evo",
      "sus_evo_t1",
-     "sus_evo_t1_st1",
      "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_ope_g1",
@@ -59133,17 +59138,14 @@
      "sus_ope_t2_st1",
      "sus_orq_c3",
      "sus_orq_c4",
-     "sus_rev",
-     "sus_rev_t1",
-     "sus_rev_t1_st2"
+     "sus_rev"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
-     "sus_ope_t1",
+     "sus_ope_e1",
+     "sus_ope_e2",
      "sus_ope_t1_st1",
-     "sus_ope_t1_st2",
      "sus_ope_t2",
-     "sus_ope_t2_st1",
      "sus_ope_t2_st2"
     ],
     "tipo": "artefato"
@@ -59214,7 +59216,7 @@
      "inc_esc_t1",
      "inc_esc_t1_st1",
      "inc_orq_c7",
-     "sus_ope_t2_st1"
+     "prg_pla_t2_st2"
     ],
     "nome": "Requer escalada",
     "produzido_por": [
@@ -59247,7 +59249,7 @@
      "feat_spc_t2_st2",
      "feat_spc_t2_st3",
      "feat_spc_t2_st4",
-     "sus_evo_e1"
+     "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -59314,7 +59316,7 @@
      "feat_spc_e1",
      "feat_spc_t1",
      "feat_spc_t1_st2",
-     "prj_exe_t1_st1"
+     "sus_evo_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -59337,7 +59339,7 @@
      "feat_lev_t1_st5",
      "feat_lev_t1_st6",
      "feat_orq_c2",
-     "prg_aco_t1_st2"
+     "prj_exe_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -59401,7 +59403,7 @@
    },
    "resultado_do_spike": {
     "consumido_por": [
-     "prg_pla_t2_st1",
+     "prj_pla_t2",
      "spk_orq_e3",
      "spk_poc_g1",
      "spk_poc_t2_st2",
@@ -59468,7 +59470,7 @@
      "com_e2e_t2",
      "com_e2e_t2_st1",
      "com_e2e_t2_st2",
-     "sus_ope_t2_st1"
+     "prg_pla_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -59520,19 +59522,24 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
-     "sus_orq_e1",
-     "sus_orq_e3",
+     "feat_orq_c7",
+     "sus_rev_g1",
      "sus_rev_t2",
-     "sus_rev_t2_st1",
      "sus_rev_t2_st2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
-     "sus_rev_e1",
+     "feat_orq_e2",
+     "inc_tri_t1_st3",
+     "prp_pre_e1",
+     "sus_rev_e2",
+     "sus_rev_e3",
+     "sus_rev_t1",
      "sus_rev_t1_st1",
      "sus_rev_t1_st2",
      "sus_rev_t2",
-     "sus_rev_t2_st1"
+     "sus_rev_t2_st1",
+     "sus_rev_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -59565,8 +59572,8 @@
    },
    "riscos_do_pi": {
     "consumido_por": [
-     "rito_inspect_adapt",
-     "sus_ope_g1"
+     "prg_pla_g1",
+     "rito_inspect_adapt"
     ],
     "nome": "Riscos do PI",
     "produzido_por": [
@@ -59867,35 +59874,31 @@
     "produzido_por": [
      "prg_aco_e1",
      "prg_aco_t1",
-     "prg_aco_t2",
-     "prg_aco_t2_st1",
+     "prg_aco_t1_st1",
      "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
    "status_do_projeto": {
     "consumido_por": [
-     "feat_orq_c7",
      "prj_enc",
      "prj_enc_t1",
      "prj_enc_t1_st1",
      "prj_exe_g1",
+     "prj_exe_t1_st2",
      "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_exe_t2_st2",
-     "prj_orq_c4"
+     "prj_orq_c4",
+     "sec_orq_e3"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
-     "feat_orq_e2",
-     "inc_tri_t1_st3",
-     "prj_exe_e1",
-     "prj_exe_e2",
      "prj_exe_t1_st1",
      "prj_exe_t1_st2",
+     "prj_exe_t2",
      "prj_exe_t2_st1",
-     "prj_exe_t2_st2",
-     "prp_pre_e1"
+     "prj_exe_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -60128,7 +60131,7 @@
    "tentativas_iteracao": {
     "consumido_por": [
      "com_val_g1",
-     "prg_orq_c2"
+     "sus_rev_g1"
     ],
     "nome": "Tentativas de iteração",
     "produzido_por": [
@@ -60159,7 +60162,7 @@
     "consumido_por": [
      "com_pro_g1",
      "com_set_g3",
-     "prj_exe_t2_st1"
+     "sus_evo_t2"
     ],
     "nome": "Tentativas de preparação dos agentes",
     "produzido_por": [
@@ -60172,15 +60175,17 @@
     "consumido_por": [
      "prj_enc",
      "prj_enc_g1",
-     "prj_exe",
+     "prj_enc_t1",
+     "prj_enc_t1_st1",
      "prj_exe_t2",
      "prj_exe_t2_st1",
-     "prj_ini_t2_st2",
+     "prj_ini_g1",
+     "prj_ini_t1_st2",
+     "prj_ini_t2",
      "prj_orq_c2",
      "prj_orq_c3",
      "prj_orq_c4",
      "prj_orq_e2",
-     "prj_pla",
      "prj_pla_g1",
      "prj_pla_t1",
      "prj_pla_t1_st1",
@@ -60188,13 +60193,10 @@
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
-     "inf_pla_t2_st1",
-     "men_enc_t1_st1",
      "prj_ini_e1",
      "prj_ini_t1",
      "prj_ini_t1_st1",
      "prj_ini_t1_st2",
-     "prj_ini_t2",
      "prj_ini_t2_st1",
      "prj_ini_t2_st2"
     ],
@@ -60344,7 +60346,7 @@
      "com_val_t3",
      "com_val_t3_st1",
      "inc_pos_e1",
-     "prj_ini_t1_st1"
+     "sus_pas_t1_st1"
     ],
     "tipo": "artefato"
    },
@@ -60578,23 +60580,26 @@
     "produzido_por": [
      "feat_spc_t4_st4",
      "men_pla_e1",
-     "prj_pla_t2_st3"
+     "sus_ope_t2_st2"
     ],
     "tipo": "artefato"
    },
    "visao_do_programa": {
     "consumido_por": [
+     "feat_spc_t1",
+     "prg_aco",
      "prg_aco_t2",
      "prg_aco_t2_st1",
+     "prg_con_g1",
      "prg_con_t1_st2",
-     "prg_con_t2",
-     "prg_con_t2_st1",
+     "prg_con_t2_st2",
+     "prg_enc",
      "prg_enc_g1",
      "prg_enc_t1",
-     "prg_enc_t1_st1",
      "prg_orq_c2",
      "prg_orq_c3",
      "prg_orq_c4",
+     "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
      "prg_pla_t1",
@@ -60604,12 +60609,11 @@
     "nome": "Visão do programa",
     "produzido_por": [
      "prg_con_e1",
-     "prg_con_e2",
      "prg_con_t1",
      "prg_con_t1_st1",
      "prg_con_t1_st2",
      "prg_con_t2",
-     "prg_con_t2_st2"
+     "prg_con_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -64452,10 +64456,10 @@
    },
    "backlog_de_sustentacao": {
     "consumido_por": [
-     "sus_evo_t2",
+     "sus_evo_g1",
+     "sus_evo_t1_st2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2",
-     "sus_orq_c4",
      "sus_rev",
      "sus_rev_t1",
      "sus_rev_t1_st2"
@@ -64463,11 +64467,12 @@
     "nome": "Backlog de sustentação",
     "produzido_por": [
      "sus_evo_e1",
-     "sus_evo_e2",
+     "sus_evo_t1",
      "sus_evo_t1_st2",
      "sus_evo_t2",
      "sus_evo_t2_st1",
-     "sus_evo_t2_st2"
+     "sus_evo_t2_st2",
+     "tqa_est_t3_st1"
     ],
     "tipo": "artefato"
    },
@@ -64507,13 +64512,14 @@
      "prg_enc_g1",
      "prg_enc_t1_st2",
      "prg_enc_t2",
-     "prg_enc_t2_st2"
+     "prg_enc_t2_st1",
+     "prg_enc_t2_st2",
+     "prg_orq_e1"
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
      "prg_enc_e1",
      "prg_enc_e2",
-     "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_enc_t2_st1",
      "prg_enc_t2_st2"
@@ -64524,19 +64530,17 @@
     "consumido_por": [
      "prj_enc_g1",
      "prj_enc_t1_st2",
-     "prj_enc_t2",
      "prj_enc_t2_st1",
-     "prj_enc_t2_st2",
-     "prj_orq_e1"
+     "prj_enc_t2_st2"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
+     "prj_enc_e1",
      "prj_enc_e2",
      "prj_enc_t1",
-     "prj_enc_t1_st1",
-     "prj_enc_t1_st2",
      "prj_enc_t2",
-     "prj_enc_t2_st1"
+     "prj_enc_t2_st1",
+     "prj_enc_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -65195,7 +65199,7 @@
     "consumido_por": [
      "feat_spc_g2",
      "feat_spc_t5_st3",
-     "sus_evo_t2_st1"
+     "prg_aco_t2_st1"
     ],
     "nome": "Decisões aprovadas com stakeholders",
     "produzido_por": [
@@ -65339,8 +65343,8 @@
      "bug_cor_t1_st1",
      "inc_pos_t1",
      "inc_pos_t1_st2",
-     "prj_enc_t2",
-     "rito_post_mortem"
+     "rito_post_mortem",
+     "sus_rev_t2"
     ],
     "tipo": "artefato"
    },
@@ -65459,10 +65463,10 @@
      "com_val_t2",
      "feat_orq_c8",
      "feat_orq_c9",
-     "prj_exe_g1",
      "rito_review_demo",
      "rito_solution_demo",
-     "sec_orq_c4"
+     "sec_orq_c4",
+     "sus_evo_t2_st2"
     ],
     "nome": "Entrega integrada",
     "produzido_por": [
@@ -65755,8 +65759,8 @@
    "grafico_de_pareto": {
     "consumido_por": [
      "bug_pre_g1",
-     "prj_pla_t1",
-     "rito_pi_retro"
+     "rito_pi_retro",
+     "sus_pas_t2_st3"
     ],
     "nome": "Gráfico de Pareto",
     "produzido_por": [
@@ -65935,7 +65939,7 @@
     ],
     "nome": "Impedimentos",
     "produzido_por": [
-     "prj_exe_t2_st2"
+     "sus_evo_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -66003,7 +66007,7 @@
      "mig_lim_g1",
      "mig_lim_t2",
      "mig_lim_t2_st1",
-     "sus_rev_t2_st1"
+     "prg_enc_t2_st1"
     ],
     "nome": "Inventário da migração",
     "produzido_por": [
@@ -66126,10 +66130,10 @@
     ],
     "nome": "Levantamento de fontes existentes",
     "produzido_por": [
-     "prj_exe_t1_st2",
      "spk_def_e2",
      "spk_def_t1",
-     "spk_def_t1_st3"
+     "spk_def_t1_st3",
+     "sus_evo_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -66239,9 +66243,9 @@
      "feat_alo_t2",
      "feat_alo_t3",
      "feat_orq_c6",
-     "prj_ini_t1_st2",
      "rito_daily",
-     "rito_desenvolvimento"
+     "rito_desenvolvimento",
+     "sus_orq_e3"
     ],
     "nome": "Lista de tarefas",
     "produzido_por": [
@@ -66615,7 +66619,7 @@
      "inc_rcl",
      "inc_rcl_t1",
      "inc_rcl_t1_st2",
-     "sus_ope_t1_st1"
+     "prg_pla_t1_st2"
     ],
     "nome": "Motivo da escalada",
     "produzido_por": [
@@ -66890,21 +66894,21 @@
      "sus_ope",
      "sus_ope_t1",
      "sus_ope_t1_st1",
-     "sus_ope_t1_st2",
      "sus_orq_c2",
      "sus_orq_c3",
      "sus_orq_e2",
-     "sus_pas_t2",
+     "sus_pas_g1",
+     "sus_pas_t1_st2",
      "sus_pas_t2_st1",
      "sus_pas_t2_st2",
      "sus_pas_t2_st3"
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
-     "inc_pos_t4",
      "sus_pas_e1",
+     "sus_pas_e2",
      "sus_pas_t1",
-     "sus_pas_t1_st1",
+     "sus_pas_t1_st2",
      "sus_pas_t2_st1",
      "sus_pas_t2_st2",
      "sus_pas_t2_st3"
@@ -67354,21 +67358,21 @@
     "consumido_por": [
      "prg_aco",
      "prg_aco_g1",
-     "prg_aco_t1",
      "prg_aco_t1_st1",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
      "prg_pla_g1",
      "prg_pla_t1_st2",
-     "prg_pla_t2_st3"
+     "prg_pla_t2",
+     "prg_pla_t2_st2"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
+     "inc_pos_t4",
      "prg_pla_e1",
-     "prg_pla_e2",
-     "prg_pla_t1",
      "prg_pla_t1_st1",
+     "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
      "prg_pla_t2_st2"
@@ -67377,6 +67381,7 @@
    },
    "plano_do_projeto": {
     "consumido_por": [
+     "bug_tri_t8_st3",
      "prj_enc",
      "prj_enc_t2",
      "prj_exe",
@@ -67386,14 +67391,16 @@
      "prj_exe_t2",
      "prj_exe_t2_st2",
      "prj_orq_c3",
+     "prj_orq_c4",
      "prj_pla_g1",
-     "prj_pla_t1_st2",
      "prj_pla_t2",
+     "prj_pla_t2_st2",
      "prj_pla_t2_st3"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
      "prj_pla_e1",
+     "prj_pla_e2",
      "prj_pla_t1",
      "prj_pla_t1_st2",
      "prj_pla_t2",
@@ -67489,7 +67496,7 @@
      "feat_ent_t3_st5",
      "feat_orq_c1",
      "feat_orq_c3",
-     "prj_ini_e1"
+     "sus_pas_t2_st3"
     ],
     "tipo": "variavel"
    },
@@ -67531,7 +67538,6 @@
     ],
     "nome": "Proposta comercial",
     "produzido_por": [
-     "prj_enc_t1",
      "prp_aco_e2",
      "prp_aco_e3",
      "prp_aco_t1",
@@ -67539,7 +67545,8 @@
      "prp_aco_t1_st2",
      "prp_pre_t2",
      "prp_pre_t2_st1",
-     "prp_pre_t2_st2"
+     "prp_pre_t2_st2",
+     "sus_rev_t1"
     ],
     "tipo": "artefato"
    },
@@ -67569,7 +67576,7 @@
      "feat_spc_t6_st1",
      "feat_spc_t6_st2",
      "feat_spc_t6_st3",
-     "sus_evo_e2"
+     "prg_aco_e1"
     ],
     "tipo": "artefato"
    },
@@ -67770,15 +67777,13 @@
     "consumido_por": [
      "prg_aco",
      "prg_aco_t1",
-     "prg_aco_t1_st2",
-     "prg_enc_t1_st2",
      "prg_orq_c3",
      "prg_pla_g1",
-     "spk_rec_g1"
+     "prp_orq_e2"
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
-     "men_pla_e2",
+     "feat_orq_c3",
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_pla_e1",
@@ -67801,8 +67806,7 @@
      "prj_exe_t1_st2",
      "prj_pla_e1",
      "prj_pla_t2",
-     "prj_pla_t2_st2",
-     "tqa_est_t3_st1"
+     "prj_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -67982,22 +67986,21 @@
    },
    "relatorio_de_operacao": {
     "consumido_por": [
-     "prp_orq_e2",
      "sus_evo",
+     "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_ope_g1",
      "sus_ope_t2_st1",
+     "sus_ope_t2_st2",
      "sus_orq_c3",
-     "sus_orq_c4",
+     "sus_rev",
+     "sus_rev_t1_st1",
      "sus_rev_t1_st2"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
-     "feat_orq_c3",
      "sus_ope_e1",
-     "sus_ope_e2",
      "sus_ope_t1_st1",
      "sus_ope_t1_st2",
      "sus_ope_t2",
@@ -68073,7 +68076,7 @@
      "inc_cmd_e2",
      "inc_cmd_g3",
      "inc_orq_c3",
-     "prj_pla_t2_st2"
+     "sus_ope_t2_st1"
     ],
     "tipo": "variavel"
    },
@@ -68251,8 +68254,8 @@
     ],
     "nome": "Resultado do spike",
     "produzido_por": [
-     "spk_poc_t2_st1",
-     "sus_rev_t1_st2"
+     "prg_enc_t1_st1",
+     "spk_poc_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -68361,12 +68364,13 @@
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
-     "sus_rev_e1",
      "sus_rev_e2",
      "sus_rev_e3",
      "sus_rev_t1",
+     "sus_rev_t1_st1",
      "sus_rev_t1_st2",
-     "sus_rev_t2_st2"
+     "sus_rev_t2",
+     "sus_rev_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -68498,7 +68502,7 @@
      "inc_mit_g3",
      "inc_mit_t4",
      "inc_mit_t4_st1",
-     "sus_orq_c3"
+     "prg_orq_c2"
     ],
     "nome": "Serviço restaurado",
     "produzido_por": [
@@ -68586,7 +68590,7 @@
     "nome": "Severidade atual",
     "produzido_por": [
      "inc_rcl_t1",
-     "prg_enc_t1"
+     "prj_exe_e2"
     ],
     "tipo": "variavel"
    },
@@ -68692,21 +68696,21 @@
    },
    "status_do_programa": {
     "consumido_por": [
-     "prg_aco_g1",
-     "prg_aco_t1_st2",
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_aco_t2_st2",
      "prg_enc",
      "prg_enc_t1",
+     "prg_enc_t1_st1",
      "prg_orq_c4"
     ],
     "nome": "Status do programa",
     "produzido_por": [
      "prg_aco_e1",
-     "prg_aco_t1",
+     "prg_aco_e2",
      "prg_aco_t1_st1",
      "prg_aco_t2",
+     "prg_aco_t2_st1",
      "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
@@ -68714,19 +68718,22 @@
    "status_do_projeto": {
     "consumido_por": [
      "prj_enc",
-     "prj_enc_t1",
      "prj_enc_t1_st1",
      "prj_exe_g1",
      "prj_exe_t1_st2",
      "prj_exe_t2",
-     "prj_exe_t2_st2"
+     "prj_exe_t2_st1",
+     "prj_exe_t2_st2",
+     "prj_orq_c4",
+     "spk_rec_g1"
     ],
     "nome": "Status do projeto",
     "produzido_por": [
-     "prj_exe_e1",
+     "men_pla_e2",
+     "prj_exe_e2",
      "prj_exe_t1",
+     "prj_exe_t1_st1",
      "prj_exe_t1_st2",
-     "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_exe_t2_st2"
     ],
@@ -68746,7 +68753,7 @@
    "tarefa_de_correcao": {
     "consumido_por": [
      "com_exe",
-     "prj_pla_t2_st3"
+     "sus_ope_t2_st1"
     ],
     "nome": "Tarefa de correção",
     "produzido_por": [
@@ -68844,7 +68851,7 @@
     "nome": "Tem muitos sistemas dependentes",
     "produzido_por": [
      "feat_lev_t1",
-     "prj_ini_e2"
+     "sus_pas_e1"
     ],
     "tipo": "variavel"
    },
@@ -68923,7 +68930,7 @@
     "produzido_por": [
      "inc_orq_c1",
      "inc_tri_t1",
-     "prj_enc_t1_st1"
+     "sus_rev_t1_st1"
     ],
     "tipo": "variavel"
    },
@@ -69007,30 +69014,30 @@
     "consumido_por": [
      "prj_enc",
      "prj_enc_g1",
-     "prj_enc_t1",
+     "prj_enc_t1_st1",
      "prj_exe",
      "prj_exe_t2",
+     "prj_exe_t2_st1",
      "prj_ini_g1",
      "prj_ini_t1_st2",
      "prj_ini_t2",
-     "prj_ini_t2_st2",
+     "prj_ini_t2_st1",
      "prj_orq_c2",
      "prj_orq_c3",
      "prj_orq_e2",
      "prj_pla",
      "prj_pla_g1",
      "prj_pla_t1",
-     "prj_pla_t1_st1",
-     "prj_pla_t2"
+     "prj_pla_t1_st1"
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
      "prj_ini_e1",
      "prj_ini_e2",
      "prj_ini_t1",
+     "prj_ini_t1_st1",
      "prj_ini_t1_st2",
-     "prj_ini_t2_st1",
-     "prj_ini_t2_st2"
+     "prj_ini_t2"
     ],
     "tipo": "artefato"
    },
@@ -69335,7 +69342,7 @@
      "bug_ent_t2_st2",
      "bug_ent_t3_st1",
      "bug_ent_t3_st2",
-     "prg_aco_e1"
+     "prj_exe_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -69408,34 +69415,30 @@
    },
    "visao_do_programa": {
     "consumido_por": [
-     "bug_tri_t8_st3",
      "prg_aco",
      "prg_aco_t2",
      "prg_aco_t2_st1",
-     "prg_con_t1_st2",
+     "prg_con_g1",
      "prg_con_t2",
      "prg_con_t2_st1",
      "prg_con_t2_st2",
-     "prg_enc",
      "prg_enc_g1",
-     "prg_enc_t1",
      "prg_orq_c2",
      "prg_orq_c3",
      "prg_orq_c4",
+     "prg_orq_e2",
      "prg_pla",
      "prg_pla_g1",
-     "prg_pla_t1",
      "prg_pla_t1_st1",
      "prg_pla_t1_st2"
     ],
     "nome": "Visão do programa",
     "produzido_por": [
-     "prg_con_e2",
+     "prg_con_e1",
      "prg_con_t1",
-     "prg_con_t1_st1",
-     "prg_con_t1_st2",
      "prg_con_t2",
-     "prg_con_t2_st1"
+     "prg_con_t2_st1",
+     "prg_con_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -72713,7 +72716,7 @@
      "com_dcs_e3",
      "com_dcs_t3",
      "feat_cls_c2",
-     "prj_ini_t1_st2"
+     "sus_pas_t1_st2"
     ],
     "tipo": "artefato"
    },
@@ -72788,7 +72791,7 @@
      "inc_tri_t1_st1",
      "inc_tri_t1_st2",
      "inc_tri_t1_st3",
-     "prg_aco_t2_st1"
+     "prj_exe_t2"
     ],
     "nome": "Alerta de falha",
     "produzido_por": [
@@ -72974,7 +72977,7 @@
    "ambiente_de_teste_integrado": {
     "consumido_por": [
      "com_hml_g1",
-     "prg_enc_t1_st1"
+     "prj_enc_t1"
     ],
     "nome": "Ambiente dos testes integrados",
     "produzido_por": [
@@ -73119,7 +73122,7 @@
    },
    "aprendizado_do_escape": {
     "consumido_por": [
-     "prj_ini_t2_st1",
+     "prg_con_t2",
      "sus_pas_t2"
     ],
     "nome": "Aprendizado do escape",
@@ -73253,15 +73256,19 @@
     "consumido_por": [
      "sus_evo_g1",
      "sus_evo_t1_st2",
-     "sus_evo_t2",
+     "sus_evo_t2_st1",
+     "sus_evo_t2_st2",
      "sus_orq_c4",
      "sus_rev",
+     "sus_rev_t1",
      "sus_rev_t1_st2"
     ],
     "nome": "Backlog de sustentação",
     "produzido_por": [
      "sus_evo_e1",
-     "sus_evo_t1_st1",
+     "sus_evo_e2",
+     "sus_evo_t1",
+     "sus_evo_t1_st2",
      "sus_evo_t2",
      "sus_evo_t2_st1",
      "sus_evo_t2_st2"
@@ -73300,19 +73307,20 @@
    },
    "balanco_do_programa": {
     "consumido_por": [
+     "inc_enc",
      "prg_enc_g1",
+     "prg_enc_t1_st2",
      "prg_enc_t2",
      "prg_enc_t2_st1",
-     "prg_enc_t2_st2",
      "prg_orq_e1"
     ],
     "nome": "Balanço do programa",
     "produzido_por": [
-     "prg_enc_e1",
      "prg_enc_e2",
-     "prg_enc_t1",
      "prg_enc_t1_st1",
+     "prg_enc_t1_st2",
      "prg_enc_t2",
+     "prg_enc_t2_st1",
      "prg_enc_t2_st2"
     ],
     "tipo": "artefato"
@@ -73320,15 +73328,20 @@
    "balanco_do_projeto": {
     "consumido_por": [
      "prj_enc_g1",
+     "prj_enc_t1_st2",
+     "prj_enc_t2",
      "prj_enc_t2_st1",
      "prj_enc_t2_st2",
      "prj_orq_e1"
     ],
     "nome": "Balanço do projeto",
     "produzido_por": [
+     "prj_enc_e1",
      "prj_enc_e2",
-     "prj_enc_t1_st1",
-     "prj_enc_t2"
+     "prj_enc_t1",
+     "prj_enc_t1_st2",
+     "prj_enc_t2_st1",
+     "prj_enc_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -73371,8 +73384,8 @@
    },
    "card_do_epico": {
     "consumido_por": [
-     "prj_enc",
-     "rito_pre_pi"
+     "rito_pre_pi",
+     "sus_rev"
     ],
     "nome": "Card do épico",
     "produzido_por": [
@@ -73972,7 +73985,7 @@
     "nome": "Decisões aprovadas com stakeholders",
     "produzido_por": [
      "feat_spc_t5",
-     "sus_ope_t2_st1"
+     "prg_pla_t2_st1"
     ],
     "tipo": "artefato"
    },
@@ -74368,7 +74381,7 @@
      "com_hml_e1",
      "com_hml_t1_st1",
      "com_hml_t1_st2",
-     "prg_pla_t2_st3"
+     "prj_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -74403,6 +74416,7 @@
      "prg_pla_g1",
      "prj_enc",
      "prj_enc_g1",
+     "prj_exe",
      "prj_exe_g1",
      "prj_ini_g1",
      "prj_pla",
@@ -74410,9 +74424,7 @@
      "prp_ent_g1",
      "prp_pre",
      "prp_pre_g1",
-     "sus_evo",
      "sus_evo_g1",
-     "sus_pas",
      "sus_pas_g1",
      "sus_rev",
      "sus_rev_g1"
@@ -74676,7 +74688,7 @@
    "impacto_da_falha": {
     "consumido_por": [
      "feat_ite_g2",
-     "prg_enc"
+     "prj_exe"
     ],
     "nome": "Impacto da falha",
     "produzido_por": [
@@ -74768,7 +74780,7 @@
      "mig_lim_g1",
      "mig_lim_t2",
      "mig_lim_t2_st1",
-     "prj_ini_g1"
+     "sus_pas_t2_st2"
     ],
     "nome": "Inventário da migração",
     "produzido_por": [
@@ -74872,7 +74884,7 @@
      "doc_pla_t1_st3",
      "doc_pla_t2_st2",
      "feat_lev_t3",
-     "prg_aco_t2_st2"
+     "prj_exe_t2_st1"
     ],
     "nome": "Levantamento de documentação existente",
     "produzido_por": [
@@ -75523,11 +75535,11 @@
    },
    "objetivo_da_iteracao": {
     "consumido_por": [
+     "prg_aco_t1_st2",
      "rito_daily",
      "rito_desenvolvimento",
      "rito_retrospectiva",
-     "rito_review_demo",
-     "sus_evo_t1_st2"
+     "rito_review_demo"
     ],
     "nome": "Objetivo da iteração",
     "produzido_por": [
@@ -75644,11 +75656,9 @@
    },
    "pacote_de_passagem": {
     "consumido_por": [
-     "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
-     "sus_ope",
-     "sus_ope_t1_st1",
+     "sus_ope_t1",
      "sus_ope_t1_st2",
      "sus_orq_c2",
      "sus_orq_c3",
@@ -75656,17 +75666,18 @@
      "sus_pas_g1",
      "sus_pas_t1_st2",
      "sus_pas_t2",
-     "sus_pas_t2_st1",
-     "sus_pas_t2_st2",
-     "sus_pas_t2_st3"
+     "sus_pas_t2_st2"
     ],
     "nome": "Pacote de passagem para a sustentação",
     "produzido_por": [
      "sus_pas_e1",
      "sus_pas_e2",
      "sus_pas_t1",
+     "sus_pas_t1_st1",
+     "sus_pas_t1_st2",
      "sus_pas_t2",
-     "sus_pas_t2_st3"
+     "sus_pas_t2_st1",
+     "sus_pas_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -75708,7 +75719,7 @@
      "inc_esc_t1_st2",
      "inc_orq_c4",
      "inc_orq_c7",
-     "prg_pla_t2_st1"
+     "prj_pla_t2"
     ],
     "nome": "Papéis do incidente",
     "produzido_por": [
@@ -75789,7 +75800,7 @@
    },
    "pedido_de_escalada": {
     "consumido_por": [
-     "prg_aco_t1_st2"
+     "prj_exe_t1_st1"
     ],
     "nome": "Pedido de escalada",
     "produzido_por": [
@@ -76107,17 +76118,16 @@
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_orq_c3",
-     "prg_orq_e1",
      "prg_pla_g1",
+     "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
-     "prg_pla_t2_st2"
+     "prg_pla_t2_st3"
     ],
     "nome": "Plano do incremento",
     "produzido_por": [
      "prg_pla_e1",
      "prg_pla_t1",
-     "prg_pla_t1_st1",
      "prg_pla_t1_st2",
      "prg_pla_t2",
      "prg_pla_t2_st1",
@@ -76129,7 +76139,9 @@
     "consumido_por": [
      "prj_enc",
      "prj_enc_t2",
+     "prj_exe",
      "prj_exe_g1",
+     "prj_exe_t1",
      "prj_exe_t1_st1",
      "prj_exe_t2",
      "prj_exe_t2_st2",
@@ -76139,18 +76151,17 @@
      "prj_pla_t1_st2",
      "prj_pla_t2",
      "prj_pla_t2_st1",
-     "prj_pla_t2_st2",
      "prj_pla_t2_st3"
     ],
     "nome": "Plano do projeto",
     "produzido_por": [
-     "prj_pla_e1",
      "prj_pla_e2",
      "prj_pla_t1",
      "prj_pla_t1_st1",
      "prj_pla_t1_st2",
      "prj_pla_t2",
-     "prj_pla_t2_st1"
+     "prj_pla_t2_st1",
+     "prj_pla_t2_st3"
     ],
     "tipo": "artefato"
    },
@@ -76372,12 +76383,12 @@
     "produzido_por": [
      "apr_pub_e2",
      "com_val_t2",
+     "prg_aco_t2",
      "spk_orq_e4",
      "spk_rec_e3",
      "spk_rec_t1",
      "spk_rec_t1_st2",
-     "spk_rec_t1_st3",
-     "sus_evo_t2_st1"
+     "spk_rec_t1_st3"
     ],
     "tipo": "artefato"
    },
@@ -76501,22 +76512,29 @@
      "prg_aco_t1",
      "prg_aco_t1_st2",
      "prg_orq_c3",
-     "prg_pla_g1"
+     "prg_pla_g1",
+     "sus_orq_e3"
     ],
     "nome": "Registro de riscos do programa",
     "produzido_por": [
+     "com_lib_t2_st2",
+     "feat_cls_t1_st5",
      "prg_aco_t1",
+     "prg_aco_t1_st2",
      "prg_pla_e1",
      "prg_pla_t2",
-     "prg_pla_t2_st3"
+     "prg_pla_t2_st3",
+     "spk_poc_t1"
     ],
     "tipo": "artefato"
    },
    "registro_de_riscos_do_projeto": {
     "consumido_por": [
+     "prj_exe",
      "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_orq_c3",
+     "prj_orq_c4",
      "prj_pla_g1"
     ],
     "nome": "Registro de riscos do projeto",
@@ -76524,7 +76542,8 @@
      "prj_exe_t1",
      "prj_exe_t1_st2",
      "prj_pla_e1",
-     "prj_pla_t2"
+     "prj_pla_t2",
+     "prj_pla_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -76551,7 +76570,7 @@
      "men_enc_t1",
      "men_enc_t1_st1",
      "men_orq_c5",
-     "prj_pla_t2_st1"
+     "sus_ope_t1_st2"
     ],
     "nome": "Registro dos encontros",
     "produzido_por": [
@@ -76561,7 +76580,7 @@
      "men_aco_t1_st2",
      "men_aco_t2",
      "men_aco_t2_st1",
-     "prj_exe_t2"
+     "sus_evo_t2"
     ],
     "tipo": "artefato"
    },
@@ -76709,33 +76728,25 @@
    },
    "relatorio_de_operacao": {
     "consumido_por": [
-     "prj_ini_t1_st2",
-     "sus_evo",
      "sus_evo_t1",
      "sus_evo_t1_st1",
      "sus_evo_t2",
      "sus_evo_t2_st1",
-     "sus_ope_g1",
      "sus_ope_t2",
+     "sus_ope_t2_st1",
      "sus_ope_t2_st2",
      "sus_orq_c3",
-     "sus_orq_c4",
      "sus_rev",
-     "sus_rev_t1_st1",
-     "sus_rev_t1_st2"
+     "sus_rev_t1"
     ],
     "nome": "Relatório de operação",
     "produzido_por": [
-     "com_lib_t2_st2",
-     "feat_cls_t1_st5",
-     "spk_poc_t1",
      "sus_ope_e1",
      "sus_ope_e2",
      "sus_ope_t1",
+     "sus_ope_t1_st1",
      "sus_ope_t1_st2",
-     "sus_ope_t2",
-     "sus_ope_t2_st1",
-     "sus_ope_t2_st2"
+     "sus_ope_t2"
     ],
     "tipo": "artefato"
    },
@@ -76845,7 +76856,7 @@
      "feat_spc_t2_st2",
      "feat_spc_t2_st4",
      "men_pla_e1",
-     "sus_pas_e1"
+     "prg_con_e1"
     ],
     "tipo": "artefato"
    },
@@ -77124,22 +77135,19 @@
    },
    "revisao_do_ciclo_de_vida": {
     "consumido_por": [
-     "inc_enc",
      "sus_orq_e1",
      "sus_orq_e3",
      "sus_rev_g1",
      "sus_rev_t2",
-     "sus_rev_t2_st1"
+     "sus_rev_t2_st1",
+     "sus_rev_t2_st2"
     ],
     "nome": "Revisão do ciclo de vida do produto",
     "produzido_por": [
-     "sus_rev_e1",
+     "sus_rev_e2",
      "sus_rev_e3",
-     "sus_rev_t1",
-     "sus_rev_t1_st2",
-     "sus_rev_t2",
-     "sus_rev_t2_st1",
-     "sus_rev_t2_st2"
+     "sus_rev_t1_st1",
+     "sus_rev_t2"
     ],
     "tipo": "artefato"
    },
@@ -77460,19 +77468,17 @@
      "prg_aco_g1",
      "prg_aco_t1_st2",
      "prg_aco_t2",
-     "prg_aco_t2_st1",
-     "prg_aco_t2_st2",
      "prg_enc",
-     "prg_enc_t1",
      "prg_enc_t1_st1",
      "prg_orq_c4"
     ],
     "nome": "Status do programa",
     "produzido_por": [
-     "prg_aco_e1",
      "prg_aco_e2",
      "prg_aco_t1",
-     "prg_aco_t2_st1"
+     "prg_aco_t2",
+     "prg_aco_t2_st1",
+     "prg_aco_t2_st2"
     ],
     "tipo": "artefato"
    },
@@ -77481,9 +77487,9 @@
      "prj_enc",
      "prj_enc_t1",
      "prj_enc_t1_st1",
-     "prj_exe_g1",
      "prj_exe_t1_st2",
      "prj_exe_t2",
+     "prj_exe_t2_st1",
      "prj_exe_t2_st2",
      "prj_orq_c4"
     ],
@@ -77491,10 +77497,7 @@
     "produzido_por": [
      "prj_exe_e1",
      "prj_exe_e2",
-     "prj_exe_t1",
-     "prj_exe_t1_st2",
      "prj_exe_t2",
-     "prj_exe_t2_st1",
      "prj_exe_t2_st2"
     ],
     "tipo": "artefato"
@@ -77536,7 +77539,7 @@
      "com_set_t3",
      "com_set_t3_st3",
      "inc_cls_t2_st3",
-     "prg_con_t1_st2"
+     "prj_ini_t1_st1"
     ],
     "tipo": "variavel"
    },
@@ -77570,8 +77573,8 @@
    },
    "tem_ambiente_de_qa": {
     "consumido_por": [
-     "sus_ope_t2_st2",
-     "sus_pas_t2_st2"
+     "prg_con_t2_st2",
+     "prg_pla_t2_st3"
     ],
     "nome": "Tem ambiente de QA",
     "produzido_por": [],
@@ -77678,7 +77681,7 @@
      "com_hml_e1",
      "com_hml_t1",
      "com_hml_t1_st2",
-     "prg_aco_e2"
+     "prj_exe_e1"
     ],
     "tipo": "variavel"
    },
@@ -77779,26 +77782,27 @@
      "prj_enc",
      "prj_enc_g1",
      "prj_enc_t1",
-     "prj_enc_t1_st1",
+     "prj_exe",
      "prj_exe_t2",
      "prj_exe_t2_st1",
      "prj_ini_g1",
      "prj_ini_t1_st2",
-     "prj_ini_t2",
-     "prj_ini_t2_st1",
+     "prj_ini_t2_st2",
      "prj_orq_c2",
      "prj_orq_c3",
-     "prj_orq_e2",
+     "prj_orq_c4",
+     "prj_pla",
      "prj_pla_g1",
-     "prj_pla_t1_st1"
+     "prj_pla_t1",
+     "prj_pla_t2"
     ],
     "nome": "Termo de abertura do projeto",
     "produzido_por": [
+     "prj_ini_e1",
      "prj_ini_e2",
      "prj_ini_t1",
      "prj_ini_t1_st1",
      "prj_ini_t1_st2",
-     "prj_ini_t2",
      "prj_ini_t2_st1",
      "prj_ini_t2_st2"
     ],
@@ -77894,7 +77898,7 @@
      "com_dea_g1",
      "com_exe_t1",
      "com_val_t2",
-     "prg_con_t2"
+     "prj_ini_t1_st2"
     ],
     "nome": "Testes de integração",
     "produzido_por": [
@@ -78115,8 +78119,8 @@
      "bug_ent_t3",
      "bug_ent_t3_st1",
      "bug_ent_t3_st2",
-     "sus_ope_e1",
-     "sus_rev_e3",
+     "prg_enc_e2",
+     "prg_pla_t2_st3",
      "tqa_est_t2_st2"
     ],
     "tipo": "artefato"
@@ -78150,7 +78154,7 @@
      "bug_orq_c8",
      "bug_pre",
      "bug_pre_t1",
-     "prj_pla_t2_st2"
+     "sus_ope_t2"
     ],
     "nome": "Verificação em produção",
     "produzido_por": [
@@ -78196,7 +78200,10 @@
      "prg_aco_t2",
      "prg_aco_t2_st1",
      "prg_con_g1",
+     "prg_con_t1_st2",
      "prg_con_t2",
+     "prg_con_t2_st1",
+     "prg_con_t2_st2",
      "prg_enc",
      "prg_enc_g1",
      "prg_enc_t1_st1",
@@ -78204,18 +78211,16 @@
      "prg_orq_c3",
      "prg_orq_c4",
      "prg_orq_e2",
+     "prg_pla",
      "prg_pla_g1",
      "prg_pla_t1",
-     "prg_pla_t1_st1"
+     "prg_pla_t1_st2"
     ],
     "nome": "Visão do programa",
     "produzido_por": [
      "prg_con_e1",
      "prg_con_e2",
-     "prg_con_t1",
-     "prg_con_t1_st1",
      "prg_con_t1_st2",
-     "prg_con_t2",
      "prg_con_t2_st2"
     ],
     "tipo": "artefato"

@@ -33,9 +33,9 @@ describe('guide flows', () => {
       'proposta',
       'apresentacao',
       'mentoria',
+      'sustentacao_de_produto',
       'projeto',
       'programa',
-      'sustentacao_de_produto',
     ]);
   });
   it('validates against the vendored JSON Schema and the cross-reference rules', () => {
