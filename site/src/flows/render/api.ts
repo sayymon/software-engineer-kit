@@ -8,6 +8,7 @@ import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
 import { contexto, isMap } from '@lib/flows/graph/contexto';
 import { descreverCondicao, lacunasDeDados, rastrearDados } from '@lib/flows/guide/rastreio';
 import { raciDoContexto } from '@lib/flows/guide/validate/raci';
+import { selosVisiveis } from '@lib/catalog';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Ctx } from '../../common/render/util';
 import { faixasDaCategoria } from '../../catalog';
@@ -141,7 +142,7 @@ function dadosDoFluxo(
     destinos(v).map((d) => {
       const catId = categoriasDoGuia.get(d.id)?.categoria_catalogo;
       if (typeof catId !== 'string' || !ctx.index.byId.has(catId)) return d;
-      return { ...d, catalogo: { id: catId, nome: nome(catId), url: url(catId) }, ferramentas: escolhasDoCatalogo(catId) };
+      return { ...d, catalogo: { id: catId, nome: nome(catId), url: url(catId) }, ferramentas: selosVisiveis() ? escolhasDoCatalogo(catId) : [] };
     });
   const ligacoes = (item: Record<string, unknown>): { categorias?: CategoriaApi[]; guias?: DestinoApi[] } => ({
     ...(strs(item.categorias_ferramenta).length ? { categorias: categorias(item.categorias_ferramenta) } : {}),
