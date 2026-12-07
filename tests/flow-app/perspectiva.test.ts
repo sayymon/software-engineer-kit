@@ -81,7 +81,7 @@ afterEach(() => {
 describe('seletor de Perspectiva', () => {
   it('lists every registered Perspectiva (mermaid e texto), has an associated label and starts on mermaid', async () => {
     await montar();
-    expect([...seletor().options].map((o) => o.value)).toEqual(['mermaid', 'texto', 'alt']);
+    expect([...seletor().options].map((o) => o.value)).toEqual(['mermaid', 'passos', 'texto', 'alt']); // `passos` is the "Meus passos" list, before the text
     expect(seletor().value).toBe('mermaid');
     const rotulo = document.querySelector(`label[for="${seletor().id}"]`);
     expect(rotulo?.textContent).toBe('flow.persp.label');
@@ -95,7 +95,7 @@ describe('seletor de Perspectiva', () => {
     delete PERSPECTIVAS.texto;
     try {
       await montar();
-      expect(seletor().options).toHaveLength(1);
+      expect(seletor().options).toHaveLength(2); // the engine plus "Meus passos"
       expect(seletor().closest('[hidden]')).toBeNull();
       expect(seletor().disabled).toBe(false);
     } finally {

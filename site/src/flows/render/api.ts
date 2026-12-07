@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Static JSON API of a flow (/api/flows/<id>.json): lanes, nodes, roles, data, rites and questions, read by the flow island.
 import type { Page } from '@lib/kit';
-import { gerarGrafo } from '@lib/flows/graph';
+import { comRotulosLegiveis, gerarGrafo } from '@lib/flows/graph';
 import { type Hierarquia, hierarquiaDoGuia } from '@lib/flows/hierarquia';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
@@ -365,7 +365,7 @@ export function flowJson(ctx: Ctx, page: Page): FluxoApi {
     // Same labels as the island (no id); the guide notes built in the same run keep the default.
     mostrarIdNoRotulo(false);
     try {
-      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view, false).texto;
+      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(comRotulosLegiveis(grafo), view, false).texto;
     } finally {
       mostrarIdNoRotulo(true);
     }

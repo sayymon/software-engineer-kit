@@ -187,6 +187,7 @@ export function gerarGrafos(doc: Item): Map<string, ModeloDeGrafo> {
   return saida;
 }
 
+export { comRotulosLegiveis } from './rotulos';
 export { textoAcessivel } from './texto-acessivel';
 export type { NoTexto, RaiaTexto, TransicaoTexto } from './texto-acessivel';
 export { projetar, chaveDoConjunto, lerConjunto, normalizar } from './expansao';

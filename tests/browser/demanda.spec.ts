@@ -156,6 +156,22 @@ test('as tarefas com diagrama próprio o desenham no painel', async ({ page }) =
   }
 });
 
+// Spec correcoes-da-avaliacao, D08: the three largest flows opened at 25% to 41%, unreadable. A View opens fitted to the width
+// with a readable floor (62.5%, labels at 10 px); "Ajustar" still shows the whole drawing.
+for (const largura of [1400, 390]) {
+  test(`o fluxo abre legível em ${largura} px, e Ajustar ainda mostra o desenho inteiro (D08)`, async ({ page }) => {
+    await page.setViewportSize({ width: largura, height: largura > 1000 ? 900 : 844 });
+    for (const demanda of ['feature', 'bug', 'incidente']) {
+      await abrir(page, `/pt-BR/flows/${demanda}/`);
+      const zoom = Number.parseInt((await page.locator('[data-flow-zoom="reset"]').textContent()) ?? '', 10);
+      expect(zoom, demanda).toBeGreaterThanOrEqual(62);
+      expect(zoom, demanda).toBeLessThanOrEqual(100);
+    }
+    await page.locator('[data-flow-zoom="ajustar"]').click();
+    expect(Number.parseInt((await page.locator('[data-flow-zoom="reset"]').textContent()) ?? '', 10)).toBeLessThan(62);
+  });
+}
+
 // Spec correcoes-da-avaliacao, D23: a role, an artifact and its tipo show labels, not the enum values.
 test('papel, artefato e tipo de artefato mostram rótulos, não valores crus (D23)', async ({ page }) => {
   const fato = (rotulo: string) => page.locator('dl.facts dt', { hasText: rotulo }).locator('xpath=following-sibling::dd[1]');

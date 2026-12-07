@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 // Practical guides (kit addition): a GuiaPratico front matter becomes a guide document and its views.
-import { gerarGrafo } from '../graph';
+import { comRotulosLegiveis, gerarGrafo } from '../graph';
 import { corValida } from './cores';
 import { gerarDiagramaDoGrafo, visoesDaDemanda } from './grafo';
-import { PREFIXO_RAIA } from './pecas';
+import { mostrarIdNoRotulo, PREFIXO_RAIA } from './pecas';
 import { truthy } from './texto';
 import type { Item } from './types';
 
@@ -28,12 +28,28 @@ export function guiaParaDoc(fm: Item): Item {
 
 export type VisaoDoGuia = { visao: string; raia: string | null; cor: string | null; mmd: string; mapa: Record<string, string> };
 
-/** Views of a guide in order `visao`, `raia:<id>`..., `completo`, with Mermaid text and the id map. */
-export function visoesDoGuia(fm: Item, comLegenda = false): VisaoDoGuia[] {
+/**
+ * Views of a guide in order `visao`, `raia:<id>`..., `completo`, with Mermaid text and the id map. `legivel` draws what the
+ * site shows (spec correcoes-da-avaliacao, D04): no id in the node labels and the edge labels from the guide.
+ */
+export function visoesDoGuia(fm: Item, comLegenda = false, legivel = false): VisaoDoGuia[] {
+  if (legivel) {
+    mostrarIdNoRotulo(false);
+    try {
+      return visoes(fm, comLegenda, true);
+    } finally {
+      mostrarIdNoRotulo(true);
+    }
+  }
+  return visoes(fm, comLegenda, false);
+}
+
+function visoes(fm: Item, comLegenda: boolean, legivel: boolean): VisaoDoGuia[] {
   const doc = guiaParaDoc(fm);
   const gid = String(fm.id);
   const cores = new Map<string, string>(fm.raias.map((r: Item) => [String(r.id), corValida(r.cor)]));
-  const grafo = gerarGrafo(doc, gid);
+  const bruto = gerarGrafo(doc, gid);
+  const grafo = legivel ? comRotulosLegiveis(bruto) : bruto;
   return visoesDaDemanda(doc, gid).map((v) => {
     const dg = gerarDiagramaDoGrafo(grafo, v, comLegenda);
     const rid = v.startsWith(PREFIXO_RAIA) ? v.slice(PREFIXO_RAIA.length) : null;

@@ -18,7 +18,7 @@ test('seletor visível com uma opção, rotulado, focável por teclado, e mermai
   await abrir(page, URL_FEATURE);
   await expect(seletor(page)).toBeVisible();
   await expect(page.getByLabel('Perspectiva')).toHaveValue('mermaid');
-  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'Fluxo em texto']);
+  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'Meus passos', 'Fluxo em texto']);
   await expect(palco(page).locator('[data-perspectiva="mermaid"]')).toHaveCount(1);
   expect(hash(page), 'sem escolha, a URL não ganha persp').toBe('');
   expect(await guardada(page), 'sem escolha, nada é guardado').toBeNull();
@@ -129,9 +129,9 @@ test('rótulos do seletor em pt-BR e en (19.11)', async ({ page }) => {
   await abrir(page, URL_FEATURE);
   await expect(page.getByLabel('Perspectiva')).toBeVisible();
   await expect(page.locator('label[for="flow-perspectiva"]')).toHaveText('Perspectiva');
-  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'Fluxo em texto']);
+  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'Meus passos', 'Fluxo em texto']);
   await abrir(page, '/en/flows/feature/');
   await expect(page.getByLabel('Perspective')).toBeVisible();
   await expect(page.locator('label[for="flow-perspectiva"]')).toHaveText('Perspective');
-  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'Text flow']);
+  await expect(seletor(page).locator('option')).toHaveText(['Mermaid', 'My steps', 'Text flow']);
 });
