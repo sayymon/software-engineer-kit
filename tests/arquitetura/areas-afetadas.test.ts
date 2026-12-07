@@ -66,5 +66,12 @@ describe('areasAfetadas', () => {
 
   it('runs nothing for a measurement spec, which is out of the default run', () => {
     expect(areasAfetadas(['tests/browser/performance.spec.ts', 'tests/browser/spike/x.spec.ts'])).toEqual([]);
+    // Every dot of the glob is escaped, not just the first (CodeQL js/incomplete-sanitization).
+    expect(areasAfetadas(['tests/browser/spike/a.b.c.spec.ts'], {})).toEqual([]);
+    expect(areasAfetadas(['tests/browser/performanceXspec.ts'], {})).toEqual(
+      Object.entries(AREAS_DE_TESTE)
+        .filter(([, a]) => a.browser.length > 0)
+        .map(([n]) => n),
+    );
   });
 });

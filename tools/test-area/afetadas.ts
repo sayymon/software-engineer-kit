@@ -60,6 +60,11 @@ export function lerGrafo(raiz = '.'): GrafoDeContextos {
   return grafo;
 }
 
+/** A measurement glob such as `spike/*.spec.ts` as a regular expression: every special character escaped, `*` one path segment. */
+function globParaRegex(glob: string): RegExp {
+  return new RegExp(`^${glob.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replaceAll('*', '[^/]+')}$`);
+}
+
 /** The context and every context that imports it, directly or through others. */
 function comDependentes(contexto: string, grafo: GrafoDeContextos): string[] {
   const alcancados = new Set([contexto]);
@@ -81,7 +86,7 @@ function areaDoArquivo(arquivo: string, grafo: GrafoDeContextos): string[] | 'to
   if (spec) {
     const donas = AREAS_DO_NAVEGADOR.filter((nome) => (AREAS_DE_TESTE[nome as keyof typeof AREAS_DE_TESTE].browser as readonly string[]).includes(spec));
     if (donas.length) return donas;
-    const medicao = MEDICAO.some((padrao) => new RegExp(`^${padrao.replace('.', '\\.').replace('*', '[^/]+')}$`).test(spec));
+    const medicao = MEDICAO.some((padrao) => globParaRegex(padrao).test(spec));
     return medicao ? null : 'todas';
   }
   return COMPARTILHADO.test(arquivo) ? 'todas' : null;
