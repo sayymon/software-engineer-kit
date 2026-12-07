@@ -479,6 +479,22 @@ describe('visão de categoria e modal', () => {
     expect(grande.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!.open).toBe(false);
   });
 
+  it('caso de uso e stack não caem em "Outros conteúdos": o caso de uso entra uma vez só em "Casos de uso" e a stack tem dobra própria', async () => {
+    const uc = item('uc_versionar', 'caso-de-uso', 'Versionar', 'x', { categorias: ['cat'] });
+    const stack = item('stack_x', 'stack', 'Stack X', 'x', { categorias: ['cat'] });
+    comCategoria.items.push(uc, stack);
+    const raiz = await montarCategoria();
+    comCategoria.items.splice(comCategoria.items.length - 2, 2);
+    const ids = (sel: string) => [...raiz.querySelectorAll<HTMLElement>(`${sel} li[data-item-id]`)].map((l) => l.dataset.itemId);
+    expect(ids('[data-catalog-outros]')).not.toContain('uc_versionar');
+    expect(ids('[data-catalog-outros]')).not.toContain('stack_x');
+    expect(ids('[data-catalog-stacks]')).toEqual(['stack_x']);
+    // The tools declare "Versionar" and the note exists: one line, with the link of the note.
+    const linhas = [...raiz.querySelectorAll<HTMLElement>('[data-catalog-usos] li')].filter((l) => l.textContent?.includes('Versionar'));
+    expect(linhas).toHaveLength(1);
+    expect(linhas[0]?.querySelector('a')?.getAttribute('href')).toBe(uc.url);
+  });
+
   it('separa os guias das ferramentas e não tira da lista o que está nas faixas do dado', async () => {
     const guia = { ...item('guia_x', 'guia-pratico', 'Guia X', 'x', { categorias: ['cat'] }) };
     comCategoria.items.push(guia);

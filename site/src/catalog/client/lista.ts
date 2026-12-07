@@ -91,11 +91,19 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
     dobra.append(titulo, ul);
     return { dobra, titulo, ul };
   };
-  const guias = dobraComLista('catalogGuias');
+  // One fold per type that carries meaning on its own. "Outros conteúdos" only holds what is left, and use cases are not
+  // there: they are listed (once) in their own fold, together with the use cases the tools declare.
+  const POR_TIPO = [
+    { tipo: 'guia-pratico', chave: 'catalog.guides', marca: 'catalogGuias' },
+    { tipo: 'stack', chave: 'catalog.stacks', marca: 'catalogStacks' },
+    { tipo: 'modelo', chave: 'catalog.models', marca: 'catalogModelos' },
+    { tipo: 'padrao', chave: 'catalog.patterns', marca: 'catalogPadroes' },
+  ] as const;
+  const dobrasPorTipo = POR_TIPO.map((d) => ({ ...d, ...dobraComLista(d.marca) }));
   const outros = dobraComLista('catalogOutros');
   const resultados = el(doc, 'div', 'catalog-results');
   resultados.append(lista, sentinela);
-  principal.append(detalheCategoria, tituloResultados, resultados, demais, guias.dobra, outros.dobra, usos, vazio);
+  principal.append(detalheCategoria, tituloResultados, resultados, demais, ...dobrasPorTipo.map((d) => d.dobra), outros.dobra, usos, vazio);
 
   let janela = JANELA;
   let observador: IntersectionObserver | undefined;
@@ -168,29 +176,31 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
       alvo.titulo.textContent = `${t(chave)} (${lista_.length})`;
       alvo.ul.replaceChildren(...(categoria ? lista_ : []).map((id) => itemLi(engine.itens.get(id)!)));
     };
-    preencher(
-      guias,
-      'catalog.guides',
-      ids.filter((id) => tipoDe(id) === 'guia-pratico'),
-    );
-    preencher(
-      outros,
-      'catalog.otherContent',
-      ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))),
-    );
+    const tiposComDobra = new Set<string>(POR_TIPO.map((d) => d.tipo));
+    const doTipo = (tipo: string): string[] => ids.filter((id) => tipoDe(id) === tipo);
+    for (const d of dobrasPorTipo) preencher(d, d.chave, doTipo(d.tipo));
+    const restantes = ids.filter((id) => !['ferramenta', 'caso-de-uso'].includes(tipoDe(id)) && !tiposComDobra.has(tipoDe(id)));
+    preencher(outros, 'catalog.otherContent', restantes);
+    // Use cases: the ones the tools declare plus the use case notes of the category, one line per name (the note gives the link).
     const casos = new Map<string, { nome: string; url?: string; ferramentas: string[] }>();
     if (categoria)
       for (const id of todos) {
         const item = engine.itens.get(id);
-        for (const c of item?.detalhe?.casosDeUso ?? []) {
+        if (!item) continue;
+        if (item.tipo === 'caso-de-uso') {
+          const atual = casos.get(item.nome) ?? casos.set(item.nome, { nome: item.nome, ferramentas: [] }).get(item.nome)!;
+          atual.url = item.url;
+        }
+        for (const c of item.detalhe?.casosDeUso ?? []) {
           const atual = casos.get(c.nome) ?? casos.set(c.nome, { ...c, ferramentas: [] }).get(c.nome)!;
-          atual.ferramentas.push(item!.nome);
+          if (!atual.url && c.url) atual.url = c.url;
+          atual.ferramentas.push(item.nome);
         }
       }
     const partes = [
       [ferramentas.length, 'catalog.others'],
-      [ids.filter((id) => tipoDe(id) === 'guia-pratico').length, 'catalog.guides'],
-      [ids.filter((id) => !['ferramenta', 'guia-pratico'].includes(tipoDe(id))).length, 'catalog.otherContent'],
+      ...dobrasPorTipo.map((d) => [doTipo(d.tipo).length, d.chave] as const),
+      [restantes.length, 'catalog.otherContent'],
       [casos.size, 'catalog.usecases'],
     ] as const;
     // The sidebar counts every item of the category; this line says where they went, so the numbers add up.
