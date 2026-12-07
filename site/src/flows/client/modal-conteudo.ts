@@ -331,6 +331,8 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     ...mapa,
     no.tipo === 'tarefa' ? diagramaDaTarefa(doc, ctx, api) : undefined,
     comMapa ? undefined : perguntas(doc, ctx, f, pb),
+    // A decision shows its RACI below the key questions (owner request, 2026-12-07), besides who decides.
+    gateway && api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
     retornosDaChamada(doc, ctx, no), // beside the Saídas: both are what leaves the Nó

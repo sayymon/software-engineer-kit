@@ -32,6 +32,10 @@ export interface EstadoDoFragmento {
   semRaias?: boolean;
   /** Perspective id (`persp`). */
   persp?: string;
+  /** Role lens: guide ids separated by comma (`papel`), spec experiencia-por-papel. */
+  papel?: string;
+  /** `passos`: the "Meus passos" list takes the place of the stage (`vista`). Only means something with a role. */
+  vista?: 'passos';
   /** Catalog filters, opaque to this module (`f`), e.g. `raia:feat_ent,papel:po`. */
   f?: string;
 }
@@ -75,6 +79,8 @@ export function normalizarEstado(estado: EstadoDoFragmento, grafo: ModeloDeGrafo
   if (view) saida.view = view;
   if (estado.semRaias && view === VIEW_COMPLETO) saida.semRaias = true;
   if (estado.persp && PERSPECTIVAS_CONHECIDAS.includes(estado.persp)) saida.persp = estado.persp;
+  if (estado.papel) saida.papel = estado.papel;
+  if (estado.vista === 'passos') saida.vista = estado.vista;
   if (estado.f) saida.f = estado.f;
   return saida;
 }
@@ -97,6 +103,9 @@ export function lerEstado(hash: string, grafo: ModeloDeGrafo): EstadoDoFragmento
   const persp = chaves.get('persp');
   if (chaves.get('raias') === '0') bruto.semRaias = true;
   const f = chaves.get('f');
+  const papel = chaves.get('papel');
+  if (papel) bruto.papel = desfaz(papel);
+  if (chaves.get('vista') === 'passos') bruto.vista = 'passos';
   if (no) bruto.no = desfaz(no);
   if (view) bruto.view = desfaz(view);
   if (persp) bruto.persp = desfaz(persp);
@@ -123,6 +132,8 @@ export function serializarEstado(estado: EstadoDoFragmento): string {
   if (estado.exp.todasSubtarefas) partes.push('sub=1');
   if (completo && estado.semRaias) partes.push('raias=0');
   if (estado.persp) partes.push(`persp=${seguro(estado.persp)}`);
+  if (estado.papel) partes.push(`papel=${seguro(estado.papel)}`);
+  if (estado.vista) partes.push(`vista=${estado.vista}`);
   if (estado.f) partes.push(`f=${seguro(estado.f)}`);
   return partes.join('&');
 }

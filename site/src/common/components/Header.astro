@@ -37,6 +37,7 @@ const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
         <a href={here(other)} lang={other} hreflang={other} aria-label={t(`lang.switchTo.${other}`)}>{other === 'pt-BR' ? 'PT' : 'EN'}</a>
       </nav>
     </details>
+    <button type="button" class="prefs-engrenagem" data-prefs-abrir hidden aria-label={t('prefs.titulo')} title={t('prefs.titulo')}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M19 12l2-1-2-4-2 1-2-1.500V4h-6v2.500L7 8 5 7l-2 4 2 1-2 1 2 4 2-1 2 1.500V20h6v-2.500l2-1.500 2 1 2-4z"/></svg></button>
     {palco === 'nota' && (
       <form class="search-box palco-busca" role="search" action={`${home}search/`} method="get">
         <label class="sr-only" for="header-q">{t('search.label')}</label>
@@ -67,6 +68,7 @@ const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
           <a href={here(locale)} lang={locale} hreflang={locale} aria-current="true">{locale === 'pt-BR' ? 'PT' : 'EN'}</a>
           <a href={here(other)} lang={other} hreflang={other} aria-label={t(`lang.switchTo.${other}`)}>{other === 'pt-BR' ? 'PT' : 'EN'}</a>
         </nav>
+        <button type="button" class="prefs-engrenagem" data-prefs-abrir hidden aria-label={t('prefs.titulo')} title={t('prefs.titulo')}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M19 12l2-1-2-4-2 1-2-1.500V4h-6v2.500L7 8 5 7l-2 4 2 1-2 1 2 4 2-1 2 1.500V20h6v-2.500l2-1.500 2 1 2-4z"/></svg></button>
       </div>
     </div>
   </header>

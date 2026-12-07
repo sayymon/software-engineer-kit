@@ -4,15 +4,16 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (3)
+## Ativa (4)
 
 | Spec | Detalhe |
 |---|---|
 | [correcoes-da-avaliacao](correcoes-da-avaliacao/) | desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`. |
+| [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (19)
+## Rascunho (18)
 
 | Spec | Detalhe |
 |---|---|
@@ -22,7 +23,6 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [criterios-de-recomendacao](criterios-de-recomendacao/) |  |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [estimativa-por-pontos-de-funcao](estimativa-por-pontos-de-funcao/) |  |
-| [experiencia-por-papel](experiencia-por-papel/) |  |
 | [glossario-de-engenharia](glossario-de-engenharia/) |  |
 | [guia-juridico](guia-juridico/) |  |
 | [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |

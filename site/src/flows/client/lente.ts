@@ -1,0 +1,217 @@
+// SPDX-License-Identifier: MIT
+// Role lens on the diagram (spec experiencia-por-papel, Requirements 3 and 14). Applied after each draw without redrawing Mermaid:
+// a badge with the letter inside the node, the others greyed and dashed, a legend and a status line. Rules live in lib/flows/papel.
+import { marcasDosPapeis, passosDosPapeis, type Marca } from '@lib/flows/papel';
+import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
+import type { FluxoJson } from './loader';
+
+type Traduzir = (chave: string, vars?: Record<string, string | number>) => string;
+
+const SVG = 'http://www.w3.org/2000/svg';
+const MARCAS = ['R', 'A', 'C', 'I'] as const;
+/** One colour per selected role, in the order of the selection (they repeat after the sixth). The letter never depends on it. */
+export const CORES = ['#ffb000', '#648fff', '#dc267f', '#fe6100', '#9b7bff', '#00a88f'];
+/** Badges drawn on a node; the rest becomes `+n`, still named in the tooltip and to screen readers. */
+const MAXIMO_NO_NO = 3;
+
+export interface PapelNaLente {
+  id: string;
+  nome: string;
+  marcas: Map<string, Marca>;
+}
+
+interface Selo {
+  papel: string;
+  nome: string;
+  letra: Exclude<Marca, 'fora'>;
+  cor: string;
+}
+
+function seloNoDiagrama(doc: Document, no: SVGGraphicsElement, selos: Selo[], dica: string): void {
+  const caixa = no.getBBox?.();
+  if (!caixa) return;
+  const visiveis = selos.slice(0, MAXIMO_NO_NO);
+  const resto = selos.length - visiveis.length;
+  const itens = [...visiveis, ...(resto ? [undefined] : [])];
+  const g = doc.createElementNS(SVG, 'g');
+  g.setAttribute('class', 'flow-selos');
+  g.setAttribute('aria-hidden', 'true');
+  const titulo = doc.createElementNS(SVG, 'title');
+  titulo.textContent = dica;
+  g.append(titulo);
+  itens.forEach((selo, i) => {
+    const x = caixa.x + caixa.width - (itens.length - 1 - i) * 20;
+    const um = doc.createElementNS(SVG, 'g');
+    um.setAttribute('class', 'flow-selo');
+    const circulo = doc.createElementNS(SVG, 'circle');
+    circulo.setAttribute('cx', String(x));
+    circulo.setAttribute('cy', String(caixa.y));
+    circulo.setAttribute('r', '11');
+    const texto = doc.createElementNS(SVG, 'text');
+    texto.setAttribute('x', String(x));
+    texto.setAttribute('y', String(caixa.y + 4));
+    texto.setAttribute('text-anchor', 'middle');
+    if (selo) {
+      um.setAttribute('data-selo', selo.letra);
+      um.setAttribute('data-papel', selo.papel);
+      um.style.setProperty('--papel-cor', selo.cor);
+      texto.textContent = selo.letra;
+    } else texto.textContent = `+${resto}`;
+    um.append(circulo, texto);
+    g.append(um);
+  });
+  no.append(g);
+}
+
+/** The same badges after a line of the text perspective, with the role names for screen readers. */
+function seloNoTexto(doc: Document, alvo: Element, selos: Selo[], dica: string): void {
+  const grupo = doc.createElement('span');
+  grupo.className = 'flow-selos-texto';
+  grupo.title = dica;
+  for (const selo of selos) {
+    const um = doc.createElement('span');
+    um.className = 'flow-lente__marca';
+    um.dataset.selo = selo.letra;
+    um.dataset.papel = selo.papel;
+    um.style.setProperty('--papel-cor', selo.cor);
+    um.setAttribute('aria-hidden', 'true');
+    um.textContent = selo.letra;
+    grupo.append(um);
+  }
+  const lido = doc.createElement('span');
+  lido.className = 'sr-only';
+  lido.textContent = dica;
+  grupo.append(lido);
+  alvo.after(grupo);
+}
+
+/** Marks (or clears, with no roles) every node of the stage: the Mermaid drawing or the lines of the text perspective. */
+export function marcarPalco(palco: HTMLElement, t: Traduzir, papeis: readonly PapelNaLente[]): void {
+  const doc = palco.ownerDocument;
+  for (const velho of palco.querySelectorAll('.flow-selos, .flow-selos-texto')) velho.remove();
+  for (const no of palco.querySelectorAll<SVGGraphicsElement>('[data-id]')) {
+    no.removeAttribute('data-papel-letra');
+    no.removeAttribute('data-papel-fora');
+    const rotulo = no.getAttribute('data-rotulo');
+    if (rotulo !== null) no.setAttribute('aria-label', rotulo);
+    const id = no.getAttribute('data-id') ?? '';
+    if (!papeis.some((p) => p.marcas.has(id))) continue; // start, end or not part of the flow data
+    const selos: Selo[] = papeis.flatMap((p, i) => {
+      const letra = p.marcas.get(id);
+      return letra && letra !== 'fora' ? [{ papel: p.id, nome: p.nome, letra, cor: CORES[i % CORES.length]! }] : [];
+    });
+    if (selos.length === 0) {
+      no.setAttribute('data-papel-fora', '');
+      continue;
+    }
+    no.setAttribute('data-papel-letra', MARCAS.find((m) => selos.some((s) => s.letra === m))!);
+    const dica = selos.map((s) => `${s.nome} ${t(`flow.lente.${s.letra}`)}`).join('; ');
+    if (no.namespaceURI !== SVG) {
+      seloNoTexto(doc, no, selos, dica);
+      continue;
+    }
+    seloNoDiagrama(doc, no, selos, dica);
+    const atual = rotulo ?? no.getAttribute('aria-label') ?? '';
+    no.setAttribute('data-rotulo', atual);
+    no.setAttribute('aria-label', `${atual}, ${dica}`);
+  }
+}
+
+export interface Lente {
+  /** Applies the selection to the current drawing. Empty selection removes every mark. */
+  aplicar(papeis: readonly string[]): Promise<void>;
+  destruir(): void;
+}
+
+export function montarLente(opcoes: {
+  raiz: HTMLElement;
+  palco: HTMLElement;
+  grafo: ModeloDeGrafo;
+  t: Traduzir;
+  carregar(): Promise<FluxoJson>;
+  verTudo(): void;
+}): Lente {
+  const { raiz, palco, grafo, t, carregar, verTudo } = opcoes;
+  const doc = raiz.ownerDocument;
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, classe: string, texto = ''): HTMLElementTagNameMap[K] => {
+    const e = doc.createElement(tag);
+    e.className = classe;
+    e.textContent = texto;
+    return e;
+  };
+  const barra = el('div', 'flow-lente');
+  barra.hidden = true;
+  const status = el('p', 'flow-lente__status');
+  status.setAttribute('role', 'status');
+  const escolher = el('button', 'flow-lente__botao', t('flow.lente.escolher'));
+  escolher.type = 'button';
+  escolher.dataset.prefsAbrir = '';
+  const limpar = el('button', 'flow-lente__botao', t('flow.lente.verTudo'));
+  limpar.type = 'button';
+  limpar.addEventListener('click', verTudo);
+  const legenda = el('ul', 'flow-lente__legenda');
+  for (const m of [...MARCAS, 'fora'] as const) {
+    const item = el('li', '');
+    const texto = el('span', '', t(`flow.lente.${m}`));
+    texto.dataset.marca = m;
+    item.append(el('span', `flow-lente__marca flow-lente__marca--${m}`, m === 'fora' ? '' : m), ' ', texto);
+    legenda.append(item);
+  }
+  const cores = el('ul', 'flow-lente__legenda flow-lente__cores');
+  barra.append(status, escolher, limpar, cores, legenda);
+  // Below the drawing and above the diagram legend (owner request, 2026-12-07).
+  palco.after(barra);
+  let vez = 0;
+
+  return {
+    async aplicar(papeis) {
+      const minha = ++vez;
+      if (papeis.length === 0) {
+        barra.hidden = true;
+        marcarPalco(palco, t, []);
+        return;
+      }
+      let fluxo: FluxoJson;
+      try {
+        fluxo = await carregar();
+      } catch {
+        return; // without the flow data the diagram stays as it is
+      }
+      if (minha !== vez) return;
+      const escolhidos = new Set(papeis);
+      // A role without a part in this demand is not in its data: the preferences box lists every role by name.
+      const nomeDe = (id: string): string =>
+        fluxo.papeis.find((p) => p.id === id)?.nome ??
+        [...doc.querySelectorAll<HTMLInputElement>('[data-prefs] input')].find((i) => i.value === id)?.parentElement?.textContent?.trim() ??
+        id;
+      const naLente = papeis.map((id) => ({ id, nome: nomeDe(id), marcas: marcasDosPapeis(fluxo, grafo, new Set([id])) }));
+      marcarPalco(palco, t, naLente);
+      const nomes = naLente.map((p) => p.nome).join(', ');
+      // With a single role the legend names it; with more, the colours above say who is who.
+      for (const frase of legenda.querySelectorAll<HTMLElement>('[data-marca]')) {
+        const verbo = t(`flow.lente.${frase.dataset.marca}`);
+        frase.textContent = naLente.length === 1 ? `${naLente[0]!.nome} ${verbo}` : verbo;
+      }
+      // With two or more roles the legend also says which colour is whose.
+      cores.replaceChildren(
+        ...(naLente.length > 1
+          ? naLente.map((p, i) => {
+              const item = el('li', '');
+              const bola = el('span', 'flow-lente__marca');
+              bola.style.setProperty('--papel-cor', CORES[i % CORES.length]!);
+              item.append(bola, ` ${p.nome}`);
+              return item;
+            })
+          : []),
+      );
+      const passos = passosDosPapeis(fluxo, grafo, escolhidos).length;
+      const texto = passos ? t('flow.lente.status', { nomes, n: passos }) : t('flow.lente.semPassos', { nomes });
+      if (status.textContent !== texto) status.textContent = texto;
+      barra.hidden = false;
+    },
+    destruir() {
+      vez++;
+      barra.remove();
+    },
+  };
+}

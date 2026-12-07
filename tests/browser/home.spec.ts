@@ -113,7 +113,8 @@ test('mapas do kit: um chip por mapa, legenda no foco e destinos que existem', a
   await abrir(page);
   await expect(page.locator('#titulo-fim')).toHaveText('Mapas do kit');
   const mapas = page.locator('#fim [data-mapa]');
-  await expect(mapas).toHaveCount(11);
+  await expect(mapas).toHaveCount(12);
+  await expect(mapas.first()).toHaveAttribute('data-mapa', 'comece');
   for (const href of await mapas.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''))) expect((await request.get(href)).status()).toBe(200);
   await expect(page.locator('#fim a', { hasText: 'Todos os mapas' })).toHaveAttribute('href', '/pt-BR/hubs/');
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
@@ -251,7 +252,7 @@ test('com movimento reduzido a home vira seções estáticas com os mesmos links
   const links = await page.locator('main a[href]').evaluateAll((as) => [...new Set(as.map((a) => (a as HTMLAnchorElement).getAttribute('href')))]);
   for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/', '/pt-BR/hubs/'])
     expect(links).toContain(l);
-  await expect(page.locator('#fim [data-mapa]')).toHaveCount(11);
+  await expect(page.locator('#fim [data-mapa]')).toHaveCount(12);
   await ctx.close();
 });
 
