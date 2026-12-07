@@ -155,3 +155,15 @@ test('as tarefas com diagrama próprio o desenham no painel', async ({ page }) =
     await page.keyboard.press('Escape');
   }
 });
+
+// Spec correcoes-da-avaliacao, D22: the mutation testing Subtarefa suggested the tools of the category (Jest, JUnit 5, pytest).
+// The tool linked to the technique comes first now.
+test('a subtarefa de teste de mutação sugere a ferramenta da técnica antes da categoria (D22)', async ({ page }) => {
+  await abrir(page, '/pt-BR/flows/teste_qa/#view=raia:tqa_est');
+  await page.locator('[data-flow-stage] g.node[data-id="tqa_est_t1"]').click();
+  const cartao = page.locator('[data-subtarefa="tqa_est_t1_st3"]');
+  const linhas = cartao.locator('.flow-mapa__categoria');
+  await expect(linhas.first()).toHaveText(/^Teste de mutação: Stryker$/);
+  await expect(linhas.first().locator('a')).toHaveAttribute('href', /\/tools\/catalog\/stryker\/$/);
+  await expect(linhas.nth(1)).toContainText('Testes automatizados');
+});

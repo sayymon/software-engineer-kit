@@ -19,12 +19,19 @@ export const RefDadoSchema = z.object({ id: z.string(), tipo: z.enum(['artefato'
 export type RefDado = z.infer<typeof RefDadoSchema>;
 
 /** Technique cited by a node or Subtarefa: reference plus the name shown in the Modal_de_Playbook (text stays on the entity page). */
-export const RefTecnicaSchema = z.object({ id: z.string(), nome: z.string(), url: z.string().nullable(), uso: z.string().optional() });
-export type RefTecnica = z.infer<typeof RefTecnicaSchema>;
-
 /** Link to the page of a technique, an artifact or a skill. */
 export const DestinoApiSchema = z.object({ id: z.string(), nome: z.string(), url: z.string().nullable() });
 export type DestinoApi = z.infer<typeof DestinoApiSchema>;
+
+/** A technique of a step. `ferramentas`: catalog tools whose note points to the technique (D22), computed at build. */
+export const RefTecnicaSchema = z.object({
+  id: z.string(),
+  nome: z.string(),
+  url: z.string().nullable(),
+  uso: z.string().optional(),
+  ferramentas: z.array(DestinoApiSchema).optional(),
+});
+export type RefTecnica = z.infer<typeof RefTecnicaSchema>;
 
 export const CategoriaApiSchema = DestinoApiSchema.extend({ catalogo: DestinoApiSchema.optional(), ferramentas: z.array(DestinoApiSchema).optional() });
 export type CategoriaApi = z.infer<typeof CategoriaApiSchema>;

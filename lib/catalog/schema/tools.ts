@@ -17,6 +17,8 @@ export const Ferramenta = z.strictObject({
   categorias: wikilinks.optional(),
   funcionalidades: wikilinks.optional(),
   casosDeUso: wikilinks.optional(),
+  /** Techniques the tool carries out: the smaller unit points to the larger (spec correcoes-da-avaliacao, D22). */
+  tecnicas: wikilinks.optional(),
   padroes: wikilinks.optional(),
   algoritmos: wikilinks.optional(),
   estruturasDeDados: wikilinks.optional(),

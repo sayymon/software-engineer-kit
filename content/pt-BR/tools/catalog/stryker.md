@@ -12,6 +12,8 @@ website: https://stryker-mutator.io
 categorias:
   - "[[frameworks_testes|Frameworks de testes]]"
 funcionalidades: []
+tecnicas:
+  - "[[tec_mutation_testing|Teste de mutação]]"
 casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []

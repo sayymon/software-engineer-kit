@@ -12,6 +12,8 @@ website: https://pact.io
 categorias:
   - "[[testes_documentacao_apis|Testes e mocks de APIs]]"
 funcionalidades: []
+tecnicas:
+  - "[[tec_contract_testing|Contract testing]]"
 casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []

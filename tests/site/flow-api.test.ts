@@ -228,3 +228,20 @@ describe('api/flows/feature.json', () => {
     expect(json.perguntas.pq_com_set_t1_2.respondeCom?.map((d) => d.id)).toEqual(['tec_menor_privilegio']);
   });
 });
+
+// Spec correcoes-da-avaliacao, D22: the tool note points to the technique; the panel reads the link the other way round.
+describe('ferramentas ligadas à técnica (D22)', () => {
+  const qa = flowJson(ctx, index.byId.get('teste_qa')!);
+  const st = qa.nos.find((n) => n.id === 'tqa_est_t1')!.subtarefas.find((s) => s.id === 'tqa_est_t1_st3')!;
+
+  it('the mutation testing technique carries Stryker, from the tool note', () => {
+    const mutacao = st.tecnicas.find((t) => t.id === 'tec_mutation_testing')!;
+    expect(mutacao.ferramentas?.map((f) => f.id)).toEqual(['stryker']);
+  });
+
+  it('a technique no tool points to carries no list', () => {
+    const todas = qa.nos.flatMap((n) => [...n.tecnicas, ...n.subtarefas.flatMap((s) => s.tecnicas)]);
+    expect(todas.some((t) => t.ferramentas === undefined)).toBe(true);
+    for (const t of todas) if (t.ferramentas) expect(t.ferramentas.length).toBeGreaterThan(0);
+  });
+});
