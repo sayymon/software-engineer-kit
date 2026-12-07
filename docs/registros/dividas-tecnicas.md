@@ -42,19 +42,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** o mapa "Modelos de IA" da home leva a `ai/models/`, agrupado por família. As notas de modelo não têm campo que marque o principal de cada família, então um "mapa de modelos flagship" não tem como ser montado só com o conteúdo.
 - **Proposta:** decidir o critério (campo editorial `flagship: true` com fonte e data, ou regra derivada como o mais recente ativo de cada família) e montar o mapa.
 
-### DT-12 · Testes dos termos animados são instáveis
-- **Prioridade:** média
-- **Observado em:** 2026-11-30
-- **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
-- **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
-- **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
-- **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
-- **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
-- **Também (vindo da DT-05):** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
-- **Também (vindo da DT-05):** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
-- **Pago em parte (2026-12-07):** o teste da home saiu daqui com a DT-05.
-- **Proposta:** usar nos testes que sobram o mesmo padrão da DT-05: escolher o ponto e clicar com o mouse, registrar no próprio clique o que foi clicado e repetir a tentativa inteira com `toPass`.
-
 ### DT-13 · Destaques das ferramentas sem critério definido
 - **Prioridade:** média
 - **Observado em:** 2026-11-30, spec `revisao-editorial-agnostica`
@@ -94,13 +81,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** a página `/ecossistema/` abre pelo menu e aceita foco pelo endereço (`#f=<id>`, `lib/ecossistema/estado.ts`), mas as páginas de nota e de demanda não têm o link "Ver no ecossistema" que abre o grafo já centrado nelas.
 - **Proposta:** link `…/ecossistema/#f=<id>` no cabeçalho da nota e da demanda, só para ids que existem no payload do Ecossistema.
 
-### DT-21 · Preço e atualização de planos sem rotina automática
-- **Prioridade:** média
-- **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
-- **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
-- **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
-- **Atualização 2026-12-05 (D44):** os mecanismos de frescor e de preços podem também disparar a revisão do selo da ferramenta (ver DT-13). Alternativa: rotina própria semanal e contínua. A decisão fica na spec `recomendacao-e-selos`.
-
 ### DT-23 · Comentários `eslint-disable` sem ESLint
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-02, ADR 0010
@@ -133,6 +113,28 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
 - **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
 - **Paga em:** 2026-12-07, branch `ci/navegador-por-area`. O job `browser` do `pr.yml` passa a lista de arquivos do PR para `tools/test-area/afetadas.ts`, que devolve as áreas e as roda com `--project`. Um contexto (`site/src/<área>/` ou `lib/<área>/`) alcança a própria área e as áreas cujo contexto o importa, direta ou indiretamente. O grafo é lido do repositório, porque a regra `contexto-por-api` (ADR 0008) permite import pelo `index.ts`; em 2026-12-07, `experience` importa `catalog`, e `catalog` e `flows` importam um ao outro. Partes compartilhadas (`site/src/common`, `layouts`, `pages`, `lib/common`, `lib/kit`, esquemas e configuração) rodam tudo, e o disparo manual (`workflow_dispatch`) roda a suíte inteira. Exemplos: mudança em `site/src/journeys/` roda 6 de 235 testes; em `site/src/catalog/`, 209. Testes em `tests/arquitetura/areas-afetadas.test.ts`.
+
+### DT-12 · Testes dos termos animados são instáveis
+- **Prioridade:** média
+- **Observado em:** 2026-11-30
+- **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
+- **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
+- **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
+- **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
+- **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
+- **Também (vindo da DT-05):** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
+- **Também (vindo da DT-05):** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
+- **Pago em parte (2026-12-07):** o teste da home saiu daqui com a DT-05.
+- **Proposta:** usar nos testes que sobram o mesmo padrão da DT-05: escolher o ponto e clicar com o mouse, registrar no próprio clique o que foi clicado e repetir a tentativa inteira com `toPass`.
+- **Paga em:** 2026-12-07, branch `fix/testes-animados-instaveis`. Cada teste citado foi repetido com `--repeat-each=12 --workers=6`, carga maior que a do runner. Só `Fluxos com a cena da home` reproduziu: os termos visíveis ficaram de um lado só (`lados` 1, mínimo 2), em 1 de 24. A medida era feita uma única vez, 1,2 s depois de mexer o mouse, e com a máquina carregada os primeiros quadros chegam tarde. Agora a disposição é medida até se cumprir (`toPass`, 20 s), e a falha caiu para 1 em cerca de 300 execuções; o caso que resta não foi capturado, e a CI repete uma vez o teste que falha. Os demais não reproduziram: perspectiva (19.4) 24 de 24, ilha de fluxos (URLs antigas) 24 de 24 e `tests/site/jornadas.test.ts` 15 de 15. O teste da home foi pago com a DT-05.
+
+### DT-21 · Preço e atualização de planos sem rotina automática
+- **Prioridade:** média
+- **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
+- **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
+- **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
+- **Atualização 2026-12-05 (D44):** os mecanismos de frescor e de preços podem também disparar a revisão do selo da ferramenta (ver DT-13). Alternativa: rotina própria semanal e contínua. A decisão fica na spec `recomendacao-e-selos`.
+- **Paga em:** 2026-12-07, conferida contra o repositório; o registro não tinha sido atualizado. (1) O `npm run validate` falha para ferramenta sem plano nem motivo em `tools/precos/sem-plano.json`, e `npm run precos:propor` lê a página oficial e grava a proposta. (2) `npm run precos:importar` lê as APIs de AWS, Azure e GCP pelo `tools/precos/mapeamento.yaml`. (3) O workflow `precos-automatico` roda toda segunda (`.github/workflows/precos-automatico.yml`, PRs #84 e #87) e abre um PR em rascunho para uma pessoa conferir; a última execução foi em 2026-12-07, com sucesso. (4) `npm run precos:frescor`. A cobertura passou de 72% para 76% (1133 de 1498 produtos), sem plano com mais de 180 dias. O que sobra tem dono: tarefa 6 da spec `precos-automatizados` (planos vencidos), spec `precos-revisao-dos-mecanismos` (rascunho) e o gatilho do selo na spec `recomendacao-e-selos` (D44).
 
 ### DT-05 · Teste instável: "clicar em um termo abre a página dele"
 - **Prioridade:** média
