@@ -467,7 +467,7 @@ decisoes:
     exemplo: Fundamentos e entrega em avançado; desenho de sistemas e comunicação escrita em intermediário, pelo checklist de competências do kit.
     status: rascunho
   - id: men_dia_t1_st2
-    sem_ferramenta: true
+    categorias_ferramenta: [cf_engajamento_do_time]
     rotulo: 'Reunir evidências do trabalho recente: entregas, revisões e feedbacks recebidos'
     papel: mentor
     apoio:
