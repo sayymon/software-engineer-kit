@@ -12,11 +12,12 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (18)
+## Rascunho (19)
 
 | Spec | Detalhe |
 |---|---|
 | [artefatos-utilizaveis](artefatos-utilizaveis/) | Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 2 e direção 4 do dono). |
+| [catalogo-tela-inicial-por-grupos](catalogo-tela-inicial-por-grupos/) |  |
 | [categorias-de-gestao-e-pessoas](categorias-de-gestao-e-pessoas/) | de 2026-12-07. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída. Nenhum conteúdo foi escrito. |
 | [correcoes-da-avaliacao](correcoes-da-avaliacao/) |  |
 | [criterios-de-recomendacao](criterios-de-recomendacao/) |  |

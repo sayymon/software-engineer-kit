@@ -3,3 +3,4 @@
 export * from './atributos';
 export * from './precos/dados';
 export * from './schema';
+export * from './selos';
