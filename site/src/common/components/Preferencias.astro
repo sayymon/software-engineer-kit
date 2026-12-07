@@ -47,6 +47,8 @@ const areas = [...new Set(cargos.map((c) => c.trilha).filter(Boolean))]
   </p>
 </dialog>
 <script>
+  import { iniciarFiltroDeFerramentas } from '../scripts/filtro-ferramentas';
   import { iniciarPreferencias } from '../scripts/preferencias';
+  iniciarFiltroDeFerramentas();
   iniciarPreferencias();
 </script>

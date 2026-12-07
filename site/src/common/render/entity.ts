@@ -21,6 +21,8 @@ export type Corpo = { html: Html; diagrams?: number; flow?: boolean };
 export type EstrategiaDeNota = {
   readonly campos: Campos;
   readonly corpo?: (ctx: Ctx, page: Page, campos: Campos) => Html | Corpo;
+  /** A section of its own that comes after the Skills of the note. */
+  readonly depoisDasSkills?: (ctx: Ctx, page: Page) => Html;
   /** The page is its own content (a flow): no anchored items and no side index. */
   readonly soCorpo?: boolean;
 };
@@ -292,7 +294,7 @@ export function renderEntity(ctx: Ctx, page: Page, notas: Notas): Rendered {
   const corpo = html`<div class="entity-body">${meio.html}${
     // A demand page ends with "Referenciado por" only (spec fluxo-de-demanda): its Nós, Subtarefas and questions open in the panel.
     !soCorpo && anchored(ctx, page, notas.tipos)
-  }${prose}${fontes(ctx, page.entity.data)}${skills(ctx, page)}${inbound(ctx, page)}${notas.secoesFinais.map((secao) => secao(ctx, page))}</div>`;
+  }${prose}${fontes(ctx, page.entity.data)}${skills(ctx, page)}${estrategia?.depoisDasSkills?.(ctx, page)}${inbound(ctx, page)}${notas.secoesFinais.map((secao) => secao(ctx, page))}</div>`;
   const pagina = html`${head(ctx, page)}${corpo}${!soCorpo && indiceDaNota(ctx, corpo)}`;
   return { html: pagina.__html, diagrams, flow: meio.flow ?? false };
 }

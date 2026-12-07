@@ -40,6 +40,15 @@ export function htmlDosPassos(
   raiz.append(titulo);
   if (passos.length === 0) {
     raiz.append(el('p', 'muted', t('flow.passos.vazio')));
+    // The role page lists the demands where the role does have steps; its address comes from the preferences box.
+    for (const p of papeis) {
+      const href = [...doc.querySelectorAll<HTMLInputElement>('[data-prefs] input')].find((i) => i.value === p.id)?.dataset.href;
+      if (!href) continue;
+      const a = el('a', '', t('flow.passos.outras', { nome: p.nome }));
+      a.href = href;
+      raiz.append(el('p'));
+      raiz.lastElementChild!.append(a);
+    }
     return raiz;
   }
   const nomes = (ids: readonly { id: string }[]): string => ids.map((d) => fluxo.dados[d.id]?.nome ?? d.id).join(', ');

@@ -1249,5 +1249,14 @@
   "v.beneficio.alto": "High",
   "v.dependencia_fornecedor.baixo": "Low",
   "v.dependencia_fornecedor.medio": "Medium",
-  "v.dependencia_fornecedor.alto": "High"
+  "v.dependencia_fornecedor.alto": "High",
+  "papel.passos": "What this role does, by demand",
+  "papel.sem_passos": "This role has no steps in the demand flows.",
+  "papel.sem_passos_em": "No steps in",
+  "papel.ver_no_fluxo": "Open in the flow",
+  "papel.recebe_entrega": "What it receives and delivers",
+  "flow.passos.outras": "See where {nome} has steps",
+  "papel.ferramentas": "Tools I use",
+  "papel.categoria": "Category",
+  "papel.categoria.todas": "All categories"
 }

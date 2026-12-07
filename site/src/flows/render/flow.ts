@@ -33,6 +33,7 @@ export const CHAVES_DO_CLIENTE = [
   'flow.passos.titulo',
   'flow.persp.passos',
   'flow.passos.vazio',
+  'flow.passos.outras',
   'flow.passos.decide',
   'flow.passos.abrir',
   'flow.passos.ver',
