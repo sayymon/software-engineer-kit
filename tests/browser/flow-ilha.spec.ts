@@ -30,12 +30,12 @@ test('abre a feature na raia orquestradora, troca de aba e de demanda sem recarr
   expect(await palco(page).locator('svg [data-id]').count()).toBeGreaterThan(0);
   expect(page.url()).not.toContain('#');
 
-  // Seletor: as 18 demandas na ordem do guia.
+  // Seletor: as 19 demandas na ordem do guia.
   const valores = await page
     .locator('[data-flow-select] option')
     .evaluateAll((os) => os.map((o) => (o as HTMLOptionElement).value.replace(/\/$/, '').split('/').pop()));
   expect(valores).toEqual(ordem);
-  expect(valores).toHaveLength(18);
+  expect(valores).toHaveLength(19);
 
   // Abas: geral, raias (com a cor), completo.
   const views = await page.locator('[role="tab"]').evaluateAll((bs) => bs.map((b) => (b as HTMLElement).dataset.view));

@@ -29,10 +29,10 @@ const medidas = demandas.flatMap((id) => {
   });
 });
 
-describe('limites do Mermaid (Expandir_tudo das 18 Demandas)', () => {
-  it('covers the 18 real demands, with and without subtasks', () => {
-    expect(demandas).toHaveLength(18);
-    expect(medidas).toHaveLength(36);
+describe('limites do Mermaid (Expandir_tudo das 19 Demandas)', () => {
+  it('covers the 19 real demands, with and without subtasks', () => {
+    expect(demandas).toHaveLength(19);
+    expect(medidas).toHaveLength(38);
   });
 
   it.each(medidas.map((m) => [`${m.id}${m.subtarefas ? ' com subtarefas' : ''}`, m] as const))('%s stays below maxTextSize and maxEdges', (_nome, m) => {
