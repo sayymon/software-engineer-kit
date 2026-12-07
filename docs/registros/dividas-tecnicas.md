@@ -6,12 +6,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
-### DT-01 · CI roda só as áreas afetadas pelo PR
-- **Prioridade:** média
-- **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
-- **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
-- **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
-
 ### DT-06 · Medição de desempenho regrava um arquivo versionado
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29
@@ -125,7 +119,20 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `/en/ai/tools/kiro_cli/` (e as 2.554 páginas em inglês sem overlay) declara `<html lang="en">`, aparece no `hreflang` como versão em inglês e não tem `canonical`, mas o texto está em português. Buscadores veem conteúdo duplicado com o idioma errado, e leitores de tela pronunciam o texto como inglês.
 - **Proposta:** na página com `fallback`, marcar o bloco de texto com `lang="pt-BR"`, apontar o `canonical` para a versão pt-BR e tirar a página do `hreflang`. Um teste do build confere a regra numa página traduzida e numa sem tradução.
 
+### DT-28 · dependency-cruiser sem compilador TypeScript compatível
+- **Prioridade:** média
+- **Observado em:** 2026-12-07, ao pagar a DT-01
+- **Evidência:** `npm run deps` termina com "no dependency violations found (460 modules, 1656 dependencies cruised)", mas avisa `missing-tsc-transpiler`: o dependency-cruiser 18.8.0 aceita TypeScript `>=2.0.0 <7.0.0 || >=7.1.0 <8.0.0`, e o projeto usa 7.0.2 (desde o PR #6). Com isso, a ferramenta pode deixar de ver fontes e imports TypeScript, o que enfraquece as regras de fronteira (ADR 0008). O `deps` não roda na CI, por isso o aviso passou. Em 2026-12-07, o 7.1 está em release candidate (`7.1.1-rc`).
+- **Proposta:** subir o TypeScript para 7.1 quando sair a versão estável, conferir que o aviso some e que as violações continuam zeradas, e então pôr `npm run deps` no job `build-test`.
+
 ## Pagas
+
+### DT-01 · CI roda só as áreas afetadas pelo PR
+- **Prioridade:** média
+- **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
+- **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
+- **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
+- **Paga em:** 2026-12-07, branch `ci/navegador-por-area`. O job `browser` do `pr.yml` passa a lista de arquivos do PR para `tools/test-area/afetadas.ts`, que devolve as áreas e as roda com `--project`. Um contexto (`site/src/<área>/` ou `lib/<área>/`) alcança a própria área e as áreas cujo contexto o importa, direta ou indiretamente. O grafo é lido do repositório, porque a regra `contexto-por-api` (ADR 0008) permite import pelo `index.ts`; em 2026-12-07, `experience` importa `catalog`, e `catalog` e `flows` importam um ao outro. Partes compartilhadas (`site/src/common`, `layouts`, `pages`, `lib/common`, `lib/kit`, esquemas e configuração) rodam tudo, e fora de pull request também roda tudo. Exemplos: mudança em `site/src/journeys/` roda 6 de 235 testes; em `site/src/catalog/`, 209. Testes em `tests/arquitetura/areas-afetadas.test.ts`.
 
 ### DT-05 · Teste instável: "clicar em um termo abre a página dele"
 - **Prioridade:** média
