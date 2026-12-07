@@ -4,20 +4,21 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (2)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
+| [correcoes-da-avaliacao](correcoes-da-avaliacao/) | desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (18)
+## Rascunho (19)
 
 | Spec | Detalhe |
 |---|---|
 | [artefatos-utilizaveis](artefatos-utilizaveis/) | Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 2 e direção 4 do dono). |
 | [catalogo-tela-inicial-por-grupos](catalogo-tela-inicial-por-grupos/) |  |
-| [correcoes-da-avaliacao](correcoes-da-avaliacao/) |  |
+| [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | planejada: vai acontecer (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: nenhuma tarefa começou. |
 | [criterios-de-recomendacao](criterios-de-recomendacao/) |  |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [estimativa-por-pontos-de-funcao](estimativa-por-pontos-de-funcao/) |  |
@@ -25,6 +26,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [glossario-de-engenharia](glossario-de-engenharia/) |  |
 | [guia-juridico](guia-juridico/) |  |
 | [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |
+| [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | planejada para entrar entre as últimas specs, depois de fechadas as demais (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
 | [precos-revisao-dos-mecanismos](precos-revisao-dos-mecanismos/) |  |
 | [recomendacao-e-selos](recomendacao-e-selos/) |  |
@@ -33,13 +35,6 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [renomeacao-software-engineering-kit](renomeacao-software-engineering-kit/) |  |
 | [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
-
-## Pausada (2)
-
-| Spec | Detalhe |
-|---|---|
-| [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
-| [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
 ## Concluída (27)
 
