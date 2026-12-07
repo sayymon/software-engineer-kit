@@ -2,6 +2,7 @@
 // Sound energy for the backdrop (spec telas-largas, Requirement 5): the generated ambient publishes `kit:som` events with
 // a value from 0 to 1; the circuit and the particles read the latest one. Without events for half a second it falls to 0,
 // and it stays 0 when the person asks for reduced motion (the sound plays, the backdrop stays still).
+import { menosMovimento } from '../scripts/movimento';
 
 export const EVENTO_DO_SOM = 'kit:som';
 
@@ -15,10 +16,10 @@ if (typeof window !== 'undefined') {
   });
 }
 
-const menosMovimento = (): boolean => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduzido = (): boolean => typeof document !== 'undefined' && menosMovimento(document);
 
 export function energiaDoSom(agora = typeof performance !== 'undefined' ? performance.now() : 0): number {
-  if (agora - quando > 500 || menosMovimento()) return 0;
+  if (agora - quando > 500 || reduzido()) return 0;
   return valor;
 }
 

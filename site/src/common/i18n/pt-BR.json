@@ -1258,5 +1258,7 @@
   "flow.passos.outras": "Ver em que demandas {nome} tem passos",
   "papel.ferramentas": "Ferramentas que uso",
   "papel.categoria": "Categoria",
-  "papel.categoria.todas": "Todas as categorias"
+  "papel.categoria.todas": "Todas as categorias",
+  "prefs.acessibilidade": "Acessibilidade",
+  "prefs.acessibilidade.modo": "Modo acessibilidade: menu estático e sem animações"
 }

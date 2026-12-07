@@ -1258,5 +1258,7 @@
   "flow.passos.outras": "See where {nome} has steps",
   "papel.ferramentas": "Tools I use",
   "papel.categoria": "Category",
-  "papel.categoria.todas": "All categories"
+  "papel.categoria.todas": "All categories",
+  "prefs.acessibilidade": "Accessibility",
+  "prefs.acessibilidade.modo": "Accessibility mode: static menu and no animations"
 }

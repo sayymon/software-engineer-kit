@@ -12,6 +12,8 @@
 .som[data-tocando]:not([data-tocando='']) .som__barras i:nth-child(3) { animation-duration: 1.1s; animation-delay: -0.6s; }
 @keyframes som-barra { from { height: 25%; } to { height: 100%; } }
 @media (prefers-reduced-motion: reduce) { .som .som__barras i { animation: none !important; height: 70% !important; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .som .som__barras i { animation: none !important; height: 70% !important; }
 .som__painel { width: min(20rem, calc(100vw - 1.5rem)); max-height: calc(100vh - 6rem); overflow-y: auto; padding: 0.9rem 1rem; border: 1px solid rgba(160, 180, 255, 0.3); border-radius: 18px; background: rgba(9, 12, 26, 0.94); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.8); display: grid; gap: 0.85rem; }
 .som__painel[hidden] { display: none; }
 .som__painel section { display: grid; gap: 0.35rem; }

@@ -24,7 +24,7 @@ Corrigir os defeitos de interface e de dado que os 13 papéis acharam, cada um c
 - WHEN a correção mudar texto mostrado ao usuário THE chave nova de i18n SHALL existir em `pt-BR.json` e `en.json`.
 
 ### 2. Lote interface comum (área `common`)
-- THE menu global SHALL parar o movimento em até 5 segundos ou oferecer um controle de pausa visível e alcançável por teclado (WCAG 2.2.2), além de continuar respeitando `prefers-reduced-motion`. (D06)
+- THE menu global SHALL oferecer um controle para parar o movimento, alcançável por teclado (WCAG 2.2.2), além de continuar respeitando `prefers-reduced-motion`. Decidido pelo dono em 2026-12-07: a órbita continua como padrão, e o controle é o "Modo acessibilidade" das preferências, que deixa o menu estático e para as demais animações do kit. (D06)
 - THE item da área atual SHALL ficar visível no menu, marcado com `aria-current="page"` e com estilo próprio. (D07)
 - THE botões flutuantes ("Som" e "Filtros") SHALL não cobrir texto do conteúdo em 1400 px e em 390 px: o conteúdo reserva o espaço deles, ou eles se recolhem ao rolar. (D17)
 - THE camada de termos animados da Home SHALL ficar abaixo do seletor de idioma no empilhamento e fora da faixa do cabeçalho no celular. (D18)

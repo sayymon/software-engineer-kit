@@ -101,6 +101,8 @@ html.home-imersiva .flow-legenda:not([hidden]) { display: block; position: absol
 .flow-desc { margin: 0; color: #d3daf2; font-size: 0.98rem; line-height: 1.5; }
 @media (max-width: 64rem) { html.home-imersiva .flow-legenda:not([hidden]) { left: auto; right: 1rem; top: auto; bottom: 14vh; transform: none; width: min(16rem, 60vw); } .flow-legenda.entra { animation-name: legenda-entra-m; } @keyframes legenda-entra-m { from { opacity: 0; transform: translateY(0.8rem); } to { opacity: 1; transform: none; } } }
 @media (prefers-reduced-motion: reduce) { .flow-legenda.entra { animation: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .flow-legenda.entra { animation: none; }
 
 /* Pointer events: the scenes let clicks through to the floating terms; only the real content catches them. */
 html.home-imersiva .home, html.home-imersiva .cena, html.home-imersiva .cena-fixa { pointer-events: none; }

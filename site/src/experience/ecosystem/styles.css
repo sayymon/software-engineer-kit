@@ -116,6 +116,9 @@ body:has(main.immersive) { overflow: hidden; }
   .eco-panel, .eco-spinner { animation: none; }
   .eco-hero, .eco-btn { transition: none; }
 }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .eco-panel, html[data-movimento='reduzido'] .eco-spinner { animation: none; }
+html[data-movimento='reduzido'] .eco-hero, html[data-movimento='reduzido'] .eco-btn { transition: none; }
 
 .eco [hidden] { display: none !important; }
 .eco[data-foco] .eco-toolbar { right: calc(min(26rem, 100%) + 1.2rem); }
@@ -153,6 +156,8 @@ body:has(main.immersive) { overflow: hidden; }
 .eco-chevron::before { content: ''; width: 0.4rem; height: 0.4rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform 0.2s; }
 .eco-legend-group[open] > summary .eco-chevron::before { transform: rotate(45deg); }
 @media (prefers-reduced-motion: reduce) { .eco-chevron::before { transition: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .eco-chevron::before { transition: none; }
 
 .eco-lang { display: flex; gap: 0.25rem; }
 .eco-lang a { padding: 0.3rem 0.6rem; color: var(--eco-text); border: 1px solid var(--eco-line); border-radius: 999px; font-size: 0.78rem; text-decoration: none; }

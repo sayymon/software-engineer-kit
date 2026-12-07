@@ -3,6 +3,7 @@
 // CSS variables, and hands the progress to the WebGL stage once it is loaded. Without WebGL or with reduced motion it does
 // nothing and the static sections stay as they are.
 import { CENAS, cenaAtiva, progressoDaCena } from '@lib/experience/home/progresso';
+import { menosMovimento } from '../../common/scripts/movimento';
 
 const raiz = document.querySelector<HTMLElement>('[data-home]');
 if (raiz) iniciar(raiz);
@@ -17,7 +18,7 @@ function webgl(): boolean {
 }
 
 function iniciar(home: HTMLElement): void {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !webgl()) return;
+  if (menosMovimento(document) || !webgl()) return;
   document.documentElement.classList.add('home-imersiva');
   const secoes = CENAS.map((id) => home.querySelector<HTMLElement>(`[data-cena="${id}"]`)!);
   const links = CENAS.map((id) => home.querySelector<HTMLAnchorElement>(`[data-cena-link="${id}"]`));
