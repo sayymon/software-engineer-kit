@@ -10,6 +10,7 @@ import { visoesDoGuia } from '@lib/flows';
 import { type Html, html, juntar } from '../../common/render/html';
 import { type Ctx, anchor, cardList, cardText, dl, diagram, ext, groupBy, inline, label, section, table, val } from '../../common/render/util';
 import { type Campos, type NotasPorTipo, conceitual, facts, licenseNotice, linkList, notaConceitual, relations } from '../../common/render/entity';
+import { selosVisiveis } from '@lib/catalog/selos';
 import { classificacaoPorPreco, planosDaFerramenta } from './preco';
 
 const CAMPOS: Record<string, Campos> = {
@@ -138,6 +139,8 @@ const NIVEL_DO_DESTAQUE: Array<[Destaque['nivel'], string]> = [
 
 /** Highlights that tools, models and table rows declare, filtered by target (spec revisao-editorial-agnostica, D8). */
 function destaquesDe(ctx: Ctx, filtro: (d: Destaque) => boolean, bloco: (titulo: string, lista: Html) => Html): Html {
+  // Seals are off the screen (spec recomendacao-e-selos, D18); the data stays in the notes.
+  if (!selosVisiveis()) return html``;
   const itens: Array<{ nivel: Destaque['nivel']; nome: string; html: Html; criterio: string }> = [];
   for (const p of ctx.index.pages) {
     if (p.entity.tipo !== 'ferramenta' && p.entity.tipo !== 'modelo') continue;
@@ -299,23 +302,21 @@ function stack(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const slots = Array.isArray(d.slots) ? (d.slots as Array<Record<string, unknown>>) : [];
   const tier = (v: unknown): Html => (Array.isArray(v) && v.length ? html`<ul>${(v as string[]).map((x) => html`<li>${inline(ctx, x)}</li>`)}</ul>` : html``);
+  // The three tier columns are recommendation seals: hidden with the others (spec recomendacao-e-selos, D18).
+  const comSelos = selosVisiveis();
   const slotTable = table(
     [
       label(ctx, 'papel'),
       label(ctx, 'categoria'),
       label(ctx, 'obrigatorio'),
-      label(ctx, 'maisBarata'),
-      label(ctx, 'custoBeneficio'),
-      label(ctx, 'qualidadeMaxima'),
+      ...(comSelos ? [label(ctx, 'maisBarata'), label(ctx, 'custoBeneficio'), label(ctx, 'qualidadeMaxima')] : []),
       label(ctx, 'lacuna'),
     ],
     slots.map((s) => [
       html`${String(s.papel)}`,
       inline(ctx, String(s.categoria)),
       val(ctx, s.obrigatorio),
-      tier(s.maisBarata),
-      tier(s.custoBeneficio),
-      tier(s.qualidadeMaxima),
+      ...(comSelos ? [tier(s.maisBarata), tier(s.custoBeneficio), tier(s.qualidadeMaxima)] : []),
       s.lacuna ? inline(ctx, String(s.lacuna)) : html``,
     ]),
   );

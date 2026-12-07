@@ -1,0 +1,38 @@
+id: jornada_primeiro_projeto_freelance
+tipo: jornada
+nome: Primeiro projeto como freelance
+descricao: Do primeiro contato com o cliente à entrega e à sustentação, com uma pessoa em todos os papéis, usando as mesmas demandas de qualquer time
+publico: false
+perfil: Pessoa desenvolvedora que vai atender o primeiro cliente sozinha
+etapas:
+  - id: contexto
+    titulo: Ajustar o contexto do fluxo
+    descricao: "Freelance não é uma demanda nova, é um contexto: o porte é freelance, o time é uma pessoa só e há um cliente que contrata o trabalho. Com esse contexto, os gates das demandas perdem o aprovador separado (a decisão é só sua) e o cliente passa a aprovar o escopo e a entrega. As etapas de cada demanda continuam as mesmas."
+  - id: proposta
+    titulo: Fechar o acordo com o cliente
+    descricao: "A proposta transforma o pedido do cliente em escopo, preço, prazo e condições assinados. É aqui que se decide o que fica fora do escopo e como uma mudança de escopo é cobrada, antes da primeira linha de código."
+    itens:
+      - '[[proposta]]'
+  - id: incerteza
+    titulo: Tirar a dúvida técnica antes de prometer
+    descricao: "Se a viabilidade de algo pedido é incerta (uma integração que você nunca fez, um volume que não conhece), faça um spike com prazo curto antes de fechar o preço."
+    itens:
+      - '[[spike]]'
+  - id: entrega
+    titulo: Entregar o que foi vendido
+    descricao: "Cada entrega do acordo segue o fluxo da feature; o defeito encontrado pelo cliente segue o do bug. Sem outra pessoa para revisar, use os testes automatizados e a checagem de segurança como revisão. Quando o trabalho tem vários marcos, orçamento e prazo, o projeto organiza as demandas."
+    itens:
+      - '[[feature]]'
+      - '[[bug]]'
+      - '[[projeto]]'
+  - id: aceite
+    titulo: Apresentar e obter o aceite
+    descricao: "Mostre cada entrega ao cliente contra os critérios de aceite da proposta. O aceite registrado é o que encerra a etapa e libera a cobrança."
+    itens:
+      - '[[apresentacao]]'
+  - id: sustentacao
+    titulo: Combinar o que acontece depois da entrega
+    descricao: "Decida com o cliente quem opera o produto: você, num contrato de sustentação com nível de serviço, ou o time dele, com uma passagem completa. Se você sustenta, a falha em produção segue o fluxo do incidente, e o comunicado ao cliente faz parte dele."
+    itens:
+      - '[[sustentacao_de_produto]]'
+      - '[[incidente]]'
