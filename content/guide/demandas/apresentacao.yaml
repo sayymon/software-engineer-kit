@@ -613,7 +613,7 @@ decisoes:
     saidas: [material_da_apresentacao]
     subtarefas:
       - id: apr_mat_t1_st1
-        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        categorias_ferramenta: [cf_documentacao_e_diagramas, cf_slides_e_apresentacoes]
         rotulo: "Produzir o material com uma ideia por slide ou por seção"
         papel: pm
         apoio: [designer]
@@ -816,7 +816,7 @@ decisoes:
     saidas: [registro_das_decisoes]
     subtarefas:
       - id: apr_ens_t2_st1
-        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        categorias_ferramenta: [cf_comunicacao_da_equipe, cf_slides_e_apresentacoes]
         rotulo: "Apresentar no tempo combinado e terminar no pedido"
         papel: pm
         apoio: [arquiteto]

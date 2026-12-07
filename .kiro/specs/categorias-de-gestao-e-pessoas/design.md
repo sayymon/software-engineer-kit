@@ -13,7 +13,7 @@
 
 | Família | Categoria do guia (proposta) | Categoria do catálogo | Existe no catálogo? | Demandas e subtarefas |
 |---|---|---|---|---|
-| Apresentações e propostas | `cf_slides_e_apresentacoes` | nova: `slides_apresentacoes` | não | apresentação (material, ensaio) |
+| Apresentações e propostas | `cf_slides_e_apresentacoes` | `apresentacoes_slides` (área de IA do catálogo) | sim, achada em 2026-12-07 | apresentação (material, fala), proposta (apresentar) |
 | Apresentações e propostas | `cf_assinatura_eletronica` | `assinatura_eletronica` | sim | proposta (acordo), descontinuação (contratos) |
 | Apresentações e propostas | `cf_relacionamento_com_cliente` | `crm` | sim | proposta (entendimento do cliente, negociação) |
 | Projeto e portfólio | já coberta por `cf_rastreio_de_tarefas` | `gestao_projetos` | sim | projeto e programa já apontam `cf_rastreio_de_tarefas`, ligada a `gestao_projetos`; cada categoria do catálogo tem uma categoria do guia só, então não entra outra |

@@ -801,7 +801,7 @@ decisoes:
     saidas: [proposta_comercial]
     subtarefas:
       - id: prp_aco_t1_st1
-        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        categorias_ferramenta: [cf_comunicacao_da_equipe, cf_slides_e_apresentacoes]
         rotulo: "Apresentar a proposta começando pelo problema e pelo resultado"
         papel: pm
         apoio: [tech_lead]

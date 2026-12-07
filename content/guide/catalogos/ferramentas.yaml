@@ -354,3 +354,12 @@ categorias_ferramenta:
     dependencia_fornecedor: medio
     status: rascunho
     publico: false
+  - id: cf_slides_e_apresentacoes
+    nome: Slides e apresentações
+    categoria_catalogo: apresentacoes_slides
+    descricao: "Monta e projeta o material de uma apresentação, slide a slide ou a partir de texto, e compartilha com quem assistiu. Difere da documentação, que é lida sem quem apresenta."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
