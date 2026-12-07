@@ -19,7 +19,7 @@ describe('hierarchy of demands', () => {
   it('computes children and parents from the orquestra links only', () => {
     const h = hierarquiaDoGuia(doc);
     expect(h.get('projeto')).toMatchObject({ nivel: 'projeto', pais: ['programa'] });
-    expect(h.get('programa')).toEqual({ nivel: 'programa', filhas: ['formacao_de_time', 'projeto', 'apresentacao'], pais: [] });
+    expect(h.get('programa')).toEqual({ nivel: 'programa', filhas: ['formacao_de_time', 'criacao_de_unidade', 'projeto', 'apresentacao'], pais: [] });
     expect(h.get('projeto')?.filhas).toContain('migracao');
     expect(h.get('feature')).toEqual({ nivel: 'execucao', filhas: [], pais: ['projeto'] });
     expect(h.get('proposta')?.pais).toEqual([]);

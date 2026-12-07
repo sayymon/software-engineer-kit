@@ -473,6 +473,14 @@ decisoes:
     - time_formado
     - time_nao_necessario
     rotulo: Programa orquestra formação de time
+  - demanda_destino: criacao_de_unidade
+    para: cun_orq_s0
+    condicao: os projetos do programa precisam de uma estrutura que responda pelo resultado
+    tipo: orquestra
+    espera:
+    - unidade_criada
+    - unidade_nao_criada
+    rotulo: Programa orquestra criação de unidade
   subtarefas:
   - id: prg_pla_t2_st1
     categorias_ferramenta:
