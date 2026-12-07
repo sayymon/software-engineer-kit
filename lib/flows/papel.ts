@@ -40,6 +40,10 @@ export interface Passo {
   rotulo: string;
   raia: string;
   letra: 'R' | 'A';
+  /** Role of the selection the guide gives this decision to. */
+  decide?: string;
+  /** Letter of each of those roles: R when it does any part of the step, otherwise A. */
+  letras: Record<string, 'R' | 'A'>;
   /** Roles of the selection that do or approve this step. */
   papeis: string[];
   entradas: RefDado[];
@@ -50,14 +54,19 @@ export interface Passo {
 
 const quemExecuta = (racis: LetrasRaci[], papeis: Papeis): string[] => [...new Set(racis.flatMap((r) => [...r.R, ...r.A]))].filter((p) => papeis.has(p));
 
-/** Ordered steps (nodes) where the selection is R or A, in the node itself or in one of its subtasks. */
-export function passosDosPapeis(fluxo: Pick<FluxoApi, 'nos'>, grafo: ModeloDeGrafo, papeis: Papeis): Passo[] {
+/**
+ * Ordered steps where the selection is R or A (in the node or in one of its subtasks) or owns the decision. Only tasks and decisions
+ * count: a call to a lane would repeat the steps of that lane.
+ */
+export function passosDosPapeis(fluxo: Pick<FluxoApi, 'nos'> & { decisoes?: ReadonlyArray<object> }, grafo: ModeloDeGrafo, papeis: Papeis): Passo[] {
   const posicaoDaRaia = new Map(ordemDasRaias(grafo).map((id, i) => [id, i]));
   const doGrafo = new Map(grafo.nos.map((n) => [n.id, n]));
   const passos: Array<Passo & { chave: [number, number] }> = [];
   for (const no of fluxo.nos as NoApi[]) {
     const g = doGrafo.get(no.id);
-    if (!g) continue;
+    if (!g || (g.tipo !== 'tarefa' && g.tipo !== 'bifurcacao')) continue;
+    const dono = (fluxo.decisoes as ReadonlyArray<{ id: string; papel?: string }> | undefined)?.find((d) => d.id === no.id)?.papel;
+    const decide = g.tipo === 'bifurcacao' && dono !== undefined && papeis.has(dono) ? dono : undefined;
     const ordemDasSubtarefas = new Map(g.subtarefas.map((s) => [s.id, s]));
     const subtarefas = no.subtarefas
       .flatMap((s) => {
@@ -65,14 +74,23 @@ export function passosDosPapeis(fluxo: Pick<FluxoApi, 'nos'>, grafo: ModeloDeGra
         return letra ? [{ id: s.id, rotulo: s.rotulo ?? ordemDasSubtarefas.get(s.id)?.rotulo ?? s.id, letra, quando: s.quando || undefined }] : [];
       })
       .sort((a, b) => (ordemDasSubtarefas.get(a.id)?.ordem ?? 0) - (ordemDasSubtarefas.get(b.id)?.ordem ?? 0));
-    const letra = executa(no.raci, papeis) ?? (subtarefas.some((s) => s.letra === 'R') ? 'R' : subtarefas[0]?.letra);
+    const letra = executa(no.raci, papeis) ?? (subtarefas.some((s) => s.letra === 'R') ? 'R' : subtarefas[0]?.letra) ?? (decide ? 'A' : undefined);
     if (!letra) continue;
     passos.push({
       id: no.id,
       rotulo: g.rotulo,
       raia: no.raia,
       letra,
-      papeis: quemExecuta([no.raci, ...no.subtarefas.map((s) => s.raci)], papeis),
+      decide,
+      letras: Object.fromEntries(
+        [...papeis].flatMap((p) => {
+          const um = new Set([p]);
+          const doPasso = [no.raci, ...no.subtarefas.map((s) => s.raci)].map((r) => executa(r, um));
+          const letraDoPapel = doPasso.includes('R') ? 'R' : doPasso.includes('A') || decide === p ? 'A' : undefined;
+          return letraDoPapel ? [[p, letraDoPapel] as const] : [];
+        }),
+      ),
+      papeis: [...new Set([...quemExecuta([no.raci, ...no.subtarefas.map((s) => s.raci)], papeis), ...(decide ? [decide] : [])])],
       entradas: no.entradas,
       saidas: no.saidas,
       subtarefas,

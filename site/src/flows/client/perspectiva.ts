@@ -56,9 +56,14 @@ export function perspectivaEfetiva(doEstado: string | undefined, urlNomeou: bool
   return lerPerspectivaGuardada(win) ?? PERSPECTIVA_PADRAO;
 }
 
+/** Option of the same selector that is not a drawing engine: the "Meus passos" list (`vista=passos`). It comes before "Texto". */
+export const OPCAO_PASSOS = 'passos';
+
 export interface SeletorDePerspectiva {
   elemento: HTMLElement;
   atualizar(id: string): void;
+  /** The list needs a role: without one the option stays disabled. */
+  permitirPassos(sim: boolean): void;
   destruir(): void;
 }
 
@@ -76,7 +81,10 @@ export function criarSeletorDePerspectiva(doc: Document, t: (chave: string) => s
   const select = doc.createElement('select');
   select.id = 'flow-perspectiva';
   select.dataset.flowPerspSelect = '';
-  for (const id of Object.keys(PERSPECTIVAS)) {
+  const ids = Object.keys(PERSPECTIVAS);
+  const antesDoTexto = ids.indexOf('texto');
+  ids.splice(antesDoTexto < 0 ? ids.length : antesDoTexto, 0, OPCAO_PASSOS);
+  for (const id of ids) {
     const o = doc.createElement('option');
     o.value = id;
     const nome = t(`flow.persp.${id}`);
@@ -90,6 +98,10 @@ export function criarSeletorDePerspectiva(doc: Document, t: (chave: string) => s
     elemento: raiz,
     atualizar(id) {
       select.value = id;
+    },
+    permitirPassos(sim) {
+      const o = select.querySelector<HTMLOptionElement>(`option[value="${OPCAO_PASSOS}"]`);
+      if (o) o.disabled = !sim;
     },
     destruir() {
       select.removeEventListener('change', aoMudar);
