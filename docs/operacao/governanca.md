@@ -16,7 +16,7 @@ Job names, with no workflow prefix, no matrix and no path filters, so they alway
 | Check | Workflow | What it does |
 |---|---|---|
 | `build-test` | `pr.yml` | `npm ci`, validate, tests, build both locales, smoke |
-| `browser` | `pr.yml` | Playwright. A pull request that changes no site, lib, schema or browser configuration skips it. Otherwise it runs only the areas of `tests/areas.ts` the changed files can affect, following the imports between contexts (`tools/test-area/afetadas.ts`, DT-01). Any other event runs the whole suite |
+| `browser` | `pr.yml` | Playwright. A pull request that changes no site, lib, schema or browser configuration skips it. Otherwise it runs only the areas of `tests/areas.ts` the changed files can affect, following the imports between contexts (`tools/test-area/afetadas.ts`, DT-01). A manual run (`workflow_dispatch`) runs the whole suite |
 | `dependency-review` | `pr.yml` | Blocks PRs that add dependencies with high severity advisories |
 | `npm-audit` | `pr.yml` | `npm audit --audit-level=high` |
 | `codeql` | `codeql.yml` | CodeQL for JavaScript and TypeScript |
