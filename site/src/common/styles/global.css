@@ -221,3 +221,36 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 .demanda-hierarquia { display: grid; gap: var(--space-1); margin: var(--space-2) 0; }
 .demanda-hierarquia__linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
 .demanda-hierarquia__linha .chips { margin: 0; }
+
+/* Preferences: the gear next to the language switch and its non-modal dialog (spec experiencia-por-papel, Requirement 12) */
+.prefs-engrenagem { display: inline-flex; align-items: center; justify-content: center; min-width: 2.2rem; min-height: 2.2rem; padding: 0.3rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 999px; background: rgba(10, 13, 26, 0.55); color: #fff; cursor: pointer; }
+.prefs-engrenagem[hidden] { display: none; }
+.prefs { position: fixed; z-index: 60; inset: auto 1rem 4.5rem auto; margin: 0; width: min(22rem, calc(100% - 2rem)); padding: 1rem 1.2rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 16px; background: #0d1122; color: #eef1ff; box-shadow: 0 18px 50px -20px #000; text-align: left; }
+.prefs h2 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.prefs label { display: block; margin-bottom: 0.3rem; font-weight: 600; }
+.prefs select { width: 100%; min-height: 2.75rem; padding: 0.4rem 0.6rem; border: 1px solid rgba(160, 180, 255, 0.35); border-radius: 10px; background: #161b33; color: inherit; }
+.prefs .muted { color: #b8c1e0; font-size: 0.85rem; }
+.prefs-acoes { display: flex; gap: 0.8rem; align-items: center; justify-content: flex-end; margin: 0.6rem 0 0; }
+.prefs-acoes a { margin-right: auto; color: #9ec1ff; }
+.prefs-acoes button { min-height: 2.75rem; padding: 0.4rem 1rem; border: 0; border-radius: 999px; background: linear-gradient(135deg, #5b8def, #b078c9); color: #fff; font-weight: 600; cursor: pointer; }
+.prefs { max-height: calc(100vh - 6rem); overflow: auto; }
+.prefs fieldset { margin: 0.8rem 0 0; padding: 0; border: 0; max-height: 12rem; overflow: auto; }
+.prefs legend { padding: 0; margin-bottom: 0.3rem; font-weight: 600; }
+.prefs label.prefs-opcao { display: flex; gap: 0.5rem; align-items: center; min-height: 2rem; margin: 0; font-weight: 400; }
+/* Role lens on a demand (spec experiencia-por-papel). The label text keeps full opacity: a greyed node stays clickable. */
+.flow-lente { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; align-items: center; margin: 0.6rem 0; padding: 0.5rem 0.8rem; border: 1px solid var(--color-border); border-radius: 12px; }
+.flow-lente[hidden] { display: none; }
+.flow-lente__status { margin: 0; margin-right: auto; font-weight: 600; }
+.flow-lente__botao { min-height: 2.2rem; padding: 0.2rem 0.8rem; border: 1px solid var(--color-border); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.flow-lente__legenda { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; width: 100%; margin: 0; padding: 0; list-style: none; font-size: 0.85rem; }
+.flow-lente__cores:empty { display: none; }
+.flow-lente__marca { display: inline-grid; place-items: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--papel-cor, #ffb000); border: 1px solid #000; color: #000; font-weight: 700; font-size: 0.75rem; vertical-align: middle; }
+/* Consulted or informed: white inside, the role colour only on the ring. */
+.flow-lente__marca--C, .flow-lente__marca--I, .flow-lente__marca[data-selo='C'], .flow-lente__marca[data-selo='I'] { background: #fff; border: 3px solid var(--papel-cor, #ffb000); }
+.flow-lente__marca--fora { border-radius: 4px; background: #bbb; border: 2px dashed #555; }
+.flow-stage [data-papel-fora] > :is(rect, polygon, circle, path, g.basic) { filter: grayscale(1); stroke-dasharray: 5 4 !important; }
+.flow-selo circle { fill: var(--papel-cor, #fff) !important; stroke: #000 !important; stroke-width: 1px !important; stroke-dasharray: none !important; }
+.flow-selo text { fill: #000 !important; font: 700 12px system-ui, sans-serif !important; }
+.flow-selo[data-selo='C'] circle, .flow-selo[data-selo='I'] circle { fill: #fff !important; stroke: var(--papel-cor) !important; stroke-width: 3px !important; }
+.flow-selos-texto { display: inline-flex; gap: 0.2rem; margin-left: 0.4rem; vertical-align: middle; }
+.flow-texto [data-papel-fora] { color: var(--color-muted); text-decoration-style: dotted; }

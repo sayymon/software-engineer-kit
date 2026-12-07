@@ -6,6 +6,7 @@ import { type Ctx, anchor, cardList, cardText, groupBy, section, table, val } fr
 import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/experience/ecosystem/camadas';
+import { COMECE_SLUG } from './comece';
 import { messages } from '../i18n';
 import { listasDeChips, renderArea } from './areas';
 
@@ -77,7 +78,7 @@ function renderMapas(ctx: Ctx): Html {
         (h) => html`<li class="card-link">${anchor(ctx, h)}${cardText(h)}</li>`,
       )}</ul>`,
   );
-  return html`<header class="entity-head"><p class="eyebrow">${ctx.t('layer.label')}</p><h1>${ctx.t('s.maps')}</h1><p class="lede">${ctx.t('layerdesc.hubs')}</p></header>${buscaDaLista(ctx)}${grupos}`;
+  return html`<header class="entity-head"><p class="eyebrow">${ctx.t('layer.label')}</p><h1>${ctx.t('s.maps')}</h1><p class="lede">${ctx.t('layerdesc.hubs')}</p></header>${buscaDaLista(ctx)}<h3>${ctx.t('comece.titulo')}</h3><ul class="cards"><li class="card-link"><a href="${ctx.href(COMECE_SLUG)}">${ctx.t('home.maps.comece')}</a><span class="muted">${ctx.t('home.maps.cap.comece')}</span></li></ul>${grupos}`;
 }
 
 export function renderLayer(ctx: Ctx, layer: SiteLayer): Html {
@@ -223,6 +224,7 @@ export function renderHome(ctx: Ctx): Html {
   );
   // Maps of the kit (Requirement 5): the destination is a map note when there is one, else the listing of the type.
   const MAPAS: Array<[string, string, string, string]> = [
+    ['comece', COMECE_SLUG, '#7aa8ff', 'M5 21V4 M5 4h12l-2 4 2 4H5'],
     ['modelos', 'ai/models', '#56B4E9', 'M9 3v2 M15 3v2 M9 19v2 M15 19v2 M3 9h2 M3 15h2 M19 9h2 M19 15h2 M6 5h12v14H6z M10 10h4v4h-4z'],
     ['tecnicas', 'fundamentals/techniques', '#009E73', ICONE.catalogo],
     ['padroes', 'hubs/hub_patterns', '#F0E442', 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z'],
@@ -235,9 +237,9 @@ export function renderHome(ctx: Ctx): Html {
     ['seguranca', 'hubs/hub_seguranca', '#D55E00', 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4'],
     ['algoritmos', 'hubs/hub_fundamentals', '#D55E00', 'M6 4h4v6H6z M14 14h4v6h-4z M16 4v10 M8 10v10'],
   ];
-  const mapas = MAPAS.filter(([, rota]) => ctx.index.byRoute.has(rota) || ctx.index.pages.some((p) => p.route.startsWith(`${rota}/`))).map(
-    ([id, rota, cor, icone]) => chip(ctx.href(rota), icone, cor, t(`home.maps.${id}`), t(`home.maps.cap.${id}`), html` data-mapa="${id}"`),
-  );
+  const mapas = MAPAS.filter(
+    ([, rota]) => rota === COMECE_SLUG || ctx.index.byRoute.has(rota) || ctx.index.pages.some((p) => p.route.startsWith(`${rota}/`)),
+  ).map(([id, rota, cor, icone]) => chip(ctx.href(rota), icone, cor, t(`home.maps.${id}`), t(`home.maps.cap.${id}`), html` data-mapa="${id}"`));
   const legenda = html`<div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div>`;
   const cena = (id: string, faixa: string, corpo: Html, extra: Html | null = null, atributos: Html | null = null) =>
     html`<section id="cena-${id}" class="cena" data-cena="${id}" style="--faixa:${faixa}" aria-labelledby="titulo-${id}"${atributos}><div class="cena-fixa"><div class="cena-texto">${corpo}</div>${extra}</div></section>`;
@@ -254,7 +256,7 @@ export function renderHome(ctx: Ctx): Html {
     'lang.label',
   )}"><a href="${ctx.href('')}" lang="${ctx.locale}" aria-current="true">${ctx.locale === 'pt-BR' ? 'PT' : 'EN'}</a><a href="${`${ctx.base}/${other}/`}" lang="${other}" hreflang="${other}" aria-label="${t(
     `lang.switchTo.${other}`,
-  )}">${other === 'pt-BR' ? 'PT' : 'EN'}</a></nav><a class="pular" href="#fim">${t('home.skip.visible')}</a><nav class="indicador" aria-label="${t(
+  )}">${other === 'pt-BR' ? 'PT' : 'EN'}</a><button type="button" class="prefs-engrenagem" data-prefs-abrir hidden aria-label="${t('prefs.titulo')}" title="${t('prefs.titulo')}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M19 12l2-1-2-4-2 1-2-1.500V4h-6v2.500L7 8 5 7l-2 4 2 1-2 1 2 4 2-1 2 1.500V20h6v-2.500l2-1.500 2 1 2-4z"/></svg></button></nav><a class="pular" href="#fim">${t('home.skip.visible')}</a><nav class="indicador" aria-label="${t(
     'home.scenes',
   )}"><ol>${indicador}</ol></nav>${cena(
     'apresentacao',

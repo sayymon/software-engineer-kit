@@ -30,6 +30,15 @@ export function textoAcessivelHtml(ctx: Ctx, demandaId: string): Html {
 
 /** UI strings the island needs on the client (progress and error messages of the redraw queue). Sent in the page, never bundled. */
 export const CHAVES_DO_CLIENTE = [
+  'flow.lente.R',
+  'flow.lente.A',
+  'flow.lente.C',
+  'flow.lente.I',
+  'flow.lente.fora',
+  'flow.lente.status',
+  'flow.lente.semPassos',
+  'flow.lente.escolher',
+  'flow.lente.verTudo',
   'flow.progress.drawing',
   'flow.progress.drawing.nodes',
   'flow.progress.elapsed',

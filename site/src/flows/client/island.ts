@@ -9,6 +9,9 @@
 import { mostrarVista } from './vistas';
 import { comRotulosLegiveis } from '@lib/flows/graph';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
+import { lerSelecao } from '@lib/flows/papel';
+import { EVENTO_PAPEIS, guardarPapel, lerPapel } from '../../common/scripts/preferencias';
+import { montarLente } from './lente';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
 import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao, PERSPECTIVA_TEXTO } from './interaction';
@@ -311,6 +314,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
         const alvo = [...palco.querySelectorAll('[data-destacado]')][0];
         (alvo as Element | undefined)?.scrollIntoView?.({ block: 'center', inline: 'center' });
       }
+      await lente.aplicar(lerSelecao(estado.papel));
+      if (!vivo || meu !== desenho) return;
       palco.dataset.rendered = palco.querySelector('.flow-erro') ? 'error' : 'true';
     };
 
@@ -464,6 +469,26 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       void desenhar(estado, undefined, rolagem);
     };
 
+    // Role lens: the URL wins over the stored preference; a change in the preferences updates the URL and only the marks.
+    const lente = montarLente({
+      raiz,
+      palco,
+      grafo,
+      t,
+      carregar: () => (deps.carregarFluxo ?? carregarFluxo)(raiz.dataset.flowId ?? '', base),
+      verTudo: () => {
+        guardarPapel('', win);
+        trocarPapel('');
+      },
+    });
+    const trocarPapel = (papel: string): void => {
+      const estado = atualizarEstado(grafo, { papel: papel || undefined }, 'replace', win);
+      historico.substituir(win.location.hash);
+      void lente.aplicar(lerSelecao(estado.papel));
+    };
+    const aoMudarPreferencia = (): void => trocarPapel(lerPapel(win) ?? '');
+    doc.addEventListener(EVENTO_PAPEIS, aoMudarPreferencia);
+
     abas.addEventListener('click', aoClicar);
     abas.addEventListener('keydown', aoTeclar);
     seletor?.addEventListener('change', aoMudarDemanda);
@@ -474,6 +499,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       raiz,
       destruir() {
         vivo = false;
+        doc.removeEventListener(EVENTO_PAPEIS, aoMudarPreferencia);
+        lente.destruir();
         abas.removeEventListener('click', aoClicar);
         abas.removeEventListener('keydown', aoTeclar);
         seletor?.removeEventListener('change', aoMudarDemanda);
@@ -495,7 +522,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     raiz.querySelector<HTMLElement>('.flow-zoom')?.append(barraSub.elemento);
     aliasDaUrl(win);
     perspDesconhecida = fragmentoTemPersp(win.location.hash) && !lerDaUrl(grafo, win).persp;
-    const inicial = lerDaUrl(grafo, win);
+    const daUrl = lerDaUrl(grafo, win);
+    const inicial = { ...daUrl, papel: daUrl.papel ?? lerPapel(win) };
     escreverEstado(inicial, 'replace', win); // canonical fragment: `view=visao` and old forms collapse to the current one
     historico.substituir(win.location.hash);
     modal.sincronizar(inicial.no); // a URL with `no=` reopens the Modal_de_Playbook (an unknown `no` was already dropped by lerDaUrl)
@@ -520,7 +548,8 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
         const novos = [...novo.querySelectorAll(sel)];
         antigos.forEach((a, i) => novos[i] && a.replaceWith(doc.importNode(novos[i] as Node, true)));
       }
-      if (empilhar) win.history.pushState(null, '', destino);
+      const papel = /[#&]papel=([^&]+)/.exec(win.location.hash)?.[1];
+      if (empilhar) win.history.pushState(null, '', papel ? `${destino}#papel=${papel}` : destino);
       const raiz = artigo.querySelector<HTMLElement>('[data-island="flow"]');
       if (raiz) await montar(raiz);
       artigo.querySelector<HTMLElement>('[data-flow-select]')?.focus();
