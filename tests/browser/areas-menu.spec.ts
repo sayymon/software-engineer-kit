@@ -61,6 +61,11 @@ for (const [rota, area] of [
     expect((await item.boundingBox())?.width ?? 0).toBeGreaterThan(0);
     await expect(item.locator('a')).toHaveAttribute('aria-current', 'page');
     expect(await item.evaluate((li) => getComputedStyle(li).animationName)).toBe('none');
-    expect(await page.locator('.palco-topo .site-nav li:not([data-satelite="' + area + '"])').first().evaluate((li) => getComputedStyle(li).animationName)).toBe('orbitar');
+    expect(
+      await page
+        .locator('.palco-topo .site-nav li:not([data-satelite="' + area + '"])')
+        .first()
+        .evaluate((li) => getComputedStyle(li).animationName),
+    ).toBe('orbitar');
   });
 }
