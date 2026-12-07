@@ -599,6 +599,7 @@ decisoes:
   - id: ftm_int_t1_st2
     categorias_ferramenta:
     - cf_comunicacao_da_equipe
+    - cf_engajamento_do_time
     rotulo: Combinar as metas dos primeiros 90 dias e um mentor para quem chega
     papel: gerente_de_engenharia
     apoio:
@@ -761,6 +762,7 @@ decisoes:
   - id: ftm_est_t1_st2
     categorias_ferramenta:
     - cf_comunicacao_da_equipe
+    - cf_engajamento_do_time
     rotulo: Ouvir o time em retrospectiva sobre o que atrapalha
     papel: gerente_de_engenharia
     apoio:
@@ -797,6 +799,7 @@ decisoes:
   - id: ftm_est_t2_st1
     categorias_ferramenta:
     - cf_comunicacao_da_equipe
+    - cf_engajamento_do_time
     rotulo: Dar feedback individual com situação, comportamento e impacto
     papel: gerente_de_engenharia
     entradas:

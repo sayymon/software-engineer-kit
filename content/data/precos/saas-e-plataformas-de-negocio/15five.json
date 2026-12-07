@@ -1,0 +1,32 @@
+{
+  "produto": "15five",
+  "planos": [
+    {
+      "nome": "Engage",
+      "cobranca": "assinatura",
+      "valorUSD": 4,
+      "unidade": "usuario-mes",
+      "observacao": "só anual; a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://www.15five.com/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Perform",
+      "cobranca": "assinatura",
+      "valorUSD": 11,
+      "unidade": "usuario-mes",
+      "observacao": "só anual",
+      "fonte": "https://www.15five.com/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Total Platform",
+      "cobranca": "assinatura",
+      "valorUSD": 16,
+      "unidade": "usuario-mes",
+      "observacao": "só anual; junta Engage e Perform",
+      "fonte": "https://www.15five.com/pricing",
+      "data": "2026-12-07"
+    }
+  ]
+}
