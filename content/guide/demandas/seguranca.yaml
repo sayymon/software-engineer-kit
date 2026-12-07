@@ -642,7 +642,7 @@ decisoes:
         exemplo: "Nomes e e-mails de até 12 mil clientes ficaram acessíveis por 9 dias; não havia dados de cartão."
         status: rascunho
       - id: sec_div_t1_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_gestao_de_privacidade]
         rotulo: "Decidir se houve exposição e ouvir o jurídico sobre o prazo"
         papel: pm
         apoio: [seguranca]
@@ -689,7 +689,7 @@ decisoes:
     entradas: [avaliacao_de_dados_pessoais]
     subtarefas:
       - id: sec_div_t2_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_gestao_de_privacidade]
         rotulo: "Redigir a notificação com o que houve, quais dados, quem foi afetado e o que foi feito"
         papel: pm
         apoio: [seguranca]
@@ -703,7 +703,7 @@ decisoes:
         exemplo: "Texto para a autoridade e para os titulares, revisado pelo jurídico antes do envio."
         status: rascunho
       - id: sec_div_t2_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_gestao_de_privacidade]
         rotulo: "Enviar à autoridade e aos titulares dentro do prazo legal"
         papel: seguranca
         apoio: [pm]

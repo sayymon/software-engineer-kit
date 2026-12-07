@@ -1,0 +1,22 @@
+{
+  "produto": "osano",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "consentimento de cookies: 1 usuário, 1 domínio, 5 mil visitantes por mês",
+      "fonte": "https://www.osano.com/plans/cookie-consent",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Plus",
+      "cobranca": "assinatura",
+      "valorUSD": 199,
+      "unidade": "mes",
+      "observacao": "consentimento de cookies: 2 usuários, 3 domínios, 30 mil visitantes por mês; a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://www.osano.com/plans/cookie-consent",
+      "data": "2026-12-07"
+    }
+  ]
+}

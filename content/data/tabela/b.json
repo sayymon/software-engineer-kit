@@ -9387,5 +9387,245 @@
       "controlar_financas_pessoais",
       "planilhas_e_relatorios"
     ]
+  },
+  {
+    "id": "cookieconsent",
+    "nome": "CookieConsent",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "Orest Bida (projeto independente)",
+    "url": "https://github.com/orestbida/cookieconsent",
+    "plataformas": [
+      "web",
+      "self-hosted"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Banner de consentimento em JavaScript, livre (MIT), que o site hospeda; não guarda o consentimento no servidor.",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "essencial",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "licença MIT lida no repositório oficial; versão publicada em 2026-12-05"
+      }
+    ]
+  },
+  {
+    "id": "klaro",
+    "nome": "Klaro",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "KIProtect",
+    "url": "https://klaro.org",
+    "plataformas": [
+      "web",
+      "self-hosted"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Gestão de consentimento com versão livre (BSD-3-Clause) só no cliente e SaaS com registro de consentimento; último push no repositório em 2025-03-27.",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "essencial",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "versão livre com licença BSD-3-Clause lida no repositório oficial"
+      }
+    ]
+  },
+  {
+    "id": "iubenda",
+    "nome": "iubenda",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "iubenda (team.blue)",
+    "url": "https://www.iubenda.com",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Políticas, consentimento de cookies e formulários, com registro do art. 30 do GDPR e ferramenta de direitos do titular (plano não verificado).",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "custo-beneficio",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "preço público por site em USD na página oficial"
+      }
+    ]
+  },
+  {
+    "id": "usercentrics-cookiebot",
+    "nome": "Usercentrics Cookiebot",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "Usercentrics",
+    "url": "https://www.cookiebot.com",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pessoa-fisica",
+      "pequena",
+      "media"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Consentimento de cookies com varredura do site, com plano gratuito para um domínio; preço publicado em EUR.",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "custo-beneficio",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "preço público em EUR na página oficial"
+      }
+    ]
+  },
+  {
+    "id": "privacy-tools",
+    "nome": "Privacy Tools",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "Privacy Tools",
+    "url": "https://www.privacytools.com.br",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Plataforma brasileira de adequação à LGPD: mapeamento e ROPA, RIPD, consentimento, pedidos de titulares e gestão de incidentes com modelos de comunicação à ANPD e aos titulares.",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "página oficial descreve os cinco itens do escopo, com foco em LGPD e ANPD"
+      }
+    ]
+  },
+  {
+    "id": "osano",
+    "nome": "Osano",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "Osano",
+    "url": "https://www.osano.com",
+    "plataformas": [
+      "web"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "pequena",
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Consentimento de cookies com plano gratuito, pedidos de titulares, mapeamento de dados e avaliações; planos acima do Plus sob consulta.",
+    "destaques": [
+      {
+        "categoria": "gestao_privacidade",
+        "nivel": "qualidade-maxima",
+        "criterio": "lido em fonte oficial (pesquisa ferramentas-de-privacidade, 2026-12-07)",
+        "justificativa": "página oficial descreve mapeamento, consentimento, pedidos de titulares e avaliações"
+      }
+    ]
+  },
+  {
+    "id": "datagrail",
+    "nome": "DataGrail",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "DataGrail",
+    "url": "https://www.datagrail.io",
+    "plataformas": [
+      "web",
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Mapa de dados vivo, consentimento, pedidos de titulares e avaliações de impacto; preço sob consulta."
+  },
+  {
+    "id": "transcend",
+    "nome": "Transcend",
+    "categorias": [
+      "Gestão de privacidade"
+    ],
+    "empresa": "Transcend",
+    "url": "https://transcend.io",
+    "plataformas": [
+      "web",
+      "api"
+    ],
+    "linguagens": [
+      "agnostica"
+    ],
+    "porte": [
+      "media",
+      "grande"
+    ],
+    "segmentos": [
+      "geral"
+    ],
+    "nota": "Automação de pedidos de titulares e gestão de consentimento e preferências; preço sob consulta."
   }
 ]

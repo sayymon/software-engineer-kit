@@ -266,7 +266,7 @@ decisoes:
     saidas: [levantamento_de_obrigacoes]
     subtarefas:
       - id: dsc_avi_t3_st1
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_gestao_de_privacidade]
         rotulo: "Levantar contratos, prazos de retenção e obrigações legais ligados à funcionalidade"
         papel: pm
         apoio: [suporte]

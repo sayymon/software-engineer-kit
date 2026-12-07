@@ -1,0 +1,32 @@
+{
+  "produto": "iubenda",
+  "planos": [
+    {
+      "nome": "Essentials",
+      "cobranca": "assinatura",
+      "valorUSD": 5.99,
+      "unidade": "mes",
+      "observacao": "por site, cobrança anual (US$ 6,99 no mensal); até 25 mil pageviews",
+      "fonte": "https://www.iubenda.com/en/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Advanced",
+      "cobranca": "assinatura",
+      "valorUSD": 24.99,
+      "unidade": "mes",
+      "observacao": "por site, cobrança anual (US$ 27,99 no mensal); até 50 mil pageviews",
+      "fonte": "https://www.iubenda.com/en/pricing",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Ultimate",
+      "cobranca": "assinatura",
+      "valorUSD": 99.99,
+      "unidade": "mes",
+      "observacao": "por site, cobrança anual (US$ 119,99 no mensal); até 150 mil pageviews",
+      "fonte": "https://www.iubenda.com/en/pricing",
+      "data": "2026-12-07"
+    }
+  ]
+}

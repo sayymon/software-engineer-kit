@@ -1,0 +1,31 @@
+{
+  "produto": "termly",
+  "planos": [
+    {
+      "nome": "Free",
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "1 política, 10 mil visualizações de banner por mês, 1 usuário",
+      "fonte": "https://termly.io/pricing/",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Starter",
+      "cobranca": "assinatura",
+      "valorUSD": 10,
+      "unidade": "mes",
+      "observacao": "por site, cobrança anual (US$ 14 no mensal); a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://termly.io/pricing/",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Pro+",
+      "cobranca": "assinatura",
+      "valorUSD": 15,
+      "unidade": "mes",
+      "observacao": "por site, cobrança anual (US$ 20 no mensal); a página mostra \"$\" sem nomear a moeda",
+      "fonte": "https://termly.io/pricing/",
+      "data": "2026-12-07"
+    }
+  ]
+}

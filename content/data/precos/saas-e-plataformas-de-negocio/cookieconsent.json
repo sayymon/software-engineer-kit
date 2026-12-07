@@ -1,0 +1,12 @@
+{
+  "produto": "cookieconsent",
+  "planos": [
+    {
+      "cobranca": "gratuito",
+      "valorUSD": 0,
+      "observacao": "licença MIT",
+      "fonte": "https://github.com/orestbida/cookieconsent",
+      "data": "2026-12-07"
+    }
+  ]
+}
