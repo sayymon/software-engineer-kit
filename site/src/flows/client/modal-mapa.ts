@@ -3,7 +3,7 @@
 // answer it, the artifacts where the answer is recorded and the tool categories (with the catalog's picks) of the steps that use
 // those techniques; then the Subtarefas as cards. A missing link reads "não mapeado": the map never invents a relation.
 // Every guide string reaches the DOM through `textContent`.
-import type { CategoriaApi, DestinoApi, NoApi, SubtarefaApi } from '../render/api';
+import type { CategoriaApi, DestinoApi, NoApi, RefTecnica, SubtarefaApi } from '../render/api';
 import type { FluxoJson, PlaybookJson } from './loader';
 import { TIPO_NO, type ContextoDoModal } from './modal';
 import { botaoItem, el, limpar, secao } from './modal-dom';
@@ -47,6 +47,31 @@ function categoria(doc: Document, ctx: ContextoDoModal, c: CategoriaApi): HTMLEl
     );
   if (c.catalogo?.url) linha.append(' (', link(doc, { ...c.catalogo, nome: ctx.t('flow.mapa.ver_catalogo') }, 'flow-mapa__catalogo'), ')');
   return linha;
+}
+
+/** D22: the catalog tools linked to a technique come first, one line per technique: "Technique: Tool, Tool". */
+function ferramentasDasTecnicas(doc: Document, tecnicas: RefTecnica[]): HTMLElement[] {
+  return tecnicas
+    .filter((t) => t.ferramentas?.length)
+    .map((t) => {
+      const linha = el(doc, 'span', 'flow-mapa__categoria');
+      linha.dataset.tecnica = t.id;
+      linha.append(
+        `${t.nome}: `,
+        separados(
+          doc,
+          (t.ferramentas ?? []).map((f) => link(doc, f)),
+        ),
+      );
+      return linha;
+    });
+}
+
+/** The references of the step and its Subtarefas for the given technique ids, without repeats. */
+function refsDasTecnicas(api: NoApi, ids: string[]): RefTecnica[] {
+  const vistas = new Map<string, RefTecnica>();
+  for (const p of [api, ...api.subtarefas]) for (const t of p.tecnicas) if (ids.includes(t.id) && !vistas.has(t.id)) vistas.set(t.id, t);
+  return ids.map((id) => vistas.get(id)).filter((t): t is RefTecnica => !!t);
 }
 
 /** Tool categories the map shows: the ones of the question rows and of the Subtarefa cards. */
@@ -103,6 +128,13 @@ function tabelaDePerguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb
       api,
       tecnicas.map((t) => t.id),
     );
+    const ligadas = ferramentasDasTecnicas(
+      doc,
+      refsDasTecnicas(
+        api,
+        tecnicas.map((t) => t.id),
+      ),
+    );
     const tr = el(doc, 'tr');
     tr.dataset.pergunta = id;
     tr.append(
@@ -130,11 +162,8 @@ function tabelaDePerguntas(doc: Document, ctx: ContextoDoModal, f: FluxoJson, pb
       celula(
         doc,
         colunas[3],
-        categorias.length
-          ? juntos(
-              doc,
-              categorias.map((c) => categoria(doc, ctx, c)),
-            )
+        categorias.length || ligadas.length
+          ? juntos(doc, [...ligadas, ...categorias.map((c) => categoria(doc, ctx, c))])
           : semFerramentaDasTecnicas(
                 api,
                 tecnicas.map((t) => t.id),
@@ -190,14 +219,13 @@ function cartaoDeSubtarefa(doc: Document, ctx: ContextoDoModal, f: FluxoJson, s:
         saidas.map((d) => botaoItem(doc, ctx, 'artefato', d.id, f.dados[d.id]?.nome ?? d.id)),
       ),
     );
-  const ferramentas = s.categorias?.length
-    ? juntos(
-        doc,
-        s.categorias.map((c) => categoria(doc, ctx, c)),
-      )
-    : s.semFerramenta
-      ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta'))
-      : naoMapeado(doc, ctx);
+  const ligadas = ferramentasDasTecnicas(doc, s.tecnicas);
+  const ferramentas =
+    s.categorias?.length || ligadas.length
+      ? juntos(doc, [...ligadas, ...(s.categorias ?? []).map((c) => categoria(doc, ctx, c))])
+      : s.semFerramenta
+        ? doc.createTextNode(ctx.t('flow.mapa.sem_ferramenta'))
+        : naoMapeado(doc, ctx);
   linha(ctx.t('flow.mapa.ferramentas'), ferramentas);
   if (s.porque) cartao.appendChild(el(doc, 'p', 'flow-mapa__porque', limpar(s.porque)));
   return cartao;

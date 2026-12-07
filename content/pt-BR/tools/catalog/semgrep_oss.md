@@ -12,6 +12,8 @@ categorias:
 - '[[sca_resposta_cve|SCA e resposta a CVE]]'
 - '[[seguranca_codigo|Segurança de código]]'
 funcionalidades: []
+tecnicas:
+  - "[[tec_analise_estatica|Análise estática]]"
 casosDeUso:
   - "[[gestao_de_segredos_e_credenciais|Gestão de segredos e credenciais]]"
   - "[[revisao_de_codigo|Revisão de código]]"

@@ -7,11 +7,11 @@
   - [ ] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_
   - [ ] 2.2 Menu com movimento que para ou com botão de pausa; item atual visível. _Requirement 2_
   - [ ] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_
-- [ ] 3. Lote fluxos (área `flows`).
-  - [ ] 3.1 Testes vermelhos de D03, D04, D08, D22 e D23. _Requirements 1, 3_
+- [x] 3. Lote fluxos (área `flows`).
+  - [x] 3.1 Testes vermelhos de D03, D04, D08, D22 e D23. _Requirements 1, 3_
   - [x] 3.2 Rótulos legíveis nas arestas e nos nós dos diagramas de fluxo e de guia, com `data-id` preservado. _Requirement 3_: `comRotulosLegiveis` em `lib/flows/graph/rotulos.ts`, aplicada na ilha, na API e nos guias (`visoesDoGuia(fm, false, true)`); o grafo publicado mantém os ids e a paridade com o gerador antigo. Medido em 2026-12-07: 0 ids nas arestas de feature, bug, incidente e programa (eram 52 no feature).
   - [x] 3.3 Piso de zoom medido nos três fluxos maiores e aplicado. _Requirement 3_: a View abre ajustada à largura com piso de 62,5% (rótulo de 16 px fica em 10 px); antes, 25% a 41% em 1400 px e 25% em 390 px. "Ajustar" segue mostrando o desenho inteiro.
-  - [ ] 3.4 Campo de ligação técnica e ferramenta decidido com o Arquiteto; painel mostra a ferramenta da técnica antes da categoria. _Requirement 3_
+  - [x] 3.4 Campo de ligação técnica e ferramenta decidido com o Arquiteto; painel mostra a ferramenta da técnica antes da categoria. _Requirement 3_ Feito: o painel mostra "Técnica: ferramentas" antes das categorias; oito ferramentas ligadas (Stryker, JMeter, Gatling, k6, Locust, ZAP, Semgrep e Pact).
   - [x] 3.5 Rótulo de i18n para os enums mostrados em papel, artefato e painel. _Requirement 3_: chaves `v.<campo>.<valor>` nos dois idiomas, lidas pelo renderizador de fatos; o painel recebe `rotuloTipoArtefato` e `rotuloSubtipo` da API; título do tipo de artefato pelo rótulo. Medido em 2026-12-07: 0 valores crus nas páginas de papel, artefato e tipo de artefato (eram 66).
 - [ ] 4. Lote catálogo (área `catalog`).
   - [ ] 4.1 Testes vermelhos de D19, D20, D25, D26, D27 e D28. _Requirements 1, 4_

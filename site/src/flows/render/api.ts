@@ -105,6 +105,19 @@ function dadosDoFluxo(
     return page ? ctx.href(page.route) : null;
   };
   const nome = (id: string): string => ctx.index.byId.get(id)?.nome ?? id;
+  // D22: a tool note points to the techniques it carries out; the panel reads the link the other way round.
+  const ferramentasDaTecnica = new Map<string, DestinoApi[]>();
+  for (const p of ctx.index.pages) {
+    if (p.tipo !== 'ferramenta') continue;
+    for (const raw of Array.isArray(p.entity.data.tecnicas) ? p.entity.data.tecnicas : []) {
+      const alvo = ctx.index.resolve(parseWikilinks(String(raw))[0]?.id ?? '')?.id;
+      if (alvo) ferramentasDaTecnica.set(alvo, [...(ferramentasDaTecnica.get(alvo) ?? []), { id: p.id, nome: p.nome, url: ctx.href(p.route) }]);
+    }
+  }
+  const ferramentasDe = (id: string): { ferramentas?: DestinoApi[] } => {
+    const lista = ferramentasDaTecnica.get(ctx.index.resolve(id)?.id ?? id);
+    return lista?.length ? { ferramentas: [...lista].sort((a, b) => a.nome.localeCompare(b.nome)) } : {};
+  };
   const tecnicasDe = (...fontes: unknown[]): RefTecnica[] => {
     const vistas = new Map<string, RefTecnica>();
     for (const fonte of fontes)
@@ -112,7 +125,7 @@ function dadosDoFluxo(
         const id = typeof v === 'string' ? v : isMap(v) && typeof v.tecnica === 'string' ? v.tecnica : '';
         if (!id || vistas.has(id)) continue;
         const uso = isMap(v) && typeof v.uso === 'string' ? v.uso : undefined;
-        vistas.set(id, { id, nome: nome(id), url: url(id), ...(uso ? { uso } : {}) });
+        vistas.set(id, { id, nome: nome(id), url: url(id), ...(uso ? { uso } : {}), ...ferramentasDe(id) });
       }
     return [...vistas.values()];
   };
