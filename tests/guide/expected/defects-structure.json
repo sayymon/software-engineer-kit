@@ -109,6 +109,13 @@
    "message": "ligação de 'prj_exe_t1': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
    "nivel": "erro",
    "path": "decisoes[751].ligacoes[7].tipo"
+  },
+  {
+   "code": "LIGACAO_INCONSISTENTE",
+   "item_id": "prj_enc_t2",
+   "message": "ligação de 'prj_enc_t2': só demanda de nível projeto ou programa orquestra (esta é 'execucao')",
+   "nivel": "erro",
+   "path": "decisoes[758].ligacoes[0].tipo"
   }
  ],
  "LIGACAO_INCONSISTENTE orquestra fora do início da filha": [

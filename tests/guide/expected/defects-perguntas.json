@@ -48,7 +48,7 @@
    "item_id": "playbook_orfao_plantado",
    "message": "o playbook 'playbook_orfao_plantado' não é usado por nenhum nó; funda o conteúdo no playbook do nó correspondente e remova",
    "nivel": "aviso",
-   "path": "playbooks[793]"
+   "path": "playbooks[826]"
   }
  ],
  "PLAYBOOK_SEM_NO: nó deixa de usar o playbook": [
@@ -9293,6 +9293,335 @@
    "message": "'prg_enc_g1' referencia id inexistente 'pm' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[790].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t1_st1",
+   "message": "'sus_pas_t1_st1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[802].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t1_st1",
+   "message": "'sus_pas_t1_st1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[802].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t1_st2",
+   "message": "'sus_pas_t1_st2' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[802].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t1_st2",
+   "message": "'sus_pas_t1_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[802].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st1",
+   "message": "'sus_pas_t2_st1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st1",
+   "message": "'sus_pas_t2_st1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st2",
+   "message": "'sus_pas_t2_st2' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st2",
+   "message": "'sus_pas_t2_st2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st2",
+   "message": "'sus_pas_t2_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[1].apoio[1]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st3",
+   "message": "'sus_pas_t2_st3' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[2].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_t2_st3",
+   "message": "'sus_pas_t2_st3' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[803].subtarefas[2].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_g1",
+   "message": "'sus_pas_g1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[804].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_g1",
+   "message": "'sus_pas_g1' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[804].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_pas_g1",
+   "message": "'sus_pas_g1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[804].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t1_st1",
+   "message": "'sus_ope_t1_st1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[808].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t1_st1",
+   "message": "'sus_ope_t1_st1' referencia id inexistente 'dev' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[808].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t1_st2",
+   "message": "'sus_ope_t1_st2' referencia id inexistente 'suporte' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[808].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t1_st2",
+   "message": "'sus_ope_t1_st2' referencia id inexistente 'qa' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[808].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t2_st1",
+   "message": "'sus_ope_t2_st1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[809].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t2_st1",
+   "message": "'sus_ope_t2_st1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[809].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t2_st2",
+   "message": "'sus_ope_t2_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[809].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_t2_st2",
+   "message": "'sus_ope_t2_st2' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[809].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_g1",
+   "message": "'sus_ope_g1' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[810].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_ope_g1",
+   "message": "'sus_ope_g1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[810].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t1_st1",
+   "message": "'sus_evo_t1_st1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[814].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t1_st1",
+   "message": "'sus_evo_t1_st1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[814].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t1_st1",
+   "message": "'sus_evo_t1_st1' referencia id inexistente 'suporte' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[814].subtarefas[0].apoio[1]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t1_st2",
+   "message": "'sus_evo_t1_st2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[814].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t1_st2",
+   "message": "'sus_evo_t1_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[814].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t2_st1",
+   "message": "'sus_evo_t2_st1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[815].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t2_st1",
+   "message": "'sus_evo_t2_st1' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[815].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t2_st2",
+   "message": "'sus_evo_t2_st2' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[815].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_t2_st2",
+   "message": "'sus_evo_t2_st2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[815].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_g1",
+   "message": "'sus_evo_g1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[816].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_g1",
+   "message": "'sus_evo_g1' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[816].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_evo_g1",
+   "message": "'sus_evo_g1' referencia id inexistente 'tech_lead' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[816].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t1_st1",
+   "message": "'sus_rev_t1_st1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[820].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t1_st1",
+   "message": "'sus_rev_t1_st1' referencia id inexistente 'engenheiro_de_dados' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[820].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t1_st2",
+   "message": "'sus_rev_t1_st2' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[820].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t1_st2",
+   "message": "'sus_rev_t1_st2' referencia id inexistente 'sre' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[820].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t2_st1",
+   "message": "'sus_rev_t2_st1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[821].subtarefas[0].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t2_st1",
+   "message": "'sus_rev_t2_st1' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[821].subtarefas[0].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t2_st2",
+   "message": "'sus_rev_t2_st2' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[821].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_t2_st2",
+   "message": "'sus_rev_t2_st2' referencia id inexistente 'suporte' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[821].subtarefas[1].apoio[0]"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_g1",
+   "message": "'sus_rev_g1' referencia id inexistente 'pm' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[822].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_g1",
+   "message": "'sus_rev_g1' referencia id inexistente 'stakeholder' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[822].aprova"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "sus_rev_g1",
+   "message": "'sus_rev_g1' referencia id inexistente 'gerente_de_engenharia' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[822].apoio[0]"
   },
   {
    "code": "REF_QUEBRADA",
