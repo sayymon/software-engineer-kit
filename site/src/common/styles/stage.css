@@ -65,6 +65,8 @@ html body .palco-busca input, html body .palco-busca button { padding: 0.55rem 1
 }
 @keyframes flutuar { 0%, 100% { transform: translateY(-0.15rem); } 50% { transform: translateY(0.15rem); } }
 @media (prefers-reduced-motion: reduce) { .palco-topo .site-nav li { animation: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .palco-topo .site-nav li { animation: none; }
 
 /* Full note: circuit behind, the note on a calm panel narrow enough to leave gutters for the flying links */
 #palco-nota { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
@@ -161,6 +163,8 @@ html body.palco-fluxos .area-group h2 { margin-top: 0; }
   html.fluxos-imersiva .palco-fluxos .flow-legenda:not([hidden]) { position: static; width: auto; margin-top: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .palco-fluxos .flow-legenda.entra { animation: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .palco-fluxos .flow-legenda.entra { animation: none; }
 
 /* Demand flow (spec fluxo-de-demanda): the dark panel, controls as the Catalogo pills, the diagram on a light board */
 /* No WebGL circuit here: the diagram is the heaviest drawing of the site. A still trace grid gives the same stage. */
@@ -262,6 +266,8 @@ html body.palco-demanda .flow-modal a { color: #9ec5ff; }
 .termo:hover::after { content: attr(data-tipo); position: absolute; left: 0; top: calc(100% + 0.2rem); padding: 0.1rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: #04050b; background: var(--cor, #9ec5ff); border-radius: 4px; }
 @media (max-width: 47.9rem) { .termo { font-size: 0.8rem; } }
 @media (prefers-reduced-motion: reduce) { .termo { transition: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .termo { transition: none; }
 
 /* 404: the Home title over the circuit and the particles, with the way back to the index */
 #palco-erro { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }

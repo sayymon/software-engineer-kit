@@ -158,6 +158,10 @@ html[data-visual='glass'] .flow-modal::backdrop { background: rgb(8 12 28 / 0.55
   html[data-visual='glass'] .cards li, html[data-visual='glass'] .site-nav a, html[data-visual='glass'] .glass-btn { transition: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'][data-visual='glass'] body::before { animation: none; }
+html[data-movimento='reduzido'][data-visual='glass'] .cards li, html[data-movimento='reduzido'][data-visual='glass'] .site-nav a, html[data-movimento='reduzido'][data-visual='glass'] .glass-btn { transition: none; }
+html[data-movimento='reduzido']::view-transition-old(root), html[data-movimento='reduzido']::view-transition-new(root) { animation: none; }
 @media (forced-colors: active) {
   html[data-visual='glass'] body::before { display: none; }
 }

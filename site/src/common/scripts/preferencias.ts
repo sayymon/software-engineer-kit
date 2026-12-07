@@ -2,6 +2,7 @@
 // View preferences of the kit (spec experiencia-por-papel, Requirement 12). Everything stays in the browser. A question that was
 // answered or dismissed is recorded, so the first-visit popup only comes back when the kit has a new question to ask.
 import { lerSelecao } from '@lib/flows/papel';
+import { CHAVE_ACESSIVEL } from './movimento';
 
 export const CHAVE_PAPEL = 'software-engineer-kit:papel';
 export const CHAVE_RESPONDIDAS = 'software-engineer-kit:preferencias';
@@ -53,7 +54,18 @@ export const ESPERA_DO_POPUP_MS = 10_000;
 export function iniciarPreferencias(doc: Document = document, win: Window = window): void {
   const caixa = doc.querySelector<HTMLDialogElement>('[data-prefs]');
   if (!caixa) return;
-  const marcas = [...caixa.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')];
+  const marcas = [...caixa.querySelectorAll<HTMLInputElement>('input[type="checkbox"]:not([data-prefs-acessivel])')];
+  // D06: the accessibility mode is a view preference, not a role; it stops the animations of every page.
+  const acessivel = caixa.querySelector<HTMLInputElement>('[data-prefs-acessivel]');
+  if (acessivel) {
+    acessivel.checked = ler(win, CHAVE_ACESSIVEL) === 'sim';
+    acessivel.addEventListener('change', () => {
+      gravar(win, CHAVE_ACESSIVEL, acessivel.checked ? 'sim' : '');
+      const reduzSistema = win.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches === true;
+      if (acessivel.checked || reduzSistema) doc.documentElement.dataset.movimento = 'reduzido';
+      else delete doc.documentElement.dataset.movimento;
+    });
+  }
   const atalho = caixa.querySelector<HTMLSelectElement>('select')!;
   const link = caixa.querySelector<HTMLAnchorElement>('[data-prefs-pagina]')!;
   let origem: HTMLElement | null = null;

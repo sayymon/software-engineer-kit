@@ -14,6 +14,7 @@ import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
 import { MermaidLimiteError } from './mermaid-loader';
 import { CacheDeSvg } from './cache-svg';
 import type { EstadoDiagrama } from './contrato';
+import { menosMovimento } from '../../common/scripts/movimento';
 
 export { CACHE_MAX_BYTES, CACHE_MAX_CONJUNTOS, CacheDeSvg } from './cache-svg';
 
@@ -89,7 +90,7 @@ const SPINNER =
   '<animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="0.9s" repeatCount="indefinite"/>' +
   '</path></svg>';
 
-const reduzMovimento = (doc: Document): boolean => doc.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches === true;
+const reduzMovimento = (doc: Document): boolean => menosMovimento(doc);
 
 interface Pendente {
   seq: number;

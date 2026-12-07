@@ -40,6 +40,10 @@ const areas = [...new Set(cargos.map((c) => c.trilha).filter(Boolean))]
       <label class="prefs-opcao"><input type="checkbox" value={idDoGuiaDoPapel(p.id)} data-href={ctx.href(p.route)} /> {p.nome}</label>
     ))}
   </fieldset>
+  <fieldset>
+    <legend>{t('prefs.acessibilidade')}</legend>
+    <label class="prefs-opcao"><input type="checkbox" data-prefs-acessivel /> {t('prefs.acessibilidade.modo')}</label>
+  </fieldset>
   <p class="muted">{t('prefs.nota')}</p>
   <p class="prefs-acoes">
     <a data-prefs-pagina href="#" hidden>{t('prefs.pagina')}</a>

@@ -72,3 +72,37 @@ test('a área marca os papéis de metade dos cargos, e a pessoa ajusta', async (
   await page.locator('[data-prefs] input[value="dev"]').check();
   await expect(page.locator('[data-prefs] input:checked')).toHaveCount(3);
 });
+
+// Spec correcoes-da-avaliacao, D06 (WCAG 2.2.2): the Areas orbit by default (the owner likes it); the accessibility mode of the
+// preferences, or the system's reduced motion, makes the menu static. The choice stays across pages and does not count as a role.
+test('o modo acessibilidade deixa o menu estático e fica guardado (D06)', async ({ page }) => {
+  const animacao = () =>
+    page
+      .locator('.palco-topo .site-nav li')
+      .first()
+      .evaluate((li) => getComputedStyle(li).animationName);
+  await page.goto('/pt-BR/flows/');
+  expect(await animacao()).toBe('orbitar');
+  await page.locator('[data-prefs-abrir]').click();
+  await page.locator('[data-prefs-acessivel]').check();
+  expect(await animacao()).toBe('none');
+  await expect(page.locator('html')).toHaveAttribute('data-movimento', 'reduzido');
+  await page.goto('/pt-BR/catalog/');
+  expect(await animacao()).toBe('none');
+  await page.locator('[data-prefs-abrir]').click();
+  await expect(page.locator('[data-prefs-pagina]')).toBeHidden();
+  await page.locator('[data-prefs-acessivel]').uncheck();
+  expect(await animacao()).toBe('orbitar');
+});
+
+test('quem pede menos movimento no sistema já recebe o menu estático (D06)', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/pt-BR/flows/');
+  await expect(page.locator('html')).toHaveAttribute('data-movimento', 'reduzido');
+  expect(
+    await page
+      .locator('.palco-topo .site-nav li')
+      .first()
+      .evaluate((li) => getComputedStyle(li).animationName),
+  ).toBe('none');
+});

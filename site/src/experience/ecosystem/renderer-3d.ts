@@ -7,9 +7,10 @@ import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPa
 import { COR_DO_GRUPO, GRUPOS, corDe, formaDe, type Forma } from '@lib/experience/ecosystem/camadas';
 import type { Modelo } from './dados';
 import type { CameraSalva, EcossistemaRenderer, FocoVisual } from './renderer';
+import { menosMovimento } from '../../common/scripts/movimento';
 
 const FUNDO = 0x04050b;
-const reduzMovimento = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduzMovimento = () => typeof document !== 'undefined' && menosMovimento(document);
 
 function geometriaDaForma(forma: Forma): THREE.BufferGeometry {
   switch (forma) {
