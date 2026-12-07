@@ -29,22 +29,26 @@ export interface CategoriasDaIlha {
 export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: EstadoDoCatalogo, acoes: AcoesDasCategorias): CategoriasDaIlha {
   const { doc, t, engine, locale } = base;
 
-  // An arrow on the sidebar edge: CSS draws it, the label says what it does.
-  const botaoSidebar = el(doc, 'button', 'catalog-sidebar-toggle');
+  // Same pattern as the filter menu, on the left edge: a floating button opens a floating panel with a search field.
+  const botaoSidebar = el(doc, 'button', 'catalog-category-toggle', t('catalog.categories.title'));
   botaoSidebar.type = 'button';
   botaoSidebar.dataset.catalogSidebarToggle = '';
-  const rotularSidebar = (recolhida: boolean): void => {
-    const rotulo = t(recolhida ? 'catalog.sidebar.expand' : 'catalog.sidebar.collapse');
-    botaoSidebar.setAttribute('aria-label', rotulo);
-    botaoSidebar.title = rotulo;
-    botaoSidebar.setAttribute('aria-expanded', String(!recolhida));
+  botaoSidebar.setAttribute('aria-expanded', 'false');
+  const abrirSidebar = (abrir: boolean): void => {
+    sidebar.hidden = !abrir;
+    botaoSidebar.setAttribute('aria-expanded', String(abrir));
   };
-  rotularSidebar(false);
 
   const sidebar = el(doc, 'aside', 'catalog-sidebar');
   sidebar.dataset.catalogSidebar = '';
   sidebar.setAttribute('aria-label', t('catalog.categories.label'));
-  sidebar.append(el(doc, 'h2', 'catalog-sidebar__heading', t('catalog.categories.title')));
+  sidebar.hidden = true;
+  const buscaCategoria = doc.createElement('input');
+  buscaCategoria.type = 'search';
+  buscaCategoria.className = 'catalog-sidebar__search';
+  buscaCategoria.placeholder = t('catalog.categories.search');
+  buscaCategoria.setAttribute('aria-label', t('catalog.categories.search'));
+  sidebar.append(buscaCategoria);
   const gruposSidebar = el(doc, 'nav', 'catalog-sidebar__groups');
   gruposSidebar.dataset.catalogCategoryGroups = '';
   sidebar.append(gruposSidebar);
@@ -167,13 +171,37 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
 
   const aoClicarSidebar = (ev: Event): void => {
     const b = (ev.target as Element).closest<HTMLButtonElement>('[data-catalog-category]');
-    if (b?.dataset.catalogCategory) acoes.selecionar(b.dataset.catalogCategory);
+    if (!b?.dataset.catalogCategory) return;
+    acoes.selecionar(b.dataset.catalogCategory);
+    // One category per choice: the panel gets out of the way, the button brings it back.
+    abrirSidebar(false);
   };
   sidebar.addEventListener('click', aoClicarSidebar);
+  // Search: only the categories whose name has the text stay; groups with a match open, groups without one go.
+  const normalizar = (s: string): string =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLocaleLowerCase();
+  const aoBuscarCategoria = (): void => {
+    const consulta = normalizar(buscaCategoria.value.trim());
+    for (const grupo of sidebar.querySelectorAll<HTMLDetailsElement>('details.catalog-sidebar__group')) {
+      let visiveis = 0;
+      for (const li of grupo.querySelectorAll<HTMLElement>('li')) {
+        const bate = !consulta || normalizar(li.textContent ?? '').includes(consulta);
+        li.hidden = !bate;
+        if (bate) visiveis++;
+      }
+      grupo.hidden = visiveis === 0;
+      if (consulta && visiveis > 0) grupo.open = true;
+    }
+  };
+  buscaCategoria.addEventListener('input', aoBuscarCategoria);
   const aoClicarChip = (ev: Event): void => acoes.filtroRapido(ev);
   detalhe.addEventListener('click', aoClicarChip);
   const aoToggleSidebar = (): void => {
-    rotularSidebar(raiz.classList.toggle('catalog-sidebar-collapsed'));
+    abrirSidebar(sidebar.hidden !== false);
+    if (!sidebar.hidden) buscaCategoria.focus();
   };
   botaoSidebar.addEventListener('click', aoToggleSidebar);
 
@@ -183,11 +211,11 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     renderizar,
     opcao: (id) => opcoesPorId.get(id),
     recolherSidebar() {
-      raiz.classList.add('catalog-sidebar-collapsed');
-      rotularSidebar(true);
+      abrirSidebar(false);
     },
     destruir() {
       botaoSidebar.removeEventListener('click', aoToggleSidebar);
+      buscaCategoria.removeEventListener('input', aoBuscarCategoria);
       sidebar.removeEventListener('click', aoClicarSidebar);
       detalhe.removeEventListener('click', aoClicarChip);
     },

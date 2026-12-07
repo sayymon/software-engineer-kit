@@ -21,8 +21,7 @@ const textos: Record<string, string> = {
   'catalog.categories.title': 'Categorias',
   'catalog.results.title': 'Itens do catálogo',
   'catalog.results.inCategory': 'Itens em {name}',
-  'catalog.sidebar.collapse': 'Recolher categorias',
-  'catalog.sidebar.expand': 'Mostrar categorias',
+  'catalog.categories.search': 'Buscar categoria',
   'catalog.filter.add': 'Filtrar por {field}: {value}',
   'catalog.tier.cheapest': 'Mais barata',
   'catalog.tier.value': 'Melhor custo-benefício',
@@ -472,6 +471,32 @@ describe('visão de categoria e modal', () => {
     expect(botao.textContent?.trim()).toBe('Categoria');
     expect(raiz.querySelector('.catalog-sidebar__category-count')).toBeNull();
     expect(raiz.querySelector('.catalog-sidebar__group-count')).toBeNull();
+  });
+
+  it('as categorias ficam num painel flutuante: o botão abre, a busca filtra e escolher uma categoria fecha', async () => {
+    const raiz = await montarCategoria();
+    const painel = raiz.querySelector<HTMLElement>('[data-catalog-sidebar]')!;
+    const botao = raiz.querySelector<HTMLButtonElement>('[data-catalog-sidebar-toggle]')!;
+    expect(painel.hidden).toBe(true);
+    expect(botao.getAttribute('aria-expanded')).toBe('false');
+    botao.click();
+    expect(painel.hidden).toBe(false);
+    expect(botao.getAttribute('aria-expanded')).toBe('true');
+    expect(document.activeElement).toBe(painel.querySelector('.catalog-sidebar__search'));
+    // Search by name, without caring for case or accents: a group without a match goes away.
+    const busca = painel.querySelector<HTMLInputElement>('.catalog-sidebar__search')!;
+    busca.value = 'CATEGORIA';
+    busca.dispatchEvent(new Event('input'));
+    expect(painel.querySelector<HTMLElement>('[data-catalog-category="cat"]')!.closest('li')!.hidden).toBe(false);
+    busca.value = 'nada disso existe';
+    busca.dispatchEvent(new Event('input'));
+    expect(painel.querySelector<HTMLElement>('[data-catalog-category="cat"]')!.closest('li')!.hidden).toBe(true);
+    expect([...painel.querySelectorAll<HTMLElement>('details.catalog-sidebar__group')].every((g) => g.hidden)).toBe(true);
+    busca.value = '';
+    busca.dispatchEvent(new Event('input'));
+    painel.querySelector<HTMLButtonElement>('[data-catalog-category="cat"]')!.click();
+    expect(painel.hidden).toBe(true);
+    expect(botao.getAttribute('aria-expanded')).toBe('false');
   });
 
   it('a linha de contagem da categoria diz onde estão os itens, e a categoria grande fica recolhida', async () => {
