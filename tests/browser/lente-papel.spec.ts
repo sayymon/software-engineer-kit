@@ -8,10 +8,10 @@ test('a lente marca os nós do papel, explica na legenda e "Ver tudo" desliga', 
   await page.goto('/pt-BR/flows/bug/#papel=dev');
   await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
   await expect(page.locator('.flow-lente__status')).toContainText('Vendo como Dev');
-  await expect(page.locator('.flow-lente__legenda:not(.flow-lente__cores)')).toContainText('você faz');
+  await expect(page.locator('.flow-lente__legenda:not(.flow-lente__cores)')).toContainText('Dev faz');
   await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toBeVisible();
   await expect(page.locator('[data-flow-stage] .flow-selo').first()).toBeVisible();
-  await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toHaveAttribute('aria-label', /você faz$/);
+  await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toHaveAttribute('aria-label', /Dev faz$/);
   await expect(page).toHaveURL(/papel=dev/);
   await expect(page.locator('[data-flow-stage] + .flow-lente + .flow-legend')).toBeVisible();
   await page.getByRole('button', { name: 'Ver tudo' }).click();
@@ -47,4 +47,36 @@ test('dois papéis têm um selo de cada cor, na legenda e na visão em texto', a
   await expect(page.locator('.flow-texto .flow-selos-texto').first()).toBeVisible();
   const fundo = await page.locator('[data-flow-stage]').evaluate((e) => [getComputedStyle(e).backgroundColor, getComputedStyle(e).color]);
   expect(fundo[0]).not.toBe('rgb(238, 241, 247)');
+});
+
+test('"Meus passos" lista em ordem, abre o painel, mostra no diagrama e o Voltar sai', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/#papel=dev');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await page.locator('#flow-perspectiva').selectOption('passos');
+  await expect(page).toHaveURL(/vista=passos/);
+  await expect(page.locator('[data-flow-stage]')).toBeHidden();
+  await expect(page.locator('.flow-legend')).toBeHidden();
+  await expect(page.locator('.flow-passos__item').first()).toContainText(/Dev (faz|aprova|decide)/);
+  await page
+    .getByRole('button', { name: /^Abrir:/ })
+    .first()
+    .click();
+  await expect(page.getByRole('dialog').first()).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page
+    .getByRole('button', { name: /^Ver no diagrama:/ })
+    .first()
+    .click();
+  await expect(page.locator('[data-flow-stage] [data-destacado]').first()).toBeVisible({ timeout: 60_000 });
+  await expect(page).not.toHaveURL(/vista=/);
+  await page.goto('about:blank');
+  await page.goto('/pt-BR/flows/bug/#papel=dev&vista=passos');
+  await expect(page.locator('.flow-passos__item').first()).toBeVisible({ timeout: 60_000 });
+});
+
+test('sem papel a opção fica desabilitada e vem antes de Texto', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('#flow-perspectiva option[value="passos"]')).toBeDisabled();
+  await expect(page.locator('#flow-perspectiva option')).toHaveText(['Mermaid', 'Meus passos', 'Fluxo em texto']);
 });

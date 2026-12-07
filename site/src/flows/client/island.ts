@@ -8,16 +8,17 @@
 // tab or from Back. `visao` (old name of the Visão geral) is an alias.
 import { mostrarVista } from './vistas';
 import type { ModeloDeGrafo } from '@lib/flows/schema/grafo';
-import { lerSelecao } from '@lib/flows/papel';
+import { lerSelecao, passosDosPapeis } from '@lib/flows/papel';
 import { EVENTO_PAPEIS, guardarPapel, lerPapel } from '../../common/scripts/preferencias';
-import { montarLente } from './lente';
+import { CORES, montarLente } from './lente';
+import { htmlDosPassos } from './passos';
 import { carregarFatos, carregarFluxo, carregarGrafo, type FatosDaPagina, type FluxoJson } from './loader';
 import { planejarDestaque } from './destaque';
 import { EVENTO_ABRIR_RAIA, EVENTO_EXPANDIR_RAIA, montarInteracao, PERSPECTIVA_TEXTO } from './interaction';
 import { montarModal } from './modal';
 import { criarRenderizadorDeConteudo } from './modal-conteudo';
 import { criarBarraDeRaias } from './raias';
-import { criarSeletorDePerspectiva, fragmentoTemPersp, guardarPerspectiva, perspectivaEfetiva } from './perspectiva';
+import { criarSeletorDePerspectiva, OPCAO_PASSOS, fragmentoTemPersp, guardarPerspectiva, perspectivaEfetiva } from './perspectiva';
 import { criarBarraDeSubtarefas } from './subtarefas';
 import { HistoricoDeViews, criarBotaoVoltar, type Rolagem } from './voltar';
 import { perspectivaDe, type EstadoDiagrama, type InstanciaRenderizador } from './renderer';
@@ -242,19 +243,57 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
     // Seletor de Perspectiva: the choice goes to the Fragmento_de_Estado (a push, so Back undoes it) and to `localStorage`.
     // The state is merged, so View, Conjunto_Expandido, Subtarefas and Nó stay; only the drawing engine changes.
     const seletorPersp = criarSeletorDePerspectiva(doc, t, (id) => {
+      // The list is not a drawing engine: it is not stored as the preferred Perspectiva.
+      if (id === OPCAO_PASSOS) {
+        void desenhar(empurrar({ vista: 'passos' })).then(() => passos.querySelector<HTMLElement>('h3')?.focus());
+        voltar.atualizar(historico.podeVoltar);
+        return;
+      }
+      const naLista = Boolean(lerDaUrl(grafo, win).vista);
       guardarPerspectiva(id, win);
-      if (id === perspectiva) return;
+      if (id === perspectiva && !naLista) return;
       // The entry we leave names its Perspectiva, so Back returns to it even though the stored choice changed.
       if (!fragmentoTemPersp(win.location.hash)) {
         atualizarEstado(grafo, { persp: perspectiva }, 'replace', win);
         historico.substituir(win.location.hash);
       }
       perspDesconhecida = false;
-      void desenhar(empurrar({ persp: id }));
+      void desenhar(empurrar({ persp: id, vista: undefined }));
     });
     const toolbar = raiz.querySelector<HTMLElement>('.flow-toolbar');
     if (toolbar) toolbar.append(seletorPersp.elemento);
     else abas.before(seletorPersp.elemento);
+
+    // "Meus passos": a list in place of the stage, chosen in the Perspectiva selector; its state lives in the URL (`vista=passos`).
+    const passos = doc.createElement('section');
+    passos.hidden = true;
+    passos.setAttribute('aria-label', t('flow.passos.titulo'));
+    palco.before(passos);
+    const desenharPassos = async (papel: string, meu: number): Promise<void> => {
+      palco.hidden = true;
+      passos.hidden = false;
+      voltar.atualizar(historico.podeVoltar);
+      const ids = lerSelecao(papel);
+      let fluxo: Awaited<ReturnType<typeof carregarFluxo>>;
+      try {
+        fluxo = await (deps.carregarFluxo ?? carregarFluxo)(raiz.dataset.flowId ?? '', base);
+      } catch {
+        passos.textContent = t('flow.error.graph');
+        return;
+      }
+      await lente.aplicar(ids);
+      if (!vivo || meu !== desenho) return;
+      const papeis = ids.map((id, i) => ({ id, nome: fluxo.papeis.find((p) => p.id === id)?.nome ?? id, cor: CORES[i % CORES.length]! }));
+      passos.replaceChildren(
+        htmlDosPassos(doc, t, grafo, fluxo, passosDosPapeis(fluxo, grafo, new Set(ids)), papeis, {
+          abrir: (id, origem) => void modal.abrir(id, origem),
+          verNoDiagrama: (id) => {
+            void desenhar(empurrar({ vista: undefined })).then(() => destacar(id));
+          },
+        }),
+      );
+      palco.dataset.rendered = 'true';
+    };
 
     const desenhar = async (estado: EstadoDoFragmento, focar?: string, rolagem?: Rolagem, destacado?: string): Promise<void> => {
       // A highlight belongs to the draw that asked for it; the "Voltar" of the browser lands here with the one scheduled by `destacar`.
@@ -265,6 +304,14 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       destaqueAgendado = undefined;
       const meu = ++desenho;
       const view = viewDe(grafo, estado);
+      seletorPersp.permitirPassos(Boolean(estado.papel));
+      if (estado.vista && estado.papel) seletorPersp.atualizar(OPCAO_PASSOS);
+      raiz.toggleAttribute('data-lista', Boolean(estado.vista && estado.papel));
+      if (estado.vista && estado.papel) return desenharPassos(estado.papel, meu);
+      const saiuDosPassos = palco.hidden;
+      passos.hidden = true;
+      passos.replaceChildren();
+      palco.hidden = false;
       // Same View (expanding, collapsing, Back inside the View): the user keeps the scroll of the stage, and the zoom lives in `interacao`.
       const esq = palco.scrollLeft;
       const topo = palco.scrollTop;
@@ -404,10 +451,10 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
 
     const ativarView = (view: string): void => {
       const corrente = lerDaUrl(grafo, win);
-      if (view === viewDe(grafo, corrente)) return;
+      if (view === viewDe(grafo, corrente) && !corrente.vista) return;
       // Leaving a View clears the expansion: `completo` and `exp` are the same thing, so a stale `exp` would reopen `completo`.
       const exp = { raias: new Set<string>(), subtarefas: new Set<string>(), todasSubtarefas: corrente.exp.todasSubtarefas };
-      const proximo = empurrar({ view, exp });
+      const proximo = empurrar({ view, exp, vista: undefined });
       void desenhar(proximo);
     };
 
@@ -480,9 +527,12 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
       },
     });
     const trocarPapel = (papel: string): void => {
-      const estado = atualizarEstado(grafo, { papel: papel || undefined }, 'replace', win);
+      const antes = lerDaUrl(grafo, win);
+      const estado = atualizarEstado(grafo, { papel: papel || undefined, vista: papel ? antes.vista : undefined }, 'replace', win);
       historico.substituir(win.location.hash);
-      void lente.aplicar(lerSelecao(estado.papel));
+      seletorPersp.permitirPassos(Boolean(estado.papel));
+      if (antes.vista) void desenhar(estado);
+      else void lente.aplicar(lerSelecao(estado.papel));
     };
     const aoMudarPreferencia = (): void => trocarPapel(lerPapel(win) ?? '');
     doc.addEventListener(EVENTO_PAPEIS, aoMudarPreferencia);
@@ -499,6 +549,7 @@ export function criarControlador(deps: DependenciasDaIlha = dependenciasPadrao, 
         vivo = false;
         doc.removeEventListener(EVENTO_PAPEIS, aoMudarPreferencia);
         lente.destruir();
+        passos.remove();
         abas.removeEventListener('click', aoClicar);
         abas.removeEventListener('keydown', aoTeclar);
         seletor?.removeEventListener('change', aoMudarDemanda);
