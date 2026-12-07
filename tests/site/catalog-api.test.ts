@@ -13,6 +13,7 @@ import { FACETAS_DECLARADAS } from '@lib/catalog/facets/declaradas';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 import en from '../../site/src/common/i18n/en.json';
 import { catalogJson, facetsJson } from '../../site/src/catalog/render/catalog-api';
+import { selosVisiveis } from '@lib/catalog';
 import { AREA_DE_CAMADA } from '../../site/src/common/render/routes';
 import type { Ctx } from '../../site/src/common/render/util';
 
@@ -71,7 +72,7 @@ describe('api/catalog.json and api/facets.json', () => {
     for (const tool of catalogo.items.filter((i) => i.tipo === 'ferramenta')) expect(tool.facetas.faixaPreco).toHaveLength(1);
   });
 
-  it('publica as três faixas editoriais da categoria e os atalhos canônicos das ferramentas', () => {
+  it('publica as três faixas editoriais da categoria e os atalhos canônicos das ferramentas (o dado e a API seguem, só a tela esconde: D18 e D41)', () => {
     const categoria = catalogo.items.find((i) => i.id === 'build_lint_formatacao')!;
     expect(categoria.grupo).toBe('Desenvolvimento e entrega');
     // Tiers come from the highlights the tools declare; the cheapest is computed from the price, up to three.
@@ -84,6 +85,11 @@ describe('api/catalog.json and api/facets.json', () => {
     const ruff = catalogo.items.find((i) => i.id === 'ruff')!;
     expect(ruff.atalhos).toContainEqual(expect.objectContaining({ tipo: 'empresa', id: 'astral', url: '/pt-BR/tools/companies/astral/' }));
     expect(ruff.termosBusca).toContain('Build, lint e formatação');
+  });
+
+  it('mantém o interruptor dos selos desligado na fase 1 (spec recomendacao-e-selos)', () => {
+    for (const selo of [undefined, 'essencial', 'custo-beneficio', 'qualidade-maxima', 'mais-barata'] as const)
+      expect(selosVisiveis(selo, 'build_lint_formatacao')).toBe(false);
   });
 
   it('publishes definitions with base counts equal to the engine counts without Filters', () => {

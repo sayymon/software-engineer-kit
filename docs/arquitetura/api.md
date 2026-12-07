@@ -18,6 +18,10 @@ O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo
 
 A lista fica em `tools/schema/api.ts` (`ENDPOINTS_DA_API`) e junta os contratos dos contextos. Ela não fica no `lib/kit` porque o Ecossistema, que usa o `kit`, também tem endpoints: o `kit` importar o Ecossistema fecharia um ciclo, e a regra `sem-ciclo-de-tipo` acusou isso.
 
+## Ressalva: `faixas` do catálogo
+
+O campo `faixas` de cada categoria em `catalog.json` (`maisBarata`, `custoBeneficio`, `qualidadeMaxima`, `essenciais`) segue publicado na versão 1, mas **ainda não tem critério verificado**: 3.523 dos 3.579 destaques estão com o critério "não verificado". O site não mostra mais esses selos (D18 de `docs/registros/decisoes-do-dono-2026-12-05.md`), e quem consome a API não deve apresentá-los como recomendação do kit. A decisão de manter o campo é a D41 e será revista na spec `recomendacao-e-selos`.
+
 ## Como o contrato é garantido
 
 - **O Zod é a fonte.** A função que monta o JSON tem o tipo do schema (`z.infer`), então o TypeScript acusa quando o código e o contrato divergem. `npm run schema:gen` gera o JSON Schema (draft 2020-12) em `schema/api/<endpoint>.v<versão>.json`.
