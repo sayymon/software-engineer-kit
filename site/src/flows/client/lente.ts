@@ -10,7 +10,7 @@ type Traduzir = (chave: string, vars?: Record<string, string | number>) => strin
 const SVG = 'http://www.w3.org/2000/svg';
 const MARCAS = ['R', 'A', 'C', 'I'] as const;
 /** One colour per selected role, in the order of the selection (they repeat after the sixth). The letter never depends on it. */
-const CORES = ['#ffb000', '#648fff', '#dc267f', '#fe6100', '#9b7bff', '#00a88f'];
+export const CORES = ['#ffb000', '#648fff', '#dc267f', '#fe6100', '#9b7bff', '#00a88f'];
 /** Badges drawn on a node; the rest becomes `+n`, still named in the tooltip and to screen readers. */
 const MAXIMO_NO_NO = 3;
 
@@ -105,7 +105,7 @@ export function marcarPalco(palco: HTMLElement, t: Traduzir, papeis: readonly Pa
       continue;
     }
     no.setAttribute('data-papel-letra', MARCAS.find((m) => selos.some((s) => s.letra === m))!);
-    const dica = selos.map((s) => (papeis.length > 1 ? `${s.nome}: ${t(`flow.lente.${s.letra}`)}` : t(`flow.lente.${s.letra}`))).join('; ');
+    const dica = selos.map((s) => `${s.nome} ${t(`flow.lente.${s.letra}`)}`).join('; ');
     if (no.namespaceURI !== SVG) {
       seloNoTexto(doc, no, selos, dica);
       continue;
@@ -152,7 +152,9 @@ export function montarLente(opcoes: {
   const legenda = el('ul', 'flow-lente__legenda');
   for (const m of [...MARCAS, 'fora'] as const) {
     const item = el('li', '');
-    item.append(el('span', `flow-lente__marca flow-lente__marca--${m}`, m === 'fora' ? '' : m), ` ${t(`flow.lente.${m}`)}`);
+    const texto = el('span', '', t(`flow.lente.${m}`));
+    texto.dataset.marca = m;
+    item.append(el('span', `flow-lente__marca flow-lente__marca--${m}`, m === 'fora' ? '' : m), ' ', texto);
     legenda.append(item);
   }
   const cores = el('ul', 'flow-lente__legenda flow-lente__cores');
@@ -185,6 +187,11 @@ export function montarLente(opcoes: {
       const naLente = papeis.map((id) => ({ id, nome: nomeDe(id), marcas: marcasDosPapeis(fluxo, grafo, new Set([id])) }));
       marcarPalco(palco, t, naLente);
       const nomes = naLente.map((p) => p.nome).join(', ');
+      // With a single role the legend names it; with more, the colours above say who is who.
+      for (const frase of legenda.querySelectorAll<HTMLElement>('[data-marca]')) {
+        const verbo = t(`flow.lente.${frase.dataset.marca}`);
+        frase.textContent = naLente.length === 1 ? `${naLente[0]!.nome} ${verbo}` : verbo;
+      }
       // With two or more roles the legend also says which colour is whose.
       cores.replaceChildren(
         ...(naLente.length > 1
