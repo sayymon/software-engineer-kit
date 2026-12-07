@@ -26,8 +26,9 @@ test('quatro cenas em ordem, um único palco e nenhum menu no topo', async ({ pa
   await expect(page.locator('nav.atalhos')).toHaveCount(0);
   await expect(page.locator('header.site-header')).toHaveCount(0);
   await expect(page.locator('nav.home-lang a')).toHaveCount(2);
-  await expect(page.locator('.hero-actions a.glass-btn')).toHaveText('Explorar o Kit em 3D');
-  await expect(page.locator('.cena[data-cena="apresentacao"] .lede')).toContainText('catálogo curado para consultar e decidir');
+  await expect(page.locator('.hero-actions a.glass-btn')).toHaveText('3D');
+  await expect(page.locator('.hero-actions a.glass-btn')).toHaveAccessibleName('Explorar o Kit em 3D');
+  await expect(page.locator('.cena[data-cena="apresentacao"] .lede')).toContainText('Seu mapa para engenharia de software');
   expect(erros).toEqual([]);
 });
 
@@ -58,7 +59,7 @@ test('a rolagem continua do navegador e a faixa de cada cena vira progresso de 0
 // spec home-cenas-e-mapas: the pointer or the focus on a chip draws its icon and shows its caption; the click follows the link.
 test('na cena de fluxos o foco num chip mostra a legenda e o clique abre o fluxo, sem dica nem botão', async ({ page }) => {
   await abrir(page);
-  await expect(page.locator('[data-cena="apresentacao"] .lede')).toContainText('consultar e decidir, durante as demandas');
+  await expect(page.locator('[data-cena="apresentacao"] .lede')).toContainText('Decida com segurança, construa com método');
   await page.locator('[data-cena-link="fluxos"]').click();
   await expect(page.locator('[data-cena="fluxos"] .eyebrow')).toHaveText('Software & AI');
   await expect(page.locator('[data-cena="fluxos"] .flow-dica, [data-cena="fluxos"] .cena-acao')).toHaveCount(0);
@@ -80,6 +81,11 @@ test('catálogo: chips levam às listas, sem "Ver em lista", e o 3D explica a pe
   await expect(page.locator('.home-count')).toHaveCount(0);
   await page.locator('[data-cena-link="catalogo"]').click();
   await expect(page.locator('[data-cena="catalogo"] [data-acao="lista"]')).toHaveCount(0);
+  await expect(page.locator('[data-cena="catalogo"] [data-grupo="catalogo"]')).toHaveText('Ferramentas');
+  await expect(page.locator('[data-cena="catalogo"] [data-grupo="artefatos"]')).toHaveText('Artefatos');
+  for (const tipo of ['caso-de-uso', 'funcionalidade', 'empresa', 'benchmark']) {
+    await expect(page.locator(`[data-cena="catalogo"] [data-tipo-home="${tipo}"]`)).toHaveAttribute('href', new RegExp(`/pt-BR/catalog/#tipo=${tipo}$`));
+  }
   await page.locator('[data-cena="catalogo"] [data-grupo="fundamentos"]').hover();
   await expect(page.locator('[data-cena="catalogo"] .flow-nome')).toHaveText('Fundamentos');
   const tres = page.locator('[data-cena="catalogo"] [data-acao="3d"]');
@@ -95,6 +101,8 @@ test('jornadas: rótulo de carreira, sem botões, foco muda a legenda e o clique
   await page.locator('[data-cena-link="jornadas"]').click();
   await expect(page.locator('[data-cena="jornadas"] .eyebrow')).toHaveText('Carreira e Aprendizado');
   await expect(page.locator('[data-cena="jornadas"] [data-acao]')).toHaveCount(0);
+  await expect(page.locator('[data-cena="jornadas"] [data-tipo-home="cargo"]')).toHaveAttribute('href', /\/pt-BR\/journeys\/cargos\/$/);
+  await expect(page.locator('[data-cena="jornadas"] [data-tipo-home="etapa_de_selecao"]')).toHaveAttribute('href', /\/pt-BR\/journeys\/selecao\/$/);
   await page.locator('[data-cena="jornadas"] [data-tipo-home="certificacao"]').hover();
   await expect(page.locator('[data-cena="jornadas"] .flow-nome')).toHaveText('Certificações');
   await page.locator('[data-cena="jornadas"] [data-tipo-home="certificacao"]').click();

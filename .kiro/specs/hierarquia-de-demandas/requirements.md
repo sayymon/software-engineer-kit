@@ -53,7 +53,7 @@ Estado: concluída em 2026-12-07 (PRs #162 a #164), com as decisões do dono (P1
 
 1. THE página da demanda orquestradora SHALL mostrar as demandas filhas, com link, no nó que as orquestra e no cabeçalho.
 2. THE página da demanda de execução SHALL mostrar de quais orquestradoras ela pode fazer parte.
-3. THE seletor de demanda e a home SHALL separar as demandas de execução das orquestradoras (P4).
+3. THE seletor de demanda SHALL separar as demandas de execução das orquestradoras (P4). Os chips da home e da página de Fluxos SHALL listar todas em um único grupo "Demandas" (decisão do dono em 2026-12-07, que substitui a separação nos chips).
 
 ### Requirement 6: Qualidade e entrega
 1. THE entrega SHALL manter `npm run validate`, `npm test`, `npm run test:browser`, `npm run smoke` e `npm run guide:expected` verdes, com testes novos na área `fluxos`.
