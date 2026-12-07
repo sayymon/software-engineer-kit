@@ -194,7 +194,10 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
       [casos.size, 'catalog.usecases'],
     ] as const;
     // The sidebar counts every item of the category; this line says where they went, so the numbers add up.
-    resumo.textContent = partes.filter(([n]) => n > 0).map(([n, chave]) => `${t(chave)}: ${n}`).join(' · ');
+    resumo.textContent = partes
+      .filter(([n]) => n > 0)
+      .map(([n, chave]) => `${t(chave)}: ${n}`)
+      .join(' · ');
     resumo.hidden = !categoria || !resumo.textContent;
     if (categoria) detalheCategoria.append(resumo);
     else resumo.remove();
