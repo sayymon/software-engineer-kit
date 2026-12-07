@@ -13,11 +13,12 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
-## Rascunho (17)
+## Rascunho (18)
 
 | Spec | Detalhe |
 |---|---|
 | [artefatos-utilizaveis](artefatos-utilizaveis/) | Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 2 e direção 4 do dono). |
+| [catalogo-tela-inicial-por-grupos](catalogo-tela-inicial-por-grupos/) |  |
 | [correcoes-da-avaliacao](correcoes-da-avaliacao/) |  |
 | [criterios-de-recomendacao](criterios-de-recomendacao/) |  |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |

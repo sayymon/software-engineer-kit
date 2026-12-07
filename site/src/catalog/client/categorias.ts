@@ -2,6 +2,7 @@
 // Categories of the Catalogo island: the collapsible sidebar grouped by category group, and the detail of the selected
 // category with its price tiers (cheapest, best value, top quality) as recommendation cards. Picking a category and
 // a quick filter chip go back to the island (island.ts), which owns the state.
+import { selosVisiveis } from '@lib/catalog/selos';
 import type { ItemDoCatalogo } from '../render/catalog-api';
 import type { BaseDaIlha, OpcaoDaFaixa } from './base';
 import { el } from './dom';
@@ -28,22 +29,26 @@ export interface CategoriasDaIlha {
 export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: EstadoDoCatalogo, acoes: AcoesDasCategorias): CategoriasDaIlha {
   const { doc, t, engine, locale } = base;
 
-  // An arrow on the sidebar edge: CSS draws it, the label says what it does.
-  const botaoSidebar = el(doc, 'button', 'catalog-sidebar-toggle');
+  // Same pattern as the filter menu, on the left edge: a floating button opens a floating panel with a search field.
+  const botaoSidebar = el(doc, 'button', 'catalog-category-toggle', t('catalog.categories.title'));
   botaoSidebar.type = 'button';
   botaoSidebar.dataset.catalogSidebarToggle = '';
-  const rotularSidebar = (recolhida: boolean): void => {
-    const rotulo = t(recolhida ? 'catalog.sidebar.expand' : 'catalog.sidebar.collapse');
-    botaoSidebar.setAttribute('aria-label', rotulo);
-    botaoSidebar.title = rotulo;
-    botaoSidebar.setAttribute('aria-expanded', String(!recolhida));
+  botaoSidebar.setAttribute('aria-expanded', 'false');
+  const abrirSidebar = (abrir: boolean): void => {
+    sidebar.hidden = !abrir;
+    botaoSidebar.setAttribute('aria-expanded', String(abrir));
   };
-  rotularSidebar(false);
 
   const sidebar = el(doc, 'aside', 'catalog-sidebar');
   sidebar.dataset.catalogSidebar = '';
   sidebar.setAttribute('aria-label', t('catalog.categories.label'));
-  sidebar.append(el(doc, 'h2', 'catalog-sidebar__heading', t('catalog.categories.title')));
+  sidebar.hidden = true;
+  const buscaCategoria = doc.createElement('input');
+  buscaCategoria.type = 'search';
+  buscaCategoria.className = 'catalog-sidebar__search';
+  buscaCategoria.placeholder = t('catalog.categories.search');
+  buscaCategoria.setAttribute('aria-label', t('catalog.categories.search'));
+  sidebar.append(buscaCategoria);
   const gruposSidebar = el(doc, 'nav', 'catalog-sidebar__groups');
   gruposSidebar.dataset.catalogCategoryGroups = '';
   sidebar.append(gruposSidebar);
@@ -57,7 +62,6 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     const details = doc.createElement('details');
     details.className = 'catalog-sidebar__group';
     const summary = el(doc, 'summary', undefined, grupo);
-    summary.append(' ', el(doc, 'span', 'catalog-sidebar__group-count', String(itens.length)));
     const ul = el(doc, 'ul', 'catalog-sidebar__category-list');
     for (const categoria of itens) {
       const li = el(doc, 'li');
@@ -65,8 +69,6 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
       b.type = 'button';
       b.dataset.catalogCategory = categoria.id;
       b.setAttribute('aria-pressed', String((inicial.facetas.categorias ?? []).includes(categoria.id)));
-      const count = engine.contexto.indice.valores.get('categorias')?.get(categoria.id)?.size ?? 0;
-      b.append(' ', el(doc, 'span', 'catalog-sidebar__category-count', String(count)));
       li.append(b);
       ul.append(li);
     }
@@ -111,7 +113,7 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     card.dataset.catalogOpen = opcao.id;
     const linhaTopo = el(doc, 'span', 'catalog-recommendation-card__top');
     linhaTopo.append(el(doc, 'strong', 'catalog-recommendation-card__name', opcao.nome));
-    if (essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
+    if (selosVisiveis('essencial') && essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
     const preco = precoDe(opcao.preco, opcao.facetas.modeloContratacao ?? []);
     if (preco) linhaTopo.append(el(doc, 'span', 'catalog-price', preco));
     card.append(linhaTopo);
@@ -142,6 +144,8 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     atalhosDo(cabecalho, valida.atalhos);
     detalhe.append(cabecalho);
 
+    // Seals are off the screen (spec recomendacao-e-selos, D18): the category shows its head and the full list below.
+    if (!selosVisiveis()) return valida;
     const faixas = valida.faixas;
     const lanes = el(doc, 'div', 'catalog-tiers');
     lanes.dataset.catalogTiers = '';
@@ -167,13 +171,37 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
 
   const aoClicarSidebar = (ev: Event): void => {
     const b = (ev.target as Element).closest<HTMLButtonElement>('[data-catalog-category]');
-    if (b?.dataset.catalogCategory) acoes.selecionar(b.dataset.catalogCategory);
+    if (!b?.dataset.catalogCategory) return;
+    acoes.selecionar(b.dataset.catalogCategory);
+    // One category per choice: the panel gets out of the way, the button brings it back.
+    abrirSidebar(false);
   };
   sidebar.addEventListener('click', aoClicarSidebar);
+  // Search: only the categories whose name has the text stay; groups with a match open, groups without one go.
+  const normalizar = (s: string): string =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLocaleLowerCase();
+  const aoBuscarCategoria = (): void => {
+    const consulta = normalizar(buscaCategoria.value.trim());
+    for (const grupo of sidebar.querySelectorAll<HTMLDetailsElement>('details.catalog-sidebar__group')) {
+      let visiveis = 0;
+      for (const li of grupo.querySelectorAll<HTMLElement>('li')) {
+        const bate = !consulta || normalizar(li.textContent ?? '').includes(consulta);
+        li.hidden = !bate;
+        if (bate) visiveis++;
+      }
+      grupo.hidden = visiveis === 0;
+      if (consulta && visiveis > 0) grupo.open = true;
+    }
+  };
+  buscaCategoria.addEventListener('input', aoBuscarCategoria);
   const aoClicarChip = (ev: Event): void => acoes.filtroRapido(ev);
   detalhe.addEventListener('click', aoClicarChip);
   const aoToggleSidebar = (): void => {
-    rotularSidebar(raiz.classList.toggle('catalog-sidebar-collapsed'));
+    abrirSidebar(sidebar.hidden !== false);
+    if (!sidebar.hidden) buscaCategoria.focus();
   };
   botaoSidebar.addEventListener('click', aoToggleSidebar);
 
@@ -183,11 +211,11 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     renderizar,
     opcao: (id) => opcoesPorId.get(id),
     recolherSidebar() {
-      raiz.classList.add('catalog-sidebar-collapsed');
-      rotularSidebar(true);
+      abrirSidebar(false);
     },
     destruir() {
       botaoSidebar.removeEventListener('click', aoToggleSidebar);
+      buscaCategoria.removeEventListener('input', aoBuscarCategoria);
       sidebar.removeEventListener('click', aoClicarSidebar);
       detalhe.removeEventListener('click', aoClicarChip);
     },
