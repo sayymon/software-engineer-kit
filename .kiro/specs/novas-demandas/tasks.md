@@ -16,5 +16,5 @@
     - [x] 9.3.2 `formacao_de_time`, com os gates aprovados pelo dono em 2026-12-07 e a variação `agentes_com_revisao` no gate de composição; o planejamento do `projeto` e o do `programa` a orquestram, e ela aciona `mentoria`. No gate de prontidão, o gerente de engenharia saiu do apoio porque é quem aprova
     - [ ] 9.3.3 `criacao_de_unidade`
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
-- [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
+- [x] 11. Categorias de ferramenta que faltam: como `expandir-catalogo-ferramentas` está concluída, o dono aprovou em 2026-12-07 as quatro famílias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) numa spec própria, `categorias-de-gestao-e-pessoas` _(D7)_
 - [ ] 12. Fechamento: `relatorio:fluxos` sem lacuna, `npm run guide:expected`, `npm run validate` e `npm test` verdes, spec concluída _(R4.1)_
