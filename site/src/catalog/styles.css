@@ -50,8 +50,6 @@ html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2r
 .catalog-sidebar__heading { margin: 0 2.4rem 0.8rem 0; font-size: 0.95rem; line-height: 2rem; }
 .catalog-sidebar__groups { display: grid; gap: 0.15rem; }
 .catalog-sidebar__group > summary { padding: 0.35rem 0; font-weight: 600; cursor: pointer; }
-.catalog-sidebar__group-count, .catalog-sidebar__category-count { color: var(--color-muted); font-size: 0.78rem; font-weight: 400; }
-.catalog-sidebar__group-count { float: right; }
 .catalog-sidebar__category-list { margin: 0; padding: 0 0 0.4rem 0.5rem; list-style: none; }
 .catalog-app .catalog-sidebar__category { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; width: 100%; padding: 0.3rem 0.5rem; border: 1px solid transparent; border-radius: 9px; background: none; text-align: left; cursor: pointer; }
 .catalog-app .catalog-sidebar__category[aria-pressed='true'] { background: rgba(122, 168, 255, 0.16); border-color: var(--color-accent); }

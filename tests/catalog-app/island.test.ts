@@ -466,6 +466,14 @@ describe('visão de categoria e modal', () => {
     expect(raiz.querySelector('[data-catalog-usos] li')?.textContent).toContain('Versionar');
   });
 
+  it('o menu lateral lista grupos e categorias sem números de quantidade', async () => {
+    const raiz = await montarCategoria();
+    const botao = raiz.querySelector<HTMLElement>('[data-catalog-category="cat"]')!;
+    expect(botao.textContent?.trim()).toBe('Categoria');
+    expect(raiz.querySelector('.catalog-sidebar__category-count')).toBeNull();
+    expect(raiz.querySelector('.catalog-sidebar__group-count')).toBeNull();
+  });
+
   it('a linha de contagem da categoria diz onde estão os itens, e a categoria grande fica recolhida', async () => {
     const raiz = await montarCategoria();
     const contagem = raiz.querySelector('[data-catalog-category-counts]');

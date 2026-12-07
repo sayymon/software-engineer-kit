@@ -58,7 +58,6 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     const details = doc.createElement('details');
     details.className = 'catalog-sidebar__group';
     const summary = el(doc, 'summary', undefined, grupo);
-    summary.append(' ', el(doc, 'span', 'catalog-sidebar__group-count', String(itens.length)));
     const ul = el(doc, 'ul', 'catalog-sidebar__category-list');
     for (const categoria of itens) {
       const li = el(doc, 'li');
@@ -66,8 +65,6 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
       b.type = 'button';
       b.dataset.catalogCategory = categoria.id;
       b.setAttribute('aria-pressed', String((inicial.facetas.categorias ?? []).includes(categoria.id)));
-      const count = engine.contexto.indice.valores.get('categorias')?.get(categoria.id)?.size ?? 0;
-      b.append(' ', el(doc, 'span', 'catalog-sidebar__category-count', String(count)));
       li.append(b);
       ul.append(li);
     }
