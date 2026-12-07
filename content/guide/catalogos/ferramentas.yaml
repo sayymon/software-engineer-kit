@@ -318,3 +318,39 @@ categorias_ferramenta:
     dependencia_fornecedor: alto
     status: rascunho
     publico: false
+  - id: cf_assinatura_eletronica
+    nome: Assinatura eletrônica
+    categoria_catalogo: assinatura_eletronica
+    descricao: "Colhe a assinatura de contratos, propostas e aceites com validade jurídica e guarda a versão assinada. Difere da documentação, que escreve o texto: aqui o documento já está fechado e precisa de assinatura."
+    custo: baixo
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false
+  - id: cf_relacionamento_com_cliente
+    nome: Relacionamento com o cliente
+    categoria_catalogo: crm
+    descricao: "Registra contatos, quem decide, quem usa e quem paga do lado do cliente, o histórico de conversas e o andamento de cada proposta. Difere da comunicação da equipe, que é interna."
+    custo: medio
+    beneficio: medio
+    dependencia_fornecedor: alto
+    status: rascunho
+    publico: false
+  - id: cf_cursos_e_trilhas
+    nome: Cursos e trilhas de aprendizado
+    categoria_catalogo: aprendizado_cursos
+    descricao: "Oferece cursos, trilhas e prática para desenvolver uma competência, com o progresso de quem estuda. Difere da base de conhecimento, que guarda o que o time já sabe."
+    custo: baixo
+    beneficio: medio
+    dependencia_fornecedor: baixo
+    status: rascunho
+    publico: false
+  - id: cf_recrutamento_e_selecao
+    nome: Recrutamento e seleção
+    categoria_catalogo: rh_folha
+    descricao: "Publica vagas, organiza candidatos, etapas e entrevistas, e registra a decisão de cada contratação, dentro da gestão de pessoas."
+    custo: medio
+    beneficio: medio
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false

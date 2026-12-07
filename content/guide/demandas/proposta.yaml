@@ -325,7 +325,7 @@ decisoes:
         exemplo: "O pedido é um aplicativo de agendamento; o problema é a recepção afogada em ligações; o resultado esperado é cortar pela metade as ligações para marcar consulta."
         status: rascunho
       - id: prp_ent_t1_st2
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_relacionamento_com_cliente]
         rotulo: "Mapear quem decide, quem usa e quem paga do lado do cliente"
         papel: pm
         entradas: [briefing_do_cliente]
@@ -861,7 +861,7 @@ decisoes:
     saidas: [acordo_fechado]
     subtarefas:
       - id: prp_aco_t2_st1
-        categorias_ferramenta: [cf_documentacao_e_diagramas]
+        categorias_ferramenta: [cf_documentacao_e_diagramas, cf_assinatura_eletronica]
         rotulo: "Registrar o aceite com a versão da proposta, o escopo, o preço e as condições"
         papel: pm
         apoio: [stakeholder]

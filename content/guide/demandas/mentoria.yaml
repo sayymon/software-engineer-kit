@@ -612,6 +612,7 @@ decisoes:
   - id: men_pla_t1_st1
     categorias_ferramenta:
     - cf_base_de_conhecimento
+    - cf_cursos_e_trilhas
     rotulo: Escolher as jornadas do kit que levam ao cargo de destino e as competências a desenvolver
     papel: mentor
     apoio:
