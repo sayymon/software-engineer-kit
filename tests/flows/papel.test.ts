@@ -1,6 +1,16 @@
 // SPDX-License-Identifier: MIT
 import { describe, expect, it } from 'vitest';
-import { contagemPorRaia, idDoGuiaDoPapel, letraDosPapeis, ordemDasRaias, papeisComPasso, passosDosPapeis } from '@lib/flows/papel';
+import {
+  contagemPorRaia,
+  idDoGuiaDoPapel,
+  lerSelecao,
+  marcasDosPapeis,
+  papeisDaArea,
+  letraDosPapeis,
+  ordemDasRaias,
+  papeisComPasso,
+  passosDosPapeis,
+} from '@lib/flows/papel';
 
 const raci = (r: Partial<Record<'R' | 'A' | 'C' | 'I', string[]>>) => ({ R: [], A: [], C: [], I: [], ...r });
 const no = (id: string, raia: string, r: ReturnType<typeof raci>, subtarefas: unknown[] = []) => ({
@@ -76,5 +86,29 @@ describe('role ids', () => {
   it('drops the collision suffix only', () => {
     expect(idDoGuiaDoPapel('seguranca_papel')).toBe('seguranca');
     expect(idDoGuiaDoPapel('tech_lead')).toBe('tech_lead');
+  });
+});
+
+describe('selection and marks (Requirement 14)', () => {
+  it('reads the stored or URL list without blanks or repeats', () => {
+    expect(lerSelecao('dev,qa,,dev ')).toEqual(['dev', 'qa']);
+    expect(lerSelecao(undefined)).toEqual([]);
+  });
+
+  it('takes the roles of at least half of the cargos of a track', () => {
+    expect(papeisDaArea([['seguranca'], ['seguranca', 'dev'], ['seguranca'], ['seguranca', 'sre']])).toEqual(['seguranca']);
+    expect(papeisDaArea([['sre'], ['devops']])).toEqual(['sre', 'devops']);
+  });
+
+  it('marks tasks, subtasks and the lane call', () => {
+    const marcas = marcasDosPapeis(fluxo, grafo, new Set(['dev']));
+    expect([marcas.get('d1'), marcas.get('d2'), marcas.get('s1'), marcas.get('o1a'), marcas.get('c1'), marcas.get('o1')]).toEqual([
+      'R',
+      'A',
+      'fora',
+      'fora',
+      'R',
+      'I',
+    ]);
   });
 });

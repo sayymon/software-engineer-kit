@@ -233,3 +233,20 @@ p.flow-modal__aviso { margin: var(--space-2) 0; padding: var(--space-1) var(--sp
 .prefs-acoes { display: flex; gap: 0.8rem; align-items: center; justify-content: flex-end; margin: 0.6rem 0 0; }
 .prefs-acoes a { margin-right: auto; color: #9ec1ff; }
 .prefs-acoes button { min-height: 2.75rem; padding: 0.4rem 1rem; border: 0; border-radius: 999px; background: linear-gradient(135deg, #5b8def, #b078c9); color: #fff; font-weight: 600; cursor: pointer; }
+.prefs { max-height: calc(100vh - 6rem); overflow: auto; }
+.prefs fieldset { margin: 0.8rem 0 0; padding: 0; border: 0; max-height: 12rem; overflow: auto; }
+.prefs legend { padding: 0; margin-bottom: 0.3rem; font-weight: 600; }
+.prefs label.prefs-opcao { display: flex; gap: 0.5rem; align-items: center; min-height: 2rem; margin: 0; font-weight: 400; }
+/* Role lens on a demand (spec experiencia-por-papel). The label text keeps full opacity: a greyed node stays clickable. */
+.flow-lente { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; align-items: center; margin: 0.6rem 0; padding: 0.5rem 0.8rem; border: 1px solid var(--color-border); border-radius: 12px; }
+.flow-lente[hidden] { display: none; }
+.flow-lente__status { margin: 0; margin-right: auto; font-weight: 600; }
+.flow-lente__botao { min-height: 2.2rem; padding: 0.2rem 0.8rem; border: 1px solid var(--color-border); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.flow-lente__legenda { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; width: 100%; margin: 0; padding: 0; list-style: none; font-size: 0.85rem; }
+.flow-lente__marca { display: inline-grid; place-items: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: #ffb000; color: #000; font-weight: 700; font-size: 0.75rem; vertical-align: middle; }
+.flow-lente__marca--C, .flow-lente__marca--I { background: #fff; border: 2px solid #000; }
+.flow-lente__marca--fora { border-radius: 4px; background: #bbb; border: 2px dashed #555; }
+.flow-stage [data-papel-fora] > :is(rect, polygon, circle, path, g.basic) { filter: grayscale(1); stroke-dasharray: 5 4 !important; }
+.flow-selo circle { fill: #ffb000 !important; stroke: #000 !important; stroke-width: 1px !important; stroke-dasharray: none !important; }
+.flow-selo text { fill: #000 !important; font: 700 12px system-ui, sans-serif !important; }
+.flow-selo[data-selo='C'] circle, .flow-selo[data-selo='I'] circle { fill: #fff !important; stroke-width: 2px !important; }

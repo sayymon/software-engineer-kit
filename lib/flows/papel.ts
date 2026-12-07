@@ -100,3 +100,49 @@ export function papeisComPasso(fluxo: Pick<FluxoApi, 'nos'>): Set<string> {
  * because the browser imports this module and that one reads files.
  */
 export const idDoGuiaDoPapel = (idDaEntidade: string): string => idDaEntidade.replace(/_papel$/, '');
+
+/** Selection as stored and as written in the URL (`papel=dev,qa`). */
+export const lerSelecao = (texto: string | undefined | null): string[] => [
+  ...new Set(
+    (texto ?? '')
+      .split(',')
+      .map((p) => p.trim())
+      .filter(Boolean),
+  ),
+];
+
+/** Roles of a career track: those declared by at least half of its cargos (spec experiencia-por-papel, Requirement 14). */
+export function papeisDaArea(papeisDeCadaCargo: ReadonlyArray<readonly string[]>): string[] {
+  const conta = new Map<string, number>();
+  for (const papeis of papeisDeCadaCargo) for (const p of new Set(papeis)) conta.set(p, (conta.get(p) ?? 0) + 1);
+  return [...conta].filter(([, n]) => n * 2 >= papeisDeCadaCargo.length).map(([p]) => p);
+}
+
+export type Marca = Letra | 'fora';
+
+/**
+ * Mark of every drawn id for a selection: tasks, decisions and subtasks by their own RACI; a call to a lane (and the collapsed lane,
+ * `cluster:<id>`) by the steps inside it, so the orchestration does not look empty. Start and end nodes get no mark.
+ */
+export function marcasDosPapeis(fluxo: Pick<FluxoApi, 'nos'>, grafo: ModeloDeGrafo, papeis: Papeis): Map<string, Marca> {
+  const marcas = new Map<string, Marca>();
+  const forca = (m: Marca): number => (m === 'fora' ? 4 : LETRAS.indexOf(m));
+  const daRaia = new Map<string, Marca>();
+  const doGrafo = new Map(grafo.nos.map((n) => [n.id, n]));
+  const juntar = (a: Marca, b: Marca): Marca => (forca(b) < forca(a) ? b : a);
+  for (const no of fluxo.nos as NoApi[]) {
+    let doNo: Marca = letraDosPapeis(no.raci, papeis) ?? 'fora';
+    for (const s of no.subtarefas) {
+      const m: Marca = letraDosPapeis(s.raci, papeis) ?? 'fora';
+      marcas.set(s.id, m);
+      doNo = juntar(doNo, m);
+    }
+    const tipo = doGrafo.get(no.id)?.tipo;
+    if (tipo === 'inicio' || tipo === 'fim' || tipo === 'chamada') continue;
+    marcas.set(no.id, doNo);
+    daRaia.set(no.raia, juntar(daRaia.get(no.raia) ?? 'fora', doNo));
+  }
+  for (const n of grafo.nos) if (n.tipo === 'chamada' && n.raiaChamada) marcas.set(n.id, daRaia.get(n.raiaChamada) ?? 'fora');
+  for (const r of grafo.raias) marcas.set(`cluster:${r.id}`, daRaia.get(r.id) ?? 'fora');
+  return marcas;
+}

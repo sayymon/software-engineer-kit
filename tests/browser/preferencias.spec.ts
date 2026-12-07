@@ -23,11 +23,11 @@ test('o popup aparece depois de cerca de 10 s, não rouba o foco e não volta de
 test('a engrenagem guarda o papel e leva à página dele, também nas páginas internas', async ({ page }) => {
   await page.goto('/pt-BR/flows/');
   await page.locator('[data-prefs-abrir]').click();
-  await page.locator('#prefs-papel').selectOption('seguranca');
+  await page.locator('[data-prefs] input[value="seguranca"]').check();
   await expect(page.locator('[data-prefs-pagina]')).toHaveAttribute('href', '/pt-BR/flows/papeis/seguranca_papel/');
   await page.reload();
   await page.locator('[data-prefs-abrir]').click();
-  await expect(page.locator('#prefs-papel')).toHaveValue('seguranca');
+  await expect(page.locator('[data-prefs] input[value="seguranca"]')).toBeChecked();
 });
 
 test('sem armazenamento o kit segue funcionando', async ({ page }) => {
@@ -42,7 +42,7 @@ test('sem armazenamento o kit segue funcionando', async ({ page }) => {
   );
   await page.goto('/pt-BR/flows/');
   await page.locator('[data-prefs-abrir]').click();
-  await page.locator('#prefs-papel').selectOption('qa');
+  await page.locator('[data-prefs] input[value="qa"]').check();
   await page.locator('[data-prefs-fechar]').click();
   await expect(page.locator('[data-prefs]')).toBeHidden();
   expect(erros).toEqual([]);
@@ -62,4 +62,13 @@ test('no celular a engrenagem das páginas internas não fica sob outro controle
   await page.goto('/pt-BR/comece/');
   await page.locator('[data-prefs-abrir]').click();
   await expect(page.locator('[data-prefs]')).toBeVisible();
+});
+
+test('a área marca os papéis de metade dos cargos, e a pessoa ajusta', async ({ page }) => {
+  await page.goto('/pt-BR/flows/');
+  await page.locator('[data-prefs-abrir]').click();
+  await page.locator('#prefs-atalho').selectOption({ label: 'Infraestrutura, plataforma e SRE' });
+  await expect(page.locator('[data-prefs] input:checked')).toHaveCount(2);
+  await page.locator('[data-prefs] input[value="dev"]').check();
+  await expect(page.locator('[data-prefs] input:checked')).toHaveCount(3);
 });

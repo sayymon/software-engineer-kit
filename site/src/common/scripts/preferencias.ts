@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // View preferences of the kit (spec experiencia-por-papel, Requirement 12). Everything stays in the browser. A question that was
 // answered or dismissed is recorded, so the first-visit popup only comes back when the kit has a new question to ask.
+import { lerSelecao } from '@lib/flows/papel';
 
 export const CHAVE_PAPEL = 'software-engineer-kit:papel';
 export const CHAVE_RESPONDIDAS = 'software-engineer-kit:preferencias';
@@ -38,6 +39,9 @@ export function marcarRespondidas(win: Window = window): void {
   gravar(win, CHAVE_RESPONDIDAS, PERGUNTAS.join(','));
 }
 
+/** Fired on the document when the person changes the roles, so an open page updates itself. */
+export const EVENTO_PAPEIS = 'kit:papeis';
+
 export function guardarPapel(papel: string, win: Window = window): void {
   gravar(win, CHAVE_PAPEL, papel);
   marcarRespondidas(win);
@@ -49,18 +53,35 @@ export const ESPERA_DO_POPUP_MS = 10_000;
 export function iniciarPreferencias(doc: Document = document, win: Window = window): void {
   const caixa = doc.querySelector<HTMLDialogElement>('[data-prefs]');
   if (!caixa) return;
-  const select = caixa.querySelector<HTMLSelectElement>('select')!;
+  const marcas = [...caixa.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')];
+  const atalho = caixa.querySelector<HTMLSelectElement>('select')!;
   const link = caixa.querySelector<HTMLAnchorElement>('[data-prefs-pagina]')!;
   let origem: HTMLElement | null = null;
 
+  const escolhidas = (): HTMLInputElement[] => marcas.filter((m) => m.checked);
   const atualizarLink = (): void => {
-    const href = select.selectedOptions[0]?.dataset.href;
+    const [uma, outra] = escolhidas();
+    const href = uma && !outra ? uma.dataset.href : undefined;
     link.hidden = !href;
     if (href) link.href = href;
   };
-  const abrir = (): void => {
-    select.value = lerPapel(win) ?? '';
+  const marcar = (papeis: readonly string[]): void => {
+    for (const m of marcas) m.checked = papeis.includes(m.value);
     atualizarLink();
+  };
+  const salvar = (): void => {
+    guardarPapel(
+      escolhidas()
+        .map((m) => m.value)
+        .join(','),
+      win,
+    );
+    atualizarLink();
+    doc.dispatchEvent(new (win as Window & typeof globalThis).CustomEvent(EVENTO_PAPEIS));
+  };
+  const abrir = (): void => {
+    marcar(lerSelecao(lerPapel(win)));
+    atalho.value = '';
     caixa.setAttribute('open', '');
   };
   const fechar = (): void => {
@@ -70,17 +91,21 @@ export function iniciarPreferencias(doc: Document = document, win: Window = wind
     origem = null;
   };
 
-  for (const botao of doc.querySelectorAll<HTMLButtonElement>('[data-prefs-abrir]')) {
-    botao.hidden = false;
-    botao.addEventListener('click', () => {
-      origem = botao;
-      abrir();
-      select.focus();
-    });
-  }
-  select.addEventListener('change', () => {
-    guardarPapel(select.value, win);
-    atualizarLink();
+  // Delegated, so buttons drawn later (the role lens of a demand) open the same dialog.
+  for (const botao of doc.querySelectorAll<HTMLButtonElement>('[data-prefs-abrir]')) botao.hidden = false;
+  doc.addEventListener('click', (e) => {
+    const botao = (e.target as Element | null)?.closest?.<HTMLElement>('[data-prefs-abrir]');
+    if (!botao) return;
+    origem = botao;
+    abrir();
+    marcas[0]?.focus();
+  });
+  for (const m of marcas) m.addEventListener('change', salvar);
+  atalho.addEventListener('change', () => {
+    const papeis = atalho.selectedOptions[0]?.dataset.papeis;
+    if (papeis === undefined) return;
+    marcar(lerSelecao(papeis));
+    salvar();
   });
   caixa.querySelector('[data-prefs-fechar]')!.addEventListener('click', fechar);
   doc.addEventListener('keydown', (e) => {

@@ -1,7 +1,7 @@
 ---
 // SPDX-License-Identifier: MIT
 // Preferences dialog (spec experiencia-por-papel, Requirement 12). Opened by the gear and, once, by itself on the Home.
-import { idDoGuiaDoPapel } from '@lib/flows/papel';
+import { idDoGuiaDoPapel, papeisDaArea } from '@lib/flows/papel';
 import { ctxFor } from '../kit';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -10,15 +10,36 @@ interface Props {
 const { locale, auto } = Astro.props;
 const ctx = ctxFor(locale);
 const t = ctx.t;
-const papeis = ctx.index.ofTipo('papel').sort((a, b) => a.nome.localeCompare(b.nome, locale));
+const porNome = (a: { nome: string }, b: { nome: string }) => a.nome.localeCompare(b.nome, locale);
+const papeis = ctx.index.ofTipo('papel').sort(porNome);
+/** Roles a cargo declares, from its wikilinks (`[[id|name]]`). */
+const doCargo = (d: unknown): string[] => (Array.isArray(d) ? d : []).map((w) => idDoGuiaDoPapel(/\[\[([^\]|]+)/.exec(String(w))?.[1] ?? String(w)));
+const cargos = ctx.index
+  .ofTipo('cargo')
+  .sort(porNome)
+  .map((c) => ({ nome: c.nome, trilha: String(c.entity.data.trilha ?? ''), papeis: doCargo(c.entity.data.papeis) }));
+const areas = [...new Set(cargos.map((c) => c.trilha).filter(Boolean))]
+  .map((id) => ({ nome: t(`cargo.trilha.${id}`), papeis: papeisDaArea(cargos.filter((c) => c.trilha === id).map((c) => c.papeis)) }))
+  .sort(porNome);
 ---
 <dialog class="prefs" data-prefs data-auto={auto ? 'sim' : 'nao'} aria-labelledby="prefs-titulo" data-pagefind-ignore>
   <h2 id="prefs-titulo">{t('prefs.titulo')}</h2>
-  <label for="prefs-papel">{t('prefs.papel')}</label>
-  <select id="prefs-papel">
-    <option value="">{t('prefs.papel.todos')}</option>
-    {papeis.map((p) => <option value={idDoGuiaDoPapel(p.id)} data-href={ctx.href(p.route)}>{p.nome}</option>)}
+  <label for="prefs-atalho">{t('prefs.atalho')}</label>
+  <select id="prefs-atalho">
+    <option value="">{t('prefs.atalho.nenhum')}</option>
+    <optgroup label={t('prefs.atalho.area')}>
+      {areas.map((a) => <option value={`area:${a.nome}`} data-papeis={a.papeis.join(',')}>{a.nome}</option>)}
+    </optgroup>
+    <optgroup label={t('prefs.atalho.cargo')}>
+      {cargos.map((c) => <option value={`cargo:${c.nome}`} data-papeis={c.papeis.join(',')}>{c.nome}</option>)}
+    </optgroup>
   </select>
+  <fieldset>
+    <legend>{t('prefs.papel')}</legend>
+    {papeis.map((p) => (
+      <label class="prefs-opcao"><input type="checkbox" value={idDoGuiaDoPapel(p.id)} data-href={ctx.href(p.route)} /> {p.nome}</label>
+    ))}
+  </fieldset>
   <p class="muted">{t('prefs.nota')}</p>
   <p class="prefs-acoes">
     <a data-prefs-pagina href="#" hidden>{t('prefs.pagina')}</a>
