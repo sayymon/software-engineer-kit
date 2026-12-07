@@ -26,9 +26,9 @@ describe('Property 1: round trip de serialização do Modelo_de_Grafo', () => {
     );
   });
 
-  it('holds for the 18 real demands', () => {
+  it('holds for the 19 real demands', () => {
     const grafos = gerarGrafos(guiaReal);
-    expect(grafos.size).toBe(18);
+    expect(grafos.size).toBe(19);
     for (const g of grafos.values()) expect(JSON.parse(JSON.stringify(g))).toEqual(g);
   });
 });
@@ -78,9 +78,9 @@ describe('Property 2: o Modelo_de_Grafo não acrescenta nem perde elementos do G
     );
   });
 
-  it('holds for the 18 real demands', () => {
+  it('holds for the 19 real demands', () => {
     const ids = demandasComRaias(guiaReal);
-    expect(ids.length).toBe(18);
+    expect(ids.length).toBe(19);
     for (const id of ids) verificar(guiaReal, id);
   });
 });

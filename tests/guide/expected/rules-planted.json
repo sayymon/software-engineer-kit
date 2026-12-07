@@ -253,7 +253,7 @@
    "item_id": "prj_exe_t1",
    "message": "ligação de 'prj_exe_t1': `orquestra` entra pelo início da raia orquestradora da filha, não por 'feat_orq_s0'",
    "nivel": "erro",
-   "path": "decisoes[784].ligacoes[0].para"
+   "path": "decisoes[815].ligacoes[0].para"
   }
  ],
  "ORQUESTRADORA twice": [

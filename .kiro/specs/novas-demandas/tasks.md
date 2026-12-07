@@ -13,7 +13,7 @@
   - [x] 9.2 `programa` (tarefa 3 de `hierarquia-de-demandas`), com os gates aprovados pelo dono em 2026-12-05 e a variação `papeis_acumulados` no gate de capacidade; orquestra `projeto` e `apresentacao`. Faltam as ligações com `formacao_de_time` e `criacao_de_unidade`, que entram quando essas demandas existirem
   - [ ] 9.3 Candidatas aprovadas
     - [x] 9.3.1 `sustentacao_de_produto`, com os gates aprovados pelo dono em 2026-12-07 e a variação `uma_pessoa`; o encerramento do `projeto` a orquestra, e ela aciona `incidente`, `bug`, `feature`, `divida_tecnica`, `projeto` e `descontinuacao`
-    - [ ] 9.3.2 `formacao_de_time`
+    - [x] 9.3.2 `formacao_de_time`, com os gates aprovados pelo dono em 2026-12-07 e a variação `agentes_com_revisao` no gate de composição; o planejamento do `projeto` e o do `programa` a orquestram, e ela aciona `mentoria`. No gate de prontidão, o gerente de engenharia saiu do apoio porque é quem aprova
     - [ ] 9.3.3 `criacao_de_unidade`
 - [ ] 10. Jornada de exemplo por contexto de atuação (por exemplo, primeiro projeto como freelance) _(R2.4)_
 - [ ] 11. Categorias de ferramenta que faltarem entram na spec `expandir-catalogo-ferramentas` _(D7)_
