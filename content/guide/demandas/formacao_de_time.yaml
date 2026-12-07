@@ -1,0 +1,1310 @@
+# Demanda: Formação de time. Spec novas-demandas (tarefa 9.3). Status rascunho. Gerado a partir do desenho e dos gates aprovados pelo dono em 2026-12-07.
+
+demandas:
+- id: formacao_de_time
+  nome: Formação de time
+  sigla: ftm
+  publico: false
+  estrategia_de_branch:
+    porque: 'A formação de time não tem código próprio: a carta do time, o plano de composição e os acordos de trabalho vivem versionados no espaço do time, e cada revisão da carta é uma versão.'
+    passos:
+    - acao: commit
+      rotulo: carta do time
+    - acao: branch
+      ramo: time/carteira-digital
+    - acao: checkout
+      ramo: time/carteira-digital
+    - acao: commit
+      rotulo: plano de composição
+    - acao: commit
+      rotulo: acordos de trabalho
+    - acao: checkout
+      ramo: main
+    - acao: merge
+      ramo: time/carteira-digital
+      rotulo: time formado
+    - acao: commit
+      rotulo: saúde do primeiro trimestre
+artefatos:
+- id: carta_do_time
+  nome: Carta do time
+  descricao: Missão, o que o time cuida e o que fica com outros times, resultados esperados, papéis necessários com dedicação, interfaces e dependências
+  exemplo: 'Squad da carteira digital. Missão: pagar com saldo e cartões salvos em dois cliques. Cuida da carteira e do cadastro de cartões; o antifraude fica com o time de risco. Papéis: tech lead, três
+    pessoas de desenvolvimento, QA em meio período, design em meio período.'
+  tipo: documento
+  subtipo: especificacao
+  status: rascunho
+  publico: false
+- id: plano_de_composicao
+  nome: Plano de composição do time
+  descricao: Quem vem de que time, o que precisa de contratação, que trabalho fica com agentes e com que revisão, a ordem das chegadas e o custo
+  exemplo: Tech lead e duas pessoas vêm do time de checkout, uma contratação de desenvolvimento, QA e design compartilhados com pagamentos. Agente de código para testes de contrato, com revisão do tech
+    lead. Chegadas em quatro semanas.
+  tipo: documento
+  subtipo: plano
+  status: rascunho
+  publico: false
+- id: plano_de_integracao
+  nome: Plano de integração do time
+  descricao: Onboarding de cada pessoa com acessos e primeira entrega, mentor de quem chega, acordos de trabalho, definição de pronto e o primeiro ciclo curto
+  exemplo: 'Acessos no primeiro dia, ambiente local pronto em dois dias, primeira entrega na primeira semana. A contratação nova tem mentoria com a tech lead. Acordos: revisão de PR em até um dia útil,
+    planejamento quinzenal.'
+  tipo: documento
+  subtipo: plano
+  status: rascunho
+  publico: false
+- id: saude_do_time
+  nome: Saúde do time
+  descricao: Métricas de fluxo e de entrega, o que o time diz na retrospectiva, o feedback dado e os ajustes de missão ou de composição
+  exemplo: 'Primeiro trimestre: tempo de ciclo de 6 para 4 dias, frequência de deploy semanal. Retrospectiva: dependência do time de risco trava as entregas. Ajuste: uma interface combinada com risco e
+    QA em tempo integral.'
+  tipo: documento
+  subtipo: relatorio
+  status: rascunho
+  publico: false
+raias:
+- id: ftm_orq
+  nome: 'Orquestração: formação de time'
+  demanda: formacao_de_time
+  responsabilidade: Criar um time ou squad com missão clara, os papéis cobertos e um jeito de trabalhar combinado, até ele entregar de forma estável
+  cor: '#607D8B'
+  orquestradora: true
+  status: rascunho
+  publico: false
+- id: ftm_nec
+  nome: Necessidade do time
+  demanda: formacao_de_time
+  responsabilidade: Definir a missão, o escopo, os resultados e os papéis do time, e decidir se ele é necessário
+  cor: '#332288'
+  status: rascunho
+  publico: false
+- id: ftm_com
+  nome: Composição do time
+  demanda: formacao_de_time
+  responsabilidade: Decidir quem vem de onde, o que precisa de contratação e que trabalho fica com agentes, e conferir que os papéis estão cobertos
+  cor: '#117733'
+  status: rascunho
+  publico: false
+  entradas:
+  - carta_do_time
+  - estrutura_do_time
+- id: ftm_int
+  nome: Integração do time
+  demanda: formacao_de_time
+  responsabilidade: Receber as pessoas, combinar o jeito de trabalhar e rodar o primeiro ciclo curto
+  cor: '#CC6677'
+  status: rascunho
+  publico: false
+  entradas:
+  - carta_do_time
+  - plano_de_composicao
+- id: ftm_est
+  nome: Estabilização do time
+  demanda: formacao_de_time
+  responsabilidade: Medir a saúde do time no primeiro trimestre, dar feedback e ajustar a missão ou a composição
+  cor: '#DDAA33'
+  status: rascunho
+  publico: false
+  entradas:
+  - carta_do_time
+  - plano_de_integracao
+decisoes:
+- id: ftm_orq_s0
+  raia: ftm_orq
+  tipo: inicio
+  rotulo: Necessidade de um time novo recebida
+  condicao: ''
+  proximo:
+  - para: ftm_orq_c1
+    condicao: ''
+  estado: {}
+  playbook: pb_ftm_orq_s0
+  status: rascunho
+  publico: false
+- id: ftm_orq_c1
+  raia: ftm_orq
+  tipo: chamada
+  raia_chamada: ftm_nec
+  rotulo: Necessidade
+  condicao: ''
+  proximo:
+  - para: ftm_orq_c2
+    condicao: time_necessario
+  - para: ftm_orq_e2
+    condicao: time_nao_necessario
+  estado: {}
+  playbook: pb_ftm_orq_c1
+  status: rascunho
+  publico: false
+- id: ftm_orq_c2
+  raia: ftm_orq
+  tipo: chamada
+  raia_chamada: ftm_com
+  rotulo: Composição
+  condicao: ''
+  proximo:
+  - para: ftm_orq_c3
+    condicao: papeis_cobertos
+  - para: ftm_orq_c1
+    condicao: rever_missao
+  estado: {}
+  entradas:
+  - carta_do_time
+  playbook: pb_ftm_orq_c2
+  status: rascunho
+  publico: false
+- id: ftm_orq_c3
+  raia: ftm_orq
+  tipo: chamada
+  raia_chamada: ftm_int
+  rotulo: Integração
+  condicao: ''
+  proximo:
+  - para: ftm_orq_c4
+    condicao: pronto
+  - para: ftm_orq_c2
+    condicao: falta_composicao
+  estado: {}
+  entradas:
+  - carta_do_time
+  - plano_de_composicao
+  playbook: pb_ftm_orq_c3
+  status: rascunho
+  publico: false
+- id: ftm_orq_c4
+  raia: ftm_orq
+  tipo: chamada
+  raia_chamada: ftm_est
+  rotulo: Estabilização
+  condicao: ''
+  proximo:
+  - para: ftm_orq_e1
+    condicao: estavel
+  - para: ftm_orq_c3
+    condicao: ajustar
+  estado: {}
+  entradas:
+  - carta_do_time
+  - plano_de_integracao
+  playbook: pb_ftm_orq_c4
+  status: rascunho
+  publico: false
+- id: ftm_orq_e1
+  raia: ftm_orq
+  tipo: fim
+  rotulo: Time formado e entregando de forma estável
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: time_formado
+  entradas:
+  - saude_do_time
+  playbook: pb_ftm_orq_e1
+  status: rascunho
+  publico: false
+- id: ftm_orq_e2
+  raia: ftm_orq
+  tipo: fim
+  rotulo: Time não necessário, decisão registrada
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: time_nao_necessario
+  entradas:
+  - carta_do_time
+  playbook: pb_ftm_orq_e2
+  status: rascunho
+  publico: false
+- id: ftm_nec_s0
+  raia: ftm_nec
+  tipo: inicio
+  rotulo: Definir a necessidade
+  condicao: ''
+  proximo:
+  - para: ftm_nec_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_ftm_nec_s0
+  status: rascunho
+  publico: false
+- id: ftm_nec_t1
+  raia: ftm_nec
+  tipo: tarefa
+  rotulo: Definir a missão e o escopo do time
+  condicao: ''
+  proximo:
+  - para: ftm_nec_t2
+    condicao: ''
+  estado: {}
+  saidas:
+  - carta_do_time
+  subtarefas:
+  - id: ftm_nec_t1_st1
+    categorias_ferramenta:
+    - cf_documentacao_e_diagramas
+    rotulo: Escrever a missão, o que o time cuida e o que fica com outros times
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    - arquiteto
+    saidas:
+    - carta_do_time
+    tecnicas:
+    - tecnica: tec_ddd_estrategico
+      uso: recomendada
+      porque: o time desenhado em volta de um contexto delimitado depende menos dos outros e decide mais sozinho
+    exemplo: 'Contexto da carteira: saldo e cartões salvos. Antifraude é outro contexto e fica com o time de risco, com uma interface combinada.'
+    status: rascunho
+  - id: ftm_nec_t1_st2
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Ligar a missão a resultados medidos
+    papel: pm
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - carta_do_time
+    saidas:
+    - carta_do_time
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: resultado medido diz no primeiro trimestre se o time cumpre a missão
+    exemplo: 'Resultado-chave: 20% dos pagamentos com a carteira até o fim do semestre.'
+    status: rascunho
+  playbook: pb_ftm_nec_t1
+  status: rascunho
+  publico: false
+- id: ftm_nec_t2
+  raia: ftm_nec
+  tipo: tarefa
+  rotulo: Dimensionar o time e os papéis
+  condicao: ''
+  proximo:
+  - para: ftm_nec_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - carta_do_time
+  saidas:
+  - carta_do_time
+  subtarefas:
+  - id: ftm_nec_t2_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Listar os papéis necessários e a dedicação de cada um
+    papel: gerente_de_engenharia
+    apoio:
+    - tech_lead
+    entradas:
+    - carta_do_time
+    saidas:
+    - carta_do_time
+    tecnicas:
+    - tecnica: tec_matriz_de_alocacao
+      uso: recomendada
+      porque: a matriz de papéis mostra o tamanho real do time antes de falar de nomes
+    exemplo: 'Tech lead, três pessoas de desenvolvimento, QA e design em meio período: cinco pessoas e meia.'
+    status: rascunho
+  - id: ftm_nec_t2_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Mapear quem o time atende e de quem depende
+    papel: gerente_de_engenharia
+    apoio:
+    - rte
+    entradas:
+    - carta_do_time
+    saidas:
+    - carta_do_time
+    tecnicas:
+    - tecnica: tec_mapa_de_interessados
+      uso: recomendada
+      porque: as interfaces mapeadas na carta evitam que o time descubra as dependências no primeiro bloqueio
+    exemplo: 'Atende: checkout e atendimento. Depende de: risco (antifraude) e plataforma (gateway).'
+    status: rascunho
+  playbook: pb_ftm_nec_t2
+  status: rascunho
+  publico: false
+- id: ftm_nec_g1
+  raia: ftm_nec
+  tipo: bifurcacao
+  rotulo: O time é necessário e tem missão clara?
+  condicao: A missão não cabe num time que já existe, o escopo está claro e há resultado medido?
+  proximo:
+  - para: ftm_nec_e1
+    condicao: sim
+  - para: ftm_nec_e2
+    condicao: não
+  estado: {}
+  entradas:
+  - carta_do_time
+  papel: gerente_de_engenharia
+  apoio:
+  - pm
+  aprova: stakeholder
+  playbook: pb_ftm_nec_g1
+  status: rascunho
+  publico: false
+- id: ftm_nec_e1
+  raia: ftm_nec
+  tipo: fim
+  rotulo: Time necessário
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: time_necessario
+  saidas:
+  - carta_do_time
+  playbook: pb_ftm_nec_e1
+  status: rascunho
+  publico: false
+- id: ftm_nec_e2
+  raia: ftm_nec
+  tipo: fim
+  rotulo: O trabalho cabe num time atual
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: time_nao_necessario
+  saidas:
+  - carta_do_time
+  playbook: pb_ftm_nec_e2
+  status: rascunho
+  publico: false
+- id: ftm_com_s0
+  raia: ftm_com
+  tipo: inicio
+  rotulo: Compor o time
+  condicao: ''
+  proximo:
+  - para: ftm_com_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_ftm_com_s0
+  status: rascunho
+  publico: false
+- id: ftm_com_t1
+  raia: ftm_com
+  tipo: tarefa
+  rotulo: Decidir de onde vem cada papel
+  condicao: ''
+  proximo:
+  - para: ftm_com_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - carta_do_time
+  saidas:
+  - plano_de_composicao
+  subtarefas:
+  - id: ftm_com_t1_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Decidir quem vem de times atuais e o que precisa de contratação
+    papel: gerente_de_engenharia
+    apoio:
+    - tech_lead
+    entradas:
+    - carta_do_time
+    saidas:
+    - plano_de_composicao
+    tecnicas:
+    - tecnica: tec_matriz_de_alocacao
+      uso: recomendada
+      porque: a matriz cruza papéis com pessoas disponíveis e mostra o que só a contratação resolve
+    exemplo: Tech lead e duas pessoas do checkout; uma contratação; QA e design compartilhados com pagamentos.
+    status: rascunho
+  - id: ftm_com_t1_st2
+    categorias_ferramenta:
+    - cf_instrucoes_de_agente
+    rotulo: Decidir que trabalho fica com agentes e como ele é avaliado e revisado
+    papel: tech_lead
+    apoio:
+    - engenheiro_de_ia
+    entradas:
+    - carta_do_time
+    saidas:
+    - plano_de_composicao
+    tecnicas:
+    - tecnica: tec_evals
+      uso: recomendada
+      porque: o agente só assume um trabalho que tem avaliação medida e uma pessoa que revisa
+    exemplo: Agente de código gera testes de contrato; avaliação com 50 casos conhecidos; o tech lead revisa cada PR do agente.
+    status: rascunho
+  playbook: pb_ftm_com_t1
+  status: rascunho
+  publico: false
+- id: ftm_com_t2
+  raia: ftm_com
+  tipo: tarefa
+  rotulo: Planejar as chegadas e o custo
+  condicao: ''
+  proximo:
+  - para: ftm_com_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_de_composicao
+  - carta_do_time
+  saidas:
+  - plano_de_composicao
+  subtarefas:
+  - id: ftm_com_t2_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Ordenar as chegadas sem esvaziar os times de origem
+    papel: gerente_de_engenharia
+    apoio:
+    - rte
+    entradas:
+    - plano_de_composicao
+    saidas:
+    - plano_de_composicao
+    tecnicas:
+    - tecnica: tec_analise_de_dependencias
+      uso: recomendada
+      porque: cada pessoa que sai deixa uma dependência no time de origem; a ordem das chegadas protege os dois times
+    exemplo: O tech lead sai do checkout só depois da entrega do marco 2; as duas pessoas chegam na semana 1, a contratação na semana 4.
+    status: rascunho
+  - id: ftm_com_t2_st2
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Estimar o custo do time e da contratação
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    entradas:
+    - plano_de_composicao
+    - carta_do_time
+    saidas:
+    - plano_de_composicao
+    tecnicas:
+    - tecnica: tec_caso_de_negocio
+      uso: recomendada
+      porque: o custo anual do time comparado ao resultado esperado justifica o orçamento que o patrocinador aprova
+    exemplo: Cinco pessoas e meia mais o agente custam o equivalente a seis pessoas por ano; a meta de 20% dos pagamentos paga o time em um ano.
+    status: rascunho
+  playbook: pb_ftm_com_t2
+  status: rascunho
+  publico: false
+- id: ftm_com_g1
+  raia: ftm_com
+  tipo: bifurcacao
+  rotulo: Os papéis necessários estão cobertos?
+  condicao: Cada papel da carta tem pessoa ou agente com revisão, as chegadas estão combinadas e o custo cabe no orçamento?
+  proximo:
+  - para: ftm_com_e1
+    condicao: sim
+  - para: ftm_com_e2
+    condicao: não, rever a missão
+  estado: {}
+  entradas:
+  - plano_de_composicao
+  - carta_do_time
+  - estrutura_do_time
+  papel: gerente_de_engenharia
+  apoio:
+  - tech_lead
+  aprova: stakeholder
+  por_contexto:
+  - quando:
+      todos:
+      - var: estrutura_do_time
+        igual: agentes_com_revisao
+    papel: tech_lead
+    aprova: gerente_de_engenharia
+    apoio:
+    - engenheiro_de_ia
+    exemplo: Num time de agentes com revisão humana, o tech lead confere que cada papel tem um agente avaliado e uma pessoa que revisa, e o gerente aprova.
+  playbook: pb_ftm_com_g1
+  status: rascunho
+  publico: false
+- id: ftm_com_e1
+  raia: ftm_com
+  tipo: fim
+  rotulo: Papéis cobertos
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: papeis_cobertos
+  saidas:
+  - plano_de_composicao
+  playbook: pb_ftm_com_e1
+  status: rascunho
+  publico: false
+- id: ftm_com_e2
+  raia: ftm_com
+  tipo: fim
+  rotulo: Papéis não fecham
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: rever_missao
+  saidas:
+  - plano_de_composicao
+  playbook: pb_ftm_com_e2
+  status: rascunho
+  publico: false
+- id: ftm_int_s0
+  raia: ftm_int
+  tipo: inicio
+  rotulo: Integrar o time
+  condicao: ''
+  proximo:
+  - para: ftm_int_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_ftm_int_s0
+  status: rascunho
+  publico: false
+- id: ftm_int_t1
+  raia: ftm_int
+  tipo: tarefa
+  rotulo: Receber as pessoas
+  condicao: ''
+  proximo:
+  - para: ftm_int_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_de_composicao
+  saidas:
+  - plano_de_integracao
+  ligacoes:
+  - demanda_destino: mentoria
+    para: men_orq_s0
+    condicao: uma pessoa que chega precisa de acompanhamento além do onboarding
+    tipo: aciona
+    rotulo: Formação de time aciona mentoria
+  subtarefas:
+  - id: ftm_int_t1_st1
+    categorias_ferramenta:
+    - cf_base_de_conhecimento
+    rotulo: Preparar o onboarding com os acessos mínimos, o ambiente e uma primeira entrega pequena
+    papel: tech_lead
+    apoio:
+    - devops
+    entradas:
+    - plano_de_composicao
+    saidas:
+    - plano_de_integracao
+    tecnicas:
+    - tecnica: tec_menor_privilegio
+      uso: recomendada
+      porque: acesso mínimo desde o primeiro dia evita tanto a pessoa parada esperando acesso quanto o acesso que ninguém revoga
+    exemplo: Acesso ao repositório e ao ambiente de testes no primeiro dia; produção só com plantão; primeira entrega na primeira semana.
+    status: rascunho
+  - id: ftm_int_t1_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Combinar as metas dos primeiros 90 dias e um mentor para quem chega
+    papel: gerente_de_engenharia
+    apoio:
+    - mentor
+    entradas:
+    - plano_de_composicao
+    saidas:
+    - plano_de_integracao
+    tecnicas:
+    - tecnica: tec_metas_smart
+      uso: recomendada
+      porque: metas claras dos primeiros 90 dias e um mentor encurtam o tempo até a pessoa nova entregar sozinha
+    exemplo: 'Contratação nova: em 90 dias, fazer uma entrega da carteira de ponta a ponta. Mentora: a tech lead.'
+    status: rascunho
+  playbook: pb_ftm_int_t1
+  status: rascunho
+  publico: false
+- id: ftm_int_t2
+  raia: ftm_int
+  tipo: tarefa
+  rotulo: Combinar o jeito de trabalhar
+  condicao: ''
+  proximo:
+  - para: ftm_int_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_de_integracao
+  - carta_do_time
+  saidas:
+  - plano_de_integracao
+  subtarefas:
+  - id: ftm_int_t2_st1
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Combinar acordos de trabalho e o que uma demanda precisa para começar
+    papel: tech_lead
+    apoio:
+    - pm
+    - qa
+    entradas:
+    - plano_de_integracao
+    - carta_do_time
+    saidas:
+    - plano_de_integracao
+    tecnicas:
+    - tecnica: tec_definition_of_ready
+      uso: recomendada
+      porque: combinar no começo o que é pronto para começar evita o retrabalho de cada time trazer o seu costume
+    exemplo: 'Pronto para começar: critério de aceite, desenho revisado e dependência de risco resolvida. Revisão de PR em até um dia útil.'
+    status: rascunho
+  - id: ftm_int_t2_st2
+    categorias_ferramenta:
+    - cf_rastreio_de_tarefas
+    rotulo: Rodar o primeiro ciclo curto com uma meta pequena
+    papel: tech_lead
+    apoio:
+    - dev
+    entradas:
+    - plano_de_integracao
+    saidas:
+    - plano_de_integracao
+    tecnicas:
+    - tecnica: tec_sprint_goal
+      uso: recomendada
+      porque: um ciclo curto com meta mostra cedo onde o jeito de trabalhar combinado não funciona
+    exemplo: 'Meta do ciclo de duas semanas: saldo da carteira visível no checkout para os funcionários.'
+    status: rascunho
+  playbook: pb_ftm_int_t2
+  status: rascunho
+  publico: false
+- id: ftm_int_g1
+  raia: ftm_int
+  tipo: bifurcacao
+  rotulo: O time está pronto para receber demandas?
+  condicao: Todos chegaram, entregaram algo pequeno, os acordos estão escritos e o primeiro ciclo cumpriu a meta?
+  proximo:
+  - para: ftm_int_e1
+    condicao: sim
+  - para: ftm_int_e2
+    condicao: não, falta um papel
+  estado: {}
+  entradas:
+  - plano_de_integracao
+  papel: tech_lead
+  aprova: gerente_de_engenharia
+  playbook: pb_ftm_int_g1
+  status: rascunho
+  publico: false
+- id: ftm_int_e1
+  raia: ftm_int
+  tipo: fim
+  rotulo: Time pronto
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: pronto
+  saidas:
+  - plano_de_integracao
+  playbook: pb_ftm_int_e1
+  status: rascunho
+  publico: false
+- id: ftm_int_e2
+  raia: ftm_int
+  tipo: fim
+  rotulo: Falta composição
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: falta_composicao
+  saidas:
+  - plano_de_integracao
+  playbook: pb_ftm_int_e2
+  status: rascunho
+  publico: false
+- id: ftm_est_s0
+  raia: ftm_est
+  tipo: inicio
+  rotulo: Estabilizar o time
+  condicao: ''
+  proximo:
+  - para: ftm_est_t1
+    condicao: ''
+  estado: {}
+  playbook: pb_ftm_est_s0
+  status: rascunho
+  publico: false
+- id: ftm_est_t1
+  raia: ftm_est
+  tipo: tarefa
+  rotulo: Medir a saúde do time
+  condicao: ''
+  proximo:
+  - para: ftm_est_t2
+    condicao: ''
+  estado: {}
+  entradas:
+  - plano_de_integracao
+  - carta_do_time
+  saidas:
+  - saude_do_time
+  subtarefas:
+  - id: ftm_est_t1_st1
+    categorias_ferramenta:
+    - cf_integracao_e_entrega_continuas
+    rotulo: Ler as métricas de fluxo e de entrega do time
+    papel: tech_lead
+    apoio:
+    - gerente_de_engenharia
+    entradas:
+    - plano_de_integracao
+    saidas:
+    - saude_do_time
+    tecnicas:
+    - tecnica: tec_metricas_dora_e_fluxo
+      uso: recomendada
+      porque: tempo de ciclo e frequência de entrega mostram se o time ganhou ritmo, sem depender de impressão
+    exemplo: Tempo de ciclo de 6 para 4 dias; deploy semanal; nenhuma mudança com falha no trimestre.
+    status: rascunho
+  - id: ftm_est_t1_st2
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Ouvir o time em retrospectiva sobre o que atrapalha
+    papel: gerente_de_engenharia
+    apoio:
+    - tech_lead
+    entradas:
+    - saude_do_time
+    saidas:
+    - saude_do_time
+    tecnicas:
+    - tecnica: tec_retrospectiva
+      uso: recomendada
+      porque: o time diz o que a métrica não mostra, como a dependência que trava ou o acordo que ninguém segue
+    exemplo: A dependência do time de risco trava duas de cada cinco entregas.
+    status: rascunho
+  playbook: pb_ftm_est_t1
+  status: rascunho
+  publico: false
+- id: ftm_est_t2
+  raia: ftm_est
+  tipo: tarefa
+  rotulo: Dar feedback e ajustar
+  condicao: ''
+  proximo:
+  - para: ftm_est_g1
+    condicao: ''
+  estado: {}
+  entradas:
+  - saude_do_time
+  - carta_do_time
+  saidas:
+  - saude_do_time
+  - carta_do_time
+  subtarefas:
+  - id: ftm_est_t2_st1
+    categorias_ferramenta:
+    - cf_comunicacao_da_equipe
+    rotulo: Dar feedback individual com situação, comportamento e impacto
+    papel: gerente_de_engenharia
+    entradas:
+    - saude_do_time
+    saidas:
+    - saude_do_time
+    tecnicas:
+    - tecnica: tec_feedback_sbi
+      uso: recomendada
+      porque: o feedback preso a um fato concreto ajuda a pessoa a mudar sem virar julgamento
+    exemplo: Na entrega do saldo, a revisão de PR levou três dias e o ciclo atrasou; combinamos revisar até o fim do dia seguinte.
+    status: rascunho
+  - id: ftm_est_t2_st2
+    categorias_ferramenta:
+    - cf_analise_de_uso_do_produto
+    rotulo: Rever a missão e a composição com o resultado do trimestre
+    papel: gerente_de_engenharia
+    apoio:
+    - pm
+    entradas:
+    - saude_do_time
+    - carta_do_time
+    saidas:
+    - carta_do_time
+    tecnicas:
+    - tecnica: tec_okrs
+      uso: recomendada
+      porque: o resultado do trimestre diz se a missão está certa e se falta alguém, antes de o problema virar rotina
+    exemplo: 'Carteira em 12% dos pagamentos (meta: 20% no semestre); QA passa a tempo integral e a interface com risco entra na carta.'
+    status: rascunho
+  playbook: pb_ftm_est_t2
+  status: rascunho
+  publico: false
+- id: ftm_est_g1
+  raia: ftm_est
+  tipo: bifurcacao
+  rotulo: O time se estabilizou ou precisa de ajuste?
+  condicao: O time entrega com ritmo, sem bloqueio recorrente, e a carta reflete o que ele faz?
+  proximo:
+  - para: ftm_est_e1
+    condicao: estável
+  - para: ftm_est_e2
+    condicao: ajustar
+  estado: {}
+  entradas:
+  - saude_do_time
+  - carta_do_time
+  papel: gerente_de_engenharia
+  apoio:
+  - tech_lead
+  - pm
+  playbook: pb_ftm_est_g1
+  status: rascunho
+  publico: false
+- id: ftm_est_e1
+  raia: ftm_est
+  tipo: fim
+  rotulo: Time estável
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: estavel
+  saidas:
+  - saude_do_time
+  playbook: pb_ftm_est_e1
+  status: rascunho
+  publico: false
+- id: ftm_est_e2
+  raia: ftm_est
+  tipo: fim
+  rotulo: Time precisa de ajuste
+  condicao: ''
+  proximo: []
+  estado: {}
+  retorno: ajustar
+  saidas:
+  - saude_do_time
+  playbook: pb_ftm_est_e2
+  status: rascunho
+  publico: false
+playbooks:
+- id: pb_ftm_orq_s0
+  resumo: Um projeto, um programa ou uma unidade nova precisa de um time que ainda não existe. A formação define a missão, compõe o time com pessoas e agentes, integra quem chega e só termina quando o time
+    entrega de forma estável.
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_c1
+  resumo: Definir missão, escopo, resultados e papéis. Se o trabalho cabe num time que já existe, o time novo não é criado.
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_c2
+  resumo: 'Decidir de onde vem cada papel: times atuais, contratação ou agentes. Se os papéis não fecham, a missão volta para a necessidade.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_c3
+  resumo: Receber as pessoas, combinar o jeito de trabalhar e rodar um ciclo curto. Se falta um papel no ciclo, volta para a composição.
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_c4
+  resumo: Medir a saúde do time no primeiro trimestre. Time estável encerra a formação; time que precisa de ajuste volta para a integração.
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_e1
+  resumo: 'Time formado: a carta e a saúde do time registram a missão, a composição e como o time entrega.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_orq_e2
+  resumo: 'Time não criado: a carta registra por que o trabalho cabe num time que já existe.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_s0
+  resumo: Início da raia Necessidade do time. Definir a missão, o escopo, os resultados e os papéis do time, e decidir se ele é necessário.
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_t1
+  exemplo: Squad da carteira digital, com o antifraude fora do escopo e a meta de 20% dos pagamentos.
+  resumo: 'Objetivo: saber por que o time existe, o que ele cuida sozinho e como se mede o sucesso dele.'
+  perguntas_chave:
+  - pq_ftm_nec_t1_1
+  - pq_ftm_nec_t1_2
+  fazer:
+  - Escreva o que fica com outros times
+  - Meça a missão com um resultado
+  evitar:
+  - Time criado em volta de uma pessoa
+  - Missão que sobrepõe outro time
+  tecnicas:
+  - tec_ddd_estrategico
+  - tec_okrs
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_t2
+  exemplo: Cinco pessoas e meia, com dependência do time de risco e da plataforma.
+  resumo: 'Objetivo: saber de que papéis e de que tamanho o time precisa, e com quem ele vai conversar.'
+  perguntas_chave:
+  - pq_ftm_nec_t2_1
+  - pq_ftm_nec_t2_2
+  fazer:
+  - Dimensione pelos papéis, não pelas pessoas
+  - Escreva as interfaces na carta
+  evitar:
+  - Time grande demais para se coordenar
+  - Dependência descoberta depois
+  tecnicas:
+  - tec_matriz_de_alocacao
+  - tec_mapa_de_interessados
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_g1
+  exemplo: A carteira cabia no time de checkout só se ele parasse o resto; o patrocinador aprovou o time novo com a missão da carteira.
+  resumo: 'Missão clara que não cabe num time atual: o time é criado. Senão, o trabalho vai para um time que já existe e a decisão fica registrada.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_e1
+  resumo: 'Retorno «time necessário»: a carta segue para a composição.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_nec_e2
+  resumo: 'Retorno «time não necessário»: a carta registra para que time o trabalho vai.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_s0
+  resumo: Início da raia Composição do time. Decidir quem vem de onde, o que precisa de contratação e que trabalho fica com agentes, e conferir que os papéis estão cobertos.
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_t1
+  exemplo: Três pessoas vêm do checkout, uma contratação e um agente de testes com revisão do tech lead.
+  resumo: 'Objetivo: fechar quem faz cada papel: pessoas de times atuais, contratação ou agentes com revisão.'
+  perguntas_chave:
+  - pq_ftm_com_t1_1
+  - pq_ftm_com_t1_2
+  fazer:
+  - Avalie o agente antes de dar um papel a ele
+  - Diga de que time cada pessoa sai
+  evitar:
+  - Agente sem revisão humana
+  - Contratar sem olhar quem já está na casa
+  tecnicas:
+  - tec_matriz_de_alocacao
+  - tec_evals
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_t2
+  exemplo: Chegadas em quatro semanas, respeitando o marco do checkout; custo de seis pessoas por ano.
+  resumo: 'Objetivo: saber quando cada pessoa chega e quanto o time custa, sem quebrar os times de onde as pessoas saem.'
+  perguntas_chave:
+  - pq_ftm_com_t2_1
+  - pq_ftm_com_t2_2
+  fazer:
+  - Combine a saída com o time de origem
+  - Mostre o custo junto do resultado
+  evitar:
+  - Tirar a pessoa-chave de um time no meio do marco
+  - Orçamento sem o custo da contratação
+  tecnicas:
+  - tec_analise_de_dependencias
+  - tec_caso_de_negocio
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_g1
+  exemplo: Não havia QA disponível; o patrocinador aprovou QA compartilhado no primeiro trimestre e uma contratação no segundo.
+  resumo: Papéis cobertos e custo aprovado seguem para a integração; papéis que não fecham levam a missão de volta à necessidade.
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_e1
+  resumo: 'Retorno «papéis cobertos»: o plano segue para a integração.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_com_e2
+  resumo: 'Retorno «rever missão»: o plano registra que papel não fecha e por quê.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_s0
+  resumo: Início da raia Integração do time. Receber as pessoas, combinar o jeito de trabalhar e rodar o primeiro ciclo curto.
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_t1
+  exemplo: Primeira entrega na semana 1 e mentoria para a contratação nova.
+  resumo: 'Objetivo: fazer cada pessoa entregar algo pequeno na primeira semana, com acesso certo e alguém para perguntar.'
+  perguntas_chave:
+  - pq_ftm_int_t1_1
+  - pq_ftm_int_t1_2
+  fazer:
+  - Dê o acesso mínimo no primeiro dia
+  - Combine metas dos primeiros 90 dias
+  evitar:
+  - Primeira semana só lendo documentação
+  - Acesso de administrador para todo mundo
+  tecnicas:
+  - tec_menor_privilegio
+  - tec_metas_smart
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_t2
+  exemplo: Acordos escritos e o primeiro ciclo entregue para os funcionários.
+  resumo: 'Objetivo: ter um jeito de trabalhar combinado e testado num ciclo curto.'
+  perguntas_chave:
+  - pq_ftm_int_t2_1
+  - pq_ftm_int_t2_2
+  fazer:
+  - Escreva os acordos
+  - Teste o jeito de trabalhar num ciclo curto
+  evitar:
+  - Cada pessoa trabalhando como no time anterior
+  - Primeiro ciclo com meta grande demais
+  tecnicas:
+  - tec_definition_of_ready
+  - tec_sprint_goal
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_g1
+  exemplo: A contratação atrasou duas semanas; o gerente aprovou o time pronto com as três pessoas que já entregavam e a quarta entrou no ciclo seguinte.
+  resumo: Time pronto passa a receber demandas e segue para a estabilização; papel que faltou no ciclo volta para a composição.
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_e1
+  resumo: 'Retorno «pronto»: o time passa a receber demandas.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_int_e2
+  resumo: 'Retorno «falta composição»: o plano registra que papel faltou no ciclo.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_s0
+  resumo: Início da raia Estabilização do time. Medir a saúde do time no primeiro trimestre, dar feedback e ajustar a missão ou a composição.
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_t1
+  exemplo: Tempo de ciclo caiu, mas a dependência do time de risco trava as entregas.
+  resumo: 'Objetivo: saber se o time ganhou ritmo e o que ainda o atrapalha.'
+  perguntas_chave:
+  - pq_ftm_est_t1_1
+  - pq_ftm_est_t1_2
+  fazer:
+  - Junte métrica e retrospectiva
+  - Meça no primeiro trimestre
+  evitar:
+  - Medir o time por horas trabalhadas
+  - Retrospectiva sem ação
+  tecnicas:
+  - tec_metricas_dora_e_fluxo
+  - tec_retrospectiva
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_t2
+  exemplo: Feedback sobre revisão de PR, QA em tempo integral e interface com risco na carta.
+  resumo: 'Objetivo: corrigir cedo o que não funciona, nas pessoas, na missão ou na composição.'
+  perguntas_chave:
+  - pq_ftm_est_t2_1
+  - pq_ftm_est_t2_2
+  fazer:
+  - Dê feedback com fato concreto
+  - Atualize a carta com o que mudou
+  evitar:
+  - Feedback só na avaliação anual
+  - Carta que nunca muda
+  tecnicas:
+  - tec_feedback_sbi
+  - tec_okrs
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_g1
+  exemplo: O ritmo melhorou, mas a dependência de risco seguia travando; o gerente voltou à integração para combinar a interface antes de dar o time por formado.
+  resumo: Time estável encerra a formação; time que precisa de ajuste volta para a integração com o ajuste combinado.
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_e1
+  resumo: 'Retorno «estável»: a formação encerra e o time segue com a carta atualizada.'
+  status: rascunho
+  publico: false
+- id: pb_ftm_est_e2
+  resumo: 'Retorno «ajustar»: a saúde do time registra o que muda e por quê.'
+  status: rascunho
+  publico: false
+celulas:
+- demanda: formacao_de_time
+  requisito: funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: formacao_de_time
+  requisito: nao_funcional
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: formacao_de_time
+  requisito: restricao
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+- demanda: formacao_de_time
+  requisito: probabilistico_ia
+  perguntas_chave: []
+  tecnicas: []
+  abordagens: []
+  padroes: []
+  estrategias: []
+  categorias_ferramenta: []
+  publico: false
+perguntas:
+- id: pq_ftm_nec_t1_1
+  responde_com:
+  - tec_ddd_estrategico
+  registra_em:
+  - carta_do_time
+  texto: Que missão o time tem, e o que fica com outros times?
+  depende_de:
+  - ftm_nec_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_nec_t1_2
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - carta_do_time
+  texto: Que resultado mostra que o time cumpre a missão?
+  depende_de:
+  - ftm_nec_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_nec_t2_1
+  responde_com:
+  - tec_matriz_de_alocacao
+  registra_em:
+  - carta_do_time
+  texto: Que papéis o time precisa, e com que dedicação?
+  depende_de:
+  - ftm_nec_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_nec_t2_2
+  responde_com:
+  - tec_mapa_de_interessados
+  registra_em:
+  - carta_do_time
+  texto: Quem o time atende, e de quem ele depende?
+  depende_de:
+  - ftm_nec_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_com_t1_1
+  responde_com:
+  - tec_matriz_de_alocacao
+  registra_em:
+  - plano_de_composicao
+  texto: Quem vem de times atuais, e o que precisa de contratação?
+  depende_de:
+  - ftm_com_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_com_t1_2
+  responde_com:
+  - tec_evals
+  registra_em:
+  - plano_de_composicao
+  texto: Que trabalho fica com agentes, avaliado e revisado como?
+  depende_de:
+  - ftm_com_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_com_t2_1
+  responde_com:
+  - tec_analise_de_dependencias
+  registra_em:
+  - plano_de_composicao
+  texto: Em que ordem as pessoas chegam, e o que isso deixa nos times de origem?
+  depende_de:
+  - ftm_com_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_com_t2_2
+  responde_com:
+  - tec_caso_de_negocio
+  registra_em:
+  - plano_de_composicao
+  texto: Quanto o time custa, e o resultado esperado paga esse custo?
+  depende_de:
+  - ftm_com_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_int_t1_1
+  responde_com:
+  - tec_menor_privilegio
+  registra_em:
+  - plano_de_integracao
+  texto: Que acessos e que primeira entrega cada pessoa tem?
+  depende_de:
+  - ftm_int_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_int_t1_2
+  responde_com:
+  - tec_metas_smart
+  registra_em:
+  - plano_de_integracao
+  texto: Que metas a pessoa nova tem para os primeiros 90 dias, e quem a acompanha?
+  depende_de:
+  - ftm_int_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_int_t2_1
+  responde_com:
+  - tec_definition_of_ready
+  registra_em:
+  - plano_de_integracao
+  texto: Que acordos o time combina, e o que uma demanda precisa para começar?
+  depende_de:
+  - ftm_int_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_int_t2_2
+  responde_com:
+  - tec_sprint_goal
+  registra_em:
+  - plano_de_integracao
+  texto: O primeiro ciclo cumpriu a meta, e o que não funcionou?
+  depende_de:
+  - ftm_int_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_est_t1_1
+  responde_com:
+  - tec_metricas_dora_e_fluxo
+  registra_em:
+  - saude_do_time
+  texto: O time ganhou ritmo de entrega no trimestre?
+  depende_de:
+  - ftm_est_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_est_t1_2
+  responde_com:
+  - tec_retrospectiva
+  registra_em:
+  - saude_do_time
+  texto: O que atrapalha o time, segundo o próprio time?
+  depende_de:
+  - ftm_est_t1
+  status: rascunho
+  publico: false
+- id: pq_ftm_est_t2_1
+  responde_com:
+  - tec_feedback_sbi
+  registra_em:
+  - saude_do_time
+  texto: Que feedback cada pessoa precisa ouvir, preso a que fato?
+  depende_de:
+  - ftm_est_t2
+  status: rascunho
+  publico: false
+- id: pq_ftm_est_t2_2
+  responde_com:
+  - tec_okrs
+  registra_em:
+  - carta_do_time
+  texto: A missão e a composição ainda servem ao resultado?
+  depende_de:
+  - ftm_est_t2
+  status: rascunho
+  publico: false

@@ -464,6 +464,15 @@ decisoes:
   saidas:
   - plano_do_incremento
   - registro_de_riscos_do_programa
+  ligacoes:
+  - demanda_destino: formacao_de_time
+    para: ftm_orq_s0
+    condicao: o incremento precisa de um time que ainda não existe
+    tipo: orquestra
+    espera:
+    - time_formado
+    - time_nao_necessario
+    rotulo: Programa orquestra formação de time
   subtarefas:
   - id: prg_pla_t2_st1
     categorias_ferramenta:

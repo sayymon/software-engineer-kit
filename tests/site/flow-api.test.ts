@@ -71,6 +71,7 @@ describe('api/flows/feature.json', () => {
     const projeto = flowJson(ctx, index.byId.get('projeto')!);
     expect(projeto.nivel).toBe('projeto');
     expect(projeto.filhas).toEqual([
+      'formacao_de_time',
       'feature',
       'bug',
       'chore',
@@ -95,7 +96,7 @@ describe('api/flows/feature.json', () => {
 
   it('a programa orchestrates a projeto and an execution demand (spec hierarquia-de-demandas, P3)', () => {
     const programa = flowJson(ctx, index.byId.get('programa')!);
-    expect(programa).toMatchObject({ nivel: 'programa', filhas: ['projeto', 'apresentacao'], pais: [] });
+    expect(programa).toMatchObject({ nivel: 'programa', filhas: ['formacao_de_time', 'projeto', 'apresentacao'], pais: [] });
     expect(flowJson(ctx, index.byId.get('apresentacao')!).pais).toEqual(['programa']);
   });
 
@@ -111,6 +112,13 @@ describe('api/flows/feature.json', () => {
     const g1 = sus.nos.find((n) => n.id === 'sus_rev_g1')!;
     expect(g1.raci).toMatchObject({ A: ['stakeholder'] });
     expect(g1.porContexto?.[0]).toMatchObject({ raci: { A: [] } });
+  });
+
+  it('formacao_de_time can be part of a projeto or a programa; with agents under review, the tech lead decides the composition', () => {
+    const ftm = flowJson(ctx, index.byId.get('formacao_de_time')!);
+    expect(ftm).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto', 'programa'] });
+    const g1 = ftm.nos.find((n) => n.id === 'ftm_com_g1')!;
+    expect(g1.porContexto?.[0]).toMatchObject({ decide: 'tech_lead', raci: { A: ['gerente_de_engenharia'] } });
   });
 
   it('lists inputs and outputs as references and traces producers and consumers', () => {
