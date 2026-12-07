@@ -11,7 +11,7 @@ Sem os selos (D18), a tela inicial do catálogo, sem busca nem filtro, passou a 
 ## Diagnóstico (2026-12-07, lido no código e no `catalog.json` publicado)
 
 - A ilha do catálogo decide a tela em `desenhar` de `site/src/catalog/client/island.ts`: sem busca nem filtro (`inicio`), chama `filtrarEssenciais`, que na fase 1 devolve a lista inteira (regra neutra provisória).
-- A barra lateral (`site/src/catalog/client/categorias.ts`) já agrupa as categorias por `grupo`, com a contagem de itens de cada uma. A tela nova reaproveita essa mesma fonte.
+- O painel de categorias (`site/src/catalog/client/categorias.ts`) já agrupa as categorias por `grupo`. Desde o PR #167 ele não é mais uma barra lateral: abre por um botão flutuante, por cima do texto, com busca, e não mostra quantidades. A tela nova reaproveita essa mesma fonte.
 - Dados: 178 categorias em 16 grupos, todas as categorias com descrição. `grupo` é só um texto nas categorias: o grupo não tem nota, descrição nem ordem própria. Tamanhos: de 26 (Desenvolvimento e entrega) a 3 (Dispositivos inteligentes).
 - Nenhuma das 178 categorias tem `atalhos`, então o bloco de atalhos do cabeçalho da categoria não aparece hoje (dado ausente, não defeito).
 - O evento `catalog:estado` só é lido por um teste (`tests/catalog-app/island.test.ts`); nenhum código do site o consome.
@@ -21,22 +21,22 @@ Sem os selos (D18), a tela inicial do catálogo, sem busca nem filtro, passou a 
 
 ### 1. Entrada por grupos
 - WHEN o estado não tem busca nem Filtro, THE ilha SHALL mostrar um cartão por grupo, no lugar da lista de itens.
-- THE cartão SHALL trazer o nome do grupo, a quantidade de categorias e as categorias do grupo como botões (ou links) que selecionam a categoria, como o clique na barra lateral.
-- THE ordem dos grupos e das categorias SHALL ser a mesma da barra lateral, sem ordenação por popularidade nem por selo.
+- THE cartão SHALL trazer o nome do grupo e as categorias do grupo como botões (ou links) que selecionam a categoria, como o clique no painel de categorias.
+- THE ordem dos grupos e das categorias SHALL ser a mesma do painel de categorias, sem ordenação por popularidade nem por selo.
 - THE tela SHALL NOT mostrar ferramentas, benchmarks nem itens soltos na entrada.
+- THE cartão SHALL NOT mostrar quantidades (de categorias nem de itens).
 - WHEN a pessoa buscar, aplicar Filtro ou selecionar categoria, THE ilha SHALL mostrar o resultado como hoje (lista, e a visão da categoria quando houver uma só).
 - WHEN a pessoa limpar a busca e os Filtros, THE ilha SHALL voltar à entrada por grupos.
 
 ### 2. Sem descrição de grupo nesta spec
 - THE cartão SHALL NOT mostrar descrição do grupo. O grupo não tem dado próprio e criar um muda o modelo de dados; essa decisão volta ao dono (D19) e fica para outra spec.
-- THE cartão MAY mostrar, no lugar, o nome da primeira categoria e a contagem de itens, conforme o design.
 
 ### 3. Lista dentro da categoria (continuação da fase 1)
 - THE visão da categoria SHALL seguir o que a fase 1 entregou: cabeçalho, linha de contagem e a lista de ferramentas aberta quando houver até 20.
 - THE spec SHALL decidir no design a ordenação da lista por tipo (ferramentas antes de benchmarks) para busca e filtros, porque hoje a busca também devolve ordem alfabética sem agrupar por tipo.
 
-### 4. Barra lateral
-- THE barra lateral SHALL continuar disponível. O design SHALL decidir se ela fica recolhida na entrada por grupos para não duplicar a mesma informação.
+### 4. Painel de categorias
+- THE botão e o painel flutuante de categorias SHALL continuar disponíveis na entrada, como entregues no PR #167. O painel começa fechado, então não duplica os cartões.
 
 ### 5. Acessibilidade e responsividade
 - THE cartões SHALL ser alcançáveis por teclado, na ordem do documento, com foco visível e nome acessível que inclua o grupo.
@@ -60,19 +60,16 @@ Sem os selos (D18), a tela inicial do catálogo, sem busca nem filtro, passou a 
 
 Mudam comportamento visível, então voltam ao dono uma a uma (D19).
 
-### 1. A barra lateral na entrada por grupos
-- A. Recolhida na entrada, aberta na categoria. Evita duplicar. Contra: some um atalho conhecido.
-- B. Sempre visível como hoje. Contra: a mesma lista de grupos aparece duas vezes.
-- Recomendação: A.
-
-### 2. Ordenação por tipo na busca e nos filtros
+### 1. Ordenação por tipo na busca e nos filtros
 - A. Ferramentas antes dos outros tipos, depois ordem alfabética. Resolve benchmarks na frente. Contra: define "principal" por tipo, sem selo.
 - B. Manter alfabética.
 - Recomendação: A, com um aviso curto de que o resultado é completo e não é recomendação.
 
-### 3. Descrição do grupo
+### 2. Descrição do grupo
 - A. Sem descrição nesta spec. B. Campo novo no esquema (nota ou lista de grupos), em outra spec.
 - Recomendação: A agora e abrir B se o dono quiser texto por grupo.
+
+A antiga decisão sobre a barra lateral na entrada saiu em 2026-12-07: o PR #167 trocou a coluna fixa pelo painel flutuante, e a duplicação deixou de existir.
 
 ## Fora do escopo
 
