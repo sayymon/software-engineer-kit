@@ -66,6 +66,13 @@ variaveis:
     valores: [produto_proprio, cliente_contratante]
     contexto: true
     status: rascunho
+  - id: tipo_de_unidade
+    nome: "Tipo de unidade"
+    descricao: "Tipo da estrutura organizacional criada, pelo grau de autonomia: departamento, área, business unit (responde por receita e custo) ou tribo (agrupa times por missão)"
+    exemplo: "area (a área de Pagamentos responde por conversão e custo, sem receita própria)"
+    tipo: enum
+    valores: [departamento, area, business_unit, tribo]
+    status: rascunho
   - id: corrigido_em_producao
     nome: "Corrigido em produção"
     descricao: "A correção foi verificada em produção"

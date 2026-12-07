@@ -42,9 +42,9 @@ describe('Property 3: ordem relativa estável dentro da Raia', () => {
     );
   });
 
-  it('holds for the 19 real demands', () => {
+  it('holds for the 20 real demands', () => {
     const ids = demandasComRaias(guiaReal);
-    expect(ids.length).toBe(19);
+    expect(ids.length).toBe(20);
     for (const id of ids) verificar(guiaReal, id);
   });
 });

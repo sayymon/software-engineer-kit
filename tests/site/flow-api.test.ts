@@ -96,7 +96,7 @@ describe('api/flows/feature.json', () => {
 
   it('a programa orchestrates a projeto and an execution demand (spec hierarquia-de-demandas, P3)', () => {
     const programa = flowJson(ctx, index.byId.get('programa')!);
-    expect(programa).toMatchObject({ nivel: 'programa', filhas: ['formacao_de_time', 'projeto', 'apresentacao'], pais: [] });
+    expect(programa).toMatchObject({ nivel: 'programa', filhas: ['formacao_de_time', 'criacao_de_unidade', 'projeto', 'apresentacao'], pais: [] });
     expect(flowJson(ctx, index.byId.get('apresentacao')!).pais).toEqual(['programa']);
   });
 
@@ -119,6 +119,13 @@ describe('api/flows/feature.json', () => {
     expect(ftm).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['projeto', 'programa'] });
     const g1 = ftm.nos.find((n) => n.id === 'ftm_com_g1')!;
     expect(g1.porContexto?.[0]).toMatchObject({ decide: 'tech_lead', raci: { A: ['gerente_de_engenharia'] } });
+  });
+
+  it('criacao_de_unidade is part of a programa, triggers formacao_de_time and its mandate gate is the sponsor alone', () => {
+    const cun = flowJson(ctx, index.byId.get('criacao_de_unidade')!);
+    expect(cun).toMatchObject({ nivel: 'execucao', filhas: [], pais: ['programa'] });
+    const g1 = cun.nos.find((n) => n.id === 'cun_rev_g1')!;
+    expect(g1.raci).toMatchObject({ R: ['stakeholder', 'gerente_de_engenharia'], A: [] });
   });
 
   it('lists inputs and outputs as references and traces producers and consumers', () => {
