@@ -12,14 +12,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
 - **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
 
-### DT-05 · Teste instável: "clicar em um termo abre a página dele"
-- **Prioridade:** média
-- **Observado em:** 2026-11-29
-- **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
-- **Também:** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
-- **Também:** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
-- **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
-
 ### DT-06 · Medição de desempenho regrava um arquivo versionado
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29
@@ -64,7 +56,10 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
 - **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
 - **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
-- **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
+- **Também (vindo da DT-05):** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
+- **Também (vindo da DT-05):** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
+- **Pago em parte (2026-12-07):** o teste da home saiu daqui com a DT-05.
+- **Proposta:** usar nos testes que sobram o mesmo padrão da DT-05: escolher o ponto e clicar com o mouse, registrar no próprio clique o que foi clicado e repetir a tentativa inteira com `toPass`.
 
 ### DT-13 · Destaques das ferramentas sem critério definido
 - **Prioridade:** média
@@ -131,6 +126,14 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Proposta:** na página com `fallback`, marcar o bloco de texto com `lang="pt-BR"`, apontar o `canonical` para a versão pt-BR e tirar a página do `hreflang`. Um teste do build confere a regra numa página traduzida e numa sem tradução.
 
 ## Pagas
+
+### DT-05 · Teste instável: "clicar em um termo abre a página dele"
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
+- **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
+- **Causa (2026-12-07):** duas, ambas no teste. Os termos mudam de posição a cada quadro, e o `click()` do localizador espera o elemento parar. E um termo sorteado troca de nome e de `href` a cada 2,2 s (`site/src/common/palco/termos.ts`), então o clique abria a página de outro termo. Reproduzido com `--repeat-each=12 --workers=6`: 2 de 12 falharam, abrindo `/pt-BR/fundamentals/algorithms/n_rainhas/` quando o esperado era `/pt-BR/fundamentals/techniques/tec_retrospectiva/`.
+- **Paga em:** 2026-12-07, branch `fix/teste-termo-instavel`: o teste passa o mouse sobre o termo (o que segura a renovação, como para uma pessoa) e clica no ponto com `page.mouse`. O `href` é gravado no próprio clique, num ouvinte de captura que escreve no `sessionStorage`, e a tentativa inteira se repete com `toPass` se a navegação não começar em 5 s. Resultado: 60 de 60 repetições passaram sob a mesma carga.
 
 ### DT-10 · Código da home antiga sem uso
 - **Prioridade:** baixa

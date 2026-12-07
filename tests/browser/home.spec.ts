@@ -170,20 +170,46 @@ test('os termos nunca passam atrás do texto nem da busca, e nas outras cenas ap
 test('clicar em um termo abre a página dele', async ({ page }) => {
   await abrir(page);
   await expect.poll(() => page.locator('#termos .termo').count(), { timeout: 20_000 }).toBeGreaterThan(10);
-  // Pick a term that is actually on top at its center (some sit behind the scene text).
-  const href = await page.evaluate(() => {
-    for (const el of document.querySelectorAll<HTMLAnchorElement>('#termos .termo')) {
-      const r = el.getBoundingClientRect();
-      const x = r.left + r.width / 2;
-      const y = r.top + r.height / 2;
-      if (x < 5 || y < 5 || x > innerWidth - 5 || y > innerHeight - 5) continue;
-      if (document.elementFromPoint(x, y) === el) return el.getAttribute('href');
-    }
-    return null;
-  });
-  expect(href).toBeTruthy();
-  await page.locator(`#termos .termo[href="${href}"]`).click();
-  await expect.poll(() => new URL(page.url()).pathname).toBe(href);
+  // The terms move every frame and one of them is renamed every 2.2 s, so a locator click (which waits for a stable
+  // element) can land on a term renamed in between. Click a point like a person does, and record the href of the term
+  // under the pointer at the moment of the click: sessionStorage survives the same-origin navigation.
+  await page.evaluate(() =>
+    document.addEventListener(
+      'click',
+      (e) => {
+        const termo = (e.target as Element | null)?.closest<HTMLAnchorElement>('#termos .termo');
+        sessionStorage.setItem('termo-clicado', termo?.getAttribute('href') ?? '');
+      },
+      { capture: true },
+    ),
+  );
+  // Pick a term that is actually on top at its center (some sit behind the scene text) and is not being renamed, then
+  // hover and click it; hovering holds the renewal of that term (termos.ts skips a hovered term), as it does for a person.
+  // Under load the term can drift off the point before the click, so the whole step is retried, like a second click.
+  const inicio = new URL(page.url()).pathname;
+  await expect(async () => {
+    // A previous attempt that already navigated is not repeated.
+    if (new URL(page.url()).pathname !== inicio) return;
+    const alvo = await page.evaluate(() => {
+      for (const el of document.querySelectorAll<HTMLAnchorElement>('#termos .termo')) {
+        if (el.classList.contains('trocando')) continue;
+        const r = el.getBoundingClientRect();
+        const x = r.left + r.width / 2;
+        const y = r.top + r.height / 2;
+        if (x < 5 || y < 5 || x > innerWidth - 5 || y > innerHeight - 5) continue;
+        if (document.elementFromPoint(x, y) === el) return { x, y };
+      }
+      return null;
+    });
+    expect(alvo).toBeTruthy();
+    await page.mouse.move(alvo!.x, alvo!.y);
+    await page.mouse.click(alvo!.x, alvo!.y);
+    await page.waitForURL((u) => u.pathname !== inicio, { timeout: 5_000, waitUntil: 'commit' });
+  }).toPass({ timeout: 40_000 });
+  await page.waitForLoadState('domcontentloaded');
+  const href = await page.evaluate(() => sessionStorage.getItem('termo-clicado'));
+  expect(href).toMatch(/^\/.+/);
+  expect(new URL(page.url()).pathname).toBe(href);
 });
 
 test('a cena ativa fica legível logo depois de pular pelo indicador, sem rolar mais', async ({ page }) => {
