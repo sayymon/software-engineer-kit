@@ -17,7 +17,7 @@ test('Fluxos com a cena da home: menu do palco, ícone no foco do chip e termos 
   await page.goto('/pt-BR/flows/');
   await expect(page.locator('body')).toHaveClass(/palco-escuro palco-fluxos/);
   await expect(page.locator('.site-header.palco-topo')).toBeVisible();
-  await expect(page.locator('.site-nav li[data-satelite="flows"]')).toBeHidden();
+  await expect(page.locator('.site-nav li[data-satelite="flows"] a')).toHaveAttribute('aria-current', 'page'); // D07: shown and marked
   await expect(page.locator('#palco-fluxos')).toHaveCount(1, { timeout: 10_000 });
   const chip = page.locator('[data-demanda="bug"]');
   await chip.hover();
