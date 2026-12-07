@@ -4,14 +4,13 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (4)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
 | [categorias-de-gestao-e-pessoas](categorias-de-gestao-e-pessoas/) | desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída. |
 | [novas-demandas](novas-demandas/) | desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde). |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
-| [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
 ## Rascunho (18)
 
@@ -43,7 +42,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
 | [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 
-## Concluída (25)
+## Concluída (26)
 
 | Spec | Detalhe |
 |---|---|
@@ -68,6 +67,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [porte-guia-typescript](porte-guia-typescript/) | em 2026-11-25 (PR #8). |
 | [precos-refinados](precos-refinados/) | em 2026-12-02 (PRs #50 a #65). Segue na spec precos-automatizados. |
 | [rbac](rbac/) | em 2026-11-28 (PR #12, v2.0.0). |
+| [revisao-editorial-agnostica](revisao-editorial-agnostica/) | em 2026-12-07 (tarefas 0 a 11; entre os PRs, #28, #30 a #34, #36 e #38). A exibição dos destaques (requisito 3.6) saiu da tela pela decisão D18 (PR #167), com os dados mantidos; a volta é assunto da spec `recomendacao-e-selos`. A definição dos critérios segue fora do escopo (DT-13). |
 | [security-context-catalog](security-context-catalog/) | em 2026-11-28 (PR #12, v2.0.0). Testes estruturais e revisão humana movidos para a dívida DT-18. |
 | [seguranca-ofensiva-e-confiavel](seguranca-ofensiva-e-confiavel/) | em 2026-11-30 (PR #19). |
 | [telas-largas](telas-largas/) | em 2026-12-01 (PR #25, v2.2.0). Aprovada em 2026-11-30 com tipografia fluida, som gerado + rádio e as três melhorias visuais. |
