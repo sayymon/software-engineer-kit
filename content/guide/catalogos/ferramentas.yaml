@@ -363,3 +363,12 @@ categorias_ferramenta:
     dependencia_fornecedor: baixo
     status: rascunho
     publico: false
+  - id: cf_gestao_de_privacidade
+    nome: Gestão de privacidade
+    categoria_catalogo: gestao_privacidade
+    descricao: "Mantém o inventário de dados pessoais, o consentimento, os pedidos de titulares, as avaliações de impacto e o registro e a notificação de incidente de dados. Difere da segurança de código, que procura falhas: aqui o foco é o que a lei pede sobre o dado pessoal."
+    custo: medio
+    beneficio: alto
+    dependencia_fornecedor: medio
+    status: rascunho
+    publico: false

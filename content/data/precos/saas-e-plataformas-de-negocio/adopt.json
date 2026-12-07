@@ -1,0 +1,23 @@
+{
+  "produto": "adopt",
+  "planos": [
+    {
+      "nome": "Business",
+      "cobranca": "assinatura",
+      "valorUSD": 12,
+      "unidade": "mes",
+      "observacao": "U$ 144 por ano; até 3 banners e 50 mil visitantes únicos por mês; a página mostra \"U$\"",
+      "fonte": "https://goadopt.io/en/plans/",
+      "data": "2026-12-07"
+    },
+    {
+      "nome": "Pro",
+      "cobranca": "assinatura",
+      "valorUSD": 29,
+      "unidade": "mes",
+      "observacao": "U$ 348 por ano; até 10 banners e 500 mil visitantes únicos por mês, registro de auditoria e página de pedidos de titulares; a página mostra \"U$\"",
+      "fonte": "https://goadopt.io/en/plans/",
+      "data": "2026-12-07"
+    }
+  ]
+}
