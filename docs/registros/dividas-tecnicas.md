@@ -72,6 +72,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** as faixas das categorias (`custoBeneficio`, `qualidadeMaxima`, `essenciais`) dizem quais ferramentas foram escolhidas, mas não por qual critério.
 - **Efeito:** os destaques migrados para as ferramentas ficam com o critério "não verificado", e a pessoa leitora não sabe por que a ferramenta foi destacada.
 - **Proposta:** spec própria para definir os critérios por destaque e por categoria, e então revisar os destaques pendentes.
+- **Atualização 2026-12-07 (fase 1 de `recomendacao-e-selos`):** o efeito visível foi encerrado. Os selos saíram da tela (interruptor `selosVisiveis` em `lib/catalog/selos.ts`, sempre falso) e o dado segue nas notas, na tabela, nas stacks e na API. Continua pendente o dado: critério e evidência dos destaques.
 - **Atualização 2026-12-05 (D44):** a spec `recomendacao-e-selos` cuida disso. Depois de a tela inicial do catálogo religar (meta inicial de 33%, D43), fazer uma rodada para classificar mais destaques e dobrar a meta para pelo menos 66%. A revisão dos selos das ferramentas pode ser disparada pelos mecanismos de frescor e de preços (DT-21), ou ter um mecanismo próprio que rode uma vez por semana, de forma contínua. A escolha entre os dois fica para a spec.
 
 ### DT-14 · Esquemas JSON gerados estão desatualizados

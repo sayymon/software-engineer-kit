@@ -180,6 +180,15 @@ describe('api/flows/feature.json', () => {
     expect(exe.categorias?.every((c) => c.nome && c.url !== null)).toBe(true);
   });
 
+  it('links each tool category to the catalog without listing tools while the seals are off (D18, D45)', () => {
+    const comCatalogo = json.nos.flatMap((n) => n.categorias ?? []).filter((c) => c.catalogo);
+    expect(comCatalogo.length).toBeGreaterThan(0);
+    for (const c of comCatalogo) {
+      expect(c.catalogo?.url, c.id).toBeTruthy();
+      expect(c.ferramentas, c.id).toEqual([]);
+    }
+  });
+
   it('carries the playbooks and key questions of the common lanes the demand calls, apart from its own', () => {
     expect(json.comuns.decisoes).toContainEqual({ id: 'com_set_t1', playbook: 'pb_com_set_t1' });
     expect(json.comuns.playbooks.map((p) => p.id)).toContain('pb_com_set_t1');

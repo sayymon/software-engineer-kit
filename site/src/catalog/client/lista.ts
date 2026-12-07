@@ -2,6 +2,7 @@
 // Results of the Catalogo island: the list drawn in windows (an IntersectionObserver extends it as the reader scrolls),
 // the "nenhum item" state with its undo button and, in the category view, the folds for the other tools, the guides,
 // the other content and the use cases of the listed items.
+import { selosVisiveis } from '@lib/catalog/selos';
 import type { ItemDoCatalogo } from '../render/catalog-api';
 import type { BaseDaIlha } from './base';
 import type { EngineDoCatalogo } from './contexto';
@@ -29,6 +30,8 @@ export interface ListaDaIlha {
 
 /** Items marked as essential in some category. Without any declared essential, returns the whole list. */
 export function filtrarEssenciais(engine: EngineDoCatalogo, ids: readonly string[]): string[] {
+  // Seals are off the screen (spec recomendacao-e-selos, D18): the neutral rule is the whole list.
+  if (!selosVisiveis('essencial')) return [...ids];
   const essenciais = new Set<string>();
   for (const item of engine.itens.values()) {
     if (item.tipo === 'categoria' && item.faixas) {
@@ -133,7 +136,9 @@ export function criarLista(base: BaseDaIlha, detalheCategoria: HTMLElement, acoe
   function organizar(categoria: ItemDoCatalogo | undefined, todos: readonly string[]): void {
     // What already appears in a tier is not repeated under "Demais".
     const nasFaixas = new Set(
-      categoria?.faixas ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id) : [],
+      selosVisiveis() && categoria?.faixas
+        ? [...categoria.faixas.maisBarata, ...categoria.faixas.custoBeneficio, ...categoria.faixas.qualidadeMaxima].map((o) => o.id)
+        : [],
     );
     const ids = todos.filter((id) => !nasFaixas.has(id) && id !== categoria?.id);
     const tipoDe = (id: string): string => engine.itens.get(id)?.tipo ?? '';

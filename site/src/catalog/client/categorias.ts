@@ -2,6 +2,7 @@
 // Categories of the Catalogo island: the collapsible sidebar grouped by category group, and the detail of the selected
 // category with its price tiers (cheapest, best value, top quality) as recommendation cards. Picking a category and
 // a quick filter chip go back to the island (island.ts), which owns the state.
+import { selosVisiveis } from '@lib/catalog/selos';
 import type { ItemDoCatalogo } from '../render/catalog-api';
 import type { BaseDaIlha, OpcaoDaFaixa } from './base';
 import { el } from './dom';
@@ -111,7 +112,7 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     card.dataset.catalogOpen = opcao.id;
     const linhaTopo = el(doc, 'span', 'catalog-recommendation-card__top');
     linhaTopo.append(el(doc, 'strong', 'catalog-recommendation-card__name', opcao.nome));
-    if (essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
+    if (selosVisiveis('essencial') && essenciais.has(opcao.id)) linhaTopo.append(el(doc, 'span', 'catalog-essential', `★ ${t('catalog.essential')}`));
     const preco = precoDe(opcao.preco, opcao.facetas.modeloContratacao ?? []);
     if (preco) linhaTopo.append(el(doc, 'span', 'catalog-price', preco));
     card.append(linhaTopo);
@@ -142,6 +143,8 @@ export function criarCategorias(base: BaseDaIlha, raiz: HTMLElement, inicial: Es
     atalhosDo(cabecalho, valida.atalhos);
     detalhe.append(cabecalho);
 
+    // Seals are off the screen (spec recomendacao-e-selos, D18): the category shows its head and the full list below.
+    if (!selosVisiveis()) return valida;
     const faixas = valida.faixas;
     const lanes = el(doc, 'div', 'catalog-tiers');
     lanes.dataset.catalogTiers = '';

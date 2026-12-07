@@ -392,8 +392,8 @@ describe('histórico', () => {
 const linguagensSummary = (raiz: HTMLElement, campo: string): string =>
   raiz.querySelector<HTMLDetailsElement>(`details[data-campo="${campo}"] summary`)!.textContent ?? '';
 
-describe('tela inicial com essenciais', () => {
-  it('sem busca nem Filtro mostra só os essenciais; ao buscar mostra todo o resultado', async () => {
+describe('tela inicial sem selos (spec recomendacao-e-selos, D18)', () => {
+  it('sem busca nem Filtro mostra o resultado inteiro, mesmo com essenciais no dado; ao buscar filtra', async () => {
     const comCategoria: CatalogoApi = {
       ...catalogo,
       items: [
@@ -404,7 +404,10 @@ describe('tela inicial com essenciais', () => {
     const raiz = document.querySelector<HTMLElement>('[data-island="catalog"]')!;
     controlador = criarControlador({ ...deps, carregarCatalogo: async () => comCategoria });
     await controlador.montar(raiz, { locale: 'pt-BR', base: '', textos, atrasoDaBusca: 0 });
-    expect(idsDaLista(raiz)).toEqual(['git']);
+    expect(idsDaLista(raiz)).toContain('git');
+    expect(idsDaLista(raiz)).toContain('docker');
+    expect(idsDaLista(raiz).length).toBeGreaterThan(1);
+    expect(raiz.querySelector('.catalog-essential')).toBeNull();
     const busca = raiz.querySelector<HTMLInputElement>('[data-catalog-search]')!;
     busca.value = 'docker';
     busca.dispatchEvent(new Event('input'));
@@ -449,17 +452,20 @@ describe('visão de categoria e modal', () => {
     return raiz;
   };
 
-  it('recolhe o que não está nas faixas e lista os casos de uso', async () => {
+  it('sem selos, a categoria não desenha faixas nem cards e lista todas as ferramentas e os casos de uso', async () => {
     const raiz = await montarCategoria();
     const demais = raiz.querySelector<HTMLDetailsElement>('[data-catalog-demais]')!;
     expect(demais.hidden).toBe(false);
     expect(demais.open).toBe(false);
-    expect(idsDaLista(raiz)).not.toContain('git');
+    expect(raiz.querySelector('[data-catalog-tiers]')).toBeNull();
+    expect(raiz.querySelector('[data-catalog-tier]')).toBeNull();
+    expect(raiz.querySelector('.catalog-recommendation-card')).toBeNull();
+    expect(raiz.querySelector('.catalog-essential')).toBeNull();
+    expect(idsDaLista(raiz)).toContain('git');
     expect(raiz.querySelector('[data-catalog-usos] li')?.textContent).toContain('Versionar');
-    expect(raiz.querySelector('.catalog-recommendation-card__text')?.textContent).toBe('Resumo de Git');
   });
 
-  it('separa os guias das ferramentas e não repete o que está nas faixas', async () => {
+  it('separa os guias das ferramentas e não tira da lista o que está nas faixas do dado', async () => {
     const guia = { ...item('guia_x', 'guia-pratico', 'Guia X', 'x', { categorias: ['cat'] }) };
     comCategoria.items.push(guia);
     const raiz = await montarCategoria();
@@ -467,12 +473,12 @@ describe('visão de categoria e modal', () => {
     const ids = (sel: string) => [...raiz.querySelectorAll<HTMLElement>(`${sel} li[data-item-id]`)].map((l) => l.dataset.itemId);
     expect(ids('[data-catalog-guias]')).toEqual(['guia_x']);
     expect(ids('[data-catalog-demais]')).not.toContain('guia_x');
-    expect(ids('[data-catalog-demais]')).not.toContain('git');
+    expect(ids('[data-catalog-demais]')).toContain('git');
   });
 
-  it('o clique no card abre o modal com o link da página, sem navegar', async () => {
+  it('o clique no item da lista abre o modal com o link da página, sem navegar', async () => {
     const raiz = await montarCategoria();
-    raiz.querySelector<HTMLButtonElement>('.catalog-recommendation-card')!.click();
+    raiz.querySelector<HTMLElement>('[data-catalog-demais] [data-catalog-open="git"]')!.click();
     const modal = raiz.querySelector('[data-catalog-modal]')!;
     expect(modal.querySelector('h2')?.textContent).toBe('Git');
     expect(modal.querySelector('.catalog-modal__abrir')?.getAttribute('href')).toBe('/pt-BR/x/git/');
