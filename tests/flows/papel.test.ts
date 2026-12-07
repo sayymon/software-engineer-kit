@@ -112,3 +112,14 @@ describe('selection and marks (Requirement 14)', () => {
     ]);
   });
 });
+
+describe('Meus passos', () => {
+  it('skips lane calls and adds the decision the role owns', () => {
+    const comDecisao = {
+      raias: [{ id: 'orq', ordem: 0, orquestradora: true }],
+      nos: [g('c1', 'orq', 0, { tipo: 'chamada', raiaChamada: 'orq' }), g('q1', 'orq', 1, { tipo: 'bifurcacao' })],
+    } as never;
+    const dados = { nos: [no('c1', 'orq', raci({ R: ['dev'] })), no('q1', 'orq', raci({ C: ['dev'] }))], decisoes: [{ id: 'q1', papel: 'dev' }] } as never;
+    expect(passosDosPapeis(dados, comDecisao, new Set(['dev'])).map((p) => [p.id, p.decide])).toEqual([['q1', 'dev']]);
+  });
+});

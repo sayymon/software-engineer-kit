@@ -1,6 +1,6 @@
 # Requirements: monetização e divulgação
 
-Estado: pausada em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono).
+Estado: rascunho, planejada para entrar entre as últimas specs, depois de fechadas as demais (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono).
 
 ## Objetivo
 

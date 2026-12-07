@@ -887,6 +887,12 @@
           "tipoArtefato": {
             "type": "string"
           },
+          "rotuloTipoArtefato": {
+            "type": "string"
+          },
+          "rotuloSubtipo": {
+            "type": "string"
+          },
           "subtipo": {
             "type": "string"
           },

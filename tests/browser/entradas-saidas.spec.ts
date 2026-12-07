@@ -92,13 +92,13 @@ test('[8.2/8.7] artefato: tipo, subtipo, descrição e exemplo da página canôn
   await abrirPagina(page, `${URL_BASE}#view=geral&exp=feat_ent`);
   await clicarNo(page, 'feat_ent_t2');
   const linha = secao(page, 'entradas').locator('[data-tipo-dado="artefato"]', { hasText: 'Registro da necessidade' });
-  await expect(linha).toContainText('documento · especificacao'); // 8.7 on the row: tipo and subtipo
+  await expect(linha).toContainText('Documento · Especificação'); // 8.7 on the row: tipo and subtipo, by their labels (D23)
   await empilhar(page, linha.locator('button[data-flow-item="artefato"]'));
   await expect(titulo(page)).toHaveText('Registro da necessidade');
   const meta = dialogo(page).locator('.flow-modal__meta');
   await expect(meta).toContainText('artefato');
-  await expect(meta).toContainText('documento'); // tipo
-  await expect(meta).toContainText('especificacao'); // subtipo
+  await expect(meta).toContainText('Documento'); // tipo
+  await expect(meta).toContainText('Especificação'); // subtipo
   await expect(dialogo(page).locator('.flow-modal__fatos[data-fatos="ok"]')).toBeVisible();
   await expect(dialogo(page).locator('.flow-modal__descricao')).not.toBeEmpty();
   await expect(secao(page, 'exemplo').locator('p')).not.toBeEmpty();

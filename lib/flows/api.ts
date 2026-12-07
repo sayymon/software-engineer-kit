@@ -95,6 +95,10 @@ export const DadoApiSchema = z.object({
   nome: z.string(),
   url: z.string().nullable(),
   tipoArtefato: z.string().optional(),
+  /** Label of `tipoArtefato` in the page language (spec correcoes-da-avaliacao, D23). */
+  rotuloTipoArtefato: z.string().optional(),
+  /** Label of `subtipo` in the page language. */
+  rotuloSubtipo: z.string().optional(),
   subtipo: z.string().optional(),
   produzidoPor: z.array(z.string()),
   consumidoPor: z.array(z.string()),

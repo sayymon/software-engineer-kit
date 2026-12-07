@@ -158,6 +158,9 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 ### 13. Comece por aqui
 - THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
 
+### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
+- THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
+
 ### 15. Cor por papel, visão em texto e RACI na decisão (pedidos do dono em 2026-12-07)
 - WHEN há mais de um papel selecionado, THE nó SHALL ter um selo por papel que participa, com a cor do papel e a letra, sem sigla, até três e depois `+n`. O nome fica na legenda, na dica e no texto para leitor de tela.
 - THE perspectiva em texto SHALL receber as mesmas marcas e ser legível sobre o fundo da página.
