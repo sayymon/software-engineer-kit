@@ -4,7 +4,7 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (4)
+## Ativa (3)
 
 | Spec | Detalhe |
 |---|---|
@@ -36,7 +36,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
-## Concluída (28)
+## Concluída (29)
 
 | Spec | Detalhe |
 |---|---|
