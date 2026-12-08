@@ -21,6 +21,7 @@
     "relatorio:fluxos": "tsx tools/relatorio-fluxos/index.ts",
     "relatorio:precos": "tsx tools/relatorio-precos/index.ts",
     "relatorio:i18n": "tsx tools/relatorio-i18n/index.ts",
+    "mcp:conteudo": "tsx tools/mcp/index.ts",
     "specs": "tsx tools/specs/indice.ts",
     "ids:lock": "tsx tools/ids/lock.ts",
     "precos:organizar": "tsx tools/precos/organizar.ts",
