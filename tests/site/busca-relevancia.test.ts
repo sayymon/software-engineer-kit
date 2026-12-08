@@ -29,4 +29,14 @@ describe('ordenarPorRelevancia', () => {
     expect(r.inteiros).toEqual(['Quality gate', 'Gate de release']);
     expect(r.prefixos).toEqual(['API gateway', 'Gateways']);
   });
+  it('a página cujo título é a própria consulta vem primeiro entre as de palavra inteira', () => {
+    const itens = ['Kubernetes MCP Server', 'Certified Kubernetes Administrator', 'Kubernetes'];
+    const r = ordenarPorRelevancia(
+      'kubernetes',
+      itens,
+      (i) => i,
+      (i) => i,
+    );
+    expect(r.inteiros).toEqual(['Kubernetes', 'Kubernetes MCP Server', 'Certified Kubernetes Administrator']);
+  });
 });
