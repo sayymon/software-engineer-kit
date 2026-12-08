@@ -130,11 +130,35 @@ test('Expandir subtarefas fica ao lado de Tela expandida e flutua com o zoom na 
   }
 });
 
-test('os cartões de Referenciado por seguem o padrão escuro legível', async ({ page }) => {
+test('Referenciado por abre uma tabela com filtro por tipo, busca e "Ver mais"', async ({ page }) => {
   await abrir(page, '/pt-BR/flows/feature/');
-  const cartao = page.locator('section.inbound .cards li').first();
-  await expect(cartao.locator('a')).toHaveCSS('color', 'rgb(255, 255, 255)');
-  expect(await cartao.evaluate((e) => getComputedStyle(e).backgroundImage)).toContain('gradient');
+  const caixa = page.locator('section.inbound [data-referencias]');
+  await expect(caixa.locator('table')).toBeHidden();
+  await caixa.locator('summary').click();
+  await expect(caixa.locator('thead th')).toHaveText(['Nome', 'Tipo', 'Descrição']);
+  const visiveis = caixa.locator('tbody tr:visible');
+  await expect(visiveis).toHaveCount(20);
+  await caixa.getByRole('button', { name: 'Ver mais' }).click();
+  await expect(visiveis).toHaveCount(40);
+  expect(await visiveis.locator('td:nth-child(3)').evaluateAll((c) => c.filter((e) => !e.textContent?.trim()).length)).toBe(0);
+  const destino = await visiveis.first().locator('a').getAttribute('href');
+  await visiveis.first().locator('td').nth(1).click();
+  await expect(page).toHaveURL(new RegExp(`${destino}$`));
+  await page.goBack();
+  await caixa.evaluate((e) => ((e as HTMLDetailsElement).open = true));
+  const tipo = await caixa.locator('option').nth(1).getAttribute('value');
+  await caixa.getByLabel('Tipo').selectOption(tipo!);
+  expect(await visiveis.evaluateAll((l) => new Set(l.map((e) => (e as HTMLElement).dataset.tipo)).size)).toBe(1);
+  await caixa.getByLabel('Buscar por nome').fill('zzzz-nada');
+  await expect(visiveis).toHaveCount(0);
+  await expect(caixa.getByRole('status')).toHaveText('Mostrando 0 de 0');
+});
+
+test('"Nesta página" termina em Referenciado por', async ({ page }) => {
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  const ultimo = page.locator('nav.nota-indice a').last();
+  await expect(ultimo).toHaveText('Referenciado por');
+  await expect(ultimo).toHaveAttribute('href', '#referenciado-por');
 });
 
 test('sem rolagem horizontal em 360 px', async ({ page }) => {

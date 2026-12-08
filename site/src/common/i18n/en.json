@@ -542,7 +542,6 @@
   "s.diagrams.hint": "Choose the demand and the lane. Click a step to see the task map, the roles and the neighbouring steps.",
   "s.inbound": "Referenced by",
   "s.inbound.hint": "Inverse relations, computed from links and relation fields.",
-  "s.inbound.more": "Show {n} more",
   "s.investmentRule": "Investment rule per layer",
   "s.journeys": "Journeys",
   "s.textflow": "Flow as text",
@@ -1268,5 +1267,13 @@
   "papel.em_passos": "in {n} steps",
   "papel.estudar.jornadas": "Journeys",
   "papel.estudar.certificacoes": "Certifications",
-  "papel.estudar.cargos": "Job titles"
+  "papel.estudar.cargos": "Job titles",
+  "s.inbound.abrir": "Show the {n} references",
+  "s.inbound.tipo": "Type",
+  "s.inbound.todos": "All",
+  "s.inbound.busca": "Search by name",
+  "s.inbound.nome": "Name",
+  "s.inbound.descricao": "Description",
+  "s.inbound.mostrando": "Showing {n} of {total}",
+  "s.inbound.vermais": "Show more"
 }
