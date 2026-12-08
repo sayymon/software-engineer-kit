@@ -3,14 +3,11 @@
 // term matches nothing, shortens it until something matches ("xyzzyqwe" ends up matching "x"). Its score does not tell these
 // apart, so the results are classified by the words of the page: every term as a whole word comes first, then pages where
 // every term only starts a word; a page where some term matched only a shorter word is dropped.
+import { normalizarTexto } from '@lib/common/texto';
 
-/** Lower case without diacritics, so "Raciocínio" and "raciocinio" are the same word. */
-export function normalizar(texto: string): string {
-  return texto.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-}
-
+/** Words in lower case without diacritics, so "Raciocínio" and "raciocinio" are the same word. */
 export function palavras(texto: string): string[] {
-  return normalizar(texto).match(/[\p{L}\p{N}]+/gu) ?? [];
+  return normalizarTexto(texto).match(/[\p{L}\p{N}]+/gu) ?? [];
 }
 
 export type Casamento = 'inteiro' | 'prefixo' | 'nenhum';
@@ -35,14 +32,24 @@ export function casamento(consulta: string, texto: string): Casamento {
   return resultado;
 }
 
-/** Whole-word results first, then prefix-only ones; the order of the engine is kept inside each group. */
-export function ordenarPorRelevancia<T>(consulta: string, itens: readonly T[], texto: (item: T) => string): { inteiros: T[]; prefixos: T[] } {
+/**
+ * Whole-word results first, then prefix-only ones; the order of the engine is kept inside each group, except that a page
+ * whose title is the query itself comes first among the whole-word ones.
+ */
+export function ordenarPorRelevancia<T>(
+  consulta: string,
+  itens: readonly T[],
+  texto: (item: T) => string,
+  titulo: (item: T) => string = () => '',
+): { inteiros: T[]; prefixos: T[] } {
+  const alvo = palavras(consulta).join(' ');
+  const exatos: T[] = [];
   const inteiros: T[] = [];
   const prefixos: T[] = [];
   for (const item of itens) {
     const c = casamento(consulta, texto(item));
-    if (c === 'inteiro') inteiros.push(item);
+    if (c === 'inteiro') (palavras(titulo(item)).join(' ') === alvo ? exatos : inteiros).push(item);
     else if (c === 'prefixo') prefixos.push(item);
   }
-  return { inteiros, prefixos };
+  return { inteiros: [...exatos, ...inteiros], prefixos };
 }

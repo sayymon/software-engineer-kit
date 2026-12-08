@@ -39,7 +39,7 @@ describe('listings (Requirement 1)', () => {
   });
 
   it('offers the local filter, hidden until the script runs, and the count', () => {
-    expect(skills).toContain('<search class="lista-busca" data-lista-busca hidden>');
+    expect(skills).toContain('<search class="lista-busca" data-lista-busca hidden data-pagefind-ignore>');
     expect(skills).toContain(`${ctx.index.ofTipo('skill').length} itens`);
   });
 

@@ -18,10 +18,10 @@
   - [ ] 4.2 Um total no Catálogo e uma taxonomia entre barra lateral e faceta. _Requirement 4_
   - [ ] 4.3 Pertença à categoria só pelo campo `categorias`; linguagens fora da lista de ferramentas. _Requirement 4_
   - [ ] 4.4 Títulos das listas e termo de preço zero, depois da regra de `precos-revisao-dos-mecanismos`. _Requirement 4_
-- [ ] 5. Lote busca (área `common`).
-  - [ ] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_
-  - [ ] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_
-  - [ ] 5.3 Página de busca com o cabeçalho e o tema do kit. _Requirement 5_
+- [x] 5. Lote busca (área `common`).
+  - [x] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_: feito em 2026-12-08 (#204 e o PR de D12 e D13).
+  - [x] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_: classificação por palavras no lugar do limiar (decisão no `design.md`), título igual à consulta primeiro (#204 e PR de D12). Ficha de campos, caminho, etiquetas e filtro das listagens com `data-pagefind-ignore`; apelido que só repete o título sai da nota.
+  - [x] 5.3 Página de busca com o cabeçalho e o tema do kit. _Requirement 5_: a busca usa o palco de listagem e os campos do kit.
 - [ ] 6. Lote i18n (áreas `common` e `conteudo`).
   - [ ] 6.1 `tests/browser/idioma.spec.ts` registrado em `tests/areas.ts`, com os casos de D14 a D16. _Requirements 1, 6_
   - [ ] 6.2 `lang="pt-BR"` no conteúdo em fallback e nos rótulos sem overlay; relatório de rótulos sem tradução. _Requirement 6_

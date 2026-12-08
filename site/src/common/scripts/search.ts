@@ -42,7 +42,12 @@ if (form) {
       const layer = layerSel.value;
       const res = await pf.search(q, layer ? { filters: { layer } } : {});
       const lidos = await Promise.all(res.results.slice(0, LIDOS).map((r) => r.data()));
-      const { inteiros, prefixos } = ordenarPorRelevancia(q, lidos, (it) => `${it.meta.title ?? ''} ${it.content}`);
+      const { inteiros, prefixos } = ordenarPorRelevancia(
+        q,
+        lidos,
+        (it) => `${it.meta.title ?? ''} ${it.content}`,
+        (it) => it.meta.title ?? '',
+      );
       const total = inteiros.length + prefixos.length;
       const items = [...inteiros, ...prefixos].slice(0, 50);
       const msg = total === 0 ? form!.dataset.msgNone : inteiros.length === 0 ? form!.dataset.msgPrefix?.replace('{q}', q) : form!.dataset.msgCount;

@@ -23,7 +23,7 @@ const COM_RESPOSTA: Array<[string, string]> = [
   ['Grok', 'Grok'],
   ['ReAct', 'ReAct'],
   ['teste de mutação', 'Teste de mutação'],
-  ['post-mortem', 'Post-mortem blameless'],
+  ['post-mortem', 'Post-mortem'],
   ['PI Planning', 'PI Planning'],
   ['Raciocínio', 'Raciocínio'],
   ['contract testing', 'Contract testing'],
@@ -52,4 +52,26 @@ test('só prefixo vira aviso, e a palavra inteira vem antes do prefixo (D10)', a
   const gate = await buscar(page, 'gate');
   expect(gate.casamento).toBe('inteiro');
   expect(gate.titulos[0]).not.toMatch(/gateway/i);
+});
+
+test('o trecho vem do corpo, sem ficha de campos, etiquetas nem apelido que repete o título (D12)', async ({ page }) => {
+  for (const q of ['RACI', 'Kubernetes', 'ReAct']) {
+    await buscar(page, q);
+    const trechos = await page.locator('#search-results li p').allTextContents();
+    expect(trechos.length, q).toBeGreaterThan(0);
+    for (const t of trechos.slice(0, 10)) {
+      expect(t, q).not.toMatch(/(Nível|Eixo|Empresa|Emissor|Família|Setor|Área)[a-zà-ú]/);
+      expect(t, q).not.toMatch(/\b(caso-de-uso|padrao|ferramenta|certificacao)\. /);
+      expect(t, q).not.toContain('raciocinio-complexo-matematica');
+    }
+  }
+});
+
+test('a página de busca usa o cabeçalho e o tema das páginas internas (D13)', async ({ page }) => {
+  await page.goto('/pt-BR/search/');
+  await expect(page.locator('body')).toHaveClass(/palco-lista/);
+  await expect(page.locator('header.palco-topo')).toBeVisible();
+  for (const sel of ['#search-q', '#search-layer', '#search-form button']) {
+    expect(await page.locator(sel).evaluate((e) => getComputedStyle(e).borderRadius), sel).toBe('999px');
+  }
 });

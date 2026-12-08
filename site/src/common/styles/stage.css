@@ -104,6 +104,14 @@ html body:is(.palco-lista, .palco-fluxos) main h3 .count { color: var(--color-mu
 .lista-busca[hidden] { display: none; }
 html body .lista-busca input { width: min(100%, 32rem); padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
 html body .lista-busca input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+/* correcoes-da-avaliacao D13: the search page sits on the listing stage, with the same fields as the rest of the kit. */
+html body.palco-lista .search-controls :is(input, select, button) { padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+html body.palco-lista .search-controls input { flex: 1 1 18rem; }
+html body.palco-lista .search-controls select option { color: #0c1022; }
+html body.palco-lista .search-controls button { color: #fff; font-weight: 600; background: linear-gradient(135deg, #5b8def, #b078c9); cursor: pointer; }
+html body.palco-lista .search-controls :is(input, select, button):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+html body.palco-lista .search-results li { border-bottom-color: rgba(160, 180, 255, 0.2); }
+html body.palco-lista .search-results p { color: #d3daf2; }
 
 /* Jornadas Area: the listing panel, journeys and competencies as cards, certifications as Catalogo cards */
 html body.palco-jornadas main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
