@@ -103,3 +103,16 @@ test('as ferramentas do papel vêm depois das skills e filtram por categoria', a
   await secao.getByLabel('Categoria').selectOption('');
   await expect(secao.locator('[data-categoria]:visible')).toHaveCount(await grupos.count());
 });
+
+test('ferramentas, técnicas, o que estudar e ritos em cards de três colunas', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  for (const titulo of ['Ferramentas que uso', 'Técnicas que uso', 'O que estudar', 'Ritos de que participo']) {
+    await expect(page.getByRole('heading', { name: titulo })).toBeVisible();
+  }
+  const colunas = await page.locator('.papel-cards').evaluateAll((l) => l.map((e) => getComputedStyle(e).gridTemplateColumns.split(' ').length));
+  expect(colunas).toEqual([3, 3, 3, 3]);
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.reload();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
