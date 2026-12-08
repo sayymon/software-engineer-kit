@@ -400,7 +400,9 @@
     "url": "https://www.drone.io",
     "plataformas": [
       "web",
-      "self-hosted"
+      "self-hosted",
+      "linux",
+      "cli"
     ],
     "linguagens": [
       "agnostica"
@@ -412,7 +414,8 @@
       "grande"
     ],
     "segmentos": [
-      "geral"
+      "geral",
+      "devops-infra"
     ],
     "nota": "CI/CD open source baseado em containers e pipelines em YAML.",
     "casosDeUso": [
@@ -2912,7 +2915,7 @@
   },
   {
     "id": "encore",
-    "nome": "Encore.ts",
+    "nome": "Encore",
     "categorias": [
       "Frameworks de backend"
     ],
@@ -2937,7 +2940,7 @@
     "segmentos": [
       "geral"
     ],
-    "nota": "Framework backend com infraestrutura declarada no código."
+    "nota": "Framework de backend em TypeScript e Go com infraestrutura declarada no código e observabilidade embutida."
   },
   {
     "id": "flask",
@@ -7576,42 +7579,6 @@
       "geral"
     ],
     "nota": "Coleção de system prompts de ferramentas de IA para estudo."
-  },
-  {
-    "id": "openai-agents-python",
-    "nome": "OpenAI Agents SDK",
-    "categorias": [
-      "Framework de agentes"
-    ],
-    "empresa": "OpenAI",
-    "url": "https://github.com/openai/openai-agents-python",
-    "plataformas": [
-      "web",
-      "cli"
-    ],
-    "linguagens": [
-      "python"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "SDK Python leve para construir agentes com ferramentas e handoffs.",
-    "destaques": [
-      {
-        "categoria": "framework_agentes",
-        "nivel": "custo-beneficio",
-        "criterio": "não verificado"
-      }
-    ],
-    "casosDeUso": [
-      "construcao_de_agentes"
-    ]
   },
   {
     "id": "smolagents",

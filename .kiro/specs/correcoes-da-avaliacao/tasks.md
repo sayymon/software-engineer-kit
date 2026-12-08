@@ -26,12 +26,12 @@
   - [ ] 6.1 `tests/browser/idioma.spec.ts` registrado em `tests/areas.ts`, com os casos de D14 a D16. _Requirements 1, 6_
   - [ ] 6.2 `lang="pt-BR"` no conteúdo em fallback e nos rótulos sem overlay; relatório de rótulos sem tradução. _Requirement 6_
   - [ ] 6.3 Troca de idioma levando o hash. _Requirement 6_
-- [ ] 7. Lote conteúdo (área `conteudo`, com casos do check `flows` na área `flows`).
-  - [ ] 7.1 Testes vermelhos de D05, D24, D29 e D30 nos checks `flows` e `duplicates`. _Requirements 1, 7_
+- [x] 7. Lote conteúdo (área `conteudo`, com casos do check `flows` na área `flows`).
+  - [x] 7.1 Testes vermelhos de D05, D24, D29 e D30 nos checks `flows` e `duplicates`. _Requirements 1, 7_: D24 no selftest do `duplicates`, D29 e D30 em `tests/guide/correcoes-conteudo.test.ts` (2026-12-08); D05 em `tests/guide/citacoes-de-id.test.ts`.
   - [x] 7.2 Troca das 320 citações `«id»` pelo rótulo e check que as recusa. _Requirement 7_: feito em 2026-12-08. Eram 524; 494 trocadas por script (rótulo do nó de fim com o mesmo retorno, na raia chamada ou na própria raia), 6 à mão, 24 resumos que só repetiam o rótulo encurtados. O check `flows` recusa entre «» id de nó, valor de retorno e palavra com sublinhado (`citacoesDeId`, testado em `tests/guide/citacoes-de-id.test.ts`).
-  - [ ] 7.3 Ritos de programa fora dos nós de feature e de bug, nos nós da demanda `programa` (PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2`). _Requirement 7_
-  - [ ] 7.4 Dividir em duas subtarefas, conforme D9 (decidido em 2026-12-05): o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. O agente de suporte já foi consultado pela área suporte. Antes: só trocar o responsável da subtarefa. _Requirement 7_
-  - [ ] 7.5 Drone numa linha só, empresa ligada, preço único; `duplicates` comparando `url`. _Requirement 7_
+  - [x] 7.3 Ritos de programa fora dos nós de feature e de bug, nos nós da demanda `programa` (PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2`). _Requirement 7_
+  - [x] 7.4 Dividir em duas subtarefas, conforme D9 (decidido em 2026-12-05): o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. O agente de suporte já foi consultado pela área suporte. Antes: só trocar o responsável da subtarefa. _Requirement 7_
+  - [x] 7.5 Drone numa linha só, empresa ligada, preço único; `duplicates` comparando `url`. _Requirement 7_: feito em 2026-12-08. O check novo achou mais dois pares duplicados, também unidos (Encore e OpenAI Agents SDK), e dois pares de produtos distintos com a mesma página, registrados como exceção no check (Qodo e Qodo Merge; AgentCore e AgentCore Gateway).
 - [ ] 8. Lote 0 da `sessao-editorial` feito aqui (decisão de 2026-12-07) e regressão de D01 e D02 no `estilo` e no smoke. _Requirement 7_
 - [ ] 9. No fim: `defeitos.md` com PR e data em cada linha, pendências em `docs/registros/dividas-tecnicas.md`, `Estado: concluída` e `npm run specs`. _Requirement 1_
 

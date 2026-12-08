@@ -198,6 +198,17 @@ const SCENARIOS: Scenario[] = [
     expect: { duplicates: 'fail' },
   },
   {
+    name: 'two table rows with the same url (scheme, www and trailing slash aside) fail duplicates',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([
+        { id: 'drone', url: 'https://www.drone.io' },
+        { id: 'drone-ci', url: 'https://drone.io/' },
+      ]),
+    },
+    expect: { duplicates: 'fail' },
+  },
+  {
     name: 'empty repository reports not applicable instead of failing',
     files: {},
     expect: { schema: 'na', links: 'na', ids: 'na', 'ids-lock': 'na', duplicates: 'na', terms: 'ok' },

@@ -329,3 +329,29 @@ html body.palco-nota .entity-body .papel-cards .count { align-self: flex-start; 
 .papel-filtro label { font-weight: 600; }
 .papel-filtro select { min-height: 2.5rem; min-width: min(100%, 18rem); padding: 0.35rem 2.2rem 0.35rem 1rem; font: inherit; color: var(--color-text); background-color: var(--color-surface); border: 1px solid var(--color-border); border-radius: 999px; cursor: pointer; }
 .papel-filtro select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+/* "Referenciado por" as a table (owner request, 2026-12-08): folded, filtered by type and name; stacked on narrow screens. */
+.referencias > summary { min-height: 2.2rem; font-weight: 600; }
+.referencias__controles { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; margin: 0.6rem 0; }
+.referencias__controles[hidden] { display: none; }
+.referencias__controles label { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-weight: 600; }
+.referencias__controles :is(select, input), .referencias__mais { min-height: 2.5rem; padding: 0.35rem 1rem; font: inherit; font-weight: 400; color: var(--color-text); background-color: var(--color-surface); border: 1px solid var(--color-border); border-radius: 999px; }
+.referencias__mais { cursor: pointer; }
+.referencias__mais[hidden] { display: none; }
+.referencias table { width: 100%; border-collapse: collapse; }
+.referencias th, .referencias td { padding: 0.5rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+.referencias tr[hidden] { display: none; }
+@media (max-width: 40rem) {
+  .referencias thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .referencias :is(table, tbody, tr, td) { display: block; width: 100%; }
+  .referencias tr[hidden] { display: none; }
+  .referencias tr { padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
+  .referencias td { padding: 0.1rem 0; border: 0; overflow-wrap: anywhere; }
+}
+.referencias--clicavel tbody tr { cursor: pointer; transition: background-color 0.18s ease, box-shadow 0.18s ease; }
+.referencias--clicavel tbody tr:is(:hover, :focus-within) { background-color: color-mix(in srgb, var(--color-accent) 16%, transparent); box-shadow: inset 3px 0 0 var(--color-accent); }
+.referencias--clicavel td:first-child a { display: inline-block; transition: transform 0.18s ease; }
+.referencias--clicavel tbody tr:is(:hover, :focus-within) td:first-child a { transform: translateX(6px); }
+@media (prefers-reduced-motion: reduce) {
+  .referencias--clicavel :is(tbody tr, td:first-child a) { transition: none; }
+  .referencias--clicavel tbody tr:is(:hover, :focus-within) td:first-child a { transform: none; }
+}
