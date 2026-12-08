@@ -11,6 +11,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { FsContentRepository, LOCALES, type Locale } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
 import { validarApi } from './api';
+import { conferirLlmsTxt } from './llms';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outName = (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '');
@@ -220,6 +221,14 @@ function checkApiContract(): void {
   if (!r.erros.length) pass(`api contract: ${listar(r.validados)} file(s) valid against schema/api`);
 }
 
+/** llms.txt at the site root (ADR 0012): every flow of the guide order is listed, and every link of the site exists in the build. */
+function checkLlmsTxt(): void {
+  if (!locales.includes('pt-BR')) return;
+  const erros = conferirLlmsTxt(outDir, join(root, 'content'), base);
+  for (const erro of erros.slice(0, 20)) fail(`llms.txt: ${erro}`);
+  if (!erros.length) pass('llms.txt lists every flow and its site links exist in the build');
+}
+
 async function main() {
   if (!existsSync(join(outDir, 'index.html'))) {
     console.error(`no build at ${outDir}. Run npm run build first.`);
@@ -406,6 +415,7 @@ async function main() {
     await checkAreasAndLegacyRoutes(origin, repo);
     checkInternalLinks();
     checkApiContract();
+    checkLlmsTxt();
   } finally {
     stop();
   }
