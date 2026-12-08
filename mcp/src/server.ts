@@ -3,14 +3,14 @@
 import { readFileSync } from 'node:fs';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { Cache } from './cache.js';
-import type { Opcoes } from './opcoes.js';
+import type { Options } from './options.js';
 
-export const VERSAO = (JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }).version;
+export const VERSION = (JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }).version;
 
-export function criarServidor(cache: Cache, opcoes: Opcoes): McpServer {
-  const servidor = new McpServer({ name: 'sek-mcp', version: VERSAO });
+export function createServer(cache: Cache, options: Options): McpServer {
+  const server = new McpServer({ name: 'sek-mcp', version: VERSION });
   // Tools come in the next tasks of the spec (sync, search, read_note, read_flow, get_relations, suggest).
   void cache;
-  void opcoes;
-  return servidor;
+  void options;
+  return server;
 }

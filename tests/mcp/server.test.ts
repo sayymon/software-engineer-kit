@@ -8,8 +8,8 @@ import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { afterEach, describe, expect, it } from 'vitest';
 import { Cache } from '../../mcp/src/cache';
-import { lerOpcoes } from '../../mcp/src/opcoes';
-import { criarServidor } from '../../mcp/src/servidor';
+import { parseOptions } from '../../mcp/src/options';
+import { createServer } from '../../mcp/src/server';
 
 let raiz: string | undefined;
 afterEach(() => {
@@ -17,20 +17,20 @@ afterEach(() => {
   raiz = undefined;
 });
 
-describe('lerOpcoes', () => {
+describe('parseOptions', () => {
   it('aceita --cache e --no-star-hint e recusa argumento desconhecido', () => {
-    expect(lerOpcoes([])).toEqual({ semConviteDeEstrela: false });
-    expect(lerOpcoes(['--cache', '/c', '--no-star-hint'])).toEqual({ cache: '/c', semConviteDeEstrela: true });
-    expect(lerOpcoes(['--help'])).toBe('ajuda');
-    expect(() => lerOpcoes(['--cache'])).toThrow('needs a path');
-    expect(() => lerOpcoes(['--token', 'x'])).toThrow('unknown argument');
+    expect(parseOptions([])).toEqual({ noStarHint: false });
+    expect(parseOptions(['--cache', '/c', '--no-star-hint'])).toEqual({ cache: '/c', noStarHint: true });
+    expect(parseOptions(['--help'])).toBe('help');
+    expect(() => parseOptions(['--cache'])).toThrow('needs a path');
+    expect(() => parseOptions(['--token', 'x'])).toThrow('unknown argument');
   });
 });
 
 describe('servidor', () => {
   it('responde à inicialização do protocolo com o nome sek-mcp', async () => {
     raiz = mkdtempSync(join(tmpdir(), 'sek-mcp-'));
-    const servidor = criarServidor(new Cache(raiz), { semConviteDeEstrela: false });
+    const servidor = createServer(new Cache(raiz), { noStarHint: false });
     const [ladoCliente, ladoServidor] = InMemoryTransport.createLinkedPair();
     const cliente = new Client({ name: 'teste', version: '0.0.0' });
     await Promise.all([servidor.connect(ladoServidor), cliente.connect(ladoCliente)]);

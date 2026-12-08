@@ -3,26 +3,26 @@
 // sek-mcp: local MCP server of the Software Engineer Kit (spec servidor-mcp). Talks MCP over stdio; messages for people go
 // to stderr only, because stdout carries the protocol.
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
-import { Cache, pastaDoCache } from './cache.js';
-import { AJUDA, type Opcoes, lerOpcoes } from './opcoes.js';
-import { criarServidor } from './servidor.js';
+import { Cache, cacheFolder } from './cache.js';
+import { HELP, type Options, parseOptions } from './options.js';
+import { createServer } from './server.js';
 
 async function main(): Promise<void> {
-  let opcoes: Opcoes | 'ajuda';
+  let options: Options | 'help';
   let cache: Cache;
   try {
-    opcoes = lerOpcoes(process.argv.slice(2));
-    if (opcoes === 'ajuda') {
-      process.stdout.write(AJUDA);
+    options = parseOptions(process.argv.slice(2));
+    if (options === 'help') {
+      process.stdout.write(HELP);
       return;
     }
-    cache = new Cache(pastaDoCache(opcoes.cache));
-  } catch (erro) {
+    cache = new Cache(cacheFolder(options.cache));
+  } catch (error) {
     // Our own messages about the arguments, never a stack.
-    process.stderr.write(`sek-mcp: ${(erro as Error).message}\n\n${AJUDA}`);
+    process.stderr.write(`sek-mcp: ${(error as Error).message}\n\n${HELP}`);
     process.exit(2);
   }
-  await criarServidor(cache, opcoes).connect(new StdioServerTransport());
+  await createServer(cache, options).connect(new StdioServerTransport());
 }
 
 main().catch(() => {

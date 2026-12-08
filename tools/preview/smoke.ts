@@ -238,7 +238,7 @@ function checkMcpAssets(): void {
         { outDir, raiz: root, tag: 'v0.0.0', site: `https://example.org${base}`, repo: 'dono/kit', data: '2026-01-01' },
         locale,
       );
-      pass(`${locale} MCP assets: ${manifest.itens.length} items, ${manifest.arquivos.length} notes with sha256, ${Object.keys(fluxos.fluxos).length} flows`);
+      pass(`${locale} MCP assets: ${manifest.items.length} items, ${manifest.files.length} notes with sha256, ${Object.keys(fluxos.flows).length} flows`);
     } catch (erro) {
       fail(`${locale} MCP assets: ${(erro as Error).message.slice(0, 300)}`);
     }
