@@ -124,6 +124,16 @@ const SCENARIOS: Scenario[] = [
     expect: { estilo: 'fail' },
   },
   {
+    name: 'a Dataview expression fails estilo (correcoes-da-avaliacao D01)',
+    files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', 'Família: `= this.familia`') },
+    expect: { estilo: 'fail' },
+  },
+  {
+    name: 'a variation id no use case defines fails links (correcoes-da-avaliacao D02)',
+    files: { 'content/pt-BR/tools/alfa.md': entity('alfa', 'variacoes:\n  - arq-inexistente\n') },
+    expect: { links: 'fail' },
+  },
+  {
     name: 'symbols, box drawing and hyphen pass estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '\u00A9 \u2318 \u251C\u2500 \u2192 pré-venda') },
     expect: { estilo: 'ok' },

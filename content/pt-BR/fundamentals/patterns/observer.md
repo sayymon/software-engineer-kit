@@ -64,11 +64,6 @@ tags:
 ---
 # Observer
 <!-- padrao:gen -->
-## Resumo
-`= this.descricao`
 
-Exemplo: `= this.exemplo`
-## Problema
-`= this.problema`
 ## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

@@ -501,8 +501,8 @@ casosDeUso:
   - "[[financas_fiscal_e_contabilidade|Finanças, fiscal e contabilidade]]"
   - "[[migracao_e_modernizacao_de_codigo|Migração e modernização de código]]"
 variacoes:
-  - pedidos-faturamento-interno
-  - integracao-erp-legado
+  - fin-cobranca-recorrente
+  - fin-erp-gestao
 ferramentas:
   - "[[spring_boot|Spring Boot]]"
   - "[[vertx|Eclipse Vert.x]]"
@@ -529,9 +529,5 @@ tags:
 ---
 # Monólito JVM corporativo
 <!-- stack:gen -->
-## Resumo
-`= this.descricao`
-Exemplo: `= this.exemplo`
-Domínio: `= this.dominio` / `= this.subdominio`
 ## Relacionamentos
 - **Hub:** [[hub_stacks|Mapa de Stacks de Engenharia]], [[hub_tools|Mapa de Ferramentas de Engenharia]] e [[hub_patterns|Mapa de Padrões de Engenharia]]
