@@ -791,13 +791,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_ava_e1
-    exemplo: "A raia Avaliação da dívida devolve «pagar_agora» entregando Custo da dívida; em Avaliação da dívida (dvt_orq_c1), o fluxo segue para «Plano de refatoração segura». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
-    resumo: Retorno «pagar_agora» da raia Avaliação da dívida. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Avaliação da dívida devolve «Pagar agora» entregando Custo da dívida; em Avaliação da dívida (dvt_orq_c1), o fluxo segue para «Plano de refatoração segura». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
+    resumo: Retorno «Pagar agora» da raia Avaliação da dívida. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dvt_ava_e2
-    exemplo: "A raia Avaliação da dívida devolve «aceitar_a_divida» entregando Custo da dívida; em Avaliação da dívida (dvt_orq_c1), o fluxo segue para «Dívida aceita e registrada no backlog». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
-    resumo: Retorno «aceitar_a_divida» da raia Avaliação da dívida. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Avaliação da dívida devolve «Aceitar a dívida» entregando Custo da dívida; em Avaliação da dívida (dvt_orq_c1), o fluxo segue para «Dívida aceita e registrada no backlog». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
+    resumo: Retorno «Aceitar a dívida» da raia Avaliação da dívida. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dvt_pla_s0
@@ -833,8 +833,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_pla_e1
-    exemplo: "A raia Plano de refatoração segura devolve «plano_pronto» entregando Plano de refatoração; em Plano de refatoração segura (dvt_orq_c2), o fluxo segue para «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
-    resumo: Retorno «plano_pronto» da raia Plano de refatoração segura. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Plano de refatoração segura devolve «Plano pronto» entregando Plano de refatoração; em Plano de refatoração segura (dvt_orq_c2), o fluxo segue para «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
+    resumo: Retorno «Plano pronto» da raia Plano de refatoração segura. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dvt_orq_s0
@@ -843,80 +843,80 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c1
-    exemplo: "Chama a raia Avaliação da dívida; «pagar_agora» leva a «Plano de refatoração segura»; «aceitar_a_divida» leva a «Dívida aceita e registrada no backlog». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
+    exemplo: "Chama a raia Avaliação da dívida; «Pagar agora» leva a «Plano de refatoração segura»; «Aceitar a dívida» leva a «Dívida aceita e registrada no backlog». Por exemplo, Custo da dívida: 2 dias extras por mudança, 3 incidentes no trimestre; refatoração estimada em 8 dias."
     resumo: Chama a raia Avaliação da dívida. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: pagar_agora, aceitar_a_divida'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c2
-    exemplo: "Chama a raia Plano de refatoração segura; «plano_pronto» leva a «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
+    exemplo: "Chama a raia Plano de refatoração segura; «Plano pronto» leva a «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
     resumo: Chama a raia Plano de refatoração segura. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: plano_pronto'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c3
-    exemplo: "Chama a raia Prontidão (Definition of Ready); «pronto_para_iniciar» leva a «Execução das tarefas». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
+    exemplo: "Chama a raia Prontidão (Definition of Ready); «Pronto para iniciar» leva a «Execução das tarefas». Por exemplo, Plano de refatoração: 5 passos: extrair interface, mover regra, trocar chamadas, remover duplicata, apagar código morto."
     resumo: Chama a raia Verificar a prontidão (Definition of Ready). O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: pronto_para_iniciar'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c4
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Publicar em ambiente de testes»."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Publicar em ambiente de testes»."
     resumo: Chama a raia Execução das tarefas. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: execucao_integrada'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c5
-    exemplo: "Chama a raia Publicação em ambiente de testes; «publicado» leva a «Testes automatizados»; «falha_na_publicacao» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Publicação em ambiente de testes; «Publicada no ambiente de testes» leva a «Testes automatizados»; «Falha na publicação» leva a «Execução das tarefas»."
     resumo: Chama a raia Publicar em ambiente de testes. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: publicado, falha_na_publicacao'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c6
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Review humano»; «testes_reprovados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Review humano»; «Testes reprovados depois de 3 tentativas» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes automatizados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_aprovados, testes_reprovados'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c7
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Implantação»; «ajustes_solicitados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Implantação»; «Ajustes solicitados no review» leva a «Execução das tarefas»."
     resumo: Chama a raia Review humano. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado_pelo_humano, ajustes_solicitados'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c8
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Validação em produção e monitoramento»; «implantacao_revertida» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Validação em produção e monitoramento»; «Implantação revertida» leva a «Execução das tarefas»."
     resumo: Chama a raia Implantação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: implantado, implantacao_revertida'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c9
-    exemplo: "Chama a raia Validação em produção e monitoramento; «feature_validada» leva a «Dívida paga e ganho medido»; «incidente_acionado» leva a «Incidente acionado em produção»."
+    exemplo: "Chama a raia Validação em produção e monitoramento; «Feature validada em produção» leva a «Dívida paga e ganho medido»; «Incidente acionado pela feature» leva a «Incidente acionado em produção»."
     resumo: Chama a raia Validação em produção e monitoramento. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: feature_validada, incidente_acionado'
     status: rascunho
     publico: false
   - id: pb_dvt_orq_e1
-    exemplo: "A demanda termina em «divida_paga»: dívida paga e ganho medido."
+    exemplo: "A demanda termina em «Dívida paga e ganho medido»: dívida paga e ganho medido."
     resumo: Dívida paga e ganho medido. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_dvt_orq_e2
-    exemplo: "A demanda termina em «aceitar_a_divida»: dívida aceita e registrada no backlog."
+    exemplo: "A demanda termina em «Dívida aceita e registrada no backlog»: dívida aceita e registrada no backlog."
     resumo: Dívida aceita e registrada no backlog. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_dvt_orq_e3
-    exemplo: "A demanda termina em «incidente_acionado»: incidente acionado em produção."
+    exemplo: "A demanda termina em «Incidente acionado em produção»: incidente acionado em produção."
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
@@ -960,17 +960,17 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dvt_fec_e1
-    exemplo: "A raia devolve «indicador_melhorou» entregando o Resultado da dívida."
-    resumo: "Retorno «indicador_melhorou» da raia de fechamento: a dívida paga trouxe o ganho esperado."
+    exemplo: "A raia devolve «Indicador melhorou» entregando o Resultado da dívida."
+    resumo: "Retorno «Indicador melhorou» da raia de fechamento: a dívida paga trouxe o ganho esperado."
     status: rascunho
     publico: false
   - id: pb_dvt_fec_e2
-    exemplo: "A raia devolve «indicador_nao_melhorou» entregando o Resultado da dívida."
-    resumo: "Retorno «indicador_nao_melhorou» da raia de fechamento: o ganho esperado não veio. Quem chamou a raia reavalia a dívida."
+    exemplo: "A raia devolve «Indicador não melhorou» entregando o Resultado da dívida."
+    resumo: "Retorno «Indicador não melhorou» da raia de fechamento: o ganho esperado não veio. Quem chamou a raia reavalia a dívida."
     status: rascunho
     publico: false
   - id: pb_dvt_orq_c10
-    exemplo: "A chamada à raia de fechamento devolve «indicador_melhorou» ou «indicador_nao_melhorou»."
+    exemplo: "A chamada à raia de fechamento devolve «Indicador melhorou» ou «Indicador não melhorou»."
     resumo: "Fechar o ciclo: medir se o indicador que justificou pagar a dívida melhorou, para alimentar a próxima decisão."
     status: rascunho
     publico: false

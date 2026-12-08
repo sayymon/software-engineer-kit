@@ -2898,7 +2898,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_orq_c1
-    exemplo: "Chama a raia Entendimento da necessidade e contexto; «necessidade_entendida» leva a «Levantar e enriquecer os requisitos»; «reutilizar_existente» leva a «Reutilizar a solução que já existe»; «fora_dos_objetivos» leva a «Devolvida ao demandante, fora dos objetivos atuais»; «precisa_de_spike» leva a «Encaminhada para spike antes de seguir». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
+    exemplo: "Chama a raia Entendimento da necessidade e contexto; «Necessidade e contexto entendidos» leva a «Levantar e enriquecer os requisitos»; «Solução existente atende, reutilizar» leva a «Reutilizar a solução que já existe»; «Fora dos objetivos atuais, devolver ao demandante» leva a «Devolvida ao demandante, fora dos objetivos atuais»; «Incerteza técnica, responder com um spike» leva a «Encaminhada para spike antes de seguir». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
     resumo: 'Chama a raia Entendimento da necessidade e contexto: entender a necessidade ou oportunidade e o contexto em que ela surge. O fluxo segue pelo retorno que a raia devolver.'
     perguntas_chave: [pq_feat_orq_c1_1, pq_feat_orq_c1_2, pq_feat_orq_c1_3, pq_feat_orq_c1_4, pq_feat_orq_c1_5, pq_feat_orq_c1_6, pq_feat_orq_s0_4]
     fazer:
@@ -2913,7 +2913,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_orq_c3
-    exemplo: "Chama a raia Classificação, escopo e prontidão; «pronto_para_especificar» leva a «Especificar: requirements, design e ADRs». Por exemplo, Requisitos classificados: RF-12 funcional (cupom por produto), RNF-03 desempenho (resposta em até 300 ms); fora do escopo: cupom em lote."
+    exemplo: "Chama a raia Classificação, escopo e prontidão; «Escopo delimitado e pronto para especificar» leva a «Especificar: requirements, design e ADRs». Por exemplo, Requisitos classificados: RF-12 funcional (cupom por produto), RNF-03 desempenho (resposta em até 300 ms); fora do escopo: cupom em lote."
     resumo: 'Chama a raia Classificação e escopo dos requisitos: classificar os requisitos para delimitar o escopo. O fluxo segue pelo retorno que a raia devolver.'
     perguntas_chave: [pq_feat_orq_c3_1]
     fazer:
@@ -2921,31 +2921,31 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_orq_c4
-    exemplo: "Chama a raia Especificação (SDD): requirements e design; «spec_pronta» leva a «Decompor em tarefas, papéis e dependências». Por exemplo, Spec: Spec com requisitos, design e tarefas aprovada pelo dono do produto, pronta para o agente executar."
+    exemplo: "Chama a raia Especificação (SDD): requirements e design; «Spec pronta: requirements, design e ADRs» leva a «Decompor em tarefas, papéis e dependências». Por exemplo, Spec: Spec com requisitos, design e tarefas aprovada pelo dono do produto, pronta para o agente executar."
     resumo: 'A spec sai com requirements.md e design.md completos: DDD para extrair módulos, contextos e integrações, diagramas de arquitetura e de sequência, tecnologias, stack, estrutura do projeto, padrões e boas práticas, e os ADRs aprovados com os stakeholders.'
     perguntas_chave: [pq_feat_orq_c4_1, pq_feat_orq_c4_2]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c5
-    exemplo: "Chama a raia Decomposição e mapeamento de tarefas; «tarefas_mapeadas» leva a «Preparar a execução (setup)». Por exemplo, Lista de tarefas: 1. Criar a tabela de cupons. 2. Expor a API de validação. 3. Cobrir com testes de contrato."
+    exemplo: "Chama a raia Decomposição e mapeamento de tarefas; «Tarefas mapeadas com papéis e dependências» leva a «Preparar a execução (setup)». Por exemplo, Lista de tarefas: 1. Criar a tabela de cupons. 2. Expor a API de validação. 3. Cobrir com testes de contrato."
     resumo: Decompor o design em tarefas, mapear as dependências entre elas e os papéis que cada uma precisa. Quem exerce cada papel é decidido no setup.
     perguntas_chave: [pq_feat_orq_c5_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c6
-    exemplo: "Chama a raia Preparação para execução (setup); «pronto_para_executar» leva a «Execução das tarefas». Por exemplo, Plano de alocação: Agente: tarefas 1, 2 e 4. Pessoa: tarefa 3 (revisão de segurança). Ordem: 3, 1, 2, 4."
+    exemplo: "Chama a raia Preparação para execução (setup); «Pronto para executar» leva a «Execução das tarefas». Por exemplo, Plano de alocação: Agente: tarefas 1, 2 e 4. Pessoa: tarefa 3 (revisão de segurança). Ordem: 3, 1, 2, 4."
     resumo: 'Setup: ferramentas, ambiente, revisão de contexto, agentes e skills, tudo que é necessário para iniciar a execução das tarefas.'
     perguntas_chave: [pq_feat_orq_c6_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c7
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Publicar em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Publicar em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
     resumo: 'Execução das tarefas: toda a coordenação entre agentes e pessoas por papel fica dentro da raia de execução.'
     perguntas_chave: [pq_feat_orq_c7_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c2
-    exemplo: "Chama a raia Levantamento e enriquecimento de requisitos; «requisitos_claros» leva a «Classificar, delimitar o escopo e verificar a prontidão». Por exemplo, Requisitos levantados: 14 requisitos, 3 variações de fluxo e o funil de abandono."
+    exemplo: "Chama a raia Levantamento e enriquecimento de requisitos; «Requisitos claros e completos» leva a «Classificar, delimitar o escopo e verificar a prontidão». Por exemplo, Requisitos levantados: 14 requisitos, 3 variações de fluxo e o funil de abandono."
     resumo: 'Chama a raia Levantamento e enriquecimento de requisitos: levantar os requisitos e enriquecê-los até ficarem claros e completos. O fluxo segue pelo retorno que a raia devolver.'
     perguntas_chave: [pq_feat_orq_c2_1, pq_feat_orq_c2_2, pq_feat_orq_c2_3, pq_feat_orq_c2_4, pq_feat_orq_c2_5, pq_feat_orq_c2_6, pq_feat_orq_c2_7, pq_feat_orq_c2_8, pq_feat_orq_c2_9]
     fazer:
@@ -2963,85 +2963,85 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_orq_c8
-    exemplo: "Chama a raia Publicação em ambiente de testes; «publicado» leva a «Testes da feature»; «falha_na_publicacao» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
+    exemplo: "Chama a raia Publicação em ambiente de testes; «Publicada no ambiente de testes» leva a «Testes da feature»; «Falha na publicação» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
     resumo: Depois da revisão dos PRs e da execução, a feature é versionada pela estratégia do time e publicada em um ambiente de testes, como o staging de desenvolvimento.
     perguntas_chave: [pq_feat_orq_c8_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c9
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Testes de ponta a ponta (E2E)»; «testes_reprovados» leva a «Analisar a reprovação e iterar». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Testes de ponta a ponta (E2E)»; «Testes reprovados depois de 3 tentativas» leva a «Analisar a reprovação e iterar». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
     resumo: 'Testes da feature: unitários, de integração e de contrato, sempre revisados e aprimorados com TDD e a pirâmide de testes. O limite de tentativas fica dentro da raia.'
     perguntas_chave: [pq_feat_orq_c9_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c10
-    exemplo: "Chama a raia Testes de ponta a ponta (E2E); «aprovado» leva a «Avaliação de IA (evals)»; «nao_aplicavel» leva a «Avaliação de IA (evals)»; «reprovado» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Testes de ponta a ponta (E2E); «Jornadas críticas aprovadas» leva a «Avaliação de IA (evals)»; «Sem jornada de usuário afetada» leva a «Avaliação de IA (evals)»; «Jornada crítica reprovada» leva a «Analisar a reprovação e iterar»."
     resumo: Testes de ponta a ponta das jornadas críticas. Não se aplica quando a feature não muda uma jornada.
     perguntas_chave: [pq_feat_orq_c10_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c11
-    exemplo: "Chama a raia Avaliação de IA (evals); «aprovado» leva a «Testes de performance»; «nao_aplicavel» leva a «Testes de performance»; «reprovado» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Avaliação de IA (evals); «Evals dentro do limiar» leva a «Testes de performance»; «Feature sem IA» leva a «Testes de performance»; «Evals abaixo do limiar» leva a «Analisar a reprovação e iterar»."
     resumo: 'Evals só para features com IA aplicada: qualidade, alucinação, custo por chamada e latência.'
     perguntas_chave: [pq_com_evl_g1_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c12
-    exemplo: "Chama a raia Testes de performance; «aprovado» leva a «Testes de segurança»; «nao_aplicavel» leva a «Testes de segurança»; «reprovado» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Testes de performance; «Metas de performance atendidas» leva a «Testes de segurança»; «Sem requisito de performance» leva a «Testes de segurança»; «Metas de performance não atendidas» leva a «Analisar a reprovação e iterar»."
     resumo: Testes de performance contra as metas dos requisitos não funcionais.
     perguntas_chave: [pq_feat_orq_c12_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c13
-    exemplo: "Chama a raia Testes de segurança; «aprovado» leva a «Review humano da entrega»; «reprovado» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Testes de segurança; «Segurança aprovada» leva a «Review humano da entrega»; «Vulnerabilidade alta ou crítica aberta» leva a «Analisar a reprovação e iterar»."
     resumo: 'Testes de segurança: análise estática, dependências, segredos e testes da aplicação em execução.'
     perguntas_chave: [pq_feat_orq_c13_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c14
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Testes integrados»; «ajustes_solicitados» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Testes integrados»; «Ajustes solicitados no review» leva a «Analisar a reprovação e iterar»."
     resumo: Review humano da entrega, inclusive do que os agentes geraram. Ajustes solicitados voltam para a análise da reprovação.
     perguntas_chave: [pq_feat_orq_c14_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c15
-    exemplo: "Chama a raia Testes integrados; «testes_integrados_aprovados» leva a «Implantação»; «reprovado» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
+    exemplo: "Chama a raia Testes integrados; «Testes integrados aprovados» leva a «Implantação»; «Reprovada nos testes integrados» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
     resumo: 'Testes integrados no ambiente que a feature pede: staging, homologação ou produção controlada, com feature flag, teste A/B e o aceite do negócio.'
     perguntas_chave: [pq_feat_orq_c15_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c16
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Liberação e comunicação aos stakeholders»; «implantacao_revertida» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Liberação e comunicação aos stakeholders»; «Implantação revertida» leva a «Analisar a reprovação e iterar». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
     resumo: 'Implantação em produção com o checklist: versão, saúde, indicadores de monitoramento, logs e negócio. Implantação doente é revertida.'
     perguntas_chave: [pq_feat_orq_c16_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c17
-    exemplo: "Chama a raia Liberação e comunicação; «liberado» leva a «Validação em produção e monitoramento»."
+    exemplo: "Chama a raia Liberação e comunicação; «Liberada e comunicada» leva a «Validação em produção e monitoramento»."
     resumo: Depois de implantada, os stakeholders são acionados e, com estratégia de rollout, a feature é liberada por tipo de usuário ou região.
     perguntas_chave: [pq_feat_orq_c17_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c18
-    exemplo: "Chama a raia Validação em produção e monitoramento; «feature_validada» leva a «Feature validada em produção»; «incidente_acionado» leva a «Analisar a reprovação e iterar»."
+    exemplo: "Chama a raia Validação em produção e monitoramento; «Feature validada em produção» leva a «Feature validada em produção»; «Incidente acionado pela feature» leva a «Analisar a reprovação e iterar»."
     resumo: Ciclo de validação em produção com monitoramento técnico e de negócio. Incidente causado pela feature aciona o fluxo de incidente.
     perguntas_chave: [pq_feat_orq_c18_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_c19
-    exemplo: "Chama a raia Análise da reprovação e iteração; «spec_ajustada» leva a «Decompor em tarefas, papéis e dependências»; «correcao_na_implementacao» leva a «Execução das tarefas»; «incidente_acionado» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Análise da reprovação e iteração; «Spec e contexto ajustados» leva a «Decompor em tarefas, papéis e dependências»; «Correção aberta para a execução» leva a «Execução das tarefas»; «Incidente acionado, correção registrada» leva a «Execução das tarefas»."
     resumo: 'Toda reprovação passa por análise de causa: na spec ou no contexto, volta à decomposição; na implementação, volta à execução.'
     perguntas_chave: [pq_feat_orq_c19_1]
     status: rascunho
     publico: true
   - id: pb_feat_orq_e1
-    exemplo: "A demanda termina em «feature_validada»: feature validada em produção. Por exemplo, Resultado da validação em produção: Meta de 20% de recompra atingida em 4 semanas."
-    resumo: 'Retorno «feature_validada»: a feature está em produção, liberada, monitorada e com o resultado registrado contra as metas de sucesso.'
+    exemplo: "A demanda termina em «Feature validada em produção»: feature validada em produção. Por exemplo, Resultado da validação em produção: Meta de 20% de recompra atingida em 4 semanas."
+    resumo: 'Retorno «Feature validada em produção»: a feature está em produção, liberada, monitorada e com o resultado registrado contra as metas de sucesso.'
     perguntas_chave: [pq_feat_orq_e1_1, pq_feat_orq_e1_2]
     status: rascunho
     publico: true
   - id: pb_feat_orq_e2
-    resumo: 'Retorno «reutilizar_existente»: uma solução que já existe atende a necessidade. A melhor feature é a que não precisa ser construída.'
+    resumo: 'Retorno «Reutilizar a solução que já existe»: uma solução que já existe atende a necessidade. A melhor feature é a que não precisa ser construída.'
     perguntas_chave: [pq_feat_orq_e2_1, pq_feat_orq_e2_2]
     fazer:
     - Combine com o dono da solução como o time vai usá-la
@@ -3050,7 +3050,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_orq_e3
-    resumo: 'Retorno «fora_dos_objetivos»: a iniciativa não move um OKR nem um KPI atual. Ela volta ao demandante com o motivo registrado e pode voltar quando os objetivos mudarem.'
+    resumo: 'Retorno «Devolvida ao demandante, fora dos objetivos atuais»: a iniciativa não move um OKR nem um KPI atual. Ela volta ao demandante com o motivo registrado e pode voltar quando os objetivos mudarem.'
     perguntas_chave: [pq_feat_orq_e3_1, pq_feat_orq_e3_2]
     fazer:
     - Registre o motivo no registro da necessidade
@@ -3120,8 +3120,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_lev_e1
-    exemplo: "A raia Levantamento e enriquecimento de requisitos devolve «requisitos_claros» entregando Requisitos levantados, Histórias refinadas e Critérios de aceite; em Levantar e enriquecer os requisitos (feat_orq_c2), o fluxo segue para «Classificar, delimitar o escopo e verificar a prontidão». Por exemplo, Requisitos levantados: 14 requisitos, 3 variações de fluxo e o funil de abandono."
-    resumo: 'Retorno «requisitos_claros»: requisitos levantados, histórias refinadas, critérios de aceite, DoD, cards e contrato de pronto.'
+    exemplo: "A raia Levantamento e enriquecimento de requisitos devolve «Requisitos claros e completos» entregando Requisitos levantados, Histórias refinadas e Critérios de aceite; em Levantar e enriquecer os requisitos (feat_orq_c2), o fluxo segue para «Classificar, delimitar o escopo e verificar a prontidão». Por exemplo, Requisitos levantados: 14 requisitos, 3 variações de fluxo e o funil de abandono."
+    resumo: 'Retorno «Requisitos claros e completos»: requisitos levantados, histórias refinadas, critérios de aceite, DoD, cards e contrato de pronto.'
     perguntas_chave: [pq_feat_lev_e1_1]
     status: rascunho
     publico: true
@@ -3215,8 +3215,8 @@ playbooks:
     publico: true
     exemplo: 'Aprovada: ADR de eventos aceito por Pedidos e Pagamentos; segue para a decomposição.'
   - id: pb_feat_spc_e1
-    exemplo: "A raia Especificação (SDD): requirements e design devolve «spec_pronta» entregando Spec, requirements.md e design.md; em Especificar: requirements, design e ADRs (feat_orq_c4), o fluxo segue para «Decompor em tarefas, papéis e dependências». Por exemplo, Spec: Spec com requisitos, design e tarefas aprovada pelo dono do produto, pronta para o agente executar."
-    resumo: 'Retorno «spec_pronta»: requirements.md, design.md e ADRs prontos e aprovados, com a visão arquitetural completa para decompor em tarefas.'
+    exemplo: "A raia Especificação (SDD): requirements e design devolve «Spec pronta: requirements, design e ADRs» entregando Spec, requirements.md e design.md; em Especificar: requirements, design e ADRs (feat_orq_c4), o fluxo segue para «Decompor em tarefas, papéis e dependências». Por exemplo, Spec: Spec com requisitos, design e tarefas aprovada pelo dono do produto, pronta para o agente executar."
+    resumo: 'Retorno «Spec pronta: requirements, design e ADRs»: requirements.md, design.md e ADRs prontos e aprovados, com a visão arquitetural completa para decompor em tarefas.'
     perguntas_chave: [pq_feat_spc_e1_1]
     status: rascunho
     publico: true
@@ -3265,8 +3265,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_alo_e1
-    exemplo: "A raia Decomposição e mapeamento de tarefas devolve «tarefas_mapeadas» entregando Lista de tarefas, Mapa de dependências e Matriz de papéis; em Decompor em tarefas, papéis e dependências (feat_orq_c5), o fluxo segue para «Preparar a execução (setup)». Por exemplo, Lista de tarefas: 1. Criar a tabela de cupons. 2. Expor a API de validação. 3. Cobrir com testes de contrato."
-    resumo: 'Retorno «tarefas_mapeadas»: tarefas, papéis, dependências e ordem prontos para o setup da execução.'
+    exemplo: "A raia Decomposição e mapeamento de tarefas devolve «Tarefas mapeadas com papéis e dependências» entregando Lista de tarefas, Mapa de dependências e Matriz de papéis; em Decompor em tarefas, papéis e dependências (feat_orq_c5), o fluxo segue para «Preparar a execução (setup)». Por exemplo, Lista de tarefas: 1. Criar a tabela de cupons. 2. Expor a API de validação. 3. Cobrir com testes de contrato."
+    resumo: 'Retorno «Tarefas mapeadas com papéis e dependências»: tarefas, papéis, dependências e ordem prontos para o setup da execução.'
     perguntas_chave: [pq_feat_alo_e1_1]
     status: rascunho
     publico: true
@@ -3322,14 +3322,14 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_ite_e1
-    exemplo: "A raia Análise da reprovação e iteração devolve «spec_ajustada» entregando Ajuste da spec; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Decompor em tarefas, papéis e dependências». Por exemplo, Ajuste da spec: Critério de recusa com motivo adicionado."
-    resumo: 'Retorno «spec_ajustada»: spec e contexto ajustados.'
+    exemplo: "A raia Análise da reprovação e iteração devolve «Spec e contexto ajustados» entregando Ajuste da spec; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Decompor em tarefas, papéis e dependências». Por exemplo, Ajuste da spec: Critério de recusa com motivo adicionado."
+    resumo: 'Retorno «Spec e contexto ajustados».'
     perguntas_chave: [pq_feat_ite_e1_1]
     status: rascunho
     publico: true
   - id: pb_feat_ite_e2
-    exemplo: "A raia Análise da reprovação e iteração devolve «correcao_na_implementacao» entregando Tarefa de correção; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Execução das tarefas». Por exemplo, Tarefa de correção: Adicionar cache ao histórico; pronto quando a carga passar."
-    resumo: 'Retorno «correcao_na_implementacao»: correção aberta para a execução.'
+    exemplo: "A raia Análise da reprovação e iteração devolve «Correção aberta para a execução» entregando Tarefa de correção; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Execução das tarefas». Por exemplo, Tarefa de correção: Adicionar cache ao histórico; pronto quando a carga passar."
+    resumo: 'Retorno «Correção aberta para a execução».'
     perguntas_chave: [pq_feat_ite_e2_1]
     status: rascunho
     publico: true
@@ -3354,8 +3354,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_ite_e3
-    exemplo: "A raia Análise da reprovação e iteração devolve «incidente_acionado» entregando Incidente aberto e Tarefa de correção; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Execução das tarefas». Por exemplo, Incidente aberto: Incidente aberto a partir do bug da tela branca, com 14 tickets de clientes ligados."
-    resumo: 'Retorno «incidente_acionado»: o incidente cuida da mitigação e a correção da feature volta à execução.'
+    exemplo: "A raia Análise da reprovação e iteração devolve «Incidente acionado, correção registrada» entregando Incidente aberto e Tarefa de correção; em Analisar a reprovação e iterar (feat_orq_c19), o fluxo segue para «Execução das tarefas». Por exemplo, Incidente aberto: Incidente aberto a partir do bug da tela branca, com 14 tickets de clientes ligados."
+    resumo: 'Retorno «Incidente acionado, correção registrada»: o incidente cuida da mitigação e a correção da feature volta à execução.'
     perguntas_chave: [pq_feat_ite_e3_1]
     status: rascunho
     publico: true
@@ -3401,7 +3401,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_ent_g1
-    resumo: "Se uma solução existente atende por completo, a raia termina com «reutilizar_existente». Se atende em parte, o que existe entra como restrição e o entendimento continua."
+    resumo: "Se uma solução existente atende por completo, a raia termina com «Solução existente atende, reutilizar». Se atende em parte, o que existe entra como restrição e o entendimento continua."
     perguntas_chave: [pq_feat_ent_g1_1, pq_feat_ent_g1_2]
     exemplo: "Atende em parte: o componente de cupom entra como base, e a regra por histórico vira o escopo novo."
     status: rascunho
@@ -3437,20 +3437,20 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_ent_e1
-    exemplo: "A raia Entendimento da necessidade e contexto devolve «necessidade_entendida» entregando Registro da necessidade, Mapa de interessados e Mapa de impacto; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Levantar e enriquecer os requisitos». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
-    resumo: "Retorno «necessidade_entendida»: a necessidade está registrada no formato do time, com interessados, métricas de sucesso, modelo de trabalho e incerteza. Esses itens são a entrada do levantamento de requisitos."
+    exemplo: "A raia Entendimento da necessidade e contexto devolve «Necessidade e contexto entendidos» entregando Registro da necessidade, Mapa de interessados e Mapa de impacto; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Levantar e enriquecer os requisitos». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
+    resumo: "Retorno «Necessidade e contexto entendidos»: a necessidade está registrada no formato do time, com interessados, métricas de sucesso, modelo de trabalho e incerteza. Esses itens são a entrada do levantamento de requisitos."
     perguntas_chave: [pq_feat_ent_e1_1, pq_feat_ent_e1_2]
     status: rascunho
     publico: true
   - id: pb_feat_ent_e2
-    exemplo: "A raia Entendimento da necessidade e contexto devolve «reutilizar_existente» entregando Levantamento de reuso; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Reutilizar a solução que já existe». Por exemplo, Levantamento de reuso: Componente de cupom: atende em parte. Serviço de recomendação: não se aplica."
-    resumo: "Retorno «reutilizar_existente»: o levantamento de reuso mostrou uma solução que atende por completo."
+    exemplo: "A raia Entendimento da necessidade e contexto devolve «Solução existente atende, reutilizar» entregando Levantamento de reuso; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Reutilizar a solução que já existe». Por exemplo, Levantamento de reuso: Componente de cupom: atende em parte. Serviço de recomendação: não se aplica."
+    resumo: "Retorno «Solução existente atende, reutilizar»: o levantamento de reuso mostrou uma solução que atende por completo."
     perguntas_chave: [pq_feat_ent_e2_1]
     status: rascunho
     publico: true
   - id: pb_feat_ent_e3
-    exemplo: "A raia Entendimento da necessidade e contexto devolve «fora_dos_objetivos» entregando Registro da necessidade; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Devolvida ao demandante, fora dos objetivos atuais». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
-    resumo: "Retorno «fora_dos_objetivos»: a iniciativa não está alinhada aos OKRs e KPIs atuais e volta ao demandante com o motivo."
+    exemplo: "A raia Entendimento da necessidade e contexto devolve «Fora dos objetivos atuais, devolver ao demandante» entregando Registro da necessidade; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Devolvida ao demandante, fora dos objetivos atuais». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
+    resumo: "Retorno «Fora dos objetivos atuais, devolver ao demandante»: a iniciativa não está alinhada aos OKRs e KPIs atuais e volta ao demandante com o motivo."
     perguntas_chave: [pq_feat_ent_e3_1]
     status: rascunho
     publico: true
@@ -3476,7 +3476,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_cls_c1
-    exemplo: "Chama a raia Prontidão (Definition of Ready); «pronto_para_iniciar» leva a «Escopo delimitado e pronto para especificar». Por exemplo, Critérios de aceite: Dado um cupom válido, quando o comprador o aplica no checkout, então o total mostra o desconto em até 1 s."
+    exemplo: "Chama a raia Prontidão (Definition of Ready); «Pronto para iniciar» leva a «Escopo delimitado e pronto para especificar». Por exemplo, Critérios de aceite: Dado um cupom válido, quando o comprador o aplica no checkout, então o total mostra o desconto em até 1 s."
     resumo: 'Chama a raia Prontidão (Definition of Ready) logo depois de classificar e delimitar o escopo. Costuma ser uma confirmação rápida com o time; quando falta algo, a própria raia de prontidão refina até atender.'
     perguntas_chave: [pq_feat_cls_c1_1]
     fazer:
@@ -3484,8 +3484,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_cls_e1
-    exemplo: "A raia Classificação, escopo e prontidão devolve «pronto_para_especificar» entregando Requisitos classificados, Escopo da feature e Critérios de aceite; em Classificar, delimitar o escopo e verificar a prontidão (feat_orq_c3), o fluxo segue para «Especificar: requirements, design e ADRs». Por exemplo, Requisitos classificados: RF-12 funcional (cupom por produto), RNF-03 desempenho (resposta em até 300 ms); fora do escopo: cupom em lote."
-    resumo: 'Retorno «pronto_para_especificar» da raia Classificação, escopo e prontidão: requisitos classificados em funcional, NFR, restrição e inverso, escopo delimitado e Definition of Ready confirmada. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Classificação, escopo e prontidão devolve «Escopo delimitado e pronto para especificar» entregando Requisitos classificados, Escopo da feature e Critérios de aceite; em Classificar, delimitar o escopo e verificar a prontidão (feat_orq_c3), o fluxo segue para «Especificar: requirements, design e ADRs». Por exemplo, Requisitos classificados: RF-12 funcional (cupom por produto), RNF-03 desempenho (resposta em até 300 ms); fora do escopo: cupom em lote."
+    resumo: 'Retorno «Escopo delimitado e pronto para especificar» da raia Classificação, escopo e prontidão: requisitos classificados em funcional, NFR, restrição e inverso, escopo delimitado e Definition of Ready confirmada. Quem chamou a raia segue por este retorno.'
     perguntas_chave: [pq_feat_cls_e1_1]
     status: rascunho
     publico: true
@@ -3500,27 +3500,27 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_feat_ent_e4
-    exemplo: "A raia Entendimento da necessidade e contexto devolve «precisa_de_spike» entregando Registro da necessidade e Nível de incerteza; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Encaminhada para spike antes de seguir». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
-    resumo: 'Retorno «precisa_de_spike»: a feature segue para o spike com a necessidade registrada e volta quando a abordagem for viável.'
+    exemplo: "A raia Entendimento da necessidade e contexto devolve «Incerteza técnica, responder com um spike» entregando Registro da necessidade e Nível de incerteza; em Entender a necessidade e o contexto (feat_orq_c1), o fluxo segue para «Encaminhada para spike antes de seguir». Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
+    resumo: 'Retorno «Incerteza técnica, responder com um spike»: a feature segue para o spike com a necessidade registrada e volta quando a abordagem for viável.'
     status: rascunho
     publico: true
   - id: pb_feat_orq_e4
-    exemplo: "A demanda termina em «precisa_de_spike»: encaminhada para spike antes de seguir, com Registro da necessidade. Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
+    exemplo: "A demanda termina em «Encaminhada para spike antes de seguir»: encaminhada para spike antes de seguir, com Registro da necessidade. Por exemplo, Registro da necessidade: PRD curto: aumentar a recompra em 30 dias de 18% para 20% com pagamento em um clique para compradores recorrentes."
     resumo: Encaminhada para spike. A feature volta pelo fluxo de feature quando o spike concluir que a abordagem é viável.
     status: rascunho
     publico: true
   - id: pb_feat_cls_c2
     resumo: "Depois de classificar e delimitar o escopo, a feature decide se constrói, compra ou assina, com o custo nos três prazos e o orçamento previsto."
-    exemplo: "Chama a raia Decisão construir, comprar ou assinar; «construir» segue para a prontidão; «comprar» e «assinar» passam pelo fornecedor; «fora_do_orcamento» encerra."
+    exemplo: "Chama a raia Decisão construir, comprar ou assinar; «Construir» segue para a prontidão; «Comprar» e «Assinar» passam pelo fornecedor; «Fora do orçamento» encerra."
     status: rascunho
     publico: true
   - id: pb_feat_cls_c3
     resumo: "Comprar ou assinar passa pela escolha e pela contratação do fornecedor antes da spec, que já nasce com a integração."
-    exemplo: "Chama a raia Fornecedor e contratação; «contratado» segue para a prontidão; «nenhum_atende» volta para a decisão."
+    exemplo: "Chama a raia Fornecedor e contratação; «Fornecedor contratado» segue para a prontidão; «Nenhum fornecedor atende» volta para a decisão."
     status: rascunho
     publico: true
   - id: pb_feat_cls_e2
-    resumo: "Retorno «fora_do_orcamento»: a classificação devolve o relatório de custo."
+    resumo: "Retorno «Todas as opções fora do orçamento»: a classificação devolve o relatório de custo."
     exemplo: "Fora do orçamento do ano; o relatório de custo vai para a priorização."
     status: rascunho
     publico: true

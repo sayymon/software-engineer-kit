@@ -1106,7 +1106,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prj_ini_e1
-  resumo: 'Retorno «aprovado»: o termo de abertura segue para o planejamento.'
+  resumo: 'Retorno «Projeto aprovado para começar»: o termo de abertura segue para o planejamento.'
   status: rascunho
   publico: false
 - id: pb_prj_ini_e2
@@ -1159,7 +1159,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prj_pla_e1
-  resumo: 'Retorno «planejado»: plano e riscos seguem para a execução.'
+  resumo: 'Retorno «Plano aprovado»: plano e riscos seguem para a execução.'
   status: rascunho
   publico: false
 - id: pb_prj_pla_e2
@@ -1214,7 +1214,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prj_exe_e2
-  resumo: 'Retorno «replanejar»: o status registra o desvio e a causa.'
+  resumo: 'Retorno «Desvio exige replanejar»: o status registra o desvio e a causa.'
   status: rascunho
   publico: false
 - id: pb_prj_enc_s0
@@ -1261,11 +1261,11 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prj_enc_e1
-  resumo: 'Retorno «encerrado»: o balanço registra o resultado, as lições e a passagem.'
+  resumo: 'Retorno «Projeto encerrado»: o balanço registra o resultado, as lições e a passagem.'
   status: rascunho
   publico: false
 - id: pb_prj_enc_e2
-  resumo: 'Retorno «prorrogar»: o balanço registra o que falta, o novo prazo e o novo orçamento.'
+  resumo: 'Retorno «Projeto prorrogado»: o balanço registra o que falta, o novo prazo e o novo orçamento.'
   status: rascunho
   publico: false
 celulas:

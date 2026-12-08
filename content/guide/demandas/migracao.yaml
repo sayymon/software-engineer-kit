@@ -655,8 +655,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_ava_e1
-    exemplo: "A raia Avaliação e plano de migração devolve «plano_de_migracao_pronto» entregando Plano de migração; em Avaliação e plano de migração (mig_orq_c1), o fluxo segue para «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
-    resumo: Retorno «plano_de_migracao_pronto» da raia Avaliação e plano de migração. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Avaliação e plano de migração devolve «Plano de migração pronto» entregando Plano de migração; em Avaliação e plano de migração (mig_orq_c1), o fluxo segue para «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
+    resumo: Retorno «Plano de migração pronto» da raia Avaliação e plano de migração. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_mig_lim_s0
@@ -679,8 +679,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_lim_e1
-    exemplo: "A raia Limpeza pós-migração devolve «legado_removido» entregando Remoção do legado; em Limpeza pós-migração (mig_orq_c9), o fluxo segue para «Migração concluída e legado removido». Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
-    resumo: Retorno «legado_removido» da raia Limpeza pós-migração. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Limpeza pós-migração devolve «Legado removido» entregando Remoção do legado; em Limpeza pós-migração (mig_orq_c9), o fluxo segue para «Migração concluída e legado removido». Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
+    resumo: Retorno «Legado removido» da raia Limpeza pós-migração. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_mig_orq_s0
@@ -689,75 +689,75 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_orq_c1
-    exemplo: "Chama a raia Avaliação e plano de migração; «plano_de_migracao_pronto» leva a «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
+    exemplo: "Chama a raia Avaliação e plano de migração; «Plano de migração pronto» leva a «Verificar a prontidão (Definition of Ready)». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
     resumo: Chama a raia Avaliação e plano de migração. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: plano_de_migracao_pronto'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c2
-    exemplo: "Chama a raia Prontidão (Definition of Ready); «pronto_para_iniciar» leva a «Execução das tarefas». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
+    exemplo: "Chama a raia Prontidão (Definition of Ready); «Pronto para iniciar» leva a «Execução das tarefas». Por exemplo, Plano de migração: Expandir: coluna nova; migrar: escrita dupla e cópia em lotes; contrair: leitura só da nova; rollback em cada passo."
     resumo: Chama a raia Verificar a prontidão (Definition of Ready). O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: pronto_para_iniciar'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c3
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Testes automatizados»."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Testes automatizados»."
     resumo: Chama a raia Execução das tarefas. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: execucao_integrada'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c4
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Testes de performance»; «testes_reprovados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Testes de performance»; «Testes reprovados depois de 3 tentativas» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes automatizados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_aprovados, testes_reprovados'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c5
-    exemplo: "Chama a raia Testes de performance; «aprovado» leva a «Testes integrados»; «reprovado» leva a «Execução das tarefas»; «nao_aplicavel» leva a «Testes integrados»."
+    exemplo: "Chama a raia Testes de performance; «Metas de performance atendidas» leva a «Testes integrados»; «Metas de performance não atendidas» leva a «Execução das tarefas»; «Sem requisito de performance» leva a «Testes integrados»."
     resumo: Chama a raia Testes de performance. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado, reprovado, nao_aplicavel'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c6
-    exemplo: "Chama a raia Testes integrados; «testes_integrados_aprovados» leva a «Implantação»; «reprovado» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes integrados; «Testes integrados aprovados» leva a «Implantação»; «Reprovada nos testes integrados» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes integrados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_integrados_aprovados, reprovado'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c7
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Validação em produção e monitoramento»; «implantacao_revertida» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Validação em produção e monitoramento»; «Implantação revertida» leva a «Execução das tarefas»."
     resumo: Chama a raia Implantação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: implantado, implantacao_revertida'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c8
-    exemplo: "Chama a raia Validação em produção e monitoramento; «feature_validada» leva a «Limpeza pós-migração»; «incidente_acionado» leva a «Incidente acionado em produção»."
+    exemplo: "Chama a raia Validação em produção e monitoramento; «Feature validada em produção» leva a «Limpeza pós-migração»; «Incidente acionado pela feature» leva a «Incidente acionado em produção»."
     resumo: Chama a raia Validação em produção e monitoramento. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: feature_validada, incidente_acionado'
     status: rascunho
     publico: false
   - id: pb_mig_orq_c9
-    exemplo: "Chama a raia Limpeza pós-migração; «legado_removido» leva a «Migração concluída e legado removido». Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
+    exemplo: "Chama a raia Limpeza pós-migração; «Legado removido» leva a «Migração concluída e legado removido». Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
     resumo: Chama a raia Limpeza pós-migração. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: legado_removido'
     status: rascunho
     publico: false
   - id: pb_mig_orq_e1
-    exemplo: "A demanda termina em «migracao_concluida»: migração concluída e legado removido, com Remoção do legado. Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
+    exemplo: "A demanda termina em «Migração concluída e legado removido»: migração concluída e legado removido, com Remoção do legado. Por exemplo, Remoção do legado: PR que remove a coluna antiga, a escrita dupla e a flag de transição."
     resumo: Migração concluída e legado removido. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_mig_orq_e2
-    exemplo: "A demanda termina em «incidente_acionado»: incidente acionado em produção."
+    exemplo: "A demanda termina em «Incidente acionado em produção»: incidente acionado em produção."
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
@@ -801,8 +801,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_mig_lim_e2
-    exemplo: "A raia devolve «ainda_em_uso» entregando o Relatório de reconciliação."
-    resumo: "Retorno «ainda_em_uso» da raia de limpeza: o caminho antigo ainda tem leituras. Quem chamou a raia volta ao monitoramento antes de tentar remover."
+    exemplo: "A raia devolve «Ainda em uso» entregando o Relatório de reconciliação."
+    resumo: "Retorno «Ainda em uso» da raia de limpeza: o caminho antigo ainda tem leituras. Quem chamou a raia volta ao monitoramento antes de tentar remover."
     status: rascunho
     publico: false
 celulas:

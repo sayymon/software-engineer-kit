@@ -1026,7 +1026,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prg_con_e1
-  resumo: 'Retorno «aprovado»: a visão segue para o planejamento do primeiro incremento.'
+  resumo: 'Retorno «Programa aprovado»: a visão segue para o planejamento do primeiro incremento.'
   status: rascunho
   publico: false
 - id: pb_prg_con_e2
@@ -1134,7 +1134,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prg_aco_e2
-  resumo: 'Retorno «replanejar»: o status registra o desvio e a causa.'
+  resumo: 'Retorno «Desvio exige replanejar»: o status registra o desvio e a causa.'
   status: rascunho
   publico: false
 - id: pb_prg_enc_s0
@@ -1181,7 +1181,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_prg_enc_e1
-  resumo: 'Retorno «encerrado»: o balanço registra os benefícios, as lições e a sustentação.'
+  resumo: 'Retorno «Programa encerrado»: o balanço registra os benefícios, as lições e a sustentação.'
   status: rascunho
   publico: false
 - id: pb_prg_enc_e2
