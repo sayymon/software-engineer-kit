@@ -48,7 +48,7 @@
   "dependencies": {
     "3d-force-graph": "1.80.3",
     "ajv": "^8.20.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "gray-matter": "^4.0.3",
     "pagefind": "^1.6.0",
     "rehype-stringify": "^10.0.1",
@@ -61,16 +61,16 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@playwright/test": "^1.65.1",
-    "@swc/core": "1.16.22",
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "^1.65.2",
+    "@swc/core": "1.16.30",
     "@types/node": "^26.6.11",
     "@types/three": "0.187.0",
-    "d3-force-3d": "3.0.6",
-    "dependency-cruiser": "18.8.0",
+    "d3-force-3d": "3.0.8",
+    "dependency-cruiser": "18.9.0",
     "fast-check": "4.11.0",
     "jsdom": "31.0.1",
-    "mermaid": "12.4.0",
+    "mermaid": "12.4.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
