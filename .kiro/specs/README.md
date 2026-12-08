@@ -33,7 +33,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [referencias-e-concorrentes](referencias-e-concorrentes/) |  |
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
 | [renomeacao-software-engineering-kit](renomeacao-software-engineering-kit/) |  |
-| [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local do conteúdo com ferramenta de sincronização, mais uma ferramenta para sugerir enriquecer o kit por issue ou PR; design e tarefas para revisão. Nenhum código foi escrito. |
+| [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local baixada sob demanda, com ferramenta de sincronização, nomes em inglês, uma ferramenta para sugerir enriquecer o kit por issue ou PR e convite para dar estrela no repositório; design e tarefas para revisão. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
 ## Concluída (29)
