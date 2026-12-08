@@ -111,6 +111,18 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** em `/en/flows/*`, as abas das raias, o diagrama, o resumo das raias e o título do painel do nó levam `lang="pt-BR"`. O corpo do painel (subtarefas, perguntas, técnicas, artefatos) mistura rótulos da interface em inglês com textos do guia em português, sem marcação. `npm run relatorio:i18n` conta 7.315 textos do guia sem tradução.
 - **Proposta:** marcar com `lang="pt-BR"` cada texto que vem da API do guia nos módulos `site/src/flows/client/modal-*.ts`, ou traduzir o guia com um overlay `en`.
 
+### DT-30 · Lote catálogo da avaliação sem correção
+- **Prioridade:** média
+- **Observado em:** 2026-12-04, conferido em 2026-12-07; fica aberto no fechamento da spec `correcoes-da-avaliacao` (2026-12-08)
+- **Evidência:** em `.kiro/specs/correcoes-da-avaliacao/defeitos.md`:
+  - D19: o Catálogo mostra dois totais, 2315 itens contra 1955 do `api/catalog.json`.
+  - D20: a faceta `categorias` tem 178 valores e não segue os grupos da barra lateral.
+  - D25 e D26: a página de categoria lista toda ferramenta que aponta para ela (Kiro IDE em infraestrutura como código; Postman e linguagens em clientes HTTP).
+- **Proposta:** a do `design.md` da spec, no "Lote catálogo":
+  - um total só;
+  - faceta igual aos grupos da barra;
+  - lista da categoria só pelo campo `categorias`, com os outros links sob "Citada em".
+
 ## Pagas
 
 ### DT-01 · CI roda só as áreas afetadas pelo PR
