@@ -163,7 +163,7 @@ O smoke confere o arquivo e os links internos.
 
 - **Rede:** lista fechada de destinos:
   - `api.github.com/repos/sayymon/software-engineer-kit/releases`;
-  - os downloads de asset do mesmo repositório (`github.com/.../releases/download/` e o redirecionamento para `objects.githubusercontent.com`);
+  - os downloads de asset do mesmo repositório (`github.com/.../releases/download/` e o redirecionamento para `release-assets.githubusercontent.com` ou `objects.githubusercontent.com`), com a lista conferida a cada redirecionamento;
   - `raw.githubusercontent.com/sayymon/software-engineer-kit/<tag do manifest>/`, onde a tag vem do manifest e não do agente.
 - **Limites e integridade:**
   - Há limite de 30 s por requisição, de 10 MB por manifest e de 1 MB por nota.

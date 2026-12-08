@@ -38,3 +38,33 @@ describe('servidor', () => {
     await cliente.close();
   });
 });
+
+describe('ferramenta sync pelo protocolo', () => {
+  it('aparece com descrição em inglês e responde ao check contra o GitHub falso', async () => {
+    const { GithubFalso } = await import('./github-falso');
+    const github = new GithubFalso([{ tag: 'v1.0.0', notas: [] }]);
+    const source = await github.iniciar();
+    raiz = mkdtempSync(join(tmpdir(), 'sek-mcp-'));
+    const servidor = createServer(new Cache(raiz), { noStarHint: false }, source);
+    const [ladoCliente, ladoServidor] = InMemoryTransport.createLinkedPair();
+    const cliente = new Client({ name: 'teste', version: '0.0.0' });
+    await Promise.all([servidor.connect(ladoServidor), cliente.connect(ladoCliente)]);
+    try {
+      const { tools } = await cliente.listTools();
+      const sync = tools.find((t) => t.name === 'sync');
+      expect(sync?.description).toMatch(/^Update the local copy/);
+      expect(Object.keys(sync?.inputSchema.properties ?? {})).toEqual(['check', 'version', 'all']);
+      const r = await cliente.callTool({ name: 'sync', arguments: { check: true } });
+      expect(r.isError).toBeFalsy();
+      expect((r.content as Array<{ text: string }>)[0].text).toBe('Release v1.0.0 is available (local copy: none). Call sync without check to update.');
+      const ruim = await cliente.callTool({ name: 'sync', arguments: { version: '../main' } });
+      expect(ruim.isError).toBe(true);
+      github.trocas.set('/api/repos/o/r/releases/latest', 500);
+      const falha = await cliente.callTool({ name: 'sync', arguments: {} });
+      expect((falha.content as Array<{ text: string }>)[0].text).toBe('sek-mcp: GitHub answered 500');
+    } finally {
+      await cliente.close();
+      await github.parar();
+    }
+  });
+});
