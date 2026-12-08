@@ -65,6 +65,8 @@ Build da `main` em `904e588e`, mesmo método (Chromium do Playwright em 1400x900
 | D06 | corrigido em #193 (2026-12-07): órbita como padrão, "Modo acessibilidade" nas preferências e `prefers-reduced-motion` deixam o menu estático | decisão do dono: manter a órbita com controle para parar |
 | D07 | corrigido em #195 (2026-12-07): o item da área atual aparece com `aria-current`, parado e destacado | decisão do dono: mostrar o item |
 | D03, D04, D08, D22, D23 | corrigidos em #187, #188 e #191 (2026-12-07) | lote fluxos fechado |
+| D17, D21 | corrigidos em #200 (2026-12-08): os botões flutuantes do Catálogo ficam numa faixa opaca, com espaço reservado no fim; Filtros com `aria-controls` | lote interface comum |
+| D18 | corrigido em #201 (2026-12-08): termos da Home abaixo do seletor de idioma e sem sobreposição entre si | lote interface comum fechado |
 | Demais | iguais aos da tabela acima | sem mudança |
 
 ## Encaminhados a outras specs

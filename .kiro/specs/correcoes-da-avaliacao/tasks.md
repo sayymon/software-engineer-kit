@@ -3,10 +3,10 @@
 ## Tasks
 
 - [x] 1. Revisar `defeitos.md` com o dono: severidade, D18, D21 e D28 (parciais) mantidos ou fechados, e a ordem dos lotes. _Requirement 1_: reconferido e decidido em 2026-12-07 (seção "Reconferência" do `defeitos.md`). Ordem: 3 (fluxos), 2 (interface comum), 5 (busca), 7 (conteúdo), 8 (com o lote 0 da `sessao-editorial` feito aqui), 6 (i18n) e 4 (catálogo, que espera os preços). Os parciais D18, D21 e D28 seguem abertos; D11 fechado; D27 reduzido à repetição entre faixas de preço.
-- [ ] 2. Lote interface comum (área `common`, mais `experience` para a Home).
-  - [ ] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_
+- [x] 2. Lote interface comum (área `common`, mais `experience` para a Home).
+  - [x] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_: D06 em `preferencias.spec.ts`, D07 em `areas-menu.spec.ts`, D17 e D21 em `catalogo-area.spec.ts`, D18 em `home.spec.ts` (390 px), todos vermelhos antes da correção.
   - [x] 2.2 Menu com movimento que para ou com botão de pausa; item atual visível. _Requirement 2_ Movimento feito em 2026-12-07: "Modo acessibilidade" nas preferências (`data-movimento="reduzido"` no `<html>`, também ligado por `prefers-reduced-motion`), testado em `preferencias.spec.ts`. Item atual visível, marcado e parado (D07), decidido pelo dono e feito em #195, testado em `areas-menu.spec.ts`.
-  - [ ] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_
+  - [x] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_: feito em 2026-12-08. D17 e D21 em #200: Categorias, Som e Filtros numa faixa opaca no rodapé do Catálogo, com a altura reservada no fim da página, e `aria-controls` no Filtros. D18 em #201: faixas de termos da Home empacotadas em linhas (um termo só entra onde cabe), abaixo da base do seletor de idioma.
 - [x] 3. Lote fluxos (área `flows`).
   - [x] 3.1 Testes vermelhos de D03, D04, D08, D22 e D23. _Requirements 1, 3_
   - [x] 3.2 Rótulos legíveis nas arestas e nos nós dos diagramas de fluxo e de guia, com `data-id` preservado. _Requirement 3_: `comRotulosLegiveis` em `lib/flows/graph/rotulos.ts`, aplicada na ilha, na API e nos guias (`visoesDoGuia(fm, false, true)`); o grafo publicado mantém os ids e a paridade com o gerador antigo. Medido em 2026-12-07: 0 ids nas arestas de feature, bug, incidente e programa (eram 52 no feature).
