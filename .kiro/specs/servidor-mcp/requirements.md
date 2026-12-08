@@ -1,6 +1,6 @@
 # Servidor MCP do kit
 
-Estado: ativa desde 2026-12-08, aprovada pelo dono (pacote `sek-mcp`). Rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local baixada sob demanda, com ferramenta de sincronização, nomes em inglês, uma ferramenta para sugerir enriquecer o kit por issue ou PR e convite para dar estrela no repositório; design e tarefas para revisão. Nenhum código foi escrito.
+Estado: ativa desde 2026-12-08, aprovada pelo dono (pacote `sek-mcp`). Rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local baixada sob demanda, com ferramenta de sincronização, nomes em inglês, uma ferramenta para sugerir enriquecer o kit por issue ou PR e convite para dar estrela no repositório; design e tarefas para revisão. Nenhum código foi escrito. Em 2026-12-08, depois das tarefas 1 a 6, o dono ampliou o escopo: o servidor guia qualquer demanda pelo perfil de quem usa, com dicas de economia, assume papéis para simular ritos, conversas e entrevistas, afere proficiência de forma interativa e ganha uma página no site, ao lado do Ecossistema 3D (escopos 9 a 13).
 
 ## Contexto
 
@@ -16,6 +16,11 @@ O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([
 6. Segurança: sem token nem credencial, rede só para o GitHub do kit e só para o que falta no cache, conteúdo baixado com `sha256` conferido, e entrada do agente tratada como não confiável.
 7. Contribuição: a ferramenta `suggest` procura itens parecidos e prepara a issue (link pré-preenchido) ou o rascunho do PR para nova ferramenta, técnica, melhoria ou correção; quem envia é a pessoa, com a própria conta. O servidor pode convidar a dar estrela no repositório depois de um uso útil, com frequência limitada e opção de desligar, sem telemetria.
 8. Idioma das ferramentas: nomes, parâmetros e descrições em inglês.
+9. Perfil de quem usa: porte da empresa, ponto de partida, jurisdição, papel, cargo e nível, e se quem consulta é uma pessoa ou um agente. O perfil é opcional, fica só na máquina e vale para todas as ferramentas que o usam.
+10. Guiar qualquer demanda (`guide_demand`): o caminho da demanda pelo fluxo do kit filtrado pelo perfil, com o que cabe ao papel, as técnicas, as ferramentas e os artefatos, e sempre com dicas de economia e otimização tiradas dos dados do kit, com fonte e data.
+11. Assumir papéis (`roleplay`): simular ritos (refinamento, planning, daily, review, retrospectiva, post-mortem, PI Planning), conversas com gestor, QA, superior ou stakeholder, e entrevistas pelo cargo e nível, com roteiro, critérios e feedback no fim, tudo curado do kit.
+12. Aferir proficiência (`assess`): checklist de competências pelo perfil e avaliação interativa de uma ferramenta, conceito ou competência, uma pergunta por vez, com o resultado guardado só na máquina.
+13. Página do MCP no site: selo `MCP` no cabeçalho, ao lado do `3D`, e página em pt-BR e en com o que o servidor entrega, a instalação passo a passo por cliente, cada ferramenta com exemplo, casos de uso, vantagens, limites e privacidade.
 
 ## Critérios de aceite
 
@@ -23,6 +28,10 @@ O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([
 - O servidor lê só conteúdo de release, funciona sem rede para o que já está no cache (e para tudo depois de `sync --all`) e não precisa de credencial.
 - `suggest` devolve um link de issue que abre o template do kit preenchido, e um rascunho de nota que passa no `npm run validate`.
 - O `llms.txt` é gerado no build e verificado pelo smoke.
+- `guide_demand` devolve, para a mesma demanda, caminhos diferentes para porte `freelance` e porte `grande`, e para pessoa e agente, e toda dica de economia traz fonte e data.
+- `roleplay` devolve persona, roteiro e critérios tirados do kit para um rito, uma conversa e uma entrevista de um cargo e nível, sem inventar empresa real.
+- `assess` conduz uma avaliação de uma nota do kit pergunta a pergunta e guarda o resultado só no cache local.
+- A página do MCP aparece no site, nos dois idiomas, só depois que o pacote for publicado, e lista as ferramentas com as descrições do próprio código.
 - `npm run validate`, `npm test` e `npm run smoke` passam.
 
 ## Origem

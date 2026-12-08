@@ -18,11 +18,14 @@ quem usa: cliente MCP (Claude Code, OpenCode, Kiro…)
   └─ npx sek-mcp      (stdio, local)
        cache ~/.cache/sek-mcp/<tag>/<locale>/
          ├─ manifest.json                       ← baixado na 1ª chamada do idioma (~350 KB gz): índice, relações, hash de cada arquivo
-         ├─ flows/<id>.json                     ← baixado ao ler o fluxo
+         ├─ flows.json                          ← asset único do idioma, baixado ao ler o primeiro fluxo
+         ├─ guide.json                          ← asset do guia (papéis, cargos, competências, preços), na 1ª chamada que usar
          └─ fundamentals/patterns/cqrs.md       ← baixado ao ler a nota, no caminho da rota em inglês do site
        search · read_note · read_flow · get_relations   → cache; o que falta é baixado da mesma tag e conferido pelo hash
        sync                                              → troca de versão (ou baixa tudo para uso sem rede)
        suggest                                           → parecidos + issue pré-preenchida + rascunho de nota/PR
+       profile                                           → perfil local (porte, papel, cargo, nível, pessoa ou agente)
+       guide_demand · roleplay · assess                  → guia da demanda, simulação de papéis e aferição, a partir do kit
 ```
 
 ## Conteúdo sob demanda
@@ -88,6 +91,77 @@ Decisão do dono em 2026-12-08: tudo o que fica dentro de `mcp/` é em inglês, 
 | `get_relations` | `id`, `locale` | Arestas que saem e que chegam, com o tipo da relação |
 | `sync` | `check`, `version` e `all`, opcionais | Versão anterior e nova, o que foi baixado e o tamanho, ou "up to date" |
 | `suggest` | `kind` (`tool`, `technique`, `improvement`, `fix`), `title`, `description`, `sources` (url e data) e `target` (id, opcional) | Itens parecidos que já existem, o link de issue pré-preenchido e, para nota nova, o rascunho do arquivo no formato do kit |
+| `profile` | `action` (`get`, `set`, `clear`) e os campos do perfil | O perfil guardado e os valores aceitos de cada campo |
+| `guide_demand` | `demand` (id ou texto livre), `locale`; perfil opcional, senão o guardado | Caminho da demanda filtrado pelo perfil e as dicas de economia e otimização, com fonte e data |
+| `roleplay` | `mode` (`rite`, `conversation`, `interview`), `target` (rito, papel ou cargo), `level`, `locale` | Persona, roteiro, regras para manter o papel e critérios do feedback final |
+| `assess` | `action` (`checklist`, `start`, `answer`, `result`), `subject` (id de nota, ferramenta ou competência), `locale` | Checklist pelo perfil, ou a próxima pergunta com o que se espera da resposta, ou o resultado |
+
+## Perfil, guia, papéis e aferição
+
+Ampliação decidida pelo dono em 2026-12-08, depois das tarefas 1 a 6.
+
+**O servidor não roda modelo.** Quem conversa, interpreta o papel e avalia a resposta é o modelo do cliente MCP. O servidor entrega o material curado do kit (persona, roteiro, perguntas, critérios e fontes), e cada resposta diz ao modelo como usá-lo. Assim, o servidor continua sem chave de API, sem rede além do GitHub do kit e sem guardar o que a pessoa responde fora da máquina.
+
+### Asset do guia
+
+Os dados que não estão nas notas Markdown entram num asset novo da release, `kit-guide-<locale>-<tag>.json.gz`, com `.sha256`, baixado na primeira chamada que precisar dele:
+- papéis (`papeis.yaml`): missão, responsabilidades, perguntas-chave, ritos que facilitam e `atuacao_de_agente`;
+- cargos (`journeys/cargos`): trilha, níveis com escopo e competência esperada, próximos passos e formatos de seleção;
+- competências (`journeys/competencia_*`, `content/data/competencias.json`) e o checklist-base (`content/data/checklist-base.json`);
+- variáveis de contexto (`variaveis.yaml` com `contexto: true`) e os valores aceitos;
+- resumo de preços por ferramenta: plano gratuito ou aberto, menor plano pago, unidade, fonte e data, tirado de `content/data/precos`;
+- pesos do decisor (`decisor.yaml`).
+
+Entra no Zod do `format` 1, que ainda não foi publicado; o gerador `tools/mcp/` monta o asset e o smoke confere.
+
+### Perfil (`profile`)
+
+- **Campos:**
+  - `size` (porte: freelance, startup, pequena, media, grande);
+  - `start` (greenfield, brownfield);
+  - `jurisdiction`;
+  - `role` (id de papel);
+  - `position` e `level` (id de cargo e nível);
+  - `actor` (`person` ou `agent`).
+
+  Os valores aceitos vêm do asset do guia.
+- **Onde fica:** em `profile.json` no cache, gravado com escrita atômica. É opcional: sem perfil, as ferramentas respondem para o caso geral e dizem quais campos mudariam a resposta.
+- **Prioridade:** os argumentos de uma chamada valem mais que o perfil guardado, e só naquela chamada.
+- **Privacidade:** o perfil não sai da máquina e `profile clear` apaga o arquivo.
+
+### Guiar a demanda (`guide_demand`)
+
+1. **Demanda:** um id de demanda vai direto ao fluxo. Texto livre é casado com os nomes e apelidos das demandas, e a resposta mostra a escolha e as alternativas para o modelo confirmar com a pessoa.
+2. **Caminho:** o fluxo com as decisões `por_contexto` resolvidas pelo perfil:
+   - as raias e passos do papel primeiro, depois os demais;
+   - o RACI do papel;
+   - gates obrigatórios e dispensáveis pelo porte;
+   - artefatos com link;
+   - técnicas e ferramentas de cada passo.
+3. **Pessoa ou agente:** com `actor: agent`, a resposta destaca os passos com `alocacao` agente ou híbrida, os gates que pedem pessoa e o guia prático que vira skill. Com `person`, destaca o que dá para delegar a um agente.
+4. **Economia e otimização:** sempre presente, com fonte e data em cada item; sem dado, a resposta diz "sem dado no kit" e não estima.
+   - ferramentas do passo com plano gratuito ou aberto, ou com plano menor que o porte pede;
+   - gates e artefatos dispensáveis pelo porte;
+   - trabalho que um agente pode fazer e o custo de modelo do guia `controlar_custo_de_llm`;
+   - critérios do decisor quando o passo é construir, comprar ou assinar.
+
+### Assumir papéis (`roleplay`)
+
+- **Modos:**
+  - `rite`: refinamento, planning, daily, review, retrospectiva, post-mortem, PI Planning e outros ritos dos fluxos e notas do kit, com pauta, papéis presentes e saídas esperadas;
+  - `conversation`: o modelo faz o gestor, QA, tech lead, superior ou stakeholder, a partir da missão e das perguntas-chave do papel;
+  - `interview`: entrevista para um cargo e nível, nos formatos de `selecao` do cargo (técnica, comportamental STAR, system design, revisão de código, case de produto), com a competência esperada do nível.
+- **Resposta:** persona (quem é, o que cobra, o que preocupa), roteiro em etapas, regras para o modelo manter o papel e não dar a resposta pronta, e os critérios do feedback final com link para as notas.
+- **Prompts MCP:** os mesmos modos também ficam expostos como prompts do protocolo (`simulate_rite`, `simulate_conversation`, `mock_interview`), que os clientes mostram como comandos.
+- **Limites:** nenhuma persona representa empresa ou pessoa real, e o processo seletivo é o do cargo de mercado do kit, não o de uma empresa.
+
+### Aferir proficiência (`assess`)
+
+- **`checklist`:** itens de competência pelo perfil, a partir das competências esperadas do cargo e nível e do checklist-base, cada um com a nota do kit que o ensina.
+- **`start`:** monta uma avaliação de uma ferramenta, conceito ou competência a partir da nota do kit (seções, armadilhas, relações), em três níveis (fundamental, intermediário, avançado), e devolve a primeira pergunta.
+- **`answer`:** recebe a avaliação que o modelo fez da resposta da pessoa (acertou, parcial ou errou), guarda e devolve a próxima pergunta, mais funda se acertou ou de revisão se errou. Cada pergunta traz o que se espera da resposta, para o modelo avaliar pelo kit e não pela própria opinião.
+- **`result`:** o nível alcançado e as lacunas, cada uma com a nota para estudar, comparado com a competência esperada do cargo e nível do perfil.
+- **Guarda:** o histórico fica em `assessments.json` no cache, só na máquina, sem telemetria. A pessoa pode apagar com `profile clear`.
 
 ## Contribuição (`suggest`)
 
@@ -152,7 +226,7 @@ O smoke confere o arquivo e os links internos.
 - **Dependências:** só `@modelcontextprotocol/sdk` (1.32.2, MIT, versão exata) e `zod`. Gzip, `fetch` e `crypto` vêm do Node 22.
 - **Workspace:** o `mcp/` é um workspace do npm da raiz, com um lock só. O `npm ci`, o `npm audit` e o dependency-review da CI passam a cobrir o pacote sem passo novo.
   - O SDK traz 86 pacotes, entre eles Express e Hono, usados no transporte HTTP que o servidor não usa (medido em 2026-12-08).
-  - O pacote fica `private` até a tarefa 12, e o `llms.txt` só mostra a instalação quando ele deixar de ser.
+  - O pacote fica `private` até a tarefa 17, e o `llms.txt` e a página do MCP só aparecem quando ele deixar de ser.
 - **Estado local:** fica no cache, no `state.json`, com a versão atual, a data do último `sync` e o contador do convite. Nenhum dado pessoal vai para ele.
 - **Cache:**
   - Fica em `$XDG_CACHE_HOME` ou `~/.cache` no Linux e no macOS, e em `%LOCALAPPDATA%` no Windows.
@@ -194,16 +268,29 @@ O dono configura o trusted publisher no npm uma vez. O passo fica em `docs/opera
 Os testes provam que cada ferramenta responde certo quando é chamada. O eval mede se o modelo escolhe a ferramenta certa, com os argumentos certos, a partir da descrição em inglês. Opção C, decidida pelo dono em 2026-12-08, que roda só na máquina dele:
 
 - **Roteiro manual com o MCP Inspector** (`npx @modelcontextprotocol/inspector`, ferramenta oficial do protocolo), a cada mudança de nome, descrição ou schema de ferramenta:
-  - listar as seis ferramentas e ler as descrições;
+  - listar as dez ferramentas e os três prompts e ler as descrições;
   - chamar cada uma com uma entrada boa e uma ruim.
   
   O roteiro fica em `mcp/evals/README.md`.
-- **Eval com modelo, antes de cada publicação:** `mcp/evals/` tem de 20 a 30 casos.
+- **Eval com modelo, antes de cada publicação:** `mcp/evals/` tem de 30 a 40 casos, com pelo menos três para cada ferramenta nova (`guide_demand`, `roleplay`, `assess`, `profile`).
   - Cada caso é um pedido em linguagem natural, em pt-BR e em inglês, com a ferramenta e os argumentos esperados. Exemplo: "como o kit conduz um incidente SEV1?" espera `read_flow` com `incidente`.
   - O script entrega as ferramentas do servidor a um modelo Claude, registra a primeira chamada de cada caso e imprime a taxa de acerto e os erros.
   - Não roda na CI e não entra no `npm test`.
   - A chave de API vem do ambiente da máquina do dono (`ANTHROPIC_API_KEY`), nunca do repositório. O script não grava a chave nem a imprime.
   - Os resultados com data ficam em `docs/registros/` quando servirem de evidência para mudar uma descrição.
+
+## Página do MCP no site
+
+- **Onde:** selo `MCP` no cabeçalho, ao lado do `3D` (`site/src/common/components/Header.astro`), no mesmo estilo, levando a `/<locale>/mcp/` em pt-BR e en.
+- **Conteúdo:**
+  1. o que é e o que entrega;
+  2. instalação passo a passo, com um bloco copiável por cliente (Claude Code, Claude Desktop, Cursor, Kiro, OpenCode) e como conferir;
+  3. cada ferramenta com o que faz, um pedido de exemplo e o que volta;
+  4. casos de uso: guiar uma demanda pelo perfil, simular um rito, preparar uma entrevista, aferir uma ferramenta, sugerir algo ao kit;
+  5. vantagens e limites: local, sob demanda, sem rede depois do `sync all`, conferido por sha256, sem conta, sem modelo no servidor;
+  6. privacidade: perfil e avaliações só na máquina, sem telemetria, convite de estrela e `--no-star-hint`.
+- **Fonte única:** nomes e descrições das ferramentas são lidos do pacote (`mcp/src/tools/*`), então a página acompanha o código.
+- **Quando aparece:** a mesma regra do `llms.txt` (`mcpPublicado()`). Antes da publicação, nem o selo nem a página são gerados.
 
 ## Testes
 
@@ -220,7 +307,7 @@ Os testes provam que cada ferramenta responde certo quando é chamada. O eval me
   - `format` maior, que recusa;
   - falha no meio, que mantém o cache;
   - `sync --all`.
-- **Integração:** cliente do SDK por stdio chama as seis ferramentas, com nomes e descrições em inglês.
+- **Integração:** cliente do SDK por stdio chama as dez ferramentas e os três prompts, com nomes e descrições em inglês.
 - **Abuso:**
   - um id com `../`;
   - um caminho do manifest que sai do cache;
