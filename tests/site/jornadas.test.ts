@@ -39,11 +39,11 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('lists the three groups with the total of each one (Requirement 12.1)', () => {
     expect(ctx.index.ofTipo('jornada')).toHaveLength(7);
     expect(ctx.index.ofTipo('competencia')).toHaveLength(4);
-    expect(ctx.index.ofTipo('certificacao')).toHaveLength(45);
+    expect(ctx.index.ofTipo('certificacao')).toHaveLength(50);
     for (const [secao, total] of [
       ['jornadas', 7],
       ['competencias', 4],
-      ['certificacoes', 45],
+      ['certificacoes', 50],
     ] as const) {
       expect(html).toContain(`data-jornadas-secao="${secao}" data-jornadas-total="${total}"`);
     }
@@ -74,9 +74,9 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
 
   it('marks every certification not cited by a jornada or competência with "sem jornada" (Requirement 12.8)', () => {
     const certificados = [...html.matchAll(/<li data-jornadas-item data-tipo="certificacao"[^>]*>/g)];
-    expect(certificados).toHaveLength(45);
+    expect(certificados).toHaveLength(50);
     // The explicit relations are a future specification: today every certification carries the marker.
-    expect(html.match(/class="badge">sem jornada</g)).toHaveLength(45);
+    expect(html.match(/class="badge">sem jornada</g)).toHaveLength(50);
     expect(html).not.toContain('Citada por');
     expect(html).toContain('relação futura');
   });
@@ -104,7 +104,7 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const page = String(renderJourneys(ctxOf(locale)));
-      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(151);
+      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(156);
       expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(5);
       // Normalized: no accents, lower case.
       expect(page).toContain('data-q="aws certified cloud practitioner (clf-c02)');
