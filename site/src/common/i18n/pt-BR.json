@@ -1304,5 +1304,12 @@
   "atalho.destaTecnica": "Ferramentas desta técnica",
   "atalho.destaTarefa": "Ferramentas para esta tarefa",
   "atalho.destaStack": "Ferramentas desta stack",
-  "atalho.desteTipo": "Todos os itens deste tipo"
+  "atalho.desteTipo": "Todos os itens deste tipo",
+  "jornadas.papel.label": "Ver como papel",
+  "jornadas.papel.todos": "Todos os papéis",
+  "jornadas.papel.seu": "do papel",
+  "jornadas.papel.geral": "para todos",
+  "jornadas.categorias": "Categorias",
+  "jornadas.filtros": "Filtros",
+  "jornadas.categorias.todas": "Todos os grupos"
 }

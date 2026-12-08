@@ -37,6 +37,8 @@ test('busca por substring filtra as jornadas', async ({ page }) => {
 test('filtro por emissor reduz os resultados', async ({ page }) => {
   const erros = await abrir(page);
   const total = await visiveis(page).count();
+  // O filtro fica no painel flutuante "Filtros" (pedido do dono, 2026-12-08).
+  await page.getByRole('button', { name: 'Filtros', exact: true }).click();
   await page.locator('[data-jornadas-select="emissor"]').selectOption({ index: 1 });
   await expect.poll(() => visiveis(page).count()).toBeLessThan(total);
   await expect(page).toHaveURL(/#emissor=/);

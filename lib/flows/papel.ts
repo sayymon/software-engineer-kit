@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Rules of the role lens (spec experiencia-por-papel). No DOM: the site only draws what comes out of here. Every function takes a
 // set of roles, so one role, several, a cargo or a whole career track are the same case.
+import { idDoGuiaDoPapel, lerSelecao } from '../common/papel';
 import type { FluxoApi, LetrasRaci, NoApi, RefDado } from './api';
 import type { ModeloDeGrafo } from './schema/grafo';
 
@@ -112,22 +113,7 @@ export function papeisComPasso(fluxo: Pick<FluxoApi, 'nos'>): Set<string> {
   return new Set((fluxo.nos as NoApi[]).flatMap((n) => [n.raci, ...n.subtarefas.map((s) => s.raci)].flatMap((r) => [...r.R, ...r.A])));
 }
 
-/**
- * Guide id of a role from its entity id. The entity gets the `_papel` suffix when the guide id collides (lib/flows/guide/entities.ts:
- * `seguranca` becomes `seguranca_papel`). The URL, the RACI and the preferences use the guide id. It lives here, not in entities.ts,
- * because the browser imports this module and that one reads files.
- */
-export const idDoGuiaDoPapel = (idDaEntidade: string): string => idDaEntidade.replace(/_papel$/, '');
-
-/** Selection as stored and as written in the URL (`papel=dev,qa`). */
-export const lerSelecao = (texto: string | undefined | null): string[] => [
-  ...new Set(
-    (texto ?? '')
-      .split(',')
-      .map((p) => p.trim())
-      .filter(Boolean),
-  ),
-];
+export { idDoGuiaDoPapel, lerSelecao };
 
 /** Roles of a career track: those declared by at least half of its cargos (spec experiencia-por-papel, Requirement 14). */
 export function papeisDaArea(papeisDeCadaCargo: ReadonlyArray<readonly string[]>): string[] {

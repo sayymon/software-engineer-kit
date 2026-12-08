@@ -166,6 +166,10 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 - THE caminho do topo de uma nota SHALL ligar a área e a listagem da pasta dela, quando houver.
 - THE nota de tipo de artefato SHALL agrupar os relacionados por subtipo.
 
+### 19. Página de Jornadas (pedido do dono em 2026-12-08)
+- THE topo SHALL ter só a busca; filtros no botão flutuante "Filtros" à direita e os grupos em "Categorias" à esquerda.
+- THE resumo da área e a autoavaliação em caixas SHALL sair; a autoavaliação volta pela spec `autoavaliacao-com-ia-local`.
+
 ### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
 - THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
 

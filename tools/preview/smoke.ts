@@ -196,7 +196,9 @@ async function checkAreasAndLegacyRoutes(origin: string, repo: FsContentReposito
         fail(`${locale} area ${area}: ${path} returned ${status}`);
         continue;
       }
-      const totals = [...text.matchAll(/data-total="(\d+)"/g)].map((m) => Number(m[1]));
+      // Journeys has no Area summary: its groups are its own sections, each with its total.
+      const atributo = area === 'journeys' ? /data-jornadas-total="(\d+)"/g : /data-total="(\d+)"/g;
+      const totals = [...text.matchAll(atributo)].map((m) => Number(m[1]));
       const declared = Number(/data-area-total="(\d+)"/.exec(text)?.[1] ?? NaN);
       const hasIsland = /data-island="catalog"[^>]*\bhidden\b/.test(text);
       if (!totals.length || totals.reduce((a, b) => a + b, 0) !== declared)

@@ -131,3 +131,12 @@ body:has(.atalho) .som { right: 7.4rem; bottom: 1.2rem; }
   .atalho__abas button[aria-pressed='true'] { background: linear-gradient(135deg, #5b8def, #b078c9); color: #fff; }
   body:has(.atalho) .som { right: 1rem; }
 }
+/* Journeys: the same floating buttons and panels, built by its island; both stay on narrow screens. */
+.atalho--jornadas button.atalho__botao { cursor: pointer; font: inherit; font-weight: 600; }
+.atalho--jornadas .atalho__opcao { display: flex; width: 100%; justify-content: space-between; gap: 0.6rem; padding: 0.45rem 0.6rem; border: 0; border-radius: 10px; color: inherit; font: inherit; text-align: left; background: none; cursor: pointer; }
+.atalho--jornadas .atalho__opcao:is(:hover, :focus-visible, [aria-pressed='true']) { background: rgba(91, 141, 239, 0.25); }
+.atalho__campo { display: grid; gap: 0.3rem; margin-bottom: 0.8rem; font-weight: 600; }
+.atalho__campo[hidden] { display: none; }
+.atalho__campo select, .atalho--jornadas [data-jornadas-clear] { min-height: 2.5rem; padding: 0.35rem 1rem; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-text); font: inherit; font-weight: 400; background-color: var(--color-surface); }
+@media (max-width: 40rem) { .atalho--jornadas .atalho__botao--categorias, .atalho--jornadas .atalho__botao--filtros { display: inline-block; } body:has(.atalho--jornadas) .som { right: 7.4rem; } }
+.atalho__campo select { width: 100%; min-width: 0; }
