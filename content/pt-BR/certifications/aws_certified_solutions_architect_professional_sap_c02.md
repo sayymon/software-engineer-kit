@@ -1,6 +1,8 @@
 ---
 id: aws_certified_solutions_architect_professional_sap_c02
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: AWS Certified Solutions Architect Professional (SAP-C02)
 aliases:
   - SAP-C02

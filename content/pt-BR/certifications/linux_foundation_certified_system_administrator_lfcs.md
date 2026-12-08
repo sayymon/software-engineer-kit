@@ -1,6 +1,9 @@
 ---
 id: linux_foundation_certified_system_administrator_lfcs
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
+  - '[[sre|SRE]]'
 nome: Linux Foundation Certified System Administrator (LFCS)
 aliases:
   - LFCS

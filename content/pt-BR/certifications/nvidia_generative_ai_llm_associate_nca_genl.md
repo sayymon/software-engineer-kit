@@ -1,6 +1,8 @@
 ---
 id: nvidia_generative_ai_llm_associate_nca_genl
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: NVIDIA Generative AI LLM Associate (NCA-GENL)
 aliases:
   - NCA-GENL

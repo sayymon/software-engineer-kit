@@ -1,6 +1,9 @@
 ---
 id: pmi_agile_certified_practitioner_pmi_acp
 tipo: certificacao
+papeis:
+  - '[[rte|Release Train Engineer (RTE)]]'
+  - '[[pm|PM]]'
 nome: PMI Agile Certified Practitioner (PMI-ACP)
 aliases:
   - PMI-ACP

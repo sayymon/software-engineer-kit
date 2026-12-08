@@ -1,6 +1,8 @@
 ---
 id: aws_certified_developer_associate_dva_c02
 tipo: certificacao
+papeis:
+  - '[[dev|Dev]]'
 nome: AWS Certified Developer Associate (DVA-C02)
 aliases:
   - DVA-C02

@@ -1,6 +1,8 @@
 ---
 id: togaf_enterprise_architecture_foundation
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: TOGAF Enterprise Architecture Foundation
 aliases:
   - TOGAF Foundation

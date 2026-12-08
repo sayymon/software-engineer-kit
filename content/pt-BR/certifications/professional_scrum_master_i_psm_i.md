@@ -1,6 +1,8 @@
 ---
 id: professional_scrum_master_i_psm_i
 tipo: certificacao
+papeis:
+  - '[[rte|Release Train Engineer (RTE)]]'
 nome: Professional Scrum Master I (PSM I)
 aliases:
   - PSM I

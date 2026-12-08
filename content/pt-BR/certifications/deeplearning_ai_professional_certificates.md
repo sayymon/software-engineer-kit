@@ -1,6 +1,8 @@
 ---
 id: deeplearning_ai_professional_certificates
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: DeepLearning.AI Professional Certificates
 aliases:
   - DeepLearning.AI Specializations

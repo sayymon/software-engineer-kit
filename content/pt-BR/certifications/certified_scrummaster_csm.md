@@ -1,6 +1,8 @@
 ---
 id: certified_scrummaster_csm
 tipo: certificacao
+papeis:
+  - '[[rte|Release Train Engineer (RTE)]]'
 nome: Certified ScrumMaster (CSM)
 aliases:
   - CSM

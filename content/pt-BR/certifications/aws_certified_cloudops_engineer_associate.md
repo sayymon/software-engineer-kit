@@ -1,6 +1,9 @@
 ---
 id: aws_certified_cloudops_engineer_associate
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
+  - '[[sre|SRE]]'
 nome: AWS Certified CloudOps Engineer Associate
 aliases:
   - SOA-C03

@@ -1,6 +1,8 @@
 ---
 id: professional_scrum_product_owner_i_pspo_i
 tipo: certificacao
+papeis:
+  - '[[pm|PM]]'
 nome: Professional Scrum Product Owner I (PSPO I)
 aliases:
   - PSPO I

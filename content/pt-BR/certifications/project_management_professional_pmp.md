@@ -1,6 +1,8 @@
 ---
 id: project_management_professional_pmp
 tipo: certificacao
+papeis:
+  - '[[pm|PM]]'
 nome: Project Management Professional (PMP)
 aliases:
   - PMP

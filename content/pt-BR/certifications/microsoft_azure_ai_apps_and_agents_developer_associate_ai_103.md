@@ -1,6 +1,9 @@
 ---
 id: microsoft_azure_ai_apps_and_agents_developer_associate_ai_103
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
+  - '[[dev|Dev]]'
 nome: Microsoft Azure AI Apps and Agents Developer Associate (AI-103)
 aliases:
   - AI-103

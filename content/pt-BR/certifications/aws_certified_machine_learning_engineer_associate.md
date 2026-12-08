@@ -1,6 +1,8 @@
 ---
 id: aws_certified_machine_learning_engineer_associate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: AWS Certified Machine Learning Engineer Associate
 aliases:
   - MLA-C01

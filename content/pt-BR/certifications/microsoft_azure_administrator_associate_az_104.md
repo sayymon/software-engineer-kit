@@ -1,6 +1,8 @@
 ---
 id: microsoft_azure_administrator_associate_az_104
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
 nome: Microsoft Azure Administrator Associate (AZ-104)
 aliases:
   - AZ-104

@@ -1,6 +1,9 @@
 ---
 id: itil_4_foundation
 tipo: certificacao
+papeis:
+  - '[[suporte|Suporte e atendimento]]'
+  - '[[sre|SRE]]'
 nome: ITIL 4 Foundation
 aliases:
   - ITIL Foundation

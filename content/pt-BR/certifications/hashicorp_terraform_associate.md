@@ -1,6 +1,9 @@
 ---
 id: hashicorp_terraform_associate
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
+  - '[[sre|SRE]]'
 nome: HashiCorp Terraform Associate
 aliases:
   - Terraform Associate

@@ -1,6 +1,8 @@
 ---
 id: google_associate_cloud_engineer
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
 nome: Google Associate Cloud Engineer
 aliases:
   - Associate Cloud Engineer

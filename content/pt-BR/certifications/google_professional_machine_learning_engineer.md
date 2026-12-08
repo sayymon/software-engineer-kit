@@ -1,6 +1,8 @@
 ---
 id: google_professional_machine_learning_engineer
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: Google Professional Machine Learning Engineer
 aliases:
   - Professional ML Engineer

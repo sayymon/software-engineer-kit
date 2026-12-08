@@ -1,6 +1,8 @@
 ---
 id: ibm_ai_engineering_professional_certificate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: IBM AI Engineering Professional Certificate
 aliases:
   - IBM AI Engineering

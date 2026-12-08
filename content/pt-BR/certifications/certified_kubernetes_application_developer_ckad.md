@@ -1,6 +1,9 @@
 ---
 id: certified_kubernetes_application_developer_ckad
 tipo: certificacao
+papeis:
+  - '[[dev|Dev]]'
+  - '[[devops|DevOps]]'
 nome: Certified Kubernetes Application Developer (CKAD)
 aliases:
   - CKAD

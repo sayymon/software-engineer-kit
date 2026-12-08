@@ -1,6 +1,9 @@
 ---
 id: safe_agilist
 tipo: certificacao
+papeis:
+  - '[[rte|Release Train Engineer (RTE)]]'
+  - '[[gerente_de_engenharia|Gerente de engenharia]]'
 nome: SAFe Agilist
 aliases:
   - Leading SAFe
