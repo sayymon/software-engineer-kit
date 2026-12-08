@@ -100,16 +100,69 @@ export function ferramentasDoPapel(ctx: Ctx, page: Page): Html {
   const porNome = (a: { nome: string }, b: { nome: string }): number => a.nome.localeCompare(b.nome, ctx.locale);
   const lista = [...grupos].filter(([, g]) => g.ferramentas.size).sort(([, a], [, b]) => porNome(a, b));
   if (!lista.length) return html``;
-  return html`<section data-ferramentas-do-papel><h2 id="ferramentas-que-uso">${ctx.t('papel.ferramentas')}</h2><p data-filtro hidden><label for="papel-categoria">${ctx.t(
+  return html`<section data-ferramentas-do-papel><h2 id="ferramentas-que-uso">${ctx.t('papel.ferramentas')}</h2><p class="papel-filtro" data-filtro hidden><label for="papel-categoria">${ctx.t(
     'papel.categoria',
   )}</label> <select id="papel-categoria"><option value="">${ctx.t('papel.categoria.todas')} (${lista.length})</option>${lista.map(
     ([id, g]) => html`<option value="${id}">${g.nome} (${g.ferramentas.size})</option>`,
-  )}</select></p>${juntar(
-    lista.map(
-      ([id, g]) =>
-        html`<div data-categoria="${id}"><h3>${g.url ? html`<a href="${g.url}">${g.nome}</a>` : g.nome}</h3><ul class="chips">${[...g.ferramentas.values()]
-          .sort(porNome)
-          .map((f) => html`<li>${f.url ? html`<a href="${f.url}">${f.nome}</a>` : f.nome}</li>`)}</ul></div>`,
-    ),
-  )}</section>`;
+  )}</select></p><ul class="cards papel-cards">${lista.map(
+    ([id, g]) =>
+      html`<li class="card-solto" data-categoria="${id}"><h3>${g.url ? html`<a href="${g.url}">${g.nome}</a>` : g.nome}</h3><ul>${[...g.ferramentas.values()]
+        .sort(porNome)
+        .map((f) => html`<li>${f.url ? html`<a href="${f.url}">${f.nome}</a>` : f.nome}</li>`)}</ul></li>`,
+  )}</ul></section>`;
+}
+
+/** Cards in the style of the Skills ones: name, what it is and, when it comes from the flows, in how many steps of the role. */
+function cartoes(ctx: Ctx, id: string, titulo: string, itens: Array<{ pagina: Page; passos?: number }>, dica?: string): Html {
+  if (!itens.length) return html``;
+  const ordenados = [...itens].sort((a, b) => (b.passos ?? 0) - (a.passos ?? 0) || a.pagina.nome.localeCompare(b.pagina.nome, ctx.locale));
+  return html`<section><h2 id="${id}">${titulo}</h2>${dica && html`<p class="muted">${dica}</p>`}<ul class="cards papel-cards">${ordenados.map(
+    ({ pagina, passos }) => {
+      const d = String(pagina.entity.data.descricao ?? '');
+      return html`<li class="card-link"><a href="${ctx.href(pagina.route)}">${pagina.nome}</a>${d && html`<span class="muted">${d.length > 160 ? `${d.slice(0, 157)}...` : d}</span>`}${
+        passos !== undefined && html`<span class="count">${ctx.t('papel.em_passos', { n: passos })}</span>`
+      }</li>`;
+    },
+  )}</ul></section>`;
+}
+
+/**
+ * Techniques, what to study and rites of the role, in that order. "What to study" lists the cargos that take the role: journeys and
+ * certifications do not declare roles yet (task 11), so nothing is guessed for them.
+ */
+export function aprendizadoDoPapel(ctx: Ctx, page: Page): Html {
+  const papel = idDoGuiaDoPapel(page.id);
+  const executa = (r: { R: string[]; A: string[] }): boolean => r.R.includes(papel) || r.A.includes(papel);
+  const tecnicas = new Map<string, Set<string>>();
+  const ritos = new Map<string, Set<string>>();
+  for (const { fluxo } of fluxos(ctx)) {
+    const meus = new Set<string>();
+    for (const no of fluxo.nos) {
+      for (const parte of [no, ...no.subtarefas].filter((x) => executa(x.raci))) {
+        meus.add(parte.id);
+        for (const t of parte.tecnicas) tecnicas.set(t.id, (tecnicas.get(t.id) ?? new Set()).add(parte.id));
+      }
+    }
+    for (const [id, rito] of Object.entries(fluxo.ritos)) {
+      for (const no of rito.nos.filter((n) => meus.has(n))) ritos.set(id, (ritos.get(id) ?? new Set()).add(no));
+    }
+  }
+  const comPagina = (mapa: Map<string, Set<string>>) =>
+    [...mapa].flatMap(([id, passos]) => {
+      const pagina = ctx.index.byId.get(id);
+      return pagina ? [{ pagina, passos: passos.size }] : [];
+    });
+  const cargos = ctx.index
+    .ofTipo('cargo')
+    .filter((c) =>
+      (Array.isArray(c.entity.data.papeis) ? c.entity.data.papeis : []).some((w) => idDoGuiaDoPapel(parseWikilinks(String(w))[0]?.id ?? '') === papel),
+    )
+    .map((pagina) => ({ pagina }));
+  return html`${cartoes(ctx, 'tecnicas-do-papel', ctx.t('papel.tecnicas'), comPagina(tecnicas))}${cartoes(
+    ctx,
+    'o-que-estudar',
+    ctx.t('papel.estudar'),
+    cargos,
+    ctx.t('papel.estudar.dica'),
+  )}${cartoes(ctx, 'ritos-do-papel', ctx.t('papel.ritos'), comPagina(ritos))}`;
 }

@@ -78,7 +78,7 @@ test('a área marca os papéis de metade dos cargos, e a pessoa ajusta', async (
 test('o modo acessibilidade deixa o menu estático e fica guardado (D06)', async ({ page }) => {
   const animacao = () =>
     page
-      .locator('.palco-topo .site-nav li')
+      .locator(".palco-topo .site-nav li:not(:has(> a[aria-current='page']))") // the current Area stays still (D07)
       .first()
       .evaluate((li) => getComputedStyle(li).animationName);
   await page.goto('/pt-BR/flows/');
@@ -101,7 +101,7 @@ test('quem pede menos movimento no sistema já recebe o menu estático (D06)', a
   await expect(page.locator('html')).toHaveAttribute('data-movimento', 'reduzido');
   expect(
     await page
-      .locator('.palco-topo .site-nav li')
+      .locator(".palco-topo .site-nav li:not(:has(> a[aria-current='page']))") // the current Area stays still (D07)
       .first()
       .evaluate((li) => getComputedStyle(li).animationName),
   ).toBe('none');

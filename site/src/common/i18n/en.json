@@ -1260,5 +1260,10 @@
   "papel.categoria": "Category",
   "papel.categoria.todas": "All categories",
   "prefs.acessibilidade": "Accessibility",
-  "prefs.acessibilidade.modo": "Accessibility mode: static menu and no animations"
+  "prefs.acessibilidade.modo": "Accessibility mode: static menu and no animations",
+  "papel.tecnicas": "Techniques I use",
+  "papel.estudar": "What to study",
+  "papel.estudar.dica": "Job titles that take this role. Each one shows what is expected by level and the next career steps.",
+  "papel.ritos": "Rites I take part in",
+  "papel.em_passos": "in {n} steps"
 }
