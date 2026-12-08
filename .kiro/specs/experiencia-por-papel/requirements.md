@@ -158,6 +158,10 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 ### 13. Comece por aqui
 - THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
 
+### 17. "Referenciado por" em tabela, em todas as notas (pedido do dono em 2026-12-08)
+- WHEN a nota tem 10 referências ou mais, THE seção SHALL vir recolhida, com tabela de nome, tipo e descrição, filtro por tipo, busca por nome e "Ver mais" de 20 em 20. Abaixo disso, continuam os cartões.
+- THE seção SHALL funcionar sem JavaScript (tabela inteira) e empilhar no celular.
+
 ### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
 - THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
 
