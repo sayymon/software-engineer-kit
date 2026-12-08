@@ -88,12 +88,19 @@ const palco = nota
     {!immersive && !home && <Header locale={locale} base={base} slug={slug} area={area} t={t} palco={palco} />}
 
     {immersive && <a class="skip-link" href="#eco-stage">{t('a11y.skip')}</a>}
-    <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} data-layer={layer} data-tipo={tipo}>
-      {fallback && <p class="banner" role="note" data-pagefind-ignore>{t('fallback.banner')}</p>}
+    <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} lang={fallback ? 'pt-BR' : undefined} data-layer={layer} data-tipo={tipo}>
+      {fallback && <p class="banner" role="note" lang={locale} data-pagefind-ignore>{t('fallback.banner')}</p>}
       <slot />
     </main>
     {!immersive && <Footer locale={locale} base={base} t={t} />}
     {hasDiagram && <Diagram base={base} />}
+    <script is:inline>
+      // correcoes-da-avaliacao D16: the language links keep the state in the fragment (node, lane, search); ids are the same in both languages.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('.lang-switch a[hreflang], [data-lang-link]');
+        if (a && location.hash) a.hash = location.hash;
+      }, true);
+    </script>
     <script is:inline>
       (function () {
         var raf = 0, alvo = null, x = 0, y = 0;

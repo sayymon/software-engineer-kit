@@ -22,10 +22,10 @@
   - [x] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_: feito em 2026-12-08 (#204 e o PR de D12 e D13).
   - [x] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_: classificação por palavras no lugar do limiar (decisão no `design.md`), título igual à consulta primeiro (#204 e PR de D12). Ficha de campos, caminho, etiquetas e filtro das listagens com `data-pagefind-ignore`; apelido que só repete o título sai da nota.
   - [x] 5.3 Página de busca com o cabeçalho e o tema do kit. _Requirement 5_: a busca usa o palco de listagem e os campos do kit.
-- [ ] 6. Lote i18n (áreas `common` e `conteudo`).
-  - [ ] 6.1 `tests/browser/idioma.spec.ts` registrado em `tests/areas.ts`, com os casos de D14 a D16. _Requirements 1, 6_
-  - [ ] 6.2 `lang="pt-BR"` no conteúdo em fallback e nos rótulos sem overlay; relatório de rótulos sem tradução. _Requirement 6_
-  - [ ] 6.3 Troca de idioma levando o hash. _Requirement 6_
+- [x] 6. Lote i18n (áreas `common` e `conteudo`).
+  - [x] 6.1 `tests/browser/idioma.spec.ts` registrado em `tests/areas.ts`, com os casos de D14 a D16. _Requirements 1, 6_: feito em 2026-12-08; vermelhos antes da correção (D16 conferido com o build sem o script).
+  - [x] 6.2 `lang="pt-BR"` no conteúdo em fallback e nos rótulos sem overlay; relatório de rótulos sem tradução. _Requirement 6_: `main` em fallback com `lang="pt-BR"` e o aviso com o idioma da página; nos fluxos en, abas das raias, diagrama, resumo das raias e título do painel com `lang="pt-BR"`. O corpo do painel ficou para a DT-29. `npm run relatorio:i18n`: notas sem overlay por tipo, textos do guia e chaves de interface.
+  - [x] 6.3 Troca de idioma levando o hash. _Requirement 6_: script no `Base.astro` copia `location.hash` no clique de `.lang-switch a[hreflang]` e `[data-lang-link]`.
 - [x] 7. Lote conteúdo (área `conteudo`, com casos do check `flows` na área `flows`).
   - [x] 7.1 Testes vermelhos de D05, D24, D29 e D30 nos checks `flows` e `duplicates`. _Requirements 1, 7_: D24 no selftest do `duplicates`, D29 e D30 em `tests/guide/correcoes-conteudo.test.ts` (2026-12-08); D05 em `tests/guide/citacoes-de-id.test.ts`.
   - [x] 7.2 Troca das 320 citações `«id»` pelo rótulo e check que as recusa. _Requirement 7_: feito em 2026-12-08. Eram 524; 494 trocadas por script (rótulo do nó de fim com o mesmo retorno, na raia chamada ou na própria raia), 6 à mão, 24 resumos que só repetiam o rótulo encurtados. O check `flows` recusa entre «» id de nó, valor de retorno e palavra com sublinhado (`citacoesDeId`, testado em `tests/guide/citacoes-de-id.test.ts`).
