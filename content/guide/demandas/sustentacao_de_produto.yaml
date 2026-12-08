@@ -1193,15 +1193,15 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_sus_rev_e1
-  resumo: 'Retorno «manter»: a revisão registra a decisão e a data da próxima.'
+  resumo: 'Retorno «Manter o produto»: a revisão registra a decisão e a data da próxima.'
   status: rascunho
   publico: false
 - id: pb_sus_rev_e2
-  resumo: 'Retorno «investir»: a revisão registra o objetivo do projeto.'
+  resumo: 'Retorno «Investir num projeto»: a revisão registra o objetivo do projeto.'
   status: rascunho
   publico: false
 - id: pb_sus_rev_e3
-  resumo: 'Retorno «descontinuar»: a revisão registra o motivo e a alternativa para quem usa.'
+  resumo: 'Retorno «Descontinuar o produto»: a revisão registra o motivo e a alternativa para quem usa.'
   status: rascunho
   publico: false
 celulas:

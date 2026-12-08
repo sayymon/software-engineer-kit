@@ -4937,14 +4937,14 @@ playbooks:
     publico: true
     exemplo: 'Variável de ambiente ausente: falha na publicação.'
   - id: pb_com_pub_e1
-    exemplo: "A raia Publicação em ambiente de testes devolve «publicado» entregando Versão da feature; em Publicar em ambiente de testes (feat_orq_c8), o fluxo segue para «Testes da feature». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
-    resumo: 'Retorno «publicado»: publicada no ambiente de testes.'
+    exemplo: "A raia Publicação em ambiente de testes devolve «Publicada no ambiente de testes» entregando Versão da feature; em Publicar em ambiente de testes (feat_orq_c8), o fluxo segue para «Testes da feature». Por exemplo, Versão da feature: Versão 4.12.0 a partir do merge da feature."
+    resumo: 'Retorno «Publicada no ambiente de testes».'
     perguntas_chave: [pq_com_pub_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_pub_e2
-    exemplo: "A raia Publicação em ambiente de testes devolve «falha_na_publicacao» entregando Ambiente de staging; em Publicar em ambiente de testes (feat_orq_c8), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Ambiente de staging: Staging com a versão 4.12.0, saudável e com a configuração de produção."
-    resumo: 'Retorno «falha_na_publicacao»: falha na publicação.'
+    exemplo: "A raia Publicação em ambiente de testes devolve «Falha na publicação» entregando Ambiente de staging; em Publicar em ambiente de testes (feat_orq_c8), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Ambiente de staging: Staging com a versão 4.12.0, saudável e com a configuração de produção."
+    resumo: 'Retorno «Falha na publicação».'
     perguntas_chave: [pq_com_pub_e2_1]
     status: rascunho
     publico: true
@@ -5004,14 +5004,14 @@ playbooks:
     publico: true
     exemplo: 'Testes verdes e aceite registrado: segue para a implantação.'
   - id: pb_com_hml_e1
-    exemplo: "A raia Testes integrados devolve «testes_integrados_aprovados» entregando Estratégia de liberação e Tem rollout gradual; em Testes integrados (feat_orq_c15), o fluxo segue para «Implantação». Por exemplo, Estratégia de liberação: Flag ligada para 10% dos compradores recorrentes."
-    resumo: 'Retorno «testes_integrados_aprovados»: testes integrados aprovados.'
+    exemplo: "A raia Testes integrados devolve «Testes integrados aprovados» entregando Estratégia de liberação e Tem rollout gradual; em Testes integrados (feat_orq_c15), o fluxo segue para «Implantação». Por exemplo, Estratégia de liberação: Flag ligada para 10% dos compradores recorrentes."
+    resumo: 'Retorno «Testes integrados aprovados».'
     perguntas_chave: [pq_com_hml_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_hml_e2
-    exemplo: "A raia Testes integrados devolve «reprovado» entregando Resultado da homologação; em Testes integrados (feat_orq_c15), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado da homologação: 3 fluxos integrados verdes."
-    resumo: 'Retorno «reprovado»: reprovada nos testes integrados.'
+    exemplo: "A raia Testes integrados devolve «Reprovada nos testes integrados» entregando Resultado da homologação; em Testes integrados (feat_orq_c15), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado da homologação: 3 fluxos integrados verdes."
+    resumo: 'Retorno «Reprovada nos testes integrados».'
     perguntas_chave: [pq_com_hml_e2_1]
     status: rascunho
     publico: true
@@ -5090,14 +5090,14 @@ playbooks:
     publico: true
     exemplo: Flag desligada em 1 minuto; aviso no canal do time com o motivo.
   - id: pb_com_etg_e1
-    exemplo: "A raia Implantação devolve «implantado» entregando Implantação em produção e Checklist de implantação; em Implantação (feat_orq_c16), o fluxo segue para «Liberação e comunicação aos stakeholders». Por exemplo, Implantação em produção: 4.12.0 implantada com a flag desligada."
-    resumo: 'Retorno «implantado»: implantada e saudável em produção.'
+    exemplo: "A raia Implantação devolve «Implantada e saudável em produção» entregando Implantação em produção e Checklist de implantação; em Implantação (feat_orq_c16), o fluxo segue para «Liberação e comunicação aos stakeholders». Por exemplo, Implantação em produção: 4.12.0 implantada com a flag desligada."
+    resumo: 'Retorno «Implantada e saudável em produção».'
     perguntas_chave: [pq_com_etg_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_etg_e2
-    exemplo: "A raia Implantação devolve «implantacao_revertida» entregando Reversão da implantação; em Implantação (feat_orq_c16), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Reversão da implantação: Flag desligada em 1 minuto."
-    resumo: 'Retorno «implantacao_revertida»: implantação revertida.'
+    exemplo: "A raia Implantação devolve «Implantação revertida» entregando Reversão da implantação; em Implantação (feat_orq_c16), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Reversão da implantação: Flag desligada em 1 minuto."
+    resumo: 'Retorno «Implantação revertida».'
     perguntas_chave: [pq_com_etg_e2_1]
     status: rascunho
     publico: true
@@ -5128,8 +5128,8 @@ playbooks:
     - Ampliar a liberação por calendário, sem olhar os indicadores
     exemplo: Onda 1 no Sudeste; onda 2 em 48 horas com erro estável.
   - id: pb_com_lib_e1
-    exemplo: "A raia Liberação e comunicação devolve «liberado» entregando Comunicado de lançamento; em Liberação e comunicação aos stakeholders (feat_orq_c17), o fluxo segue para «Validação em produção e monitoramento». Por exemplo, Comunicado de lançamento: Aviso com data, público e como desligar."
-    resumo: 'Retorno «liberado»: liberada e comunicada.'
+    exemplo: "A raia Liberação e comunicação devolve «Liberada e comunicada» entregando Comunicado de lançamento; em Liberação e comunicação aos stakeholders (feat_orq_c17), o fluxo segue para «Validação em produção e monitoramento». Por exemplo, Comunicado de lançamento: Aviso com data, público e como desligar."
+    resumo: 'Retorno «Liberada e comunicada».'
     perguntas_chave: [pq_com_lib_e1_1]
     status: rascunho
     publico: true
@@ -5172,14 +5172,14 @@ playbooks:
     - Deixar feature flag para sempre no código
     exemplo: Meta de 20% atingida; flag e caminho antigo removidos.
   - id: pb_com_mon_e1
-    exemplo: "A raia Validação em produção e monitoramento devolve «feature_validada» entregando Resultado da validação em produção; em Validação em produção e monitoramento (feat_orq_c18), o fluxo segue para «Feature validada em produção». Por exemplo, Resultado da validação em produção: Meta de 20% de recompra atingida em 4 semanas."
-    resumo: 'Retorno «feature_validada»: feature validada em produção.'
+    exemplo: "A raia Validação em produção e monitoramento devolve «Feature validada em produção» entregando Resultado da validação em produção; em Validação em produção e monitoramento (feat_orq_c18), o fluxo segue para «Feature validada em produção». Por exemplo, Resultado da validação em produção: Meta de 20% de recompra atingida em 4 semanas."
+    resumo: 'Retorno «Feature validada em produção».'
     perguntas_chave: [pq_com_mon_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_mon_e2
-    exemplo: "A raia Validação em produção e monitoramento devolve «incidente_acionado» entregando Incidente aberto; em Validação em produção e monitoramento (feat_orq_c18), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Incidente aberto: Incidente aberto a partir do bug da tela branca, com 14 tickets de clientes ligados."
-    resumo: 'Retorno «incidente_acionado»: incidente acionado pela feature.'
+    exemplo: "A raia Validação em produção e monitoramento devolve «Incidente acionado pela feature» entregando Incidente aberto; em Validação em produção e monitoramento (feat_orq_c18), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Incidente aberto: Incidente aberto a partir do bug da tela branca, com 14 tickets de clientes ligados."
+    resumo: 'Retorno «Incidente acionado pela feature».'
     perguntas_chave: [pq_com_mon_e2_1]
     status: rascunho
     publico: true
@@ -5298,8 +5298,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_set_e1
-    exemplo: "A raia Preparação para execução (setup) devolve «pronto_para_executar» entregando Plano de alocação, Plano de agentes por papel e Tipo de alocação; em Preparar a execução (setup) (feat_orq_c6), o fluxo segue para «Execução das tarefas». Por exemplo, Plano de alocação: Agente: tarefas 1, 2 e 4. Pessoa: tarefa 3 (revisão de segurança). Ordem: 3, 1, 2, 4."
-    resumo: 'Retorno «pronto_para_executar»: ambiente, ferramentas, contexto, plano de alocação e plano de agentes por papel prontos.'
+    exemplo: "A raia Preparação para execução (setup) devolve «Pronto para executar» entregando Plano de alocação, Plano de agentes por papel e Tipo de alocação; em Preparar a execução (setup) (feat_orq_c6), o fluxo segue para «Execução das tarefas». Por exemplo, Plano de alocação: Agente: tarefas 1, 2 e 4. Pessoa: tarefa 3 (revisão de segurança). Ordem: 3, 1, 2, 4."
+    resumo: 'Retorno «Pronto para executar»: ambiente, ferramentas, contexto, plano de alocação e plano de agentes por papel prontos.'
     perguntas_chave: [pq_com_set_e1_1]
     status: rascunho
     publico: true
@@ -5324,7 +5324,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_val_g1
-    resumo: 'Até 3 tentativas com TDD: a falha vira teste antes da correção. Na terceira, a raia devolve «testes_reprovados» para a análise da causa.'
+    resumo: 'Até 3 tentativas com TDD: a falha vira teste antes da correção. Na terceira, a raia devolve «Testes reprovados depois de 3 tentativas» para a análise da causa.'
     perguntas_chave: [pq_com_val_g1_1]
     fazer:
     - Cada reprovação incrementa tentativas_iteracao antes de avaliar a saída
@@ -5338,14 +5338,14 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_val_e1
-    exemplo: "A raia Testes automatizados e regressão devolve «testes_aprovados» entregando Resultado dos testes da feature; em Testes da feature (feat_orq_c9), o fluxo segue para «Testes de ponta a ponta (E2E)». Por exemplo, Resultado dos testes da feature: Pipeline verde em 6 minutos."
-    resumo: 'Retorno «testes_aprovados»: testes da feature verdes.'
+    exemplo: "A raia Testes automatizados e regressão devolve «Testes da feature aprovados» entregando Resultado dos testes da feature; em Testes da feature (feat_orq_c9), o fluxo segue para «Testes de ponta a ponta (E2E)». Por exemplo, Resultado dos testes da feature: Pipeline verde em 6 minutos."
+    resumo: 'Retorno «Testes da feature aprovados»: testes da feature verdes.'
     perguntas_chave: [pq_com_val_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_val_e2
-    exemplo: "A raia Testes automatizados e regressão devolve «testes_reprovados» entregando Resultado dos testes da feature; em Testes da feature (feat_orq_c9), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos testes da feature: Pipeline verde em 6 minutos."
-    resumo: 'Retorno «testes_reprovados»: 3 tentativas sem sucesso. A causa vai para análise, na spec ou na implementação.'
+    exemplo: "A raia Testes automatizados e regressão devolve «Testes reprovados depois de 3 tentativas» entregando Resultado dos testes da feature; em Testes da feature (feat_orq_c9), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos testes da feature: Pipeline verde em 6 minutos."
+    resumo: 'Retorno «Testes reprovados depois de 3 tentativas»: 3 tentativas sem sucesso. A causa vai para análise, na spec ou na implementação.'
     perguntas_chave: [pq_com_val_e2_1]
     status: rascunho
     publico: true
@@ -5356,7 +5356,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_e2e_g1
-    resumo: E2E só para features que mudam ou criam jornadas de usuário. Sem jornada afetada, a raia devolve «nao_aplicavel».
+    resumo: E2E só para features que mudam ou criam jornadas de usuário. Sem jornada afetada, a raia devolve «Sem jornada de usuário afetada».
     perguntas_chave: [pq_com_e2e_g1_1]
     status: rascunho
     publico: true
@@ -5379,20 +5379,20 @@ playbooks:
     publico: true
     exemplo: '6 de 6 cenários verdes: aprovado.'
   - id: pb_com_e2e_e1
-    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «aprovado» entregando Resultado dos testes E2E; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Avaliação de IA (evals)». Por exemplo, Resultado dos testes E2E: 6 de 6 cenários verdes."
-    resumo: 'Retorno «aprovado»: jornadas críticas aprovadas.'
+    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «Jornadas críticas aprovadas» entregando Resultado dos testes E2E; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Avaliação de IA (evals)». Por exemplo, Resultado dos testes E2E: 6 de 6 cenários verdes."
+    resumo: 'Retorno «Jornadas críticas aprovadas».'
     perguntas_chave: [pq_com_e2e_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_e2e_e2
-    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «reprovado» entregando Resultado dos testes E2E; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos testes E2E: 6 de 6 cenários verdes."
-    resumo: 'Retorno «reprovado»: jornada crítica reprovada.'
+    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «Jornada crítica reprovada» entregando Resultado dos testes E2E; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos testes E2E: 6 de 6 cenários verdes."
+    resumo: 'Retorno «Jornada crítica reprovada».'
     perguntas_chave: [pq_com_e2e_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_e2e_e3
-    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «nao_aplicavel»; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Avaliação de IA (evals)»."
-    resumo: 'Retorno «nao_aplicavel»: sem jornada de usuário afetada.'
+    exemplo: "A raia Testes de ponta a ponta (E2E) devolve «Sem jornada de usuário afetada»; em Testes de ponta a ponta (E2E) (feat_orq_c10), o fluxo segue para «Avaliação de IA (evals)»."
+    resumo: 'Retorno «Sem jornada de usuário afetada».'
     perguntas_chave: [pq_com_e2e_e3_1]
     status: rascunho
     publico: true
@@ -5403,7 +5403,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_evl_g1
-    resumo: Evals só se aplicam a features com IA aplicada. Sem IA, a raia devolve «nao_aplicavel».
+    resumo: Evals só se aplicam a features com IA aplicada. Sem IA, a raia devolve «Feature sem IA».
     perguntas_chave: [pq_com_evl_g1_1]
     status: rascunho
     publico: true
@@ -5425,20 +5425,20 @@ playbooks:
     publico: true
     exemplo: '92% de sugestões válidas e zero cupons inventados: aprovado.'
   - id: pb_com_evl_e1
-    exemplo: "A raia Avaliação de IA (evals) devolve «aprovado» entregando Resultado dos evals; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Testes de performance». Por exemplo, Resultado dos evals: 92% válidas, zero cupons inventados."
-    resumo: 'Retorno «aprovado»: evals dentro do limiar.'
+    exemplo: "A raia Avaliação de IA (evals) devolve «Evals dentro do limiar» entregando Resultado dos evals; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Testes de performance». Por exemplo, Resultado dos evals: 92% válidas, zero cupons inventados."
+    resumo: 'Retorno «Evals dentro do limiar».'
     perguntas_chave: [pq_com_evl_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_evl_e2
-    exemplo: "A raia Avaliação de IA (evals) devolve «reprovado» entregando Resultado dos evals; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos evals: 92% válidas, zero cupons inventados."
-    resumo: 'Retorno «reprovado»: evals abaixo do limiar.'
+    exemplo: "A raia Avaliação de IA (evals) devolve «Evals abaixo do limiar» entregando Resultado dos evals; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado dos evals: 92% válidas, zero cupons inventados."
+    resumo: 'Retorno «Evals abaixo do limiar».'
     perguntas_chave: [pq_com_evl_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_evl_e3
-    exemplo: "A raia Avaliação de IA (evals) devolve «nao_aplicavel»; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Testes de performance»."
-    resumo: 'Retorno «nao_aplicavel»: feature sem ia.'
+    exemplo: "A raia Avaliação de IA (evals) devolve «Feature sem IA»; em Avaliação de IA (evals) (feat_orq_c11), o fluxo segue para «Testes de performance»."
+    resumo: 'Retorno «Feature sem IA».'
     perguntas_chave: [pq_com_e2e_e3_1]
     status: rascunho
     publico: true
@@ -5449,7 +5449,7 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_prf_g1
-    resumo: Performance se testa quando há meta de latência, vazão ou risco de carga. Sem isso, a raia devolve «nao_aplicavel».
+    resumo: Performance se testa quando há meta de latência, vazão ou risco de carga. Sem isso, a raia devolve «Sem requisito de performance».
     perguntas_chave: [pq_com_prf_g1_1]
     status: rascunho
     publico: true
@@ -5471,20 +5471,20 @@ playbooks:
     publico: true
     exemplo: 'p95 de 240 ms contra meta de 300 ms: aprovado.'
   - id: pb_com_prf_e1
-    exemplo: "A raia Testes de performance devolve «aprovado» entregando Resultado de performance; em Testes de performance (feat_orq_c12), o fluxo segue para «Testes de segurança». Por exemplo, Resultado de performance: p95 de 240 ms; ruptura em 1.800 req/s."
-    resumo: 'Retorno «aprovado»: metas de performance atendidas.'
+    exemplo: "A raia Testes de performance devolve «Metas de performance atendidas» entregando Resultado de performance; em Testes de performance (feat_orq_c12), o fluxo segue para «Testes de segurança». Por exemplo, Resultado de performance: p95 de 240 ms; ruptura em 1.800 req/s."
+    resumo: 'Retorno «Metas de performance atendidas».'
     perguntas_chave: [pq_com_prf_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_prf_e2
-    exemplo: "A raia Testes de performance devolve «reprovado» entregando Resultado de performance; em Testes de performance (feat_orq_c12), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado de performance: p95 de 240 ms; ruptura em 1.800 req/s."
-    resumo: 'Retorno «reprovado»: metas de performance não atendidas.'
+    exemplo: "A raia Testes de performance devolve «Metas de performance não atendidas» entregando Resultado de performance; em Testes de performance (feat_orq_c12), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Resultado de performance: p95 de 240 ms; ruptura em 1.800 req/s."
+    resumo: 'Retorno «Metas de performance não atendidas».'
     perguntas_chave: [pq_com_prf_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_prf_e3
-    exemplo: "A raia Testes de performance devolve «nao_aplicavel»; em Testes de performance (feat_orq_c12), o fluxo segue para «Testes de segurança»."
-    resumo: 'Retorno «nao_aplicavel»: sem requisito de performance.'
+    exemplo: "A raia Testes de performance devolve «Sem requisito de performance»; em Testes de performance (feat_orq_c12), o fluxo segue para «Testes de segurança»."
+    resumo: 'Retorno «Sem requisito de performance».'
     perguntas_chave: [pq_com_e2e_e3_1]
     status: rascunho
     publico: true
@@ -5511,14 +5511,14 @@ playbooks:
     publico: true
     exemplo: 'Nenhum alto ou crítico; uma média corrigida: aprovado.'
   - id: pb_com_seg_e1
-    exemplo: "A raia Testes de segurança devolve «aprovado» entregando Relatório de segurança; em Testes de segurança (feat_orq_c13), o fluxo segue para «Review humano da entrega». Por exemplo, Relatório de segurança: Nenhum achado alto ou crítico; uma dependência média corrigida."
-    resumo: 'Retorno «aprovado»: segurança aprovada.'
+    exemplo: "A raia Testes de segurança devolve «Segurança aprovada» entregando Relatório de segurança; em Testes de segurança (feat_orq_c13), o fluxo segue para «Review humano da entrega». Por exemplo, Relatório de segurança: Nenhum achado alto ou crítico; uma dependência média corrigida."
+    resumo: 'Retorno «Segurança aprovada».'
     perguntas_chave: [pq_com_seg_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_seg_e2
-    exemplo: "A raia Testes de segurança devolve «reprovado» entregando Relatório de segurança; em Testes de segurança (feat_orq_c13), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Relatório de segurança: Nenhum achado alto ou crítico; uma dependência média corrigida."
-    resumo: 'Retorno «reprovado»: vulnerabilidade alta ou crítica aberta.'
+    exemplo: "A raia Testes de segurança devolve «Vulnerabilidade alta ou crítica aberta» entregando Relatório de segurança; em Testes de segurança (feat_orq_c13), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Relatório de segurança: Nenhum achado alto ou crítico; uma dependência média corrigida."
+    resumo: 'Retorno «Vulnerabilidade alta ou crítica aberta».'
     perguntas_chave: [pq_com_seg_e1_1]
     status: rascunho
     publico: true
@@ -5540,14 +5540,14 @@ playbooks:
     publico: true
     exemplo: 'Um ajuste em casos de borda: ajustes solicitados.'
   - id: pb_com_rev_e1
-    exemplo: "A raia Review humano devolve «aprovado_pelo_humano» entregando Parecer do review; em Review humano da entrega (feat_orq_c14), o fluxo segue para «Testes integrados». Por exemplo, Parecer do review: Aprovado com um ajuste em casos de borda."
-    resumo: 'Retorno «aprovado_pelo_humano»: entrega aprovada pelo humano.'
+    exemplo: "A raia Review humano devolve «Entrega aprovada pelo humano» entregando Parecer do review; em Review humano da entrega (feat_orq_c14), o fluxo segue para «Testes integrados». Por exemplo, Parecer do review: Aprovado com um ajuste em casos de borda."
+    resumo: 'Retorno «Entrega aprovada pelo humano».'
     perguntas_chave: [pq_com_rev_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_rev_e2
-    exemplo: "A raia Review humano devolve «ajustes_solicitados» entregando Parecer do review; em Review humano da entrega (feat_orq_c14), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Parecer do review: Aprovado com um ajuste em casos de borda."
-    resumo: 'Retorno «ajustes_solicitados»: ajustes solicitados no review.'
+    exemplo: "A raia Review humano devolve «Ajustes solicitados no review» entregando Parecer do review; em Review humano da entrega (feat_orq_c14), o fluxo segue para «Analisar a reprovação e iterar». Por exemplo, Parecer do review: Aprovado com um ajuste em casos de borda."
+    resumo: 'Retorno «Ajustes solicitados no review».'
     perguntas_chave: [pq_com_rev_e1_1]
     status: rascunho
     publico: true
@@ -5597,8 +5597,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_dea_e1
-    exemplo: "A raia Execução pelos agentes por papel devolve «entrega_gerada» entregando Código da feature, Testes de unidade e Testes de integração; em Agentes executam por papel, em paralelo (com_exe_c2), o fluxo segue para «Restam tarefas de pessoas?». Por exemplo, Código da feature: Endpoint de validação de cupom por histórico de compra."
-    resumo: 'Retorno «entrega_gerada» da raia Delegação e execução pelo agente: código, testes e docs gerados a partir da spec, prontos para validar. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Execução pelos agentes por papel devolve «Entrega gerada pelos agentes» entregando Código da feature, Testes de unidade e Testes de integração; em Agentes executam por papel, em paralelo (com_exe_c2), o fluxo segue para «Restam tarefas de pessoas?». Por exemplo, Código da feature: Endpoint de validação de cupom por histórico de compra."
+    resumo: 'Retorno «Entrega gerada pelos agentes» da raia Delegação e execução pelo agente: código, testes e docs gerados a partir da spec, prontos para validar. Quem chamou a raia segue por este retorno.'
     perguntas_chave: [pq_com_dea_e1_1]
     status: rascunho
     publico: true
@@ -5615,7 +5615,7 @@ playbooks:
     publico: true
     exemplo: 'Formato do evento ainda aberto: pessoas decidem antes.'
   - id: pb_com_exe_c1
-    exemplo: "Chama a raia Execução pelas pessoas por papel; «execucao_humana_concluida» leva a «Há tarefas para agentes?»."
+    exemplo: "Chama a raia Execução pelas pessoas por papel; «Execução humana concluída» leva a «Há tarefas para agentes?»."
     resumo: Pessoas do papel tomam as decisões bloqueantes antes de os agentes começarem.
     perguntas_chave: [pq_com_exe_c1_1]
     status: rascunho
@@ -5627,13 +5627,13 @@ playbooks:
     publico: true
     exemplo: 'Agentes Dev e QA prontos: executam.'
   - id: pb_com_exe_c2
-    exemplo: "Chama a raia Execução pelos agentes por papel; «entrega_gerada» leva a «Restam tarefas de pessoas?»; «desvio_do_agente» leva a «Revisar e melhorar o agente que desviou». Por exemplo, Código da feature: Endpoint de validação de cupom por histórico de compra."
+    exemplo: "Chama a raia Execução pelos agentes por papel; «Entrega gerada pelos agentes» leva a «Restam tarefas de pessoas?»; «Desvio do agente sinalizado» leva a «Revisar e melhorar o agente que desviou». Por exemplo, Código da feature: Endpoint de validação de cupom por histórico de compra."
     resumo: Os agentes de cada papel executam as tarefas da onda, em paralelo quando o plano permite. Um desvio do esperado aciona a melhoria do agente.
     perguntas_chave: [pq_com_exe_c2_1]
     status: rascunho
     publico: true
   - id: pb_com_exe_c3
-    exemplo: "Chama a raia Melhoria contínua dos agentes; «agente_ajustado» leva a «Agentes executam por papel, em paralelo»; «assumir_por_pessoa» leva a «Pessoas executam as tarefas do papel»."
+    exemplo: "Chama a raia Melhoria contínua dos agentes; «Agente ajustado, volta a executar» leva a «Agentes executam por papel, em paralelo»; «Tarefa assumida por pessoa do papel» leva a «Pessoas executam as tarefas do papel»."
     resumo: Quando um agente sai do esperado, ele é revisado e melhorado antes de voltar a executar. Depois de 3 desvios iguais, a tarefa passa a uma pessoa do papel.
     perguntas_chave: [pq_com_exe_c3_1, pq_com_exe_c3_2]
     status: rascunho
@@ -5645,14 +5645,14 @@ playbooks:
     publico: true
     exemplo: Migração de dados ficou com a pessoa de Engenharia de dados.
   - id: pb_com_exe_c4
-    exemplo: "Chama a raia Execução pelas pessoas por papel; «execucao_humana_concluida» leva a «Revisar os PRs e integrar as entregas»."
+    exemplo: "Chama a raia Execução pelas pessoas por papel; «Execução humana concluída» leva a «Revisar os PRs e integrar as entregas»."
     resumo: Pessoas do papel executam as tarefas humanas e as tarefas que os agentes não concluíram.
     perguntas_chave: [pq_com_exe_c4_1]
     status: rascunho
     publico: true
   - id: pb_com_exe_e1
-    exemplo: "A raia Execução por papéis devolve «execucao_integrada» entregando Entrega integrada; em Execução das tarefas (feat_orq_c7), o fluxo segue para «Publicar em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
-    resumo: 'Retorno «execucao_integrada»: entregas de agentes e pessoas integradas e prontas para a validação.'
+    exemplo: "A raia Execução por papéis devolve «Execução integrada e pronta para validar» entregando Entrega integrada; em Execução das tarefas (feat_orq_c7), o fluxo segue para «Publicar em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
+    resumo: 'Retorno «Execução integrada e pronta para validar»: entregas de agentes e pessoas integradas e prontas para a validação.'
     perguntas_chave: [pq_com_exe_e1_1]
     status: rascunho
     publico: true
@@ -5663,8 +5663,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_dea_e2
-    exemplo: "A raia Execução pelos agentes por papel devolve «desvio_do_agente» entregando Registro de desvio do agente; em Agentes executam por papel, em paralelo (com_exe_c2), o fluxo segue para «Revisar e melhorar o agente que desviou». Por exemplo, Registro de desvio do agente: Esperado 422, obtido 500 no cupom expirado; causa: contexto."
-    resumo: 'Retorno «desvio_do_agente»: a saída saiu do esperado e vai para a melhoria contínua do agente.'
+    exemplo: "A raia Execução pelos agentes por papel devolve «Desvio do agente sinalizado» entregando Registro de desvio do agente; em Agentes executam por papel, em paralelo (com_exe_c2), o fluxo segue para «Revisar e melhorar o agente que desviou». Por exemplo, Registro de desvio do agente: Esperado 422, obtido 500 no cupom expirado; causa: contexto."
+    resumo: 'Retorno «Desvio do agente sinalizado»: a saída saiu do esperado e vai para a melhoria contínua do agente.'
     perguntas_chave: [pq_com_dea_e2_1]
     status: rascunho
     publico: true
@@ -5701,14 +5701,14 @@ playbooks:
     publico: true
     exemplo: 'Terceiro erro de fuso horário: assumir por pessoa.'
   - id: pb_com_mel_e1
-    exemplo: "A raia Melhoria contínua dos agentes devolve «agente_ajustado» entregando Agente do papel e Evals; em Revisar e melhorar o agente que desviou (com_exe_c3), o fluxo segue para «Agentes executam por papel, em paralelo». Por exemplo, Agente do papel: Agente Dev de APIs, versão 3, com instrução para ler a spec de datas."
-    resumo: 'Retorno «agente_ajustado»: o agente foi ajustado e testado, e volta a executar a tarefa.'
+    exemplo: "A raia Melhoria contínua dos agentes devolve «Agente ajustado, volta a executar» entregando Agente do papel e Evals; em Revisar e melhorar o agente que desviou (com_exe_c3), o fluxo segue para «Agentes executam por papel, em paralelo». Por exemplo, Agente do papel: Agente Dev de APIs, versão 3, com instrução para ler a spec de datas."
+    resumo: 'Retorno «Agente ajustado, volta a executar»: o agente foi ajustado e testado, e volta a executar a tarefa.'
     perguntas_chave: [pq_com_mel_e1_1]
     status: rascunho
     publico: true
   - id: pb_com_mel_e2
-    exemplo: "A raia Melhoria contínua dos agentes devolve «assumir_por_pessoa» entregando Aprendizado do agente; em Revisar e melhorar o agente que desviou (com_exe_c3), o fluxo segue para «Pessoas executam as tarefas do papel». Por exemplo, Aprendizado do agente: Agente Dev: erra fuso horário em datas; ajuste na instrução e novo caso de eval."
-    resumo: 'Retorno «assumir_por_pessoa»: a tarefa passa a uma pessoa do papel, com o aprendizado registrado.'
+    exemplo: "A raia Melhoria contínua dos agentes devolve «Tarefa assumida por pessoa do papel» entregando Aprendizado do agente; em Revisar e melhorar o agente que desviou (com_exe_c3), o fluxo segue para «Pessoas executam as tarefas do papel». Por exemplo, Aprendizado do agente: Agente Dev: erra fuso horário em datas; ajuste na instrução e novo caso de eval."
+    resumo: 'Retorno «Tarefa assumida por pessoa do papel»: a tarefa passa a uma pessoa do papel, com o aprendizado registrado.'
     perguntas_chave: [pq_com_mel_e2_1]
     status: rascunho
     publico: true
@@ -5756,8 +5756,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_exp_e1
-    exemplo: "A raia Execução pelas pessoas por papel devolve «execucao_humana_concluida»; em Pessoas decidem o que desbloqueia os agentes (com_exe_c1), o fluxo segue para «Há tarefas para agentes?»."
-    resumo: 'Retorno «execucao_humana_concluida» da raia Execução pelas pessoas: tarefas humanas e decisões concluídas e registradas. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Execução pelas pessoas por papel devolve «Execução humana concluída»; em Pessoas decidem o que desbloqueia os agentes (com_exe_c1), o fluxo segue para «Há tarefas para agentes?»."
+    resumo: 'Retorno «Execução humana concluída» da raia Execução pelas pessoas: tarefas humanas e decisões concluídas e registradas. Quem chamou a raia segue por este retorno.'
     perguntas_chave: [pq_com_exp_e1_1]
     status: rascunho
     publico: true
@@ -5803,8 +5803,8 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_pro_e1
-    exemplo: "A raia Prontidão (Definition of Ready) devolve «pronto_para_iniciar» entregando Critérios de aceite e Checklist de prontidão; em Verificar a prontidão (Definition of Ready) (feat_cls_c1), o fluxo segue para «Escopo delimitado e pronto para especificar». Por exemplo, Critérios de aceite: Dado um cupom válido, quando o comprador o aplica no checkout, então o total mostra o desconto em até 1 s."
-    resumo: 'Retorno «pronto_para_iniciar» da raia Prontidão (Definition of Ready): item que atende à Definition of Ready, fatiado e priorizado. Quem chamou a raia segue para a próxima etapa da própria demanda (especificar, corrigir, executar).'
+    exemplo: "A raia Prontidão (Definition of Ready) devolve «Pronto para iniciar» entregando Critérios de aceite e Checklist de prontidão; em Verificar a prontidão (Definition of Ready) (feat_cls_c1), o fluxo segue para «Escopo delimitado e pronto para especificar». Por exemplo, Critérios de aceite: Dado um cupom válido, quando o comprador o aplica no checkout, então o total mostra o desconto em até 1 s."
+    resumo: 'Retorno «Pronto para iniciar» da raia Prontidão (Definition of Ready): item que atende à Definition of Ready, fatiado e priorizado. Quem chamou a raia segue para a próxima etapa da própria demanda (especificar, corrigir, executar).'
     perguntas_chave: [pq_com_pro_e1_1]
     status: rascunho
     publico: true
@@ -5853,22 +5853,22 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_dcs_e1
-    resumo: "Retorno «construir» da raia Decisão construir, comprar ou assinar."
-    exemplo: "A raia devolve «construir» com o ADR de fornecimento e o relatório de custo."
+    resumo: "Retorno «Construir» da raia Decisão construir, comprar ou assinar."
+    exemplo: "A raia devolve «Construir» com o ADR de fornecimento e o relatório de custo."
     status: rascunho
     publico: true
   - id: pb_com_dcs_e2
-    resumo: "Retorno «comprar» da raia Decisão construir, comprar ou assinar."
-    exemplo: "A raia devolve «comprar» com o ADR de fornecimento e o relatório de custo."
+    resumo: "Retorno «Comprar» da raia Decisão construir, comprar ou assinar."
+    exemplo: "A raia devolve «Comprar» com o ADR de fornecimento e o relatório de custo."
     status: rascunho
     publico: true
   - id: pb_com_dcs_e3
-    resumo: "Retorno «assinar» da raia Decisão construir, comprar ou assinar."
-    exemplo: "A raia devolve «assinar» com o ADR de fornecimento e o relatório de custo."
+    resumo: "Retorno «Assinar» da raia Decisão construir, comprar ou assinar."
+    exemplo: "A raia devolve «Assinar» com o ADR de fornecimento e o relatório de custo."
     status: rascunho
     publico: true
   - id: pb_com_dcs_e4
-    resumo: "Retorno «fora_do_orcamento»: nenhuma opção cabe no orçamento previsto; o relatório de custo volta para quem pediu."
+    resumo: "Retorno «Fora do orçamento»: nenhuma opção cabe no orçamento previsto; o relatório de custo volta para quem pediu."
     exemplo: "Fora do orçamento do ano: a feature volta ao backlog com o relatório de custo anexado."
     status: rascunho
     publico: true
@@ -5897,12 +5897,12 @@ playbooks:
     status: rascunho
     publico: true
   - id: pb_com_frn_e1
-    resumo: "Retorno «contratado»: a feature segue para a prontidão e a spec já com a integração."
+    resumo: "Retorno «Fornecedor contratado»: a feature segue para a prontidão e a spec já com a integração."
     exemplo: "Contrato assinado; tem_integracao = sim."
     status: rascunho
     publico: true
   - id: pb_com_frn_e2
-    resumo: "Retorno «nenhum_atende»: a decisão volta para o Decisor."
+    resumo: "Retorno «Nenhum fornecedor atende»: a decisão volta para o Decisor."
     exemplo: "Nenhum fornecedor atende; volta para a decisão."
     status: rascunho
     publico: true

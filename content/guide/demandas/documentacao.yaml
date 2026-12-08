@@ -579,8 +579,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_doc_pla_e1
-    exemplo: "A raia Planejamento da documentação devolve «plano_definido» entregando Plano da documentação; em Planejamento da documentação (doc_orq_c1), o fluxo segue para «Escrita da documentação». Por exemplo, Plano da documentação: Guia de uso da API de cupons para times parceiros, no portal de desenvolvedores, gerado a partir do contrato."
-    resumo: Retorno «plano_definido» da raia Planejamento da documentação. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Planejamento da documentação devolve «Plano definido» entregando Plano da documentação; em Planejamento da documentação (doc_orq_c1), o fluxo segue para «Escrita da documentação». Por exemplo, Plano da documentação: Guia de uso da API de cupons para times parceiros, no portal de desenvolvedores, gerado a partir do contrato."
+    resumo: Retorno «Plano definido» da raia Planejamento da documentação. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_doc_esc_s0
@@ -617,8 +617,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_doc_esc_e1
-    exemplo: "A raia Escrita da documentação devolve «documentacao_pronta» entregando Documentação validada; em Escrita da documentação (doc_orq_c2), o fluxo segue para «Review humano». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
-    resumo: Retorno «documentacao_pronta» da raia Escrita da documentação. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Escrita da documentação devolve «Documentação pronta» entregando Documentação validada; em Escrita da documentação (doc_orq_c2), o fluxo segue para «Review humano». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
+    resumo: Retorno «Documentação pronta» da raia Escrita da documentação. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_doc_pub_s0
@@ -641,8 +641,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_doc_pub_e1
-    exemplo: "A raia Publicação e divulgação devolve «documentacao_publicada» entregando Aviso de documentação; em Publicação e divulgação (doc_orq_c4), o fluxo segue para «Documentação publicada e divulgada». Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
-    resumo: Retorno «documentacao_publicada» da raia Publicação e divulgação. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Publicação e divulgação devolve «Documentação publicada» entregando Aviso de documentação; em Publicação e divulgação (doc_orq_c4), o fluxo segue para «Documentação publicada e divulgada». Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
+    resumo: Retorno «Documentação publicada» da raia Publicação e divulgação. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_doc_orq_s0
@@ -651,35 +651,35 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_doc_orq_c1
-    exemplo: "Chama a raia Planejamento da documentação; «plano_definido» leva a «Escrita da documentação». Por exemplo, Plano da documentação: Guia de uso da API de cupons para times parceiros, no portal de desenvolvedores, gerado a partir do contrato."
+    exemplo: "Chama a raia Planejamento da documentação; «Plano definido» leva a «Escrita da documentação». Por exemplo, Plano da documentação: Guia de uso da API de cupons para times parceiros, no portal de desenvolvedores, gerado a partir do contrato."
     resumo: Chama a raia Planejamento da documentação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: plano_definido'
     status: rascunho
     publico: false
   - id: pb_doc_orq_c2
-    exemplo: "Chama a raia Escrita da documentação; «documentacao_pronta» leva a «Review humano». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
+    exemplo: "Chama a raia Escrita da documentação; «Documentação pronta» leva a «Review humano». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
     resumo: Chama a raia Escrita da documentação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: documentacao_pronta'
     status: rascunho
     publico: false
   - id: pb_doc_orq_c3
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Publicação e divulgação»; «ajustes_solicitados» leva a «Escrita da documentação». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Publicação e divulgação»; «Ajustes solicitados no review» leva a «Escrita da documentação». Por exemplo, Documentação validada: Uma pessoa de um time parceiro integrou seguindo só o guia; dois passos foram reescritos."
     resumo: Chama a raia Review humano. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado_pelo_humano, ajustes_solicitados'
     status: rascunho
     publico: false
   - id: pb_doc_orq_c4
-    exemplo: "Chama a raia Publicação e divulgação; «documentacao_publicada» leva a «Documentação publicada e divulgada». Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
+    exemplo: "Chama a raia Publicação e divulgação; «Documentação publicada» leva a «Documentação publicada e divulgada». Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
     resumo: Chama a raia Publicação e divulgação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: documentacao_publicada'
     status: rascunho
     publico: false
   - id: pb_doc_orq_e1
-    exemplo: "A demanda termina em «documentacao_disponivel»: documentação publicada e divulgada, com Aviso de documentação. Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
+    exemplo: "A demanda termina em «Documentação publicada e divulgada»: documentação publicada e divulgada, com Aviso de documentação. Por exemplo, Aviso de documentação: Mensagem no canal dos times parceiros: guia novo da API de cupons publicado, com o link."
     resumo: Documentação publicada e divulgada. Fim da demanda.
     status: rascunho
     publico: false
@@ -701,8 +701,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_doc_pla_e2
-    exemplo: "A raia devolve «ja_documentado» entregando o Levantamento de documentação existente."
-    resumo: "Retorno «ja_documentado» da raia de planejamento: o assunto já está coberto por documento existente. Quem chamou a raia encerra sem escrever nada novo."
+    exemplo: "A raia devolve «Já documentado» entregando o Levantamento de documentação existente."
+    resumo: "Retorno «Já documentado» da raia de planejamento: o assunto já está coberto por documento existente. Quem chamou a raia encerra sem escrever nada novo."
     status: rascunho
     publico: false
   - id: pb_doc_orq_e2

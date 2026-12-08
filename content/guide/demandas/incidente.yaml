@@ -2608,7 +2608,7 @@ playbooks:
     tecnicas:
     - tec_incident_command
   - id: pb_inc_orq_c1
-    exemplo: "Chama a raia Detecção e triagem; «impacto_confirmado» leva a «Classificar a severidade»; «alarme_falso» leva a «Alarme falso registrado e alerta ajustado». Por exemplo, Alerta triado: Latência p99 do checkout acima de 3 s há 10 min, 12% das requisições com erro."
+    exemplo: "Chama a raia Detecção e triagem; «Impacto confirmado» leva a «Classificar a severidade»; «Alarme falso ou sem impacto» leva a «Alarme falso registrado e alerta ajustado». Por exemplo, Alerta triado: Latência p99 do checkout acima de 3 s há 10 min, 12% das requisições com erro."
     resumo: 'Chama a raia Detecção e triagem: confirmar se o alerta tem impacto real no cliente. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: impacto_confirmado, alarme_falso'
@@ -2616,7 +2616,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c2
-    exemplo: "Chama a raia Classificação de severidade; «sev1» leva a «Assumir o comando e decidir a escalada»; «sev2» leva a «Assumir o comando e decidir a escalada»; «sev3» leva a «Assumir o comando e decidir a escalada»."
+    exemplo: "Chama a raia Classificação de severidade; «Severidade SEV1» leva a «Assumir o comando e decidir a escalada»; «Severidade SEV2» leva a «Assumir o comando e decidir a escalada»; «Severidade SEV3» leva a «Assumir o comando e decidir a escalada»."
     resumo: 'Chama a raia Classificação de severidade: classificar a severidade do incidente, considerando janelas críticas. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: sev1, sev2, sev3'
@@ -2624,7 +2624,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c3
-    exemplo: "Chama a raia Comando do incidente; «seguir» leva a «Comunicar conforme a severidade»; «escalar» leva a «Escalar para outro time ou para a liderança». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
+    exemplo: "Chama a raia Comando do incidente; «Seguir sem escalada» leva a «Comunicar conforme a severidade»; «Escalar» leva a «Escalar para outro time ou para a liderança». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
     resumo: 'Chama a raia Comando do incidente: definir o comando conforme a estrutura do time e sinalizar a necessidade de escalada. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: seguir, escalar'
@@ -2632,7 +2632,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c4
-    exemplo: "Chama a raia Comunicação por severidade; «comunicado» leva a «Conter danos conforme a severidade». Por exemplo, Comunicado do incidente: 14h30: pagamentos com cartão falham para 12% dos compradores; rollback em andamento; próxima atualização às 15h."
+    exemplo: "Chama a raia Comunicação por severidade; «Comunicação feita» leva a «Conter danos conforme a severidade». Por exemplo, Comunicado do incidente: 14h30: pagamentos com cartão falham para 12% dos compradores; rollback em andamento; próxima atualização às 15h."
     resumo: 'Chama a raia Comunicação por severidade: comunicar o incidente na cadência da severidade. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: comunicado'
@@ -2640,7 +2640,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c5
-    exemplo: "Chama a raia Contenção de danos; «contido» leva a «Mitigar e verificar o serviço (até 3 tentativas)». Por exemplo, Ação de contenção: Flag do novo cálculo de frete desligada às 14h10; checkout volta a usar o cálculo anterior."
+    exemplo: "Chama a raia Contenção de danos; «Contenção aplicada» leva a «Mitigar e verificar o serviço (até 3 tentativas)». Por exemplo, Ação de contenção: Flag do novo cálculo de frete desligada às 14h10; checkout volta a usar o cálculo anterior."
     resumo: 'Chama a raia Contenção de danos: conter os danos na intensidade da severidade. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: contido'
@@ -2648,7 +2648,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c6
-    exemplo: "Chama a raia Mitigação e verificação; «estavel» leva a «Encerrar o incidente»; «tentativas_esgotadas» leva a «Escalar para outro time ou para a liderança». Por exemplo, Registro da mitigação: Tentativa 1: rollback da 4.12 às 14h12, erro caiu de 12% para 0,3%."
+    exemplo: "Chama a raia Mitigação e verificação; «Serviço estável» leva a «Encerrar o incidente»; «3 tentativas esgotadas, escalar» leva a «Escalar para outro time ou para a liderança». Por exemplo, Registro da mitigação: Tentativa 1: rollback da 4.12 às 14h12, erro caiu de 12% para 0,3%."
     resumo: 'Chama a raia Mitigação e verificação: restaurar o serviço e verificar a estabilidade em até 3 tentativas. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: estavel, tentativas_esgotadas'
@@ -2656,7 +2656,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c7
-    exemplo: "Chama a raia Escalada; «escalado» leva a «Reavaliar a severidade». Por exemplo, Pedido de escalada: Para o time de pagamentos: SEV1, 2 mitigações sem efeito, precisamos de quem conhece o gateway."
+    exemplo: "Chama a raia Escalada; «Escalada feita» leva a «Reavaliar a severidade». Por exemplo, Pedido de escalada: Para o time de pagamentos: SEV1, 2 mitigações sem efeito, precisamos de quem conhece o gateway."
     resumo: 'Chama a raia Escalada: escalar o incidente para outro time ou para a liderança. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: escalado'
@@ -2664,7 +2664,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c8
-    exemplo: "Chama a raia Reavaliação de severidade; «severidade_mudou» leva a «Comunicar conforme a severidade»; «severidade_mantida» leva a «Mitigar e verificar o serviço (até 3 tentativas)»."
+    exemplo: "Chama a raia Reavaliação de severidade; «Severidade mudou» leva a «Comunicar conforme a severidade»; «Severidade mantida» leva a «Mitigar e verificar o serviço (até 3 tentativas)»."
     resumo: 'Chama a raia Reavaliação de severidade: reavaliar a severidade e dizer se ela mudou. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: severidade_mudou, severidade_mantida'
@@ -2672,7 +2672,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c9
-    exemplo: "Chama a raia Encerramento; «encerrado» leva a «Aprender com o incidente». Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
+    exemplo: "Chama a raia Encerramento; «Incidente encerrado» leva a «Aprender com o incidente». Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
     resumo: 'Chama a raia Encerramento: encerrar o incidente com a causa tratada e a resolução comunicada. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: encerrado'
@@ -2680,7 +2680,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_orq_c10
-    exemplo: "Chama a raia Aprendizado pós-incidente; «formal» leva a «Serviço restaurado e aprendizado registrado»; «registro_leve» leva a «Serviço restaurado e aprendizado registrado». Por exemplo, Post-mortem: Post-mortem do checkout: causa no cálculo de frete sem flag; detecção em 2 minutos; rollback em 10."
+    exemplo: "Chama a raia Aprendizado pós-incidente; «Post-mortem formal concluído» leva a «Serviço restaurado e aprendizado registrado»; «Registro leve feito» leva a «Serviço restaurado e aprendizado registrado». Por exemplo, Post-mortem: Post-mortem do checkout: causa no cálculo de frete sem flag; detecção em 2 minutos; rollback em 10."
     resumo: 'Chama a raia Aprendizado pós-incidente: transformar o incidente em aprendizado e ações corretivas. O fluxo segue pelo retorno que a raia devolver.'
     fazer:
     - 'Retornos possíveis: formal, registro_leve'
@@ -2693,7 +2693,7 @@ playbooks:
     - Anote o motivo do falso positivo
     - Abra tarefa para ajustar ou remover o alerta
     id: pb_inc_orq_e1
-    exemplo: "A demanda termina em «alarme_falso»: alarme falso registrado e alerta ajustado, com Ajuste de runbook ou alerta. Por exemplo, Ajuste de runbook ou alerta: Limite do alerta de erro do checkout passou de 1% em 1 minuto para 2% em 5 minutos."
+    exemplo: "A demanda termina em «Alarme falso registrado e alerta ajustado», com Ajuste de runbook ou alerta. Por exemplo, Ajuste de runbook ou alerta: Limite do alerta de erro do checkout passou de 1% em 1 minuto para 2% em 5 minutos."
     publico: false
     resumo: Alarme falso também ensina. Ajuste o alerta para reduzir ruído e proteger a atenção de quem está de plantão.
     status: rascunho
@@ -2702,7 +2702,7 @@ playbooks:
     fazer:
     - Arquive o canal com o resumo e links da linha do tempo
     id: pb_inc_orq_e2
-    exemplo: "A demanda termina em «restaurado»: serviço restaurado e aprendizado registrado, com Comunicado de resolução, Ações corretivas e Nota do incidente. Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
+    exemplo: "A demanda termina em «Serviço restaurado e aprendizado registrado»: serviço restaurado e aprendizado registrado, com Comunicado de resolução, Ações corretivas e Nota do incidente. Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
     publico: false
     resumo: Incidente bom é o que termina com o serviço de pé, o time com ação clara e o sistema um pouco mais forte.
     status: rascunho
@@ -2737,13 +2737,13 @@ playbooks:
     resumo: 'Gate de realidade: sem impacto confirmado não há incidente, mas há dívida de alerta.'
     status: rascunho
   - id: pb_inc_tri_e1
-    exemplo: "A raia Detecção e triagem devolve «impacto_confirmado» entregando Alerta triado, Impacto confirmado e Linha do tempo do incidente; em Detectar e triar o alerta (inc_orq_c1), o fluxo segue para «Classificar a severidade». Por exemplo, Alerta triado: Latência p99 do checkout acima de 3 s há 10 min, 12% das requisições com erro."
-    resumo: 'Retorno «impacto_confirmado» da raia Detecção e triagem: impacto confirmado. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Detecção e triagem devolve «Impacto confirmado» entregando Alerta triado, Impacto confirmado e Linha do tempo do incidente; em Detectar e triar o alerta (inc_orq_c1), o fluxo segue para «Classificar a severidade». Por exemplo, Alerta triado: Latência p99 do checkout acima de 3 s há 10 min, 12% das requisições com erro."
+    resumo: 'Retorno «Impacto confirmado» da raia Detecção e triagem: impacto confirmado. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_tri_e2
-    exemplo: "A raia Detecção e triagem devolve «alarme_falso» entregando Impacto confirmado e Ajuste de runbook ou alerta; em Detectar e triar o alerta (inc_orq_c1), o fluxo segue para «Alarme falso registrado e alerta ajustado». Por exemplo, Ajuste de runbook ou alerta: Limite do alerta de erro do checkout passou de 1% em 1 minuto para 2% em 5 minutos."
-    resumo: 'Retorno «alarme_falso» da raia Detecção e triagem: alarme falso ou sem impacto. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Detecção e triagem devolve «Alarme falso ou sem impacto» entregando Impacto confirmado e Ajuste de runbook ou alerta; em Detectar e triar o alerta (inc_orq_c1), o fluxo segue para «Alarme falso registrado e alerta ajustado». Por exemplo, Ajuste de runbook ou alerta: Limite do alerta de erro do checkout passou de 1% em 1 minuto para 2% em 5 minutos."
+    resumo: 'Retorno «Alarme falso ou sem impacto» da raia Detecção e triagem: alarme falso ou sem impacto. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_cls_s0
@@ -2815,18 +2815,18 @@ playbooks:
     resumo: SEV1 e SEV2 pedem resposta coordenada com papéis. SEV3 pede tratamento direto pelo dono do serviço.
     status: rascunho
   - id: pb_inc_cls_e1
-    exemplo: "A raia Classificação de severidade devolve «sev1» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
-    resumo: 'Retorno «sev1» da raia Classificação de severidade: severidade SEV1. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Classificação de severidade devolve «Severidade SEV1» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
+    resumo: 'Retorno «Severidade SEV1» da raia Classificação de severidade: severidade SEV1. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_cls_e2
-    exemplo: "A raia Classificação de severidade devolve «sev2» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
-    resumo: 'Retorno «sev2» da raia Classificação de severidade: severidade SEV2. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Classificação de severidade devolve «Severidade SEV2» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
+    resumo: 'Retorno «Severidade SEV2» da raia Classificação de severidade: severidade SEV2. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_cls_e3
-    exemplo: "A raia Classificação de severidade devolve «sev3» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
-    resumo: 'Retorno «sev3» da raia Classificação de severidade: severidade SEV3. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Classificação de severidade devolve «Severidade SEV3» entregando Severidade, Janela crítica ativa e Tipo de janela; em Classificar a severidade (inc_orq_c2), o fluxo segue para «Assumir o comando e decidir a escalada»."
+    resumo: 'Retorno «Severidade SEV3» da raia Classificação de severidade: severidade SEV3. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_cmd_s0
@@ -2962,13 +2962,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_cmd_e1
-    exemplo: "A raia Comando do incidente devolve «seguir» entregando Papéis do incidente e Requer escalada; em Assumir o comando e decidir a escalada (inc_orq_c3), o fluxo segue para «Comunicar conforme a severidade». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
-    resumo: 'Retorno «seguir» da raia Comando do incidente: seguir sem escalada. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Comando do incidente devolve «Seguir sem escalada» entregando Papéis do incidente e Requer escalada; em Assumir o comando e decidir a escalada (inc_orq_c3), o fluxo segue para «Comunicar conforme a severidade». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
+    resumo: 'Retorno «Seguir sem escalada» da raia Comando do incidente: seguir sem escalada. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_cmd_e2
-    exemplo: "A raia Comando do incidente devolve «escalar» entregando Papéis do incidente e Requer escalada; em Assumir o comando e decidir a escalada (inc_orq_c3), o fluxo segue para «Escalar para outro time ou para a liderança». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
-    resumo: 'Retorno «escalar» da raia Comando do incidente: escalar. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Comando do incidente devolve «Escalar» entregando Papéis do incidente e Requer escalada; em Assumir o comando e decidir a escalada (inc_orq_c3), o fluxo segue para «Escalar para outro time ou para a liderança». Por exemplo, Papéis do incidente: IC: plantonista de SRE; comunicação: PM do checkout; registro: dev do time; investigação: dev e SRE."
+    resumo: 'Retorno «Escalar» da raia Comando do incidente: escalar. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_esc_s0
@@ -2994,8 +2994,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_esc_e1
-    exemplo: "A raia Escalada devolve «escalado» entregando Motivo da escalada e Pedido de escalada; em Escalar para outro time ou para a liderança (inc_orq_c7), o fluxo segue para «Reavaliar a severidade». Por exemplo, Pedido de escalada: Para o time de pagamentos: SEV1, 2 mitigações sem efeito, precisamos de quem conhece o gateway."
-    resumo: 'Retorno «escalado» da raia Escalada: escalada feita. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Escalada devolve «Escalada feita» entregando Motivo da escalada e Pedido de escalada; em Escalar para outro time ou para a liderança (inc_orq_c7), o fluxo segue para «Reavaliar a severidade». Por exemplo, Pedido de escalada: Para o time de pagamentos: SEV1, 2 mitigações sem efeito, precisamos de quem conhece o gateway."
+    resumo: 'Retorno «Escalada feita» da raia Escalada: escalada feita. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_rcl_s0
@@ -3037,13 +3037,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_rcl_e1
-    exemplo: "A raia Reavaliação de severidade devolve «severidade_mudou» entregando Severidade e Severidade mudou; em Reavaliar a severidade (inc_orq_c8), o fluxo segue para «Comunicar conforme a severidade»."
-    resumo: 'Retorno «severidade_mudou» da raia Reavaliação de severidade: severidade mudou. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Reavaliação de severidade devolve «Severidade mudou» entregando Severidade e Severidade mudou; em Reavaliar a severidade (inc_orq_c8), o fluxo segue para «Comunicar conforme a severidade»."
+    resumo: 'Retorno «Severidade mudou» da raia Reavaliação de severidade: severidade mudou. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_rcl_e2
-    exemplo: "A raia Reavaliação de severidade devolve «severidade_mantida» entregando Severidade e Severidade mudou; em Reavaliar a severidade (inc_orq_c8), o fluxo segue para «Mitigar e verificar o serviço (até 3 tentativas)»."
-    resumo: 'Retorno «severidade_mantida» da raia Reavaliação de severidade: severidade mantida. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Reavaliação de severidade devolve «Severidade mantida» entregando Severidade e Severidade mudou; em Reavaliar a severidade (inc_orq_c8), o fluxo segue para «Mitigar e verificar o serviço (até 3 tentativas)»."
+    resumo: 'Retorno «Severidade mantida» da raia Reavaliação de severidade: severidade mantida. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_com_s0
@@ -3119,8 +3119,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_com_e1
-    exemplo: "A raia Comunicação por severidade devolve «comunicado» entregando Comunicado do incidente; em Comunicar conforme a severidade (inc_orq_c4), o fluxo segue para «Conter danos conforme a severidade». Por exemplo, Comunicado do incidente: 14h30: pagamentos com cartão falham para 12% dos compradores; rollback em andamento; próxima atualização às 15h."
-    resumo: 'Retorno «comunicado» da raia Comunicação por severidade: comunicação feita. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Comunicação por severidade devolve «Comunicação feita» entregando Comunicado do incidente; em Comunicar conforme a severidade (inc_orq_c4), o fluxo segue para «Conter danos conforme a severidade». Por exemplo, Comunicado do incidente: 14h30: pagamentos com cartão falham para 12% dos compradores; rollback em andamento; próxima atualização às 15h."
+    resumo: 'Retorno «Comunicação feita» da raia Comunicação por severidade: comunicação feita. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_con_s0
@@ -3190,8 +3190,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_con_e1
-    exemplo: "A raia Contenção de danos devolve «contido» entregando Ação de contenção e Postura de contenção; em Conter danos conforme a severidade (inc_orq_c5), o fluxo segue para «Mitigar e verificar o serviço (até 3 tentativas)». Por exemplo, Ação de contenção: Flag do novo cálculo de frete desligada às 14h10; checkout volta a usar o cálculo anterior."
-    resumo: 'Retorno «contido» da raia Contenção de danos: contenção aplicada. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Contenção de danos devolve «Contenção aplicada» entregando Ação de contenção e Postura de contenção; em Conter danos conforme a severidade (inc_orq_c5), o fluxo segue para «Mitigar e verificar o serviço (até 3 tentativas)». Por exemplo, Ação de contenção: Flag do novo cálculo de frete desligada às 14h10; checkout volta a usar o cálculo anterior."
+    resumo: 'Retorno «Contenção aplicada» da raia Contenção de danos: contenção aplicada. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_mit_s0
@@ -3274,13 +3274,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_mit_e1
-    exemplo: "A raia Mitigação e verificação devolve «estavel» entregando Verificação de estabilidade, Serviço restaurado e Registro da mitigação; em Mitigar e verificar o serviço (até 3 tentativas) (inc_orq_c6), o fluxo segue para «Encerrar o incidente». Por exemplo, Verificação de estabilidade: Taxa de erro abaixo de 0,3% e latência p95 normal por 30 minutos seguidos."
-    resumo: 'Retorno «estavel» da raia Mitigação e verificação: serviço estável. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Mitigação e verificação devolve «Serviço estável» entregando Verificação de estabilidade, Serviço restaurado e Registro da mitigação; em Mitigar e verificar o serviço (até 3 tentativas) (inc_orq_c6), o fluxo segue para «Encerrar o incidente». Por exemplo, Verificação de estabilidade: Taxa de erro abaixo de 0,3% e latência p95 normal por 30 minutos seguidos."
+    resumo: 'Retorno «Serviço estável» da raia Mitigação e verificação: serviço estável. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_mit_e2
-    exemplo: "A raia Mitigação e verificação devolve «tentativas_esgotadas» entregando Registro da mitigação e Tentativas de mitigação; em Mitigar e verificar o serviço (até 3 tentativas) (inc_orq_c6), o fluxo segue para «Escalar para outro time ou para a liderança». Por exemplo, Registro da mitigação: Tentativa 1: rollback da 4.12 às 14h12, erro caiu de 12% para 0,3%."
-    resumo: 'Retorno «tentativas_esgotadas» da raia Mitigação e verificação: 3 tentativas esgotadas, escalar. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Mitigação e verificação devolve «3 tentativas esgotadas, escalar» entregando Registro da mitigação e Tentativas de mitigação; em Mitigar e verificar o serviço (até 3 tentativas) (inc_orq_c6), o fluxo segue para «Escalar para outro time ou para a liderança». Por exemplo, Registro da mitigação: Tentativa 1: rollback da 4.12 às 14h12, erro caiu de 12% para 0,3%."
+    resumo: 'Retorno «3 tentativas esgotadas, escalar» da raia Mitigação e verificação: 3 tentativas esgotadas, escalar. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_enc_s0
@@ -3315,8 +3315,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_enc_e1
-    exemplo: "A raia Encerramento devolve «encerrado» entregando Comunicado de resolução, Relato do bug e Linha do tempo do incidente; em Encerrar o incidente (inc_orq_c9), o fluxo segue para «Aprender com o incidente». Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
-    resumo: 'Retorno «encerrado» da raia Encerramento: incidente encerrado. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Encerramento devolve «Incidente encerrado» entregando Comunicado de resolução, Relato do bug e Linha do tempo do incidente; em Encerrar o incidente (inc_orq_c9), o fluxo segue para «Aprender com o incidente». Por exemplo, Comunicado de resolução: Resolvido às 14h40: 38 minutos de falha em 12% dos pagamentos; correção definitiva segue como bug."
+    resumo: 'Retorno «Incidente encerrado» da raia Encerramento: incidente encerrado. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_pos_s0
@@ -3393,13 +3393,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_inc_pos_e1
-    exemplo: "A raia Aprendizado pós-incidente devolve «formal» entregando Post-mortem, Ações corretivas e Impacto no SLA; em Aprender com o incidente (inc_orq_c10), o fluxo segue para «Serviço restaurado e aprendizado registrado». Por exemplo, Post-mortem: Post-mortem do checkout: causa no cálculo de frete sem flag; detecção em 2 minutos; rollback em 10."
-    resumo: 'Retorno «formal» da raia Aprendizado pós-incidente: post-mortem formal concluído. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Aprendizado pós-incidente devolve «Post-mortem formal concluído» entregando Post-mortem, Ações corretivas e Impacto no SLA; em Aprender com o incidente (inc_orq_c10), o fluxo segue para «Serviço restaurado e aprendizado registrado». Por exemplo, Post-mortem: Post-mortem do checkout: causa no cálculo de frete sem flag; detecção em 2 minutos; rollback em 10."
+    resumo: 'Retorno «Post-mortem formal concluído» da raia Aprendizado pós-incidente: post-mortem formal concluído. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_pos_e2
-    exemplo: "A raia Aprendizado pós-incidente devolve «registro_leve» entregando Nota do incidente e Ajuste de runbook ou alerta; em Aprender com o incidente (inc_orq_c10), o fluxo segue para «Serviço restaurado e aprendizado registrado». Por exemplo, Nota do incidente: SEV3: lentidão no relatório de vendas por 20 minutos; cache reiniciado; limite do alerta ajustado."
-    resumo: 'Retorno «registro_leve» da raia Aprendizado pós-incidente: registro leve feito. Quem chamou a raia segue por este retorno.'
+    exemplo: "A raia Aprendizado pós-incidente devolve «Registro leve feito» entregando Nota do incidente e Ajuste de runbook ou alerta; em Aprender com o incidente (inc_orq_c10), o fluxo segue para «Serviço restaurado e aprendizado registrado». Por exemplo, Nota do incidente: SEV3: lentidão no relatório de vendas por 20 minutos; cache reiniciado; limite do alerta ajustado."
+    resumo: 'Retorno «Registro leve feito» da raia Aprendizado pós-incidente: registro leve feito. Quem chamou a raia segue por este retorno.'
     status: rascunho
     publico: false
   - id: pb_inc_tri_t2

@@ -481,33 +481,33 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_cho_ent_e1
-    exemplo: "A raia Enquadramento da tarefa devolve «confirmada_como_chore» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Execução das tarefas». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «confirmada_como_chore» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Confirmada como chore» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Execução das tarefas». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Confirmada como chore» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e2
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_feature» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como feature». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «reclassificar_como_feature» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como feature» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como feature». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Reclassificar como feature» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e3
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_divida_tecnica» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como dívida técnica». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «reclassificar_como_divida_tecnica» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como dívida técnica» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como dívida técnica». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Reclassificar como dívida técnica» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e4
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_migracao» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como migração». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «reclassificar_como_migracao» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como migração» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como migração». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Reclassificar como migração» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e5
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_infraestrutura» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como infraestrutura». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «reclassificar_como_infraestrutura» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como infraestrutura» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como infraestrutura». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Reclassificar como infraestrutura» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e6
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_descontinuacao» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como descontinuação». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: Retorno «reclassificar_como_descontinuacao» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como descontinuação» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como descontinuação». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: Retorno «Reclassificar como descontinuação» da raia Enquadramento da tarefa. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_cho_orq_s0
@@ -517,77 +517,77 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_cho_orq_c1
-    exemplo: "Chama a raia Enquadramento da tarefa; «confirmada_como_chore» leva a «Execução das tarefas»; «reclassificar_como_feature» leva a «Reclassificada como feature»; «reclassificar_como_divida_tecnica» leva a «Reclassificada como dívida técnica»; «reclassificar_como_migracao» leva a «Reclassificada como migração»; «reclassificar_como_infraestrutura» leva a «Reclassificada como infraestrutura»; «reclassificar_como_descontinuacao» leva a «Reclassificada como descontinuação»; «reclassificar_como_seguranca» leva a «Reclassificada como segurança». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    exemplo: "Chama a raia Enquadramento da tarefa; «Confirmada como chore» leva a «Execução das tarefas»; «Reclassificar como feature» leva a «Reclassificada como feature»; «Reclassificar como dívida técnica» leva a «Reclassificada como dívida técnica»; «Reclassificar como migração» leva a «Reclassificada como migração»; «Reclassificar como infraestrutura» leva a «Reclassificada como infraestrutura»; «Reclassificar como descontinuação» leva a «Reclassificada como descontinuação»; «Reclassificar como segurança» leva a «Reclassificada como segurança». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
     resumo: Chama a raia Enquadramento da tarefa. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: confirmada_como_chore, reclassificar_como_feature, reclassificar_como_divida_tecnica, reclassificar_como_migracao, reclassificar_como_infraestrutura, reclassificar_como_descontinuacao'
     status: rascunho
     publico: false
   - id: pb_cho_orq_c2
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Testes automatizados». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Testes automatizados». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
     resumo: Chama a raia Execução das tarefas. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: execucao_integrada'
     status: rascunho
     publico: false
   - id: pb_cho_orq_c3
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Review humano»; «testes_reprovados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Review humano»; «Testes reprovados depois de 3 tentativas» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes automatizados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_aprovados, testes_reprovados'
     status: rascunho
     publico: false
   - id: pb_cho_orq_c4
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Implantação»; «ajustes_solicitados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Implantação»; «Ajustes solicitados no review» leva a «Execução das tarefas»."
     resumo: Chama a raia Review humano. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado_pelo_humano, ajustes_solicitados'
     status: rascunho
     publico: false
   - id: pb_cho_orq_c5
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Tarefa concluída e implantada»; «implantacao_revertida» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Tarefa concluída e implantada»; «Implantação revertida» leva a «Execução das tarefas»."
     resumo: Chama a raia Implantação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: implantado, implantacao_revertida'
     status: rascunho
     publico: false
   - id: pb_cho_orq_e1
-    exemplo: "A demanda termina em «chore_concluida»: tarefa concluída e implantada."
+    exemplo: "A demanda termina em «Tarefa concluída e implantada»: tarefa concluída e implantada."
     resumo: Tarefa concluída e implantada. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_orq_e2
-    exemplo: "A demanda termina em «reclassificar_como_feature»: reclassificada como feature."
+    exemplo: "A demanda termina em «Reclassificada como feature»: reclassificada como feature."
     resumo: Reclassificada como feature. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_orq_e3
-    exemplo: "A demanda termina em «reclassificar_como_divida_tecnica»: reclassificada como dívida técnica."
+    exemplo: "A demanda termina em «Reclassificada como dívida técnica»: reclassificada como dívida técnica."
     resumo: Reclassificada como dívida técnica. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_orq_e4
-    exemplo: "A demanda termina em «reclassificar_como_migracao»: reclassificada como migração."
+    exemplo: "A demanda termina em «Reclassificada como migração»: reclassificada como migração."
     resumo: Reclassificada como migração. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_orq_e5
-    exemplo: "A demanda termina em «reclassificar_como_infraestrutura»: reclassificada como infraestrutura."
+    exemplo: "A demanda termina em «Reclassificada como infraestrutura»: reclassificada como infraestrutura."
     resumo: Reclassificada como infraestrutura. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_orq_e6
-    exemplo: "A demanda termina em «reclassificar_como_descontinuacao»: reclassificada como descontinuação."
+    exemplo: "A demanda termina em «Reclassificada como descontinuação»: reclassificada como descontinuação."
     resumo: Reclassificada como descontinuação. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_cho_ent_e7
-    exemplo: "A raia Enquadramento da tarefa devolve «reclassificar_como_seguranca» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como segurança». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
-    resumo: 'Retorno «reclassificar_como_seguranca»: durante a tarefa operacional apareceu sinal de invasão ou de falha de segurança. Pare a chore e abra a demanda de segurança num canal restrito.'
+    exemplo: "A raia Enquadramento da tarefa devolve «Reclassificar como segurança» entregando Descrição da tarefa; em Enquadramento da tarefa (cho_orq_c1), o fluxo segue para «Reclassificada como segurança». Por exemplo, Descrição da tarefa: Atualizar a biblioteca de datas para a versão com correção de fuso; pronto quando a suíte passa e nada muda para o usuário."
+    resumo: 'Retorno «Reclassificar como segurança»: durante a tarefa operacional apareceu sinal de invasão ou de falha de segurança. Pare a chore e abra a demanda de segurança num canal restrito.'
     status: rascunho
     publico: false
   - id: pb_cho_orq_e7
-    exemplo: "A demanda termina em «reclassificar_como_seguranca»: reclassificada como segurança."
+    exemplo: "A demanda termina em «Reclassificada como segurança»: reclassificada como segurança."
     resumo: Reclassificada como segurança. A demanda de segurança tria, contém, corrige e divulga.
     status: rascunho
     publico: false

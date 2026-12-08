@@ -416,8 +416,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_tqa_est_e1
-    exemplo: "A raia Estratégia de testes devolve «estrategia_definida» entregando Estratégia de testes; em Estratégia de testes (tqa_orq_c1), o fluxo segue para «Execução das tarefas». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
-    resumo: Retorno «estrategia_definida» da raia Estratégia de testes. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Estratégia de testes devolve «Estratégia definida» entregando Estratégia de testes; em Estratégia de testes (tqa_orq_c1), o fluxo segue para «Execução das tarefas». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
+    resumo: Retorno «Estratégia definida» da raia Estratégia de testes. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_tqa_orq_s0
@@ -426,49 +426,49 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c1
-    exemplo: "Chama a raia Estratégia de testes; «estrategia_definida» leva a «Execução das tarefas». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
+    exemplo: "Chama a raia Estratégia de testes; «Estratégia definida» leva a «Execução das tarefas». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
     resumo: Chama a raia Estratégia de testes. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: estrategia_definida'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c2
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Testes automatizados». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Testes automatizados». Por exemplo, Estratégia de testes: Prioridade 1: contrato com o gateway de pagamento; prioridade 2: integração do frete; prioridade 3: E2E do checkout."
     resumo: Chama a raia Execução das tarefas. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: execucao_integrada'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c3
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Testes de ponta a ponta»; «testes_reprovados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Testes de ponta a ponta»; «Testes reprovados depois de 3 tentativas» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes automatizados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_aprovados, testes_reprovados'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c4
-    exemplo: "Chama a raia Testes de ponta a ponta (E2E); «aprovado» leva a «Testes de performance»; «reprovado» leva a «Execução das tarefas»; «nao_aplicavel» leva a «Testes de performance»."
+    exemplo: "Chama a raia Testes de ponta a ponta (E2E); «Jornadas críticas aprovadas» leva a «Testes de performance»; «Jornada crítica reprovada» leva a «Execução das tarefas»; «Sem jornada de usuário afetada» leva a «Testes de performance»."
     resumo: Chama a raia Testes de ponta a ponta. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado, reprovado, nao_aplicavel'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c5
-    exemplo: "Chama a raia Testes de performance; «aprovado» leva a «Review humano»; «reprovado» leva a «Execução das tarefas»; «nao_aplicavel» leva a «Review humano»."
+    exemplo: "Chama a raia Testes de performance; «Metas de performance atendidas» leva a «Review humano»; «Metas de performance não atendidas» leva a «Execução das tarefas»; «Sem requisito de performance» leva a «Review humano»."
     resumo: Chama a raia Testes de performance. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado, reprovado, nao_aplicavel'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_c6
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Cobertura ampliada nas áreas de risco»; «ajustes_solicitados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Cobertura ampliada nas áreas de risco»; «Ajustes solicitados no review» leva a «Execução das tarefas»."
     resumo: Chama a raia Review humano. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: aprovado_pelo_humano, ajustes_solicitados'
     status: rascunho
     publico: false
   - id: pb_tqa_orq_e1
-    exemplo: "A demanda termina em «cobertura_ampliada»: cobertura ampliada nas áreas de risco."
+    exemplo: "A demanda termina em «Cobertura ampliada nas áreas de risco»: cobertura ampliada nas áreas de risco."
     resumo: Cobertura ampliada nas áreas de risco. Fim da demanda.
     status: rascunho
     publico: false

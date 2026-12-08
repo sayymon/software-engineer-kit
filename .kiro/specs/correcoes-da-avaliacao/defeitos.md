@@ -69,7 +69,8 @@ Build da `main` em `904e588e`, mesmo método (Chromium do Playwright em 1400x900
 | D18 | corrigido em #201 (2026-12-08): termos da Home abaixo do seletor de idioma e sem sobreposição entre si | lote interface comum fechado |
 | D09, D10 | corrigidos em #204 (2026-12-08): termo sem palavra correspondente não traz resultado; palavra inteira antes do prefixo, com aviso quando só há prefixo | lote busca |
 | D12, D13 | corrigidos no PR de D12 e D13 (2026-12-08): trecho do corpo, sem ficha, etiquetas nem apelido repetido; busca no palco de listagem | lote busca fechado |
-| D24, D29, D30 | corrigidos em 2026-12-08: Drone numa linha (com Encore e OpenAI Agents SDK, achados pelo `duplicates` por url); PI Planning e Inspect & Adapt na demanda `programa`; aviso dividido entre dev (nota ao suporte) e suporte (avisa quem reportou e os duplicados) | lote conteúdo, falta D05 |
+| D24, D29, D30 | corrigidos em 2026-12-08: Drone numa linha (com Encore e OpenAI Agents SDK, achados pelo `duplicates` por url); PI Planning e Inspect & Adapt na demanda `programa`; aviso dividido entre dev (nota ao suporte) e suporte (avisa quem reportou e os duplicados) | lote conteúdo |
+| D05 | corrigido em #209 (2026-12-08): 524 citações `«id»` trocadas pelo rótulo do nó; o check `flows` recusa id entre «» | lote conteúdo fechado |
 | Demais | iguais aos da tabela acima | sem mudança |
 
 ## Encaminhados a outras specs

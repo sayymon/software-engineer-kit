@@ -1118,7 +1118,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_apr_pub_e1
-    resumo: "Retorno «definido»: perfil do público e objetivo prontos para montar a narrativa."
+    resumo: "Retorno «Público e objetivo definidos»: perfil do público e objetivo prontos para montar a narrativa."
     status: rascunho
     publico: false
   - id: pb_apr_pub_e2
@@ -1163,7 +1163,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_apr_nar_e1
-    resumo: "Retorno «roteirizada»: roteiro da narrativa pronto para virar material."
+    resumo: "Retorno «Narrativa roteirizada»: roteiro da narrativa pronto para virar material."
     status: rascunho
     publico: false
   - id: pb_apr_nar_e2
@@ -1208,7 +1208,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_apr_mat_e1
-    resumo: "Retorno «pronto»: material e plano B prontos para o ensaio."
+    resumo: "Retorno «Material pronto»: material e plano B prontos para o ensaio."
     status: rascunho
     publico: false
   - id: pb_apr_mat_e2
@@ -1253,7 +1253,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_apr_ens_e1
-    resumo: "Retorno «apresentada»: o registro das decisões guarda o que foi pedido e as perguntas abertas."
+    resumo: "Retorno «Apresentada»: o registro das decisões guarda o que foi pedido e as perguntas abertas."
     status: rascunho
     publico: false
   - id: pb_apr_ens_e2
@@ -1310,7 +1310,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_apr_ret_e4
-    resumo: "Retorno «encerrada»: as decisões ficam registradas, sem nova demanda."
+    resumo: "Retorno «Encerrada sem nova demanda»: as decisões ficam registradas, sem nova demanda."
     status: rascunho
     publico: false
 
