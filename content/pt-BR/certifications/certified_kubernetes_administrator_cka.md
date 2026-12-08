@@ -1,6 +1,9 @@
 ---
 id: certified_kubernetes_administrator_cka
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
+  - '[[sre|SRE]]'
 nome: Certified Kubernetes Administrator (CKA)
 aliases:
   - CKA

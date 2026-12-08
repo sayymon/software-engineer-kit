@@ -1,6 +1,8 @@
 ---
 id: aws_certified_solutions_architect_associate_saa_c03
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: AWS Certified Solutions Architect Associate (SAA-C03)
 aliases:
   - SAA-C03

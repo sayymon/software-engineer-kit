@@ -127,8 +127,8 @@ function cartoes(ctx: Ctx, id: string, titulo: string, itens: Array<{ pagina: Pa
 }
 
 /**
- * Techniques, what to study and rites of the role, in that order. "What to study" lists the cargos that take the role: journeys and
- * certifications do not declare roles yet (task 11), so nothing is guessed for them.
+ * Techniques, what to study and rites of the role, in that order. "What to study" lists the journeys, certifications and cargos that
+ * declare the role: nothing is guessed for the ones that do not.
  */
 export function aprendizadoDoPapel(ctx: Ctx, page: Page): Html {
   const papel = idDoGuiaDoPapel(page.id);
@@ -152,17 +152,20 @@ export function aprendizadoDoPapel(ctx: Ctx, page: Page): Html {
       const pagina = ctx.index.byId.get(id);
       return pagina ? [{ pagina, passos: passos.size }] : [];
     });
-  const cargos = ctx.index
-    .ofTipo('cargo')
-    .filter((c) =>
-      (Array.isArray(c.entity.data.papeis) ? c.entity.data.papeis : []).some((w) => idDoGuiaDoPapel(parseWikilinks(String(w))[0]?.id ?? '') === papel),
-    )
-    .map((pagina) => ({ pagina }));
-  return html`${cartoes(ctx, 'tecnicas-do-papel', ctx.t('papel.tecnicas'), comPagina(tecnicas))}${cartoes(
-    ctx,
-    'o-que-estudar',
-    ctx.t('papel.estudar'),
-    cargos,
-    ctx.t('papel.estudar.dica'),
-  )}${cartoes(ctx, 'ritos-do-papel', ctx.t('papel.ritos'), comPagina(ritos))}`;
+  /** Notes of a tipo that declare this role in `papeis`. */
+  const doPapel = (tipo: string) =>
+    ctx.index
+      .ofTipo(tipo)
+      .filter((p) =>
+        (Array.isArray(p.entity.data.papeis) ? p.entity.data.papeis : []).some((w) => idDoGuiaDoPapel(parseWikilinks(String(w))[0]?.id ?? '') === papel),
+      )
+      .map((pagina) => ({ pagina }));
+  const estudo: Array<[string, string, Array<{ pagina: Page }>]> = [
+    ['jornadas-do-papel', 'papel.estudar.jornadas', doPapel('jornada')],
+    ['certificacoes-do-papel', 'papel.estudar.certificacoes', doPapel('certificacao')],
+    ['cargos-do-papel', 'papel.estudar.cargos', doPapel('cargo')],
+  ];
+  return html`${cartoes(ctx, 'tecnicas-do-papel', ctx.t('papel.tecnicas'), comPagina(tecnicas))}${
+    estudo.some(([, , itens]) => itens.length) && html`<h2 id="o-que-estudar">${ctx.t('papel.estudar')}</h2><p class="muted">${ctx.t('papel.estudar.dica')}</p>`
+  }${estudo.map(([id, chave, itens]) => cartoes(ctx, id, ctx.t(chave), itens))}${cartoes(ctx, 'ritos-do-papel', ctx.t('papel.ritos'), comPagina(ritos))}`;
 }

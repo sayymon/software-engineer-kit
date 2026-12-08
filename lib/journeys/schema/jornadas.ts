@@ -6,6 +6,8 @@ import { BASE_TRANSLATABLE, baseShape, httpsUrl, id, numberOrUnverified, text, w
 export const Certificacao = z.strictObject({
   ...baseShape,
   tipo: z.literal('certificacao'),
+  /** Roles the note is for (spec formacao-e-certificacoes); absent means it is for everyone. */
+  papeis: wikilinks.optional(),
   emissor: z.string(),
   emissorEmpresa: z.string().optional(),
   area: z.enum(['tecnica', 'soft-skill', 'ia']),
@@ -82,6 +84,7 @@ const etapa = z.strictObject({
 export const Jornada = z.strictObject({
   ...baseShape,
   tipo: z.literal('jornada'),
+  papeis: wikilinks.optional(),
   perfil: z.string().optional(),
   etapas: z.array(etapa).min(1),
   certificacoes: wikilinks.optional(),

@@ -1,5 +1,9 @@
 id: jornada_system_design
 tipo: jornada
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
+  - '[[tech_lead|Tech Lead]]'
+  - '[[dev|Dev]]'
 nome: System Design end-to-end
 descricao: Do requisito à produção, com ramo probabilístico para IA
 publico: false

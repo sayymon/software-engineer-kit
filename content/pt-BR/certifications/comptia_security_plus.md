@@ -1,6 +1,8 @@
 ---
 id: comptia_security_plus
 tipo: certificacao
+papeis:
+  - '[[seguranca_papel|Segurança]]'
 nome: CompTIA Security+
 aliases:
   - Security+

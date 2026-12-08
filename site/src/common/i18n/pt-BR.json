@@ -1263,7 +1263,10 @@
   "prefs.acessibilidade.modo": "Modo acessibilidade: menu estático e sem animações",
   "papel.tecnicas": "Técnicas que uso",
   "papel.estudar": "O que estudar",
-  "papel.estudar.dica": "Cargos que assumem este papel. Cada um traz o que se espera por nível e os próximos passos da carreira.",
+  "papel.estudar.dica": "Jornadas, certificações e cargos ligados a este papel.",
   "papel.ritos": "Ritos de que participo",
-  "papel.em_passos": "em {n} passos"
+  "papel.em_passos": "em {n} passos",
+  "papel.estudar.jornadas": "Jornadas",
+  "papel.estudar.certificacoes": "Certificações",
+  "papel.estudar.cargos": "Cargos"
 }

@@ -1,5 +1,9 @@
 id: jornada_metodologia
 tipo: jornada
+papeis:
+  - '[[tech_lead|Tech Lead]]'
+  - '[[rte|Release Train Engineer (RTE)]]'
+  - '[[pm|PM]]'
 nome: Escolhendo a metodologia
 descricao: Scrum, Kanban, Scrumban, Shape Up e Waterfall por contexto
 publico: false

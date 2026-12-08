@@ -1,6 +1,9 @@
 ---
 id: databricks_certified_machine_learning_associate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
+  - '[[engenheiro_de_dados|Engenharia de dados]]'
 nome: Databricks Certified Machine Learning Associate
 aliases:
   - Databricks ML Associate

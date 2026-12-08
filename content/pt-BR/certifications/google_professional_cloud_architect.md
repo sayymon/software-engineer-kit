@@ -1,6 +1,8 @@
 ---
 id: google_professional_cloud_architect
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: Google Professional Cloud Architect
 aliases:
   - Professional Cloud Architect

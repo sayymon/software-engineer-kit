@@ -1,6 +1,8 @@
 ---
 id: microsoft_azure_solutions_architect_expert_az_305
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: Microsoft Azure Solutions Architect Expert (AZ-305)
 aliases:
   - AZ-305

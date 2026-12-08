@@ -1,6 +1,9 @@
 ---
 id: certified_kubernetes_security_specialist_cks
 tipo: certificacao
+papeis:
+  - '[[seguranca_papel|Segurança]]'
+  - '[[devops|DevOps]]'
 nome: Certified Kubernetes Security Specialist (CKS)
 aliases:
   - CKS

@@ -1,6 +1,8 @@
 ---
 id: databricks_certified_data_engineer_associate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_dados|Engenharia de dados]]'
 nome: Databricks Certified Data Engineer Associate
 aliases:
   - Databricks Data Engineer Associate

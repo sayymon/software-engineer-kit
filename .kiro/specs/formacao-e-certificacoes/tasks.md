@@ -1,0 +1,12 @@
+# Implementation Plan
+
+## Tasks
+
+- [x] 1. Decisões do dono (requirements). _Requirements 1 a 4_
+- [ ] 2. Esquema: `papeis` (feito) e tipo `formacao` (falta), com testes na área `journeys`. _Requirements 2, 4_
+- [x] 3. Aplicar os papéis às 45 certificações e 7 jornadas, pela proposta revisada pelo dono. _Requirement 4_
+- [ ] 4. Lote de certificações novas, cada uma verificada na página oficial. _Requirements 1, 3_
+- [ ] 5. Lote de especializações no Brasil. _Requirements 2, 3_
+- [ ] 6. Lote de graduações. _Requirements 2, 3_
+- [ ] 7. Lote internacional e plataformas de curso. _Requirements 2, 3_
+- [ ] 8. Site: listagens, filtros e "O que estudar". _Requirement 4_

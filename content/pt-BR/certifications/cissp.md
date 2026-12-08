@@ -1,6 +1,8 @@
 ---
 id: cissp
 tipo: certificacao
+papeis:
+  - '[[seguranca_papel|Segurança]]'
 nome: CISSP
 aliases:
   - Certified Information Systems Security Professional

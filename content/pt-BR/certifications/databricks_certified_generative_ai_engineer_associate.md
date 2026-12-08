@@ -1,6 +1,8 @@
 ---
 id: databricks_certified_generative_ai_engineer_associate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: Databricks Certified Generative AI Engineer Associate
 aliases:
   - Databricks GenAI Engineer Associate

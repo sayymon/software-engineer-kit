@@ -1,6 +1,8 @@
 ---
 id: management_3_0_foundation
 tipo: certificacao
+papeis:
+  - '[[gerente_de_engenharia|Gerente de engenharia]]'
 nome: Management 3.0 Foundation
 aliases:
   - Management 3.0

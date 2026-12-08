@@ -1,6 +1,8 @@
 ---
 id: google_project_management_certificate
 tipo: certificacao
+papeis:
+  - '[[pm|PM]]'
 nome: Google Project Management Certificate
 aliases:
   - Google PM Certificate
