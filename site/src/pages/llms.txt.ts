@@ -9,6 +9,12 @@ import { demandasDoSeletor } from '../flows/render/flow';
 
 const root = process.env.KIT_ROOT ?? process.cwd();
 
+/** The install line only appears once the package can be published: it exists and is no longer marked private (task 11). */
+function mcpPublicado(): boolean {
+  const arquivo = join(root, 'mcp', 'package.json');
+  return existsSync(arquivo) && (JSON.parse(readFileSync(arquivo, 'utf8')) as { private?: boolean }).private !== true;
+}
+
 export const GET: APIRoute = ({ site }) => {
   const locales = buildLocales();
   const pt = ctxFor('pt-BR');
@@ -19,7 +25,7 @@ export const GET: APIRoute = ({ site }) => {
     tag: `v${versao}`,
     repo: 'sayymon/software-engineer-kit',
     demandas: demandasDoSeletor(pt),
-    mcp: existsSync(join(root, 'mcp', 'package.json')),
+    mcp: mcpPublicado(),
   });
   return new Response(texto, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

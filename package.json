@@ -4,13 +4,16 @@
   "private": true,
   "type": "module",
   "license": "MIT",
+  "workspaces": [
+    "mcp"
+  ],
   "description": "Kit de engenharia de software e IA: ferramentas, fundamentos, stacks, guias praticos, jornadas e certificacoes.",
   "engines": {
     "node": ">=22.23.4"
   },
   "scripts": {
     "validate": "tsx tools/validate/index.ts",
-    "deps": "depcruise lib site/src tools tests --config .dependency-cruiser.cjs --output-type err-long",
+    "deps": "depcruise lib site/src tools tests mcp/src --config .dependency-cruiser.cjs --output-type err-long",
     "lint": "biome lint .",
     "format": "biome format --write .",
     "test": "vitest run",
