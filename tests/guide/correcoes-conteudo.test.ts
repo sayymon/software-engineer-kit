@@ -22,12 +22,12 @@ function nosPorDemanda(): Map<string, No & { demanda: string }> {
 }
 
 describe('D29: ritos de programa', () => {
-  // Decisão do dono (2026-12-07) para os dois ritos do defeito; os demais ritos de programa seguem para decisão.
-  it('PI Planning e Inspect & Adapt acontecem só em nós da demanda programa', () => {
+  // Decisão do dono: PI Planning e Inspect & Adapt em 2026-12-07; os demais ritos de programa em 2026-12-08.
+  it('todo rito de programa acontece só em nós da demanda programa', () => {
     const nos = nosPorDemanda();
     expect(nos.size).toBeGreaterThan(100);
     const fora = doc.ritos
-      .filter((r) => r.id === 'rito_pi_planning' || r.id === 'rito_inspect_adapt')
+      .filter((r) => r.nivel === 'programa')
       .flatMap((r) => (r.acontece_em ?? []).filter((id) => nos.get(id)?.demanda !== 'programa').map((id) => `${r.id} em ${id}`));
     expect(fora).toEqual([]);
   });
