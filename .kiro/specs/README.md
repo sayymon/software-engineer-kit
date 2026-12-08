@@ -4,7 +4,7 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (5)
+## Ativa (4)
 
 | Spec | Detalhe |
 |---|---|
@@ -12,7 +12,6 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
 | [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
-| [revisao-editorial-agnostica](revisao-editorial-agnostica/) |  |
 
 ## Rascunho (19)
 
@@ -38,7 +37,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
-## Concluída (27)
+## Concluída (28)
 
 | Spec | Detalhe |
 |---|---|
@@ -65,6 +64,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [porte-guia-typescript](porte-guia-typescript/) | em 2026-11-25 (PR #8). |
 | [precos-refinados](precos-refinados/) | em 2026-12-02 (PRs #50 a #65). Segue na spec precos-automatizados. |
 | [rbac](rbac/) | em 2026-11-28 (PR #12, v2.0.0). |
+| [revisao-editorial-agnostica](revisao-editorial-agnostica/) | em 2026-12-07 (tarefas 0 a 11; entre os PRs, #28, #30 a #34, #36 e #38). A exibição dos destaques (requisito 3.6) saiu da tela pela decisão D18 (PR #167), com os dados mantidos; a volta é assunto da spec `recomendacao-e-selos`. A definição dos critérios segue fora do escopo (DT-13). |
 | [security-context-catalog](security-context-catalog/) | em 2026-11-28 (PR #12, v2.0.0). Testes estruturais e revisão humana movidos para a dívida DT-18. |
 | [seguranca-ofensiva-e-confiavel](seguranca-ofensiva-e-confiavel/) | em 2026-11-30 (PR #19). |
 | [telas-largas](telas-largas/) | em 2026-12-01 (PR #25, v2.2.0). Aprovada em 2026-11-30 com tipografia fluida, som gerado + rádio e as três melhorias visuais. |
