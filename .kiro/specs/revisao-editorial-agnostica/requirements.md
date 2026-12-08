@@ -1,6 +1,6 @@
 # Requirements Document
 
-Estado: ativa.
+Estado: concluída em 2026-12-07 (tarefas 0 a 11; entre os PRs, #28, #30 a #34, #36 e #38). A exibição dos destaques (requisito 3.6) saiu da tela pela decisão D18 (PR #167), com os dados mantidos; a volta é assunto da spec `recomendacao-e-selos`. A definição dos critérios segue fora do escopo (DT-13).
 
 ## Introduction
 
