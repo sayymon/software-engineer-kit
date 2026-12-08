@@ -38,11 +38,16 @@ html body .palco-topo .site-nav li[data-satelite='catalog'] a { color: #6fd6b4; 
 html body .palco-topo .site-nav li a:hover, html body .palco-topo .site-nav li a[aria-current='page'] { border-color: currentColor; background: rgba(10, 13, 26, 0.7); text-shadow: 0 0 12px currentColor; }
 @keyframes orbitar { 0%, 100% { transform: translate(0, -1.1rem); } 25% { transform: translate(1.8rem, 0); } 50% { transform: translate(0, 1.1rem); } 75% { transform: translate(-1.8rem, 0); } }
 
-/* On an Area home the page heading already says where we are, so only the other two Areas orbit. */
-body.palco-catalogo .palco-topo .site-nav li[data-satelite='catalog'], body.palco-jornadas .palco-topo .site-nav li[data-satelite='journeys'], body.palco-fluxos .palco-topo .site-nav li[data-satelite='flows'] { display: none; }
+/* D07 (spec correcoes-da-avaliacao): the current Area stays in the menu, still and marked; the other two keep orbiting. */
+.palco-topo .site-nav li:has(> a[aria-current='page']) { animation: none; }
 
 /* Language: one quiet icon in the top right corner */
 .idioma { position: absolute; right: 0.2rem; top: 0.9rem; margin: 0; }
+/* The preferences gear sits right before the language switch. */
+html body .palco-topo > .prefs-engrenagem { position: absolute; right: 2.8rem; top: 0.9rem; width: 2.2rem; height: 2.2rem; margin: 0; border: 0; background: none; color: var(--color-muted); }
+html body .palco-topo > .prefs-engrenagem:hover { color: #fff; background: rgba(255, 255, 255, 0.09); }
+/* Narrow screens: the brand and the 3D pill take the first row, so the gear goes under the language switch. */
+@media (max-width: 40rem) { html body .palco-topo > .prefs-engrenagem { right: 0.2rem; top: 3.4rem; } }
 .idioma summary { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; list-style: none; cursor: pointer; color: var(--color-muted); }
 .idioma summary::-webkit-details-marker { display: none; }
 .idioma summary:hover, .idioma[open] summary { color: #fff; background: rgba(255, 255, 255, 0.09); }
@@ -60,6 +65,8 @@ html body .palco-busca input, html body .palco-busca button { padding: 0.55rem 1
 }
 @keyframes flutuar { 0%, 100% { transform: translateY(-0.15rem); } 50% { transform: translateY(0.15rem); } }
 @media (prefers-reduced-motion: reduce) { .palco-topo .site-nav li { animation: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .palco-topo .site-nav li { animation: none; }
 
 /* Full note: circuit behind, the note on a calm panel narrow enough to leave gutters for the flying links */
 #palco-nota { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
@@ -97,6 +104,14 @@ html body:is(.palco-lista, .palco-fluxos) main h3 .count { color: var(--color-mu
 .lista-busca[hidden] { display: none; }
 html body .lista-busca input { width: min(100%, 32rem); padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
 html body .lista-busca input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+/* correcoes-da-avaliacao D13: the search page sits on the listing stage, with the same fields as the rest of the kit. */
+html body.palco-lista .search-controls :is(input, select, button) { padding: 0.55rem 1.1rem; font: inherit; color: var(--color-text); background: rgba(255, 255, 255, 0.07); border: 1px solid var(--color-border); border-radius: 999px; }
+html body.palco-lista .search-controls input { flex: 1 1 18rem; }
+html body.palco-lista .search-controls select option { color: #0c1022; }
+html body.palco-lista .search-controls button { color: #fff; font-weight: 600; background: linear-gradient(135deg, #5b8def, #b078c9); cursor: pointer; }
+html body.palco-lista .search-controls :is(input, select, button):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+html body.palco-lista .search-results li { border-bottom-color: rgba(160, 180, 255, 0.2); }
+html body.palco-lista .search-results p { color: #d3daf2; }
 
 /* Jornadas Area: the listing panel, journeys and competencies as cards, certifications as Catalogo cards */
 html body.palco-jornadas main[data-layer] { width: min(calc(100% - 1.2rem), 76rem); max-width: 76rem; background: rgba(8, 11, 23, 0.88); border: 1px solid var(--color-border); border-radius: 28px; }
@@ -156,6 +171,8 @@ html body.palco-fluxos .area-group h2 { margin-top: 0; }
   html.fluxos-imersiva .palco-fluxos .flow-legenda:not([hidden]) { position: static; width: auto; margin-top: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .palco-fluxos .flow-legenda.entra { animation: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .palco-fluxos .flow-legenda.entra { animation: none; }
 
 /* Demand flow (spec fluxo-de-demanda): the dark panel, controls as the Catalogo pills, the diagram on a light board */
 /* No WebGL circuit here: the diagram is the heaviest drawing of the site. A still trace grid gives the same stage. */
@@ -179,6 +196,8 @@ html body.palco-demanda .flow-tab:hover { background: rgba(255, 255, 255, 0.08);
 html body.palco-demanda .flow-tab[aria-selected='true'] { color: #fff; background: rgba(255, 255, 255, 0.1); border-color: var(--color-accent); }
 html body.palco-demanda .flow-tab--raia[aria-selected='true'] { border-color: var(--raia-cor); background: color-mix(in srgb, var(--raia-cor) 30%, transparent); }
 html body.palco-demanda .flow-stage { background: #eef1f7; color: #10131c; border-color: rgba(160, 180, 255, 0.35); border-radius: 18px; }
+/* The light stage is for the drawing; the text perspective keeps the page colours. */
+html body.palco-demanda .flow-stage[data-perspectiva="texto"] { background: var(--color-bg); color: var(--color-text); }
 html body.palco-demanda .flow-stage.flow-stage--expandido { border: 0; border-radius: 0; }
 html body.palco-demanda .flow-app :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .flow-raia-resumo { margin: 0.6rem 0 0.8rem; padding: 0.9rem 1.1rem; background: linear-gradient(145deg, rgba(34, 44, 84, 0.6), rgba(12, 16, 34, 0.85)); border: 1px solid var(--color-border); border-radius: 18px; }
@@ -255,6 +274,8 @@ html body.palco-demanda .flow-modal a { color: #9ec5ff; }
 .termo:hover::after { content: attr(data-tipo); position: absolute; left: 0; top: calc(100% + 0.2rem); padding: 0.1rem 0.45rem; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: #04050b; background: var(--cor, #9ec5ff); border-radius: 4px; }
 @media (max-width: 47.9rem) { .termo { font-size: 0.8rem; } }
 @media (prefers-reduced-motion: reduce) { .termo { transition: none; } }
+/* D06: the accessibility mode of the preferences, same as the system setting. */
+html[data-movimento='reduzido'] .termo { transition: none; }
 
 /* 404: the Home title over the circuit and the particles, with the way back to the index */
 #palco-erro { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
@@ -292,3 +313,45 @@ html body.palco-demanda .entity-body .cards li::before { display: none; }
 /* Group label of the demand chips: "Demandas" and "Projeto e programa" (spec hierarquia-de-demandas, P4) */
 .chips-grupo { margin: 1rem 0 0; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c3e6; }
 .chips-grupo + .home-chips, .chips-grupo + .fluxos-chips { margin-top: 0.4rem; }
+/* Role page (spec experiencia-por-papel): cards in three columns on wide screens, and a styled category selector. */
+html body.palco-nota .entity-body .cards.papel-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; list-style: none; }
+@media (max-width: 62rem) { html body.palco-nota .entity-body .cards.papel-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { html body.palco-nota .entity-body .cards.papel-cards { grid-template-columns: minmax(0, 1fr); } }
+html body.palco-nota .entity-body .papel-cards > li { display: flex; flex-direction: column; gap: 0.35rem; }
+html body.palco-nota .entity-body .papel-cards > li[hidden] { display: none; }
+html body.palco-nota .entity-body .papel-cards h3 { margin: 0; font-size: 1rem; }
+html body.palco-nota .entity-body .papel-cards li ul { display: flex; flex-wrap: wrap; gap: 0.2rem 0.7rem; margin: 0; padding: 0; list-style: none; }
+html body.palco-nota .entity-body .cards.papel-cards li li { margin: 0; padding: 0; background: none; border: 0; box-shadow: none; border-radius: 0; transform: none; }
+html body.palco-nota .entity-body .cards.papel-cards li li a { font-weight: 500; font-size: 0.9rem; text-decoration: underline; }
+html body.palco-nota .entity-body .papel-cards .count { align-self: flex-start; }
+.papel-filtro { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.papel-filtro[hidden] { display: none; }
+.papel-filtro label { font-weight: 600; }
+.papel-filtro select { min-height: 2.5rem; min-width: min(100%, 18rem); padding: 0.35rem 2.2rem 0.35rem 1rem; font: inherit; color: var(--color-text); background-color: var(--color-surface); border: 1px solid var(--color-border); border-radius: 999px; cursor: pointer; }
+.papel-filtro select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+/* "Referenciado por" as a table (owner request, 2026-12-08): folded, filtered by type and name; stacked on narrow screens. */
+.referencias > summary { min-height: 2.2rem; font-weight: 600; }
+.referencias__controles { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; margin: 0.6rem 0; }
+.referencias__controles[hidden] { display: none; }
+.referencias__controles label { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-weight: 600; }
+.referencias__controles :is(select, input), .referencias__mais { min-height: 2.5rem; padding: 0.35rem 1rem; font: inherit; font-weight: 400; color: var(--color-text); background-color: var(--color-surface); border: 1px solid var(--color-border); border-radius: 999px; }
+.referencias__mais { cursor: pointer; }
+.referencias__mais[hidden] { display: none; }
+.referencias table { width: 100%; border-collapse: collapse; }
+.referencias th, .referencias td { padding: 0.5rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+.referencias tr[hidden] { display: none; }
+@media (max-width: 40rem) {
+  .referencias thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .referencias :is(table, tbody, tr, td) { display: block; width: 100%; }
+  .referencias tr[hidden] { display: none; }
+  .referencias tr { padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
+  .referencias td { padding: 0.1rem 0; border: 0; overflow-wrap: anywhere; }
+}
+.referencias--clicavel tbody tr { cursor: pointer; transition: background-color 0.18s ease, box-shadow 0.18s ease; }
+.referencias--clicavel tbody tr:is(:hover, :focus-within) { background-color: color-mix(in srgb, var(--color-accent) 16%, transparent); box-shadow: inset 3px 0 0 var(--color-accent); }
+.referencias--clicavel td:first-child a { display: inline-block; transition: transform 0.18s ease; }
+.referencias--clicavel tbody tr:is(:hover, :focus-within) td:first-child a { transform: translateX(6px); }
+@media (prefers-reduced-motion: reduce) {
+  .referencias--clicavel :is(tbody tr, td:first-child a) { transition: none; }
+  .referencias--clicavel tbody tr:is(:hover, :focus-within) td:first-child a { transform: none; }
+}

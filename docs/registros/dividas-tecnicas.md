@@ -6,20 +6,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
-### DT-01 · CI roda só as áreas afetadas pelo PR
-- **Prioridade:** média
-- **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
-- **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
-- **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
-
-### DT-05 · Teste instável: "clicar em um termo abre a página dele"
-- **Prioridade:** média
-- **Observado em:** 2026-11-29
-- **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
-- **Também:** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
-- **Também:** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
-- **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
-
 ### DT-06 · Medição de desempenho regrava um arquivo versionado
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29
@@ -55,16 +41,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Observado em:** 2026-11-29, spec `home-cenas-e-mapas`
 - **Evidência:** o mapa "Modelos de IA" da home leva a `ai/models/`, agrupado por família. As notas de modelo não têm campo que marque o principal de cada família, então um "mapa de modelos flagship" não tem como ser montado só com o conteúdo.
 - **Proposta:** decidir o critério (campo editorial `flagship: true` com fonte e data, ou regra derivada como o mais recente ativo de cada família) e montar o mapa.
-
-### DT-12 · Testes dos termos animados são instáveis
-- **Prioridade:** média
-- **Observado em:** 2026-11-30
-- **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
-- **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
-- **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
-- **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
-- **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
-- **Proposta:** pausar a animação durante o teste ou disparar o clique no próprio elemento escolhido.
 
 ### DT-13 · Destaques das ferramentas sem critério definido
 - **Prioridade:** média
@@ -105,13 +81,6 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** a página `/ecossistema/` abre pelo menu e aceita foco pelo endereço (`#f=<id>`, `lib/ecossistema/estado.ts`), mas as páginas de nota e de demanda não têm o link "Ver no ecossistema" que abre o grafo já centrado nelas.
 - **Proposta:** link `…/ecossistema/#f=<id>` no cabeçalho da nota e da demanda, só para ids que existem no payload do Ecossistema.
 
-### DT-21 · Preço e atualização de planos sem rotina automática
-- **Prioridade:** média
-- **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
-- **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
-- **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
-- **Atualização 2026-12-05 (D44):** os mecanismos de frescor e de preços podem também disparar a revisão do selo da ferramenta (ver DT-13). Alternativa: rotina própria semanal e contínua. A decisão fica na spec `recomendacao-e-selos`.
-
 ### DT-23 · Comentários `eslint-disable` sem ESLint
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-02, ADR 0010
@@ -130,7 +99,56 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `/en/ai/tools/kiro_cli/` (e as 2.554 páginas em inglês sem overlay) declara `<html lang="en">`, aparece no `hreflang` como versão em inglês e não tem `canonical`, mas o texto está em português. Buscadores veem conteúdo duplicado com o idioma errado, e leitores de tela pronunciam o texto como inglês.
 - **Proposta:** na página com `fallback`, marcar o bloco de texto com `lang="pt-BR"`, apontar o `canonical` para a versão pt-BR e tirar a página do `hreflang`. Um teste do build confere a regra numa página traduzida e numa sem tradução.
 
+### DT-28 · dependency-cruiser sem compilador TypeScript compatível
+- **Prioridade:** média
+- **Observado em:** 2026-12-07, ao pagar a DT-01
+- **Evidência:** `npm run deps` termina com "no dependency violations found (460 modules, 1656 dependencies cruised)", mas avisa `missing-tsc-transpiler`: o dependency-cruiser 18.8.0 aceita TypeScript `>=2.0.0 <7.0.0 || >=7.1.0 <8.0.0`, e o projeto usa 7.0.2 (desde o PR #6). Com isso, a ferramenta pode deixar de ver fontes e imports TypeScript, o que enfraquece as regras de fronteira (ADR 0008). O `deps` não roda na CI, por isso o aviso passou. Em 2026-12-07, o 7.1 está em release candidate (`7.1.1-rc`).
+- **Proposta:** subir o TypeScript para 7.1 quando sair a versão estável, conferir que o aviso some e que as violações continuam zeradas, e então pôr `npm run deps` no job `build-test`.
+
+### DT-29 · Conteúdo do painel do fluxo sem `lang` nas páginas en
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-08, spec `correcoes-da-avaliacao` (D15)
+- **Evidência:** em `/en/flows/*`, as abas das raias, o diagrama, o resumo das raias e o título do painel do nó levam `lang="pt-BR"`. O corpo do painel (subtarefas, perguntas, técnicas, artefatos) mistura rótulos da interface em inglês com textos do guia em português, sem marcação. `npm run relatorio:i18n` conta 7.315 textos do guia sem tradução.
+- **Proposta:** marcar com `lang="pt-BR"` cada texto que vem da API do guia nos módulos `site/src/flows/client/modal-*.ts`, ou traduzir o guia com um overlay `en`.
+
 ## Pagas
+
+### DT-01 · CI roda só as áreas afetadas pelo PR
+- **Prioridade:** média
+- **Observado em:** 2026-11-29, spec `testes-por-area` (Requisito 4, fora do escopo)
+- **Efeito:** todo PR roda a suíte de navegador inteira (cerca de 3 min e 180 testes), mesmo quando mexe numa área só.
+- **Proposta:** no workflow de PR, mapear os caminhos alterados para as áreas de `tests/areas.ts` e rodar `npm run test:area -- <área>` só para elas. A suíte completa roda antes do merge na `main`. Mudança em `lib/`, `schema/`, `content/`, `site/src/layouts/` ou `site/src/styles/` vale como "todas as áreas".
+- **Paga em:** 2026-12-07, branch `ci/navegador-por-area`. O job `browser` do `pr.yml` passa a lista de arquivos do PR para `tools/test-area/afetadas.ts`, que devolve as áreas e as roda com `--project`. Um contexto (`site/src/<área>/` ou `lib/<área>/`) alcança a própria área e as áreas cujo contexto o importa, direta ou indiretamente. O grafo é lido do repositório, porque a regra `contexto-por-api` (ADR 0008) permite import pelo `index.ts`; em 2026-12-07, `experience` importa `catalog`, e `catalog` e `flows` importam um ao outro. Partes compartilhadas (`site/src/common`, `layouts`, `pages`, `lib/common`, `lib/kit`, esquemas e configuração) rodam tudo, e o disparo manual (`workflow_dispatch`) roda a suíte inteira. Exemplos: mudança em `site/src/journeys/` roda 6 de 235 testes; em `site/src/catalog/`, 209. Testes em `tests/arquitetura/areas-afetadas.test.ts`.
+
+### DT-12 · Testes dos termos animados são instáveis
+- **Prioridade:** média
+- **Observado em:** 2026-11-30
+- **Evidência:** `clicar em um termo abre a página dele` (`tests/browser/home.spec.ts`) falhou 2 de 10 repetições na `main` (c97e30a): o clique abre a página de outro termo, porque os termos se movem entre a escolha e o clique.
+- **Também:** `Fluxos com a cena da home` (`tests/browser/fluxos-cena.spec.ts`) falhou 1 de 8 repetições na branch de segurança: um termo a mais coberto por outro (29 clicáveis, mínimo 30).
+- **Também (2026-12-02):** no primeiro CI com navegador (PR #43), `Fluxos com a cena da home` falhou nas duas tentativas com 21 clicáveis de 24 (mínimo 22), num runner de 1280x720. O mínimo passou a ser 80% dos visíveis.
+- **Também (2026-12-01):** `escolher a Perspectiva guarda no localStorage e mantém View, Subtarefas e Nó (19.4)` (`tests/browser/perspectiva.spec.ts`) falhou 1 vez na suíte completa e passou em 5 de 5 repetições, na branch e na base.
+- **Também (2026-12-02):** `links only to routes that exist, in both locales` (`tests/site/jornadas.test.ts`, vitest) falhou 1 vez na suíte completa e passou isolado, na branch e na `main`.
+- **Também (vindo da DT-05):** `tests/browser/fluxos-cena.spec.ts` (termos clicáveis da Área Fluxos) falhou uma vez na área `fluxos` em 2026-11-29 e passou em 3 repetições seguidas.
+- **Também (vindo da DT-05):** `tests/browser/flow-ilha.spec.ts` ("URLs antigas com visao viram alias da Visão geral") falhou por tempo na suíte completa em 2026-11-30, com a máquina carregada (6,3 min), e passou em 15 execuções seguidas sozinho.
+- **Pago em parte (2026-12-07):** o teste da home saiu daqui com a DT-05.
+- **Proposta:** usar nos testes que sobram o mesmo padrão da DT-05: escolher o ponto e clicar com o mouse, registrar no próprio clique o que foi clicado e repetir a tentativa inteira com `toPass`.
+- **Paga em:** 2026-12-07, branch `fix/testes-animados-instaveis`. Cada teste citado foi repetido com `--repeat-each=12 --workers=6`, carga maior que a do runner. Só `Fluxos com a cena da home` reproduziu: os termos visíveis ficaram de um lado só (`lados` 1, mínimo 2), em 1 de 24. A medida era feita uma única vez, 1,2 s depois de mexer o mouse, e com a máquina carregada os primeiros quadros chegam tarde. Agora a disposição é medida até se cumprir (`toPass`, 20 s), e a falha caiu para 1 em cerca de 300 execuções; o caso que resta não foi capturado, e a CI repete uma vez o teste que falha. Os demais não reproduziram: perspectiva (19.4) 24 de 24, ilha de fluxos (URLs antigas) 24 de 24 e `tests/site/jornadas.test.ts` 15 de 15. O teste da home foi pago com a DT-05.
+
+### DT-21 · Preço e atualização de planos sem rotina automática
+- **Prioridade:** média
+- **Observado em:** 2026-12-02, fecho da spec `precos-refinados`
+- **Evidência:** cobertura em 72% (1055 de 1455 produtos, fora skills, repositórios, sites úteis e hardware). Só nuvem tem API oficial de preço (AWS Price List, Azure Retail Prices, GCP Cloud Billing com chave). Para SaaS, uma sonda nas páginas `/pricing` achou valor em dólar em 65 de 329 páginas, mas com leitura ruidosa. Os planos não se atualizam sozinhos: o check `precos` só avisa depois de 180 dias.
+- **Proposta:** (1) rotina por categoria que, ao criar uma nota de ferramenta, abre a pesquisa de plano com a fonte oficial e a data; (2) importador das APIs de AWS e Azure com tabela de mapeamento produto para dimensão, regravando o plano e a data; (3) conferência de uma pessoa antes do merge para SaaS; (4) relatório de frescor por segmento.
+- **Atualização 2026-12-05 (D44):** os mecanismos de frescor e de preços podem também disparar a revisão do selo da ferramenta (ver DT-13). Alternativa: rotina própria semanal e contínua. A decisão fica na spec `recomendacao-e-selos`.
+- **Paga em:** 2026-12-07, conferida contra o repositório; o registro não tinha sido atualizado. (1) O `npm run validate` falha para ferramenta sem plano nem motivo em `tools/precos/sem-plano.json`, e `npm run precos:propor` lê a página oficial e grava a proposta. (2) `npm run precos:importar` lê as APIs de AWS, Azure e GCP pelo `tools/precos/mapeamento.yaml`. (3) O workflow `precos-automatico` roda toda segunda (`.github/workflows/precos-automatico.yml`, PRs #84 e #87) e abre um PR em rascunho para uma pessoa conferir; a última execução foi em 2026-12-07, com sucesso. (4) `npm run precos:frescor`. A cobertura passou de 72% para 76% (1133 de 1498 produtos), sem plano com mais de 180 dias. O que sobra tem dono: tarefa 6 da spec `precos-automatizados` (planos vencidos), spec `precos-revisao-dos-mecanismos` (rascunho) e o gatilho do selo na spec `recomendacao-e-selos` (D44).
+
+### DT-05 · Teste instável: "clicar em um termo abre a página dele"
+- **Prioridade:** média
+- **Observado em:** 2026-11-29
+- **Evidência:** `tests/browser/home.spec.ts` falhou uma vez na suíte completa e passou ao rodar sozinho. Os termos que flutuam são sorteados a cada visita (`site/src/home/termos.ts`, `Math.random`), e com a máquina carregada o termo escolhido pode estar em transição.
+- **Proposta:** esperar um termo com opacidade estável antes do clique, ou fixar a semente do sorteio nos testes.
+- **Causa (2026-12-07):** duas, ambas no teste. Os termos mudam de posição a cada quadro, e o `click()` do localizador espera o elemento parar. E um termo sorteado troca de nome e de `href` a cada 2,2 s (`site/src/common/palco/termos.ts`), então o clique abria a página de outro termo. Reproduzido com `--repeat-each=12 --workers=6`: 2 de 12 falharam, abrindo `/pt-BR/fundamentals/algorithms/n_rainhas/` quando o esperado era `/pt-BR/fundamentals/techniques/tec_retrospectiva/`.
+- **Paga em:** 2026-12-07, branch `fix/teste-termo-instavel`: o teste passa o mouse sobre o termo (o que segura a renovação, como para uma pessoa) e clica no ponto com `page.mouse`. O `href` é gravado no próprio clique, num ouvinte de captura que escreve no `sessionStorage`, e a tentativa inteira se repete com `toPass` se a navegação não começar em 5 s. Resultado: 60 de 60 repetições passaram sob a mesma carga.
 
 ### DT-10 · Código da home antiga sem uso
 - **Prioridade:** baixa

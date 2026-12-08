@@ -108,6 +108,13 @@
       "type": "string",
       "const": "jornada"
     },
+    "papeis": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
+      }
+    },
     "perfil": {
       "type": "string"
     },

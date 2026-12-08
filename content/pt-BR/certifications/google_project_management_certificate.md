@@ -1,6 +1,8 @@
 ---
 id: google_project_management_certificate
 tipo: certificacao
+papeis:
+  - '[[pm|PM]]'
 nome: Google Project Management Certificate
 aliases:
   - Google PM Certificate
@@ -29,24 +31,6 @@ tags:
   - google
 ---
 # Google Project Management Certificate
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** nenhuma nota de ferramenta correspondente

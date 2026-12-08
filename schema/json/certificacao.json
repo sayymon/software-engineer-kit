@@ -113,6 +113,13 @@
       "type": "string",
       "const": "certificacao"
     },
+    "papeis": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^\\[\\[[^[\\]\\n]+\\]\\]$"
+      }
+    },
     "emissor": {
       "type": "string"
     },

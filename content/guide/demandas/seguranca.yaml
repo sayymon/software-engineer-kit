@@ -1150,18 +1150,18 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_tri_e1
-    exemplo: "A raia Triagem de segurança devolve «ataque_em_andamento» entregando Achado de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Exploração ativa tratada como incidente de segurança». Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
-    resumo: "Retorno «ataque_em_andamento»."
+    exemplo: "A raia Triagem de segurança devolve «Exploração ativa» entregando Achado de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Exploração ativa tratada como incidente de segurança». Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
+    resumo: "Retorno «Exploração ativa»."
     status: rascunho
     publico: false
   - id: pb_sec_tri_e2
-    exemplo: "A raia Triagem de segurança devolve «vulnerabilidade_confirmada» entregando Achado de segurança e Classificação de risco de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Contenção da exposição». Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
-    resumo: "Retorno «vulnerabilidade_confirmada»."
+    exemplo: "A raia Triagem de segurança devolve «Vulnerabilidade confirmada» entregando Achado de segurança e Classificação de risco de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Contenção da exposição». Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
+    resumo: "Retorno «Vulnerabilidade confirmada»."
     status: rascunho
     publico: false
   - id: pb_sec_tri_e3
-    exemplo: "A raia Triagem de segurança devolve «falso_positivo» entregando Classificação de risco de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Falso positivo registrado». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
-    resumo: "Retorno «falso_positivo»."
+    exemplo: "A raia Triagem de segurança devolve «Falso positivo» entregando Classificação de risco de segurança; em Triagem de segurança (sec_orq_c1), o fluxo segue para «Falso positivo registrado». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
+    resumo: "Retorno «Falso positivo»."
     status: rascunho
     publico: false
   - id: pb_sec_con_s0
@@ -1189,13 +1189,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_con_e1
-    exemplo: "A raia Contenção da exposição devolve «contido» entregando Contenção de segurança; em Contenção da exposição (sec_orq_c2), o fluxo segue para «Correção da vulnerabilidade». Por exemplo, Contenção de segurança: Regra de WAF bloqueando o payload malicioso e rotação das chaves da API de cupons."
-    resumo: "Retorno «contido»."
+    exemplo: "A raia Contenção da exposição devolve «Exposição contida» entregando Contenção de segurança; em Contenção da exposição (sec_orq_c2), o fluxo segue para «Correção da vulnerabilidade». Por exemplo, Contenção de segurança: Regra de WAF bloqueando o payload malicioso e rotação das chaves da API de cupons."
+    resumo: "Retorno «Exposição contida»."
     status: rascunho
     publico: false
   - id: pb_sec_con_e2
-    exemplo: "A raia Contenção da exposição devolve «sem_contencao»; em Contenção da exposição (sec_orq_c2), o fluxo segue para «Correção da vulnerabilidade»."
-    resumo: "Retorno «sem_contencao»."
+    exemplo: "A raia Contenção da exposição devolve «Sem contenção imediata»; em Contenção da exposição (sec_orq_c2), o fluxo segue para «Correção da vulnerabilidade»."
+    resumo: "Retorno «Sem contenção imediata»."
     status: rascunho
     publico: false
   - id: pb_sec_cor_s0
@@ -1232,8 +1232,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_cor_e1
-    exemplo: "A raia Correção da vulnerabilidade devolve «correcao_pronta» entregando Entrega integrada e Teste de exploração; em Correção da vulnerabilidade (sec_orq_c3), o fluxo segue para «Publicar a correção em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
-    resumo: "Retorno «correcao_pronta»."
+    exemplo: "A raia Correção da vulnerabilidade devolve «Correção pronta» entregando Entrega integrada e Teste de exploração; em Correção da vulnerabilidade (sec_orq_c3), o fluxo segue para «Publicar a correção em ambiente de testes». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
+    resumo: "Retorno «Correção pronta»."
     status: rascunho
     publico: false
   - id: pb_sec_div_s0
@@ -1287,8 +1287,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_div_e1
-    exemplo: "A raia Conformidade e divulgação devolve «divulgado» entregando Aviso de segurança; em Conformidade e divulgação (sec_orq_c10), o fluxo segue para «Vulnerabilidade corrigida, validada e divulgada». Por exemplo, Aviso de segurança: Aviso aos times: dependência atualizada no checkout; nenhum dado exposto; atualizar também nos serviços X e Y."
-    resumo: "Retorno «divulgado»."
+    exemplo: "A raia Conformidade e divulgação devolve «Divulgado» entregando Aviso de segurança; em Conformidade e divulgação (sec_orq_c10), o fluxo segue para «Vulnerabilidade corrigida, validada e divulgada». Por exemplo, Aviso de segurança: Aviso aos times: dependência atualizada no checkout; nenhum dado exposto; atualizar também nos serviços X e Y."
+    resumo: "Retorno «Divulgado»."
     status: rascunho
     publico: false
   - id: pb_sec_orq_s0
@@ -1298,72 +1298,72 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_sec_orq_c1
-    exemplo: "Chama a raia Triagem de segurança; «ataque_em_andamento» leva a «Exploração ativa tratada como incidente de segurança»; «vulnerabilidade_confirmada» leva a «Contenção da exposição»; «falso_positivo» leva a «Falso positivo registrado»."
+    exemplo: "Chama a raia Triagem de segurança; «Exploração ativa» leva a «Exploração ativa tratada como incidente de segurança»; «Vulnerabilidade confirmada» leva a «Contenção da exposição»; «Falso positivo» leva a «Falso positivo registrado»."
     resumo: "Chama a raia Triagem de segurança. Retornos possíveis: ataque_em_andamento, vulnerabilidade_confirmada, falso_positivo."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c2
-    exemplo: "Chama a raia Contenção da exposição; «contido» leva a «Correção da vulnerabilidade»; «sem_contencao» leva a «Correção da vulnerabilidade». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
+    exemplo: "Chama a raia Contenção da exposição; «Exposição contida» leva a «Correção da vulnerabilidade»; «Sem contenção imediata» leva a «Correção da vulnerabilidade». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
     resumo: "Chama a raia Contenção da exposição. Retornos possíveis: contido, sem_contencao."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c3
-    exemplo: "Chama a raia Correção da vulnerabilidade; «correcao_pronta» leva a «Publicar a correção em ambiente de testes». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
+    exemplo: "Chama a raia Correção da vulnerabilidade; «Correção pronta» leva a «Publicar a correção em ambiente de testes». Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
     resumo: "Chama a raia Correção da vulnerabilidade. Retornos possíveis: correcao_pronta."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c4
-    exemplo: "Chama a raia Publicação em ambiente de testes; «publicado» leva a «Testes automatizados e regressão»; «falha_na_publicacao» leva a «Correção da vulnerabilidade». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
+    exemplo: "Chama a raia Publicação em ambiente de testes; «Publicada no ambiente de testes» leva a «Testes automatizados e regressão»; «Falha na publicação» leva a «Correção da vulnerabilidade». Por exemplo, Entrega integrada: PR de integração com os 3 PRs da onda 2 e os ajustes das pessoas."
     resumo: "Chama a raia Publicar a correção em ambiente de testes. Retornos possíveis: publicado, falha_na_publicacao."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c5
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Testes de segurança da correção»; «testes_reprovados» leva a «Correção da vulnerabilidade»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Testes de segurança da correção»; «Testes reprovados depois de 3 tentativas» leva a «Correção da vulnerabilidade»."
     resumo: "Chama a raia Testes automatizados e regressão. Retornos possíveis: testes_aprovados, testes_reprovados."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c6
-    exemplo: "Chama a raia Testes de segurança; «aprovado» leva a «Review humano»; «reprovado» leva a «Correção da vulnerabilidade». Por exemplo, Teste de exploração: Teste que envia o JSON malicioso ao checkout e espera a recusa, não a execução."
+    exemplo: "Chama a raia Testes de segurança; «Segurança aprovada» leva a «Review humano»; «Vulnerabilidade alta ou crítica aberta» leva a «Correção da vulnerabilidade». Por exemplo, Teste de exploração: Teste que envia o JSON malicioso ao checkout e espera a recusa, não a execução."
     resumo: "Chama a raia Testes de segurança da correção. Retornos possíveis: aprovado, reprovado."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c7
-    exemplo: "Chama a raia Review humano; «aprovado_pelo_humano» leva a «Implantação»; «ajustes_solicitados» leva a «Correção da vulnerabilidade»."
+    exemplo: "Chama a raia Review humano; «Entrega aprovada pelo humano» leva a «Implantação»; «Ajustes solicitados no review» leva a «Correção da vulnerabilidade»."
     resumo: "Chama a raia Review humano. Retornos possíveis: aprovado_pelo_humano, ajustes_solicitados."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c8
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Validação em produção e monitoramento»; «implantacao_revertida» leva a «Correção da vulnerabilidade»."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Validação em produção e monitoramento»; «Implantação revertida» leva a «Correção da vulnerabilidade»."
     resumo: "Chama a raia Implantação. Retornos possíveis: implantado, implantacao_revertida."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c9
-    exemplo: "Chama a raia Validação em produção e monitoramento; «feature_validada» leva a «Conformidade e divulgação»; «incidente_acionado» leva a «Incidente acionado em produção»."
+    exemplo: "Chama a raia Validação em produção e monitoramento; «Feature validada em produção» leva a «Conformidade e divulgação»; «Incidente acionado pela feature» leva a «Incidente acionado em produção»."
     resumo: "Chama a raia Validação em produção e monitoramento. Retornos possíveis: feature_validada, incidente_acionado."
     status: rascunho
     publico: false
   - id: pb_sec_orq_c10
-    exemplo: "Chama a raia Conformidade e divulgação; «divulgado» leva a «Vulnerabilidade corrigida, validada e divulgada»."
+    exemplo: "Chama a raia Conformidade e divulgação; «Divulgado» leva a «Vulnerabilidade corrigida, validada e divulgada»."
     resumo: "Chama a raia Conformidade e divulgação. Retornos possíveis: divulgado."
     status: rascunho
     publico: false
   - id: pb_sec_orq_e1
-    exemplo: "A demanda termina em «divulgado»: vulnerabilidade corrigida, validada e divulgada, com Aviso de segurança. Por exemplo, Aviso de segurança: Aviso aos times: dependência atualizada no checkout; nenhum dado exposto; atualizar também nos serviços X e Y."
+    exemplo: "A demanda termina em «Vulnerabilidade corrigida, validada e divulgada»: vulnerabilidade corrigida, validada e divulgada, com Aviso de segurança. Por exemplo, Aviso de segurança: Aviso aos times: dependência atualizada no checkout; nenhum dado exposto; atualizar também nos serviços X e Y."
     resumo: "Vulnerabilidade corrigida, validada e divulgada. Fim da demanda."
     status: rascunho
     publico: false
   - id: pb_sec_orq_e2
-    exemplo: "A demanda termina em «ataque_em_andamento»: exploração ativa tratada como incidente de segurança, com Achado de segurança. Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
+    exemplo: "A demanda termina em «Exploração ativa tratada como incidente de segurança»: exploração ativa tratada como incidente de segurança, com Achado de segurança. Por exemplo, Achado de segurança: CVE de alta severidade na biblioteca de parsing de JSON usada pelo checkout, reportada pela varredura de dependências."
     resumo: "Exploração ativa tratada como incidente de segurança. Fim da demanda."
     status: rascunho
     publico: false
   - id: pb_sec_orq_e3
-    exemplo: "A demanda termina em «falso_positivo»: falso positivo registrado, com Classificação de risco de segurança. Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
+    exemplo: "A demanda termina em «Falso positivo registrado»: falso positivo registrado, com Classificação de risco de segurança. Por exemplo, Classificação de risco de segurança: CVSS 8,1; endpoint público; exploração pública conhecida; dados de pagamento no caminho."
     resumo: "Falso positivo registrado. Fim da demanda."
     status: rascunho
     publico: false
   - id: pb_sec_orq_e4
-    exemplo: "A demanda termina em «incidente_acionado»: incidente acionado em produção."
+    exemplo: "A demanda termina em «Incidente acionado em produção»: incidente acionado em produção."
     resumo: "Incidente acionado em produção. Fim da demanda."
     status: rascunho
     publico: false

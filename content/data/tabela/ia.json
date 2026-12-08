@@ -2604,10 +2604,11 @@
     "empresa": "OpenAI",
     "url": "https://github.com/openai/openai-agents-python",
     "plataformas": [
+      "web",
       "cli"
     ],
     "linguagens": [
-      "agnostica"
+      "python"
     ],
     "porte": [
       "pessoa-fisica",

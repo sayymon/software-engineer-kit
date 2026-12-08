@@ -124,6 +124,16 @@ const SCENARIOS: Scenario[] = [
     expect: { estilo: 'fail' },
   },
   {
+    name: 'a Dataview expression fails estilo (correcoes-da-avaliacao D01)',
+    files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', 'Família: `= this.familia`') },
+    expect: { estilo: 'fail' },
+  },
+  {
+    name: 'a variation id no use case defines fails links (correcoes-da-avaliacao D02)',
+    files: { 'content/pt-BR/tools/alfa.md': entity('alfa', 'variacoes:\n  - arq-inexistente\n') },
+    expect: { links: 'fail' },
+  },
+  {
     name: 'symbols, box drawing and hyphen pass estilo',
     files: { 'content/pt-BR/tools/alfa.md': entity('alfa', '', '\u00A9 \u2318 \u251C\u2500 \u2192 pré-venda') },
     expect: { estilo: 'ok' },
@@ -194,6 +204,17 @@ const SCENARIOS: Scenario[] = [
     files: {
       'content/pt-BR/tools/alfa.md': entity('alfa').replace('Funcionalidade alfa', 'Mesmo Título'),
       'content/pt-BR/tools/beta.md': entity('beta').replace('Funcionalidade beta', 'mesmo titulo'),
+    },
+    expect: { duplicates: 'fail' },
+  },
+  {
+    name: 'two table rows with the same url (scheme, www and trailing slash aside) fail duplicates',
+    files: {
+      'content/pt-BR/tools/alfa.md': entity('alfa'),
+      'content/data/tabela/x.json': JSON.stringify([
+        { id: 'drone', url: 'https://www.drone.io' },
+        { id: 'drone-ci', url: 'https://drone.io/' },
+      ]),
     },
     expect: { duplicates: 'fail' },
   },

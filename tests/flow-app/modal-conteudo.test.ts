@@ -261,7 +261,7 @@ describe('gateway (Requirement 6.2)', () => {
     expect(secao('pergunta')?.textContent).toContain('Já existe solução que atende?');
     expect(itens('saidas-condicao')).toEqual(['atende por completo → Tarefa B', 'atende em parte → Fim B']);
     expect(secao('decide')?.textContent).toBe('Quem decideArquiteto');
-    expect(secao('papeis')).toBeNull(); // the gateway shows who decides, not the task RACI list
+    expect(secao('papeis')).not.toBeNull(); // besides who decides, the gateway lists its RACI
   });
 });
 

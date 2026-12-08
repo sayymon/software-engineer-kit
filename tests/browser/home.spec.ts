@@ -113,7 +113,8 @@ test('mapas do kit: um chip por mapa, legenda no foco e destinos que existem', a
   await abrir(page);
   await expect(page.locator('#titulo-fim')).toHaveText('Mapas do kit');
   const mapas = page.locator('#fim [data-mapa]');
-  await expect(mapas).toHaveCount(11);
+  await expect(mapas).toHaveCount(12);
+  await expect(mapas.first()).toHaveAttribute('data-mapa', 'comece');
   for (const href of await mapas.evaluateAll((as) => as.map((a) => a.getAttribute('href') ?? ''))) expect((await request.get(href)).status()).toBe(200);
   await expect(page.locator('#fim a', { hasText: 'Todos os mapas' })).toHaveAttribute('href', '/pt-BR/hubs/');
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
@@ -178,20 +179,46 @@ test('os termos nunca passam atrás do texto nem da busca, e nas outras cenas ap
 test('clicar em um termo abre a página dele', async ({ page }) => {
   await abrir(page);
   await expect.poll(() => page.locator('#termos .termo').count(), { timeout: 20_000 }).toBeGreaterThan(10);
-  // Pick a term that is actually on top at its center (some sit behind the scene text).
-  const href = await page.evaluate(() => {
-    for (const el of document.querySelectorAll<HTMLAnchorElement>('#termos .termo')) {
-      const r = el.getBoundingClientRect();
-      const x = r.left + r.width / 2;
-      const y = r.top + r.height / 2;
-      if (x < 5 || y < 5 || x > innerWidth - 5 || y > innerHeight - 5) continue;
-      if (document.elementFromPoint(x, y) === el) return el.getAttribute('href');
-    }
-    return null;
-  });
-  expect(href).toBeTruthy();
-  await page.locator(`#termos .termo[href="${href}"]`).click();
-  await expect.poll(() => new URL(page.url()).pathname).toBe(href);
+  // The terms move every frame and one of them is renamed every 2.2 s, so a locator click (which waits for a stable
+  // element) can land on a term renamed in between. Click a point like a person does, and record the href of the term
+  // under the pointer at the moment of the click: sessionStorage survives the same-origin navigation.
+  await page.evaluate(() =>
+    document.addEventListener(
+      'click',
+      (e) => {
+        const termo = (e.target as Element | null)?.closest<HTMLAnchorElement>('#termos .termo');
+        sessionStorage.setItem('termo-clicado', termo?.getAttribute('href') ?? '');
+      },
+      { capture: true },
+    ),
+  );
+  // Pick a term that is actually on top at its center (some sit behind the scene text) and is not being renamed, then
+  // hover and click it; hovering holds the renewal of that term (termos.ts skips a hovered term), as it does for a person.
+  // Under load the term can drift off the point before the click, so the whole step is retried, like a second click.
+  const inicio = new URL(page.url()).pathname;
+  await expect(async () => {
+    // A previous attempt that already navigated is not repeated.
+    if (new URL(page.url()).pathname !== inicio) return;
+    const alvo = await page.evaluate(() => {
+      for (const el of document.querySelectorAll<HTMLAnchorElement>('#termos .termo')) {
+        if (el.classList.contains('trocando')) continue;
+        const r = el.getBoundingClientRect();
+        const x = r.left + r.width / 2;
+        const y = r.top + r.height / 2;
+        if (x < 5 || y < 5 || x > innerWidth - 5 || y > innerHeight - 5) continue;
+        if (document.elementFromPoint(x, y) === el) return { x, y };
+      }
+      return null;
+    });
+    expect(alvo).toBeTruthy();
+    await page.mouse.move(alvo!.x, alvo!.y);
+    await page.mouse.click(alvo!.x, alvo!.y);
+    await page.waitForURL((u) => u.pathname !== inicio, { timeout: 5_000, waitUntil: 'commit' });
+  }).toPass({ timeout: 40_000 });
+  await page.waitForLoadState('domcontentloaded');
+  const href = await page.evaluate(() => sessionStorage.getItem('termo-clicado'));
+  expect(href).toMatch(/^\/.+/);
+  expect(new URL(page.url()).pathname).toBe(href);
 });
 
 test('a cena ativa fica legível logo depois de pular pelo indicador, sem rolar mais', async ({ page }) => {
@@ -225,7 +252,7 @@ test('com movimento reduzido a home vira seções estáticas com os mesmos links
   const links = await page.locator('main a[href]').evaluateAll((as) => [...new Set(as.map((a) => (a as HTMLAnchorElement).getAttribute('href')))]);
   for (const l of ['/pt-BR/tools/', '/pt-BR/flows/', '/pt-BR/journeys/', '/pt-BR/certifications/', '/pt-BR/ecossistema/', '/pt-BR/hubs/'])
     expect(links).toContain(l);
-  await expect(page.locator('#fim [data-mapa]')).toHaveCount(11);
+  await expect(page.locator('#fim [data-mapa]')).toHaveCount(12);
   await ctx.close();
 });
 
@@ -247,4 +274,31 @@ test('o link para pular a apresentação leva ao fim da página', async ({ page 
   await page.locator('a.pular').focus();
   await page.keyboard.press('Enter');
   await expect(page.locator('#fim')).toBeInViewport();
+});
+
+// correcoes-da-avaliacao, D18: no celular, os termos não passam sob o seletor de idioma nem se sobrepõem entre si.
+test.describe('no celular', () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+  test('os termos ficam livres do seletor de idioma e uns dos outros', async ({ page }) => {
+    await abrir(page);
+    await expect.poll(() => page.locator('#termos .termo').count(), { timeout: 20_000 }).toBeGreaterThan(4);
+    const conflitos: string[] = [];
+    for (let i = 0; i < 5; i++) {
+      await page.waitForTimeout(600);
+      conflitos.push(
+        ...(await page.evaluate(() => {
+          const cruza = (a: DOMRect, b: DOMRect) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+          const idioma = document.querySelector('.home-lang')!.getBoundingClientRect();
+          const visiveis = [...document.querySelectorAll<HTMLElement>('#termos .termo')]
+            .filter((el) => Number(el.style.getPropertyValue('--o')) >= 0.05)
+            .map((el) => ({ nome: el.textContent ?? '', r: el.getBoundingClientRect() }));
+          const achados = visiveis.filter((t) => cruza(t.r, idioma)).map((t) => `idioma: ${t.nome}`);
+          for (let a = 0; a < visiveis.length; a++)
+            for (let b = a + 1; b < visiveis.length; b++) if (cruza(visiveis[a].r, visiveis[b].r)) achados.push(`${visiveis[a].nome} x ${visiveis[b].nome}`);
+          return achados;
+        })),
+      );
+    }
+    expect(conflitos).toEqual([]);
+  });
 });

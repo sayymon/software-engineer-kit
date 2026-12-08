@@ -84,11 +84,6 @@ Tecnica que limita o numero de requisicoes que um cliente pode fazer em um perio
 - Padroes de Resiliencia
 - Engenharia de Software
 <!-- padrao:gen -->
-## Resumo
-`= this.descricao`
 
-Exemplo: `= this.exemplo`
-## Problema
-`= this.problema`
 ## Relacionamentos
 - **Hub:** [[hub_patterns|Mapa de Padrões de Engenharia]] e [[hub_tools|Mapa de Ferramentas de Engenharia]]

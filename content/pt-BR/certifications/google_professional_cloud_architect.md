@@ -1,6 +1,8 @@
 ---
 id: google_professional_cloud_architect
 tipo: certificacao
+papeis:
+  - '[[arquiteto|Arquiteto de Software]]'
 nome: Google Professional Cloud Architect
 aliases:
   - Professional Cloud Architect
@@ -32,24 +34,6 @@ tags:
   - google-cloud
 ---
 # Google Professional Cloud Architect
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** [[google_cloud|Google Cloud (ferramenta)]]

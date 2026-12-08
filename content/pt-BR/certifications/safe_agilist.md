@@ -1,6 +1,9 @@
 ---
 id: safe_agilist
 tipo: certificacao
+papeis:
+  - '[[rte|Release Train Engineer (RTE)]]'
+  - '[[gerente_de_engenharia|Gerente de engenharia]]'
 nome: SAFe Agilist
 aliases:
   - Leading SAFe
@@ -31,24 +34,6 @@ tags:
   - scaled-agile
 ---
 # SAFe Agilist
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** [[jira|Jira (ferramenta)]]

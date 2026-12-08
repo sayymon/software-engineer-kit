@@ -1,6 +1,6 @@
 # Categorias de ferramenta de gestão e de pessoas
 
-Estado: ativa desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída.
+Estado: concluída em 2026-12-07 (PRs #172 a #176 e o de fechamento). Ativa desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída.
 
 ## Contexto
 

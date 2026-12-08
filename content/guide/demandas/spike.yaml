@@ -779,8 +779,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_def_e1
-    exemplo: "A raia Pergunta e timebox devolve «definido» entregando Pergunta do spike e Timebox do spike; em Pergunta e timebox (spk_orq_c1), o fluxo segue para «Experimento e prova de conceito». Por exemplo, Pergunta do spike: Dá para validar o cupom em menos de 50 ms com o cache distribuído? Sim se o p95 ficar abaixo de 50 ms com 2 mil chamadas por minuto."
-    resumo: "Retorno «definido»: pergunta, critério e timebox prontos."
+    exemplo: "A raia Pergunta e timebox devolve «Spike definido» entregando Pergunta do spike e Timebox do spike; em Pergunta e timebox (spk_orq_c1), o fluxo segue para «Experimento e prova de conceito». Por exemplo, Pergunta do spike: Dá para validar o cupom em menos de 50 ms com o cache distribuído? Sim se o p95 ficar abaixo de 50 ms com 2 mil chamadas por minuto."
+    resumo: "Retorno «Spike definido»: pergunta, critério e timebox prontos."
     status: rascunho
     publico: false
   - id: pb_spk_poc_s0
@@ -822,13 +822,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_poc_e1
-    exemplo: "A raia Experimento e prova de conceito devolve «respondido» entregando Resultado do spike e Prova de conceito (POC); em Experimento e prova de conceito (spk_orq_c2), o fluxo segue para «Recomendação». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
-    resumo: "Retorno «respondido»."
+    exemplo: "A raia Experimento e prova de conceito devolve «Pergunta respondida» entregando Resultado do spike e Prova de conceito (POC); em Experimento e prova de conceito (spk_orq_c2), o fluxo segue para «Recomendação». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
+    resumo: "Retorno «Pergunta respondida»."
     status: rascunho
     publico: false
   - id: pb_spk_poc_e2
-    exemplo: "A raia Experimento e prova de conceito devolve «timebox_esgotado» entregando Resultado do spike; em Experimento e prova de conceito (spk_orq_c2), o fluxo segue para «Timebox esgotado: decidir se estende ou encerra». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
-    resumo: "Retorno «timebox_esgotado»: o resultado parcial vai para a decisão."
+    exemplo: "A raia Experimento e prova de conceito devolve «Timebox esgotado» entregando Resultado do spike; em Experimento e prova de conceito (spk_orq_c2), o fluxo segue para «Timebox esgotado: decidir se estende ou encerra». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
+    resumo: "Retorno «Timebox esgotado»: o resultado parcial vai para a decisão."
     status: rascunho
     publico: false
   - id: pb_spk_rec_s0
@@ -864,18 +864,18 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_rec_g1
-    exemplo: "O PM decide com a Recomendação do spike, aprovada pelo stakeholder: «sim, seguir para a feature» leva a «Viável»; «não, descartar e registrar a alternativa» leva a «Inviável»; «inconclusivo» leva a «Inconclusivo»."
+    exemplo: "O PM decide com a Recomendação do spike, aprovada pelo stakeholder: «sim, seguir para a feature» leva a «Viável»; «não, descartar e registrar a alternativa» leva a «Inviável»; «inconclusivo, sem base para decidir» leva a «Inconclusivo»."
     resumo: "Viável vai para a feature com a estimativa; inviável fica registrado para ninguém repetir a investigação; inconclusivo volta como spike menor ou segue com o risco registrado."
     status: rascunho
     publico: false
   - id: pb_spk_rec_e1
-    exemplo: "A raia Recomendação devolve «viavel» entregando Recomendação do spike; em Recomendação (spk_orq_c3), o fluxo segue para «Abordagem viável, segue para a feature». Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
-    resumo: "Retorno «viavel»."
+    exemplo: "A raia Recomendação devolve «Viável» entregando Recomendação do spike; em Recomendação (spk_orq_c3), o fluxo segue para «Abordagem viável, segue para a feature». Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
+    resumo: "Retorno «Viável»."
     status: rascunho
     publico: false
   - id: pb_spk_rec_e2
-    exemplo: "A raia Recomendação devolve «inviavel» entregando Recomendação do spike; em Recomendação (spk_orq_c3), o fluxo segue para «Abordagem descartada, alternativa registrada». Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
-    resumo: "Retorno «inviavel»."
+    exemplo: "A raia Recomendação devolve «Inviável» entregando Recomendação do spike; em Recomendação (spk_orq_c3), o fluxo segue para «Abordagem descartada, alternativa registrada». Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
+    resumo: "Retorno «Inviável»."
     status: rascunho
     publico: false
   - id: pb_spk_orq_s0
@@ -885,32 +885,32 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_orq_c1
-    exemplo: "Chama a raia Pergunta e timebox; «definido» leva a «Experimento e prova de conceito»."
+    exemplo: "Chama a raia Pergunta e timebox; «Spike definido» leva a «Experimento e prova de conceito»."
     resumo: "Chama a raia Pergunta e timebox. Retornos possíveis: definido."
     status: rascunho
     publico: false
   - id: pb_spk_orq_c2
-    exemplo: "Chama a raia Experimento e prova de conceito; «respondido» leva a «Recomendação»; «timebox_esgotado» leva a «Timebox esgotado: decidir se estende ou encerra». Por exemplo, Pergunta do spike: Dá para validar o cupom em menos de 50 ms com o cache distribuído? Sim se o p95 ficar abaixo de 50 ms com 2 mil chamadas por minuto."
+    exemplo: "Chama a raia Experimento e prova de conceito; «Pergunta respondida» leva a «Recomendação»; «Timebox esgotado» leva a «Timebox esgotado: decidir se estende ou encerra». Por exemplo, Pergunta do spike: Dá para validar o cupom em menos de 50 ms com o cache distribuído? Sim se o p95 ficar abaixo de 50 ms com 2 mil chamadas por minuto."
     resumo: "Chama a raia Experimento e prova de conceito. Retornos possíveis: respondido, timebox_esgotado."
     status: rascunho
     publico: false
   - id: pb_spk_orq_c3
-    exemplo: "Chama a raia Recomendação; «viavel» leva a «Abordagem viável, segue para a feature»; «inviavel» leva a «Abordagem descartada, alternativa registrada». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
+    exemplo: "Chama a raia Recomendação; «Viável» leva a «Abordagem viável, segue para a feature»; «Inviável» leva a «Abordagem descartada, alternativa registrada». Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
     resumo: "Chama a raia Recomendação. Retornos possíveis: viavel, inviavel."
     status: rascunho
     publico: false
   - id: pb_spk_orq_e1
-    exemplo: "A demanda termina em «viavel»: abordagem viável, segue para a feature, com Recomendação do spike. Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
+    exemplo: "A demanda termina em «Abordagem viável, segue para a feature»: abordagem viável, segue para a feature, com Recomendação do spike. Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
     resumo: "Abordagem viável, segue para a feature. Fim da demanda."
     status: rascunho
     publico: false
   - id: pb_spk_orq_e2
-    exemplo: "A demanda termina em «inviavel»: abordagem descartada, alternativa registrada, com Recomendação do spike. Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
+    exemplo: "A demanda termina em «Abordagem descartada, alternativa registrada»: abordagem descartada, alternativa registrada, com Recomendação do spike. Por exemplo, Recomendação do spike: Viável com cache distribuído; risco na invalidação; feature estimada em 3 semanas."
     resumo: "Abordagem descartada, alternativa registrada. Fim da demanda."
     status: rascunho
     publico: false
   - id: pb_spk_orq_e3
-    exemplo: "A demanda termina em «timebox_esgotado»: timebox esgotado: decidir se estende ou encerra, com Resultado do spike. Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
+    exemplo: "A demanda termina em «Timebox esgotado: decidir se estende ou encerra»: timebox esgotado: decidir se estende ou encerra, com Resultado do spike. Por exemplo, Resultado do spike: p95 de 38 ms com 2 mil chamadas por minuto; consumo de memória dentro do limite."
     resumo: "Timebox esgotado: decidir se estende ou encerra. Fim da demanda."
     status: rascunho
     publico: false
@@ -937,13 +937,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_spk_def_e2
-    exemplo: "A raia devolve «respondido_sem_poc» entregando o Levantamento de fontes existentes."
-    resumo: "Retorno «respondido_sem_poc» da raia de definição: a pergunta já tinha resposta em fonte existente. Quem chamou a raia segue direto para a recomendação."
+    exemplo: "A raia devolve «Respondido sem POC» entregando o Levantamento de fontes existentes."
+    resumo: "Retorno «Respondido sem POC» da raia de definição: a pergunta já tinha resposta em fonte existente. Quem chamou a raia segue direto para a recomendação."
     status: rascunho
     publico: false
   - id: pb_spk_rec_e3
-    exemplo: "A raia devolve «inconclusivo» entregando a Recomendação do spike."
-    resumo: "Retorno «inconclusivo» da raia de recomendação: o spike não bastou para decidir. Quem chamou a raia escolhe entre um novo spike menor e decidir com o risco registrado."
+    exemplo: "A raia devolve «Inconclusivo» entregando a Recomendação do spike."
+    resumo: "Retorno «Inconclusivo» da raia de recomendação: o spike não bastou para decidir. Quem chamou a raia escolhe entre um novo spike menor e decidir com o risco registrado."
     status: rascunho
     publico: false
   - id: pb_spk_orq_e4

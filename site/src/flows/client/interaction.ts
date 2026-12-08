@@ -13,6 +13,11 @@
 export const LIMITE_DE_CLIQUE_PX = 3;
 export const ZOOM_MIN = 0.25;
 export const ZOOM_MAX = 3;
+/**
+ * Spec correcoes-da-avaliacao, D08: the zoom a View opens with never goes below this. The node labels are 16 px at 100%, so
+ * 62.5% keeps them at 10 px, the smallest size that still reads; a larger drawing opens readable and scrolls.
+ */
+export const ZOOM_PISO_LEGIVEL = 0.625;
 const PASSO_ZOOM = 1.2;
 const PASSO_ROLAGEM_PX = 60;
 export const EVENTO_ABRIR_NO = 'flow:abrir-no';
@@ -39,6 +44,8 @@ export interface InteracaoMontada {
   definirZoom(valor: number): void;
   /** Zoom that shows the whole drawing: the width of the stage and the visible height of the window, never above 100%. */
   ajustarATela(): void;
+  /** Zoom a View opens with: the width of the stage, never above 100% nor below the readable floor (D08). */
+  abrirLegivel(): void;
   /** True while the stage covers the viewport (the "tela expandida" mode). */
   expandido(): boolean;
   /** Covers the viewport with the stage (`true`) or returns it to its place in the page (`false`). */
@@ -155,6 +162,19 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
     const larguraLivre = palco.clientWidth - 24;
     const alturaLivre = Math.max(240, (doc.defaultView?.innerHeight ?? 800) - Math.min(topo, 160) - 48);
     zoom = limitar(Math.min(1, larguraLivre / base, alturaLivre / altura));
+    aplicarZoom();
+    mostrarZoom();
+    palco.scrollLeft = 0;
+    palco.scrollTop = 0;
+  };
+
+  const abrirLegivel = (): void => {
+    const svg = [...palco.querySelectorAll<SVGSVGElement>('svg')].find((x) => !x.closest('.flow-erro'));
+    if (!svg || !(palco.clientWidth > 0)) return;
+    svg.removeAttribute('data-flow-base');
+    const base = larguraBase(svg);
+    if (!(base > 0)) return;
+    zoom = limitar(Math.max(ZOOM_PISO_LEGIVEL, Math.min(1, (palco.clientWidth - 24) / base)));
     aplicarZoom();
     mostrarZoom();
     palco.scrollLeft = 0;
@@ -330,6 +350,7 @@ export function montarInteracao(palco: HTMLElement, opcoes: OpcoesDeInteracao): 
     zoom: () => zoom,
     definirZoom,
     ajustarATela,
+    abrirLegivel,
     expandido: () => emTelaExpandida,
     definirExpandido,
     aplicarPerspectiva(perspectiva: string) {

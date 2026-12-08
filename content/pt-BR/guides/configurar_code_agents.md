@@ -858,18 +858,7 @@ tags:
   - guia-pratico
 ---
 # Como configurar code agents
-## Objetivo
-`= this.objetivo`
 
-Resumo: `= this.descricao`
-
-Exemplo: `= this.exemplo`
-
-Grupo: `= this.grupo`
-## Diagrama de decisão
-## Casos de uso e variações
-
-Variações: `= this.variacoes`
 ## Práticas que melhoram o resultado do agente
 Valem para qualquer agente. Cada prática aponta para a técnica que a explica.
 

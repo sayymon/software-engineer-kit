@@ -84,7 +84,9 @@ function dados(
     ponto.setAttribute('aria-hidden', 'true');
     botao.prepend(ponto);
     linha.appendChild(botao);
-    const detalhe = [ctx.t(`flow.modal.${r.tipo}`), d?.tipoArtefato, d?.subtipo].filter((x): x is string => !!x).join(' · ');
+    const detalhe = [ctx.t(`flow.modal.${r.tipo}`), d?.rotuloTipoArtefato ?? d?.tipoArtefato, d?.rotuloSubtipo ?? d?.subtipo]
+      .filter((x): x is string => !!x)
+      .join(' · ');
     linha.append(' ', el(doc, 'span', 'muted', `(${detalhe})`));
     if (avisarSemProdutor && d?.semProdutor) {
       const aviso = el(doc, 'span', 'flow-modal__aviso', ctx.t('flow.modal.sem_produtor'));
@@ -331,6 +333,8 @@ function conteudoDoNo(doc: Document, ctx: ContextoDoModal, f: FluxoJson, no: NoD
     ...mapa,
     no.tipo === 'tarefa' ? diagramaDaTarefa(doc, ctx, api) : undefined,
     comMapa ? undefined : perguntas(doc, ctx, f, pb),
+    // A decision shows its RACI below the key questions (owner request, 2026-12-07), besides who decides.
+    gateway && api ? papeisComLetra(doc, ctx, f, api.raci) : undefined,
     dados(doc, ctx, f, api?.entradas ?? [], 'entradas', ctx.t('flow.modal.entradas'), true),
     dados(doc, ctx, f, api?.saidas ?? [], 'saidas', ctx.t('flow.modal.saidas'), false),
     retornosDaChamada(doc, ctx, no), // beside the Saídas: both are what leaves the Nó

@@ -467,7 +467,7 @@ decisoes:
     exemplo: Fundamentos e entrega em avançado; desenho de sistemas e comunicação escrita em intermediário, pelo checklist de competências do kit.
     status: rascunho
   - id: men_dia_t1_st2
-    sem_ferramenta: true
+    categorias_ferramenta: [cf_engajamento_do_time]
     rotulo: 'Reunir evidências do trabalho recente: entregas, revisões e feedbacks recebidos'
     papel: mentor
     apoio:
@@ -1147,7 +1147,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_men_com_e1
-  resumo: 'Retorno «combinado»: o combinado está aceito pelas duas pessoas.'
+  resumo: 'Retorno «Combinado aceito»: o combinado está aceito pelas duas pessoas.'
   status: rascunho
   publico: false
 - id: pb_men_com_e2
@@ -1248,7 +1248,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_men_pla_e1
-  resumo: 'Retorno «planejado»: plano de desenvolvimento aceito pelas duas pessoas.'
+  resumo: 'Retorno «Plano aceito»: plano de desenvolvimento aceito pelas duas pessoas.'
   status: rascunho
   publico: false
 - id: pb_men_pla_e2
@@ -1302,7 +1302,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_men_aco_e2
-  resumo: 'Retorno «replanejar»: o registro diz o que mudou e por quê.'
+  resumo: 'Retorno «Plano precisa mudar»: o registro diz o que mudou e por quê.'
   status: rascunho
   publico: false
 - id: pb_men_enc_s0
@@ -1357,7 +1357,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_men_enc_e3
-  resumo: 'Retorno «encerrada»: o balanço registra os aprendizados e o motivo de parar.'
+  resumo: 'Retorno «Encerrada sem a meta»: o balanço registra os aprendizados e o motivo de parar.'
   status: rascunho
   publico: false
 celulas:

@@ -182,26 +182,54 @@ function categoria(ctx: Ctx, page: Page): Html {
   )}`;
 }
 
+/** Variation ids of every use case, with the case that defines them (correcoes-da-avaliacao D02). */
+const variacoesPorCtx = new WeakMap<object, Map<string, { caso: Page; nome: string }>>();
+export function variacaoPorId(ctx: Ctx, id: string): { caso: Page; nome: string } | undefined {
+  let mapa = variacoesPorCtx.get(ctx.index);
+  if (!mapa) {
+    mapa = new Map();
+    for (const caso of ctx.index.ofTipo('caso-de-uso'))
+      for (const v of Array.isArray(caso.entity.data.variacoes) ? (caso.entity.data.variacoes as Array<Record<string, unknown>>) : [])
+        if (v.id) mapa.set(String(v.id), { caso, nome: String(v.nome ?? v.id) });
+    variacoesPorCtx.set(ctx.index, mapa);
+  }
+  return mapa.get(id);
+}
+
+/** A list of variation ids becomes the name of each variation, linked to it inside its use case. */
+function variacoesLigadas(ctx: Ctx, ids: unknown): Html {
+  const lista = Array.isArray(ids) ? ids.map(String) : [];
+  if (lista.length === 0) return html``;
+  return html`<ul>${lista.map((id) => {
+    const v = variacaoPorId(ctx, id);
+    return html`<li>${
+      v ? html`<a href="${ctx.href(v.caso.route)}#variacao-${id}">${v.nome}</a> <span class="muted">(${v.caso.nome})</span>` : html`${id}`
+    }</li>`;
+  })}</ul>`;
+}
+
 function casoDeUso(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const variacoes = Array.isArray(d.variacoes) ? (d.variacoes as Array<Record<string, unknown>>) : [];
   const v = variacoes.map(
     (x) =>
-      html`<article class="variant"><h3>${String(x.nome)}</h3>${x.descricao ? html`<p>${inline(ctx, String(x.descricao))}</p>` : null}${dl([
+      html`<article class="variant" id="variacao-${String(x.id)}"><h3>${String(x.nome)}</h3>${x.descricao ? html`<p>${inline(ctx, String(x.descricao))}</p>` : null}${dl(
         [
-          label(ctx, 'funcionalidades'),
-          Array.isArray(x.funcionalidades)
-            ? juntar(
-                (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))),
-                ', ',
-              )
-            : html``,
+          [
+            label(ctx, 'funcionalidades'),
+            Array.isArray(x.funcionalidades)
+              ? juntar(
+                  (x.funcionalidades as unknown[]).map((f) => inline(ctx, String(f))),
+                  ', ',
+                )
+              : html``,
+          ],
+          ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map((p): [string, Html] => [
+            p.chave,
+            html`${String(p.valor)}`,
+          ]),
         ],
-        ...(Array.isArray(x.parametros) ? (x.parametros as Array<{ chave: string; valor: unknown }>) : []).map((p): [string, Html] => [
-          p.chave,
-          html`${String(p.valor)}`,
-        ]),
-      ])}${destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao)}</article>`,
+      )}${destaquesDe(ctx, (d) => d.casoDeUso === page.id && d.variacao === x.id, blocoDeVariacao)}</article>`,
   );
   return html`${facts(ctx, d, CAMPOS['caso-de-uso'].facts)}${relations(ctx, d, CAMPOS['caso-de-uso'].rels)}${destaquesDe(
     ctx,
@@ -231,7 +259,7 @@ function padrao(ctx: Ctx, page: Page): Html {
   return html`${facts(ctx, d, CAMPOS.padrao.facts)}${conceitual(ctx, d)}${section(label(ctx, 'tradeoffs'), val(ctx, d.tradeoffs))}${section(
     label(ctx, 'consequencias'),
     val(ctx, d.consequencias),
-  )}${section(label(ctx, 'variacoes'), val(ctx, d.variacoes))}${relations(ctx, d, CAMPOS.padrao.rels)}`;
+  )}${section(label(ctx, 'variacoes'), variacoesLigadas(ctx, d.variacoes))}${relations(ctx, d, CAMPOS.padrao.rels)}`;
 }
 
 function implementacao(ctx: Ctx, d: Record<string, unknown>): Html {
@@ -356,12 +384,12 @@ function stack(ctx: Ctx, page: Page): Html {
       's.setup.base',
     )}</h3>${checklistHtml(ctx, baseItems)}`,
     'setup',
-  )}${relations(ctx, d, CAMPOS.stack.rels)}`;
+  )}${section(label(ctx, 'variacoes'), variacoesLigadas(ctx, d.variacoes))}${relations(ctx, d, CAMPOS.stack.rels)}`;
 }
 
 function guia(ctx: Ctx, page: Page): { html: Html; diagrams: number } {
   const d = page.entity.data;
-  const views = visoesDoGuia(d).filter((v) => v.visao === 'visao' || v.visao === 'completo');
+  const views = visoesDoGuia(d, false, true).filter((v) => v.visao === 'visao' || v.visao === 'completo');
   const diagrams = views.map((v) => diagram(ctx, `${page.id}.${v.visao}`, ctx.t(`view.${v.visao}`), v.mmd));
   const perguntas = Array.isArray(d.perguntasDecisao) ? (d.perguntasDecisao as Array<Record<string, string>>) : [];
   const passos = Array.isArray(d.passos) ? (d.passos as Array<Record<string, unknown>>) : [];
@@ -389,7 +417,7 @@ function guia(ctx: Ctx, page: Page): { html: Html; diagrams: number } {
   )}${section(label(ctx, 'comoFazerHoje'), juntar(comoHtml))}${section(label(ctx, 'armadilhas'), val(ctx, d.armadilhas))}${section(
     label(ctx, 'validacao'),
     val(ctx, d.validacao),
-  )}${conceitual(ctx, d)}${relations(ctx, d, CAMPOS['guia-pratico'].rels)}`;
+  )}${conceitual(ctx, d)}${section(label(ctx, 'variacoes'), variacoesLigadas(ctx, d.variacoes))}${relations(ctx, d, CAMPOS['guia-pratico'].rels)}`;
   return { html: corpo, diagrams: views.length };
 }
 

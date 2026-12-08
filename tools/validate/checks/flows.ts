@@ -10,6 +10,25 @@ export function guideProblems(doc: GuideDoc, schema: object): string[] {
   return validateGuide(doc, schema, { avisos: true, completude: true }).map((p) => `${p.code} (${p.nivel}) ${p.path}: ${p.message}`);
 }
 
+/**
+ * correcoes-da-avaliacao D05: text quoted between «» that is a raw id (a node id, a return value of an end node, or any
+ * snake_case word). The reader sees the label of the node, never its id. Returns "path: «x»" for each one found.
+ */
+export function citacoesDeId(doc: GuideDoc): string[] {
+  const decisoes = ((doc as unknown as { decisoes?: Array<{ id: string; retorno?: string }> }).decisoes ?? []).filter(Boolean);
+  const ids = new Set(decisoes.map((n) => n.id));
+  const retornos = new Set(decisoes.flatMap((n) => (n.retorno ? [n.retorno] : [])));
+  const achados: string[] = [];
+  const visitar = (v: unknown, caminho: string): void => {
+    if (typeof v === 'string') {
+      for (const m of v.matchAll(/«([a-z0-9_]+)»/g)) if (m[1].includes('_') || ids.has(m[1]) || retornos.has(m[1])) achados.push(`${caminho}: «${m[1]}»`);
+    } else if (Array.isArray(v)) v.forEach((x, i) => visitar(x, `${caminho}[${i}]`));
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) visitar(x, caminho ? `${caminho}.${k}` : k);
+  };
+  visitar(doc, '');
+  return achados;
+}
+
 const LETTER: Record<string, string> = { inicio: 's', tarefa: 't', bifurcacao: 'g', chamada: 'c', fim: 'e' };
 
 export const flows: Check = {
@@ -25,6 +44,7 @@ export const flows: Check = {
     const schemaFile = join(ctx.root, 'schema/flows.schema.json');
     const schema = JSON.parse(readFileSync(schemaFile, 'utf8')) as object;
     problems.push(...guideProblems(doc, schema));
+    for (const c of citacoesDeId(doc)) problems.push(`raw id quoted in the text, use the node label: ${c}`);
     const order = (demands.find((d) => d.id === 'comum')?.data.ordem_das_demandas as string[] | undefined) ?? [];
     for (const id of order) if (!demands.some((d) => d.id === id)) problems.push(`demand "${id}" listed in ordem_das_demandas has no flow`);
     // Practical guides (kit shape): lanes, nodes, orchestrator, calls.

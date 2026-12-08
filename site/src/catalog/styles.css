@@ -3,7 +3,7 @@
    Categories float on the left and filters on the right, so the results keep the width of the page. */
 /* The dark stage tokens and the header live in stage.css. */
 html:has([data-island="catalog"]) { --cat-card: linear-gradient(145deg, rgba(34, 44, 84, 0.78), rgba(12, 16, 34, 0.9)); --cat-panel: rgba(10, 13, 26, 0.94); }
-html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2rem), 112rem); max-width: none; background: transparent; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding: 1rem 0 3rem; }
+html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2rem), 112rem); max-width: none; background: transparent; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding: 1rem 0 6rem; }
 
 .catalog-app { width: 100%; color: var(--color-text); }
 .catalog-app [hidden] { display: none !important; }
@@ -21,6 +21,9 @@ html main[data-layer]:has([data-island="catalog"]) { width: min(calc(100% - 1.2r
 .catalog-app .catalog-filter-toggle, .catalog-app .catalog-category-toggle { position: fixed; bottom: 1.2rem; z-index: 31; color: #fff; font-weight: 600; background: linear-gradient(135deg, #5b8def, #b078c9); box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8); }
 
 .catalog-app .catalog-filter-toggle { right: 1rem; }
+/* correcoes-da-avaliacao D17: the floating buttons sit in an opaque band, so the cards scroll behind the band and not
+   under the buttons; the page reserves the band's height at the end, so the last card is never hidden. */
+.catalog-app::after { content: ''; position: fixed; z-index: 28; left: 0; right: 0; bottom: 0; height: 4.4rem; background: rgb(10, 13, 26); border-top: 1px solid var(--color-border); }
 .catalog-app .catalog-category-toggle { left: 1rem; }
 .catalog-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; align-items: start; min-height: 65vh; }
 .catalog-coluna { min-width: 0; }

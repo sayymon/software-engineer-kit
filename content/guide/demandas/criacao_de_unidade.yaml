@@ -1051,7 +1051,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_cun_imp_e1
-  resumo: 'Retorno «implantada»: a unidade roda e a revisão acontece depois de um ciclo.'
+  resumo: 'Retorno «Unidade implantada»: a unidade roda e a revisão acontece depois de um ciclo.'
   status: rascunho
   publico: false
 - id: pb_cun_imp_e2

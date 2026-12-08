@@ -12,6 +12,8 @@ categorias:
   - "[[testes_carga_desempenho|Testes de carga e desempenho]]"
   - "[[testes_qa|Testes e QA]]"
 funcionalidades: []
+tecnicas:
+  - "[[tec_teste_de_carga|Teste de carga e estresse]]"
 casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
 modelos: []

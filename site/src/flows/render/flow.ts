@@ -30,6 +30,24 @@ export function textoAcessivelHtml(ctx: Ctx, demandaId: string): Html {
 
 /** UI strings the island needs on the client (progress and error messages of the redraw queue). Sent in the page, never bundled. */
 export const CHAVES_DO_CLIENTE = [
+  'flow.passos.titulo',
+  'flow.persp.passos',
+  'flow.passos.vazio',
+  'flow.passos.outras',
+  'flow.passos.decide',
+  'flow.passos.abrir',
+  'flow.passos.ver',
+  'flow.mapa.recebe',
+  'flow.mapa.entrega',
+  'flow.lente.R',
+  'flow.lente.A',
+  'flow.lente.C',
+  'flow.lente.I',
+  'flow.lente.fora',
+  'flow.lente.status',
+  'flow.lente.semPassos',
+  'flow.lente.escolher',
+  'flow.lente.verTudo',
   'flow.progress.drawing',
   'flow.progress.drawing.nodes',
   'flow.progress.elapsed',
@@ -216,6 +234,12 @@ function chipsDaHierarquia(ctx: Ctx, demandaId: string): Html | null {
  * come in from outside and go out. One block per lane, all hidden but the one of the initial view; the island shows the one of
  * the selected tab.
  */
+/**
+ * correcoes-da-avaliacao D15: the guide has no `en` overlay, so its labels (lanes, nodes, roles) stay in Portuguese on the `en`
+ * pages; the element that shows them says so (WCAG 3.1.2). Empty on the pt-BR pages.
+ */
+const linguaDoGuia = (ctx: Ctx): Html => (ctx.locale === 'pt-BR' ? html`` : html` lang="pt-BR"`);
+
 function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): Html {
   const links = (lista: DestinoApi[]): Html =>
     juntar(
@@ -243,8 +267,8 @@ function resumosDasRaias(ctx: Ctx, demandaId: string, viewInicial: string): Html
         ] as Array<[string, DestinoApi[], boolean?]>
       ).filter(([, v]) => v.length > 0);
       return html`<section class="flow-raia-resumo" data-raia-resumo="${id}"${viewInicial !== `raia:${id}` && html` hidden`}>${
-        r.responsabilidade && html`<p class="flow-raia-resumo__missao">${r.responsabilidade}</p>`
-      }<dl>${linhas.map(([k, v, entradas]) => html`<dt>${k}</dt><dd>${entradas ? recebe(v as Array<DestinoApi & { de: string[] }>) : links(v)}</dd>`)}</dl></section>`;
+        r.responsabilidade && html`<p class="flow-raia-resumo__missao"${linguaDoGuia(ctx)}>${r.responsabilidade}</p>`
+      }<dl>${linhas.map(([k, v, entradas]) => html`<dt>${k}</dt><dd${linguaDoGuia(ctx)}>${entradas ? recebe(v as Array<DestinoApi & { de: string[] }>) : links(v)}</dd>`)}</dl></section>`;
     }),
   );
 }
@@ -295,7 +319,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): Html {
     const ativa = view === viewInicial;
     return html`<button type="button" role="tab" id="flow-tab-${n}" class="flow-tab${cor ? ' flow-tab--raia' : ''}" data-view="${view}" aria-selected="${String(
       ativa,
-    )}" aria-controls="flow-panel" tabindex="${ativa ? 0 : -1}"${cor && html` style="--raia-cor:${cor}"`}>${cor && html`<span class="swatch" aria-hidden="true"></span> `}${texto}</button>`;
+    )}" aria-controls="flow-panel" tabindex="${ativa ? 0 : -1}"${cor && html` style="--raia-cor:${cor}"`}>${cor ? html`<span class="swatch" aria-hidden="true"></span> <span${linguaDoGuia(ctx)}>${texto}</span>` : texto}</button>`;
   };
   const abas = [
     aba('geral', ctx.t('flow.tab.geral'), 0),
@@ -313,7 +337,7 @@ function ilhaDoDiagrama(ctx: Ctx, page: Page, raias: Item[]): Html {
     'flow.demand.label',
   )}</label><select id="flow-demanda" data-flow-select>${opcoes}</select></div><div class="flow-tabs" role="tablist" aria-label="${ctx.t(
     'flow.tabs.label',
-  )}" data-flow-tabs>${abas}</div>${resumosDasRaias(ctx, page.id, viewInicial)}<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage></div><div class="flow-legend"><h3>${ctx.t(
+  )}" data-flow-tabs>${abas}</div>${resumosDasRaias(ctx, page.id, viewInicial)}<div id="flow-panel" class="flow-stage" role="tabpanel" tabindex="0" aria-labelledby="flow-tab-${abaInicial}" data-flow-stage${linguaDoGuia(ctx)}></div><div class="flow-legend"><h3>${ctx.t(
     'flow.legend.title',
   )}</h3><ul>${legenda}</ul></div>${vistasExtras(ctx, page.id)}</div></div>`;
 }

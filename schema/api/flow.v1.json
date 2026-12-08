@@ -339,6 +339,32 @@
                 },
                 "uso": {
                   "type": "string"
+                },
+                "ferramentas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "nome": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "nome",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  }
                 }
               },
               "required": [
@@ -585,6 +611,32 @@
                       },
                       "uso": {
                         "type": "string"
+                      },
+                      "ferramentas": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "nome": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "nome",
+                            "url"
+                          ],
+                          "additionalProperties": false
+                        }
                       }
                     },
                     "required": [
@@ -833,6 +885,12 @@
             ]
           },
           "tipoArtefato": {
+            "type": "string"
+          },
+          "rotuloTipoArtefato": {
+            "type": "string"
+          },
+          "rotuloSubtipo": {
             "type": "string"
           },
           "subtipo": {

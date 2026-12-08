@@ -7,6 +7,7 @@
 // Every item that is an Entidade ends with a link to its Pagina_Canonica (a plain anchor). The text of the Entidade is not copied
 // into the API: the API carries names and references, and the description and the example of an artefact or variable are read from
 // its canonical page when the item opens (loader.ts `carregarFatos`).
+import { todasAsLetras } from '@lib/flows/papel';
 import type { LetrasRaci } from '../render/api';
 import type { FatosDaPagina, FluxoJson } from './loader';
 import { botaoItem, el, juntar, limpar, linkCanonico, lista, meta, secao, secaoDeDestinos } from './modal-dom';
@@ -16,8 +17,6 @@ export interface FontesDoItem {
   /** Facts of a Pagina_Canonica (description, example, variable type). Absent: the detail shows what the API has. */
   carregarFatos?(url: string): Promise<FatosDaPagina>;
 }
-
-const LETRAS = ['R', 'A', 'C', 'I'] as const;
 
 /** The "Destacar no Diagrama" button of one Nó (Requirement 8.3). Absent when the host gave no way to highlight. */
 export function botaoDestacar(doc: Document, ctx: ContextoDoModal, id: string, nome: string): HTMLButtonElement | undefined {
@@ -111,7 +110,7 @@ function secaoDeNos(
 }
 
 /** Letters (R, A, C, I) that `papel` has in a RACI. */
-const letrasDe = (raci: LetrasRaci, papel: string): string[] => LETRAS.filter((l) => raci[l].includes(papel));
+const letrasDe = (raci: LetrasRaci, papel: string): string[] => todasAsLetras(raci, new Set([papel]));
 
 function detalheDoPapel(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item: ItemDoModal): Node[] {
   const papel = f.papeis.find((p) => p.id === item.id);
@@ -208,8 +207,8 @@ function detalheDoDado(doc: Document, ctx: ContextoDoModal, f: FluxoJson, item: 
   const tipoDado = item.tipo === 'variavel' ? 'variavel' : 'artefato';
   ctx.titular(d?.nome ?? item.id);
   const pares: Array<[string, string]> = [[ctx.t('flow.modal.tipo'), ctx.t(`flow.modal.${tipoDado}`)]];
-  if (d?.tipoArtefato) pares.push([ctx.t('f.artefato_tipo'), d.tipoArtefato]); // Requirement 8.7
-  if (d?.subtipo) pares.push([ctx.t('f.subtipo'), d.subtipo]);
+  if (d?.tipoArtefato) pares.push([ctx.t('f.artefato_tipo'), d.rotuloTipoArtefato ?? d.tipoArtefato]); // Requirement 8.7
+  if (d?.subtipo) pares.push([ctx.t('f.subtipo'), d.rotuloSubtipo ?? d.subtipo]);
   const fatos = el(doc, 'div', 'flow-modal__fatos');
   fatos.dataset.fatos = 'carregando';
   if (d?.url && fontes.carregarFatos) {

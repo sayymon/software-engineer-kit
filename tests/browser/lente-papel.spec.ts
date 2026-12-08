@@ -1,0 +1,119 @@
+// SPDX-License-Identifier: MIT
+// Role lens on a demand diagram (spec experiencia-por-papel, Requirements 3 and 14).
+import { expect, test } from '@playwright/test';
+
+const pronto = '[data-flow-stage][data-rendered="true"]';
+
+test('a lente marca os nós do papel, explica na legenda e "Ver tudo" desliga', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/#papel=dev');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('.flow-lente__status')).toContainText('Vendo como Dev');
+  await expect(page.locator('.flow-lente__legenda:not(.flow-lente__cores)')).toContainText('Dev faz');
+  await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toBeVisible();
+  await expect(page.locator('[data-flow-stage] .flow-selo').first()).toBeVisible();
+  await expect(page.locator('[data-flow-stage] [data-papel-letra="R"]').first()).toHaveAttribute('aria-label', /Dev faz$/);
+  await expect(page).toHaveURL(/papel=dev/);
+  await expect(page.locator('[data-flow-stage] + .flow-lente + .flow-legend')).toBeVisible();
+  await page.getByRole('button', { name: 'Ver tudo' }).click();
+  await expect(page.locator('.flow-lente')).toBeHidden();
+  await expect(page.locator('[data-flow-stage] .flow-selo')).toHaveCount(0);
+  await expect(page).not.toHaveURL(/papel=/);
+});
+
+test('o papel guardado vale sem URL, muda pela caixa de preferências e segue na troca de demanda', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('software-engineer-kit:papel', 'qa'));
+  await page.goto('/pt-BR/flows/bug/');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('.flow-lente__status')).toContainText('QA');
+  await expect(page).toHaveURL(/papel=qa/);
+  await page.getByRole('button', { name: 'Escolher papéis' }).click();
+  await page.locator('[data-prefs] input[value="dev"]').check();
+  await expect(page.locator('.flow-lente__status')).toContainText('Dev, QA');
+  await page.locator('[data-prefs-fechar]').click();
+  await page.locator('[data-flow-select]').selectOption({ label: 'Incidente' });
+  await expect(page).toHaveURL(/incidente\/.*papel=dev,qa/);
+  await expect(page.locator('.flow-lente__status')).toContainText('Dev, QA');
+});
+
+test('dois papéis têm um selo de cada cor, na legenda e na visão em texto', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/#papel=dev,qa');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('[data-flow-stage] .flow-selo[data-papel="dev"]').first()).toBeVisible();
+  await expect(page.locator('[data-flow-stage] .flow-selo[data-papel="qa"]').first()).toBeVisible();
+  await expect(page.locator('.flow-lente__cores li')).toHaveCount(2);
+  await page.goto('about:blank');
+  await page.goto('/pt-BR/flows/bug/#persp=texto&papel=dev,qa');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('.flow-texto .flow-selos-texto').first()).toBeVisible();
+  const fundo = await page.locator('[data-flow-stage]').evaluate((e) => [getComputedStyle(e).backgroundColor, getComputedStyle(e).color]);
+  expect(fundo[0]).not.toBe('rgb(238, 241, 247)');
+});
+
+test('"Meus passos" lista em ordem, abre o painel, mostra no diagrama e o Voltar sai', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/#papel=dev');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await page.locator('#flow-perspectiva').selectOption('passos');
+  await expect(page).toHaveURL(/vista=passos/);
+  await expect(page.locator('[data-flow-stage]')).toBeHidden();
+  await expect(page.locator('.flow-legend')).toBeHidden();
+  await expect(page.locator('.flow-passos__item').first()).toContainText(/Dev (faz|aprova|decide)/);
+  await page
+    .getByRole('button', { name: /^Abrir:/ })
+    .first()
+    .click();
+  await expect(page.getByRole('dialog').first()).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page
+    .getByRole('button', { name: /^Ver no diagrama:/ })
+    .first()
+    .click();
+  await expect(page.locator('[data-flow-stage] [data-destacado]').first()).toBeVisible({ timeout: 60_000 });
+  await expect(page).not.toHaveURL(/vista=/);
+  await page.goto('about:blank');
+  await page.goto('/pt-BR/flows/bug/#papel=dev&vista=passos');
+  await expect(page.locator('.flow-passos__item').first()).toBeVisible({ timeout: 60_000 });
+});
+
+test('sem papel a opção fica desabilitada e vem antes de Texto', async ({ page }) => {
+  await page.goto('/pt-BR/flows/bug/');
+  await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('#flow-perspectiva option[value="passos"]')).toBeDisabled();
+  await expect(page.locator('#flow-perspectiva option')).toHaveText(['Mermaid', 'Meus passos', 'Fluxo em texto']);
+});
+
+test('a página do papel lista os passos por demanda e leva ao passo com a lente', async ({ page }) => {
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  await expect(page.getByRole('heading', { name: 'O que este papel faz, por demanda' })).toBeVisible();
+  await expect(page.locator('.papel-passos details[open]')).toHaveCount(3);
+  const passo = page.locator('.papel-passos details[open] li a').first();
+  await expect(passo).toHaveAttribute('href', /#no=\w+&papel=qa$/);
+  await passo.click();
+  await expect(page.getByRole('dialog').first()).toBeVisible({ timeout: 60_000 });
+});
+
+test('as ferramentas do papel vêm depois das skills e filtram por categoria', async ({ page }) => {
+  await page.goto('/pt-BR/flows/papeis/qa/');
+  const secao = page.locator('[data-ferramentas-do-papel]');
+  await expect(secao.getByRole('heading', { name: 'Ferramentas que uso' })).toBeVisible();
+  const grupos = secao.locator('[data-categoria]');
+  expect(await grupos.count()).toBeGreaterThan(1);
+  const valor = await secao.locator('select option').nth(1).getAttribute('value');
+  await secao.getByLabel('Categoria').selectOption(valor!);
+  await expect(secao.locator('[data-categoria]:visible')).toHaveCount(1);
+  await secao.getByLabel('Categoria').selectOption('');
+  await expect(secao.locator('[data-categoria]:visible')).toHaveCount(await grupos.count());
+});
+
+test('ferramentas, técnicas, o que estudar e ritos em cards de três colunas', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/pt-BR/flows/papeis/arquiteto/');
+  for (const titulo of ['Ferramentas que uso', 'Técnicas que uso', 'O que estudar', 'Certificações', 'Cargos', 'Ritos de que participo']) {
+    await expect(page.getByRole('heading', { name: titulo })).toBeVisible();
+  }
+  const colunas = await page.locator('.papel-cards').evaluateAll((l) => l.map((e) => getComputedStyle(e).gridTemplateColumns.split(' ').length));
+  expect(colunas.length).toBeGreaterThanOrEqual(5);
+  expect(new Set(colunas)).toEqual(new Set([3]));
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.reload();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

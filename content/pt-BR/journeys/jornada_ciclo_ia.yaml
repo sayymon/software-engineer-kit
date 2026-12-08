@@ -1,5 +1,8 @@
 id: jornada_ciclo_ia
 tipo: jornada
+papeis:
+  - '[[dev|Dev]]'
+  - '[[tech_lead|Tech Lead]]'
 nome: Ciclo de desenvolvimento com IA
 descricao: Spec, delegação, review humano e ship com observabilidade
 publico: false

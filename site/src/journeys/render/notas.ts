@@ -22,6 +22,7 @@ const CAMPOS: Record<string, Campos> = {
       'paraQuem',
       'website',
       'status',
+      'dataVerificacao',
       'observacoes',
     ],
     rels: ['ferramentas', 'categorias', 'habilidadesRelacionadas'],

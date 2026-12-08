@@ -2,6 +2,7 @@
 // Home title in WebGL: the text is drawn to a canvas, then a fragment shader bends it with water ripples and a magnetic pull
 // that follow the pointer. The real <h1> text stays in the DOM (selectable, read by screen readers); without WebGL or with
 // reduced motion nothing here runs and the plain gradient text shows.
+import { menosMovimento } from '../../common/scripts/movimento';
 
 const VERT = `attribute vec2 aPos; varying vec2 vUv; void main(){ vUv = aPos*0.5+0.5; gl_Position = vec4(aPos,0.0,1.0); }`;
 const FRAG = `
@@ -88,7 +89,7 @@ void main(){
 }`;
 
 const h1 = document.querySelector<HTMLElement>('[data-hero-title]');
-if (h1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) iniciar(h1);
+if (h1 && !menosMovimento(document)) iniciar(h1);
 
 function compilar(gl: WebGLRenderingContext, tipo: number, src: string): WebGLShader {
   const s = gl.createShader(tipo)!;

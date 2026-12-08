@@ -1,6 +1,9 @@
 ---
 id: linux_foundation_certified_system_administrator_lfcs
 tipo: certificacao
+papeis:
+  - '[[devops|DevOps]]'
+  - '[[sre|SRE]]'
 nome: Linux Foundation Certified System Administrator (LFCS)
 aliases:
   - LFCS
@@ -29,24 +32,6 @@ tags:
   - linux-foundation
 ---
 # Linux Foundation Certified System Administrator (LFCS)
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** nenhuma nota de ferramenta correspondente

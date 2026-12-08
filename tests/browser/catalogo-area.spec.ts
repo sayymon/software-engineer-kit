@@ -50,3 +50,42 @@ test('estado no hash: abrir URL com busca preserva o filtro', async ({ page }) =
   await expect(itens(page).first()).toContainText(/spring/i);
   expect(erros).toEqual([]);
 });
+
+// correcoes-da-avaliacao, D17: no meio da rolagem, o entorno dos botões flutuantes é a faixa, não o texto de um cartão.
+for (const largura of [1400, 390]) {
+  test(`botões flutuantes ficam numa faixa, fora dos cartões (${largura} px)`, async ({ page }) => {
+    await page.setViewportSize({ width: largura, height: 800 });
+    const erros = await abrir(page);
+    await expect(itens(page).first()).toBeVisible();
+    await page.evaluate(() => window.scrollTo(0, 1500));
+    await page.waitForTimeout(100);
+    const sobreCartao = await page.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>('.catalog-filter-toggle, .catalog-category-toggle')]
+        .filter((b) => b.checkVisibility())
+        .flatMap((b) => {
+          const r = b.getBoundingClientRect();
+          const meio = (r.top + r.bottom) / 2;
+          return [
+            [r.left - 8, meio],
+            [r.right + 8, meio],
+            [(r.left + r.right) / 2, r.top - 6],
+          ];
+        })
+        .filter(([x, y]) => document.elementFromPoint(x, y)?.closest('li[data-item-id]'))
+        .map(([x, y]) => `${Math.round(x)},${Math.round(y)}`),
+    );
+    expect(sobreCartao).toEqual([]);
+    expect(erros).toEqual([]);
+  });
+}
+
+// correcoes-da-avaliacao, D21: "Filtros" aponta o menu que abre.
+test('botão Filtros tem aria-controls para o menu', async ({ page }) => {
+  await abrir(page);
+  const botao = page.locator('[data-catalog-filter-toggle]');
+  const alvo = await botao.getAttribute('aria-controls');
+  expect(alvo).toBeTruthy();
+  await botao.click();
+  await expect(botao).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.locator(`#${alvo}`)).toBeVisible();
+});

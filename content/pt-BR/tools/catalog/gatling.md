@@ -10,6 +10,8 @@ aliases:
 categorias:
   - "[[testes_carga_desempenho|Testes de carga e desempenho]]"
 funcionalidades: []
+tecnicas:
+  - "[[tec_teste_de_carga|Teste de carga e estresse]]"
 casosDeUso:
   - "[[testes_de_software_e_qa|Testes de software e QA]]"
   - "[[pipelines_de_ci_e_cd|Pipelines de CI e CD]]"

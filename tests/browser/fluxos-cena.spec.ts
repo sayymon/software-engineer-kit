@@ -17,7 +17,7 @@ test('Fluxos com a cena da home: menu do palco, ícone no foco do chip e termos 
   await page.goto('/pt-BR/flows/');
   await expect(page.locator('body')).toHaveClass(/palco-escuro palco-fluxos/);
   await expect(page.locator('.site-header.palco-topo')).toBeVisible();
-  await expect(page.locator('.site-nav li[data-satelite="flows"]')).toBeHidden();
+  await expect(page.locator('.site-nav li[data-satelite="flows"] a')).toHaveAttribute('aria-current', 'page'); // D07: shown and marked
   await expect(page.locator('#palco-fluxos')).toHaveCount(1, { timeout: 10_000 });
   const chip = page.locator('[data-demanda="bug"]');
   await chip.hover();
@@ -32,21 +32,24 @@ test('Fluxos com a cena da home: menu do palco, ícone no foco do chip e termos 
   await expect(page.locator('.flow-dica')).toHaveCount(0);
   // The flying links spread over the screen and take the click (main lets the pointer through outside its content).
   await page.mouse.move(5, 995);
-  await page.waitForTimeout(1200);
-  const estado = await page.evaluate(() => {
-    const vis = [...document.querySelectorAll<HTMLAnchorElement>('#termos a')].filter((a) => parseFloat(getComputedStyle(a).opacity) > 0.05);
-    const clicaveis = vis.filter((a) => {
-      const q = a.getBoundingClientRect();
-      return document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2) === a;
+  // Under load the first animation frames come late and the terms have not spread yet, so the layout is measured until
+  // it settles instead of once after a fixed wait (DT-12).
+  await expect(async () => {
+    const estado = await page.evaluate(() => {
+      const vis = [...document.querySelectorAll<HTMLAnchorElement>('#termos a')].filter((a) => parseFloat(getComputedStyle(a).opacity) > 0.05);
+      const clicaveis = vis.filter((a) => {
+        const q = a.getBoundingClientRect();
+        return document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2) === a;
+      });
+      const lados = new Set(vis.map((a) => (a.getBoundingClientRect().left > innerWidth / 2 ? 'direita' : 'esquerda')));
+      return { visiveis: vis.length, clicaveis: clicaveis.length, lados: lados.size };
     });
-    const lados = new Set(vis.map((a) => (a.getBoundingClientRect().left > innerWidth / 2 ? 'direita' : 'esquerda')));
-    return { visiveis: vis.length, clicaveis: clicaveis.length, lados: lados.size };
-  });
-  expect(estado.visiveis).toBeGreaterThan(10);
-  // Terms land at random spots and a few may overlap (DT-12): the claim is that main does not swallow the clicks, which
-  // would leave almost none clickable, so a share is checked instead of a fixed margin (21 of 24 on a 1280x720 runner).
-  expect(estado.clicaveis).toBeGreaterThanOrEqual(Math.ceil(estado.visiveis * 0.8));
-  expect(estado.lados).toBe(2);
+    expect(estado.visiveis).toBeGreaterThan(10);
+    // Terms land at random spots and a few may overlap: the claim is that main does not swallow the clicks, which would
+    // leave almost none clickable, so a share is checked instead of a fixed margin (21 of 24 on a 1280x720 runner).
+    expect(estado.clicaveis).toBeGreaterThanOrEqual(Math.ceil(estado.visiveis * 0.8));
+    expect(estado.lados).toBe(2);
+  }).toPass({ timeout: 20_000 });
   // Checked before navigating: an aborted cross-document view transition is logged by Chromium, not by the page.
   expect(erros).toEqual([]);
   await chip.click();

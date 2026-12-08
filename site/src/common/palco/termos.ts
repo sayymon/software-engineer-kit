@@ -30,6 +30,11 @@ const TIPOS = [
 const FRACAO_NAS_OUTRAS_CENAS = 0.4;
 const MARGEM = 30;
 const ALTURA_MINIMA = 44;
+/** Packing of the bands: row height, the least gap between two terms and how far a term drifts (px). */
+const ALTURA_DA_FILA = 36;
+const VAO = 16;
+const DERIVA_X = 5;
+const DERIVA_Y = 3;
 
 interface Item {
   id: string;
@@ -47,6 +52,7 @@ interface Termo {
   fy: number;
   fase: number;
   prof: number;
+  x: number;
   y: number;
   item: Item;
 }
@@ -150,6 +156,7 @@ export async function criarTermos(
       fy: frac(0.5 + j * 0.754878 + r() * 0.05),
       fase: r() * 40,
       prof: 0.55 + r() * 0.6,
+      x: -999,
       y: -999,
       item: proximo(),
     };
@@ -229,33 +236,53 @@ export async function criarTermos(
         }
         return;
       }
-      // Free bands: above and below the text of the active scene, with a margin; the lang switch and the "skip" link are avoided.
+      // Free bands: above and below the text of the active scene, with a margin, below `topo` (the lang switch on the Home).
+      // Each band is packed in rows: a term enters a row only where its whole width fits, and the drift stays inside the gap
+      // to its neighbours, so terms never cover one another (correcoes-da-avaliacao D18). The ones that do not fit stay hidden.
       const topoFim = Math.min(texto ? texto.top - MARGEM : h * 0.3, h * 0.34);
       const baseIni = Math.max(texto ? texto.bottom + MARGEM : h * 0.7, h * 0.66);
       const faixas: Array<[number, number, number, number]> = [
         [Math.max(h * 0.065, topo + MARGEM / 2), topoFim, 0.03, 0.86],
         [baseIni, h * 0.955, 0.2, 0.95],
       ];
-      const porBanda = [Math.ceil(termos.length / 2), Math.floor(termos.length / 2)];
-      for (let k = 0; k < termos.length; k++) {
-        const t = termos[k];
-        const [ini, fim, x0, x1] = faixas[t.banda];
-        const cabe = fim - ini >= ALTURA_MINIMA;
-        // A jittered grid per band: rows by the free height, columns by the number of terms, so they do not pile on each other.
-        const filas = Math.max(1, Math.floor((fim - ini) / 30));
-        const colunas = Math.max(1, Math.ceil(porBanda[t.banda] / filas));
-        const fila = t.j % filas;
-        const coluna = Math.floor(t.j / filas);
-        const alvoY = ini + ((fila + 0.5 + (t.fy - 0.5) * 0.5) / filas) * (fim - ini);
-        t.y = t.y < -900 ? alvoY : t.y + (alvoY - t.y) * 0.12;
-        const fxGrade = (coluna + 0.5 + (t.fx - 0.5) * 0.6) / colunas;
-        const x = (x0 + fxGrade * (x1 - x0)) * w + Math.cos(tempo * 0.16 + t.fase) * 10 - camera.position.x * 14;
-        const y = t.y + Math.sin(tempo * 0.22 + t.fase * 1.3) * 6 - camera.position.y * 10;
-        const presenca = k < reduzidos ? 1 : opacidadeCena0;
-        const op = cabe ? presenca * (0.42 + (0.4 * (t.prof - 0.55)) / 0.6) : 0;
-        t.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${t.prof.toFixed(3)})`;
-        t.el.style.setProperty('--o', op.toFixed(3));
-        t.el.style.pointerEvents = op < 0.05 ? 'none' : 'auto';
+      for (const banda of [0, 1] as const) {
+        const [ini, fim, x0, x1] = faixas[banda];
+        const daBanda = termos.filter((t) => t.banda === banda);
+        const filas = fim - ini >= ALTURA_MINIMA ? Math.max(1, Math.floor((fim - ini) / ALTURA_DA_FILA)) : 0;
+        const porFila = Math.ceil(daBanda.length / Math.max(1, filas));
+        const visiveis = new Set<Termo>();
+        for (let f = 0; f < filas; f++) {
+          const fila = daBanda.slice(f * porFila, (f + 1) * porFila);
+          const larguras = fila.map((t) => t.el.offsetWidth * t.prof);
+          let n = fila.length;
+          const ocupada = (m: number) => larguras.slice(0, m).reduce((a, b) => a + b, 0) + VAO * (m + 1);
+          while (n > 0 && ocupada(n) > (x1 - x0) * w) n--;
+          const folga = ((x1 - x0) * w - ocupada(n)) / (n + 1) + VAO;
+          const deriva = Math.max(0, folga - VAO - 2 * DERIVA_X) / 2;
+          const alvoY = ini + ((f + 0.5) / filas) * (fim - ini);
+          let cursor = x0 * w;
+          for (let k = 0; k < n; k++) {
+            const t = fila[k];
+            cursor += folga;
+            const alvoX = cursor + larguras[k] / 2 + (t.fx - 0.5) * deriva;
+            cursor += larguras[k];
+            const derivaY = Math.max(0, ALTURA_DA_FILA - t.el.offsetHeight * t.prof - VAO / 2 - 2 * DERIVA_Y) / 2;
+            const y = alvoY + (t.fy - 0.5) * derivaY;
+            t.x = t.x < -900 ? alvoX : t.x + (alvoX - t.x) * 0.12;
+            t.y = t.y < -900 ? y : t.y + (y - t.y) * 0.12;
+            visiveis.add(t);
+          }
+        }
+        for (const t of daBanda) {
+          const k = termos.indexOf(t);
+          const x = t.x + Math.cos(tempo * 0.16 + t.fase) * DERIVA_X - camera.position.x * 14;
+          const y = t.y + Math.sin(tempo * 0.22 + t.fase * 1.3) * DERIVA_Y - camera.position.y * 10;
+          const presenca = k < reduzidos ? 1 : opacidadeCena0;
+          const op = visiveis.has(t) ? presenca * (0.42 + (0.4 * (t.prof - 0.55)) / 0.6) : 0;
+          t.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${t.prof.toFixed(3)})`;
+          t.el.style.setProperty('--o', op.toFixed(3));
+          t.el.style.pointerEvents = op < 0.05 ? 'none' : 'auto';
+        }
       }
     },
     destruir() {

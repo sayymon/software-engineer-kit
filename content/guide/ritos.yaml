@@ -191,7 +191,7 @@ ritos:
     objetivo: "Preparar o PI Planning: alinhar visão, prioridades e capacidade entre os times do programa e as áreas de negócio."
     cadencia: "Algumas semanas antes de cada PI (incremento de programa, em geral 8 a 12 semanas)"
     duracao: "1 a 2 dias de preparação"
-    acontece_em: [feat_ent_g2, feat_cls_t1]
+    acontece_em: [prg_pla_t1]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     apoio: [pm]
@@ -223,7 +223,7 @@ ritos:
     objetivo: "Planejar o incremento de programa com todos os times juntos: objetivos de cada time, dependências e riscos, com o compromisso das áreas de negócio."
     cadencia: "No início de cada PI"
     duracao: "2 dias"
-    acontece_em: [feat_orq_c6, com_set_t3]
+    acontece_em: [prg_pla_t1, prg_pla_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     apoio: [pm, tech_lead]
@@ -256,7 +256,7 @@ ritos:
     objetivo: "Executar o PI em iterações: cada time roda os próprios ritos de time rumo aos objetivos do PI."
     cadencia: "A cada iteração do PI"
     duracao: "Duração da iteração"
-    acontece_em: [com_exe_t1]
+    acontece_em: [prg_aco_t1]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: tech_lead
     consultado: [pm]
@@ -284,7 +284,7 @@ ritos:
     objetivo: "Sincronizar os times do programa: progresso dos objetivos, dependências, riscos e impedimentos que um time sozinho não resolve."
     cadencia: "Semanal"
     duracao: "30 a 60 minutos"
-    acontece_em: [com_exe_g1]
+    acontece_em: [prg_aco_t1]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     apoio: [pm]
@@ -315,7 +315,7 @@ ritos:
     objetivo: "Demonstrar a solução integrada de todos os times do programa às áreas de negócio, no ambiente mais próximo do real."
     cadencia: "No fim de cada PI (e, se possível, a cada iteração)"
     duracao: "1 a 2 horas"
-    acontece_em: [com_hml_t5, com_lib_t1]
+    acontece_em: [prg_aco_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: pm
     apoio: [rte, arquiteto]
@@ -346,7 +346,7 @@ ritos:
     objetivo: "Avaliar o PI com dados (valor entregue e métricas de fluxo) e resolver os maiores problemas do programa num workshop de solução de problemas."
     cadencia: "No fim de cada PI"
     duracao: "Meio dia"
-    acontece_em: [com_mon_g2, bug_pre_t1]
+    acontece_em: [prg_aco_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     aprova: gerente_de_engenharia
@@ -377,7 +377,7 @@ ritos:
     objetivo: "Melhorar a forma como o programa trabalha junto: acordos entre times, cadência e os próprios ritos."
     cadencia: "No fim de cada PI, depois do Inspect & Adapt"
     duracao: "Até 1 hora e 30 minutos"
-    acontece_em: [com_mon_g2]
+    acontece_em: [prg_aco_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     consultado: [tech_lead, pm]

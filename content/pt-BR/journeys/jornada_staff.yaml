@@ -1,5 +1,9 @@
 id: jornada_staff
 tipo: jornada
+papeis:
+  - '[[tech_lead|Tech Lead]]'
+  - '[[arquiteto|Arquiteto de Software]]'
+  - '[[dev|Dev]]'
 nome: De executor a referência
 descricao: Externalizar, multiplicar, arquétipos e presença pública
 publico: false

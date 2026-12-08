@@ -1,6 +1,6 @@
 # Requirements: correções da avaliação
 
-Estado: rascunho.
+Estado: ativa desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`.
 
 Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, seções "Defeitos concretos" e item 2 da direção do dono: "listar todos os bugs e inconsistências para correção").
 
@@ -24,7 +24,7 @@ Corrigir os defeitos de interface e de dado que os 13 papéis acharam, cada um c
 - WHEN a correção mudar texto mostrado ao usuário THE chave nova de i18n SHALL existir em `pt-BR.json` e `en.json`.
 
 ### 2. Lote interface comum (área `common`)
-- THE menu global SHALL parar o movimento em até 5 segundos ou oferecer um controle de pausa visível e alcançável por teclado (WCAG 2.2.2), além de continuar respeitando `prefers-reduced-motion`. (D06)
+- THE menu global SHALL oferecer um controle para parar o movimento, alcançável por teclado (WCAG 2.2.2), além de continuar respeitando `prefers-reduced-motion`. Decidido pelo dono em 2026-12-07: a órbita continua como padrão, e o controle é o "Modo acessibilidade" das preferências, que deixa o menu estático e para as demais animações do kit. (D06)
 - THE item da área atual SHALL ficar visível no menu, marcado com `aria-current="page"` e com estilo próprio. (D07)
 - THE botões flutuantes ("Som" e "Filtros") SHALL não cobrir texto do conteúdo em 1400 px e em 390 px: o conteúdo reserva o espaço deles, ou eles se recolhem ao rolar. (D17)
 - THE camada de termos animados da Home SHALL ficar abaixo do seletor de idioma no empilhamento e fora da faixa do cabeçalho no celular. (D18)
@@ -59,7 +59,7 @@ Corrigir os defeitos de interface e de dado que os 13 papéis acharam, cada um c
 
 ### 7. Lote conteúdo (área `conteudo`)
 - THE texto do guia SHALL citar retorno e condição pelo rótulo, nunca no formato `«id_cru»`. O `validate` SHALL recusar id de nó, retorno ou condição entre aspas angulares no texto. (D05)
-- THE ritos de programa (`rito_pi_planning`, `rito_inspect_adapt`) SHALL ter `acontece_em` só em nós comuns de cadência, não em nó de uma feature ou de um bug. O check `flows` SHALL recusar rito de `nivel: programa` ligado a nó de demanda. (D29)
+- THE ritos de programa (`rito_pi_planning`, `rito_inspect_adapt`) SHALL ter `acontece_em` só em nós da demanda `programa` (decidido em 2026-12-07: PI Planning em `prg_pla_t1` e `prg_pla_t2`, Inspect & Adapt em `prg_aco_t2`; ampliado pelo dono em 2026-12-08 a todos os ritos de nível programa: Pre-PI em `prg_pla_t1`, Iterações do time e ART Sync em `prg_aco_t1`, Solution Demo e PI Retrospective em `prg_aco_t2`), não em nó de uma feature ou de um bug. O check `flows` SHALL recusar rito de `nivel: programa` ligado a nó de demanda. (D29)
 - THE aviso de correção SHALL ser dividido em duas subtarefas: o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados (D9, decidido em 2026-12-05; antes: trocar só o responsável da subtarefa). Nenhuma subtarefa SHALL ter como responsável o papel que ela mesma avisa. O check `flows` SHALL recusar subtarefa cujo rótulo avisa um papel que é o próprio responsável. (D30)
 - THE linhas de tabela com o mesmo produto SHALL virar uma só, com um arquivo de preço; a empresa SHALL apontar para a nota de empresa que existe. O check `duplicates` SHALL comparar também `url` normalizada das linhas de tabela. (D24)
 - THE check `estilo` SHALL recusar `` `= this. `` em `content/` e o smoke SHALL procurar `= this.` no HTML gerado. A correção do conteúdo é da `sessao-editorial` (lote 0). (D01)
@@ -67,7 +67,7 @@ Corrigir os defeitos de interface e de dado que os 13 papéis acharam, cada um c
 
 ## Dependências
 
-- `sessao-editorial`: corrige D01 e D02 e trata conteúdo em rascunho publicado sem aviso e os erros factuais. Os testes de regressão de D01 e D02 entram depois do lote 0 dela.
+- `sessao-editorial`: o lote 0 dela (D01 e D02) é feito nesta spec desde 2026-12-07, por decisão do dono. Ela segue dona do conteúdo em rascunho publicado sem aviso e dos erros factuais.
 - `precos-revisao-dos-mecanismos`: regra das faixas de preço e de freemium. D27 e D28 seguem a regra que sair de lá.
 - Spec de selos: critério de "Essenciais", "Melhor custo-benefício" e "Qualidade máxima" (D27).
 - Spec de jargão: nota de RACI e dos demais termos (afeta a ordem de D10).

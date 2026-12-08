@@ -1,6 +1,8 @@
 ---
 id: databricks_certified_data_engineer_associate
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_dados|Engenharia de dados]]'
 nome: Databricks Certified Data Engineer Associate
 aliases:
   - Databricks Data Engineer Associate
@@ -29,24 +31,6 @@ tags:
   - databricks
 ---
 # Databricks Certified Data Engineer Associate
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** nenhuma nota de ferramenta correspondente

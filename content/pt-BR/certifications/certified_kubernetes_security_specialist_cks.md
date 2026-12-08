@@ -1,6 +1,9 @@
 ---
 id: certified_kubernetes_security_specialist_cks
 tipo: certificacao
+papeis:
+  - '[[seguranca_papel|Segurança]]'
+  - '[[devops|DevOps]]'
 nome: Certified Kubernetes Security Specialist (CKS)
 aliases:
   - CKS
@@ -31,24 +34,6 @@ tags:
   - linux-foundation-e-cncf
 ---
 # Certified Kubernetes Security Specialist (CKS)
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** [[kubernetes|Kubernetes (ferramenta)]]

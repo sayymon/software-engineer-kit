@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Static JSON API of a flow (/api/flows/<id>.json): lanes, nodes, roles, data, rites and questions, read by the flow island.
 import type { Page } from '@lib/kit';
-import { gerarGrafo } from '@lib/flows/graph';
+import { comRotulosLegiveis, gerarGrafo } from '@lib/flows/graph';
 import { type Hierarquia, hierarquiaDoGuia } from '@lib/flows/hierarquia';
 import { gerarDiagramaDoGrafo, mostrarIdNoRotulo } from '@lib/flows/mermaid';
 import { gerarDiagramaDaTarefa } from '@lib/flows/mermaid/vistas';
@@ -105,6 +105,19 @@ function dadosDoFluxo(
     return page ? ctx.href(page.route) : null;
   };
   const nome = (id: string): string => ctx.index.byId.get(id)?.nome ?? id;
+  // D22: a tool note points to the techniques it carries out; the panel reads the link the other way round.
+  const ferramentasDaTecnica = new Map<string, DestinoApi[]>();
+  for (const p of ctx.index.pages) {
+    if (p.tipo !== 'ferramenta') continue;
+    for (const raw of Array.isArray(p.entity.data.tecnicas) ? p.entity.data.tecnicas : []) {
+      const alvo = ctx.index.resolve(parseWikilinks(String(raw))[0]?.id ?? '')?.id;
+      if (alvo) ferramentasDaTecnica.set(alvo, [...(ferramentasDaTecnica.get(alvo) ?? []), { id: p.id, nome: p.nome, url: ctx.href(p.route) }]);
+    }
+  }
+  const ferramentasDe = (id: string): { ferramentas?: DestinoApi[] } => {
+    const lista = ferramentasDaTecnica.get(ctx.index.resolve(id)?.id ?? id);
+    return lista?.length ? { ferramentas: [...lista].sort((a, b) => a.nome.localeCompare(b.nome)) } : {};
+  };
   const tecnicasDe = (...fontes: unknown[]): RefTecnica[] => {
     const vistas = new Map<string, RefTecnica>();
     for (const fonte of fontes)
@@ -112,7 +125,7 @@ function dadosDoFluxo(
         const id = typeof v === 'string' ? v : isMap(v) && typeof v.tecnica === 'string' ? v.tecnica : '';
         if (!id || vistas.has(id)) continue;
         const uso = isMap(v) && typeof v.uso === 'string' ? v.uso : undefined;
-        vistas.set(id, { id, nome: nome(id), url: url(id), ...(uso ? { uso } : {}) });
+        vistas.set(id, { id, nome: nome(id), url: url(id), ...(uso ? { uso } : {}), ...ferramentasDe(id) });
       }
     return [...vistas.values()];
   };
@@ -218,8 +231,14 @@ function dadosDoFluxo(
     };
     const art = artefatos.get(id);
     if (r.tipo === 'artefato' && art) {
-      if (typeof art.tipo === 'string') dado.tipoArtefato = art.tipo;
-      if (typeof art.subtipo === 'string') dado.subtipo = art.subtipo;
+      if (typeof art.tipo === 'string') {
+        dado.tipoArtefato = art.tipo;
+        if (ctx.t?.has(`v.artefato_tipo.${art.tipo}`)) dado.rotuloTipoArtefato = ctx.t(`v.artefato_tipo.${art.tipo}`);
+      }
+      if (typeof art.subtipo === 'string') {
+        dado.subtipo = art.subtipo;
+        if (ctx.t?.has(`v.subtipo.${art.subtipo}`)) dado.rotuloSubtipo = ctx.t(`v.subtipo.${art.subtipo}`);
+      }
     }
     dados[id] = dado;
   }
@@ -359,7 +378,7 @@ export function flowJson(ctx: Ctx, page: Page): FluxoApi {
     // Same labels as the island (no id); the guide notes built in the same run keep the default.
     mostrarIdNoRotulo(false);
     try {
-      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(grafo, view, false).texto;
+      for (const view of ['visao', 'completo']) diagrams[view] = gerarDiagramaDoGrafo(comRotulosLegiveis(grafo), view, false).texto;
     } finally {
       mostrarIdNoRotulo(true);
     }

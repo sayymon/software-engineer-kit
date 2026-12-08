@@ -1,6 +1,8 @@
 ---
 id: nvidia_generative_ai_llm_associate_nca_genl
 tipo: certificacao
+papeis:
+  - '[[engenheiro_de_ia|Engenharia de IA]]'
 nome: NVIDIA Generative AI LLM Associate (NCA-GENL)
 aliases:
   - NCA-GENL
@@ -32,24 +34,6 @@ tags:
   - nvidia
 ---
 # NVIDIA Generative AI LLM Associate (NCA-GENL)
-## Informações
-- **Emissor:** `= this.emissor`
-- **Área:** `= this.area`
-- **Nível:** `= this.nivel`
-- **Formato:** `= this.formato`
-- **Custo (USD):** `= this.custoUSD`
-- **Validade:** `= this.validade`
-- **Renovação:** `= this.renovacao`
-- **Pré-requisitos:** `= this.preRequisitos`
-- **Status:** `= this.status`
-- **Página oficial:** `= this.website`
-- **Verificado em:** `= this.dataVerificacao`
-## O que comprova
-`= this.oQueComprova`
-## Para quem
-`= this.paraQuem`
-## Verificação
-`= this.observacoes`
 ## Relacionamentos
 - **Mapa:** [[hub_certifications|Mapa de Certificações]]
 - **Ferramentas:** [[hugging_face|Hugging Face]]

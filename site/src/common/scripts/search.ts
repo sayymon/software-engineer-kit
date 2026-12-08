@@ -1,6 +1,10 @@
 // SPDX-License-Identifier: MIT
 // Pagefind search page script. Loads the index from the built files, no server needed.
-type PagefindResult = { url: string; excerpt: string; meta: { title?: string } };
+import { ordenarPorRelevancia } from './relevancia';
+
+type PagefindResult = { url: string; excerpt: string; content: string; meta: { title?: string } };
+/** Results read to classify relevance (D09, D10): the engine order past this point no longer brings whole-word matches. */
+const LIDOS = 200;
 type PagefindApi = {
   options: (o: Record<string, unknown>) => Promise<void>;
   search: (q: string, o?: Record<string, unknown>) => Promise<{ results: Array<{ data: () => Promise<PagefindResult> }> }>;
@@ -37,8 +41,18 @@ if (form) {
       const pf = await load();
       const layer = layerSel.value;
       const res = await pf.search(q, layer ? { filters: { layer } } : {});
-      const items = await Promise.all(res.results.slice(0, 50).map((r) => r.data()));
-      status.textContent = items.length === 0 ? (form!.dataset.msgNone ?? '') : (form!.dataset.msgCount ?? '').replace('{n}', String(res.results.length));
+      const lidos = await Promise.all(res.results.slice(0, LIDOS).map((r) => r.data()));
+      const { inteiros, prefixos } = ordenarPorRelevancia(
+        q,
+        lidos,
+        (it) => `${it.meta.title ?? ''} ${it.content}`,
+        (it) => it.meta.title ?? '',
+      );
+      const total = inteiros.length + prefixos.length;
+      const items = [...inteiros, ...prefixos].slice(0, 50);
+      const msg = total === 0 ? form!.dataset.msgNone : inteiros.length === 0 ? form!.dataset.msgPrefix?.replace('{q}', q) : form!.dataset.msgCount;
+      status.textContent = (msg ?? '').replace('{n}', String(total));
+      status.dataset.casamento = total === 0 ? 'nenhum' : inteiros.length === 0 ? 'prefixo' : 'inteiro';
       for (const it of items) {
         const li = document.createElement('li');
         const a = document.createElement('a');

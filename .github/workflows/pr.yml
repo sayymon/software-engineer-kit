@@ -58,7 +58,7 @@ jobs:
           fi
           # The checkout of a pull request is a merge commit; its first parent is the base, so this lists exactly what the PR changes.
           arquivos=$(git diff --name-only HEAD^1 HEAD)
-          if printf '%s\n' "$arquivos" | grep -qE '^(site/|lib/|schema/|config/|tests/browser/|tests/areas\.ts$|tools/(site|preview)/|package(-lock)?\.json$|playwright\.config\.ts$|tsconfig\.json$|\.github/workflows/pr\.yml$)'; then
+          if printf '%s\n' "$arquivos" | grep -qE '^(site/|lib/|schema/|config/|tests/browser/|tests/areas\.ts$|tools/(site|preview|test-area)/|package(-lock)?\.json$|playwright\.config\.ts$|tsconfig\.json$|\.github/workflows/pr\.yml$)'; then
             echo "rodar=sim" >> "$GITHUB_OUTPUT"
           else
             echo "rodar=nao" >> "$GITHUB_OUTPUT"
@@ -76,8 +76,20 @@ jobs:
         run: npm run build
       - if: steps.escopo.outputs.rodar == 'sim'
         run: npx playwright install --with-deps chromium
-      - if: steps.escopo.outputs.rodar == 'sim'
-        run: npm run test:browser
+      # DT-01: a pull request runs only the areas of tests/areas.ts its files can affect, following the imports between
+      # contexts (tools/test-area/afetadas.ts). Any other event, or an empty list, runs the whole suite.
+      - name: Navegador nas áreas afetadas
+        if: steps.escopo.outputs.rodar == 'sim'
+        env:
+          EVENTO: ${{ github.event_name }}
+        shell: bash
+        run: |
+          args=()
+          if [ "$EVENTO" = "pull_request" ]; then
+            while IFS= read -r area; do args+=("--project=$area"); done < <(git diff --name-only HEAD^1 HEAD | npx tsx tools/test-area/afetadas.ts)
+            echo "Áreas afetadas: ${args[*]:-todas}"
+          fi
+          npx playwright test "${args[@]}"
   dependency-review:
     name: dependency-review
     runs-on: ubuntu-latest

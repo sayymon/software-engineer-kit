@@ -1,6 +1,6 @@
 # Requirements: experiência por papel
 
-Estado: rascunho.
+Estado: ativa desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07").
 
 Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), problema 1 da tabela "Problemas que se repetem" e item 3 da "Direção do dono". Escrita pelo agente Designer, com a visão de PM e do iniciante.
 
@@ -55,6 +55,7 @@ Nada disso pede conta, backend ou dado pessoal. O papel vive na URL e, se o nave
 ### 3. Lente de papel no fluxo da demanda
 - WHEN um papel está escolhido na página da demanda, THE diagrama SHALL destacar os nós em que o papel é R ou A e esmaecer os demais. Nó em que o papel só é C ou I SHALL ter marca própria, diferente de R e A e de "fora do papel".
 - THE destaque SHALL usar forma e texto além da cor: uma letra (R, A) junto ao nó e um nome acessível que diz "você faz" ou "você aprova".
+- WHEN a lente está ativa, THE legenda do diagrama SHALL explicar cada marca por extenso: R é "você faz", A é "você aprova", a marca de consultado ou informado e o nó esmaecido, que não é com a pessoa. (Pedido do dono em 2026-12-07.)
 - THE abas de raia SHALL mostrar quantos passos do papel cada raia tem. THE resumo da raia (Faz, Aprova, Consulta) SHALL marcar o papel escolhido.
 - THE página SHALL ganhar a vista "Meus passos": uma lista ordenada (`<ol>`) das tarefas do papel, agrupada por raia na ordem em que a orquestração chama as raias e, dentro da raia, pela ordem do nó no grafo. Cada item SHALL trazer a raia, o passo, a letra, a condição quando houver (`quando`), o que recebe e o que entrega, e dois botões: abrir o painel do passo e mostrar no diagrama.
 - THE vista "Meus passos" SHALL listar também as decisões cujo `papel` é o escolhido, como "Você decide", na posição em que acontecem.
@@ -137,6 +138,43 @@ Fonte: `docs/registros/decisoes-do-dono-2026-12-05.md`. Os sete itens de "Decis�
 - **Curadoria (D16, D18).** O estado de curadoria aparece como selo, rascunho ou curado. Os selos de recomendação de ferramenta saem da tela por enquanto, então o Catálogo por papel não depende deles.
 - **Pergunta do papel na Home, decisão 4 (sem aprovação explícita do dono).** Recomendação do Designer em `docs/registros/visao-conflitos-2026-12-05.md`, ainda para revisão no PR: ler a opção (a) como "dentro da cena 1" (cena de apresentação, HTML estático, sem bloco novo acima das cenas), mantendo as quatro cenas e a rolagem normal, o que respeita a imersão (D20). A redação da decisão 4 acima ("abre a Home, antes da cena dos fluxos") fica como histórico até o dono aceitar. Falta conferir em teste visual que a grade não empurra título e cena 3D para fora da primeira tela.
 - **Itens LOTE e itens com recomendação (D19).** Aceitos como direção, com revisão no PR: decisão 3 (caminho mínimo, `desfecho_principal`, também confirmada em C5). As decisões 1, 2, 4, 5, 6 e 7 tinham recomendação e foram classificadas como DONO no levantamento (`docs/registros/lote-de-decisoes-pendentes-2026-12-05.md`); a recomendação da spec vale como direção de trabalho e nada que mude esquema ou o que a pessoa vê é tratado como decidido além do que está acima. Nos 17 itens do levantamento que têm recomendação aceita em bloco, vale o mesmo.
+
+## Decisões do dono em 2026-12-07
+
+Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a recomendação do Designer para a decisão 4.
+
+- **Decisões 1, 2 e 7:** aceitas as recomendações (página do papel em `/flows/papeis/<id>/`; URL e armazenamento local, com a URL vencendo; ferramenta sem passo fica sem papel).
+- **Decisão 4:** a Home não ganha grade nem seletor na primeira cena. A pergunta do papel é um popup (requisito 12).
+- **Decisão 6:** a porta de quem está começando é uma página pronta, `/comece/`, aceita com a entrada por "Comece por aqui" na seção "Mapas do kit" da Home (requisito 13), sem cartão na primeira cena.
+
+### 12. Popup de primeira visita e preferências
+- WHEN a pessoa está na primeira tela do site e não há preferência guardada, THE kit SHALL abrir, cerca de 10 segundos depois, um popup que pergunta o papel.
+- THE popup SHALL poder ser fechado e ignorado, sem bloquear a página nem tirar o foco do que a pessoa está fazendo, e fecha com Esc.
+- THE popup SHALL aparecer só quando a informação não foi preenchida, ou quando o kit passar a precisar de uma informação nova que ainda não foi respondida.
+- THE cabeçalho SHALL ter, ao lado da escolha de idioma, um ícone de engrenagem que abre as preferências de visualização do kit, na Home e nas páginas internas.
+- THE preferências SHALL ficar só no navegador. Sem armazenamento disponível, o kit funciona igual e o popup não insiste na mesma visita.
+- Premissa do agente, para o dono revisar: fechar o popup conta como resposta "ignorar" e ele não volta sozinho; a engrenagem continua disponível. A primeira versão das preferências tem só o papel.
+
+### 13. Comece por aqui
+- THE seção "Mapas do kit" da Home SHALL ter a entrada "Comece por aqui", que leva à página pronta `/comece/` com os blocos do requisito 8.
+
+### 17. "Referenciado por" em tabela, em todas as notas (pedido do dono em 2026-12-08)
+- WHEN a nota tem 10 referências ou mais, THE seção SHALL vir recolhida, com tabela de nome, tipo e descrição, filtro por tipo, busca por nome e "Ver mais" de 20 em 20. Abaixo disso, continuam os cartões.
+- THE seção SHALL funcionar sem JavaScript (tabela inteira) e empilhar no celular.
+
+### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
+- THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
+
+### 15. Cor por papel, visão em texto e RACI na decisão (pedidos do dono em 2026-12-07)
+- WHEN há mais de um papel selecionado, THE nó SHALL ter um selo por papel que participa, com a cor do papel e a letra, sem sigla, até três e depois `+n`. O nome fica na legenda, na dica e no texto para leitor de tela.
+- THE perspectiva em texto SHALL receber as mesmas marcas e ser legível sobre o fundo da página.
+- THE modal de decisão SHALL mostrar o RACI abaixo das perguntas-chave.
+
+### 14. Seleção por vários papéis, cargo ou área (proposta do dono, aprovada em 2026-12-07)
+- THE preferências SHALL poder guardar mais de um papel, um cargo ou uma área inteira (trilha de cargos, como dados, IA ou segurança), e a lente SHALL usar a união dos papéis da seleção.
+- THE seleção guardada SHALL ser uma lista de papéis. Cargo e área são atalhos que marcam os papéis, e a pessoa ajusta. O cargo marca os papéis que declara; a área marca os papéis presentes em pelo menos metade dos seus cargos.
+- THE URL SHALL continuar reproduzindo a mesma visão, com `papel=` e os ids separados por vírgula (premissa do agente).
+- Já pronto: `lib/flows/papel.ts` recebe um conjunto de papéis.
 
 ## Fora do escopo
 

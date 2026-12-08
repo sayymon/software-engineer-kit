@@ -4,28 +4,30 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (3)
+## Ativa (4)
 
 | Spec | Detalhe |
 |---|---|
-| [categorias-de-gestao-e-pessoas](categorias-de-gestao-e-pessoas/) | desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída. |
-| [novas-demandas](novas-demandas/) | desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde). |
+| [correcoes-da-avaliacao](correcoes-da-avaliacao/) | desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`. |
+| [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
+| [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 
-## Rascunho (18)
+## Rascunho (19)
 
 | Spec | Detalhe |
 |---|---|
+| [acessibilidade-wcag](acessibilidade-wcag/) | proposta de 2026-12-07 pedida pelo dono depois da conversa sobre técnicas e ferramentas para pessoas cegas e surdas (D06 da `correcoes-da-avaliacao`). |
 | [artefatos-utilizaveis](artefatos-utilizaveis/) | Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, problema 2 e direção 4 do dono). |
 | [catalogo-tela-inicial-por-grupos](catalogo-tela-inicial-por-grupos/) |  |
-| [correcoes-da-avaliacao](correcoes-da-avaliacao/) |  |
+| [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | planejada: vai acontecer (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: nenhuma tarefa começou. |
 | [criterios-de-recomendacao](criterios-de-recomendacao/) |  |
 | [decisor-no-site](decisor-no-site/) | em 2026-12-01, vindo do backlog (checkpoint 3.12 do guia). Já feito: `content/data/matriz.json` saiu e `lib/decisor.ts` lê o bloco do guia; falta a revisão dos pesos e a decisão sobre o HTML. |
 | [estimativa-por-pontos-de-funcao](estimativa-por-pontos-de-funcao/) |  |
-| [experiencia-por-papel](experiencia-por-papel/) |  |
 | [glossario-de-engenharia](glossario-de-engenharia/) |  |
 | [guia-juridico](guia-juridico/) |  |
 | [lacunas-por-papel](lacunas-por-papel/) | Aberta em 2026-12-04 a partir da avaliação por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`), para revisão do dono. |
+| [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | planejada para entrar entre as últimas specs, depois de fechadas as demais (decisão do dono em 2026-12-07). Antes, pausada em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
 | [precos-e-planos](precos-e-planos/) | para revisão. Nenhum código foi escrito. |
 | [precos-revisao-dos-mecanismos](precos-revisao-dos-mecanismos/) |  |
 | [recomendacao-e-selos](recomendacao-e-selos/) |  |
@@ -35,14 +37,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [servidor-mcp](servidor-mcp/) | em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
-## Pausada (2)
-
-| Spec | Detalhe |
-|---|---|
-| [certificacoes-jornadas-competencias](certificacoes-jornadas-competencias/) | em 2026-12-01: nenhuma tarefa começou. |
-| [monetizacao-e-divulgacao](monetizacao-e-divulgacao/) | em 2026-12-01: links patrocinados, sistema de patrocínio, SEO, anúncios e o post de divulgação começam depois do sistema de links e patrocínio (decisão do dono). |
-
-## Concluída (26)
+## Concluída (28)
 
 | Spec | Detalhe |
 |---|---|
@@ -52,6 +47,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [authorization-techniques](authorization-techniques/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [cargos-e-carreira](cargos-e-carreira/) | em 2026-12-05 (PRs #155 a #159 e o PR de fechamento). Spec, catálogo de 85 cargos em 11 trilhas, empresas com escada e processo seletivo públicos, roteiro de carreira por trilha e as dez etapas de seleção. Ficam para outras specs: a `jornada_primeiros_passos` (D21, a página da trilha aponta para ela quando existir), o overlay `en` do conteúdo e a revisão das transições de carreira e das etapas por cargo pelo dono, trilha a trilha. Seis decisões do dono tomadas em 2026-12-05 (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1). |
 | [catalogo-visual](catalogo-visual/) | em 2026-11-28 (PR #12, v2.0.0). |
+| [categorias-de-gestao-e-pessoas](categorias-de-gestao-e-pessoas/) | em 2026-12-07 (PRs #172 a #176 e o de fechamento). Ativa desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída. |
 | [engenharia-reversa](engenharia-reversa/) | em 2026-11-30 (PR #18). |
 | [expandir-catalogo-ferramentas](expandir-catalogo-ferramentas/) | em 2026-11-28 (PR #10, v1.0.0). |
 | [experiencia-ecossistema-3d](experiencia-ecossistema-3d/) | em 2026-11-27 (PR #9). Pendências movidas para as dívidas DT-16 (orçamento e quadros) e DT-19 (atalho "Ver no ecossistema" nas notas). |
@@ -62,6 +58,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [hierarquia-de-demandas](hierarquia-de-demandas/) | em 2026-12-07 (PRs #162 a #164), com as decisões do dono (P1 a P5 no design): ligação `orquestra` no nó do pai, programa orquestra projetos e algumas demandas de execução, chips com link no site e entrega junto com a demanda `projeto`. Nasce da tarefa 8 da spec `novas-demandas` (R3C.4); as demandas `projeto` e `programa` (tarefa 9 de lá) já usam o modelo. Ficam fora: o mapa da hierarquia numa página própria (P4, opção B) e o diagrama aninhado, ambos com decisão do dono. |
 | [home-cenas-e-mapas](home-cenas-e-mapas/) | em 2026-11-29 (PR #17). |
 | [lacunas-do-catalogo-e-fundamentos](lacunas-do-catalogo-e-fundamentos/) | em 2026-12-05 (PR #70). Junta o plano P0 com o mapa P1; Lotes B e C aceitos pelo dono depois da entrega. As referências `tabela:` restantes seguem na dívida DT-27. |
+| [novas-demandas](novas-demandas/) | em 2026-12-07 (demandas de proposta a criação de unidade, jornada de freelance e spec filha `categorias-de-gestao-e-pessoas`). Ativa desde 2026-12-05, quando o dono aprovou as candidatas `formacao_de_time`, `criacao_de_unidade` e `sustentacao_de_produto` e a tabela de gates de projeto e programa. Rascunho de 2026-12-04, revisado com o dono no mesmo dia (papéis mentor e mentorado aprovados, conceito de cargo, projeto e programa como demandas orquestradoras). Nenhum conteúdo do guia foi escrito. Nasce da pergunta do dono sobre incluir no kit freelance, startup, consultoria, mentoria e apresentação de projeto ou tecnologia, depois de fechada a spec `fluxos-e-casos-de-uso` (as 12 demandas hoje têm o mesmo molde). |
 | [nucleo-do-engenheiro](nucleo-do-engenheiro/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [palco-nas-paginas](palco-nas-paginas/) | em 2026-11-29 (PR #17). |
 | [porte-guia-typescript](porte-guia-typescript/) | em 2026-11-25 (PR #8). |

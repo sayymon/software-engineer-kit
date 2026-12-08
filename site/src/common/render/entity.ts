@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: the note skeleton (header, body, anchored items, inbound links, side index) and the middle of the note
 // chosen by tipo. Each context registers a strategy per tipo it owns; site/src/notas.ts joins them (ADR 0008, task 4.5).
+import { normalizarTexto } from '@lib/common/texto';
+import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Page } from '@lib/kit';
 import { type Html, html, juntar, raw } from './html';
 import { type Ctx, anchor, cardList, cardText, dl, ext, groupBy, inline, label, linkList as listaDeLinks, section, val } from './util';
@@ -21,6 +23,8 @@ export type Corpo = { html: Html; diagrams?: number; flow?: boolean };
 export type EstrategiaDeNota = {
   readonly campos: Campos;
   readonly corpo?: (ctx: Ctx, page: Page, campos: Campos) => Html | Corpo;
+  /** A section of its own that comes after the Skills of the note. */
+  readonly depoisDasSkills?: (ctx: Ctx, page: Page) => Html;
   /** The page is its own content (a flow): no anchored items and no side index. */
   readonly soCorpo?: boolean;
 };
@@ -125,13 +129,21 @@ export const EXTRA_FIELD_KEYS = [
 function head(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const tags = Array.isArray(d.tags) ? (d.tags as string[]) : [];
-  const aliases = Array.isArray(d.aliases) ? (d.aliases as string[]) : [];
+  // D12: an alias that only repeats the title (the slug or the name without accents) adds nothing to the reader or the excerpt.
+  const doTitulo = new Set(normalizarTexto(page.nome).split(/[^\p{L}\p{N}]+/u));
+  const aliases = (Array.isArray(d.aliases) ? (d.aliases as string[]) : []).filter(
+    (a) =>
+      !normalizarTexto(a)
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter(Boolean)
+        .every((w) => doTitulo.has(w)),
+  );
   /** Hubs have no layer page of their own: link to the layer they map. */
   const parent = page.layer === 'hubs' ? String(d.camada ?? 'tools') : page.layer;
-  return html`<header class="entity-head"><p class="eyebrow"><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${ctx.t(`tipo.${page.tipo}`)}</p><h1>${page.nome}</h1>${
+  return html`<header class="entity-head"><p class="eyebrow" data-pagefind-ignore><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${ctx.t(`tipo.${page.tipo}`)}</p><h1>${page.nome}</h1>${
     d.descricao ? html`<p class="lede">${inline(ctx, String(d.descricao))}</p>` : null
   }${aliases.length > 0 && html`<p class="muted">${ctx.t('aliases')}: ${aliases.join(', ')}</p>`}${
-    tags.length > 0 && html`<ul class="chips">${tags.map((tag) => html`<li>${tag}</li>`)}</ul>`
+    tags.length > 0 && html`<ul class="chips" data-pagefind-ignore>${tags.map((tag) => html`<li>${tag}</li>`)}</ul>`
   }</header>`;
 }
 
@@ -240,22 +252,85 @@ function skills(ctx: Ctx, page: Page): Html {
   return list.length ? section(ctx.t('s.skills'), html`<p class="muted">${ctx.t('s.skills.hint')}</p>${cardList(ctx, list)}`, 'skills') : html``;
 }
 
-/** Cards shown per group of "Referenciado por" before the rest folds, so the page does not end in a wall of cards. */
-const INBOUND_VISIVEIS = 6;
+/** From this many references on, "Referenciado por" folds into a table with filter and search; below it, plain cards. */
+const REFERENCIAS_EM_TABELA = 10;
+
+/** Text of a value or note line without wikilink and Markdown marks. */
+const limpo = (s: string): string =>
+  s
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*`]/g, '')
+    .trim();
+
+/**
+ * One line about a referencing note. Most notes keep it in the body, under "Descrição"; flow nodes have no prose, so they say where they
+ * are (and a decision, which answers it takes).
+ */
+export function resumoDaNota(ctx: Ctx, page: Page): string {
+  const d = page.entity.data as Record<string, unknown>;
+  const texto = (v: unknown) => (typeof v === 'string' ? limpo(v) : '');
+  // A reference may be a wikilink or the bare id the guide uses.
+  const alvo = (v: unknown) => {
+    const bruto = String(v ?? '');
+    return bruto ? ctx.index.resolve(parseWikilinks(bruto)[0]?.id ?? bruto) : undefined;
+  };
+  const nomes = (v: unknown) => (Array.isArray(v) ? v.map((x) => alvo(x)?.nome ?? texto((x as { rotulo?: unknown }).rotulo)).filter(Boolean) : []);
+  const secao = /^## (?:Descrição|Description|Objetivo|Goal)\s*\n+(?!`=)([^\n#][^\n]*)/m.exec(page.entity.body)?.[1];
+  const opcoes = Array.isArray(d.proximo) ? d.proximo.map((p) => texto((p as { condicao?: unknown }).condicao)).filter(Boolean) : [];
+  const raia = alvo(d.raia);
+  const onde = [alvo(d.demanda ?? raia?.entity.data.demanda)?.nome, raia?.nome].filter(Boolean).join(', ');
+  const detalhe = page.tipo === 'decisao' ? opcoes : nomes(d.saidas);
+  const achado =
+    texto(d.descricao) ||
+    texto(secao) ||
+    texto(d.oQueComprova) ||
+    texto(d.objetivo) ||
+    texto(d.responsabilidade) ||
+    [onde, detalhe.join(page.tipo === 'decisao' ? ' | ' : ', ')].filter(Boolean).join(': ') ||
+    nomes(d.subtipos ?? d.raias).join(', ');
+  return achado.length > 140 ? `${achado.slice(0, 137)}...` : achado;
+}
+
+/** Same markup as `section`, with an anchor on the title so "Nesta página" lists it. */
+const secaoDeReferencias = (ctx: Ctx, inner: Html): Html =>
+  html`<section class="block inbound"><h2 id="referenciado-por">${ctx.t('s.inbound')}</h2>${inner}</section>`;
 
 function inbound(ctx: Ctx, page: Page): Html {
   const items = ctx.index.inbound(page.id).filter((i) => i.page.tipo !== 'skill');
   if (items.length === 0) return html``;
   const groups = groupBy(items, (i) => ctx.t(`tipo.${i.page.tipo}`), ctx.locale);
-  const grid = (list: typeof items) =>
-    html`<ul class="cards link-cards">${list.map((i) => html`<li class="card-link">${anchor(ctx, i.page)}${cardText(i.page)}</li>`)}</ul>`;
-  const inner = groups.map(([tipo, list]) => {
-    const rest = list.slice(INBOUND_VISIVEIS);
-    return html`<h3>${tipo} <span class="count">${list.length}</span></h3>${grid(list.slice(0, INBOUND_VISIVEIS))}${
-      rest.length > 0 && html`<details class="mais"><summary>${ctx.t('s.inbound.more', { n: rest.length })}</summary>${grid(rest)}</details>`
-    }`;
-  });
-  return section(ctx.t('s.inbound'), html`<p class="muted">${ctx.t('s.inbound.hint')}</p>${inner}`, 'inbound');
+  const dica = html`<p class="muted">${ctx.t('s.inbound.hint')}</p>`;
+  if (items.length < REFERENCIAS_EM_TABELA) {
+    const inner = groups.map(
+      ([tipo, list]) =>
+        html`<h3>${tipo} <span class="count">${list.length}</span></h3><ul class="cards link-cards">${list.map(
+          (i) => html`<li class="card-link">${anchor(ctx, i.page)}${cardText(i.page)}</li>`,
+        )}</ul>`,
+    );
+    return secaoDeReferencias(ctx, html`${dica}${inner}`);
+  }
+  const linhas = groups.flatMap(([tipo, list]) =>
+    [...list]
+      .sort((a, b) => a.page.nome.localeCompare(b.page.nome, ctx.locale))
+      .map(
+        (i) =>
+          html`<tr data-tipo="${i.page.tipo}"><td>${anchor(ctx, i.page)}</td><td>${tipo}</td><td><span class="muted" data-pagefind-ignore>${resumoDaNota(ctx, i.page)}</span></td></tr>`,
+      ),
+  );
+  return secaoDeReferencias(
+    ctx,
+    html`${dica}<details class="mais referencias" data-referencias><summary>${ctx.t('s.inbound.abrir', { n: items.length })}</summary><div class="referencias__controles" data-controles hidden><label>${ctx.t(
+      's.inbound.tipo',
+    )} <select><option value="">${ctx.t('s.inbound.todos')} (${items.length})</option>${groups.map(
+      ([tipo, list]) => html`<option value="${list[0]!.page.tipo}">${tipo} (${list.length})</option>`,
+    )}</select></label><label>${ctx.t('s.inbound.busca')} <input type="search" autocomplete="off" /></label></div><div class="table-wrap"><table><thead><tr><th scope="col">${ctx.t(
+      's.inbound.nome',
+    )}</th><th scope="col">${ctx.t('s.inbound.tipo')}</th><th scope="col">${ctx.t('s.inbound.descricao')}</th></tr></thead><tbody>${linhas}</tbody></table></div><p class="muted" role="status" data-modelo="${ctx.t(
+      's.inbound.mostrando',
+      { n: '{n}', total: '{total}' },
+    )}"></p><button type="button" class="referencias__mais" data-mais hidden>${ctx.t('s.inbound.vermais')}</button></details>`,
+  );
 }
 
 function fontes(ctx: Ctx, d: Record<string, unknown>): Html {
@@ -292,7 +367,7 @@ export function renderEntity(ctx: Ctx, page: Page, notas: Notas): Rendered {
   const corpo = html`<div class="entity-body">${meio.html}${
     // A demand page ends with "Referenciado por" only (spec fluxo-de-demanda): its Nós, Subtarefas and questions open in the panel.
     !soCorpo && anchored(ctx, page, notas.tipos)
-  }${prose}${fontes(ctx, page.entity.data)}${skills(ctx, page)}${inbound(ctx, page)}${notas.secoesFinais.map((secao) => secao(ctx, page))}</div>`;
+  }${prose}${fontes(ctx, page.entity.data)}${skills(ctx, page)}${estrategia?.depoisDasSkills?.(ctx, page)}${inbound(ctx, page)}${notas.secoesFinais.map((secao) => secao(ctx, page))}</div>`;
   const pagina = html`${head(ctx, page)}${corpo}${!soCorpo && indiceDaNota(ctx, corpo)}`;
   return { html: pagina.__html, diagrams, flow: meio.flow ?? false };
 }

@@ -1056,7 +1056,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_ftm_int_e1
-  resumo: 'Retorno «pronto»: o time passa a receber demandas.'
+  resumo: 'Retorno «Time pronto»: o time passa a receber demandas.'
   status: rascunho
   publico: false
 - id: pb_ftm_int_e2
@@ -1111,7 +1111,7 @@ playbooks:
   status: rascunho
   publico: false
 - id: pb_ftm_est_e2
-  resumo: 'Retorno «ajustar»: a saúde do time registra o que muda e por quê.'
+  resumo: 'Retorno «Time precisa de ajuste»: a saúde do time registra o que muda e por quê.'
   status: rascunho
   publico: false
 celulas:

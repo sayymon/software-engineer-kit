@@ -147,6 +147,8 @@ export function montarModal(opcoes: OpcoesDoModal): ModalMontado {
   const titulo = doc.createElement('h2');
   titulo.id = `${prefixo}-titulo`;
   titulo.className = 'flow-modal__titulo';
+  // D15: the item names come from the guide, which is in Portuguese only.
+  if (doc.documentElement.lang !== 'pt-BR') titulo.lang = 'pt-BR';
   // Type of the item: the legend icon, with its name as tooltip (spec fluxo-de-demanda); the heading keeps the item name.
   const tipoIcone = doc.createElement('span');
   tipoIcone.className = 'flow-modal__tipo';

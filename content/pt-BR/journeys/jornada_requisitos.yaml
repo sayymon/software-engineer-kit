@@ -1,5 +1,9 @@
 id: jornada_requisitos
 tipo: jornada
+papeis:
+  - '[[pm|PM]]'
+  - '[[dev|Dev]]'
+  - '[[qa|QA]]'
 nome: Do problema ao requisito pronto
 descricao: Elucidar, enriquecer e especificar requisitos
 publico: false

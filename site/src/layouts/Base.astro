@@ -16,6 +16,7 @@ import FlowIsland from '../flows/components/FlowIsland.astro';
 import CatalogIsland from '../catalog/components/CatalogIsland.astro';
 import JourneysIsland from '../journeys/components/JourneysIsland.astro';
 import SomAmbiente from '../common/components/SomAmbiente.astro';
+import Preferencias from '../common/components/Preferencias.astro';
 import { makeT } from '../common/i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -55,7 +56,7 @@ const home = layer === 'home';
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const site = t('site.title');
 /** Stage of the page (specs palco-nas-paginas and fluxo-de-demanda): full note, demand flow, Area home with an island, or a listing. */
-const PALCO_DE_LISTAGEM = new Set(['layer', 'section', 'licenses', 'carreira']);
+const PALCO_DE_LISTAGEM = new Set(['layer', 'section', 'licenses', 'carreira', 'search']);
 const palco = nota
   ? 'nota'
   : tipo === 'demanda'
@@ -75,6 +76,8 @@ const palco = nota
   <head>
     <meta charset="utf-8" />
     <script is:inline>try{document.documentElement.dataset.visual=localStorage.getItem('kit-visual')||'glass'}catch(e){document.documentElement.dataset.visual='glass'}</script>
+    <!-- D06: the accessibility mode of the preferences, or the system's reduced motion, stops the animations from the first paint. -->
+    <script is:inline>(function(){var r=false;try{r=localStorage.getItem('software-engineer-kit:acessivel')==='sim'}catch(e){}try{r=r||matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}if(r)document.documentElement.dataset.movimento='reduzido'})()</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title === site ? site : `${title} | ${site}`}</title>
     {description && <meta name="description" content={description.slice(0, 200)} />}
@@ -85,12 +88,19 @@ const palco = nota
     {!immersive && !home && <Header locale={locale} base={base} slug={slug} area={area} t={t} palco={palco} />}
 
     {immersive && <a class="skip-link" href="#eco-stage">{t('a11y.skip')}</a>}
-    <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} data-layer={layer} data-tipo={tipo}>
-      {fallback && <p class="banner" role="note" data-pagefind-ignore>{t('fallback.banner')}</p>}
+    <main id="main" class={immersive ? 'immersive' : undefined} data-pagefind-body data-pagefind-filter="layer[data-layer]" data-fallback={fallback ? 'true' : 'false'} lang={fallback ? 'pt-BR' : undefined} data-layer={layer} data-tipo={tipo}>
+      {fallback && <p class="banner" role="note" lang={locale} data-pagefind-ignore>{t('fallback.banner')}</p>}
       <slot />
     </main>
     {!immersive && <Footer locale={locale} base={base} t={t} />}
     {hasDiagram && <Diagram base={base} />}
+    <script is:inline>
+      // correcoes-da-avaliacao D16: the language links keep the state in the fragment (node, lane, search); ids are the same in both languages.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('.lang-switch a[hreflang], [data-lang-link]');
+        if (a && location.hash) a.hash = location.hash;
+      }, true);
+    </script>
     <script is:inline>
       (function () {
         var raf = 0, alvo = null, x = 0, y = 0;
@@ -115,6 +125,7 @@ const palco = nota
     {palco === 'fluxos' && <FluxosPalco locale={locale} base={base} />}
     {area === 'catalog' && tipo === 'area' && <CatalogIsland locale={locale} base={base} />}
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
+    {!immersive && <Preferencias locale={locale} auto={home} />}
     <SomAmbiente locale={locale} />
   </body>
 </html>

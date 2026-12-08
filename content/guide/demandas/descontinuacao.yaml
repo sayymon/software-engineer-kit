@@ -671,13 +671,13 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_ava_e1
-    exemplo: "A raia Avaliação de uso e impacto devolve «descontinuar» entregando Mapa de consumidores; em Avaliação de uso e impacto (dsc_orq_c1), o fluxo segue para «Aviso e migração dos consumidores». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
-    resumo: Retorno «descontinuar» da raia Avaliação de uso e impacto. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Avaliação de uso e impacto devolve «Descontinuar» entregando Mapa de consumidores; em Avaliação de uso e impacto (dsc_orq_c1), o fluxo segue para «Aviso e migração dos consumidores». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
+    resumo: Retorno «Descontinuar» da raia Avaliação de uso e impacto. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dsc_ava_e2
-    exemplo: "A raia Avaliação de uso e impacto devolve «manter» entregando Mapa de consumidores; em Avaliação de uso e impacto (dsc_orq_c1), o fluxo segue para «Funcionalidade mantida, decisão registrada». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
-    resumo: Retorno «manter» da raia Avaliação de uso e impacto. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Avaliação de uso e impacto devolve «Manter» entregando Mapa de consumidores; em Avaliação de uso e impacto (dsc_orq_c1), o fluxo segue para «Funcionalidade mantida, decisão registrada». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
+    resumo: Retorno «Manter» da raia Avaliação de uso e impacto. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dsc_avi_s0
@@ -714,8 +714,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_avi_e1
-    exemplo: "A raia Aviso e migração dos consumidores devolve «consumidores_migrados» entregando Adoção da alternativa; em Aviso e migração dos consumidores (dsc_orq_c2), o fluxo segue para «Execução das tarefas». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
-    resumo: Retorno «consumidores_migrados» da raia Aviso e migração dos consumidores. Quem chamou a raia segue por este retorno.
+    exemplo: "A raia Aviso e migração dos consumidores devolve «Consumidores migrados» entregando Adoção da alternativa; em Aviso e migração dos consumidores (dsc_orq_c2), o fluxo segue para «Execução das tarefas». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
+    resumo: Retorno «Consumidores migrados» da raia Aviso e migração dos consumidores. Quem chamou a raia segue por este retorno.
     status: rascunho
     publico: false
   - id: pb_dsc_orq_s0
@@ -724,59 +724,59 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c1
-    exemplo: "Chama a raia Avaliação de uso e impacto; «descontinuar» leva a «Aviso e migração dos consumidores»; «manter» leva a «Funcionalidade mantida, decisão registrada». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
+    exemplo: "Chama a raia Avaliação de uso e impacto; «Descontinuar» leva a «Aviso e migração dos consumidores»; «Manter» leva a «Funcionalidade mantida, decisão registrada». Por exemplo, Mapa de consumidores: Endpoint antigo de relatório: 3 consumidores, 2% do tráfego, um parceiro externo."
     resumo: Chama a raia Avaliação de uso e impacto. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: descontinuar, manter'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c2
-    exemplo: "Chama a raia Aviso e migração dos consumidores; «consumidores_migrados» leva a «Execução das tarefas». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
+    exemplo: "Chama a raia Aviso e migração dos consumidores; «Consumidores migrados» leva a «Execução das tarefas». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
     resumo: Chama a raia Aviso e migração dos consumidores. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: consumidores_migrados'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c3
-    exemplo: "Chama a raia Execução por papéis; «execucao_integrada» leva a «Testes automatizados». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
+    exemplo: "Chama a raia Execução por papéis; «Execução integrada e pronta para validar» leva a «Testes automatizados». Por exemplo, Adoção da alternativa: 2 de 3 consumidores migrados em 45 dias; o parceiro externo pediu mais 30 dias."
     resumo: Chama a raia Execução das tarefas. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: execucao_integrada'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c4
-    exemplo: "Chama a raia Testes automatizados e regressão; «testes_aprovados» leva a «Implantação»; «testes_reprovados» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Testes automatizados e regressão; «Testes da feature aprovados» leva a «Implantação»; «Testes reprovados depois de 3 tentativas» leva a «Execução das tarefas»."
     resumo: Chama a raia Testes automatizados. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: testes_aprovados, testes_reprovados'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c5
-    exemplo: "Chama a raia Implantação; «implantado» leva a «Validação em produção e monitoramento»; «implantacao_revertida» leva a «Execução das tarefas»."
+    exemplo: "Chama a raia Implantação; «Implantada e saudável em produção» leva a «Validação em produção e monitoramento»; «Implantação revertida» leva a «Execução das tarefas»."
     resumo: Chama a raia Implantação. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: implantado, implantacao_revertida'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_c6
-    exemplo: "Chama a raia Validação em produção e monitoramento; «feature_validada» leva a «Funcionalidade removida sem consumidores órfãos»; «incidente_acionado» leva a «Incidente acionado em produção»."
+    exemplo: "Chama a raia Validação em produção e monitoramento; «Feature validada em produção» leva a «Funcionalidade removida sem consumidores órfãos»; «Incidente acionado pela feature» leva a «Incidente acionado em produção»."
     resumo: Chama a raia Validação em produção e monitoramento. O fluxo segue pelo retorno que a raia devolver.
     fazer:
       - 'Retornos possíveis: feature_validada, incidente_acionado'
     status: rascunho
     publico: false
   - id: pb_dsc_orq_e1
-    exemplo: "A demanda termina em «funcionalidade_removida»: funcionalidade removida sem consumidores órfãos."
+    exemplo: "A demanda termina em «Funcionalidade removida sem consumidores órfãos»: funcionalidade removida sem consumidores órfãos."
     resumo: Funcionalidade removida sem consumidores órfãos. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_dsc_orq_e2
-    exemplo: "A demanda termina em «manter»: funcionalidade mantida, decisão registrada."
+    exemplo: "A demanda termina em «Funcionalidade mantida, decisão registrada»: funcionalidade mantida, decisão registrada."
     resumo: Funcionalidade mantida, decisão registrada. Fim da demanda.
     status: rascunho
     publico: false
   - id: pb_dsc_orq_e3
-    exemplo: "A demanda termina em «incidente_acionado»: incidente acionado em produção."
+    exemplo: "A demanda termina em «Incidente acionado em produção»: incidente acionado em produção."
     resumo: Incidente acionado em produção. Fim da demanda.
     status: rascunho
     publico: false
@@ -786,8 +786,8 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_dsc_ava_e3
-    exemplo: "A raia devolve «sem_alternativa» entregando o Mapa de consumidores."
-    resumo: "Retorno «sem_alternativa» da raia de avaliação: nada cobre o que os consumidores usam hoje. Quem chamou a raia pausa a descontinuação e abre demanda de feature para a alternativa."
+    exemplo: "A raia devolve «Sem alternativa» entregando o Mapa de consumidores."
+    resumo: "Retorno «Sem alternativa» da raia de avaliação: nada cobre o que os consumidores usam hoje. Quem chamou a raia pausa a descontinuação e abre demanda de feature para a alternativa."
     status: rascunho
     publico: false
   - id: pb_dsc_orq_e4

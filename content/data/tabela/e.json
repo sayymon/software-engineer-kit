@@ -259,35 +259,6 @@
     "nota": "Servidor HTTP e contêiner de servlets embutível."
   },
   {
-    "id": "encore-frameworks-d",
-    "nome": "Encore",
-    "categorias": [
-      "Frameworks de backend"
-    ],
-    "empresa": "Encore",
-    "url": "https://encore.dev/",
-    "plataformas": [
-      "linux",
-      "macos",
-      "windows",
-      "cli"
-    ],
-    "linguagens": [
-      "go",
-      "typescript"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "geral"
-    ],
-    "nota": "Framework de backend com infraestrutura declarada no código e observabilidade embutida."
-  },
-  {
     "id": "jooq",
     "nome": "jOOQ",
     "categorias": [
@@ -3477,33 +3448,6 @@
       "devops-infra"
     ],
     "nota": "Pipelines de CI/CD nativos de Kubernetes."
-  },
-  {
-    "id": "drone-ci-cd-e-depl",
-    "nome": "Drone",
-    "categorias": [
-      "CI-CD e deploy"
-    ],
-    "empresa": "Harness",
-    "url": "https://www.drone.io/",
-    "plataformas": [
-      "linux",
-      "cli",
-      "self-hosted"
-    ],
-    "linguagens": [
-      "agnostica"
-    ],
-    "porte": [
-      "pessoa-fisica",
-      "pequena",
-      "media",
-      "grande"
-    ],
-    "segmentos": [
-      "devops-infra"
-    ],
-    "nota": "CI baseado em contêineres."
   },
   {
     "id": "kamal",

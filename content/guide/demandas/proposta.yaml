@@ -337,7 +337,7 @@ decisoes:
         exemplo: "Pediu: o gerente de TI. Decide: a diretora de operações. Paga: o financeiro, que compara com o preço por paciente atendido."
         status: rascunho
       - id: prp_ent_t1_st3
-        sem_ferramenta: true
+        categorias_ferramenta: [cf_relacionamento_com_cliente]
         rotulo: "Registrar o contexto: porte, ponto de partida, jurisdição, estrutura do time e relação com o cliente"
         papel: pm
         apoio: [tech_lead]
@@ -1007,7 +1007,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_prp_ent_e1
-    resumo: "Retorno «aderente»: briefing e análise de aderência prontos para delimitar o escopo."
+    resumo: "Retorno «Pedido aderente»: briefing e análise de aderência prontos para delimitar o escopo."
     status: rascunho
     publico: false
   - id: pb_prp_ent_e2
@@ -1066,7 +1066,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_prp_esc_e1
-    resumo: "Retorno «estimado»: escopo, estimativa com faixa, riscos e premissas prontos para precificar."
+    resumo: "Retorno «Escopo estimado»: escopo, estimativa com faixa, riscos e premissas prontos para precificar."
     status: rascunho
     publico: false
   - id: pb_prp_esc_e2
@@ -1113,7 +1113,7 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_prp_pre_e1
-    resumo: "Retorno «precificada»: proposta comercial e modelo de preço prontos para levar ao cliente."
+    resumo: "Retorno «Proposta precificada»: proposta comercial e modelo de preço prontos para levar ao cliente."
     status: rascunho
     publico: false
   - id: pb_prp_pre_e2
@@ -1158,15 +1158,15 @@ playbooks:
     status: rascunho
     publico: false
   - id: pb_prp_aco_e1
-    resumo: "Retorno «aceita»: acordo fechado e registrado."
+    resumo: "Retorno «Proposta aceita»: acordo fechado e registrado."
     status: rascunho
     publico: false
   - id: pb_prp_aco_e2
-    resumo: "Retorno «recusada»: a proposta guarda o motivo da recusa."
+    resumo: "Retorno «Proposta recusada»: a proposta guarda o motivo da recusa."
     status: rascunho
     publico: false
   - id: pb_prp_aco_e3
-    resumo: "Retorno «adiada»: a proposta guarda a data de retomada."
+    resumo: "Retorno «Proposta adiada»: a proposta guarda a data de retomada."
     status: rascunho
     publico: false
 
