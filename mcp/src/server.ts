@@ -3,14 +3,19 @@
 import { readFileSync } from 'node:fs';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { Cache } from './cache.js';
+import { Content } from './content.js';
+import { SOURCE, type Source } from './network.js';
 import type { Options } from './options.js';
+import { registerSync } from './tools/sync.js';
 
 export const VERSION = (JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }).version;
 
-export function createServer(cache: Cache, options: Options): McpServer {
+/** `source` is the GitHub of the kit; tests pass a local fixture. */
+export function createServer(cache: Cache, options: Options, source: Source = SOURCE): McpServer {
   const server = new McpServer({ name: 'sek-mcp', version: VERSION });
-  // Tools come in the next tasks of the spec (sync, search, read_note, read_flow, get_relations, suggest).
-  void cache;
+  const content = new Content(cache, source);
+  registerSync(server, content);
+  // Next tasks of the spec: search, read_note, read_flow, get_relations, suggest.
   void options;
   return server;
 }
