@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { buildLocales, ctxFor, redirecionamentos, siteIndex } from '../../common/kit';
 import { areaDeRota, rotasDeRedirecionamento, siteRoutes } from '../../common/render/routes';
 import { renderEntity } from '../../notas';
+import { contextoDoCatalogo } from '../../catalog';
 import { renderLayer, renderLicenses, renderSection } from '../../common/render/layers';
 import { renderJourneys, renderTrilha } from '../../journeys';
 import { renderArea, renderFluxos } from '../../common/render/areas';
@@ -86,8 +87,23 @@ switch (route.kind) {
     tipo = 'area';
     break;
 }
+const atalho =
+  route.kind === 'entity'
+    ? contextoDoCatalogo(ctx, { page: ctx.index.byId.get(route.id) })
+    : route.kind === 'section' || route.kind === 'layer'
+      ? contextoDoCatalogo(ctx, {
+          camada: route.layer,
+          tipos:
+            route.kind === 'section'
+              ? ctx.index
+                  .ofLayer(route.layer)
+                  .filter((p) => p.route.startsWith(`${route.dir}/`))
+                  .map((p) => p.tipo)
+              : [],
+        })
+      : undefined;
 ---
-<Base locale={locale} title={title} slug={route.slug} base={ctx.base} description={description} layer={layer} tipo={tipo} fallback={fallback} hasDiagram={diagrams > 0} hasFlow={flow} area={area} nota={route.kind === 'entity' && tipo !== 'demanda'}>
+<Base atalho={atalho} locale={locale} title={title} slug={route.slug} base={ctx.base} description={description} layer={layer} tipo={tipo} fallback={fallback} hasDiagram={diagrams > 0} hasFlow={flow} area={area} nota={route.kind === 'entity' && tipo !== 'demanda'}>
   <article>
     <Fragment set:html={html} />
   </article>
