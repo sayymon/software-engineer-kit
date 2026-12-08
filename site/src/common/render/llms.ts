@@ -15,7 +15,7 @@ export type LlmsEntrada = {
   repo: string;
   /** Demand pages in the guide order (the flow selector order). */
   demandas: Page[];
-  /** True once the MCP package exists in the repository; the install line only appears then. */
+  /** True once the MCP package is published (exists and is not private); the install line only appears then. */
   mcp: boolean;
 };
 

@@ -138,6 +138,9 @@ O smoke confere o arquivo e os links internos.
 
 - **Pasta:** `mcp/` neste repositório, com `package.json` próprio, `name: sek-mcp`, `bin` e SPDX MIT. O nome `sek-mcp` (Software Engineer Kit), escolhido pelo dono, estava livre no npm em 2026-12-08.
 - **Dependências:** só `@modelcontextprotocol/sdk` (1.32.2, MIT, versão exata) e `zod`. Gzip, `fetch` e `crypto` vêm do Node 22.
+- **Workspace:** o `mcp/` é um workspace do npm da raiz, com um lock só. O `npm ci`, o `npm audit` e o dependency-review da CI passam a cobrir o pacote sem passo novo.
+  - O SDK traz 86 pacotes, entre eles Express e Hono, usados no transporte HTTP que o servidor não usa (medido em 2026-12-08).
+  - O pacote fica `private` até a tarefa 11, e o `llms.txt` só mostra a instalação quando ele deixar de ser.
 - **Estado local:** fica no cache, no `state.json`, com a versão atual, a data do último `sync` e o contador do convite. Nenhum dado pessoal vai para ele.
 - **Cache:**
   - Fica em `$XDG_CACHE_HOME` ou `~/.cache` no Linux e no macOS, e em `%LOCALAPPDATA%` no Windows.
