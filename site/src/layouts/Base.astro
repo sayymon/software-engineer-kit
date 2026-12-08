@@ -17,6 +17,8 @@ import CatalogIsland from '../catalog/components/CatalogIsland.astro';
 import JourneysIsland from '../journeys/components/JourneysIsland.astro';
 import SomAmbiente from '../common/components/SomAmbiente.astro';
 import Preferencias from '../common/components/Preferencias.astro';
+import AtalhoDoCatalogo from '../catalog/components/AtalhoDoCatalogo.astro';
+import type { Atalho } from '../catalog';
 import { makeT } from '../common/i18n';
 interface Props {
   locale: 'pt-BR' | 'en';
@@ -24,6 +26,8 @@ interface Props {
   slug: string;
   base: string;
   description?: string;
+  /** Shortcut to the Catalogo; absent on pages without Catalogo context. */
+  atalho?: Atalho;
   layer?: string;
   tipo?: string;
   fallback?: boolean;
@@ -42,6 +46,7 @@ const {
   slug,
   base,
   description = '',
+  atalho,
   layer = 'site',
   tipo = 'page',
   fallback = false,
@@ -127,5 +132,6 @@ const palco = nota
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
     {!immersive && <Preferencias locale={locale} auto={home} />}
     <SomAmbiente locale={locale} />
+    {atalho && <AtalhoDoCatalogo locale={locale} base={base} atalho={atalho} />}
   </body>
 </html>
