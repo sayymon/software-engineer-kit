@@ -105,6 +105,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 - **Evidência:** `npm run deps` termina com "no dependency violations found (460 modules, 1656 dependencies cruised)", mas avisa `missing-tsc-transpiler`: o dependency-cruiser 18.8.0 aceita TypeScript `>=2.0.0 <7.0.0 || >=7.1.0 <8.0.0`, e o projeto usa 7.0.2 (desde o PR #6). Com isso, a ferramenta pode deixar de ver fontes e imports TypeScript, o que enfraquece as regras de fronteira (ADR 0008). O `deps` não roda na CI, por isso o aviso passou. Em 2026-12-07, o 7.1 está em release candidate (`7.1.1-rc`).
 - **Proposta:** subir o TypeScript para 7.1 quando sair a versão estável, conferir que o aviso some e que as violações continuam zeradas, e então pôr `npm run deps` no job `build-test`.
 
+### DT-29 · Conteúdo do painel do fluxo sem `lang` nas páginas en
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-08, spec `correcoes-da-avaliacao` (D15)
+- **Evidência:** em `/en/flows/*`, as abas das raias, o diagrama, o resumo das raias e o título do painel do nó levam `lang="pt-BR"`. O corpo do painel (subtarefas, perguntas, técnicas, artefatos) mistura rótulos da interface em inglês com textos do guia em português, sem marcação. `npm run relatorio:i18n` conta 7.315 textos do guia sem tradução.
+- **Proposta:** marcar com `lang="pt-BR"` cada texto que vem da API do guia nos módulos `site/src/flows/client/modal-*.ts`, ou traduzir o guia com um overlay `en`.
+
 ## Pagas
 
 ### DT-01 · CI roda só as áreas afetadas pelo PR
