@@ -131,19 +131,7 @@ tags:
 ---
 # Array
 <!-- fundamento:gen -->
-## Resumo
-`= this.descricao`
 
-Família: `= this.familia`
-
-Exemplo: `= this.exemplo`
-## Operações e complexidade
-
-Memória: `= this.memoria`
-## Implementação e testes
-- **Linguagem de referência:** `= this.implementacao.linguagemReferencia`
-- **Versão:** `= this.implementacao.versao`
-- **Biblioteca padrão:** `= this.implementacao.bibliotecaPadrao`
 ## Pseudocódigo das operações-chave
 ```text
 função obter(a, i):

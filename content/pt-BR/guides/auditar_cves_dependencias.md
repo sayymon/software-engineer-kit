@@ -270,13 +270,7 @@ tags:
 - seguranca
 ---
 # Como auditar CVEs das dependências
-## Objetivo
-`= this.objetivo`
 
-Resumo: `= this.descricao`
-
-Exemplo: `= this.exemplo`
-## Diagrama de decisão
 ## Casos de estudo
 Exemplos históricos, não um boletim. Fontes vivas: [NVD](https://nvd.nist.gov) e [OSV](https://osv.dev). Versões conferidas em 2026-11-30.
 

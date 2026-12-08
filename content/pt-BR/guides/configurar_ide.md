@@ -599,18 +599,7 @@ tags:
   - guia-pratico
 ---
 # Como configurar a IDE
-## Objetivo
-`= this.objetivo`
 
-Resumo: `= this.descricao`
-
-Exemplo: `= this.exemplo`
-
-Grupo: `= this.grupo`
-## Diagrama de decisão
-## Casos de uso e variações
-
-Variações: `= this.variacoes`
 ## Como fazer hoje: setup, atalhos e comandos
 Verificado em 2026-11-28 nas páginas oficiais listadas nas fontes. Formato: macOS / Windows e Linux. Conecte só os servidores MCP necessários, mantenha credenciais em variáveis de ambiente ou em um gerenciador de segredos e valide o setup com uma mudança pequena revisada por uma pessoa. Como configurar o agente de terminal está em [[configurar_code_agents|Como configurar code agents]].
 

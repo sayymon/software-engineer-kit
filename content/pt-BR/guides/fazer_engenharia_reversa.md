@@ -276,16 +276,7 @@ tags:
   - guia-pratico
 ---
 # Como fazer engenharia reversa
-## Objetivo
-`= this.objetivo`
 
-Resumo: `= this.descricao`
-
-Exemplo: `= this.exemplo`
-## Diagrama de decisão
-## Casos de uso e variações
-
-Variações: `= this.variacoes`
 ## Fundamentos
 [[engenharia_reversa|Engenharia reversa]], [[analise_estatica|análise estática]], [[analise_dinamica|análise dinâmica]], [[descompilacao|descompilação]], [[reconstrucao_clean_room|clean room]] e [[ofuscacao_e_desofuscacao|ofuscação]].
 ## Relacionamentos

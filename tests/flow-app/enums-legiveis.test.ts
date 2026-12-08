@@ -29,3 +29,13 @@ describe('rótulos dos enums (D23)', () => {
     }
   });
 });
+
+// correcoes-da-avaliacao D02: the familia of a pattern and of a data structure shows its label, never the raw value.
+import { EstruturaDeDados, Padrao } from '@lib/catalog/schema/fundamentals';
+
+describe('rótulos de família (D02)', () => {
+  it('every familia value of a pattern and of a data structure has a label in pt-BR and en', () => {
+    const valores = [...Padrao.shape.familia.options, ...EstruturaDeDados.shape.familia.options];
+    expect(valores.filter((v) => !tem('familia', v))).toEqual([]);
+  });
+});
