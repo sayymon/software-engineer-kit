@@ -4299,9 +4299,16 @@
   {
    "code": "REF_QUEBRADA",
    "item_id": "bug_ent_t6_st2",
-   "message": "'bug_ent_t6_st2' referencia id inexistente 'suporte' (esperado em papeis)",
+   "message": "'bug_ent_t6_st2' referencia id inexistente 'dev' (esperado em papeis)",
    "nivel": "erro",
    "path": "decisoes[281].subtarefas[1].papel"
+  },
+  {
+   "code": "REF_QUEBRADA",
+   "item_id": "bug_ent_t6_st3",
+   "message": "'bug_ent_t6_st3' referencia id inexistente 'suporte' (esperado em papeis)",
+   "nivel": "erro",
+   "path": "decisoes[281].subtarefas[2].papel"
   },
   {
    "code": "REF_QUEBRADA",

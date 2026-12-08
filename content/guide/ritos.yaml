@@ -223,7 +223,7 @@ ritos:
     objetivo: "Planejar o incremento de programa com todos os times juntos: objetivos de cada time, dependências e riscos, com o compromisso das áreas de negócio."
     cadencia: "No início de cada PI"
     duracao: "2 dias"
-    acontece_em: [feat_orq_c6, com_set_t3]
+    acontece_em: [prg_pla_t1, prg_pla_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     apoio: [pm, tech_lead]
@@ -346,7 +346,7 @@ ritos:
     objetivo: "Avaliar o PI com dados (valor entregue e métricas de fluxo) e resolver os maiores problemas do programa num workshop de solução de problemas."
     cadencia: "No fim de cada PI"
     duracao: "Meio dia"
-    acontece_em: [com_mon_g2, bug_pre_t1]
+    acontece_em: [prg_aco_t2]
     quando: {todos: [{var: atua_em_programa, igual: sim}]}
     papel: rte
     aprova: gerente_de_engenharia
