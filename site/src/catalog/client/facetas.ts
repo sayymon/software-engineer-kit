@@ -42,8 +42,10 @@ export function criarFacetas(base: BaseDaIlha, inicial: EstadoDoCatalogo, acoes:
   botao.type = 'button';
   botao.dataset.catalogFilterToggle = '';
   botao.setAttribute('aria-expanded', 'false');
+  botao.setAttribute('aria-controls', 'catalog-filter-menu');
   const menu = el(doc, 'aside', 'catalog-filter-menu');
   menu.dataset.catalogFilterMenu = '';
+  menu.id = 'catalog-filter-menu';
   menu.setAttribute('aria-label', t('catalog.filters.choose'));
   menu.hidden = true;
   const buscaCampo = doc.createElement('input');
