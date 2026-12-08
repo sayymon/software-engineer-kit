@@ -16,7 +16,8 @@ const t = ctx.t;
     <h1>{t('search.title')}</h1>
     <p class="lede">{t('search.lede')}</p>
     <form class="search-controls" role="search" id="search-form" data-base={ctx.base} data-locale={locale}
-      data-msg-loading={t('search.loading')} data-msg-none={t('search.none')} data-msg-error={t('search.error')} data-msg-count={t('search.count')}>
+      data-msg-loading={t('search.loading')} data-msg-none={t('search.none')} data-msg-error={t('search.error')} data-msg-count={t('search.count')}
+      data-msg-prefix={t('search.prefixOnly')}>
       <label for="search-q" class="sr-only">{t('search.label')}</label>
       <input id="search-q" type="search" name="q" placeholder={t('search.placeholder')} autocomplete="off" />
       <label for="search-layer">{t('search.filterLayer')}</label>

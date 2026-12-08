@@ -582,6 +582,7 @@
   "search.loading": "Searching...",
   "search.none": "No results.",
   "search.noscript": "Search needs JavaScript.",
+  "search.prefixOnly": "No page has the whole word \"{q}\". {n} results with words that start with it.",
   "search.placeholder": "Search...",
   "search.title": "Search",
   "section.ai.benchmarks": "Benchmarks",

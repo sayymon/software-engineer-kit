@@ -119,7 +119,7 @@ export function renderSection(ctx: Ctx, layer: SiteLayer, dir: string): Html {
 
 /** Local filter of a listing (spec palco-nas-paginas, Requirement 1.4): hidden until the script in Base.astro runs. */
 export function buscaDaLista(ctx: Ctx): Html {
-  return html`<search class="lista-busca" data-lista-busca hidden><input type="search" aria-label="${ctx.t('lista.busca')}" placeholder="${ctx.t(
+  return html`<search class="lista-busca" data-lista-busca hidden data-pagefind-ignore><input type="search" aria-label="${ctx.t('lista.busca')}" placeholder="${ctx.t(
     'lista.busca',
   )}"><p class="muted" data-lista-vazia hidden>${ctx.t('lista.vazia')}</p></search>`;
 }

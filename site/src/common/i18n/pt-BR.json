@@ -582,6 +582,7 @@
   "search.loading": "Buscando...",
   "search.none": "Nenhum resultado.",
   "search.noscript": "A busca precisa de JavaScript.",
+  "search.prefixOnly": "Nenhuma página tem a palavra \"{q}\" inteira. {n} resultados com palavras que começam com ela.",
   "search.placeholder": "Buscar...",
   "search.title": "Busca",
   "section.ai.benchmarks": "Benchmarks",

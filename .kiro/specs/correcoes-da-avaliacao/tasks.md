@@ -3,10 +3,10 @@
 ## Tasks
 
 - [x] 1. Revisar `defeitos.md` com o dono: severidade, D18, D21 e D28 (parciais) mantidos ou fechados, e a ordem dos lotes. _Requirement 1_: reconferido e decidido em 2026-12-07 (seção "Reconferência" do `defeitos.md`). Ordem: 3 (fluxos), 2 (interface comum), 5 (busca), 7 (conteúdo), 8 (com o lote 0 da `sessao-editorial` feito aqui), 6 (i18n) e 4 (catálogo, que espera os preços). Os parciais D18, D21 e D28 seguem abertos; D11 fechado; D27 reduzido à repetição entre faixas de preço.
-- [ ] 2. Lote interface comum (área `common`, mais `experience` para a Home).
-  - [ ] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_
+- [x] 2. Lote interface comum (área `common`, mais `experience` para a Home).
+  - [x] 2.1 Testes vermelhos de D06, D07, D17, D18 e D21 em `areas-menu.spec.ts`, `telas-largas.spec.ts`, `home.spec.ts` e `catalogo-area.spec.ts`. _Requirements 1, 2_: D06 em `preferencias.spec.ts`, D07 em `areas-menu.spec.ts`, D17 e D21 em `catalogo-area.spec.ts`, D18 em `home.spec.ts` (390 px), todos vermelhos antes da correção.
   - [x] 2.2 Menu com movimento que para ou com botão de pausa; item atual visível. _Requirement 2_ Movimento feito em 2026-12-07: "Modo acessibilidade" nas preferências (`data-movimento="reduzido"` no `<html>`, também ligado por `prefers-reduced-motion`), testado em `preferencias.spec.ts`. Item atual visível, marcado e parado (D07), decidido pelo dono e feito em #195, testado em `areas-menu.spec.ts`.
-  - [ ] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_
+  - [x] 2.3 Espaço reservado para "Som" e "Filtros"; termos da Home abaixo do seletor de idioma; `aria-controls` no Filtros. _Requirement 2_: feito em 2026-12-08. D17 e D21 em #200: Categorias, Som e Filtros numa faixa opaca no rodapé do Catálogo, com a altura reservada no fim da página, e `aria-controls` no Filtros. D18 em #201: faixas de termos da Home empacotadas em linhas (um termo só entra onde cabe), abaixo da base do seletor de idioma.
 - [x] 3. Lote fluxos (área `flows`).
   - [x] 3.1 Testes vermelhos de D03, D04, D08, D22 e D23. _Requirements 1, 3_
   - [x] 3.2 Rótulos legíveis nas arestas e nos nós dos diagramas de fluxo e de guia, com `data-id` preservado. _Requirement 3_: `comRotulosLegiveis` em `lib/flows/graph/rotulos.ts`, aplicada na ilha, na API e nos guias (`visoesDoGuia(fm, false, true)`); o grafo publicado mantém os ids e a paridade com o gerador antigo. Medido em 2026-12-07: 0 ids nas arestas de feature, bug, incidente e programa (eram 52 no feature).
@@ -18,10 +18,10 @@
   - [ ] 4.2 Um total no Catálogo e uma taxonomia entre barra lateral e faceta. _Requirement 4_
   - [ ] 4.3 Pertença à categoria só pelo campo `categorias`; linguagens fora da lista de ferramentas. _Requirement 4_
   - [ ] 4.4 Títulos das listas e termo de preço zero, depois da regra de `precos-revisao-dos-mecanismos`. _Requirement 4_
-- [ ] 5. Lote busca (área `common`).
-  - [ ] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_
-  - [ ] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_
-  - [ ] 5.3 Página de busca com o cabeçalho e o tema do kit. _Requirement 5_
+- [x] 5. Lote busca (área `common`).
+  - [x] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_: feito em 2026-12-08 (#204 e o PR de D12 e D13).
+  - [x] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_: classificação por palavras no lugar do limiar (decisão no `design.md`), título igual à consulta primeiro (#204 e PR de D12). Ficha de campos, caminho, etiquetas e filtro das listagens com `data-pagefind-ignore`; apelido que só repete o título sai da nota.
+  - [x] 5.3 Página de busca com o cabeçalho e o tema do kit. _Requirement 5_: a busca usa o palco de listagem e os campos do kit.
 - [ ] 6. Lote i18n (áreas `common` e `conteudo`).
   - [ ] 6.1 `tests/browser/idioma.spec.ts` registrado em `tests/areas.ts`, com os casos de D14 a D16. _Requirements 1, 6_
   - [ ] 6.2 `lang="pt-BR"` no conteúdo em fallback e nos rótulos sem overlay; relatório de rótulos sem tradução. _Requirement 6_

@@ -103,7 +103,8 @@ export function label(ctx: Ctx, key: string): string {
 export function dl(rows: Array<[string, Html]>): Html {
   const shown = rows.filter(([, v]) => !vazio(v));
   if (shown.length === 0) return html``;
-  return html`<dl class="facts">${shown.map(([k, v]) => html`<dt>${k}</dt><dd>${v}</dd>`)}</dl>`;
+  // D12: the field sheet stays out of the search excerpt (labels and values glued together, raw enum values).
+  return html`<dl class="facts" data-pagefind-ignore>${shown.map(([k, v]) => html`<dt>${k}</dt><dd>${v}</dd>`)}</dl>`;
 }
 
 export function section(title: string, inner: Html, cls = ''): Html {

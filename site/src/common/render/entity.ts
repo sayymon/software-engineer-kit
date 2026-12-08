@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Entity pages: the note skeleton (header, body, anchored items, inbound links, side index) and the middle of the note
 // chosen by tipo. Each context registers a strategy per tipo it owns; site/src/notas.ts joins them (ADR 0008, task 4.5).
+import { normalizarTexto } from '@lib/common/texto';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Page } from '@lib/kit';
 import { type Html, html, juntar, raw } from './html';
@@ -128,13 +129,21 @@ export const EXTRA_FIELD_KEYS = [
 function head(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const tags = Array.isArray(d.tags) ? (d.tags as string[]) : [];
-  const aliases = Array.isArray(d.aliases) ? (d.aliases as string[]) : [];
+  // D12: an alias that only repeats the title (the slug or the name without accents) adds nothing to the reader or the excerpt.
+  const doTitulo = new Set(normalizarTexto(page.nome).split(/[^\p{L}\p{N}]+/u));
+  const aliases = (Array.isArray(d.aliases) ? (d.aliases as string[]) : []).filter(
+    (a) =>
+      !normalizarTexto(a)
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter(Boolean)
+        .every((w) => doTitulo.has(w)),
+  );
   /** Hubs have no layer page of their own: link to the layer they map. */
   const parent = page.layer === 'hubs' ? String(d.camada ?? 'tools') : page.layer;
-  return html`<header class="entity-head"><p class="eyebrow"><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${ctx.t(`tipo.${page.tipo}`)}</p><h1>${page.nome}</h1>${
+  return html`<header class="entity-head"><p class="eyebrow" data-pagefind-ignore><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${ctx.t(`tipo.${page.tipo}`)}</p><h1>${page.nome}</h1>${
     d.descricao ? html`<p class="lede">${inline(ctx, String(d.descricao))}</p>` : null
   }${aliases.length > 0 && html`<p class="muted">${ctx.t('aliases')}: ${aliases.join(', ')}</p>`}${
-    tags.length > 0 && html`<ul class="chips">${tags.map((tag) => html`<li>${tag}</li>`)}</ul>`
+    tags.length > 0 && html`<ul class="chips" data-pagefind-ignore>${tags.map((tag) => html`<li>${tag}</li>`)}</ul>`
   }</header>`;
 }
 

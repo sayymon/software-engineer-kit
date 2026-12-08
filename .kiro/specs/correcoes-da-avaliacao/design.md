@@ -45,7 +45,7 @@ Cada lote é um PR, roda uma área de teste e segue a ordem: teste de regressão
 ## Lote busca
 
 - Código em `site/src/common/scripts/search.ts` e `site/src/pages/[locale]/search.astro`, sobre o índice do Pagefind.
-- **D09, D10**: descartar resultados abaixo de um limiar de score e ordenar com bônus para o termo inteiro. Limiar medido com uma lista de 20 consultas (10 com resposta esperada, 10 sem), guardada no teste.
+- **D09, D10**: descartar resultados abaixo de um limiar de score e ordenar com bônus para o termo inteiro. Limiar medido com uma lista de 20 consultas (10 com resposta esperada, 10 sem), guardada no teste. Medido em 2026-12-08: o score do Pagefind não separa os casos. Quando um termo não casa nada, o Pagefind encurta o termo até casar algo (`xyzzyqwe` casou "x", score 32), acima de um casamento por prefixo ("Raciocínio" para `RACI`, score 25). Decisão: classificar pelas palavras da página (`site/src/common/scripts/relevancia.ts`): todo termo como palavra inteira primeiro; todo termo só como início de palavra depois, com aviso quando não há palavra inteira; o resto sai. As 20 consultas ficam em `tests/browser/busca.spec.ts`.
 - **D11**: `data-pagefind-ignore` no cabeçalho, no menu e no rodapé, para que as páginas de área não casem pelo próprio menu.
 - **D12**: o trecho vem de `data-pagefind-body`, que hoje inclui a ficha de campos. Proposta: marcar a ficha com `data-pagefind-ignore` ou dar a ela `data-pagefind-meta`, deixando o corpo como fonte do trecho.
 - **D13**: `search.astro` usa a variante sem palco do `Header.astro`. Proposta: passar a variante palco e os estilos de formulário do kit.
