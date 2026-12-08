@@ -153,12 +153,17 @@ Entra no Zod do `format` 1, que ainda não foi publicado; o gerador `tools/mcp/`
   - `interview`: entrevista para um cargo e nível, nos formatos de `selecao` do cargo (técnica, comportamental STAR, system design, revisão de código, case de produto), com a competência esperada do nível.
 - **Resposta:** persona (quem é, o que cobra, o que preocupa), roteiro em etapas, regras para o modelo manter o papel e não dar a resposta pronta, e os critérios do feedback final com link para as notas.
 - **Prompts MCP:** os mesmos modos também ficam expostos como prompts do protocolo (`simulate_rite`, `simulate_conversation`, `mock_interview`), que os clientes mostram como comandos.
-- **Limites:** nenhuma persona representa empresa ou pessoa real, e o processo seletivo é o do cargo de mercado do kit, não o de uma empresa.
+- **Empresa da simulação:** a entrevista e as conversas acontecem numa empresa fictícia do mesmo segmento e porte que a pessoa escolher (por exemplo, fintech de crédito de porte grande, seguradora média, varejo online startup), decisão do dono em 2026-12-08.
+  - O nome é inventado a partir do segmento e não deriva de marca real: nada de anagrama ou trocadilho de empresa existente. Uma marca reconhecível faria o modelo atribuir à empresa real um processo seletivo e uma cultura que o kit não verificou.
+  - O cenário (produto, sistemas, desafios do time) vem do segmento e do porte, e o processo seletivo é o do cargo de mercado do kit.
+  - Se a pessoa quiser se preparar para uma empresa real, ela conta o que sabe da vaga, e o modelo usa só isso, marcado como informação dela.
+- **Limites:** nenhuma persona representa pessoa real.
 
 ### Aferir proficiência (`assess`)
 
 - **`checklist`:** itens de competência pelo perfil, a partir das competências esperadas do cargo e nível e do checklist-base, cada um com a nota do kit que o ensina.
 - **`start`:** monta uma avaliação de uma ferramenta, conceito ou competência a partir da nota do kit (seções, armadilhas, relações), em três níveis (fundamental, intermediário, avançado), e devolve a primeira pergunta.
+- **Quem julga:** o modelo do cliente, comparando a resposta com o que o kit diz que se espera; o servidor só fornece o mecanismo (decisão do dono em 2026-12-08).
 - **`answer`:** recebe a avaliação que o modelo fez da resposta da pessoa (acertou, parcial ou errou), guarda e devolve a próxima pergunta, mais funda se acertou ou de revisão se errou. Cada pergunta traz o que se espera da resposta, para o modelo avaliar pelo kit e não pela própria opinião.
 - **`result`:** o nível alcançado e as lacunas, cada uma com a nota para estudar, comparado com a competência esperada do cargo e nível do perfil.
 - **Guarda:** o histórico fica em `assessments.json` no cache, só na máquina, sem telemetria. A pessoa pode apagar com `profile clear`.
@@ -288,7 +293,8 @@ Os testes provam que cada ferramenta responde certo quando é chamada. O eval me
   3. cada ferramenta com o que faz, um pedido de exemplo e o que volta;
   4. casos de uso: guiar uma demanda pelo perfil, simular um rito, preparar uma entrevista, aferir uma ferramenta, sugerir algo ao kit;
   5. vantagens e limites: local, sob demanda, sem rede depois do `sync all`, conferido por sha256, sem conta, sem modelo no servidor;
-  6. privacidade: perfil e avaliações só na máquina, sem telemetria, convite de estrela e `--no-star-hint`.
+  6. privacidade: perfil e avaliações só na máquina, sem telemetria, convite de estrela e `--no-star-hint`;
+  7. quem faz o quê, em destaque: o servidor só fornece o mecanismo e o material do kit. Quem conversa, interpreta os papéis e julga as respostas é o modelo do cliente que a pessoa já usa. O kit não recebe nem guarda nada: nenhuma resposta, perfil ou resultado sai da máquina.
 - **Fonte única:** nomes e descrições das ferramentas são lidos do pacote (`mcp/src/tools/*`), então a página acompanha o código.
 - **Quando aparece:** a mesma regra do `llms.txt` (`mcpPublicado()`). Antes da publicação, nem o selo nem a página são gerados.
 
