@@ -1,6 +1,6 @@
 # Servidor MCP do kit
 
-Estado: rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Nenhum código foi escrito.
+Estado: rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release), versão (a do pacote é a tag do kit) e idiomas (pt-BR e en); design e tarefas para revisão. Nenhum código foi escrito.
 
 ## Contexto
 
