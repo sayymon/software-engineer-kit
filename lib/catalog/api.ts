@@ -104,3 +104,8 @@ export const FacetasApiSchema = z.object({
   descartadas: z.record(z.string(), z.string()),
 });
 export type FacetasApi = z.infer<typeof FacetasApiSchema>;
+
+/** `api/categorias.json`: the categories the Catalogo filters by, for the shortcut of the other pages (spec atalhos-do-catalogo). */
+export const CategoriasApiSchema = z.object({
+  categorias: z.array(z.object({ id: z.string(), nome: z.string(), grupo: z.string() })),
+});

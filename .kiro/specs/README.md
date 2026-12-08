@@ -4,10 +4,11 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (4)
+## Ativa (5)
 
 | Spec | Detalhe |
 |---|---|
+| [atalhos-do-catalogo](atalhos-do-catalogo/) | desde 2026-12-08, aprovada pelo dono. |
 | [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
 | [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |

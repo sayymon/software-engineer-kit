@@ -39,6 +39,7 @@ SPDX-License-Identifier = "MIT"
 path = [
   "lib/**",
   "tools/**",
+  "mcp/**",
   "tests/**",
   "config/**",
   "schema/**",

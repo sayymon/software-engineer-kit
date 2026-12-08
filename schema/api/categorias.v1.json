@@ -1,0 +1,34 @@
+{
+  "title": "api/categorias.json v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "categorias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "grupo": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "nome",
+          "grupo"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "categorias"
+  ],
+  "additionalProperties": false
+}

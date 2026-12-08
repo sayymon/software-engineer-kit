@@ -6,7 +6,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { CatalogoApiSchema, FacetasApiSchema } from '@lib/catalog/api';
+import { CatalogoApiSchema, CategoriasApiSchema, FacetasApiSchema } from '@lib/catalog/api';
 import { GraphApiSchema, IndexApiSchema } from '@lib/common/api';
 import { FatosSchema } from '@lib/experience/ecosystem/fatos';
 import { PayloadSchema, ShardSchema } from '@lib/experience/ecosystem/payload';
@@ -28,6 +28,7 @@ export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'graph', versao: 1, caminho: 'graph.json', schema: GraphApiSchema },
   { nome: 'catalog', versao: 1, caminho: 'catalog.json', schema: CatalogoApiSchema },
   { nome: 'facets', versao: 1, caminho: 'facets.json', schema: FacetasApiSchema },
+  { nome: 'categorias', versao: 1, caminho: 'categorias.json', schema: CategoriasApiSchema },
   { nome: 'flow-graph', versao: 1, caminho: 'flows/*.graph.json', schema: ModeloDeGrafo },
   { nome: 'flow', versao: 1, caminho: 'flows/*.json', schema: FluxoApiSchema },
   { nome: 'ecossistema', versao: 1, caminho: 'ecossistema/index.json', schema: PayloadSchema },
