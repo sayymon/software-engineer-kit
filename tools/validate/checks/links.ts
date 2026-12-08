@@ -47,7 +47,8 @@ export const links: Check = {
       const where = relative(ctx.root, e.file);
       if (e.tipo !== 'caso-de-uso' && Array.isArray(e.data.variacoes))
         for (const v of e.data.variacoes)
-          if (typeof v === 'string' && /^[a-z0-9]+(-[a-z0-9]+)+$/.test(v) && !variacoes.has(v)) problems.push(`${where}: variation "${v}" is not defined in any use case`);
+          if (typeof v === 'string' && /^[a-z0-9]+(-[a-z0-9]+)+$/.test(v) && !variacoes.has(v))
+            problems.push(`${where}: variation "${v}" is not defined in any use case`);
       for (const link of parseWikilinks(e.body)) {
         if (!known.has(link.id)) problems.push(`${where}: body links to unknown id "${link.id}"`);
       }
