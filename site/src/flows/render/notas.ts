@@ -5,6 +5,7 @@ import { type Campos, type NotasPorTipo, notaConceitual } from '../../common/ren
 import { renderDemand } from './flow';
 import { aprendizadoDoPapel, corpoDoPapel, ferramentasDoPapel } from './papel';
 import { html } from '../../common/render/html';
+import { corpoDoTipoDeArtefato } from './tipo-de-artefato';
 
 const CAMPOS: Record<string, Campos> = {
   tecnica: { facts: [], rels: ['relacoes'] },
@@ -22,7 +23,7 @@ const CAMPOS: Record<string, Campos> = {
   variavel: { facts: ['variavel_tipo', 'exemplo', 'inicial'], rels: ['relacoes'] },
   papel: { facts: ['atuacao_de_agente', 'exemplo', 'responsabilidades'], rels: ['relacoes'] },
   rito: { facts: ['nivel', 'ordem', 'cadencia', 'duracao', 'objetivo', 'premissas', 'comportamentos_esperados', 'evitar', 'exemplo'], rels: ['relacoes'] },
-  'tipo-de-artefato': { facts: ['artefato_tipo', 'legado', 'subtipos'], rels: ['relacoes'] },
+  'tipo-de-artefato': { facts: ['artefato_tipo', 'legado'], rels: ['relacoes'] },
   'categoria-ferramenta': { facts: ['custo', 'beneficio', 'dependencia_fornecedor'], rels: ['relacoes'] },
   'fonte-guia': { facts: ['fonte_tipo', 'titulo', 'link', 'status_revisao', 'proxima_revisao'], rels: ['relacoes'] },
   'padrao-guia': { facts: [], rels: ['relacoes'] },
@@ -33,5 +34,9 @@ const CONCEITUAIS = new Set(['tecnica', 'estrategia', 'requisito']);
 export const NOTAS_FLOWS: NotasPorTipo = {
   demanda: { campos: { facts: [], rels: [] }, corpo: renderDemand, soCorpo: true },
   ...Object.fromEntries(Object.entries(CAMPOS).map(([tipo, campos]) => [tipo, CONCEITUAIS.has(tipo) ? { campos, corpo: notaConceitual } : { campos }])),
+  'tipo-de-artefato': {
+    campos: CAMPOS['tipo-de-artefato']!,
+    corpo: corpoDoTipoDeArtefato,
+  },
   papel: { campos: CAMPOS.papel!, corpo: corpoDoPapel, depoisDasSkills: (ctx, page) => html`${ferramentasDoPapel(ctx, page)}${aprendizadoDoPapel(ctx, page)}` },
 };

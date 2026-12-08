@@ -5,7 +5,8 @@ import { normalizarTexto } from '@lib/common/texto';
 import { parseWikilinks } from '@lib/common/wikilinks';
 import type { Page } from '@lib/kit';
 import { type Html, html, juntar, raw } from './html';
-import { type Ctx, anchor, cardList, cardText, dl, ext, groupBy, inline, label, linkList as listaDeLinks, section, val } from './util';
+import { LICENSES_SLUG } from './routes';
+import { type Ctx, anchor, cardList, cardText, dl, ext, groupBy, inline, label, linkList as listaDeLinks, section, sectionTitle, val } from './util';
 
 /** Inside a full note every list of links is a grid of cards. */
 export const linkList = (ctx: Ctx, values: unknown): Html => listaDeLinks(ctx, values, true);
@@ -126,6 +127,19 @@ export const EXTRA_FIELD_KEYS = [
   'resumo',
 ];
 
+/**
+ * Second step of the breadcrumb: the listing of the note's folder (every folder below a layer has one, see `siteRoutes`). A note right
+ * under its layer, and the hubs, name the tipo instead.
+ */
+function listagemDaNota(ctx: Ctx, page: Page): Html | string {
+  const partes = page.route.split('/');
+  if (partes.length <= 2 || page.layer === 'hubs') return ctx.t(`tipo.${page.tipo}`);
+  const dir = partes.slice(0, -1).join('/');
+  const chave = partes.slice(1, -1).join('.');
+  const titulo = dir === LICENSES_SLUG ? ctx.t('licenses.title') : sectionTitle(ctx, partes[0]!, chave);
+  return html`<a href="${ctx.href(dir)}">${titulo}</a>`;
+}
+
 function head(ctx: Ctx, page: Page): Html {
   const d = page.entity.data;
   const tags = Array.isArray(d.tags) ? (d.tags as string[]) : [];
@@ -140,7 +154,7 @@ function head(ctx: Ctx, page: Page): Html {
   );
   /** Hubs have no layer page of their own: link to the layer they map. */
   const parent = page.layer === 'hubs' ? String(d.camada ?? 'tools') : page.layer;
-  return html`<header class="entity-head"><p class="eyebrow" data-pagefind-ignore><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${ctx.t(`tipo.${page.tipo}`)}</p><h1>${page.nome}</h1>${
+  return html`<header class="entity-head"><p class="eyebrow" data-pagefind-ignore><a href="${ctx.href(parent)}">${ctx.t(`layer.${parent}`)}</a> / ${listagemDaNota(ctx, page)}</p><h1>${page.nome}</h1>${
     d.descricao ? html`<p class="lede">${inline(ctx, String(d.descricao))}</p>` : null
   }${aliases.length > 0 && html`<p class="muted">${ctx.t('aliases')}: ${aliases.join(', ')}</p>`}${
     tags.length > 0 && html`<ul class="chips" data-pagefind-ignore>${tags.map((tag) => html`<li>${tag}</li>`)}</ul>`

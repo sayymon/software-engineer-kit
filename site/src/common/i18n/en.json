@@ -1284,5 +1284,7 @@
   "s.inbound.nome": "Name",
   "s.inbound.descricao": "Description",
   "s.inbound.mostrando": "Showing {n} of {total}",
-  "s.inbound.vermais": "Show more"
+  "s.inbound.vermais": "Show more",
+  "artefato.semSubtipo": "No subtype",
+  "artefato.subtiposVazios": "Subtypes with no artifact yet"
 }

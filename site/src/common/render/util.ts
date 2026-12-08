@@ -170,3 +170,9 @@ export function cardList(ctx: Ctx, pages: Page[], withDescription = true): Html 
     return html`<li class="card-link">${anchor(ctx, p)}${short && html`<span class="muted">${short}</span>`}</li>`;
   })}</ul>`;
 }
+
+/** Title of the listing of a folder (`layer` plus the rest of the path). */
+export function sectionTitle(ctx: Ctx, layer: string, key: string): string {
+  const k = `section.${layer}.${key}`;
+  return ctx.t.has(k) ? ctx.t(k) : key;
+}
