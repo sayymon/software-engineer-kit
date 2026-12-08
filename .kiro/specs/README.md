@@ -4,13 +4,15 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (5)
+## Ativa (7)
 
 | Spec | Detalhe |
 |---|---|
 | [atalhos-do-catalogo](atalhos-do-catalogo/) | desde 2026-12-08, aprovada pelo dono. |
+| [autoavaliacao-com-ia-local](autoavaliacao-com-ia-local/) | ; o dono aprovou a busca semântica com Transformers.js em 2026-12-08. Detalhes do design em avaliação. |
 | [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
 | [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
+| [ia-e-carreira-por-papel](ia-e-carreira-por-papel/) | desde 2026-12-08, pedida e aprovada pelo dono. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
 | [servidor-mcp](servidor-mcp/) | desde 2026-12-08, aprovada pelo dono (pacote `sek-mcp`). Rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local baixada sob demanda, com ferramenta de sincronização, nomes em inglês, uma ferramenta para sugerir enriquecer o kit por issue ou PR e convite para dar estrela no repositório; design e tarefas para revisão. Nenhum código foi escrito. |
 

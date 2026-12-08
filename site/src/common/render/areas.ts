@@ -210,7 +210,7 @@ export function renderFluxos(ctx: Ctx): Html {
   return html`<section class="fluxos-cena" data-fluxos-cena aria-labelledby="titulo-fluxos"><div class="fluxos-texto"><p class="eyebrow">${t('areas.eyebrow')}</p><h1 id="titulo-fluxos">${t('nav.area.flows')}</h1><p class="lede">${t('areadesc.flows')} <span class="count" data-area-total="${total}">${t('count.items', { n: total })}</span></p>${listasDeChips(ctx, 'home-chips fluxos-chips')}</div><div class="flow-legenda" aria-live="polite" hidden><p class="flow-nome"></p><p class="flow-desc"></p></div></section>${renderArea(ctx, 'flows', { cabecalho: false })}`;
 }
 
-export function renderArea(ctx: Ctx, area: Area, opts: { extra?: Html; inline?: boolean; cabecalho?: boolean } = {}): Html {
+export function renderArea(ctx: Ctx, area: Area, opts: { extra?: Html; inline?: boolean; cabecalho?: boolean; grupos?: boolean } = {}): Html {
   const groups = areaGroups(ctx, area);
   const total = groups.reduce((n, g) => n + g.total, 0);
   const inline = opts.inline !== false;
@@ -240,5 +240,5 @@ export function renderArea(ctx: Ctx, area: Area, opts: { extra?: Html; inline?: 
   const cabecalho =
     opts.cabecalho !== false &&
     html`<header class="entity-head"><p class="eyebrow">${ctx.t('areas.eyebrow')}</p><h1>${ctx.t(`nav.area.${area}`)}</h1><p class="lede">${ctx.t(`areadesc.${area}`)} <span class="count" data-area-total="${total}">${ctx.t('count.items', { n: total })}</span></p></header>`;
-  return html`${cabecalho}${island}${body}${opts.extra}`;
+  return html`${cabecalho}${island}${opts.grupos === false ? null : body}${opts.extra}`;
 }

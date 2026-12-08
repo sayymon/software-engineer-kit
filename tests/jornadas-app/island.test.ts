@@ -66,8 +66,8 @@ async function buscar(raiz: HTMLElement, texto: string): Promise<void> {
   await esperar();
 }
 
-async function selecionar(raiz: HTMLElement, campo: string, valor: string): Promise<void> {
-  const s = raiz.querySelector<HTMLSelectElement>(`[data-jornadas-select="${campo}"]`)!;
+async function selecionar(_raiz: HTMLElement, campo: string, valor: string): Promise<void> {
+  const s = document.querySelector<HTMLSelectElement>(`[data-jornadas-select="${campo}"]`)!;
   s.value = valor;
   s.dispatchEvent(new Event('change'));
 }
@@ -81,11 +81,19 @@ describe('montagem', () => {
     expect(contador('competencias')).toBe('2 de 2');
     expect(contador('certificacoes')).toBe('3 de 3');
     expect(raiz.querySelector('[data-jornadas-count]')!.textContent).toBe('7 de 7');
-    expect(raiz.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.hidden).toBe(true);
+    expect(document.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.hidden).toBe(true);
     for (const s of ['jornadas', 'competencias', 'certificacoes']) expect(vazioDa(s).hidden).toBe(true);
     // The two selects offer the values the page knows (Requirement 12.5).
-    expect([...raiz.querySelectorAll('[data-jornadas-select="emissor"] option')].map((o) => o.textContent)).toEqual(['Todos os emissores', 'AWS', 'Scrum.org']);
-    expect([...raiz.querySelectorAll('[data-jornadas-select="area"] option')].map((o) => o.textContent)).toEqual(['Todas as áreas', 'Era IA', 'Fundamentos']);
+    expect([...document.querySelectorAll('[data-jornadas-select="emissor"] option')].map((o) => o.textContent)).toEqual([
+      'Todos os emissores',
+      'AWS',
+      'Scrum.org',
+    ]);
+    expect([...document.querySelectorAll('[data-jornadas-select="area"] option')].map((o) => o.textContent)).toEqual([
+      'Todas as áreas',
+      'Era IA',
+      'Fundamentos',
+    ]);
   });
 
   it('o hash da URL reproduz o resultado: abre já filtrado e canônico', async () => {
@@ -102,6 +110,7 @@ describe('montagem', () => {
     controlador?.destruir();
     expect(raiz.hidden).toBe(true);
     expect(raiz.children).toHaveLength(0);
+    expect(document.querySelector('.atalho')).toBeNull();
     expect(visiveis()).toHaveLength(7);
     expect(contador('jornadas')).toBe('2 itens');
     expect(contador('certificacoes')).toBe('3 itens');
@@ -169,12 +178,12 @@ describe('Filtros (Requirement 12.5, 12.6)', () => {
     const raiz = await montarIlha();
     await selecionar(raiz, 'emissor', 'AWS');
     await buscar(raiz, 'cloud');
-    raiz.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.click();
+    document.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.click();
     expect(window.location.hash).toBe('');
     expect(visiveis()).toHaveLength(7);
     expect(raiz.querySelector<HTMLInputElement>('[data-jornadas-search]')!.value).toBe('');
     expect(raiz.querySelector('[data-jornadas-count]')!.textContent).toBe('7 de 7');
-    expect(raiz.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.hidden).toBe(true);
+    expect(document.querySelector<HTMLButtonElement>('[data-jornadas-clear]')!.hidden).toBe(true);
   });
 });
 
@@ -187,7 +196,7 @@ describe('histórico', () => {
     await esperar(50);
     expect(window.location.hash).toBe('');
     expect(visiveis()).toHaveLength(7);
-    expect(raiz.querySelector<HTMLSelectElement>('[data-jornadas-select="emissor"]')!.value).toBe('');
+    expect(document.querySelector<HTMLSelectElement>('[data-jornadas-select="emissor"]')!.value).toBe('');
     expect(raiz.querySelector('[data-jornadas-count]')!.textContent).toBe('7 de 7');
   });
 

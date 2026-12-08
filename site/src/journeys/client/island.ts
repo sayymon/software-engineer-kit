@@ -8,6 +8,8 @@
 // (Back undoes it), the fragment is canonicalized on mount and `popstate` re-renders, so copying the URL
 // reproduces the same result.
 import { normalizarTexto } from '@lib/common/texto';
+import { lerSelecao } from '@lib/common/papel';
+import { lerPapel } from '../../common/scripts/preferencias';
 import { el } from './dom';
 import { atualizarEstado, escreverEstado, lerDaUrl, type EstadoDasJornadas, type ModeloDoEstado } from './state';
 
@@ -69,6 +71,8 @@ export interface ItemDaPagina {
   q: string;
   emissor?: string;
   area?: string;
+  /** Roles of the item (jornada, certificação, cargo); `undefined` for groups the role does not filter. */
+  papeis?: string[];
 }
 
 export interface ControladorDasJornadas {
@@ -87,6 +91,7 @@ function lerPagina(doc: Document, raiz: HTMLElement): { itens: ItemDaPagina[]; e
     q: normalizarTexto(elemento.dataset.q ?? ''),
     emissor: elemento.dataset.emissor,
     area: elemento.dataset.area,
+    papeis: elemento.dataset.papeis === undefined ? undefined : elemento.dataset.papeis.split(' ').filter(Boolean),
   }));
   const emissores = [...new Set(itens.filter((i) => i.emissor).map((i) => i.emissor!))].sort((a, b) => a.localeCompare(b));
   const areas = [...new Set(itens.filter((i) => i.area).map((i) => i.area!))].sort((a, b) => a.localeCompare(b));
@@ -103,7 +108,23 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
     const tr = tradutor((config.locale ?? doc.documentElement.lang) || 'pt-BR', config.textos);
     const pagina = lerPagina(doc, raiz);
     if (pagina.total === 0) return;
-    const modelo: ModeloDoEstado = { emissores: pagina.emissores, areas: pagina.areas };
+    let papeis: Array<{ id: string; nome: string }> = [];
+    try {
+      papeis = JSON.parse(raiz.dataset.papeisOpcoes ?? '[]') as typeof papeis;
+    } catch {
+      // Without the list there is no role selector.
+    }
+    const modelo: ModeloDoEstado = { emissores: pagina.emissores, areas: pagina.areas, papeis: papeis.map((p) => p.id), grupos: [] };
+    // The groups of the page are the categories of the left panel.
+    const gruposDaPagina = [...(raiz.parentElement ?? doc).querySelectorAll<HTMLElement>('[data-jornadas-secao]')].map((s) => ({
+      id: s.dataset.jornadasSecao!,
+      nome: s.querySelector('h2')?.firstChild?.textContent?.trim() ?? s.dataset.jornadasSecao!,
+      total: s.querySelectorAll('[data-jornadas-item]').length,
+    }));
+    modelo.grupos = gruposDaPagina.map((g) => g.id);
+    // The first role of the stored preference applies when the address says nothing.
+    const preferido = lerSelecao(lerPapel(win)).find((p) => modelo.papeis!.includes(p));
+    const papelDe = (estado: EstadoDasJornadas): string | undefined => (estado.papel === 'todos' ? undefined : (estado.papel ?? preferido));
     const M = pagina.total;
 
     // Fragmento_de_Estado: canonicalize what the URL opened with (unknown values fall out, the form normalizes).
@@ -143,6 +164,18 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
     const emissorEl = selecao('emissor', tr('jornadas.emissor.label'), tr('jornadas.emissor.todos'), pagina.emissores, inicial.emissor);
     const areaEl = selecao('area', tr('jornadas.area.label'), tr('jornadas.area.todas'), pagina.areas, inicial.area);
 
+    const papelEl = selecao('papel', tr('jornadas.papel.label'), tr('jornadas.papel.todos'), [], undefined);
+    for (const p of papeis) {
+      const o = doc.createElement('option');
+      o.value = p.id;
+      o.textContent = p.nome;
+      papelEl.append(o);
+    }
+    papelEl.value = papelDe(inicial) ?? '';
+    papelEl.hidden = papeis.length === 0;
+    /** The order the server rendered, to give it back when the role is cleared. */
+    const ordem = pagina.itens.map((i) => ({ item: i, pai: i.elemento.parentElement! }));
+
     const limpar = el(doc, 'button', undefined, tr('jornadas.clear'));
     limpar.type = 'button';
     limpar.dataset.jornadasClear = '';
@@ -153,8 +186,61 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
 
     const controles = el(doc, 'div', 'jornadas-controls');
     controles.dataset.jornadasControls = '';
-    controles.append(buscaEl, emissorEl, areaEl, limpar, contagem);
+    controles.append(buscaEl, contagem);
+
+    // Same pattern of the Catalogo: "Categorias" floating on the left and "Filtros" on the right.
+    const atalho = el(doc, 'div', 'atalho atalho--jornadas');
+    const paineis: HTMLElement[] = [];
+    const botoes: HTMLButtonElement[] = [];
+    const abrir = (qual?: string): void => {
+      for (const p of paineis) p.hidden = p.dataset.painel !== qual;
+      for (const b of botoes) b.setAttribute('aria-expanded', String(b.dataset.botao === qual));
+    };
+    const flutuante = (id: string, nome: string): HTMLElement => {
+      const botao = el(doc, 'button', `atalho__botao atalho__botao--${id}`, nome);
+      botao.type = 'button';
+      botao.dataset.botao = id;
+      botao.setAttribute('aria-expanded', 'false');
+      const painel = el(doc, 'aside', `atalho__painel atalho__painel--${id}`);
+      painel.dataset.painel = id;
+      painel.setAttribute('aria-label', nome);
+      painel.hidden = true;
+      botao.addEventListener('click', () => abrir(painel.hidden ? id : undefined));
+      botoes.push(botao);
+      paineis.push(painel);
+      atalho.append(botao, painel);
+      return painel;
+    };
+    const painelDeGrupos = flutuante('categorias', tr('jornadas.categorias'));
+    const lista = el(doc, 'ul');
+    const botoesDeGrupo = [{ id: '', nome: tr('jornadas.categorias.todas'), total: M }, ...gruposDaPagina].map((g) => {
+      const b = el(doc, 'button', 'atalho__opcao', g.nome);
+      b.type = 'button';
+      b.dataset.grupo = g.id;
+      b.append(el(doc, 'span', 'count', String(g.total)));
+      const li = el(doc, 'li');
+      li.append(b);
+      lista.append(li);
+      return b;
+    });
+    painelDeGrupos.append(lista);
+    const painelDeFiltros = flutuante('filtros', tr('jornadas.filtros'));
+    for (const s of [papelEl, emissorEl, areaEl]) {
+      const rotulo = el(doc, 'label', 'atalho__campo', s.getAttribute('aria-label') ?? '');
+      rotulo.hidden = s.hidden;
+      rotulo.append(s);
+      painelDeFiltros.append(rotulo);
+    }
+    painelDeFiltros.append(limpar);
+    atalho.addEventListener('keydown', (e) => {
+      const aberto = paineis.find((p) => !p.hidden)?.dataset.painel;
+      if (e.key !== 'Escape' || !aberto) return;
+      abrir(undefined);
+      botoes.find((b) => b.dataset.botao === aberto)?.focus();
+    });
     raiz.replaceChildren(controles);
+    // On the body: the glass card of the page is a containing block, and would pin the fixed buttons to its own end.
+    doc.body.append(atalho);
     raiz.hidden = false;
 
     // Group counters and the "nenhum item" line of each section, all created here and removed on destroy.
@@ -171,14 +257,28 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
 
     function aplicar(estado: EstadoDasJornadas): void {
       const busca = normalizarTexto(estado.busca ?? '');
+      const papel = papelDe(estado);
+      // With a role, its items come first and the ones for everyone follow, each marked.
+      for (const { item, pai } of ordem) pai.append(item.elemento);
+      for (const { item } of ordem) {
+        item.elemento.querySelector(':scope > [data-jornadas-papel]')?.remove();
+        if (!papel || !item.papeis || (item.papeis.length > 0 && !item.papeis.includes(papel))) continue;
+        const doPapel = item.papeis.includes(papel);
+        const selo = el(doc, 'span', doPapel ? 'badge badge-strong' : 'badge', tr(doPapel ? 'jornadas.papel.seu' : 'jornadas.papel.geral'));
+        selo.dataset.jornadasPapel = doPapel ? 'seu' : 'geral';
+        item.elemento.append(selo);
+      }
+      if (papel) for (const { item, pai } of ordem) if (item.papeis && !item.papeis.includes(papel)) pai.append(item.elemento);
       let visiveis = 0;
       for (const item of pagina.itens) {
         // The text busca spans the three groups; `emissor` only filters certifications and `area` only competências
         // (Requirement 12.5), so a Filtro never hides a group it does not apply to.
         const ok =
           (!busca || item.q.includes(busca)) &&
+          (!estado.grupo || item.elemento.closest<HTMLElement>('[data-jornadas-secao]')?.dataset.jornadasSecao === estado.grupo) &&
           (!estado.emissor || item.tipo !== 'certificacao' || item.emissor === estado.emissor) &&
-          (!estado.area || item.tipo !== 'competencia' || item.area === estado.area);
+          (!estado.area || item.tipo !== 'competencia' || item.area === estado.area) &&
+          (!papel || !item.papeis || item.papeis.length === 0 || item.papeis.includes(papel));
         item.elemento.hidden = !ok;
         if (ok) visiveis++;
       }
@@ -186,9 +286,11 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
         const n = s.itens.filter((i) => !i.elemento.hidden).length;
         if (s.contador) s.contador.textContent = tr('jornadas.count', { n, m: s.itens.length });
         s.vazio.hidden = n > 0;
+        s.secao.hidden = !!estado.grupo && s.secao.dataset.jornadasSecao !== estado.grupo;
       }
       contagem.textContent = tr('jornadas.count', { n: visiveis, m: M });
-      limpar.hidden = !estado.busca && !estado.emissor && !estado.area;
+      for (const b of botoesDeGrupo) b.setAttribute('aria-pressed', String(b.dataset.grupo === (estado.grupo ?? '')));
+      limpar.hidden = !estado.busca && !estado.emissor && !estado.area && !papel && !estado.grupo;
       raiz.dispatchEvent(new CustomEvent('jornadas:estado', { detail: { visiveis, total: M } }));
     }
 
@@ -215,7 +317,13 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
       (s: HTMLSelectElement): (() => void) =>
       () => {
         if (!vivo) return;
-        const mudanca: Partial<EstadoDasJornadas> = s.dataset.jornadasSelect === 'emissor' ? { emissor: s.value || undefined } : { area: s.value || undefined };
+        const chave = s.dataset.jornadasSelect;
+        const mudanca: Partial<EstadoDasJornadas> =
+          chave === 'emissor'
+            ? { emissor: s.value || undefined }
+            : chave === 'papel'
+              ? { papel: s.value || (preferido ? 'todos' : undefined) }
+              : { area: s.value || undefined };
         aplicar(atualizarEstado(modelo, mudanca, 'push', win));
       };
     const ouvintesSelecao = seletores.map((s) => {
@@ -228,9 +336,21 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
       if (!vivo) return;
       buscaEl.value = '';
       for (const s of seletores) s.value = '';
-      aplicar(atualizarEstado(modelo, { busca: undefined, emissor: undefined, area: undefined }, 'push', win));
+      aplicar(
+        atualizarEstado(
+          modelo,
+          { busca: undefined, emissor: undefined, area: undefined, grupo: undefined, papel: preferido ? 'todos' : undefined },
+          'push',
+          win,
+        ),
+      );
     };
     limpar.addEventListener('click', aoLimpar);
+    for (const b of botoesDeGrupo)
+      b.addEventListener('click', () => {
+        aplicar(atualizarEstado(modelo, { grupo: b.dataset.grupo || undefined }, 'push', win));
+        abrir(undefined);
+      });
 
     // Back/Forward: the URL state changed without a navigation; re-render from the fragment.
     const aoMudarEstado = (): void => {
@@ -239,6 +359,7 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
       buscaEl.value = estado.busca ?? '';
       emissorEl.value = estado.emissor ?? '';
       areaEl.value = estado.area ?? '';
+      papelEl.value = papelDe(estado) ?? '';
       aplicar(estado);
     };
     win.addEventListener('popstate', aoMudarEstado);
@@ -252,13 +373,19 @@ export function criarControlador(win: Window = window): ControladorDasJornadas {
         limpar.removeEventListener('click', aoLimpar);
         win.removeEventListener('popstate', aoMudarEstado);
         // The page returns to what the server rendered: every item visible, the original counters, no controls.
-        for (const item of pagina.itens) item.elemento.hidden = false;
+        for (const { item, pai } of ordem) {
+          item.elemento.hidden = false;
+          item.elemento.querySelector(':scope > [data-jornadas-papel]')?.remove();
+          pai.append(item.elemento);
+        }
         for (const s of secoes) {
+          s.secao.hidden = false;
           if (s.contador) s.contador.textContent = s.original;
           s.vazio.remove();
         }
         raiz.hidden = true;
         raiz.replaceChildren();
+        atalho.remove();
       },
     };
 

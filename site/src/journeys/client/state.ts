@@ -20,10 +20,14 @@ export interface EstadoDasJornadas {
   emissor?: string;
   /** Área selected in the competências filter. Absent = sem Filtro. */
   area?: string;
+  /** Role the page is seen as (guide id); `todos` turns off the stored preference. */
+  papel?: string;
+  /** Single group of the page to show (section id). Absent = every group. */
+  grupo?: string;
 }
 
 /** Values the page offers (the selects), so unknown fragments fall out on read. */
-export type ModeloDoEstado = { emissores: readonly string[]; areas: readonly string[] };
+export type ModeloDoEstado = { emissores: readonly string[]; areas: readonly string[]; papeis?: readonly string[]; grupos?: readonly string[] };
 
 export const estadoVazio = (): EstadoDasJornadas => ({});
 
@@ -41,7 +45,9 @@ export function normalizarEstado(estado: EstadoDasJornadas, modelo: ModeloDoEsta
   const busca = estado.busca?.trim();
   const emissor = modelo.emissores.includes(estado.emissor ?? '') ? estado.emissor : undefined;
   const area = modelo.areas.includes(estado.area ?? '') ? estado.area : undefined;
-  return { ...(busca ? { busca } : {}), ...(emissor ? { emissor } : {}), ...(area ? { area } : {}) };
+  const papel = estado.papel === 'todos' || modelo.papeis?.includes(estado.papel ?? '') ? estado.papel : undefined;
+  const grupo = modelo.grupos?.includes(estado.grupo ?? '') ? estado.grupo : undefined;
+  return { ...(busca ? { busca } : {}), ...(emissor ? { emissor } : {}), ...(area ? { area } : {}), ...(papel ? { papel } : {}), ...(grupo ? { grupo } : {}) };
 }
 
 /** Parses `location.hash` (with or without `#`). Unknown keys and values fall out; the rest is normalized. */
@@ -59,6 +65,10 @@ export function lerEstado(hash: string, modelo: ModeloDoEstado): EstadoDasJornad
       bruto.emissor = valor;
     } else if (chave === 'area') {
       bruto.area = valor;
+    } else if (chave === 'papel') {
+      bruto.papel = valor;
+    } else if (chave === 'grupo') {
+      bruto.grupo = valor;
     }
   }
   return normalizarEstado(bruto, modelo);
@@ -71,6 +81,8 @@ export function serializarEstado(estado: EstadoDasJornadas, modelo: ModeloDoEsta
   if (e.busca) partes.push(`q=${seguro(e.busca)}`);
   if (e.emissor) partes.push(`emissor=${seguro(e.emissor)}`);
   if (e.area) partes.push(`area=${seguro(e.area)}`);
+  if (e.papel) partes.push(`papel=${seguro(e.papel)}`);
+  if (e.grupo) partes.push(`grupo=${seguro(e.grupo)}`);
   return partes.join('&');
 }
 

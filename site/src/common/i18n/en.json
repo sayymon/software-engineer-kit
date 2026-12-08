@@ -1304,5 +1304,12 @@
   "atalho.destaTecnica": "Tools for this technique",
   "atalho.destaTarefa": "Tools for this task",
   "atalho.destaStack": "Tools in this stack",
-  "atalho.desteTipo": "All items of this type"
+  "atalho.desteTipo": "All items of this type",
+  "jornadas.papel.label": "View as role",
+  "jornadas.papel.todos": "All roles",
+  "jornadas.papel.seu": "for the role",
+  "jornadas.papel.geral": "for everyone",
+  "jornadas.categorias": "Categories",
+  "jornadas.filtros": "Filters",
+  "jornadas.categorias.todas": "All groups"
 }

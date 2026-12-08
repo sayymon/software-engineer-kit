@@ -2,6 +2,8 @@
 // Page of the journeys context: journeys, competencies and certifications, filtered in place by the jornadas island.
 import type { Page } from '@lib/kit';
 import { normalizarTexto } from '@lib/common/texto';
+import { parseWikilinks } from '@lib/common/wikilinks';
+import { idDoGuiaDoPapel } from '@lib/common/papel';
 import { renderArea } from '../../common/render/areas';
 import { type Html, html, juntar } from '../../common/render/html';
 import { NAO_VERIFICADO } from '@lib/common/verificacao';
@@ -9,7 +11,6 @@ import { NIVEIS_DE_CARGO, TRILHAS_DE_CARGO } from '@lib/kit';
 import { rotaDaTrilha } from './carreira';
 import { type Ctx, anchor, dl, inline, label, linkList, section, val } from '../../common/render/util';
 
-type Autoavaliacao = Array<{ nome: string; itens: string[] }>;
 type RegraInvestimento = Array<{ camada: string; regra: string }>;
 
 /**
@@ -35,6 +36,13 @@ function textoDeBusca(d: Record<string, unknown>): string {
   for (const k of ['estudo', 'oQueComprova', 'paraQuem']) if (d[k]) partes.push(String(d[k]));
   return normalizarTexto(partes.join('\n'));
 }
+
+/** Guide ids of the roles a note declares, for the role filter of the island; empty means it is for everyone. */
+const papeisDe = (d: Record<string, unknown>): string =>
+  (Array.isArray(d.papeis) ? d.papeis : [])
+    .map((w) => idDoGuiaDoPapel(parseWikilinks(String(w))[0]?.id ?? ''))
+    .filter(Boolean)
+    .join(' ');
 
 /**
  * A volatile datum with its Fonte_e_Data (Requirements 14.1, 14.2): the value plus "Verificado em <data>" when the
@@ -96,7 +104,7 @@ export function renderJourneys(ctx: Ctx): Html {
       const niveis = (d.niveis as Array<{ nivel: string }> | undefined) ?? [];
       const [de, ate] = [niveis[0]?.nivel, niveis[niveis.length - 1]?.nivel];
       const faixa = de ? (de === ate ? rotulo('nivel', de) : `${rotulo('nivel', de)} ${ctx.locale === 'en' ? 'to' : 'a'} ${rotulo('nivel', ate)}`) : '';
-      return html`<li data-jornadas-item data-tipo="cargo" data-trilha="${trilha}" data-q="${textoDeBusca(d)}">${anchor(ctx, c)}${
+      return html`<li data-jornadas-item data-tipo="cargo" data-trilha="${trilha}" data-papeis="${papeisDe(d)}" data-q="${textoDeBusca(d)}">${anchor(ctx, c)}${
         faixa ? html`<span class="muted">${faixa}</span>` : null
       }${d.verificacao === 'nao_verificado' ? html`<span class="badge">${ctx.t('unverified')}</span>` : null}</li>`;
     });
@@ -109,7 +117,7 @@ export function renderJourneys(ctx: Ctx): Html {
       `selecao.modalidade.${String(d.modalidade)}`,
     )}</span><span class="muted">${String(d.duracaoUsual ?? '')}</span></li>`;
   });
-  const comp = ctx.data<{ autoavaliacao?: Autoavaliacao; regraInvestimento?: RegraInvestimento }>('competencias.json');
+  const comp = ctx.data<{ regraInvestimento?: RegraInvestimento }>('competencias.json');
 
   const jornadaHtml = jornadas.map((j) => {
     const d = j.entity.data;
@@ -120,7 +128,7 @@ export function renderJourneys(ctx: Ctx): Html {
           Array.isArray(e.itens) && e.itens.length > 0 && linkList(ctx, e.itens)
         }</li>`,
     );
-    return html`<article class="variant jornada-card" data-jornadas-item data-tipo="jornada" data-q="${textoDeBusca(d)}"><h3>${anchor(ctx, j)}</h3>${
+    return html`<article class="variant jornada-card" data-jornadas-item data-tipo="jornada" data-papeis="${papeisDe(d)}" data-q="${textoDeBusca(d)}"><h3>${anchor(ctx, j)}</h3>${
       d.descricao ? html`<p>${inline(ctx, String(d.descricao))}</p>` : null
     }${d.perfil ? html`<p class="muted">${label(ctx, 'perfil')}: ${String(d.perfil)}</p>` : null}${
       passos.length > 0 &&
@@ -161,7 +169,7 @@ export function renderJourneys(ctx: Ctx): Html {
     const d = c.entity.data;
     const quem = citadas.get(c.id) ?? [];
     const status = String(d.status ?? '');
-    return html`<li data-jornadas-item data-tipo="certificacao" data-emissor="${String(d.emissor ?? '')}" data-q="${textoDeBusca(d)}">${anchor(ctx, c)}${
+    return html`<li data-jornadas-item data-tipo="certificacao" data-papeis="${papeisDe(d)}" data-emissor="${String(d.emissor ?? '')}" data-q="${textoDeBusca(d)}">${anchor(ctx, c)}${
       d.area ? html`<span class="badge">${String(d.area)}</span>` : null
     }${status && html`<span class="badge${status === 'ativa' ? '' : ' badge-strong'}">${status}</span>`}${
       d.emissor ? html`<span class="muted">${String(d.emissor)}</span>` : null
@@ -188,14 +196,19 @@ export function renderJourneys(ctx: Ctx): Html {
 
   // Mount point of the Filtros island (Requirements 12.5, 12.6). Hidden and empty without JavaScript: the static
   // lists below are the fallback.
-  const ilha = html`<div data-island="jornadas" data-jornadas-root hidden></div>`;
+  const usados = new Set([...jornadas, ...certificacoes, ...cargos].flatMap((p) => papeisDe(p.entity.data).split(' ')));
+  const papeis = ctx.index
+    .ofTipo('papel')
+    .map((p) => ({ id: idDoGuiaDoPapel(p.id), nome: p.nome }))
+    .filter((p) => usados.has(p.id))
+    .sort((a, b) => a.nome.localeCompare(b.nome, ctx.locale));
+  const ilha = html`<div data-island="jornadas" data-jornadas-root data-papeis-opcoes="${JSON.stringify(papeis)}" hidden></div>`;
 
   const rules = (comp.regraInvestimento ?? []).map((r) => html`<li><strong>${r.camada}</strong>: ${r.regra}</li>`);
-  const self = (comp.autoavaliacao ?? []).map(
-    (g) => html`<h3>${g.nome}</h3><ul class="checklist">${g.itens.map((i) => html`<li><label><input type="checkbox"> ${i}</label></li>`)}</ul>`,
-  );
   return renderArea(ctx, 'journeys', {
     inline: false,
+    // The page lists its own sections; the Area summary above them repeated the same totals (owner, 2026-12-08).
+    grupos: false,
     extra: html`${ilha}${secao('jornadas', ctx.t('s.journeys'), jornadas.length, html`<div class="jornadas-grade">${jornadaHtml}</div>`)}${secao(
       'competencias',
       ctx.t('s.competencies'),
@@ -209,6 +222,6 @@ export function renderJourneys(ctx: Ctx): Html {
     )}${secao('certificacoes', label(ctx, 'certificacoes'), certificacoes.length, html`${notaPendencia}<ul class="cards jornadas-certs">${certHtml}</ul>`)}${section(
       ctx.t('s.investmentRule'),
       rules.length ? html`<ul class="links">${rules}</ul>` : html``,
-    )}${section(ctx.t('s.selfAssessment'), juntar(self))}`,
+    )}`,
   });
 }
