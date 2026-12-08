@@ -74,7 +74,7 @@ export const AREAS_DE_TESTE = {
       'tests/site/html.test.ts',
       'tests/telas-largas/',
     ],
-    browser: ['areas-menu.spec.ts', 'busca.spec.ts', 'listagens.spec.ts', 'telas-largas.spec.ts'],
+    browser: ['areas-menu.spec.ts', 'busca.spec.ts', 'idioma.spec.ts', 'listagens.spec.ts', 'telas-largas.spec.ts'],
   },
   arquitetura: {
     descricao: 'Organização do repositório: índice das specs e regras de arquitetura',
