@@ -4,7 +4,7 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (4)
+## Ativa (5)
 
 | Spec | Detalhe |
 |---|---|
