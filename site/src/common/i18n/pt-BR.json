@@ -1284,5 +1284,7 @@
   "s.inbound.nome": "Nome",
   "s.inbound.descricao": "Descrição",
   "s.inbound.mostrando": "Mostrando {n} de {total}",
-  "s.inbound.vermais": "Ver mais"
+  "s.inbound.vermais": "Ver mais",
+  "artefato.semSubtipo": "Sem subtipo",
+  "artefato.subtiposVazios": "Subtipos ainda sem artefato"
 }

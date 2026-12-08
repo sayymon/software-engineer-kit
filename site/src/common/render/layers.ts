@@ -2,7 +2,7 @@
 // Listing pages: home, layer hubs, sections, licenses hub and the Area Jornadas_e_Competencias. Static lists, search is handled by Pagefind.
 import type { Page, SiteLayer } from '@lib/kit';
 import { type Html, html, juntar, raw, vazio } from './html';
-import { type Ctx, anchor, cardList, cardText, groupBy, section, table, val } from './util';
+import { type Ctx, anchor, cardList, cardText, groupBy, section, table, val, sectionTitle } from './util';
 import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/experience/ecosystem/camadas';
@@ -22,11 +22,6 @@ export function sectionsOf(ctx: Ctx, layer: SiteLayer): Array<{ dir: string; key
   return [...byDir.entries()]
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([dir, list]) => ({ dir, key: dir === layer ? 'root' : dir.slice(layer.length + 1).replace(/\//g, '.'), pages: list }));
-}
-
-function sectionTitle(ctx: Ctx, layer: string, key: string): string {
-  const k = `section.${layer}.${key}`;
-  return ctx.t.has(k) ? ctx.t(k) : key;
 }
 
 function groupKey(_ctx: Ctx, p: Page): string {

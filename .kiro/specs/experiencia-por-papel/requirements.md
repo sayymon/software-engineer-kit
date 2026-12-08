@@ -162,6 +162,10 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 - WHEN a nota tem 10 referências ou mais, THE seção SHALL vir recolhida, com tabela de nome, tipo e descrição, filtro por tipo, busca por nome e "Ver mais" de 20 em 20. Abaixo disso, continuam os cartões.
 - THE seção SHALL funcionar sem JavaScript (tabela inteira) e empilhar no celular.
 
+### 18. Caminho do topo e tipos de artefato (pedido do dono em 2026-12-08)
+- THE caminho do topo de uma nota SHALL ligar a área e a listagem da pasta dela, quando houver.
+- THE nota de tipo de artefato SHALL agrupar os relacionados por subtipo.
+
 ### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
 - THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
 

@@ -209,7 +209,8 @@ test('papel, artefato e tipo de artefato mostram rótulos, não valores crus (D2
   await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_acao/');
   await expect(page.locator('h1')).toHaveText('Tipo de artefato: Ação');
   await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_documento/');
-  await expect(fato('Subtipos').locator('li')).toContainText(['Especificação', 'Plano', 'Análise ou mapeamento']);
+  // Os subtipos viraram os títulos dos grupos de "Relacionados" (pedido do dono, 2026-12-08).
+  await expect(page.locator('section.rel h3')).toContainText(['Especificação', 'Plano', 'Análise ou mapeamento']);
 });
 
 // Spec correcoes-da-avaliacao, D22: the mutation testing Subtarefa suggested the tools of the category (Jest, JUnit 5, pytest).
@@ -222,4 +223,25 @@ test('a subtarefa de teste de mutação sugere a ferramenta da técnica antes da
   await expect(linhas.first()).toHaveText(/^Teste de mutação: Stryker$/);
   await expect(linhas.first().locator('a')).toHaveAttribute('href', /\/tools\/catalog\/stryker\/$/);
   await expect(linhas.nth(1)).toContainText('Testes automatizados');
+});
+
+test('o tipo de artefato agrupa por subtipo e o caminho leva à listagem', async ({ page }) => {
+  await page.goto('/pt-BR/flows/tipos-de-artefato/tipo_artefato_teste/');
+  const grupos = page.locator('section.rel h3');
+  expect(await grupos.count()).toBeGreaterThan(1);
+  const soma = await grupos.locator('.count').evaluateAll((l) => l.reduce((n, e) => n + Number(e.textContent), 0));
+  await expect(page.locator('section.rel li')).toHaveCount(soma);
+  await page.locator('.entity-head .eyebrow').getByRole('link', { name: 'Tipos de artefato' }).click();
+  await expect(page).toHaveURL(/\/pt-BR\/flows\/tipos-de-artefato\/$/);
+});
+
+test('o caminho de uma nota leva à listagem da pasta dela', async ({ page }) => {
+  for (const [url, nome, destino] of [
+    ['/pt-BR/flows/artefatos/acao_de_contencao/', 'Artefatos', '/pt-BR/flows/artefatos/'],
+    ['/pt-BR/flows/papeis/dev/', 'Papéis', '/pt-BR/flows/papeis/'],
+  ]) {
+    await page.goto(url!);
+    await page.locator('.entity-head .eyebrow').getByRole('link', { name: nome!, exact: true }).click();
+    await expect(page).toHaveURL(new RegExp(`${destino}$`));
+  }
 });
