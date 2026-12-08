@@ -1967,15 +1967,27 @@ decisoes:
         status: rascunho
       - id: bug_ent_t6_st2
         categorias_ferramenta: [cf_comunicacao_da_equipe]
-        rotulo: "Avisar quem reportou e o suporte"
-        papel: suporte
+        rotulo: "Passar ao suporte a nota de correção"
+        papel: dev
         entradas: [relato_do_bug]
+        saidas: [aviso_de_correcao]
+        tecnicas:
+          - tecnica: tec_checklist_revisao
+            uso: recomendada
+            porque: "confere se a nota traz causa, correção, versão e o que muda para quem usa"
+        exemplo: "Nota ao suporte: o cupom expirado agora mostra a mensagem de cupom inválido, corrigido na versão 4.12.1."
+        status: rascunho
+      - id: bug_ent_t6_st3
+        categorias_ferramenta: [cf_comunicacao_da_equipe]
+        rotulo: "Avisar quem reportou, incluindo os relatos duplicados"
+        papel: suporte
+        entradas: [aviso_de_correcao, relato_do_bug]
         saidas: [aviso_de_correcao]
         tecnicas:
           - tecnica: tec_mapa_de_interessados
             uso: recomendada
-            porque: "diz quem precisa saber que o defeito foi corrigido"
-        exemplo: "Mensagem ao comprador e ao suporte: corrigido na versão 4.12.1."
+            porque: "diz quem precisa saber que o defeito foi corrigido, inclusive quem abriu relato duplicado"
+        exemplo: "Mensagem ao comprador e aos dois clientes dos relatos duplicados: corrigido na versão 4.12.1."
         status: rascunho
     playbook: pb_bug_ent_t6
     layout:
@@ -2815,12 +2827,13 @@ playbooks:
     resumo: Se não está corrigido, volte à causa. Revise a hipótese em vez de repetir a mesma correção.
     status: rascunho
   - id: pb_bug_ent_t6
-    exemplo: "Ticket fechado com a causa raiz, o link do PR e a versão 4.12.1. Mensagem ao comprador e ao suporte: corrigido na versão 4.12.1."
+    exemplo: "Ticket fechado com a causa raiz, o link do PR e a versão 4.12.1. Nota ao suporte com a correção; o suporte avisa o comprador e os relatos duplicados: corrigido na versão 4.12.1."
     resumo: "Objetivo: fechar o ciclo com quem reportou e deixar o rastro: causa, correção, versão e link do PR. Feche o ciclo com o reporter e deixe o rastro: causa, correção e link do PR."
     perguntas_chave: [pq_bug_ent_t6_1, pq_bug_ent_t6_2]
     fazer:
     - "Atualize o ticket com causa, correção e versão"
-    - "Avise o reporter e o suporte"
+    - "Passe ao suporte a nota de correção"
+    - "O suporte avisa quem reportou, incluindo os relatos duplicados"
     - "Em seguida, faça a análise de escape para evitar que o mesmo tipo de bug volte"
     evitar:
     - "Fechar sem avisar quem reportou"
@@ -3545,7 +3558,7 @@ perguntas:
   - id: pq_bug_ent_t6_2
     responde_com: [tec_mapa_de_interessados]
     registra_em: [aviso_de_correcao]
-    texto: "Quem reportou e o suporte foram avisados do que mudou?"
+    texto: "O suporte recebeu a nota e avisou quem reportou, incluindo os duplicados?"
     depende_de: [bug_ent_t6]
     status: rascunho
     publico: false
