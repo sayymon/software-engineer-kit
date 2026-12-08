@@ -28,7 +28,7 @@ quem usa: cliente MCP (Claude Code, OpenCode, Kiro…)
 ## Conteúdo sob demanda
 
 A release publica dois tipos de asset por idioma, cada um com o seu `.sha256`:
-- **`kit-manifest-<locale>-<tag>.json.gz`:** tem o `formato`, a `versao`, o índice, as relações e uma lista de arquivos. Cada item da lista traz `id`, caminho local, origem e `sha256`. Ocupa cerca de 350 KB compactado (medido em 2026-12-08).
+- **`kit-manifest-<locale>-<tag>.json.gz`:** tem `format`, `version`, `items` (o índice), `relations` e `files` (as notas). Cada item da lista traz `id`, caminho local, origem e `sha256`. Ocupa cerca de 350 KB compactado (medido em 2026-12-08).
 - **`kit-flows-<locale>-<tag>.json.gz`:** tem os 21 fluxos do idioma, com cerca de 720 KB compactado.
 
 Por que os fluxos vão num asset próprio:
@@ -49,7 +49,7 @@ Uma nota lida fica no cache, e a próxima leitura dela não usa rede.
   - Se houver versão nova, troca o manifest. As notas da versão anterior que têm o mesmo `sha256` são reaproveitadas sem novo download.
   - Opções: `check`, que só diz se há versão nova; `version`, para uma tag específica; e `all`, que baixa todas as notas e fluxos do idioma para uso sem rede.
 - **Atualização do cache:** grava numa pasta nova e troca o ponteiro `current` só no fim. Se algo falhar, o cache anterior continua valendo.
-- **Versões:** a versão do pacote npm e a do conteúdo são independentes. O servidor lê os manifests com o `formato` que conhece. Um `formato` maior faz o `sync` recusar e pedir a atualização do pacote.
+- **Versões:** a versão do pacote npm e a do conteúdo são independentes. O servidor lê os manifests com o `format` que conhece. Um `format` maior faz o `sync` recusar e pedir a atualização do pacote.
 - **Em todo resultado:** vão a versão do cache e a data do último `sync`.
 
 ## Nomes em inglês
@@ -65,6 +65,18 @@ Uma nota lida fica no cache, e a próxima leitura dela não usa rede.
   - O nome do arquivo é o id da nota, e parte dos ids está em português, como `monolito_jvm_corporativo`.
   - Trocar o id muda URL e `ids.lock.json`, então fica fora desta spec. Se o dono quiser id em inglês, a decisão vai para a spec `renomeacao-software-engineering-kit` ou um ADR que revise o 0011. O manifest guarda o caminho local, então o servidor acompanha sem mudar código.
 - **Repositório:** os arquivos em `content/` seguem com os nomes atuais. A pasta local é montada pelo manifest.
+
+## Código do pacote em inglês
+
+Decisão do dono em 2026-12-08: tudo o que fica dentro de `mcp/` é em inglês, porque o pacote é publicado para quem não lê português.
+- **Em inglês:**
+  - nomes de arquivo e de pasta (`format.ts`, `options.ts`, `server.ts`, `cache.ts`);
+  - funções, tipos e opções (`cacheFolder`, `insideOf`, `writeAtomic`, `switchVersion`, `parseOptions`, `createServer`);
+  - campos do formato dos assets (`format`, `version`, `generatedAt`, `items`, `relations`, `files`, `source`, `flows`) e do `state.json` (`current`, `syncedAt`, `starHint`).
+- **Seguem a convenção do kit (português):**
+  - o gerador em `tools/mcp/`, que é ferramenta interna;
+  - os testes em `tests/mcp/`;
+  - a API do site. O gerador traduz `tipo`, `nome`, `descricao` e `fonte` ao montar o manifest.
 
 ## Ferramentas
 
@@ -122,7 +134,7 @@ O `index.json` ganha, em cada item, o campo opcional `fonte` com o caminho do ar
 - um item gerado do guia aponta para o YAML;
 - uma entidade derivada sem arquivo não leva o campo.
 
-No `en`, aponta para o overlay quando ele existe e para o pt-BR quando não existe. É um campo novo, então o endpoint segue na v1. O manifest usa o `fonte` como origem do download. O servidor só acha uma nota pelo índice, nunca por um caminho vindo do agente.
+No `en`, aponta para o overlay quando ele existe e para o pt-BR quando não existe. É um campo novo, então o endpoint segue na v1. O manifest usa o `fonte` como origem (campo `source` de `files`) do download. O servidor só acha uma nota pelo índice, nunca por um caminho vindo do agente.
 
 ## `llms.txt`
 
@@ -140,7 +152,7 @@ O smoke confere o arquivo e os links internos.
 - **Dependências:** só `@modelcontextprotocol/sdk` (1.32.2, MIT, versão exata) e `zod`. Gzip, `fetch` e `crypto` vêm do Node 22.
 - **Workspace:** o `mcp/` é um workspace do npm da raiz, com um lock só. O `npm ci`, o `npm audit` e o dependency-review da CI passam a cobrir o pacote sem passo novo.
   - O SDK traz 86 pacotes, entre eles Express e Hono, usados no transporte HTTP que o servidor não usa (medido em 2026-12-08).
-  - O pacote fica `private` até a tarefa 11, e o `llms.txt` só mostra a instalação quando ele deixar de ser.
+  - O pacote fica `private` até a tarefa 12, e o `llms.txt` só mostra a instalação quando ele deixar de ser.
 - **Estado local:** fica no cache, no `state.json`, com a versão atual, a data do último `sync` e o contador do convite. Nenhum dado pessoal vai para ele.
 - **Cache:**
   - Fica em `$XDG_CACHE_HOME` ou `~/.cache` no Linux e no macOS, e em `%LOCALAPPDATA%` no Windows.
@@ -156,11 +168,11 @@ O smoke confere o arquivo e os links internos.
 - **Limites e integridade:**
   - Há limite de 30 s por requisição, de 10 MB por manifest e de 1 MB por nota.
   - Todo arquivo tem o `sha256` conferido antes de ser gravado.
-  - O manifest é conferido pelo `.sha256` da release e validado pelo Zod do `formato`.
+  - O manifest é conferido pelo `.sha256` da release e validado pelo Zod do `format`.
 - **Entrada do agente:**
   - O `id` passa por `^[a-z0-9_-]{1,120}$` e precisa existir no manifest. O caminho lido e o gravado vêm sempre do manifest, nunca da entrada.
   - O caminho local é normalizado e precisa ficar dentro da pasta do cache.
-  - `locale`, `type`, `kind` e `formato` vêm de listas fechadas.
+  - `locale`, `type`, `kind` e `format` vêm de listas fechadas.
   - As URLs em `sources` precisam ser `https`, e o servidor não as abre.
   - Textos têm limite de tamanho.
   - `--cache` precisa ser um caminho absoluto.
@@ -177,6 +189,22 @@ O `release.yml` ganha duas mudanças:
 
 O dono configura o trusted publisher no npm uma vez. O passo fica em `docs/operacao/publicacao.md`.
 
+## Evals
+
+Os testes provam que cada ferramenta responde certo quando é chamada. O eval mede se o modelo escolhe a ferramenta certa, com os argumentos certos, a partir da descrição em inglês. Opção C, decidida pelo dono em 2026-12-08, que roda só na máquina dele:
+
+- **Roteiro manual com o MCP Inspector** (`npx @modelcontextprotocol/inspector`, ferramenta oficial do protocolo), a cada mudança de nome, descrição ou schema de ferramenta:
+  - listar as seis ferramentas e ler as descrições;
+  - chamar cada uma com uma entrada boa e uma ruim.
+  
+  O roteiro fica em `mcp/evals/README.md`.
+- **Eval com modelo, antes de cada publicação:** `mcp/evals/` tem de 20 a 30 casos.
+  - Cada caso é um pedido em linguagem natural, em pt-BR e em inglês, com a ferramenta e os argumentos esperados. Exemplo: "como o kit conduz um incidente SEV1?" espera `read_flow` com `incidente`.
+  - O script entrega as ferramentas do servidor a um modelo Claude, registra a primeira chamada de cada caso e imprime a taxa de acerto e os erros.
+  - Não roda na CI e não entra no `npm test`.
+  - A chave de API vem do ambiente da máquina do dono (`ANTHROPIC_API_KEY`), nunca do repositório. O script não grava a chave nem a imprime.
+  - Os resultados com data ficam em `docs/registros/` quando servirem de evidência para mudar uma descrição.
+
 ## Testes
 
 Área nova `mcp` em `tests/areas.ts`:
@@ -189,7 +217,7 @@ O dono configura o trusted publisher no npm uma vez. O passo fica em `docs/opera
   - nota baixada uma vez e lida do cache depois;
   - `sha256` errado, que recusa;
   - `sync` com reaproveitamento de notas iguais;
-  - `formato` maior, que recusa;
+  - `format` maior, que recusa;
   - falha no meio, que mantém o cache;
   - `sync --all`.
 - **Integração:** cliente do SDK por stdio chama as seis ferramentas, com nomes e descrições em inglês.
@@ -200,7 +228,7 @@ O dono configura o trusted publisher no npm uma vez. O passo fica em `docs/opera
   - uma URL fora da lista;
   - uma resposta acima do limite;
   - um erro sem stack.
-- **Smoke:** `llms.txt`, campo `fonte` e os manifests gerados pelo build valendo contra o Zod do `formato` 1, com o hash de cada arquivo batendo com o repositório.
+- **Smoke:** `llms.txt`, campo `fonte` e os manifests gerados pelo build valendo contra o Zod do `format` 1, com o hash de cada arquivo batendo com o repositório.
 
 ## Riscos
 

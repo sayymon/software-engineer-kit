@@ -9,148 +9,147 @@ import { homedir } from 'node:os';
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { z } from 'zod';
 
-const NOME = 'sek-mcp';
+const NAME = 'sek-mcp';
 /** How many tags the cache keeps (the current one and the one before). */
-export const VERSOES_GUARDADAS = 2;
+export const KEPT_VERSIONS = 2;
 
 /**
  * Cache folder: `--cache <absolute path>` when given; otherwise `%LOCALAPPDATA%\sek-mcp` on Windows and
  * `$XDG_CACHE_HOME/sek-mcp` (or `~/.cache/sek-mcp`) elsewhere. A relative path is refused.
  */
-export function pastaDoCache(
-  opcao: string | undefined,
+export function cacheFolder(
+  option: string | undefined,
   env: NodeJS.ProcessEnv = process.env,
-  plataforma: NodeJS.Platform = process.platform,
-  casa: string = homedir(),
+  platform: NodeJS.Platform = process.platform,
+  home: string = homedir(),
 ): string {
-  if (opcao !== undefined) {
-    if (!isAbsolute(opcao)) throw new Error('--cache must be an absolute path');
-    return resolve(opcao);
+  if (option !== undefined) {
+    if (!isAbsolute(option)) throw new Error('--cache must be an absolute path');
+    return resolve(option);
   }
-  if (plataforma === 'win32') {
+  if (platform === 'win32') {
     const local = env.LOCALAPPDATA;
-    return join(local && isAbsolute(local) ? local : join(casa, 'AppData', 'Local'), NOME);
+    return join(local && isAbsolute(local) ? local : join(home, 'AppData', 'Local'), NAME);
   }
   const xdg = env.XDG_CACHE_HOME;
-  return join(xdg && isAbsolute(xdg) ? xdg : join(casa, '.cache'), NOME);
+  return join(xdg && isAbsolute(xdg) ? xdg : join(home, '.cache'), NAME);
 }
 
-/** Absolute path of `rel` under `raiz`; throws when the result leaves `raiz` (`..`, absolute path, empty). */
-export function dentroDe(raiz: string, rel: string): string {
-  const alvo = resolve(raiz, rel);
-  const r = relative(raiz, alvo);
+/** Absolute path of `rel` under `root`; throws when the result leaves `root` (`..`, absolute path, empty). */
+export function insideOf(root: string, rel: string): string {
+  const target = resolve(root, rel);
+  const r = relative(root, target);
   if (!r || r === '..' || r.startsWith(`..${sep}`) || isAbsolute(r)) throw new Error('path outside the cache');
-  return alvo;
+  return target;
 }
 
 /** Writes a file through a temporary sibling and a rename, so a reader never sees half a file. */
-export function gravarAtomico(arquivo: string, dados: string | Uint8Array): void {
-  mkdirSync(dirname(arquivo), { recursive: true });
-  const temporario = `${arquivo}.tmp-${randomBytes(6).toString('hex')}`;
+export function writeAtomic(file: string, data: string | Uint8Array): void {
+  mkdirSync(dirname(file), { recursive: true });
+  const temporary = `${file}.tmp-${randomBytes(6).toString('hex')}`;
   try {
-    writeFileSync(temporario, dados);
-    renameSync(temporario, arquivo);
-  } catch (erro) {
-    rmSync(temporario, { force: true });
-    throw erro;
+    writeFileSync(temporary, data);
+    renameSync(temporary, file);
+  } catch (error) {
+    rmSync(temporary, { force: true });
+    throw error;
   }
 }
 
 const TAG = /^v\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/;
 
-export const EstadoSchema = z.object({
-  atual: z.string().regex(TAG).optional(),
-  sincronizadoEm: z.string().optional(),
-  convite: z.object({ chamadas: z.number().int().nonnegative(), ultimo: z.string().optional(), mostrados: z.number().int().nonnegative() }),
+export const StateSchema = z.object({
+  current: z.string().regex(TAG).optional(),
+  syncedAt: z.string().optional(),
+  starHint: z.object({ calls: z.number().int().nonnegative(), last: z.string().optional(), shown: z.number().int().nonnegative() }),
 });
-export type Estado = z.infer<typeof EstadoSchema>;
-const ESTADO_INICIAL: Estado = { convite: { chamadas: 0, mostrados: 0 } };
+export type State = z.infer<typeof StateSchema>;
+const INITIAL_STATE: State = { starHint: { calls: 0, shown: 0 } };
 
 export class Cache {
-  readonly raiz: string;
+  readonly root: string;
 
-  constructor(raiz: string) {
-    if (!isAbsolute(raiz)) throw new Error('cache root must be absolute');
-    this.raiz = raiz;
+  constructor(root: string) {
+    if (!isAbsolute(root)) throw new Error('cache root must be absolute');
+    this.root = root;
   }
 
   /** State of the cache; a missing or broken `state.json` counts as an empty cache. */
-  estado(): Estado {
-    const arquivo = join(this.raiz, 'state.json');
-    if (!existsSync(arquivo)) return structuredClone(ESTADO_INICIAL);
+  state(): State {
+    const file = join(this.root, 'state.json');
+    if (!existsSync(file)) return structuredClone(INITIAL_STATE);
     try {
-      return EstadoSchema.parse(JSON.parse(readFileSync(arquivo, 'utf8')));
+      return StateSchema.parse(JSON.parse(readFileSync(file, 'utf8')));
     } catch {
-      return structuredClone(ESTADO_INICIAL);
+      return structuredClone(INITIAL_STATE);
     }
   }
 
-  gravarEstado(estado: Estado): void {
-    gravarAtomico(join(this.raiz, 'state.json'), `${JSON.stringify(EstadoSchema.parse(estado), null, 1)}\n`);
+  saveState(state: State): void {
+    writeAtomic(join(this.root, 'state.json'), `${JSON.stringify(StateSchema.parse(state), null, 1)}\n`);
   }
 
   /** Folder of a tag (and locale), checked to stay inside the cache. */
-  pasta(tag: string, locale?: string): string {
+  folder(tag: string, locale?: string): string {
     if (!TAG.test(tag)) throw new Error('invalid release tag');
-    return locale ? dentroDe(this.raiz, join(tag, locale)) : dentroDe(this.raiz, tag);
+    return locale ? insideOf(this.root, join(tag, locale)) : insideOf(this.root, tag);
   }
 
-  /** Path of a file of the current tag and locale; `rel` comes from the manifest and is checked again here. */
-  arquivo(tag: string, locale: string, rel: string): string {
-    return dentroDe(this.pasta(tag, locale), rel);
+  /** Path of a file of a tag and locale; `rel` comes from the manifest and is checked again here. */
+  file(tag: string, locale: string, rel: string): string {
+    return insideOf(this.folder(tag, locale), rel);
   }
 
-  lerTexto(tag: string, locale: string, rel: string): string | undefined {
-    const arquivo = this.arquivo(tag, locale, rel);
-    return existsSync(arquivo) ? readFileSync(arquivo, 'utf8') : undefined;
+  readText(tag: string, locale: string, rel: string): string | undefined {
+    const file = this.file(tag, locale, rel);
+    return existsSync(file) ? readFileSync(file, 'utf8') : undefined;
   }
 
-  gravar(tag: string, locale: string, rel: string, dados: string | Uint8Array): void {
-    gravarAtomico(this.arquivo(tag, locale, rel), dados);
+  write(tag: string, locale: string, rel: string, data: string | Uint8Array): void {
+    writeAtomic(this.file(tag, locale, rel), data);
   }
 
   /**
-   * Makes `tag` the current version. `preparar` fills a temporary folder; only when it finishes is the folder renamed to the
+   * Makes `tag` the current version. `prepare` fills a temporary folder; only when it finishes is the folder renamed to the
    * tag and the state updated. When it throws, the temporary folder goes away and the current version stays.
-   * Older tags beyond VERSOES_GUARDADAS are removed.
+   * Older tags beyond KEPT_VERSIONS are removed.
    */
-  async trocarVersao(tag: string, preparar: (pasta: string) => Promise<void>, agora: Date = new Date()): Promise<void> {
-    const final = this.pasta(tag);
-    const temporaria = dentroDe(this.raiz, `.${tag}.tmp-${randomBytes(6).toString('hex')}`);
-    mkdirSync(temporaria, { recursive: true });
+  async switchVersion(tag: string, prepare: (folder: string) => Promise<void>, now: Date = new Date()): Promise<void> {
+    const final = this.folder(tag);
+    const temporary = insideOf(this.root, `.${tag}.tmp-${randomBytes(6).toString('hex')}`);
+    mkdirSync(temporary, { recursive: true });
     try {
-      await preparar(temporaria);
+      await prepare(temporary);
       rmSync(final, { recursive: true, force: true });
-      renameSync(temporaria, final);
-    } catch (erro) {
-      rmSync(temporaria, { recursive: true, force: true });
-      throw erro;
+      renameSync(temporary, final);
+    } catch (error) {
+      rmSync(temporary, { recursive: true, force: true });
+      throw error;
     }
-    const estado = this.estado();
-    this.gravarEstado({ ...estado, atual: tag, sincronizadoEm: agora.toISOString() });
-    this.limpar(tag);
+    this.saveState({ ...this.state(), current: tag, syncedAt: now.toISOString() });
+    this.prune(tag);
   }
 
-  /** Tags in the cache, newest first by SemVer order of the numbers. */
+  /** Tags in the cache, newest first by the SemVer numbers. */
   tags(): string[] {
-    if (!existsSync(this.raiz)) return [];
-    const numeros = (t: string) => t.slice(1).split(/[.-]/).slice(0, 3).map(Number);
-    return readdirSync(this.raiz)
+    if (!existsSync(this.root)) return [];
+    const numbers = (t: string) => t.slice(1).split(/[.-]/).slice(0, 3).map(Number);
+    return readdirSync(this.root)
       .filter((n) => TAG.test(n))
       .sort((a, b) => {
-        const [x, y] = [numeros(a), numeros(b)];
+        const [x, y] = [numbers(a), numbers(b)];
         return y[0] - x[0] || y[1] - x[1] || y[2] - x[2] || b.localeCompare(a);
       });
   }
 
-  private limpar(atual: string): void {
-    const manter = new Set([
-      atual,
+  private prune(current: string): void {
+    const keep = new Set([
+      current,
       ...this.tags()
-        .filter((t) => t !== atual)
-        .slice(0, VERSOES_GUARDADAS - 1),
+        .filter((t) => t !== current)
+        .slice(0, KEPT_VERSIONS - 1),
     ]);
-    for (const t of this.tags()) if (!manter.has(t)) rmSync(this.pasta(t), { recursive: true, force: true });
-    for (const n of readdirSync(this.raiz)) if (/^\.v.*\.tmp-[0-9a-f]+$/.test(n)) rmSync(join(this.raiz, n), { recursive: true, force: true });
+    for (const t of this.tags()) if (!keep.has(t)) rmSync(this.folder(t), { recursive: true, force: true });
+    for (const n of readdirSync(this.root)) if (/^\.v.*\.tmp-[0-9a-f]+$/.test(n)) rmSync(join(this.root, n), { recursive: true, force: true });
   }
 }

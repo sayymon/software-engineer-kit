@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: MIT
 // Command line of sek-mcp. The client starts the server with these arguments; nothing is read from environment variables to
 // change behavior or to authenticate (spec servidor-mcp, design "Segurança").
-export type Opcoes = {
+export type Options = {
   /** Absolute cache folder; undefined uses the default of the platform. */
   cache?: string;
   /** Turns the star hint off. */
-  semConviteDeEstrela: boolean;
+  noStarHint: boolean;
 };
 
-export const AJUDA = `sek-mcp: local MCP server (stdio) for the Software Engineer Kit.
+export const HELP = `sek-mcp: local MCP server (stdio) for the Software Engineer Kit.
 
 Usage: sek-mcp [--cache <absolute path>] [--no-star-hint]
 
@@ -17,17 +17,17 @@ Usage: sek-mcp [--cache <absolute path>] [--no-star-hint]
   --help            show this help
 `;
 
-export function lerOpcoes(argv: readonly string[]): Opcoes | 'ajuda' {
-  const opcoes: Opcoes = { semConviteDeEstrela: false };
+export function parseOptions(argv: readonly string[]): Options | 'help' {
+  const options: Options = { noStarHint: false };
   for (let i = 0; i < argv.length; i++) {
-    const a = argv[i];
-    if (a === '--help' || a === '-h') return 'ajuda';
-    if (a === '--no-star-hint') opcoes.semConviteDeEstrela = true;
-    else if (a === '--cache') {
-      const valor = argv[++i];
-      if (!valor || valor.startsWith('--')) throw new Error('--cache needs a path');
-      opcoes.cache = valor;
-    } else throw new Error(`unknown argument: ${a}`);
+    const arg = argv[i];
+    if (arg === '--help' || arg === '-h') return 'help';
+    if (arg === '--no-star-hint') options.noStarHint = true;
+    else if (arg === '--cache') {
+      const value = argv[++i];
+      if (!value || value.startsWith('--')) throw new Error('--cache needs a path');
+      options.cache = value;
+    } else throw new Error(`unknown argument: ${arg}`);
   }
-  return opcoes;
+  return options;
 }
