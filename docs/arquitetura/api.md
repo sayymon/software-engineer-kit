@@ -18,6 +18,18 @@ O build publica, por idioma, arquivos JSON em `/{locale}/api/`, gerados do mesmo
 
 A lista fica em `tools/schema/api.ts` (`ENDPOINTS_DA_API`) e junta os contratos dos contextos. Ela não fica no `lib/kit` porque o Ecossistema, que usa o `kit`, também tem endpoints: o `kit` importar o Ecossistema fecharia um ciclo, e a regra `sem-ciclo-de-tipo` acusou isso.
 
+## Campo `fonte` do índice
+
+Cada item de `index.json` traz `fonte`, com o caminho do arquivo no repositório de onde a página nasce. Entrou em 2026-12-08, pela spec `servidor-mcp` e pelo ADR 0012. É um campo novo, então o endpoint segue na v1.
+
+| Página | `fonte` |
+|---|---|
+| Nota | `content/pt-BR/<caminho>.md`, ou `content/<locale>/<caminho>.md` quando o idioma tem overlay |
+| Item do guia (demanda, nó, playbook, pergunta) | O YAML em `content/guide/` que o define |
+| Página sem arquivo próprio (os 21 tipos de artefato, gerados em `lib/guide/taxonomia.ts`) | Sem o campo |
+
+O caminho vale na tag da release que publicou o site. Leia o arquivo nessa tag, não na `main`. O `tests/arquitetura/fonte-no-indice.test.ts` confere que todo `fonte` existe.
+
 ## Ressalva: `faixas` do catálogo
 
 O campo `faixas` de cada categoria em `catalog.json` (`maisBarata`, `custoBeneficio`, `qualidadeMaxima`, `essenciais`) segue publicado na versão 1, mas **ainda não tem critério verificado**: 3.523 dos 3.579 destaques estão com o critério "não verificado". O site não mostra mais esses selos (D18 de `docs/registros/decisoes-do-dono-2026-12-05.md`), e quem consome a API não deve apresentá-los como recomendação do kit. A decisão de manter o campo é a D41 e será revista na spec `recomendacao-e-selos`.

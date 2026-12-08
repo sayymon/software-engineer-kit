@@ -2,7 +2,7 @@
 // Content loader. `content/pt-BR/**` is the source of truth. `content/en/**` mirrors the same relative
 // paths and holds overlays with translatable fields only. A missing overlay means fallback to pt-BR.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { basename, extname, join, relative } from 'node:path';
+import { basename, extname, isAbsolute, join, relative, sep } from 'node:path';
 import matter from 'gray-matter';
 import YAML from 'yaml';
 import { sourceHashOf, type Registro, type TipoRegistrado } from '../schema';
@@ -33,7 +33,19 @@ export type LoadedEntity = {
   derived?: boolean;
   /** True for a derived entity that lives as an anchor on the page of another entity. */
   anchor?: boolean;
+  /**
+   * Repository path of the file the reader sees (spec servidor-mcp): the overlay when this locale has one, the pt-BR source
+   * otherwise, and the guide YAML for a derived entity. POSIX separators, from the repository root (`content/...`).
+   */
+  fonte?: string;
 };
+
+/** Repository path (`content/...`, POSIX) of a file under the content root, or undefined when it lies outside it. */
+export function caminhoNoRepositorio(contentRoot: string, file: string): string | undefined {
+  const rel = relative(contentRoot, file);
+  if (!rel || rel.startsWith('..') || isAbsolute(rel)) return undefined;
+  return `content/${rel.split(sep).join('/')}`;
+}
 
 export type LoadProblem = { file: string; message: string };
 
@@ -142,6 +154,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
     let body = parsed.body;
     let fallback = false;
     let stale = false;
+    let fonte = caminhoNoRepositorio(contentRoot, file);
     if (locale !== SOURCE_LOCALE) {
       const overlayFile = join(contentRoot, locale, relPath);
       if (existsSync(overlayFile)) {
@@ -150,6 +163,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
           data = applied.data;
           body = applied.body;
           stale = applied.stale;
+          fonte = caminhoNoRepositorio(contentRoot, overlayFile);
         } catch (error) {
           problems.push({ file: overlayFile, message: `cannot parse overlay: ${(error as Error).message}` });
           fallback = true;
@@ -158,7 +172,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
         fallback = true;
       }
     }
-    entities.push({ id, tipo, locale, relPath, file, data, body, fallback, stale });
+    entities.push({ id, tipo, locale, relPath, file, data, body, fallback, stale, ...(fonte ? { fonte } : {}) });
   }
   for (const derivador of derivadores) {
     const derived = derivador.derivar(
@@ -167,7 +181,21 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
     );
     problems.push(...derived.problems);
     for (const d of derived.entities) {
-      entities.push({ id: d.id, tipo: d.tipo, locale, relPath: d.relPath, file: d.file, data: d.data, body: '', fallback: locale !== SOURCE_LOCALE, stale: false, derived: true, ...(d.anchor ? { anchor: true } : {}) });
+      const fonte = caminhoNoRepositorio(contentRoot, d.file);
+      entities.push({
+        id: d.id,
+        tipo: d.tipo,
+        locale,
+        relPath: d.relPath,
+        file: d.file,
+        data: d.data,
+        body: '',
+        fallback: locale !== SOURCE_LOCALE,
+        stale: false,
+        derived: true,
+        ...(d.anchor ? { anchor: true } : {}),
+        ...(fonte ? { fonte } : {}),
+      });
     }
   }
   return { entities, problems };

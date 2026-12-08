@@ -41,6 +41,9 @@
           },
           "fallback": {
             "type": "boolean"
+          },
+          "fonte": {
+            "type": "string"
           }
         },
         "required": [
