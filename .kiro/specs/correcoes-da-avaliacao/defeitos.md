@@ -68,12 +68,13 @@ Build da `main` em `904e588e`, mesmo método (Chromium do Playwright em 1400x900
 | D17, D21 | corrigidos em #200 (2026-12-08): os botões flutuantes do Catálogo ficam numa faixa opaca, com espaço reservado no fim; Filtros com `aria-controls` | lote interface comum |
 | D18 | corrigido em #201 (2026-12-08): termos da Home abaixo do seletor de idioma e sem sobreposição entre si | lote interface comum fechado |
 | D09, D10 | corrigidos em #204 (2026-12-08): termo sem palavra correspondente não traz resultado; palavra inteira antes do prefixo, com aviso quando só há prefixo | lote busca |
-| D12, D13 | corrigidos no PR de D12 e D13 (2026-12-08): trecho do corpo, sem ficha, etiquetas nem apelido repetido; busca no palco de listagem | lote busca fechado |
-| D24, D29, D30 | corrigidos em 2026-12-08: Drone numa linha (com Encore e OpenAI Agents SDK, achados pelo `duplicates` por url); PI Planning e Inspect & Adapt na demanda `programa`; aviso dividido entre dev (nota ao suporte) e suporte (avisa quem reportou e os duplicados) | lote conteúdo |
+| D12, D13 | corrigidos em #206 (2026-12-08): trecho do corpo, sem ficha, etiquetas nem apelido repetido; busca no palco de listagem | lote busca fechado |
+| D24, D29, D30 | corrigidos em #207 e #211 (2026-12-08; o #211 leva os demais ritos de programa para a demanda `programa`): Drone numa linha (com Encore e OpenAI Agents SDK, achados pelo `duplicates` por url); PI Planning e Inspect & Adapt na demanda `programa`; aviso dividido entre dev (nota ao suporte) e suporte (avisa quem reportou e os duplicados) | lote conteúdo |
 | D05 | corrigido em #209 (2026-12-08): 524 citações `«id»` trocadas pelo rótulo do nó; o check `flows` recusa id entre «» | lote conteúdo fechado |
-| D01, D02 | corrigidos em 2026-12-08 (lote 0 da `sessao-editorial`): nenhuma expressão Dataview no conteúdo nem no build; família com rótulo; variações com nome e link | lote Dataview |
-| D14, D15, D16 | corrigidos em 2026-12-08: conteúdo em fallback e rótulos do guia em en com `lang="pt-BR"` (corpo do painel na DT-29); troca de idioma leva o hash | lote i18n |
-| Demais | iguais aos da tabela acima | sem mudança |
+| D01, D02 | corrigidos em #213 e #214 (2026-12-08, lote 0 da `sessao-editorial`): nenhuma expressão Dataview no conteúdo nem no build; família com rótulo; variações com nome e link | lote Dataview |
+| D14, D15, D16 | corrigidos em #215 (2026-12-08): conteúdo em fallback e rótulos do guia em en com `lang="pt-BR"` (corpo do painel na DT-29); troca de idioma leva o hash | lote i18n |
+| D19, D20, D25, D26 | não corrigidos; a spec foi fechada em 2026-12-08 por decisão do dono | dívida DT-30 |
+| D27, D28 | não corrigidos; dependem da regra de faixa e do selo | repassados à `precos-revisao-dos-mecanismos` (tarefa 8) e à `recomendacao-e-selos` |
 
 ## Encaminhados a outras specs
 

@@ -13,11 +13,11 @@
   - [x] 3.3 Piso de zoom medido nos três fluxos maiores e aplicado. _Requirement 3_: a View abre ajustada à largura com piso de 62,5% (rótulo de 16 px fica em 10 px); antes, 25% a 41% em 1400 px e 25% em 390 px. "Ajustar" segue mostrando o desenho inteiro.
   - [x] 3.4 Campo de ligação técnica e ferramenta decidido com o Arquiteto; painel mostra a ferramenta da técnica antes da categoria. _Requirement 3_ Feito: o painel mostra "Técnica: ferramentas" antes das categorias; oito ferramentas ligadas (Stryker, JMeter, Gatling, k6, Locust, ZAP, Semgrep e Pact).
   - [x] 3.5 Rótulo de i18n para os enums mostrados em papel, artefato e painel. _Requirement 3_: chaves `v.<campo>.<valor>` nos dois idiomas, lidas pelo renderizador de fatos; o painel recebe `rotuloTipoArtefato` e `rotuloSubtipo` da API; título do tipo de artefato pelo rótulo. Medido em 2026-12-07: 0 valores crus nas páginas de papel, artefato e tipo de artefato (eram 66).
-- [ ] 4. Lote catálogo (área `catalog`).
-  - [ ] 4.1 Testes vermelhos de D19, D20, D25, D26, D27 e D28. _Requirements 1, 4_
-  - [ ] 4.2 Um total no Catálogo e uma taxonomia entre barra lateral e faceta. _Requirement 4_
-  - [ ] 4.3 Pertença à categoria só pelo campo `categorias`; linguagens fora da lista de ferramentas. _Requirement 4_
-  - [ ] 4.4 Títulos das listas e termo de preço zero, depois da regra de `precos-revisao-dos-mecanismos`. _Requirement 4_
+- [~] 4. Lote catálogo (área `catalog`): não feito. A spec fechou em 2026-12-08 por decisão do dono; D19, D20, D25 e D26 vão para a dívida DT-30, D27 e D28 para a `precos-revisao-dos-mecanismos` (tarefa 8).
+  - [~] 4.1 Testes vermelhos de D19, D20, D25, D26, D27 e D28. _Requirements 1, 4_
+  - [~] 4.2 Um total no Catálogo e uma taxonomia entre barra lateral e faceta. _Requirement 4_
+  - [~] 4.3 Pertença à categoria só pelo campo `categorias`; linguagens fora da lista de ferramentas. _Requirement 4_
+  - [~] 4.4 Títulos das listas e termo de preço zero, depois da regra de `precos-revisao-dos-mecanismos`. _Requirement 4_
 - [x] 5. Lote busca (área `common`).
   - [x] 5.1 `tests/browser/busca.spec.ts` registrado em `tests/areas.ts`, com as 20 consultas de referência e os casos de D09 a D13. _Requirements 1, 5_: feito em 2026-12-08 (#204 e o PR de D12 e D13).
   - [x] 5.2 Limiar e bônus do termo inteiro, menu e cabeçalho fora do índice, trecho do corpo. _Requirement 5_: classificação por palavras no lugar do limiar (decisão no `design.md`), título igual à consulta primeiro (#204 e PR de D12). Ficha de campos, caminho, etiquetas e filtro das listagens com `data-pagefind-ignore`; apelido que só repete o título sai da nota.
@@ -33,6 +33,6 @@
   - [x] 7.4 Dividir em duas subtarefas, conforme D9 (decidido em 2026-12-05): o dev passa ao suporte a nota `aviso_de_correcao` e o suporte avisa quem reportou, incluindo duplicados. O agente de suporte já foi consultado pela área suporte. Antes: só trocar o responsável da subtarefa. _Requirement 7_
   - [x] 7.5 Drone numa linha só, empresa ligada, preço único; `duplicates` comparando `url`. _Requirement 7_: feito em 2026-12-08. O check novo achou mais dois pares duplicados, também unidos (Encore e OpenAI Agents SDK), e dois pares de produtos distintos com a mesma página, registrados como exceção no check (Qodo e Qodo Merge; AgentCore e AgentCore Gateway).
 - [x] 8. Lote 0 da `sessao-editorial` feito aqui (decisão de 2026-12-07) e regressão de D01 e D02 no `estilo` e no smoke. _Requirement 7_: feito em 2026-12-08. 1.929 expressões em 249 notas (eram 1.748 em 244): 1.818 linhas e 729 títulos que ficaram vazios saíram por script de uso único, fora do repositório. Antes, cada campo foi conferido no build: só a `dataVerificacao` da certificação não aparecia e entrou na ficha. `familia` com rótulo nos dois idiomas; variações de padrão, guia e stack com nome e link para a variação no caso de uso (âncora `#variacao-<id>`). O `estilo` recusa Dataview e o `links` recusa id de variação que nenhum caso de uso define. Build comparado com a `main`: 812 páginas mudam, nenhuma entra ou sai; em `tools` e `ai` só muda a âncora.
-- [ ] 9. No fim: `defeitos.md` com PR e data em cada linha, pendências em `docs/registros/dividas-tecnicas.md`, `Estado: concluída` e `npm run specs`. _Requirement 1_
+- [x] 9. No fim: `defeitos.md` com PR e data em cada linha, pendências em `docs/registros/dividas-tecnicas.md`, `Estado: concluída` e `npm run specs`. _Requirement 1_: feito em 2026-12-08. Cada defeito corrigido tem PR e data na reconferência; o lote catálogo ficou na DT-30 e na spec de preços.
 
 Os lotes 2 a 7 são independentes entre si. O 4.4 espera `precos-revisao-dos-mecanismos`. O 8 espera o lote 0 da `sessao-editorial`. O 3.4 mexe no contrato de conteúdo e passa pelo Arquiteto antes do código.
