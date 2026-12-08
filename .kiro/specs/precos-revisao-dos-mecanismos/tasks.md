@@ -17,7 +17,7 @@
 ### Fase 2: comparação e exibição
 
 - [ ] 7. `classificar` e `agruparPorPreco` com as classes novas, a chave `<medida>-<periodo>` (lista fechada, D19) e o plano principal declarado. _Requirements 3, 4_
-- [ ] 8. Página de categoria: ordenação sem selo "menor preço" (D28), bloco "Não comparável", freemium sob consulta separado. Faixa "mais barata" revista. _Requirement 3_
+- [ ] 8. Página de categoria (recebe D27 e D28 da `correcoes-da-avaliacao`: mesmo item em várias faixas e termo único para preço zero): ordenação sem selo "menor preço" (D28), bloco "Não comparável", freemium sob consulta separado. Faixa "mais barata" revista. _Requirement 3_
 - [ ] 9. Faceta `faixaPreco`: só assinatura em faixas, "por uso" para o resto, sem fallback de `modeloContratacao`. _Requirements 3, 4_
 - [ ] 10. Página da ferramenta: medida e período, sob consulta, custo à parte, lista parcial. Textos em pt-BR e en. _Requirements 5, 6_
 - [ ] 11. API do catálogo com `unidade` e `comparavel`, contrato em versão nova e `docs/arquitetura/api.md` atualizado. _Requirement 7_

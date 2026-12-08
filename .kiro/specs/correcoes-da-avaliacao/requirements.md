@@ -1,6 +1,6 @@
 # Requirements: correções da avaliação
 
-Estado: ativa desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`.
+Estado: concluída em 2026-12-08. 23 defeitos corrigidos (#187 a #215) e o D11 fechado sem PR; o lote catálogo não foi feito: D19, D20, D25 e D26 na dívida DT-30, D27 e D28 na `precos-revisao-dos-mecanismos`. Antes: ativa desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`.
 
 Aberta em 2026-12-04 a partir da avaliação holística por papel (`docs/registros/reviews/avaliacao-holistica-por-papel.md`, seções "Defeitos concretos" e item 2 da direção do dono: "listar todos os bugs e inconsistências para correção").
 
