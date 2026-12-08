@@ -197,6 +197,8 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
   let tLinha = 0;
   let quadroN = 0;
   let retanguloTexto: DOMRect | null = null;
+  // D18: the terms stay below the lang switch.
+  let baseDoIdioma = 0;
   let rodando = true;
   let rafId = 0;
   let ultimo = performance.now();
@@ -260,8 +262,11 @@ export async function criarPalco(home: HTMLElement, estado: EstadoDeScroll): Pro
     particulas.atualizar(t);
     circuito.atualizar(t, Math.min(dt, 50) / 1000, camera.position.x, camera.position.y);
     camera.updateMatrixWorld();
-    if (quadroN++ % 6 === 0) retanguloTexto = home.querySelector(`[data-cena="${CENAS[ativa]}"] .cena-texto`)?.getBoundingClientRect() ?? null;
-    termos?.atualizar(t, camera, Math.max(0, Math.min(1, 1 - tLinha * 1.7)), retanguloTexto);
+    if (quadroN++ % 6 === 0) {
+      retanguloTexto = home.querySelector(`[data-cena="${CENAS[ativa]}"] .cena-texto`)?.getBoundingClientRect() ?? null;
+      baseDoIdioma = document.querySelector('.home-lang')?.getBoundingClientRect().bottom ?? 0;
+    }
+    termos?.atualizar(t, camera, Math.max(0, Math.min(1, 1 - tLinha * 1.7)), retanguloTexto, baseDoIdioma);
     alvoPonteiro.atualX += (alvoPonteiro.x - alvoPonteiro.atualX) * 0.12;
     alvoPonteiro.atualY += (alvoPonteiro.y - alvoPonteiro.atualY) * 0.12;
     alvoPonteiro.atualF += (alvoPonteiro.forca - alvoPonteiro.atualF) * 0.08;

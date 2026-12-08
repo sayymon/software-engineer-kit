@@ -275,3 +275,30 @@ test('o link para pular a apresentação leva ao fim da página', async ({ page 
   await page.keyboard.press('Enter');
   await expect(page.locator('#fim')).toBeInViewport();
 });
+
+// correcoes-da-avaliacao, D18: no celular, os termos não passam sob o seletor de idioma nem se sobrepõem entre si.
+test.describe('no celular', () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+  test('os termos ficam livres do seletor de idioma e uns dos outros', async ({ page }) => {
+    await abrir(page);
+    await expect.poll(() => page.locator('#termos .termo').count(), { timeout: 20_000 }).toBeGreaterThan(4);
+    const conflitos: string[] = [];
+    for (let i = 0; i < 5; i++) {
+      await page.waitForTimeout(600);
+      conflitos.push(
+        ...(await page.evaluate(() => {
+          const cruza = (a: DOMRect, b: DOMRect) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+          const idioma = document.querySelector('.home-lang')!.getBoundingClientRect();
+          const visiveis = [...document.querySelectorAll<HTMLElement>('#termos .termo')]
+            .filter((el) => Number(el.style.getPropertyValue('--o')) >= 0.05)
+            .map((el) => ({ nome: el.textContent ?? '', r: el.getBoundingClientRect() }));
+          const achados = visiveis.filter((t) => cruza(t.r, idioma)).map((t) => `idioma: ${t.nome}`);
+          for (let a = 0; a < visiveis.length; a++)
+            for (let b = a + 1; b < visiveis.length; b++) if (cruza(visiveis[a].r, visiveis[b].r)) achados.push(`${visiveis[a].nome} x ${visiveis[b].nome}`);
+          return achados;
+        })),
+      );
+    }
+    expect(conflitos).toEqual([]);
+  });
+});
