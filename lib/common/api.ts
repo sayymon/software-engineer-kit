@@ -19,6 +19,11 @@ export const IndexApiSchema = z.object({
       url: z.string(),
       /** True when this locale has no translation and the pt-BR text is served. */
       fallback: z.boolean(),
+      /**
+       * Repository path of the source the page is built from (`content/...`): the note, its overlay, or the guide YAML.
+       * Absent for pages with no file of their own. Read it at the release tag (spec servidor-mcp, ADR 0012).
+       */
+      fonte: z.string().optional(),
     }),
   ),
 });

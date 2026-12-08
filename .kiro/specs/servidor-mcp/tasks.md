@@ -3,8 +3,8 @@
 ## Tasks
 
 - [x] 1. Revisão do dono do `design.md`: download sob demanda com manifest por idioma, nomes em inglês, `suggest` sem credencial e convite de estrela. _Escopo 1, 2, 6, 7_: aprovado pelo dono em 2026-12-08, com o nome `sek-mcp`.
-- [ ] 2. Campo opcional `fonte` em cada item do `index.json` (Zod em `lib/common/api.ts`, `npm run schema:gen`, `docs/arquitetura/api.md`), com teste de que cada nota aponta para um arquivo que existe. _Escopo 3_
-- [ ] 3. `llms.txt` gerado no build, com fluxos, hubs, instruções de leitura e instalação do MCP; o smoke confere a presença e os links. _Escopo 4_
+- [x] 2. Campo opcional `fonte` em cada item do `index.json` (Zod em `lib/common/api.ts`, `npm run schema:gen`, `docs/arquitetura/api.md`), com teste de que cada nota aponta para um arquivo que existe. _Escopo 3_: feito em 2026-12-08. 3.078 dos 3.099 itens têm `fonte` nos dois idiomas; os 21 tipos de artefato, gerados em `lib/guide/taxonomia.ts`, ficam sem o campo.
+- [x] 3. `llms.txt` gerado no build, com fluxos, hubs, instruções de leitura e instalação do MCP; o smoke confere a presença e os links. _Escopo 4_: feito em 2026-12-08. 51 linhas, em inglês: instruções de leitura, os 20 fluxos da ordem do guia e os 9 hubs; a linha do MCP só aparece quando `mcp/package.json` existir. O smoke confere os fluxos e os links.
 - [ ] 4. Assets de conteúdo: Zod do `formato` 1, script que gera `kit-manifest-<locale>-<tag>.json.gz` (índice, relações, caminho local em inglês e `sha256` de cada arquivo) e `kit-flows-<locale>-<tag>.json.gz`, com `.sha256`; smoke que valida os dois. _Escopo 2_
 - [ ] 5. Pacote `mcp/` (package.json, tsconfig, SPDX, dependências fixadas, cache com troca atômica) e área `mcp` em `tests/areas.ts`; CI (`npm audit`, dependency-review, Biome, dependency-cruiser) lendo a pasta. _Escopo 5_
 - [ ] 6. Download sob demanda e `sync` (`check`, `version`, `all`): manifest na primeira chamada do idioma, nota e fluxos ao ler, `sha256` conferido, notas iguais reaproveitadas, recusa de `formato` maior e cache anterior preservado em falha; testes com servidor local de fixture. _Escopo 2, 6_

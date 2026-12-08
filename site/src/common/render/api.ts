@@ -17,6 +17,7 @@ export function indexJson(ctx: Ctx): IndexApi {
       descricao: typeof p.entity.data.descricao === 'string' ? p.entity.data.descricao : '',
       url: ctx.href(p.route),
       fallback: p.entity.fallback,
+      ...(p.entity.fonte ? { fonte: p.entity.fonte } : {}),
     })),
   };
 }
