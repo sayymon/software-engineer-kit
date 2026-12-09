@@ -2,12 +2,13 @@
 // Sanity of the generators ported from strategies.py (task 10.1): what they promise is what they produce.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { validateGuide } from '@lib/flows/guide/validate';
 import { MUTATIONS, blocklists, docText, hostileText, invalidDocs, noteTexts, validDocs } from './geradores';
 
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 const runs = { numRuns: 60 };
 

@@ -14,13 +14,14 @@ export const tipos: Check = {
   name: 'tipos',
   description: 'tsc --noEmit passes on the root and site projects',
   run(ctx) {
-    const tsc = join(ctx.root, 'node_modules/.bin/tsc');
-    if (!existsSync(tsc)) return na('node_modules/.bin/tsc not installed');
+    // The package entry runs under the current node, not the `.bin` shim, which Windows cannot spawn without a shell.
+    const tsc = join(ctx.root, 'node_modules/typescript/bin/tsc');
+    if (!existsSync(tsc)) return na('typescript not installed');
     const projetos = PROJETOS.filter((p) => existsSync(join(ctx.root, p, 'tsconfig.json')));
     if (projetos.length === 0) return na('no tsconfig.json');
     const problemas: string[] = [];
     for (const p of projetos) {
-      const r = spawnSync(tsc, ['--noEmit', '-p', p], { cwd: ctx.root, encoding: 'utf8' });
+      const r = spawnSync(process.execPath, [tsc, '--noEmit', '-p', p], { cwd: ctx.root, encoding: 'utf8' });
       if (r.status === 0) continue;
       const erros = `${r.stdout}${r.stderr}`.split('\n').filter((l) => l.includes('error TS'));
       problemas.push(...(erros.length ? erros.map((e) => `${p}: ${e.trim()}`) : [`${p}: tsc saiu com ${r.status}`]));

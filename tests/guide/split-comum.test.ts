@@ -4,12 +4,13 @@
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import YAML from 'yaml';
 import { DESTINO_POR_CHAVE, run } from '../../tools/guide/split-comum';
 import { collectionHashes } from './cases/parity';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 
 const FIXTURE = `# Cabeçalho explicativo do guia.
 # Segunda linha do cabeçalho.

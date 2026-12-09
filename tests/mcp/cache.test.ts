@@ -3,7 +3,7 @@
 // troca de versão que só vale no fim e que preserva a versão anterior quando falha, e limite de versões guardadas.
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { Cache, cacheFolder, insideOf, writeAtomic } from '../../mcp/src/cache';
 
@@ -16,21 +16,28 @@ afterEach(() => {
 
 describe('cacheFolder', () => {
   it('usa XDG_CACHE_HOME, ~/.cache ou LOCALAPPDATA conforme a plataforma', () => {
-    expect(cacheFolder(undefined, { XDG_CACHE_HOME: '/x/cache' }, 'linux', '/casa')).toBe('/x/cache/sek-mcp');
-    expect(cacheFolder(undefined, {}, 'darwin', '/casa')).toBe('/casa/.cache/sek-mcp');
-    expect(cacheFolder(undefined, { XDG_CACHE_HOME: 'relativo' }, 'linux', '/casa')).toBe('/casa/.cache/sek-mcp');
+    // Expected paths use the separators of the machine running the test, the same as the code.
+    const casa = resolve('/casa');
+    const xdg = resolve('/x/cache');
+    expect(cacheFolder(undefined, { XDG_CACHE_HOME: xdg }, 'linux', casa)).toBe(join(xdg, 'sek-mcp'));
+    expect(cacheFolder(undefined, {}, 'darwin', casa)).toBe(join(casa, '.cache', 'sek-mcp'));
+    expect(cacheFolder(undefined, { XDG_CACHE_HOME: 'relativo' }, 'linux', casa)).toBe(join(casa, '.cache', 'sek-mcp'));
+    expect(cacheFolder(undefined, { LOCALAPPDATA: xdg }, 'win32', casa)).toBe(join(xdg, 'sek-mcp'));
+    expect(cacheFolder(undefined, {}, 'win32', casa)).toBe(join(casa, 'AppData', 'Local', 'sek-mcp'));
   });
 
   it('--cache precisa ser absoluto', () => {
-    expect(cacheFolder('/tmp/meu-cache', {}, 'linux', '/casa')).toBe('/tmp/meu-cache');
+    const absoluto = resolve('/tmp/meu-cache');
+    expect(cacheFolder(absoluto, {}, 'linux', '/casa')).toBe(absoluto);
     expect(() => cacheFolder('relativo', {}, 'linux', '/casa')).toThrow('absolute');
   });
 });
 
 describe('caminhos dentro do cache', () => {
   it('recusa .., caminho absoluto e a própria raiz', () => {
-    expect(insideOf('/c', 'v1.0.0/en/a.md')).toBe('/c/v1.0.0/en/a.md');
-    for (const ruim of ['../fora', 'a/../../fora', '/etc/passwd', '', '.']) expect(() => insideOf('/c', ruim), ruim).toThrow('outside');
+    const c = resolve('/c');
+    expect(insideOf(c, 'v1.0.0/en/a.md')).toBe(join(c, 'v1.0.0', 'en', 'a.md'));
+    for (const ruim of ['../fora', 'a/../../fora', '/etc/passwd', '', '.']) expect(() => insideOf(c, ruim), ruim).toThrow('outside');
   });
 
   it('a tag precisa ser SemVer com v, e o arquivo da nota não sai da pasta do idioma', () => {

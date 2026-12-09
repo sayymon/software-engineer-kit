@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: MIT
 // fast-check generators for the Modelo_de_Grafo property tests. Documents come from `validDocs()` (random valid guides)
 // and from the 12 real demands of the guide; each case is a [document, demand id] pair of a non-library demand with lanes.
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { validDocs, type D } from '../guide/properties/geradores';
 
 export type Caso = { origem: 'aleatorio' | 'real'; doc: D; demanda: string };
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 
 /** The real guide document (loaded once). */
 export const guiaReal: D = loadGuideDoc(guideDir(`${root}content`)) as D;

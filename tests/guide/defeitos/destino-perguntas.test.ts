@@ -2,6 +2,7 @@
 // Spec nucleo-do-engenheiro, Requirement 5: a key question points to the techniques that answer it (`responde_com`) and to the
 // artifacts where the answer is recorded (`registra_em`). An unknown id is a REF_QUEBRADA; a question of a listed demand with
 // neither field is the warning PERGUNTA_SEM_DESTINO (run with `avisos` + `completude`).
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { deriveGuideEntities, guideDir, loadGuideFiles } from '@lib/flows/guide';
@@ -10,7 +11,7 @@ import { validateGuide } from '@lib/flows/guide/validate';
 import { checarDestinoDasPerguntas, DEMANDAS_COM_DESTINO_OBRIGATORIO } from '@lib/flows/guide/validate/perguntas';
 import { realDoc, schema, type D } from '../support/expected';
 
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const codigo = (l: Problema[], code: string) => l.filter((p) => p.code === code);
 /** A question cited by a playbook of `feature`, and its index. */
 function perguntaDaFeature(doc: D): { i: number; pq: D } {

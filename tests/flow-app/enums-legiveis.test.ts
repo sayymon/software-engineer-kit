@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: MIT
 // Spec correcoes-da-avaliacao, D23: enum values show their label, in both languages, never the raw value.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import en from '../../site/src/common/i18n/en.json';
 import pt from '../../site/src/common/i18n/pt-BR.json';
 import { ROTULOS_TIPO, TIPOS, TIPOS_LEGADOS } from '@lib/flows/guide';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const doc = loadGuideDoc(guideDir(`${root}content`));
 const tem = (campo: string, valor: string) => `v.${campo}.${valor}` in pt && `v.${campo}.${valor}` in en;
 

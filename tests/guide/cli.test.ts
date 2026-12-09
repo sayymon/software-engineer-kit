@@ -5,6 +5,7 @@ import { spawnSync } from 'node:child_process';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import YAML from 'yaml';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
@@ -12,14 +13,15 @@ import { lacunasDeDados, rastrearDados } from '@lib/flows/guide/rastreio';
 import { ARQUIVO, docComDefeito } from './cases/cli';
 import { readExpected } from './support/expected';
 
-const root = new URL('../../', import.meta.url).pathname;
-const tsx = join(root, 'node_modules/.bin/tsx');
+const root = fileURLToPath(new URL('../../', import.meta.url));
+// The package entry runs under the current node, not the `.bin` shim, which Windows cannot spawn without a shell.
+const tsx = join(root, 'node_modules/tsx/dist/cli.mjs');
 const cli = join(root, 'tools/guide/cli.ts');
 const schemaPath = join(root, 'schema/flows.schema.json');
 
 type R = { code: number | null; out: string; err: string };
 const run = (...args: string[]): R => {
-  const r = spawnSync(tsx, [cli, ...args], { cwd: root, encoding: 'utf8' });
+  const r = spawnSync(process.execPath, [tsx, cli, ...args], { cwd: root, encoding: 'utf8' });
   return { code: r.status, out: r.stdout, err: r.stderr };
 };
 

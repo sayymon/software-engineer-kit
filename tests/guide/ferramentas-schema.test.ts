@@ -2,12 +2,13 @@
 // Task 2.1 (Requirements 10.1, 10.2, 18.6): Decisao and Subtarefa accept categorias_ferramenta, guias_praticos and sem_ferramenta.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { validateSchema } from '@lib/flows/guide/validate/schema';
 import type { D } from './support/expected';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 const base = loadGuideDoc(guideDir(`${root}content`));
 const clone = (): D => JSON.parse(JSON.stringify(base));

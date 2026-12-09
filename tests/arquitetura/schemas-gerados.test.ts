@@ -2,7 +2,7 @@
 // The JSON Schemas in schema/json and schema/api are generated from Zod (npm run schema:gen) and must match the files on
 // disk; every endpoint route of the static API must belong to an endpoint of tools/schema/api.ts (ADR 0005, Requirement 6).
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ENDPOINTS_DA_API, endpointDoCaminho, jsonSchemaDoEndpoint } from '../../tools/schema/api';
 import { schemasGerados } from '../../tools/schema/gerar';
@@ -22,7 +22,7 @@ describe('schemas gerados do Zod', () => {
   });
 
   it('nenhum arquivo em schema/json ou schema/api fica sem fonte no Zod', () => {
-    const noDisco = ['schema/json', 'schema/api'].flatMap((d) => arquivos(join(raiz, d)).map((f) => relative(raiz, f)));
+    const noDisco = ['schema/json', 'schema/api'].flatMap((d) => arquivos(join(raiz, d)).map((f) => relative(raiz, f).split(sep).join('/')));
     expect(noDisco.filter((c) => !gerados.has(c))).toEqual([]);
   });
 });
@@ -32,6 +32,8 @@ describe('endpoints da API estática', () => {
     // `flows/[id].graph.json.ts` -> `flows/x.graph.json`
     const caminhos = arquivos(rotasDaApi).map((f) =>
       relative(rotasDaApi, f)
+        .split(sep)
+        .join('/')
         .replace(/\.ts$/, '')
         .replace(/\[[^\]]+\]/g, 'x'),
     );

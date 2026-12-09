@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { checkLock, type IdLock } from '@lib/common/ids';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const frozen = JSON.parse(readFileSync(`${root}schema/ids-frozen.json`, 'utf8')) as Record<string, string[]>;
 const lock = JSON.parse(readFileSync(`${root}content/ids.lock.json`, 'utf8')) as IdLock;
 const { entities } = loadContent(`${root}content`, 'pt-BR');

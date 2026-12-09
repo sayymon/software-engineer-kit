@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: MIT
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
 import { ANCHOR_TIPOS, guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { TIPOS, validateEntity } from '@lib/kit';
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const { entities, problems } = loadContent(`${root}content`, 'pt-BR');
 const derived = entities.filter((e) => e.derived);
 const count = (tipo: string) => derived.filter((e) => e.tipo === tipo).length;

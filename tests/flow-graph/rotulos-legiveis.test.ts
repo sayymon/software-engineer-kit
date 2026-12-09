@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Spec correcoes-da-avaliacao, D03: no edge of the flow diagram shows a raw id; the readable label comes from the guide.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { comRotulosLegiveis, gerarGrafo } from '@lib/flows/graph';
 import { gerarDiagramaDoGrafo } from '@lib/flows/mermaid';
@@ -80,7 +81,7 @@ describe('comRotulosLegiveis (D03)', () => {
   });
 
   it('no edge of the real demands shows a raw id', () => {
-    const root = new URL('../../', import.meta.url).pathname;
+    const root = fileURLToPath(new URL('../../', import.meta.url));
     const doc = loadGuideDoc(guideDir(`${root}content`));
     const crus: string[] = [];
     for (const d of doc.demandas.filter((x: { id: string; biblioteca?: boolean }) => x.id !== 'comum' && !x.biblioteca)) {
@@ -97,7 +98,7 @@ describe('visoesDoGuia legível (D04)', () => {
     const { visoesDoGuia } = await import('@lib/flows/mermaid');
     const { readFileSync } = await import('node:fs');
     const { default: matter } = await import('gray-matter');
-    const root = new URL('../../', import.meta.url).pathname;
+    const root = fileURLToPath(new URL('../../', import.meta.url));
     const fm = matter(readFileSync(`${root}content/pt-BR/guides/investigar_bug.md`, 'utf8')).data;
     const cru = visoesDoGuia(fm).find((v) => v.visao === 'completo')?.mmd ?? '';
     const site = visoesDoGuia(fm, false, true).find((v) => v.visao === 'completo')?.mmd ?? '';

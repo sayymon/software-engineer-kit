@@ -28,7 +28,7 @@ npm run relatorio:nivel  # referências fora do nível e nomes sem link
 npm run relatorio:fluxos # completude dos fluxos de demanda por demanda: objetivo, perguntas-chave, subtarefas, RACI, artefatos, categorias de ferramenta e gates (-- --json)
 npm run relatorio:precos # cobertura de preço por segmento e prioridade de pesquisa (-- --ligar liga os permitidos; --seco só conta)
 npm run relatorio:i18n   # o que as páginas en mostram em português: notas sem overlay, textos do guia e chaves de interface (-- --json)
-npm test             # Vitest
+npm test             # Vitest (KIT_TEST_TIMEOUT=<ms> estende o limite de 30 s numa máquina lenta)
 npm run build        # gera o site
 npm run smoke        # smoke test do build
 npm run preview      # serve o build em segundo plano (npm run preview:stop encerra)

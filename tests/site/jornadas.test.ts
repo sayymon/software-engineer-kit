@@ -3,6 +3,7 @@
 // their totals, the etapas of each jornada in the declared order (wikilinks become links), the meia-vida, the
 // orientação de estudo and the itens of each competência, and the certifications with custo and validade each
 // followed by its Fonte_e_Data (or the Marcador_Nao_Verificado) and the "sem jornada" marker.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SITE_LAYERS, SiteIndex, readData } from '@lib/kit';
@@ -12,7 +13,7 @@ import { NOTAS_JOURNEYS } from '../../site/src/journeys/render/notas';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const content = `${root}content`;
 const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
   const index = new SiteIndex(locale, loadContent(content, locale).entities);

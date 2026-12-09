@@ -2,7 +2,7 @@
 // spec testes-por-area, Requirement 3: every test file belongs to exactly one area of tests/areas.ts (or, for browser specs,
 // to the measurement set), so `npm run test:area` never skips a test without anyone noticing.
 import { existsSync, readdirSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, posix, relative, sep } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { AREAS_DE_TESTE, MEDICAO, NOMES_ANTIGOS } from './areas';
 
@@ -11,8 +11,8 @@ const root = join(__dirname, '..');
 function arquivos(dir: string, fim: string): string[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir, { recursive: true, encoding: 'utf8' })
-    .filter((f) => f.endsWith(fim) && !f.split('/').includes('node_modules'))
-    .map((f) => relative(root, join(dir, f)));
+    .filter((f) => f.endsWith(fim) && !f.split(sep).includes('node_modules'))
+    .map((f) => relative(root, join(dir, f)).split(sep).join('/'));
 }
 
 const areas = Object.entries(AREAS_DE_TESTE);
@@ -22,7 +22,7 @@ const naMedicao = (spec: string) => MEDICAO.some((m) => (m.endsWith('*.spec.ts')
 
 describe('test areas (spec testes-por-area)', () => {
   const unit = [...arquivos(join(root, 'tests'), '.test.ts'), ...arquivos(join(root, 'private', 'tests'), '.test.ts')];
-  const browser = arquivos(join(root, 'tests', 'browser'), '.spec.ts').map((f) => relative('tests/browser', f));
+  const browser = arquivos(join(root, 'tests', 'browser'), '.spec.ts').map((f) => posix.relative('tests/browser', f));
 
   it('finds the test files', () => {
     expect(unit.length).toBeGreaterThan(50);

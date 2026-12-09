@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: MIT
 // Requirement 1.5: every route of the build before the Areas (entity pages, layer pages, sections, licenses hub)
 // still resolves. The legacy list below is computed independently of `siteRoutes`.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
 import { siteRoutes } from '../../site/src/common/render/routes';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 
 function legacyRoutes(index: SiteIndex): string[] {
   const out = new Set<string>(['tools', 'ai', 'fundamentals', 'stacks', 'guides', 'certifications', 'flows', 'journeys', 'fundamentals/licenses']);

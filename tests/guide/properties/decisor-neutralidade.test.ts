@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: MIT
 // Design property 8 (design.md > Correctness Properties #8) and property 9 (requirements 4.5, 4.6, 4.7): the financial context never changes the Decisor scores, and the
 // budget is not a Decisor criterion (it is the gate before the Decisor, in the com_dcs flow).
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { type ContextoFinanceiro, type DecisorConfig, configDoGuia, decidir } from '@lib/flows/decisor';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const doc = loadGuideDoc(guideDir(`${root}content`));
 const config = configDoGuia(doc);
 const { min, max } = config.escala;

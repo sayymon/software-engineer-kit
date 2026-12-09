@@ -8,7 +8,7 @@
 // read from the repository, so a new import between contexts is followed without editing this file. A shared part
 // reaches every area. Content, docs and specs reach none, as the browser job already skipped them.
 import { readdirSync, readFileSync } from 'node:fs';
-import { dirname, join, normalize, relative } from 'node:path';
+import { dirname, join, posix, relative, sep } from 'node:path';
 import { AREAS_DE_TESTE, MEDICAO } from '../../tests/areas';
 
 const AREAS_DO_NAVEGADOR: readonly string[] = Object.entries(AREAS_DE_TESTE)
@@ -50,7 +50,7 @@ export function lerGrafo(raiz = '.'): GrafoDeContextos {
           const alvo = spec.startsWith('@lib/')
             ? `lib/${spec.slice(5)}`
             : spec.startsWith('.')
-              ? normalize(join(dirname(relative(raiz, arquivo)), spec))
+              ? posix.normalize(posix.join(dirname(relative(raiz, arquivo)).split(sep).join('/'), spec))
               : null;
           if (!alvo) continue;
           for (const outro of CONTEXTOS)

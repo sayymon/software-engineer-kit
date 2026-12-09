@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SITE_LAYERS, SiteIndex } from '@lib/kit';
@@ -7,7 +8,7 @@ import { AREA_GRUPOS, areaGroups, cartaoDeDemanda, grupoDePagina, ordemDasDemand
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const index = new SiteIndex('pt-BR', loadContent(`${root}content`, 'pt-BR').entities);
 const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => ({ locale, index, t: makeT(locale), href: (r: string) => `/${locale}/${r}/` }) as unknown as Ctx;
 

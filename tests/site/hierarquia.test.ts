@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 // spec hierarquia-de-demandas, P4: the demand page shows "Orquestra" and "Pode fazer parte de" as links, and the selector groups
 // the demands into "Demandas" and "Projeto e programa".
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent, SiteIndex } from '@lib/kit';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
@@ -9,7 +10,7 @@ import { renderDemand } from '../../site/src/flows/render/flow';
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const index = new SiteIndex('pt-BR', loadContent(`${root}content`, 'pt-BR').entities);
 const doc = loadGuideDoc(guideDir(`${root}content`));
 const ctx = { locale: 'pt-BR', base: '/', index, doc: () => doc, t: makeT('pt-BR'), href: (r: string) => `/pt-BR/${r}/` } as unknown as Ctx;

@@ -2,10 +2,11 @@
 // Guarda do content/ids.lock.json: o lock só pode crescer em relação à main (Requisitos 10.5, 10.6).
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import type { IdLock } from '@lib/common/ids';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 
 /** Lista os ids presentes no lock base e ausentes no lock atual (entidades e passos de guia). */
 function idsRemovidos(base: IdLock, atual: IdLock): string[] {

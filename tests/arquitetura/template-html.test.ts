@@ -3,7 +3,7 @@
 // template of site/src/common/render/html.ts, which escapes every value. Escaping by hand is how a value once reached the
 // HTML raw (CodeQL alert of PR #25), so `esc(` outside the template fails here, and every raw() names a known origin.
 import { readFileSync, readdirSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 const raiz = join(__dirname, '..', '..');
@@ -33,7 +33,7 @@ function origensDeRaw(texto: string): string[] {
   return origens;
 }
 
-const fontes = arquivos(join(raiz, 'site/src')).map((f) => ({ caminho: relative(raiz, f), texto: readFileSync(f, 'utf8') }));
+const fontes = arquivos(join(raiz, 'site/src')).map((f) => ({ caminho: relative(raiz, f).split(sep).join('/'), texto: readFileSync(f, 'utf8') }));
 
 describe('HTML seguro por padrão', () => {
   it('ninguém escapa à mão: `esc(` só existe no módulo do template', () => {

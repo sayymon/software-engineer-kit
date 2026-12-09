@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex } from '@lib/kit';
 import { ANCHOR_TIPOS } from '@lib/flows/guide';
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const { entities } = loadContent(`${root}content`, 'pt-BR');
 const index = new SiteIndex('pt-BR', entities);
 const anchors = entities.filter((e) => e.derived && (ANCHOR_TIPOS as readonly string[]).includes(e.tipo));
