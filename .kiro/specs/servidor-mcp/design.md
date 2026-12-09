@@ -329,6 +329,8 @@ O smoke confere o arquivo e os links internos.
   - As URLs em `sources` precisam ser `https`, e o servidor não as abre.
   - Textos têm limite de tamanho.
   - `--cache` precisa ser um caminho absoluto.
+- **Hosts de asset do GitHub:** `release-assets.githubusercontent.com` e `objects.githubusercontent.com` não pertencem só ao repositório. Por isso valem apenas como destino de um redirecionamento, nunca como endereço inicial (`redirectOnly`, revisão da tarefa 13).
+- **Prompts:** os argumentos têm os mesmos limites das ferramentas (id, tamanho e lista de segmentos), porque entram no texto que o modelo lê.
 - **Credencial:** nenhuma. Nenhuma variável de ambiente é lida para autenticar.
 - **Erros:** mensagem curta, sem stack, caminho absoluto nem corpo de resposta.
 - **Saída:** o conteúdo do kit é dado. O README avisa que é texto para o modelo ler, não instrução. O `hint` da estrela vai separado do conteúdo.

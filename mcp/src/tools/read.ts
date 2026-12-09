@@ -47,7 +47,7 @@ export function registerRead(server: McpServer, content: Content, star: StarHint
         locale,
         limit: z.number().int().min(1).max(50).default(10).describe('Maximum results, 1 to 50.'),
       },
-      annotations: { readOnlyHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, openWorldHint: true },
     },
     async ({ query, type, locale, limit }) => {
       try {
@@ -69,7 +69,7 @@ export function registerRead(server: McpServer, content: Content, star: StarHint
       title: 'Read a note',
       description: DESCRIPTIONS.read_note,
       inputSchema: { id: Id.describe('Id of the note, as search returns it.'), locale },
-      annotations: { readOnlyHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, openWorldHint: true },
     },
     async ({ id, locale }) => {
       try {
@@ -110,7 +110,7 @@ export function registerRead(server: McpServer, content: Content, star: StarHint
         lane: Id.optional().describe('Id of one lane to read in full, with key questions.'),
         locale,
       },
-      annotations: { readOnlyHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, openWorldHint: true },
     },
     async ({ id, lane, locale }) => {
       try {
@@ -143,7 +143,7 @@ export function registerRead(server: McpServer, content: Content, star: StarHint
         locale,
         limit: z.number().int().min(1).max(200).default(50).describe('Maximum relations shown in each direction.'),
       },
-      annotations: { readOnlyHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, openWorldHint: true },
     },
     async ({ id, locale, limit }) => {
       try {

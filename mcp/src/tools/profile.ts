@@ -45,7 +45,7 @@ export function registerProfile(server: McpServer, content: Content, store: Prof
         actor: z.enum(['person', 'agent']).optional().describe('Whether the user is a person or an agent.'),
         locale: z.enum(LOCALES).default('en').describe('Language of the accepted values.'),
       },
-      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     },
     async ({ action, locale, ...fields }) => {
       try {

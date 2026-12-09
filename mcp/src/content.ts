@@ -159,9 +159,12 @@ export class Content {
           }
         }
         if (options.all) {
+          // Same check as on first use: an asset of another tag or locale, with its own .sha256, is not accepted.
           const flows = parseAsset(FlowsSchema, gunzip(await releaseAsset(this.source, latest, flowsFileName(locale, latest))));
+          if (flows.version !== latest || flows.locale !== locale) throw new SekError('asset does not match the release');
           writeAtomic(join(target, FLOWS), JSON.stringify(flows));
           const guide = parseAsset(GuideSchema, gunzip(await releaseAsset(this.source, latest, guideFileName(locale, latest))));
+          if (guide.version !== latest || guide.locale !== locale) throw new SekError('asset does not match the release');
           writeAtomic(join(target, GUIDE), JSON.stringify(guide));
         }
       }
