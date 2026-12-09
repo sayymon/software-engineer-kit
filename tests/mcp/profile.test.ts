@@ -10,6 +10,7 @@ import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { Cache } from '../../mcp/src/cache';
 import { createServer } from '../../mcp/src/server';
+import { dataOf } from '../../mcp/src/tools/result';
 import { GUIA_MINIMO, GithubFalso } from './github-falso';
 
 let raiz: string;
@@ -18,7 +19,7 @@ let cliente: Client;
 
 async function profile(args: Record<string, unknown>) {
   const r = await cliente.callTool({ name: 'profile', arguments: args });
-  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: r.structuredContent as Record<string, unknown> };
+  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: dataOf(r) as Record<string, unknown> };
 }
 const arquivo = () => join(raiz, 'profile.json');
 

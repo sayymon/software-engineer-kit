@@ -128,7 +128,7 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 ### DT-31 · Competências sem ligação curada com as notas
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-08, spec `servidor-mcp` (tarefa 12)
-- **Evidência:** os itens de `content/pt-BR/journeys/competencia_*.yaml` têm só `nome` e `detalhe`. O `assess checklist` do sek-mcp sugere a nota de cada item pela busca por palavra inteira no nome, e alguns pares saem errados: "Testes" aponta para `integracao_de_apis`, e "HTTP e APIs" para `semantic_caching`. 12 dos 32 itens ficam sem sugestão.
+- **Evidência:** os itens de `content/pt-BR/journeys/competencia_*.yaml` têm só `nome` e `detalhe`. O `assess checklist` do sek-mcp sugeria a nota de cada item pela busca por palavra inteira, e pares saíam errados ("Testes" em `integracao_de_apis`, "HTTP e APIs" em `semantic_caching`, "Arquitetura" em `cell_based_architecture`, achados num teste no Claude Code). Agora só sugere quando o nome da nota é exatamente o item ou uma habilidade do detalhe, e 23 dos 32 itens ficam sem sugestão.
 - **Proposta:** campo opcional `nota` (wikilink) em cada item de competência, preenchido com revisão humana. O gerador do asset do guia leva o id, e o `assess` usa esse id antes da busca.
 
 ### DT-01 · CI roda só as áreas afetadas pelo PR

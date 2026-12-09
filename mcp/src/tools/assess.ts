@@ -165,11 +165,11 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     const level = position?.levels.find((x) => x.level === profile.level);
     const assessed = new Map(s.history().map((h) => [h.subject, h.reached]));
     const assessable = (id: string) => guide.techniques.some((t) => t.id === id) || l.manifest.files.some((f) => f.id === id);
-    // Whole words only, the item name first and then each skill of the detail ("Circuit breaker, retry"): a prefix match
-    // suggested unrelated notes ("REST" found a restaurant use case).
+    // Only a note whose whole name is the item name or one skill of the detail ("Circuit breaker"). Looser matches suggested
+    // unrelated notes ("REST" found a restaurant use case, "HTTP e APIs" found semantic caching); no suggestion is better.
     const subjectFor = (name: string, detail: string): string | undefined => {
       for (const words of [name, ...detail.split(/[,/;]| e | and /)].map((w) => w.trim()).filter((w) => w.length > 2)) {
-        const found = search(l, words, undefined, 3, 80).find((i) => assessable(i.id));
+        const found = search(l, words, undefined, 3, 100).find((i) => assessable(i.id));
         if (found) return found.id;
       }
       return undefined;
@@ -178,7 +178,10 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     if (position && level)
       lines.push(`Profile: ${position.name}, ${level.level} (${level.scope}). Expected competence: ${level.expected}. ${level.description}`);
     else lines.push('No position and level in the profile: the checklist is general. Set them with the profile tool to compare.');
-    lines.push('', 'Competencies of the kit (assess any item with action start and the subject shown):');
+    lines.push(
+      '',
+      'Competencies of the kit. Assess an item with action start and its suggested subject; for an item without one, use search to find a note with the user, or assess the whole area.',
+    );
     for (const area of guide.competencies) {
       lines.push(`## ${area.name} (assess the whole area: subject ${area.id})`);
       for (const item of area.items) {

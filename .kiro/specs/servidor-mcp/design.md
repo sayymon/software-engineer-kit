@@ -180,7 +180,8 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
     - avançado: como aplicar, seções técnicas da nota (trade-offs, pseudocódigo, contramedidas), casos de uso ligados e técnicas ou padrões que o assunto apoia.
   - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
   - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
-  - **Sugestão de assunto no checklist:** é feita por palavra inteira no nome, e a área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.
+  - **Sugestão de assunto no checklist:** só quando o nome da nota é exatamente o item ou uma habilidade do detalhe. A área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.
+  - **Resposta só em texto:** a resposta das ferramentas vai só em texto, sem `structuredContent`. No Claude Code, a resposta com as duas partes chegou ao modelo só com os dados, e as perguntas se perdiam. Os dados ficam em `_meta` (`sek-mcp/data`) para testes e integrações.
 
 ## Contribuição (`suggest`)
 

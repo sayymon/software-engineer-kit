@@ -11,6 +11,7 @@ import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { Cache } from '../../mcp/src/cache';
 import { createServer } from '../../mcp/src/server';
+import { dataOf } from '../../mcp/src/tools/result';
 import { GUIA_MINIMO, GithubFalso } from './github-falso';
 
 const CQRS = `---
@@ -67,7 +68,7 @@ async function assess(args: Record<string, unknown>): Promise<Resposta> {
   return {
     erro: r.isError === true,
     texto: (r.content as { text: string }[]).map((c) => c.text).join('\n'),
-    dados: (r.structuredContent ?? {}) as Resposta['dados'],
+    dados: dataOf(r) as Resposta['dados'],
   };
 }
 
@@ -163,6 +164,30 @@ afterAll(async () => {
   await cliente.close();
   await github.parar();
   rmSync(raiz, { recursive: true, force: true });
+});
+
+describe('o que chega ao modelo', () => {
+  // Regressão de 2026-12-08: com structuredContent na resposta, o Claude Code mostrou ao modelo só os dados e perdeu o texto.
+  it('nenhuma ferramenta manda structuredContent; o texto leva sessão, id da pergunta e a pergunta', async () => {
+    const chamadas: [string, Record<string, unknown>][] = [
+      ['search', { query: 'cqrs' }],
+      ['read_note', { id: 'cqrs' }],
+      ['get_relations', { id: 'kubernetes' }],
+      ['profile', { action: 'get' }],
+      ['suggest', { kind: 'fix', title: 'Ajuste no CQRS', description: 'Exemplo mais claro de projeção.', target: 'cqrs' }],
+      ['assess', { action: 'checklist' }],
+      ['assess', { action: 'start', subject: 'cqrs', locale: 'pt-BR' }],
+    ];
+    for (const [name, args] of chamadas) {
+      const r = await cliente.callTool({ name, arguments: args });
+      expect(r.structuredContent, name).toBeUndefined();
+      expect((r.content as { text: string }[])[0].text.length, name).toBeGreaterThan(20);
+    }
+    const r = await cliente.callTool({ name: 'assess', arguments: { action: 'start', subject: 'cqrs', locale: 'pt-BR' } });
+    const texto = (r.content as { text: string }[])[0].text;
+    expect(texto).toContain(`(session ${dataOf(r).session})`);
+    expect(texto).toContain('id fundamental.what):\nO que é CQRS e que problema resolve?');
+  });
 });
 
 describe('perguntas tiradas do kit', () => {
