@@ -14,12 +14,18 @@ Feita em 2026-12-09: o inventário encolheu desde 2026-12-05, porque parte do te
 - [x] 1.7 Verificação: `git grep -I -i -E "software engineer kit"`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke`, `npm run test:area` das áreas afetadas, `npm run test:browser` nos três testes tocados e `npm run guide:expected` sem diff. _Requirements 2, 6, 7_
 - [x] 1.8 Abrir PR (Conventional Commits, por exemplo `docs: nome de exibição Software Engineering Kit`) e marcar a spec com a etapa 1 concluída.
 
-### Fase 2: preparação da etapa 2 (pode andar antes do domínio)
-- [ ] 2.1 Verificar na documentação oficial do GitHub o comportamento de Pages com domínio personalizado e de rulesets, Dependabot, CodeQL e badges após renome, e atualizar o runbook com URL e data. _Requirement 13_
-- [ ] 2.2 Parametrizar `pr.yml` e `release.yml` com `vars.SITE_BASE` e `vars.SITE_URL` (valores atuais nas variáveis, sem mudar o site publicado), e remover os padrões com host de `astro.config.mjs` e `lib/common/routes/index.ts`. _Requirement 10_
-- [ ] 2.3 Teste de consistência entre `SITE_URL`, `$id` do esquema e `DEFAULT_SITE_URL`, e teste da lista de lugares permitidos para a URL antiga. _Requirements 11, 14_
+### Fase 2: preparação da etapa 2 (feita em 2026-12-09)
+
+Feita em 2026-12-09:
+- **2.1:** a documentação oficial, lida em 2026-12-09, confirma o runbook: tudo é redirecionado menos a URL do site de projeto e as Actions publicadas no repositório, e criar um repositório com o nome antigo derruba os redirecionamentos.
+- **2.2:** as variáveis `SITE_BASE` e `SITE_URL` foram criadas com os valores atuais. O `release.yml` para no primeiro passo sem elas. `DEFAULT_SITE_URL` não tinha leitor e saiu. O build local sem `SITE_URL` usa `http://localhost:4321`, em vez de falhar, para não quebrar o `npm run build` de quem clona.
+- **2.3:** `tests/governance/url-do-site.test.ts`. O teste da URL antiga fora da lista permitida entra com a Fase 3, quando ela deixa de existir.
+- **2.5:** o smoke roda com a base publicada no `build-test` e com a base `/` no job de navegador.
+- [x] 2.1 Verificar na documentação oficial do GitHub o comportamento de Pages com domínio personalizado e de rulesets, Dependabot, CodeQL e badges após renome, e atualizar o runbook com URL e data. _Requirement 13_
+- [x] 2.2 Parametrizar `pr.yml` e `release.yml` com `vars.SITE_BASE` e `vars.SITE_URL` (valores atuais nas variáveis, sem mudar o site publicado), e remover os padrões com host de `astro.config.mjs` e `lib/common/routes/index.ts`. _Requirement 10_
+- [x] 2.3 Teste de consistência entre `SITE_URL`, `$id` do esquema e `DEFAULT_SITE_URL`, e teste da lista de lugares permitidos para a URL antiga. _Requirements 11, 14_
 - [x] 2.4 Gerador de páginas-ponte: descartado (D34), o kit ainda não foi divulgado. _Requirement 12_
-- [ ] 2.5 Smoke com base `/` e com base prefixada. _Requirement 10_
+- [x] 2.5 Smoke com base `/` e com base prefixada. _Requirement 10_
 
 ### Fase 3: etapa 2, renome do repositório e da URL (liberada, D37: não espera o domínio)
 - [ ] 3.1 Condição de entrada: etapa 1 e a Fase 2 (parametrização) concluídas; o domínio próprio não é mais condição (D37). _Requirement 9_

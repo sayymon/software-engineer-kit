@@ -23,7 +23,7 @@ const escritos = escreverAssets(
     outDir: join(raiz, 'site', (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '')),
     raiz,
     tag: arg('--tag') ?? `v${versao}`,
-    site: process.env.SITE_URL ?? 'https://sayymon.github.io/software-engineer-kit',
+    site: process.env.SITE_URL ?? 'http://localhost:4321',
     repo: 'sayymon/software-engineer-kit',
     data: new Date().toISOString().slice(0, 10),
   },

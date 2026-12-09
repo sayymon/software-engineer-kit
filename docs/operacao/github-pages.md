@@ -8,7 +8,9 @@ The site is published from releases only. A merge to `main` does not publish. Pu
 2. Set Source to "GitHub Actions".
 3. Settings, Environments, `github-pages`: restrict deployment branches and tags to the tag pattern `v*`.
 
-The default URL is `https://sayymon.github.io/software-engineer-kit`. The build reads `SITE_BASE` (`/software-engineer-kit`) and `SITE_URL` from the workflow environment.
+4. Settings, Secrets and variables, Actions, Variables: set `SITE_BASE` (the path of the site, `/` on a custom domain) and `SITE_URL` (the full address). `pr.yml` and `release.yml` read both, and a release without them stops at its first step.
+
+The site lives at the address in `SITE_URL`. A rename of the repository or a custom domain changes only these two variables. A local build without `SITE_URL` uses `http://localhost:4321`.
 
 ## Trade-off
 
