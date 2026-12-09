@@ -5,11 +5,25 @@
 import { cpSync, existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { type Cache, insideOf, writeAtomic } from './cache.js';
-import { FORMAT, type Flows, FlowsSchema, LOCALES, type Locale, type Manifest, ManifestSchema, flowsFileName, manifestFileName } from './format.js';
+import {
+  FORMAT,
+  type Flows,
+  FlowsSchema,
+  type Guide,
+  GuideSchema,
+  LOCALES,
+  type Locale,
+  type Manifest,
+  ManifestSchema,
+  flowsFileName,
+  guideFileName,
+  manifestFileName,
+} from './format.js';
 import { LIMITS, SekError, type Source, download, gunzip, releaseAsset, releaseTag, sha256 } from './network.js';
 
 const MANIFEST = 'manifest.json';
 const FLOWS = 'flows.json';
+const GUIDE = 'guide.json';
 
 export type SyncResult =
   | { status: 'up-to-date'; version: string }
@@ -34,6 +48,7 @@ function parseAsset<T>(schema: { safeParse: (v: unknown) => { success: true; dat
 export class Content {
   private readonly manifests = new Map<string, Manifest>();
   private readonly flowsByLocale = new Map<string, Flows>();
+  private readonly guides = new Map<string, Guide>();
 
   constructor(
     readonly cache: Cache,
@@ -94,6 +109,24 @@ export class Content {
     return flows;
   }
 
+  /** Guide data (roles, positions, rites, competencies, prices), one asset per locale, downloaded on first use. */
+  async guide(locale: Locale): Promise<Guide> {
+    const tag = await this.version();
+    const key = `${tag}/${locale}`;
+    const known = this.guides.get(key);
+    if (known) return known;
+    const file = join(this.cache.folder(tag, locale), GUIDE);
+    let guide: Guide;
+    if (existsSync(file)) guide = parseAsset(GuideSchema, readFileSync(file, 'utf8'));
+    else {
+      guide = parseAsset(GuideSchema, gunzip(await releaseAsset(this.source, tag, guideFileName(locale, tag))));
+      if (guide.version !== tag || guide.locale !== locale) throw new SekError('asset does not match the release');
+      writeAtomic(file, JSON.stringify(guide));
+    }
+    this.guides.set(key, guide);
+    return guide;
+  }
+
   /**
    * Moves the cache to the latest release (or `version`). `check` only reports. The locales already in the cache get the new
    * manifest; notes with the same sha256 are copied from the previous version, and `all` downloads every note and the flows.
@@ -128,11 +161,14 @@ export class Content {
         if (options.all) {
           const flows = parseAsset(FlowsSchema, gunzip(await releaseAsset(this.source, latest, flowsFileName(locale, latest))));
           writeAtomic(join(target, FLOWS), JSON.stringify(flows));
+          const guide = parseAsset(GuideSchema, gunzip(await releaseAsset(this.source, latest, guideFileName(locale, latest))));
+          writeAtomic(join(target, GUIDE), JSON.stringify(guide));
         }
       }
     });
     this.manifests.clear();
     this.flowsByLocale.clear();
+    this.guides.clear();
     return { status: 'updated', previous, version: latest, locales: wanted, downloaded, reused };
   }
 

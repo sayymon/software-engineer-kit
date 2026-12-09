@@ -13,6 +13,7 @@ import { SiteIndex } from '@lib/kit';
 import { validarApi } from './api';
 import { conferirLlmsTxt } from './llms';
 import { gerarAssets } from '../mcp/conteudo';
+import { gerarGuia } from '../mcp/guia';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outName = (process.env.KIT_OUT_DIR ?? './dist').replace(/^\.\//, '');
@@ -240,7 +241,11 @@ function checkMcpAssets(): void {
         { outDir, raiz: root, tag: 'v0.0.0', site: `https://example.org${base}`, repo: 'dono/kit', data: '2026-01-01' },
         locale,
       );
-      pass(`${locale} MCP assets: ${manifest.items.length} items, ${manifest.files.length} notes with sha256, ${Object.keys(fluxos.flows).length} flows`);
+      const guia = gerarGuia(root, locale, 'v0.0.0', '2026-01-01');
+      pass(
+        `${locale} MCP assets: ${manifest.items.length} items, ${manifest.files.length} notes with sha256, ${Object.keys(fluxos.flows).length} flows; ` +
+          `guide with ${guia.roles.length} roles, ${guia.positions.length} positions, ${guia.rites.length} rites, ${Object.keys(guia.prices).length} priced tools`,
+      );
     } catch (erro) {
       fail(`${locale} MCP assets: ${(erro as Error).message.slice(0, 300)}`);
     }

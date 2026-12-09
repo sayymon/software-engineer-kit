@@ -49,6 +49,7 @@ npm run precos:fila      # fila semanal de produtos para ler na página oficial 
 npm run precos:relatorio-auto  # junta importação, sinais, fila e propostas no Markdown do PR em private/
 npm run precos:frescor    # relatório de idade dos planos por segmento
 npm run precos:organizar  # move os arquivos de content/data/precos para o lugar que o layout manda
+npm run mcp:local    # prepara o sek-mcp para testar no cliente antes da publicação (cache local, sem rede) e mostra o comando claude mcp add
 npm run agents:sync  # regenera os agentes a partir de .agents/
 npm run skills:update  # atualiza as skills externas do projeto
 npm run skills:restore # restaura as versões fixadas no skills-lock.json

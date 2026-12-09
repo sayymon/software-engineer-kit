@@ -6,7 +6,19 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
-import { FORMAT, type Flows, FlowsSchema, LOCALES, type Locale, type Manifest, ManifestSchema, flowsFileName, manifestFileName } from '../../mcp/src/format';
+import {
+  FORMAT,
+  type Flows,
+  FlowsSchema,
+  LOCALES,
+  type Locale,
+  type Manifest,
+  ManifestSchema,
+  flowsFileName,
+  guideFileName,
+  manifestFileName,
+} from '../../mcp/src/format';
+import { gerarGuia } from './guia';
 
 export type Entrada = {
   /** Site build (`site/dist`). */
@@ -80,6 +92,7 @@ export function escreverAssets(e: Entrada, destino: string): string[] {
     for (const [nome, dados] of [
       [manifestFileName(locale, e.tag), manifest],
       [flowsFileName(locale, e.tag), fluxos],
+      [guideFileName(locale, e.tag), gerarGuia(e.raiz, locale, e.tag, e.data)],
     ] as const) {
       const gz = gzipSync(JSON.stringify(dados), { level: 9 });
       writeFileSync(join(destino, nome), gz);

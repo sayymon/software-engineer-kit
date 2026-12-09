@@ -6,7 +6,9 @@ import type { Cache } from './cache.js';
 import { Content } from './content.js';
 import { SOURCE, type Source } from './network.js';
 import type { Options } from './options.js';
+import { ProfileStore } from './profile.js';
 import { StarHint } from './star-hint.js';
+import { registerProfile } from './tools/profile.js';
 import { registerRead } from './tools/read.js';
 import { registerSuggest } from './tools/suggest.js';
 import { registerSync } from './tools/sync.js';
@@ -21,6 +23,7 @@ export function createServer(cache: Cache, options: Options, source: Source = SO
   registerRead(server, content, star);
   registerSync(server, content, star);
   registerSuggest(server, content, star, () => new Date().toISOString().slice(0, 10));
-  // Next tasks of the spec: profile, guide_demand, roleplay, assess.
+  registerProfile(server, content, new ProfileStore(cache), star);
+  // Next tasks of the spec: guide_demand, roleplay, assess.
   return server;
 }
