@@ -5,7 +5,7 @@
 # Usage: bash tools/github/apply-settings.sh [--apply] [--repo owner/name]
 set -euo pipefail
 
-REPO="sayymon/software-engineer-kit"
+REPO="sayymon/software-engineering-kit"
 APPLY=0
 
 # Required status checks: the job names of pr.yml and codeql.yml. Keep in sync (a test checks it).

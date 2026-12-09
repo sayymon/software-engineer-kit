@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json",
+  "$id": "https://sayymon.github.io/software-engineering-kit/schema/flows.schema.json",
   "title": "Guia de Decisão de Engenharia (YAML_Fonte)",
   "type": "object",
   "required": [

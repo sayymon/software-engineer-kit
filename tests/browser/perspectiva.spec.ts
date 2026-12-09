@@ -5,7 +5,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { abrir, coletarErros, grafoDe, palco, pronto } from './helpers/demandas';
 
-const CHAVE = 'software-engineer-kit:flow:perspectiva';
+const CHAVE = 'software-engineering-kit:flow:perspectiva';
 const URL_FEATURE = '/pt-BR/flows/feature/';
 const grafo = grafoDe('feature');
 const seletor = (page: Page) => page.locator('[data-flow-persp-select]');

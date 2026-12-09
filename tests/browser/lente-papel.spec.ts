@@ -21,7 +21,7 @@ test('a lente marca os nós do papel, explica na legenda e "Ver tudo" desliga', 
 });
 
 test('o papel guardado vale sem URL, muda pela caixa de preferências e segue na troca de demanda', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('software-engineer-kit:papel', 'qa'));
+  await page.addInitScript(() => localStorage.setItem('software-engineering-kit:papel', 'qa'));
   await page.goto('/pt-BR/flows/bug/');
   await expect(page.locator(pronto)).toBeVisible({ timeout: 60_000 });
   await expect(page.locator('.flow-lente__status')).toContainText('QA');

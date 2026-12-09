@@ -52,19 +52,19 @@
     "raias": {
       "type": "array",
       "items": {
-        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Raia"
+        "$ref": "https://sayymon.github.io/software-engineering-kit/schema/flows.schema.json#/$defs/Raia"
       }
     },
     "decisoes": {
       "type": "array",
       "items": {
-        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Decisao"
+        "$ref": "https://sayymon.github.io/software-engineering-kit/schema/flows.schema.json#/$defs/Decisao"
       }
     },
     "playbooks": {
       "type": "array",
       "items": {
-        "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Playbook"
+        "$ref": "https://sayymon.github.io/software-engineering-kit/schema/flows.schema.json#/$defs/Playbook"
       }
     },
     "fallback": {
@@ -165,7 +165,7 @@
         "playbooks": {
           "type": "array",
           "items": {
-            "$ref": "https://sayymon.github.io/software-engineer-kit/schema/flows.schema.json#/$defs/Playbook"
+            "$ref": "https://sayymon.github.io/software-engineering-kit/schema/flows.schema.json#/$defs/Playbook"
           }
         }
       },

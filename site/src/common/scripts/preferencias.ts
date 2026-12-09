@@ -4,8 +4,8 @@
 import { lerSelecao } from '@lib/flows/papel';
 import { CHAVE_ACESSIVEL } from './movimento';
 
-export const CHAVE_PAPEL = 'software-engineer-kit:papel';
-export const CHAVE_RESPONDIDAS = 'software-engineer-kit:preferencias';
+export const CHAVE_PAPEL = 'software-engineering-kit:papel';
+export const CHAVE_RESPONDIDAS = 'software-engineering-kit:preferencias';
 /** Questions the kit asks today. A new id here makes the popup show again to who has not seen it. */
 export const PERGUNTAS = ['papel'] as const;
 

@@ -23,7 +23,7 @@ Conversão de id: `idDaEntidadeDoPapel(idDoGuia)` e o inverso entram em `lib/flo
 ## 2. Estado e memória do papel
 
 - **Fluxo.** `EstadoDoFragmento` (`site/src/flows/client/state.ts`) ganha `papel?: string` e `vista?: 'passos'`. `lerEstado` lê `papel=` e `vista=`; `normalizarEstado` descarta um papel que não está em `fluxo.papeis` (precisa do fluxo, então a validação do papel fica na ilha, depois do `carregarFluxo`, e o módulo de estado só guarda a string). `serializarEstado` escreve `papel` depois de `persp`. `vista=passos` entra com `pushState`, como as views.
-- **Memória.** `site/src/common/scripts/papel.ts` (novo, ao lado de `search.ts`, sem `node:*`): `CHAVE_PAPEL = 'software-engineer-kit:papel'`, `lerPapelGuardado`, `guardarPapel`, `papelEfetivo(daUrl, urlNomeou)`. Mesma estrutura e mesma tolerância a armazenamento bloqueado de `site/src/flows/client/perspectiva.ts`. Fica em `common` porque fluxo, catálogo, jornadas e Home leem a mesma chave.
+- **Memória.** `site/src/common/scripts/papel.ts` (novo, ao lado de `search.ts`, sem `node:*`): `CHAVE_PAPEL = 'software-engineering-kit:papel'`, `lerPapelGuardado`, `guardarPapel`, `papelEfetivo(daUrl, urlNomeou)`. Mesma estrutura e mesma tolerância a armazenamento bloqueado de `site/src/flows/client/perspectiva.ts`. Fica em `common` porque fluxo, catálogo, jornadas e Home leem a mesma chave.
 - **Troca de demanda.** `trocarDemanda` (`site/src/flows/client/island.ts`) leva o `papel` para a nova rota no hash. As outras chaves continuam sendo descartadas, como hoje.
 - **Entre áreas.** O armazenamento leva o papel de uma área para outra. Os links que o próprio kit monta com lente (página do papel para o fluxo, cartão da Home) põem `#papel=` na URL. O menu global não muda.
 - **Indicador.** `site/src/common/scripts/indicador-papel.ts` desenha "Vendo como: QA" com botão "Ver tudo", que limpa URL e armazenamento. Ele só aparece quando há lente.
@@ -121,7 +121,7 @@ Relatório: `tools/relatorio-fluxos/index.ts` (o do `npm run relatorio:fluxos`) 
 
 - O filtro lê as variáveis `porte`, `ponto_de_partida`, `jurisdicao` e `estrutura_do_time` dos dados do guia (campo `por_contexto` do gateway, relatado pelo PR #152 da sessão novas-demandas, não verificado por esta sessão). O texto do kit não ganha "se for freelance"; a condição vive nos dados (D4).
 - O seletor de papéis lê os papéis de `papeis.yaml` e a condição por `porte`: o DPO só entra quando `porte` é média ou grande (D32). Nenhum número de papéis fica em constante.
-- No catálogo, o design fica mais limpo, com menus laterais ("referenciado por") e o como fazer em categoria e ferramenta. A chave `software-engineer-kit:papel` e as preferências decidem o que aparece primeiro (D20). Selos de recomendação ficam fora da tela (D18) e o selo de curadoria entra (D16).
+- No catálogo, o design fica mais limpo, com menus laterais ("referenciado por") e o como fazer em categoria e ferramenta. A chave `software-engineering-kit:papel` e as preferências decidem o que aparece primeiro (D20). Selos de recomendação ficam fora da tela (D18) e o selo de curadoria entra (D16).
 - Histórico: o texto original desta seção mencionava 16 papéis e 12 cartões na Home.
 
 ## 9. Acessibilidade

@@ -2,8 +2,8 @@
 // What SEK AI Bot remembers, all in the browser: the conversation while the tab lives and whether the person turned the model on.
 import type { Estado } from '@lib/common/guia/conversa';
 
-const CONVERSA = 'software-engineer-kit:bot-conversa';
-const MODELO = 'software-engineer-kit:bot-modelo';
+const CONVERSA = 'software-engineering-kit:bot-conversa';
+const MODELO = 'software-engineering-kit:bot-modelo';
 const MAXIMO = 80;
 
 export type Entrada =

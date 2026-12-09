@@ -7,7 +7,7 @@ import { BOTOES, paginaDe, relacionados, TODOS_OS_BOTOES } from '@lib/common/gui
 import { el } from './dom';
 import { type Entrada, guardarMemoria, lerMemoria, ligarModelo, modeloLigado } from './guia-memoria';
 
-const REPO = 'https://github.com/sayymon/software-engineer-kit';
+const REPO = 'https://github.com/sayymon/software-engineering-kit';
 /** Pages of the kit about what the bot uses. */
 const CONCEITOS = [
   ['empresa', 'ai/companies/hugging_face_inc'],

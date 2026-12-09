@@ -1,6 +1,6 @@
 # PRD: Software Engineering Kit
 
-"Software Engineering Kit" é o nome de exibição (D22, decidido em 2026-12-05). O repositório e os identificadores técnicos mantêm `software-engineer-kit` até a etapa 2 da renomeação.
+"Software Engineering Kit" é o nome do produto (D22, decidido em 2026-12-05). O repositório e os identificadores técnicos usam `software-engineering-kit` desde 2026-12-09 (spec `renomeacao-software-engineering-kit`).
 
 Este documento define o problema, o objetivo, as métricas e o escopo do kit. A visão de produto e os princípios de experiência ficam em `.kiro/steering/product.md`. Cada entrega detalha seus requisitos em `.kiro/specs/<nome>/`.
 

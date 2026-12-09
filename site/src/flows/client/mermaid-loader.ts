@@ -52,7 +52,7 @@ export function ehSvgDeLimiteExcedido(svg: string): boolean {
 }
 
 export interface OpcoesDoLoader {
-  /** Site base without trailing slash ('' or '/software-engineer-kit'). */
+  /** Site base without trailing slash ('' or '/software-engineering-kit'). */
   base: string;
   tema?: Tema;
   /** `import()` of the ESM entry. Injectable for tests. */

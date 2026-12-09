@@ -40,7 +40,7 @@ Por que os fluxos vão num asset próprio:
 
 O fluxo é baixado no primeiro `read_flow` e serve a todos os fluxos depois disso.
 
-Cada nota é lida no repositório, na tag (`raw.githubusercontent.com/sayymon/software-engineer-kit/<tag>/<fonte>`):
+Cada nota é lida no repositório, na tag (`raw.githubusercontent.com/sayymon/software-engineering-kit/<tag>/<fonte>`):
 - o arquivo da tag não muda, então o servidor não precisa perguntar se houve atualização;
 - o `sha256` do manifest confere cada arquivo antes de gravar.
 
@@ -247,7 +247,7 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
 O servidor não guarda credencial nem escreve no GitHub. A ferramenta prepara a contribuição, e quem envia é a pessoa, com a própria conta.
 
 1. **Antes de sugerir:** procura no índice nomes e apelidos parecidos. Se já existir, devolve o item e pergunta se a sugestão é uma correção dele.
-2. **Issue:** devolve o link `github.com/sayymon/software-engineer-kit/issues/new?template=content_suggestion.yml&labels=via-mcp&…` com tipo, título, alvo e proposta preenchidos.
+2. **Issue:** devolve o link `github.com/sayymon/software-engineering-kit/issues/new?template=content_suggestion.yml&labels=via-mcp&…` com tipo, título, alvo e proposta preenchidos.
    - As fontes vão com data, e o que não foi confirmado fica "não verificado".
    - O link fica abaixo de 8 KB. Se o texto passar disso, ele é cortado com aviso.
 3. **PR:** para nota nova, devolve o rascunho do arquivo:
@@ -274,7 +274,7 @@ O servidor pode lembrar a pessoa de dar estrela no repositório quando o kit aju
   - a primeira `sync` concluída.
   
   Antes disso, a pessoa precisa ter feito pelo menos 10 chamadas que deram certo, e o convite aparece no máximo uma vez a cada 30 dias. Nunca aparece em erro, em `search` ou em resposta vazia.
-- **Forma:** um campo `hint` separado do conteúdo, em inglês, e a ferramenta pede ao modelo que repasse o convite só se fizer sentido na conversa. O texto é "If the kit helped, a star at github.com/sayymon/software-engineer-kit helps other engineers find it."
+- **Forma:** um campo `hint` separado do conteúdo, em inglês, e a ferramenta pede ao modelo que repasse o convite só se fizer sentido na conversa. O texto é "If the kit helped, a star at github.com/sayymon/software-engineering-kit helps other engineers find it."
 - **Desligar:** com `--no-star-hint`. O servidor também para de mostrar depois de 3 convites.
 - **Privacidade:**
   - O contador fica num arquivo local do cache, com chamadas, data do último convite e convites mostrados.
@@ -315,9 +315,9 @@ O smoke confere o arquivo e os links internos.
 ## Segurança
 
 - **Rede:** lista fechada de destinos:
-  - `api.github.com/repos/sayymon/software-engineer-kit/releases`;
+  - `api.github.com/repos/sayymon/software-engineering-kit/releases`;
   - os downloads de asset do mesmo repositório (`github.com/.../releases/download/` e o redirecionamento para `release-assets.githubusercontent.com` ou `objects.githubusercontent.com`), com a lista conferida a cada redirecionamento;
-  - `raw.githubusercontent.com/sayymon/software-engineer-kit/<tag do manifest>/`, onde a tag vem do manifest e não do agente.
+  - `raw.githubusercontent.com/sayymon/software-engineering-kit/<tag do manifest>/`, onde a tag vem do manifest e não do agente.
 - **Limites e integridade:**
   - Há limite de 30 s por requisição, de 10 MB por manifest e de 1 MB por nota.
   - Todo arquivo tem o `sha256` conferido antes de ser gravado.

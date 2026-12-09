@@ -68,6 +68,6 @@ The release workflow publishes the MCP server package `sek-mcp` (folder `mcp/`) 
    npm login && npm publish --access public
    git checkout -- package.json
    ```
-4. On npmjs.com, open the package, Settings, Trusted publishing, GitHub Actions, and fill in: organization or user `sayymon`, repository `software-engineer-kit`, workflow filename `release.yml`, environment empty. The fields are case sensitive and npm does not check them on save.
+4. On npmjs.com, open the package, Settings, Trusted publishing, GitHub Actions, and fill in: organization or user `sayymon`, repository `software-engineering-kit`, workflow filename `release.yml`, environment empty. The fields are case sensitive and npm does not check them on save.
 5. Within two days (npm drops a trusted publisher configuration that has not published in that time), merge the pull request that removes `"private": true` from `mcp/package.json` and cut the next release. `publish-mcp` publishes it, and the site starts showing the MCP page.
 6. After that first automatic publication works, set Settings, Publishing access to "Require two-factor authentication and disallow tokens". Trusted publishing keeps working.

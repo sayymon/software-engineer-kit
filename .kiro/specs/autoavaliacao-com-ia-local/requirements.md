@@ -44,7 +44,7 @@ No lugar da lista de caixas, a pessoa descreve o que faz e o que quer, e recebe 
 
 > O kit é de código aberto; o autor indicado na licença é Saymon Silva. Se ele ajudou, deixe uma estrela no repositório. Lá você também entende como o kit funciona e pode contribuir.
 
-Links: o repositório (https://github.com/sayymon/software-engineer-kit) e o guia de contribuição (`CONTRIBUTING.md`).
+Links: o repositório (https://github.com/sayymon/software-engineering-kit) e o guia de contribuição (`CONTRIBUTING.md`).
 
 ## Dependências de conteúdo
 - Os fluxos de demanda não têm descrição; sem ela não há como responder "o que é um chore?".

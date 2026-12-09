@@ -2,6 +2,7 @@
 // URL of the site (spec renomeacao-software-engineering-kit, task 2.3): the base and the URL come from the repository
 // variables SITE_BASE and SITE_URL, so no workflow, build config or library keeps a host of its own; the schema $id and
 // every absolute $ref point to the same schema, under SITE_URL when the test runs with it (as in the CI).
+import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -43,6 +44,14 @@ describe('URL do site', () => {
       .flatMap((f) => refsAbsolutos(JSON.parse(readFileSync(join(pasta, f), 'utf8'))));
     expect(refs.length).toBeGreaterThan(0);
     for (const ref of refs) expect(ref.split('#')[0]).toBe(id);
+  });
+
+  it('o nome antigo do repositório só aparece no runbook da renomeação e no histórico', () => {
+    // Built from parts, so this file does not list itself.
+    const antigo = ['software', 'engineer', 'kit'].join('-');
+    const r = spawnSync('git', ['grep', '-I', '-l', '-w', antigo], { cwd: root, encoding: 'utf8' });
+    const permitido = (f: string) => f.startsWith('.kiro/specs/renomeacao-software-engineering-kit/') || f.startsWith('docs/registros/');
+    expect(r.stdout.split('\n').filter((f) => f && !permitido(f))).toEqual([]);
   });
 
   it.runIf(process.env.SITE_URL)('o $id do esquema fica sob SITE_URL', () => {

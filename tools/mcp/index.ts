@@ -24,7 +24,7 @@ const escritos = escreverAssets(
     raiz,
     tag: arg('--tag') ?? `v${versao}`,
     site: process.env.SITE_URL ?? 'http://localhost:4321',
-    repo: 'sayymon/software-engineer-kit',
+    repo: 'sayymon/software-engineering-kit',
     data: new Date().toISOString().slice(0, 10),
   },
   resolve(destino),

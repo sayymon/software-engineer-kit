@@ -17,10 +17,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sayymon/software-engineer-kit.git",
+    "url": "git+https://github.com/sayymon/software-engineering-kit.git",
     "directory": "mcp"
   },
-  "homepage": "https://sayymon.github.io/software-engineer-kit/",
+  "homepage": "https://sayymon.github.io/software-engineering-kit/",
   "keywords": [
     "mcp",
     "model-context-protocol",

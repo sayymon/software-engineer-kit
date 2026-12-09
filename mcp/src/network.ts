@@ -19,7 +19,7 @@ export type Source = {
   fetch?: typeof fetch;
 };
 
-const REPO = 'sayymon/software-engineer-kit';
+const REPO = 'sayymon/software-engineering-kit';
 export const SOURCE: Source = {
   api: `https://api.github.com/repos/${REPO}`,
   downloads: `https://github.com/${REPO}/releases/download`,

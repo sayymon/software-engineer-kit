@@ -18,7 +18,7 @@ export const GET: APIRoute = ({ site }) => {
   const texto = llmsTxt(pt, en, {
     site: String(site),
     tag: `v${versao}`,
-    repo: 'sayymon/software-engineer-kit',
+    repo: 'sayymon/software-engineering-kit',
     demandas: demandasDoSeletor(pt),
     mcp: mcpPublicado(),
   });

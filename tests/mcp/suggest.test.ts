@@ -40,7 +40,7 @@ describe('link de issue', () => {
     expect(template).toContain('id: origin');
     const { url, truncated } = issueLink({ ...FERRAMENTA, target: 'act' });
     const p = new URL(url).searchParams;
-    expect(url.startsWith('https://github.com/sayymon/software-engineer-kit/issues/new?')).toBe(true);
+    expect(url.startsWith('https://github.com/sayymon/software-engineering-kit/issues/new?')).toBe(true);
     expect([p.get('template'), p.get('labels'), p.get('origin'), p.get('kind'), p.get('target'), truncated]).toEqual([
       'content_suggestion.yml',
       'via-mcp',
@@ -162,7 +162,7 @@ describe('suggest pelo protocolo', () => {
     const r = await cliente.callTool({ name: 'suggest', arguments: { ...FERRAMENTA, locale: 'pt-BR' } });
     const texto = (r.content as { text: string }[])[0].text;
     expect(texto).toContain('- Ação Rápida (id: acao_rapida, type: ferramenta)');
-    expect(texto).toContain('Issue link (the user opens it with their own GitHub account):\nhttps://github.com/sayymon/software-engineer-kit/issues/new?');
+    expect(texto).toContain('Issue link (the user opens it with their own GitHub account):\nhttps://github.com/sayymon/software-engineering-kit/issues/new?');
     expect(texto).toContain('Draft for content/pt-BR/tools/catalog/acao_rapida_cli.md:');
     expect(texto).toContain('tools/precos/sem-plano.json');
   });

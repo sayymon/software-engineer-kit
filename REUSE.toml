@@ -1,7 +1,7 @@
 version = 1
-SPDX-PackageName = "software-engineer-kit"
+SPDX-PackageName = "software-engineering-kit"
 SPDX-PackageSupplier = "Saymon Silva"
-SPDX-PackageDownloadLocation = "https://github.com/sayymon/software-engineer-kit"
+SPDX-PackageDownloadLocation = "https://github.com/sayymon/software-engineering-kit"
 
 # Content: Markdown, YAML and JSON data under content/, and the documentation.
 [[annotations]]
