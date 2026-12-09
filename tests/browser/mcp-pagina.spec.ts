@@ -41,6 +41,10 @@ test.describe('com a página', () => {
     const mcp = acoes.locator('a[data-mcp]');
     await expect(mcp).toHaveText('MCP');
     await expect(mcp).toHaveAttribute('href', '/pt-BR/mcp/');
+    // Mesmas cores do selo MCP no cabeçalho das outras páginas.
+    const corDaHome = await mcp.evaluate((e) => getComputedStyle(e).backgroundImage);
+    await page.goto('/pt-BR/comece/');
+    expect(await page.locator('a.selo-mcp').evaluate((e) => getComputedStyle(e).backgroundImage)).toBe(corDaHome);
   });
 
   test('em tela larga, o índice "Nesta página" fica ao lado e leva à seção', async ({ page }) => {
