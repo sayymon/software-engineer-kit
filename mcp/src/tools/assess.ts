@@ -6,7 +6,7 @@ import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { progress, rank } from '../assess/engine.js';
 import { material } from '../assess/material.js';
-import { LEVELS, type Question, T, questionBank } from '../assess/questions.js';
+import { LEVELS, type Level, type Question, T, questionBank } from '../assess/questions.js';
 import type { AssessmentStore, Session } from '../assess/store.js';
 import type { Content } from '../content.js';
 import { LOCALES, type Locale } from '../format.js';
@@ -141,11 +141,7 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       for (const g of p.gaps) lines.push(`- ${g.prompt} → ${g.source}`);
     }
     const expected = expectedLevel(profile.position, profile.level, await content.guide(session.locale));
-    if (expected)
-      lines.push(
-        '',
-        `The profile (${profile.position}, ${profile.level}) expects ${expected}: ${rank(p.reached) >= rank(expected) ? 'reached' : 'not reached yet'}.`,
-      );
+    if (expected) lines.push('', `The profile (${profile.position}, ${profile.level}) expects ${expected}: ${comparison(session, p, expected)}.`);
     lines.push('', 'Only the verdicts were kept, on this machine (assessments.json).');
     store.finish(id, {
       subject: session.subject,
@@ -217,6 +213,18 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       );
     return success(lines.join('\n'), { expected: level?.expected, history: s.history().slice(-10) });
   }
+}
+
+/**
+ * Reading of the result against the expected level. A level never asked is not a failure: stopping before it says
+ * "not assessed yet", and a level without material in the kit says so (reported in a test in Claude Code, 2026-12-08).
+ */
+function comparison(session: Session, p: Extract<ReturnType<typeof progress>, { done: true }>, expected: string): string {
+  if (rank(p.reached) >= rank(expected)) return 'reached';
+  if (p.skipped.includes(expected as Level)) return 'not assessed, the kit has no material for that level';
+  const askedAt = new Set(session.asked.map((a) => a.level));
+  if (p.stopped && !askedAt.has(expected as Level)) return 'not assessed yet, the assessment stopped before that level';
+  return 'not reached yet';
 }
 
 function expectedLevel(position: string | undefined, level: string | undefined, guide: Awaited<ReturnType<Content['guide']>> | undefined): string | undefined {

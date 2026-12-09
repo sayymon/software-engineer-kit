@@ -289,6 +289,11 @@ describe('perfil, checklist e guarda local', () => {
     const { ultima } = await responder('cqrs', ['correct', 'correct', 'correct', 'correct', 'wrong']);
     expect(ultima.texto).toContain('level reached intermediario.');
     expect(ultima.texto).toContain('The profile (engenheiro_de_software, pleno) expects intermediario: reached.');
+    const parou = await assess({ action: 'start', subject: 'kubernetes' });
+    await assess({ action: 'answer', session: parou.dados.session, question: 'fundamental.what', verdict: 'correct' });
+    await assess({ action: 'answer', session: parou.dados.session, question: 'fundamental.example', verdict: 'correct' });
+    const parcial = await assess({ action: 'result', session: parou.dados.session });
+    expect(parcial.texto).toContain('expects intermediario: not assessed yet, the assessment stopped before that level.');
     const abaixo = await responder('tec_runbook', ['correct', 'wrong']);
     expect(abaixo.ultima.texto).toContain('The profile (engenheiro_de_software, pleno) expects intermediario: not reached yet.');
   });
@@ -310,6 +315,7 @@ describe('perfil, checklist e guarda local', () => {
     expect(Object.keys(arquivo)).toEqual(['sessions', 'history']);
     for (const s of Object.values(arquivo.sessions) as { asked: object[] }[])
       for (const a of s.asked) expect(Object.keys(a).sort()).toEqual(['id', 'level', 'verdict']);
-    expect(arquivo.history.at(-2)).toMatchObject({ subject: 'cqrs', reached: 'intermediario', gaps: ['avancado.section.trade_offs'] });
+    const cqrs = arquivo.history.filter((h: { subject: string }) => h.subject === 'cqrs').at(-1);
+    expect(cqrs).toMatchObject({ subject: 'cqrs', reached: 'intermediario', gaps: ['avancado.section.trade_offs'] });
   });
 });
