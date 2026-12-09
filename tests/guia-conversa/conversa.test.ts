@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 // Acceptance criteria of spec autoavaliacao-com-ia-local, from the owner's own conversations. Hand-written fixture.
+import { paginaDe, relacionados } from '@lib/common/guia/pagina';
 import { describe, expect, it } from 'vitest';
 import type { ItemDoGuia } from '@lib/common/guia/busca';
 import { type Estado, type Parte, responder } from '@lib/common/guia/conversa';
-import { type Intencao, ordenarIntencoes, perguntaCerta } from '@lib/common/guia/entender';
+import { type Intencao, ordenarIntencoes, perguntaCerta, sobreTecnologia } from '@lib/common/guia/entender';
 import { lerPerfil } from '@lib/common/guia/perfil';
 
 const item = (id: string, tipo: string, nome: string, resto: Partial<ItemDoGuia> = {}): ItemDoGuia => ({
@@ -43,12 +44,16 @@ describe('perguntas com resposta certa', () => {
     ['Vlw !!! vc salva algo meu em algum lugar ?', 'guia.privacidade'],
     ['o kit tem MCP?', 'guia.mcp'],
     ['catalogo', 'guia.catalogo'],
+    ['oi', 'guia.saudacao'],
+    ['Oi, tudo bem ?', 'guia.saudacao'],
+    ['Vlw !!!', 'guia.agradecimento'],
   ])('%s', async (fala, chave) => {
     expect(chaves((await falar(fala)).partes)).toEqual([chave]);
   });
 
   it('uma frase comum não é pergunta certa', () => {
     expect(perguntaCerta('salvamos os arquivos no repositório do time')).toBeUndefined();
+    expect(perguntaCerta('oi, preciso de uma ferramenta de testes')).toBeUndefined();
   });
 });
 
@@ -110,5 +115,61 @@ describe('peças', () => {
 
   it('ordena as intenções pela semelhança com os exemplos', () => {
     expect(ordenarIntencoes([1, 0], { ajuda: [[1, 0]], catalogo: [[0, 1]] })).toEqual({ ordem: ['ajuda', 'catalogo'], folga: 1 });
+  });
+});
+
+describe('tecnologia do próprio bot', () => {
+  it.each([
+    ['Gostei como funciona o Transformer.js ?', 'transformers'],
+    ['Transformer.js', 'transformers'],
+    ['o que é WebAssembly', 'webassembly'],
+    ['vocês usam WebLLM?', 'webllm'],
+    ['o que são embeddings?', 'embeddings'],
+    ['como funciona a quantização', 'quantizacao'],
+    ['qual modelo você usa?', 'modelo'],
+  ])('"%s" tem resposta própria, sem classificador', async (fala, chave) => {
+    const r = await responder(fala, { perfil: {} }, { indice: [] });
+    expect(r.partes[0]).toEqual({ parte: 'texto', chave: `guia.tec.${chave}` });
+  });
+
+  it('pedir ferramentas de embeddings continua sendo uma busca', () => {
+    expect(sobreTecnologia('ferramentas de embeddings')).toBeUndefined();
+  });
+
+  it('não diz "anotado" quando nada foi anotado', async () => {
+    const classificar = async () => ({ ordem: ['responder' as const], folga: 1 });
+    const r = await responder('xyz', { perfil: {} }, { indice: [], classificar });
+    expect(r.partes[0]).toEqual({ parte: 'texto', chave: 'guia.nao_entendi' });
+  });
+});
+
+describe('contexto da página', () => {
+  it.each([
+    ['', 'home', 'inicio'],
+    ['catalog/', 'area', 'catalogo'],
+    ['flows/', 'area', 'fluxos'],
+    ['journeys/', 'area', 'jornadas'],
+    ['flows/bug/', 'demanda', 'demanda'],
+    ['tools/exemplo/', 'tool', 'nota'],
+    ['search/', 'search', 'geral'],
+  ])('"%s" (%s) é a página %s', (caminho, tipo, pagina) => {
+    expect(paginaDe(caminho, tipo)).toBe(pagina);
+  });
+
+  it('relacionados são os que dividem categoria com a página aberta', () => {
+    const item = (id: string, categorias: string[], ref: number) => ({
+      id,
+      tipo: 'ferramenta',
+      nome: id,
+      url: `/x/${id}/`,
+      resumo: '',
+      categorias,
+      papeis: [],
+      grupos: [],
+      ref,
+    });
+    const indice = [item('a', ['c1'], 0), item('b', ['c1'], 1), item('c', ['c2'], 9), item('d', ['c1'], 5)];
+    expect(relacionados(indice, '/x/a/').map((i) => i.id)).toEqual(['d', 'b']);
+    expect(relacionados(indice, '/x/nada/')).toEqual([]);
   });
 });

@@ -15,11 +15,28 @@ export type Intencao =
   | 'responder'
   | 'fora_do_escopo';
 
-export type Certa = 'privacidade' | 'autoria' | 'ajuda' | 'mcp' | 'catalogo';
+export type Certa = 'saudacao' | 'agradecimento' | 'privacidade' | 'autoria' | 'ajuda' | 'mcp' | 'catalogo';
+
+export type Tecnologia = 'transformers' | 'webassembly' | 'webllm' | 'embeddings' | 'quantizacao' | 'modelo';
+
+/** Questions about what the bot itself runs on. "Ferramentas de embeddings" is not one: it searches the kit. */
+export function sobreTecnologia(texto: string): Tecnologia | undefined {
+  const t = normalizar(texto);
+  if (/transformers?\.? ?js\b/.test(t)) return 'transformers';
+  if (/web ?llm/.test(t)) return 'webllm';
+  if (/web ?assembly|\bwasm\b/.test(t)) return 'webassembly';
+  if (/(qual|que) (e )?(o )?(modelo|classificador)( de ia)?( que)? ?(vc|voce|esta|usa|usamos|do bot)/.test(t)) return 'modelo';
+  const conceito =
+    /^(?:(?:o que (?:e|sao)|como funciona[m]?|explica|me explica)\s+)?(?:(?:o|a|os|as)\s+)?(embeddings?|quantizacao)(?: de modelos)?[\s?!.]*$/.exec(t)?.[1];
+  return conceito ? (conceito.startsWith('embedding') ? 'embeddings' : 'quantizacao') : undefined;
+}
 
 /** Questions the kit answers with one fixed text; no model decides them. */
 export function perguntaCerta(texto: string): Certa | undefined {
   const t = normalizar(texto);
+  // Only a message that is nothing but a greeting or thanks; "oi, preciso de testes" goes on.
+  if (/^(oi+|ola|bom dia|boa tarde|boa noite|e ai|eai|hey|hello)[\s,!?.]*(tudo (bem|bom)|como vai)?[\s,!?.]*$/.test(t)) return 'saudacao';
+  if (/^(valeu|vlw|obrigad\w+|thanks|show|legal|top)[\s!.]*$/.test(t)) return 'agradecimento';
   if (/(salva|guarda|armazena|coleta|envia)\w*.*(meu|minha|dados|algo|conversa)|privacidade/.test(t)) return 'privacidade';
   if (/quem (criou|fez|mantem|desenvolveu|e o autor)|autor do (kit|site)/.test(t)) return 'autoria';
   if (/(o que|que) (vc|voce) (sabe|faz|pode)( fazer)?|como (vc|voce) (pode me )?ajuda/.test(t)) return 'ajuda';

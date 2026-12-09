@@ -33,7 +33,7 @@ flowchart TD
 ## Regras
 - Biblioteca no build, sem CDN solta.
 - Sem nota, pontuação ou nível atribuído à pessoa.
-- O texto da conversa não é guardado nem enviado.
+- O texto da conversa não é enviado. Fica na aba (`sessionStorage`) para continuar entre páginas; a escolha de ativar o modelo fica em `localStorage`.
 
 ## Alinhamento com `servidor-mcp` (aprovado pelo dono em 2026-12-08)
 

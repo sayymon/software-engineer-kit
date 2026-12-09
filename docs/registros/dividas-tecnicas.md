@@ -6,6 +6,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
+### DT-31 · Dois testes da Home instáveis sob a suíte completa
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-09, spec `autoavaliacao-com-ia-local`
+- **Evidência:** em `tests/browser/home.spec.ts`, na suíte completa, falhou uma vez "a cena ativa fica legível logo depois de pular pelo indicador" (o diálogo de preferências abriu por cima do indicador) e, noutra execução, "os termos ficam livres do seletor de idioma e uns dos outros" (dois termos se cruzaram). Isolados, passaram 3 de 3 e 8 de 8.
+- **Proposta:** marcar o diálogo de preferências como já visto no preparo do teste e tornar a posição dos termos determinística durante o teste.
+
 ### DT-06 · Medição de desempenho regrava um arquivo versionado
 - **Prioridade:** baixa
 - **Observado em:** 2026-11-29

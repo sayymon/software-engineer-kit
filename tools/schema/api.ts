@@ -3,6 +3,7 @@
 // contract, owned by each context. The list lives in tools, above lib/experience, because the Ecossistema uses lib/kit:
 // a registry in lib/kit would close a cycle (kit -> experience -> kit). `npm run schema:gen` writes schema/api/<nome>.v<versao>.json,
 // and the smoke validates every JSON of the build against the schema of its endpoint.
+import { GuiaApiSchema } from '@lib/common/guia/indice';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
@@ -29,6 +30,7 @@ export const ENDPOINTS_DA_API: readonly EndpointDaApi[] = [
   { nome: 'catalog', versao: 1, caminho: 'catalog.json', schema: CatalogoApiSchema },
   { nome: 'facets', versao: 1, caminho: 'facets.json', schema: FacetasApiSchema },
   { nome: 'categorias', versao: 1, caminho: 'categorias.json', schema: CategoriasApiSchema },
+  { nome: 'guia', versao: 1, caminho: 'guia.json', schema: GuiaApiSchema },
   { nome: 'flow-graph', versao: 1, caminho: 'flows/*.graph.json', schema: ModeloDeGrafo },
   { nome: 'flow', versao: 1, caminho: 'flows/*.json', schema: FluxoApiSchema },
   { nome: 'ecossistema', versao: 1, caminho: 'ecossistema/index.json', schema: PayloadSchema },

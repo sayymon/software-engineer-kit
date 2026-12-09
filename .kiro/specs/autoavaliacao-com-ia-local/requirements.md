@@ -22,7 +22,8 @@ No lugar da lista de caixas, a pessoa descreve o que faz e o que quer, e recebe 
 - THE guia SHALL ler assunto, tipo pedido e contexto antes de recorrer ao classificador.
 - WHEN há dúvida, THE guia SHALL perguntar com opções, e não recusar.
 - THE botões SHALL funcionar sem nenhum download.
-- THE download do classificador (cerca de 135 MB) SHALL só ser pedido e feito na página de Jornadas, ou quando a pessoa ativa o recurso nas preferências; ao desativar, o site apaga o que guardou.
+- THE download do classificador (cerca de 135 MB) SHALL só ser pedido e feito por ação da pessoa no SEK AI Bot, presente em todas as páginas (decisão do dono em 2026-12-09); depois de ativado, o navegador lembra a escolha e carrega do cache quando o bot é aberto; ao desativar, o site apaga o que guardou.
+- THE saudação e os botões SHALL variar conforme a página aberta, e a pessoa SHALL poder começar uma conversa nova.
 
 ## Critérios de aceite vindos das conversas do dono (2026-12-08)
 
@@ -34,7 +35,7 @@ No lugar da lista de caixas, a pessoa descreve o que faz e o que quer, e recebe 
 | pergunta "o que é X?" | explicar com a descrição da nota X e o link |
 | pergunta o que o guia faz, com qualquer saudação ou nenhuma | responder direto, sem perguntar se entendeu |
 | pergunta quem criou o kit | responder o texto de autoria abaixo, sem elogio nem dado além dele |
-| pergunta se algo é guardado | dizer a verdade: o texto fica só na memória da página; o modelo fica no cache do navegador e pode ser apagado; baixar arquivos faz pedidos ao servidor que os hospeda |
+| pergunta se algo é guardado | dizer a verdade: a conversa fica só na aba do navegador, para continuar entre as páginas, e some ao fechá-la; o modelo fica no cache do navegador e pode ser apagado; baixar arquivos faz pedidos ao servidor que os hospeda |
 | fala de medo de perder o emprego | não prometer; mostrar o caminho do kit |
 | pede "novidades" | dizer que não há essa área enquanto não houver |
 | pergunta algo fora do kit | dizer que não sabe e oferecer o menu |

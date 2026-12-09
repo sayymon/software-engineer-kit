@@ -2,7 +2,7 @@
 // One turn of the guided conversation (spec autoavaliacao-com-ia-local). Pure: returns text keys, items of the kit and
 // options; the page writes the words (i18n) and draws them. No model writes anything.
 import { buscar, type ItemDoGuia, listar, notaPorNome } from './busca';
-import { type Intencao, ler, perguntaCerta } from './entender';
+import { type Intencao, ler, perguntaCerta, sobreTecnologia } from './entender';
 import { lerPerfil, type Perfil } from './perfil';
 
 /** Below this lead the guide asks instead of guessing (measured in docs/registros/spikes/conversa-local). */
@@ -42,7 +42,7 @@ const porIds = (indice: readonly ItemDoGuia[], ids: string[]): ItemDoGuia[] => i
 function blocos(indice: readonly ItemDoGuia[], tipos: string[], assunto: string | undefined, perfil: Perfil): Parte[] {
   return tipos.flatMap((tipo) => {
     const todos = listar(indice, [tipo], assunto, perfil);
-    return todos.length ? [{ parte: 'itens', tipo, itens: todos.slice(0, 4), total: todos.length } satisfies Parte] : [];
+    return todos.length ? [{ parte: 'itens', tipo, itens: todos.slice(0, 12), total: todos.length } satisfies Parte] : [];
   });
 }
 
@@ -54,6 +54,8 @@ async function montar(fala: string, estado: Estado, deps: Dependencias): Promise
 
   const certa = perguntaCerta(fala);
   if (certa) return so(texto(`guia.${certa}`), menu);
+  const tecnologia = sobreTecnologia(fala);
+  if (tecnologia) return so(texto(`guia.tec.${tecnologia}`), menu);
 
   const l = ler(fala);
   if (l.definicao) {
@@ -90,11 +92,15 @@ async function montar(fala: string, estado: Estado, deps: Dependencias): Promise
   const entendido = deps.classificar ? await deps.classificar(fala) : undefined;
   if (!entendido) return so(texto('guia.nao_entendi'), menu);
   if (entendido.folga < FOLGA_MINIMA)
-    return so(texto('guia.confirmar'), { parte: 'opcoes', opcoes: entendido.ordem.filter((i) => i !== 'fora_do_escopo').slice(0, 3) });
+    return so(texto('guia.confirmar'), {
+      parte: 'opcoes',
+      opcoes: entendido.ordem.filter((i) => i !== 'fora_do_escopo' && i !== 'responder' && i !== 'ajuda').slice(0, 3),
+    });
   const intencao = entendido.ordem[0] as Intencao;
   if (intencao === 'ajuda' || intencao === 'catalogo' || intencao === 'sobre_o_site') return so(texto(`guia.${intencao}`), menu);
   if (intencao === 'fora_do_escopo') return so(texto('guia.fora'), menu);
-  if (intencao === 'responder') return so(texto('guia.anotado'), menu);
+  // "Noted" is only said when something about the person was really read.
+  if (intencao === 'responder') return so(texto(JSON.stringify(perfil) === JSON.stringify(estado.perfil) ? 'guia.nao_entendi' : 'guia.anotado'), menu);
   const achados = buscar(indice, fala, TIPOS_DA_INTENCAO[intencao] ?? [], perfil);
   return achados.length ? so({ parte: 'itens', itens: achados }, menu) : so(texto('guia.qual_assunto'), { parte: 'opcoes', opcoes: [intencao] });
 }

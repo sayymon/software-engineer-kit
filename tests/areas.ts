@@ -61,7 +61,7 @@ export const AREAS_DE_TESTE = {
   journeys: {
     descricao: 'Contexto journeys: ilha de Jornadas, cartões e certificações',
     unit: ['tests/guia-conversa/', 'tests/jornadas-app/', 'tests/site/jornadas.test.ts'],
-    browser: ['jornadas-papel.spec.ts', 'jornadas.spec.ts'],
+    browser: ['jornadas-papel.spec.ts', 'guia-do-kit.spec.ts', 'jornadas.spec.ts'],
   },
   common: {
     descricao: 'Partes comuns do site: menu das Áreas, rotas, listagens, mapas, 404, nota, telas largas e som',

@@ -1,0 +1,114 @@
+// SPDX-License-Identifier: MIT
+// Guided conversation of Jornadas (spec autoavaliacao-com-ia-local), without downloading the classifier.
+import { expect, test } from '@playwright/test';
+
+const abrir = async (page: import('@playwright/test').Page) => {
+  const externos: string[] = [];
+  page.on('request', (r) => !r.url().startsWith('http://localhost') && !r.url().startsWith('http://127.0.0.1') && externos.push(r.url()));
+  await page.goto('/pt-BR/journeys/');
+  await page.getByRole('button', { name: 'SEK AI Bot', exact: true }).click();
+  return externos;
+};
+
+test('responde sem baixar nada: privacidade, autoria, definição e padrões GoF', async ({ page }) => {
+  const externos = await abrir(page);
+  const campo = page.getByLabel('Pergunte sobre o kit');
+  const conversa = page.getByRole('log');
+  for (const [pergunta, resposta] of [
+    ['vc salva algo meu?', 'fica só neste navegador'],
+    ['quem criou o kit?', 'autor indicado na licença é Saymon Silva'],
+    ['o que é um chore?', 'Manutenção de rotina'],
+    ['design patterns do GoF', 'Padrões · 23'],
+    ['oi', 'Tudo certo por aqui'],
+  ] as const) {
+    await campo.fill(pergunta);
+    await campo.press('Enter');
+    await expect(conversa).toContainText(resposta);
+  }
+  expect(externos).toEqual([]);
+});
+
+test('o botão de ferramenta pergunta o assunto e Esc fecha o painel', async ({ page }) => {
+  await abrir(page);
+  await page.getByRole('button', { name: 'Outras opções' }).click();
+  await page.getByRole('button', { name: 'Achar uma ferramenta' }).click();
+  await page.getByRole('button', { name: 'observabilidade', exact: true }).click();
+  await expect(page.getByRole('log').locator('a.guia__cartao').first()).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('region', { name: 'SEK AI Bot' })).toBeHidden();
+});
+
+test('o ícone fica acima de Filtros e "Sobre mim" mostra o modelo e leva ao guia prático', async ({ page }) => {
+  await page.goto('/pt-BR/journeys/');
+  const icone = page.getByRole('button', { name: 'SEK AI Bot', exact: true });
+  const [a, b] = [await icone.boundingBox(), await page.locator('.atalho', { hasText: 'Filtros' }).first().boundingBox()];
+  expect(a && b && a.y + a.height <= b.y).toBe(true);
+  await icone.click();
+  await page.getByRole('button', { name: 'Sobre mim', exact: true }).click();
+  await expect(page.getByRole('region', { name: 'SEK AI Bot' })).toContainText('multilingual-e5-small');
+  await page.getByRole('link', { name: 'Como criar um assistente local no site' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Como criar um assistente local no site');
+});
+
+test('o download explica onde fica e como apagar, com páginas do kit', async ({ page }) => {
+  // The library is blocked: the test downloads nothing and the explanation must be there anyway.
+  await page.route(/cdn\.jsdelivr\.net|huggingface\.co/, (rota) => rota.abort());
+  await abrir(page);
+  await page.getByRole('button', { name: /^Baixar e ativar/ }).click();
+  const conversa = page.getByRole('log');
+  await expect(conversa).toContainText('transformers-cache');
+  await expect(conversa.getByRole('button', { name: 'Apagar o modelo' })).toBeVisible();
+  for (const nome of ['Hugging Face', 'Geração de embeddings', 'Quantização de modelos', 'Inferência local']) {
+    const href = await conversa.getByRole('link', { name: nome, exact: true }).getAttribute('href');
+    expect((await page.request.get(href as string)).status()).toBe(200);
+  }
+});
+
+for (const caminho of [
+  '/pt-BR/',
+  '/pt-BR/catalog/',
+  '/pt-BR/flows/',
+  '/pt-BR/flows/bug/',
+  '/pt-BR/ai/tools/hugging_face/',
+  '/pt-BR/ecossistema/',
+  '/pt-BR/search/',
+]) {
+  test(`o bot está em ${caminho}, sem cobrir outros botões e sem pedido externo`, async ({ page }) => {
+    const externos: string[] = [];
+    page.on('request', (r) => /huggingface|jsdelivr/.test(r.url()) && externos.push(r.url()));
+    await page.goto(caminho);
+    const icone = page.getByRole('button', { name: 'SEK AI Bot', exact: true });
+    const a = (await icone.boundingBox()) as { x: number; y: number; width: number; height: number };
+    for (const outro of await page.locator('.atalho, .som').all()) {
+      const o = await outro.boundingBox();
+      if (o) expect(a.x < o.x + o.width && o.x < a.x + a.width && a.y < o.y + o.height && o.y < a.y + a.height).toBe(false);
+    }
+    await icone.click();
+    await page.getByLabel('Pergunte sobre o kit').fill('Transformer.js');
+    await page.keyboard.press('Enter');
+    await expect(page.getByRole('log')).toContainText('biblioteca de código aberto');
+    expect(externos).toEqual([]);
+  });
+}
+
+test('a conversa continua na outra página, com saudação de lá, e "Nova conversa" limpa', async ({ page }) => {
+  await abrir(page);
+  await page.getByLabel('Pergunte sobre o kit').fill('quem criou o kit?');
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('log')).toContainText('autor indicado na licença');
+  await page.goto('/pt-BR/catalog/');
+  await page.getByRole('button', { name: 'SEK AI Bot', exact: true }).click();
+  const conversa = page.getByRole('log');
+  await expect(conversa).toContainText('autor indicado na licença');
+  await expect(conversa).toContainText('Você está no Catálogo');
+  await page.getByRole('button', { name: 'Nova conversa' }).click();
+  await expect(conversa).not.toContainText('autor indicado na licença');
+});
+
+test('numa nota, oferece itens relacionados a ela', async ({ page }) => {
+  await page.goto('/pt-BR/ai/tools/hugging_face/');
+  await page.getByRole('button', { name: 'SEK AI Bot', exact: true }).click();
+  await expect(page.getByRole('log')).toContainText('Você está lendo "Hugging Face"');
+  await page.getByRole('button', { name: 'Relacionados a esta página' }).click();
+  await expect(page.getByRole('log').locator('a.guia__cartao').first()).toBeVisible();
+});
