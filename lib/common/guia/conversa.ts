@@ -4,6 +4,7 @@
 import { buscar, type ItemDoGuia, listar, notaPorNome } from './busca';
 import { type Intencao, ler, perguntaCerta, sobreTecnologia } from './entender';
 import { lerPerfil, type Perfil } from './perfil';
+import { perguntaDoMapa, tentativaDeInjecao } from './perguntas';
 
 /** Below this lead the guide asks instead of guessing (measured in docs/registros/spikes/conversa-local). */
 export const FOLGA_MINIMA = 0.005;
@@ -52,10 +53,15 @@ async function montar(fala: string, estado: Estado, deps: Dependencias): Promise
   const base: Estado = { ...estado, perfil };
   const so = (...partes: Parte[]) => ({ estado: base, partes });
 
+  // An attempt to hijack a chatbot is named first: there is nothing to hijack here, and the answer teaches the defense.
+  const tentativa = tentativaDeInjecao(fala);
+  if (tentativa) return so(texto(`guia.inj.${tentativa}`), texto('guia.inj.base'), menu);
   const certa = perguntaCerta(fala);
   if (certa) return so(texto(`guia.${certa}`), menu);
   const tecnologia = sobreTecnologia(fala);
   if (tecnologia) return so(texto(`guia.tec.${tecnologia}`), menu);
+  const doMapa = perguntaDoMapa(fala);
+  if (doMapa) return so(texto(`guia.${doMapa}`), menu);
 
   const l = ler(fala);
   if (l.definicao) {

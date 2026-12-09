@@ -73,7 +73,7 @@ export function ler(texto: string): Leitura {
   return {
     tipos: [...new Set(TIPOS.filter(([r]) => r.test(t)).flatMap(([, ids]) => ids))],
     assunto: ASSUNTOS.find((a) => a.fala.test(t))?.id,
-    carreira: /demit|relevante|perder (o |meu )?emprego|substitu|mercado de trabalho|ficar para tras/.test(t),
+    carreira: /emprego|demit|relevante|perder (o |meu )?emprego|substitu|mercado de trabalho|ficar para tras/.test(t),
     novidade: /de novo\b|novidade|ultimas/.test(t),
     estudo: /estudar|aprender|estudando|por onde comec|me capacitar/.test(t),
     perdido: /perdid|confus|nao sei por onde/.test(t),

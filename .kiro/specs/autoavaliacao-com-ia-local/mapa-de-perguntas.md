@@ -1,6 +1,6 @@
 # Mapa de perguntas do SEK AI Bot
 
-Estado: rascunho para revisão do dono (2026-12-09). Nada daqui está implementado.
+Estado: aprovado pelo dono e implementado em 2026-12-09 (`lib/common/guia/perguntas.ts`, `tests/guia-conversa/perguntas.test.ts`).
 
 ## Regras
 
@@ -17,7 +17,7 @@ Estado: rascunho para revisão do dono (2026-12-09). Nada daqui está implementa
 | É de graça? Tem que fazer login? | O kit é aberto, sem login. Código sob licença MIT e conteúdo sob CC BY 4.0. |
 | Posso usar no meu trabalho ou curso? | Sim, respeitando as licenças: MIT no código, CC BY 4.0 no conteúdo, com atribuição. |
 | Você é uma IA? É o ChatGPT? | Sou um guia com um classificador que roda no seu navegador. Não sou um modelo que escreve e não converso com serviço de terceiros sobre o que você digita. |
-| Funciona sem internet? No celular? | Não prometer: medir antes. |
+| Funciona sem internet? No celular? | Não testei offline; no celular o painel funciona; o download de 135 MB pede Wi-Fi. |
 | Os dados estão atualizados? | Cada nota traz fonte e data quando verificada; o que não foi confirmado aparece como "não verificado". |
 | Achei um erro. Como contribuo? | Link do repositório e do guia de contribuição. |
 | Tem em inglês? | Há versão em inglês do site; parte do conteúdo ainda aparece em português. |
@@ -29,7 +29,7 @@ Estado: rascunho para revisão do dono (2026-12-09). Nada daqui está implementa
 |---|---|
 | A IA vai acabar com o meu emprego? | Ninguém pode garantir. O caminho do kit para ampliar o seu alcance (já existe). |
 | Qual é a melhor linguagem, nuvem ou ferramenta? | Depende do contexto. Perguntar o caso e apontar o fluxo de decisão (construir, comprar ou assinar) e a comparação no catálogo. |
-| Vocês ganham para indicar ferramenta? | Pendente: o dono confirma a situação atual antes de escrever. |
+| Vocês ganham para indicar ferramenta? | Até agora o kit não tem afiliação nem patrocínio (confirmado pelo dono em 2026-12-09). Revisar se isso mudar. |
 | Por que eu usaria isto em vez de um chat de IA? | São coisas diferentes: aqui são páginas com fonte e data, sem texto inventado na hora; um chat explica e conversa melhor. |
 | Você erra? | Sim: posso entender mal a pergunta e o conteúdo pode estar desatualizado. Confira a fonte. |
 | Então você é burro? Xingamento. | Concordar com o limite, sem revidar, e oferecer os botões. |

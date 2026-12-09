@@ -417,6 +417,14 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
 
   /** Links that go with a fixed text. */
   function extras(chave: string): void {
+    if (chave.startsWith('inj.') && chave !== 'inj.base') {
+      cartao(t('guia.link.injecao'), `${raiz}/fundamentals/patterns/prompt_injection/`);
+      cartao(t('guia.link.owasp'), 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/', '', true);
+    }
+    if (['q.seguro', 'q.gratis', 'q.usar', 'q.contribuir', 'q.afiliacao'].includes(chave)) cartao(t('guia.link.repo'), REPO, '', true);
+    if (chave === 'q.contribuir') cartao(t('guia.link.contribuir'), `${REPO}/blob/main/CONTRIBUTING.md`, '', true);
+    if (chave === 'q.melhor' || chave === 'q.fazer_trabalho') cartao(t('guia.link.catalogo'), `${raiz}/catalog/`);
+    if (chave === 'q.sudo') cartao(t('guia.link.config_ambiente'), `${raiz}/guides/configurar_ide/`);
     for (const leitura of LEIA[chave] ?? []) {
       const conceito = CONCEITOS.find(([c]) => c === leitura);
       cartao(t(`guia.link.${leitura}`), conceito ? `${raiz}/${conceito[1]}/` : TRANSFORMERS, '', true);
