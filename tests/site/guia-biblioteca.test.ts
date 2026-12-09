@@ -1,9 +1,12 @@
 // SPDX-License-Identifier: MIT
 // Library of the SEK AI Bot served by the site itself, with the packages pinned by SHA-512 (spec autoavaliacao-com-ia-local).
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { PACOTES_DO_GUIA, enderecoDoPacote, integridadeConfere } from '../../tools/site/guia-biblioteca';
+import { GUIA_PINS_DIR, integridadeConfere, pacotesDoGuia } from '../../tools/site/guia-biblioteca';
 
+const root = join(__dirname, '../..');
 const sha = (bytes: Uint8Array) => `sha512-${createHash('sha512').update(bytes).digest('base64')}`;
 
 describe('biblioteca do guia', () => {
@@ -13,23 +16,24 @@ describe('biblioteca do guia', () => {
     expect(integridadeConfere(new TextEncoder().encode('pacote alterado'), sha(bytes))).toBe(false);
   });
 
-  it('fixa versão exata e integridade sha512 de cada pacote, sem faixa de versão', () => {
-    for (const p of PACOTES_DO_GUIA) {
+  it('lê do lockfile a versão exata, o sha512 e o registro npm de cada pacote', () => {
+    const pacotes = pacotesDoGuia(root);
+    expect(pacotes.map((p) => p.nome)).toEqual(['@huggingface/transformers', 'onnxruntime-web']);
+    for (const p of pacotes) {
       expect(p.versao).toMatch(/^\d+\.\d+\.\d+(-[\w.-]+)?$/);
       expect(p.integridade).toMatch(/^sha512-[A-Za-z0-9+/]{86}==$/);
+      expect(p.endereco).toMatch(/^https:\/\/registry\.npmjs\.org\//);
       expect(p.arquivos.length).toBeGreaterThan(0);
     }
   });
 
-  it('o endereço do pacote é o do registro npm, também para nome com escopo', () => {
-    expect(enderecoDoPacote({ nome: '@huggingface/transformers', versao: '4.3.2' })).toBe(
-      'https://registry.npmjs.org/@huggingface/transformers/-/transformers-4.3.2.tgz',
-    );
-    expect(enderecoDoPacote({ nome: 'onnxruntime-web', versao: '1.0.0' })).toBe('https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.0.0.tgz');
+  it('o manifesto fixa a biblioteca sem faixa de versão, e o Dependabot vigia a pasta', () => {
+    const manifesto = JSON.parse(readFileSync(join(root, GUIA_PINS_DIR, 'package.json'), 'utf8'));
+    expect(manifesto.dependencies['@huggingface/transformers']).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(readFileSync(join(root, '.github/dependabot.yml'), 'utf8')).toContain(`directory: /${GUIA_PINS_DIR}`);
   });
 
-  it('o worker não aponta para CDN pública', async () => {
-    const { readFileSync } = await import('node:fs');
+  it('o worker não aponta para CDN pública', () => {
     const worker = readFileSync('site/src/journeys/client/guia-worker.ts', 'utf8');
     expect(worker).not.toMatch(/jsdelivr|unpkg|cdnjs/);
   });

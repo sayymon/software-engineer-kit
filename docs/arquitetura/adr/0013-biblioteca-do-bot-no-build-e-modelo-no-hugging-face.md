@@ -1,6 +1,6 @@
 # ADR 0013: Biblioteca do SEK AI Bot no build e modelo no Hugging Face
 
-- Status: proposta (a Decisão aguarda o dono)
+- Status: proposta (Decisão redigida a partir das respostas do dono em 2026-12-09; aguarda o ok final)
 - Data da decisão: 2026-12-09 (conversa sobre o PR 231). Registrada em 2026-12-09.
 - Escrito por: dono do projeto, com o agente
 
@@ -28,7 +28,7 @@ Do outro lado, o custo não é só os 27 MB:
 | Tamanho do site | 285 MB para 312 MB (+27 MB). O limite do GitHub Pages é de 1 GB por site publicado (documentação do GitHub). |
 | Peso do motor na rede | 26,9 MB brutos; 6,6 MB com gzip e 3,9 MB com brotli. Não medi se o GitHub Pages comprime `.wasm`; no pior caso a pessoa baixa os 26,9 MB. |
 | Rede no build | O build passa a baixar dois pacotes do registro npm na primeira vez (depois usa `node_modules/.cache/guia`). |
-| Manutenção | Atualizar a biblioteca exige recalcular dois SHA-512 em `tools/site/guia-biblioteca.ts`. |
+| Manutenção | As versões ficam em `tools/site/guia/package.json`, com o `package-lock.json` guardando os SHA-512. Uma atualização é um PR do Dependabot, que muda versão e hash juntos. |
 | Cache compartilhado | Perdemos o cache da CDN entre sites. Pouco relevante: poucas pessoas já teriam esse arquivo. |
 
 ### Servir o modelo também?
@@ -37,11 +37,15 @@ O modelo tem cerca de 129 MB. Servi-lo do próprio site levaria o site de 312 MB
 
 ## Decisão
 
-(A escrever pelo dono. Perguntas para guiar, no máximo três:
+A biblioteca do bot (Transformers.js e o motor WebAssembly) deixa de vir do jsDelivr. O build baixa os dois pacotes do registro npm, confere o SHA-512 do `tools/site/guia/package-lock.json` e os serve do próprio site, em `vendor/guia/`. O motivo principal é a **disponibilidade**: o bot não deve parar porque uma CDN gratuita, sem contrato conosco, caiu ou foi bloqueada na rede da pessoa.
 
-1. Qual ameaça você tinha em mente ao pedir a remoção do jsDelivr: código de terceiro no site, privacidade ou disponibilidade?
-2. Por que aceitar o Hugging Face como terceiro para o modelo, e o que o bot deve fazer se ele estiver fora do ar? Hoje o bot avisa e segue só com os botões.
-3. Quem atualiza as versões fixadas e com que frequência?)
+O modelo continua vindo do Hugging Face, numa revisão fixada por hash de commit. O Hugging Face é a plataforma de referência para modelos de IA, e servir os cerca de 129 MB do próprio site traria um custo grande para um ganho pequeno. Se ele falhar, o bot avisa, oferece tentar de novo e segue funcionando pelos botões e pelo texto (teste `tests/browser/guia-do-kit.spec.ts`).
+
+As versões ficam em `tools/site/guia/package.json`. O Dependabot avisa de uma versão nova com um PR, e o dono revisa e atualiza.
+
+### Lição: onde o Dependabot olha
+
+A primeira versão fixava as versões e os hashes num arquivo TypeScript. O Dependabot só lê manifestos de pacotes, e o `.github/dependabot.yml` só vigiava a raiz, então ele não avisaria de nada. As versões foram para um manifesto próprio e a pasta entrou no `dependabot.yml`; um teste confere as duas coisas.
 
 ## Opções consideradas
 
@@ -52,7 +56,7 @@ Biblioteca e motor:
 | A. Manter o jsDelivr com versão fixada | Descartada pelo dono. Simples e sem custo de tamanho, mas mantém os quatro riscos acima. |
 | B. Manter o jsDelivr e conferir o hash no navegador (`fetch`, `digest`, importar por `blob:`) | Não escolhida. Fecha o risco de código alterado, mas não o de privacidade nem o de disponibilidade, e põe mais código de segurança no cliente. |
 | C. Instalar `@huggingface/transformers` como dependência do projeto | Descartada. Puxa `onnxruntime-node` (301 MB descompactados) e `sharp`, binários de Node que o navegador não usa. |
-| D. Baixar os dois pacotes no build, conferir o SHA-512 fixado no repositório e servir de `vendor/guia/` | Escolhida. Mesmo padrão do Mermaid (`vendor/mermaid-esm`), sem binários de Node e com a integridade conferida a cada build. |
+| D. Baixar os dois pacotes no build, conferir o SHA-512 fixado no repositório e servir de `vendor/guia/` | Escolhida. Mesmo padrão do Mermaid (`vendor/mermaid-esm`), sem binários de Node, com a integridade conferida a cada build e as versões vigiadas pelo Dependabot. |
 | E. Commitar os arquivos no repositório | Descartada. O `.wasm` de 26,9 MB ficaria na história do git para sempre, a cada atualização. |
 
 Modelo:
@@ -67,8 +71,8 @@ Modelo:
 Propostas, para o dono aprovar antes de gravar:
 
 - O bot não carrega código de terceiros em tempo de execução. O único terceiro é o Hugging Face, e o texto do bot e a página "Sobre mim" dizem isso.
-- Uma troca de versão da biblioteca vira um PR que muda a versão e os dois SHA-512 juntos, com o teste `tests/site/guia-biblioteca.test.ts` protegendo o formato.
+- Uma troca de versão da biblioteca chega como PR do Dependabot na pasta `tools/site/guia`, com versão e hash no mesmo lockfile. O teste `tests/site/guia-biblioteca.test.ts` protege o formato e a vigilância.
 - O site publicado cresce 27 MB e o build precisa do registro npm na primeira execução.
-- Dívida: medir se o GitHub Pages comprime `.wasm`; se não comprimir, avaliar servir uma cópia em brotli.
-- Dívida: a versão do `onnxruntime-web` é um build de desenvolvimento (`1.31.0-dev.20260914`), exigido pelo Transformers.js 4.3.2. Reavaliar quando houver versão estável compatível.
+- Dívida DT-34 (aprovada pelo dono em 2026-12-09): medir se o GitHub Pages comprime `.wasm`; se não comprimir, avaliar servir uma cópia em brotli.
+- Dívida DT-33 (aprovada pelo dono em 2026-12-09): a versão do `onnxruntime-web` é um build de desenvolvimento (`1.31.0-dev.20260914`), exigido pelo Transformers.js 4.3.2. Reavaliar quando houver versão estável compatível.
 - Se o Hugging Face mudar de regra, o plano é servir o modelo do próprio site, aceitando +129 MB, ou outro host de arquivos.

@@ -1,51 +1,55 @@
 // SPDX-License-Identifier: MIT
 // Puts the library that runs the SEK AI Bot classifier (Transformers.js and the ONNX Runtime WebAssembly engine) in the
-// built site, so the browser loads it from the same origin and not from a public CDN. The two npm packages are downloaded
-// from the registry and checked against the SHA-512 pinned here; a different byte stops the build. Only the files the
-// bot loads are extracted, so the Node-only dependencies of the package (sharp, onnxruntime-node) are never installed.
-// The model files are another matter: they come from Hugging Face, at the pinned revision (guia-worker.ts).
+// built site, so the browser loads it from the same origin and not from a public CDN (ADR 0013). The two npm packages are
+// downloaded from the registry and checked against the SHA-512 of the lockfile in tools/site/guia; a different byte stops
+// the build. Only the files the bot loads are extracted, so the Node-only dependencies of the package (sharp,
+// onnxruntime-node) are never installed. The model files are another matter: they come from Hugging Face, at the pinned
+// revision (guia-worker.ts).
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync, copyFileSync, statSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { spawnSync } from 'node:child_process';
 
 /** Folder, inside the output, where the library lands. The worker (site/src/journeys/client/guia-worker.ts) uses the same path. */
 export const GUIA_BIBLIOTECA_DIR = 'vendor/guia';
 
+/** Folder with the manifest and the lockfile that pin the library. Dependabot watches it (.github/dependabot.yml). */
+export const GUIA_PINS_DIR = 'tools/site/guia';
+
 export interface PacoteFixado {
   nome: string;
   versao: string;
-  /** `dist.integrity` of the registry (sha512, base64). */
+  /** `integrity` of the lockfile (sha512, base64). */
   integridade: string;
+  /** Address of the tarball in the npm registry, from the lockfile. */
+  endereco: string;
   /** Files taken from the package, relative to its root. */
   arquivos: readonly string[];
 }
 
-export const PACOTES_DO_GUIA: readonly PacoteFixado[] = [
-  {
-    nome: '@huggingface/transformers',
-    versao: '4.3.2',
-    integridade: 'sha512-V3+dqf3iWlRYJ9I9GreM3zGQd0lAXnnoPeddmkOQYWAEE4l/+Fi6p7tx/qVUJlKQgLXGim2W76rTOzz+eC0i7g==',
-    arquivos: ['dist/transformers.min.js', 'LICENSE'],
-  },
-  {
-    nome: 'onnxruntime-web',
-    versao: '1.31.0-dev.20260914-8d85527a0',
-    integridade: 'sha512-Iy7rtadoBgxS/LLvDr3QW38DB1PNXRnr0GJMcL0TAt7c9qjgVQl83UlGCVyeAnK2InpmW8Uc3PL8XIuqtDeF6g==',
-    arquivos: ['dist/ort-wasm-simd-threaded.asyncify.mjs', 'dist/ort-wasm-simd-threaded.asyncify.wasm'],
-  },
-];
+/** What the bot loads from each package. The versions and hashes are not here: they come from the lockfile. */
+const ARQUIVOS: Readonly<Record<string, readonly string[]>> = {
+  '@huggingface/transformers': ['dist/transformers.min.js', 'LICENSE'],
+  'onnxruntime-web': ['dist/ort-wasm-simd-threaded.asyncify.mjs', 'dist/ort-wasm-simd-threaded.asyncify.wasm'],
+};
+
+/** The pinned packages, read from `tools/site/guia/package-lock.json`: a Dependabot update of the manifest changes version and hash together. */
+export function pacotesDoGuia(root: string): PacoteFixado[] {
+  const lock = JSON.parse(readFileSync(join(root, GUIA_PINS_DIR, 'package-lock.json'), 'utf8')) as {
+    packages: Record<string, { version?: string; integrity?: string; resolved?: string }>;
+  };
+  return Object.entries(ARQUIVOS).map(([nome, arquivos]) => {
+    const e = lock.packages[`node_modules/${nome}`];
+    if (!e?.version || !e.integrity || !e.resolved)
+      throw new Error(`${nome} is missing from ${GUIA_PINS_DIR}/package-lock.json: run npm install --package-lock-only there`);
+    return { nome, versao: e.version, integridade: e.integrity, endereco: e.resolved, arquivos };
+  });
+}
 
 /** True when the bytes have exactly the pinned SHA-512. */
 export function integridadeConfere(bytes: Uint8Array, integridade: string): boolean {
   return integridade === `sha512-${createHash('sha512').update(bytes).digest('base64')}`;
-}
-
-/** Address of the tarball in the npm registry. */
-export function enderecoDoPacote(p: Pick<PacoteFixado, 'nome' | 'versao'>): string {
-  const curto = p.nome.split('/').pop() as string;
-  return `https://registry.npmjs.org/${p.nome}/-/${curto}-${p.versao}.tgz`;
 }
 
 export interface CopiaDaBiblioteca {
@@ -64,16 +68,16 @@ export async function copiarBibliotecaDoGuia(root: string, outDir: string): Prom
   let arquivos = 0;
   let bytes = 0;
   const licencas: string[] = [];
-  for (const p of PACOTES_DO_GUIA) {
+  for (const p of pacotesDoGuia(root)) {
     const tgz = join(cache, `${p.nome.replace(/[@/]/g, '_')}-${p.versao}.tgz`);
     if (!existsSync(tgz) || !integridadeConfere(readFileSync(tgz), p.integridade)) {
-      const resposta = await fetch(enderecoDoPacote(p));
+      const resposta = await fetch(p.endereco);
       if (!resposta.ok) throw new Error(`${p.nome}@${p.versao}: the registry answered ${resposta.status}`);
       writeFileSync(tgz, new Uint8Array(await resposta.arrayBuffer()));
     }
     if (!integridadeConfere(readFileSync(tgz), p.integridade)) {
       rmSync(tgz, { force: true });
-      throw new Error(`${p.nome}@${p.versao}: the package does not match the pinned SHA-512 (tools/site/guia-biblioteca.ts)`);
+      throw new Error(`${p.nome}@${p.versao}: the package does not match the SHA-512 of ${GUIA_PINS_DIR}/package-lock.json`);
     }
     const temp = mkdtempSync(join(tmpdir(), 'guia-biblioteca-'));
     try {
@@ -85,7 +89,7 @@ export async function copiarBibliotecaDoGuia(root: string, outDir: string): Prom
       licencas.push(`${p.nome} ${p.versao}: ${licenca}`);
       for (const rel of p.arquivos) {
         const nome = rel.split('/').pop() as string;
-        // The two LICENSE files keep the name of their package.
+        // A LICENSE file keeps the name of its package.
         const saida = nome === 'LICENSE' ? `LICENSE-${p.nome.replace(/[@/]/g, '_')}` : nome;
         copyFileSync(join(temp, rel), join(destino, saida));
         bytes += statSync(join(destino, saida)).size;

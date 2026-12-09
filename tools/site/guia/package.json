@@ -1,0 +1,9 @@
+{
+  "name": "software-engineer-kit-guia-biblioteca",
+  "private": true,
+  "description": "Pins the library of the SEK AI Bot (ADR 0013). Not installed: tools/site/guia-biblioteca.ts reads the lockfile, downloads the two packages and checks their SHA-512. Dependabot watches this folder.",
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  }
+}

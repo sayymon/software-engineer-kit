@@ -6,7 +6,19 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
-### DT-31 · Dois testes da Home instáveis sob a suíte completa
+### DT-34 · Servir o `.wasm` do bot comprimido, se o Pages não comprimir
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-09, ADR 0013
+- **Evidência:** `ort-wasm-simd-threaded.asyncify.wasm` tem 26,9 MB brutos, 6,6 MB com gzip e 3,9 MB com brotli. Não foi medido se o GitHub Pages comprime `.wasm`.
+- **Proposta:** medir a resposta do site publicado (`content-encoding`); se vier sem compressão, avaliar servir uma cópia em brotli.
+
+### DT-33 · `onnxruntime-web` em versão de desenvolvimento
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-09, ADR 0013
+- **Evidência:** o Transformers.js 4.3.2 exige `onnxruntime-web` `1.31.0-dev.20260914-8d85527a0`, uma versão de desenvolvimento (`tools/site/guia/package-lock.json`).
+- **Proposta:** reavaliar quando o Dependabot trouxer uma versão estável compatível.
+
+### DT-32 · Dois testes da Home instáveis sob a suíte completa
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-09, spec `autoavaliacao-com-ia-local`
 - **Evidência:** em `tests/browser/home.spec.ts`, na suíte completa, falhou uma vez "a cena ativa fica legível logo depois de pular pelo indicador" (o diálogo de preferências abriu por cima do indicador) e, noutra execução, "os termos ficam livres do seletor de idioma e uns dos outros" (dois termos se cruzaram). Isolados, passaram 3 de 3 e 8 de 8.

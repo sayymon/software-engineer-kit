@@ -142,3 +142,18 @@ test('a biblioteca vem do próprio site: nenhum pedido a CDN pública ao ativar'
   await expect.poll(() => pedidos.some((u) => u.includes('/vendor/guia/transformers.min.js'))).toBe(true);
   expect(pedidos.filter((u) => /jsdelivr|unpkg|cdnjs/.test(u))).toEqual([]);
 });
+
+test('com o Hugging Face fora do ar, avisa, oferece tentar de novo e segue funcionando pelos botões e pelo texto', async ({ page }) => {
+  await page.route(/huggingface\.co|hf\.co/, (rota) => rota.abort());
+  await abrir(page);
+  await page.getByRole('button', { name: /^Baixar e ativar/ }).click();
+  await expect(page.locator('.guia__consentimento .guia__situacao')).toContainText('Não foi possível carregar o classificador');
+  await expect(page.getByRole('button', { name: /^Baixar e ativar/ })).toBeVisible();
+  const campo = page.getByLabel('Pergunte sobre o kit');
+  await campo.fill('ferramentas de observabilidade');
+  await campo.press('Enter');
+  await expect(page.getByRole('log').locator('a.guia__cartao').first()).toBeVisible();
+  await campo.fill('xyz abc qwerty');
+  await campo.press('Enter');
+  await expect(page.getByRole('log')).toContainText('Não entendi');
+});

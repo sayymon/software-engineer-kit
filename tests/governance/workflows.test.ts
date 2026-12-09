@@ -113,8 +113,8 @@ describe('workflows', () => {
   });
 
   it('configures dependabot for npm and github-actions', () => {
-    const d = YAML.parse(readFileSync(join(root, '.github/dependabot.yml'), 'utf8')) as { updates: { 'package-ecosystem': string }[] };
-    expect(d.updates.map((u) => u['package-ecosystem']).sort()).toEqual(['github-actions', 'npm']);
+    const d = YAML.parse(readFileSync(join(root, '.github/dependabot.yml'), 'utf8')) as { updates: { 'package-ecosystem': string; directory: string }[] };
+    expect(d.updates.map((u) => `${u['package-ecosystem']} ${u.directory}`).sort()).toEqual(['github-actions /', 'npm /', 'npm /tools/site/guia']);
   });
 
   it('parses the issue templates', () => {
