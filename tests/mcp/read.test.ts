@@ -203,7 +203,8 @@ describe('descrições', () => {
     for (const nome of ['search', 'read_note', 'read_flow', 'get_relations']) {
       const t = tools.find((x) => x.name === nome);
       expect(t?.description, nome).toMatch(/^[A-Z][\x20-\x7E]+$/);
-      expect((t?.inputSchema.properties as Record<string, { enum?: string[] }>).locale.enum).toEqual(['pt-BR', 'en']);
+      const props = (t?.inputSchema.properties ?? {}) as Record<string, { enum?: string[] }>;
+      expect(props.locale?.enum).toEqual(['pt-BR', 'en']);
     }
   });
 });
