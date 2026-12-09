@@ -60,6 +60,7 @@ export const GUIA_MINIMO = {
     { id: 'jurisdicao', name: 'Jurisdição', description: 'Leis', values: [] },
   ],
   prices: {},
+  toolSizes: {},
   decision: { criteria: ['custo_total'], weights: { reduzir_custo: { custo_total: 1 } } },
 };
 
