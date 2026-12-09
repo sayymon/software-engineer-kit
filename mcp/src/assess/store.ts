@@ -10,6 +10,7 @@ import { LEVELS } from './questions.js';
 
 const Level = z.enum(LEVELS);
 const QuestionSchema = z.object({ id: z.string(), level: Level, prompt: z.string(), expected: z.array(z.string()), source: z.string() }).strict();
+const AskedSchema = z.object({ id: z.string(), level: Level, verdict: z.enum(['correct', 'partial', 'wrong']).optional() }).strict();
 const SessionSchema = z
   .object({
     subject: z.string(),
@@ -18,7 +19,9 @@ const SessionSchema = z
     locale: z.enum(['pt-BR', 'en']),
     startedAt: z.string(),
     bank: z.record(Level, z.array(QuestionSchema)),
-    asked: z.array(z.object({ id: z.string(), level: Level, verdict: z.enum(['correct', 'partial', 'wrong']).optional() }).strict()),
+    asked: z.array(AskedSchema),
+    /** Version of the kit the questions came from; a resume needs the same one. */
+    version: z.string().optional(),
   })
   .strict();
 const HistorySchema = z
@@ -30,6 +33,9 @@ const HistorySchema = z
     gaps: z.array(z.string()),
     /** Stopped by the person before the last question. */
     partial: z.boolean().optional(),
+    /** For a resume: kit version and the verdict of each question asked (never the answer). */
+    version: z.string().optional(),
+    verdicts: z.array(AskedSchema).optional(),
   })
   .strict();
 const FileSchema = z.object({ sessions: z.record(z.string(), SessionSchema), history: z.array(HistorySchema) }).strict();
@@ -89,5 +95,27 @@ export class AssessmentStore {
 
   history(): HistoryEntry[] {
     return this.read().history;
+  }
+
+  /** Most recent open session of a subject, if any. */
+  openFor(subject: string): [string, Session] | undefined {
+    return Object.entries(this.read().sessions)
+      .filter(([, s]) => s.subject === subject)
+      .sort(([, a], [, b]) => a.startedAt.localeCompare(b.startedAt))
+      .at(-1);
+  }
+
+  /** Last result of a subject, if any. */
+  lastFor(subject: string): HistoryEntry | undefined {
+    return this.read()
+      .history.filter((h) => h.subject === subject)
+      .at(-1);
+  }
+
+  /** Drops the open sessions of a subject, when a new assessment of it starts. */
+  dropOpen(subject: string): void {
+    const data = this.read();
+    for (const [id, s] of Object.entries(data.sessions)) if (s.subject === subject) delete data.sessions[id];
+    this.write(data);
   }
 }

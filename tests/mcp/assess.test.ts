@@ -3,7 +3,7 @@
 // tiradas da nota (front matter, seções técnicas, casos de uso), da técnica do guia ou da área de competência; fluxo que sobe
 // de nível com 75% e para no primeiro nível não alcançado; revisão depois de erro; resultado comparado com o esperado do
 // cargo e nível do perfil; só os veredictos ficam no assessments.json local.
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
@@ -64,7 +64,9 @@ type Resposta = {
   dados: Record<string, unknown> & { session?: string; question?: { id: string; prompt: string; expected: string[] } };
 };
 async function assess(args: Record<string, unknown>): Promise<Resposta> {
-  const r = await cliente.callTool({ name: 'assess', arguments: { locale: 'pt-BR', ...args } });
+  // Sem mode, o start dos testes recomeça; os testes de retomada passam o mode.
+  const padrao = args.action === 'start' ? { mode: 'restart' } : {};
+  const r = await cliente.callTool({ name: 'assess', arguments: { locale: 'pt-BR', ...padrao, ...args } });
   return {
     erro: r.isError === true,
     texto: (r.content as { text: string }[]).map((c) => c.text).join('\n'),
@@ -321,5 +323,79 @@ describe('perfil, checklist e guarda local', () => {
       for (const a of s.asked) expect(Object.keys(a).sort()).toEqual(['id', 'level', 'verdict']);
     const cqrs = arquivo.history.filter((h: { subject: string }) => h.subject === 'cqrs').at(-1);
     expect(cqrs).toMatchObject({ subject: 'cqrs', reached: 'intermediario', gaps: ['avancado.section.trade_offs'] });
+  });
+});
+
+describe('retomada', () => {
+  const arquivo = () => join(raiz, 'assessments.json');
+  const historico = (f: (h: Record<string, unknown>) => void) => {
+    const dados = JSON.parse(readFileSync(arquivo(), 'utf8'));
+    f(dados.history.filter((h: { subject: string }) => h.subject === 'kubernetes').at(-1));
+    writeFileSync(arquivo(), JSON.stringify(dados));
+  };
+
+  it('parou no meio: auto oferece, resume continua da próxima pergunta com os veredictos, restart volta ao começo', async () => {
+    const r = await assess({ action: 'start', subject: 'kubernetes' });
+    const session = r.dados.session as string;
+    await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
+    await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'correct' });
+    await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'partial' });
+    await assess({ action: 'result', session });
+    const oferta = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
+    expect(oferta.texto).toMatch(
+      /^Kubernetes was already assessed on \d{4}-\d{2}-\d{2}: stopped before the end with 3 question\(s\) answered, level reached fundamental\.\nAsk the user whether to resume/,
+    );
+    expect(oferta.dados.session).toBeUndefined();
+    const volta = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    expect(volta.texto).toContain('keeping 3 verdict(s).');
+    expect(volta.dados.question?.id).toBe('intermediario.avoid');
+    expect(volta.texto).toContain('Pergunta 4 de até');
+    const fim = await assess({ action: 'answer', session: volta.dados.session, question: 'intermediario.avoid', verdict: 'correct' });
+    // Parcial + correto = 75%: o intermediário passa e a retomada segue para o avançado.
+    expect(fim.texto).toContain('Pergunta 5 de até 6 (nível avancado');
+    const zero = await assess({ action: 'start', subject: 'kubernetes', mode: 'restart' });
+    expect(zero.dados.question?.id).toBe('fundamental.what');
+  });
+
+  it('não passou num nível: resume refaz a partir dele; sessão aberta com resposta é retomada na mesma sessão', async () => {
+    const { ultima } = await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    expect(ultima.texto).toContain('level reached fundamental.');
+    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain(
+      'level reached fundamental; resuming redoes the assessment from the next level.',
+    );
+    const volta = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    expect(volta.dados.question?.id).toBe('intermediario.use');
+    const session = volta.dados.session as string;
+    await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' });
+    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain('unfinished, 3 question(s) answered.');
+    const mesma = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    expect(mesma.dados.session).toBe(session);
+    expect(mesma.dados.question?.id).toBe('intermediario.avoid');
+  });
+
+  it('resultado com mais de 90 dias ou de outra versão do kit recomeça do zero, dizendo por quê; topo alcançado não oferece', async () => {
+    await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    historico((h) => {
+      h.date = '2026-08-01';
+    });
+    const velho = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
+    expect(velho.texto).toContain('The last result, of 2026-08-01 (kit v1.0.0), is too old or from another kit version; starting over.');
+    expect(velho.dados.question?.id).toBe('fundamental.what');
+    await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    historico((h) => {
+      h.version = 'v0.9.0';
+    });
+    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' })).texto).toContain(
+      '(kit v0.9.0), is too old or from another kit version; starting over.',
+    );
+    await responder('kubernetes', ['correct', 'correct', 'correct', 'correct', 'correct', 'correct']);
+    const topo = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
+    expect(topo.texto).toContain('Assessment of Kubernetes (session');
+  });
+
+  it('o histórico guarda versão e veredictos, sem resposta', () => {
+    const h = JSON.parse(readFileSync(arquivo(), 'utf8')).history.at(-1);
+    expect(h.version).toBe('v1.0.0');
+    for (const v of h.verdicts) expect(Object.keys(v).sort()).toEqual(['id', 'level', 'verdict']);
   });
 });

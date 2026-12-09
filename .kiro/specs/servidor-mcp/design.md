@@ -181,6 +181,11 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
   - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
   - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
   - **Sugestão de assunto no checklist:** só quando o nome da nota é exatamente o item ou uma habilidade do detalhe. A área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.
+  - **Retomada (decidida pelo dono em 2026-12-08, achada no teste no Claude Code):** `start` ganha `mode` (`auto`, `resume`, `restart`).
+    - Em `auto`, se o assunto tem sessão aberta com resposta ou um resultado parcial ou abaixo do topo, a ferramenta não abre sessão: descreve onde parou e pede ao modelo que pergunte à pessoa se retoma ou recomeça.
+    - `resume` continua a sessão aberta; de um resultado, abre sessão nova com os veredictos guardados (todos, se foi parcial; só os dos níveis alcançados, se parou num nível), então a pessoa refaz só a partir do nível não alcançado.
+    - Validade: 90 dias e a mesma versão do kit. Fora disso, `auto` e `resume` recomeçam do zero e dizem por quê, porque as perguntas podem ter mudado.
+    - Para isso o histórico guarda a versão do kit e os veredictos (id da pergunta, nível, veredicto), nunca a resposta. Sessões abertas do mesmo assunto são descartadas quando uma nova começa.
   - **Resposta só em texto:** a resposta das ferramentas vai só em texto, sem `structuredContent`. No Claude Code, a resposta com as duas partes chegou ao modelo só com os dados, e as perguntas se perdiam. Os dados ficam em `_meta` (`sek-mcp/data`) para testes e integrações.
 
 ## Contribuição (`suggest`)

@@ -21,8 +21,13 @@ export const ASSESS_DESCRIPTION =
   'subject (tool, pattern, technique, algorithm or competency id from search) and returns the first question with what the ' +
   'kit expects. Ask the user that question, wait for the answer, judge it only against the expected points, then call ' +
   'action answer with the verdict to get the next question. action result shows the level reached and the gaps; if the ' +
-  'user wants to stop before the end, call result: it closes the assessment with what was answered. Nothing ' +
+  'user wants to stop before the end, call result: it closes the assessment with what was answered. If start says the ' +
+  'subject can be resumed, ask the user and call start again with mode resume or restart. Nothing ' +
   "leaves the machine and the user's answers are not stored.";
+
+/** A result or an unfinished session can be resumed for this long, on the same kit version. */
+const MAX_AGE_DAYS = 90;
+const DAY = 24 * 60 * 60 * 1000;
 
 const RULES =
   'How to run it: ask the user the question in their language and wait for the answer. Do not show the expected points ' +
@@ -56,6 +61,10 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
         session: z.string().uuid().optional().describe('Session id returned by start (answer, result).'),
         question: z.string().max(120).optional().describe('Id of the question being answered (answer).'),
         verdict: z.enum(['correct', 'partial', 'wrong']).optional().describe("Your judgement of the user's answer against the expected points (answer)."),
+        mode: z
+          .enum(['auto', 'resume', 'restart'])
+          .default('auto')
+          .describe('start: auto offers to resume an unfinished or failed assessment of the subject; resume or restart once the user chose.'),
         locale: z.enum(LOCALES).default('en').describe('Language of the questions: pt-BR or en.'),
       },
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
@@ -63,30 +72,7 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     async (args) => {
       try {
         if (args.action === 'checklist') return star.after(await checklist(content, profiles, store, args.locale), false);
-        if (args.action === 'start') {
-          if (!args.subject)
-            return success('start needs a subject: an id from search (tool, pattern, technique, algorithm or competency).', { started: false });
-          const m = await material(content, args.locale, args.subject);
-          if (!m)
-            return success(`The kit has no material to assess ${args.subject}. Use search to find a tool, pattern, technique or competency id.`, {
-              started: false,
-            });
-          const bank = questionBank(m, args.locale);
-          if (!LEVELS.some((l) => bank[l].length)) return success(`The kit has too little about ${m.name} to build questions.`, { started: false });
-          const session: Omit<Session, 'startedAt'> = { subject: m.id, name: m.name, url: m.url, locale: args.locale, bank, asked: [] };
-          const id = store.open(session, now());
-          const p = progress({ ...session, startedAt: '' });
-          if (p.done) return success('Nothing to ask.', { started: false });
-          const skipped = LEVELS.filter((l) => !bank[l].length);
-          const text = [
-            `Assessment of ${m.name} (session ${id}). It measures what the kit documents about the subject; it is not a certification.`,
-            ...(skipped.length ? [`The kit has no material for level ${skipped.join(' and ')}; it is skipped.`] : []),
-            RULES,
-            '',
-            questionText(p.question, p.number, p.total, args.locale),
-          ].join('\n');
-          return success(text, { session: id, question: p.question });
-        }
+        if (args.action === 'start') return await start(args.subject, args.locale, args.mode);
         if (!args.session) return success(`${args.action} needs the session id returned by start.`, {});
         const session = store.get(args.session);
         if (!session) return success('This session does not exist or is already finished. Use result without session to see the history, or start again.', {});
@@ -122,6 +108,90 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     },
   );
 
+  const fresh = (date: string, version: string | undefined, current: string) => version === current && now().getTime() - Date.parse(date) <= MAX_AGE_DAYS * DAY;
+
+  /**
+   * Opens an assessment. In mode auto, an unfinished session or a result below the top of the same subject, from the same
+   * kit version and at most 90 days old, is offered for resume instead: the person chooses, the model calls again.
+   */
+  async function start(subject: string | undefined, locale: Locale, mode: 'auto' | 'resume' | 'restart') {
+    if (!subject) return success('start needs a subject: an id from search (tool, pattern, technique, algorithm or competency).', { started: false });
+    const m = await material(content, locale, subject);
+    if (!m) return success(`The kit has no material to assess ${subject}. Use search to find a tool, pattern, technique or competency id.`, { started: false });
+    const bank = questionBank(m, locale);
+    if (!LEVELS.some((l) => bank[l].length)) return success(`The kit has too little about ${m.name} to build questions.`, { started: false });
+    const version = await content.version();
+    const base: Omit<Session, 'startedAt'> = { subject: m.id, name: m.name, url: m.url, locale, bank, asked: [], version };
+
+    let found: { date: string; state: string; asked: Session['asked']; session?: string } | undefined;
+    let stale: string | undefined;
+    if (mode !== 'restart') {
+      const open = store.openFor(m.id);
+      const last = store.lastFor(m.id);
+      if (open?.[1].asked.length) {
+        const [id, s] = open;
+        const date = s.startedAt.slice(0, 10);
+        if (fresh(s.startedAt, s.version, version)) found = { date, asked: s.asked, session: id, state: `unfinished, ${s.asked.length} question(s) answered` };
+        else stale = `The unfinished assessment of ${date} (kit ${s.version ?? 'unknown'}) is too old or from another kit version`;
+      } else if (last?.verdicts?.length) {
+        const kept = (last.partial ? last.verdicts : last.verdicts.filter((v) => rank(v.level) <= rank(last.reached))).filter((v) =>
+          LEVELS.some((l) => bank[l].some((q) => q.id === v.id)),
+        );
+        if (!progress({ ...base, asked: kept, startedAt: '' }).done) {
+          if (fresh(last.date, last.version, version))
+            found = {
+              date: last.date,
+              asked: kept,
+              state: last.partial
+                ? `stopped before the end with ${last.verdicts.length} question(s) answered, level reached ${last.reached}`
+                : `level reached ${last.reached}; resuming redoes the assessment from the next level`,
+            };
+          else stale = `The last result, of ${last.date} (kit ${last.version ?? 'unknown'}), is too old or from another kit version`;
+        }
+      }
+    }
+
+    if (found && mode === 'auto')
+      return success(
+        [
+          `${m.name} was already assessed on ${found.date}: ${found.state}.`,
+          'Ask the user whether to resume from there or restart, then call start again with mode resume or restart.',
+        ].join('\n'),
+        { started: false, resumable: { date: found.date, answered: found.asked.length } },
+      );
+
+    let id: string;
+    let session: Session;
+    const notes: string[] = [];
+    if (found && mode === 'resume' && found.session) {
+      id = found.session;
+      session = store.get(id) as Session;
+      notes.push(`Resuming the assessment of ${m.name} from ${found.date} (session ${id}).`);
+    } else {
+      store.dropOpen(m.id);
+      const asked = found && mode === 'resume' ? found.asked : [];
+      id = store.open({ ...base, asked }, now());
+      session = { ...base, asked, startedAt: '' };
+      if (asked.length) notes.push(`Resuming the assessment of ${m.name} from ${found?.date} (session ${id}), keeping ${asked.length} verdict(s).`);
+      else {
+        if (stale) notes.push(`${stale}; starting over.`);
+        else if (mode === 'resume') notes.push('Nothing to resume; starting over.');
+        notes.push(`Assessment of ${m.name} (session ${id}). It measures what the kit documents about the subject; it is not a certification.`);
+      }
+    }
+    const p = progress(session);
+    if (p.done) return success('Nothing to ask.', { started: false });
+    const skipped = LEVELS.filter((l) => !session.bank[l]?.length);
+    const text = [
+      ...notes,
+      ...(skipped.length ? [`The kit has no material for level ${skipped.join(' and ')}; it is skipped.`] : []),
+      RULES,
+      '',
+      questionText(p.question, p.number, p.total, locale),
+    ].join('\n');
+    return success(text, { session: id, question: p.question });
+  }
+
   /** `stop` ends an open assessment with what was answered (action result before the last question). */
   async function finish(id: string, session: Session, before: string[] = [], stop = false) {
     const p = progress(session, stop);
@@ -150,6 +220,8 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       reached: p.reached,
       gaps: p.gaps.map((g) => g.id),
       ...(p.stopped ? { partial: true } : {}),
+      ...(session.version ? { version: session.version } : {}),
+      verdicts: session.asked,
     });
     return star.after(
       success(lines.join('\n'), {

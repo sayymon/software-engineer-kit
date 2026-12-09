@@ -19,7 +19,7 @@ O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([
 9. Perfil de quem usa: porte da empresa, ponto de partida, jurisdição, papel, cargo e nível, e se quem consulta é uma pessoa ou um agente. O perfil é opcional, fica só na máquina e vale para todas as ferramentas que o usam.
 10. Guiar qualquer demanda (`guide_demand`): o caminho da demanda pelo fluxo do kit filtrado pelo perfil, com o que cabe ao papel, as técnicas, as ferramentas e os artefatos, e sempre com dicas de economia e otimização tiradas dos dados do kit, com fonte e data.
 11. Assumir papéis (`roleplay`): simular ritos (refinamento, planning, daily, review, retrospectiva, post-mortem, PI Planning), conversas com gestor, QA, superior ou stakeholder, e entrevistas pelo cargo e nível, com roteiro, critérios e feedback no fim, tudo curado do kit.
-12. Aferir proficiência (`assess`): checklist de competências pelo perfil e avaliação interativa de uma ferramenta, conceito ou competência, uma pergunta por vez, com o resultado guardado só na máquina.
+12. Aferir proficiência (`assess`): checklist de competências pelo perfil e avaliação interativa de uma ferramenta, conceito ou competência, uma pergunta por vez, com o resultado guardado só na máquina. Uma aferição interrompida ou com nível não alcançado pode ser retomada por até 90 dias, na mesma versão do kit (decidido pelo dono em 2026-12-08).
 13. Página do MCP no site: selo `MCP` no cabeçalho, ao lado do `3D`, e página em pt-BR e en com o que o servidor entrega, a instalação passo a passo por cliente, cada ferramenta com exemplo, casos de uso, vantagens, limites e privacidade.
 
 ## Critérios de aceite
@@ -31,6 +31,7 @@ O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([
 - `guide_demand` devolve, para a mesma demanda, caminhos diferentes para porte `freelance` e porte `grande`, e para pessoa e agente, e toda dica de economia traz fonte e data.
 - `roleplay` devolve persona, roteiro e critérios tirados do kit para um rito, uma conversa e uma entrevista de um cargo e nível, sem inventar empresa real.
 - `assess` conduz uma avaliação de uma nota do kit pergunta a pergunta e guarda o resultado só no cache local.
+- `start` de um assunto já avaliado oferece retomar ou recomeçar: quem parou no meio continua da próxima pergunta, quem não passou num nível refaz a partir daquele nível. Resultado com mais de 90 dias ou de outra versão do kit recomeça do zero.
 - A página do MCP aparece no site, nos dois idiomas, só depois que o pacote for publicado, e lista as ferramentas com as descrições do próprio código.
 - `npm run validate`, `npm test` e `npm run smoke` passam.
 
