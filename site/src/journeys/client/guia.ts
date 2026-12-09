@@ -71,6 +71,9 @@ function robo(doc: Document): SVGSVGElement {
 
 type Config = { base: string; locale: string };
 
+/** Only a path of this site or https becomes a link, always encoded: no address read from the page can run script. */
+const endereco = (url: string): string => (/^(\/(?!\/)|https:\/\/)/.test(url) ? encodeURI(url) : '#');
+
 /** Every page gets only the icon; words, data and panel come on the first open. */
 export function iniciarGuia(doc: Document = document): void {
   const dados = doc.getElementById('guia-config');
@@ -125,7 +128,7 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
   };
   const link = (nome: string, url: string, resumo = '') => {
     const a = el(doc, 'a', 'guia__cartao', nome);
-    a.href = url;
+    a.href = endereco(url);
     if (url.startsWith('http')) {
       a.target = '_blank';
       a.rel = 'noopener';
@@ -163,9 +166,9 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
   const aviso = el(doc, 'div', 'guia__convite');
   const modelo = el(doc, 'p', '', `${t('guia.convite.modelo')} `);
   const empresa = noutraAba(el(doc, 'a', '', t('guia.link.empresa')));
-  empresa.href = `${raiz}/ai/companies/hugging_face_inc/`;
+  empresa.href = endereco(`${raiz}/ai/companies/hugging_face_inc/`);
   const comoFazer = noutraAba(el(doc, 'a', '', t('guia.link.guia_pratico')));
-  comoFazer.href = `${raiz}/guides/criar_assistente_local_no_site/`;
+  comoFazer.href = endereco(`${raiz}/guides/criar_assistente_local_no_site/`);
   modelo.append(empresa, '. ', comoFazer, '.');
   aviso.append(el(doc, 'strong', '', t('guia.convite.titulo')), el(doc, 'p', '', t('guia.convite')), modelo);
   const situacao = el(doc, 'p', 'guia__situacao');
@@ -331,8 +334,7 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
     entradas.push(e);
     if (e.tipo === 'fala') conversa.append(el(doc, 'p', e.eu ? 'guia__fala guia__fala--eu' : 'guia__fala', e.texto));
     else if (e.tipo === 'grupo') conversa.append(el(doc, 'h3', 'guia__grupo', e.texto));
-    // A restored address must be of this site or https.
-    else if (/^(\/(?!\/)|https:\/\/)/.test(e.url)) {
+    else {
       const a = link(e.nome, e.url, e.resumo);
       conversa.append(e.aba ? noutraAba(a) : a);
     }
