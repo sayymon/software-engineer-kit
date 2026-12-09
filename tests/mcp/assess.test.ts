@@ -294,8 +294,12 @@ describe('perfil, checklist e guarda local', () => {
     await assess({ action: 'answer', session: parou.dados.session, question: 'fundamental.example', verdict: 'correct' });
     const parcial = await assess({ action: 'result', session: parou.dados.session });
     expect(parcial.texto).toContain('expects intermediario: not assessed yet, the assessment stopped before that level.');
+    const caiu = await responder('kubernetes', ['correct', 'correct', 'correct', 'wrong']);
+    expect(caiu.ultima.texto).toContain('expects intermediario: not reached yet.');
     const abaixo = await responder('tec_runbook', ['correct', 'wrong']);
-    expect(abaixo.ultima.texto).toContain('The profile (engenheiro_de_software, pleno) expects intermediario: not reached yet.');
+    expect(abaixo.ultima.texto).toContain(
+      'The profile (engenheiro_de_software, pleno) expects intermediario: not reached yet; the assessment stopped at fundamental, so intermediario was not asked.',
+    );
   });
 
   it('checklist mostra o esperado do perfil, a área como assunto, a sugestão por nome, a autoavaliação e o histórico', async () => {

@@ -6,7 +6,7 @@ import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { progress, rank } from '../assess/engine.js';
 import { material } from '../assess/material.js';
-import { LEVELS, type Level, type Question, T, questionBank } from '../assess/questions.js';
+import { LEVELS, type Level, PASS, type Question, T, questionBank } from '../assess/questions.js';
 import type { AssessmentStore, Session } from '../assess/store.js';
 import type { Content } from '../content.js';
 import { LOCALES, type Locale } from '../format.js';
@@ -223,8 +223,11 @@ function comparison(session: Session, p: Extract<ReturnType<typeof progress>, { 
   if (rank(p.reached) >= rank(expected)) return 'reached';
   if (p.skipped.includes(expected as Level)) return 'not assessed, the kit has no material for that level';
   const askedAt = new Set(session.asked.map((a) => a.level));
-  if (p.stopped && !askedAt.has(expected as Level)) return 'not assessed yet, the assessment stopped before that level';
-  return 'not reached yet';
+  if (askedAt.has(expected as Level)) return 'not reached yet';
+  if (p.stopped) return 'not assessed yet, the assessment stopped before that level';
+  // Ended on its own at a lower level not reached: the expected level was never asked.
+  const below = LEVELS.find((l) => (p.scores[l] ?? 1) < PASS);
+  return `not reached yet; the assessment stopped at ${below ?? 'a lower level'}, so ${expected} was not asked`;
 }
 
 function expectedLevel(position: string | undefined, level: string | undefined, guide: Awaited<ReturnType<Content['guide']>> | undefined): string | undefined {
