@@ -22,7 +22,7 @@ export const KIND_OPTION: Record<Kind, string> = {
 export function kitStyle(text: string): string {
   return text
     .replace(/\s*[—–]\s*/g, ', ')
-    .replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '')
+    .replace(/\p{Extended_Pictographic}|\u{FE0F}|\u{200D}/gu, '')
     .replace(/[ \t]+/g, ' ')
     .replace(/^ | $/gm, '')
     .trim();
