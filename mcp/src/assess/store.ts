@@ -28,6 +28,8 @@ const HistorySchema = z
     date: z.string(),
     reached: z.union([Level, z.literal('none')]),
     gaps: z.array(z.string()),
+    /** Stopped by the person before the last question. */
+    partial: z.boolean().optional(),
   })
   .strict();
 const FileSchema = z.object({ sessions: z.record(z.string(), SessionSchema), history: z.array(HistorySchema) }).strict();

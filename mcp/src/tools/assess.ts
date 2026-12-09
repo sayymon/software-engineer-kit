@@ -20,7 +20,8 @@ export const ASSESS_DESCRIPTION =
   'expected for the profile (position and level) with a subject to assess each one. action start opens an assessment of a ' +
   'subject (tool, pattern, technique, algorithm or competency id from search) and returns the first question with what the ' +
   'kit expects. Ask the user that question, wait for the answer, judge it only against the expected points, then call ' +
-  'action answer with the verdict to get the next question. action result shows the level reached and the gaps. Nothing ' +
+  'action answer with the verdict to get the next question. action result shows the level reached and the gaps; if the ' +
+  'user wants to stop before the end, call result: it closes the assessment with what was answered. Nothing ' +
   "leaves the machine and the user's answers are not stored.";
 
 const RULES =
@@ -114,18 +115,25 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
             question: next.question,
           });
         }
-        return await finish(args.session, session);
+        return await finish(args.session, session, [], true);
       } catch (error) {
         return failure(error);
       }
     },
   );
 
-  async function finish(id: string, session: Session, before: string[] = []) {
-    const p = progress(session);
+  /** `stop` ends an open assessment with what was answered (action result before the last question). */
+  async function finish(id: string, session: Session, before: string[] = [], stop = false) {
+    const p = progress(session, stop);
     if (!p.done) return success(`The assessment of ${session.name} is still open: answer question ${p.question.id} first.`, { question: p.question });
     const profile = profiles.read();
-    const lines = [...before, `Result for ${session.name}: level reached ${p.reached}.`];
+    const lines = [...before];
+    if (p.stopped) {
+      lines.push(`Stopped before the end: ${p.stopped.answered} of up to ${p.stopped.total} questions answered. Only complete levels count as reached.`);
+      if (p.stopped.level !== undefined && p.stopped.score !== undefined)
+        lines.push(`Level ${p.stopped.level} was left incomplete, at ${Math.round(p.stopped.score * 100)}% of the answered questions.`);
+    }
+    lines.push(`Result for ${session.name}: level reached ${p.reached}.`);
     for (const [level, score] of Object.entries(p.scores)) lines.push(`- ${level}: ${Math.round((score ?? 0) * 100)}%`);
     if (p.skipped.length) lines.push(`(No material in the kit for level ${p.skipped.join(' and ')}.)`);
     if (p.gaps.length) {
@@ -145,11 +153,13 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       date: now().toISOString().slice(0, 10),
       reached: p.reached,
       gaps: p.gaps.map((g) => g.id),
+      ...(p.stopped ? { partial: true } : {}),
     });
     return star.after(
       success(lines.join('\n'), {
         reached: p.reached,
         scores: p.scores,
+        ...(p.stopped ? { stopped: p.stopped } : {}),
         gaps: p.gaps.map((g) => ({ id: g.id, prompt: g.prompt, source: g.source })),
         expected,
       }),

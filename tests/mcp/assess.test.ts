@@ -243,6 +243,33 @@ describe('fluxo adaptativo', () => {
     expect(ultima.dados.scores).toEqual({ fundamental: 0.75, intermediario: 0.5 });
   });
 
+  it('result antes do fim encerra com o parcial: só nível completo conta, o incompleto aparece com a nota', async () => {
+    const r = await assess({ action: 'start', subject: 'cqrs' });
+    const session = r.dados.session as string;
+    await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
+    await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'correct' });
+    await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'partial' });
+    const parcial = await assess({ action: 'result', session });
+    expect(parcial.texto).toContain(
+      'Stopped before the end: 3 of up to 5 questions answered. Only complete levels count as reached.\nLevel intermediario was left incomplete, at 50% of the answered questions.\nResult for CQRS: level reached fundamental.',
+    );
+    expect(parcial.texto).toContain('Gaps to study:\n- Em que situações você escolheria CQRS?');
+    expect(JSON.parse(readFileSync(join(raiz, 'assessments.json'), 'utf8')).history.at(-1)).toMatchObject({
+      subject: 'cqrs',
+      reached: 'fundamental',
+      partial: true,
+    });
+    expect((await assess({ action: 'result', session })).texto).toContain('does not exist or is already finished');
+  });
+
+  it('result logo depois do start encerra sem nível e sem lacuna', async () => {
+    const r = await assess({ action: 'start', subject: 'cqrs' });
+    const fim = await assess({ action: 'result', session: r.dados.session });
+    expect(fim.texto).toContain('Stopped before the end: 0 of up to 5 questions answered.');
+    expect(fim.texto).toContain('Result for CQRS: level reached none.');
+    expect(fim.texto).not.toContain('Gaps to study');
+  });
+
   it('resposta fora de ordem pede a pergunta atual; sessão terminada não aceita mais respostas', async () => {
     const r = await assess({ action: 'start', subject: 'cqrs' });
     const session = r.dados.session as string;
