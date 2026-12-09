@@ -17,6 +17,48 @@ export type Release = {
   itens?: Item[];
   relacoes?: { source: string; target: string; kind: string }[];
   fluxos?: Record<string, Record<string, unknown>>;
+  /** Campos do asset do guia que trocam os do guia mínimo. */
+  guia?: Record<string, unknown>;
+};
+
+/** Guia mínimo e válido: dois papéis, um cargo com dois níveis e o porte. */
+export const GUIA_MINIMO = {
+  roles: [
+    { id: 'dev', name: 'Dev', description: 'Implementa', responsibilities: ['Escrever código'], agent: 'execucao' },
+    { id: 'qa', name: 'QA', description: 'Testa', responsibilities: ['Testar'], agent: 'execucao' },
+  ],
+  positions: [
+    {
+      id: 'engenheiro_de_software',
+      name: 'Engenheiro de software',
+      description: 'Constrói software',
+      track: 'engenharia',
+      marketNames: ['Software Engineer'],
+      roles: ['dev'],
+      levels: [
+        {
+          level: 'junior',
+          scope: 'tarefa',
+          description: 'Tarefas definidas',
+          expected: 'fundamental',
+          next: [{ position: 'engenheiro_de_software', level: 'pleno' }],
+        },
+        { level: 'pleno', scope: 'time', description: 'Ponta a ponta', expected: 'intermediario', next: [] },
+      ],
+      selection: ['entrevista_tecnica'],
+    },
+  ],
+  selectionStages: [],
+  rites: [],
+  competencies: [],
+  selfAssessment: [],
+  checklist: [],
+  context: [
+    { id: 'porte', name: 'Porte', description: 'Tamanho', values: ['freelance', 'startup', 'pequena', 'media', 'grande'] },
+    { id: 'jurisdicao', name: 'Jurisdição', description: 'Leis', values: [] },
+  ],
+  prices: {},
+  decision: { criteria: ['custo_total'], weights: { reduzir_custo: { custo_total: 1 } } },
 };
 
 const sha = (d: string | Buffer) => createHash('sha256').update(d).digest('hex');
@@ -109,10 +151,12 @@ export class GithubFalso {
         relations: r.relacoes ?? [],
         files: r.notas.map((n) => ({ id: n.id, source: n.source, local: n.local, sha256: sha(n.texto) })),
       };
+      const guia = { format: r.formato ?? 1, version: r.tag, locale, generatedAt: '2026-12-08', ...GUIA_MINIMO, ...(r.guia ?? {}) };
       const fluxos = { format: r.formato ?? 1, version: r.tag, locale, generatedAt: '2026-12-08', flows: r.fluxos ?? { bug: { id: 'bug', nome: 'Bug' } } };
       for (const [nome, dados] of [
         [`kit-manifest-${locale}-${r.tag}.json.gz`, manifest],
         [`kit-flows-${locale}-${r.tag}.json.gz`, fluxos],
+        [`kit-guide-${locale}-${r.tag}.json.gz`, guia],
       ] as const) {
         const gz = gzipSync(JSON.stringify(dados));
         this.rotas.set(`/assets/${r.tag}/${nome}`, gz);

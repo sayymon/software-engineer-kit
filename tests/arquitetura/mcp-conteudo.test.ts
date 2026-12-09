@@ -8,8 +8,9 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { afterEach, describe, expect, it } from 'vitest';
-import { FlowsSchema, LocalPath, ManifestSchema, SourcePath } from '../../mcp/src/format';
+import { FlowsSchema, GuideSchema, LocalPath, ManifestSchema, SourcePath } from '../../mcp/src/format';
 import { caminhoLocal, escreverAssets, gerarAssets } from '../../tools/mcp/conteudo';
+import { gerarGuia } from '../../tools/mcp/guia';
 
 let pasta: string | undefined;
 afterEach(() => {
@@ -26,6 +27,23 @@ function plantar(): string {
     writeFileSync(join(pasta as string, rel), typeof dados === 'string' ? dados : JSON.stringify(dados));
   };
   escrever('content/pt-BR/fundamentals/patterns/cqrs.md', NOTA);
+  // Fontes do asset do guia (tarefa 9).
+  escrever('content/guide/ritos.yaml', 'ritos: []\nperguntas:\n  - id: pq_rito_x_1\n    texto: "O que aprendemos?"\n');
+  escrever(
+    'content/guide/catalogos/decisor.yaml',
+    'decisor_construir_comprar_assinar:\n  criterios: [custo_total, risco]\n  pesos:\n    reduzir_custo: {custo_total: 0.6, risco: 0.4}\n',
+  );
+  escrever('content/data/checklist-base.json', {
+    itens: [{ id: 'amb.um_comando', dominio: 'ambiente local', titulo: 'Um comando', verificacao: 'Roda', nivel: 'essencial' }],
+  });
+  escrever('content/data/competencias.json', { autoavaliacao: [{ nome: 'Fundamentos', itens: ['Uso Git com confiança'] }] });
+  escrever('content/data/precos/dados-e-bancos/airbyte.json', {
+    produto: 'airbyte',
+    planos: [
+      { cobranca: 'gratuito', valorUSD: 0, fonte: 'https://github.com/airbytehq/airbyte', data: '2026-12-02', observacao: 'auto-hospedado' },
+      { nome: 'Velho', cobranca: 'assinatura', valorUSD: 5, fonte: 'http://inseguro.dev', data: '2026-12-02' },
+    ],
+  });
   for (const locale of ['pt-BR', 'en']) {
     const api = `site/dist/${locale}/api`;
     escrever(`${api}/index.json`, {
@@ -100,6 +118,23 @@ describe('gerarAssets', () => {
     expect(ManifestSchema.parse(JSON.parse(gunzipSync(gz).toString())).version).toBe('v1.2.3');
   });
 
+  it('escreve também o asset do guia, que volta pelo schema', () => {
+    const raiz = plantar();
+    const destino = join(raiz, 'assets');
+    expect(escreverAssets(entrada(raiz), destino)).toContain('kit-guide-en-v1.2.3.json.gz.sha256');
+    const guia = GuideSchema.parse(JSON.parse(gunzipSync(readFileSync(join(destino, 'kit-guide-en-v1.2.3.json.gz'))).toString()));
+    expect(guia).toMatchObject({
+      version: 'v1.2.3',
+      checklist: [{ id: 'amb.um_comando', domain: 'ambiente local', title: 'Um comando', check: 'Roda', level: 'essencial' }],
+      selfAssessment: [{ area: 'Fundamentos', items: ['Uso Git com confiança'] }],
+      decision: { criteria: ['custo_total', 'risco'], weights: { reduzir_custo: { custo_total: 0.6, risco: 0.4 } } },
+    });
+    // Preço sem fonte https não entra.
+    expect(guia.prices).toEqual({
+      airbyte: [{ billing: 'gratuito', usd: 0, note: 'auto-hospedado', source: 'https://github.com/airbytehq/airbyte', date: '2026-12-02' }],
+    });
+  });
+
   it('caminho local segue a rota em inglês do site', () => {
     expect(caminhoLocal('/en/fundamentals/patterns/cqrs/', 'en')).toBe('fundamentals/patterns/cqrs.md');
     expect(caminhoLocal('/pt-BR/stacks/monolito_jvm_corporativo/', 'pt-BR')).toBe('stacks/monolito_jvm_corporativo.md');
@@ -128,4 +163,18 @@ describe('formato 1 recusa o que o servidor não deve aceitar', () => {
     expect(ManifestSchema.safeParse(manifest).success).toBe(false);
     expect(ManifestSchema.safeParse({ ...manifest, site: 'https://exemplo.dev' }).success).toBe(true);
   });
+});
+
+describe('asset do guia com o conteúdo real do kit', () => {
+  it('papéis, cargos com níveis, etapas de seleção, ritos com perguntas, competências, contexto e preços', () => {
+    const guia = gerarGuia(process.cwd(), 'pt-BR', 'v0.0.0', '2026-12-08');
+    expect(guia.roles.map((r) => r.id)).toEqual(expect.arrayContaining(['dev', 'qa', 'sre', 'tech_lead', 'pm']));
+    const engenheiro = guia.positions.find((p) => p.levels.length > 2 && p.selection.length > 0);
+    expect(engenheiro?.roles.every((r) => guia.roles.some((x) => x.id === r))).toBe(true);
+    expect(guia.selectionStages.map((e) => e.id)).toEqual(expect.arrayContaining(engenheiro?.selection ?? []));
+    expect(guia.rites.find((r) => r.id === 'rito_post_mortem')?.questions.length).toBeGreaterThan(0);
+    expect(guia.context.map((c) => c.id)).toEqual(expect.arrayContaining(['porte', 'ponto_de_partida']));
+    expect(guia.context.find((c) => c.id === 'porte')?.values).toEqual(['freelance', 'startup', 'pequena', 'media', 'grande']);
+    expect(Object.keys(guia.prices).length).toBeGreaterThan(500);
+  }, 60_000);
 });

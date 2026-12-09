@@ -114,12 +114,17 @@ Os dados que não estão nas notas Markdown entram num asset novo da release, `k
 
 Entra no Zod do `format` 1, que ainda não foi publicado; o gerador `tools/mcp/` monta o asset e o smoke confere.
 
+Também entram as etapas de seleção (formato, o que avaliam, como se preparar, armadilhas), as perguntas de cada rito e a autoavaliação de `competencias.json`, que o `roleplay` e o `assess` usam. Preço sem fonte `https` fica de fora.
+
+**Teste local antes da publicação:** `npm run mcp:local` gera os três assets do build do site, monta um cache com todas as notas do repositório em `~/.cache/sek-mcp-local` (ou `--cache`), compila o pacote e mostra o comando `claude mcp add`. O servidor lê tudo do cache, sem rede.
+
 ### Perfil (`profile`)
 
 - **Campos:**
   - `size` (porte: freelance, startup, pequena, media, grande);
-  - `start` (greenfield, brownfield);
-  - `jurisdiction`;
+  - `start` (ponto de partida: projeto_novo ou projeto_existente);
+  - `jurisdiction` (texto livre, porque a variável do kit não tem lista fechada);
+  - `team` (estrutura do time) e `client` (relação com o cliente), as outras duas variáveis de contexto do kit;
   - `role` (id de papel);
   - `position` e `level` (id de cargo e nível);
   - `actor` (`person` ou `agent`).
