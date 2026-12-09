@@ -22,7 +22,7 @@ No lugar da lista de caixas, a pessoa descreve o que faz e o que quer, e recebe 
 - THE guia SHALL ler assunto, tipo pedido e contexto antes de recorrer ao classificador.
 - WHEN há dúvida, THE guia SHALL perguntar com opções, e não recusar.
 - THE botões SHALL funcionar sem nenhum download.
-- THE download do classificador (cerca de 135 MB) SHALL só ser pedido e feito por ação da pessoa no SEK AI Bot, presente em todas as páginas (decisão do dono em 2026-12-09); depois de ativado, o navegador lembra a escolha e carrega do cache quando o bot é aberto; ao desativar, o site apaga o que guardou.
+- THE download do classificador (cerca de 160 MB: modelo de cerca de 130 MB e motor WebAssembly de cerca de 27 MB) SHALL só ser pedido e feito por ação da pessoa no SEK AI Bot, presente em todas as páginas (decisão do dono em 2026-12-09); depois de ativado, o navegador lembra a escolha e carrega do cache quando o bot é aberto; ao desativar, o site apaga o que guardou.
 - THE saudação e os botões SHALL variar conforme a página aberta, e a pessoa SHALL poder começar uma conversa nova.
 
 ## Critérios de aceite vindos das conversas do dono (2026-12-08)

@@ -52,7 +52,7 @@ test('o ícone fica acima de Filtros e "Sobre mim" mostra o modelo e leva ao gui
 
 test('o download explica onde fica e como apagar, com páginas do kit', async ({ page }) => {
   // The library is blocked: the test downloads nothing and the explanation must be there anyway.
-  await page.route(/cdn\.jsdelivr\.net|huggingface\.co/, (rota) => rota.abort());
+  await page.route(/huggingface\.co/, (rota) => rota.abort());
   await abrir(page);
   await page.getByRole('button', { name: /^Baixar e ativar/ }).click();
   const conversa = page.getByRole('log');
@@ -130,4 +130,15 @@ test('É seguro? tem resposta própria, e uma tentativa de injeção é nomeada 
   const nota = conversa.getByRole('link', { name: 'Prompt injection (nota do kit)' });
   expect((await page.request.get((await nota.getAttribute('href')) as string)).status()).toBe(200);
   expect(externos).toEqual([]);
+});
+
+test('a biblioteca vem do próprio site: nenhum pedido a CDN pública ao ativar', async ({ page }) => {
+  const pedidos: string[] = [];
+  page.on('request', (r) => pedidos.push(r.url()));
+  // The model files (Hugging Face) are blocked: only the library and the engine are measured.
+  await page.route(/huggingface\.co|hf\.co/, (rota) => rota.abort());
+  await abrir(page);
+  await page.getByRole('button', { name: /^Baixar e ativar/ }).click();
+  await expect.poll(() => pedidos.some((u) => u.includes('/vendor/guia/transformers.min.js'))).toBe(true);
+  expect(pedidos.filter((u) => /jsdelivr|unpkg|cdnjs/.test(u))).toEqual([]);
 });

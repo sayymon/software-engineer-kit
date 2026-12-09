@@ -17,7 +17,7 @@ Estado: aprovado pelo dono e implementado em 2026-12-09 (`lib/common/guia/pergun
 | É de graça? Tem que fazer login? | O kit é aberto, sem login. Código sob licença MIT e conteúdo sob CC BY 4.0. |
 | Posso usar no meu trabalho ou curso? | Sim, respeitando as licenças: MIT no código, CC BY 4.0 no conteúdo, com atribuição. |
 | Você é uma IA? É o ChatGPT? | Sou um guia com um classificador que roda no seu navegador. Não sou um modelo que escreve e não converso com serviço de terceiros sobre o que você digita. |
-| Funciona sem internet? No celular? | Não testei offline; no celular o painel funciona; o download de 135 MB pede Wi-Fi. |
+| Funciona sem internet? No celular? | Não testei offline; no celular o painel funciona; o download de cerca de 160 MB pede Wi-Fi. |
 | Os dados estão atualizados? | Cada nota traz fonte e data quando verificada; o que não foi confirmado aparece como "não verificado". |
 | Achei um erro. Como contribuo? | Link do repositório e do guia de contribuição. |
 | Tem em inglês? | Há versão em inglês do site; parte do conteúdo ainda aparece em português. |

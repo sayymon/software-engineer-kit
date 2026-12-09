@@ -31,7 +31,7 @@ flowchart TD
 - O guia não explica nem compara temas; isso continua fora do escopo.
 
 ## Regras
-- Biblioteca no build, sem CDN solta.
+- Biblioteca no build, sem CDN: `tools/site/guia-biblioteca.ts` baixa Transformers.js e o motor WebAssembly do registro npm, confere o SHA-512 fixado no repositório e os serve de `vendor/guia/` (decisão do dono em 2026-12-09). Só o modelo vem do Hugging Face, numa revisão fixa.
 - Sem nota, pontuação ou nível atribuído à pessoa.
 - O texto da conversa não é enviado. Fica na aba (`sessionStorage`) para continuar entre páginas; a escolha de ativar o modelo fica em `localStorage`.
 

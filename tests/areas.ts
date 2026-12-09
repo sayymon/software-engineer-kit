@@ -35,6 +35,7 @@ export const AREAS_DE_TESTE = {
       'tests/vendor/',
       'tests/site/flow-api.test.ts',
       'tests/site/mermaid-esm.test.ts',
+      'tests/site/guia-biblioteca.test.ts',
       'tests/site/fluxos-cena.test.ts',
       'tests/site/hierarquia.test.ts',
     ],

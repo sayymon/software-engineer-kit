@@ -319,7 +319,7 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
         esperando.delete(m.id as number);
       } else falhou();
     };
-    classificador.postMessage({ tipo: 'carregar' });
+    classificador.postMessage({ tipo: 'carregar', base: raiz.slice(0, -`/${locale}`.length) });
   }
 
   const classificar = (texto: string): Promise<Entendido> =>
