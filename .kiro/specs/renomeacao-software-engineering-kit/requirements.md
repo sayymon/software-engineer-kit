@@ -28,6 +28,8 @@ O nome atual aparece em três grafias: `software-engineer-kit` (identificador t�
 | `docs/` | `arquitetura/visao-geral.md` (diagramas C4, 4), `produto/casos-de-uso.md` (1), `operacao/github-pages.md` (URL e `SITE_BASE`); `produto/prd.md` já usa o novo nome | exibição e técnico |
 | `.kiro/` | `steering/product.md` já usa o novo nome; `.kiro/agents/*.json` (13 prompts "no software-engineer-kit"); specs `experiencia-fluxos-catalogo`, `experiencia-home-imersiva`, `experiencia-por-papel` (4 menções); `.claude/agents`, `.opencode/agents` e `.agents/roles` repetem o prompt (13 cada) | exibição (gerado de `.agents/roles/*.md` por `npm run agents:sync`) |
 
+| `mcp/` e o que o servidor MCP usa (acrescentado em 2026-12-09, depois da spec `servidor-mcp`) | `mcp/src/network.ts` (`REPO`: a lista fechada de endereços do servidor), `mcp/src/suggest.ts` (`REPO_URL` do link de issue), `mcp/src/star-hint.ts` (texto do convite de estrela), `mcp/package.json` (`repository.url` e `homepage`), `tools/mcp/index.ts` e `local.ts` (`site` e `repo` dos assets), `site/src/pages/llms.txt.ts` (`site` e `repo`), `release.yml` (`SITE_URL` do passo dos assets), `docs/operacao/publicacao.md` (campo repositório do trusted publisher) e os testes `tests/mcp/seguranca`, `stdio` e `suggest` | identificador técnico |
+
 Totais aproximados: 19 ocorrências em `.kiro`, 13 em cada espelho de agente, 11 em `docs`, 7 em `site`, 7 em `.github`, 5 em `tests`, 5 em `schema`, 2 em `tools`, 1 em `lib`, 9 arquivos na raiz.
 
 ### Riscos levantados
@@ -64,10 +66,19 @@ Totais aproximados: 19 ocorrências em `.kiro`, 13 em cada espelho de agente, 11
 17. **Decidido em 2026-12-05 (D46): a chave de localStorage passa a `software-engineering-kit:flow:perspectiva`, sem migrar a chave antiga.** Quem já escolheu uma perspectiva volta ao padrão uma vez (o kit não está em uso). `tests/browser/perspectiva.spec.ts` troca a chave junto.
 18. **Decidido em 2026-12-05 (D46): a atribuição CC BY e o primeiro uso nos READMEs citam só o nome novo**, sem "antes software-engineer-kit".
 
+### Servidor MCP e primeira publicação no npm (acrescentado em 2026-12-09)
+
+19. THE identificadores do inventário `mcp/` SHALL usar o repositório `sayymon/software-engineering-kit` e a URL nova do site no mesmo PR de identificadores da etapa 2, e a lista fechada de endereços do servidor (`mcp/src/network.ts`) SHALL aceitar só o repositório novo.
+20. THE primeira publicação do pacote `sek-mcp` no npm SHALL acontecer só depois do renome (decisão do dono em 2026-12-09). O motivo é técnico:
+    - o trusted publisher do npm guarda o nome exato do repositório e não segue renomes do GitHub;
+    - uma versão publicada antes recusaria, pela lista fechada, os downloads redirecionados para o repositório novo.
+21. THE trusted publisher SHALL ser configurado com o repositório `software-engineering-kit` e o workflow `release.yml`, seguindo `docs/operacao/publicacao.md`. A primeira versão sai à mão, porque o npm configura o publisher num pacote que já existe. A versão seguinte sai pela release em até 2 dias, porque a configuração expira sem publicação.
+22. WHEN a primeira publicação automática terminar THE pacote SHALL ter provenance apontando para `sayymon/software-engineering-kit`, a página do MCP SHALL estar no ar na URL nova, e `npx -y sek-mcp` num cliente SHALL responder ao `sync`.
+
 ## Fora do escopo
 
 - Compra, registro e configuração de DNS do domínio (é do dono, que pesquisa e reserva; algo como `softwareengineeringkit.com`, não verificado).
 - Mudar ids de conceitos (`content/ids.lock.json`), que são estáveis e não carregam o nome do produto.
 - Mudar o dono ou a organização do GitHub, ou a licença.
 - Logo, identidade visual e redação de comunicado de lançamento.
-- Renomear o pacote npm em registro público (o pacote não é publicado).
+- Renomear o pacote npm: ele se chama `sek-mcp`, que não carrega o nome do repositório, e só é publicado depois do renome (requisitos 20 a 22).

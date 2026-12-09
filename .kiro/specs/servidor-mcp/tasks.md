@@ -29,6 +29,7 @@
     - **Com o pacote privado:** o job pula tudo.
     - **Passo do dono:** está em `docs/operacao/publicacao.md`. O trusted publisher do npm é configurado no pacote já existente, então a primeira versão sai à mão.
     - **Fica aberta** até a primeira publicação automática, que acontece na tarefa 19.
+    - **Depende do renome:** a primeira publicação no npm só acontece depois do renome do repositório para `software-engineering-kit`, na Fase 4 da spec `renomeacao-software-engineering-kit` (decisão do dono em 2026-12-09).
 - [ ] 18. README do pacote em inglês (instalação nos clientes, `sync`, como sugerir, convite de estrela, licenças, aviso de conteúdo como dado), nota de revisão no ADR 0012 e entrada no `AGENTS.md`. _Escopo 5_
 - [ ] 19. No fim: primeira publicação na release seguinte, conferida num cliente (`sync`, `read_flow`, `guide_demand`, `roleplay`, `assess`, `suggest`); `Estado: concluída` e `npm run specs`. _Critérios de aceite_
 
