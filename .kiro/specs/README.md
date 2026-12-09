@@ -4,12 +4,13 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (7)
+## Ativa (8)
 
 | Spec | Detalhe |
 |---|---|
 | [atalhos-do-catalogo](atalhos-do-catalogo/) | desde 2026-12-08, aprovada pelo dono. |
 | [autoavaliacao-com-ia-local](autoavaliacao-com-ia-local/) | ; em 2026-12-08, depois de quatro protótipos, a direção passou a ser conversa guiada com classificador por similaridade, sem modelo gerativo. |
+| [cache-de-conteudo](cache-de-conteudo/) | desde 2026-12-09, aprovada pelo dono com as quatro recomendações. Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga. |
 | [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
 | [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
 | [ia-e-carreira-por-papel](ia-e-carreira-por-papel/) | desde 2026-12-08, pedida e aprovada pelo dono. |
