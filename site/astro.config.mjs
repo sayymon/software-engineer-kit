@@ -6,7 +6,9 @@ const repoRoot = fileURLToPath(new URL('..', import.meta.url));
 process.env.KIT_ROOT ??= repoRoot.replace(/\/$/, '');
 
 const base = process.env.SITE_BASE && process.env.SITE_BASE !== '/' ? process.env.SITE_BASE.replace(/\/$/, '') : '/';
-const site = process.env.SITE_URL || 'https://sayymon.github.io/software-engineer-kit';
+// The published URL comes from SITE_URL (the repository variable in pr.yml and release.yml). A local build without it
+// uses the preview address, so no build carries an old host as default.
+const site = process.env.SITE_URL || 'http://localhost:4321';
 const outDir = process.env.KIT_OUT_DIR ? fileURLToPath(new URL(process.env.KIT_OUT_DIR, import.meta.url)) : fileURLToPath(new URL('./dist', import.meta.url));
 
 export default defineConfig({

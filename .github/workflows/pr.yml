@@ -26,14 +26,18 @@ jobs:
       # Format and lint (Biome): errors fail, warnings only annotate the PR.
       - run: npx biome ci --reporter=github .
       - run: npm run validate
+      # Base and URL of the published site come from the repository variables (Settings, Variables): a rename or a
+      # custom domain changes the variables, never this file. The test step reads SITE_URL to compare the schema $id.
       - run: npm test
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: npm run build
         env:
-          SITE_BASE: /software-engineer-kit
-          SITE_URL: https://sayymon.github.io/software-engineer-kit
+          SITE_BASE: ${{ vars.SITE_BASE }}
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: npm run smoke
         env:
-          SITE_BASE: /software-engineer-kit
+          SITE_BASE: ${{ vars.SITE_BASE }}
   browser:
     name: browser
     runs-on: ubuntu-latest
@@ -74,6 +78,9 @@ jobs:
       # Root base, as the browser tests serve site/dist at / (tests/browser/serve.ts).
       - if: steps.escopo.outputs.rodar == 'sim'
         run: npm run build
+      # The smoke at the root base; build-test runs it at the base of the published site.
+      - if: steps.escopo.outputs.rodar == 'sim'
+        run: npm run smoke
       - if: steps.escopo.outputs.rodar == 'sim'
         run: npx playwright install --with-deps chromium
       # DT-01: a pull request runs only the areas of tests/areas.ts its files can affect, following the imports between

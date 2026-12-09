@@ -16,7 +16,7 @@ export const GET: APIRoute = ({ site }) => {
   const en = locales.includes('en') ? ctxFor('en') : undefined;
   const versao = (JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')) as { version: string }).version;
   const texto = llmsTxt(pt, en, {
-    site: String(site ?? 'https://sayymon.github.io/software-engineer-kit'),
+    site: String(site),
     tag: `v${versao}`,
     repo: 'sayymon/software-engineer-kit',
     demandas: demandasDoSeletor(pt),

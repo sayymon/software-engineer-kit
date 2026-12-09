@@ -19,9 +19,15 @@ jobs:
           TAG: ${{ github.ref_name }}
           ACTOR: ${{ github.actor }}
           OWNER: ${{ github.repository_owner }}
+          SITE_BASE: ${{ vars.SITE_BASE }}
+          SITE_URL: ${{ vars.SITE_URL }}
         run: |
           if [ "$ACTOR" != "sayymon" ] || [ "$OWNER" != "sayymon" ]; then
             echo "Only the owner can create releases." >&2
+            exit 1
+          fi
+          if [ -z "$SITE_BASE" ] || [ -z "$SITE_URL" ]; then
+            echo "Set the repository variables SITE_BASE and SITE_URL (Settings, Secrets and variables, Actions)." >&2
             exit 1
           fi
           if ! printf '%s' "$TAG" | grep -Eq '^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?$'; then
@@ -52,14 +58,18 @@ jobs:
       - run: npm ci
       - run: npm audit --audit-level=high
       - run: npm run validate
+      # Base and URL of the published site come from the repository variables (Settings, Variables): a rename or a
+      # custom domain changes the variables, never this file. The test step reads SITE_URL to compare the schema $id.
       - run: npm test
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: npm run build
         env:
-          SITE_BASE: /software-engineer-kit
-          SITE_URL: https://sayymon.github.io/software-engineer-kit
+          SITE_BASE: ${{ vars.SITE_BASE }}
+          SITE_URL: ${{ vars.SITE_URL }}
       - run: npm run smoke
         env:
-          SITE_BASE: /software-engineer-kit
+          SITE_BASE: ${{ vars.SITE_BASE }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site/dist
@@ -77,7 +87,7 @@ jobs:
       - name: Build the sek-mcp content assets and SBOM
         env:
           TAG: ${{ github.ref_name }}
-          SITE_URL: https://sayymon.github.io/software-engineer-kit
+          SITE_URL: ${{ vars.SITE_URL }}
         run: |
           npm run mcp:conteudo -- --out mcp-assets --tag "$TAG"
           npm sbom --sbom-format cyclonedx --workspace mcp > "mcp-assets/sek-mcp-$TAG.cdx.json"
