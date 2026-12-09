@@ -23,9 +23,25 @@
 - [ ] 3.1 Condição de entrada: etapa 1 e a Fase 2 (parametrização) concluídas; o domínio próprio não é mais condição (D37). _Requirement 9_
 - [x] 3.2 Release com a ponte: descartado (D34).
 - [ ] 3.3 Executar o runbook do design (renome, `git remote set-url`, variáveis, ambiente `github-pages`). _Requirement 13_
-- [ ] 3.4 PR com os identificadores: `package.json`, `package-lock.json`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh`, teste de governança, `$id` e `$ref`. _Requirement 15_
+- [ ] 3.4 PR com os identificadores: `package.json`, `package-lock.json`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh`, teste de governança, `$id` e `$ref`, e o inventário `mcp/` (lista fechada do servidor, link de issue, convite de estrela, `mcp/package.json`, `tools/mcp`, `llms.txt`, campo do trusted publisher em `docs/operacao/publicacao.md` e testes de `tests/mcp`). _Requirements 15, 19_
 - [ ] 3.5 Release, validação pós-renome do runbook e `git grep` da URL antiga. _Requirements 13, 14_
 - [x] 3.6 Retirada da ponte: não se aplica (D34).
+
+### Fase 4: primeira publicação do sek-mcp no npm (depois do renome, decisão do dono em 2026-12-09)
+- [ ] 4.1 Condição de entrada:
+  - a Fase 3 concluída, com o repositório já chamado `software-engineering-kit`;
+  - a tarefa 18 da spec `servidor-mcp` concluída (README do pacote);
+  - uma release com os assets `kit-manifest-*`, `kit-flows-*` e `kit-guide-*`. _Requirement 20_
+- [ ] 4.2 Dono: primeira versão publicada à mão a partir da tag dessa release, pelos passos 1 a 3 de `docs/operacao/publicacao.md` (conta com 2FA, `npm publish --access public`). _Requirement 21_
+- [ ] 4.3 Dono: trusted publisher no npmjs.com, com o usuário `sayymon`, o repositório `software-engineering-kit`, o workflow `release.yml` e environment vazio. _Requirement 21_
+- [ ] 4.4 Em até 2 dias da tarefa 4.3:
+  - PR que tira `"private": true` de `mcp/package.json`;
+  - release seguinte, em que o `publish-mcp` publica por OIDC e o `deploy-pages` põe a página do MCP no ar. _Requirements 21, 22_
+- [ ] 4.5 Validação, e depois o bloqueio de tokens:
+  - provenance da versão apontando para o repositório novo;
+  - página do MCP e `llms.txt` na URL nova;
+  - `npx -y sek-mcp` num cliente com `sync`, `read_flow`, `guide_demand`, `roleplay`, `assess` e `suggest` (tarefa 19 da spec `servidor-mcp`);
+  - depois disso, o dono escolhe "Require two-factor authentication and disallow tokens" em Publishing access. _Requirement 22_
 
 ## Decisões para o dono
 
