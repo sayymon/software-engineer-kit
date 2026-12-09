@@ -7,6 +7,7 @@ import { AREA_DE_CAMADA, LICENSES_SLUG } from './routes';
 import { licenseNotice } from './entity';
 import { GRUPOS } from '@lib/experience/ecosystem/camadas';
 import { COMECE_SLUG } from './comece';
+import { mcpNoSite } from '../mcp';
 import { messages } from '../i18n';
 import { listasDeChips, renderArea } from './areas';
 
@@ -262,7 +263,9 @@ export function renderHome(ctx: Ctx): Html {
       'search',
     )}" method="get"><label class="sr-only" for="hero-q">${t('search.label')}</label><input id="hero-q" type="search" name="q" placeholder="${t(
       'home.search.placeholder',
-    )}" autocomplete="off"><button type="submit">${t('search.button')}</button></form><a class="glass-btn" href="${ctx.href('ecossistema')}" aria-label="${t('home.ecosystem')}" title="${t('home.ecosystem')}">3D</a></div>`,
+    )}" autocomplete="off"><button type="submit">${t('search.button')}</button></form><a class="glass-btn" href="${ctx.href('ecossistema')}" aria-label="${t('home.ecosystem')}" title="${t('home.ecosystem')}">3D</a>${
+      mcpNoSite() && html`<a class="glass-btn" href="${ctx.href('mcp')}" aria-label="${t('nav.mcp.home')}" title="${t('nav.mcp.home')}" data-mcp>MCP</a>`
+    }</div>`,
   )}${cena(
     'fluxos',
     '340vh',

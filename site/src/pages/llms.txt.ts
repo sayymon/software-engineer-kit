@@ -1,19 +1,14 @@
 // SPDX-License-Identifier: MIT
 // llms.txt at the site root (ADR 0012, spec servidor-mcp task 3).
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { APIRoute } from 'astro';
 import { buildLocales, ctxFor } from '../common/kit';
+import { mcpPublicado } from '../common/mcp';
 import { llmsTxt } from '../common/render/llms';
 import { demandasDoSeletor } from '../flows/render/flow';
 
 const root = process.env.KIT_ROOT ?? process.cwd();
-
-/** The install line only appears once the package can be published: it exists and is no longer marked private (task 17 of the spec). */
-function mcpPublicado(): boolean {
-  const arquivo = join(root, 'mcp', 'package.json');
-  return existsSync(arquivo) && (JSON.parse(readFileSync(arquivo, 'utf8')) as { private?: boolean }).private !== true;
-}
 
 export const GET: APIRoute = ({ site }) => {
   const locales = buildLocales();

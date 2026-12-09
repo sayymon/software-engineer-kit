@@ -25,6 +25,7 @@ html body .site-header.palco-topo > .site-nav { grid-area: auto; min-width: 0; }
 .marca-grupo { flex: none; width: max-content; max-width: 100%; display: flex; align-items: center; gap: 1.2rem; min-width: 0; }
 html body .hero-title.marca-viva { display: block; margin: 0; width: max-content; max-width: 100%; padding-right: 0.15em; letter-spacing: normal; font-size: clamp(1.5rem, 3.4vw, 3rem); text-decoration: none; }
 html body .palco-topo a.selo-3d { position: relative; z-index: 2; margin: 0; padding: 0.3rem 0.7rem; font-size: 0.85rem; font-weight: 700; border-radius: 999px; text-decoration: none; color: #fff; background: linear-gradient(135deg, #5b8def, #b078c9); }
+html body .palco-topo a.selo-mcp { background: linear-gradient(135deg, #3fa58a, #5b8def); }
 
 /* The Areas drift around like the terms of the Home; they stop under the pointer or the keyboard focus. */
 html body .palco-topo .site-nav ul { display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 0.5rem 2rem; min-height: 5rem; width: 100%; max-width: none; margin: 0; padding: 0; background: none; box-shadow: none; overflow: visible; }
