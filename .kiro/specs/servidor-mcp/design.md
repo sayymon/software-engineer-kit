@@ -172,6 +172,15 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
 - **`answer`:** recebe a avaliação que o modelo fez da resposta da pessoa (acertou, parcial ou errou), guarda e devolve a próxima pergunta, mais funda se acertou ou de revisão se errou. Cada pergunta traz o que se espera da resposta, para o modelo avaliar pelo kit e não pela própria opinião.
 - **`result`:** o nível alcançado e as lacunas, cada uma com a nota para estudar, comparado com a competência esperada do cargo e nível do perfil.
 - **Guarda:** o histórico fica em `assessments.json` no cache, só na máquina, sem telemetria. A pessoa pode apagar com `profile clear`.
+- **Como ficou (tarefa 12, 2026-12-08):**
+  - **Assuntos:** nota do kit (ferramenta, padrão, algoritmo, guia), técnica do guia (que não tem nota Markdown e entrou no asset do guia) ou área de competência.
+  - **Perguntas, no máximo duas por nível:**
+    - fundamental: o que é e um exemplo;
+    - intermediário: quando usar, quando evitar e alternativas;
+    - avançado: como aplicar, seções técnicas da nota (trade-offs, pseudocódigo, contramedidas), casos de uso ligados e técnicas ou padrões que o assunto apoia.
+  - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
+  - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
+  - **Sugestão de assunto no checklist:** é feita por palavra inteira no nome, e a área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.
 
 ## Contribuição (`suggest`)
 

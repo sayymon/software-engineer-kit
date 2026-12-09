@@ -1,0 +1,263 @@
+// SPDX-License-Identifier: MIT
+// Ferramenta assess do sek-mcp (spec servidor-mcp, tarefa 12) pelo protocolo, contra o GitHub falso: perguntas por nível
+// tiradas da nota (front matter, seções técnicas, casos de uso), da técnica do guia ou da área de competência; fluxo que sobe
+// de nível com 75% e para no primeiro nível não alcançado; revisão depois de erro; resultado comparado com o esperado do
+// cargo e nível do perfil; só os veredictos ficam no assessments.json local.
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { Cache } from '../../mcp/src/cache';
+import { createServer } from '../../mcp/src/server';
+import { GUIA_MINIMO, GithubFalso } from './github-falso';
+
+const CQRS = `---
+id: cqrs
+tipo: padrao
+nome: CQRS
+exemplo: Comandos gravam pedidos e uma projeção alimenta a busca.
+quando_usar:
+  - Leituras muito mais frequentes que escritas
+  - Telas de consulta agregadas
+quando_evitar:
+  - CRUD simples
+---
+# CQRS
+
+## Trade-offs
+Consistência eventual entre o modelo de escrita e o de leitura, em troca de escala independente.
+
+## Relacionamentos
+- [[saga]]
+`;
+
+const KUBE = `---
+id: kubernetes
+tipo: ferramenta
+nome: Kubernetes
+---
+# Kubernetes
+## Descrição
+Orquestrador de containers em produção.
+## Quando Utilizar
+- Referência da faixa melhor custo-benefício em [[containers|Containers]].
+- Escolha para o melhor equilíbrio entre custo, capacidade e esforço de adoção.
+### Quando NÃO utilizar
+- Quando o orçamento precisa ser zero ou o requisito é o máximo de recursos corporativos.
+## Alternativas
+- [[podman|Podman]]
+- K3s
+## Custo e Contratação
+- Gratuito
+`;
+
+let raiz: string;
+let github: GithubFalso;
+let cliente: Client;
+
+type Resposta = {
+  erro: boolean;
+  texto: string;
+  dados: Record<string, unknown> & { session?: string; question?: { id: string; prompt: string; expected: string[] } };
+};
+async function assess(args: Record<string, unknown>): Promise<Resposta> {
+  const r = await cliente.callTool({ name: 'assess', arguments: { locale: 'pt-BR', ...args } });
+  return {
+    erro: r.isError === true,
+    texto: (r.content as { text: string }[]).map((c) => c.text).join('\n'),
+    dados: (r.structuredContent ?? {}) as Resposta['dados'],
+  };
+}
+
+/** Responde a avaliação inteira com os veredictos dados, na ordem; devolve as perguntas feitas e a última resposta. */
+async function responder(subject: string, veredictos: string[]) {
+  let r = await assess({ action: 'start', subject });
+  const session = r.dados.session as string;
+  const perguntas: string[] = [];
+  for (const verdict of veredictos) {
+    const q = r.dados.question;
+    if (!q) break;
+    perguntas.push(q.id);
+    r = await assess({ action: 'answer', session, question: q.id, verdict });
+  }
+  return { session, perguntas, ultima: r };
+}
+
+beforeAll(async () => {
+  raiz = mkdtempSync(join(tmpdir(), 'sek-mcp-'));
+  github = new GithubFalso([
+    {
+      tag: 'v1.0.0',
+      notas: [
+        {
+          id: 'cqrs',
+          source: 'content/pt-BR/fundamentals/patterns/cqrs.md',
+          local: 'fundamentals/patterns/cqrs.md',
+          texto: CQRS,
+          nome: 'CQRS',
+          descricao: 'Separa o modelo de escrita do modelo de leitura.',
+        },
+        { id: 'kubernetes', source: 'content/pt-BR/tools/catalog/kubernetes.md', local: 'tools/catalog/kubernetes.md', texto: KUBE, nome: 'Kubernetes' },
+      ],
+      itens: [
+        {
+          id: 'entregar_b2b',
+          type: 'caso-de-uso',
+          name: 'Entregar produto B2B',
+          description: 'Pipeline, containers e feature flags',
+          url: '/tools/use-cases/entregar_b2b/',
+        },
+        {
+          id: 'telemetria',
+          type: 'caso-de-uso',
+          name: 'Telemetria em escala',
+          description: 'Eventos de rede em tempo real',
+          url: '/tools/use-cases/telemetria/',
+        },
+        { id: 'tec_runbook', type: 'tecnica', name: 'Runbook', description: 'Passo a passo testado', url: '/fundamentals/techniques/tec_runbook/' },
+        { id: 'competencia_fundamentos', type: 'competencia', name: 'Fundamentos', url: '/journeys/competencia_fundamentos/' },
+      ],
+      relacoes: [
+        { source: 'kubernetes', target: 'entregar_b2b', kind: 'casosDeUso' },
+        { source: 'kubernetes', target: 'telemetria', kind: 'casosDeUso' },
+      ],
+      guia: {
+        techniques: [
+          {
+            id: 'tec_runbook',
+            name: 'Runbook',
+            description: 'Passo a passo curto e testado para um sintoma conhecido.',
+            whenToUse: ['Sintomas que se repetem'],
+            whenToAvoid: ['Problemas inéditos'],
+            example: 'Runbook do checkout.',
+            howToApply: ['Escrever o diagnóstico', 'Testar num ensaio'],
+            expectedResult: 'Plantão resolve sem depender de quem sabe de cabeça.',
+          },
+        ],
+        competencies: [
+          {
+            id: 'competencia_fundamentos',
+            name: 'Fundamentos',
+            halfLife: '10+ anos',
+            study: 'Estude devagar e fundo.',
+            items: [
+              { name: 'Git', detail: 'Rebase, bisect' },
+              { name: 'Testes', detail: 'Unidade, integração' },
+              { name: 'CQRS', detail: 'Separar leitura e escrita' },
+            ],
+          },
+        ],
+        selfAssessment: [{ area: 'Fundamentos', items: ['Uso Git com confiança'] }],
+        checklist: [{ id: 'amb.um_comando', domain: 'ambiente local', title: 'Um comando', check: 'Roda do clone limpo', level: 'essencial' }],
+      },
+    },
+  ]);
+  const servidor = createServer(new Cache(raiz), { noStarHint: true }, await github.iniciar());
+  const [a, b] = InMemoryTransport.createLinkedPair();
+  cliente = new Client({ name: 'teste', version: '0.0.0' });
+  await Promise.all([servidor.connect(b), cliente.connect(a)]);
+});
+afterAll(async () => {
+  await cliente.close();
+  await github.parar();
+  rmSync(raiz, { recursive: true, force: true });
+});
+
+describe('perguntas tiradas do kit', () => {
+  it('padrão: o que é, exemplo, quando usar e evitar, e a seção de trade-offs no avançado', async () => {
+    const r = await assess({ action: 'start', subject: 'cqrs' });
+    expect(r.texto).toContain('it is not a certification');
+    expect(r.texto).toContain('Pergunta 1 de até 5 (nível fundamental, id fundamental.what):\nO que é CQRS e que problema resolve?');
+    const { perguntas } = await responder('cqrs', ['correct', 'correct', 'correct', 'correct', 'correct']);
+    expect(perguntas).toEqual(['fundamental.what', 'fundamental.example', 'intermediario.use', 'intermediario.avoid', 'avancado.section.trade_offs']);
+  });
+
+  it('ferramenta: frases de faixa do catálogo não viram resposta esperada; exemplo e uso vêm dos casos de uso', async () => {
+    const r = await assess({ action: 'start', subject: 'kubernetes' });
+    expect(r.dados.question?.expected).toEqual(['Orquestrador de containers em produção.']);
+    const session = r.dados.session as string;
+    const ex = await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
+    expect(ex.dados.question?.expected).toEqual(['Entregar produto B2B: Pipeline, containers e feature flags']);
+    const uso = await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'correct' });
+    expect(uso.dados.question?.expected).toEqual(['Telemetria em escala: Eventos de rede em tempo real']);
+    expect(uso.texto).not.toMatch(/faixa|equilíbrio entre custo/);
+    const evitar = await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' });
+    expect(evitar.dados.question?.expected).toEqual(['Podman', 'K3s']);
+  });
+
+  it('técnica do guia e área de competência também são assuntos', async () => {
+    const tec = await responder('tec_runbook', ['correct', 'correct', 'correct', 'correct', 'correct']);
+    expect(tec.perguntas).toEqual(['fundamental.what', 'fundamental.example', 'intermediario.use', 'intermediario.avoid', 'avancado.apply']);
+    const comp = await assess({ action: 'start', subject: 'competencia_fundamentos' });
+    expect(comp.dados.question?.prompt).toBe('Sobre Git (Rebase, bisect): explique e dê um exemplo de como você aplica.');
+  });
+
+  it('assunto sem material no kit é recusado sem abrir sessão', async () => {
+    expect((await assess({ action: 'start', subject: 'entregar_b2b' })).texto).toContain('The kit has no material to assess entregar_b2b');
+  });
+});
+
+describe('fluxo adaptativo', () => {
+  it('para no primeiro nível abaixo de 75%, mostra a revisão e as lacunas', async () => {
+    const { perguntas, ultima } = await responder('cqrs', ['correct', 'wrong']);
+    expect(perguntas).toEqual(['fundamental.what', 'fundamental.example']);
+    expect(ultima.texto).toContain(
+      'Review with the user before moving on, from what the kit says:\n- Comandos gravam pedidos e uma projeção alimenta a busca.',
+    );
+    expect(ultima.texto).toContain('Result for CQRS: level reached none.\n- fundamental: 50%');
+    expect(ultima.texto).toContain(
+      'Gaps to study:\n- Dê um exemplo concreto de uso de CQRS num projeto. → https://exemplo.dev/kit/pt-BR/fundamentals/patterns/cqrs/',
+    );
+  });
+
+  it('parcial vale meio ponto: 1,5 de 2 alcança o nível', async () => {
+    const { ultima } = await responder('cqrs', ['correct', 'partial', 'partial', 'partial']);
+    expect(ultima.texto).toContain('level reached fundamental.');
+    expect(ultima.dados.scores).toEqual({ fundamental: 0.75, intermediario: 0.5 });
+  });
+
+  it('resposta fora de ordem pede a pergunta atual; sessão terminada não aceita mais respostas', async () => {
+    const r = await assess({ action: 'start', subject: 'cqrs' });
+    const session = r.dados.session as string;
+    const fora = await assess({ action: 'answer', session, question: 'avancado.section.trade_offs', verdict: 'correct' });
+    expect(fora.texto).toBe('Answer the current question first: give question fundamental.what and a verdict (correct, partial or wrong).');
+    await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'wrong' });
+    await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'wrong' });
+    expect((await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' })).texto).toContain(
+      'does not exist or is already finished',
+    );
+  });
+});
+
+describe('perfil, checklist e guarda local', () => {
+  it('resultado compara com a competência esperada do cargo e nível do perfil', async () => {
+    await cliente.callTool({ name: 'profile', arguments: { action: 'set', position: 'engenheiro_de_software', level: 'pleno' } });
+    const { ultima } = await responder('cqrs', ['correct', 'correct', 'correct', 'correct', 'wrong']);
+    expect(ultima.texto).toContain('level reached intermediario.');
+    expect(ultima.texto).toContain('The profile (engenheiro_de_software, pleno) expects intermediario: reached.');
+    const abaixo = await responder('tec_runbook', ['correct', 'wrong']);
+    expect(abaixo.ultima.texto).toContain('The profile (engenheiro_de_software, pleno) expects intermediario: not reached yet.');
+  });
+
+  it('checklist mostra o esperado do perfil, a área como assunto, a sugestão por nome, a autoavaliação e o histórico', async () => {
+    const r = await assess({ action: 'checklist' });
+    expect(r.texto).toContain(
+      `Profile: Engenheiro de software, pleno (time). Expected competence: intermediario. ${GUIA_MINIMO.positions[0].levels[1].description}`,
+    );
+    expect(r.texto).toContain('## Fundamentos (assess the whole area: subject competencia_fundamentos)');
+    expect(r.texto).toContain('- CQRS: Separar leitura e escrita (suggested subject: cqrs, last result: intermediario)');
+    expect(r.texto).toContain('- Git: Rebase, bisect\n');
+    expect(r.texto).toContain('- [ ] Uso Git com confiança');
+    expect(r.texto).toContain('- [ ] Um comando: Roda do clone limpo');
+  });
+
+  it('assessments.json guarda veredictos e histórico, nunca a resposta da pessoa', async () => {
+    const arquivo = JSON.parse(readFileSync(join(raiz, 'assessments.json'), 'utf8'));
+    expect(Object.keys(arquivo)).toEqual(['sessions', 'history']);
+    for (const s of Object.values(arquivo.sessions) as { asked: object[] }[])
+      for (const a of s.asked) expect(Object.keys(a).sort()).toEqual(['id', 'level', 'verdict']);
+    expect(arquivo.history.at(-2)).toMatchObject({ subject: 'cqrs', reached: 'intermediario', gaps: ['avancado.section.trade_offs'] });
+  });
+});

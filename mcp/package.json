@@ -8,7 +8,10 @@
   "bin": {
     "sek-mcp": "dist/index.js"
   },
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "engines": {
     "node": ">=22"
   },
@@ -18,12 +21,17 @@
     "directory": "mcp"
   },
   "homepage": "https://sayymon.github.io/software-engineer-kit/",
-  "keywords": ["mcp", "model-context-protocol", "software-engineering"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "software-engineering"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
-    "zod": "4.6.7"
+    "zod": "4.6.7",
+    "yaml": "2.9.1"
   }
 }

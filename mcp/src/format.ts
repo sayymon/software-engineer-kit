@@ -148,6 +148,21 @@ export const GuideSchema = z
         })
         .strict(),
     ),
+    /** Techniques of the guide (`tecnicas.yaml`), which have no Markdown note. */
+    techniques: z.array(
+      z
+        .object({
+          id: Id,
+          name: Text,
+          description: Text,
+          whenToUse: Texts,
+          whenToAvoid: Texts,
+          example: Text,
+          howToApply: Texts,
+          expectedResult: Text,
+        })
+        .strict(),
+    ),
     competencies: z.array(
       z.object({ id: Id, name: Text, halfLife: Text, study: Text, items: z.array(z.object({ name: Text, detail: Text }).strict()) }).strict(),
     ),
