@@ -76,7 +76,7 @@ A home atual (título em WebGL com água e ímã, atalho para o ecossistema e ca
 
 #### Acceptance Criteria
 
-1. THE Cena Apresentando o kit SHALL exibir o título "Software Engineer Kit" com um efeito elétrico que reage ao ponteiro: fatias em glitch, separação de cor, contorno das letras que estala em ciano e azul e raios que saltam do cursor, sem halo branco em repouso.
+1. THE Cena Apresentando o kit SHALL exibir o título "Software Engineering Kit" com um efeito elétrico que reage ao ponteiro: fatias em glitch, separação de cor, contorno das letras que estala em ciano e azul e raios que saltam do cursor, sem halo branco em repouso.
 2. THE Cena SHALL exibir a frase "O Kit com um catálogo curado para consultar e decidir, de ferramentas a fundamentos, para usar nos seus fluxos por demanda e nas jornadas de aprendizado em engenharia de software e IA" e o atalho "Explorar o Kit em 3D" ao lado da busca.
 3. WHEN o Progresso_da_Cena avança, THE Cena SHALL animar a transição do título para a Cena seguinte.
 4. THE Cena SHALL manter o `<h1>` real da página no DOM, legível por leitores de tela e selecionável.

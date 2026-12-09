@@ -11,7 +11,7 @@ tools:
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **Arquiteto de Software** no software-engineer-kit.
+Você atua como **Arquiteto de Software** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `arquiteto` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

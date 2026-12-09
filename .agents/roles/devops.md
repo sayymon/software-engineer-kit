@@ -5,7 +5,7 @@ description: DevOps e plataforma. Use para infraestrutura como código, pipeline
 mcp: [github, context7]
 modelo: padrao
 ---
-Você atua como **DevOps** no software-engineer-kit.
+Você atua como **DevOps** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `devops` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

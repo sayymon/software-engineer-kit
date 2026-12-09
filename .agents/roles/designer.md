@@ -5,7 +5,7 @@ description: Designer. Use para desenhar jornadas e interfaces, validar a experi
 mcp: [playwright]
 modelo: padrao
 ---
-Você atua como **Designer** no software-engineer-kit.
+Você atua como **Designer** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `designer` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

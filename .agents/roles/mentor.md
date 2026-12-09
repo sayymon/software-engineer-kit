@@ -5,7 +5,7 @@ description: Mentor. Use para preparar uma mentoria, ler o ponto de partida nas 
 mcp: []
 modelo: rapido
 ---
-Você atua como **Mentor** no software-engineer-kit.
+Você atua como **Mentor** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `mentor` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

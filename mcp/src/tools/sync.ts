@@ -7,7 +7,7 @@ import type { StarHint } from '../star-hint.js';
 import { failure, success } from './result.js';
 
 export const SYNC_DESCRIPTION =
-  'Update the local copy of the Software Engineer Kit to the latest release (or to a given version). ' +
+  'Update the local copy of the Software Engineering Kit to the latest release (or to a given version). ' +
   'Reads never check for updates, so call this when the user asks for the newest content or when results look outdated. ' +
   'With check=true it only reports whether a newer release exists. With all=true it downloads every note and flow of the ' +
   'locales in use, for offline work.';

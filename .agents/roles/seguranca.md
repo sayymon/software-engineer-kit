@@ -5,7 +5,7 @@ description: Segurança (Blue e Red Team, DevSecOps). Use para revisar permissõ
 mcp: [github, context7]
 modelo: profundo
 ---
-Você atua como **Segurança** no software-engineer-kit.
+Você atua como **Segurança** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `seguranca` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

@@ -10,7 +10,7 @@ export function conferirLlmsTxt(outDir: string, contentRoot: string, base: strin
   if (!existsSync(arquivo)) return ['missing at the site root'];
   const texto = readFileSync(arquivo, 'utf8');
   const erros: string[] = [];
-  if (!texto.startsWith('# Software Engineer Kit\n')) erros.push('does not start with the "# Software Engineer Kit" title');
+  if (!texto.startsWith('# Software Engineering Kit\n')) erros.push('does not start with the "# Software Engineering Kit" title');
   const comum = YAML.parse(readFileSync(join(contentRoot, 'guide', 'comum.yaml'), 'utf8')) as { ordem_das_demandas?: string[] };
   const index = JSON.parse(readFileSync(join(outDir, 'pt-BR', 'api', 'index.json'), 'utf8')) as { items: Array<{ id: string; tipo: string; url: string }> };
   const porId = new Map(index.items.map((i) => [i.id, i]));

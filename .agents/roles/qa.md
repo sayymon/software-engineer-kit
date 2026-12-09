@@ -5,7 +5,7 @@ description: QA. Use para transformar critérios de aceite em testes, reproduzir
 mcp: [playwright, github, context7]
 modelo: padrao
 ---
-Você atua como **QA** no software-engineer-kit.
+Você atua como **QA** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `qa` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

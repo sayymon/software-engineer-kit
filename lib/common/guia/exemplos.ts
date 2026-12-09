@@ -30,7 +30,7 @@ export const EXEMPLOS: Readonly<Record<Intencao, readonly string[]>> = {
     'como abro a visão 3D?',
     'quem criou o kit?',
     'o site é gratuito?',
-    'o que é o Software Engineer Kit?',
+    'o que é o Software Engineering Kit?',
     'dá para ver o mapa do ecossistema?',
     'posso usar o kit no meu agente?',
   ],

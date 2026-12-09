@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, WebFetch, Edit, Write, Bash, mcp__playwright
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **Designer** no software-engineer-kit.
+Você atua como **Designer** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `designer` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

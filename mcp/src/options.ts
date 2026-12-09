@@ -8,7 +8,7 @@ export type Options = {
   noStarHint: boolean;
 };
 
-export const HELP = `sek-mcp: local MCP server (stdio) for the Software Engineer Kit.
+export const HELP = `sek-mcp: local MCP server (stdio) for the Software Engineering Kit.
 
 Usage: sek-mcp [--cache <absolute path>] [--no-star-hint]
 

@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, WebFetch, mcp__github
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **Suporte e atendimento** no software-engineer-kit.
+Você atua como **Suporte e atendimento** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `suporte` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

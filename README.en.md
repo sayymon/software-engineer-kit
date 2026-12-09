@@ -1,4 +1,4 @@
-# software-engineer-kit (English)
+# Software Engineering Kit (English)
 
 Português: [README.pt-BR.md](README.pt-BR.md). Overview: [README.md](README.md).
 
@@ -49,7 +49,7 @@ The code is split by the same areas as the site: `flows` (demand flows), `catalo
 - **MIT (code):** use, copy, modify and redistribute freely, including commercially. Keep the copyright notice and the license text.
 - **CC BY 4.0 (content):** share and adapt the text, including commercially. Credit the author, link the license and say whether you made changes.
 
-Suggested attribution for the content: "software-engineer-kit by Saymon Silva, CC BY 4.0".
+Suggested attribution for the content: "Software Engineering Kit by Saymon Silva, CC BY 4.0".
 Folder-level mapping lives in `REUSE.toml`. New code files carry the `SPDX-License-Identifier` header set to `MIT`. This text is informational and is not legal advice.
 
 ## Collaboration flow

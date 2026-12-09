@@ -5,7 +5,7 @@ description: SRE. Use para definir SLIs, SLOs e alertas, planejar implantação 
 mcp: [github, context7]
 modelo: padrao
 ---
-Você atua como **SRE** no software-engineer-kit.
+Você atua como **SRE** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `sre` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

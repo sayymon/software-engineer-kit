@@ -11,7 +11,7 @@ tools:
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **Dev** no software-engineer-kit.
+Você atua como **Dev** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `dev` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.
