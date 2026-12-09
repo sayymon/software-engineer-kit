@@ -34,3 +34,11 @@ flowchart TD
 - Biblioteca no build, sem CDN solta.
 - Sem nota, pontuação ou nível atribuído à pessoa.
 - O texto da conversa não é guardado nem enviado.
+
+## Alinhamento com `servidor-mcp` (aprovado pelo dono em 2026-12-08)
+
+- **Um vocabulário de perfil.** Os campos e valores são os de `mcp/src/profile.ts`: `size`, `start`, `jurisdiction`, `team`, `client`, `role`, `position` e `level`, validados contra o guia da release. A conversa do site não cria "começando, pleno, experiente"; o nível vem do cargo escolhido.
+- **Lógica compartilhada em `lib/`**, pura, para o site e o MCP responderem igual: leitura de assunto e tipo, busca, ordenação e validação do perfil.
+- O perfil do site fica só no navegador; o do MCP, só na máquina. Não há sincronização.
+- Antes de mover código do `mcp/`, combinar com a sessão que o mantém.
+
