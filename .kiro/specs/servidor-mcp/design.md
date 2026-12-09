@@ -178,6 +178,11 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
     - fundamental: o que é e um exemplo;
     - intermediário: quando usar, quando evitar e alternativas;
     - avançado: como aplicar, seções técnicas da nota (trade-offs, pseudocódigo, contramedidas), casos de uso ligados e técnicas ou padrões que o assunto apoia.
+  - **Pergunta casada com o material (achado no teste no Claude Code, 2026-12-08):** cada pergunta só pede o que o material responde.
+    - Sem exemplo na nota, a pergunta é "em que tipo de projeto ou cenário costuma ser usado", com os casos de uso como opções.
+    - "Quando evitar" só existe com critérios escritos na nota, e as alternativas viram pergunta própria ("cite ao menos uma").
+    - Em gabarito de lista (casos de uso, alternativas), uma opção bem explicada basta, e o texto avisa isso ao modelo.
+    - Por isso, nota de ferramenta de catálogo costuma ter uma pergunta só no intermediário.
   - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
   - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
   - **Sugestão de assunto no checklist:** só quando o nome da nota é exatamente o item ou uma habilidade do detalhe. A área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.

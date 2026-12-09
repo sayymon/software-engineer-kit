@@ -9,7 +9,9 @@ import { type Cache, writeAtomic } from '../cache.js';
 import { LEVELS } from './questions.js';
 
 const Level = z.enum(LEVELS);
-const QuestionSchema = z.object({ id: z.string(), level: Level, prompt: z.string(), expected: z.array(z.string()), source: z.string() }).strict();
+const QuestionSchema = z
+  .object({ id: z.string(), level: Level, prompt: z.string(), expected: z.array(z.string()), source: z.string(), anyOf: z.boolean().optional() })
+  .strict();
 const AskedSchema = z.object({ id: z.string(), level: Level, verdict: z.enum(['correct', 'partial', 'wrong']).optional() }).strict();
 const SessionSchema = z
   .object({

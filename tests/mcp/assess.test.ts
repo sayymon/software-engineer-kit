@@ -211,17 +211,36 @@ describe('perguntas tiradas do kit', () => {
     expect(perguntas).toEqual(['fundamental.what', 'fundamental.example', 'intermediario.use', 'intermediario.avoid', 'avancado.section.trade_offs']);
   });
 
-  it('ferramenta: frases de faixa do catálogo não viram resposta esperada; exemplo e uso vêm dos casos de uso', async () => {
+  it('ferramenta: cada pergunta pede só o que o material responde; casos de uso e alternativas valem como escolha', async () => {
+    const { perguntas } = await responder('kubernetes', ['correct', 'correct', 'correct', 'correct']);
+    expect(perguntas).toEqual(['fundamental.what', 'fundamental.cases', 'intermediario.alternatives', 'avancado.case.entregar_b2b']);
     const r = await assess({ action: 'start', subject: 'kubernetes' });
     expect(r.dados.question?.expected).toEqual(['Orquestrador de containers em produção.']);
     const session = r.dados.session as string;
-    const ex = await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
-    expect(ex.dados.question?.expected).toEqual(['Entregar produto B2B: Pipeline, containers e feature flags']);
-    const uso = await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'correct' });
-    expect(uso.dados.question?.expected).toEqual(['Telemetria em escala: Eventos de rede em tempo real']);
-    expect(uso.texto).not.toMatch(/faixa|equilíbrio entre custo/);
-    const evitar = await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' });
-    expect(evitar.dados.question?.expected).toEqual(['Podman', 'K3s']);
+    const casos = await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
+    expect(casos.dados.question?.prompt).toBe(
+      'Em que tipo de projeto ou cenário Kubernetes costuma ser usado? Cite ao menos um e diga o papel de Kubernetes nele.',
+    );
+    expect(casos.dados.question?.expected).toEqual([
+      'Entregar produto B2B: Pipeline, containers e feature flags',
+      'Telemetria em escala: Eventos de rede em tempo real',
+    ]);
+    expect(casos.texto).toContain('Expected by the kit (any one of these, explained, is a correct answer; do not show before the answer):');
+    const alt = await assess({ action: 'answer', session, question: 'fundamental.cases', verdict: 'correct' });
+    expect(alt.dados.question?.prompt).toBe('Que alternativas a Kubernetes você conhece? Cite ao menos uma.');
+    expect(alt.dados.question?.expected).toEqual(['Podman', 'K3s']);
+    expect(alt.texto).not.toMatch(/faixa|equilíbrio entre custo|orçamento precisa ser zero/);
+    const caso = await assess({ action: 'answer', session, question: 'intermediario.alternatives', verdict: 'correct' });
+    expect(caso.dados.question?.prompt).toBe('Num cenário de "Entregar produto B2B", que papel Kubernetes cumpre?');
+  });
+
+  it('sessão aberta sem resposta é continuada na mesma sessão, sem perguntar', async () => {
+    const r = await assess({ action: 'start', subject: 'kubernetes' });
+    for (const mode of ['auto', 'resume']) {
+      const de_novo = await assess({ action: 'start', subject: 'kubernetes', mode });
+      expect(de_novo.dados.session).toBe(r.dados.session);
+      expect(de_novo.texto).toContain('the one already open');
+    }
   });
 
   it('técnica do guia e área de competência também são assuntos', async () => {
@@ -306,7 +325,7 @@ describe('perfil, checklist e guarda local', () => {
     await assess({ action: 'answer', session: parou.dados.session, question: 'fundamental.example', verdict: 'correct' });
     const parcial = await assess({ action: 'result', session: parou.dados.session });
     expect(parcial.texto).toContain('expects intermediario: not assessed yet, the assessment stopped before that level.');
-    const caiu = await responder('kubernetes', ['correct', 'correct', 'correct', 'wrong']);
+    const caiu = await responder('kubernetes', ['correct', 'correct', 'wrong']);
     expect(caiu.ultima.texto).toContain('expects intermediario: not reached yet.');
     const abaixo = await responder('tec_runbook', ['correct', 'wrong']);
     expect(abaixo.ultima.texto).toContain(
@@ -340,67 +359,67 @@ describe('retomada', () => {
   const arquivo = () => join(raiz, 'assessments.json');
   const historico = (f: (h: Record<string, unknown>) => void) => {
     const dados = JSON.parse(readFileSync(arquivo(), 'utf8'));
-    f(dados.history.filter((h: { subject: string }) => h.subject === 'kubernetes').at(-1));
+    f(dados.history.filter((h: { subject: string }) => h.subject === 'cqrs').at(-1));
     writeFileSync(arquivo(), JSON.stringify(dados));
   };
 
   it('parou no meio: auto oferece, resume continua da próxima pergunta com os veredictos, restart volta ao começo', async () => {
-    const r = await assess({ action: 'start', subject: 'kubernetes' });
+    const r = await assess({ action: 'start', subject: 'cqrs' });
     const session = r.dados.session as string;
     await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'correct' });
     await assess({ action: 'answer', session, question: 'fundamental.example', verdict: 'correct' });
     await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'partial' });
     await assess({ action: 'result', session });
-    const oferta = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
+    const oferta = await assess({ action: 'start', subject: 'cqrs', mode: 'auto' });
     expect(oferta.texto).toMatch(
-      /^Kubernetes was already assessed on \d{4}-\d{2}-\d{2}: stopped before the end with 3 question\(s\) answered, level reached fundamental\.\nAsk the user whether to resume/,
+      /^CQRS was already assessed on \d{4}-\d{2}-\d{2}: stopped before the end with 3 question\(s\) answered, level reached fundamental\.\nAsk the user whether to resume/,
     );
     expect(oferta.dados.session).toBeUndefined();
-    const volta = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    const volta = await assess({ action: 'start', subject: 'cqrs', mode: 'resume' });
     expect(volta.texto).toContain('keeping 3 verdict(s).');
     expect(volta.dados.question?.id).toBe('intermediario.avoid');
     expect(volta.texto).toContain('Pergunta 4 de até');
     const fim = await assess({ action: 'answer', session: volta.dados.session, question: 'intermediario.avoid', verdict: 'correct' });
     // Parcial + correto = 75%: o intermediário passa e a retomada segue para o avançado.
-    expect(fim.texto).toContain('Pergunta 5 de até 6 (nível avancado');
-    const zero = await assess({ action: 'start', subject: 'kubernetes', mode: 'restart' });
+    expect(fim.texto).toContain('Pergunta 5 de até 5 (nível avancado');
+    const zero = await assess({ action: 'start', subject: 'cqrs', mode: 'restart' });
     expect(zero.dados.question?.id).toBe('fundamental.what');
   });
 
   it('não passou num nível: resume refaz a partir dele; sessão aberta com resposta é retomada na mesma sessão', async () => {
-    const { ultima } = await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    const { ultima } = await responder('cqrs', ['correct', 'correct', 'wrong', 'wrong']);
     expect(ultima.texto).toContain('level reached fundamental.');
-    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain(
+    expect((await assess({ action: 'start', subject: 'cqrs', mode: 'auto' })).texto).toContain(
       'level reached fundamental; resuming redoes the assessment from the next level.',
     );
-    const volta = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    const volta = await assess({ action: 'start', subject: 'cqrs', mode: 'resume' });
     expect(volta.dados.question?.id).toBe('intermediario.use');
     const session = volta.dados.session as string;
     await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' });
-    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain('There is an assessment of Kubernetes in progress since ');
-    const mesma = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
+    expect((await assess({ action: 'start', subject: 'cqrs', mode: 'auto' })).texto).toContain('There is an assessment of CQRS in progress since ');
+    const mesma = await assess({ action: 'start', subject: 'cqrs', mode: 'resume' });
     expect(mesma.dados.session).toBe(session);
     expect(mesma.dados.question?.id).toBe('intermediario.avoid');
   });
 
   it('resultado com mais de 90 dias ou de outra versão do kit recomeça do zero, dizendo por quê; topo alcançado não oferece', async () => {
-    await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    await responder('cqrs', ['correct', 'correct', 'wrong', 'wrong']);
     historico((h) => {
       h.date = '2026-08-01';
     });
-    const velho = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
-    expect(velho.texto).toContain('The last result of Kubernetes, of 2026-08-01, cannot be resumed: it is older than 90 days; starting over.');
+    const velho = await assess({ action: 'start', subject: 'cqrs', mode: 'auto' });
+    expect(velho.texto).toContain('The last result of CQRS, of 2026-08-01, cannot be resumed: it is older than 90 days; starting over.');
     expect(velho.dados.question?.id).toBe('fundamental.what');
-    await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
+    await responder('cqrs', ['correct', 'correct', 'wrong', 'wrong']);
     historico((h) => {
       h.version = 'v0.9.0';
     });
-    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' })).texto).toContain(
+    expect((await assess({ action: 'start', subject: 'cqrs', mode: 'resume' })).texto).toContain(
       'cannot be resumed: it is from kit v0.9.0 and the kit is now v1.0.0; starting over.',
     );
-    await responder('kubernetes', ['correct', 'correct', 'correct', 'correct', 'correct', 'correct']);
-    const topo = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
-    expect(topo.texto).toContain('Assessment of Kubernetes (session');
+    await responder('cqrs', ['correct', 'correct', 'correct', 'correct', 'correct']);
+    const topo = await assess({ action: 'start', subject: 'cqrs', mode: 'auto' });
+    expect(topo.texto).toContain('Assessment of CQRS (session');
   });
 
   it('o histórico guarda versão e veredictos, sem resposta', () => {

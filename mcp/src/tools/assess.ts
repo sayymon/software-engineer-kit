@@ -45,7 +45,9 @@ function questionText(q: Question, number: number, total: number, locale: Locale
     T[locale].header(number, total, q.level, q.id),
     q.prompt,
     '',
-    'Expected by the kit (for you to judge; do not show before the answer):',
+    q.anyOf
+      ? 'Expected by the kit (any one of these, explained, is a correct answer; do not show before the answer):'
+      : 'Expected by the kit (for you to judge; do not show before the answer):',
     ...q.expected.map((e) => `- ${e}`),
     `Source: ${q.source}`,
   ].join('\n');
@@ -135,12 +137,15 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     const version = await content.version();
     const base: Omit<Session, 'startedAt'> = { subject: m.id, name: m.name, url: m.url, locale, bank, asked: [], version };
 
-    let found: { date: string; intro: string; asked: Session['asked']; session?: string } | undefined;
+    let found: { date: string; intro: string; asked: Session['asked']; session?: string; silent?: boolean } | undefined;
     let stale: string | undefined;
     if (mode !== 'restart') {
       const open = store.openFor(m.id);
       const last = store.lastFor(m.id);
-      if (open?.[1].asked.length) {
+      // An open session with no answer yet is simply continued, the same session, without asking the person.
+      if (open && !open[1].asked.length && !staleReason(open[1].startedAt, open[1].version, version))
+        found = { date: localDate(new Date(open[1].startedAt)), asked: [], session: open[0], intro: '', silent: true };
+      else if (open?.[1].asked.length) {
         const [id, s] = open;
         const date = localDate(new Date(s.startedAt));
         const why = staleReason(s.startedAt, s.version, version);
@@ -173,7 +178,7 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       }
     }
 
-    if (found && mode === 'auto')
+    if (found && !found.silent && mode === 'auto')
       return success([found.intro, 'Ask the user whether to resume from there or restart, then call start again with mode resume or restart.'].join('\n'), {
         started: false,
         resumable: { date: found.date, answered: found.asked.length },
@@ -182,10 +187,14 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     let id: string;
     let session: Session;
     const notes: string[] = [];
-    if (found && mode === 'resume' && found.session) {
+    if (found?.session && (mode === 'resume' || found.silent)) {
       id = found.session;
       session = store.get(id) as Session;
-      notes.push(`Resuming the assessment of ${m.name} from ${found.date} (session ${id}).`);
+      notes.push(
+        found.silent
+          ? `Assessment of ${m.name} (session ${id}), the one already open. It measures what the kit documents about the subject; it is not a certification.`
+          : `Resuming the assessment of ${m.name} from ${found.date} (session ${id}).`,
+      );
     } else {
       store.dropOpen(m.id);
       const asked = found && mode === 'resume' ? found.asked : [];
