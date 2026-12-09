@@ -34,7 +34,7 @@ export function registerGuideDemand(server: McpServer, content: Content, profile
         actor: z.enum(['person', 'agent']).optional().describe('Who does the work: a person or an agent; default: the saved profile, else person.'),
         locale: z.enum(LOCALES).default('en').describe('Content language: pt-BR or en.'),
       },
-      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     },
     async (args) => {
       try {

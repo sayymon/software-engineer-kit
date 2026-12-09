@@ -45,7 +45,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
         size: z.enum(['startup', 'pequena', 'media', 'grande']).optional().describe('interview: size of the company; default: the saved profile, else media.'),
         locale: z.enum(LOCALES).default('en').describe('Content language: pt-BR or en.'),
       },
-      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     },
     async (args) => {
       try {
@@ -82,7 +82,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
     {
       title: 'Simulate a rite',
       description: 'Practice a rite of the kit (retrospective, planning, refinement, post-mortem…) with the model playing the other participants.',
-      argsSchema: { rite: z.string().describe('Rite id or name.'), user_role: z.string().optional().describe('Role you play.') },
+      argsSchema: { rite: z.string().min(2).max(80).describe('Rite id or name.'), user_role: Id.optional().describe('Role you play.') },
     },
     ({ rite, user_role }) =>
       ask(
@@ -94,7 +94,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
     {
       title: 'Simulate a conversation',
       description: 'Practice a conversation with a role (manager, PM, QA, tech lead, stakeholder…) about a topic of yours.',
-      argsSchema: { role: z.string().describe('Role the model plays.'), topic: z.string().describe('What the conversation is about.') },
+      argsSchema: { role: Id.describe('Role the model plays.'), topic: z.string().min(3).max(300).describe('What the conversation is about.') },
     },
     ({ role, topic }) =>
       ask(
@@ -107,11 +107,11 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
       title: 'Mock interview',
       description: 'Practice an interview for a position and level, in a selection stage of the kit, at a fictitious company.',
       argsSchema: {
-        position: z.string().optional().describe('Position id; default: your profile.'),
-        level: z.string().optional().describe('Level; default: your profile.'),
-        stage: z.string().optional().describe('Selection stage (entrevista_tecnica, system_design…).'),
+        position: Id.optional().describe('Position id; default: your profile.'),
+        level: Id.optional().describe('Level; default: your profile.'),
+        stage: Id.optional().describe('Selection stage (entrevista_tecnica, system_design…).'),
         segment: z
-          .string()
+          .enum(SEGMENT_IDS)
           .optional()
           .describe(`Segment: ${SEGMENT_IDS.join(', ')}.`),
       },
