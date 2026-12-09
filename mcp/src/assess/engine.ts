@@ -20,17 +20,15 @@ export type Progress =
 export function progress(s: Session, stop = false): Progress {
   const verdicts = new Map(s.asked.map((a) => [a.id, a.verdict]));
   const scores: Partial<Record<Level, number>> = {};
-  const skipped: Level[] = [];
+  // Every level without material, also those after the level where the assessment stops.
+  const skipped = LEVELS.filter((l) => !s.bank[l]?.length);
   const gaps: Question[] = [];
   let reached: Level | 'none' = 'none';
   const total = LEVELS.reduce((n, l) => n + (s.bank[l]?.length ?? 0), 0);
   let number = 0;
   for (const level of LEVELS) {
     const questions = s.bank[level] ?? [];
-    if (!questions.length) {
-      skipped.push(level);
-      continue;
-    }
+    if (!questions.length) continue;
     for (const q of questions) {
       number++;
       const verdict = verdicts.get(q.id);

@@ -44,6 +44,7 @@ export const GUIA_MINIMO = {
           next: [{ position: 'engenheiro_de_software', level: 'pleno' }],
         },
         { level: 'pleno', scope: 'time', description: 'Ponta a ponta', expected: 'intermediario', next: [] },
+        { level: 'senior', scope: 'area', description: 'Decide pela área', expected: 'avancado', next: [] },
       ],
       selection: ['entrevista_tecnica'],
     },

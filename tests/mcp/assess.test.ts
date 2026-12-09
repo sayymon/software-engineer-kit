@@ -138,6 +138,16 @@ beforeAll(async () => {
             howToApply: ['Escrever o diagnóstico', 'Testar num ensaio'],
             expectedResult: 'Plantão resolve sem depender de quem sabe de cabeça.',
           },
+          {
+            id: 'tec_sem_avancado',
+            name: 'Sem avançado',
+            description: 'Técnica que o kit só descreve até o intermediário.',
+            whenToUse: ['Quando há regressão'],
+            whenToAvoid: ['Protótipo descartável'],
+            example: 'Suíte de regressão do checkout.',
+            howToApply: [],
+            expectedResult: '',
+          },
         ],
         competencies: [
           {
@@ -367,7 +377,7 @@ describe('retomada', () => {
     expect(volta.dados.question?.id).toBe('intermediario.use');
     const session = volta.dados.session as string;
     await assess({ action: 'answer', session, question: 'intermediario.use', verdict: 'correct' });
-    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain('unfinished, 3 question(s) answered.');
+    expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' })).texto).toContain('There is an assessment of Kubernetes in progress since ');
     const mesma = await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' });
     expect(mesma.dados.session).toBe(session);
     expect(mesma.dados.question?.id).toBe('intermediario.avoid');
@@ -379,14 +389,14 @@ describe('retomada', () => {
       h.date = '2026-08-01';
     });
     const velho = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
-    expect(velho.texto).toContain('The last result, of 2026-08-01 (kit v1.0.0), is too old or from another kit version; starting over.');
+    expect(velho.texto).toContain('The last result of Kubernetes, of 2026-08-01, cannot be resumed: it is older than 90 days; starting over.');
     expect(velho.dados.question?.id).toBe('fundamental.what');
     await responder('kubernetes', ['correct', 'correct', 'wrong', 'wrong']);
     historico((h) => {
       h.version = 'v0.9.0';
     });
     expect((await assess({ action: 'start', subject: 'kubernetes', mode: 'resume' })).texto).toContain(
-      '(kit v0.9.0), is too old or from another kit version; starting over.',
+      'cannot be resumed: it is from kit v0.9.0 and the kit is now v1.0.0; starting over.',
     );
     await responder('kubernetes', ['correct', 'correct', 'correct', 'correct', 'correct', 'correct']);
     const topo = await assess({ action: 'start', subject: 'kubernetes', mode: 'auto' });
@@ -397,5 +407,19 @@ describe('retomada', () => {
     const h = JSON.parse(readFileSync(arquivo(), 'utf8')).history.at(-1);
     expect(h.version).toBe('v1.0.0');
     for (const v of h.verdicts) expect(Object.keys(v).sort()).toEqual(['id', 'level', 'verdict']);
+  });
+});
+
+describe('nível esperado sem material no kit', () => {
+  it('terminando ou parando abaixo dele, o resultado diz que o kit não tem material, e não que faltou alcançar', async () => {
+    await cliente.callTool({ name: 'profile', arguments: { action: 'set', position: 'engenheiro_de_software', level: 'senior' } });
+    const fim = await responder('tec_sem_avancado', ['correct', 'correct', 'partial', 'wrong']);
+    expect(fim.ultima.texto).toContain('(No material in the kit for level avancado.)');
+    expect(fim.ultima.texto).toContain('expects avancado: not assessed, the kit has no material for that level.');
+    const r = await assess({ action: 'start', subject: 'tec_sem_avancado' });
+    await assess({ action: 'answer', session: r.dados.session, question: 'fundamental.what', verdict: 'correct' });
+    const parou = await assess({ action: 'result', session: r.dados.session });
+    expect(parou.texto).toContain('(No material in the kit for level avancado.)');
+    expect(parou.texto).toContain('expects avancado: not assessed, the kit has no material for that level.');
   });
 });

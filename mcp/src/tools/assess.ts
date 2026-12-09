@@ -29,6 +29,12 @@ export const ASSESS_DESCRIPTION =
 const MAX_AGE_DAYS = 90;
 const DAY = 24 * 60 * 60 * 1000;
 
+/** Date on the clock of the machine, as the person sees it (toISOString gives the UTC day). */
+function localDate(d: Date): string {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
 const RULES =
   'How to run it: ask the user the question in their language and wait for the answer. Do not show the expected points ' +
   'before the user answers. Judge the answer only against them: correct (covers the main points), partial (some) or wrong ' +
@@ -108,7 +114,13 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     },
   );
 
-  const fresh = (date: string, version: string | undefined, current: string) => version === current && now().getTime() - Date.parse(date) <= MAX_AGE_DAYS * DAY;
+  /** Why an earlier attempt cannot be resumed, or undefined when it can. */
+  const staleReason = (date: string, version: string | undefined, current: string) =>
+    version !== current
+      ? `it is from kit ${version ?? 'unknown'} and the kit is now ${current}`
+      : now().getTime() - Date.parse(date) > MAX_AGE_DAYS * DAY
+        ? `it is older than ${MAX_AGE_DAYS} days`
+        : undefined;
 
   /**
    * Opens an assessment. In mode auto, an unfinished session or a result below the top of the same subject, from the same
@@ -123,42 +135,49 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     const version = await content.version();
     const base: Omit<Session, 'startedAt'> = { subject: m.id, name: m.name, url: m.url, locale, bank, asked: [], version };
 
-    let found: { date: string; state: string; asked: Session['asked']; session?: string } | undefined;
+    let found: { date: string; intro: string; asked: Session['asked']; session?: string } | undefined;
     let stale: string | undefined;
     if (mode !== 'restart') {
       const open = store.openFor(m.id);
       const last = store.lastFor(m.id);
       if (open?.[1].asked.length) {
         const [id, s] = open;
-        const date = s.startedAt.slice(0, 10);
-        if (fresh(s.startedAt, s.version, version)) found = { date, asked: s.asked, session: id, state: `unfinished, ${s.asked.length} question(s) answered` };
-        else stale = `The unfinished assessment of ${date} (kit ${s.version ?? 'unknown'}) is too old or from another kit version`;
+        const date = localDate(new Date(s.startedAt));
+        const why = staleReason(s.startedAt, s.version, version);
+        if (!why)
+          found = {
+            date,
+            asked: s.asked,
+            session: id,
+            intro: `There is an assessment of ${m.name} in progress since ${date}, with ${s.asked.length} question(s) answered.`,
+          };
+        else stale = `The assessment of ${m.name} in progress since ${date} cannot be resumed: ${why}`;
       } else if (last?.verdicts?.length) {
         const kept = (last.partial ? last.verdicts : last.verdicts.filter((v) => rank(v.level) <= rank(last.reached))).filter((v) =>
           LEVELS.some((l) => bank[l].some((q) => q.id === v.id)),
         );
         if (!progress({ ...base, asked: kept, startedAt: '' }).done) {
-          if (fresh(last.date, last.version, version))
+          const why = staleReason(last.date, last.version, version);
+          if (!why)
             found = {
               date: last.date,
               asked: kept,
-              state: last.partial
-                ? `stopped before the end with ${last.verdicts.length} question(s) answered, level reached ${last.reached}`
-                : `level reached ${last.reached}; resuming redoes the assessment from the next level`,
+              intro: `${m.name} was already assessed on ${last.date}: ${
+                last.partial
+                  ? `stopped before the end with ${last.verdicts.length} question(s) answered, level reached ${last.reached}`
+                  : `level reached ${last.reached}; resuming redoes the assessment from the next level`
+              }.`,
             };
-          else stale = `The last result, of ${last.date} (kit ${last.version ?? 'unknown'}), is too old or from another kit version`;
+          else stale = `The last result of ${m.name}, of ${last.date}, cannot be resumed: ${why}`;
         }
       }
     }
 
     if (found && mode === 'auto')
-      return success(
-        [
-          `${m.name} was already assessed on ${found.date}: ${found.state}.`,
-          'Ask the user whether to resume from there or restart, then call start again with mode resume or restart.',
-        ].join('\n'),
-        { started: false, resumable: { date: found.date, answered: found.asked.length } },
-      );
+      return success([found.intro, 'Ask the user whether to resume from there or restart, then call start again with mode resume or restart.'].join('\n'), {
+        started: false,
+        resumable: { date: found.date, answered: found.asked.length },
+      });
 
     let id: string;
     let session: Session;
@@ -216,7 +235,7 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     store.finish(id, {
       subject: session.subject,
       name: session.name,
-      date: now().toISOString().slice(0, 10),
+      date: localDate(now()),
       reached: p.reached,
       gaps: p.gaps.map((g) => g.id),
       ...(p.stopped ? { partial: true } : {}),

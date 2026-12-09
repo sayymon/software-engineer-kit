@@ -77,7 +77,7 @@ describe('profile', () => {
     const porte = await profile({ action: 'set', size: 'gigante' });
     expect(porte).toMatchObject({ erro: true, texto: 'sek-mcp: size "gigante" is not known to the kit; accepted: freelance, startup, pequena, media, grande' });
     const nivel = await profile({ action: 'set', level: 'staff' });
-    expect(nivel.texto).toBe('sek-mcp: level "staff" is not a level of engenheiro_de_software; accepted: junior, pleno');
+    expect(nivel.texto).toBe('sek-mcp: level "staff" is not a level of engenheiro_de_software; accepted: junior, pleno, senior');
     expect(JSON.parse(readFileSync(arquivo(), 'utf8')).size).toBe('startup');
   });
 
