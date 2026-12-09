@@ -9,7 +9,7 @@ import type { StarHint } from '../star-hint.js';
 import { failure, success } from './result.js';
 
 export const PROFILE_DESCRIPTION =
-  "Read, set or clear the user's profile for the Software Engineer Kit: company size, starting point (greenfield or " +
+  "Read, set or clear the user's profile for the Software Engineering Kit: company size, starting point (greenfield or " +
   'brownfield), jurisdiction, team structure, client relation, role, position and level, and whether the user is a person ' +
   'or an agent. Other tools use it to tailor the answer. It stays only on this machine. Use action get to see the profile ' +
   'and the accepted values; set changes only the fields given; clear deletes it and the local assessment history.';

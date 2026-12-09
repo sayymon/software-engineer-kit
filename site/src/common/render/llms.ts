@@ -32,7 +32,7 @@ export function llmsTxt(pt: Ctx, en: Ctx | undefined, e: LlmsEntrada): string {
   const api = (ctx: Ctx, caminho: string): string => abs(`${ctx.href('').replace(/\/$/, '')}/api/${caminho}`);
   const hubs = pt.index.pages.filter((p) => p.tipo === 'hub').sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
   const linhas: string[] = [
-    '# Software Engineer Kit',
+    '# Software Engineering Kit',
     '',
     `> ${umaLinha(pt.t('home.lede'))} Content in Brazilian Portuguese (pt-BR, the source) with an English interface (en). Release ${e.tag}.`,
     '',

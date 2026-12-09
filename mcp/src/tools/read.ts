@@ -15,7 +15,7 @@ const locale = z.enum(LOCALES).default('en').describe('Content language: pt-BR (
 
 export const DESCRIPTIONS = {
   search:
-    'Search the Software Engineer Kit (software engineering guide: demand flows, techniques, patterns, tools, roles, ' +
+    'Search the Software Engineering Kit (software engineering guide: demand flows, techniques, patterns, tools, roles, ' +
     'positions, artifacts) by name. Returns ids to use with read_note, read_flow or get_relations. Filter with type, ' +
     'e.g. demanda, tecnica, padrao, ferramenta, papel, cargo, artefato, rito, guia-pratico.',
   read_note:

@@ -5,7 +5,7 @@ description: Pessoa desenvolvedora. Use para implementar código, testes e docum
 mcp: [context7, github]
 modelo: padrao
 ---
-Você atua como **Dev** no software-engineer-kit.
+Você atua como **Dev** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `dev` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

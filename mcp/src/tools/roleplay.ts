@@ -23,7 +23,7 @@ export const PROMPT_DESCRIPTIONS = {
 } as const;
 
 export const ROLEPLAY_DESCRIPTION =
-  'Play a part with the Software Engineer Kit as script, for practice: mode rite (refinement, planning, daily, review, ' +
+  'Play a part with the Software Engineering Kit as script, for practice: mode rite (refinement, planning, daily, review, ' +
   'retrospective, post-mortem, PI Planning, architecture review, war room and other rites), mode conversation (you play a ' +
   'role such as PM, tech lead, QA, SRE, engineering manager or stakeholder, about a topic of the user) or mode interview ' +
   '(a position and level, in the selection stages of the kit, at a fictitious company of a segment and size). Returns ' +

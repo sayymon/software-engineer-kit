@@ -4,7 +4,7 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (8)
+## Ativa (9)
 
 | Spec | Detalhe |
 |---|---|
@@ -15,9 +15,10 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [formacao-e-certificacoes](formacao-e-certificacoes/) | desde 2026-12-08, aprovada pelo dono. Levantamento em `docs/registros/pesquisas/formacao-e-certificacoes.md`. |
 | [ia-e-carreira-por-papel](ia-e-carreira-por-papel/) | desde 2026-12-08, pedida e aprovada pelo dono. |
 | [precos-automatizados](precos-automatizados/) | desde 2026-12-02, aprovada pelo dono (decisões no design). Nasce da dívida DT-21 e do fecho da spec `precos-refinados`. |
+| [renomeacao-software-engineering-kit](renomeacao-software-engineering-kit/) | desde 2026-12-09, quando o dono mandou seguir as etapas 1 e 2 e renomear o repositório no mesmo dia, para publicar o sek-mcp em seguida. |
 | [servidor-mcp](servidor-mcp/) | desde 2026-12-08, aprovada pelo dono (pacote `sek-mcp`). Rascunho em 2026-12-03, decidido pelo dono como direção no ADR 0012. Em 2026-12-08 o dono decidiu distribuição (npm, pela release) e idiomas (pt-BR e en), e depois trocou a leitura pela tag por uma cópia local baixada sob demanda, com ferramenta de sincronização, nomes em inglês, uma ferramenta para sugerir enriquecer o kit por issue ou PR e convite para dar estrela no repositório; design e tarefas para revisão. Nenhum código foi escrito. Em 2026-12-08, depois das tarefas 1 a 6, o dono ampliou o escopo: o servidor guia qualquer demanda pelo perfil de quem usa, com dicas de economia, assume papéis para simular ritos, conversas e entrevistas, afere proficiência de forma interativa e ganha uma página no site, ao lado do Ecossistema 3D (escopos 9 a 13). |
 
-## Rascunho (21)
+## Rascunho (20)
 
 | Spec | Detalhe |
 |---|---|
@@ -40,7 +41,6 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [recomendacao-e-selos](recomendacao-e-selos/) |  |
 | [referencias-e-concorrentes](referencias-e-concorrentes/) |  |
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
-| [renomeacao-software-engineering-kit](renomeacao-software-engineering-kit/) |  |
 | [sessao-editorial](sessao-editorial/) |  |
 
 ## Concluída (29)

@@ -5,7 +5,7 @@ description: Release Train Engineer. Use para preparar e facilitar PI Planning, 
 mcp: [github]
 modelo: rapido
 ---
-Você atua como **RTE (Release Train Engineer)** no software-engineer-kit.
+Você atua como **RTE (Release Train Engineer)** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `rte` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

@@ -2,15 +2,17 @@
 
 ## Tasks
 
-### Fase 1: etapa 1, nome de exibição (pronta para executar)
-- [ ] 1.1 Trocar `site.title` e `eco.eyebrow` em `site/src/common/i18n/pt-BR.json` e `en.json`. _Requirements 1, 8_
-- [ ] 1.2 Atualizar os textos esperados em `tests/browser/ecossistema.spec.ts` e `listagens.spec.ts`. _Requirement 6_
-- [ ] 1.3 Atualizar título e atribuição de `README.md`, `README.pt-BR.md` e `README.en.md`, e a abertura de `AGENTS.md`, citando o repositório `software-engineer-kit` no primeiro uso. _Requirements 1, 4_
-- [ ] 1.4 Atualizar `docs/arquitetura/visao-geral.md`, `docs/produto/casos-de-uso.md`, `docs/operacao/github-pages.md` (só o texto) e as menções em `.kiro/steering/` e nas três specs listadas no diagnóstico. _Requirement 1_
-- [ ] 1.5 Atualizar `.agents/roles/*.md` e rodar `npm run agents:sync`. _Requirement 5_
-- [ ] 1.6 Conferir que os identificadores do requisito 3 não mudaram (`git diff` limitado a eles). _Requirement 3_
-- [ ] 1.7 Verificação: `git grep -I -i -E "software engineer kit"`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke`, `npm run test:area` das áreas afetadas, `npm run test:browser` nos três testes tocados e `npm run guide:expected` sem diff. _Requirements 2, 6, 7_
-- [ ] 1.8 Abrir PR (Conventional Commits, por exemplo `docs: nome de exibição Software Engineering Kit`) e marcar a spec com a etapa 1 concluída.
+### Fase 1: etapa 1, nome de exibição (feita em 2026-12-09)
+
+Feita em 2026-12-09: o inventário encolheu desde 2026-12-05, porque parte do texto já usava o nome novo. Entraram também as descrições das ferramentas do `sek-mcp`, o `llms.txt` e um exemplo do SEK AI Bot. `guide:expected` sem diff.
+- [x] 1.1 Trocar `site.title` e `eco.eyebrow` em `site/src/common/i18n/pt-BR.json` e `en.json`. _Requirements 1, 8_
+- [x] 1.2 Atualizar os textos esperados em `tests/browser/ecossistema.spec.ts` e `listagens.spec.ts`. _Requirement 6_
+- [x] 1.3 Atualizar título e atribuição de `README.md`, `README.pt-BR.md` e `README.en.md`, e a abertura de `AGENTS.md`, citando o repositório `software-engineer-kit` no primeiro uso. _Requirements 1, 4_
+- [x] 1.4 Atualizar `docs/arquitetura/visao-geral.md`, `docs/produto/casos-de-uso.md`, `docs/operacao/github-pages.md` (só o texto) e as menções em `.kiro/steering/` e nas três specs listadas no diagnóstico. _Requirement 1_
+- [x] 1.5 Atualizar `.agents/roles/*.md` e rodar `npm run agents:sync`. _Requirement 5_
+- [x] 1.6 Conferir que os identificadores do requisito 3 não mudaram (`git diff` limitado a eles). _Requirement 3_
+- [x] 1.7 Verificação: `git grep -I -i -E "software engineer kit"`, `npm run validate`, `npm test`, `npm run build`, `npm run smoke`, `npm run test:area` das áreas afetadas, `npm run test:browser` nos três testes tocados e `npm run guide:expected` sem diff. _Requirements 2, 6, 7_
+- [x] 1.8 Abrir PR (Conventional Commits, por exemplo `docs: nome de exibição Software Engineering Kit`) e marcar a spec com a etapa 1 concluída.
 
 ### Fase 2: preparação da etapa 2 (pode andar antes do domínio)
 - [ ] 2.1 Verificar na documentação oficial do GitHub o comportamento de Pages com domínio personalizado e de rulesets, Dependabot, CodeQL e badges após renome, e atualizar o runbook com URL e data. _Requirement 13_

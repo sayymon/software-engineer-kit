@@ -31,7 +31,7 @@ function montar(llms: string | undefined): { out: string; content: string } {
 }
 
 const certo = [
-  '# Software Engineer Kit',
+  '# Software Engineering Kit',
   '',
   `- [Feature](${SITE}/pt-BR/flows/feature/) · source: https://github.com/dono/kit/blob/v1.0.0/content/guide/demandas/feature.yaml`,
   `- [Bug](${SITE}/pt-BR/flows/bug/) · JSON: ${SITE}/pt-BR/api/index.json`,

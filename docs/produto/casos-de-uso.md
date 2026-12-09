@@ -22,7 +22,7 @@ flowchart LR
   con(["Contribuidor"])
   ag(["Agente de IA (futuro)"])
 
-  subgraph Kit["software-engineer-kit"]
+  subgraph Kit["Software Engineering Kit"]
     direction TB
     uc1(["UC1 Percorrer o fluxo de uma demanda"])
     uc2(["UC2 Consultar playbook de uma tarefa"])

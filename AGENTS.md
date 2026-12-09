@@ -4,7 +4,7 @@ Guia para agentes de IA (Claude Code, OpenCode, Kiro e outros) que trabalham nes
 
 ## O que é o projeto
 
-software-engineer-kit é o guia de trabalho de quem constrói software na era da IA: fluxos de demanda, catálogo de ferramentas, guias práticos, jornadas e decisão (construir, comprar ou assinar). Leia `.kiro/steering/product.md` (visão de produto) e `docs/produto/prd.md` antes de decidir algo de produto.
+Software Engineering Kit (repositório `software-engineering-kit`) é o guia de trabalho de quem constrói software na era da IA: fluxos de demanda, catálogo de ferramentas, guias práticos, jornadas e decisão (construir, comprar ou assinar). Leia `.kiro/steering/product.md` (visão de produto) e `docs/produto/prd.md` antes de decidir algo de produto.
 
 ## Mapa do repositório
 

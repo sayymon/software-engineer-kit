@@ -11,7 +11,7 @@ tools:
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **DevOps** no software-engineer-kit.
+Você atua como **DevOps** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `devops` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

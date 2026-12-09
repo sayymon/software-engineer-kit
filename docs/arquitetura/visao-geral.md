@@ -73,11 +73,11 @@ CI runs all of them on every pull request, plus CodeQL, secret scanning, depende
 
 ```mermaid
 C4Context
-  title software-engineer-kit: system context
+  title Software Engineering Kit: system context
   Person(eng, "Software engineer", "Looks up flows, tools and guides.")
   Person(sec, "QA, PM, Tech Lead, Eng Manager", "Consult the roles and rituals of a demand.")
   Person(contrib, "Contributor", "Adds content and translations by pull request.")
-  System(kit, "software-engineer-kit", "Static, bilingual, offline site with demand flows, catalog, guides and journeys.")
+  System(kit, "Software Engineering Kit", "Static, bilingual, offline site with demand flows, catalog, guides and journeys.")
   System_Ext(gh, "GitHub", "Repository, pull requests, Actions and Pages.")
   System_Ext(agents, "AI agents", "Read the static API and the guide.")
   Rel(eng, kit, "Navigates and reads")
@@ -91,10 +91,10 @@ C4Context
 
 ```mermaid
 C4Container
-  title software-engineer-kit: containers
+  title Software Engineering Kit: containers
   Person(contrib, "Contributor")
   Person(reader, "Reader")
-  System_Boundary(kit, "software-engineer-kit") {
+  System_Boundary(kit, "Software Engineering Kit") {
     Container(content, "Content", "Markdown + YAML", "content/pt-BR, content/en, content/guide, content/data, ids.lock.json")
     Container(lib, "Domain libraries", "TypeScript", "lib/: flows, catalog, journeys, experience, common, kit")
     Container(tools, "Tools", "tsx scripts", "tools/: validate, site build, preview and smoke, schema, guide CLI, prices")

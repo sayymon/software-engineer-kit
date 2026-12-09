@@ -24,7 +24,7 @@ test('ocupa a tela toda e o título volta à tela inicial do kit', async ({ page
   const caixa = await page.locator('.eco').boundingBox();
   expect(caixa?.height).toBeGreaterThanOrEqual(890);
   const link = page.locator('.eco-eyebrow a');
-  await expect(link).toHaveText('Software Engineer Kit');
+  await expect(link).toHaveText('Software Engineering Kit');
   await link.click();
   await expect(page).toHaveURL(/\/pt-BR\/$/);
 });
@@ -172,7 +172,7 @@ test('a home não tem o menu de cima, tem o título em WebGL e o atalho para o e
   await page.goto('/pt-BR/');
   await expect(page.locator('header.site-header')).toHaveCount(0);
   await expect(page.locator('.hero-title.is-webgl canvas')).toHaveCount(1);
-  await expect(page.locator('.hero-title h1, h1.hero-title')).toHaveText('Software Engineer Kit');
+  await expect(page.locator('.hero-title h1, h1.hero-title')).toHaveText('Software Engineering Kit');
   await expect(page.locator('.hero-actions a.glass-btn')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
   expect(erros).toEqual([]);
 });

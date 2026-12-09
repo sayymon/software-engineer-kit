@@ -16,7 +16,7 @@ import type { StarHint } from '../star-hint.js';
 import { failure, success } from './result.js';
 
 export const ASSESS_DESCRIPTION =
-  "Measure the user's proficiency with the Software Engineer Kit as reference. action checklist lists the competencies " +
+  "Measure the user's proficiency with the Software Engineering Kit as reference. action checklist lists the competencies " +
   'expected for the profile (position and level) with a subject to assess each one. action start opens an assessment of a ' +
   'subject (tool, pattern, technique, algorithm or competency id from search) and returns the first question with what the ' +
   'kit expects. Ask the user that question, wait for the answer, judge it only against the expected points, then call ' +

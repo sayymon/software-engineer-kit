@@ -10,7 +10,7 @@ import { issueLink, prSteps, techniqueDraft, toolDraft } from '../suggest.js';
 import { failure, success } from './result.js';
 
 export const SUGGEST_DESCRIPTION =
-  'Prepare a suggestion to improve the Software Engineer Kit: a new tool or technique, an improvement or a fix. Returns ' +
+  'Prepare a suggestion to improve the Software Engineering Kit: a new tool or technique, an improvement or a fix. Returns ' +
   'similar items that already exist, a prefilled GitHub issue link and, for a new tool or technique, a draft in the kit ' +
   'format with the PR steps. Nothing is sent: show the link to the user, who opens it with their own account. Check the ' +
   'similar items first; if one matches, suggest a fix to it instead.';

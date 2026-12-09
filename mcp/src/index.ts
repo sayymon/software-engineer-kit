@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: MIT
-// sek-mcp: local MCP server of the Software Engineer Kit (spec servidor-mcp). Talks MCP over stdio; messages for people go
+// sek-mcp: local MCP server of the Software Engineering Kit (spec servidor-mcp). Talks MCP over stdio; messages for people go
 // to stderr only, because stdout carries the protocol.
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { Cache, cacheFolder } from './cache.js';

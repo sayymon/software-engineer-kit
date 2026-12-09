@@ -52,7 +52,7 @@ test('índice de mapas existe e lista os mapas no palco', async ({ page }) => {
 test('rota inexistente mostra a 404 com o título e o link para o índice', async ({ page }) => {
   const resposta = await page.goto('/pt-BR/nao-existe/');
   expect(resposta?.status()).toBe(404);
-  await expect(page.locator('[data-hero-title]')).toContainText('Software Engineer Kit');
+  await expect(page.locator('[data-hero-title]')).toContainText('Software Engineering Kit');
   await expect(page.getByRole('link', { name: 'Ir para o índice' })).toHaveAttribute('href', '/pt-BR/');
 });
 

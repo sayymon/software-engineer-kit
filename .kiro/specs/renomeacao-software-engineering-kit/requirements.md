@@ -4,7 +4,7 @@
 
 Trocar o nome do produto para "Software Engineering Kit" (decisões D2 e D22 de `docs/registros/decisoes-do-dono-2026-12-05.md`) em duas etapas, sem quebrar links, testes nem a publicação. A etapa 1 muda só o nome de exibição. A etapa 2 muda repositório e URL do site juntos, depois que existir domínio próprio.
 
-Estado: rascunho
+Estado: ativa desde 2026-12-09, quando o dono mandou seguir as etapas 1 e 2 e renomear o repositório no mesmo dia, para publicar o sek-mcp em seguida.
 
 ## Diagnóstico (2026-12-05, `git grep` sem distinção de caixa em arquivos de texto rastreados)
 

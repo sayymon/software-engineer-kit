@@ -15,7 +15,7 @@ const Value = z.string().regex(/^[a-z0-9_-]{1,60}$/);
 
 export const GUIDE_DEMAND_DESCRIPTION =
   'Guide a piece of work (a feature, bug, incident, migration, spike, project, proposal, presentation and other demands) ' +
-  "with the Software Engineer Kit, for the user's profile: the steps of their role first, the contextual decisions " +
+  "with the Software Engineering Kit, for the user's profile: the steps of their role first, the contextual decisions " +
   'resolved by company size and team structure, techniques and artifacts of each step, what an agent can do or what ' +
   'needs a person, and economy and optimization tips, each with its source and date. Uses the saved profile (profile ' +
   'tool); pass role, size, team or actor to override it for this call. demand takes an id or the words of the user.';

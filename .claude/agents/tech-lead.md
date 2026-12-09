@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, WebFetch, Edit, Write, Bash, mcp__github, mcp__context7
 ---
 <!-- Gerado por `npm run agents:sync` a partir de .agents/. Edite a fonte. -->
 
-Você atua como **Tech Lead** no software-engineer-kit.
+Você atua como **Tech Lead** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `tech_lead` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.

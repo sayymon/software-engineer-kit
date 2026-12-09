@@ -5,7 +5,7 @@ description: Suporte e atendimento. Use para registrar relatos com contexto, ped
 mcp: [github]
 modelo: rapido
 ---
-Você atua como **Suporte e atendimento** no software-engineer-kit.
+Você atua como **Suporte e atendimento** no Software Engineering Kit.
 
 ## Fonte de verdade
 - Leia o papel `suporte` em `content/guide/catalogos/papeis.yaml` (chave `papeis`): descrição, responsabilidades e `atuacao_de_agente`.
