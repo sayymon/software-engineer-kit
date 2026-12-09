@@ -344,6 +344,16 @@ O `release.yml` ganha duas mudanças:
 
 O dono configura o trusted publisher no npm uma vez. O passo fica em `docs/operacao/publicacao.md`.
 
+Como ficou, em 2026-12-09:
+- **Documentação do npm:** foi lida para conferir o desenho.
+  - O trusted publishing pede npm 11.5.1 ou mais novo. O job fixa a versão 11.21.3, porque o Node 22 traz o npm 10.
+  - Com trusted publishing, a provenance sai automática e o `--provenance` não é necessário.
+  - O publisher é configurado nas configurações de um pacote que já existe. Por isso a primeira versão é publicada à mão pelo dono.
+  - Uma configuração que não publica em 2 dias expira.
+- **Pacote privado:** enquanto o `package.json` do `mcp/` estiver marcado como `private`, o `publish-mcp` pula todos os passos.
+- **Ordem dos jobs:** o `deploy-pages` espera o `publish-mcp`. Assim o site nunca anuncia um pacote que não está no npm.
+- **SBOM:** é CycloneDX, gerado com `npm sbom --workspace mcp`, e só traz a árvore de dependências do pacote.
+
 ## Evals
 
 Os testes provam que cada ferramenta responde certo quando é chamada. O eval mede se o modelo escolhe a ferramenta certa, com os argumentos certos, a partir da descrição em inglês. Opção C, decidida pelo dono em 2026-12-08, que roda só na máquina dele:

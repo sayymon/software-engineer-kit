@@ -47,3 +47,27 @@ Code is MIT (`LICENSE`). Content and docs are CC BY 4.0 (`LICENSE-CONTENT`). `RE
 2. The terms scan reports 0 hits.
 3. The README licensing section matches `REUSE.toml`.
 4. GitHub Pages is enabled with source GitHub Actions (see `docs/operacao/github-pages.md`).
+
+## sek-mcp on npm
+
+The release workflow publishes the MCP server package `sek-mcp` (folder `mcp/`) with **npm trusted publishing**: npm trusts the OIDC token of `release.yml`, so there is no npm token in the repository or in the GitHub secrets, and npm adds the provenance on its own (docs.npmjs.com/trusted-publishers, read on 2026-12-09).
+
+**What every release does**
+- `verify` builds the content assets of the server (manifest, flows and guide per locale, each with its `.sha256`) and the CycloneDX SBOM of the package, and `release` attaches them to the GitHub release.
+- `publish-mcp` runs after `release`, so the assets the package downloads already exist. While `mcp/package.json` has `"private": true` it skips every step. Otherwise it builds the package and publishes it with the version of the tag, using `--tag next` for a pre-release.
+- `deploy-pages` waits for `publish-mcp`: the site shows the MCP page and the install lines only when the package can be published (`mcpPublicado()`), and never before the package is on npm.
+
+**One-time setup by the owner.** Nothing is needed on GitHub: no secret, no variable. On npm, trusted publishing is set up in the settings of a package that already exists, so the first version goes out by hand:
+
+1. Have an npmjs.com account with two-factor authentication on.
+2. Wait for a release whose GitHub release has the `kit-manifest-*`, `kit-flows-*` and `kit-guide-*` assets (any release after this workflow change), and for the package README (task 18 of the spec).
+3. Publish that version by hand, from a clean checkout of its tag:
+   ```bash
+   git checkout vX.Y.Z && npm ci && npm run build -w mcp
+   cd mcp && npm pkg delete private && npm version X.Y.Z --no-git-tag-version
+   npm login && npm publish --access public
+   git checkout -- package.json
+   ```
+4. On npmjs.com, open the package, Settings, Trusted publishing, GitHub Actions, and fill in: organization or user `sayymon`, repository `software-engineer-kit`, workflow filename `release.yml`, environment empty. The fields are case sensitive and npm does not check them on save.
+5. Within two days (npm drops a trusted publisher configuration that has not published in that time), merge the pull request that removes `"private": true` from `mcp/package.json` and cut the next release. `publish-mcp` publishes it, and the site starts showing the MCP page.
+6. After that first automatic publication works, set Settings, Publishing access to "Require two-factor authentication and disallow tokens". Trusted publishing keeps working.
