@@ -5,11 +5,12 @@
 // (--avisos --completude), including the message.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { readExpected, tsRows, type D, type IssueRow } from './support/expected';
 import { validateGuide } from '@lib/flows/guide/validate';
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 const base = loadGuideDoc(guideDir(`${root}content`));
 type Key = [code: string, nivel: string, path: string, itemId: string | null];

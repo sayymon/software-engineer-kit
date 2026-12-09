@@ -3,6 +3,7 @@
 // published data returns what a direct filter over api/index.json returns (tipo, categoria, busca).
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex, planosPorProduto } from '@lib/kit';
@@ -17,7 +18,7 @@ import { selosVisiveis } from '@lib/catalog';
 import { AREA_DE_CAMADA } from '../../site/src/common/render/routes';
 import type { Ctx } from '../../site/src/common/render/util';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 process.env.KIT_ROOT = root.replace(/\/$/, '');
 const { entities } = loadContent(join(root, 'content'), 'pt-BR');
 const index = new SiteIndex('pt-BR', entities);

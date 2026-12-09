@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 import { existsSync, readFileSync, statSync, readdirSync } from 'node:fs';
-import { extname, join, relative } from 'node:path';
+import { extname, join, relative, sep } from 'node:path';
 import { parseFile } from '@lib/kit';
 import { findBlocked, findBlockedInValue, loadBlocklist, type BlockEntry, type Hit } from '@lib/common/terms';
 import { fail, ok, type Check } from '../types';
@@ -21,7 +21,7 @@ const isIgnoredFile = (name: string): boolean => IGNORED_FILE_PREFIXES.some((p) 
 const TEXT_EXT = new Set(['.md', '.yaml', '.yml', '.json', '.txt', '.ts', '.tsx', '.js', '.mjs', '.astro', '.css', '.html', '.toml', '.sh', '.py', '.cfg', '']);
 function files(root: string, rel = '', out: string[] = []): string[] {
   for (const name of readdirSync(join(root, rel)).sort()) {
-    const childRel = rel ? join(rel, name) : name;
+    const childRel = rel ? `${rel}/${name}` : name;
     const child = join(root, childRel);
     if (statSync(child).isDirectory()) {
       if (SKIP_DIRS.has(name) || name.startsWith('dist')) continue;
@@ -41,7 +41,7 @@ export function scanTerms(root: string, blocklistFiles: string[]): { hits: Hit[]
   let scanned = 0;
   for (const file of files(root)) {
     scanned++;
-    const where = relative(root, file);
+    const where = relative(root, file).split(sep).join('/');
     const inContent = where.startsWith('content/') && ['.md', '.yaml', '.yml'].includes(extname(file));
     if (inContent) {
       try {

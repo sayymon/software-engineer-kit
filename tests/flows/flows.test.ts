@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: MIT
 import { globSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
 import { checkDoc, validateAgainstSchema, type Doc } from '@lib/flows';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { guideProblems } from '../../tools/validate/checks/flows';
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const schema = JSON.parse(readFileSync(`${root}schema/flows.schema.json`, 'utf8')) as object;
 const doc = () => structuredClone(loadGuideDoc(guideDir(`${root}content`))) as Doc;
 /** Items of a list summed over every guide file as written on disk, so the merge is checked without fixed counts. */

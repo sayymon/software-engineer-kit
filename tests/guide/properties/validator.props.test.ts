@@ -5,13 +5,14 @@
 // (endOnFailure) because documents are large.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { loadGuideDoc } from '@lib/flows/guide/load';
 import { validateGuide } from '@lib/flows/guide/validate';
 import { CRITERIOS, type D, validDocs } from './geradores';
 
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 const YAML_REAL = join(root, 'content/guide');
 const params = (numRuns: number): fc.Parameters<unknown> => ({ numRuns, seed: 20240607, endOnFailure: true, verbose: 0 });

@@ -33,11 +33,16 @@ export const deps: Check = {
   name: 'deps',
   description: 'import boundaries of .dependency-cruiser.cjs (errors fail, warnings are counted; npm run deps lists them)',
   run(ctx) {
-    const bin = join(ctx.root, 'node_modules/.bin/depcruise');
+    // The package entry runs under the current node, not the `.bin` shim, which Windows cannot spawn without a shell.
+    const bin = join(ctx.root, 'node_modules/dependency-cruiser/bin/dependency-cruiser.mjs');
     const config = join(ctx.root, '.dependency-cruiser.cjs');
     if (!existsSync(bin) || !existsSync(config)) return na('dependency-cruiser or .dependency-cruiser.cjs not present');
     const pastas = PASTAS.filter((p) => existsSync(join(ctx.root, p)));
-    const r = spawnSync(bin, [...pastas, '--config', config, '--output-type', 'json'], { cwd: ctx.root, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+    const r = spawnSync(process.execPath, [bin, ...pastas, '--config', config, '--output-type', 'json'], {
+      cwd: ctx.root,
+      encoding: 'utf8',
+      maxBuffer: 256 * 1024 * 1024,
+    });
     let saida: { summary: { violations: Violacao[]; totalCruised: number } };
     try {
       saida = JSON.parse(r.stdout);

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // spec palco-nas-paginas, Requirement 6: the Fluxos Area opens with the flows scene of the Home.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex, readData } from '@lib/kit';
@@ -7,7 +8,7 @@ import { chipsDeDemanda, listasDeChips, renderFluxos } from '../../site/src/comm
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const content = `${root}content`;
 const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
   const index = new SiteIndex(locale, loadContent(content, locale).entities);

@@ -1,0 +1,3 @@
+# LF no working tree em qualquer sistema: os parsers de YAML e front matter, os checks e os testes esperam LF,
+# e um clone no Windows com core.autocrlf=true quebraria o validate.
+* text=auto eol=lf

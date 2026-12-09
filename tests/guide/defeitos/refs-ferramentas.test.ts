@@ -2,13 +2,14 @@
 // Task 2.2 (Requirements 10.3, 13.5): planted REF_QUEBRADA defects for `categorias_ferramenta` and `guias_praticos`,
 // on a task and on a subtask. The problem names the item id, the field and the unresolved id.
 // `guias_praticos` resolves only to notes of tipo `guia-pratico`; `categorias_ferramenta` only to categories.
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { deriveGuideEntities, guideDir, loadGuideFiles, type KitRef } from '@lib/flows/guide';
 import type { GuideFile } from '@lib/flows/guide/load';
 
 type D = any; // eslint-disable-line @typescript-eslint/no-explicit-any
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const contentRoot = `${root}content`;
 const kit: KitRef[] = loadContent(contentRoot, 'pt-BR')
   .entities.filter((e) => !e.derived)

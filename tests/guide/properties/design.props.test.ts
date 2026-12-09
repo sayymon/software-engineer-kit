@@ -3,6 +3,7 @@
 // Same conventions as validator.props.test.ts: fixed seed, endOnFailure (documents are large), fc.pre for preconditions.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { decidir, configDoGuia } from '@lib/flows/decisor';
@@ -10,7 +11,7 @@ import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { lacunasDeDados, rastrearDados, usosEmCondicoes } from '@lib/flows/guide/rastreio';
 import { validateGuide } from '@lib/flows/guide/validate';
 import { type D, invalidDocs, validDocs } from './geradores';
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 const params = (numRuns: number): fc.Parameters<unknown> => ({ numRuns, seed: 20240607, endOnFailure: true, verbose: 0 });
 const TIMEOUT = 120_000;

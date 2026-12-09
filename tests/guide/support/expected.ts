@@ -3,10 +3,11 @@
 // the files are now the source of truth. Regenerate one only deliberately, by hand, after reviewing the behavior change.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
 import { validateGuide } from '@lib/flows/guide/validate';
 
-export const root = new URL('../../../', import.meta.url).pathname;
+export const root = fileURLToPath(new URL('../../../', import.meta.url));
 export const expectedDir = join(root, 'tests/guide/expected');
 export const schema = JSON.parse(readFileSync(join(root, 'schema/flows.schema.json'), 'utf8'));
 // eslint-disable-next-line @typescript-eslint/no-explicit-any

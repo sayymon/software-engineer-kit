@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { gerarGrafo, textoAcessivel } from '@lib/flows/graph';
 import { guideDir, loadGuideDoc } from '@lib/flows/guide';
@@ -6,7 +7,7 @@ import { makeT } from '../../site/src/common/i18n';
 import { textoAcessivelHtml } from '../../site/src/flows/render/flow';
 import type { Ctx } from '../../site/src/common/render/util';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const doc = loadGuideDoc(guideDir(`${root}content`));
 
 const mini = () => ({

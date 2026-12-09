@@ -8,6 +8,7 @@
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import fc from 'fast-check';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import YAML from 'yaml';
@@ -15,7 +16,7 @@ import { validateGuide } from '@lib/flows/guide/validate';
 import { main } from '../../../tools/guide/cli';
 import { type D, validDocs } from './geradores';
 
-const root = new URL('../../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const schemaPath = join(root, 'schema/flows.schema.json');
 const schema = JSON.parse(readFileSync(schemaPath, 'utf8'));
 const params = (numRuns: number): fc.Parameters<unknown> => ({ numRuns, seed: 20240607, endOnFailure: true, verbose: 0 });

@@ -61,6 +61,7 @@ path = [
   "THIRD-PARTY-NOTICES.md",
   "REUSE.toml",
   ".gitignore",
+  ".gitattributes",
   ".gitleaks.toml",
   ".nvmrc",
   ".agents/*.json",

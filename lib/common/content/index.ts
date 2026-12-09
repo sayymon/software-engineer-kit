@@ -133,7 +133,8 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
   const problems: LoadProblem[] = [];
   const sourceDir = join(contentRoot, SOURCE_LOCALE);
   for (const file of walkContent(sourceDir)) {
-    const relPath = relative(sourceDir, file);
+    // Always with `/`, on every platform: checks compare it with fixed prefixes and the build publishes it.
+    const relPath = relative(sourceDir, file).split(sep).join('/');
     let parsed: Parsed;
     try {
       parsed = parseFile(file);

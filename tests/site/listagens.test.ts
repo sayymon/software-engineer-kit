@@ -2,6 +2,7 @@
 // spec palco-nas-paginas, Requirements 1 to 3: listings without letter groups, with the local filter and the link to the
 // Catalogo; the maps index route; and the 404 page built at the root of dist.
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { loadContent } from '@lib/kit';
 import { SiteIndex, readData } from '@lib/kit';
@@ -10,7 +11,7 @@ import { renderLayer, renderSection } from '../../site/src/common/render/layers'
 import type { Ctx } from '../../site/src/common/render/util';
 import { makeT } from '../../site/src/common/i18n';
 
-const root = new URL('../../', import.meta.url).pathname;
+const root = fileURLToPath(new URL('../../', import.meta.url));
 const content = `${root}content`;
 const ctxOf = (locale: 'pt-BR' | 'en'): Ctx => {
   const index = new SiteIndex(locale, loadContent(content, locale).entities);
