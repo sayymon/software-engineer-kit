@@ -14,6 +14,8 @@ test.describe('antes da publicação', () => {
     await page.goto('/pt-BR/comece/');
     await expect(page.locator('a.selo-3d').first()).toBeVisible();
     await expect(page.locator('a.selo-mcp')).toHaveCount(0);
+    await page.goto('/pt-BR/');
+    await expect(page.locator('.hero-actions a[data-mcp]')).toHaveCount(0);
     const resposta = await page.goto('/pt-BR/mcp/');
     expect(resposta?.status()).toBe(404);
   });
@@ -30,6 +32,26 @@ test.describe('com a página', () => {
     await selo.click();
     await expect(page).toHaveURL(/\/pt-BR\/mcp\/$/);
     await expect(page.locator('a.selo-mcp')).toHaveAttribute('aria-current', 'page');
+  });
+
+  test('na home, o botão MCP fica ao lado do 3D', async ({ page }) => {
+    await page.goto('/pt-BR/');
+    const acoes = page.locator('.hero-actions');
+    await expect(acoes.locator('a.glass-btn', { hasText: '3D' })).toBeVisible();
+    const mcp = acoes.locator('a[data-mcp]');
+    await expect(mcp).toHaveText('MCP');
+    await expect(mcp).toHaveAttribute('href', '/pt-BR/mcp/');
+  });
+
+  test('em tela larga, o índice "Nesta página" fica ao lado e leva à seção', async ({ page }) => {
+    await page.setViewportSize({ width: 1920, height: 1000 });
+    await page.goto('/pt-BR/mcp/');
+    const indice = page.locator('nav.nota-indice');
+    await expect(indice).toBeVisible();
+    await expect(indice.locator('a')).toHaveCount(9);
+    await indice.getByRole('link', { name: 'Privacidade' }).click();
+    await expect(page).toHaveURL(/#mcp-privacidade$/);
+    await expect(page.locator('#mcp-privacidade')).toBeInViewport();
   });
 
   for (const [locale, titulo, copiar] of [

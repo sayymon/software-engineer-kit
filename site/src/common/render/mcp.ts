@@ -27,6 +27,21 @@ export const CLIENTES: ReadonlyArray<{ id: string; nome: string; codigo: string 
 const CASOS = ['demanda', 'rito', 'entrevista', 'afericao', 'sugestao'];
 const VANTAGENS = ['vantagem.local', 'vantagem.demanda', 'vantagem.integridade', 'vantagem.modelo', 'limite.conteudo', 'limite.idioma'];
 const PRIVACIDADE = ['local', 'telemetria', 'estrela'];
+const ALEM = ['categoria', 'guia', 'stack'];
+
+/** Interface text with `[label](route)` links to notes of the kit, the route relative to the locale. Everything is escaped. */
+export function comLinks(ctx: Ctx, texto: string): Html {
+  const partes: Html[] = [];
+  let resto = texto;
+  for (let m = /\[([^\]]+)\]\(([a-z0-9_/-]+)\)/.exec(resto); m; m = /\[([^\]]+)\]\(([a-z0-9_/-]+)\)/.exec(resto)) {
+    partes.push(html`${resto.slice(0, m.index)}<a href="${ctx.href(m[2] as string)}">${m[1]}</a>`);
+    resto = resto.slice(m.index + m[0].length);
+  }
+  return html`${partes}${resto}`;
+}
+
+/** Sections for the side index "Nesta página", as on the notes: every h2 of the page, in order. */
+export const SECOES = ['oque', 'papeis', 'instalar', 'ferramentas', 'prompts', 'casos', 'vantagens', 'privacidade', 'alem'];
 
 export function renderMcp(ctx: Ctx): Html {
   const t = ctx.t;
@@ -40,18 +55,21 @@ export function renderMcp(ctx: Ctx): Html {
       html`<li data-ferramenta="${f.name}"><h3><code>${f.name}</code></h3><p>${t(`mcp.ferramenta.${f.name}.faz`)}</p><dl><dt>${t('mcp.ferramentas.pedido')}</dt><dd>“${t(`mcp.ferramenta.${f.name}.pedido`)}”</dd><dt>${t('mcp.ferramentas.volta')}</dt><dd>${t(`mcp.ferramenta.${f.name}.volta`)}</dd></dl><details><summary>${t('mcp.ferramentas.modelo')}</summary><p lang="en">${f.description}</p></details></li>`,
   );
   const prompts = PROMPTS.map((p) => html`<li data-prompt="${p.name}"><code>${p.name}</code> <span lang="en">${p.description}</span></li>`);
-  const lista = (chaves: string[]) => html`<ul>${chaves.map((k) => html`<li>${t(k)}</li>`)}</ul>`;
-  return html`<header class="entity-head"><p class="eyebrow">${t('mcp.eyebrow')}</p><h1>${t('mcp.titulo')}</h1><p class="lede">${t('mcp.lede')}</p></header>${secao(
+  const lista = (chaves: string[]) => html`<ul>${chaves.map((k) => html`<li>${comLinks(ctx, t(k))}</li>`)}</ul>`;
+  const indice = SECOES.map((id) => html`<li><a href="#mcp-${id}">${t(`mcp.${id}.titulo`)}</a></li>`);
+  return html`<header class="entity-head"><p class="eyebrow">${t('mcp.eyebrow')}</p><h1>${t('mcp.titulo')}</h1><p class="lede">${comLinks(ctx, t('mcp.lede'))}</p></header><div class="entity-body">${secao(
     'oque',
     html`<p>${t('mcp.oque.texto')}</p>`,
   )}<aside class="mcp-destaque" aria-labelledby="mcp-papeis"><h2 id="mcp-papeis">${t('mcp.papeis.titulo')}</h2><p>${t('mcp.papeis.texto')}</p></aside>${secao(
     'instalar',
-    html`<p>${t('mcp.instalar.texto')}</p><ul class="mcp-clientes">${clientes}</ul><p>${t('mcp.instalar.conferir')}</p>`,
+    html`<p>${comLinks(ctx, t('mcp.instalar.texto'))}</p><ul class="mcp-clientes">${clientes}</ul><p>${t('mcp.instalar.conferir')}</p>`,
   )}${secao('ferramentas', html`<p>${t('mcp.ferramentas.texto')}</p><ul class="mcp-ferramentas">${ferramentas}</ul>`)}${secao(
     'prompts',
     html`<p>${t('mcp.prompts.texto')}</p><ul>${prompts}</ul>`,
   )}${secao('casos', lista(CASOS.map((c) => `mcp.caso.${c}`)))}${secao('vantagens', lista(VANTAGENS.map((v) => `mcp.${v}`)))}${secao(
     'privacidade',
     lista(PRIVACIDADE.map((p) => `mcp.privacidade.${p}`)),
-  )}`;
+  )}${secao('alem', html`<p>${t('mcp.alem.texto')}</p>${lista(ALEM.map((a) => `mcp.alem.${a}`))}`)}</div><nav class="nota-indice" aria-label="${t(
+    'nota.indice',
+  )}"><p>${t('nota.indice')}</p><ol>${indice}</ol></nav>`;
 }

@@ -11,8 +11,8 @@ export function getStaticPaths() {
 const locale = Astro.params.locale as 'pt-BR' | 'en';
 const ctx = ctxFor(locale);
 ---
-<Base locale={locale} title={ctx.t('mcp.titulo')} slug={MCP_SLUG} base={ctx.base} description={ctx.t('mcp.lede')} layer="site" tipo="layer">
-  <Fragment set:html={String(renderMcp(ctx))} />
+<Base locale={locale} title={ctx.t('mcp.titulo')} slug={MCP_SLUG} base={ctx.base} description={ctx.t('mcp.lede').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')} layer="site" tipo="layer" nota>
+  <article><Fragment set:html={String(renderMcp(ctx))} /></article>
 </Base>
 <style is:global>
   .mcp-destaque { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 4px solid #5b8def; border-radius: 8px; background: color-mix(in srgb, #5b8def 12%, transparent); }

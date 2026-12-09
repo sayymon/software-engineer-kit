@@ -12,13 +12,14 @@ import { PROMPTS, TOOLS } from '../../mcp/src/catalog';
 import { createServer } from '../../mcp/src/server';
 import { messages } from '../../site/src/common/i18n';
 import { mcpNoSite, mcpPublicado } from '../../site/src/common/mcp';
-import { CLIENTES, renderMcp } from '../../site/src/common/render/mcp';
+import { CLIENTES, SECOES, comLinks, renderMcp } from '../../site/src/common/render/mcp';
 import type { Ctx } from '../../site/src/common/render/util';
 
 const LOCALES = ['pt-BR', 'en'] as const;
 const ctx = (locale: (typeof LOCALES)[number]) => {
   const m = messages[locale] as Record<string, string>;
   return {
+    href: (rota: string) => `/${locale}/${rota}/`,
     t: (k: string) => {
       if (!(k in m)) throw new Error(`chave sem texto: ${k}`);
       return m[k];
@@ -63,6 +64,35 @@ describe('textos da página', () => {
     expect(pagina).toContain('id="mcp-papeis"');
     expect(pagina).toContain(messages[locale]['mcp.papeis.texto'].slice(0, 40));
     expect(pagina.match(/data-copiar=/g)).toHaveLength(CLIENTES.length);
+  });
+
+  it.each(LOCALES)('em %s, o índice "Nesta página" aponta para cada seção, e a abertura liga o agente, a IDE e cada cliente às notas do kit', (locale) => {
+    const pagina = String(renderMcp(ctx(locale)));
+    for (const id of SECOES) {
+      expect(pagina).toContain(`id="mcp-${id}"`);
+      expect(pagina).toContain(`<li><a href="#mcp-${id}">`);
+    }
+    for (const rota of [
+      'ai/features/mcp',
+      'ai/categories/agente_codigo',
+      'ai/categories/ide_ia',
+      'tools/catalog/claude_code',
+      'tools/catalog/cursor',
+      'tools/catalog/kiro_ide',
+      'ai/tools/opencode',
+      'guides/configurar_node_typescript',
+      'guides/criar_servidor_mcp',
+    ])
+      expect(pagina).toContain(`href="/${locale}/${rota}/"`);
+    expect(pagina).not.toMatch(/\]\(/);
+  });
+
+  it('o link no texto é escapado e só aceita rota do kit', () => {
+    const c = ctx('pt-BR');
+    expect(String(comLinks(c, 'Use o [<b>MCP</b>](ai/features/mcp) & mais'))).toBe(
+      'Use o <a href="/pt-BR/ai/features/mcp/">&lt;b&gt;MCP&lt;/b&gt;</a> &amp; mais',
+    );
+    expect(String(comLinks(c, '[x](javascript:alert(1))'))).toBe('[x](javascript:alert(1))');
   });
 
   it('cada bloco de configuração é JSON válido que roda npx -y sek-mcp', () => {
