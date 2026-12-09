@@ -1,6 +1,6 @@
 # Design: cache do conteúdo parseado
 
-Rascunho. Os detalhes dependem das decisões do `requirements.md`.
+Aprovado pelo dono em 2026-12-09, com as decisões 1 a 4 do `requirements.md`.
 
 ## Onde entra
 

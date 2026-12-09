@@ -1,6 +1,6 @@
 # Requirements: cache do conteúdo parseado
 
-Estado: rascunho. Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga.
+Estado: ativa desde 2026-12-09, aprovada pelo dono com as quatro recomendações. Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga.
 
 ## Objetivo
 
@@ -37,7 +37,9 @@ Máquina do dono (AMD FX-8300, Windows, Node 24), conteúdo inteiro (1.974 arqui
 - **Guia incluído.** THE cache SHALL cobrir também os arquivos do guia (`content/guide`), que são a segunda maior parte do tempo.
 - **Medição final.** THE spec SHALL fechar com a mesma tabela da medição de partida, mais o tempo da suíte e do job `build-test` antes e depois.
 
-## Decidido e em aberto
+## Decidido
+
+O dono aprovou em 2026-12-09 as quatro recomendações abaixo.
 
 1. **Granularidade.**
    - Recomendação: um arquivo de cache só, com o mapa caminho, hash e resultado do parse. A carga confere o hash de cada arquivo, reaproveita o que bate, parseia o resto e regrava se algo mudou.
