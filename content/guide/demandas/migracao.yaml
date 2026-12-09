@@ -2,6 +2,7 @@
 demandas:
   - id: migracao
     nome: Migração e upgrade
+    descricao: "Trocar de versão, plataforma ou sistema: avaliar, planejar, migrar e limpar o que ficou para trás."
     sigla: mig
     publico: false
     estrategia_de_branch:

@@ -3,6 +3,7 @@
 demandas:
   - id: apresentacao
     nome: "Apresentação de projeto ou tecnologia"
+    descricao: "Convencer ou informar um público: definir objetivo, montar a narrativa e o material, ensaiar, apresentar e colher retorno."
     sigla: apr
     publico: false
     estrategia_de_branch:

@@ -3,6 +3,7 @@
 demandas:
 - id: mentoria
   nome: Mentoria
+  descricao: "Acompanhar o desenvolvimento de uma pessoa: combinar o trabalho, diagnosticar, planejar, acompanhar e encerrar com um balanço."
   sigla: men
   publico: false
   estrategia_de_branch:

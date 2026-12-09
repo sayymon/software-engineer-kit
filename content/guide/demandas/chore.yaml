@@ -2,6 +2,7 @@
 demandas:
   - id: chore
     nome: Tarefa operacional (chore)
+    descricao: "Manutenção de rotina que não muda o que o produto faz, como atualizar dependências: enquadrar a tarefa, mudar com segurança e verificar."
     sigla: cho
     publico: false
     estrategia_de_branch:

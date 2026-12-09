@@ -3,6 +3,7 @@
 demandas:
   - id: proposta
     nome: "Proposta de serviço"
+    descricao: "Para quem vende o trabalho: entender o pedido, estimar o escopo, definir preço e condições e fechar o acordo."
     sigla: prp
     publico: false
     estrategia_de_branch:

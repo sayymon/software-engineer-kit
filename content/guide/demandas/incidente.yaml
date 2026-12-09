@@ -2,6 +2,7 @@
 demandas:
   - id: incidente
     nome: Incidente
+    descricao: "Uma falha em produção que afeta o serviço agora: detectar, definir a severidade, comandar, comunicar, conter, mitigar e aprender depois."
     sigla: inc
     publico: false
     estrategia_de_branch:

@@ -1,0 +1,17 @@
+---
+// SPDX-License-Identifier: MIT
+// SEK AI Bot (spec autoavaliacao-com-ia-local), on every page. The page only carries the settings; words and data are fetched on open.
+import '../guia.css';
+
+interface Props {
+  locale: 'pt-BR' | 'en';
+  base: string;
+}
+
+const { locale, base } = Astro.props;
+---
+<script type="application/json" id="guia-config" set:html={JSON.stringify({ base, locale })}></script>
+<script>
+  import { iniciarGuia } from '../client/guia';
+  iniciarGuia();
+</script>

@@ -3,6 +3,7 @@
 demandas:
 - id: criacao_de_unidade
   nome: Criação de unidade
+  descricao: "Criar uma área na organização: justificar, desenhar, implantar e revisar o mandato."
   sigla: cun
   publico: false
   estrategia_de_branch:

@@ -1,0 +1,22 @@
+[
+  ["alguma sugestão de banco de dados para séries temporais?", "buscar_ferramenta"],
+  ["preciso de algo para gerenciar segredos", "buscar_ferramenta"],
+  ["com o que faço o pipeline de CI?", "buscar_ferramenta"],
+  ["há opções open source de feature flag?", "buscar_ferramenta"],
+  ["qual a melhor forma de revisar código?", "buscar_tecnica"],
+  ["ando sofrendo com testes instáveis, que prática resolve?", "buscar_tecnica"],
+  ["como fatiar histórias grandes?", "buscar_tecnica"],
+  ["o que preciso saber para virar SRE?", "buscar_estudo"],
+  ["vale a pena tirar a CKA?", "buscar_estudo"],
+  ["me ajuda a montar um plano de estudo em segurança", "buscar_estudo"],
+  ["caiu a produção, o que faço primeiro?", "buscar_fluxo"],
+  ["quais são as etapas de uma migração de sistema?", "buscar_fluxo"],
+  ["dá pra navegar nesse mapa em três dimensões?", "sobre_o_site"],
+  ["posso conectar meu agente de IA no kit?", "sobre_o_site"],
+  ["trabalho num banco com um time de dez pessoas", "responder"],
+  ["passo o dia apagando incêndio", "responder"],
+  ["nunca usei nuvem", "responder"],
+  ["acho que a IA vai tirar meu emprego", "responder"],
+  ["quem ganhou o jogo ontem?", "fora_do_escopo"],
+  ["escreve um poema sobre o mar", "fora_do_escopo"]
+]

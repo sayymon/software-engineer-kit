@@ -3,6 +3,7 @@
 demandas:
 - id: sustentacao_de_produto
   nome: Sustentação de produto
+  descricao: "Manter um produto no ar depois da entrega: receber a passagem, operar, evoluir e revisar o ciclo de vida."
   sigla: sus
   publico: false
   estrategia_de_branch:

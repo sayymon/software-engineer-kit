@@ -35,6 +35,7 @@ export const AREAS_DE_TESTE = {
       'tests/vendor/',
       'tests/site/flow-api.test.ts',
       'tests/site/mermaid-esm.test.ts',
+      'tests/site/guia-biblioteca.test.ts',
       'tests/site/fluxos-cena.test.ts',
       'tests/site/hierarquia.test.ts',
     ],
@@ -60,8 +61,8 @@ export const AREAS_DE_TESTE = {
   },
   journeys: {
     descricao: 'Contexto journeys: ilha de Jornadas, cartões e certificações',
-    unit: ['tests/jornadas-app/', 'tests/site/jornadas.test.ts'],
-    browser: ['jornadas-papel.spec.ts', 'jornadas.spec.ts'],
+    unit: ['tests/guia-conversa/', 'tests/jornadas-app/', 'tests/site/jornadas.test.ts'],
+    browser: ['jornadas-papel.spec.ts', 'guia-do-kit.spec.ts', 'jornadas.spec.ts'],
   },
   common: {
     descricao: 'Partes comuns do site: menu das Áreas, rotas, listagens, mapas, 404, nota, telas largas e som',

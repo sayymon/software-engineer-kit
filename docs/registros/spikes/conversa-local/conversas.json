@@ -1,0 +1,14 @@
+[
+  { "fala": "Sou Staff Engineer, gostaria de saber quais fundamentos de engenharia de software eu devo saber, para me manter relevante e não ser demitido", "contem": ["Ninguém pode prometer", "De executor a referência", "Mapa de Fundamentos"] },
+  { "fala": "Gostei das recomendações e Design Patterns , quais são bons ?", "contem": ["Padrões GoF"] },
+  { "fala": "Quase isso queria saber dos Design Patters tipo do GOf sabe", "contem": ["Padrões GoF: 4 de 23"] },
+  { "fala": "Tudo bem e dia IA o que me conta de novo que ferramentas eu devo conhecer e usar e como posso trabalhar com elas ?", "contem": ["não tem uma área de novidades", "Ferramentas sobre IA", "Guias práticos sobre IA"] },
+  { "fala": "guias práticos", "contem": ["Guias práticos"] },
+  { "fala": "Tem de IA ?", "contem": ["Guias práticos sobre IA"] },
+  { "fala": "e ferramentas?", "contem": ["Ferramentas sobre IA"] },
+  { "fala": "Olá o que vc sabe fazer ?", "contem": ["Eu guio você pelo kit"] },
+  { "fala": "Quais são os fundamentos principais sobre engenharia de software que eu devo saber ?", "contem": ["Mapa de Fundamentos"] },
+  { "fala": "No catalogo deve ter algo o que tem no catalogo ?", "contem": ["No catálogo você encontra"] },
+  { "fala": "catalogo", "contem": ["No catálogo você encontra"] },
+  { "fala": "o kit tem MCP?", "contem": ["ainda está em desenvolvimento"] }
+]

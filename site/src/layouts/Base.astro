@@ -15,6 +15,7 @@ import Diagram from '../common/components/Diagram.astro';
 import FlowIsland from '../flows/components/FlowIsland.astro';
 import CatalogIsland from '../catalog/components/CatalogIsland.astro';
 import JourneysIsland from '../journeys/components/JourneysIsland.astro';
+import GuiaDoKit from '../journeys/components/GuiaDoKit.astro';
 import SomAmbiente from '../common/components/SomAmbiente.astro';
 import Preferencias from '../common/components/Preferencias.astro';
 import AtalhoDoCatalogo from '../catalog/components/AtalhoDoCatalogo.astro';
@@ -132,6 +133,7 @@ const palco = nota
     {area === 'journeys' && tipo === 'area' && <JourneysIsland locale={locale} base={base} />}
     {!immersive && <Preferencias locale={locale} auto={home} />}
     <SomAmbiente locale={locale} />
+    <GuiaDoKit locale={locale} base={base} />
     {atalho && <AtalhoDoCatalogo locale={locale} base={base} atalho={atalho} />}
   </body>
 </html>

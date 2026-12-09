@@ -355,6 +355,11 @@ async function main() {
           }
         }
       }
+      // The SEK AI Bot library is served by the site itself, never by a public CDN.
+      for (const arquivo of ['transformers.min.js', 'ort-wasm-simd-threaded.asyncify.mjs', 'ort-wasm-simd-threaded.asyncify.wasm']) {
+        const res = await get(origin, `${base}/vendor/guia/${arquivo}`);
+        if (res.status !== 200) fail(`${locale} SEK AI Bot library: ${arquivo} not served (status ${res.status})`);
+      }
       for (const api of [
         'api/index.json',
         'api/graph.json',

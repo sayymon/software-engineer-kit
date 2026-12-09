@@ -3,6 +3,7 @@
 demandas:
 - id: formacao_de_time
   nome: Formação de time
+  descricao: "Montar um time: entender a necessidade, definir a composição, integrar as pessoas e estabilizar o trabalho."
   sigla: ftm
   publico: false
   estrategia_de_branch:

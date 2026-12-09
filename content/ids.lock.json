@@ -1213,6 +1213,7 @@
     "criar_agente",
     "criar_api",
     "criar_app_mobile",
+    "criar_assistente_local_no_site",
     "criar_automacao_nocode",
     "criar_bot_atendimento",
     "criar_cli",
@@ -6391,6 +6392,16 @@
       "exec.corrigir_ou_mitigar",
       "val.verificar_e_regredir",
       "ops.publicar_e_registrar"
+    ],
+    "criar_assistente_local_no_site": [
+      "ctx.ail_perguntas_reais",
+      "prep.ail_roteiro_e_textos",
+      "prep.ail_indice_do_conteudo",
+      "exec.ail_classificador",
+      "exec.ail_consentimento",
+      "val.ail_frases_de_outras_pessoas",
+      "ent.ail_publicar_com_versao_fixa",
+      "ops.ail_revisar"
     ]
   },
   "redirecionamentos": {

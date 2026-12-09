@@ -6,6 +6,7 @@ import { existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LOCALES } from '@lib/kit';
+import { GUIA_BIBLIOTECA_DIR, copiarBibliotecaDoGuia } from './guia-biblioteca';
 import { MERMAID_ESM_DIR, copiarMermaidEsm } from './mermaid-esm';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -34,5 +35,7 @@ if (!existsSync(join(outDir, 'index.html'))) {
 }
 const esm = copiarMermaidEsm(root, outDir);
 console.log(`> mermaid ESM ${esm.versao}: ${esm.arquivos} files, ${(esm.bytes / 1024).toFixed(0)} KiB copied to ${outName}/${MERMAID_ESM_DIR}`);
+const guia = await copiarBibliotecaDoGuia(root, outDir);
+console.log(`> SEK AI Bot library: ${guia.arquivos} files, ${(guia.bytes / 1048576).toFixed(1)} MiB copied to ${outName}/${GUIA_BIBLIOTECA_DIR}`);
 run('pagefind index', join(root, 'node_modules/.bin/pagefind'), ['--site', outDir]);
 console.log(`built ${outName}${locale ? ` (${locale})` : ' (all locales)'}`);
