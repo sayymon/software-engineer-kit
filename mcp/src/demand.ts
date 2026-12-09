@@ -33,6 +33,8 @@ const arr = <T>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
 /** Company size of the profile → size a tool declares (`porte` of the tool note). */
 export const TOOL_SIZE: Record<string, string> = { freelance: 'pessoa-fisica', startup: 'pequena', pequena: 'pequena', media: 'media', grande: 'grande' };
 
+/** Step types that are gates: `bifurcacao` in the flows of the kit (`decisao` kept for older assets). */
+const GATES = new Set(['bifurcacao', 'decisao']);
 const MAX_STEPS = 40;
 const MAX_CATEGORIES = 8;
 const PER_CATEGORY = 3;
@@ -178,7 +180,7 @@ export function guideDemand(raw: Record<string, unknown>, l: Lookup, guide: Guid
     if (techniques.length) out.push(`  - Techniques: ${techniques.map((t) => `${link(t)}${t.uso ? ` (${t.uso})` : ''}`).join(', ')}`);
     const outputs = arr<Ref>(n?.saidas).filter((o) => o.tipo === 'artefato');
     if (outputs.length) out.push(`  - Produces: ${outputs.map(link).join(', ')}`);
-    if (actor === 'agent' && s.tipo === 'decisao') out.push('  - Gate: a person decides; prepare the evidence and stop for approval.');
+    if (actor === 'agent' && GATES.has(s.tipo ?? '')) out.push('  - Gate: a person decides; prepare the evidence and stop for approval.');
     else if (delegable(n)) out.push(`  - ${actor === 'agent' ? 'You can run this step' : 'An agent can do this step'}; the result goes through human review.`);
     const guides = arr<Ref>(n?.guias);
     if (guides.length) out.push(`  - Practical guide${actor === 'agent' ? ' (use as a skill)' : ''}: ${guides.map(link).join(', ')}`);

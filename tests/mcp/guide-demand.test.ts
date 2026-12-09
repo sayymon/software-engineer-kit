@@ -25,7 +25,7 @@ const PROPOSTA = {
     {
       id: 'prp_orq_g1',
       raia: 'prp_orq',
-      tipo: 'decisao',
+      tipo: 'bifurcacao',
       rotulo: 'O pedido cabe na agenda?',
       por_contexto: [{ quando: { todos: [{ var: 'estrutura_do_time', igual: 'uma_pessoa' }] }, exemplo: 'A própria pessoa decide se aceita.' }],
     },
@@ -175,7 +175,7 @@ describe('caminho pelo perfil', () => {
     expect(agente).toContain('Practical guide (use as a skill): [Estimar com IA]');
     const gate = (await guiar({ demand: 'proposta', role: 'pm', actor: 'agent' })).texto;
     expect(gate).toMatch(
-      /- O pedido cabe na agenda\? \[decisao, Orquestração\] \(R: PM; A: PM\)\n( {2}- When .*\n)? {2}- Gate: a person decides; prepare the evidence and stop for approval\./,
+      /- O pedido cabe na agenda\? \[bifurcacao, Orquestração\] \(R: PM; A: PM\)\n( {2}- When .*\n)? {2}- Gate: a person decides; prepare the evidence and stop for approval\./,
     );
   });
 

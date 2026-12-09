@@ -184,6 +184,20 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
   - `interview`: entrevista para um cargo e nível, nos formatos de `selecao` do cargo (técnica, comportamental STAR, system design, revisão de código, case de produto), com a competência esperada do nível.
 - **Resposta:** persona (quem é, o que cobra, o que preocupa), roteiro em etapas, regras para o modelo manter o papel e não dar a resposta pronta, e os critérios do feedback final com link para as notas.
 - **Prompts MCP:** os mesmos modos também ficam expostos como prompts do protocolo (`simulate_rite`, `simulate_conversation`, `mock_interview`), que os clientes mostram como comandos.
+- **Como ficou (tarefa 11, 2026-12-09):**
+  - **Rito:**
+    - o modelo faz os presentes (facilitador, apoio e consultados), menos o papel da pessoa;
+    - roteiro: premissas, perguntas do rito e saídas com link;
+    - o modelo planta uma vez uma das armadilhas do rito ("evitar"), para ver se a pessoa percebe;
+    - o feedback segue o "esperado" e as técnicas do rito.
+  - **Conversa:**
+    - persona: a descrição e as responsabilidades do papel;
+    - perguntas: as perguntas-chave dos passos em que o papel responde (R ou A), ordenadas pelo tema; sem demanda, só as que dividem uma palavra com o tema;
+    - na rodada real, um gerente perguntado sobre promoção trouxe as perguntas de criação de unidade, e por isso entrou o filtro por tema, com palavras vazias;
+    - com gerente ou mentor, entra o degrau do perfil e o próximo nível, que é o `next` do nível ou, sem ele, o nível seguinte da escada.
+  - **Entrevista:**
+    - etapa de seleção do cargo, com formato, exemplos (ou, sem eles, o que a etapa avalia), armadilhas e critérios;
+    - o nível vem do perfil, e a empresa é fictícia: uma raiz inventada mais a palavra do segmento, estável pelos argumentos para a pessoa poder repetir, com o aviso de renomear se coincidir com uma real.
 - **Empresa da simulação:** a entrevista e as conversas acontecem numa empresa fictícia do mesmo segmento e porte que a pessoa escolher (por exemplo, fintech de crédito de porte grande, seguradora média, varejo online startup), decisão do dono em 2026-12-08.
   - O nome é inventado a partir do segmento e não deriva de marca real: nada de anagrama ou trocadilho de empresa existente. Uma marca reconhecível faria o modelo atribuir à empresa real um processo seletivo e uma cultura que o kit não verificou.
   - O cenário (produto, sistemas, desafios do time) vem do segmento e do porte, e o processo seletivo é o do cargo de mercado do kit.
