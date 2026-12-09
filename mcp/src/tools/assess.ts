@@ -84,7 +84,7 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
           .describe('start: auto offers to resume an unfinished or failed assessment of the subject; resume or restart once the user chose.'),
         locale: z.enum(LOCALES).default('en').describe('Language of the questions: pt-BR or en.'),
       },
-      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false },
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true },
     },
     async (args) => {
       try {

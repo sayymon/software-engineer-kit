@@ -61,7 +61,7 @@ export function registerSuggest(server: McpServer, content: Content, star: StarH
           .describe('Id of the existing item to fix or improve.'),
         locale: z.enum(LOCALES).default('en').describe('Language used to look for similar items.'),
       },
-      annotations: { readOnlyHint: true, openWorldHint: false },
+      annotations: { readOnlyHint: true, openWorldHint: true },
     },
     async (args) => {
       try {

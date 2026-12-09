@@ -14,6 +14,8 @@ export type Source = {
   raw: string;
   /** URL prefixes a request (or a redirect) may reach. */
   allowed: readonly string[];
+  /** Prefixes reachable only as the target of a redirect, never as the first address (GitHub asset hosts). */
+  redirectOnly?: readonly string[];
   fetch?: typeof fetch;
 };
 
@@ -22,14 +24,10 @@ export const SOURCE: Source = {
   api: `https://api.github.com/repos/${REPO}`,
   downloads: `https://github.com/${REPO}/releases/download`,
   raw: `https://raw.githubusercontent.com/${REPO}`,
-  allowed: [
-    `https://api.github.com/repos/${REPO}/releases`,
-    `https://github.com/${REPO}/releases/download/`,
-    // GitHub serves release assets from these hosts after a redirect.
-    'https://release-assets.githubusercontent.com/',
-    'https://objects.githubusercontent.com/',
-    `https://raw.githubusercontent.com/${REPO}/`,
-  ],
+  allowed: [`https://api.github.com/repos/${REPO}/releases`, `https://github.com/${REPO}/releases/download/`, `https://raw.githubusercontent.com/${REPO}/`],
+  // GitHub serves release assets from these hosts after the redirect of releases/download; they are not repository-scoped,
+  // so they are never accepted as the first address (security review of task 13).
+  redirectOnly: ['https://release-assets.githubusercontent.com/', 'https://objects.githubusercontent.com/'],
 };
 
 export const LIMITS = {
@@ -45,8 +43,8 @@ export const LIMITS = {
 /** Error whose short message may reach the agent: no stack, no local path, no response body. */
 export class SekError extends Error {}
 
-function allowed(source: Source, url: string): boolean {
-  return source.allowed.some((prefix) => url.startsWith(prefix));
+function allowed(source: Source, url: string, redirected: boolean): boolean {
+  return source.allowed.some((prefix) => url.startsWith(prefix)) || (redirected && (source.redirectOnly ?? []).some((prefix) => url.startsWith(prefix)));
 }
 
 /** GET with the allow list checked on every hop, a timeout and a streaming size limit. */
@@ -54,7 +52,7 @@ export async function download(source: Source, url: string, maxBytes: number, ac
   const doFetch = source.fetch ?? fetch;
   let current = url;
   for (let hop = 0; hop <= LIMITS.redirects; hop++) {
-    if (!allowed(source, current)) throw new SekError('address not allowed');
+    if (!allowed(source, current, hop > 0)) throw new SekError('address not allowed');
     let response: Response;
     try {
       response = await doFetch(current, { redirect: 'manual', headers: { accept, 'user-agent': 'sek-mcp' }, signal: AbortSignal.timeout(LIMITS.timeoutMs) });
