@@ -108,6 +108,16 @@ export function gerarGuia(raiz: string, locale: Locale, tag: string, data: strin
         .filter((t): t is string => Boolean(t)),
       example: texto(r.exemplo),
     })),
+    techniques: doTipo('tecnica').map((t) => ({
+      id: t.id,
+      name: t.nome,
+      description: texto(t.descricao),
+      whenToUse: lista(t.quando_usar),
+      whenToAvoid: lista(t.quando_evitar),
+      example: texto(t.exemplo),
+      howToApply: lista(t.como_aplicar),
+      expectedResult: texto(t.resultado_esperado),
+    })),
     competencies: doTipo('competencia').map((c) => ({
       id: c.id,
       name: c.nome,
@@ -121,6 +131,7 @@ export function gerarGuia(raiz: string, locale: Locale, tag: string, data: strin
       .filter((v) => v.contexto === true)
       .map((v) => ({ id: v.id, name: v.nome, description: texto(v.descricao), values: lista(v.valores) })),
     prices,
+    toolSizes: Object.fromEntries(doTipo('ferramenta').flatMap((f) => (lista(f.porte).length ? [[f.id, lista(f.porte)]] : []))),
     decision: { criteria: decisor.criterios, weights: decisor.pesos },
   });
 }

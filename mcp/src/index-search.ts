@@ -49,7 +49,8 @@ export const siteUrl = (manifest: Manifest, url: string): string => `${manifest.
  * Ranks items for a query: the whole name, then every word of the query as a whole word of the name, then as a prefix of a
  * word of the name, then in the id, then in the description. Ties keep the name order.
  */
-export function search(l: Lookup, query: string, type: string | undefined, limit: number): Item[] {
+/** `minScore` 80 keeps only whole-word matches by name; 60 also accepts word prefixes. */
+export function search(l: Lookup, query: string, type: string | undefined, limit: number, minScore = 1): Item[] {
   const words = normalize(query)
     .split(/[^\p{L}\p{N}]+/u)
     .filter(Boolean);
@@ -67,7 +68,7 @@ export function search(l: Lookup, query: string, type: string | undefined, limit
     else if (words.every((w) => nameWords.some((nw) => nw.startsWith(w)))) score = 60;
     else if (words.every((w) => n.id.includes(w))) score = 40;
     else if (words.every((w) => n.description.includes(w))) score = 20;
-    if (score) scored.push({ item, score });
+    if (score >= minScore) scored.push({ item, score });
   }
   scored.sort((a, b) => b.score - a.score || a.item.name.localeCompare(b.item.name));
   return scored.slice(0, limit).map((s) => s.item);

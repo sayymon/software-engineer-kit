@@ -148,6 +148,21 @@ export const GuideSchema = z
         })
         .strict(),
     ),
+    /** Techniques of the guide (`tecnicas.yaml`), which have no Markdown note. */
+    techniques: z.array(
+      z
+        .object({
+          id: Id,
+          name: Text,
+          description: Text,
+          whenToUse: Texts,
+          whenToAvoid: Texts,
+          example: Text,
+          howToApply: Texts,
+          expectedResult: Text,
+        })
+        .strict(),
+    ),
     competencies: z.array(
       z.object({ id: Id, name: Text, halfLife: Text, study: Text, items: z.array(z.object({ name: Text, detail: Text }).strict()) }).strict(),
     ),
@@ -174,6 +189,8 @@ export const GuideSchema = z
           .strict(),
       ),
     ),
+    /** Company sizes each tool declares it fits (`porte` of the tool note: pessoa-fisica, pequena, media, grande). */
+    toolSizes: z.record(Id, Ids),
     /** Weights of the build, buy or subscribe decision, per goal (`decisor.yaml`). */
     decision: z.object({ criteria: Ids, weights: z.record(Id, z.record(Id, z.number())) }).strict(),
   })

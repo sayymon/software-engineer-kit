@@ -11,6 +11,7 @@ import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { Cache } from '../../mcp/src/cache';
 import { createServer } from '../../mcp/src/server';
+import { dataOf } from '../../mcp/src/tools/result';
 import { GithubFalso } from './github-falso';
 
 const SITE = 'https://exemplo.dev/kit';
@@ -55,7 +56,7 @@ let cliente: Client;
 
 async function chamar(name: string, args: Record<string, unknown>) {
   const r = await cliente.callTool({ name, arguments: args });
-  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: r.structuredContent as Record<string, unknown> };
+  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: dataOf(r) as Record<string, unknown> };
 }
 
 beforeAll(async () => {

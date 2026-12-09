@@ -150,6 +150,32 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
    - trabalho que um agente pode fazer e o custo de modelo do guia `controlar_custo_de_llm`;
    - critérios do decisor quando o passo é construir, comprar ou assinar.
 
+- **Como ficou (tarefa 10, 2026-12-09):**
+  - **Qual demanda:**
+    - escolhe pelo id, pelo nome ou pela sigla, ou por uma palavra inteira do nome no texto (por exemplo "migração do banco" leva a `migracao`);
+    - fora disso, devolve a lista de demandas com o propósito da raia orquestradora, para o modelo escolher com a pessoa;
+    - a busca solta no propósito foi descartada: na rodada real, levou "nova funcionalidade" à demanda de apresentação.
+  - **O que o porte muda:**
+    - nos fluxos, o porte não muda nenhum passo (medido em 2026-12-09); as decisões `por_contexto` usam só `estrutura_do_time` e `relacao_com_cliente`;
+    - o porte muda as ferramentas sugeridas e as dicas de economia, pelo `porte` que cada nota de ferramenta declara;
+    - o asset do guia ganhou `toolSizes`, com o porte declarado por 526 ferramentas;
+    - correspondência entre o porte do perfil e o porte da ferramenta: freelance → pessoa-fisica, startup e pequena → pequena, media → media, grande → grande;
+    - ferramenta sem porte declarado continua candidata.
+  - **Decisões e subtarefas condicionais:**
+    - variável do perfil que satisfaz a condição: o passo mostra "no seu contexto";
+    - variável do perfil que contradiz a condição: a decisão ou a subtarefa some;
+    - variável que depende da própria demanda (por exemplo `tem_sla`): fica como "só quando".
+  - **Pessoa ou agente:**
+    - um passo é delegável quando todos os responsáveis (R) têm atuação de agente `execucao`;
+    - para o agente, todo gate (decisão) pede uma pessoa;
+    - o guia prático do passo aparece como skill.
+  - **Economia:**
+    - **ferramentas:** para cada categoria de ferramenta dos passos (até 8), mostra até 3 opções gratuitas e o plano pago mais barato que cabem no porte, ordenados por referências e sempre com fonte e data;
+    - **contexto:** decisões resolvidas pelo contexto, com fonte na página do fluxo e a versão do kit;
+    - **agente:** passos delegáveis, com o guia `controlar_custo_de_llm`;
+    - **decisor:** critérios do decisor quando o passo fala em construir, comprar, assinar ou contratar;
+    - **sem dado:** quando não há dado, diz que não há e não estima.
+
 ### Assumir papéis (`roleplay`)
 
 - **Modos:**
@@ -170,8 +196,37 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
 - **`start`:** monta uma avaliação de uma ferramenta, conceito ou competência a partir da nota do kit (seções, armadilhas, relações), em três níveis (fundamental, intermediário, avançado), e devolve a primeira pergunta.
 - **Quem julga:** o modelo do cliente, comparando a resposta com o que o kit diz que se espera; o servidor só fornece o mecanismo (decisão do dono em 2026-12-08).
 - **`answer`:** recebe a avaliação que o modelo fez da resposta da pessoa (acertou, parcial ou errou), guarda e devolve a próxima pergunta, mais funda se acertou ou de revisão se errou. Cada pergunta traz o que se espera da resposta, para o modelo avaliar pelo kit e não pela própria opinião.
-- **`result`:** o nível alcançado e as lacunas, cada uma com a nota para estudar, comparado com a competência esperada do cargo e nível do perfil.
+- **`result`:** o nível alcançado e as lacunas, cada uma com a nota para estudar, comparado com a competência esperada do cargo e nível do perfil. Chamado antes da última pergunta, quando a pessoa quer parar, encerra a avaliação com o parcial: só os níveis completos contam como alcançados, o nível interrompido aparece com a nota das perguntas respondidas e o histórico marca `partial`. Achado num teste no Claude Code em 2026-12-08. Na comparação com o perfil, nível esperado que não chegou a ser perguntado aparece como "not assessed yet", e nível sem material no kit é informado; "not reached yet" fica para nível avaliado abaixo do esperado; se a aferição terminou sozinha num nível abaixo, a frase diz em qual nível parou e que o esperado não foi perguntado.
 - **Guarda:** o histórico fica em `assessments.json` no cache, só na máquina, sem telemetria. A pessoa pode apagar com `profile clear`.
+- **Como ficou (tarefa 12, 2026-12-08):**
+  - **Assuntos:** nota do kit (ferramenta, padrão, algoritmo, guia), técnica do guia (que não tem nota Markdown e entrou no asset do guia) ou área de competência.
+  - **Perguntas, no máximo duas por nível:**
+    - fundamental: o que é e um exemplo;
+    - intermediário: quando usar, quando evitar e alternativas;
+    - avançado: como aplicar, seções técnicas da nota (trade-offs, pseudocódigo, contramedidas), casos de uso ligados e técnicas ou padrões que o assunto apoia.
+  - **Pergunta casada com o material (achado no teste no Claude Code, 2026-12-08):** cada pergunta só pede o que o material responde.
+    - Sem exemplo na nota, a pergunta é "em que tipo de projeto ou cenário costuma ser usado", com os casos de uso como opções.
+    - "Quando evitar" só existe com critérios escritos na nota, e as alternativas viram pergunta própria ("cite ao menos uma").
+    - Em gabarito de lista (casos de uso, alternativas), uma opção bem explicada basta, e o texto avisa isso ao modelo.
+    - Por isso, nota de ferramenta de catálogo costuma ter uma pergunta só no intermediário.
+  - **A aferição enriquece o kit (decidido pelo dono em 2026-12-08):**
+    - **Além do gabarito:** `answer` aceita `beyond_kit`, um resumo curto, escrito pelo modelo, de um ponto correto que a pessoa trouxe e o gabarito não tem.
+      - O veredicto não muda.
+      - A resposta da ferramenta orienta o modelo a perguntar se a pessoa quer propor o ponto e, com o sim, a chamar `suggest` (`kind: improvement`, `target`: o assunto), com fonte quando houver.
+      - O resumo não é guardado: só passa pela conversa.
+    - **Nível sem material:** o `start` e o `result` convidam a pessoa a contribuir com esse nível pelo mesmo caminho.
+    - **Curadoria:** continua no kit. A sugestão vira issue com o rótulo `via-mcp`, passa por revisão e precisa de fonte.
+    - **O que fica fora:** o modelo não pontua contra opinião própria quando o kit não tem gabarito. A nota continua comparável entre pessoas.
+    - **Spec própria:** o relatório de notas com banco raso e o enriquecimento delas ficam na spec `afericao-enriquece-kit`.
+  - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
+  - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
+  - **Sugestão de assunto no checklist:** só quando o nome da nota é exatamente o item ou uma habilidade do detalhe. A área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.
+  - **Retomada (decidida pelo dono em 2026-12-08, achada no teste no Claude Code):** `start` ganha `mode` (`auto`, `resume`, `restart`).
+    - Em `auto`, se o assunto tem sessão aberta com resposta ou um resultado parcial ou abaixo do topo, a ferramenta não abre sessão: descreve onde parou e pede ao modelo que pergunte à pessoa se retoma ou recomeça.
+    - `resume` continua a sessão aberta; de um resultado, abre sessão nova com os veredictos guardados (todos, se foi parcial; só os dos níveis alcançados, se parou num nível), então a pessoa refaz só a partir do nível não alcançado.
+    - Validade: 90 dias e a mesma versão do kit. Fora disso, `auto` e `resume` recomeçam do zero e dizem por quê, porque as perguntas podem ter mudado.
+    - Para isso o histórico guarda a versão do kit e os veredictos (id da pergunta, nível, veredicto), nunca a resposta. Sessões abertas do mesmo assunto são descartadas quando uma nova começa.
+  - **Resposta só em texto:** a resposta das ferramentas vai só em texto, sem `structuredContent`. No Claude Code, a resposta com as duas partes chegou ao modelo só com os dados, e as perguntas se perdiam. Os dados ficam em `_meta` (`sek-mcp/data`) para testes e integrações.
 
 ## Contribuição (`suggest`)
 

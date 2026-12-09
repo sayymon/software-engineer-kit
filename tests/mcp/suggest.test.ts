@@ -13,6 +13,7 @@ import { Ferramenta } from '@lib/catalog/schema/tools';
 import { Tecnica } from '@lib/flows/schema/conceituais';
 import { Cache } from '../../mcp/src/cache';
 import { createServer } from '../../mcp/src/server';
+import { dataOf } from '../../mcp/src/tools/result';
 import { STAR_HINT_TEXT, StarHint } from '../../mcp/src/star-hint';
 import { ISSUE_LIMIT, KIND_OPTION, type SuggestInput, idFrom, issueLink, kitStyle, techniqueDraft, toolDraft } from '../../mcp/src/suggest';
 import { estilo } from '../../tools/validate/checks/estilo';
@@ -111,7 +112,7 @@ describe('convite de estrela', () => {
     expect(star.after({ ...ok, isError: true }, true).content.length).toBe(1);
     expect(mostrou(false)).toBe(false); // 10ª chamada, mas não útil
     const r = star.after(ok, true);
-    expect(r.structuredContent).toEqual({ hint: STAR_HINT_TEXT });
+    expect(dataOf(r)).toEqual({ hint: STAR_HINT_TEXT });
     expect(mostrou(true)).toBe(false); // menos de 30 dias
     agora = new Date('2027-01-08T00:00:00Z');
     expect(mostrou(true)).toBe(true);
