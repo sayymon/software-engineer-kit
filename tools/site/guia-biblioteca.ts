@@ -81,8 +81,10 @@ export async function copiarBibliotecaDoGuia(root: string, outDir: string): Prom
     }
     const temp = mkdtempSync(join(tmpdir(), 'guia-biblioteca-'));
     try {
-      const r = spawnSync('tar', ['-xzf', tgz, '-C', temp, '--strip-components=1', 'package/package.json', ...p.arquivos.map((a) => `package/${a}`)], {
+      // The archive goes through stdin: GNU tar (the one of Git for Windows) reads `E:\...` in `-f` as a remote host.
+      const r = spawnSync('tar', ['-xzf', '-', '-C', temp, '--strip-components=1', 'package/package.json', ...p.arquivos.map((a) => `package/${a}`)], {
         encoding: 'utf8',
+        input: readFileSync(tgz),
       });
       if (r.status !== 0) throw new Error(`${p.nome}@${p.versao}: could not extract (${r.stderr.trim()})`);
       const licenca = (JSON.parse(readFileSync(join(temp, 'package.json'), 'utf8')) as { license?: string }).license ?? 'unknown';

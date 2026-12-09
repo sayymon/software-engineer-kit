@@ -44,7 +44,15 @@ async function freePort(): Promise<number> {
 }
 
 async function get(origin: string, path: string): Promise<{ status: number; text: string }> {
-  const res = await fetch(`${origin}${path}`);
+  let res: Response;
+  try {
+    res = await fetch(`${origin}${path}`);
+  } catch (error) {
+    // fetch reuses the keep-alive socket of the last request, and the preview server closes idle sockets after 5 s.
+    // Loading the content between two requests can take longer than that on a slow machine: retry once on a new socket.
+    if ((error as { cause?: { code?: string } }).cause?.code !== 'ECONNRESET') throw error;
+    res = await fetch(`${origin}${path}`);
+  }
   return { status: res.status, text: await res.text() };
 }
 

@@ -37,5 +37,6 @@ const esm = copiarMermaidEsm(root, outDir);
 console.log(`> mermaid ESM ${esm.versao}: ${esm.arquivos} files, ${(esm.bytes / 1024).toFixed(0)} KiB copied to ${outName}/${MERMAID_ESM_DIR}`);
 const guia = await copiarBibliotecaDoGuia(root, outDir);
 console.log(`> SEK AI Bot library: ${guia.arquivos} files, ${(guia.bytes / 1048576).toFixed(1)} MiB copied to ${outName}/${GUIA_BIBLIOTECA_DIR}`);
-run('pagefind index', join(root, 'node_modules/.bin/pagefind'), ['--site', outDir]);
+// The package entry runs under the current node, not the `.bin` shim, which Windows cannot spawn without a shell.
+run('pagefind index', process.execPath, [join(root, 'node_modules/pagefind/lib/runner/bin.cjs'), '--site', outDir]);
 console.log(`built ${outName}${locale ? ` (${locale})` : ' (all locales)'}`);
