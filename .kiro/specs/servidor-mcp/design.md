@@ -183,6 +183,15 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
     - "Quando evitar" só existe com critérios escritos na nota, e as alternativas viram pergunta própria ("cite ao menos uma").
     - Em gabarito de lista (casos de uso, alternativas), uma opção bem explicada basta, e o texto avisa isso ao modelo.
     - Por isso, nota de ferramenta de catálogo costuma ter uma pergunta só no intermediário.
+  - **A aferição enriquece o kit (decidido pelo dono em 2026-12-08):**
+    - **Além do gabarito:** `answer` aceita `beyond_kit`, um resumo curto, escrito pelo modelo, de um ponto correto que a pessoa trouxe e o gabarito não tem.
+      - O veredicto não muda.
+      - A resposta da ferramenta orienta o modelo a perguntar se a pessoa quer propor o ponto e, com o sim, a chamar `suggest` (`kind: improvement`, `target`: o assunto), com fonte quando houver.
+      - O resumo não é guardado: só passa pela conversa.
+    - **Nível sem material:** o `start` e o `result` convidam a pessoa a contribuir com esse nível pelo mesmo caminho.
+    - **Curadoria:** continua no kit. A sugestão vira issue com o rótulo `via-mcp`, passa por revisão e precisa de fonte.
+    - **O que fica fora:** o modelo não pontua contra opinião própria quando o kit não tem gabarito. A nota continua comparável entre pessoas.
+    - **Spec própria:** o relatório de notas com banco raso e o enriquecimento delas ficam na spec `afericao-enriquece-kit`.
   - **Pontuação:** correto vale 1, parcial vale 0,5 e errado vale 0. O nível é alcançado com 75%, e a avaliação para no primeiro nível não alcançado. Nível sem material no kit é pulado e informado.
   - **Frases de faixa do catálogo:** frases como "Referência da faixa…", repetidas em mais de cem notas de ferramenta, não viram resposta esperada. Sem exemplo na nota, os casos de uso fazem esse papel.
   - **Sugestão de assunto no checklist:** só quando o nome da nota é exatamente o item ou uma habilidade do detalhe. A área inteira também é oferecida como assunto. A ligação curada entre item de competência e nota é a DT-31.

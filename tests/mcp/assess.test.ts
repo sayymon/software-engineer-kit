@@ -442,3 +442,27 @@ describe('nível esperado sem material no kit', () => {
     expect(parou.texto).toContain('expects avancado: not assessed, the kit has no material for that level.');
   });
 });
+
+describe('a aferição enriquece o kit', () => {
+  it('ponto correto além do gabarito vira convite para a suggest, sem mudar o veredicto e sem ser guardado', async () => {
+    const r = await assess({ action: 'start', subject: 'cqrs' });
+    const session = r.dados.session as string;
+    const ponto = 'Projeções podem ser reconstruídas do log de eventos quando o modelo de leitura muda.';
+    const a = await assess({ action: 'answer', session, question: 'fundamental.what', verdict: 'partial', beyond_kit: ponto });
+    expect(a.texto).toContain(`The user brought a correct point the kit does not have (question: O que é CQRS e que problema resolve?): ${ponto}`);
+    expect(a.texto).toContain('call suggest with kind improvement, target "cqrs"');
+    expect(a.texto.indexOf('Review with the user')).toBeLessThan(a.texto.indexOf('The user brought'));
+    expect(a.dados.question?.id).toBe('fundamental.example');
+    const guardado = readFileSync(join(raiz, 'assessments.json'), 'utf8');
+    expect(guardado).not.toContain('log de eventos');
+    expect(JSON.parse(guardado).sessions[session].asked).toEqual([{ id: 'fundamental.what', level: 'fundamental', verdict: 'partial' }]);
+  });
+
+  it('nível sem material convida a contribuir no start e no resultado', async () => {
+    const r = await assess({ action: 'start', subject: 'tec_sem_avancado' });
+    const convite =
+      'The kit does not cover Sem avançado at level avancado yet. If the user knows the subject at that level, offer to propose content with suggest (kind improvement, target "tec_sem_avancado", with sources)';
+    expect(r.texto).toContain(convite);
+    expect((await assess({ action: 'result', session: r.dados.session })).texto).toContain(convite);
+  });
+});

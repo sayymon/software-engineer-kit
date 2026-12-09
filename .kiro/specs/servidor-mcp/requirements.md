@@ -32,6 +32,7 @@ O kit quer ser consultado por agentes de IA sem que eles baixem páginas HTML ([
 - `roleplay` devolve persona, roteiro e critérios tirados do kit para um rito, uma conversa e uma entrevista de um cargo e nível, sem inventar empresa real.
 - `assess` conduz uma avaliação de uma nota do kit pergunta a pergunta e guarda o resultado só no cache local.
 - `start` de um assunto já avaliado oferece retomar ou recomeçar: quem parou no meio continua da próxima pergunta, quem não passou num nível refaz a partir daquele nível. Resultado com mais de 90 dias ou de outra versão do kit recomeça do zero.
+- A aferição alimenta o kit sem guardar nada do nosso lado. Um ponto correto que a pessoa traz e o gabarito não tem, e um nível sem material no kit, viram convite para a `suggest`. A pessoa aprova o resumo e envia a issue ela mesma. A nota da aferição continua calculada só contra o que o kit documenta (decidido pelo dono em 2026-12-08).
 - A página do MCP aparece no site, nos dois idiomas, só depois que o pacote for publicado, e lista as ferramentas com as descrições do próprio código.
 - `npm run validate`, `npm test` e `npm run smoke` passam.
 

@@ -22,7 +22,8 @@ export const ASSESS_DESCRIPTION =
   'kit expects. Ask the user that question, wait for the answer, judge it only against the expected points, then call ' +
   'action answer with the verdict to get the next question. action result shows the level reached and the gaps; if the ' +
   'user wants to stop before the end, call result: it closes the assessment with what was answered. If start says the ' +
-  'subject can be resumed, ask the user and call start again with mode resume or restart. Nothing ' +
+  'subject can be resumed, ask the user and call start again with mode resume or restart. When the user brings a correct ' +
+  'point the expected ones do not have, pass it in beyond_kit: the kit can learn from it through suggest. Nothing ' +
   "leaves the machine and the user's answers are not stored.";
 
 /** A result or an unfinished session can be resumed for this long, on the same kit version. */
@@ -69,6 +70,14 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
         session: z.string().uuid().optional().describe('Session id returned by start (answer, result).'),
         question: z.string().max(120).optional().describe('Id of the question being answered (answer).'),
         verdict: z.enum(['correct', 'partial', 'wrong']).optional().describe("Your judgement of the user's answer against the expected points (answer)."),
+        beyond_kit: z
+          .string()
+          .min(10)
+          .max(600)
+          .optional()
+          .describe(
+            'answer: a correct point the user brought that the expected points do not have, summarized by you in one or two sentences. It does not change the verdict; it is not stored.',
+          ),
         mode: z
           .enum(['auto', 'resume', 'restart'])
           .default('auto')
@@ -102,9 +111,10 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
                   `Read more: ${p.question.source}`,
                   '',
                 ];
+          const beyond = args.beyond_kit ? contribute(session, args.beyond_kit, 'point', p.question.prompt) : [];
           const next = progress(session);
-          if (next.done) return await finish(args.session, session, review);
-          return success([...review, questionText(next.question, next.number, next.total, session.locale)].join('\n'), {
+          if (next.done) return await finish(args.session, session, [...review, ...beyond]);
+          return success([...review, ...beyond, questionText(next.question, next.number, next.total, session.locale)].join('\n'), {
             session: args.session,
             question: next.question,
           });
@@ -115,6 +125,23 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
       }
     },
   );
+
+  /**
+   * Invitation to grow the kit from an assessment: a correct point beyond the expected ones, or a level the kit does not
+   * cover. The person decides and sends the issue; nothing is stored here (decided by the owner on 2026-12-08).
+   */
+  function contribute(session: Session, what: string, kind: 'point' | 'level', question = ''): string[] {
+    const subject = `target "${session.subject}"`;
+    return kind === 'point'
+      ? [
+          `The user brought a correct point the kit does not have (question: ${question}): ${what}`,
+          `Ask the user whether to propose it to the kit. If yes, call suggest with kind improvement, ${subject}, a short title, the point as description (show it to the user first) and a source if there is one. The user sends the issue; the verdict is unchanged.`,
+          '',
+        ]
+      : [
+          `The kit does not cover ${session.name} at level ${what} yet. If the user knows the subject at that level, offer to propose content with suggest (kind improvement, ${subject}, with sources); the user sends the issue.`,
+        ];
+  }
 
   /** Why an earlier attempt cannot be resumed, or undefined when it can. */
   const staleReason = (date: string, version: string | undefined, current: string) =>
@@ -212,7 +239,9 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     const skipped = LEVELS.filter((l) => !session.bank[l]?.length);
     const text = [
       ...notes,
-      ...(skipped.length ? [`The kit has no material for level ${skipped.join(' and ')}; it is skipped.`] : []),
+      ...(skipped.length
+        ? [`The kit has no material for level ${skipped.join(' and ')}; it is skipped.`, ...contribute(session, skipped.join(' and '), 'level')]
+        : []),
       RULES,
       '',
       questionText(p.question, p.number, p.total, locale),
@@ -233,7 +262,8 @@ export function registerAssess(server: McpServer, content: Content, profiles: Pr
     }
     lines.push(`Result for ${session.name}: level reached ${p.reached}.`);
     for (const [level, score] of Object.entries(p.scores)) lines.push(`- ${level}: ${Math.round((score ?? 0) * 100)}%`);
-    if (p.skipped.length) lines.push(`(No material in the kit for level ${p.skipped.join(' and ')}.)`);
+    if (p.skipped.length)
+      lines.push(`(No material in the kit for level ${p.skipped.join(' and ')}.)`, ...contribute(session, p.skipped.join(' and '), 'level'));
     if (p.gaps.length) {
       lines.push('', 'Gaps to study:');
       for (const g of p.gaps) lines.push(`- ${g.prompt} → ${g.source}`);
