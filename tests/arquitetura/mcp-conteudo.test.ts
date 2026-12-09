@@ -176,5 +176,6 @@ describe('asset do guia com o conteúdo real do kit', () => {
     expect(guia.context.map((c) => c.id)).toEqual(expect.arrayContaining(['porte', 'ponto_de_partida']));
     expect(guia.context.find((c) => c.id === 'porte')?.values).toEqual(['freelance', 'startup', 'pequena', 'media', 'grande']);
     expect(Object.keys(guia.prices).length).toBeGreaterThan(500);
+    expect(guia.techniques.find((t) => t.id === 'tec_runbook')?.whenToUse.length).toBeGreaterThan(0);
   }, 60_000);
 });

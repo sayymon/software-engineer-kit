@@ -10,6 +10,7 @@ import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { Cache } from '../../mcp/src/cache';
 import { createServer } from '../../mcp/src/server';
+import { dataOf } from '../../mcp/src/tools/result';
 import { GUIA_MINIMO, GithubFalso } from './github-falso';
 
 let raiz: string;
@@ -18,7 +19,7 @@ let cliente: Client;
 
 async function profile(args: Record<string, unknown>) {
   const r = await cliente.callTool({ name: 'profile', arguments: args });
-  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: r.structuredContent as Record<string, unknown> };
+  return { erro: r.isError === true, texto: (r.content as { text: string }[])[0].text, dados: dataOf(r) as Record<string, unknown> };
 }
 const arquivo = () => join(raiz, 'profile.json');
 
@@ -76,7 +77,7 @@ describe('profile', () => {
     const porte = await profile({ action: 'set', size: 'gigante' });
     expect(porte).toMatchObject({ erro: true, texto: 'sek-mcp: size "gigante" is not known to the kit; accepted: freelance, startup, pequena, media, grande' });
     const nivel = await profile({ action: 'set', level: 'staff' });
-    expect(nivel.texto).toBe('sek-mcp: level "staff" is not a level of engenheiro_de_software; accepted: junior, pleno');
+    expect(nivel.texto).toBe('sek-mcp: level "staff" is not a level of engenheiro_de_software; accepted: junior, pleno, senior');
     expect(JSON.parse(readFileSync(arquivo(), 'utf8')).size).toBe('startup');
   });
 

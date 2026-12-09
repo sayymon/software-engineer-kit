@@ -7,7 +7,7 @@ import type { AddressInfo } from 'node:net';
 import { gzipSync } from 'node:zlib';
 import type { Source } from '../../mcp/src/network';
 
-export type Nota = { id: string; source: string; local: string; texto: string };
+export type Nota = { id: string; source: string; local: string; texto: string; nome?: string; descricao?: string };
 export type Item = { id: string; type: string; name: string; description?: string; url: string; fallback?: boolean };
 export type Release = {
   tag: string;
@@ -44,12 +44,14 @@ export const GUIA_MINIMO = {
           next: [{ position: 'engenheiro_de_software', level: 'pleno' }],
         },
         { level: 'pleno', scope: 'time', description: 'Ponta a ponta', expected: 'intermediario', next: [] },
+        { level: 'senior', scope: 'area', description: 'Decide pela área', expected: 'avancado', next: [] },
       ],
       selection: ['entrevista_tecnica'],
     },
   ],
   selectionStages: [],
   rites: [],
+  techniques: [],
   competencies: [],
   selfAssessment: [],
   checklist: [],
@@ -141,8 +143,8 @@ export class GithubFalso {
             id: n.id,
             type: 'padrao',
             layer: 'fundamentals',
-            name: n.id,
-            description: '',
+            name: n.nome ?? n.id,
+            description: n.descricao ?? '',
             url: `/${locale}/${n.local.replace(/\.md$/, '/')}`,
             fallback: locale === 'en',
           })),
