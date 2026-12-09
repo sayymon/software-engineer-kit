@@ -2,10 +2,13 @@
 // Content loader. `content/pt-BR/**` is the source of truth. `content/en/**` mirrors the same relative
 // paths and holds overlays with translatable fields only. A missing overlay means fallback to pt-BR.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { basename, extname, isAbsolute, join, relative, sep } from 'node:path';
+import { basename, dirname, extname, isAbsolute, join, relative, sep } from 'node:path';
 import matter from 'gray-matter';
 import YAML from 'yaml';
 import { sourceHashOf, type Registro, type TipoRegistrado } from '../schema';
+import { cacheDoRepositorio, gravarCaches } from './cache';
+
+export { cacheDoRepositorio, esquecerCaches, gravarCaches } from './cache';
 
 export const SOURCE_LOCALE = 'pt-BR';
 export const LOCALES = ['pt-BR', 'en'] as const;
@@ -71,14 +74,25 @@ export const yamlEngine = {
 
 export type Parsed = { data: Record<string, unknown>; body: string };
 
-export function parseFile(path: string): Parsed {
-  const raw = readFileSync(path, 'utf8');
-  const ext = extname(path);
+/** Parses the text of a content file; `ext` (`.md`, `.yaml` or `.yml`) picks front matter or plain YAML. */
+export function parseText(raw: string, ext: string): Parsed {
   if (ext === '.yaml' || ext === '.yml') {
     return { data: (YAML.parse(raw, { schema: 'core' }) ?? {}) as Record<string, unknown>, body: '' };
   }
   const parsed = matter(raw, { engines: { yaml: yamlEngine } });
   return { data: parsed.data as Record<string, unknown>, body: parsed.content };
+}
+
+export function parseFile(path: string): Parsed {
+  return parseText(readFileSync(path, 'utf8'), extname(path));
+}
+
+/** parseFile through the parse cache of the repository (spec cache-de-conteudo); the same result, parsed once per change. */
+export function parseFileCached(path: string): Parsed {
+  const repo = cacheDoRepositorio(dirname(path));
+  if (!repo) return parseFile(path);
+  const ext = extname(path);
+  return repo.cache.obter(repo.chaveDe(path), readFileSync(path), (texto) => parseText(texto, ext));
 }
 
 export function walkContent(dir: string, top = true, out: string[] = []): string[] {
@@ -137,7 +151,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
     const relPath = relative(sourceDir, file).split(sep).join('/');
     let parsed: Parsed;
     try {
-      parsed = parseFile(file);
+      parsed = parseFileCached(file);
     } catch (error) {
       problems.push({ file, message: `cannot parse: ${(error as Error).message}` });
       continue;
@@ -160,7 +174,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
       const overlayFile = join(contentRoot, locale, relPath);
       if (existsSync(overlayFile)) {
         try {
-          const applied = applyOverlay(registro[tipo], parsed, parseFile(overlayFile));
+          const applied = applyOverlay(registro[tipo], parsed, parseFileCached(overlayFile));
           data = applied.data;
           body = applied.body;
           stale = applied.stale;
@@ -199,6 +213,7 @@ export function loadContent(contentRoot: string, locale: Locale, registro: Regis
       });
     }
   }
+  gravarCaches();
   return { entities, problems };
 }
 
