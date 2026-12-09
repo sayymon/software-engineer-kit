@@ -15,8 +15,11 @@ const AREAS_DO_NAVEGADOR: readonly string[] = Object.entries(AREAS_DE_TESTE)
   .filter(([, area]) => area.browser.length > 0)
   .map(([nome]) => nome);
 
-/** Contexts with their own code folders. `common` names both a test area and the shared code every area imports. */
-const CONTEXTOS = AREAS_DO_NAVEGADOR.filter((nome) => nome !== 'common');
+/**
+ * Contexts with their own code folders. `common` names both a test area and the shared code every area imports; `mcp` has
+ * its code in the package folder mcp/, outside site/ and lib/.
+ */
+const CONTEXTOS = AREAS_DO_NAVEGADOR.filter((nome) => nome !== 'common' && nome !== 'mcp');
 
 /** Paths that every browser area depends on. */
 const COMPARTILHADO =
@@ -82,6 +85,8 @@ function comDependentes(contexto: string, grafo: GrafoDeContextos): string[] {
 function areaDoArquivo(arquivo: string, grafo: GrafoDeContextos): string[] | 'todas' | null {
   const contexto = /^(?:site\/src|lib)\/([^/]+)\//.exec(arquivo)?.[1];
   if (contexto && CONTEXTOS.includes(contexto)) return comDependentes(contexto, grafo);
+  // The MCP page of the site reads tool names and descriptions from the package (spec servidor-mcp, task 16).
+  if (arquivo.startsWith('mcp/')) return ['mcp'];
   const spec = /^tests\/browser\/(.+\.spec\.ts)$/.exec(arquivo)?.[1];
   if (spec) {
     const donas = AREAS_DO_NAVEGADOR.filter((nome) => (AREAS_DE_TESTE[nome as keyof typeof AREAS_DE_TESTE].browser as readonly string[]).includes(spec));

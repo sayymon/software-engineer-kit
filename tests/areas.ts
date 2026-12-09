@@ -80,7 +80,7 @@ export const AREAS_DE_TESTE = {
   mcp: {
     descricao: 'Servidor MCP sek-mcp (pasta mcp/): cache, opções, ferramentas e protocolo',
     unit: ['tests/mcp/'],
-    browser: [],
+    browser: ['mcp-pagina.spec.ts'],
   },
   arquitetura: {
     descricao: 'Organização do repositório: índice das specs e regras de arquitetura',
