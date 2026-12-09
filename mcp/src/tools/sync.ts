@@ -3,6 +3,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import type { Content, SyncResult } from '../content.js';
+import type { StarHint } from '../star-hint.js';
 import { failure, success } from './result.js';
 
 export const SYNC_DESCRIPTION =
@@ -18,7 +19,7 @@ function describe(r: SyncResult): string {
   return `Updated from ${r.previous ?? 'nothing'} to ${r.version}. Locales: ${locales}. Notes reused: ${r.reused}; downloaded: ${r.downloaded}.`;
 }
 
-export function registerSync(server: McpServer, content: Content): void {
+export function registerSync(server: McpServer, content: Content, star: StarHint): void {
   server.registerTool(
     'sync',
     {
@@ -38,7 +39,8 @@ export function registerSync(server: McpServer, content: Content): void {
     async (args) => {
       try {
         const result = await content.sync(args);
-        return success(describe(result), { ...result });
+        // The first sync that fills the cache is the useful one for the star hint.
+        return star.after(success(describe(result), { ...result }), result.status === 'updated' && !result.previous);
       } catch (error) {
         return failure(error);
       }

@@ -6,6 +6,7 @@ import { z } from 'zod';
 import type { Content } from '../content.js';
 import { LOCALES } from '../format.js';
 import { lookup, resolveLinks, search, siteUrl } from '../index-search.js';
+import type { StarHint } from '../star-hint.js';
 import { renderFlow } from './flow-text.js';
 import { failure, success } from './result.js';
 
@@ -29,7 +30,8 @@ export const DESCRIPTIONS = {
     'technique it supports, a position and its roles). Use it to explore around an id.',
 } as const;
 
-export function registerRead(server: McpServer, content: Content): void {
+/** Found answers count for the star hint; only a read flow is useful enough to show it. Not found and errors do not count. */
+export function registerRead(server: McpServer, content: Content, star: StarHint): void {
   server.registerTool(
     'search',
     {
@@ -54,7 +56,7 @@ export function registerRead(server: McpServer, content: Content): void {
         if (!found.length) return success(`No item of the kit matches "${query}"${type ? ` with type ${type}` : ''}.`, { items: [] });
         const items = found.map((i) => ({ id: i.id, type: i.type, name: i.name, description: i.description, url: siteUrl(l.manifest, i.url) }));
         const text = items.map((i) => `- ${i.name} (id: ${i.id}, type: ${i.type})${i.description ? `: ${i.description}` : ''} ${i.url}`).join('\n');
-        return success(text, { items });
+        return star.after(success(text, { items }), false);
       } catch (error) {
         return failure(error);
       }
@@ -77,18 +79,21 @@ export function registerRead(server: McpServer, content: Content): void {
         const note = await content.note(locale, id);
         if (!note) {
           const text = `${item.name} (type: ${item.type}) has no note of its own: ${item.description} ${siteUrl(l.manifest, item.url)}`;
-          return success(text, { found: true, id, name: item.name, type: item.type, url: siteUrl(l.manifest, item.url) });
+          return star.after(success(text, { found: true, id, name: item.name, type: item.type, url: siteUrl(l.manifest, item.url) }), false);
         }
         const fallback = item.fallback ? '\n\n(This note has no English version yet; the text below is the Portuguese source.)' : '';
         const header = `# ${item.name}\n\nid: ${id} · type: ${item.type} · ${siteUrl(l.manifest, item.url)} · local copy: ${note.file.local}${fallback}`;
-        return success(`${header}\n\n${resolveLinks(l, note.text)}`, {
-          found: true,
-          id,
-          name: item.name,
-          type: item.type,
-          url: siteUrl(l.manifest, item.url),
-          local: note.file.local,
-        });
+        return star.after(
+          success(`${header}\n\n${resolveLinks(l, note.text)}`, {
+            found: true,
+            id,
+            name: item.name,
+            type: item.type,
+            url: siteUrl(l.manifest, item.url),
+            local: note.file.local,
+          }),
+          false,
+        );
       } catch (error) {
         return failure(error);
       }
@@ -121,7 +126,7 @@ export function registerRead(server: McpServer, content: Content): void {
           );
         const rendered = renderFlow(flow, manifest, lane);
         if (rendered === undefined) return success(`The flow ${id} has no lane ${lane}.`, { found: false });
-        return success(rendered, { found: true, id });
+        return star.after(success(rendered, { found: true, id }), true);
       } catch (error) {
         return failure(error);
       }
@@ -158,7 +163,10 @@ export function registerRead(server: McpServer, content: Content): void {
             .join('\n') || '- none';
         const more = (list: unknown[]) => (list.length > limit ? `\n(${list.length - limit} more; raise limit to see them)` : '');
         const text = `# ${item.name} (id: ${id}, type: ${item.type})\n\n## Outgoing (${out.length})\n${lines(out)}${more(out)}\n\n## Incoming (${inc.length})\n${lines(inc)}${more(inc)}`;
-        return success(text, { id, outgoing: out.slice(0, limit), incoming: inc.slice(0, limit), totals: { outgoing: out.length, incoming: inc.length } });
+        return star.after(
+          success(text, { id, outgoing: out.slice(0, limit), incoming: inc.slice(0, limit), totals: { outgoing: out.length, incoming: inc.length } }),
+          false,
+        );
       } catch (error) {
         return failure(error);
       }
