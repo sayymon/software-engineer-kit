@@ -87,8 +87,8 @@ Decisão do dono em 2026-12-08: tudo o que fica dentro de `mcp/` é em inglês, 
 |---|---|---|
 | `search` | `query`; `type`, `locale` e `limit` opcionais | Itens do índice com `id`, `type`, `name`, `description` e url do site. Os nomes que casam com a palavra inteira vêm antes dos que casam só pelo prefixo |
 | `read_note` | `id`, `locale` | Front matter útil e corpo em Markdown, com cada `[[id]]` trocado por `[rótulo](url do site)`. Mostra também o caminho local |
-| `read_flow` | `id` da demanda, `locale` | Raias com missão, passos, perguntas-chave, RACI, artefatos e gates, com url de cada nó |
-| `get_relations` | `id`, `locale` | Arestas que saem e que chegam, com o tipo da relação |
+| `read_flow` | `id` da demanda, `lane` opcional, `locale` | Raias com missão, passos, perguntas-chave, RACI, artefatos e gates, com url de cada nó |
+| `get_relations` | `id`, `locale`, `limit` opcional | Arestas que saem e que chegam, com o tipo da relação |
 | `sync` | `check`, `version` e `all`, opcionais | Versão anterior e nova, o que foi baixado e o tamanho, ou "up to date" |
 | `suggest` | `kind` (`tool`, `technique`, `improvement`, `fix`), `title`, `description`, `sources` (url e data) e `target` (id, opcional) | Itens parecidos que já existem, o link de issue pré-preenchido e, para nota nova, o rascunho do arquivo no formato do kit |
 | `profile` | `action` (`get`, `set`, `clear`) e os campos do perfil | O perfil guardado e os valores aceitos de cada campo |

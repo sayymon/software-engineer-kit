@@ -8,7 +8,16 @@ import { gzipSync } from 'node:zlib';
 import type { Source } from '../../mcp/src/network';
 
 export type Nota = { id: string; source: string; local: string; texto: string };
-export type Release = { tag: string; notas: Nota[]; formato?: number };
+export type Item = { id: string; type: string; name: string; description?: string; url: string; fallback?: boolean };
+export type Release = {
+  tag: string;
+  notas: Nota[];
+  formato?: number;
+  /** Itens sem nota própria, além dos das notas. */
+  itens?: Item[];
+  relacoes?: { source: string; target: string; kind: string }[];
+  fluxos?: Record<string, Record<string, unknown>>;
+};
 
 const sha = (d: string | Buffer) => createHash('sha256').update(d).digest('hex');
 
@@ -85,19 +94,22 @@ export class GithubFalso {
         generatedAt: '2026-12-08',
         site: 'https://exemplo.dev/kit',
         repo: 'o/r',
-        items: r.notas.map((n) => ({
-          id: n.id,
-          type: 'padrao',
-          layer: 'fundamentals',
-          name: n.id,
-          description: '',
-          url: `/${locale}/${n.local.replace(/\.md$/, '/')}`,
-          fallback: locale === 'en',
-        })),
-        relations: [],
+        items: [
+          ...r.notas.map((n) => ({
+            id: n.id,
+            type: 'padrao',
+            layer: 'fundamentals',
+            name: n.id,
+            description: '',
+            url: `/${locale}/${n.local.replace(/\.md$/, '/')}`,
+            fallback: locale === 'en',
+          })),
+          ...(r.itens ?? []).map((i) => ({ layer: 'flows', description: '', fallback: false, ...i, url: `/${locale}${i.url}` })),
+        ],
+        relations: r.relacoes ?? [],
         files: r.notas.map((n) => ({ id: n.id, source: n.source, local: n.local, sha256: sha(n.texto) })),
       };
-      const fluxos = { format: r.formato ?? 1, version: r.tag, locale, generatedAt: '2026-12-08', flows: { bug: { id: 'bug', nome: 'Bug' } } };
+      const fluxos = { format: r.formato ?? 1, version: r.tag, locale, generatedAt: '2026-12-08', flows: r.fluxos ?? { bug: { id: 'bug', nome: 'Bug' } } };
       for (const [nome, dados] of [
         [`kit-manifest-${locale}-${r.tag}.json.gz`, manifest],
         [`kit-flows-${locale}-${r.tag}.json.gz`, fluxos],
