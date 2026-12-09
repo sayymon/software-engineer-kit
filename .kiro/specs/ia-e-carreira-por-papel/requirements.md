@@ -30,8 +30,31 @@ Cada pessoa vê, para o seu papel: como a IA muda o trabalho, o que passa a vale
 - Nota abstrata sem ferramenta, empresa ou versão; exemplos concretos em notas concretas.
 - pt-BR é a fonte; en é overlay.
 
+### 5. Tarefa por tarefa
+- THE tarefa do papel SHALL ser marcada como "a IA substitui", "a IA complementa" ou "segue humana", com o nível de evidência da marca.
+- WHEN não há dado para a tarefa, THE marca SHALL ser "leitura do kit".
+- THE marca SHALL usar as tarefas que já existem nos fluxos, sem criar outra lista.
+
+### 6. Momento de carreira
+- THE orientação SHALL ter dois recortes, "começando" e "experiente", com riscos e caminhos próprios.
+- THE texto SHALL dizer que a evidência medida de 2026 se concentra em quem está começando.
+
+### 7. Selo de evidência e divergências
+- THE selo (medido, projeção ou leitura do kit) SHALL aparecer na tela ao lado da afirmação, e não só nos dados.
+- THE projeção por expectativa de empregadores SHALL ser identificada como tal.
+- WHEN fontes divergem, THE página SHALL mostrar lado a lado número, recorte, prazo e método de cada uma.
+- THE número lido só por fonte secundária SHALL NOT ser publicado antes de conferido no original.
+
+### 8. O que fazer
+- THE risco SHALL vir com o que ganha relevância, como praticar e caminhos de migração, ligados a jornadas, competências e certificações do kit.
+
+### 9. Revisão
+- THE página SHALL mostrar a data de verificação; o `validate` ou um relatório SHALL apontar o que passou de 6 meses.
+
 ## Decisões do dono (2026-12-08, recomendações aprovadas)
 1. Onde mostrar: uma seção "IA e o seu papel" na página do papel, com as quatro partes, e um link no fluxo.
 2. Piloto: três papéis primeiro (Dev, QA e Suporte), para você calibrar o tom antes dos demais.
 3. Quem assina a "leitura do kit": você revisa e aprova cada papel antes de publicar.
 4. Relação com a `lacunas-por-papel`: o "como a IA muda por contexto" usa a variação manual ou com IA das subtarefas que aquela spec prevê, sem duplicar texto.
+5. Enriquecimento: os seis pontos dos requisitos 5 a 9, aprovados em 2026-12-08 depois do segundo passe de pesquisa.
+6. Onde vive: o conteúdo é desta spec; a `experiencia-por-papel` só aponta para ele na página do papel.

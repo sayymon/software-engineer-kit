@@ -170,6 +170,9 @@ Valem sobre o texto anterior desta spec, inclusive sobre o requisito 8 e sobre a
 - THE topo SHALL ter só a busca; filtros no botão flutuante "Filtros" à direita e os grupos em "Categorias" à esquerda.
 - THE resumo da área e a autoavaliação em caixas SHALL sair; a autoavaliação volta pela spec `autoavaliacao-com-ia-local`.
 
+### 20. IA e o seu papel
+- THE página do papel SHALL abrir espaço para a seção "IA e o seu papel", cujo conteúdo e regras são da spec `ia-e-carreira-por-papel`.
+
 ### 16. Nome do papel no lugar de "você" (pedido do dono em 2026-12-07)
 - THE lente, a legenda, os selos e "Meus passos" SHALL dizer o nome do papel ("Dev faz", "QA aprova") no lugar de "você". Isso substitui o "você faz" dos requisitos 3 e 15.
 
