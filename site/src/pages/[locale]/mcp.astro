@@ -1,0 +1,42 @@
+---
+// SPDX-License-Identifier: MIT
+// MCP page (spec servidor-mcp, task 16). Generated only when sek-mcp is published (or with KIT_MCP_PAGINA=1 locally).
+import Base from '../../layouts/Base.astro';
+import { buildLocales, ctxFor } from '../../common/kit';
+import { mcpNoSite } from '../../common/mcp';
+import { renderMcp, MCP_SLUG } from '../../common/render/mcp';
+export function getStaticPaths() {
+  return mcpNoSite() ? buildLocales().map((locale) => ({ params: { locale } })) : [];
+}
+const locale = Astro.params.locale as 'pt-BR' | 'en';
+const ctx = ctxFor(locale);
+---
+<Base locale={locale} title={ctx.t('mcp.titulo')} slug={MCP_SLUG} base={ctx.base} description={ctx.t('mcp.lede')} layer="site" tipo="layer">
+  <Fragment set:html={String(renderMcp(ctx))} />
+</Base>
+<style is:global>
+  .mcp-destaque { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 4px solid #5b8def; border-radius: 8px; background: color-mix(in srgb, #5b8def 12%, transparent); }
+  .mcp-clientes, .mcp-ferramentas { list-style: none; padding: 0; display: grid; gap: 1.25rem; }
+  .mcp-clientes > li, .mcp-ferramentas > li { min-width: 0; }
+  .mcp-copiavel { display: grid; gap: 0.5rem; justify-items: end; min-width: 0; }
+  .mcp-copiavel pre { justify-self: stretch; max-width: 100%; overflow-x: auto; margin: 0; padding: 0.75rem 1rem; border-radius: 8px; }
+  .mcp-ferramentas dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; }
+  .mcp-ferramentas dt { font-weight: 600; }
+  .mcp-ferramentas dd { margin: 0; }
+</style>
+<script>
+  // Copy buttons: the code block next to each button goes to the clipboard; the label says so for a moment.
+  document.addEventListener('click', (e) => {
+    const botao = (e.target as Element | null)?.closest?.('button[data-copiar]') as HTMLButtonElement | null;
+    if (!botao) return;
+    const codigo = document.getElementById(botao.dataset.copiar ?? '');
+    if (!codigo) return;
+    const rotulo = botao.textContent;
+    void navigator.clipboard.writeText(codigo.textContent ?? '').then(() => {
+      botao.textContent = botao.dataset.copiado ?? rotulo;
+      setTimeout(() => {
+        botao.textContent = rotulo;
+      }, 1500);
+    });
+  });
+</script>

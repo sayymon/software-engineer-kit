@@ -15,6 +15,13 @@ import { failure, success } from './result.js';
 const Id = z.string().regex(/^[a-z0-9_-]{1,80}$/);
 const SEGMENT_IDS = Object.keys(SEGMENTS) as [Segment, ...Segment[]];
 
+/** Descriptions of the prompts, also shown on the MCP page of the site. */
+export const PROMPT_DESCRIPTIONS = {
+  simulate_rite: 'Practice a rite of the kit (retrospective, planning, refinement, post-mortem…) with the model playing the other participants.',
+  simulate_conversation: 'Practice a conversation with a role (manager, PM, QA, tech lead, stakeholder…) about a topic of yours.',
+  mock_interview: 'Practice an interview for a position and level, in a selection stage of the kit, at a fictitious company.',
+} as const;
+
 export const ROLEPLAY_DESCRIPTION =
   'Play a part with the Software Engineer Kit as script, for practice: mode rite (refinement, planning, daily, review, ' +
   'retrospective, post-mortem, PI Planning, architecture review, war room and other rites), mode conversation (you play a ' +
@@ -81,7 +88,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
     'simulate_rite',
     {
       title: 'Simulate a rite',
-      description: 'Practice a rite of the kit (retrospective, planning, refinement, post-mortem…) with the model playing the other participants.',
+      description: PROMPT_DESCRIPTIONS.simulate_rite,
       argsSchema: { rite: z.string().min(2).max(80).describe('Rite id or name.'), user_role: Id.optional().describe('Role you play.') },
     },
     ({ rite, user_role }) =>
@@ -93,7 +100,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
     'simulate_conversation',
     {
       title: 'Simulate a conversation',
-      description: 'Practice a conversation with a role (manager, PM, QA, tech lead, stakeholder…) about a topic of yours.',
+      description: PROMPT_DESCRIPTIONS.simulate_conversation,
       argsSchema: { role: Id.describe('Role the model plays.'), topic: z.string().min(3).max(300).describe('What the conversation is about.') },
     },
     ({ role, topic }) =>
@@ -105,7 +112,7 @@ export function registerRoleplay(server: McpServer, content: Content, profiles: 
     'mock_interview',
     {
       title: 'Mock interview',
-      description: 'Practice an interview for a position and level, in a selection stage of the kit, at a fictitious company.',
+      description: PROMPT_DESCRIPTIONS.mock_interview,
       argsSchema: {
         position: Id.optional().describe('Position id; default: your profile.'),
         level: Id.optional().describe('Level; default: your profile.'),

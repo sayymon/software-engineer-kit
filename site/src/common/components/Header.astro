@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT
 import { AREAS, AREA_ENTRADA, type Area } from '../render/routes';
 import type { T } from '../i18n';
+import { mcpNoSite } from '../mcp';
 interface Props {
   locale: 'pt-BR' | 'en';
   base: string;
@@ -14,6 +15,7 @@ const { locale, base, slug, area: current, t, palco } = Astro.props;
 const other = locale === 'pt-BR' ? 'en' : 'pt-BR';
 const home = `${base}/${locale}/`;
 const ICON_ECO = 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18';
+const mcp = mcpNoSite();
 const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
 ---
 <a class="skip-link" href="#main">{t('a11y.skip')}</a>
@@ -22,6 +24,7 @@ const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
     <div class="marca-grupo">
       <a class="hero-title marca-viva" href={home} data-hero-title><span class="hero-title-text">{t('site.title')}</span></a>
       <a class="nav-eco selo-3d" href={`${home}ecossistema/`} aria-label={t('nav.ecosystem')} title={t('nav.ecosystem')}>3D</a>
+      {mcp && <a class="nav-eco selo-3d selo-mcp" href={`${home}mcp/`} aria-label={t('nav.mcp')} title={t('nav.mcp')} aria-current={slug === 'mcp' ? 'page' : undefined}>MCP</a>}
     </div>
     <nav class="site-nav" aria-label={t('nav.label')}>
       <ul>
@@ -59,6 +62,7 @@ const here = (l: string) => `${base}/${l}/${slug ? `${slug}/` : ''}`;
       </nav>
       <div class="header-tools">
         <a class="nav-eco" href={`${home}ecossistema/`} aria-current={slug.split('/')[0] === 'ecossistema' ? 'page' : undefined}><svg class="nav-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={ICON_ECO} /></svg><span>{t('nav.ecosystem')}</span></a>
+        {mcp && <a class="nav-eco selo-mcp" href={`${home}mcp/`} aria-label={t('nav.mcp')} title={t('nav.mcp')} aria-current={slug === 'mcp' ? 'page' : undefined}>MCP</a>}
         <form class="search-box" role="search" action={`${home}search/`} method="get">
           <label class="sr-only" for="header-q">{t('search.label')}</label>
           <input id="header-q" type="search" name="q" placeholder={t('search.placeholder')} autocomplete="off" />

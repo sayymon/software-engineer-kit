@@ -32,6 +32,12 @@ describe('areasAfetadas', () => {
 
   it('maps a browser spec to the area that lists it', () => {
     expect(areasAfetadas(['tests/browser/perspectiva.spec.ts'], {})).toEqual(['flows']);
+    expect(areasAfetadas(['tests/browser/mcp-pagina.spec.ts'], {})).toEqual(['mcp']);
+  });
+
+  it('maps the sek-mcp package to the mcp area, whose page reads the tool catalog of the package', () => {
+    expect(areasAfetadas(['mcp/src/catalog.ts'], {})).toEqual(['mcp']);
+    expect(areasAfetadas(['mcp/package.json'], {})).toEqual(['mcp']);
     expect(areasAfetadas(['tests/browser/home.spec.ts', 'tests/browser/jornadas.spec.ts'])).toEqual(['experience', 'journeys']);
   });
 

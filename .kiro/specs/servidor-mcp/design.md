@@ -373,6 +373,12 @@ Os testes provam que cada ferramenta responde certo quando é chamada. O eval me
   7. quem faz o quê, em destaque: o servidor só fornece o mecanismo e o material do kit. Quem conversa, interpreta os papéis e julga as respostas é o modelo do cliente que a pessoa já usa. O kit não recebe nem guarda nada: nenhuma resposta, perfil ou resultado sai da máquina.
 - **Fonte única:** nomes e descrições das ferramentas são lidos do pacote (`mcp/src/tools/*`), então a página acompanha o código.
 - **Quando aparece:** a mesma regra do `llms.txt` (`mcpPublicado()`). Antes da publicação, nem o selo nem a página são gerados.
+- **Como ficou (tarefa 16):**
+  - **Regra de publicação:** fica em `site/src/common/mcp.ts`, usada pelo `llms.txt` e pela página.
+  - **`KIT_MCP_PAGINA=1`:** liga o selo e a página num build local, para ver e testar antes da primeira publicação. A CI e o site publicado não usam a variável.
+  - **Fonte única:** nomes e descrições vêm de `mcp/src/catalog.ts`, e um teste confere o catálogo contra o que o servidor lista pelo protocolo.
+  - **Idiomas:** o texto da página é do site, em pt-BR e en. A descrição que o modelo lê aparece em inglês, num bloco recolhido.
+  - **Blocos de instalação:** seguem o formato que o repositório já usa em `.mcp.json`, `.kiro/settings/mcp.json` e `opencode.json`.
 
 ## Testes
 
