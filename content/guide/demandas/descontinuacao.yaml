@@ -2,6 +2,7 @@
 demandas:
   - id: descontinuacao
     nome: Descontinuação e deprecação
+    descricao: "Retirar algo de uso com cuidado: medir o uso e o impacto, avisar e apoiar a saída dos consumidores."
     sigla: dsc
     publico: false
     estrategia_de_branch:

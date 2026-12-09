@@ -2,6 +2,7 @@
 demandas:
   - id: infraestrutura
     nome: Infraestrutura e DevOps
+    descricao: "Uma mudança em ambientes, redes, pipelines ou plataforma, planejada antes de ser aplicada."
     sigla: inf
     publico: false
     estrategia_de_branch:

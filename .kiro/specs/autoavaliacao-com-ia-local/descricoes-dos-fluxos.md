@@ -1,6 +1,6 @@
-# Descrições dos fluxos de demanda (rascunho para revisão do dono)
+# Descrições dos fluxos de demanda (aprovadas pelo dono em 2026-12-08)
 
-Redigidas em 2026-12-08 a partir do nome e das raias de cada fluxo. Nada daqui está no site: depois da revisão, entram em `content/guide/demandas/` (e no overlay en). Edite direto na coluna.
+Redigidas a partir do nome e das raias de cada fluxo, aprovadas sem alteração e copiadas para `content/guide/demandas/`. A fonte passa a ser o conteúdo.
 
 | Fluxo | Descrição proposta |
 |---|---|
@@ -24,5 +24,3 @@ Redigidas em 2026-12-08 a partir do nome e das raias de cada fluxo. Nada daqui e
 | Criação de unidade | Criar uma área na organização: justificar, desenhar, implantar e revisar o mandato. |
 | Projeto | Um esforço com começo e fim que reúne várias demandas: iniciar, planejar, executar e encerrar. |
 | Programa | Vários times e projetos com um objetivo comum: conceber, planejar cada incremento, acompanhar e encerrar. |
-
-Os fluxos marcados como esqueleto (chore, infraestrutura, teste e qualidade e outros) têm poucas raias; revise essas descrições com mais atenção.

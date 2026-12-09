@@ -3,6 +3,7 @@
 demandas:
   - id: seguranca
     nome: "Segurança"
+    descricao: "Um risco ou vulnerabilidade a tratar: triar, conter a exposição, corrigir e cuidar da conformidade e da divulgação."
     sigla: sec
     publico: false
     estrategia_de_branch:

@@ -2,6 +2,7 @@
 demandas:
   - id: bug
     nome: Bug
+    descricao: "Um comportamento diferente do esperado: reproduzir, classificar, corrigir, validar a entrega e prevenir a repetição."
     sigla: bug
     publico: false
     estrategia_de_branch:

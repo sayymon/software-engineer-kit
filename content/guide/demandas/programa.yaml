@@ -3,6 +3,7 @@
 demandas:
 - id: programa
   nome: Programa
+  descricao: "Vários times e projetos com um objetivo comum: conceber, planejar cada incremento, acompanhar e encerrar."
   sigla: prg
   publico: false
   nivel: programa

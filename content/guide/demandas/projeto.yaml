@@ -3,6 +3,7 @@
 demandas:
 - id: projeto
   nome: Projeto
+  descricao: "Um esforço com começo e fim que reúne várias demandas: iniciar, planejar, executar e encerrar."
   sigla: prj
   publico: false
   nivel: projeto

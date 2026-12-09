@@ -2,6 +2,7 @@
 demandas:
   - id: teste_qa
     nome: Teste e qualidade
+    descricao: "Trabalho voltado a aumentar a confiança no produto, a começar por uma estratégia de testes."
     sigla: tqa
     publico: false
     estrategia_de_branch:

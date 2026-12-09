@@ -2,6 +2,7 @@
 demandas:
   - id: documentacao
     nome: Documentação
+    descricao: "Registrar o que outras pessoas precisam saber: planejar, escrever, publicar e divulgar."
     sigla: doc
     publico: false
     estrategia_de_branch:

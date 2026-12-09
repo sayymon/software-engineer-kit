@@ -2,6 +2,7 @@
 demandas:
   - id: feature
     nome: Feature
+    descricao: "Uma capacidade nova para quem usa o produto: entender a necessidade, levantar requisitos, definir escopo, especificar e dividir em tarefas."
     sigla: feat
     publico: false
     estrategia_de_branch:
