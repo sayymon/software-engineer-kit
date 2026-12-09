@@ -1,6 +1,6 @@
 # ADR 0012: Conteúdo legível por modelos de linguagem
 
-- Status: aceita. O `llms.txt` e o campo do caminho-fonte na API ainda não existem; o MCP tem spec própria (`servidor-mcp`).
+- Status: aceita. O `llms.txt`, o campo `fonte` na API e o pacote `sek-mcp` existem (spec `servidor-mcp`); ver a revisão de 2026-12-09 no fim.
 - Data da decisão: 2026-12-03, ideia do dono em 2026-12-02. Registrada em 2026-12-03.
 - Escrito por: dono do projeto, com o agente
 
@@ -41,3 +41,11 @@ O kit não gera uma versão `.md` de cada página. O conteúdo para modelos de l
 - Custo: um agente sem o MCP que lê o GitHub precisa seguir as instruções do `llms.txt` para resolver os `[[id]]`.
 - A DT-25 (`canonical` das páginas sem tradução) segue separada: atende quem chega pela busca, não os modelos.
 - Condição de revisão: se os provedores de IA passarem a ler uma versão `.md` por página, a opção C pode ser reavaliada por um ADR novo.
+
+## Revisão de 2026-12-09
+
+A spec `servidor-mcp` mudou duas coisas desta decisão, ambas por decisão do dono em 2026-12-08:
+- **O MCP não lê a API nem o GitHub ao vivo.** Ele baixa os assets da release (manifest, fluxos e guia por idioma, cada um com `.sha256`) sob demanda e guarda uma cópia local. A consequência "lê a tag publicada" continua valendo: os assets são gerados da mesma tag que o site.
+- **O MCP faz mais do que ler.** Além de buscar e ler por id, ele guia uma demanda pelo perfil, simula ritos, conversas e entrevistas, afere proficiência e prepara sugestões para o kit, sempre com o conteúdo do kit como dado e nada enviado sem a pessoa.
+
+O pacote se chama `sek-mcp`, com README em inglês em `mcp/README.md`, e é publicado no npm pela release com trusted publishing (`docs/operacao/publicacao.md`).

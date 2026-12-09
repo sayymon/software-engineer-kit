@@ -18,6 +18,7 @@ software-engineer-kit é o guia de trabalho de quem constrói software na era da
 | `site/` | Site estático em Astro |
 | `docs/` | Por finalidade, com índice em `docs/README.md`: `produto/`, `arquitetura/` (visão geral, componentes, ADRs, contratos), `operacao/` (como trabalhar no kit, guia de engenharia, publicação) e `registros/` (dívidas técnicas em `docs/registros/dividas-tecnicas.md`) |
 | `.kiro/specs/` | Specs por entrega (requirements, design, tasks) |
+| `mcp/` | Pacote `sek-mcp`: servidor MCP local que baixa o conteúdo da release (README em inglês em `mcp/README.md`; publicação em `docs/operacao/publicacao.md`) |
 
 ## Comandos
 
