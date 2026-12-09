@@ -102,14 +102,44 @@ describe('workflows', () => {
     expect(wf.jobs.rotina.permissions).toEqual({ contents: 'write', 'pull-requests': 'write', issues: 'write', actions: 'write' });
   });
 
-  it('grants write scopes only to the release and deploy jobs', () => {
+  it('grants write scopes only to the release, deploy and npm publish jobs', () => {
     const wf = load('release.yml');
     for (const [id, job] of Object.entries(wf.jobs)) {
       const p = job.permissions ?? {};
-      expect(Object.values(p).includes('write'), id).toBe(id === 'release' || id === 'deploy-pages');
+      expect(Object.values(p).includes('write'), id).toBe(id === 'release' || id === 'deploy-pages' || id === 'publish-mcp');
       if (id === 'release') expect(p.contents).toBe('write');
       if (id === 'deploy-pages') expect(p.pages).toBe('write');
+      // Trusted publishing to npm: only the OIDC token, the repository stays read-only.
+      if (id === 'publish-mcp') expect(p).toEqual({ contents: 'read', 'id-token': 'write' });
     }
+  });
+
+  it('publishes sek-mcp by trusted publishing, after the release and before the site, and only when the package is public', () => {
+    const wf = load('release.yml');
+    const texto = raw('release.yml');
+    const job = wf.jobs['publish-mcp'];
+    expect(job.needs).toBe('release');
+    expect(wf.jobs['deploy-pages'].needs).toEqual(['release', 'publish-mcp']);
+    // No npm token anywhere: npm trusts the OIDC token of this workflow, and adds the provenance on its own.
+    expect(texto).not.toMatch(/NPM_TOKEN|NODE_AUTH_TOKEN|secrets\./);
+    const npm = job.steps?.find((s) => s.run?.startsWith('npm install -g npm@'))?.run?.match(/npm@(\d+)\.(\d+)\.(\d+)$/);
+    expect(npm, 'npm pinned to an exact version').not.toBeNull();
+    const [maior, menor, patch] = (npm ?? []).slice(1).map(Number);
+    expect(maior * 1e6 + menor * 1e3 + patch, 'trusted publishing needs npm 11.5.1+').toBeGreaterThanOrEqual(11_005_001);
+    const publicar = job.steps?.find((s) => s.run?.includes('npm publish'));
+    expect(publicar?.run).toContain('npm publish --access public');
+    expect(publicar?.run).toContain('--tag next');
+    // While mcp/package.json is private, every step after the check is skipped.
+    const depois = job.steps?.slice((job.steps?.findIndex((s) => s.id === 'pacote') ?? 0) + 1) ?? [];
+    for (const s of depois) expect(s.if, s.run ?? s.uses).toBe("steps.pacote.outputs.publicar == 'sim'");
+  });
+
+  it('attaches the sek-mcp content assets and SBOM to the release', () => {
+    const wf = load('release.yml');
+    const verify = wf.jobs.verify.steps?.find((s) => s.run?.includes('mcp:conteudo'))?.run ?? '';
+    expect(verify).toContain('npm run mcp:conteudo -- --out mcp-assets --tag "$TAG"');
+    expect(verify).toContain('npm sbom --sbom-format cyclonedx --workspace mcp');
+    expect(wf.jobs.release.steps?.find((s) => s.run?.includes('gh release create'))?.run).toContain('mcp-assets/*');
   });
 
   it('configures dependabot for npm and github-actions', () => {

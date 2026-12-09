@@ -24,6 +24,11 @@
   - **Ver antes da publicação:** com `KIT_MCP_PAGINA=1` no build e no teste. O teste de navegador cobre os dois estados.
   - **Áreas afetadas:** uma mudança em `mcp/` passa a acionar a área `mcp`.
 - [ ] 17. `release.yml`: asset de conteúdo na release e job `publish-mcp` com trusted publishing, `--provenance` e SBOM; `docs/operacao/publicacao.md` com o passo único do dono no npm. _Escopo 5_
+  - Em 2026-12-09:
+    - **Release:** o workflow gera e anexa os assets e o SBOM, e o job `publish-mcp` publica por OIDC depois da release e antes do site.
+    - **Com o pacote privado:** o job pula tudo.
+    - **Passo do dono:** está em `docs/operacao/publicacao.md`. O trusted publisher do npm é configurado no pacote já existente, então a primeira versão sai à mão.
+    - **Fica aberta** até a primeira publicação automática, que acontece na tarefa 19.
 - [ ] 18. README do pacote em inglês (instalação nos clientes, `sync`, como sugerir, convite de estrela, licenças, aviso de conteúdo como dado), nota de revisão no ADR 0012 e entrada no `AGENTS.md`. _Escopo 5_
 - [ ] 19. No fim: primeira publicação na release seguinte, conferida num cliente (`sync`, `read_flow`, `guide_demand`, `roleplay`, `assess`, `suggest`); `Estado: concluída` e `npm run specs`. _Critérios de aceite_
 
