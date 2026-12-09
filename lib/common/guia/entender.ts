@@ -1,0 +1,83 @@
+// SPDX-License-Identifier: MIT
+// Reads a message: questions with one right answer, type and subject asked, and the intent by similarity.
+import { ASSUNTOS } from './busca';
+import { normalizar } from './texto';
+
+export type Intencao =
+  | 'ajuda'
+  | 'catalogo'
+  | 'sobre_o_site'
+  | 'buscar_ferramenta'
+  | 'buscar_tecnica'
+  | 'buscar_fundamento'
+  | 'buscar_estudo'
+  | 'buscar_fluxo'
+  | 'responder'
+  | 'fora_do_escopo';
+
+export type Certa = 'privacidade' | 'autoria' | 'ajuda' | 'mcp' | 'catalogo';
+
+/** Questions the kit answers with one fixed text; no model decides them. */
+export function perguntaCerta(texto: string): Certa | undefined {
+  const t = normalizar(texto);
+  if (/(salva|guarda|armazena|coleta|envia)\w*.*(meu|minha|dados|algo|conversa)|privacidade/.test(t)) return 'privacidade';
+  if (/quem (criou|fez|mantem|desenvolveu|e o autor)|autor do (kit|site)/.test(t)) return 'autoria';
+  if (/(o que|que) (vc|voce) (sabe|faz|pode)( fazer)?|como (vc|voce) (pode me )?ajuda/.test(t)) return 'ajuda';
+  if (/\bmcp\b/.test(t)) return 'mcp';
+  if (/^(o )?catalogo\??$|no catalogo|catalogo o que/.test(t)) return 'catalogo';
+  return undefined;
+}
+
+const TIPOS: ReadonlyArray<readonly [RegExp, string[]]> = [
+  [/ferramenta/, ['ferramenta']],
+  [/\bguias?\b/, ['guia-pratico']],
+  [/design ?patt?erns?|\bgof\b|padr(ao|oes)\b/, ['padrao']],
+  [/certifica/, ['certificacao']],
+  [/jornada|trilha/, ['jornada']],
+  [/tecnica|boas praticas/, ['tecnica']],
+  [/algoritmo/, ['algoritmo']],
+  [/estruturas? de dados/, ['estrutura-de-dados']],
+];
+
+export interface Leitura {
+  tipos: string[];
+  assunto?: string;
+  carreira: boolean;
+  novidade: boolean;
+  estudo: boolean;
+  perdido: boolean;
+  projeto: boolean;
+  definicao?: string;
+  curta: boolean;
+}
+
+export function ler(texto: string): Leitura {
+  const t = normalizar(texto);
+  return {
+    tipos: [...new Set(TIPOS.filter(([r]) => r.test(t)).flatMap(([, ids]) => ids))],
+    assunto: ASSUNTOS.find((a) => a.fala.test(t))?.id,
+    carreira: /demit|relevante|perder (o |meu )?emprego|substitu|mercado de trabalho|ficar para tras/.test(t),
+    novidade: /de novo\b|novidade|ultimas/.test(t),
+    estudo: /estudar|aprender|estudando|por onde comec|me capacitar/.test(t),
+    perdido: /perdid|confus|nao sei por onde/.test(t),
+    projeto: /(toc|conduz|gerenci|entreg)\w* (um |o |meu )?projeto|demanda de projeto/.test(t),
+    definicao: /^(o que (e|sao)|o que significa) (.+)$/.exec(t.replace(/[?.!]+$/, '').trim())?.[3],
+    curta: t.split(/\s+/).length <= 5,
+  };
+}
+
+const produto = (a: readonly number[], b: readonly number[]): number => a.reduce((n, v, i) => n + v * (b[i] as number), 0);
+
+/** Compares a normalized vector with the examples of each intent (mean of the 3 closest). `folga` is the lead of the first. */
+export function ordenarIntencoes(vetor: readonly number[], exemplos: Readonly<Partial<Record<Intencao, number[][]>>>): { ordem: Intencao[]; folga: number } {
+  const notas = Object.entries(exemplos)
+    .map(([intencao, vetores]) => {
+      const melhores = (vetores as number[][])
+        .map((v) => produto(vetor, v))
+        .sort((a, b) => b - a)
+        .slice(0, 3);
+      return { intencao: intencao as Intencao, nota: melhores.reduce((a, b) => a + b, 0) / Math.max(melhores.length, 1) };
+    })
+    .sort((a, b) => b.nota - a.nota);
+  return { ordem: notas.map((n) => n.intencao), folga: (notas[0]?.nota ?? 0) - (notas[1]?.nota ?? 0) };
+}
