@@ -150,6 +150,32 @@ Também entram as etapas de seleção (formato, o que avaliam, como se preparar,
    - trabalho que um agente pode fazer e o custo de modelo do guia `controlar_custo_de_llm`;
    - critérios do decisor quando o passo é construir, comprar ou assinar.
 
+- **Como ficou (tarefa 10, 2026-12-09):**
+  - **Qual demanda:**
+    - escolhe pelo id, pelo nome ou pela sigla, ou por uma palavra inteira do nome no texto (por exemplo "migração do banco" leva a `migracao`);
+    - fora disso, devolve a lista de demandas com o propósito da raia orquestradora, para o modelo escolher com a pessoa;
+    - a busca solta no propósito foi descartada: na rodada real, levou "nova funcionalidade" à demanda de apresentação.
+  - **O que o porte muda:**
+    - nos fluxos, o porte não muda nenhum passo (medido em 2026-12-09); as decisões `por_contexto` usam só `estrutura_do_time` e `relacao_com_cliente`;
+    - o porte muda as ferramentas sugeridas e as dicas de economia, pelo `porte` que cada nota de ferramenta declara;
+    - o asset do guia ganhou `toolSizes`, com o porte declarado por 526 ferramentas;
+    - correspondência entre o porte do perfil e o porte da ferramenta: freelance → pessoa-fisica, startup e pequena → pequena, media → media, grande → grande;
+    - ferramenta sem porte declarado continua candidata.
+  - **Decisões e subtarefas condicionais:**
+    - variável do perfil que satisfaz a condição: o passo mostra "no seu contexto";
+    - variável do perfil que contradiz a condição: a decisão ou a subtarefa some;
+    - variável que depende da própria demanda (por exemplo `tem_sla`): fica como "só quando".
+  - **Pessoa ou agente:**
+    - um passo é delegável quando todos os responsáveis (R) têm atuação de agente `execucao`;
+    - para o agente, todo gate (decisão) pede uma pessoa;
+    - o guia prático do passo aparece como skill.
+  - **Economia:**
+    - **ferramentas:** para cada categoria de ferramenta dos passos (até 8), mostra até 3 opções gratuitas e o plano pago mais barato que cabem no porte, ordenados por referências e sempre com fonte e data;
+    - **contexto:** decisões resolvidas pelo contexto, com fonte na página do fluxo e a versão do kit;
+    - **agente:** passos delegáveis, com o guia `controlar_custo_de_llm`;
+    - **decisor:** critérios do decisor quando o passo fala em construir, comprar, assinar ou contratar;
+    - **sem dado:** quando não há dado, diz que não há e não estima.
+
 ### Assumir papéis (`roleplay`)
 
 - **Modos:**

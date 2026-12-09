@@ -12,6 +12,7 @@ import { StarHint } from './star-hint.js';
 import { registerAssess } from './tools/assess.js';
 import { registerProfile } from './tools/profile.js';
 import { registerRead } from './tools/read.js';
+import { registerGuideDemand } from './tools/guide-demand.js';
 import { registerSuggest } from './tools/suggest.js';
 import { registerSync } from './tools/sync.js';
 
@@ -28,6 +29,7 @@ export function createServer(cache: Cache, options: Options, source: Source = SO
   const profiles = new ProfileStore(cache);
   registerProfile(server, content, profiles, star);
   registerAssess(server, content, profiles, new AssessmentStore(cache), star, () => new Date());
-  // Next tasks of the spec: guide_demand, roleplay.
+  registerGuideDemand(server, content, profiles, star);
+  // Next task of the spec: roleplay.
   return server;
 }
