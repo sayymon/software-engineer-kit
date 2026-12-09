@@ -3,8 +3,11 @@
 // Runs the unit tests (Vitest) and the browser specs (Playwright) of one area of tests/areas.ts. Without an area, lists the
 // areas. The browser specs test site/dist: build it first (`npm run build`).
 import { spawnSync } from 'node:child_process';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { AREAS_DE_TESTE, NOMES_ANTIGOS, type NomeDaArea } from '../../tests/areas';
 
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const argv = process.argv.slice(2);
 const pedido = argv.find((a) => !a.startsWith('--'));
 const nome = pedido && !Object.hasOwn(AREAS_DE_TESTE, pedido) && Object.hasOwn(NOMES_ANTIGOS, pedido) ? NOMES_ANTIGOS[pedido] : pedido;
@@ -19,9 +22,10 @@ function listar(): void {
   }
 }
 
-function rodar(comando: string, args: string[]): number {
-  console.log(`\n> ${comando} ${args.join(' ')}`);
-  return spawnSync(comando, args, { stdio: 'inherit' }).status ?? 1;
+/** Runs the CLI of a package by its script under the current node: `npx` is a shim that Windows cannot spawn without a shell. */
+function rodar(nomeDoComando: string, script: string, args: string[]): number {
+  console.log(`\n> ${nomeDoComando} ${args.join(' ')}`);
+  return spawnSync(process.execPath, [join(root, 'node_modules', script), ...args], { cwd: root, stdio: 'inherit' }).status ?? 1;
 }
 
 function main(): number {
@@ -37,10 +41,10 @@ function main(): number {
   }
   const area = AREAS_DE_TESTE[nome as NomeDaArea];
   if (!soBrowser && area.unit.length) {
-    const status = rodar('npx', ['vitest', 'run', ...area.unit]);
+    const status = rodar('vitest', 'vitest/vitest.mjs', ['run', ...area.unit]);
     if (status !== 0) return status;
   }
-  if (!soUnit && area.browser.length) return rodar('npx', ['playwright', 'test', `--project=${nome}`]);
+  if (!soUnit && area.browser.length) return rodar('playwright', '@playwright/test/cli.js', ['test', `--project=${nome}`]);
   return 0;
 }
 
