@@ -5,8 +5,9 @@
 // concatenated, maps and scalars may appear once. A top-level key of comum.yaml or of a catalog file lives in one file
 // only. Without catalogos/ the legacy single-file layout (everything in comum.yaml) loads as before. YAML 1.2 core schema.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import YAML from 'yaml';
+import { cacheDoRepositorio, gravarCaches } from '../../common/content';
 
 export type GuideDoc = Record<string, any>;
 export type GuideFile = { name: string; file: string; data: GuideDoc };
@@ -41,7 +42,10 @@ export class GuideLoadError extends Error {
 function readOne(file: string): GuideDoc {
   let data: unknown;
   try {
-    data = YAML.parse(readFileSync(file, 'utf8'), { schema: 'core' });
+    // Through the parse cache of the repository (spec cache-de-conteudo): parsed again only when the file changes.
+    const parse = (texto: string): unknown => YAML.parse(texto, { schema: 'core' });
+    const repo = cacheDoRepositorio(dirname(file));
+    data = repo ? repo.cache.obter(repo.chaveDe(file), readFileSync(file), parse) : parse(readFileSync(file, 'utf8'));
   } catch (error) {
     throw new GuideLoadError(file, (error as Error).message);
   }
@@ -104,6 +108,7 @@ export function loadGuideFiles(dir: string): GuideFile[] {
   }
   for (const id of [...present.keys()].sort())
     files.push({ name: `${PASTA_DEMANDAS}/${id}.yaml`, file: present.get(id) as string, data: readOne(present.get(id) as string) });
+  gravarCaches();
   return files;
 }
 
