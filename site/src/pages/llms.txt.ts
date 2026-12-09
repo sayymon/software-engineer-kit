@@ -9,7 +9,7 @@ import { demandasDoSeletor } from '../flows/render/flow';
 
 const root = process.env.KIT_ROOT ?? process.cwd();
 
-/** The install line only appears once the package can be published: it exists and is no longer marked private (task 12 of the spec). */
+/** The install line only appears once the package can be published: it exists and is no longer marked private (task 17 of the spec). */
 function mcpPublicado(): boolean {
   const arquivo = join(root, 'mcp', 'package.json');
   return existsSync(arquivo) && (JSON.parse(readFileSync(arquivo, 'utf8')) as { private?: boolean }).private !== true;
