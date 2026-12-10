@@ -46,9 +46,10 @@ test('consultas com resposta trazem a página esperada entre as 3 primeiras', as
 });
 
 test('só prefixo vira aviso, e a palavra inteira vem antes do prefixo (D10)', async ({ page }) => {
-  const raci = await buscar(page, 'RACI');
-  expect(raci.casamento).toBe('prefixo');
-  expect(raci.texto).toContain('Nenhuma página tem a palavra "RACI" inteira');
+  // A truncated word: "RACI" served here until the MCP page started using it as a whole word.
+  const parcial = await buscar(page, 'arquitet');
+  expect(parcial.casamento).toBe('prefixo');
+  expect(parcial.texto).toContain('Nenhuma página tem a palavra "arquitet" inteira');
   const gate = await buscar(page, 'gate');
   expect(gate.casamento).toBe('inteiro');
   expect(gate.titulos[0]).not.toMatch(/gateway/i);

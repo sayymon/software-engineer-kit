@@ -180,5 +180,5 @@ test('a home não tem o menu de cima, tem o título em WebGL e o atalho para o e
 test('nas páginas internas o menu aparece com o atalho do ecossistema', async ({ page }) => {
   await page.goto('/pt-BR/tools/');
   await expect(page.locator('header.site-header .site-nav a')).toHaveCount(3);
-  await expect(page.locator('header.site-header a.nav-eco')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
+  await expect(page.locator('header.site-header a.nav-eco:not(.selo-mcp)')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
 });
