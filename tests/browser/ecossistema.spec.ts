@@ -173,12 +173,12 @@ test('a home não tem o menu de cima, tem o título em WebGL e o atalho para o e
   await expect(page.locator('header.site-header')).toHaveCount(0);
   await expect(page.locator('.hero-title.is-webgl canvas')).toHaveCount(1);
   await expect(page.locator('.hero-title h1, h1.hero-title')).toHaveText('Software Engineering Kit');
-  await expect(page.locator('.hero-actions a.glass-btn')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
+  await expect(page.locator('.hero-actions a.glass-btn:not([data-mcp])')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
   expect(erros).toEqual([]);
 });
 
 test('nas páginas internas o menu aparece com o atalho do ecossistema', async ({ page }) => {
   await page.goto('/pt-BR/tools/');
   await expect(page.locator('header.site-header .site-nav a')).toHaveCount(3);
-  await expect(page.locator('header.site-header a.nav-eco')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
+  await expect(page.locator('header.site-header a.nav-eco:not(.selo-mcp)')).toHaveAttribute('href', /\/pt-BR\/ecossistema\/$/);
 });

@@ -26,8 +26,8 @@ test('quatro cenas em ordem, um único palco e nenhum menu no topo', async ({ pa
   await expect(page.locator('nav.atalhos')).toHaveCount(0);
   await expect(page.locator('header.site-header')).toHaveCount(0);
   await expect(page.locator('nav.home-lang a')).toHaveCount(2);
-  await expect(page.locator('.hero-actions a.glass-btn')).toHaveText('3D');
-  await expect(page.locator('.hero-actions a.glass-btn')).toHaveAccessibleName('Explorar o Kit em 3D');
+  await expect(page.locator('.hero-actions a.glass-btn:not([data-mcp])')).toHaveText('3D');
+  await expect(page.locator('.hero-actions a.glass-btn:not([data-mcp])')).toHaveAccessibleName('Explorar o Kit em 3D');
   await expect(page.locator('.cena[data-cena="apresentacao"] .lede')).toContainText('Seu mapa para engenharia de software');
   expect(erros).toEqual([]);
 });
