@@ -18,7 +18,7 @@ const itens = parse(readFileSync(join(root, 'tools/precos/licencas.yaml'), 'utf8
 const token = process.env.GH_TOKEN ?? process.env.GITHUB_TOKEN;
 
 const ler = async <T>(url: string, cabecalhos: Record<string, string> = {}): Promise<T> => {
-  const r = await fetch(url, { headers: { 'user-agent': 'software-engineer-kit', ...cabecalhos }, signal: AbortSignal.timeout(60000) });
+  const r = await fetch(url, { headers: { 'user-agent': 'software-engineering-kit', ...cabecalhos }, signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error(`HTTP ${r.status} em ${url}`);
   return (await r.json()) as T;
 };

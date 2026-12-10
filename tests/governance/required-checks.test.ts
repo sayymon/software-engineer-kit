@@ -35,7 +35,7 @@ describe('settings script', () => {
     const r = spawnSync(bash, [script], { encoding: 'utf8', env: { ...process.env, PATH: '/usr/bin:/bin' } });
     expect(r.status).toBe(0);
     expect(r.stdout).toContain('DRY-RUN');
-    expect(r.stdout).toContain('gh api -X POST repos/sayymon/software-engineer-kit/rulesets');
+    expect(r.stdout).toContain('gh api -X POST repos/sayymon/software-engineering-kit/rulesets');
     expect(r.stdout).toContain('"name": "release-tags"');
     expect(r.stdout).not.toContain('APPLY mode');
   });

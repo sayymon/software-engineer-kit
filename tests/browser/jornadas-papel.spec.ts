@@ -17,7 +17,7 @@ test('ver como papel mostra o que é do papel primeiro e o que vale para todos',
 });
 
 test('a preferência guardada vale na página e pode ser desligada', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('software-engineer-kit:papel', 'qa'));
+  await page.addInitScript(() => localStorage.setItem('software-engineering-kit:papel', 'qa'));
   await page.goto('/pt-BR/journeys/');
   await page.getByRole('button', { name: 'Filtros', exact: true }).click();
   const seletor = page.getByLabel('Ver como papel');

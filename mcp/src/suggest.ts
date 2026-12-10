@@ -3,7 +3,7 @@
 // content_suggestion form and, for a new tool or technique, the draft in the kit's format with the PR steps. The server never
 // sends anything: the person opens the link or the PR with their own account.
 
-export const REPO_URL = 'https://github.com/sayymon/software-engineer-kit';
+export const REPO_URL = 'https://github.com/sayymon/software-engineering-kit';
 export const ISSUE_LIMIT = 8 * 1024;
 
 export type Kind = 'tool' | 'technique' | 'improvement' | 'fix';

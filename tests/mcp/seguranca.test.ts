@@ -249,7 +249,7 @@ describe('link de issue da suggest', () => {
   it('caracteres especiais do título ficam codificados e não mudam o destino nem os parâmetros', () => {
     const { url } = issueLink({ kind: 'fix', title: 'A & B #1 100% ?x=y', description: 'Texto com & e # e %.', sources: [] });
     const u = new URL(url);
-    expect(`${u.origin}${u.pathname}`).toBe('https://github.com/sayymon/software-engineer-kit/issues/new');
+    expect(`${u.origin}${u.pathname}`).toBe('https://github.com/sayymon/software-engineering-kit/issues/new');
     expect(u.searchParams.get('title')).toBe('[fix] A & B #1 100% ?x=y');
     expect(u.searchParams.get('labels')).toBe('via-mcp');
     expect(u.hash).toBe('');

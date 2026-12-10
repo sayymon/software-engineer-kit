@@ -4,7 +4,7 @@ inclusion: always
 
 # Visão de produto: Software Engineering Kit
 
-Nome de exibição: "Software Engineering Kit" (decidido em 2026-12-05, D2 e D22). A etapa 1 troca só o nome de exibição no conteúdo, no site e na documentação; o repositório (`software-engineer-kit`) e os identificadores técnicos ficam como estão. A renomeação do repositório e da URL é a etapa 2, em spec dedicada.
+Nome: "Software Engineering Kit" (decidido em 2026-12-05, D2 e D22), com o repositório `sayymon/software-engineering-kit` e o site em `https://sayymon.github.io/software-engineering-kit/` desde 2026-12-09 (spec `renomeacao-software-engineering-kit`).
 
 ## Missão
 

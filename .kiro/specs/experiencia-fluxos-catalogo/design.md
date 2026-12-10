@@ -301,7 +301,7 @@ Não verificado: a carga inicial da página nova, o indicador de progresso em 10
 Substitui o carregamento automático de `Diagram.astro` nas páginas de Demanda por uma ilha maior, que monta uma vez por página e governa Diagrama, Modal, Catalogo_da_Demanda, Matriz_RACI e o Fragmento_de_Estado. Reaproveita a convenção `data-island` que `docs/arquitetura/visao-geral.md` já documenta (seção "Island convention").
 
 ```html
-<section data-island="flow" data-flow-id="feature" data-flow-base="/software-engineer-kit">...</section>
+<section data-island="flow" data-flow-id="feature" data-flow-base="/software-engineering-kit">...</section>
 ```
 
 Responsabilidades (módulos sob `site/src/flow-app/`, todos TypeScript sem framework, carregados só nesta página):

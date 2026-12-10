@@ -24,7 +24,7 @@ if (!existsSync(join(outDir, 'en', 'api', 'index.json'))) {
 const versao = (JSON.parse(readFileSync(join(raiz, 'package.json'), 'utf8')) as { version: string }).version;
 const tag = `v${versao}`;
 const data = new Date().toISOString().slice(0, 10);
-const entrada = { outDir, raiz, tag, site: 'https://sayymon.github.io/software-engineer-kit', repo: 'sayymon/software-engineer-kit', data };
+const entrada = { outDir, raiz, tag, site: 'https://sayymon.github.io/software-engineering-kit', repo: 'sayymon/software-engineering-kit', data };
 
 for (const locale of LOCALES) {
   const pasta = join(cache, tag, locale);

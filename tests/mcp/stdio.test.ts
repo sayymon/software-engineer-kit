@@ -129,7 +129,7 @@ describe('servidor por stdio', () => {
     [
       'suggest',
       { kind: 'tool', title: 'New tool', description: 'A useful new tool for the kit.', sources: [] },
-      'https://github.com/sayymon/software-engineer-kit/issues/new?',
+      'https://github.com/sayymon/software-engineering-kit/issues/new?',
     ],
     ['assess', { action: 'checklist', locale: 'en' }, 'Profile: Engenheiro de software, pleno'],
   ])('%s responde com o conteúdo do cache (%j)', async (name, args, esperado) => {

@@ -28,10 +28,12 @@ Feita em 2026-12-09:
 - [x] 2.5 Smoke com base `/` e com base prefixada. _Requirement 10_
 
 ### Fase 3: etapa 2, renome do repositório e da URL (liberada, D37: não espera o domínio)
-- [ ] 3.1 Condição de entrada: etapa 1 e a Fase 2 (parametrização) concluídas; o domínio próprio não é mais condição (D37). _Requirement 9_
+
+Em 2026-12-09: estado antes registrado (URL, remote, variáveis, Pages por workflow, ambiente `github-pages` com `main` e `v*`). Repositório renomeado com `gh repo rename`; `git ls-remote` responde pelo nome antigo e pelo novo, e o Pages passou a `https://sayymon.github.io/software-engineering-kit/`. Variáveis `SITE_BASE` e `SITE_URL` com os valores novos. O PR de identificadores troca também as chaves de localStorage criadas depois do inventário (papel, preferências, bot e acessibilidade), pela mesma regra da D46.
+- [x] 3.1 Condição de entrada: etapa 1 e a Fase 2 (parametrização) concluídas; o domínio próprio não é mais condição (D37). _Requirement 9_
 - [x] 3.2 Release com a ponte: descartado (D34).
-- [ ] 3.3 Executar o runbook do design (renome, `git remote set-url`, variáveis, ambiente `github-pages`). _Requirement 13_
-- [ ] 3.4 PR com os identificadores: `package.json`, `package-lock.json`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh`, teste de governança, `$id` e `$ref`, e o inventário `mcp/` (lista fechada do servidor, link de issue, convite de estrela, `mcp/package.json`, `tools/mcp`, `llms.txt`, campo do trusted publisher em `docs/operacao/publicacao.md` e testes de `tests/mcp`). _Requirements 15, 19_
+- [x] 3.3 Executar o runbook do design (renome, `git remote set-url`, variáveis, ambiente `github-pages`). _Requirement 13_
+- [x] 3.4 PR com os identificadores: `package.json`, `package-lock.json`, `REUSE.toml`, `SECURITY.md`, `CODE_OF_CONDUCT*.md`, `ISSUE_TEMPLATE/config.yml`, `apply-settings.sh`, teste de governança, `$id` e `$ref`, e o inventário `mcp/` (lista fechada do servidor, link de issue, convite de estrela, `mcp/package.json`, `tools/mcp`, `llms.txt`, campo do trusted publisher em `docs/operacao/publicacao.md` e testes de `tests/mcp`). _Requirements 15, 19_
 - [ ] 3.5 Release, validação pós-renome do runbook e `git grep` da URL antiga. _Requirements 13, 14_
 - [x] 3.6 Retirada da ponte: não se aplica (D34).
 

@@ -5,7 +5,7 @@
 import { PERSPECTIVAS, PERSPECTIVA_PADRAO } from './renderer';
 
 /** Namespaced key: other pages of the same origin never read or clash with it. */
-export const CHAVE_PERSPECTIVA = 'software-engineer-kit:flow:perspectiva';
+export const CHAVE_PERSPECTIVA = 'software-engineering-kit:flow:perspectiva';
 
 type Armazenamento = Pick<Storage, 'getItem' | 'setItem'>;
 

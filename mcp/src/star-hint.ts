@@ -5,7 +5,7 @@ import type { CallToolResult } from '@modelcontextprotocol/sdk/types.js';
 import type { Cache } from './cache.js';
 import { DATA_KEY, dataOf } from './tools/result.js';
 
-export const STAR_HINT_TEXT = 'If the kit helped, a star at github.com/sayymon/software-engineer-kit helps other engineers find it.';
+export const STAR_HINT_TEXT = 'If the kit helped, a star at github.com/sayymon/software-engineering-kit helps other engineers find it.';
 export const STAR_RULES = { minCalls: 10, maxShown: 3, intervalDays: 30 } as const;
 
 export class StarHint {

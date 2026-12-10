@@ -6,6 +6,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
+### DT-35 · Teste do SEK AI Bot sem o Hugging Face instável
+- **Prioridade:** baixa
+- **Observado em:** 2026-12-09, PR #248
+- **Evidência:** em `tests/browser/guia-do-kit.spec.ts`, "com o Hugging Face fora do ar, avisa, oferece tentar de novo e segue funcionando pelos botões e pelo texto" falhou duas vezes seguidas (com o retry) esperando "Não entendi" depois de "xyz abc qwerty"; o mesmo código passou no PR #249 e na repetição do job do #248 (300 de 300).
+- **Proposta:** esperar a resposta da primeira pergunta antes de enviar a segunda e conferir a última mensagem do log, em vez do log inteiro.
+
 ### DT-34 · Servir o `.wasm` do bot comprimido, se o Pages não comprimir
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-09, ADR 0013
