@@ -26,6 +26,7 @@
     "relatorio:i18n": "tsx tools/relatorio-i18n/index.ts",
     "mcp:conteudo": "tsx tools/mcp/index.ts",
     "mcp:local": "tsx tools/mcp/local.ts",
+    "mcp:eval": "tsx mcp/evals/rodar.ts",
     "specs": "tsx tools/specs/indice.ts",
     "ids:lock": "tsx tools/ids/lock.ts",
     "precos:organizar": "tsx tools/precos/organizar.ts",
@@ -66,6 +67,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "1.20.0",
     "@biomejs/biome": "2.6.10",
     "@playwright/test": "^1.65.2",
     "@swc/core": "1.16.30",

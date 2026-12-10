@@ -16,6 +16,6 @@
       "@lib/*": ["./lib/*"]
     }
   },
-  "include": ["lib", "mcp/src", "tools", "tests", "config", "private", "vitest.config.ts", "playwright.config.ts", "site/src/common/i18n", "site/src/common/render", "site/src/journeys/render", "site/src/catalog/render", "site/src/flows/render", "site/src/experience", "site/src/notas.ts"],
+  "include": ["lib", "mcp/src", "mcp/evals", "tools", "tests", "config", "private", "vitest.config.ts", "playwright.config.ts", "site/src/common/i18n", "site/src/common/render", "site/src/journeys/render", "site/src/catalog/render", "site/src/flows/render", "site/src/experience", "site/src/notas.ts"],
   "exclude": ["node_modules", "dist", ".astro", ".agents"]
 }
