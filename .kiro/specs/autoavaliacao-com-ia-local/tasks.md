@@ -4,8 +4,8 @@
 
 - [x] 1. Decisões do dono sobre a direção (2026-12-08).
 - [x] 2. Protótipos locais e medições (`docs/registros/spikes/conversa-local/`).
-- [ ] 3. Descrição dos fluxos de demanda e assuntos derivados das categorias.
-  - Feito em 2026-12-08: as 20 descrições, aprovadas pelo dono. Falta derivar os assuntos das categorias (em 2026-12-10 ainda são 7, escritos à mão em `lib/common/guia/busca.ts`).
+- [x] 3. Descrição dos fluxos de demanda e assuntos derivados das categorias.
+  - Feito em 2026-12-08: as 20 descrições, aprovadas pelo dono. Em 2026-12-10 os assuntos passaram a vir também das categorias: `guia.json` ganhou `assuntos` (nome e apelidos das categorias com itens) e `ler` reconhece o nome mais longo achado na fala (`assuntosDasCategorias`, testes em `tests/guia-conversa/conversa.test.ts`). Os 7 assuntos à mão ficam como grupos curados (IA, nuvem etc.) que agrupam várias categorias e vêm primeiro.
 - [x] 4. Índice no build e lógica pura, com os critérios de aceite como testes.
   - Feito em 2026-12-08: lógica em `lib/common/guia/` e testes em `tests/guia-conversa/`.
   - Feito na #231 (2026-12-09): índice `guia.json` versionado no contrato da API (`tools/schema/api.ts`, `GuiaApiSchema`) e os textos das chaves `guia.*` em pt-BR e en.
