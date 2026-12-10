@@ -5,7 +5,7 @@ descricao: Cultive aprender rápido, não memorizar. O que você sabe importa me
 publico: false
 area: "Era IA: meia-vida ~6 meses"
 meiaVida: ~6 meses
-estudo: Cultive aprender rápido, não memorizar. O que você sabe importa menos que quão rápido você reaprende.
+estudo: "Cultive aprender rápido, não memorizar. O que você sabe importa menos que quão rápido você reaprende. Estude pela necessidade, não pela moda: [[estudo_por_necessidade_e_projeto_impossivel|como estudar sem esquecer]]."
 itens:
   - nome: LLMs e limites
     detalhe: O que eles fazem bem, onde alucinam, custo por token

@@ -187,7 +187,7 @@ export const CategoriaFerramentaGuia = z.strictObject({
 export const FonteGuia = z.strictObject({
   ...derived,
   tipo: z.literal('fonte-guia'),
-  fonte_tipo: z.enum(['livro', 'artigo', 'curso']),
+  fonte_tipo: z.enum(['livro', 'artigo', 'curso', 'video']),
   titulo: text,
   link: text,
   status_revisao: z.enum(['pendente', 'em_revisao', 'revisada']),

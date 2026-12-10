@@ -22,7 +22,7 @@ export const wikilinks = z.array(wikilink);
 /** Source shape from the guide `Fonte`. No extra keys are allowed. */
 export const Fonte = z.strictObject({
   id,
-  tipo: z.enum(['livro', 'artigo', 'curso']),
+  tipo: z.enum(['livro', 'artigo', 'curso', 'video']),
   titulo: text,
   link: text,
   status_revisao: z.enum(['pendente', 'em_revisao', 'revisada']),

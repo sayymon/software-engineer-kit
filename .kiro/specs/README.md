@@ -42,7 +42,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
-## Concluída (30)
+## Concluída (31)
 
 | Spec | Detalhe |
 |---|---|
@@ -55,6 +55,7 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [categorias-de-gestao-e-pessoas](categorias-de-gestao-e-pessoas/) | em 2026-12-07 (PRs #172 a #176 e o de fechamento). Ativa desde 2026-12-07, com as decisões C1 a C4 do dono no design. Nasce da tarefa 11 da spec `novas-demandas` (D7): o dono aprovou as quatro famílias de categorias candidatas (apresentações e propostas, projeto e portfólio, pessoas e times, privacidade) e pediu uma spec própria, porque `expandir-catalogo-ferramentas` está concluída. |
 | [correcoes-da-avaliacao](correcoes-da-avaliacao/) | em 2026-12-08. 23 defeitos corrigidos (#187 a #215) e o D11 fechado sem PR; o lote catálogo não foi feito: D19, D20, D25 e D26 na dívida DT-30, D27 e D28 na `precos-revisao-dos-mecanismos`. Antes: ativa desde 2026-12-07, revisada com o dono (tarefa 1): ordem dos lotes com fluxos primeiro, ritos de programa na demanda `programa` (D29), lote 0 da `sessao-editorial` feito aqui (D01, D02), D11 fechado e D27 reduzido. Reconferência no `defeitos.md`. |
 | [engenharia-reversa](engenharia-reversa/) | em 2026-11-30 (PR #18). |
+| [estudo-e-projeto-impossivel](estudo-e-projeto-impossivel/) | em 2026-12-10, com as três recomendações do design aprovadas pelo dono. Rascunho do mesmo dia, pedido pelo dono depois de assistir a "Como estudar programação e arquitetura sem esquecer tudo depois!" (canal Renato Augusto, 15/08/2026, 25 min); para revisão do dono. |
 | [expandir-catalogo-ferramentas](expandir-catalogo-ferramentas/) | em 2026-11-28 (PR #10, v1.0.0). |
 | [experiencia-ecossistema-3d](experiencia-ecossistema-3d/) | em 2026-11-27 (PR #9). Pendências movidas para as dívidas DT-16 (orçamento e quadros) e DT-19 (atalho "Ver no ecossistema" nas notas). |
 | [experiencia-fluxos-catalogo](experiencia-fluxos-catalogo/) | em 2026-11-30 (PRs #9 a #20); catálogo da demanda e matriz RACI superados por `fluxo-de-demanda`. Pendências movidas para as dívidas DT-15 (navegador no CI), DT-16 (desempenho) e DT-17 (i18n e arestas). |

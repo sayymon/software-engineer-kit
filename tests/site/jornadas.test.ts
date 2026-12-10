@@ -65,7 +65,8 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
     for (const c of ctx.index.ofTipo('competencia')) {
       const d = c.entity.data;
       expect(html).toContain(`<dt>${ctx.t('f.meiaVida')}</dt><dd>${String(d.meiaVida)}`);
-      expect(html).toContain(`<dt>${ctx.t('f.estudo')}</dt><dd>${String(d.estudo)}`);
+      // The text before a [[link]]: the link itself renders as an anchor.
+      expect(html).toContain(`<dt>${ctx.t('f.estudo')}</dt><dd>${String(d.estudo).split('[[')[0]}`);
       expect(html).toContain(`data-tipo="competencia" data-area="${String(d.area)}`);
       const itens = (d.itens ?? []) as Array<{ nome: string }>;
       // `esc` of the renderer: the nome goes to the HTML escaped.
