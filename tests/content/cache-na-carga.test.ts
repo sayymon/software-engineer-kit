@@ -16,7 +16,11 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const ambiente = { KIT_CACHE: process.env.KIT_CACHE, KIT_CACHE_ARQUIVO: process.env.KIT_CACHE_ARQUIVO };
 let pasta: string | undefined;
 
-beforeEach(() => esquecerCaches());
+beforeEach(() => {
+  // Each test turns the cache on or off itself: KIT_CACHE=0 from the shell (npm test without the cache) must not leak in.
+  delete process.env.KIT_CACHE;
+  esquecerCaches();
+});
 afterEach(() => {
   for (const [k, v] of Object.entries(ambiente)) {
     if (v === undefined) delete process.env[k];

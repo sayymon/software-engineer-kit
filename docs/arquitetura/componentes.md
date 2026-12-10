@@ -41,6 +41,7 @@ As regras estão no `.dependency-cruiser.cjs` e, desde a tarefa 4.6, são todas 
 | `home/layouts.ts`, `layouts-cena.ts`, `qualidade.ts` | `common/palco/` | Feito na 4.3. O mapa dizia `experience/home`, mas o palco é usado também pelos palcos dos fluxos, das notas e da página de erro. |
 | `ecossistema/` | `experience/ecosystem/` | Feito na 4.3. A URL segue `/ecossistema/` até a spec do ADR 0011. Usa o `catalog` por `lib/catalog/navegador.ts`, a entrada leve para código de navegador, sem os schemas. |
 | `ids/`, `routes/`, `terms/`, `wikilinks/` | `common/` | Feito na tarefa 4.2. `common/texto` (normalização de busca) entrou na 4.3. |
+| (novo) | `common/content/cache.ts` | Spec `cache-de-conteudo` (2026-12-09 e 2026-12-10). Cache do parse em disco, em `node_modules/.cache/kit-conteudo/parse.json`: um arquivo só, com caminho, sha256 e resultado de cada nota, overlay e YAML do guia. A chave inclui o formato e as versões de `yaml` e `gray-matter`; erro de parse nunca entra; arquivo quebrado vale como vazio; escrita atômica por temporário e rename. Um cache por repositório e processo (`cacheDoRepositorio`), gravado ao fim de cada `loadContent`. `KIT_CACHE=0` desliga e `KIT_CACHE_ARQUIVO` aponta outro arquivo. |
 | (novo) | `kit/` | Feito na 4.2b. Raiz de composição: `TYPES`, `Tipo`, `Entity`, `loadContent(root, locale)` e `FsContentRepository` já ligados aos tipos e ao derivador do guia. |
 | (novo) | `common/api.ts` | Feito na 5.1a. Contrato Zod do `index` e do `graph` da API estática. A lista dos endpoints fica em `tools/schema/api.ts`, acima da experiência, e dela saem `schema/api/` e a validação do smoke ([contrato da API](api.md)). |
 | (novo) | `catalog/api.ts` | Feito na 5.1b. Contrato Zod do `catalog` e do `facets`. Os tipos que a ilha do Catálogo usa (`ItemDoCatalogo`, `CatalogoApi`, `FacetasApi`) vêm dele, reexportados por `site/src/catalog/render/catalog-api.ts`. |
@@ -84,3 +85,5 @@ Dentro de um contexto de `site/src/`: `index.ts` (API pública), `components/` (
 ## Testes
 
 As áreas de `tests/areas.ts` seguem os contextos desde a tarefa 4.5b (ADR 0006): `flows`, `catalog`, `journeys`, `experience` (Home e Ecossistema) e `common` (menu, rotas, listagens, nota, telas largas e som), mais `arquitetura` e `conteudo`, que cobrem o repositório e o conteúdo. `npm run test:area` ainda aceita os nomes antigos (`home`, `catalogo`, `fluxos`, `jornadas`, `navegacao`, `telas-largas`).
+
+O `globalSetup` do Vitest (`tests/setup/aquecer-conteudo.ts`) carrega pt-BR e en uma vez antes dos workers, para que eles leiam o cache do parse já quente em vez de todos o perderem ao mesmo tempo. Com `KIT_CACHE=0` ele não faz nada.
