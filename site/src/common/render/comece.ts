@@ -5,6 +5,9 @@ import type { Ctx } from './util';
 
 export const COMECE_SLUG = 'comece';
 
+/** How to study what the kit shows (spec estudo-e-projeto-impossivel). */
+const ESTUDO = 'fundamentals/aprendizado/estudo_por_necessidade_e_projeto_impossivel';
+
 const TERMOS: Array<[string, string]> = [
   ['demanda', 'flows'],
   ['raia', 'flows/raias'],
@@ -44,5 +47,5 @@ export function renderComece(ctx: Ctx): Html {
   )}${bloco('primeira', html`<p><a class="glass-btn" href="${ctx.href('flows/documentacao')}">${t('comece.primeira.link')}</a></p>`)}${bloco(
     'trilha',
     html`<ol class="cards">${trilha}</ol>`,
-  )}${bloco('papeis', html`<p><a class="glass-btn" href="${ctx.href('flows/papeis')}">${t('comece.papeis.link')}</a></p>`)}`;
+  )}${bloco('estudo', html`<p><a class="glass-btn" href="${ctx.href(ESTUDO)}">${t('comece.estudo.link')}</a></p>`)}${bloco('papeis', html`<p><a class="glass-btn" href="${ctx.href('flows/papeis')}">${t('comece.papeis.link')}</a></p>`)}`;
 }

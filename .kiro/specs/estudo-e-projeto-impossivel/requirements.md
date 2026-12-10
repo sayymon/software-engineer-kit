@@ -1,6 +1,6 @@
 # Requirements: como estudar sem esquecer e o projeto impossível
 
-Estado: rascunho de 2026-12-10, pedido pelo dono depois de assistir a "Como estudar programação e arquitetura sem esquecer tudo depois!" (canal Renato Augusto, 15/08/2026, 25 min); para revisão do dono.
+Estado: concluída em 2026-12-10, com as três recomendações do design aprovadas pelo dono. Rascunho do mesmo dia, pedido pelo dono depois de assistir a "Como estudar programação e arquitetura sem esquecer tudo depois!" (canal Renato Augusto, 15/08/2026, 25 min); para revisão do dono.
 
 ## Objetivo
 

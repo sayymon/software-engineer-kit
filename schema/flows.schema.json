@@ -1073,7 +1073,8 @@
           "enum": [
             "curso",
             "artigo",
-            "livro"
+            "livro",
+            "video"
           ]
         },
         "titulo": {

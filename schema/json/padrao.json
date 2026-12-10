@@ -44,7 +44,8 @@
             "enum": [
               "livro",
               "artigo",
-              "curso"
+              "curso",
+              "video"
             ]
           },
           "titulo": {

@@ -2,7 +2,7 @@
 // Page of the journeys context: journeys, competencies and certifications, filtered in place by the jornadas island.
 import type { Page } from '@lib/kit';
 import { normalizarTexto } from '@lib/common/texto';
-import { parseWikilinks } from '@lib/common/wikilinks';
+import { parseWikilinks, replaceWikilinks } from '@lib/common/wikilinks';
 import { idDoGuiaDoPapel } from '@lib/common/papel';
 import { renderArea } from '../../common/render/areas';
 import { type Html, html, juntar } from '../../common/render/html';
@@ -34,7 +34,8 @@ function textoDeBusca(d: Record<string, unknown>): string {
   for (const e of Array.isArray(d.etapas) ? (d.etapas as Array<Record<string, unknown>>) : []) partes.push(String(e.titulo ?? ''), String(e.descricao ?? ''));
   for (const i of Array.isArray(d.itens) ? (d.itens as Array<Record<string, unknown>>) : []) partes.push(String(i.nome ?? ''), String(i.detalhe ?? ''));
   for (const k of ['estudo', 'oQueComprova', 'paraQuem']) if (d[k]) partes.push(String(d[k]));
-  return normalizarTexto(partes.join('\n'));
+  // A [[id|label]] inside the text is searched by its label, never by the markup.
+  return normalizarTexto(replaceWikilinks(partes.join('\n'), (l) => l.label ?? l.id));
 }
 
 /** Guide ids of the roles a note declares, for the role filter of the island; empty means it is for everyone. */

@@ -14,4 +14,4 @@ cargoDestino:
 etapas:
   - id: foco
     titulo: Foco da jornada
-    descricao: Do requisito à produção, com ramo probabilístico para IA
+    descricao: "Do requisito à produção, com ramo probabilístico para IA. Pratique cada etapa num projeto impossível: [[estudo_por_necessidade_e_projeto_impossivel|como estudar sem esquecer]]."
