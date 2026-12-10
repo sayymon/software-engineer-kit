@@ -27,7 +27,7 @@ Transcrição em inglês (tradução automática do YouTube) colada pelo dono em
 | B. `guia-pratico` em `content/pt-BR/guides/` | Já é "como fazer" | O guia prático do kit é um fluxo com raias e tarefas, pesado para um método de estudo |
 | C. Técnica no catálogo (`tec_projeto_impossivel` em `tecnicas.yaml`) | Entra nos fluxos | Técnica é uma ficha curta, sem espaço para o método e os exemplos |
 
-Recomendação: **A**, id `estudo_por_necessidade_e_projeto_impossivel`, nome "Como estudar sem esquecer: necessidade e projeto impossível". Uma técnica curta (`tec_projeto_impossivel`, opção C) pode vir depois, se algum fluxo precisar apontar para ela.
+Recomendação: **A**, id `estudo_de_tecnologia`, nome "Como estudar sem esquecer: necessidade e projeto impossível". Uma técnica curta (`tec_projeto_impossivel`, opção C) pode vir depois, se algum fluxo precisar apontar para ela.
 
 ## Nome do conceito
 

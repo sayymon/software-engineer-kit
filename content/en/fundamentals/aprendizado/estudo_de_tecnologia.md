@@ -1,9 +1,9 @@
 ---
-id: estudo_por_necessidade_e_projeto_impossivel
+id: estudo_de_tecnologia
 tipo: abordagem
-source_hash: 5e21861ef816c0ac012543b9bf444f360b26a73c166433228f1aef0dbf41a82b
-nome: "How to study without forgetting: need and the impossible project"
-descricao: Study technology from a clear need and practice in a personal project far beyond your current ability, one that never ends and takes each new subject as a real problem.
+source_hash: 89cfe2223b2ba1f1038923482dcb1c0fa4f32a72bf8a13083b7eb8fafb44932c
+nome: How to study technology without forgetting
+descricao: Studying technology is a process that needs a need and a place to apply what you learn. This reading shows how to find the need and introduces the concept of the impossible, or infinite, project.
 exemplo: "Instead of watching hours of lessons on caching and forgetting them in weeks, the person fills the database of their impossible project with tens of millions of rows, watches the queries slow down, measures, adds a cache and handles invalidation."
 quando_usar:
   - When starting a new subject, to decide why, what for and where to begin.
@@ -13,7 +13,7 @@ quando_evitar:
   - As an excuse to pile technologies into the project with no problem to solve; every new piece needs an experiment.
   - To replace supervised practice when the risk is real, as in production, people's data or other people's security.
 ---
-# How to study without forgetting: need and the impossible project
+# How to study technology without forgetting
 
 Anyone who works with technology knows the scene: hours of study on an advanced subject and, weeks later, almost nothing is left. Most of the time the problem is not memory. It is the way of studying and having nowhere to apply it. This note brings together two practices that tackle both causes: **studying from a need** and **practicing in an impossible project**. It comes from a video by a software architect about his own method (source below); what is the author's opinion is marked as such.
 

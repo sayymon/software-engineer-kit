@@ -6,7 +6,7 @@ import type { Ctx } from './util';
 export const COMECE_SLUG = 'comece';
 
 /** How to study what the kit shows (spec estudo-e-projeto-impossivel). */
-const ESTUDO = 'fundamentals/aprendizado/estudo_por_necessidade_e_projeto_impossivel';
+const ESTUDO = 'fundamentals/aprendizado/estudo_de_tecnologia';
 
 const TERMOS: Array<[string, string]> = [
   ['demanda', 'flows'],

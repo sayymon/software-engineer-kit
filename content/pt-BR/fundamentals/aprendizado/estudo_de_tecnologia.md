@@ -1,8 +1,8 @@
 ---
-id: estudo_por_necessidade_e_projeto_impossivel
+id: estudo_de_tecnologia
 tipo: abordagem
-nome: "Como estudar sem esquecer: necessidade e projeto impossível"
-descricao: Estudar tecnologia a partir de uma necessidade clara e praticar num projeto pessoal muito maior que a capacidade atual, que nunca termina e recebe cada assunto novo como um problema real.
+nome: Como estudar tecnologia sem esquecer
+descricao: Estudar tecnologia é um processo que precisa de uma necessidade e de um lugar para aplicar o que se aprende. Esta leitura mostra como identificar a necessidade e apresenta o conceito de projeto impossível, ou infinito.
 exemplo: "Em vez de assistir a horas de aula sobre cache e esquecer em semanas, a pessoa enche o banco do seu projeto impossível com dezenas de milhões de registros, vê as consultas ficarem lentas, mede, põe cache e trata a invalidação."
 quando_usar:
   - Ao começar a estudar um assunto novo, para decidir por que, para quê e por onde.
@@ -39,7 +39,7 @@ tags:
   - carreira
   - fundamentos
 ---
-# Como estudar sem esquecer: necessidade e projeto impossível
+# Como estudar tecnologia sem esquecer
 
 Quem trabalha com tecnologia conhece a cena: horas de estudo sobre um assunto avançado e, semanas depois, quase nada ficou. Na maior parte das vezes o problema não é a memória. É o jeito de estudar e a falta de onde aplicar. Esta nota junta duas práticas que atacam as duas causas: **estudar por necessidade** e **praticar num projeto impossível**. Ela vem de um vídeo de um arquiteto de software sobre o próprio método (fonte abaixo); o que é opinião do autor está marcado como tal.
 

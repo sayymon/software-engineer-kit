@@ -12,7 +12,8 @@
 
 Em 2026-12-10:
 - **Decisões do dono:** as três recomendações aprovadas (abordagem em `fundamentals/aprendizado/`, nome "projeto impossível", tipo de fonte `video` novo no esquema); o dono indicou a fonte da hipótese (Tononi e Cirelli, Neuron, 2014, DOI 10.1016/j.neuron.2013.12.025), conferida pelo PubMed porque o PMC bloqueia leitura automática.
-- **Nota:** `estudo_por_necessidade_e_projeto_impossivel`, com os apelidos "projeto impossível", "projeto infinito" e "como estudar"; primeira nota do kit com overlay `en`.
+- **Nota:** `estudo_de_tecnologia`, com os apelidos "projeto impossível", "projeto infinito" e "como estudar"; primeira nota do kit com overlay `en`.
 - **Achado:** o check `ids` não achava a fonte de um overlay em subpasta no Windows (caminho com `\`); corrigido em `tools/validate/context.ts`, com teste.
 - **Ligações:** "Comece por aqui" (bloco 4, "Estude sem esquecer"), o campo `estudo` das quatro competências e a etapa de foco de `jornada_system_design` e `jornada_staff`. A busca da área de Jornadas passa a procurar o rótulo do link, não a marcação `[[...]]`.
 
+- **Nome curto (pedido do dono, mesmo dia, antes da primeira release com a nota):** id `estudo_de_tecnologia` e título "Como estudar tecnologia sem esquecer"; "projeto impossível" segue nas seções e nos apelidos.
