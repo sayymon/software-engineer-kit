@@ -1,6 +1,6 @@
 # Requirements: cache do conteúdo parseado
 
-Estado: ativa desde 2026-12-09, aprovada pelo dono com as quatro recomendações. Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga.
+Estado: concluída em 2026-12-10 (ativa desde 2026-12-09, aprovada pelo dono com as quatro recomendações). Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga.
 
 ## Objetivo
 
@@ -24,6 +24,20 @@ Máquina do dono (AMD FX-8300, Windows, Node 24), conteúdo inteiro (1.974 arqui
 - **Carga de um idioma:** `loadContent` leva cerca de 14 s nessa máquina; na CI, cerca de 4 s (estimado pelo `tests/site/jornadas.test.ts`, que carrega três vezes e leva 13 s).
 - **Perfil de CPU de uma carga:** quase todo o tempo é parse de YAML (`yaml`, parser e lexer) e leitura de arquivo; derivação e índice somam menos de 1 s.
 - **Suíte:** cerca de 7 minutos nessa máquina com `KIT_TEST_TIMEOUT=180000`; sem o limite estendido, 4 testes estouram 30 s. Na CI, o job `build-test` leva cerca de 3 a 5 minutos.
+
+## Medição final (2026-12-10, conteúdo v2.7.2)
+
+Mesma máquina da medição de partida (AMD FX-8300, Windows, Node 24), com `KIT_TEST_TIMEOUT=180000`.
+
+| Etapa | Sem cache (`KIT_CACHE=0`) | Cache frio | Cache quente |
+|---|---|---|---|
+| Carga de um idioma (`loadContent` de pt-BR) | 16,9 s | 17,6 s | 2,8 s |
+| Suíte inteira (`npm test`) | 418 s | 255 s (o `globalSetup` aquece antes dos workers) | 254 s |
+
+- **Suíte:** de cerca de 7 minutos para cerca de 4 minutos e 15 segundos. Com o aquecimento, o cache frio custa o mesmo que o quente: os workers não erram o cache juntos.
+- **CI, passo `npm test` do job `verify` da release** (a suíte inteira; o `pr.yml` roda só as áreas afetadas): de 128 a 182 s nas releases 2.3.0 a 2.6.0, antes do cache, para 83 a 99 s nas releases 2.7.0 a 2.7.2, com as tarefas 2 e 3 e sem o aquecimento.
+- **Decisão 3, tomada com esses números:** sem `actions/cache` na CI. O runner começa vazio, o `globalSetup` faz cada job parsear uma vez só e o passo já caiu cerca de 40%; guardar 7,8 MB entre execuções economizaria menos de 15 s por job.
+- **Achado da medição:** `tests/content/cache-na-carga.test.ts` herdava `KIT_CACHE=0` do terminal e falhava com o cache desligado; agora cada teste liga ou desliga o cache por conta própria.
 
 ## Requisitos
 

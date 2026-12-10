@@ -17,6 +17,8 @@ export default defineConfig({
     include: ['tests/**/*.test.ts', 'private/tests/**/*.test.ts'],
     exclude: ['node_modules/**', 'tests/browser/**'],
     environment: 'node',
+    // Warms the parse cache of the content once before the workers (spec cache-de-conteudo).
+    globalSetup: ['tests/setup/aquecer-conteudo.ts'],
     testTimeout: limite,
     hookTimeout: limite,
   },
