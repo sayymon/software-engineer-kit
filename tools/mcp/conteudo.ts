@@ -43,6 +43,13 @@ function semBase(url: string, base: string): string {
   return base && url.startsWith(`${base}/`) ? url.slice(base.length) : url;
 }
 
+/** Copy of a flow of the site API with every `url` field without the base path, like the items of the manifest. */
+function fluxoSemBase(valor: unknown, base: string): unknown {
+  if (Array.isArray(valor)) return valor.map((v) => fluxoSemBase(v, base));
+  if (!valor || typeof valor !== 'object') return valor;
+  return Object.fromEntries(Object.entries(valor).map(([k, v]) => [k, k === 'url' && typeof v === 'string' ? semBase(v, base) : fluxoSemBase(v, base)]));
+}
+
 /** Local path of a note in the cache, from the English route of the site: `/en/fundamentals/patterns/cqrs/` → `fundamentals/patterns/cqrs.md`. */
 export function caminhoLocal(url: string, locale: Locale): string {
   const resto = url.slice(`/${locale}/`.length).replace(/\/$/, '');
@@ -77,7 +84,7 @@ export function gerarAssets(e: Entrada, locale: Locale): { manifest: Manifest; f
   const fluxos: Flows['flows'] = {};
   for (const nome of readdirSync(join(api, 'flows')).sort()) {
     if (!nome.endsWith('.json') || nome.endsWith('.graph.json')) continue;
-    fluxos[nome.replace(/\.json$/, '')] = lerJson<Record<string, unknown>>(join(api, 'flows', nome));
+    fluxos[nome.replace(/\.json$/, '')] = fluxoSemBase(lerJson<Record<string, unknown>>(join(api, 'flows', nome)), base) as Record<string, unknown>;
   }
   return { manifest, fluxos: FlowsSchema.parse({ ...cabecalho, flows: fluxos }) };
 }
