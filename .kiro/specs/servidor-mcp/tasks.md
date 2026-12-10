@@ -23,14 +23,15 @@
   - **Selo e textos:** o selo nas duas versões do cabeçalho, e 72 chaves `mcp.*` nos dois idiomas.
   - **Ver antes da publicação:** com `KIT_MCP_PAGINA=1` no build e no teste. O teste de navegador cobre os dois estados.
   - **Áreas afetadas:** uma mudança em `mcp/` passa a acionar a área `mcp`.
-- [ ] 17. `release.yml`: asset de conteúdo na release e job `publish-mcp` com trusted publishing, `--provenance` e SBOM; `docs/operacao/publicacao.md` com o passo único do dono no npm. _Escopo 5_
+- [x] 17. `release.yml`: asset de conteúdo na release e job `publish-mcp` com trusted publishing, `--provenance` e SBOM; `docs/operacao/publicacao.md` com o passo único do dono no npm. _Escopo 5_
   - Em 2026-12-09:
     - **Release:** o workflow gera e anexa os assets e o SBOM, e o job `publish-mcp` publica por OIDC depois da release e antes do site.
     - **Com o pacote privado:** o job pula tudo.
     - **Passo do dono:** está em `docs/operacao/publicacao.md`. O trusted publisher do npm é configurado no pacote já existente, então a primeira versão sai à mão.
     - **Fica aberta** até a primeira publicação automática, que acontece na tarefa 19.
     - **Depende do renome:** a primeira publicação no npm só acontece depois do renome do repositório para `software-engineering-kit`, na Fase 4 da spec `renomeacao-software-engineering-kit` (decisão do dono em 2026-12-09).
+  - Em 2026-12-10: a release `v2.7.1` publicou `sek-mcp@2.7.1` pelo `publish-mcp`, por OIDC e com provenance; a 2.7.0 saiu à mão da tag `v2.7.0`.
 - [x] 18. README do pacote em inglês (instalação nos clientes, `sync`, como sugerir, convite de estrela, licenças, aviso de conteúdo como dado), nota de revisão no ADR 0012 e entrada no `AGENTS.md`. _Escopo 5_ Concluída em 2026-12-09: `mcp/README.md` já com o repositório e o site novos, porque só vai para o npm depois do renome; nota de revisão no fim do ADR 0012; linha do `mcp/` no mapa do `AGENTS.md`.
-- [ ] 19. No fim: primeira publicação na release seguinte, conferida num cliente (`sync`, `read_flow`, `guide_demand`, `roleplay`, `assess`, `suggest`); `Estado: concluída` e `npm run specs`. _Critérios de aceite_
+- [x] 19. No fim: primeira publicação na release seguinte, conferida num cliente (`sync`, `read_flow`, `guide_demand`, `roleplay`, `assess`, `suggest`); `Estado: concluída` e `npm run specs`. _Critérios de aceite_ Feita em 2026-12-10, menos o fecho da spec: `npx -y sek-mcp@2.7.1` respondeu nas seis ferramentas. O estado segue ativo só pela tarefa 14 (evals na máquina do dono). Achados: a cota da API do GitHub sem token esgota em testes seguidos (DT-36) e os links dentro dos fluxos saíam com a base dupla na 2.7.0 (corrigido no #252).
 
 A 1 vem antes de tudo. A 2, a 3 e a 4 são independentes do pacote; a 6 depende da 4 e da 5; a 7 e a 8 dependem da 6; a 9 depende da 6; a 10, a 11 e a 12 dependem da 7 e da 9; a 14 depende da 7 até a 12; a 16 depende da 13 e vale só depois da 17; a 17 depende da 14 e da 15.
