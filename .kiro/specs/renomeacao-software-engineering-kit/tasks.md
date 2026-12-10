@@ -45,15 +45,18 @@ Em 2026-12-09: estado antes registrado (URL, remote, variáveis, Pages por workf
   - uma release com os assets `kit-manifest-*`, `kit-flows-*` e `kit-guide-*`. _Requirement 20_
 - [x] 4.2 Dono: primeira versão publicada à mão a partir da tag dessa release, pelos passos 1 a 3 de `docs/operacao/publicacao.md` (conta com 2FA, `npm publish --access public`). _Requirement 21_
   Em 2026-12-09: `sek-mcp@2.7.0` publicado da tag `v2.7.0` (shasum `78b3562b`). Três achados para o runbook: o 2FA com chave de segurança não tem código de 6 dígitos, então `npm publish` só confirma num terminal interativo (o `!` do Claude Code falha com `EOTP`); a primeira versão de um pacote novo entra na fila de staged publishing, com o marcador público `0.0.0-stage`, até o dono aprovar em Staged Packages; e o servidor publicado, testado contra a release real, mostrou os links dos fluxos com a base do site duas vezes (corrigido nos assets da release seguinte).
-- [ ] 4.3 Dono: trusted publisher no npmjs.com, com o usuário `sayymon`, o repositório `software-engineering-kit`, o workflow `release.yml` e environment vazio. _Requirement 21_
-- [ ] 4.4 Em até 2 dias da tarefa 4.3:
+- [x] 4.3 Dono: trusted publisher no npmjs.com, com o usuário `sayymon`, o repositório `software-engineering-kit`, o workflow `release.yml` e environment vazio. _Requirement 21_
+  Em 2026-12-10: trusted publisher salvo com as permissões `npm publish` e `npm stage publish`, sem gerenciar dist-tags; ficou "Pending validation" até a primeira publicação.
+- [x] 4.4 Em até 2 dias da tarefa 4.3:
   - PR que tira `"private": true` de `mcp/package.json`;
   - release seguinte, em que o `publish-mcp` publica por OIDC e o `deploy-pages` põe a página do MCP no ar. _Requirements 21, 22_
-- [ ] 4.5 Validação, e depois o bloqueio de tokens:
+  Em 2026-12-10: PR #252 (sem `private` e links dos fluxos sem a base dupla) e #253 (versão 2.7.1). A CI do #253 achou três testes de navegador que supunham a home e o menu sem o botão MCP e a busca sem "RACI" inteira; o #252 passou porque o PR roda só as áreas afetadas. Release `v2.7.1`: `publish-mcp` publicou `sek-mcp@2.7.1` por OIDC, direto como `latest`, sem fila de aprovação; `deploy-pages` pôs `/pt-BR/mcp/` e `/en/mcp/` no ar.
+- [x] 4.5 Validação, e depois o bloqueio de tokens:
   - provenance da versão apontando para o repositório novo;
   - página do MCP e `llms.txt` na URL nova;
   - `npx -y sek-mcp` num cliente com `sync`, `read_flow`, `guide_demand`, `roleplay`, `assess` e `suggest` (tarefa 19 da spec `servidor-mcp`);
   - depois disso, o dono escolhe "Require two-factor authentication and disallow tokens" em Publishing access. _Requirement 22_
+  Em 2026-12-10: provenance SLSA v1 da 2.7.1 com `repository.url` `git+https://github.com/sayymon/software-engineering-kit.git`; página do MCP e `llms.txt` respondem na URL nova; `npx -y sek-mcp@2.7.1` com `sync`, `read_flow` (links sem a base dupla), `guide_demand`, `roleplay`, `assess` e `suggest`; o dono ligou "Require two-factor authentication and disallow tokens".
 
 ## Decisões para o dono
 

@@ -6,6 +6,12 @@ Prioridade: **alta** atrapalha o trabalho diário ou pode esconder defeito; **m�
 
 ## Abertas
 
+### DT-36 · `sek-mcp` diz só "GitHub answered 403" quando a cota da API acaba
+- **Prioridade:** média
+- **Observado em:** 2026-12-10, primeira publicação do `sek-mcp` (spec `servidor-mcp`, tarefa 19)
+- **Evidência:** a API do GitHub sem token aceita 60 requisições por hora por IP; esgotada, o `sync` e as leituras respondem só "sek-mcp: GitHub answered 403" (`mcp/src/network.ts`), sem dizer que é limite nem quando volta. Aconteceu duas vezes no mesmo dia ao testar o pacote publicado.
+- **Proposta:** com 403 ou 429 e `x-ratelimit-remaining: 0`, dizer que é o limite da API do GitHub e a hora de `x-ratelimit-reset`, lembrando que a cópia local segue servindo o que já foi baixado; avaliar ler `GITHUB_TOKEN` do ambiente, se houver, para subir o limite.
+
 ### DT-35 · Teste do SEK AI Bot sem o Hugging Face instável
 - **Prioridade:** baixa
 - **Observado em:** 2026-12-09, PR #248
