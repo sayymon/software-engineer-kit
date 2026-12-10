@@ -1,6 +1,6 @@
 # Requirements: atalhos do Catálogo
 
-Estado: ativa desde 2026-12-08, aprovada pelo dono.
+Estado: concluída em 2026-12-10 (aberta em 2026-12-08, aprovada pelo dono); as seis tarefas entraram na #219.
 
 ## Objetivo
 

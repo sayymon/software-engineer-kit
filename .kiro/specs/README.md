@@ -4,11 +4,10 @@
 
 Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 
-## Ativa (8)
+## Ativa (7)
 
 | Spec | Detalhe |
 |---|---|
-| [atalhos-do-catalogo](atalhos-do-catalogo/) | desde 2026-12-08, aprovada pelo dono. |
 | [autoavaliacao-com-ia-local](autoavaliacao-com-ia-local/) | ; em 2026-12-08, depois de quatro protótipos, a direção passou a ser conversa guiada com classificador por similaridade, sem modelo gerativo. |
 | [cache-de-conteudo](cache-de-conteudo/) | desde 2026-12-09, aprovada pelo dono com as quatro recomendações. Aberta em 2026-12-09 pelo dono, depois do PR #244 (kit rodando no Windows), quando a suíte levou cerca de 7 minutos numa máquina com CPU antiga. |
 | [experiencia-por-papel](experiencia-por-papel/) | desde 2026-12-07, aprovada pelo dono (ver "Decisões do dono em 2026-12-07"). |
@@ -42,12 +41,13 @@ Estados: `ativa`, `rascunho`, `pausada`, `concluída`, `superada`, `abandonada`.
 | [renderizador-de-diagramas](renderizador-de-diagramas/) | em 2026-12-02, decidido pelo dono como direção no ADR 0004. Nenhum código foi escrito. |
 | [sessao-editorial](sessao-editorial/) |  |
 
-## Concluída (31)
+## Concluída (32)
 
 | Spec | Detalhe |
 |---|---|
 | [arquitetura-e-organizacao](arquitetura-e-organizacao/) | em 2026-12-04 (fases 1 a 5, PRs #92 a #131). Aprovada em 2026-12-01 com as quatro decisões do dono. |
 | [arrumacao-pos-arquitetura](arrumacao-pos-arquitetura/) | em 2026-12-04 (PRs #137 a #142). Planejada e aprovada em 2026-12-04 a partir da análise final da spec `arquitetura-e-organizacao`, com duas decisões do dono. |
+| [atalhos-do-catalogo](atalhos-do-catalogo/) | em 2026-12-10 (aberta em 2026-12-08, aprovada pelo dono); as seis tarefas entraram na #219. |
 | [atributos-e-filtros](atributos-e-filtros/) | em 2026-11-29 (PRs #13, #14 e #17). |
 | [authorization-techniques](authorization-techniques/) | em 2026-11-28 (PR #12, v2.0.0). |
 | [cargos-e-carreira](cargos-e-carreira/) | em 2026-12-05 (PRs #155 a #159 e o PR de fechamento). Spec, catálogo de 85 cargos em 11 trilhas, empresas com escada e processo seletivo públicos, roteiro de carreira por trilha e as dez etapas de seleção. Ficam para outras specs: a `jornada_primeiros_passos` (D21, a página da trilha aponta para ela quando existir), o overlay `en` do conteúdo e a revisão das transições de carreira e das etapas por cargo pelo dono, trilha a trilha. Seis decisões do dono tomadas em 2026-12-05 (spec própria, cargo com níveis, empresa declara o cargo, ordem catálogo, empresas, carreira e seleção, cargo como conteúdo de jornadas, competência sem nível novo acima de avançado). Substitui a tarefa 6 da spec `novas-demandas` e recebe os pontos que o registro de decisões de 2026-12-05 da sessão de arquitetura deixou para a "spec de cargos e papéis" (D7, D15, D21 com P3, N1). |
