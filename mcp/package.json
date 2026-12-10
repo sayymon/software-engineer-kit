@@ -1,6 +1,5 @@
 {
   "name": "sek-mcp",
-  "private": true,
   "version": "0.0.0",
   "description": "Local MCP server for the Software Engineering Kit: search, read notes and demand flows by id, downloading only what the conversation uses.",
   "license": "MIT",
@@ -31,7 +30,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
-    "zod": "4.6.7",
-    "yaml": "2.9.1"
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
   }
 }

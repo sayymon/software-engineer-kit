@@ -73,7 +73,12 @@ function plantar(): string {
       ],
     });
     escrever(`${api}/graph.json`, { locale, nodes: [], edges: [{ source: 'cqrs', target: 'event_sourcing', kind: 'body' }] });
-    escrever(`${api}/flows/bug.json`, { id: 'bug', raias: [] });
+    escrever(`${api}/flows/bug.json`, {
+      id: 'bug',
+      raias: [],
+      ritos: { r: { nome: 'Refinamento', url: `/kit/${locale}/flows/ritos/r/`, nos: [] } },
+      saidas: [{ id: 'adr', url: `/kit/${locale}/artefatos/adr/` }, { id: 'sem-url' }],
+    });
     escrever(`${api}/flows/bug.graph.json`, { nodes: [] });
   }
   return pasta;
@@ -104,6 +109,11 @@ describe('gerarAssets', () => {
       },
     ]);
     expect(Object.keys(fluxos.flows)).toEqual(['bug']);
+    // Links inside the flows lose the base too: the server joins them to the site url, which already has it (bug of v2.7.0).
+    expect(fluxos.flows.bug).toMatchObject({
+      ritos: { r: { url: '/en/flows/ritos/r/' } },
+      saidas: [{ id: 'adr', url: '/en/artefatos/adr/' }, { id: 'sem-url' }],
+    });
   });
 
   it('escreve .json.gz e .sha256 no formato do sha256sum, e o conteúdo volta pelo schema', () => {
