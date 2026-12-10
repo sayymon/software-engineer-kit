@@ -13,4 +13,4 @@
 - [x] 5. Consentimento, preferência e conversa; classificador em Web Worker.
   - Feito na #231 (2026-12-09): o SEK AI Bot saiu de Jornadas e está em todas as páginas (decisão do dono em 2026-12-09), com download só por ação da pessoa, preferência lembrada, apagar ao desativar e classificador em `site/src/journeys/client/guia-worker.ts`. Testes de navegador em `tests/browser/guia-do-kit.spec.ts`.
 - [ ] 6. Acessibilidade, celular e medição com frases de outras pessoas.
-  - Situação em 2026-12-10: os testes de navegador cobrem Esc e a posição do ícone, mas não há verificação automática de acessibilidade do painel, teste em tela estreita nem medição com frases de outras pessoas.
+  - Situação em 2026-12-10: os testes de navegador cobrem Esc, a posição do ícone, tela de 320 px (painel dentro da janela, sem rolagem horizontal) e teclado (foco entra no painel, Esc devolve ao ícone, `aria-live` no registro). Falta a verificação automática com ferramenta de acessibilidade (axe) e a medição com frases de outras pessoas, que depende do dono.

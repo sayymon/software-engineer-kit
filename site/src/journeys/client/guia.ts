@@ -354,7 +354,7 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
   }
   async function mostrarRelacionados(): Promise<void> {
     fala(t('guia.i.relacionados'), true);
-    const achados = relacionados(await carregarIndice(), win.location.pathname);
+    const achados = relacionados((await carregarIndice()).itens, win.location.pathname);
     if (!achados.length) fala(t('guia.sem_relacionados'));
     for (const i of achados) cartao(i.nome, i.url, i.resumo);
     menu();
@@ -389,7 +389,7 @@ function montarPainel(doc: Document, locale: string, raiz: string, textos: Recor
       menu();
     } else if (intencao === 'buscar_fluxo') {
       fala(t('guia.qual_assunto'));
-      void carregarIndice().then((itens) =>
+      void carregarIndice().then(({ itens }) =>
         chips(
           itens
             .filter((i) => i.tipo === 'demanda')
