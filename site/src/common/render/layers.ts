@@ -169,6 +169,7 @@ export function renderHome(ctx: Ctx): Html {
     competencia: 'M5 8h14v10H5z M12 4v4 M9 13h.01 M15 13h.01 M3 12v3 M21 12v3',
     certificacao: 'M12 14a5 5 0 1 0 0-10 5 5 0 0 0 0 10z M8.5 13.5L7 21l5-3 5 3-1.5-7.5',
     cargo: 'M4 8h16v12H4z M9 8V5h6v3 M4 13h16',
+    ia_no_papel: 'M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z',
     etapa_de_selecao: 'M9 4h6v3H9z M9 5H5v16h14V5h-4 M8 13l2 2 5-5',
     tresD: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18',
     estante: 'M4 4h16v4H4z M4 10h16v4H4z M4 16h16v4H4z',
@@ -186,6 +187,7 @@ export function renderHome(ctx: Ctx): Html {
     competencia: '#56B4E9',
     certificacao: '#E69F00',
     cargo: '#009E73',
+    ia_no_papel: '#56B4E9',
     etapa_de_selecao: '#F0E442',
     tresD: '#7aa8ff',
   };
