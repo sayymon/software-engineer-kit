@@ -31,6 +31,7 @@ const CAMPOS: Record<string, Campos> = {
   competencia: { facts: ['area', 'meiaVida', 'estudo'], rels: ['habilidades', 'certificacoes'] },
   cargo: { facts: [], rels: ['papeis'] },
   etapa_de_selecao: { facts: [], rels: [] },
+  ia_no_papel: { facts: [], rels: [] },
 };
 
 function certificacao(ctx: Ctx, page: Page): Html {
@@ -227,10 +228,70 @@ function etapaDeSelecao(ctx: Ctx, page: Page): Html {
   )}${section(label(ctx, 'referencias'), referencias)}`;
 }
 
+type Leitura = {
+  nivel_de_evidencia: string;
+  fonte?: string;
+  url?: string;
+  recorte?: string;
+  metodo?: string;
+  fora_do_brasil?: boolean;
+};
+type Afirmacao = { texto: string; momento?: string[]; oQueFazer?: string; relacionados?: string[]; leituras: Leitura[]; verificado_em: string };
+type MarcaDeTarefa = { subtarefa: string; efeito_da_ia: string; momento?: string[]; leituras: Leitura[]; verificado_em: string };
+
+/** The evidence level is written in words next to the claim, never only by color (spec ia-e-carreira-por-papel, R7). */
+const selo = (ctx: Ctx, l: Leitura): Html =>
+  html`<span class="badge${l.nivel_de_evidencia === 'leitura_do_kit' ? '' : ' badge-strong'}">${ctx.t(`ia.nivel.${l.nivel_de_evidencia}`)}</span>`;
+
+const momentos = (ctx: Ctx, m?: string[]): Html => (m?.length ? html`${m.map((x) => html`<span class="badge">${ctx.t(`ia.momento.${x}`)}</span> `)}` : html``);
+
+function detalheDaLeitura(ctx: Ctx, l: Leitura): Html {
+  if (l.nivel_de_evidencia === 'leitura_do_kit') return html`<span class="muted">${ctx.t('ia.leituraDoKit')}</span>`;
+  return html`<span class="muted">${l.url ? html`<a href="${l.url}" rel="noopener">${l.fonte ?? l.url}</a>` : (l.fonte ?? '')}. ${l.recorte ?? ''}${
+    l.metodo ? html` ${ctx.t('ia.metodo')}: ${l.metodo}.` : null
+  }${l.fora_do_brasil ? html` ${ctx.t('ia.foraDoBrasil')}` : null}</span>`;
+}
+
+/** One reading: the badge and its source. Two or more are the sources that diverge or add up, side by side. */
+function leituras(ctx: Ctx, ls: Leitura[]): Html {
+  if (ls.length === 1) return html`<p>${selo(ctx, ls[0] as Leitura)} ${detalheDaLeitura(ctx, ls[0] as Leitura)}</p>`;
+  return html`<p class="muted">${ctx.t('ia.divergem')}</p><div class="table-wrap"><table><thead><tr><th>${ctx.t('ia.nivel')}</th><th>${ctx.t('ia.fonteERecorte')}</th></tr></thead><tbody>${ls.map(
+    (l) => html`<tr><td>${selo(ctx, l)}</td><td>${detalheDaLeitura(ctx, l)}</td></tr>`,
+  )}</tbody></table></div>`;
+}
+
+function afirmacoes(ctx: Ctx, lista: Afirmacao[]): Html {
+  return html`<ul class="links ia-afirmacoes">${lista.map(
+    (a) =>
+      html`<li><p>${inline(ctx, a.texto)}</p><p>${momentos(ctx, a.momento)}</p>${leituras(ctx, a.leituras)}${
+        a.oQueFazer ? html`<p><strong>${ctx.t('ia.oQueFazer')}:</strong> ${inline(ctx, a.oQueFazer)}</p>` : null
+      }${a.relacionados?.length ? html`<p class="muted">${ctx.t('ia.relacionados')}: ${linkList(ctx, a.relacionados)}</p>` : null}<p class="muted">${ctx.t('ia.verificadoEm')} ${a.verificado_em}</p></li>`,
+  )}</ul>`;
+}
+
+/** Page of "AI at work of a role" (spec ia-e-carreira-por-papel, R1 to R9): the four perspectives, the mark of each task and the evidence of each claim. */
+function iaNoPapel(ctx: Ctx, page: Page): Html {
+  const d = page.entity.data;
+  const lista = (k: string): Afirmacao[] => (Array.isArray(d[k]) ? (d[k] as Afirmacao[]) : []);
+  const marcas = Array.isArray(d.tarefas) ? (d.tarefas as MarcaDeTarefa[]) : [];
+  const linhas = marcas.map((m) => {
+    const p = ctx.index.byId.get(m.subtarefa);
+    return html`<tr><td>${p ? anchor(ctx, p) : m.subtarefa}</td><td><span class="badge badge-strong">${ctx.t(`ia.efeito.${m.efeito_da_ia}`)}</span></td><td>${selo(ctx, m.leituras[0] as Leitura)}</td><td>${momentos(ctx, m.momento)}</td></tr>`;
+  });
+  const tarefas = marcas.length
+    ? html`<p class="muted">${ctx.t('ia.tarefasLede')}</p><div class="table-wrap"><table><thead><tr><th>${ctx.t('ia.tarefa')}</th><th>${ctx.t('ia.efeito')}</th><th>${ctx.t('ia.nivel')}</th><th>${ctx.t('ia.momento')}</th></tr></thead><tbody>${linhas}</tbody></table></div>`
+    : html``;
+  const fatos = dl([[ctx.t('ia.verificadoEm'), html`${String(d.verificado_em ?? '')}`]]);
+  return html`<p class="muted">${ctx.t('ia.aviso')}</p>${fatos}${(['muda_o_trabalho', 'ganha_relevancia', 'riscos', 'caminhos'] as const).map((k) =>
+    section(ctx.t(`ia.secao.${k}`), afirmacoes(ctx, lista(k))),
+  )}${section(ctx.t('ia.secao.tarefas'), tarefas)}`;
+}
+
 export const NOTAS_JOURNEYS: NotasPorTipo = {
   certificacao: { campos: CAMPOS.certificacao, corpo: certificacao },
   jornada: { campos: CAMPOS.jornada, corpo: jornada },
   competencia: { campos: CAMPOS.competencia, corpo: competencia },
   cargo: { campos: CAMPOS.cargo, corpo: cargo },
   etapa_de_selecao: { campos: CAMPOS.etapa_de_selecao, corpo: etapaDeSelecao },
+  ia_no_papel: { campos: CAMPOS.ia_no_papel, corpo: iaNoPapel },
 };
