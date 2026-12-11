@@ -355,7 +355,7 @@ describe('IA no papel (spec ia-e-carreira-por-papel, R2, R5, R7, R9)', () => {
   const notas = ctx.index.ofTipo('ia_no_papel');
   const pagina = (id: string): string => {
     const p = ctx.index.byId.get(id)!;
-    const corpo = NOTAS_JOURNEYS.ia_no_papel!.corpo as (c: Ctx, pg: typeof notas[number]) => unknown;
+    const corpo = NOTAS_JOURNEYS.ia_no_papel!.corpo as (c: Ctx, pg: (typeof notas)[number]) => unknown;
     return String(corpo(ctx, p));
   };
 
