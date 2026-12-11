@@ -106,8 +106,8 @@ describe('Area Jornadas_e_Competencias (Requirement 12)', () => {
   it('carries the searchable text and the counts the island reads, in both locales', () => {
     for (const locale of ['pt-BR', 'en'] as const) {
       const page = String(renderJourneys(ctxOf(locale)));
-      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(156);
-      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(5);
+      expect((page.match(/data-jornadas-item /g) ?? []).length, locale).toBe(159);
+      expect((page.match(/data-jornadas-count/g) ?? []).length, locale).toBe(6);
       // Normalized: no accents, lower case.
       expect(page).toContain('data-q="aws certified cloud practitioner (clf-c02)');
     }
@@ -136,7 +136,7 @@ describe('Jornadas cards (spec palco-nas-paginas, Requirement 4)', () => {
   const html = String(renderJourneys(ctx));
 
   it('keeps the island hooks on every item', () => {
-    const total = ['jornada', 'competencia', 'certificacao', 'cargo', 'etapa_de_selecao'].reduce((n, t) => n + ctx.index.ofTipo(t).length, 0);
+    const total = ['jornada', 'competencia', 'certificacao', 'cargo', 'etapa_de_selecao', 'ia_no_papel'].reduce((n, t) => n + ctx.index.ofTipo(t).length, 0);
     expect(html.match(/data-jornadas-item/g)).toHaveLength(total);
   });
 
@@ -347,5 +347,38 @@ describe('Processo seletivo (spec cargos-e-carreira, R6)', () => {
         expect(p.fonte).toMatch(/^https:\/\//);
         expect(p.acesso).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }
+  });
+});
+
+describe('IA no papel (spec ia-e-carreira-por-papel, R2, R5, R7, R9)', () => {
+  const ctx = ctxOf('pt-BR');
+  const notas = ctx.index.ofTipo('ia_no_papel');
+  const pagina = (id: string): string => {
+    const p = ctx.index.byId.get(id)!;
+    const corpo = NOTAS_JOURNEYS.ia_no_papel!.corpo as (c: Ctx, pg: (typeof notas)[number]) => unknown;
+    return String(corpo(ctx, p));
+  };
+
+  it('o piloto tem Dev, QA e Suporte, e a página da área lista as três', () => {
+    expect(notas.map((n) => n.entity.data.papel).sort()).toEqual(['dev', 'qa', 'suporte']);
+    const html = String(renderJourneys(ctx));
+    for (const n of notas) expect(html).toContain(`/${n.route}/`);
+  });
+
+  it('o selo de evidência aparece em texto ao lado da afirmação, com a data e as quatro perspectivas', () => {
+    const html = pagina('ia_no_dev');
+    for (const rotulo of ['Medido', 'Projeção', 'Leitura do kit', 'Verificado em']) expect(html).toContain(rotulo);
+    for (const secao of ['Como a IA muda o trabalho', 'O que se torna mais relevante', 'Riscos', 'Caminhos', 'Tarefa por tarefa'])
+      expect(html).toContain(secao);
+  });
+
+  it('mais de uma fonte aparece lado a lado, e o dado de fora do Brasil diz que é de fora', () => {
+    const html = pagina('ia_no_dev');
+    expect(html).toContain('Mais de uma fonte, lado a lado');
+    expect(html).toContain('Dado de fora do Brasil');
+  });
+
+  it('nenhuma nota do piloto publica número lido só por fonte secundária', () => {
+    for (const n of notas) expect(JSON.stringify(n.entity.data)).not.toContain('"fonte_secundaria":true');
   });
 });
